@@ -1,0 +1,103 @@
+{
+  "task_id": "TC-20261129-002",
+  "title": "DP-058 采纳语义接线+致败计数清零（fade001·r51 前置）",
+  "form": "inline",
+  "complexity": "simple",
+  "source_dp": "DP-20261129-058",
+  "cao_approval": {
+    "checks": {
+      "naming": {"ok": false, "actual": "TC-20261129-002"},
+      "format": {"ok": false, "rules": []},
+      "required_blocks": {"ok": false, "missing": []}
+    },
+    "approved": false,
+    "approver": "CAO",
+    "approved_at": "",
+    "content_sha256_16": ""
+  },
+  "authorization": {
+    "status": "approved",
+    "approver": "CEO",
+    "approver_quote": "别等了，直接让 TriMMC 接任务书开干",
+    "approved_at": "2026-11-29T22:29+08:00",
+    "scope": "construction",
+    "exclusivity_note": "仅 r51 前置施工（采纳开关接线的生效仍候 CEO r51 批）·不点火·不部署在役面（不得暗示 CEO 另外批准了其它内容）"
+  },
+  "tri_source_assertion": {
+    "impl": "TriRMC/src/fade001/round_runner.ts",
+    "doc": "TriMetaverse/docs/workflow/operating-records/2026-W48/charter-staging/dp058-r51-prereq-20261129/sources/ceo-order-20261129-2229.md",
+    "semantics": "采纳开关=1 时施工步放行（CEO r51 批后生效形）；采纳态轮转边界清零致败计数并落痕——待人工确认（技术规格与行号以 CTO 今晚裁定为准）"
+  },
+  "owner_seat": "cto（accountable）·执行=TriMMC 值席——候 CHO 确认",
+  "backup_seat": "trimc-duty",
+  "responsibility_face": "值席",
+  "depends_on": ["CTO 今晚单条影子真跑线（并行隔离·merge 候 CTO 影子读数毕）"],
+  "product_face": "fade-001 自进化闭环·r51 首次采纳的前置件——候 CPO 确认",
+  "product_intent": "fade-001 自进化闭环：r51 首次采纳前，采纳语义与致败计数清零到位，使采纳开关可按 CEO 批示生效",
+  "observable_acceptance": [
+    "采纳开关=1 时施工步放行（CEO r51 批后生效形）",
+    "采纳态轮转边界致败计数清零并有落痕",
+    "影子态切采纳态首轮不回退影子轮分支"
+  ],
+  "product_change": "minor",
+  "pricing_impact": "none",
+  "cost_gate": "候 CFO 补填（硬停线=GLM 周窗已用 98%）",
+  "execution_constraints": {
+    "baseline_commit": "e65f60e",
+    "baseline_note": "TriRMC dp009 顶",
+    "branch": "dp058-adoption",
+    "no_force_push": true,
+    "parallel_isolation": "与 CTO 今晚单条影子真跑线并行隔离·merge 候 CTO 影子读数毕·CTO 协调",
+    "boundaries": ["不碰河源在役面（部署线=SDE 拍后核后另走）", "不动 CAO 批门三处", "不动签批通路"]
+  },
+  "plan": [
+    "在基线 e65f60e 上新开分支 dp058-adoption",
+    "①L1116 拒绝形改接采纳语义（采纳开关=1 时施工步放行）",
+    "②采纳态轮转边界清零致败计数+落痕",
+    "③补新边界用例（影子态切采纳态首轮不回退影子轮分支+计数清零边界案）",
+    "跑单测与 runLoop 探针→STE 门禁→CTO runLoop 级复核签认"
+  ],
+  "verify": [
+    {"item": "DP-058 单测", "verify": "cd TriRMC && npx vitest run test/fade001/round_runner.test.ts → 全绿（基线 16/16 只增不减）→ EXIT=0"},
+    {"item": "DP-058 runLoop 探针", "verify": "runLoop 探针全绿 → EXIT=0"}
+  ],
+  "rollback_aggregate": [
+    {"item": "DP-058", "rollback": "分支 dp058-adoption 上 git revert·不触在役面（部署线=SDE 拍后核后另走）"}
+  ],
+  "deadline": "2026-11-30",
+  "items": [
+    {
+      "opinion_id": "DP-058-1",
+      "title": "采纳开关语义接线",
+      "product_design": "fade-001 进化闭环进入 r51 首次采纳：采纳开关置 1 时施工步放行，置 0 时保持拒绝形。CEO r51 批后生效。",
+      "tech_design": "round_runner.ts L1116 拒绝形改接采纳语义：读采纳开关（adopt 开关）→开关=1 放行施工步·=0 维持拒绝并留痕；生效形态以 CTO 今晚裁定为准。",
+      "change": "拒绝形→采纳语义接线",
+      "target": "TriRMC/src/fade001/round_runner.ts",
+      "verify": "单测覆盖开关 0/1 两态 → 全绿 → EXIT=0",
+      "rollback": "git revert 本项提交",
+      "owner_seat": "trimc-duty"
+    },
+    {
+      "opinion_id": "DP-058-2",
+      "title": "致败计数清零点",
+      "product_design": "采纳态轮转边界清零致败计数，消除「历史两次致败=永久 debug」的设计缺口；清零有落痕，对齐链败路落痕形。",
+      "tech_design": "在采纳态轮转边界增加清零点：清零致败计数并写落痕（与链败路落痕同形·消静默不对称）；清零点位置以 CTO 21:46 裁为准。",
+      "change": "新增清零点+落痕",
+      "target": "TriRMC/src/fade001/round_runner.ts",
+      "verify": "单测：采纳态轮转后计数归零+落痕件存在 → EXIT=0",
+      "rollback": "git revert 本项提交",
+      "owner_seat": "trimc-duty"
+    },
+    {
+      "opinion_id": "DP-058-3",
+      "title": "新边界用例",
+      "product_design": "影子态切采纳态的首轮不回退影子轮分支；计数清零边界有对应用例，防回归。",
+      "tech_design": "补两类用例：①影子态→采纳态首轮不回退影子轮分支（CTO 21:38 立）②计数清零边界案；用例随 ①② 项同批落。",
+      "change": "新增测试用例",
+      "target": "TriRMC/test/fade001/round_runner.test.ts",
+      "verify": "npx vitest run test/fade001/round_runner.test.ts → 全绿（基线 16/16 只增不减）→ EXIT=0",
+      "rollback": "git revert 本项提交",
+      "owner_seat": "trimc-duty"
+    }
+  ]
+}
