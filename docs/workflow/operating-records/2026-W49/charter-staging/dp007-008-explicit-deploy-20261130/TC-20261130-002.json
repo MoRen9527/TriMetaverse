@@ -4,7 +4,7 @@
   "form": "inline",
   "complexity": "simple",
   "source_dp": "DP-20261130-007;DP-20261130-008",
-  "revision_note": "r1（COS 起草核·2026-11-30T06:35:43+0800）：技术面照 CTO 评估件 TMV b8fd5de2a（§一/§二）；**部署形默认=CEO 02:53 裁①原形（裸停+SDE 显式部署）**——CTO 推荐改向形与裁①两处出入已请 CEO 一句（到则 r2）；COO 06:32 两句入件（拍前核第六件／部署留痕）；外壳三字段候 CHO/CPO/CFO；CTO 预核冻结后放签。",
+  "revision_note": "r1（COS 起草核·2026-11-30T06:35:43+0800）：技术面照 CTO 评估件 TMV b8fd5de2a（§一/§二）；**部署形默认=CEO 02:53 裁①原形（裸停+SDE 显式部署）**——CTO 推荐改向形与裁①两处出入已请 CEO 一句（到则 r2）；COO 06:32 两句入件（拍前核第六件／部署留痕）；外壳三字段候 CHO/CPO/CFO；CTO 预核冻结后放签。｜r2（COS·2026-11-30T06:39:44+0800）：①CTO 2026-11-30 06:37:14「技术面冻结（裁①原形）」·两处补正认可；随签前入件一步 0 验收约束（回收入库版与 sg 裸仓现役 pre-receive 逐字节同·sha256 全 64 位对表·入库 commit 单独一笔先于 DP-007 改动）；②CHO 06:37:04 三键确认（accountable=CTO／responsible=本地 SDE／backup=fsd）·**face 不填「值席」（语义错位·本件零值席参与）→填 construction＋过渡注**（CAO 已裁候选·v1.0.3 窗前过渡形；格式门若拒则留空＋注）。三字段占位未动。",
   "cao_approval": {
     "checks": {
       "naming": {
@@ -40,16 +40,16 @@
     "doc": "TriMetaverse/docs/workflow/operating-records/2026-W49/charter-staging/dp007-008-explicit-deploy-20261130/sources/order-chain-20261130.md；TriMetaverse/docs/workflow/operating-records/2026-W49/trees/cto-dp005-007-008-assessment-20261130.md",
     "semantics": "TriCompany dev 合入≠在役：停河源自动拉取（tricompany-pull）·部署=本地 SDE 显式步（快进/checkout 到验收过的提交+副本验三件+推 deploy 记录分支+留痕入周平面）·回滚=checkout 旧 sha；过渡防线=sg 裸仓 TC pre-receive 叠 dp032 加签认门（三验·只守 dev+deploy·observe 先行一周）；拍前核第六件=河源 TC HEAD==deploy 顶==预期提交——技术规格以 CTO 评估件（TMV b8fd5de2a）及其预核补正为准"
   },
-  "owner_seat": "cto（accountable）·执行=本地 SDE（m-sde）——候 CHO 确认",
+  "owner_seat": "cto（accountable）·执行=本地 SDE（m-sde·responsible）——CHO 2026-11-30 06:37 确认",
   "backup_seat": "fsd",
-  "responsibility_face": "值席",
-  "responsibility_face_note": "本件执行=本地域 SDE（非 sg 值席）——枚举值候 CHO/CAO 定（construction 候选·模板 v1.0.3 窗）；暂填「值席」系模板格式门所迫·语义以 owner_seat 为准",
+  "responsibility_face": "construction",
+  "responsibility_face_note": "本件执行=本地域 SDE（零值席参与）——construction=CAO 已裁采纳入候选的责任面（施工执行类·v1.0.3 窗前过渡形·CHO 06:37 裁「不填值席·语义须与事实对齐」）；若格式门拒收则本键留空·以本注为准",
   "depends_on": [
     "CTO 预核冻结（技术面）→CAO 签批→COO 联署→本地 SDE 施工",
     "部署形定形：CEO 06:32 一句（默认裁①原形·采改向形则 r2）",
     "施工窗=非拍窗（周日 23:50 正式拍前后各 2h 不动钩子与 job）；本周 observe 起步"
   ],
-  "product_face": "候 CPO 补填",
+  "product_face": "TriCompany 在役变更控制面（认知代码的发布／部署路径）·显式部署机制+过渡期签认门件（CPO 确认·2026-11-30）——依据 CEO 02:53 裁五点：目标态=停自动拉取、部署为显式步并留痕，过渡期签认门 observe 起步。产品位置：与验收轴／进化轴两轴分立同向（CTO 设计稿 23a5764bf §一）——进化施工合入 dev 后不再即时改在役，须经验收窗口才上线；实锚见 product_intent（overflow① 修复推 dev 后自动上线）。边界：不改认知代码逻辑、不动迁移脚本与迁移产物，只改变更到达在役的路径与门禁；不含 enforce 切换、TC dev 合入解禁、河源 TriRMC 主体部署（均另令）。部署形（裁①原形或改向形）未定，两形下产品承诺一致（合入≠上线·上线须显式动作并留痕·拍前有机械锚），本字段不随形变",
   "product_intent": "让「合入 dev」与「上线在役」重新成为两件事：在役代码变更必经验收窗口（STE 门禁+COS 验收）与显式部署步·过渡期以签认门守 dev/deploy 推送；消除「任何人推 dev=15 分钟内在役变更」的无门状态（2026-11-30 02:15 overflow① 自动上线实锚）",
   "observable_acceptance": [
     "dev 推一笔（带 trailer）→ 河源 TC 检出 HEAD 不变（任何时点·停自动拉后）",
@@ -58,8 +58,8 @@
     "tricompany-pull job enabled=false（保留可回滚·nextRunAtMs 未抹）·其余 17 job 零变·拍链十段零变",
     "SDE 拍前核清单与迁周 runbook 含第六件「河源 TC HEAD=预期提交」"
   ],
-  "product_change": "候 CPO 补填",
-  "pricing_impact": "候 CPO 补填",
+  "product_change": "minor（CPO 判·理由：发布路径变更——TriCompany 认知代码由「合入 dev 即自动上线」改为「显式部署步+留痕」，属机制层变化；周迁移等业务功能与产物零变化。minor 而非 none=在役变更的到达路径与门禁确有变化；minor 而非 major=不新增面向终端用户的功能，范围限一个 job 开关+一个钩子段+SOP。可感知面如实注：observe 期签认门只记不拒，不是防线——过渡期真正守门的是停自动拉与 TC dev 合入冻结两道，签认门要到 enforce 另令后才拒。两形下本字段不变）",
+  "pricing_impact": "none（CPO 判：不涉定价/打包/额度）",
   "cost_gate": {
     "hard_stop_line": "GLM 周窗已用 98%（剩 2pt）即停一切非拍活（CFO 判·与 DP-003/058 同线·照 COS 同判）",
     "readings_at_fill": "2026-11-30T06:37:43+08:00 现查——5h 窗已用 11%（reset 11-30 11:16:25·~4.6h 后自清）/GLM 周窗已用 62%（reset 12-06 13:52:40·剩 38pt）——两项均远未触线·值席可跑",
@@ -88,11 +88,15 @@
   },
   "plan": [
     "环境前置（开工首步·只读勘·任一不符即停即报）：①sg 裸仓 hooks/pre-receive sha256 对表 fb88ef0900fba867·hooks 目录现势·分支现势（无 deploy）②河源 tricompany-pull job state 读数（enabled/nextRunAtMs/runCount）③sg 裸仓 hooks 目录可写性与 /var/log/trirmc 可写性",
-    "条 ①②③ 施工（SDE·非拍窗）：回收钩子入库→建 deploy 记录分支→签认门 observe 上线→停 tricompany-pull→显式部署 SOP+拍前核第六件",
+    "条 ①②③ 施工（SDE·非拍窗）：**步 0 回收入库（单独一笔·sha256 全值对表）**→建 deploy 记录分支→签认门 observe 上线→停 tricompany-pull→显式部署 SOP+拍前核第六件",
     "验收三条（SDE 跑·读数卷落树·COS 观）：dev 推→河源不变／显式部署→对表齐／无 trailer→observe 记日志",
     "COS 验收→呈报 BOD（在役机制变更）→TC dev 冻结解禁另令；DP-005 另张任务书"
   ],
   "verify": [
+    {
+      "item": "步 0 回收入库（治理债·先于一切改动）",
+      "verify": "TriCompany scripts/ops/gate/ 入库件 sha256（全 64 位）== sg 裸仓 /srv/git/TriCompany.git/hooks/pre-receive 现役文件 sha256（逐字节同·SDE 现读记卷）∧ 入库 commit 单独一笔 ∧ 先于 DP-007 改动提交 → EXIT=0"
+    },
     {
       "item": "DP-007 八例自测",
       "verify": "cd TriCompany && bash scripts/ops/gate/test/<dp007 自测脚本> → 八例全过（带 trailer 三验齐放行／缺 trailer 拒／sha 不在 TMV 拒／路径不匹配拒／hotfix 放行／值席分支不守放行／merge 带 trailer 放行／enforce·observe 两态各一遍）→ EXIT=0"
@@ -123,7 +127,7 @@
       "opinion_id": "DP-008-1",
       "title": "显式部署机制（裁①原形）",
       "product_design": "在役代码变更回到「验收窗口+显式部署步」：合入 dev 不再 15 分钟内自动上线；SDE 按值班手册显式部署并留痕；回滚即时；拍前有机械锚对表。",
-      "tech_design": "CTO 评估件 §一按裁①原形：①步 0 回收现役 pre-receive 入库（TriCompany scripts/ops/gate/·sha 对表 fb88ef0900fba867）②建 deploy 记录分支=sg 裸仓 `git branch deploy b2e8b9ba1`（河源现 HEAD·零变化起点）③停用 tricompany-pull：河源 TriRMC jobs.json 该 job PATCH enabled:false（只改目标字段·禁抹 nextRunAtMs·保留 job 可回滚）④显式部署 SOP 入 SDE 值班手册：河源 TC 检出快进/checkout 到验收过的提交（stash 保形路径·COO 裁 7321c533 形）→副本验三件（rev-parse HEAD==预期提交／hash-object 关键认知件 dce_steps·weekly_plane_shift 对表／_run_overflow_checks① 对当前周 ok）→推 deploy 记录分支=已部署 sha（带 CTO-Signoff trailer）→部署留痕入周平面（提交号+对表读数）⑤拍前核第六件=河源 TC HEAD==deploy 顶==预期提交（入 SDE 拍前核清单与迁周 runbook）；回滚=河源 checkout 旧 sha 即时（事后 deploy 对齐+trailer）。若 CEO 采改向形：步③改为 payload `origin dev`→`origin deploy`+`git branch -u origin/deploy`·部署动作人改本地 CTO（r2）。",
+      "tech_design": "CTO 评估件 §一按裁①原形：①步 0 回收现役 pre-receive 入库（TriCompany scripts/ops/gate/）——**验收约束（CTO 06:37:14）**：回收入库版与 sg 裸仓 hooks/pre-receive 现役文件**逐字节同**（sha256 全 64 位对表·非仅前 16；现读前 16=fb88ef0900fba867·全值由 SDE 步 0 现读记卷）·**入库 commit 单独一笔·先于任何 DP-007 改动**（否则签认门叠在与现役不同的基底上·且丢「现役到底是什么」的历史锚——钩子活在裸仓目录无版本控制=治理债·本步补之）②建 deploy 记录分支=sg 裸仓 `git branch deploy b2e8b9ba1`（河源现 HEAD·零变化起点）③停用 tricompany-pull：河源 TriRMC jobs.json 该 job PATCH enabled:false（只改目标字段·禁抹 nextRunAtMs·保留 job 可回滚）④显式部署 SOP 入 SDE 值班手册：河源 TC 检出快进/checkout 到验收过的提交（stash 保形路径·COO 裁 7321c533 形）→副本验三件（rev-parse HEAD==预期提交／hash-object 关键认知件 dce_steps·weekly_plane_shift 对表／_run_overflow_checks① 对当前周 ok）→推 deploy 记录分支=已部署 sha（带 CTO-Signoff trailer）→部署留痕入周平面（提交号+对表读数）⑤拍前核第六件=河源 TC HEAD==deploy 顶==预期提交（入 SDE 拍前核清单与迁周 runbook）；回滚=河源 checkout 旧 sha 即时（事后 deploy 对齐+trailer）。若 CEO 采改向形：步③改为 payload `origin dev`→`origin deploy`+`git branch -u origin/deploy`·部署动作人改本地 CTO（r2）。",
       "change": "停自动拉+SDE 显式部署步+deploy 记录分支+拍前核第六件+留痕",
       "target": "TriCompany/scripts/ops/gate/；TriRMC/src/cron/（job state·非代码）；SDE 值班手册（SOP）",
       "verify": "验收三条+job state 读数 → EXIT=0",
