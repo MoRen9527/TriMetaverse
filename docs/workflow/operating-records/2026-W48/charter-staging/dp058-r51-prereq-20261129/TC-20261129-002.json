@@ -48,10 +48,11 @@
   "observable_acceptance": [
     "采纳开关=1 时施工步放行（CEO r51 批后生效形）",
     "采纳态轮转边界致败计数清零并有落痕",
-    "影子态切采纳态首轮不回退影子轮分支"
+    "影子态切采纳态首轮不回退影子轮分支",
+    "不变面（产品承诺不被动）：周迁移产物形与现役等价·验收轴 80 线判定不受本件影响·未批 r51 前在役行为零变化"
   ],
-  "product_change": "minor",
-  "pricing_impact": "none",
+  "product_change": "minor（CPO 判·理由：内部机制改造·对周迁移用户无可感知变化；minor 而非 none=进化轴行为将变——采纳开关生效后可进 prod·须 CEO r51 批才发生）",
+  "pricing_impact": "none（CPO 判：不涉定价/打包/额度）",
   "cost_gate": {
     "hard_stop_line": "GLM 周窗已用 98%（剩 2pt）即停一切非拍活（CFO 2026-11-29 17:07 判·照 COS 同判）",
     "estimate_note": "r51 前置施工（采纳语义接线+致败计数清零·3 items·码面小）——预估 token 四分列候开工后按实耗补（编制时无基数·如实标）",
