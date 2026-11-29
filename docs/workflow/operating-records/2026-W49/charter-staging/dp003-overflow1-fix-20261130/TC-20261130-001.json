@@ -6,24 +6,11 @@
   "source_dp": "DP-20261130-003",
   "revision_note": "r1（COS 起草核·2026-11-30T01:40:21+0800）：技术面照 CTO 2026-11-30 01:34 技术裁④（新判据+自测三例）；部署门与排窗照 COO 01:36:59；外壳三字段候 CHO/CPO/CFO 补填；CTO 新判据实现细节（伪码/函数签名/OP 文件判法）候其预核补一行后冻结。｜r2（COS·2026-11-30T01:43:34+0800）：CTO 2026-11-30 01:41:54 补正三答入件——**裁④勘正**：「顶层目录集与 from_week 同形」撤回（迁移刚完 to_week 零目录=设计内·拿 from 比会误拦）→新判据①=to_week 目录在∧迁移脚本三产出在（OP json ∧ unresolved-items.md ∧ .shift-ade.json·存在∧size>0·不开解析）∧不比对目录集；签名/返回形不变；自测由三例改**四例直测①**；另入 SDE 四源勘（河源无自动拉取·唯一拉取点=正式拍 cron 链 pull 步）⇒合入 dev 与部署河源同一门=DP-004 推送确认之后。三字段占位未动。｜r3（COS·2026-11-30T01:45:39+0800）：CTO 2026-11-30 01:44 落形勘正入件——**合入 dev≠部署**：正式拍 cron 链 dce pull 步只拉 TriMetaverse 不拉 TriCompany（dce_steps.py L82–88 git -C tmv_root·今晚 dce.json pull 步 stderr 尾=TriMetaverse）·河源 TC 检出零自动拉取⇒overflow① 修复到河源**唯一路径=SDE 显式部署+副本验**（rev-parse HEAD 对表修复提交·hash-object dce_steps.py 对表）；时序=DP-004 推送确认→SDE 部署→blob 对表→r50 拍·拍前未显式部署则 r50 仍拦。本级自领：r2 把 SDE「唯一拉取点=链内 pull 步」一句套到 TC 检出（未读码·对象断言失手）·经 CTO 读码勘正。DP-20261130-004 已于 01:45 回执毕（execution-manifest.json 落 r49 run_dir·两仓哈希 78effc8fe4／d270239a47）⇒部署门已开。｜r4（COS·2026-11-30T01:51:12+0800）：三字段到齐定稿——CHO 三键（01:43 回信确认：accountable=cto／执行=sg 值席／backup_seat=sde／face=值席）落件；exclusivity_note 写实裁决链（CAO 01:44 要求②）；CPO 01:50 确认点事实注入件：三产出之一 .shift-ade.json 为 .gitignore（L31）忽略件·只存在于迁移执行机（河源）——非河源环境不得拿真实周目录冒烟·验收第 1 条「今晚 W49 形」以河源现场读数为准（SDE 实测）；跨机影响面是否接受=CTO 一句（候）。CPO/CFO 补填字段原文零改动。",
   "cao_approval": {
-    "checks": {
-      "naming": {
-        "ok": false,
-        "actual": "TC-20261130-001"
-      },
-      "format": {
-        "ok": false,
-        "rules": []
-      },
-      "required_blocks": {
-        "ok": false,
-        "missing": []
-      }
-    },
-    "approved": false,
+    "checks": {"naming": {"ok": true, "actual": "TC-20261130-001"}, "format": {"ok": true, "rules": ["form↔complexity 同向", "必填区块齐", "schema 校验通过"]}, "required_blocks": {"ok": true, "missing": []}},
+    "approved": true,
     "approver": "CAO",
-    "approved_at": "",
-    "content_sha256_16": ""
+    "approved_at": "2026-11-29T17:54:52Z",
+    "content_sha256_16": "6405c5e1b0ef447c"
   },
   "authorization": {
     "status": "approved",
