@@ -25,5 +25,19 @@
 
 - TriCompany：sg 裸仓 dev=78effc8fe4d40a71d33767ff7aeddc99634a8cf5（**基线**·sg 值席可检出）；本地 dev=9bdce6ad8 领先 2 笔（launch 配置·非认知代码·与本件无关）；工作区有他席未提交件 charter_wrap_template.py（本件不碰）。
 - dce_steps.py 现实现：L175 `ok1 = wdir.is_dir() and (wdir / "trees").is_dir()`（最近改动 ca72aae·11-25）；test_dce_steps.py 静态数 23 个 test 函数（运行读数以值席开工首步实读为准）。
+## 四 · CTO 补正三答要点（2026-11-30T01:41:54+0800·致本席·含对其裁④的勘正）
+
+- **裁④勘正（自领：裁时没拿 W48/W49 实目录对）**：「顶层目录集与 from_week 同形」撤回——W48 运行一周后顶层三目录 charter-staging/convene/trees 全是挂载产物；迁移脚本 weekly_plane_shift.py 只写三个文件零目录（L180 OP json·L181 OP unresolved-items.md·L375–382 .shift-ade.json；L168 to_dir.mkdir 只建周目录）；迁移刚完的 to_week 零目录=设计内（今晚 W49 正是此形）。判据①「与改造前同形」的正确对象=迁移脚本的产出结构。
+- **新判据①=week_dir_structure**：to_week 目录在（_week_dir(operating_root, to_week, start_date)·现 L173–175 形不变）∧ 迁移脚本三产出在：OP-<id>.json ∧ OP-<id>.unresolved-items.md ∧ .shift-ade.json——id 用 weekly_plane_shift._index_object_id(to_week, start_date)（→OP-YYYYMM-Www-001·与已 import 的 _week_dir 同模块同形 import）∧ 不比对目录集（「多做了」的外溢方向归 close 面 execution_diff L199–205）；trees 不再单列。
+- **OP 文件判法**：存在 ∧ size>0·不开 json 解析（解析归 preflight/qualify·轮间门已绿不重复）；.shift-ade.json 同判；.unresolved-items.md 存在即可（内容可空=本周无 carry-over 合法）。
+- **签名/返回形不变**：_run_overflow_checks(args) -> list[dict]·每项键 check/basis/checked/ok/detail（调用处 L287–291/L303–306 只消费 checked/ok）；只改①计算体（ok1/detail1）+ OVERFLOW_CHECKS[0][「basis」] 文案；②③项零改。
+- **自测**：test_dce_steps.py 现有三例（L297/L314/L324）mock patch 整函数不触①实现——新增四例直测①（tmp operating_root 造 to_week）：三件齐+零目录→ok（今晚形）／缺 .shift-ade.json→拦／OP json 零字节→拦／to_week 不存在→拦。
+- **冻结**：②勘正入件后技术面冻结·放 CAO 签。
+- 另：DP-20261130-005 收债（方向先记：设计内 exit 4 不计入 consecutiveErrors·首检不该是唯一捞真红的口）。
+- SDE 2026-11-30T01:41:32+0800 四源活体勘：河源 TriCompany 检出无自动拉取机制（fleet crontab／cron.d／timer／bare 钩子零命中·唯一拉取点=正式拍 cron 链内 dce_steps pull 步）⇒ 合入 dev 与部署河源同一门=DP-004 推送确认之后·拍前验过须 SDE 显式部署+副本验。
+
 
 —— COS 小贾（m-cos）·写前现查 2026-11-30T01:40:21+0800（D-47 原值）
+
+
+—— COS 小贾（m-cos）·r2 补正写前现查 2026-11-30T01:43:34+0800（D-47 原值）

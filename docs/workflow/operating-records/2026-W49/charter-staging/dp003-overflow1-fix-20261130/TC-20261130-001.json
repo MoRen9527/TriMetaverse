@@ -4,7 +4,7 @@
   "form": "inline",
   "complexity": "simple",
   "source_dp": "DP-20261130-003",
-  "revision_note": "r1（COS 起草核·2026-11-30T01:40:21+0800）：技术面照 CTO 2026-11-30 01:34 技术裁④（新判据+自测三例）；部署门与排窗照 COO 01:36:59；外壳三字段候 CHO/CPO/CFO 补填；CTO 新判据实现细节（伪码/函数签名/OP 文件判法）候其预核补一行后冻结。",
+  "revision_note": "r1（COS 起草核·2026-11-30T01:40:21+0800）：技术面照 CTO 2026-11-30 01:34 技术裁④（新判据+自测三例）；部署门与排窗照 COO 01:36:59；外壳三字段候 CHO/CPO/CFO 补填；CTO 新判据实现细节（伪码/函数签名/OP 文件判法）候其预核补一行后冻结。｜r2（COS·2026-11-30T01:43:34+0800）：CTO 2026-11-30 01:41:54 补正三答入件——**裁④勘正**：「顶层目录集与 from_week 同形」撤回（迁移刚完 to_week 零目录=设计内·拿 from 比会误拦）→新判据①=to_week 目录在∧迁移脚本三产出在（OP json ∧ unresolved-items.md ∧ .shift-ade.json·存在∧size>0·不开解析）∧不比对目录集；签名/返回形不变；自测由三例改**四例直测①**；另入 SDE 四源勘（河源无自动拉取·唯一拉取点=正式拍 cron 链 pull 步）⇒合入 dev 与部署河源同一门=DP-004 推送确认之后。三字段占位未动。",
   "cao_approval": {
     "checks": {
       "naming": {
@@ -37,23 +37,23 @@
   "tri_source_assertion": {
     "impl": "TriCompany/runtime/cognition/dce_steps.py",
     "doc": "TriMetaverse/docs/workflow/operating-records/2026-W49/charter-staging/dp003-overflow1-fix-20261130/sources/order-chain-20261130.md；TriMetaverse/docs/memory/open-items-ledger.md",
-    "semantics": "迁移后体检 overflow① 周目录结构判据：to_week 目录在 ∧ 顶层目录集与 from_week 同形（trees 允许缺席）∧ OP 文件在；不修迁移脚本·不建 trees/；自测三例；放松一道安全闸=CTO 裁+STE 门禁+在役变更呈报 BOD；部署门=DP-20261130-004 推送确认——技术规格以 CTO 2026-11-30 01:34 技术裁④及其预核补正为准"
+    "semantics": "迁移后体检 overflow① 周目录结构判据：to_week 目录在 ∧ 迁移脚本三产出在（OP json／unresolved-items.md／.shift-ade.json·OP json 与 .shift-ade.json 存在且非空·不开解析）∧ 不比对目录集·不再要求 trees/；签名/返回形不变·②③零改；不修迁移脚本·不建 trees/；放松一道安全闸=CTO 裁+STE 门禁+在役变更呈报 BOD；合入 dev 与部署河源同一门=DP-20261130-004 推送确认——技术规格以 CTO 2026-11-30 01:34 技术裁④及 01:41:54 补正为准"
   },
   "owner_seat": "cto（accountable）·执行=sg 值席（responsible）——候 CHO 确认",
   "backup_seat": "sde",
   "responsibility_face": "值席",
   "depends_on": [
     "部署门：DP-20261130-004（r49 记哈希补记）commit 推送确认前·修复码只到「STE 门禁过·候部署」",
-    "SDE 勘：河源 TriCompany 检出有无自动拉取——有=部署门提前到「合入 dev」",
+    "SDE 勘毕（2026-11-30 01:41·四源零命中）：河源 TriCompany 无自动拉取·唯一拉取点=正式拍 cron 链 dce_steps pull 步 ⇒ 合入 dev 与部署河源同一门=DP-20261130-004 推送确认之后；拍前验过=SDE 显式部署+副本验",
     "sg 侧 /srv/fleet/TriCompany 检出含基线 78effc8fe（sg 裸仓 dev·值席开工首步 fetch 断言）"
   ],
   "product_face": "候 CPO 补填",
   "product_intent": "周平面迁移后体检与迁移实际产物同形：不再把「新周有 trees/」当迁移成功的必要条件（trees/=挂树产物）·防迁移成功却被体检误拦致 score/close 段不跑（2026-11-29 23:50 正式拍 exit 2 实锚）",
   "observable_acceptance": [
-    "新周无 trees/（迁移后预期形）→ overflow① ok=True·verdict 不因周目录结构 blocked",
-    "to_week 目录缺 → 拦（ok=False）",
-    "from_week 有 trees/ 而 to_week 无 → ok",
-    "迁移脚本 weekly_plane_shift.py 等零改动·不建 trees/；overflow②③与 execution_diff 行为不变",
+    "迁移刚完的新周（迁移脚本三产出齐·零目录·今晚 W49 形）→ overflow① ok=True·verdict 不因周目录结构 blocked",
+    "迁移脚本三产出缺任一（OP json／OP unresolved-items.md／.shift-ade.json）→ 拦（ok=False）",
+    "OP json 或 .shift-ade.json 零字节 → 拦；to_week 目录缺 → 拦",
+    "迁移脚本零改动·不建 trees/；不比对目录集；overflow②③与 execution_diff 行为不变",
     "下次正式拍（12-06 23:50 前）部署并验过：河源副本对「无树新周」跑溢出检查得 pass"
   ],
   "product_change": "候 CPO 补填",
@@ -67,21 +67,21 @@
     "boundaries": [
       "不改迁移脚本（weekly_plane_shift.py／weekly_plane.py／weekly_plane_shift_fade.py 等）·不建 trees/",
       "不改 overflow②③ 与 execution_diff 判据",
-      "不合 TriCompany dev／主检出·不部署河源（部署=SDE·门=DP-004 推送确认·有自动拉取则门=合入 dev）",
+      "不合 TriCompany dev／主检出·不部署河源——合入 dev（CTO 执行）与部署（SDE 执行）同一门=DP-20261130-004 推送确认之后（河源无自动拉取·但下次正式拍链首 pull 步会自动落河源）",
       "不动 CAO 批门三处·不动签批通路与挂载门",
       "河源在役面零触碰；sg 检出现有未提交改动先查归属不丢"
     ]
   },
   "plan": [
     "环境前置（开工首步·sg 侧 /srv/fleet/TriCompany·任一步不通即停即报不猜）：①fetch 后断言基线 78effc8fe 可达→新开分支 dp003-overflow1（禁 force-push）②python3.11 -m pytest runtime/cognition/test_dce_steps.py -q 取基线读数并回报（系统 python3=3.6 跑不了·用 python3.11）",
-    "条 ①② 施工（新判据实现+自测三例）——CTO 预核补正一行到后为准",
+    "条 ①② 施工（新判据①计算体+basis 文案·自测四例直测①）——以 CTO 2026-11-30 01:41:54 补正为准",
     "全套 pytest 零 fail（既有失败逐族归因·不新增）→回报提交号+测试读数→CTO 复核签认→STE 门禁→在役变更呈报 BOD",
-    "候 DP-20261130-004 推送确认→SDE 部署河源+副本验（无树新周跑溢出检查得 pass）→COS 验收"
+    "候 DP-20261130-004 推送确认→CTO 合入 dev→SDE 显式部署河源+副本验（无树新周跑溢出检查得 pass）→COS 验收"
   ],
   "verify": [
     {
       "item": "DP-003 单测",
-      "verify": "cd /srv/fleet/TriCompany && python3.11 -m pytest runtime/cognition/test_dce_steps.py -q → 新增三例全过·较开工首步基线读数只增不减·零 fail → EXIT=0"
+      "verify": "cd /srv/fleet/TriCompany && python3.11 -m pytest runtime/cognition/test_dce_steps.py -q → 新增四例直测①全过·既有用例不退·较开工首步基线读数只增不减·零 fail → EXIT=0"
     },
     {
       "item": "DP-003 全套回归",
@@ -105,21 +105,21 @@
       "opinion_id": "DP-003-1",
       "title": "overflow① 周目录结构判据改写",
       "product_design": "周平面迁移后体检不再把「新周有 trees/」当必要条件——trees/ 是挂树产物非迁移产物；体检判据与迁移实际产物同形·防迁移成功却被体检误拦致后段不跑。",
-      "tech_design": "CTO 裁④：_run_overflow_checks① 新判据=to_week 目录在 ∧ 顶层目录集与 from_week 同形（trees 允许缺席）∧ OP 文件在；不改迁移脚本（mkdir trees=空目录不入 git·两面不一致）。实现锚=runtime/cognition/dce_steps.py _run_overflow_checks①（现实现 L175：ok1 = wdir.is_dir() and (wdir / 「trees」).is_dir()·173be2b FSD DCE 骨架）。OP 文件判法与「同形」比对的精确定义以 CTO 预核补正一行为准。",
-      "change": "判据实现改写（放松 trees/ 必在）",
+      "tech_design": "CTO 2026-11-30 01:41:54 补正（含对其裁④的勘正）：新判据① week_dir_structure=①to_week 目录在（_week_dir(operating_root, to_week, start_date)·现 L173–175 形不变）∧②迁移脚本三产出在：OP-<id>.json ∧ OP-<id>.unresolved-items.md ∧ .shift-ade.json——id 用 weekly_plane_shift._index_object_id(to_week, start_date)（→OP-YYYYMM-Www-001·与已 import 的 _week_dir 同模块同形 import）；判法=OP json 与 .shift-ade.json 存在且 size>0（不开 json 解析——解析归 preflight/qualify）·.unresolved-items.md 存在即可（内容可空=本周无 carry-over 合法）∧③不比对目录集（目录随挂载增长·非迁移职责；「多做了」的外溢方向归 close 面 execution_diff L199–205）；trees 不再单列。勘正理由：W48 顶层 charter-staging/convene/trees 全是挂载产物·迁移脚本只写三文件零目录（L180/L181/L375–382·L168 to_dir.mkdir 只建周目录）·迁移刚完 to_week 零目录=设计内。签名/返回形不变：_run_overflow_checks(args) -> list[dict]·每项键 check/basis/checked/ok/detail（调用处 L287–291/L303–306 只消费 checked/ok）；只改①计算体（ok1/detail1）+ OVERFLOW_CHECKS[0][「basis」] 文案改「迁移产出三件在·与改造前同形（aca95877c 判据①·CTO 11-30 勘正：目录集不比·目录随挂载增长）」；②③项零改。",
+      "change": "判据实现改写（迁移产出三件在·不再要求 trees/·不比目录集）",
       "target": "TriCompany/runtime/cognition/dce_steps.py",
-      "verify": "pytest test_dce_steps.py 新增三例全过 → EXIT=0",
+      "verify": "pytest test_dce_steps.py 新增四例直测①全过·既有用例不退 → EXIT=0",
       "rollback": "git revert 本项提交（分支内·未部署不触在役面）",
       "owner_seat": "trimc-duty"
     },
     {
       "opinion_id": "DP-003-2",
-      "title": "自测三例",
-      "product_design": "三例把新判据的边界钉死：迁移后新周无 trees/ 应过；新周目录缺失必拦；上周有树新周无树应过（防回归到硬编码形）。",
-      "tech_design": "CTO 裁④自测三例：①新周无 trees→ok ②to_week 缺→拦（ok=False）③from 有 trees 而 to 无→ok；写入 runtime/cognition/test_dce_steps.py（pytest 形·与现文件同形·io 用临时目录不碰真实周平面）。",
-      "change": "新增测试用例（三例）",
+      "title": "自测四例（直测①）",
+      "product_design": "四例把新判据的边界钉死：迁移刚完的新周（三产出齐、零目录）必过——今晚 W49 正是此形；三产出缺任一、OP json 零字节、新周目录缺失必拦（防回归到硬编码 trees/ 形·也防迁移产物缺失被放过）。",
+      "tech_design": "CTO 01:41:54：test_dce_steps.py 现有三例（L297 pass 三前提／L314 unchecked／L324 blocked）用 mock patch 整函数·不触①实现——**新增四例直测①**（tmp operating_root 造 to_week）：①三件齐+零目录→ok（今晚形）②缺 .shift-ade.json→拦（ok=False）③OP json 零字节→拦 ④to_week 不存在→拦；pytest 形·与现文件同形·io 用临时目录不碰真实周平面。",
+      "change": "新增测试用例（四例·直测①）",
       "target": "TriCompany/runtime/cognition/test_dce_steps.py",
-      "verify": "python3.11 -m pytest runtime/cognition/test_dce_steps.py -q → 三例全过·较基线只增不减 → EXIT=0",
+      "verify": "python3.11 -m pytest runtime/cognition/test_dce_steps.py -q → 四例全过·既有用例不退·较基线只增不减 → EXIT=0",
       "rollback": "git revert 本项提交",
       "owner_seat": "trimc-duty"
     },
@@ -127,7 +127,7 @@
       "opinion_id": "DP-003-3",
       "title": "安全闸放松的呈报与部署门（零码）",
       "product_design": "放松一道安全闸须留痕后上线：CTO 裁+STE 门禁+在役变更呈报 BOD；部署以 r49 记哈希补记推送确认为门（防补记成修后哈希失真）。",
-      "tech_design": "交付物=随树 brief：STE 门禁读数+CTO 签认+呈报 BOD 回执；部署门=DP-20261130-004 commit 推送确认→SDE 部署河源+副本验（无树新周跑溢出检查得 pass）；若 SDE 勘得河源 TriCompany 检出有自动拉取→门提前到合入 dev。",
+      "tech_design": "交付物=随树 brief：STE 门禁读数+CTO 签认+呈报 BOD 回执。部署门（SDE 2026-11-30 01:41 四源活体勘：河源 TriCompany 检出无自动拉取机制·唯一拉取点=正式拍 cron 链内 dce_steps pull 步）：合入 dev（CTO 执行）与部署河源（SDE 执行）**同一门=DP-20261130-004 commit 推送确认之后**（合入 dev 虽非即时部署·但下次正式拍链首 pull 步会自动落河源）；确认后 SDE 显式部署+副本验（无树新周跑溢出检查得 pass）——外线=12-06 23:50 正式拍前验过·不依赖链内 pull。",
       "change": "流程节点（零码）",
       "target": "TriCompany/runtime/cognition/dce_steps.py",
       "verify": "STE 门禁读数在卷+呈报 BOD 回执+部署后副本验读数 → COS 验收",
