@@ -17381,3 +17381,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3029B **勘正 ㊿+3021P2：m-fsd 429 时=glm-5.3-flash 非 opus（BOD 勘正）**——transcript 实证：m-fsd 17:08-17:39 连续 120+ 条请求全在 glm-5.3-flash 上·17:39:28 才撞 429（5h 窗耗尽·**flash 同被拒**）。**m-fsd 档位没有跑错——一直是 sonnet(flash)·不是 opus**。429 真因=GLM 5h 窗耗尽影响所有 GLM 模型调用（含 flash）·非「fsd 跑成 opus」。此前 ㊿+3021P2 表格把 m-fsd 标为「opus（5.4）」系错误（我根据 429 错误时间与 seat 重启时间推断·未读 transcript 实际 model 字段）·勘正。
 
 - ㊿+3029C BOD 通报五席（19:54）5h 窗已复位按中断位置继续：CTO（DP-056 方案卷续写）/FSD（施工备料续跑）/CFO（监控线照跑）/COO（今夜防休眠+拍前核照排）/CAO（D-100 议切不变）。
+
+- ㊿+3029D FSD 续工进度报（19:56:13·5h 复位后）：①**段二 charter_sign v2**（TC 02653f3·sg+github 双顶 ✓）——CAO 可拉用·复核退修五处+CAO 四追加全兑·smoke 全过 ②**过渡转换器 charter_wrap_template.py** 新件——r48 生成件逐字包模板 v1.0.2 inline 外壳·3 条样件 smoke OK·**候 r48 原件 74 条路径**（已问 CTO·河源侧三处搜零命中）·真件到位即跑 74 条验收（dry-run C1-C6）③DP-057b 主体=STE 门禁 CONDITIONAL_PASS（四缺口 r51 前硬前置·与 CTO 主体九处同批修候令）④DP-052 原型修后候 CTO 复验。挂账=TriRMC 62e0a07 本地+段一成束形改+TriRMC github 候网窗。
