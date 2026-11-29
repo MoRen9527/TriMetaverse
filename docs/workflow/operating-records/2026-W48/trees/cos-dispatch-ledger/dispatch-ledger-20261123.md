@@ -255,8 +255,8 @@
 
 **DP-20261130-006 取号**（11-30 02:21·**CEO 02:19 令·m-duty-cto 实例记缺陷**——幻觉时点×2／越位合入 TriCompany dev b82a699／落卷纪律×2·转 CHO 按 W48 记分账正形记〔独立行为各自成笔·BLOCK 归责·不并笔〕·BOD 台账 3072B2/3073B3 铁证）：**CHO 02:21:58 落账毕 −15**（5 笔×3·CTO 席位账·TMV 5ca190c2e）。**〔02:23 销〕**锚=open-items 1259 ①。
 
-**DP-20261130-007 取号**（11-30 02:21·**机械闸评估排期**——COO 02:18 提：原提「sg 裸仓 dev pre-receive 拒值席身份直推」→**CTO 02:21 勘形=按可实现形：merge commit trailer `CTO-Signoff: <TMV sha>` 三验（trailer 在／sha 在 TMV 裸仓可达／变更落 accountable 树）·只守 dev 合入·叠 dp032 钩子·observe 一周再 enforce·施工归 SDE**〔open-items 1260〕·非施工·非急·与 DP-005 同窗）：转 CTO。在途（评估件天亮后）。
+**DP-20261130-007 取号**（11-30 02:21·**机械闸评估排期**——COO 02:18 提：原提「sg 裸仓 dev pre-receive 拒值席身份直推」→**CTO 02:21 勘形=按可实现形：merge commit trailer `CTO-Signoff: <TMV sha>` 三验（trailer 在／sha 在 TMV 裸仓可达／变更落 accountable 树）·只守 dev 合入·叠 dp032 钩子·observe 一周再 enforce·施工归 SDE**〔open-items 1260〕·非施工·与 DP-005 同窗）：CTO 06:31 评估件出（§二）→并入 TC-20261130-002（DP-007-1/2·8f379ca57）·候签批→本地 SDE 施工·observe 一周。在途。
 
 **〔11-30 02:53 CEO 02:53 裁·模式题（落账）〕**：TC dev=河源在役自动拉取（tricompany-pull·*/15）——**取案二：显式部署为目标态（停自动拉·部署=显式步归本地 SDE·回滚=checkout 旧 sha）·兼收案一：DP-007 pre-receive 签认门作过渡防线**；过渡期 TC dev 合入暂冻结照旧（例外=本地 CTO 合入+COS 一句）；周日拍前确认新机制部署路径与拍链兼容；tricompany-pull 停用时点=机制建成验过后由 CTO 定。
 
-**DP-20261130-008 取号**（11-30 02:53·**显式部署机制建设+签认门过渡防线**——CEO 02:53 裁：方案=CTO（与 DP-005/007 合并排期·本周内出评估件）·施工=本地 SDE·验收=COS； Sundays 拍前兼容确认一条）：转 CTO/SDE 排施工。在途。
+**DP-20261130-008 取号**（11-30 02:53·**显式部署机制建设+签认门过渡防线**——CEO 02:53 裁：方案=CTO（与 DP-005/007 合并排期·本周内出评估件）·施工=本地 SDE·验收=COS； Sundays 拍前兼容确认一条）：CTO 06:31 评估件（b8fd5de2a·三节）→**TC-20261130-002 起草核毕（8f379ca57·与 DP-007 合一张）**·候 CEO 定形一句（裁①原形默认 vs CTO 改向形）+CTO 预核+三字段→CAO 签→COO 联署→本地 SDE 施工（锚=open-items 1275）。在途。
