@@ -61,6 +61,16 @@
 2. **验收口径不可用 `npm test`**（§一 D/B 疏漏）：Node 18 下 `test/**/*.test.ts` 由 bash 展开（无 globstar=`test/*/*.test.ts`·39 个文件·**含 e2e 2 个**）；Node 22 内部递归=55 个。两版文件集不同·e2e 无 daemon 环境大概率 fail→「零 fail」在取基线即撞。全套回归改 `node --import tsx --test test/fade001/*.test.ts`（5 文件·与 CTO 本机 132 读数同口径）；`npm test` 不作验收口径（可跑·结果只记不判）。
 3. 小项：条 3 tech_design 末「扩三案」→「扩五例」（plan 已改·此处残留）；observable_acceptance[1]「候选字段同步清空释放下一轮施工」是实现措辞进了产品验收句——建议「上一轮施工经一轮验证通过后·允许开始下一轮施工（计数归零）」·CPO 自决。
 
+### 补勘正三（23:1x·CPO 两点·COS 23:16 转）
+4. **跳过必须留痕**（CPO ①·COS 自加「并留痕」三字=对·保留）：现状施工步 skipped 只落 execution-manifest 的 `build_step.reason`（manifest 存在时）·**不入 chain-journal**。采纳态静默空转事后无从归因=与 TC_ROOT 缺静默同族。加实现锚：新增的「候选未消化」skipped 落 `appendStateJournal(runDir,{event:'build_step_skipped',reason:'candidate_undigested',waiting_for_round:st.last_build_round,wait_rounds:<累计等待轮数>})`。入条 1 补① verify：断言 journal 有该事件且 waiting_for_round 对得上。
+5. **「未消化」三形与活性出口**（CPO ②·定性）：
+   - (a) **被评且未过**（链败 L379 或均分回落 >10）→ 回退+计数+清候选——有出口·可熔断。
+   - (b) **被评且过**（链成功·未回落·grade 非 null）→ 清零+清候选——有出口。
+   - (c) **评分缺席**（链成功但 joint-review 不可读·`grade={a:null,b:null}`·L1045 `grade.a===null → return` 两路都不触发）→ **等待·计数不增·候选留**——现状无出口·采纳态可无限期 skipped。
+   处置：**清零点条件加 `grade.a!==null && grade.b!==null`**（与回退路对称·评分缺席不视为消化）；**r51 前只做留痕不做上限**——(c) 每轮落 `build_candidate_waiting`（wait_rounds 递增·带 waiting_for_round）·可见即可归因；超限升级（转 debug 候 CEO）=设计债记 r51 后·与「评分为何缺席」（联审侧问题·非施工步）一并治。activation gate blocked（L362·循环级·不进 for）不属施工步·不裁。
+   入条 2 verify 补一例：评分缺席→不清零·不回退·落 waiting 留痕。
+6. **r4 预核结论**：§五 三处入件逐字对上·adoption_note/boundaries/五例对上；**不能冻结**——上述 1/2/4/5 四处须入 r5（1=条件改 bs.action·2=验收口径改 fade001 glob·4=跳过留痕·5=grade 非 null+waiting 留痕+一例）；3 两小项随手改。
+
 ---
 小狄（CTO）·§五 落款 2026-11-29T15:10:58Z（23:10:58 +0800 周日）·§一–§四 落款 2026-11-29T14:39:39Z（22:39:39 +0800 周日）
 
