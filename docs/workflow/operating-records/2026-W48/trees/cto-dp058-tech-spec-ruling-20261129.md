@@ -90,3 +90,11 @@
 ### 流程面
 - 值席实现与签批件相反（评分缺席）+以 m-duty-cto 签认卷 003e29073（落 W47·卷头「09:5x CST」=**第三次幻觉时点**·自称「本席勘正 G」）背书=越序。改判归本席（§六）·COS 改 r6·CAO 重签后值席实现才合规。
 - 条 3 五例按回修后重跑；末环复核归本席。合入 dp009 归本席·COS 验收前不动。
+
+## 七、勘正 §六：streak>0 不可作 digest 的门（02:35·CPO 推演·COS 同判·CTO 自领）
+
+- **错**：§六 必修②把 `build_fail_streak>0` 写进 digest 条件——从未致败的正常路径（streak=0）候选永不释放→条 1 施工步永久 skip→施工一次就停。r5 原文即此错·§六 沿用。
+- **改**：digest 条件=ADOPT=1 ∧ adopt===true ∧ branch 非空 ∧ 往轮（去 streak>0）；函数内无条件释放六字段+journal `candidate_digested{grade_absent, streak_cleared:boolean, from?}`·`streak>0` 才归零（from=原值）。**候选释放与计数归零是两件事。**
+- §六 D2 探针期望勘正：「streak=0 不走清零」→「streak=0 仍释放·不记归零（streak_cleared=false）」。
+- 采 CPO 两建议：grade_absent 连续轮数进轮读数（r51 件可观测项）；「r51 必加回评分在位判」落 W49 未决事项。
+- r7 出件→CAO 重签→值席一次改到位→本席末环探针按 r7 期望（D1 当轮不清／D2' streak=0 仍释放／D3 正例归零／D4 三键不中）。
