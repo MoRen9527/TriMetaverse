@@ -17379,3 +17379,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - **扩大扫描窗（16:00-20:00·全主树+board 双目录）**：**5 条 429**——①17:39:28 m-fsd（当时=opus）②17:39:40 m-cto（opus）③18:28:13 m-cto（opus·第二次）④**18:33:22 m-cfo（sonnet/flash·flash 同被拒）**⑤18:52:08 m-cto（opus·第三次）。18:53:10 复位后恢复。**勘正初报**（3029A「其余席位未被额度阻断」不准确——CFO 18:33 在 18:30 之后被我窗口切掉了）。**COO/CTO 说 flash 同走周窗被实证**。
 
 - ㊿+3029B **勘正 ㊿+3021P2：m-fsd 429 时=glm-5.3-flash 非 opus（BOD 勘正）**——transcript 实证：m-fsd 17:08-17:39 连续 120+ 条请求全在 glm-5.3-flash 上·17:39:28 才撞 429（5h 窗耗尽·**flash 同被拒**）。**m-fsd 档位没有跑错——一直是 sonnet(flash)·不是 opus**。429 真因=GLM 5h 窗耗尽影响所有 GLM 模型调用（含 flash）·非「fsd 跑成 opus」。此前 ㊿+3021P2 表格把 m-fsd 标为「opus（5.4）」系错误（我根据 429 错误时间与 seat 重启时间推断·未读 transcript 实际 model 字段）·勘正。
+
+- ㊿+3029C BOD 通报五席（19:54）5h 窗已复位按中断位置继续：CTO（DP-056 方案卷续写）/FSD（施工备料续跑）/CFO（监控线照跑）/COO（今夜防休眠+拍前核照排）/CAO（D-100 议切不变）。
