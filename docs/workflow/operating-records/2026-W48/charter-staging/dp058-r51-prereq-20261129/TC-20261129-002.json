@@ -4,13 +4,26 @@
   "form": "inline",
   "complexity": "simple",
   "source_dp": "DP-20261129-058",
-  "revision_note": "r2（COS 改件·2026-11-29T23:00:49+0800）：①技术面照 CTO 技术规格勘正九点 A–I 改写（技术锚=operating-records/2026-W48/trees/cto-dp058-tech-spec-ruling-20261129.md·TMV 84bbdb27a）；②授权引文勘正为 CEO 本人输入逐字（19 字符·TriMMC 两侧无空格·董事会转述层曾加两处空格·CAO 指出·COS 对董事会会话记录独立复核同）·approved_at 精化为 CEO 输入时刻；③责任席三键定稿（CHO 确认 accountable=CTO／responsible=TriMMC 值席·backup_seat 采 sde）。CFO 补填 cost_gate、CPO 补填 product_face/product_change/pricing_impact 与 observable_acceptance 第 4 条：原文零改动；observable_acceptance 第 1–3 条与 items/plan/verify 属技术面措辞随 CTO 勘正改写·产品语义不变。｜r3（COS·2026-11-29T23:08:59+0800）：CTO 2026-11-29 23:05:25 回执入件——①基线读数参考改 68+4=72（其本机 e65f60e 实跑·原 47 系其 grep it( 误数·全套参考 132·仍以 sg 侧实读为准）②环境前置改三步（sg 检出驻 5991948 且有已跟踪改动·先查归属不丢→fetch 断言+checkout→npm ci→npm test；真阻断=该检出未装依赖·非 Node 版本——engines >=18.20.0·sg v18.20.8·CTO 判）③depends_on 首条据 CTO 推送回执落定（refs/heads/dp009=e65f60e9f51dd6af1b12ec2f100a25e0846c428e·COS 23:06 ls-remote 复核同·dev 未动）。其余字段零改动。",
+  "revision_note": "r2（COS 改件·2026-11-29T23:00:49+0800）：①技术面照 CTO 技术规格勘正九点 A–I 改写（技术锚=operating-records/2026-W48/trees/cto-dp058-tech-spec-ruling-20261129.md·TMV 84bbdb27a）；②授权引文勘正为 CEO 本人输入逐字（19 字符·TriMMC 两侧无空格·董事会转述层曾加两处空格·CAO 指出·COS 对董事会会话记录独立复核同）·approved_at 精化为 CEO 输入时刻；③责任席三键定稿（CHO 确认 accountable=CTO／responsible=TriMMC 值席·backup_seat 采 sde）。CFO 补填 cost_gate、CPO 补填 product_face/product_change/pricing_impact 与 observable_acceptance 第 4 条：原文零改动；observable_acceptance 第 1–3 条与 items/plan/verify 属技术面措辞随 CTO 勘正改写·产品语义不变。｜r3（COS·2026-11-29T23:08:59+0800）：CTO 2026-11-29 23:05:25 回执入件——①基线读数参考改 68+4=72（其本机 e65f60e 实跑·原 47 系其 grep it( 误数·全套参考 132·仍以 sg 侧实读为准）②环境前置改三步（sg 检出驻 5991948 且有已跟踪改动·先查归属不丢→fetch 断言+checkout→npm ci→npm test；真阻断=该检出未装依赖·非 Node 版本——engines >=18.20.0·sg v18.20.8·CTO 判）③depends_on 首条据 CTO 推送回执落定（refs/heads/dp009=e65f60e9f51dd6af1b12ec2f100a25e0846c428e·COS 23:06 ls-remote 复核同·dev 未动）。其余字段零改动。｜r4（COS·2026-11-29T23:13:35+0800）：CTO 勘正件 §五（TMV 34084e7c6·2026-11-29 23:11 判）入件——CPO 确认点（往轮限定后计数可否仍累积到 FUSE）与 COS 交点（上轮候选仍在·本轮施工步重建还是跳过）均成立·阻断级：现状采纳态施工步每轮重跑并覆写 last_build_round=本轮→清零点往轮判定永不满足→streak 永不清零（=设计缺口④本身）→补三处：条 1 加「候选未消化不叠新施工」道（仅采纳态）+built 时记 last_build_round（不分 adopt）；条 2 消化清零同步清候选字段；条 3 由三例增为五例。验收第 1/2 条措辞随改（产品面知会 CPO）。引文/三字段/cost_gate/环境前置/depends_on 零改动。",
   "cao_approval": {
-    "checks": {"naming": {"ok": true, "actual": "TC-20261129-002"}, "format": {"ok": true, "rules": ["form↔complexity 同向", "必填区块齐", "schema 校验通过"]}, "required_blocks": {"ok": true, "missing": []}},
-    "approved": true,
+    "checks": {
+      "naming": {
+        "ok": false,
+        "actual": "TC-20261129-002"
+      },
+      "format": {
+        "ok": false,
+        "rules": []
+      },
+      "required_blocks": {
+        "ok": false,
+        "missing": []
+      }
+    },
+    "approved": false,
     "approver": "CAO",
-    "approved_at": "2026-11-29T15:10:59Z",
-    "content_sha256_16": "e591ff40168e1684"
+    "approved_at": "",
+    "content_sha256_16": ""
   },
   "authorization": {
     "status": "approved",
@@ -23,7 +36,7 @@
   "tri_source_assertion": {
     "impl": "TriRMC/src/fade001/round_runner.ts",
     "doc": "TriMetaverse/docs/workflow/operating-records/2026-W48/charter-staging/dp058-r51-prereq-20261129/sources/ceo-order-20261129-2229.md；TriMetaverse/docs/workflow/operating-records/2026-W48/trees/cto-dp058-tech-spec-ruling-20261129.md",
-    "semantics": "采纳开关=1 时施工步放行并记采纳态·未置 1 时影子态照常（现状不变·不新增任何拒绝）；采纳态轮转边界消化清零致败计数并落痕（仅往轮 built 分支为限·当轮 built 不清零）；采纳≠合入主干（built 分支=采纳候选·受回退引擎守·不合 TriCompany dev/主检出）——技术规格以 CTO 规格勘正件九点 A–I 为准（读数基座=dp009 顶 e65f60e）"
+    "semantics": "采纳开关=1 时施工步放行并记采纳态·未置 1 时影子态照常（现状不变·不新增任何拒绝）；采纳态轮转边界消化清零致败计数并落痕（仅往轮 built 分支为限·当轮 built 不清零）；采纳≠合入主干（built 分支=采纳候选·受回退引擎守·不合 TriCompany dev/主检出）；采纳态上轮候选未消化不叠新施工·消化清零同步清候选字段——技术规格以 CTO 规格勘正件九点 A–I 及 §五为准（读数基座=dp009 顶 e65f60e）"
   },
   "owner_seat": "cto（accountable）·执行=TriMMC 值席（responsible）——CHO 2026-11-29 22:37 确认",
   "backup_seat": "sde",
@@ -35,8 +48,8 @@
   "product_face": "fade-001 自进化闭环·r51 首次采纳的前置件（CPO 确认·2026-11-29）——采纳开关接线属进化轴 flag 态机的施工步放行条件；本件只做接线与清零，生效仍候 CEO r51 批",
   "product_intent": "fade-001 自进化闭环：r51 首次采纳前，采纳语义与致败计数清零到位，使采纳开关可按 CEO 批示生效",
   "observable_acceptance": [
-    "采纳开关=1 时施工步放行并记采纳态；未置 1 时影子态照常·现状零变化（CEO r51 批后生效形·r51 前不设 ADOPT=1）",
-    "采纳态轮转边界致败计数清零并有落痕（仅往轮 built 分支·当轮 built 不清零）",
+    "采纳开关=1 时施工步放行并记采纳态；采纳态上轮候选未消化前不叠新施工；未置 1 时影子态照常·现状零变化（CEO r51 批后生效形·r51 前不设 ADOPT=1）",
+    "采纳态轮转边界致败计数清零并有落痕·候选字段同步清空释放下一轮施工（仅往轮 built 分支·当轮 built 不清零）",
     "影子态切采纳态首轮不回退影子轮分支（已落·6b52dee 案C·回归锚）",
     "不变面（产品承诺不被动）：周迁移产物形与现役等价·验收轴 80 线判定不受本件影响·未批 r51 前在役行为零变化"
   ],
@@ -57,7 +70,7 @@
     "branch": "dp058-adoption",
     "no_force_push": true,
     "parallel_isolation": "与 CTO 今晚单条影子真跑线并行隔离·merge 候 CTO 影子读数毕·CTO 协调",
-    "adoption_note": "采纳≠合入主干：ADOPT=1 时 built 分支=采纳候选·受回退引擎守（分支重置到基线）；不合 TriCompany dev/主检出·合入与部署走 SDE 拍后核后另线（STE 门禁+COS 验收）；自动合主干=架构级变更另裁（CTO 勘正 F）",
+    "adoption_note": "采纳≠合入主干：ADOPT=1 时 built 分支=采纳候选·受回退引擎守（分支重置到基线）；不合 TriCompany dev/主检出·合入与部署走 SDE 拍后核后另线（STE 门禁+COS 验收）；自动合主干=架构级变更另裁（CTO 勘正 F）｜过渡形边界（CTO §五）：回退引擎与清零点守的是候选分支·链败/回落与主检出无因果；FUSE 的意义=暂停继续产候选·不是撤回已生效改动；终局采纳=合入主检出+回退=revert·是另一任务书（r51 后）——DP-058 不越这步",
     "boundaries": [
       "不碰河源在役面（部署线=SDE 拍后核后另走）",
       "不动 CAO 批门三处",
@@ -72,7 +85,7 @@
   "plan": [
     "环境前置（开工首步·sg 侧 /srv/fleet/TriRMC·任一步不通即停即报不猜）：①处理检出现态——该检出停在 5991948（非 dev 顶）且有已跟踪改动（COS 2026-11-29 22:56 实读 status 3 行）·切分支前先查明归属·不得丢（stash 或报）②git fetch 裸仓后断言 dp009 顶=e65f60e（sg 侧 ls-remote refs/heads/dp009 可见）→git checkout -b dp058-adoption e65f60e（禁 force-push·不动 dev 分支指向·新开形回报）③npm ci（sg 直连 registry·TriMMC 同构装过）→npm test 取基线读数并回报（CTO 本机 e65f60e 实跑参考=68+4=72·全套 132·以 sg 侧实读为准·只增不减）。Node 版本无碍（engines >=18.20.0·sg v18.20.8·dp009 零 Node 20+ 接口·CTO 判）",
     "条 ①②③ 施工（分支 dp058-adoption·测试=node:test 形·非 vitest）",
-    "跑 verify → 回报提交号+测试读数 → CTO 独立探针复打（严格接口 io·扩三案）签认 → STE 门禁 → COS 验收",
+    "跑 verify → 回报提交号+测试读数 → CTO 独立探针复打（严格接口 io·扩案同条 3 五例）签认 → STE 门禁 → COS 验收",
     "merge 进 dp009 由 CTO 执行（影子读数毕后）——值席只交付分支+提交号+测试读数"
   ],
   "verify": [
@@ -100,31 +113,31 @@
     {
       "opinion_id": "DP-058-1",
       "title": "采纳开关语义接线",
-      "product_design": "fade-001 进化闭环进入 r51 首次采纳：采纳开关置 1 时施工步放行并记采纳态；未置 1 时影子态照常施工（现状不变）。CEO r51 批后生效（r51 前不设 ADOPT=1）。",
-      "tech_design": "现状事实（CTO 勘正 E）：ADOPT≠1 是影子态正常施工（built·不采纳）·不是拒绝；拒绝形仅指判定层那一句（拒因含『采纳未接线』·现 L1141·行号随改动漂）。改法：ADOPT=1 → 放行施工步并记采纳态（built 时 last_build_adopt=true·现状已写）；ADOPT≠1 → 影子态照常（现状不变·不新增任何拒绝）。采纳≠合入主干（CTO 勘正 F）：ADOPT=1 时 built 分支=采纳候选·受回退引擎守（分支重置到基线）·不合 TriCompany dev/主检出·合入与部署走 SDE 拍后核后另线·不得自行加 merge。",
-      "change": "拒绝形→采纳语义接线（不新增拒绝·不合主干）",
+      "product_design": "fade-001 进化闭环进入 r51 首次采纳：采纳开关置 1 时施工步放行并记采纳态；采纳态下上轮候选分支未被消化（未清零）前不叠新施工（施工步跳过并留痕）；未置 1 时影子态照常施工（现状不变·每轮建新分支无害）。CEO r51 批后生效（r51 前不设 ADOPT=1）。",
+      "tech_design": "现状事实（CTO 勘正 E）：ADOPT≠1 是影子态正常施工（built·不采纳）·不是拒绝；拒绝形仅指判定层那一句（拒因含『采纳未接线』·现 L1141·行号随改动漂）。改法：ADOPT=1 → 放行施工步并记采纳态（built 时 last_build_adopt=true·现状已写）；ADOPT≠1 → 影子态照常（现状不变·不新增任何拒绝）。采纳≠合入主干（CTO 勘正 F）：ADOPT=1 时 built 分支=采纳候选·受回退引擎守（分支重置到基线）·不合 TriCompany dev/主检出·合入与部署走 SDE 拍后核后另线·不得自行加 merge。｜CTO 勘正 §五 补①（阻断级）：施工步触发条件加一道（build_rollback_pending 判定之后·streak 判定之前）：ADOPT==='1' && st.last_build_branch → skipped（reason=上轮候选未消化·不叠新施工）——仅采纳态加·影子态不加（每轮建新分支无害·不触发回退）。理由：现状无此道=采纳态施工步每轮重跑并覆写 last_build_*·往轮候选永远等不到被消化·条 2 只加清零点=形同虚设。补③：built 时记 st.last_build_round = round（写 last_build_base/branch/adopt 处·现 L1219–L1221 之后·不分 adopt）。",
+      "change": "拒绝形→采纳语义接线+采纳态候选未消化不叠新施工（不新增影子态拒绝·不合主干）",
       "target": "TriRMC/src/fade001/round_runner.ts",
-      "verify": "单测覆盖 ADOPT=1/非 1 两态：=1 施工步不再 skipped（判定层·施工代理用桩）；≠1 影子态行为与基线一致 → 全绿 → EXIT=0",
+      "verify": "单测：ADOPT=1 且上轮候选分支仍在→施工步 skipped（reason 含上轮候选未消化）；影子态候选仍在→施工步照常（不加此道）；ADOPT=1 施工步不再因『采纳未接线』skipped（判定层·施工代理用桩）；≠1 影子态行为与基线一致 → 全绿 → EXIT=0",
       "rollback": "git revert 本项提交（分支 dp058-adoption 内·不触在役面）",
       "owner_seat": "trimc-duty"
     },
     {
       "opinion_id": "DP-058-2",
       "title": "致败计数清零点",
-      "product_design": "采纳态轮转边界清零致败计数，消除「历史两次致败=永久 debug」的设计缺口；清零有落痕，对齐链败路落痕形。",
-      "tech_design": "位置=回退判定 maybeScoreDropRollback（现 L570）之后·prev_joint_avg 更新处（现 L571）同 try 块。代码顺序事实（CTO 勘正 G）：施工步（现 L440）在回退判定之前——本轮 built 的分支到该处已是 last_build_branch·只看「分支仍在+链成功」会把本轮刚 built 的也清掉（本轮 built 尚未经下一轮验证=错）。条件=ADOPT=1 ∧ last_build_adopt===true ∧ last_build_branch 非空（未回退）∧ build_fail_streak>0 ∧ 分支是往轮的（施工步 built 时记 st.last_build_round=round·清零判 last_build_round<本轮 round）。动作=build_fail_streak=0 + appendStateJournal(runDir,{event:build_fail_streak_cleared,reason:adopted_build_digested,from,branch})·与 build_rollback_skipped 同形。不改两个接线函数本体（maybeChainFailRollback/maybeScoreDropRollback）。",
-      "change": "新增清零点+落痕（往轮 built 限定）",
+      "product_design": "采纳态轮转边界清零致败计数，消除「历史两次致败=永久 debug」的设计缺口；清零有落痕，对齐链败路落痕形。候选被消化后释放下一轮施工。",
+      "tech_design": "位置=回退判定 maybeScoreDropRollback（现 L570）之后·prev_joint_avg 更新处（现 L571）同 try 块。代码顺序事实（CTO 勘正 G）：施工步（现 L440）在回退判定之前——本轮 built 的分支到该处已是 last_build_branch·只看「分支仍在+链成功」会把本轮刚 built 的也清掉（本轮 built 尚未经下一轮验证=错）。条件=ADOPT=1 ∧ last_build_adopt===true ∧ last_build_branch 非空（未回退）∧ build_fail_streak>0 ∧ 分支是往轮的（last_build_round 由条 1 在 built 时记·不分 adopt·清零判 last_build_round<本轮 round）。动作=build_fail_streak=0 + appendStateJournal(runDir,{event:build_fail_streak_cleared,reason:adopted_build_digested,from,branch})·与 build_rollback_skipped 同形。不改两个接线函数本体（maybeChainFailRollback/maybeScoreDropRollback）。｜CTO 勘正 §五 补②：消化清零时同步清候选字段 last_build_branch／last_build_base／last_build_round 置 null（候选已消化·释放下一轮施工）——与条 1 不叠新施工道配套（不加则采纳态施工步每轮重跑覆写 last_build_round=本轮→清零点往轮判定永不满足→streak 永不清零=设计缺口④本身）。",
+      "change": "新增清零点+落痕+候选字段同步清（往轮 built 限定）",
       "target": "TriRMC/src/fade001/round_runner.ts",
-      "verify": "单测：消化清零正例（上轮 built·本轮链成功未回落→streak=0+cleared 事件留痕）；当轮 built 不清零（本轮 built+链成功→streak 不变·无 cleared 事件）→ EXIT=0",
+      "verify": "单测：消化清零正例（上轮 built·本轮链成功未回落→streak=0+cleared 事件留痕+候选字段清空）；当轮 built 不清零（本轮 built+链成功→streak 不变·无 cleared 事件）→ EXIT=0",
       "rollback": "git revert 本项提交（分支 dp058-adoption 内·不触在役面）",
       "owner_seat": "trimc-duty"
     },
     {
       "opinion_id": "DP-058-3",
       "title": "新边界用例",
-      "product_design": "DP-058 新增三例防回归：①消化清零正例②当轮 built 不清零③ADOPT=1 施工步不再 skipped；影子态切采纳态首轮不回退影子轮分支一条已落（6b52dee 案C）·作回归锚。",
-      "tech_design": "三例（CTO 勘正 I）：①消化清零正例（上轮 built·本轮链成功未回落→streak 0+留痕）②当轮 built 不清零（本轮 built+链成功→streak 不变·无 cleared 事件）③ADOPT=1 施工步不再 skipped（判定层·施工代理用桩）。载体（CTO 勘正 D）：runLoop 级用例写入 test/fade001/rollback_wiring.test.ts（node:test 形·io 严格按 RoundRunnerIo 接口=queueRoot/chainRunner/nowIso·不塞 setFlag 方法）；判定层级用例写入 test/fade001/round_runner.test.ts。CTO 复核=独立探针（严格接口 io·扩三案）复打。",
-      "change": "新增测试用例（三例）",
+      "product_design": "DP-058 新增五例防回归：①消化清零正例②当轮 built 不清零③ADOPT=1 施工步不再 skipped④采纳态候选仍在→施工步 skipped⑤消化清零后→施工步可再触发；影子态切采纳态首轮不回退影子轮分支一条已落（6b52dee 案C）·作回归锚。",
+      "tech_design": "五例（CTO 勘正 I 三例+§五 补两例）：①消化清零正例（上轮 built·本轮链成功未回落→streak 0+留痕）②当轮 built 不清零（本轮 built+链成功→streak 不变·无 cleared 事件）③ADOPT=1 施工步不再 skipped（判定层·施工代理用桩）④采纳态候选仍在→施工步 skipped（reason=上轮候选未消化）⑤消化清零后→施工步可再触发（候选字段已清空）。载体（CTO 勘正 D）：runLoop 级用例写入 test/fade001/rollback_wiring.test.ts（node:test 形·io 严格按 RoundRunnerIo 接口=queueRoot/chainRunner/nowIso·不塞 setFlag 方法）；判定层级用例写入 test/fade001/round_runner.test.ts。CTO 复核=独立探针（严格接口 io·扩三案）复打。",
+      "change": "新增测试用例（五例）",
       "target": "TriRMC/test/fade001/rollback_wiring.test.ts；TriRMC/test/fade001/round_runner.test.ts",
       "verify": "node --import tsx --test test/fade001/round_runner.test.ts test/fade001/rollback_wiring.test.ts → 新增用例全过·较基线只增不减 → EXIT=0",
       "rollback": "git revert 本项提交（分支 dp058-adoption 内·不触在役面）",
