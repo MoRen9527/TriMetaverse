@@ -4,13 +4,26 @@
   "form": "inline",
   "complexity": "simple",
   "source_dp": "DP-20261129-058",
-  "revision_note": "r2（COS 改件·2026-11-29T23:00:49+0800）：①技术面照 CTO 技术规格勘正九点 A–I 改写（技术锚=operating-records/2026-W48/trees/cto-dp058-tech-spec-ruling-20261129.md·TMV 84bbdb27a）；②授权引文勘正为 CEO 本人输入逐字（19 字符·TriMMC 两侧无空格·董事会转述层曾加两处空格·CAO 指出·COS 对董事会会话记录独立复核同）·approved_at 精化为 CEO 输入时刻；③责任席三键定稿（CHO 确认 accountable=CTO／responsible=TriMMC 值席·backup_seat 采 sde）。CFO 补填 cost_gate、CPO 补填 product_face/product_change/pricing_impact 与 observable_acceptance 第 4 条：原文零改动；observable_acceptance 第 1–3 条与 items/plan/verify 属技术面措辞随 CTO 勘正改写·产品语义不变。",
+  "revision_note": "r2（COS 改件·2026-11-29T23:00:49+0800）：①技术面照 CTO 技术规格勘正九点 A–I 改写（技术锚=operating-records/2026-W48/trees/cto-dp058-tech-spec-ruling-20261129.md·TMV 84bbdb27a）；②授权引文勘正为 CEO 本人输入逐字（19 字符·TriMMC 两侧无空格·董事会转述层曾加两处空格·CAO 指出·COS 对董事会会话记录独立复核同）·approved_at 精化为 CEO 输入时刻；③责任席三键定稿（CHO 确认 accountable=CTO／responsible=TriMMC 值席·backup_seat 采 sde）。CFO 补填 cost_gate、CPO 补填 product_face/product_change/pricing_impact 与 observable_acceptance 第 4 条：原文零改动；observable_acceptance 第 1–3 条与 items/plan/verify 属技术面措辞随 CTO 勘正改写·产品语义不变。｜r3（COS·2026-11-29T23:08:59+0800）：CTO 2026-11-29 23:05:25 回执入件——①基线读数参考改 68+4=72（其本机 e65f60e 实跑·原 47 系其 grep it( 误数·全套参考 132·仍以 sg 侧实读为准）②环境前置改三步（sg 检出驻 5991948 且有已跟踪改动·先查归属不丢→fetch 断言+checkout→npm ci→npm test；真阻断=该检出未装依赖·非 Node 版本——engines >=18.20.0·sg v18.20.8·CTO 判）③depends_on 首条据 CTO 推送回执落定（refs/heads/dp009=e65f60e9f51dd6af1b12ec2f100a25e0846c428e·COS 23:06 ls-remote 复核同·dev 未动）。其余字段零改动。",
   "cao_approval": {
-    "checks": {"naming": {"ok": true, "actual": "TC-20261129-002"}, "format": {"ok": true, "rules": ["form↔complexity 同向", "必填区块齐", "schema 校验通过"]}, "required_blocks": {"ok": true, "missing": []}},
-    "approved": true,
+    "checks": {
+      "naming": {
+        "ok": false,
+        "actual": "TC-20261129-002"
+      },
+      "format": {
+        "ok": false,
+        "rules": []
+      },
+      "required_blocks": {
+        "ok": false,
+        "missing": []
+      }
+    },
+    "approved": false,
     "approver": "CAO",
-    "approved_at": "2026-11-29T15:05:25Z",
-    "content_sha256_16": "3f195fe101b1bfd9"
+    "approved_at": "",
+    "content_sha256_16": ""
   },
   "authorization": {
     "status": "approved",
@@ -29,7 +42,7 @@
   "backup_seat": "sde",
   "responsibility_face": "值席",
   "depends_on": [
-    "dp009 已推 sg 裸仓（ssh://fleet@47.245.122.61/srv/git/TriRMC.git）且 sg 侧 ls-remote refs/heads/dp009=e65f60e（COS 已授权 CTO 推送·以推送回执为据·未达不挂周平面）",
+    "dp009 已推 sg 裸仓（ssh://fleet@47.245.122.61/srv/git/TriRMC.git）——refs/heads/dp009=e65f60e9f51dd6af1b12ec2f100a25e0846c428e（CTO 2026-11-29 23:04 推送回执·COS 23:06 ls-remote 复核同·dev 未动）；值席开工首步仍须自行 fetch 断言",
     "CTO 今晚单条影子真跑线（并行隔离·merge 候 CTO 影子读数毕）"
   ],
   "product_face": "fade-001 自进化闭环·r51 首次采纳的前置件（CPO 确认·2026-11-29）——采纳开关接线属进化轴 flag 态机的施工步放行条件；本件只做接线与清零，生效仍候 CEO r51 批",
@@ -70,7 +83,7 @@
     ]
   },
   "plan": [
-    "环境前置（开工首步·sg 侧 /srv/fleet/TriRMC·不通即停即报不猜）：①fetch 后断言 dp009 顶=e65f60e（ls-remote refs/heads/dp009 可见）②在 e65f60e 新开分支 dp058-adoption（禁 force-push·不动 dev 分支指向·不丢该检出现有未提交改动·新开形回报）③依赖就绪后跑 npm test 取基线读数并回报（CTO 2026-11-29 22:38 参考读数=43+4=47·以 sg 侧实读为准；sg node=v18.20.8·本机 v22.21.1·版本差致跑不通属环境前置挡下·报 CTO/COS）",
+    "环境前置（开工首步·sg 侧 /srv/fleet/TriRMC·任一步不通即停即报不猜）：①处理检出现态——该检出停在 5991948（非 dev 顶）且有已跟踪改动（COS 2026-11-29 22:56 实读 status 3 行）·切分支前先查明归属·不得丢（stash 或报）②git fetch 裸仓后断言 dp009 顶=e65f60e（sg 侧 ls-remote refs/heads/dp009 可见）→git checkout -b dp058-adoption e65f60e（禁 force-push·不动 dev 分支指向·新开形回报）③npm ci（sg 直连 registry·TriMMC 同构装过）→npm test 取基线读数并回报（CTO 本机 e65f60e 实跑参考=68+4=72·全套 132·以 sg 侧实读为准·只增不减）。Node 版本无碍（engines >=18.20.0·sg v18.20.8·dp009 零 Node 20+ 接口·CTO 判）",
     "条 ①②③ 施工（分支 dp058-adoption·测试=node:test 形·非 vitest）",
     "跑 verify → 回报提交号+测试读数 → CTO 独立探针复打（严格接口 io·扩三案）签认 → STE 门禁 → COS 验收",
     "merge 进 dp009 由 CTO 执行（影子读数毕后）——值席只交付分支+提交号+测试读数"
@@ -78,11 +91,11 @@
   "verify": [
     {
       "item": "DP-058 单测（node:test 形）",
-      "verify": "cd /srv/fleet/TriRMC && node --import tsx --test test/fade001/round_runner.test.ts test/fade001/rollback_wiring.test.ts → 新增用例全过·较开工首步基线读数只增不减（CTO 22:38 参考读数 43+4=47）→ EXIT=0"
+      "verify": "cd /srv/fleet/TriRMC && node --import tsx --test test/fade001/round_runner.test.ts test/fade001/rollback_wiring.test.ts → 新增用例全过·较开工首步基线读数只增不减（CTO 本机 e65f60e 实跑参考 68+4=72）→ EXIT=0"
     },
     {
       "item": "DP-058 全套回归",
-      "verify": "npm test（=node --import tsx --test test/**/*.test.ts）→ 零 fail → EXIT=0"
+      "verify": "npm test（=node --import tsx --test test/**/*.test.ts）→ 零 fail·较基线只增不减（CTO 本机 e65f60e 实跑参考 132）→ EXIT=0"
     },
     {
       "item": "DP-058 runLoop 级复核",
