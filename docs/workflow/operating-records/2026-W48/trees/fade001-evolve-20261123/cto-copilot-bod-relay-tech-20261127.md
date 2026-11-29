@@ -52,5 +52,15 @@
 
 处置：注入器 copilot 分支改输出 `{"additionalContext": …}`（TriMLC `346729b`）；受信＝CEO/BOD 窗内一步；受信后重启 copilot bod 再验三读数。
 
+## §六 · 勘正与 DP-054 定谳（2026-11-29·CTO·活体对照实测）
+
+- **受信名单的文件**：§五#5 把 `trustedFolders` 记在 `~/.copilot/settings.json`，勘正为**自动管理的 `~/.copilot/config.json`**——读该键的存储对象带文件头注释「User settings belong in settings.json. This file is managed automatically.」，运行体警告原文亦指此路径。判定＝取双方真实路径后做「等于或位于其下」的包含判断，Windows 下不分大小写，正反斜杠经归一化后无差别。写进 settings.json 的 trustedFolders 不被读取。
+- **运行体**：实际运行的是自更新的 copilot.exe（@github/copilot-win32-x64·现报 1.0.117）；app.js（1.0.51）是回落代码，二进制内脚本是压缩存放、静态串搜不可得——涉运行体行为一律以活体对照实测为准。
+- **DP-054 定谳**：合成信箱（只含一封带标记假信·`TRIMC_NOTIFY_MAILBOX` 指向·`TRILC_PORT=1` 使标读不可达）→ CEO 同款命令仅带启动壳开关跑提示模式 → 模型逐字复述标记。链路通；CEO 两跑答「无系统通知」是 bod 未读为 0 时的正确答案。
+- **「not trusted」警告**：原文为「因目录未受信，跳过工作区 MCP 服务器（.mcp.json）」，说的是 MCP 服务器而非钩子。`COPILOT_ALLOW_ALL=true` 与 `--trust-folder`（仅当次提示模式会话·不保存受信）均可消除，但与收信无关；前者属配置变更，须 CEO 直接确认。
+- **结构性提醒**：CC 董事会会话与 Copilot 董事会同席（bod）同信箱，先提交者把信标已读；「复述最新通知」不是可靠的健康探针。
+- **探针正形（零副作用）**：注入器读的信箱路径键名是 `TRIMC_NOTIFY_MAILBOX`（M 面拼写，不是 TRILC）。先让注入器单独跑验探针自身，再验整链。
+- **闸误拦留痕**：脚本内含 cmd /c 字样时，末尾对 TEMP 自建文件的 Remove-Item 被路径保护闸按「系统路径 /c」拦下；未换道重试，改用无需删除的合成信箱。
+
 ---
 —— CTO 小狄（m-cto）·写前现查 2026-11-27T13:42:32Z（+0800=21:42）
