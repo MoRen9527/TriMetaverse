@@ -101,7 +101,7 @@
 - [硬门签认必落卷直达](hard-gate-signs-land-in-tree.md) — 已发≠在链：门消费面读树不读会话，会话中继签=暗签；正形=签认席自己落卷+commit 直达通知；「已发」后追问「消费面读得到吗」
 - [worktree 落卷≠dev 可达·四层消费面对表](worktree-branch-dispatch-positioning.md) — worktree commit≠origin/dev≠主检出可见（CEO 阅读位=主检出工作区）；四对表（分支向/push/ls-remote 顶/主检出 fetch+merge 对齐）；引用产出件给 dev 在链 commit+落卷后同步主检出；**BOD 值守落卷正形=直落主检出 dev·压缩后 cwd 回 worktree 起点·git 面必 -C 主检出先三勘位**
 - [跨仓 git hash 混读](cross-repo-git-hash-confusion.md) — 双仓连作后 hash/reflog 断言不带仓向=全错推演；正形=pwd+remote -v 双证仓向，bad revision=仓向错强信号即停
-- [TriMetaverse 双 pushurl 拓扑](trimetaverse-dual-pushurl-topology.md) — push 尾行 fatal≠失败（他通道可能已成功），验真=ls-remote 对表顶 hash；双 remote 推后必双验
+- [TriMetaverse 双 pushurl 拓扑](trimetaverse-dual-pushurl-topology.md) — 双 pushurl：GitHub 首腿败即整链断 RC=128·第二腿不执行（10-13 勘正·11-29 再证），推 sg 正形=显式推 sg-server；验真=ls-remote 显式目标对表顶 hash；双 remote 推后必双验
 - [M 面 sg 工作区=7×24 duty 施工面](m-plane-duty-workspace-design.md) — /srv/fleet/=duty 班组可改所有模块的常驻施工面非应急位；两面同构 /srv/fleet/ ↔ D:/Code/ai/
 - [共享 JSON 账本写法纪律](shared-json-ledger-write-discipline.md) — 禁 Edit 文本行插入改账本；正形=load→改→dump 全程解析+commit 前 json.load 断言；同窗双写竞争写前 fetch 写后速推
 - [「未发生」定性必穷尽事件日志+等终态](negation-claim-needs-exhaustive-event-log.md) — 闸态类「X 未发生」定性前两道：事件日志反向关键词搜索+防抖确认窗终态等待（瞬态读数禁作终态定性）
@@ -125,3 +125,4 @@
 - [PowerShell 内置删除保护误拦斜杠记号](powershell-removeitem-builtin-guard-slash-token.md) — 宿主内置（claude.exe·非我方钩子）：脚本含 Remove-Item 且别处有 cmd /c、/d 等斜杠记号→整条命令被拒不执行；正形=拆成两条命令或不删·被拒不换道；自 09-30 即有（11-29 CTO 实锚·CAO 核）；连带=D-101 把 -ErrorAction 的值抽成伪目标级联误判
 - [删除目标抽取·带值选项的值不是目标](gate-target-extraction-valued-options.md) — D-101 闸 v1.6（11-29·TC 9050f38）：参数值/提供器路径/替换位成伪目标=一条被拒级联误判；正形=参数表解析（路径值才算目标·带值参数连值跳过·支持缩写）·非文件系统目标标解析不出；包装器带值选项（xargs -n 1/sudo -u/env -u）后的删除会漏判；**自测矩阵要取真实命令样本**（最常见的 `-ErrorAction SilentlyContinue` 五轮没测到）；活体验证=用自己会话的真实被拒记录重放看闸日志
 - [验收件不进生产位·并行席同位落件](acceptance-artifacts-not-in-production-staging.md) — 验收/探针产物一律走探针目录不进生产落点（「只是验收」不豁免定形纪律）；生产落点写前先 ls 现势防并行席撞号；中文命令行参数经 GBK 控制台传子进程=落盘乱码且形检查查不出·须回读比对；查重按内容标识扫不按文件名前缀（11-29 签批首件实锚）
+- [签发入库证据链三坑](sign-commit-evidence-chain-pitfalls.md) — 动作与复核分进程（复核段崩=第一手命令输出丢·11-29 首件重签实锚·日志分段落盘）；行尾归一 vs 记录哈希（入库前 `hash-object --no-filters` 对表·入库后拿库内 blob 复跑批门）；撞号命中逐条读件定性+精确形复扫·未清不签
