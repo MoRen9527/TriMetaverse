@@ -6,9 +6,18 @@
   "source_dp": "DP-20261129-058",
   "cao_approval": {
     "checks": {
-      "naming": {"ok": false, "actual": "TC-20261129-002"},
-      "format": {"ok": false, "rules": []},
-      "required_blocks": {"ok": false, "missing": []}
+      "naming": {
+        "ok": false,
+        "actual": "TC-20261129-002"
+      },
+      "format": {
+        "ok": false,
+        "rules": []
+      },
+      "required_blocks": {
+        "ok": false,
+        "missing": []
+      }
     },
     "approved": false,
     "approver": "CAO",
@@ -31,8 +40,10 @@
   "owner_seat": "cto（accountable）·执行=TriMMC 值席——候 CHO 确认",
   "backup_seat": "trimc-duty",
   "responsibility_face": "值席",
-  "depends_on": ["CTO 今晚单条影子真跑线（并行隔离·merge 候 CTO 影子读数毕）"],
-  "product_face": "fade-001 自进化闭环·r51 首次采纳的前置件——候 CPO 确认",
+  "depends_on": [
+    "CTO 今晚单条影子真跑线（并行隔离·merge 候 CTO 影子读数毕）"
+  ],
+  "product_face": "fade-001 自进化闭环·r51 首次采纳的前置件（CPO 确认·2026-11-29）——采纳开关接线属进化轴 flag 态机的施工步放行条件；本件只做接线与清零，生效仍候 CEO r51 批",
   "product_intent": "fade-001 自进化闭环：r51 首次采纳前，采纳语义与致败计数清零到位，使采纳开关可按 CEO 批示生效",
   "observable_acceptance": [
     "采纳开关=1 时施工步放行（CEO r51 批后生效形）",
@@ -41,14 +52,26 @@
   ],
   "product_change": "minor",
   "pricing_impact": "none",
-  "cost_gate": "候 CFO 补填（硬停线=GLM 周窗已用 98%）",
+  "cost_gate": {
+    "hard_stop_line": "GLM 周窗已用 98%（剩 2pt）即停一切非拍活（CFO 2026-11-29 17:07 判·照 COS 同判）",
+    "estimate_note": "r51 前置施工（采纳语义接线+致败计数清零·3 items·码面小）——预估 token 四分列候开工后按实耗补（编制时无基数·如实标）",
+    "gate_required": true,
+    "gate_owner": "CFO",
+    "enforcement": "触线由 COS 通知 COO+CTO 停非拍活·正式拍/硬时限活照跑（最高优先）·拍后候复位 12-06 13:52 再续",
+    "monitoring": "COS 值守每拍扫+CFO 三锚/门回执配合（双源）",
+    "set_at": "2026-11-29T22:38+08:00"
+  },
   "execution_constraints": {
     "baseline_commit": "e65f60e",
     "baseline_note": "TriRMC dp009 顶",
     "branch": "dp058-adoption",
     "no_force_push": true,
     "parallel_isolation": "与 CTO 今晚单条影子真跑线并行隔离·merge 候 CTO 影子读数毕·CTO 协调",
-    "boundaries": ["不碰河源在役面（部署线=SDE 拍后核后另走）", "不动 CAO 批门三处", "不动签批通路"]
+    "boundaries": [
+      "不碰河源在役面（部署线=SDE 拍后核后另走）",
+      "不动 CAO 批门三处",
+      "不动签批通路"
+    ]
   },
   "plan": [
     "在基线 e65f60e 上新开分支 dp058-adoption",
@@ -58,11 +81,20 @@
     "跑单测与 runLoop 探针→STE 门禁→CTO runLoop 级复核签认"
   ],
   "verify": [
-    {"item": "DP-058 单测", "verify": "cd TriRMC && npx vitest run test/fade001/round_runner.test.ts → 全绿（基线 16/16 只增不减）→ EXIT=0"},
-    {"item": "DP-058 runLoop 探针", "verify": "runLoop 探针全绿 → EXIT=0"}
+    {
+      "item": "DP-058 单测",
+      "verify": "cd TriRMC && npx vitest run test/fade001/round_runner.test.ts → 全绿（基线 16/16 只增不减）→ EXIT=0"
+    },
+    {
+      "item": "DP-058 runLoop 探针",
+      "verify": "runLoop 探针全绿 → EXIT=0"
+    }
   ],
   "rollback_aggregate": [
-    {"item": "DP-058", "rollback": "分支 dp058-adoption 上 git revert·不触在役面（部署线=SDE 拍后核后另走）"}
+    {
+      "item": "DP-058",
+      "rollback": "分支 dp058-adoption 上 git revert·不触在役面（部署线=SDE 拍后核后另走）"
+    }
   ],
   "deadline": "2026-11-30",
   "items": [
