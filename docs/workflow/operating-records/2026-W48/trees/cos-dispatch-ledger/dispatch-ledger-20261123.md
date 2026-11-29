@@ -182,6 +182,8 @@
 
 **〔11-30 01:32 DP-058 r3→r5·签·挂载 W49〕**：CTO 预核→冻结→CAO 签串行后 r5 终态（CAO 23:23:01·4c1b23bc0·指纹 7d19f50c34354ae3）；COO 01:25:29 联署；**挂载树=2026-W49/trees/dp058-adoption-wiring-20261129（cb0d275f6·授权件 tree-auth/v1·tree_hash=blob-sha1:869597016…）**；落周三折=拍后 W49→CEO 23:22 拍前硬挂 W48→断供窗→CEO 01:23 改裁 W49。**现势=转投单 01:28 发 BOD 转 sg 值席·起跑门 (d) 额度读数候 CFO**（锚=open-items 1248）。
 
+**〔11-30 02:01 DP-058-1 四环全绿〕**：sg 值席 FSD 施工 TriRMC dp058-adoption@948db50（白盒 4/4·全谱 136/135/1）→CTO 独立探针 SIGN-OFF（c65f7c038）→STE 门禁 PASS→值席 COS 验收 PASS（7dd6b450a）；本级独立复核 sg 裸仓分支顶=948db507 ✓。条 2/3 值席续做（锚=open-items 1253 ⑥）。在途。
+
 **〔11-29 13:39 DP-053 销〕**：CTO 终验 13:38:20 七条全过（mc_link=connected·+5/+30 复读未回落／sg 侧心跳实收／通知键只读路由 200／父链三证／启动器字节级哈希对上 sg／cron 18 作业无补跑／持有人清单九项交齐）；本级独立复核 13:39:55（mc_link=connected·PID 15992 新起·notifyFailures 97→0·醒睡报已生成）；排水 6→0 六件标过期未重投。**销账锚=open-items 1217**。余债①②（healthz 语义／探针字段）+保活假象成因=CTO 候窗。
 
 **DP-055 取号**（11-29 13:39·**工作区 `.env` 陈旧令牌持有位清理**·CTO 请·COS 取号·交 COO 派 SDE·不急）：`D:\Code\ai\.env` 的 `TRIMC_NOTIFY_SG_TOKEN` 为十月中旧值（已失效·对在役进程不生效）——①**先勘消费对象**（全工作区脚本/启动器/计划任务谁读此键）→零消费=删该行／有消费=对齐 sg 现役值②护栏=D-46 值不进打印（核对 sha 前 16）·备份先行·不重启 8713·不碰 settings/sg③时点 SDE 自定（今日 22:00 前或明日·避拍前核与正式拍窗）④完工=该键不再陈旧+DP-053 持有人清单同步更新⑤验收=CTO·状态=派发→在途。**〔11-29 13:42 毕·候验收〕**SDE 读码勘=该行为活载入位（TriMLC `loadEnvFileFallback` 兜底候选）→按第二支**对齐 sg 现役值**（值源 channel.cmd 现役行·新值 sha16=e65780359682c9a5·旧十月值销·备份 bak-dp055-20261129-134155·其他行零变化·不重启/不碰 settings/不碰 sg）·持有人清单已同步·**候 CTO 验收**。
@@ -245,8 +247,8 @@
 
 **DP-20261130-002 取号**（11-30 01:26·BOD 建议转 CFO·**非 CEO 令**：建额度窗预警线〔如 80% 预警+停工建议前置〕免三犯）：转 CFO 出方案走 CAO/COO 线·在途。
 
-**DP-20261130-003 取号**（11-30 01:35·**overflow① 判据修复**——今晚正式拍新红根因（week_dir_structure 硬编码 trees/ 必在·迁移脚本从不建）·CTO 01:34 技术裁④：修判据实现不修迁移脚本·新判据=to_week 目录在∧顶层目录集与 from_week 同形（trees 允许缺席）∧OP 文件在·自测三例·**放松一道安全闸=CTO 裁+STE 门禁+在役变更呈报 BOD**·施工=TriCompany runtime/cognition/dce_steps.py _run_overflow_checks①·accountable=CTO·执行=sg 值席/FSD·排期=r50 前必修〔下周日拍前〕）：任务书 **TC-20261130-001 起草核毕**（b2dc398af·2026-W49/charter-staging/dp003-overflow1-fix-20261130/·01:41）·r2（ed0370c7d·CTO 补正三答·判据①=迁移三产出在·四例直测①）→r3（24a5c4736·CTO 落形勘正：合入 dev≠部署·SDE 显式部署为唯一路径）；CHO 三键已回·候 CTO 整体冻结＋CPO/CFO 字段→r4→CAO 签→挂树。部署门=DP-004 写后读数入账＋迁件落 git（已开）。在途（CTO 01:41 收·天亮后出评估排期件）。
+**DP-20261130-003 取号**（11-30 01:35·**overflow① 判据修复**——今晚正式拍新红根因（week_dir_structure 硬编码 trees/ 必在·迁移脚本从不建）·CTO 01:34 技术裁④：修判据实现不修迁移脚本·新判据=to_week 目录在∧顶层目录集与 from_week 同形（trees 允许缺席）∧OP 文件在·自测三例·**放松一道安全闸=CTO 裁+STE 门禁+在役变更呈报 BOD**·施工=TriCompany runtime/cognition/dce_steps.py _run_overflow_checks①·accountable=CTO·执行=sg 值席/FSD·排期=r50 前必修〔下周日拍前〕）：任务书 **TC-20261130-001 起草核毕**（b2dc398af·2026-W49/charter-staging/dp003-overflow1-fix-20261130/·01:41）·r2（ed0370c7d·CTO 补正三答·判据①=迁移三产出在·四例直测①）→r3（24a5c4736·CTO 落形勘正：合入 dev≠部署·SDE 显式部署为唯一路径）→r4（ac06ab29c·字段齐）→**CAO 01:54:52 实签**（266076223·指纹 6405c5e1b0ef447c·首例 D-39 域径裁授权形）→COO 01:57:42 联署→**挂载 W49**（trees/dp003-overflow1-fix-20261130/·686be85a2）→转投单 01:58 发 BOD 转 sg 值席（排队序=DP-058 收卷后接续·sg 值席 02:00 已落 mount-log）。在途（值席读件先核·候接续）。〔勘正：此前该段尾「CTO 01:41 收·天亮后出评估排期件」系 1251 脚本错锚·应属 DP-005 条·本笔归位〕
 
 **DP-20261130-004 取号**（11-30 01:35·**r49 记哈希补落**——链停在 score 段·r49 两仓哈希未落 execution-manifest·COS 裁取 CTO 选项 (b)：循环外单调 _write_execution_manifest(run_dir) 补记·**天亮后**由 SDE 在河源执行·前后读数+commit 推送·**约束=须早于 overflow① 修复部署河源**·禁重跑四步）：COO 01:36 排为头件·本级 01:42 授权即做（回电已达）→**SDE 01:45 回执毕**（r49 run_dir 落 execution-manifest.json 249B·两仓哈希 78effc8fe4／d270239a47·件在 git 树外无 commit 号）→迁件留痕落 git（2026-W49/trees/dp004-r49-manifest-backfill-20261130/·62132763d·sha256 字节同一）＋CTO 01:47 河源核验过。**〔01:49 销〕**锚=open-items 1252 ①（三锚齐）。
 
-**DP-20261130-005 取号**（11-30 01:41·**job 连错计数假红治理**——COO 01:36 提：consecutiveErrors=9 中 8 笔为设计内 exit 4 候裁态假红·夹今晚 1 笔 exit 2 真红·靠首检才捞到→请 CTO 排期一并治·**评估排期件·非施工·非急**）：转 CTO。在途。
+**DP-20261130-005 取号**（11-30 01:41·**job 连错计数假红治理**——COO 01:36 提：consecutiveErrors=9 中 8 笔为设计内 exit 4 候裁态假红·夹今晚 1 笔 exit 2 真红·靠首检才捞到→请 CTO 排期一并治·**评估排期件·非施工·非急**）：转 CTO。在途（CTO 01:41 收·天亮后出评估排期件）。
