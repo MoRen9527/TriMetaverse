@@ -189,3 +189,9 @@
 - **COS 裁（02:40/02:41）**：TC dev 合入暂冻结（例外=本地 CTO 合+COS 一句）直至 DP-007 observe 上线或 CEO 定模式；dp009 不在冻结内（河源 TriRMC 零自拉）。DP-007 提本周内。
 - **CTO 模式意见（02:42 发 COS f2b81487）**：显式部署为目标态·pre-receive 签认门为过渡·两者不互斥——①自进化系统在役变更应有验收窗口（STE 门禁/COS 验收假设合入≠上线·自动拉取掏空假设）②回滚姿态（显式=checkout 旧 sha 即时；自动=revert+等 15 分钟且 revert 也要过门）③DP-003 自动上线结果对但 verify[2] 副本验至今没人做。立即：SDE 只读补 DP-003 verify[2]（河源 blob 对表 91d9e037 ✓ 我已读+跑①对 W49 得 ok）。
 - **DP-058 r7 技术面冻结**（TMV 43d8e265b）：digest 条件去 streak>0·无条件释放六字段+journal candidate_digested{grade_absent,streak_cleared,from?}·仅 streak>0 归零·verify 四断言含「streak=0 往轮仍释放」·旧事件名零残留。→CAO 重签→值席一次改到位→本席末环（digest 探针按 r7 期望：D1 当轮不清／D2' streak=0 仍释放 streak_cleared=false／D3 正例归零／D4 三键不中）。
+
+## §十九 DP-058 合入 dp009 + DP-005/007/008 评估件（2026-11-30 06:2x–06:3x）
+
+- **DP-058 全链闭**：COS 06:27 终验收通过（验收卷 ce8f16139·STE b7fe9ff02 82/82）→本席合入 dp009：merge **50871f7b7**（两父 e65f60e+dc04b43·--no-ff·message 带 `CTO-Signoff: 4a145a225／e4782c004`+`COS-Acceptance: ce8f16139` trailer=DP-007 形首次实用）·合后全套 142/142·dp009 推 sg 裸仓 ls-remote 对表·dev 仍 153b137。河源 TriRMC 检出 d270239a 零自拉=在役零变化·部署=显式步另线。任务书七版（r1→r7）·两轮废签教训入「预核→冻结→字段→签」串行。
+- **03:32/03:56 两拍未响应**=限流/待机断供窗（各席同·COS 不记）·06:27 醒即合。
+- **评估件**=`2026-W49/trees/cto-dp005-007-008-assessment-20261130.md`（TMV b8fd5de2a）。§一 DP-008 显式部署=**受保护 deploy 分支·改向不停**（吸收 COO 形：部署自动化保留·预期提交有机械锚·回滚两形）·施工五步·验收三条·④拍前核第六件三对表；§二 DP-007=叠 dp032·trailer 三验·只守 dev/deploy·observe 一周·八例；§三 DP-005=计数分离（designed-exit）+真红捞出路径；§四排期=DP-007+008 合一张任务书（SDE·本周 observe）·DP-005 一张（下周）；§五边界。三处待 COS 定：deploy 分支名／trailer 键名／observe 日志路径。
