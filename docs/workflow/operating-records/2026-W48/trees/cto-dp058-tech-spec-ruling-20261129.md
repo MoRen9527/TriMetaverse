@@ -1,0 +1,40 @@
+# DP-058 任务书技术规格勘正（CTO 裁定·TC-20261129-002 施工锚）
+
+> 对象：`charter-staging/dp058-r51-prereq-20261129/TC-20261129-002.json`（COS 起草·CEO 22:29 令·台账 1245）
+> 依据：CEO 令「技术规格以 CTO 今晚裁定为准·草稿若有出入以 CTO 勘正为准」
+> 读数基座：TriRMC dp009 顶 **e65f60e**（本机工作树 `trmc-d7-wt-20261120`）·11-29 22:38 现读
+> 性质：只出勘正·零在役动作。COS 改任务书后重签；值席施工以本件为技术锚。
+
+## 一、阻断级（不改则值席开不了工或跑错）
+
+| # | 任务书写法 | 代码事实 | 勘正 |
+|---|---|---|---|
+| A | `baseline_commit: e65f60e`（dp009 顶） | dp009 **从未推送**（11 笔本地·远端无此分支·TriRMC remote 双 pushurl 且 GitHub 443 不通） | 前置=显式推 dp009 到 sg 裸仓（`git push ssh://fleet@47.245.122.61/srv/git/TriRMC.git dp009`·推分支≠部署·不碰河源检出）·任务书加依赖「dp009 已推·sg 侧 ls-remote 可见 e65f60e」·推送人=COS 授权（本机工作树归 CTO·SDE 可代推） |
+| B | `npx vitest run test/fade001/round_runner.test.ts` | TriRMC 测试是 **node:test** 形：`scripts.test=node --import tsx --test test/**/*.test.ts`·测试文件 `from 'node:test'`·vitest import=0（vitest 虽在 devDependencies 但对 node:test 文件跑不出用例） | 改 `node --import tsx --test test/fade001/round_runner.test.ts test/fade001/rollback_wiring.test.ts`·全套 `npm test` 零 fail |
+| C | 「基线 16/16 只增不减」 | 16/16 是 CTO **TEMP 探针**（cto-runloop-probe.mts）的读数·不在仓。仓内 round_runner.test.ts 现有 **43** 用例·rollback_wiring.test.ts **4** 个 | 改「现 47 用例只增不减·新增用例全过·全套 npm test 零 fail·EXIT=0」 |
+| D | 「runLoop 探针全绿」（无锚） | 探针在本机 TEMP·值席拿不到 | 值席把 runLoop 级用例写进 `test/fade001/rollback_wiring.test.ts`（node:test·io **严格按 RoundRunnerIo 接口**=queueRoot/chainRunner/nowIso·**不塞 setFlag 方法**）；CTO 复核用自己的独立探针再打 |
+
+## 二、语义级（按字面实现会出事）
+
+| # | 任务书写法 | 问题 | 勘正 |
+|---|---|---|---|
+| E（最危险） | 条 1「开关=1 放行·**=0 维持拒绝形态**」 | 现状 ADOPT≠1 是**影子态正常施工**（built·不采纳）·不是拒绝。按字面实现=把影子施工也拒了→**r50 影子直接坏** | 条 1 改：「ADOPT=1 → 放行施工步并记采纳态（built 时 `last_build_adopt=true`·现状已写）；ADOPT≠1 → 影子态照常（**现状不变·不新增任何拒绝**）」 |
+| F | 条 1「改接采纳语义」未定义采纳动作 | 值席可能自作主张加 merge | 明写：**采纳≠合入主干**。ADOPT=1 时 built 分支=采纳候选·受回退引擎守（分支重置到基线）；**不合 TriCompany dev/主检出**·合入与部署走 SDE 拍后核后另线（STE 门禁+COS 验收）。理由：回退引擎语义=分支重置·自动合主干后回退管不到；首次采纳未经验证。自动合主干=架构级变更另裁 |
+| G | 条 2「清零点位置以 CTO 21:46 裁为准」 | 21:45 裁的是语义非位置。代码顺序事实：**施工步 L440 在回退判定 L570 之前**——本轮 built 的分支到 L570 时已是 `st.last_build_branch`；若只看「分支仍在+链成功」就清零·本轮刚 built 也会被清=**错**（本轮 built 尚未经下一轮验证） | 精确锚：位置=L570 `maybeScoreDropRollback` 之后·L571 `prev_joint_avg` 更新处同 try 块。条件=`ADOPT==='1'` ∧ `last_build_adopt===true` ∧ `last_build_branch` 非空（未回退）∧ `build_fail_streak>0` ∧ **分支是往轮的**（施工步 built 时记 `st.last_build_round=round`·清零判 `last_build_round<本轮 round`）。动作=`build_fail_streak=0` + `appendStateJournal(runDir,{event:'build_fail_streak_cleared',reason:'adopted_build_digested',from,branch})`·与 `build_rollback_skipped` 同形。**不改两个接线函数本体** |
+| H | 条 1/plan① 写「L1116」 | 702a2bc 后拒绝形漂到 **L1141**（`if (adopt) return { action:'skipped', reason:'采纳未接线…' }`） | 改锚形「拒绝形（拒因含『采纳未接线』·现 L1141）」·行号随改动漂 |
+| I | 条 3 引「CTO 21:38 立」边界用例 | 那条（影子切采纳首轮不回退）= **6b52dee 案C·已做已过** | 条 3 改为 DP-058 新增三例：①消化清零正例（上轮 built·本轮链成功未回落→streak 0+留痕）②当轮 built 不清零（本轮 built+链成功→streak 不变·无 cleared 事件）③ADOPT=1 施工步不再 skipped（判定层·施工代理用桩）。observable_acceptance 第 3 条标「已落（6b52dee 案C·回归锚）」 |
+
+## 三、补全项
+
+- **boundaries 加**：不碰 `maybeChainFailRollback`/`maybeScoreDropRollback` 回退逻辑本体·不碰 `BUILD_*` 常量·不碰 `buildGuard`/路径白名单/冻结清单·不碰批门件与签批通路·不碰本机 dp009 工作树。
+- **环境前置**（plan 第 1 步前）：sg 侧 `/srv/fleet/TriRMC` 检出须能跑 `npm test`（值席自验·不通即报不猜）。
+- **merge 协调**：dp058-adoption 由值席交付（分支+提交号+测试读数）；**merge 进 dp009 由 CTO 执行**（dp009 工作树归 CTO·影子读数在 CTO 手上·时点=影子读数毕）。
+- **CTO 复核形**：值席测试全绿→提交号→CTO 独立探针（严格接口 io·扩三案同 I）复打→签认→STE 门禁→COS 验收。
+- 不动项照任务书：河源在役面·CAO 批门三处·签批通路。exclusivity_note「生效仍候 CEO r51 批」与 F 一致（代码接好·ADOPT=1 环境变量 r51 前不设）。
+
+## 四、对今晚
+
+零在役动作。A 的推分支若 COS 今晚授权=推 sg 裸仓分支·不触河源·不触钩子。
+
+---
+小狄（CTO）·2026-11-29T14:39:39Z（22:39:39 +0800 周日）
