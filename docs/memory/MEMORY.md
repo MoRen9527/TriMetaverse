@@ -81,7 +81,7 @@
 - [TriRLC cron command 白名单精确等值](trilc-cron-command-allowlist-exact-match.md) — ALLOWLIST=精确全串比对（双入口 fail-closed）：command 字段任何变更含路径迁移=必 403 须追加+重启；转发壳须有退役时点
 - [Bash 链调 5.1 的 PSModulePath 污染](powershell51-modulepath-bash-chain.md) — Bash→powershell.exe 继承 pwsh7 目录致 5.1 加载错版 Utility；坑随父链 env 走跨入口结论不可互推
 - [git credential approve 隐式写面](git-credential-approve-implicit-write.md) — 认证成功即 approve 重写凭证文件：store 环境网络操作 mtime 面一律视为有写面；不知情未报≠隐瞒
-- [幻觉时点·compaction/挂起窗 后首回合高发](cto-phantom-timestamp-compaction-resume.md) — 家族谱现势=**35 案（正谱权威=主题文件·引用案号先查主题文件）**；33 案=信面正文时点推算嵌值（载体面首例·产出=D-47 正文增补款）；34 案=落款模糊段手写同窗重犯（知行差·发毕闸自获）；35 案=COO 案正文「次源叙述时值直引」新机理形（增补款生效首适用自领案·产出=勘引款次源直验）；正形三载体=落款（date 原值/hook 现戳+写前跑+发毕对表）/卷面（%cI 代引禁手写·值晚于 commit=违例铁证）/正文（禁推算·锚引用/现查粘贴/相对序三选一·次源叙述时值非锚）；铁证形=凭印象/耗时推算/虚标现查/模糊段/粘环预估/整分手写·机械闸才有效
+- [幻觉时点·compaction/挂起窗 后首回合高发](cto-phantom-timestamp-compaction-resume.md) — 家族谱现势=**38 案（正谱权威=主题文件·引用案号先查主题文件）**；33 案=信面正文时点推算嵌值（载体面首例·产出=D-47 正文增补款）；34 案=落款模糊段手写同窗重犯（知行差·发毕闸自获）；35 案=COO 案正文「次源叙述时值直引」新机理形（增补款生效首适用自领案·产出=勘引款次源直验）；36–38 案=SDE 三批九封（整串未粘／耗时预估内推／旧落款行模板复用「跑了但没粘」·自认系统性=compaction 后与连续赶工·单席密度之最·治本=DP-052 记号现填）；正形三载体=落款（date 原值/hook 现戳+写前跑+发毕对表）/卷面（%cI 代引禁手写·值晚于 commit=违例铁证）/正文（禁推算·锚引用/现查粘贴/相对序三选一·次源叙述时值非锚）；铁证形=凭印象/耗时推算/虚标现查/模糊段/粘环预估/整分手写·机械闸才有效
 - [重启窗完工判据=进程内生效验证](restart-window-completion-criteria.md) — healthz 绿≠配置生效；完工锚必含目标变更值面探针；env 遗传族正解=冷起整树+父链断言
 - [席位启动器/重启件教训族](seat-launcher-restart-pitfalls.md) — 新进程 env 继承父链不读注册表（启动器须显式重建+进程内指纹对表）；WT 关旧 tab=TerminateProcess(h,0) 非注入 exit；try 内 Write-Error 被自吞；杀旧与拉起之间代码须真执行过；日志时间锚取拉起时刻；.fade 部署位对真源为复核标准
 - [PreToolUse 钩子可改写入参·占位符现填](pretooluse-updatedinput-placeholder-fill.md) — updatedInput 可改写 SendMessage 入参且不必带 allow（CC 2.1.332 实测）；语义化占位符 `{{NOW}}` 会被模型自填→须非语义记号+缺即拒；发端记录留原始入参·审计面转钩子日志；裁决门 check_ceo_ruling 判 continue 即写消费戳=禁对真目录试跑
@@ -121,5 +121,6 @@
 - [D-47 闸·信内机械未来时戳误判倒挂](d47-gate-mechanical-future-ts-in-body.md) — 闸扫信面全文：授权类信内嵌机械未来值（expiry=+72h 字串）被判倒挂拦信（fade001 签发首犯·指纹不稳定）；正形=信面指值面原件不嵌字串·落款照常现查粘贴
 - [sudoers 参数白名单三族特殊字符](sudoers-command-args-special-chars.md) — Cmnd_Alias 参数面 `,`/`+`/`%` 全语法保留（列表分隔/netgroup/组引用）visudo 必红；正形=零参数脚本路径白名单+逻辑封 root 落地 0755 脚本（防篡改闭环）+visudo -cf 粘贴毕必跑（WO-RW2 v1 实锚 2026-11-20）
 - [FleetView 僵尸任务清理正形](fleet-stale-job-cleanup-recipe.md) — 列表残留旧子agent=jobs/ 僵尸记录（活体看 daemon roster）；正形=备份后 claude rm 按 short id 禁按名；transcript 默认 30 天保留期无声清（.last-cleanup 标记）·长存须自备份（11-27 实锚）
-- [上游链路静默降级·跨机凭据漂移](upstream-link-silent-degradation.md) — healthz ok:true 不反映 mc_link（8713 对 sg 凭据漂移八天·轮换漏启动器持有位）；三态分诊=隧道死/上游死/凭据拒（只读鉴权端点出状态码）；定侧=历史备份比 sha8；cron.degraded 计入设计内 exit 4=常驻假红；日志邻近时戳行不当「现在」（11-29 实锚）
+- [上游链路静默降级·跨机凭据漂移](upstream-link-silent-degradation.md) — healthz ok:true 不反映 mc_link（8713 对 sg 凭据漂移九天·断点 11-20 12:47·轮换漏启动器持有位）；三态分诊=隧道死/上游死/凭据拒（只读鉴权端点出状态码）；定侧=历史备份比 sha8；cron.degraded 计入设计内 exit 4=常驻假红；日志邻近时戳行不当「现在」（11-29 实锚）
 - [PowerShell 内置删除保护误拦斜杠记号](powershell-removeitem-builtin-guard-slash-token.md) — 宿主内置（claude.exe·非我方钩子）：脚本含 Remove-Item 且别处有 cmd /c、/d 等斜杠记号→整条命令被拒不执行；正形=拆成两条命令或不删·被拒不换道；自 09-30 即有（11-29 CTO 实锚·CAO 核）；连带=D-101 把 -ErrorAction 的值抽成伪目标级联误判
+- [删除目标抽取·带值选项的值不是目标](gate-target-extraction-valued-options.md) — D-101 闸 v1.6（11-29·TC 9050f38）：参数值/提供器路径/替换位成伪目标=一条被拒级联误判；正形=参数表解析（路径值才算目标·带值参数连值跳过·支持缩写）·非文件系统目标标解析不出；包装器带值选项（xargs -n 1/sudo -u/env -u）后的删除会漏判；**自测矩阵要取真实命令样本**（最常见的 `-ErrorAction SilentlyContinue` 五轮没测到）；活体验证=用自己会话的真实被拒记录重放看闸日志

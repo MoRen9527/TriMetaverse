@@ -1,6 +1,6 @@
 # 上游链路静默降级·跨机凭据漂移诊断（2026-11-29 实锚）
 
-- **识别信号**：healthz `ok:true` 不反映 `mc_link`——`mc_link:degraded` 不是「休眠醒后瞬态」，连续两拍即转诊断；本机 8713 对 sg 主控的凭据漂移八天才被看见（现行进程整个生命周期从未连上）。
+- **识别信号**：healthz `ok:true` 不反映 `mc_link`——`mc_link:degraded` 不是「休眠醒后瞬态」，连续两拍即转诊断；本机 8713 对 sg 主控的凭据漂移九天才被看见（断点 11-20 12:47·现行进程整个生命周期从未连上）。
 - **静默机理两条**：① TriMLC `postHeartbeat` 非 ok 静默返回 false 不落日志（channel.log 无痕）；② 河源 healthz `cron.degraded`＝取各作业 `consecutiveErrors` 最大值过阈值——设计内 exit 4（awaiting-ruling 挂起）被计成失败＝常驻假红，会淹真故障。
 - **根因族**：跨机令牌轮换漏持有位（D-54 现役实锚·补记见 token-rotation-consumer-object-and-candidates.md 折6）——部署位启动器 `%LOCALAPPDATA%\trimlc-daemon-channel.cmd` 里的字面量是一个持有位；本机 `TRIMC_INTERNAL_TOKEN`（L11·下游＝sg 8712 经 18710 隧道）与 `TRILC_INTERNAL_TOKEN`（L16·本机自身门·＝注册表）是两个键两个对端，别写串（我这次第一条命令就串了）。
 - **三态分诊正形**：隧道死（keeper `tunnel.log` 有无 `tunnel dead`）／上游死（经隧道 `GET /healthz`）／凭据拒（带凭据打只读鉴权端点 `GET /internal/v1/status`·只出状态码·零副作用）——本次＝隧道活+上游活+凭据 401。
@@ -14,3 +14,4 @@
 - **断点定侧用对端台账**：sg 发件箱台账的「最后一条被正常拉走的入队」比配置文件 mtime 更准（本例把断点从 11-21 校正到 11-20 12:47:53）。
 - **宿主电源两类**：Kernel-Power 506/507 新型待机（Idle Timeout）期间桌面进程不一定冻结（11-29 10:14–10:42 实锚：本席连续执行）；真冻结看 Power-Troubleshooter 1+Kernel-Boot 27 引导类型 0x2（休眠恢复）。
 - 正身卷＝`TriCompany-host-assets/knowledge/employees/chief-technology-officer/workbench/mc-link-degraded-rootcause-20261129.md`。
+- **修复已毕（11-29 13:05·DP-053·CTO 验收通过）**：顺序＝排水（拉取器仍 401 时先调一次取信接口让过期扫描发生）→停看门狗→优雅停→字节级改键→经计划任务冷起→值面探针；完工判据取值面不取 healthz 的 ok。一次性调用的回包先落临时文件再只读计数（管道直灌 heredoc 脚本会挤掉回包）。探针要打确实存在的只读路由（主控无 /internal/v1/status·鉴权过后得 404）。同窗发现：`power-keepalive` 的「阻止空闲休眠」声明在本机不成立。
