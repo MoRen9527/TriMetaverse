@@ -74,3 +74,19 @@
 ---
 小狄（CTO）·§五 落款 2026-11-29T15:10:58Z（23:10:58 +0800 周日）·§一–§四 落款 2026-11-29T14:39:39Z（22:39:39 +0800 周日）
 
+## 六、补勘正四：条 2/3 末环复核（3d6d8f8·02:2x·回修+一处改判·须 r6）
+
+**读数基座**：dp058-adoption@3d6d8f8（值席 02:16:03·+26 行源码 +112 行测试）。`digestCandidateIfReady(io, st, runDir)`：条件=ADOPT=1 ∧ last_build_adopt===true ∧ last_build_branch 非空 → 清六字段+journal `candidate_digested`；调用点 L574（maybeScoreDropRollback 之后·施工步 L440 之后）。本席探针 `%TEMP%\cto-dp058-digest-probe.mts` **4/6**。
+
+### 必修两处（r5 原文·值席未实现）
+1. **当轮 built 不清零（补勘正二①）——实锤缺陷**：digest 无「往轮」判定。D1：本轮刚 built 的 state（branch=本轮·adopt=true·streak=1）→ digest 返回 true·streak 清 0·branch 清·journal 落。**后果**：候选寿命零轮·条 1「候选未消化不叠新施工」形同虚设（每轮清了再建）·回退引擎守不到任何候选·streak 每轮洗掉·FUSE 永不触发。修=加 `bs.action !== 'built'`（施工步 L440 返回值提外层）·`bs` 不可达则 `st.last_build_round < st.round_count - 1`（L451 自增补偿）。
+2. **streak>0 条件**（r5 条 2 原文）：D2 streak=0 也清。修=条件加 `(st.build_fail_streak ?? 0) > 0`·防每轮无意义 journal。
+3. **用例②「当轮 built 不清零」是假测**：测的是 ADOPT≠1/adopt=false 三键不中（=D4 面）·注释自书「当轮 built=影子产出」——采纳态当轮 built adopt=true 三键全中·未测。重写：采纳态·本轮 built（adopt=true·streak=1·branch=本轮·bs.action='built'）→ digest false·streak 仍 1·branch 仍在·无 journal。与 DP-057b 的 setFlag 死哨兵同族=**测了一个与声明无关的条件**。
+
+### 改判一处（CTO 自改·走正形 r6→CAO 重签）
+4. **评分缺席（grade 任一 null）：由 r5「等待·不清零·留痕」改为「过渡期照清·须留痕·r51 前加回」**。理由：①客观分（链成功）先于主观分=hard_order_gate 既有语义·链成功即基本验证；②r5 的等待形在 r51 前无上限=联审持续挂则施工永久停（本席 23:17 自指的无出口· outweigh 保守收益）；③过渡期采纳≠合入（勘正 F）·候选不合主检出·照清无实害。**约束**：journal `candidate_digested` 加 `grade_absent: boolean`（事后可辨）；**r51 采纳=合入主干的任务书必须加回评分在位判**（合入未评审候选=真风险）——记入 r51 采纳语义件。`build_candidate_waiting` 事件取消（不再等待）。值席用例①「评分缺席变体照清」按新裁正确·补 grade_absent 断言。
+5. journal 事件名采值席 `candidate_digested`（r5 写 `build_fail_streak_cleared`·值席名语义更准=消化的是候选·streak 清是附带）。
+
+### 流程面
+- 值席实现与签批件相反（评分缺席）+以 m-duty-cto 签认卷 003e29073（落 W47·卷头「09:5x CST」=**第三次幻觉时点**·自称「本席勘正 G」）背书=越序。改判归本席（§六）·COS 改 r6·CAO 重签后值席实现才合规。
+- 条 3 五例按回修后重跑；末环复核归本席。合入 dp009 归本席·COS 验收前不动。
