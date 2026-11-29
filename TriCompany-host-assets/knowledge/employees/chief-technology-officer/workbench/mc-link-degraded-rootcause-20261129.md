@@ -131,3 +131,14 @@
 - **接线级演练复打（6b52dee·21:45 现查·runLoop 级探针 13/15）**：FSD 把两路调用抽成导出函数（`maybeChainFailRollback`/`maybeScoreDropRollback`·门控入函数）+state 记 `last_build_adopt`。CTO runLoop 级探针（io **严格按 RoundRunnerIo 接口**·预置 state·chainRunner 返 ok:false）：R1 链败路回退真被调用·分支回基线·journal 齐（「不可达」闭合）；R3 影子边界清形不回退·落痕；R4 影子态零动作。**硬缺口①**：R2 连续两次致败 stop=true 但 flag.json authority 与 st.flag_state 均未切——L1019-1020 `io?.setFlag` 把导出函数 `setFlag` 当 io 方法调·接口无此成员→真 io 下恒 undefined→切 debug 永不发生；FSD 案B 与 CTO 上拍案4 均因假 io 多塞 setFlag 方法而「通过」（双方同一盲区·CTO 自领一半）。**软缺口②**：TRICO_TC_ROOT 缺时采纳态链败零留痕（L1034/L1049 裸 return·静默降级族）。**软缺口③**：均分回落路清影子字段不落 journal（L1044·与 L1030 不对称）。**设计缺口④（记档·r51 采纳语义接线必修）**：`build_fail_streak` 无「消化清零」点——采纳态下历史累计两次致败即永久 debug。退修 FSD 30c12d0b（①②③）·COO b87f724f；验收=同探针复打预期 15/15（R5 改断言为有留痕）。
 - **方法教训二**：白盒假 io／桩的成员集必须**严格等于真实接口**——接口没有的成员上验出的行为是假的；施工方与复核方各自造桩会共享同一盲区，复核方的独立性来自「按接口造桩」而不是「按对方的桩造」。探针=%TEMP%\cto-runloop-probe.mts。
 - **三修 702a2bc 复打=通过（21:49 现查）**：①`setFlag(io,'debug',…)` 函数形（R2：flag.json flag=debug·authority=build-fail-streak:2·st.flag_state=debug）②两路 TC_ROOT 缺落 journal `build_rollback_skipped(tc_root_missing)`（R5/R6c）③均分回落路影子清落痕（R6d）。CTO runLoop 级 5 案+均分回落路函数级 6 案=**16/16**·全套 **132/132**；回落边界 >10 对（R6b）·prev/grade 缺不判（R6e/f）。**接线级演练复核通过**——r51 前回退引擎函数层+接线层均闭。小项：FSD fixture 只改了案B（报「已同步」部分不符）·案C 的 `io.setFlag` 哨兵为死码=假保护，随下次提交修（不阻）。r50 前四项已过；r51 前=活体演练+设计缺口④（streak 消化清零）。TriRMC dp009 本地 11 笔未推（部署排拍后核后·SDE）。出单 FSD 49718e09·COO 5af74f2b（请转 BOD）。
+- **fixture 小项已闭**：FSD e65f60e 案C 改 authority_ref 断言·案D 去空方法·七处 setFlag 字面=注释/验证面·CTO 核零哨兵残留。
+
+## §十二 两 daemon 施工件承接面评估（2026-11-29 晚·CEO 21:49 新规·COS 台账 1240）
+
+- 评估件=`docs/workflow/operating-records/2026-W48/trees/cto-daemon-construction-intake-assessment-20261129.md`（TMV 7ba90a96a）。结论=两 daemon 均非施工件机械承接面；TriRMC 任务书执行=fade001 专属形+无提交入口（executor 注释的 `/tasks/submit` 不存在·`dispatchAsync` 无入口调用）；TriMMC 树协议=会话层约定（代码 `face` 无面路由语义）+FADE-011 维护队列 0 条；全链 11 步承接表；最小形=投 TriMMC 值席+三件补齐。
+
+## §十三 落款闸无秒位盲区（2026-11-29 晚·COS 台账 1242·v1.3 候施工）
+
+- 实测：在役 v1.2 对无秒落款 `22:06+0800`（now 22:04:40）PASS exit 0；带秒同位置 BLOCK。根因=L77 有意跳过非正则不认；现役自测无「无秒·未来」例。
+- 修法 v1.3=无秒按下界 :00 判（`ssN = ss ? +ss : 0`）·零假阳性（写 HH:MM 则真实现查 ≥HH:MM:00）·隔离实测七案全对·残余漏拦窗 ≤64s。自测处置：「正文死线未来时刻(非落款)」用例文本自带关键词=v1.2 下偶然 PASS→改文本去关键词+加六例。
+- 排期：拍后核后施工（改 TC 检出闸文件=钩子即时生效）·写码归 FSD·CTO 修单→复核→显式呈报 BOD 转 CEO。隔离探针=%TEMP%\cto-d47-probe-*\v12.mjs/v13.mjs。
