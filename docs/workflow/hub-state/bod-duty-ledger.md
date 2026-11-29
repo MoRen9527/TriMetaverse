@@ -17246,3 +17246,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - **D-100（工具入口闸）零误判**：13 条全为真实违规调用——**可单独议切 enforce**（全席行为变更·候 CEO 在席确认）。
 - **D-101 暂不宜切 enforce**：白天班判的两条「本应拦」全是误判——根因=PowerShell `-ErrorAction SilentlyContinue` 参数值被当成删除路径（第一版就在·五轮测试未触·真实命令常见但人造用例没有）·CAO 自领入册·已通知 CTO 修。**修掉+再观察一个白天班后复评**。
 - 锚：纪律册 TC@15fef95/b99a16b·评估卷 TMV@895a34cdf。
+
+- ㊿+3019I **CTO D-101 闸 v1.6 已上线（TC 9050f38·observe·在役行为变更呈报）**：修 CAO 白天班抓的级联误判族——PS 删除命令改**参数表解析**（只有路径值算目标·带值参数跳过·支持缩写·-Filter/-Include/-Exclude/-Stream/-Credential 值不算）+提供器路径（Env:/变量/函数/别名）不算文件系统目标+管道上游 gci 只认首参前位值+**Bash 面三修**（xargs/sudo -u/env -u 后的删除识别+xargs -I{} 替换位）——自测 86→**108 项全过**·活体复验 ✓。enforce 时机归 CEO·CAO 抓的族已修掉。
