@@ -6,24 +6,11 @@
   "source_dp": "DP-20261129-058",
   "revision_note": "r2（COS 改件·2026-11-29T23:00:49+0800）：①技术面照 CTO 技术规格勘正九点 A–I 改写（技术锚=operating-records/2026-W48/trees/cto-dp058-tech-spec-ruling-20261129.md·TMV 84bbdb27a）；②授权引文勘正为 CEO 本人输入逐字（19 字符·TriMMC 两侧无空格·董事会转述层曾加两处空格·CAO 指出·COS 对董事会会话记录独立复核同）·approved_at 精化为 CEO 输入时刻；③责任席三键定稿（CHO 确认 accountable=CTO／responsible=TriMMC 值席·backup_seat 采 sde）。CFO 补填 cost_gate、CPO 补填 product_face/product_change/pricing_impact 与 observable_acceptance 第 4 条：原文零改动；observable_acceptance 第 1–3 条与 items/plan/verify 属技术面措辞随 CTO 勘正改写·产品语义不变。｜r3（COS·2026-11-29T23:08:59+0800）：CTO 2026-11-29 23:05:25 回执入件——①基线读数参考改 68+4=72（其本机 e65f60e 实跑·原 47 系其 grep it( 误数·全套参考 132·仍以 sg 侧实读为准）②环境前置改三步（sg 检出驻 5991948 且有已跟踪改动·先查归属不丢→fetch 断言+checkout→npm ci→npm test；真阻断=该检出未装依赖·非 Node 版本——engines >=18.20.0·sg v18.20.8·CTO 判）③depends_on 首条据 CTO 推送回执落定（refs/heads/dp009=e65f60e9f51dd6af1b12ec2f100a25e0846c428e·COS 23:06 ls-remote 复核同·dev 未动）。其余字段零改动。｜r4（COS·2026-11-29T23:13:35+0800）：CTO 勘正件 §五（TMV 34084e7c6·2026-11-29 23:11 判）入件——CPO 确认点（往轮限定后计数可否仍累积到 FUSE）与 COS 交点（上轮候选仍在·本轮施工步重建还是跳过）均成立·阻断级：现状采纳态施工步每轮重跑并覆写 last_build_round=本轮→清零点往轮判定永不满足→streak 永不清零（=设计缺口④本身）→补三处：条 1 加「候选未消化不叠新施工」道（仅采纳态）+built 时记 last_build_round（不分 adopt）；条 2 消化清零同步清候选字段；条 3 由三例增为五例。验收第 1/2 条措辞随改（产品面知会 CPO）。引文/三字段/cost_gate/环境前置/depends_on 零改动。｜r5（COS·2026-11-29T23:19:26+0800）：CTO 23:17:53 预核四处入件（其勘正件补勘正二/三·TMV a58bff985）——①清零判定不可用 round 比较（st.round_count 自增夹在施工步与清零点之间·当轮 built 会被判往轮=当轮即清零）→改按本轮施工步结果 bs.action !== built 判·last_build_round 只作审计；②全套回归口径改 test/fade001/*.test.ts（Node 18 下 npm test 的 glob 由 bash 展开=39 文件含 e2e·与 Node 22 口径不一）·npm test 只记不判；③采纳态跳过须落 chain-journal（build_step_skipped·CPO ①）；④未消化三形定性+评分缺席不视为消化·每轮落 build_candidate_waiting 留痕·r51 前不设上限（CPO ②·设计债记 r51 后）。验收第 1/2 条措辞维持 r4（CTO：CPO 已采认无偏则保留）。",
   "cao_approval": {
-    "checks": {
-      "naming": {
-        "ok": false,
-        "actual": "TC-20261129-002"
-      },
-      "format": {
-        "ok": false,
-        "rules": []
-      },
-      "required_blocks": {
-        "ok": false,
-        "missing": []
-      }
-    },
-    "approved": false,
+    "checks": {"naming": {"ok": true, "actual": "TC-20261129-002"}, "format": {"ok": true, "rules": ["form↔complexity 同向", "必填区块齐", "schema 校验通过"]}, "required_blocks": {"ok": true, "missing": []}},
+    "approved": true,
     "approver": "CAO",
-    "approved_at": "",
-    "content_sha256_16": ""
+    "approved_at": "2026-11-29T15:23:01Z",
+    "content_sha256_16": "7d19f50c34354ae3"
   },
   "authorization": {
     "status": "approved",
