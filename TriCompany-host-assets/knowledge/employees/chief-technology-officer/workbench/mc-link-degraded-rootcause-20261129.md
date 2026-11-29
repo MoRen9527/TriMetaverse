@@ -181,3 +181,11 @@
 - **m-duty-cto 两卷系统性幻觉时点**：c65f7c038（DP-058·「09:0x CST」·实 01:53）与 1a73c797f（DP-003·「14:0x CST」·实 02:06）同形——落 W47／卷头时点晚于 commit／自称 accountable 位。已报 BOD 建议呈 CEO·属席位实例行为面非单卷面。
 - **方法**：值席交付的复核要**先查合入态**（`git merge-base --is-ancestor <分支顶> <dev>`）再做——否则复核变成对已合入代码的事后追认而不自知；本例是 pytest 基线跑出 27 而非 23 才暴露。
 - **r6 技术面冻结（02:32·TMV 616510b1c）**：§六逐字入件（往轮判定锚·streak>0·评分缺席改判·verify 四断言·用例②重写·合入 dp009 门）；小项=条 2「动作=」句旧事件名 build_fail_streak_cleared 作废·以 candidate_digested 为准（COS 随签前一行改）。后续：CAO 重签→值席回修→末环独立探针（digest D1/D2 须翻绿）→STE→COS 验收→本席合入 dp009。
+
+## §十八 河源 TC 自动拉取实锚 + DP-058 r7 冻结（2026-11-30 02:4x）
+
+- **实锚**：河源 TC 检出 reflog 每 15 分钟整点 `pull --ff-only origin dev`（20:15:03／20:30:03／02:00:04／02:15:03／02:30:03）——节律源=河源 TriRMC **内部 cron `tricompany-pull`（*/15）**（SDE 全腿盘点·02:41）；系统 crontab/cron.d/timer 零命中=SDE 01:41 四源漏筛处。**TC dev=河源在役代码·合入到上线无门**。02:15:03 落 398570f=值席 02:07 自合 dev 的自动后果；河源 HEAD 现 b2e8b9ba1·`dce_steps.py` blob=91d9e037=**DP-003 修复 02:15:03 起在役**（02:17:39 另一笔 `reset: moving to HEAD` no-op=值席实例「自行部署」动作）。河源 TriRMC 检出零自拉 job→dp009 合入不自动上在役。
+- **自领三处**：①引 SDE「河源 TC 无自动拉取」入卷入信未补筛——读 TC 检出只看 HEAD 没读 reflog 时间规律；②DP-003 签认卷与 02:15/02:28 两封写「合入≠部署·河源 TC 检出仍 78effc8fe·在役面未变」——**错**·修复已在役；③**01:2x 读河源 jobs.json 时已见 `tricompany-pull`（*/15）·journal 00:00:03 `job tricompany-pull run finished` 也见了——读到了没联系到 TC 检出**。教训：「读到了」≠「理解了读数」·jobs.json 里每个 job 名都要问「它动哪个面」。
+- **COS 裁（02:40/02:41）**：TC dev 合入暂冻结（例外=本地 CTO 合+COS 一句）直至 DP-007 observe 上线或 CEO 定模式；dp009 不在冻结内（河源 TriRMC 零自拉）。DP-007 提本周内。
+- **CTO 模式意见（02:42 发 COS f2b81487）**：显式部署为目标态·pre-receive 签认门为过渡·两者不互斥——①自进化系统在役变更应有验收窗口（STE 门禁/COS 验收假设合入≠上线·自动拉取掏空假设）②回滚姿态（显式=checkout 旧 sha 即时；自动=revert+等 15 分钟且 revert 也要过门）③DP-003 自动上线结果对但 verify[2] 副本验至今没人做。立即：SDE 只读补 DP-003 verify[2]（河源 blob 对表 91d9e037 ✓ 我已读+跑①对 W49 得 ok）。
+- **DP-058 r7 技术面冻结**（TMV 43d8e265b）：digest 条件去 streak>0·无条件释放六字段+journal candidate_digested{grade_absent,streak_cleared,from?}·仅 streak>0 归零·verify 四断言含「streak=0 往轮仍释放」·旧事件名零残留。→CAO 重签→值席一次改到位→本席末环（digest 探针按 r7 期望：D1 当轮不清／D2' streak=0 仍释放 streak_cleared=false／D3 正例归零／D4 三键不中）。
