@@ -60,7 +60,17 @@
   ],
   "product_change": "候 CPO 补填",
   "pricing_impact": "候 CPO 补填",
-  "cost_gate": "候 CFO 补填（本周 observe 期·非拍窗施工）",
+  "cost_gate": {
+    "hard_stop_line": "GLM 周窗已用 98%（剩 2pt）即停一切非拍活（CFO 判·与 DP-003/058 同线·照 COS 同判）",
+    "readings_at_fill": "2026-11-30T06:37:43+08:00 现查——5h 窗已用 11%（reset 11-30 11:16:25·~4.6h 后自清）/GLM 周窗已用 62%（reset 12-06 13:52:40·剩 38pt）——两项均远未触线·值席可跑",
+    "estimate_note": "显式部署机制+签认门（TC pre-receive 钩子+八例自测/河源 cron 停用/SOP+拍前核第六件·3 items·本地 SDE 单席·码面小·非拍窗·本周 observe 起步）——预估 token 四分列候开工后按实耗补（编制时无基数·如实标）",
+    "gate_required": true,
+    "gate_owner": "CFO",
+    "enforcement": "触线由 COS 通知 COO+CTO 停非拍活·正式拍/硬时限活照跑（最高优先）·拍后候复位 12-06 13:52 再续",
+    "monitoring": "COS 值守每拍扫+CFO 三锚/门回执配合（双源）",
+    "special_note": "dev 侧合入暂冻结维持至机制建成验过（CEO 02:53 裁）——冻结期 dev 侧零新施工消耗·本件施工=非 dev 面（钩子/SOP/cron 停用）·不受冻结限",
+    "set_at": "2026-11-30T06:38+08:00"
+  },
   "execution_constraints": {
     "baseline_commit": "b2e8b9ba1",
     "baseline_note": "TriCompany sg 裸仓 dev 顶=河源 TC 检出现 HEAD（COS 2026-11-30 06:33 只读现读·零变化起点）；现役 pre-receive（dp032 v4·sha256 前 16 fb88ef0900fba867）仓内无源→步 0 回收入库为基线",
