@@ -150,3 +150,10 @@
 - **环境判**：Node 不用定（`engines >=18.20.0`·sg 18.20.8 满足·dp009 零 20+ 接口）；**真阻断=sg 侧 TriRMC 检出无 node_modules（tsx 不在）**·且检出停 5991948 非 dev 顶+1 行已跟踪改动——值席首步须处理现态→checkout→npm ci→npm test 取基线。
 - **自领**：用例数 47 错（grep 行首 `it(` 得 43·文件主体为 `test(` 形）·COS 静态 68 对；精确=round_runner 68+rollback_wiring 4=**72**（本机 e65f60e 实跑）。读数类须取**运行数**·grep 形计数不可作读数。
 - **r4→r5 预核→技术面冻结（23:21）**：r4 预核读码实锚两处我 §五 疏漏（①清零条件不可用 round 比较——`round_count += 1` 在 L451 夹在施工步 L440 与清零点 L571 之间·当轮 built 会被判往轮→改按 `bs.action !== 'built'`；②验收口径不可用 `npm test`——Node 18 下 glob 由 bash 展开 39 文件含 e2e·≠Node 22 的 55→改 `test/fade001/*.test.ts` 同 132 口径）+CPO 两点（跳过须落 chain-journal `build_step_skipped`；「未消化」三形——被评未过/被评且过/**评分缺席=等待无出口**→清零点加 grade 非 null·r51 前 waiting 留痕不设上限·超限升级记 r51 后）。r5=TMV e68ecb6e5·四处两小项逐字对上·库内 blob 231655cf7b6f 三方一致·**冻结已回**（FSD→值席交付后 CTO 独立探针五例+评分缺席变体复打）。实现锚：wait_rounds 来源=state 新增 build_wait_rounds·候选 built 置 0·waiting +1·消化/回退归 0。
+
+## §十五 正式拍 r49 读数 + 本机待机实锚（2026-11-29 23:50 → 11-30 01:26 只读）
+
+- **正式拍触发了·迁移成·后段败·记哈希未落**（河源只读 01:22–01:25）：23:50:00 准点（jobs.json `lastRunAtMs=1795967400001`·nextRunAt 已推 12-06）→ **迁移步成** 23:53:00 TMV `c90a54b9d ops: weekly plane shift W48->W49 run=shift-W48-20261129T155000Z`·W49 目录落 → **后段败** 23:53:28 exit 2：`[p1] score_skill_spawn rc=2`——cos/coo 两席 spawn 均 `rc=1·raw_out 空·err_class=truncated_output`（compass 上下文注册后截断）·hard_order_gate.ok=true·score_verdict=fail → 脚本 `set -eo pipefail` 退出 → **r49 记哈希步未到**（W49 无 execution-manifest.json）。
+- **三判据全未翻**：cron.degraded=True／consecutiveFailures=9／lastRunStatus=error。`consecutiveErrors=9·runCount=67`=**连续 9 周同形**：迁移每周期都成·score 步每周都败——「cron.degraded 常驻假红」真身·非今晚新引入。**r51 前必修**（r51 点火时 score 步同样败）。真因候选=河源 claude 子进程认证/代理/超时/席位会话态·log 1513 行在 `/var/lib/trirmc/cron/logs/9c81c7ec…__2026-11-29T15-50-00-006Z.log`（我只读尾 60 行）·诊断候 COO 排期。
+- **本机待机实锚（改旧结论）**：506/507 事件 23:28:26→23:28:45 进→00:16:26 短出→01:14:27 出→01:15:12 进→01:16:15 出·**无 42/107**；但 23:28:02 的拍到 01:20:25 才执行（迟 112 分钟）——**现代待机期间定时唤醒不可依赖**（此前「新型待机不冻结进程」证伪）。本机 BOD/COS/SDE/CTO 同窗全离线·SDE 拍后三判据无人抄。正形=有时刻要求的活落河源 daemon 自做或本机提前禁待机。
+- 报 BOD a51cab77。DP-058 任务书 CAO 已签（approved=true·sha16=7d19f50c34354ae3）·CEO 01:24 裁改挂 W49（68b1de8aa）。
