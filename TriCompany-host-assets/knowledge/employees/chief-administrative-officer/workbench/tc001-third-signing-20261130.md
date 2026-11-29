@@ -32,6 +32,11 @@ rc=0｜C1-C6 全过｜fingerprint **6405c5e1b0ef447c**（n=1）｜self_gate PASS
 
 commit 候补（本节随签批批提交）；束=`2026-W49/charter-staging/dp003-overflow1-fix-20261130/`。
 
+## 挂载闭环（2026-11-30 02:01 COS 告·无需回）
+
+- 签批版 266076223→COO 01:57:42 联署→挂载 `trees/dp003-overflow1-fix-20261130/`（tree_hash=blob-sha1:85de7fc0…·order_msg_id=d302efa0…·686be85a2）→BOD 转 sg·值席 02:00 mount-log 落（本地 tree_mount_gate 通过·指纹 6405c5e1b0ef447c）。**首例 D-39 域径裁授权形走通全链**。
+- 旁收登记（CHO 01:51:26 自领·供族谱）：「已进件」用语错二犯（未直读文件即称入件）——自定正形=直读文件见字段后才用该语。同族=「主张先查对象」族（manifest 身份验证/键在≠值对）·已随记记忆主题文件。
+
 ## next
 
 - COS 供料→COO 联署→挂载（值席拾取·施工归值席/FSD·排 r50 前必修）。
