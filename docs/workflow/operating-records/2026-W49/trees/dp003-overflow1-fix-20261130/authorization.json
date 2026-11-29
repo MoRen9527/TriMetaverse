@@ -1,0 +1,26 @@
+{
+  "objectType": "TREE_AUTHORIZATION",
+  "schema": "tree-auth/v1",
+  "domain": "local-to-remote",
+  "tree": "docs/workflow/operating-records/2026-W49/trees/dp003-overflow1-fix-20261130",
+  "charter_ref": "docs/workflow/operating-records/2026-W49/charter-staging/dp003-overflow1-fix-20261130/TC-20261130-001.json",
+  "tree_hash": "blob-sha1:85de7fc0f221add6969751d9dd119869faebe9d5",
+  "tree_hash_note": "git hash-object --path=<charter_ref> <file> 输出（§八增补款 b2e9f85b9 定谳形·mount-gate 先例同款）；签批版任务书=CAO 实签 commit 266076223·content_sha256_16=6405c5e1b0ef447c",
+  "authorized_by": "cos",
+  "authorized_at": "2026-11-30T01:58:40+0800",
+  "co_signer": "coo",
+  "co_sign_note": "COO 2026-11-30 01:57:42 联署原句：「DP-20261130-003／TC-20261130-001 联署派工·挂 W49·转 sg 值席」；签前三值 COO 独立复核（不转述）：签批版 2660762233=sg 顶·在 dev 祖先链（父链含 r4 ac06ab29c）·库内 blob=85de7fc0f221add6969751d9dd119869faebe9d5·指纹按参考算法自算=6405c5e1b0ef447c（单命中）；签批版原文直读：责任席三键／CPO 三字段／CFO cost_gate／CAO 批准块（17:54:52Z）／授权块（COS D-39 域径裁·exclusivity_note 明写 CEO 未另行批准本件施工）／部署门与外线时限（12-06 23:50）／「非河源不以真实周目录冒烟」边界全在位；起跑时点裁：树即挂·值席排队序=DP-058 施工段收卷后接续 DP-003（同值席同额度窗·队列依赖非时段门）·5h 窗先满候 06:15 复位续做·DP-002 的 80% 预警到时在干净边界收手（分支上先提交再停）；外线=12-06 23:50 拍前 SDE 显式部署并验过",
+  "expiry": "2026-12-03T01:58:40+0800",
+  "expiry_note": "+72h from authorized_at（tree-auth/v1 规格·机械运算·超时重签不设续期）",
+  "scope": [
+    "sg-duty-crew"
+  ],
+  "scope_note": "席名清单数组形（∈ 判定用）·sg duty 席组语义（§八别名注册面初始映射 sg-duty-crew→m-duty-cos/m-duty-coo/m-duty-cto）·域内派工 m-duty-fsd/m-duty-ste 由值席班组自闭环；「做什么」见 charter_ref 与同目录派工单",
+  "execution_permit": true,
+  "status": "authorized",
+  "order_msg_id": "d302efa0-ed6f-4138-a581-ce13fc6d9933",
+  "order_msg_id_note": "COS 交单信 msg_id 原值整串（SendMessage 回执）",
+  "basis": "CEO 2026-11-30 01:18 令二（迁移优先·董事会 01:19:27 转）·COS D-39 域径裁（台账 1249 裁一）·D-78 树执行授权门禁制（规格终稿 TMV dccca15b2）·D-27 v9·FADE-008 §2/§3（供料单五素+四面路由 M-service）",
+  "deploy_gate_note": "合入 dev=CTO（STE 门禁+呈报 BOD 后）；部署河源=SDE 显式部署+副本验（唯一路径·dce pull 步只拉 TriMetaverse）；DP-20261130-004（r49 记哈希补记）已销·部署门已开",
+  "self_boot_note": "无·tree-auth/v1 先例形（W46 mount-gate-build-20261111／W49 dp058-adoption-wiring-20261129）·本件照规格直落"
+}
