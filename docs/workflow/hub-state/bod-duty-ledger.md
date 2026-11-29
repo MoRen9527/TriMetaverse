@@ -17226,3 +17226,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3019E **CEO 报 copilot bod 仍红（10:55 跑·「无系统通知」）——根因=受信路径格式不匹配（BOD 初判）**：CEO 在 VS Code pwsh 里走壳启动·壳内 REPO_HOOKS=true 设了但 Warning 仍报「not trusted」——trustedFolders 写的正斜杠路径与 Copilot 实际检查的反斜杠 cwd 可能不做归一化。**BOD 已修**：settings.json 加反斜杠形（D:\Code\ai\TriMetaverse）+正斜杠形双覆盖（前一次写入时反斜杠被 Python 转义损坏已修）。候 CEO 重跑验。
 
 - ㊿+3021F **CEO 两件指正（11:02）**：①**BOD 直接 SendMessage 给 CTO=违反 COS 代发代收架构**——copilot 相关技术活应经 COS 转发·修正=以后此类一律走 COS ②修壳（加 COPILOT_ALLOW_ALL=true）后 not trusted warning 消了但「无系统通知」仍在——钩子注入仍未触发·**已改走 COS 转 CTO 深挖**（请 CTO 读包码定位：分支没走到 vs loadDeferredRepoHooks 内部失败）。
+
+- ㊿+3021G COS 两件（11:04:15·落账 1208·081f79bc4）：①**copilot 钩子深挖已转 CTO（DP-054）**——核注册件在位（273 字节）·请 CTO 读包码定位分支没走到还是走到但内部失败·排位 CTO 自定（凭据修复和拍前核优先）②**8713 凭据漂移 8 天被扣的 sg 信收窄+裁标过期**：只有 6 件（非此前报的「8 天全部」）·全是 11-20 中午 sg 值班席发董事会的旧状态报告（无指令内容）·断点更正为 11-20 12:47:53·之后九天无别的信被扣——**裁为全部标过期不重投**·哪件董事会仍想知道则值班席显式重发。**实际损失=6 件旧报告·其余无损失**。
