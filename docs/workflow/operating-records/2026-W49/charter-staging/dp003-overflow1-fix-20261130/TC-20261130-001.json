@@ -4,7 +4,7 @@
   "form": "inline",
   "complexity": "simple",
   "source_dp": "DP-20261130-003",
-  "revision_note": "r1（COS 起草核·2026-11-30T01:40:21+0800）：技术面照 CTO 2026-11-30 01:34 技术裁④（新判据+自测三例）；部署门与排窗照 COO 01:36:59；外壳三字段候 CHO/CPO/CFO 补填；CTO 新判据实现细节（伪码/函数签名/OP 文件判法）候其预核补一行后冻结。｜r2（COS·2026-11-30T01:43:34+0800）：CTO 2026-11-30 01:41:54 补正三答入件——**裁④勘正**：「顶层目录集与 from_week 同形」撤回（迁移刚完 to_week 零目录=设计内·拿 from 比会误拦）→新判据①=to_week 目录在∧迁移脚本三产出在（OP json ∧ unresolved-items.md ∧ .shift-ade.json·存在∧size>0·不开解析）∧不比对目录集；签名/返回形不变；自测由三例改**四例直测①**；另入 SDE 四源勘（河源无自动拉取·唯一拉取点=正式拍 cron 链 pull 步）⇒合入 dev 与部署河源同一门=DP-004 推送确认之后。三字段占位未动。",
+  "revision_note": "r1（COS 起草核·2026-11-30T01:40:21+0800）：技术面照 CTO 2026-11-30 01:34 技术裁④（新判据+自测三例）；部署门与排窗照 COO 01:36:59；外壳三字段候 CHO/CPO/CFO 补填；CTO 新判据实现细节（伪码/函数签名/OP 文件判法）候其预核补一行后冻结。｜r2（COS·2026-11-30T01:43:34+0800）：CTO 2026-11-30 01:41:54 补正三答入件——**裁④勘正**：「顶层目录集与 from_week 同形」撤回（迁移刚完 to_week 零目录=设计内·拿 from 比会误拦）→新判据①=to_week 目录在∧迁移脚本三产出在（OP json ∧ unresolved-items.md ∧ .shift-ade.json·存在∧size>0·不开解析）∧不比对目录集；签名/返回形不变；自测由三例改**四例直测①**；另入 SDE 四源勘（河源无自动拉取·唯一拉取点=正式拍 cron 链 pull 步）⇒合入 dev 与部署河源同一门=DP-004 推送确认之后。三字段占位未动。｜r3（COS·2026-11-30T01:45:39+0800）：CTO 2026-11-30 01:44 落形勘正入件——**合入 dev≠部署**：正式拍 cron 链 dce pull 步只拉 TriMetaverse 不拉 TriCompany（dce_steps.py L82–88 git -C tmv_root·今晚 dce.json pull 步 stderr 尾=TriMetaverse）·河源 TC 检出零自动拉取⇒overflow① 修复到河源**唯一路径=SDE 显式部署+副本验**（rev-parse HEAD 对表修复提交·hash-object dce_steps.py 对表）；时序=DP-004 推送确认→SDE 部署→blob 对表→r50 拍·拍前未显式部署则 r50 仍拦。本级自领：r2 把 SDE「唯一拉取点=链内 pull 步」一句套到 TC 检出（未读码·对象断言失手）·经 CTO 读码勘正。DP-20261130-004 已于 01:45 回执毕（execution-manifest.json 落 r49 run_dir·两仓哈希 78effc8fe4／d270239a47）⇒部署门已开。",
   "cao_approval": {
     "checks": {
       "naming": {
@@ -37,14 +37,14 @@
   "tri_source_assertion": {
     "impl": "TriCompany/runtime/cognition/dce_steps.py",
     "doc": "TriMetaverse/docs/workflow/operating-records/2026-W49/charter-staging/dp003-overflow1-fix-20261130/sources/order-chain-20261130.md；TriMetaverse/docs/memory/open-items-ledger.md",
-    "semantics": "迁移后体检 overflow① 周目录结构判据：to_week 目录在 ∧ 迁移脚本三产出在（OP json／unresolved-items.md／.shift-ade.json·OP json 与 .shift-ade.json 存在且非空·不开解析）∧ 不比对目录集·不再要求 trees/；签名/返回形不变·②③零改；不修迁移脚本·不建 trees/；放松一道安全闸=CTO 裁+STE 门禁+在役变更呈报 BOD；合入 dev 与部署河源同一门=DP-20261130-004 推送确认——技术规格以 CTO 2026-11-30 01:34 技术裁④及 01:41:54 补正为准"
+    "semantics": "迁移后体检 overflow① 周目录结构判据：to_week 目录在 ∧ 迁移脚本三产出在（OP json／unresolved-items.md／.shift-ade.json·OP json 与 .shift-ade.json 存在且非空·不开解析）∧ 不比对目录集·不再要求 trees/；签名/返回形不变·②③零改；不修迁移脚本·不建 trees/；放松一道安全闸=CTO 裁+STE 门禁+在役变更呈报 BOD；合入 dev≠部署·修复到河源唯一路径=SDE 显式部署+副本验（部署门=DP-20261130-004 推送确认·已开）——技术规格以 CTO 2026-11-30 01:34 技术裁④、01:41:54 补正及 01:44 落形勘正为准"
   },
   "owner_seat": "cto（accountable）·执行=sg 值席（responsible）——候 CHO 确认",
   "backup_seat": "sde",
   "responsibility_face": "值席",
   "depends_on": [
     "部署门：DP-20261130-004（r49 记哈希补记）commit 推送确认前·修复码只到「STE 门禁过·候部署」",
-    "SDE 勘毕（2026-11-30 01:41·四源零命中）：河源 TriCompany 无自动拉取·唯一拉取点=正式拍 cron 链 dce_steps pull 步 ⇒ 合入 dev 与部署河源同一门=DP-20261130-004 推送确认之后；拍前验过=SDE 显式部署+副本验",
+    "部署门=DP-20261130-004 推送确认（该件 2026-11-30 01:45 回执毕·门已开）；落形（SDE 四源勘+CTO 读码勘正）：河源 TC 检出无自动拉取·正式拍链 dce pull 步只拉 TriMetaverse 不拉 TriCompany⇒合入 dev≠部署·修复到河源唯一路径=SDE 显式部署+副本验",
     "sg 侧 /srv/fleet/TriCompany 检出含基线 78effc8fe（sg 裸仓 dev·值席开工首步 fetch 断言）"
   ],
   "product_face": "候 CPO 补填",
@@ -76,7 +76,7 @@
     "boundaries": [
       "不改迁移脚本（weekly_plane_shift.py／weekly_plane.py／weekly_plane_shift_fade.py 等）·不建 trees/",
       "不改 overflow②③ 与 execution_diff 判据",
-      "不合 TriCompany dev／主检出·不部署河源——合入 dev（CTO 执行）与部署（SDE 执行）同一门=DP-20261130-004 推送确认之后（河源无自动拉取·但下次正式拍链首 pull 步会自动落河源）",
+      "不合 TriCompany dev／主检出（合入 dev=CTO 于 STE 门禁+呈报 BOD 后执行·合入≠部署）·不部署河源（部署=SDE 显式·唯一路径·值席零触河源）",
       "不动 CAO 批门三处·不动签批通路与挂载门",
       "河源在役面零触碰；sg 检出现有未提交改动先查归属不丢"
     ]
@@ -85,7 +85,7 @@
     "环境前置（开工首步·sg 侧 /srv/fleet/TriCompany·任一步不通即停即报不猜）：①fetch 后断言基线 78effc8fe 可达→新开分支 dp003-overflow1（禁 force-push）②python3.11 -m pytest runtime/cognition/test_dce_steps.py -q 取基线读数并回报（系统 python3=3.6 跑不了·用 python3.11）",
     "条 ①② 施工（新判据①计算体+basis 文案·自测四例直测①）——以 CTO 2026-11-30 01:41:54 补正为准",
     "全套 pytest 零 fail（既有失败逐族归因·不新增）→回报提交号+测试读数→CTO 复核签认→STE 门禁→在役变更呈报 BOD",
-    "候 DP-20261130-004 推送确认→CTO 合入 dev→SDE 显式部署河源+副本验（无树新周跑溢出检查得 pass）→COS 验收"
+    "CTO 合入 dev（STE 门禁+呈报 BOD 后）→SDE 显式部署河源 TC 检出→副本验（HEAD 对表修复提交＋dce_steps.py blob 对表＋无树新周跑溢出检查得 pass）→COS 验收（时序约束：拍前必须显式部署·不依赖链内 pull）"
   ],
   "verify": [
     {
@@ -97,8 +97,8 @@
       "verify": "python3.11 -m pytest runtime/cognition -q → 零 fail（既有失败逐族归因·不新增）→ EXIT=0"
     },
     {
-      "item": "DP-003 副本验（部署后·SDE）",
-      "verify": "河源副本对「无树新周」跑 _run_overflow_checks① 得 ok=True；对 to_week 缺得 ok=False → 读数回报 COS"
+      "item": "DP-003 部署副本验（SDE 显式部署后）",
+      "verify": "河源 TC 检出：git -C /srv/fleet/TriCompany rev-parse HEAD=修复提交 ∧ git hash-object runtime/cognition/dce_steps.py=修复件 blob；对「无树新周」跑 _run_overflow_checks① 得 ok=True → 读数回报 COS"
     }
   ],
   "rollback_aggregate": [
@@ -134,12 +134,12 @@
     },
     {
       "opinion_id": "DP-003-3",
-      "title": "安全闸放松的呈报与部署门（零码）",
-      "product_design": "放松一道安全闸须留痕后上线：CTO 裁+STE 门禁+在役变更呈报 BOD；部署以 r49 记哈希补记推送确认为门（防补记成修后哈希失真）。",
-      "tech_design": "交付物=随树 brief：STE 门禁读数+CTO 签认+呈报 BOD 回执。部署门（SDE 2026-11-30 01:41 四源活体勘：河源 TriCompany 检出无自动拉取机制·唯一拉取点=正式拍 cron 链内 dce_steps pull 步）：合入 dev（CTO 执行）与部署河源（SDE 执行）**同一门=DP-20261130-004 commit 推送确认之后**（合入 dev 虽非即时部署·但下次正式拍链首 pull 步会自动落河源）；确认后 SDE 显式部署+副本验（无树新周跑溢出检查得 pass）——外线=12-06 23:50 正式拍前验过·不依赖链内 pull。",
+      "title": "安全闸放松的呈报与显式部署（零码）",
+      "product_design": "放松一道安全闸须留痕后上线：CTO 裁+STE 门禁+在役变更呈报 BOD；修复到河源只有显式部署一条路（合入 dev 不等于部署）——部署后以提交与文件哈希双对表+副本跑验为凭。",
+      "tech_design": "交付物=随树 brief：STE 门禁读数+CTO 签认+呈报 BOD 回执。部署落形（CTO 2026-11-30 01:44 读码勘正）：合入 dev≠部署——dce pull 步只拉 TriMetaverse 不拉 TriCompany（dce_steps.py L82–88）·河源 TC 检出无自动拉取（SDE 四源活体勘）⇒修复到河源**唯一路径=SDE 显式部署+副本验**：部署后 git -C /srv/fleet/TriCompany rev-parse HEAD 对表修复提交·git hash-object runtime/cognition/dce_steps.py 对表；时序=DP-20261130-004 推送确认（已毕·01:45 回执）→SDE 部署→blob 对表验→r50 拍；12-06 23:50 拍前未显式部署则 r50 的 overflow① 仍拦（又一周红）。合入 dev=CTO 于 STE 门禁+呈报 BOD 后执行·与部署分两步。",
       "change": "流程节点（零码）",
       "target": "TriCompany/runtime/cognition/dce_steps.py",
-      "verify": "STE 门禁读数在卷+呈报 BOD 回执+部署后副本验读数 → COS 验收",
+      "verify": "STE 门禁读数在卷+呈报 BOD 回执+部署后副本验读数（HEAD 对表+dce_steps.py blob 对表+无树新周跑溢出检查 pass）→ COS 验收",
       "rollback": "不适用（零码）",
       "owner_seat": "trimc-duty"
     }

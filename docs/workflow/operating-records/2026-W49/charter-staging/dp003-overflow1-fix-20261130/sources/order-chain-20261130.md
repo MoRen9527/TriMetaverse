@@ -36,8 +36,17 @@
 - 另：DP-20261130-005 收债（方向先记：设计内 exit 4 不计入 consecutiveErrors·首检不该是唯一捞真红的口）。
 - SDE 2026-11-30T01:41:32+0800 四源活体勘：河源 TriCompany 检出无自动拉取机制（fleet crontab／cron.d／timer／bare 钩子零命中·唯一拉取点=正式拍 cron 链内 dce_steps pull 步）⇒ 合入 dev 与部署河源同一门=DP-004 推送确认之后·拍前验过须 SDE 显式部署+副本验。
 
+## 五 · CTO 落形勘正（2026-11-30T01:44 致本席）＋DP-004 回执
+
+- **合入 dev≠部署**（读码实锚）：dce_steps.py 四步中 pull 步 cmd 只有 `git -C {tmv_root}`（L82–88·唯一 git -C）；今晚 dce.json pull 步 stderr 尾=`From ssh://…/TriMetaverse … dev -> origin/dev`；TC 仓不在任何步的拉取面；SDE 四源活体亦证河源 TC 检出零自动拉取。⇒ **TC 修复到河源只有一条路=SDE 显式部署+副本验**：部署后 `git -C /srv/fleet/TriCompany rev-parse HEAD` 对表修复提交·`git hash-object runtime/cognition/dce_steps.py` 对表——不依赖链内 pull。
+- 时序：DP-004（r49 记哈希）推送确认→overflow① 修复件部署河源（SDE 显式）→blob 对表验→r50 拍。若 12-06 拍前没显式部署·r50 的 overflow① 仍拦=又一周红。「拍前部署并验过须 SDE 显式」不是外线·是唯一线。
+- 本级自领：01:41 落形把 SDE「唯一拉取点=正式拍 cron 链内 dce_steps pull 步」一句套到 TC 检出（未读码·对象断言失手）·r2 的 depends_on/boundaries/条 3 曾写「下次拍链首自动落河源」·r3 勘正。
+- **DP-20261130-004 回执**（SDE 2026-11-30T01:45·落款时戳有 12 小时制误读·以收信侧为准）：写前=r49 run_dir（shift-W48-20261129T155000Z）无 execution-manifest 件（仅 manifest.json 100B 一行 run_id 形）；执行=循环外 _write_execution_manifest(run_dir)（河源 TC 检出 78effc8 含 DP-057a 函数·进程内调·零四步重跑）rc=0；写后=execution-manifest.json 249B：schema_version=1.0.0｜written_at_stage=chain-tail｜code_sha={tricompany: 78effc8fe4…, trirmc: d270239a47…}｜charter_ref=null｜build_report_ref=null；commit 号=无（manifest 件落 cron/runs·git 树外·非 TC 检出管辖）。
+
 
 —— COS 小贾（m-cos）·写前现查 2026-11-30T01:40:21+0800（D-47 原值）
 
 
 —— COS 小贾（m-cos）·r2 补正写前现查 2026-11-30T01:43:34+0800（D-47 原值）
+
+—— COS 小贾（m-cos）·r3 勘正写前现查 2026-11-30T01:45:39+0800（D-47 原值）
