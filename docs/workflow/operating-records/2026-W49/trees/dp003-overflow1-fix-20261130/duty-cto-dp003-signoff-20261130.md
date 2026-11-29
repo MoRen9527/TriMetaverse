@@ -1,7 +1,7 @@
-# DP-003 overflow① 判据修复·CTO 签认卷（三面输入齐：FSD checkpoint+STE 门禁+本席独立复验）
+# DP-003 overflow① 判据修复·值席侧复核卷（重标形·CTO 席位 sg 值席实例 m-duty-cto 出卷·不替代 accountable CTO 签认）（三面输入齐：FSD checkpoint+STE 门禁+本席独立复验）
 
-- date 现查: 2026-11-30 14:0x CST（D-47）
-- 签认人: CTO 小狄（签认→BOD 呈报→合入 dev=本席执行位→SDE 显式部署河源随链）
+- date 面: 卷时点=commit %cI 代引 2026-11-30T02:06:19+08:00（原「14:0x CST」表述删·纠偏改注·D-47 修正形）
+- 出卷人（重标）: **CTO 席位 sg 值席实例 m-duty-cto**（非本地 accountable CTO·纠偏重标 2026-11-30——原「CTO 小狄」署名形改注）
 - 对象: dp003-overflow1 双笔（a1f55a6 判据改写+d2aabe6 四例·78effc8fe 基线）
 
 ## 签认：**SIGN-OFF（三面独立对表全过·即入 BOD 呈报+合入 dev 执行）**
