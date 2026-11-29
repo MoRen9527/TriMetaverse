@@ -4,7 +4,7 @@
   "form": "inline",
   "complexity": "simple",
   "source_dp": "DP-20261130-007;DP-20261130-008",
-  "revision_note": "r1（COS 起草核·2026-11-30T06:35:43+0800）：技术面照 CTO 评估件 TMV b8fd5de2a（§一/§二）；**部署形默认=CEO 02:53 裁①原形（裸停+SDE 显式部署）**——CTO 推荐改向形与裁①两处出入已请 CEO 一句（到则 r2）；COO 06:32 两句入件（拍前核第六件／部署留痕）；外壳三字段候 CHO/CPO/CFO；CTO 预核冻结后放签。｜r2（COS·2026-11-30T06:39:44+0800）：①CTO 2026-11-30 06:37:14「技术面冻结（裁①原形）」·两处补正认可；随签前入件一步 0 验收约束（回收入库版与 sg 裸仓现役 pre-receive 逐字节同·sha256 全 64 位对表·入库 commit 单独一笔先于 DP-007 改动）；②CHO 06:37:04 三键确认（accountable=CTO／responsible=本地 SDE／backup=fsd）·**face 不填「值席」（语义错位·本件零值席参与）→填 construction＋过渡注**（CAO 已裁候选·v1.0.3 窗前过渡形；格式门若拒则留空＋注）。三字段占位未动。",
+  "revision_note": "r1（COS 起草核·2026-11-30T06:35:43+0800）：技术面照 CTO 评估件 TMV b8fd5de2a（§一/§二）；**部署形默认=CEO 02:53 裁①原形（裸停+SDE 显式部署）**——CTO 推荐改向形与裁①两处出入已请 CEO 一句（到则 r2）；COO 06:32 两句入件（拍前核第六件／部署留痕）；外壳三字段候 CHO/CPO/CFO；CTO 预核冻结后放签。｜r2（COS·2026-11-30T06:39:44+0800）：①CTO 2026-11-30 06:37:14「技术面冻结（裁①原形）」·两处补正认可；随签前入件一步 0 验收约束（回收入库版与 sg 裸仓现役 pre-receive 逐字节同·sha256 全 64 位对表·入库 commit 单独一笔先于 DP-007 改动）；②CHO 06:37:04 三键确认（accountable=CTO／responsible=本地 SDE／backup=fsd）·**face 不填「值席」（语义错位·本件零值席参与）→填 construction＋过渡注**（CAO 已裁候选·v1.0.3 窗前过渡形；格式门若拒则留空＋注）。｜r3（COS·2026-11-30T06:51:11+0800）：勘正 r2 自述——三字段实已齐（CPO 产品面随 r2 笔入库·CFO cost_gate 2439bdec0·CHO 三键 r2）；入 CPO 06:42 交叉依赖读数：河源 W49/.shift-ade.json 在·4577B·mtime 11-29 23:53:00（SDE 01:52 只读实测）·overflow① 对真实 W49 直调 ok=True（SDE 02:44）——验收第 2 条副本验第三件依据在卷（open-items 1263/1267）。",
   "cao_approval": {
     "checks": {
       "naming": {
@@ -103,7 +103,7 @@
     },
     {
       "item": "DP-008 验收三条（SDE 实跑）",
-      "verify": "①sg 裸仓 TC dev 推一笔（带 trailer）→15 分钟后与次日河源 TC HEAD 仍=deploy 顶 ②SDE 显式部署→河源 TC rev-parse HEAD==预期提交 ∧ hash-object 关键认知件对表 ∧ _run_overflow_checks① 对当前周 ok ∧ ls-remote deploy==预期提交 ∧ 周平面留痕件在 ③不带 trailer 推 dev/deploy→observe 日志有记录且放行 → 读数卷落树 EXIT=0"
+      "verify": "①sg 裸仓 TC dev 推一笔（带 trailer）→15 分钟后与次日河源 TC HEAD 仍=deploy 顶 ②SDE 显式部署→河源 TC rev-parse HEAD==预期提交 ∧ hash-object 关键认知件对表 ∧ _run_overflow_checks① 对当前周 ok〔依据：河源 W49/.shift-ade.json 在·4577B·SDE 01:52 实测；overflow① 对真实 W49 ok=True·SDE 02:44〕 ∧ ls-remote deploy==预期提交 ∧ 周平面留痕件在 ③不带 trailer 推 dev/deploy→observe 日志有记录且放行 → 读数卷落树 EXIT=0"
     },
     {
       "item": "job state 与拍前核",
