@@ -1,0 +1,10 @@
+{
+ "schema_version": "1.0.0",
+ "written_at_stage": "chain-tail",
+ "code_sha": {
+  "tricompany": "78effc8fe4d40a71d33767ff7aeddc99634a8cf5",
+  "trirmc": "d270239a4720c365fe52188e58e6fef522bbec4f"
+ },
+ "charter_ref": null,
+ "build_report_ref": null
+}
