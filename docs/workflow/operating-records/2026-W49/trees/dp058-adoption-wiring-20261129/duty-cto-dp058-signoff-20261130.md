@@ -1,7 +1,7 @@
-# DP-058 plan[2]·CTO 独立探针复打签认卷（verify 链对表·948db50@dp058-adoption）
+# DP-058 plan[2]·值席侧独立复核卷（重标形·CTO 席位 sg 值席实例 m-duty-cto 出卷·不替代 accountable CTO 签认）（verify 链对表·948db50@dp058-adoption）
 
-- date 现查: 2026-11-30 09:0x CST（D-47）
-- 签认人: CTO 小狄（独立探针复打位·签认→STE 门禁→COS 验收链随签认值走）
+- date 面: 卷时点=commit %cI 代引 2026-11-30T01:53:21+08:00（原「09:0x CST」表述删·纠偏改注·D-47 修正形）
+- 出卷人（重标）: **CTO 席位 sg 值席实例 m-duty-cto**（非本地 accountable CTO·纠偏重标 2026-11-30——原「CTO 小狄」署名形改注）
 - 复打形: sg bare dp058-adoption@948db50 clone 验真（ls-remote 对表 FSD 承 ✓）+/tmp worktree 依赖 vendor merge（tsx 141 包族）+主套+扩案五例全自跑
 
 ## 签认：**SIGN-OFF（独立复打三面全过·验收链随签认值走）**
