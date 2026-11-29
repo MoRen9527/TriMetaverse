@@ -255,4 +255,4 @@
 
 **DP-20261130-006 取号**（11-30 02:21·**CEO 02:19 令·m-duty-cto 实例记缺陷**——幻觉时点×2／越位合入 TriCompany dev b82a699／落卷纪律×2·转 CHO 按 W48 记分账正形记〔独立行为各自成笔·BLOCK 归责·不并笔〕·BOD 台账 3072B2/3073B3 铁证）：**CHO 02:21:58 落账毕 −15**（5 笔×3·CTO 席位账·TMV 5ca190c2e）。**〔02:23 销〕**锚=open-items 1259 ①。
 
-**DP-20261130-007 取号**（11-30 02:21·**机械闸评估排期**——COO 02:18 提：sg 裸仓 dev 分支 pre-receive 拒值席身份直推〔带本地签认标记的合入除外〕·非施工·非急·与 DP-005 同窗）：转 CTO。在途。
+**DP-20261130-007 取号**（11-30 02:21·**机械闸评估排期**——COO 02:18 提：原提「sg 裸仓 dev pre-receive 拒值席身份直推」→**CTO 02:21 勘形=按可实现形：merge commit trailer `CTO-Signoff: <TMV sha>` 三验（trailer 在／sha 在 TMV 裸仓可达／变更落 accountable 树）·只守 dev 合入·叠 dp032 钩子·observe 一周再 enforce·施工归 SDE**〔open-items 1260〕·非施工·非急·与 DP-005 同窗）：转 CTO。在途（评估件天亮后）。
