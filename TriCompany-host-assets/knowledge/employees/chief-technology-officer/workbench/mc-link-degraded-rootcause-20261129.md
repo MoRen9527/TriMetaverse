@@ -108,6 +108,6 @@
 - 施工（SDE·13:04 到 13:06）：看门狗停用，/shutdown 200，旧 wrapper 35888 与旧 node 23612 退出，8713 释放，字节级改两键，经计划任务冷起（新 node pid 15992 于 13:05:50 起，父进程为新 cmd.exe 16188），看门狗恢复。备份件 bak-dp053-20261129-130549，内容为改前件。
 - 验收（CTO 亲测）：13:07:56 到 13:08:04 六条过。healthz mc_link=connected、通知失败数 0、cron 18 作业；sg 心跳表节点 TABLET-0BGCRCP5-15992 state=connected ageMs 1192；经隧道带启动器通知键值 GET /internal/v1/mirror/heartbeats 回 200；父链三证；启动器 9468 字节、CR 52、LF 52、52 行、零非 ASCII，两上游键 sha8=e6578035，TRILC 键 b6f72424 未动；channel.log 无启动补跑行，重启后触发皆常规作业。复读：13:10:43（uptime 291s）、13:13:08（437s）、13:38:20（1949s）均 connected，无回落，日志无再次状态切换。第七条：持有人清单九项交齐，技术面复核无异议。**结论：验收通过。**
 - 收尾：SDE 搬运凭据的本机临时件（.fade 下 tk-pass.hex，64 字节）经提示后已清，复核已不在；该件被 .gitignore 忽略、未被跟踪，值未读。SDE 改键 diff 曾未掩码回显一次新旧值，定性缓释成立：回显面是本机会话记录，与启动器同信任域；不轮换；CAO 入 D-46 第 14 例。
-- 后续小件：工作区根 D:\Code\ai\.env 里 TRIMC_NOTIFY_SG_TOKEN 仍为 6c3b6fbc（十月中旧值，已失效，对本机 daemon 不生效，启动器先设且载入有先到先得守卫），删行或对齐，候 COS 交单。探针更正：/internal/v1/status 在主控上没有这条路由，鉴权过后得 404；只读探针用 /internal/v1/mirror/heartbeats。
+- 后续小件已闭（DP-055·13:41:55 改·13:42:38 CTO 验收）：工作区根 D:\Code\ai\.env 的 TRIMC_NOTIFY_SG_TOKEN 原为 6c3b6fbc（十月中旧值，已失效）。SDE 读码确认该行是活的载入位（env.ts 载入候选链，TRILC_ENV_FILE 指路，不覆盖已存在的环境变量），故对齐至启动器现役行而非删行。CTO 比对备份 .env.bak-dp055-20261129-134155：仅第 137 行不同，键名不变，值 sha8 变为 e6578035；文件 140 行 5793 字节不变；8713 未重启。探针更正：/internal/v1/status 在主控上没有这条路由，鉴权过后得 404；只读探针用 /internal/v1/mirror/heartbeats。
 - 观察：power-keepalive 声明「daemon 存活期间阻止系统空闲休眠」在本机不成立。旧进程自 11-21 起日志即有该行，今晨 10:14:19 仍按 Idle Timeout 进新型待机，昨夜休眠。夜间本机席位会被冻；正式拍在河源不受影响。成因候核。
 - 入向旁证：13:10:52 与 13:29:52 信箱各有新件落箱，断链九天来入向首次有活件。
