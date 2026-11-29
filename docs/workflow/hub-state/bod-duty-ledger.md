@@ -17248,3 +17248,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - 锚：纪律册 TC@15fef95/b99a16b·评估卷 TMV@895a34cdf。
 
 - ㊿+3019I **CTO D-101 闸 v1.6 已上线（TC 9050f38·observe·在役行为变更呈报）**：修 CAO 白天班抓的级联误判族——PS 删除命令改**参数表解析**（只有路径值算目标·带值参数跳过·支持缩写·-Filter/-Include/-Exclude/-Stream/-Credential 值不算）+提供器路径（Env:/变量/函数/别名）不算文件系统目标+管道上游 gci 只认首参前位值+**Bash 面三修**（xargs/sudo -u/env -u 后的删除识别+xargs -I{} 替换位）——自测 86→**108 项全过**·活体复验 ✓。enforce 时机归 CEO·CAO 抓的族已修掉。
+
+- ㊿+3019J CAO 补（11:30:55）：D-101 新误判族 CTO 11:26 修掉（v1.6）·CAO 全量复验零不符·**新观察窗自 11:26 起算·满一个白天班复评再报**·D-100 议切不变候 CEO 在席确认。锚：TC@9ab71df/TMV@6b71536d1。
