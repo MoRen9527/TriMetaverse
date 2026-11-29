@@ -17224,3 +17224,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - **分工**：执行=SDE·验收=CTO·派工=COO·DP-20261129-053。
 
 - ㊿+3019E **CEO 报 copilot bod 仍红（10:55 跑·「无系统通知」）——根因=受信路径格式不匹配（BOD 初判）**：CEO 在 VS Code pwsh 里走壳启动·壳内 REPO_HOOKS=true 设了但 Warning 仍报「not trusted」——trustedFolders 写的正斜杠路径与 Copilot 实际检查的反斜杠 cwd 可能不做归一化。**BOD 已修**：settings.json 加反斜杠形（D:\Code\ai\TriMetaverse）+正斜杠形双覆盖（前一次写入时反斜杠被 Python 转义损坏已修）。候 CEO 重跑验。
+
+- ㊿+3021F **CEO 两件指正（11:02）**：①**BOD 直接 SendMessage 给 CTO=违反 COS 代发代收架构**——copilot 相关技术活应经 COS 转发·修正=以后此类一律走 COS ②修壳（加 COPILOT_ALLOW_ALL=true）后 not trusted warning 消了但「无系统通知」仍在——钩子注入仍未触发·**已改走 COS 转 CTO 深挖**（请 CTO 读包码定位：分支没走到 vs loadDeferredRepoHooks 内部失败）。
