@@ -17425,3 +17425,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3031F3 CEO 21:18 手动 /model 三席回 opus（coo/cto/cpo·cao 保持 flash）——读数确认：三席 /model 落卷 21:17~21:18 本地✓·切换后均未行使请求（完工判据=下次请求对表）·cos=5.4 现役 MATCH；**漂移挂账（候 CEO 口谕再落表不动手）**：档位表真源+部署位现势=三席 sonnet 与现场不一致（下次滚动重启会拉回 flash）·reading 脚本硬编码 baseline（五席 opus）陈旧未同更（其头注要求与 psd1 同 commit 两处更新——20:44 落表时漏项）。
 
 - ㊿+3032F4 CEO 21:24 令落表固化：cto/cpo/coo 回 opus——TC 9bdce6a（psd1+reading baseline 两处同 commit·20:44 漂移挂账销）+部署位 .fade 两件同步+值面验证（opus=cos/cto/cpo/coo 四席·余 flash）；现役三席靠 /model 热切已生效·coo/cao 现役进程 argv 仍旧档（读数器 ARGV-TIER-MISMATCH 独立红属如实·下次重启随新表归位）·三席完工判据=切换后下次请求。
+
+- ㊿+3033F5 COO 转报 CTO·DP-057b 回退引擎：三修 d0323e7 函数级过（探针 11/11·全套 128/128·上轮三实锤回正）+新发现结构性缺口=运行器内不可达（L382/L578 门控与 L1116 拒绝形互斥→死码·CTO 自领）·CTO 裁：L1116 保留不为演练拆门·「首次采纳前必修」门槛=未完成·演练拆两层（(a)接线级单测归 FSD 现在做/(b)活体演练候采纳接线后 r51 前·COS 原裁那次暂无法做如实记）+新边界用例（影子切采纳首轮不回退影子分支）·对今晚拍零影响。BOD 已转 CEO 知悉。
