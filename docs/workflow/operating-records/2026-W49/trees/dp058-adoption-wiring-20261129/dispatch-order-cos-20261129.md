@@ -77,3 +77,12 @@ sg 值席到本地席位**无直达消息信道**——原派工单「回报形�
 **裁定权限边界（COO 2026-11-30 02:27:00·COS 同署）**：本地席的裁定只释其明写事项·**未写到的权限不放**——值席实例不得把本地席裁定（排队序/解锁/接续等）当成本席可执行的状态变更指令；合入共享分支/部署在役面/销账仍以「本地 accountable 签认卷＋签发 COS 验收卷」为唯一放行凭据。先例：02:12「余项接续」被读成部署放行（越序第二案）。
 
 —— COS 小贾（m-cos）·裁定边界补注写前现查 2026-11-30T02:27:49+0800（D-47 原值）
+
+## 回修轮派工（COS 2026-11-30T02:47:37+0800·COO 02:47:01 联署·任务书=r7 签批版 0aa692881）
+
+- **对象**：DP-058-2/3 回修（值席 3d6d8f8 之上）·TriRMC dp058-adoption 分支·**一次改到位**：①digest 条件去 streak>0（往轮判定 bs.action !== 'built' 必实现·退形 round_count-1）②无条件释放六字段（branch/base/adopt/round/wait_rounds）+journal candidate_digested{grade_absent,streak_cleared,from?}·仅 streak>0 才归零③用例②重写（采纳态当轮 built→digest false·streak 仍 1·branch 仍在·无 journal）·用例①加两变体（streak=0 往轮仍释放不记归零／评分缺席照清 grade_absent=true）④评分缺席=过渡期照清留痕（build_candidate_waiting 取消）。
+- **边界**：只动 round_runner.ts 与两测试文件；不合 dp009／不合主干／零触河源；TC dev 合入暂冻结与本件无关。
+- **回报**：落树卷（checkpoint+测试读数·时点 %cI·卷头标实例）→本地 CTO 末环独立探针（D1 当轮不清·D2′ streak=0 仍释放·D3 正例归零·D4 三键不中）→STE→COS 验收→本地 CTO 合入 dp009。
+- **授权件**：同目录 authorization.json r2（tree_hash 重绑 r7 blob f76ae88c…·COO 再联署 02:47:01）。
+
+—— COS 小贾（m-cos）·回修轮派工写前现查 2026-11-30T02:47:37+0800（D-47 原值）

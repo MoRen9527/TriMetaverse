@@ -4,13 +4,13 @@
   "domain": "local-to-remote",
   "tree": "docs/workflow/operating-records/2026-W49/trees/dp058-adoption-wiring-20261129",
   "charter_ref": "docs/workflow/operating-records/2026-W48/charter-staging/dp058-r51-prereq-20261129/TC-20261129-002.json",
-  "tree_hash": "blob-sha1:8695970164547c82a45430d843ed46216322692e",
-  "tree_hash_note": "git hash-object --path=<charter_ref> <file> 输出（§八增补款 b2e9f85b9 定谳形·mount-gate 先例同款·入库 LF 规范化恒定）；签批版任务书=CAO 实签 commit 4c1b23bc0·content_sha256_16=7d19f50c34354ae3",
+  "tree_hash": "blob-sha1:f76ae88c8a1ce55e0db878a8d7a1d71ece1f824d",
+  "tree_hash_note": "git hash-object --path=<charter_ref> <file>（§八增补款形）；**r2 回修轮重绑**：签批版=r7 CAO 实签 commit 0aa692881·指纹 23eb15fc83b28948（原 r5 绑定 blob 869597016… 自本笔作废）",
   "authorized_by": "cos",
-  "authorized_at": "2026-11-30T01:27:34+0800",
+  "authorized_at": "2026-11-30T02:47:37+0800",
   "co_signer": "coo",
-  "co_sign_note": "COO 2026-11-30 01:25:29 联署原句：「DP-20261129-058／TC-20261129-002 联署派工·挂 W49·转 sg 值席」；签前三值 COO 独立复核（不转述）：签批版 4c1b23bc0 在 dev 祖先链·库内 blob=8695970164547c82a45430d843ed46216322692e·指纹按参考算法自算=7d19f50c34354ae3（单命中）；r5 原文直读：责任席三键+CPO 四字段+CFO cost_gate（98% 即停）+「任一步不通即停即报」款+CAO 批准块+CEO 授权引文全在位；两条带注不挡起跑：①任务书 deadline=2026-11-30·值席码面小可成·后链（CTO 探针→STE→COS 验收→CTO merge）在本机今日排开 ②今日 5h 额度窗满过两次——开工前取 CFO 一读数（5h 窗+周窗）·触线按 cost_gate 停",
-  "expiry": "2026-12-03T01:27:34+0800",
+  "co_sign_note": "COO 2026-11-30 02:47:01 联署原句：「DP-20261129-058 回修轮联署·r7·转 sg 值席」；签前三值 COO 独立复核：签批版 0aa692881=sg 顶·在 dev 祖先链／库内 blob=f76ae88c8a1ce55e0db878a8d7a1d71ece1f824d／指纹自算=23eb15fc83b28948；**本联署只管三件**：回修轮派工、授权件重绑 r7、转值席——**不管**合入 dp009（=本地 m-cto·须本地签认卷+COS 验收卷先落树）、河源部署（显式步另线）、任何主干合入；值席零触河源",
+  "expiry": "2026-12-03T02:47:37+0800",
   "expiry_note": "+72h from authorized_at（tree-auth/v1 规格·机械运算·超时重签不设续期）",
   "scope": [
     "sg-duty-crew"
@@ -18,9 +18,10 @@
   "scope_note": "席名清单数组形（∈ 判定用）·sg duty 席组语义（§八别名注册面初始映射 sg-duty-crew→m-duty-cos/m-duty-coo/m-duty-cto）·域内派工 m-duty-fsd/m-duty-ste 由值席班组自闭环；「做什么」见 charter_ref 与同目录派工单",
   "execution_permit": true,
   "status": "authorized",
-  "order_msg_id": "3e34c2ec-c434-49d6-b114-96ac29093bf2",
-  "order_msg_id_note": "COS 交单信 msg_id 原值整串（SendMessage 回执）",
+  "order_msg_id": "dbf718e6-3a5e-4005-b946-ebf261f1d91b",
+  "order_msg_id_note": "COS 回修轮交单信 msg_id 原值整串（02:45:58）",
   "basis": "CEO 2026-11-29 22:29:46 令（董事会 22:30:13 转）·D-78 树执行授权门禁制（规格终稿 TMV dccca15b2）·D-27 v9 树协议执行层标准·FADE-008 §2/§3（供料单五素+四面路由 M-service）",
   "self_boot_note": "无·tree-auth/v1 先例形（W46 mount-gate-build-20261111／fade001-phase1-build-20261114）·本件照规格直落",
-  "migration_note": "落周留痕：COS 原裁拍后落 W49→CEO 23:22 裁拍前硬挂 W48→断供窗未及落→迁周 23:53 发生→CEO 2026-11-30 01:23 改裁挂 W49（董事会 01:23:57 转）·本树落当前周；tree_hash 绑任务书（登记位 W48 charter-staging 不迁移）不绑树路径"
+  "migration_note": "落周留痕：COS 原裁拍后落 W49→CEO 23:22 裁拍前硬挂 W48→断供窗未及落→迁周 23:53 发生→CEO 2026-11-30 01:23 改裁挂 W49（董事会 01:23:57 转）·本树落当前周；tree_hash 绑任务书（登记位 W48 charter-staging 不迁移）不绑树路径",
+  "revision_note": "r2（2026-11-30T02:47:37+0800）：DP-058 条 2/3 回修轮——任务书 r7（CTO 02:28 末环复核+02:35 逻辑勘正·CPO 02:34 产品面认可·CAO 18:43:41Z 实签）；r1（cb0d275f6·绑 r5）作废留痕"
 }
