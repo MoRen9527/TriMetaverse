@@ -244,3 +244,7 @@
 **DP-20261130-001 取号**（11-30 01:26·CEO 01:18 令一·CFO 绩效扣分——额度窗满未预警停工×2〔11-29 当日〕·转 CHO 按绩效工作流执行·BOD 01:19:27 转）：**CHO 01:27:55 毕报 −6**（W48 记分账·两笔各 −3·BLOCK 归责成立·TMV 2d74271a9）→回执记账·**销**（锚=open-items 1248 ⑩）。附 BOD 建议（额度窗预警线）不入裁据·另转。
 
 **DP-20261130-002 取号**（11-30 01:26·BOD 建议转 CFO·**非 CEO 令**：建额度窗预警线〔如 80% 预警+停工建议前置〕免三犯）：转 CFO 出方案走 CAO/COO 线·在途。
+
+**DP-20261130-003 取号**（11-30 01:35·**overflow① 判据修复**——今晚正式拍新红根因（week_dir_structure 硬编码 trees/ 必在·迁移脚本从不建）·CTO 01:34 技术裁④：修判据实现不修迁移脚本·新判据=to_week 目录在∧顶层目录集与 from_week 同形（trees 允许缺席）∧OP 文件在·自测三例·**放松一道安全闸=CTO 裁+STE 门禁+在役变更呈报 BOD**·施工=TriCompany runtime/cognition/dce_steps.py _run_overflow_checks①·accountable=CTO·执行=sg 值席/FSD·排期=r50 前必修〔下周日拍前〕）：任务书 TC-20261130-001 **待起草**（天亮后出件·技术锚=open-items 1249 ④）·交 COO 派工。在途。
+
+**DP-20261130-004 取号**（11-30 01:35·**r49 记哈希补落**——链停在 score 段·r49 两仓哈希未落 execution-manifest·COS 裁取 CTO 选项 (b)：循环外单调 _write_execution_manifest(run_dir) 补记·**天亮后**由 SDE 在河源执行·前后读数+commit 推送·**约束=须早于 overflow① 修复部署河源**·禁重跑四步）：交 COO 排窗→SDE。在途。
