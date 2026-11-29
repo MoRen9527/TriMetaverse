@@ -23,7 +23,8 @@
     "cos_registration_20261130": {
       "registeredAt": "2026-11-30T01:32:49+0800",
       "by": "CEOChiefOfStaff",
-      "note": "W49 首日承接登记：activeTrees 补 DP-058 挂载树·W48 在途树指针登记于 unresolved-items·迁周器缺陷三条"
+      "note": "W49 首日承接登记：activeTrees 补 DP-058 挂载树·W48 在途树指针登记于 unresolved-items·迁周器缺陷三条",
+      "r51ConstraintBookedAt": "2026-11-30T02:39:25+0800"
     }
   },
   "priority": "high",
@@ -545,7 +546,8 @@
   "nextActions": [
     "W48 在途树承接：原始态不迁移·续在 2026-W48/trees 原位跑·指针见 unresolved-items「W49 增量登记」",
     "DP-058 r51 前置施工：挂载树 trees/dp058-adoption-wiring-20261129（cb0d275f6）→sg 值席·候起跑门 (d) 额度读数",
-    "迁周器缺陷三条（daily-progress 周头/task-inventory 缺/README 当前周指针）转 SDE/CTO"
+    "迁周器缺陷三条（daily-progress 周头/task-inventory 缺/README 当前周指针）转 SDE/CTO",
+    "r51 前置约束：r51 采纳=合入主干任务书必须加回评分在位判（TC-002 r6/r7·CTO 02:28 改判）·r51 任务书必含项；过渡期评分缺席照清留痕+grade_absent 连续轮数进轮读数（CPO 建议）"
   ],
   "carry_over_from_w31": [
     "CARRY-20260728-001: trilc TUI CC P0 — **已销账**（2026-10-01 03:4x BOD 裁，链销账；2026-10-04 22:2x COO 翻周前置⑤销行移出活跃面，销账锚=batch-03 双卷+TriRLC 6b845be，详见 unresolved-items §4/已关闭节）",
