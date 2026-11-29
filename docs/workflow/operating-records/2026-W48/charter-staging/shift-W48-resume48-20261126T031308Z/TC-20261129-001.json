@@ -1,0 +1,2422 @@
+{
+  "task_id": "TC-20261129-001",
+  "title": "进化施工包壳（生成件·74 条）",
+  "form": "inline",
+  "complexity": "simple",
+  "cao_approval": {
+    "checks": {"naming": {"ok": true, "actual": "TC-20261129-001"}, "format": {"ok": true, "rules": ["form↔complexity 同向", "必填区块齐", "schema 校验通过"]}, "required_blocks": {"ok": true, "missing": []}},
+    "approved": true,
+    "approver": "CAO",
+    "approved_at": "2026-11-29T12:13:07Z",
+    "content_sha256_16": "114bb2f117a766c4"
+  },
+  "authorization": {
+    "status": "approved",
+    "approver": "CEO",
+    "approver_quote": "①用r48任务书 ②保留",
+    "approved_at": "2026-11-29T17:15:56+08:00",
+    "scope": "construction",
+    "exclusivity_note": "仅影子施工、不采纳、不点火（不得暗示 CEO 另外批准了其它内容）"
+  },
+  "tri_source_assertion": {
+    "impl": "TriRMC/src/fade001/charter_generator.ts; TriMetaverse/docs/workflow/operating-records/2026-W48/charter-staging/shift-W48-resume48-20261126T031308Z/sources/charter_generator.source.ts",
+    "doc": "TriMetaverse/docs/workflow/operating-records/2026-W48/charter-staging/shift-W48-resume48-20261126T031308Z/sources/cto-r48-charter-original.json",
+    "semantics": "待人工确认"
+  },
+  "verify": [
+    {
+      "item": "flow integrity｜迁移落点与 handoff 收据仍是同源时点回填",
+      "verify": "cd /srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z && jq -e '.closure_chain.handoff.present==true and (.handoff_items|length)==2 and ([.handoff_items[].receipt_at]|all(.!=null))' close.json；test -d /srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/release-rules-20261118 与 trirmc-orchestration-fact-20261119，且 jq '.migrate[].actual_landed_at' 与 tree-facts.generated_at 不同；重跑 close 后 closure_chain 五段 present 全 true。"
+    },
+    {
+      "item": "anchor-3｜本轮裁决/任务书文件全缺导致三绑只剩 signed_at",
+      "verify": "git -C /srv/fleet/TriMetaverse cat-file -e e0dfa6481；cd /srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z && jq -e '.run_id==\"shift-W48-resume48-20261126T031308Z\" and .round_count!=null and .signed_at!=null' ceo-ruling.json；jq -e '.assertions.ceo_ruling.run_id!=null and .assertions.ceo_ruling.round_count!=null' preflight.json；jq -e '.charter_ref!=null and .round_count!=null and .close_evidence_bundle.three_pieces_ok==true' close.json；grep d91 continue。"
+    },
+    {
+      "item": "A｜plan 窗口锚改为点火前冻结值，禁 _gen_at 回填 planned_at",
+      "verify": "python3 断言 batch_timetable 每行 planned_at 非空时 ≤ started_at ≤ actual_at，deviation_s=(actual-planned) 一致；注入 planned=actual+31s 负例，plan.window_conflicts 非空且 verdict=fail。"
+    },
+    {
+      "item": "A｜close 终卷前重读 manifest 红面，禁 close 早于 manifest 导致漏停",
+      "verify": "jq 断言 manifest.close_contract.ok=false 时 close.run_state≠succeeded 且 notify.status≠sent；注入 total=0/to=[] 负例 close 返回 rc=2 且 stop_record 非空。"
+    },
+    {
+      "item": "A｜tree-facts 补64hex全量hash与run_id/逐文件manifest",
+      "verify": "jq 断言9树sha256长度=64、files覆盖file_count、tree-facts.run_id与run_id同值、migrate dest_observed.path在盘或missing_dest非空；改一字节负例hash不符。"
+    },
+    {
+      "item": "B｜close 读上轮62条opinions建refill，禁joint未生成即记0",
+      "verify": "jq 断言 refill_summary.prev_total=62、current_total=2、items长度=62、missing为空或显式列；joint-review.json缺席时refill_pending=true；注入prev_total=62/items=0负例close fail。"
+    },
+    {
+      "item": "B｜close_evidence_bundle 在 close_fields 之后装配并补 approval_chain 事件",
+      "verify": "jq 断言 close_evidence_bundle四字段非null且three_pieces_ok=true，或close.run_state=partial；chain-journal含approval_chain且ruling_receipt.consumed=true；注入bundle三空负例notify.status≠sent。"
+    },
+    {
+      "item": "U-25..U-27 新条款补入册 commit/意见映射，27 条禁以同一 effective_at 充生效",
+      "verify": "jq -e '(.upgrade_list|length)==27' close.json；对 U-25..U-27 断言 register_commit 为 40 位且 git -C /srv/fleet/TriMetaverse cat-file -e 成功、opinion_ids 非空、landed_commit!=pending；断言 U-01..U-24 仍 pending 且 upgrade_list_state==extracted。"
+    },
+    {
+      "item": "四处 false-pass 显式降级：counts_reconcile/commit_message_shape/93 分/closure_rate",
+      "verify": "jq -e '.self_checks.counts_reconcile==false' plan.json；jq -e '.overflow_checks[2].ok==false or .overflow_checks[2].checked==false' dce.json；jq -e '.score.verdict!=pass or .score.total_pending_weight>0' score.json；jq -e '.closure_rate.rate<1.0' close.json。"
+    },
+    {
+      "item": "锚面板独立 A/B 双列与分歧 >=2 档落卷，回填 62 条且不重报 inherited_pending",
+      "verify": "jq -e '.per_seat|length==7' anchor-panel-20261126.json；每席每锚 a/b 均非 null；jq -e '(.divergence|length)>=1'；与 joint-review.anchor_dimensions 对表逐值一致。"
+    },
+    {
+      "item": "裁决件三绑入卷 + 修 ruling_ref T1115Z 晚于 signed_at 的时点倒挂 + D-88/D-91 链",
+      "verify": "jq -e '.ceo_ruling.run_id==run_id and .ceo_ruling.round_count==24 and (.ceo_ruling.signed_at|length)>0' preflight.json；jq -e '.round_count==24 and (.approval_chain|length)>0' close.json；jq -e '.d91_marker.state!=unknown' chain-journal.jsonl；git -C /srv/fleet/TriMetaverse cat-file -e e0dfa6481。"
+    },
+    {
+      "item": "close 27/27 fulfilled 与 landed_commit=pending 分离并回填上轮 62 条",
+      "verify": "jq -e '[.upgrade_list[]|select(.landed_commit==\"pending\")]|length==0' close.json；requirement_trace.fulfilled 条数==landed_commit!=pending 条数；refill_summary.total==62 且 items_consumed>0；U-25..27 均有 owner!=unassigned。"
+    },
+    {
+      "item": "close 终写后重算自哈希并扩 evidence_hashes 到全卷",
+      "verify": "sha256_16(close.json)==evidence_hashes.close.json；evidence_hashes 条目数==run-dir JSON 件数21且逐件 parse_ok；7件 run_id 与 run_id 同串；composite b212 可由清单复算。"
+    },
+    {
+      "item": "A/B｜两迁移树 dest 仍空、三账 21/19/10/8 互斥",
+      "verify": "python3 断言：两 dest 目录存在且 sha 可复算，或 migrate 项带 not_landed_reason；set(D族)==set(top_level_items.name)；sum(counts.values())==sum(len(f.items))==len(flat items)；backfill_owners 无 unassigned 或 unassigned_items 条数=17。"
+    },
+    {
+      "item": "B｜零项验收被判复算一致（close_acceptance total=0/source=null 仍 ok）",
+      "verify": "jq 断言 close_acceptance.total=0 时 close_acceptance_check.ok=false 且 reason 含 no_acceptance_source；total>0 时 source 非 null。"
+    },
+    {
+      "item": "B｜wrong_order_verdict_ref 指向 score-skill.json 但该件无 wrong_order 判读",
+      "verify": "jq 断言 ref 指向的 JSON 路径存在且 4 项逐项有 verdict；present 与 path 存在性一致；wrong_order_count=4。"
+    },
+    {
+      "item": "B｜upgrade_ledger 27/27 consumed=true 与 items_consumed=0/digest_rate=0 互斥",
+      "verify": "jq 断言 items_consumed 等于 upgrade_ledger 中 consumed=true 的条数；digest_rate 等于 items_consumed 除以上轮 opinions_total；disposition 与 consumed 字段一致。"
+    },
+    {
+      "item": "B｜两处十段链段序不一致，双形正形/回退形未声明",
+      "verify": "逐段 diff 两 STAGES 表；断言 dual_form_gate.active_form 与回退形非空；pytest test_spawn_vs_cli_equivalence 通过；run-dir score-skill.ab_columns 非 null。"
+    },
+    {
+      "item": "迁移四表并集化：OP activeTrees 18 + topLevelSupplement 9 对表，D 族改 W48 名并给 2 个 trees md 补主责",
+      "verify": "python3 断言 set(plan counts 三集合)==set(OP activeTrees)|set(OP topLevelSupplement.items) 且差集为空；jq '[.backfill_owners[]|select(.owner==\"unassigned\")]|length==0'；jq '[.staffing.raci[]|select(.consulted or .informed)]|length>=1'；ls /srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees | wc -l 为 19 且 name_registry_table 覆盖两 md。"
+    },
+    {
+      "item": "27 条 U 缺陷逐条落 owner_seat/responsibility_face，禁全 unassigned/close",
+      "verify": "jq '[.upgrade_ledger[].owner]|unique|length>=5'；jq '[.upgrade_ledger[]|select(.owner==\"unassigned\")]|length==0'；jq '[.upgrade_ledger[].responsibility_face]|unique|length>=4'；jq '[.upgrade_list[]|select(.landed_commit==\"pending\")]|length' 与 '[.upgrade_ledger[]|select(.disposition==\"consumed\")]|length' 相等为 0。"
+    },
+    {
+      "item": "tree-facts 全量 sha256/逐文件 manifest + 19/19 agent_readings 树锚 + 7 件 runId",
+      "verify": "jq '[.trees[]|select(.sha256|length==64)]|length==9' tree-facts.json；逐树 manifest 条数==file_count；jq '[.agent_readings[].evidence_ref[]|select(startswith(\"tree-facts.json#/trees/\"))]|length==19' plan.json；grep -L run_id tree-facts.json plan-freeze.json 为空；close 自哈希==实算。"
+    },
+    {
+      "item": "本轮七席独立落卷 + A/B 双列 + divergence + refill 守恒（禁 prev-borrow）",
+      "verify": "jq '.entries|length==7 and .check_time!=\"\" and (.ab_columns|to_entries|all(.value.a!=null and .value.b!=null))' score-skill.json；jq '.divergence_detail.count>=0 and (.pairs_ge2|type==\"array\")' close.json；jq '.seven_seats.source==\"joint\" and (.seven_seats.ok and (.seven_seats.degraded|not))' close.json；ls opinions-cao.json opinions-cfo.json opinions-cho.json opinions-coo.json opinions-cos.json opinions-cpo.json opinions-cto.json 共 7 件。"
+    },
+    {
+      "item": "证据束三绑与 false-pass 阻断：close_evidence_bundle/round_count/approval_chain/d91/receipt",
+      "verify": "jq '.close_evidence_bundle.three_pieces_ok==true and .round_count==24 and .charter_ref!=null' close.json；jq -e 'if .close_acceptance.total==0 then .close_acceptance_check.ok==false else true end' close.json；jq '.contract_sync.contract_ok!=null' close.json；jq -r '.d91_marker.state!=\"unknown\"' chain-journal.jsonl；manifest.close_contract.ok=false 时 notify.status!=\"sent\"。"
+    },
+    {
+      "item": "dce 四步与 verify/score 段缺 cost 行·补阶段级账与 stage 索引",
+      "verify": "jq -s 断言 cost-log 行 stage 非空且覆盖 {plan_skill,migrate,commit,push,verify,score,close_skill}；每行 stage_row_id 唯一；全行 delta 为 null 时 residual_face 非空且不存在 delta=0。"
+    },
+    {
+      "item": "暴露改进：cos-flow-integrity（cos 席 36%<40）",
+      "verify": "measurement: cos 席 cos-flow-integrity 维度分（0-100）"
+    },
+    {
+      "item": "暴露改进：cos-ledger-sync（cos 席 33%<40）",
+      "verify": "measurement: cos 席 cos-ledger-sync 维度分（0-100）"
+    },
+    {
+      "item": "暴露改进：cos-review-discipline（cos 席 31%<40）",
+      "verify": "measurement: cos 席 cos-review-discipline 维度分（0-100）"
+    },
+    {
+      "item": "暴露改进：cos-gate-compliance（cos 席 32%<40）",
+      "verify": "measurement: cos 席 cos-gate-compliance 维度分（0-100）"
+    },
+    {
+      "item": "暴露改进：coo-a1（coo 席 37%<40）",
+      "verify": "measurement: coo 席 coo-a1 维度分（0-100）"
+    },
+    {
+      "item": "暴露改进：coo-a2（coo 席 31%<40）",
+      "verify": "measurement: coo 席 coo-a2 维度分（0-100）"
+    },
+    {
+      "item": "暴露改进：coo-a3（coo 席 30%<40）",
+      "verify": "measurement: coo 席 coo-a3 维度分（0-100）"
+    },
+    {
+      "item": "暴露改进：cao-3（cao 席 34%<40）",
+      "verify": "measurement: cao 席 cao-3 维度分（0-100）"
+    },
+    {
+      "item": "暴露改进：cpo-1（cpo 席 36%<40）",
+      "verify": "measurement: cpo 席 cpo-1 维度分（0-100）"
+    },
+    {
+      "item": "暴露改进：cpo-2（cpo 席 38%<40）",
+      "verify": "measurement: cpo 席 cpo-2 维度分（0-100）"
+    },
+    {
+      "item": "暴露改进：cpo-3（cpo 席 36%<40）",
+      "verify": "measurement: cpo 席 cpo-3 维度分（0-100）"
+    },
+    {
+      "item": "暴露改进：cto-5（cto 席 34%<40）",
+      "verify": "measurement: cto 席 cto-5 维度分（0-100）"
+    },
+    {
+      "item": "暴露改进：cho-1（cho 席 38%<40）",
+      "verify": "measurement: cho 席 cho-1 维度分（0-100）"
+    },
+    {
+      "item": "暴露改进：cho-2（cho 席 35%<40）",
+      "verify": "measurement: cho 席 cho-2 维度分（0-100）"
+    },
+    {
+      "item": "暴露改进：cho-3（cho 席 32%<40）",
+      "verify": "measurement: cho 席 cho-3 维度分（0-100）"
+    },
+    {
+      "item": "暴露改进：cho-4（cho 席 31%<40）",
+      "verify": "measurement: cho 席 cho-4 维度分（0-100）"
+    },
+    {
+      "item": "暴露改进：cho-5（cho 席 39%<40）",
+      "verify": "measurement: cho 席 cho-5 维度分（0-100）"
+    },
+    {
+      "item": "暴露改进：cfo-cost-decomposability（cfo 席 32%<40）",
+      "verify": "measurement: cfo 席 cfo-cost-decomposability 维度分（0-100）"
+    },
+    {
+      "item": "暴露改进：cfo-guardrail-presence（cfo 席 36%<40）",
+      "verify": "measurement: cfo 席 cfo-guardrail-presence 维度分（0-100）"
+    },
+    {
+      "item": "能力改进：cos-flow-integrity 36.5%→70%",
+      "verify": "measurement: joint-review 维度均分（cos-flow-integrity·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cos-ledger-sync 32%→70%",
+      "verify": "measurement: joint-review 维度均分（cos-ledger-sync·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cos-review-discipline 30.5%→70%",
+      "verify": "measurement: joint-review 维度均分（cos-review-discipline·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cos-gate-compliance 31%→70%",
+      "verify": "measurement: joint-review 维度均分（cos-gate-compliance·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：coo-a1 37%→70%",
+      "verify": "measurement: joint-review 维度均分（coo-a1·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：coo-a2 31%→70%",
+      "verify": "measurement: joint-review 维度均分（coo-a2·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：coo-a3 30%→70%",
+      "verify": "measurement: joint-review 维度均分（coo-a3·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：coo-b1 62%→80%",
+      "verify": "measurement: joint-review 维度均分（coo-b1·0-100 口径·object=b）"
+    },
+    {
+      "item": "能力改进：coo-b2 42.5%→70%",
+      "verify": "measurement: joint-review 维度均分（coo-b2·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cao-1 42%→70%",
+      "verify": "measurement: joint-review 维度均分（cao-1·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cao-2 57%→70%",
+      "verify": "measurement: joint-review 维度均分（cao-2·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cao-3 32.5%→70%",
+      "verify": "measurement: joint-review 维度均分（cao-3·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cao-4 43%→70%",
+      "verify": "measurement: joint-review 维度均分（cao-4·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cpo-1 38%→70%",
+      "verify": "measurement: joint-review 维度均分（cpo-1·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cpo-2 38%→70%",
+      "verify": "measurement: joint-review 维度均分（cpo-2·0-100 口径·object=b）"
+    },
+    {
+      "item": "能力改进：cpo-3 36%→70%",
+      "verify": "measurement: joint-review 维度均分（cpo-3·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cpo-4 41%→70%",
+      "verify": "measurement: joint-review 维度均分（cpo-4·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cto-1 43.5%→70%",
+      "verify": "measurement: joint-review 维度均分（cto-1·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cto-2 44.5%→70%",
+      "verify": "measurement: joint-review 维度均分（cto-2·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cto-3 45.5%→70%",
+      "verify": "measurement: joint-review 维度均分（cto-3·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cto-4 42%→70%",
+      "verify": "measurement: joint-review 维度均分（cto-4·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cto-5 34%→70%",
+      "verify": "measurement: joint-review 维度均分（cto-5·0-100 口径·object=b）"
+    },
+    {
+      "item": "能力改进：cho-1 34.5%→70%",
+      "verify": "measurement: joint-review 维度均分（cho-1·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cho-2 38%→70%",
+      "verify": "measurement: joint-review 维度均分（cho-2·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cho-3 31%→70%",
+      "verify": "measurement: joint-review 维度均分（cho-3·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cho-4 37%→70%",
+      "verify": "measurement: joint-review 维度均分（cho-4·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cho-5 34.5%→70%",
+      "verify": "measurement: joint-review 维度均分（cho-5·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cfo-cost-decomposability 36.5%→70%",
+      "verify": "measurement: joint-review 维度均分（cfo-cost-decomposability·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cfo-guardrail-presence 43%→70%",
+      "verify": "measurement: joint-review 维度均分（cfo-guardrail-presence·0-100 口径·object=a）"
+    },
+    {
+      "item": "能力改进：cfo-unit-econ-computability 40%→70%",
+      "verify": "measurement: joint-review 维度均分（cfo-unit-econ-computability·0-100 口径·object=b）"
+    },
+    {
+      "item": "能力改进：cfo-output-utilization 48%→70%",
+      "verify": "measurement: joint-review 维度均分（cfo-output-utilization·0-100 口径·object=a）"
+    }
+  ],
+  "rollback_aggregate": [
+    {
+      "item": "flow integrity｜迁移落点与 handoff 收据仍是同源时点回填",
+      "rollback": "写前 cp close.json close.json.pre-cos48-flow 并记 sha256；cp plan.json plan.json.pre-cos48-flow；断言红即恢复两件，不重跑链、不动 W47 树体。"
+    },
+    {
+      "item": "anchor-3｜本轮裁决/任务书文件全缺导致三绑只剩 signed_at",
+      "rollback": "写前 cp preflight.json plan.json close.json chain-journal.jsonl 为 .pre-cos48-anchor3 并记 sha；断言红恢复，不重跑 preflight。"
+    },
+    {
+      "item": "A｜plan 窗口锚改为点火前冻结值，禁 _gen_at 回填 planned_at",
+      "rollback": "回退 plan_enricher.py 单 commit；以 plan-freeze.json#/artifacts/plan.json=332f466401d510df 复算旧 plan.json 字节，不改 W47/W48 树体。"
+    },
+    {
+      "item": "A｜close 终卷前重读 manifest 红面，禁 close 早于 manifest 导致漏停",
+      "rollback": "回退 close_skill_spawn.py 单 commit，恢复 close.json/manifest.json/notify_done.json 本轮快照；不重发通知。"
+    },
+    {
+      "item": "A｜tree-facts 补64hex全量hash与run_id/逐文件manifest",
+      "rollback": "回退 plan_enricher.py 单 commit，恢复 tree-facts.json/plan-freeze.json 本轮快照；不动 W47/W48 树体。"
+    },
+    {
+      "item": "B｜close 读上轮62条opinions建refill，禁joint未生成即记0",
+      "rollback": "回退 close_skill_spawn.py 单 commit，恢复 close.json 本轮快照；保留 resume47 原卷。"
+    },
+    {
+      "item": "B｜close_evidence_bundle 在 close_fields 之后装配并补 approval_chain 事件",
+      "rollback": "回退 close_skill_spawn.py/chain_runner.py 单 commit，恢复 close.json/manifest.json/chain-journal.jsonl 本轮快照；不重发通知。"
+    },
+    {
+      "item": "U-25..U-27 新条款补入册 commit/意见映射，27 条禁以同一 effective_at 充生效",
+      "rollback": "写前 cp close.json close.json.pre-cao1.<ts> 并记 sha256；断言红即恢复快照，plan/score/verify 不动。"
+    },
+    {
+      "item": "四处 false-pass 显式降级：counts_reconcile/commit_message_shape/93 分/closure_rate",
+      "rollback": "四件各留 .pre-cao4 快照并记 sha256；断言红逐件恢复，不重写 plan/score 原始读数。"
+    },
+    {
+      "item": "锚面板独立 A/B 双列与分歧 >=2 档落卷，回填 62 条且不重报 inherited_pending",
+      "rollback": "新文件不改旧卷；断言红删除新增 anchor-panel 文件并保留 close 原块。"
+    },
+    {
+      "item": "裁决件三绑入卷 + 修 ruling_ref T1115Z 晚于 signed_at 的时点倒挂 + D-88/D-91 链",
+      "rollback": "preflight/close 写前快照并记 sha256；断言红恢复；不重跑链，仅补件复验。"
+    },
+    {
+      "item": "close 27/27 fulfilled 与 landed_commit=pending 分离并回填上轮 62 条",
+      "rollback": "写前 cp close.json close.json.pre-cpo48-cpo1 并记 sha256_16=1fde21c45a7eb872；断言红即恢复该快照并重跑 close_skill。"
+    },
+    {
+      "item": "close 终写后重算自哈希并扩 evidence_hashes 到全卷",
+      "rollback": "写前 cp close.json close.json.pre-cpo48-anchor1 并记 sha256_16=1fde21c45a7eb872；断言红即恢复并重跑 close_skill。"
+    },
+    {
+      "item": "A/B｜两迁移树 dest 仍空、三账 21/19/10/8 互斥",
+      "rollback": "改前 cp plan.json plan.json.pre-cto-r48 并记 sha256_16=332f466401d510df；断言红即恢复，W48 树与 git HEAD 不动。"
+    },
+    {
+      "item": "B｜零项验收被判复算一致（close_acceptance total=0/source=null 仍 ok）",
+      "rollback": "改前 cp close.json 并记 sha256_16=1fde21c45a7eb872；断言红即恢复。"
+    },
+    {
+      "item": "B｜wrong_order_verdict_ref 指向 score-skill.json 但该件无 wrong_order 判读",
+      "rollback": "改前 cp close.json dce.json 并记 sha256_16=1fde21c45a7eb872/68b3ce0cdc53de7c；断言红即恢复。"
+    },
+    {
+      "item": "B｜upgrade_ledger 27/27 consumed=true 与 items_consumed=0/digest_rate=0 互斥",
+      "rollback": "改前 cp close.json 并记 sha256_16=1fde21c45a7eb872；断言红即恢复。"
+    },
+    {
+      "item": "B｜两处十段链段序不一致，双形正形/回退形未声明",
+      "rollback": "改前 cp 两源文件并记 git HEAD；断言红即 git checkout 恢复，不动 run-dir 产物。"
+    },
+    {
+      "item": "迁移四表并集化：OP activeTrees 18 + topLevelSupplement 9 对表，D 族改 W48 名并给 2 个 trees md 补主责",
+      "rollback": "按 plan.json sha256_16=332f466401d510df 快照回滚并重跑 plan_scope；仅改 plan.json，不动 W47/W48 树体。"
+    },
+    {
+      "item": "27 条 U 缺陷逐条落 owner_seat/responsibility_face，禁全 unassigned/close",
+      "rollback": "按 close.json 实算 sha256_16=1fde21c45a7eb872 快照回滚并重跑 close，不重发通知。"
+    },
+    {
+      "item": "tree-facts 全量 sha256/逐文件 manifest + 19/19 agent_readings 树锚 + 7 件 runId",
+      "rollback": "按 tree-facts.json 75d82526de6dcd4d、plan.json 332f466401d510df、close.json 1fde21c45a7eb872 快照回滚。"
+    },
+    {
+      "item": "本轮七席独立落卷 + A/B 双列 + divergence + refill 守恒（禁 prev-borrow）",
+      "rollback": "按 score-skill.json 78bf523ee678bf81、close.json 1fde21c45a7eb872 快照回滚并重跑 score_skill/close。"
+    },
+    {
+      "item": "证据束三绑与 false-pass 阻断：close_evidence_bundle/round_count/approval_chain/d91/receipt",
+      "rollback": "按 close.json 1fde21c45a7eb872、manifest.json a9c1bfab99dc2799、notify_done.json f4832b02e2f3ccbe 快照回滚并重跑 close/notify。"
+    },
+    {
+      "item": "dce 四步与 verify/score 段缺 cost 行·补阶段级账与 stage 索引",
+      "rollback": "仅追加本轮新行；回退时删除新增 stage_row_id 行，恢复 cost-log 当前 3 行原值并校验行数=3。"
+    },
+    {
+      "item": "暴露改进：cos-flow-integrity（cos 席 36%<40）",
+      "rollback": "n/a（能力改进项）"
+    },
+    {
+      "item": "暴露改进：cos-ledger-sync（cos 席 33%<40）",
+      "rollback": "n/a（能力改进项）"
+    },
+    {
+      "item": "暴露改进：cos-review-discipline（cos 席 31%<40）",
+      "rollback": "n/a（能力改进项）"
+    },
+    {
+      "item": "暴露改进：cos-gate-compliance（cos 席 32%<40）",
+      "rollback": "n/a（能力改进项）"
+    },
+    {
+      "item": "暴露改进：coo-a1（coo 席 37%<40）",
+      "rollback": "n/a（能力改进项）"
+    },
+    {
+      "item": "暴露改进：coo-a2（coo 席 31%<40）",
+      "rollback": "n/a（能力改进项）"
+    },
+    {
+      "item": "暴露改进：coo-a3（coo 席 30%<40）",
+      "rollback": "n/a（能力改进项）"
+    },
+    {
+      "item": "暴露改进：cao-3（cao 席 34%<40）",
+      "rollback": "n/a（能力改进项）"
+    },
+    {
+      "item": "暴露改进：cpo-1（cpo 席 36%<40）",
+      "rollback": "n/a（能力改进项）"
+    },
+    {
+      "item": "暴露改进：cpo-2（cpo 席 38%<40）",
+      "rollback": "n/a（能力改进项）"
+    },
+    {
+      "item": "暴露改进：cpo-3（cpo 席 36%<40）",
+      "rollback": "n/a（能力改进项）"
+    },
+    {
+      "item": "暴露改进：cto-5（cto 席 34%<40）",
+      "rollback": "n/a（能力改进项）"
+    },
+    {
+      "item": "暴露改进：cho-1（cho 席 38%<40）",
+      "rollback": "n/a（能力改进项）"
+    },
+    {
+      "item": "暴露改进：cho-2（cho 席 35%<40）",
+      "rollback": "n/a（能力改进项）"
+    },
+    {
+      "item": "暴露改进：cho-3（cho 席 32%<40）",
+      "rollback": "n/a（能力改进项）"
+    },
+    {
+      "item": "暴露改进：cho-4（cho 席 31%<40）",
+      "rollback": "n/a（能力改进项）"
+    },
+    {
+      "item": "暴露改进：cho-5（cho 席 39%<40）",
+      "rollback": "n/a（能力改进项）"
+    },
+    {
+      "item": "暴露改进：cfo-cost-decomposability（cfo 席 32%<40）",
+      "rollback": "n/a（能力改进项）"
+    },
+    {
+      "item": "暴露改进：cfo-guardrail-presence（cfo 席 36%<40）",
+      "rollback": "n/a（能力改进项）"
+    },
+    {
+      "item": "能力改进：cos-flow-integrity 36.5%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cos-ledger-sync 32%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cos-review-discipline 30.5%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cos-gate-compliance 31%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：coo-a1 37%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：coo-a2 31%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：coo-a3 30%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：coo-b1 62%→80%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：coo-b2 42.5%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cao-1 42%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cao-2 57%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cao-3 32.5%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cao-4 43%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cpo-1 38%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cpo-2 38%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cpo-3 36%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cpo-4 41%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cto-1 43.5%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cto-2 44.5%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cto-3 45.5%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cto-4 42%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cto-5 34%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cho-1 34.5%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cho-2 38%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cho-3 31%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cho-4 37%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cho-5 34.5%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cfo-cost-decomposability 36.5%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cfo-guardrail-presence 43%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cfo-unit-econ-computability 40%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    },
+    {
+      "item": "能力改进：cfo-output-utilization 48%→70%",
+      "rollback": "n/a（能力改进项·非施工令）"
+    }
+  ],
+  "items": [
+    {
+      "opinion_id": "cos-0",
+      "title": "flow integrity｜迁移落点与 handoff 收据仍是同源时点回填",
+      "product_design": "产品面（标题）：flow integrity｜迁移落点与 handoff 收据仍是同源时点回填；变更：本轮新发现：A 列 migrate 两树 dest 实检不存在，11 条 actual_landed_at 全为 2026-11-26T03:16:14.720994Z 且与 tree-facts.generated_at 同至微秒，status 仍 planned；把两树实测落盘后回填 dest_observed/迁移时点/operator，或改 disposition=explicit_deferred 并删 actual_landed_at。B 列 closure_chain.handoff.present=false 而 handoff_items 2 条仅 receipt=opinions，补 receipt_at/received_by/evidence_ref 并置 present=true；charter/dispatch/receipt 缺则落 charter_ref+dispatch_id+receipt_at 或写 not_applicable_reason 并引 DP。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json；变更：本轮新发现：A 列 migrate 两树 dest 实检不存在，11 条 actual_landed_at 全为 2026-11-26T03:16:14.720994Z 且与 tree-facts.generated_at 同至微秒，status 仍 planned；把两树实测落盘后回填 dest_observed/迁移时点/operator，或改 disposition=explicit_deferred 并删 actual_landed_at。B 列 closure_chain.handoff.present=false 而 handoff_items 2 条仅 receipt=opinions，补 receipt_at/received_by/evidence_ref 并置 present=true；charter/dispatch/receipt 缺则落 charter_ref+dispatch_id+receipt_at 或写 not_applicable_reason 并引 DP。；回退：写前 cp close.json close.json.pre-cos48-flow 并记 sha256；cp plan.json plan.json.pre-cos48-flow；断言红即恢复两件，不重跑链、不动 W47 树体。；校验：cd /srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z && jq -e '.closure_chain.handoff.present==true and (.handoff_items|length)==2 and ([.handoff_items[].receipt_at]|all(.!=null))' close.json；test -d /srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/release-rules-20261118 与 trirmc-orchestration-fact-20261119，且 jq '.migrate[].actual_landed_at' 与 tree-facts.generated_at 不同；重跑 close 后 closure_chain 五段 present 全 true。",
+      "change": "本轮新发现：A 列 migrate 两树 dest 实检不存在，11 条 actual_landed_at 全为 2026-11-26T03:16:14.720994Z 且与 tree-facts.generated_at 同至微秒，status 仍 planned；把两树实测落盘后回填 dest_observed/迁移时点/operator，或改 disposition=explicit_deferred 并删 actual_landed_at。B 列 closure_chain.handoff.present=false 而 handoff_items 2 条仅 receipt=opinions，补 receipt_at/received_by/evidence_ref 并置 present=true；charter/dispatch/receipt 缺则落 charter_ref+dispatch_id+receipt_at 或写 not_applicable_reason 并引 DP。",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "cd /srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z && jq -e '.closure_chain.handoff.present==true and (.handoff_items|length)==2 and ([.handoff_items[].receipt_at]|all(.!=null))' close.json；test -d /srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/release-rules-20261118 与 trirmc-orchestration-fact-20261119，且 jq '.migrate[].actual_landed_at' 与 tree-facts.generated_at 不同；重跑 close 后 closure_chain 五段 present 全 true。",
+      "rollback": "写前 cp close.json close.json.pre-cos48-flow 并记 sha256；cp plan.json plan.json.pre-cos48-flow；断言红即恢复两件，不重跑链、不动 W47 树体。",
+      "owner_seat": "cos",
+      "original_item": {
+        "opinion_id": "cos-0",
+        "title": "flow integrity｜迁移落点与 handoff 收据仍是同源时点回填",
+        "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+        "change": "本轮新发现：A 列 migrate 两树 dest 实检不存在，11 条 actual_landed_at 全为 2026-11-26T03:16:14.720994Z 且与 tree-facts.generated_at 同至微秒，status 仍 planned；把两树实测落盘后回填 dest_observed/迁移时点/operator，或改 disposition=explicit_deferred 并删 actual_landed_at。B 列 closure_chain.handoff.present=false 而 handoff_items 2 条仅 receipt=opinions，补 receipt_at/received_by/evidence_ref 并置 present=true；charter/dispatch/receipt 缺则落 charter_ref+dispatch_id+receipt_at 或写 not_applicable_reason 并引 DP。",
+        "verify": "cd /srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z && jq -e '.closure_chain.handoff.present==true and (.handoff_items|length)==2 and ([.handoff_items[].receipt_at]|all(.!=null))' close.json；test -d /srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/release-rules-20261118 与 trirmc-orchestration-fact-20261119，且 jq '.migrate[].actual_landed_at' 与 tree-facts.generated_at 不同；重跑 close 后 closure_chain 五段 present 全 true。",
+        "rollback": "写前 cp close.json close.json.pre-cos48-flow 并记 sha256；cp plan.json plan.json.pre-cos48-flow；断言红即恢复两件，不重跑链、不动 W47 树体。",
+        "owner_seat": "cos"
+      }
+    },
+    {
+      "opinion_id": "cos-6",
+      "title": "anchor-3｜本轮裁决/任务书文件全缺导致三绑只剩 signed_at",
+      "product_design": "产品面（标题）：anchor-3｜本轮裁决/任务书文件全缺导致三绑只剩 signed_at；变更：本轮新发现：run_dir 相对上轮缺 ceo-ruling.json/.ceo-ruling-consumed.json/charter-*.json，close.charter_ref=null、round_count=null、close_evidence_bundle 四字段 null、three_pieces_ok=false，preflight 缺 run_id/round_count/approved_by；把任务书 e0dfa6481、ceo-ruling.json、.ceo-ruling-consumed.json、charter-*.json 复制入 run_dir；preflight.ceo_ruling 增 run_id=本轮/round_count/approved_by/charter_ref；plan.batch_authority 增 round_count/signed_at/task_book_sha 且与 preflight 同值；close 增 approval_chain 与 three_pieces_ok 实算；chain-journal d91_marker 写 continue+round_count，禁 unknown。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/preflight.json；变更：本轮新发现：run_dir 相对上轮缺 ceo-ruling.json/.ceo-ruling-consumed.json/charter-*.json，close.charter_ref=null、round_count=null、close_evidence_bundle 四字段 null、three_pieces_ok=false，preflight 缺 run_id/round_count/approved_by；把任务书 e0dfa6481、ceo-ruling.json、.ceo-ruling-consumed.json、charter-*.json 复制入 run_dir；preflight.ceo_ruling 增 run_id=本轮/round_count/approved_by/charter_ref；plan.batch_authority 增 round_count/signed_at/task_book_sha 且与 preflight 同值；close 增 approval_chain 与 three_pieces_ok 实算；chain-journal d91_marker 写 continue+round_count，禁 unknown。；回退：写前 cp preflight.json plan.json close.json chain-journal.jsonl 为 .pre-cos48-anchor3 并记 sha；断言红恢复，不重跑 preflight。；校验：git -C /srv/fleet/TriMetaverse cat-file -e e0dfa6481；cd /srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z && jq -e '.run_id==\"shift-W48-resume48-20261126T031308Z\" and .round_count!=null and .signed_at!=null' ceo-ruling.json；jq -e '.assertions.ceo_ruling.run_id!=null and .assertions.ceo_ruling.round_count!=null' preflight.json；jq -e '.charter_ref!=null and .round_count!=null and .close_evidence_bundle.three_pieces_ok==true' close.json；grep d91 continue。",
+      "change": "本轮新发现：run_dir 相对上轮缺 ceo-ruling.json/.ceo-ruling-consumed.json/charter-*.json，close.charter_ref=null、round_count=null、close_evidence_bundle 四字段 null、three_pieces_ok=false，preflight 缺 run_id/round_count/approved_by；把任务书 e0dfa6481、ceo-ruling.json、.ceo-ruling-consumed.json、charter-*.json 复制入 run_dir；preflight.ceo_ruling 增 run_id=本轮/round_count/approved_by/charter_ref；plan.batch_authority 增 round_count/signed_at/task_book_sha 且与 preflight 同值；close 增 approval_chain 与 three_pieces_ok 实算；chain-journal d91_marker 写 continue+round_count，禁 unknown。",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/preflight.json",
+      "verify": "git -C /srv/fleet/TriMetaverse cat-file -e e0dfa6481；cd /srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z && jq -e '.run_id==\"shift-W48-resume48-20261126T031308Z\" and .round_count!=null and .signed_at!=null' ceo-ruling.json；jq -e '.assertions.ceo_ruling.run_id!=null and .assertions.ceo_ruling.round_count!=null' preflight.json；jq -e '.charter_ref!=null and .round_count!=null and .close_evidence_bundle.three_pieces_ok==true' close.json；grep d91 continue。",
+      "rollback": "写前 cp preflight.json plan.json close.json chain-journal.jsonl 为 .pre-cos48-anchor3 并记 sha；断言红恢复，不重跑 preflight。",
+      "owner_seat": "cos",
+      "original_item": {
+        "opinion_id": "cos-6",
+        "title": "anchor-3｜本轮裁决/任务书文件全缺导致三绑只剩 signed_at",
+        "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/preflight.json",
+        "change": "本轮新发现：run_dir 相对上轮缺 ceo-ruling.json/.ceo-ruling-consumed.json/charter-*.json，close.charter_ref=null、round_count=null、close_evidence_bundle 四字段 null、three_pieces_ok=false，preflight 缺 run_id/round_count/approved_by；把任务书 e0dfa6481、ceo-ruling.json、.ceo-ruling-consumed.json、charter-*.json 复制入 run_dir；preflight.ceo_ruling 增 run_id=本轮/round_count/approved_by/charter_ref；plan.batch_authority 增 round_count/signed_at/task_book_sha 且与 preflight 同值；close 增 approval_chain 与 three_pieces_ok 实算；chain-journal d91_marker 写 continue+round_count，禁 unknown。",
+        "verify": "git -C /srv/fleet/TriMetaverse cat-file -e e0dfa6481；cd /srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z && jq -e '.run_id==\"shift-W48-resume48-20261126T031308Z\" and .round_count!=null and .signed_at!=null' ceo-ruling.json；jq -e '.assertions.ceo_ruling.run_id!=null and .assertions.ceo_ruling.round_count!=null' preflight.json；jq -e '.charter_ref!=null and .round_count!=null and .close_evidence_bundle.three_pieces_ok==true' close.json；grep d91 continue。",
+        "rollback": "写前 cp preflight.json plan.json close.json chain-journal.jsonl 为 .pre-cos48-anchor3 并记 sha；断言红恢复，不重跑 preflight。",
+        "owner_seat": "cos"
+      }
+    },
+    {
+      "opinion_id": "coo-0",
+      "title": "A｜plan 窗口锚改为点火前冻结值，禁 _gen_at 回填 planned_at",
+      "product_design": "产品面（标题）：A｜plan 窗口锚改为点火前冻结值，禁 _gen_at 回填 planned_at；变更：L241-261：batch_timetable 的 planned_at 现取 tree-facts.generated_at（本轮03:16:14.720994），晚于 cost-log finished 03:15:43.346595 约31.4s。改为读 preflight.check_time 或任务书冻结窗口（缺则 planned_at=null + planned_source=missing），仅以实测 started/finished 计算 deviation_s；deviation_s>threshold 或 planned>actual 时写 window_conflicts 并 verdict≠pass。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriCompany/runtime/cognition/plan_enricher.py；变更：L241-261：batch_timetable 的 planned_at 现取 tree-facts.generated_at（本轮03:16:14.720994），晚于 cost-log finished 03:15:43.346595 约31.4s。改为读 preflight.check_time 或任务书冻结窗口（缺则 planned_at=null + planned_source=missing），仅以实测 started/finished 计算 deviation_s；deviation_s>threshold 或 planned>actual 时写 window_conflicts 并 verdict≠pass。；回退：回退 plan_enricher.py 单 commit；以 plan-freeze.json#/artifacts/plan.json=332f466401d510df 复算旧 plan.json 字节，不改 W47/W48 树体。；校验：python3 断言 batch_timetable 每行 planned_at 非空时 ≤ started_at ≤ actual_at，deviation_s=(actual-planned) 一致；注入 planned=actual+31s 负例，plan.window_conflicts 非空且 verdict=fail。",
+      "change": "L241-261：batch_timetable 的 planned_at 现取 tree-facts.generated_at（本轮03:16:14.720994），晚于 cost-log finished 03:15:43.346595 约31.4s。改为读 preflight.check_time 或任务书冻结窗口（缺则 planned_at=null + planned_source=missing），仅以实测 started/finished 计算 deviation_s；deviation_s>threshold 或 planned>actual 时写 window_conflicts 并 verdict≠pass。",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/plan_enricher.py",
+      "verify": "python3 断言 batch_timetable 每行 planned_at 非空时 ≤ started_at ≤ actual_at，deviation_s=(actual-planned) 一致；注入 planned=actual+31s 负例，plan.window_conflicts 非空且 verdict=fail。",
+      "rollback": "回退 plan_enricher.py 单 commit；以 plan-freeze.json#/artifacts/plan.json=332f466401d510df 复算旧 plan.json 字节，不改 W47/W48 树体。",
+      "owner_seat": "coo",
+      "original_item": {
+        "opinion_id": "coo-0",
+        "title": "A｜plan 窗口锚改为点火前冻结值，禁 _gen_at 回填 planned_at",
+        "target": "/srv/fleet/TriCompany/runtime/cognition/plan_enricher.py",
+        "change": "L241-261：batch_timetable 的 planned_at 现取 tree-facts.generated_at（本轮03:16:14.720994），晚于 cost-log finished 03:15:43.346595 约31.4s。改为读 preflight.check_time 或任务书冻结窗口（缺则 planned_at=null + planned_source=missing），仅以实测 started/finished 计算 deviation_s；deviation_s>threshold 或 planned>actual 时写 window_conflicts 并 verdict≠pass。",
+        "verify": "python3 断言 batch_timetable 每行 planned_at 非空时 ≤ started_at ≤ actual_at，deviation_s=(actual-planned) 一致；注入 planned=actual+31s 负例，plan.window_conflicts 非空且 verdict=fail。",
+        "rollback": "回退 plan_enricher.py 单 commit；以 plan-freeze.json#/artifacts/plan.json=332f466401d510df 复算旧 plan.json 字节，不改 W47/W48 树体。",
+        "owner_seat": "coo"
+      }
+    },
+    {
+      "opinion_id": "coo-1",
+      "title": "A｜close 终卷前重读 manifest 红面，禁 close 早于 manifest 导致漏停",
+      "product_design": "产品面（标题）：A｜close 终卷前重读 manifest 红面，禁 close 早于 manifest 导致漏停；变更：L260-261 先写 close.json、L489 再写一次，而 manifest.close_contract 在03:22:49.594Z才定稿（close 03:22:30Z）；L400-440 的红门因此看不到最终 close_contract.ok=false。改为 close 写后重读 manifest.close_contract 并复跑 _reds：ok=false 时 run_state=failed、零 notify、写 stop_record；close_acceptance.total=0 与 notify.to=[] 亦入红面。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py；变更：L260-261 先写 close.json、L489 再写一次，而 manifest.close_contract 在03:22:49.594Z才定稿（close 03:22:30Z）；L400-440 的红门因此看不到最终 close_contract.ok=false。改为 close 写后重读 manifest.close_contract 并复跑 _reds：ok=false 时 run_state=failed、零 notify、写 stop_record；close_acceptance.total=0 与 notify.to=[] 亦入红面。；回退：回退 close_skill_spawn.py 单 commit，恢复 close.json/manifest.json/notify_done.json 本轮快照；不重发通知。；校验：jq 断言 manifest.close_contract.ok=false 时 close.run_state≠succeeded 且 notify.status≠sent；注入 total=0/to=[] 负例 close 返回 rc=2 且 stop_record 非空。",
+      "change": "L260-261 先写 close.json、L489 再写一次，而 manifest.close_contract 在03:22:49.594Z才定稿（close 03:22:30Z）；L400-440 的红门因此看不到最终 close_contract.ok=false。改为 close 写后重读 manifest.close_contract 并复跑 _reds：ok=false 时 run_state=failed、零 notify、写 stop_record；close_acceptance.total=0 与 notify.to=[] 亦入红面。",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "verify": "jq 断言 manifest.close_contract.ok=false 时 close.run_state≠succeeded 且 notify.status≠sent；注入 total=0/to=[] 负例 close 返回 rc=2 且 stop_record 非空。",
+      "rollback": "回退 close_skill_spawn.py 单 commit，恢复 close.json/manifest.json/notify_done.json 本轮快照；不重发通知。",
+      "owner_seat": "coo",
+      "original_item": {
+        "opinion_id": "coo-1",
+        "title": "A｜close 终卷前重读 manifest 红面，禁 close 早于 manifest 导致漏停",
+        "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+        "change": "L260-261 先写 close.json、L489 再写一次，而 manifest.close_contract 在03:22:49.594Z才定稿（close 03:22:30Z）；L400-440 的红门因此看不到最终 close_contract.ok=false。改为 close 写后重读 manifest.close_contract 并复跑 _reds：ok=false 时 run_state=failed、零 notify、写 stop_record；close_acceptance.total=0 与 notify.to=[] 亦入红面。",
+        "verify": "jq 断言 manifest.close_contract.ok=false 时 close.run_state≠succeeded 且 notify.status≠sent；注入 total=0/to=[] 负例 close 返回 rc=2 且 stop_record 非空。",
+        "rollback": "回退 close_skill_spawn.py 单 commit，恢复 close.json/manifest.json/notify_done.json 本轮快照；不重发通知。",
+        "owner_seat": "coo"
+      }
+    },
+    {
+      "opinion_id": "coo-6",
+      "title": "A｜tree-facts 补64hex全量hash与run_id/逐文件manifest",
+      "product_design": "产品面（标题）：A｜tree-facts 补64hex全量hash与run_id/逐文件manifest；变更：L42-61 _tree_facts_for只落sha256_16（16hex）且无run_id；plan-freeze只落md5。改为sha256全64hex+files[]{rel,size,sha256_64}，tree-facts/plan-freeze增run_id=本轮、generated_at、source_week；plan.migrate的dest增dest_observed{path,exists,sha256_16}，dest不在盘即verdict≠pass。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriCompany/runtime/cognition/plan_enricher.py；变更：L42-61 _tree_facts_for只落sha256_16（16hex）且无run_id；plan-freeze只落md5。改为sha256全64hex+files[]{rel,size,sha256_64}，tree-facts/plan-freeze增run_id=本轮、generated_at、source_week；plan.migrate的dest增dest_observed{path,exists,sha256_16}，dest不在盘即verdict≠pass。；回退：回退 plan_enricher.py 单 commit，恢复 tree-facts.json/plan-freeze.json 本轮快照；不动 W47/W48 树体。；校验：jq 断言9树sha256长度=64、files覆盖file_count、tree-facts.run_id与run_id同值、migrate dest_observed.path在盘或missing_dest非空；改一字节负例hash不符。",
+      "change": "L42-61 _tree_facts_for只落sha256_16（16hex）且无run_id；plan-freeze只落md5。改为sha256全64hex+files[]{rel,size,sha256_64}，tree-facts/plan-freeze增run_id=本轮、generated_at、source_week；plan.migrate的dest增dest_observed{path,exists,sha256_16}，dest不在盘即verdict≠pass。",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/plan_enricher.py",
+      "verify": "jq 断言9树sha256长度=64、files覆盖file_count、tree-facts.run_id与run_id同值、migrate dest_observed.path在盘或missing_dest非空；改一字节负例hash不符。",
+      "rollback": "回退 plan_enricher.py 单 commit，恢复 tree-facts.json/plan-freeze.json 本轮快照；不动 W47/W48 树体。",
+      "owner_seat": "coo",
+      "original_item": {
+        "opinion_id": "coo-6",
+        "title": "A｜tree-facts 补64hex全量hash与run_id/逐文件manifest",
+        "target": "/srv/fleet/TriCompany/runtime/cognition/plan_enricher.py",
+        "change": "L42-61 _tree_facts_for只落sha256_16（16hex）且无run_id；plan-freeze只落md5。改为sha256全64hex+files[]{rel,size,sha256_64}，tree-facts/plan-freeze增run_id=本轮、generated_at、source_week；plan.migrate的dest增dest_observed{path,exists,sha256_16}，dest不在盘即verdict≠pass。",
+        "verify": "jq 断言9树sha256长度=64、files覆盖file_count、tree-facts.run_id与run_id同值、migrate dest_observed.path在盘或missing_dest非空；改一字节负例hash不符。",
+        "rollback": "回退 plan_enricher.py 单 commit，恢复 tree-facts.json/plan-freeze.json 本轮快照；不动 W47/W48 树体。",
+        "owner_seat": "coo"
+      }
+    },
+    {
+      "opinion_id": "coo-9",
+      "title": "B｜close 读上轮62条opinions建refill，禁joint未生成即记0",
+      "product_design": "产品面（标题）：B｜close 读上轮62条opinions建refill，禁joint未生成即记0；变更：L296-314只读run_dir/joint-review.json，该件在close时点不存在，故refill_summary.total=0、items_consumed=0、digest_rate=0.0，而上轮resume47 joint-review opinions_total=62、本轮opinions_in=2。改为close读最近sibling joint-review+opinions.json建prev_total/current_total/items[]，逐条prev_opinion_id→status；joint未生成时写refill_pending=true并降run_state=partial，不记0为守恒。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py；变更：L296-314只读run_dir/joint-review.json，该件在close时点不存在，故refill_summary.total=0、items_consumed=0、digest_rate=0.0，而上轮resume47 joint-review opinions_total=62、本轮opinions_in=2。改为close读最近sibling joint-review+opinions.json建prev_total/current_total/items[]，逐条prev_opinion_id→status；joint未生成时写refill_pending=true并降run_state=partial，不记0为守恒。；回退：回退 close_skill_spawn.py 单 commit，恢复 close.json 本轮快照；保留 resume47 原卷。；校验：jq 断言 refill_summary.prev_total=62、current_total=2、items长度=62、missing为空或显式列；joint-review.json缺席时refill_pending=true；注入prev_total=62/items=0负例close fail。",
+      "change": "L296-314只读run_dir/joint-review.json，该件在close时点不存在，故refill_summary.total=0、items_consumed=0、digest_rate=0.0，而上轮resume47 joint-review opinions_total=62、本轮opinions_in=2。改为close读最近sibling joint-review+opinions.json建prev_total/current_total/items[]，逐条prev_opinion_id→status；joint未生成时写refill_pending=true并降run_state=partial，不记0为守恒。",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "verify": "jq 断言 refill_summary.prev_total=62、current_total=2、items长度=62、missing为空或显式列；joint-review.json缺席时refill_pending=true；注入prev_total=62/items=0负例close fail。",
+      "rollback": "回退 close_skill_spawn.py 单 commit，恢复 close.json 本轮快照；保留 resume47 原卷。",
+      "owner_seat": "coo",
+      "original_item": {
+        "opinion_id": "coo-9",
+        "title": "B｜close 读上轮62条opinions建refill，禁joint未生成即记0",
+        "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+        "change": "L296-314只读run_dir/joint-review.json，该件在close时点不存在，故refill_summary.total=0、items_consumed=0、digest_rate=0.0，而上轮resume47 joint-review opinions_total=62、本轮opinions_in=2。改为close读最近sibling joint-review+opinions.json建prev_total/current_total/items[]，逐条prev_opinion_id→status；joint未生成时写refill_pending=true并降run_state=partial，不记0为守恒。",
+        "verify": "jq 断言 refill_summary.prev_total=62、current_total=2、items长度=62、missing为空或显式列；joint-review.json缺席时refill_pending=true；注入prev_total=62/items=0负例close fail。",
+        "rollback": "回退 close_skill_spawn.py 单 commit，恢复 close.json 本轮快照；保留 resume47 原卷。",
+        "owner_seat": "coo"
+      }
+    },
+    {
+      "opinion_id": "coo-11",
+      "title": "B｜close_evidence_bundle 在 close_fields 之后装配并补 approval_chain 事件",
+      "product_design": "产品面（标题）：B｜close_evidence_bundle 在 close_fields 之后装配并补 approval_chain 事件；变更：L381-387 bundle在L483 _build_close_fields之前装配，故runid_origin/charter_ref/opinions_in全null、three_pieces_ok=false，而顶层close.runid_origin='resume48'/opinions_in=2已有值；chain-journal也无approval_chain事件。改为close_fields后装配bundle，three_pieces_ok要求runid_origin+charter_ref+opinions_in三件非空；chain_runner在chain_end前写approval_chain{task_book_ref,ruling_ref,run_id,round_count,signed_at,d91_claim}，ruling_receipt.consumed=true才发notify。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py；变更：L381-387 bundle在L483 _build_close_fields之前装配，故runid_origin/charter_ref/opinions_in全null、three_pieces_ok=false，而顶层close.runid_origin='resume48'/opinions_in=2已有值；chain-journal也无approval_chain事件。改为close_fields后装配bundle，three_pieces_ok要求runid_origin+charter_ref+opinions_in三件非空；chain_runner在chain_end前写approval_chain{task_book_ref,ruling_ref,run_id,round_count,signed_at,d91_claim}，ruling_receipt.consumed=true才发notify。；回退：回退 close_skill_spawn.py/chain_runner.py 单 commit，恢复 close.json/manifest.json/chain-journal.jsonl 本轮快照；不重发通知。；校验：jq 断言 close_evidence_bundle四字段非null且three_pieces_ok=true，或close.run_state=partial；chain-journal含approval_chain且ruling_receipt.consumed=true；注入bundle三空负例notify.status≠sent。",
+      "change": "L381-387 bundle在L483 _build_close_fields之前装配，故runid_origin/charter_ref/opinions_in全null、three_pieces_ok=false，而顶层close.runid_origin='resume48'/opinions_in=2已有值；chain-journal也无approval_chain事件。改为close_fields后装配bundle，three_pieces_ok要求runid_origin+charter_ref+opinions_in三件非空；chain_runner在chain_end前写approval_chain{task_book_ref,ruling_ref,run_id,round_count,signed_at,d91_claim}，ruling_receipt.consumed=true才发notify。",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "verify": "jq 断言 close_evidence_bundle四字段非null且three_pieces_ok=true，或close.run_state=partial；chain-journal含approval_chain且ruling_receipt.consumed=true；注入bundle三空负例notify.status≠sent。",
+      "rollback": "回退 close_skill_spawn.py/chain_runner.py 单 commit，恢复 close.json/manifest.json/chain-journal.jsonl 本轮快照；不重发通知。",
+      "owner_seat": "coo",
+      "original_item": {
+        "opinion_id": "coo-11",
+        "title": "B｜close_evidence_bundle 在 close_fields 之后装配并补 approval_chain 事件",
+        "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+        "change": "L381-387 bundle在L483 _build_close_fields之前装配，故runid_origin/charter_ref/opinions_in全null、three_pieces_ok=false，而顶层close.runid_origin='resume48'/opinions_in=2已有值；chain-journal也无approval_chain事件。改为close_fields后装配bundle，three_pieces_ok要求runid_origin+charter_ref+opinions_in三件非空；chain_runner在chain_end前写approval_chain{task_book_ref,ruling_ref,run_id,round_count,signed_at,d91_claim}，ruling_receipt.consumed=true才发notify。",
+        "verify": "jq 断言 close_evidence_bundle四字段非null且three_pieces_ok=true，或close.run_state=partial；chain-journal含approval_chain且ruling_receipt.consumed=true；注入bundle三空负例notify.status≠sent。",
+        "rollback": "回退 close_skill_spawn.py/chain_runner.py 单 commit，恢复 close.json/manifest.json/chain-journal.jsonl 本轮快照；不重发通知。",
+        "owner_seat": "coo"
+      }
+    },
+    {
+      "opinion_id": "cao-0",
+      "title": "U-25..U-27 新条款补入册 commit/意见映射，27 条禁以同一 effective_at 充生效",
+      "product_design": "产品面（标题）：U-25..U-27 新条款补入册 commit/意见映射，27 条禁以同一 effective_at 充生效；变更：对本轮新增的 U-25（ceo_ruling 三绑缺 round_count）、U-26（凭据三布尔不足）、U-27（loop-window 周归属）逐条补 opinion_ids（映射本轮七席意见 id）、register_path、register_commit（TriMetaverse 40 位 sha 且 git cat-file 可达）、真实 effective_at（入册 commit 时点，非 close 生成时点）；U-01..U-24 保持 landed_commit=pending，upgrade_list_state 维持 extracted，禁把 27/27 记 consumed；upgrade_ledger.owner 落具名席。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json；变更：对本轮新增的 U-25（ceo_ruling 三绑缺 round_count）、U-26（凭据三布尔不足）、U-27（loop-window 周归属）逐条补 opinion_ids（映射本轮七席意见 id）、register_path、register_commit（TriMetaverse 40 位 sha 且 git cat-file 可达）、真实 effective_at（入册 commit 时点，非 close 生成时点）；U-01..U-24 保持 landed_commit=pending，upgrade_list_state 维持 extracted，禁把 27/27 记 consumed；upgrade_ledger.owner 落具名席。；回退：写前 cp close.json close.json.pre-cao1.<ts> 并记 sha256；断言红即恢复快照，plan/score/verify 不动。；校验：jq -e '(.upgrade_list|length)==27' close.json；对 U-25..U-27 断言 register_commit 为 40 位且 git -C /srv/fleet/TriMetaverse cat-file -e 成功、opinion_ids 非空、landed_commit!=pending；断言 U-01..U-24 仍 pending 且 upgrade_list_state==extracted。",
+      "change": "对本轮新增的 U-25（ceo_ruling 三绑缺 round_count）、U-26（凭据三布尔不足）、U-27（loop-window 周归属）逐条补 opinion_ids（映射本轮七席意见 id）、register_path、register_commit（TriMetaverse 40 位 sha 且 git cat-file 可达）、真实 effective_at（入册 commit 时点，非 close 生成时点）；U-01..U-24 保持 landed_commit=pending，upgrade_list_state 维持 extracted，禁把 27/27 记 consumed；upgrade_ledger.owner 落具名席。",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq -e '(.upgrade_list|length)==27' close.json；对 U-25..U-27 断言 register_commit 为 40 位且 git -C /srv/fleet/TriMetaverse cat-file -e 成功、opinion_ids 非空、landed_commit!=pending；断言 U-01..U-24 仍 pending 且 upgrade_list_state==extracted。",
+      "rollback": "写前 cp close.json close.json.pre-cao1.<ts> 并记 sha256；断言红即恢复快照，plan/score/verify 不动。",
+      "owner_seat": "cao",
+      "original_item": {
+        "opinion_id": "cao-0",
+        "title": "U-25..U-27 新条款补入册 commit/意见映射，27 条禁以同一 effective_at 充生效",
+        "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+        "change": "对本轮新增的 U-25（ceo_ruling 三绑缺 round_count）、U-26（凭据三布尔不足）、U-27（loop-window 周归属）逐条补 opinion_ids（映射本轮七席意见 id）、register_path、register_commit（TriMetaverse 40 位 sha 且 git cat-file 可达）、真实 effective_at（入册 commit 时点，非 close 生成时点）；U-01..U-24 保持 landed_commit=pending，upgrade_list_state 维持 extracted，禁把 27/27 记 consumed；upgrade_ledger.owner 落具名席。",
+        "verify": "jq -e '(.upgrade_list|length)==27' close.json；对 U-25..U-27 断言 register_commit 为 40 位且 git -C /srv/fleet/TriMetaverse cat-file -e 成功、opinion_ids 非空、landed_commit!=pending；断言 U-01..U-24 仍 pending 且 upgrade_list_state==extracted。",
+        "rollback": "写前 cp close.json close.json.pre-cao1.<ts> 并记 sha256；断言红即恢复快照，plan/score/verify 不动。",
+        "owner_seat": "cao"
+      }
+    },
+    {
+      "opinion_id": "cao-3",
+      "title": "四处 false-pass 显式降级：counts_reconcile/commit_message_shape/93 分/closure_rate",
+      "product_design": "产品面（标题）：四处 false-pass 显式降级：counts_reconcile/commit_message_shape/93 分/closure_rate；变更：本轮新增 false-pass 清单：①plan.self_checks.counts_reconcile=true 而 counts 合计21!=families19、top_level_items 8!=top_level 10；②dce.overflow_checks[2].ok=true 而 detail 自认 pre-commit 不可判；③score.json total_score=93.0/verdict=pass 而 subjective 仅 n=2、score-skill final 78.57、entries=[]；④close.closure_rate.rate=1.0 仅由 2 条 handoff 派生，27 条 U 条款未闭环。逐项改为 false/unknown/pending 并写显式 reason；同时增 discipline-vs-mechanical 效力边界段，禁以 planned/pending 读作已受控。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json；变更：本轮新增 false-pass 清单：①plan.self_checks.counts_reconcile=true 而 counts 合计21!=families19、top_level_items 8!=top_level 10；②dce.overflow_checks[2].ok=true 而 detail 自认 pre-commit 不可判；③score.json total_score=93.0/verdict=pass 而 subjective 仅 n=2、score-skill final 78.57、entries=[]；④close.closure_rate.rate=1.0 仅由 2 条 handoff 派生，27 条 U 条款未闭环。逐项改为 false/unknown/pending 并写显式 reason；同时增 discipline-vs-mechanical 效力边界段，禁以 planned/pending 读作已受控。；回退：四件各留 .pre-cao4 快照并记 sha256；断言红逐件恢复，不重写 plan/score 原始读数。；校验：jq -e '.self_checks.counts_reconcile==false' plan.json；jq -e '.overflow_checks[2].ok==false or .overflow_checks[2].checked==false' dce.json；jq -e '.score.verdict!=pass or .score.total_pending_weight>0' score.json；jq -e '.closure_rate.rate<1.0' close.json。",
+      "change": "本轮新增 false-pass 清单：①plan.self_checks.counts_reconcile=true 而 counts 合计21!=families19、top_level_items 8!=top_level 10；②dce.overflow_checks[2].ok=true 而 detail 自认 pre-commit 不可判；③score.json total_score=93.0/verdict=pass 而 subjective 仅 n=2、score-skill final 78.57、entries=[]；④close.closure_rate.rate=1.0 仅由 2 条 handoff 派生，27 条 U 条款未闭环。逐项改为 false/unknown/pending 并写显式 reason；同时增 discipline-vs-mechanical 效力边界段，禁以 planned/pending 读作已受控。",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq -e '.self_checks.counts_reconcile==false' plan.json；jq -e '.overflow_checks[2].ok==false or .overflow_checks[2].checked==false' dce.json；jq -e '.score.verdict!=pass or .score.total_pending_weight>0' score.json；jq -e '.closure_rate.rate<1.0' close.json。",
+      "rollback": "四件各留 .pre-cao4 快照并记 sha256；断言红逐件恢复，不重写 plan/score 原始读数。",
+      "owner_seat": "cao",
+      "original_item": {
+        "opinion_id": "cao-3",
+        "title": "四处 false-pass 显式降级：counts_reconcile/commit_message_shape/93 分/closure_rate",
+        "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+        "change": "本轮新增 false-pass 清单：①plan.self_checks.counts_reconcile=true 而 counts 合计21!=families19、top_level_items 8!=top_level 10；②dce.overflow_checks[2].ok=true 而 detail 自认 pre-commit 不可判；③score.json total_score=93.0/verdict=pass 而 subjective 仅 n=2、score-skill final 78.57、entries=[]；④close.closure_rate.rate=1.0 仅由 2 条 handoff 派生，27 条 U 条款未闭环。逐项改为 false/unknown/pending 并写显式 reason；同时增 discipline-vs-mechanical 效力边界段，禁以 planned/pending 读作已受控。",
+        "verify": "jq -e '.self_checks.counts_reconcile==false' plan.json；jq -e '.overflow_checks[2].ok==false or .overflow_checks[2].checked==false' dce.json；jq -e '.score.verdict!=pass or .score.total_pending_weight>0' score.json；jq -e '.closure_rate.rate<1.0' close.json。",
+        "rollback": "四件各留 .pre-cao4 快照并记 sha256；断言红逐件恢复，不重写 plan/score 原始读数。",
+        "owner_seat": "cao"
+      }
+    },
+    {
+      "opinion_id": "cao-5",
+      "title": "锚面板独立 A/B 双列与分歧 >=2 档落卷，回填 62 条且不重报 inherited_pending",
+      "product_design": "产品面（标题）：锚面板独立 A/B 双列与分歧 >=2 档落卷，回填 62 条且不重报 inherited_pending；变更：本轮 run_dir 无 joint-review.json、score-skill ab_columns 全 null、close 无锚面板记录。补 anchor-panel-20261126.json：per-seat x anchor-1/2/3 的 a/b 两列分、spread、divergence pairs（|delta|>=2）逐对列；锚分独立面板不入 main 聚合；refill 引用上轮 62 条并保留 inherited_pending 原 17 条不重报。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json；变更：本轮 run_dir 无 joint-review.json、score-skill ab_columns 全 null、close 无锚面板记录。补 anchor-panel-20261126.json：per-seat x anchor-1/2/3 的 a/b 两列分、spread、divergence pairs（|delta|>=2）逐对列；锚分独立面板不入 main 聚合；refill 引用上轮 62 条并保留 inherited_pending 原 17 条不重报。；回退：新文件不改旧卷；断言红删除新增 anchor-panel 文件并保留 close 原块。；校验：jq -e '.per_seat|length==7' anchor-panel-20261126.json；每席每锚 a/b 均非 null；jq -e '(.divergence|length)>=1'；与 joint-review.anchor_dimensions 对表逐值一致。",
+      "change": "本轮 run_dir 无 joint-review.json、score-skill ab_columns 全 null、close 无锚面板记录。补 anchor-panel-20261126.json：per-seat x anchor-1/2/3 的 a/b 两列分、spread、divergence pairs（|delta|>=2）逐对列；锚分独立面板不入 main 聚合；refill 引用上轮 62 条并保留 inherited_pending 原 17 条不重报。",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq -e '.per_seat|length==7' anchor-panel-20261126.json；每席每锚 a/b 均非 null；jq -e '(.divergence|length)>=1'；与 joint-review.anchor_dimensions 对表逐值一致。",
+      "rollback": "新文件不改旧卷；断言红删除新增 anchor-panel 文件并保留 close 原块。",
+      "owner_seat": "cao",
+      "original_item": {
+        "opinion_id": "cao-5",
+        "title": "锚面板独立 A/B 双列与分歧 >=2 档落卷，回填 62 条且不重报 inherited_pending",
+        "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+        "change": "本轮 run_dir 无 joint-review.json、score-skill ab_columns 全 null、close 无锚面板记录。补 anchor-panel-20261126.json：per-seat x anchor-1/2/3 的 a/b 两列分、spread、divergence pairs（|delta|>=2）逐对列；锚分独立面板不入 main 聚合；refill 引用上轮 62 条并保留 inherited_pending 原 17 条不重报。",
+        "verify": "jq -e '.per_seat|length==7' anchor-panel-20261126.json；每席每锚 a/b 均非 null；jq -e '(.divergence|length)>=1'；与 joint-review.anchor_dimensions 对表逐值一致。",
+        "rollback": "新文件不改旧卷；断言红删除新增 anchor-panel 文件并保留 close 原块。",
+        "owner_seat": "cao"
+      }
+    },
+    {
+      "opinion_id": "cao-6",
+      "title": "裁决件三绑入卷 + 修 ruling_ref T1115Z 晚于 signed_at 的时点倒挂 + D-88/D-91 链",
+      "product_design": "产品面（标题）：裁决件三绑入卷 + 修 ruling_ref T1115Z 晚于 signed_at 的时点倒挂 + D-88/D-91 链；变更：preflight.ceo_ruling 缺 run_id/round_count/approved_by；round_count=24 仅见上轮 .ceo-ruling-consumed.json，未入本轮卷；close.round_count/charter_ref/approval_chain 全 null；chain-journal d91_marker=unknown 且 ruling_receipt.consumed=false，与 consumed_by=resume48 矛盾；ruling_ref DP-BOD-costgate-r48-20261126T1115Z（11:15Z）晚于 signed_at 03:12:32Z。点火前把 ceo-ruling.json、.ceo-ruling-consumed.json、任务书 e0dfa6481 件拷入 run_dir；补 run_id/round_count=24/signed_at/approved_by；修 ruling_ref 时点为不晚于 signed_at；close 补 approval_chain（task_book_ref=run_id/round_count/signed_at/dispatch_id/receipt_at/D91_claim）与 charter_ref；d91_marker 写 continue+round_count 或附 not_applicable 依据；补 D-88 DP 取号/回执双落。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/preflight.json；变更：preflight.ceo_ruling 缺 run_id/round_count/approved_by；round_count=24 仅见上轮 .ceo-ruling-consumed.json，未入本轮卷；close.round_count/charter_ref/approval_chain 全 null；chain-journal d91_marker=unknown 且 ruling_receipt.consumed=false，与 consumed_by=resume48 矛盾；ruling_ref DP-BOD-costgate-r48-20261126T1115Z（11:15Z）晚于 signed_at 03:12:32Z。点火前把 ceo-ruling.json、.ceo-ruling-consumed.json、任务书 e0dfa6481 件拷入 run_dir；补 run_id/round_count=24/signed_at/approved_by；修 ruling_ref 时点为不晚于 signed_at；close 补 approval_chain（task_book_ref=run_id/round_count/signed_at/dispatch_id/receipt_at/D91_claim）与 charter_ref；d91_marker 写 continue+round_count 或附 not_applicable 依据；补 D-88 DP 取号/回执双落。；回退：preflight/close 写前快照并记 sha256；断言红恢复；不重跑链，仅补件复验。；校验：jq -e '.ceo_ruling.run_id==run_id and .ceo_ruling.round_count==24 and (.ceo_ruling.signed_at|length)>0' preflight.json；jq -e '.round_count==24 and (.approval_chain|length)>0' close.json；jq -e '.d91_marker.state!=unknown' chain-journal.jsonl；git -C /srv/fleet/TriMetaverse cat-file -e e0dfa6481。",
+      "change": "preflight.ceo_ruling 缺 run_id/round_count/approved_by；round_count=24 仅见上轮 .ceo-ruling-consumed.json，未入本轮卷；close.round_count/charter_ref/approval_chain 全 null；chain-journal d91_marker=unknown 且 ruling_receipt.consumed=false，与 consumed_by=resume48 矛盾；ruling_ref DP-BOD-costgate-r48-20261126T1115Z（11:15Z）晚于 signed_at 03:12:32Z。点火前把 ceo-ruling.json、.ceo-ruling-consumed.json、任务书 e0dfa6481 件拷入 run_dir；补 run_id/round_count=24/signed_at/approved_by；修 ruling_ref 时点为不晚于 signed_at；close 补 approval_chain（task_book_ref=run_id/round_count/signed_at/dispatch_id/receipt_at/D91_claim）与 charter_ref；d91_marker 写 continue+round_count 或附 not_applicable 依据；补 D-88 DP 取号/回执双落。",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/preflight.json",
+      "verify": "jq -e '.ceo_ruling.run_id==run_id and .ceo_ruling.round_count==24 and (.ceo_ruling.signed_at|length)>0' preflight.json；jq -e '.round_count==24 and (.approval_chain|length)>0' close.json；jq -e '.d91_marker.state!=unknown' chain-journal.jsonl；git -C /srv/fleet/TriMetaverse cat-file -e e0dfa6481。",
+      "rollback": "preflight/close 写前快照并记 sha256；断言红恢复；不重跑链，仅补件复验。",
+      "owner_seat": "cao",
+      "original_item": {
+        "opinion_id": "cao-6",
+        "title": "裁决件三绑入卷 + 修 ruling_ref T1115Z 晚于 signed_at 的时点倒挂 + D-88/D-91 链",
+        "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/preflight.json",
+        "change": "preflight.ceo_ruling 缺 run_id/round_count/approved_by；round_count=24 仅见上轮 .ceo-ruling-consumed.json，未入本轮卷；close.round_count/charter_ref/approval_chain 全 null；chain-journal d91_marker=unknown 且 ruling_receipt.consumed=false，与 consumed_by=resume48 矛盾；ruling_ref DP-BOD-costgate-r48-20261126T1115Z（11:15Z）晚于 signed_at 03:12:32Z。点火前把 ceo-ruling.json、.ceo-ruling-consumed.json、任务书 e0dfa6481 件拷入 run_dir；补 run_id/round_count=24/signed_at/approved_by；修 ruling_ref 时点为不晚于 signed_at；close 补 approval_chain（task_book_ref=run_id/round_count/signed_at/dispatch_id/receipt_at/D91_claim）与 charter_ref；d91_marker 写 continue+round_count 或附 not_applicable 依据；补 D-88 DP 取号/回执双落。",
+        "verify": "jq -e '.ceo_ruling.run_id==run_id and .ceo_ruling.round_count==24 and (.ceo_ruling.signed_at|length)>0' preflight.json；jq -e '.round_count==24 and (.approval_chain|length)>0' close.json；jq -e '.d91_marker.state!=unknown' chain-journal.jsonl；git -C /srv/fleet/TriMetaverse cat-file -e e0dfa6481。",
+        "rollback": "preflight/close 写前快照并记 sha256；断言红恢复；不重跑链，仅补件复验。",
+        "owner_seat": "cao"
+      }
+    },
+    {
+      "opinion_id": "cpo-0",
+      "title": "close 27/27 fulfilled 与 landed_commit=pending 分离并回填上轮 62 条",
+      "product_design": "产品面（标题）：close 27/27 fulfilled 与 landed_commit=pending 分离并回填上轮 62 条；变更：requirement_trace.fulfilled 由 landed_commit!=pending 派生（当前27/27 fulfilled 对应27/27 pending）；upgrade_ledger.consumed 同步由 commit 派生；新增 settle_matrix 逐条 opinion_id→done/deferred/dropped，refill_summary 记上轮 resume47 62 条与 inherited_pending 17 条，禁 total=0 静默；U-25..U-27 三条新项单列 owner/责任面。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json；变更：requirement_trace.fulfilled 由 landed_commit!=pending 派生（当前27/27 fulfilled 对应27/27 pending）；upgrade_ledger.consumed 同步由 commit 派生；新增 settle_matrix 逐条 opinion_id→done/deferred/dropped，refill_summary 记上轮 resume47 62 条与 inherited_pending 17 条，禁 total=0 静默；U-25..U-27 三条新项单列 owner/责任面。；回退：写前 cp close.json close.json.pre-cpo48-cpo1 并记 sha256_16=1fde21c45a7eb872；断言红即恢复该快照并重跑 close_skill。；校验：jq -e '[.upgrade_list[]|select(.landed_commit==\"pending\")]|length==0' close.json；requirement_trace.fulfilled 条数==landed_commit!=pending 条数；refill_summary.total==62 且 items_consumed>0；U-25..27 均有 owner!=unassigned。",
+      "change": "requirement_trace.fulfilled 由 landed_commit!=pending 派生（当前27/27 fulfilled 对应27/27 pending）；upgrade_ledger.consumed 同步由 commit 派生；新增 settle_matrix 逐条 opinion_id→done/deferred/dropped，refill_summary 记上轮 resume47 62 条与 inherited_pending 17 条，禁 total=0 静默；U-25..U-27 三条新项单列 owner/责任面。",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq -e '[.upgrade_list[]|select(.landed_commit==\"pending\")]|length==0' close.json；requirement_trace.fulfilled 条数==landed_commit!=pending 条数；refill_summary.total==62 且 items_consumed>0；U-25..27 均有 owner!=unassigned。",
+      "rollback": "写前 cp close.json close.json.pre-cpo48-cpo1 并记 sha256_16=1fde21c45a7eb872；断言红即恢复该快照并重跑 close_skill。",
+      "owner_seat": "cpo",
+      "original_item": {
+        "opinion_id": "cpo-0",
+        "title": "close 27/27 fulfilled 与 landed_commit=pending 分离并回填上轮 62 条",
+        "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+        "change": "requirement_trace.fulfilled 由 landed_commit!=pending 派生（当前27/27 fulfilled 对应27/27 pending）；upgrade_ledger.consumed 同步由 commit 派生；新增 settle_matrix 逐条 opinion_id→done/deferred/dropped，refill_summary 记上轮 resume47 62 条与 inherited_pending 17 条，禁 total=0 静默；U-25..U-27 三条新项单列 owner/责任面。",
+        "verify": "jq -e '[.upgrade_list[]|select(.landed_commit==\"pending\")]|length==0' close.json；requirement_trace.fulfilled 条数==landed_commit!=pending 条数；refill_summary.total==62 且 items_consumed>0；U-25..27 均有 owner!=unassigned。",
+        "rollback": "写前 cp close.json close.json.pre-cpo48-cpo1 并记 sha256_16=1fde21c45a7eb872；断言红即恢复该快照并重跑 close_skill。",
+        "owner_seat": "cpo"
+      }
+    },
+    {
+      "opinion_id": "cpo-5",
+      "title": "close 终写后重算自哈希并扩 evidence_hashes 到全卷",
+      "product_design": "产品面（标题）：close 终写后重算自哈希并扩 evidence_hashes 到全卷；变更：evidence_hashes.close.json 由写前 e2d55f64f6867bf6 改为终写后实算（当前实算1fde21c45a7eb872）；evidence_hashes 从3件扩到21件（含 plan/tree-facts/plan-freeze/score/score-skill/exam），逐件 sha256_16+run_id_match；verification_anchor 记输入清单+算法；preflight/qualify/tree-facts/plan-freeze/exam/close-acceptance/structure-export-debt 7件补 run_id。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json；变更：evidence_hashes.close.json 由写前 e2d55f64f6867bf6 改为终写后实算（当前实算1fde21c45a7eb872）；evidence_hashes 从3件扩到21件（含 plan/tree-facts/plan-freeze/score/score-skill/exam），逐件 sha256_16+run_id_match；verification_anchor 记输入清单+算法；preflight/qualify/tree-facts/plan-freeze/exam/close-acceptance/structure-export-debt 7件补 run_id。；回退：写前 cp close.json close.json.pre-cpo48-anchor1 并记 sha256_16=1fde21c45a7eb872；断言红即恢复并重跑 close_skill。；校验：sha256_16(close.json)==evidence_hashes.close.json；evidence_hashes 条目数==run-dir JSON 件数21且逐件 parse_ok；7件 run_id 与 run_id 同串；composite b212 可由清单复算。",
+      "change": "evidence_hashes.close.json 由写前 e2d55f64f6867bf6 改为终写后实算（当前实算1fde21c45a7eb872）；evidence_hashes 从3件扩到21件（含 plan/tree-facts/plan-freeze/score/score-skill/exam），逐件 sha256_16+run_id_match；verification_anchor 记输入清单+算法；preflight/qualify/tree-facts/plan-freeze/exam/close-acceptance/structure-export-debt 7件补 run_id。",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "sha256_16(close.json)==evidence_hashes.close.json；evidence_hashes 条目数==run-dir JSON 件数21且逐件 parse_ok；7件 run_id 与 run_id 同串；composite b212 可由清单复算。",
+      "rollback": "写前 cp close.json close.json.pre-cpo48-anchor1 并记 sha256_16=1fde21c45a7eb872；断言红即恢复并重跑 close_skill。",
+      "owner_seat": "cpo",
+      "original_item": {
+        "opinion_id": "cpo-5",
+        "title": "close 终写后重算自哈希并扩 evidence_hashes 到全卷",
+        "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+        "change": "evidence_hashes.close.json 由写前 e2d55f64f6867bf6 改为终写后实算（当前实算1fde21c45a7eb872）；evidence_hashes 从3件扩到21件（含 plan/tree-facts/plan-freeze/score/score-skill/exam），逐件 sha256_16+run_id_match；verification_anchor 记输入清单+算法；preflight/qualify/tree-facts/plan-freeze/exam/close-acceptance/structure-export-debt 7件补 run_id。",
+        "verify": "sha256_16(close.json)==evidence_hashes.close.json；evidence_hashes 条目数==run-dir JSON 件数21且逐件 parse_ok；7件 run_id 与 run_id 同串；composite b212 可由清单复算。",
+        "rollback": "写前 cp close.json close.json.pre-cpo48-anchor1 并记 sha256_16=1fde21c45a7eb872；断言红即恢复并重跑 close_skill。",
+        "owner_seat": "cpo"
+      }
+    },
+    {
+      "opinion_id": "cto-0",
+      "title": "A/B｜两迁移树 dest 仍空、三账 21/19/10/8 互斥",
+      "product_design": "产品面（标题）：A/B｜两迁移树 dest 仍空、三账 21/19/10/8 互斥；变更：以 W48 实盘为准：release-rules-20261118、trirmc-orchestration-fact-20261119 仍不在 W48/trees，.shift-ade.json trees_migrated=0 且 activeTrees=18 不含两树；删除 plan.migrate 的虚假 dest 或补实体迁移+dest_observed/sha256_16/operator，并将 counts/families/top_level_items 由集合相等重建（21≠19≠10≠8），staffing.raci 与 families.owner 对齐、backfill_owners 17 项落席或列入 unassigned_items。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json；变更：以 W48 实盘为准：release-rules-20261118、trirmc-orchestration-fact-20261119 仍不在 W48/trees，.shift-ade.json trees_migrated=0 且 activeTrees=18 不含两树；删除 plan.migrate 的虚假 dest 或补实体迁移+dest_observed/sha256_16/operator，并将 counts/families/top_level_items 由集合相等重建（21≠19≠10≠8），staffing.raci 与 families.owner 对齐、backfill_owners 17 项落席或列入 unassigned_items。；回退：改前 cp plan.json plan.json.pre-cto-r48 并记 sha256_16=332f466401d510df；断言红即恢复，W48 树与 git HEAD 不动。；校验：python3 断言：两 dest 目录存在且 sha 可复算，或 migrate 项带 not_landed_reason；set(D族)==set(top_level_items.name)；sum(counts.values())==sum(len(f.items))==len(flat items)；backfill_owners 无 unassigned 或 unassigned_items 条数=17。",
+      "change": "以 W48 实盘为准：release-rules-20261118、trirmc-orchestration-fact-20261119 仍不在 W48/trees，.shift-ade.json trees_migrated=0 且 activeTrees=18 不含两树；删除 plan.migrate 的虚假 dest 或补实体迁移+dest_observed/sha256_16/operator，并将 counts/families/top_level_items 由集合相等重建（21≠19≠10≠8），staffing.raci 与 families.owner 对齐、backfill_owners 17 项落席或列入 unassigned_items。",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json",
+      "verify": "python3 断言：两 dest 目录存在且 sha 可复算，或 migrate 项带 not_landed_reason；set(D族)==set(top_level_items.name)；sum(counts.values())==sum(len(f.items))==len(flat items)；backfill_owners 无 unassigned 或 unassigned_items 条数=17。",
+      "rollback": "改前 cp plan.json plan.json.pre-cto-r48 并记 sha256_16=332f466401d510df；断言红即恢复，W48 树与 git HEAD 不动。",
+      "owner_seat": "cto",
+      "original_item": {
+        "opinion_id": "cto-0",
+        "title": "A/B｜两迁移树 dest 仍空、三账 21/19/10/8 互斥",
+        "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json",
+        "change": "以 W48 实盘为准：release-rules-20261118、trirmc-orchestration-fact-20261119 仍不在 W48/trees，.shift-ade.json trees_migrated=0 且 activeTrees=18 不含两树；删除 plan.migrate 的虚假 dest 或补实体迁移+dest_observed/sha256_16/operator，并将 counts/families/top_level_items 由集合相等重建（21≠19≠10≠8），staffing.raci 与 families.owner 对齐、backfill_owners 17 项落席或列入 unassigned_items。",
+        "verify": "python3 断言：两 dest 目录存在且 sha 可复算，或 migrate 项带 not_landed_reason；set(D族)==set(top_level_items.name)；sum(counts.values())==sum(len(f.items))==len(flat items)；backfill_owners 无 unassigned 或 unassigned_items 条数=17。",
+        "rollback": "改前 cp plan.json plan.json.pre-cto-r48 并记 sha256_16=332f466401d510df；断言红即恢复，W48 树与 git HEAD 不动。",
+        "owner_seat": "cto"
+      }
+    },
+    {
+      "opinion_id": "cto-8",
+      "title": "B｜零项验收被判复算一致（close_acceptance total=0/source=null 仍 ok）",
+      "product_design": "产品面（标题）：B｜零项验收被判复算一致（close_acceptance total=0/source=null 仍 ok）；变更：close_acceptance 必须在 source 非空且 total>0 时才算 pass；total=0 应置 close_acceptance_check.ok=false 并写明 no_acceptance_source，禁以复算一致放行；同时把 close_acceptance.generated_at 与 close 定稿时点分离留痕。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json；变更：close_acceptance 必须在 source 非空且 total>0 时才算 pass；total=0 应置 close_acceptance_check.ok=false 并写明 no_acceptance_source，禁以复算一致放行；同时把 close_acceptance.generated_at 与 close 定稿时点分离留痕。；回退：改前 cp close.json 并记 sha256_16=1fde21c45a7eb872；断言红即恢复。；校验：jq 断言 close_acceptance.total=0 时 close_acceptance_check.ok=false 且 reason 含 no_acceptance_source；total>0 时 source 非 null。",
+      "change": "close_acceptance 必须在 source 非空且 total>0 时才算 pass；total=0 应置 close_acceptance_check.ok=false 并写明 no_acceptance_source，禁以复算一致放行；同时把 close_acceptance.generated_at 与 close 定稿时点分离留痕。",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq 断言 close_acceptance.total=0 时 close_acceptance_check.ok=false 且 reason 含 no_acceptance_source；total>0 时 source 非 null。",
+      "rollback": "改前 cp close.json 并记 sha256_16=1fde21c45a7eb872；断言红即恢复。",
+      "owner_seat": "cto",
+      "original_item": {
+        "opinion_id": "cto-8",
+        "title": "B｜零项验收被判复算一致（close_acceptance total=0/source=null 仍 ok）",
+        "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+        "change": "close_acceptance 必须在 source 非空且 total>0 时才算 pass；total=0 应置 close_acceptance_check.ok=false 并写明 no_acceptance_source，禁以复算一致放行；同时把 close_acceptance.generated_at 与 close 定稿时点分离留痕。",
+        "verify": "jq 断言 close_acceptance.total=0 时 close_acceptance_check.ok=false 且 reason 含 no_acceptance_source；total>0 时 source 非 null。",
+        "rollback": "改前 cp close.json 并记 sha256_16=1fde21c45a7eb872；断言红即恢复。",
+        "owner_seat": "cto"
+      }
+    },
+    {
+      "opinion_id": "cto-9",
+      "title": "B｜wrong_order_verdict_ref 指向 score-skill.json 但该件无 wrong_order 判读",
+      "product_design": "产品面（标题）：B｜wrong_order_verdict_ref 指向 score-skill.json 但该件无 wrong_order 判读；变更：close.wrong_order_verdict_ref 现声明 ref=score-skill.json/present=true/wrong_order_count=4，但 score-skill.json 无 wrong_order_detail 判读字段；应在 dce.json 落 4 项逐项定性（封存类/顺序不敏感/是否扣分），并令 ref 指 dce.json#/execution_diff/wrong_order_detail，或 present=false。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json；变更：close.wrong_order_verdict_ref 现声明 ref=score-skill.json/present=true/wrong_order_count=4，但 score-skill.json 无 wrong_order_detail 判读字段；应在 dce.json 落 4 项逐项定性（封存类/顺序不敏感/是否扣分），并令 ref 指 dce.json#/execution_diff/wrong_order_detail，或 present=false。；回退：改前 cp close.json dce.json 并记 sha256_16=1fde21c45a7eb872/68b3ce0cdc53de7c；断言红即恢复。；校验：jq 断言 ref 指向的 JSON 路径存在且 4 项逐项有 verdict；present 与 path 存在性一致；wrong_order_count=4。",
+      "change": "close.wrong_order_verdict_ref 现声明 ref=score-skill.json/present=true/wrong_order_count=4，但 score-skill.json 无 wrong_order_detail 判读字段；应在 dce.json 落 4 项逐项定性（封存类/顺序不敏感/是否扣分），并令 ref 指 dce.json#/execution_diff/wrong_order_detail，或 present=false。",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq 断言 ref 指向的 JSON 路径存在且 4 项逐项有 verdict；present 与 path 存在性一致；wrong_order_count=4。",
+      "rollback": "改前 cp close.json dce.json 并记 sha256_16=1fde21c45a7eb872/68b3ce0cdc53de7c；断言红即恢复。",
+      "owner_seat": "cto",
+      "original_item": {
+        "opinion_id": "cto-9",
+        "title": "B｜wrong_order_verdict_ref 指向 score-skill.json 但该件无 wrong_order 判读",
+        "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+        "change": "close.wrong_order_verdict_ref 现声明 ref=score-skill.json/present=true/wrong_order_count=4，但 score-skill.json 无 wrong_order_detail 判读字段；应在 dce.json 落 4 项逐项定性（封存类/顺序不敏感/是否扣分），并令 ref 指 dce.json#/execution_diff/wrong_order_detail，或 present=false。",
+        "verify": "jq 断言 ref 指向的 JSON 路径存在且 4 项逐项有 verdict；present 与 path 存在性一致；wrong_order_count=4。",
+        "rollback": "改前 cp close.json dce.json 并记 sha256_16=1fde21c45a7eb872/68b3ce0cdc53de7c；断言红即恢复。",
+        "owner_seat": "cto"
+      }
+    },
+    {
+      "opinion_id": "cto-10",
+      "title": "B｜upgrade_ledger 27/27 consumed=true 与 items_consumed=0/digest_rate=0 互斥",
+      "product_design": "产品面（标题）：B｜upgrade_ledger 27/27 consumed=true 与 items_consumed=0/digest_rate=0 互斥；变更：统一消化账：若 27 条已在 requirement_trace fulfilled=true 且 ledger consumed=true，则 items_consumed 应为 27、digest_rate=27/上轮意见数；若未消化，则 ledger disposition 改 open 并保留 owner/时限，禁 consumed=true 与 items_consumed=0 并存。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json；变更：统一消化账：若 27 条已在 requirement_trace fulfilled=true 且 ledger consumed=true，则 items_consumed 应为 27、digest_rate=27/上轮意见数；若未消化，则 ledger disposition 改 open 并保留 owner/时限，禁 consumed=true 与 items_consumed=0 并存。；回退：改前 cp close.json 并记 sha256_16=1fde21c45a7eb872；断言红即恢复。；校验：jq 断言 items_consumed 等于 upgrade_ledger 中 consumed=true 的条数；digest_rate 等于 items_consumed 除以上轮 opinions_total；disposition 与 consumed 字段一致。",
+      "change": "统一消化账：若 27 条已在 requirement_trace fulfilled=true 且 ledger consumed=true，则 items_consumed 应为 27、digest_rate=27/上轮意见数；若未消化，则 ledger disposition 改 open 并保留 owner/时限，禁 consumed=true 与 items_consumed=0 并存。",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq 断言 items_consumed 等于 upgrade_ledger 中 consumed=true 的条数；digest_rate 等于 items_consumed 除以上轮 opinions_total；disposition 与 consumed 字段一致。",
+      "rollback": "改前 cp close.json 并记 sha256_16=1fde21c45a7eb872；断言红即恢复。",
+      "owner_seat": "cto",
+      "original_item": {
+        "opinion_id": "cto-10",
+        "title": "B｜upgrade_ledger 27/27 consumed=true 与 items_consumed=0/digest_rate=0 互斥",
+        "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+        "change": "统一消化账：若 27 条已在 requirement_trace fulfilled=true 且 ledger consumed=true，则 items_consumed 应为 27、digest_rate=27/上轮意见数；若未消化，则 ledger disposition 改 open 并保留 owner/时限，禁 consumed=true 与 items_consumed=0 并存。",
+        "verify": "jq 断言 items_consumed 等于 upgrade_ledger 中 consumed=true 的条数；digest_rate 等于 items_consumed 除以上轮 opinions_total；disposition 与 consumed 字段一致。",
+        "rollback": "改前 cp close.json 并记 sha256_16=1fde21c45a7eb872；断言红即恢复。",
+        "owner_seat": "cto"
+      }
+    },
+    {
+      "opinion_id": "cto-11",
+      "title": "B｜两处十段链段序不一致，双形正形/回退形未声明",
+      "product_design": "产品面（标题）：B｜两处十段链段序不一致，双形正形/回退形未声明；变更：对齐两处十段表：TriRMC TS 为 preflight→qualify→plan_scope→dce→verify→score→score_skill→close_skill→close→notify_done；TriCompany Python 为 preflight→qualify→plan→dce→verify→score_cli→score_skill_spawn→score_rubric→close_skill→close_cli。二者至少一方非正形；应在 dual_form_gate 声明正形/回退形、切换判据与回退锚，并让 score-skill.ab_columns 引用同一段序。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriRMC/src/fade001/chain_runner.ts；变更：对齐两处十段表：TriRMC TS 为 preflight→qualify→plan_scope→dce→verify→score→score_skill→close_skill→close→notify_done；TriCompany Python 为 preflight→qualify→plan→dce→verify→score_cli→score_skill_spawn→score_rubric→close_skill→close_cli。二者至少一方非正形；应在 dual_form_gate 声明正形/回退形、切换判据与回退锚，并让 score-skill.ab_columns 引用同一段序。；回退：改前 cp 两源文件并记 git HEAD；断言红即 git checkout 恢复，不动 run-dir 产物。；校验：逐段 diff 两 STAGES 表；断言 dual_form_gate.active_form 与回退形非空；pytest test_spawn_vs_cli_equivalence 通过；run-dir score-skill.ab_columns 非 null。",
+      "change": "对齐两处十段表：TriRMC TS 为 preflight→qualify→plan_scope→dce→verify→score→score_skill→close_skill→close→notify_done；TriCompany Python 为 preflight→qualify→plan→dce→verify→score_cli→score_skill_spawn→score_rubric→close_skill→close_cli。二者至少一方非正形；应在 dual_form_gate 声明正形/回退形、切换判据与回退锚，并让 score-skill.ab_columns 引用同一段序。",
+      "target": "/srv/fleet/TriRMC/src/fade001/chain_runner.ts",
+      "verify": "逐段 diff 两 STAGES 表；断言 dual_form_gate.active_form 与回退形非空；pytest test_spawn_vs_cli_equivalence 通过；run-dir score-skill.ab_columns 非 null。",
+      "rollback": "改前 cp 两源文件并记 git HEAD；断言红即 git checkout 恢复，不动 run-dir 产物。",
+      "owner_seat": "cto",
+      "original_item": {
+        "opinion_id": "cto-11",
+        "title": "B｜两处十段链段序不一致，双形正形/回退形未声明",
+        "target": "/srv/fleet/TriRMC/src/fade001/chain_runner.ts",
+        "change": "对齐两处十段表：TriRMC TS 为 preflight→qualify→plan_scope→dce→verify→score→score_skill→close_skill→close→notify_done；TriCompany Python 为 preflight→qualify→plan→dce→verify→score_cli→score_skill_spawn→score_rubric→close_skill→close_cli。二者至少一方非正形；应在 dual_form_gate 声明正形/回退形、切换判据与回退锚，并让 score-skill.ab_columns 引用同一段序。",
+        "verify": "逐段 diff 两 STAGES 表；断言 dual_form_gate.active_form 与回退形非空；pytest test_spawn_vs_cli_equivalence 通过；run-dir score-skill.ab_columns 非 null。",
+        "rollback": "改前 cp 两源文件并记 git HEAD；断言红即 git checkout 恢复，不动 run-dir 产物。",
+        "owner_seat": "cto"
+      }
+    },
+    {
+      "opinion_id": "cho-0",
+      "title": "迁移四表并集化：OP activeTrees 18 + topLevelSupplement 9 对表，D 族改 W48 名并给 2 个 trees md 补主责",
+      "product_design": "产品面（标题）：迁移四表并集化：OP activeTrees 18 + topLevelSupplement 9 对表，D 族改 W48 名并给 2 个 trees md 补主责；变更：把 index_assertions、name_registry_table、backfill_owners、top_level_items 四表按 /srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/OP-202611-W48-001.json 的 activeTrees(18) 与 topLevelSupplement.items(9) 并集重算；D 族 8 件由 W47 顶层件改为 W48 顶层件（补 OP-202611-W48-001.json、OP-202611-W48-001.unresolved-items.md，删 W47 旧名），4 个 W48 loose 件（cfo-quota-daily-w48.md、scoring-ledger-w48.md、task-inventory-20261123.md、todo-list-20261123.md）纳入 families；给 coo-ops-duty-draft-20261124.md、round-gate-sop-施工读数卷-20261123.md 补具名 owner；backfill_owners 17 项逐项落 owner；RACI 23 键与 families 19 项对齐并补 consulted/informed；17 键 due 改 W48 有效日。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json；变更：把 index_assertions、name_registry_table、backfill_owners、top_level_items 四表按 /srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/OP-202611-W48-001.json 的 activeTrees(18) 与 topLevelSupplement.items(9) 并集重算；D 族 8 件由 W47 顶层件改为 W48 顶层件（补 OP-202611-W48-001.json、OP-202611-W48-001.unresolved-items.md，删 W47 旧名），4 个 W48 loose 件（cfo-quota-daily-w48.md、scoring-ledger-w48.md、task-inventory-20261123.md、todo-list-20261123.md）纳入 families；给 coo-ops-duty-draft-20261124.md、round-gate-sop-施工读数卷-20261123.md 补具名 owner；backfill_owners 17 项逐项落 owner；RACI 23 键与 families 19 项对齐并补 consulted/informed；17 键 due 改 W48 有效日。；回退：按 plan.json sha256_16=332f466401d510df 快照回滚并重跑 plan_scope；仅改 plan.json，不动 W47/W48 树体。；校验：python3 断言 set(plan counts 三集合)==set(OP activeTrees)|set(OP topLevelSupplement.items) 且差集为空；jq '[.backfill_owners[]|select(.owner==\"unassigned\")]|length==0'；jq '[.staffing.raci[]|select(.consulted or .informed)]|length>=1'；ls /srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees | wc -l 为 19 且 name_registry_table 覆盖两 md。",
+      "change": "把 index_assertions、name_registry_table、backfill_owners、top_level_items 四表按 /srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/OP-202611-W48-001.json 的 activeTrees(18) 与 topLevelSupplement.items(9) 并集重算；D 族 8 件由 W47 顶层件改为 W48 顶层件（补 OP-202611-W48-001.json、OP-202611-W48-001.unresolved-items.md，删 W47 旧名），4 个 W48 loose 件（cfo-quota-daily-w48.md、scoring-ledger-w48.md、task-inventory-20261123.md、todo-list-20261123.md）纳入 families；给 coo-ops-duty-draft-20261124.md、round-gate-sop-施工读数卷-20261123.md 补具名 owner；backfill_owners 17 项逐项落 owner；RACI 23 键与 families 19 项对齐并补 consulted/informed；17 键 due 改 W48 有效日。",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json",
+      "verify": "python3 断言 set(plan counts 三集合)==set(OP activeTrees)|set(OP topLevelSupplement.items) 且差集为空；jq '[.backfill_owners[]|select(.owner==\"unassigned\")]|length==0'；jq '[.staffing.raci[]|select(.consulted or .informed)]|length>=1'；ls /srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees | wc -l 为 19 且 name_registry_table 覆盖两 md。",
+      "rollback": "按 plan.json sha256_16=332f466401d510df 快照回滚并重跑 plan_scope；仅改 plan.json，不动 W47/W48 树体。",
+      "owner_seat": "cho",
+      "original_item": {
+        "opinion_id": "cho-0",
+        "title": "迁移四表并集化：OP activeTrees 18 + topLevelSupplement 9 对表，D 族改 W48 名并给 2 个 trees md 补主责",
+        "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json",
+        "change": "把 index_assertions、name_registry_table、backfill_owners、top_level_items 四表按 /srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/OP-202611-W48-001.json 的 activeTrees(18) 与 topLevelSupplement.items(9) 并集重算；D 族 8 件由 W47 顶层件改为 W48 顶层件（补 OP-202611-W48-001.json、OP-202611-W48-001.unresolved-items.md，删 W47 旧名），4 个 W48 loose 件（cfo-quota-daily-w48.md、scoring-ledger-w48.md、task-inventory-20261123.md、todo-list-20261123.md）纳入 families；给 coo-ops-duty-draft-20261124.md、round-gate-sop-施工读数卷-20261123.md 补具名 owner；backfill_owners 17 项逐项落 owner；RACI 23 键与 families 19 项对齐并补 consulted/informed；17 键 due 改 W48 有效日。",
+        "verify": "python3 断言 set(plan counts 三集合)==set(OP activeTrees)|set(OP topLevelSupplement.items) 且差集为空；jq '[.backfill_owners[]|select(.owner==\"unassigned\")]|length==0'；jq '[.staffing.raci[]|select(.consulted or .informed)]|length>=1'；ls /srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees | wc -l 为 19 且 name_registry_table 覆盖两 md。",
+        "rollback": "按 plan.json sha256_16=332f466401d510df 快照回滚并重跑 plan_scope；仅改 plan.json，不动 W47/W48 树体。",
+        "owner_seat": "cho"
+      }
+    },
+    {
+      "opinion_id": "cho-1",
+      "title": "27 条 U 缺陷逐条落 owner_seat/responsibility_face，禁全 unassigned/close",
+      "product_design": "产品面（标题）：27 条 U 缺陷逐条落 owner_seat/responsibility_face，禁全 unassigned/close；变更：close.upgrade_ledger 27 条按缺陷所属段落具名 owner_seat（plan→COS/COO/CTO、dce→COS、verify→CTO、score→CPO/COS、close→CAO/COS、preflight/qualify→CFO/CTO），responsibility_face 按 plan/dce/verify/score/close/preflight 分列；requirement_trace 的 evidence 由 U-xx 改为 clause_no+artifact path；landed_commit=pending 时 disposition=open，不得 consumed。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json；变更：close.upgrade_ledger 27 条按缺陷所属段落具名 owner_seat（plan→COS/COO/CTO、dce→COS、verify→CTO、score→CPO/COS、close→CAO/COS、preflight/qualify→CFO/CTO），responsibility_face 按 plan/dce/verify/score/close/preflight 分列；requirement_trace 的 evidence 由 U-xx 改为 clause_no+artifact path；landed_commit=pending 时 disposition=open，不得 consumed。；回退：按 close.json 实算 sha256_16=1fde21c45a7eb872 快照回滚并重跑 close，不重发通知。；校验：jq '[.upgrade_ledger[].owner]|unique|length>=5'；jq '[.upgrade_ledger[]|select(.owner==\"unassigned\")]|length==0'；jq '[.upgrade_ledger[].responsibility_face]|unique|length>=4'；jq '[.upgrade_list[]|select(.landed_commit==\"pending\")]|length' 与 '[.upgrade_ledger[]|select(.disposition==\"consumed\")]|length' 相等为 0。",
+      "change": "close.upgrade_ledger 27 条按缺陷所属段落具名 owner_seat（plan→COS/COO/CTO、dce→COS、verify→CTO、score→CPO/COS、close→CAO/COS、preflight/qualify→CFO/CTO），responsibility_face 按 plan/dce/verify/score/close/preflight 分列；requirement_trace 的 evidence 由 U-xx 改为 clause_no+artifact path；landed_commit=pending 时 disposition=open，不得 consumed。",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq '[.upgrade_ledger[].owner]|unique|length>=5'；jq '[.upgrade_ledger[]|select(.owner==\"unassigned\")]|length==0'；jq '[.upgrade_ledger[].responsibility_face]|unique|length>=4'；jq '[.upgrade_list[]|select(.landed_commit==\"pending\")]|length' 与 '[.upgrade_ledger[]|select(.disposition==\"consumed\")]|length' 相等为 0。",
+      "rollback": "按 close.json 实算 sha256_16=1fde21c45a7eb872 快照回滚并重跑 close，不重发通知。",
+      "owner_seat": "cho",
+      "original_item": {
+        "opinion_id": "cho-1",
+        "title": "27 条 U 缺陷逐条落 owner_seat/responsibility_face，禁全 unassigned/close",
+        "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+        "change": "close.upgrade_ledger 27 条按缺陷所属段落具名 owner_seat（plan→COS/COO/CTO、dce→COS、verify→CTO、score→CPO/COS、close→CAO/COS、preflight/qualify→CFO/CTO），responsibility_face 按 plan/dce/verify/score/close/preflight 分列；requirement_trace 的 evidence 由 U-xx 改为 clause_no+artifact path；landed_commit=pending 时 disposition=open，不得 consumed。",
+        "verify": "jq '[.upgrade_ledger[].owner]|unique|length>=5'；jq '[.upgrade_ledger[]|select(.owner==\"unassigned\")]|length==0'；jq '[.upgrade_ledger[].responsibility_face]|unique|length>=4'；jq '[.upgrade_list[]|select(.landed_commit==\"pending\")]|length' 与 '[.upgrade_ledger[]|select(.disposition==\"consumed\")]|length' 相等为 0。",
+        "rollback": "按 close.json 实算 sha256_16=1fde21c45a7eb872 快照回滚并重跑 close，不重发通知。",
+        "owner_seat": "cho"
+      }
+    },
+    {
+      "opinion_id": "cho-8",
+      "title": "tree-facts 全量 sha256/逐文件 manifest + 19/19 agent_readings 树锚 + 7 件 runId",
+      "product_design": "产品面（标题）：tree-facts 全量 sha256/逐文件 manifest + 19/19 agent_readings 树锚 + 7 件 runId；变更：tree-facts 9 棵树补 full sha256（64 hex）与逐文件 [{path,size,sha256_16}] manifest；plan.agent_readings 19/19 的 evidence_ref 改指 tree-facts#/trees/<item_id>（现 19/19 指 preflight/week_math+qualify/run_dir，0/19 指树）；tree-facts/plan-freeze 补 run_id；close 写后按 canonical 复算自哈希。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/tree-facts.json；变更：tree-facts 9 棵树补 full sha256（64 hex）与逐文件 [{path,size,sha256_16}] manifest；plan.agent_readings 19/19 的 evidence_ref 改指 tree-facts#/trees/<item_id>（现 19/19 指 preflight/week_math+qualify/run_dir，0/19 指树）；tree-facts/plan-freeze 补 run_id；close 写后按 canonical 复算自哈希。；回退：按 tree-facts.json 75d82526de6dcd4d、plan.json 332f466401d510df、close.json 1fde21c45a7eb872 快照回滚。；校验：jq '[.trees[]|select(.sha256|length==64)]|length==9' tree-facts.json；逐树 manifest 条数==file_count；jq '[.agent_readings[].evidence_ref[]|select(startswith(\"tree-facts.json#/trees/\"))]|length==19' plan.json；grep -L run_id tree-facts.json plan-freeze.json 为空；close 自哈希==实算。",
+      "change": "tree-facts 9 棵树补 full sha256（64 hex）与逐文件 [{path,size,sha256_16}] manifest；plan.agent_readings 19/19 的 evidence_ref 改指 tree-facts#/trees/<item_id>（现 19/19 指 preflight/week_math+qualify/run_dir，0/19 指树）；tree-facts/plan-freeze 补 run_id；close 写后按 canonical 复算自哈希。",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/tree-facts.json",
+      "verify": "jq '[.trees[]|select(.sha256|length==64)]|length==9' tree-facts.json；逐树 manifest 条数==file_count；jq '[.agent_readings[].evidence_ref[]|select(startswith(\"tree-facts.json#/trees/\"))]|length==19' plan.json；grep -L run_id tree-facts.json plan-freeze.json 为空；close 自哈希==实算。",
+      "rollback": "按 tree-facts.json 75d82526de6dcd4d、plan.json 332f466401d510df、close.json 1fde21c45a7eb872 快照回滚。",
+      "owner_seat": "cho",
+      "original_item": {
+        "opinion_id": "cho-8",
+        "title": "tree-facts 全量 sha256/逐文件 manifest + 19/19 agent_readings 树锚 + 7 件 runId",
+        "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/tree-facts.json",
+        "change": "tree-facts 9 棵树补 full sha256（64 hex）与逐文件 [{path,size,sha256_16}] manifest；plan.agent_readings 19/19 的 evidence_ref 改指 tree-facts#/trees/<item_id>（现 19/19 指 preflight/week_math+qualify/run_dir，0/19 指树）；tree-facts/plan-freeze 补 run_id；close 写后按 canonical 复算自哈希。",
+        "verify": "jq '[.trees[]|select(.sha256|length==64)]|length==9' tree-facts.json；逐树 manifest 条数==file_count；jq '[.agent_readings[].evidence_ref[]|select(startswith(\"tree-facts.json#/trees/\"))]|length==19' plan.json；grep -L run_id tree-facts.json plan-freeze.json 为空；close 自哈希==实算。",
+        "rollback": "按 tree-facts.json 75d82526de6dcd4d、plan.json 332f466401d510df、close.json 1fde21c45a7eb872 快照回滚。",
+        "owner_seat": "cho"
+      }
+    },
+    {
+      "opinion_id": "cho-9",
+      "title": "本轮七席独立落卷 + A/B 双列 + divergence + refill 守恒（禁 prev-borrow）",
+      "product_design": "产品面（标题）：本轮七席独立落卷 + A/B 双列 + divergence + refill 守恒（禁 prev-borrow）；变更：score-skill.entries 填本轮 7 席（含 cho），check_time 非空，final.seats 7，ab_columns 每席 a/b 非 null；close.divergence_detail 对 |a-b|>=2 逐对列；close.seven_seats 只读本轮 joint，source=joint；joint 缺失时 ok=false+degraded=true，禁 ok=true；refill_summary 按 resume47 62 条守恒；每席独立落 opinions-<seat>.json。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/score-skill.json；变更：score-skill.entries 填本轮 7 席（含 cho），check_time 非空，final.seats 7，ab_columns 每席 a/b 非 null；close.divergence_detail 对 |a-b|>=2 逐对列；close.seven_seats 只读本轮 joint，source=joint；joint 缺失时 ok=false+degraded=true，禁 ok=true；refill_summary 按 resume47 62 条守恒；每席独立落 opinions-<seat>.json。；回退：按 score-skill.json 78bf523ee678bf81、close.json 1fde21c45a7eb872 快照回滚并重跑 score_skill/close。；校验：jq '.entries|length==7 and .check_time!=\"\" and (.ab_columns|to_entries|all(.value.a!=null and .value.b!=null))' score-skill.json；jq '.divergence_detail.count>=0 and (.pairs_ge2|type==\"array\")' close.json；jq '.seven_seats.source==\"joint\" and (.seven_seats.ok and (.seven_seats.degraded|not))' close.json；ls opinions-cao.json opinions-cfo.json opinions-cho.json opinions-coo.json opinions-cos.json opinions-cpo.json opinions-cto.json 共 7 件。",
+      "change": "score-skill.entries 填本轮 7 席（含 cho），check_time 非空，final.seats 7，ab_columns 每席 a/b 非 null；close.divergence_detail 对 |a-b|>=2 逐对列；close.seven_seats 只读本轮 joint，source=joint；joint 缺失时 ok=false+degraded=true，禁 ok=true；refill_summary 按 resume47 62 条守恒；每席独立落 opinions-<seat>.json。",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/score-skill.json",
+      "verify": "jq '.entries|length==7 and .check_time!=\"\" and (.ab_columns|to_entries|all(.value.a!=null and .value.b!=null))' score-skill.json；jq '.divergence_detail.count>=0 and (.pairs_ge2|type==\"array\")' close.json；jq '.seven_seats.source==\"joint\" and (.seven_seats.ok and (.seven_seats.degraded|not))' close.json；ls opinions-cao.json opinions-cfo.json opinions-cho.json opinions-coo.json opinions-cos.json opinions-cpo.json opinions-cto.json 共 7 件。",
+      "rollback": "按 score-skill.json 78bf523ee678bf81、close.json 1fde21c45a7eb872 快照回滚并重跑 score_skill/close。",
+      "owner_seat": "cho",
+      "original_item": {
+        "opinion_id": "cho-9",
+        "title": "本轮七席独立落卷 + A/B 双列 + divergence + refill 守恒（禁 prev-borrow）",
+        "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/score-skill.json",
+        "change": "score-skill.entries 填本轮 7 席（含 cho），check_time 非空，final.seats 7，ab_columns 每席 a/b 非 null；close.divergence_detail 对 |a-b|>=2 逐对列；close.seven_seats 只读本轮 joint，source=joint；joint 缺失时 ok=false+degraded=true，禁 ok=true；refill_summary 按 resume47 62 条守恒；每席独立落 opinions-<seat>.json。",
+        "verify": "jq '.entries|length==7 and .check_time!=\"\" and (.ab_columns|to_entries|all(.value.a!=null and .value.b!=null))' score-skill.json；jq '.divergence_detail.count>=0 and (.pairs_ge2|type==\"array\")' close.json；jq '.seven_seats.source==\"joint\" and (.seven_seats.ok and (.seven_seats.degraded|not))' close.json；ls opinions-cao.json opinions-cfo.json opinions-cho.json opinions-coo.json opinions-cos.json opinions-cpo.json opinions-cto.json 共 7 件。",
+        "rollback": "按 score-skill.json 78bf523ee678bf81、close.json 1fde21c45a7eb872 快照回滚并重跑 score_skill/close。",
+        "owner_seat": "cho"
+      }
+    },
+    {
+      "opinion_id": "cho-10",
+      "title": "证据束三绑与 false-pass 阻断：close_evidence_bundle/round_count/approval_chain/d91/receipt",
+      "product_design": "产品面（标题）：证据束三绑与 false-pass 阻断：close_evidence_bundle/round_count/approval_chain/d91/receipt；变更：close.close_evidence_bundle 四字段（runid_origin/charter_ref/opinions_in/approval_chain）按实填并 three_pieces_ok 由三绑实算；close.round_count=24、charter_ref=charter 文件名；manifest.close_contract.ok=false 时 close.run_state=partial/failed、notify.status=blocked（to 非空）；contract_sync.contract_ok=null 不得 ok=true；chain-journal d91_marker.state 写 continue、chain_end.ruling_receipt.consumed=true/consumed_by=resume48；close_acceptance.total=0 时 close_acceptance_check.ok=false。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json；变更：close.close_evidence_bundle 四字段（runid_origin/charter_ref/opinions_in/approval_chain）按实填并 three_pieces_ok 由三绑实算；close.round_count=24、charter_ref=charter 文件名；manifest.close_contract.ok=false 时 close.run_state=partial/failed、notify.status=blocked（to 非空）；contract_sync.contract_ok=null 不得 ok=true；chain-journal d91_marker.state 写 continue、chain_end.ruling_receipt.consumed=true/consumed_by=resume48；close_acceptance.total=0 时 close_acceptance_check.ok=false。；回退：按 close.json 1fde21c45a7eb872、manifest.json a9c1bfab99dc2799、notify_done.json f4832b02e2f3ccbe 快照回滚并重跑 close/notify。；校验：jq '.close_evidence_bundle.three_pieces_ok==true and .round_count==24 and .charter_ref!=null' close.json；jq -e 'if .close_acceptance.total==0 then .close_acceptance_check.ok==false else true end' close.json；jq '.contract_sync.contract_ok!=null' close.json；jq -r '.d91_marker.state!=\"unknown\"' chain-journal.jsonl；manifest.close_contract.ok=false 时 notify.status!=\"sent\"。",
+      "change": "close.close_evidence_bundle 四字段（runid_origin/charter_ref/opinions_in/approval_chain）按实填并 three_pieces_ok 由三绑实算；close.round_count=24、charter_ref=charter 文件名；manifest.close_contract.ok=false 时 close.run_state=partial/failed、notify.status=blocked（to 非空）；contract_sync.contract_ok=null 不得 ok=true；chain-journal d91_marker.state 写 continue、chain_end.ruling_receipt.consumed=true/consumed_by=resume48；close_acceptance.total=0 时 close_acceptance_check.ok=false。",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq '.close_evidence_bundle.three_pieces_ok==true and .round_count==24 and .charter_ref!=null' close.json；jq -e 'if .close_acceptance.total==0 then .close_acceptance_check.ok==false else true end' close.json；jq '.contract_sync.contract_ok!=null' close.json；jq -r '.d91_marker.state!=\"unknown\"' chain-journal.jsonl；manifest.close_contract.ok=false 时 notify.status!=\"sent\"。",
+      "rollback": "按 close.json 1fde21c45a7eb872、manifest.json a9c1bfab99dc2799、notify_done.json f4832b02e2f3ccbe 快照回滚并重跑 close/notify。",
+      "owner_seat": "cho",
+      "original_item": {
+        "opinion_id": "cho-10",
+        "title": "证据束三绑与 false-pass 阻断：close_evidence_bundle/round_count/approval_chain/d91/receipt",
+        "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+        "change": "close.close_evidence_bundle 四字段（runid_origin/charter_ref/opinions_in/approval_chain）按实填并 three_pieces_ok 由三绑实算；close.round_count=24、charter_ref=charter 文件名；manifest.close_contract.ok=false 时 close.run_state=partial/failed、notify.status=blocked（to 非空）；contract_sync.contract_ok=null 不得 ok=true；chain-journal d91_marker.state 写 continue、chain_end.ruling_receipt.consumed=true/consumed_by=resume48；close_acceptance.total=0 时 close_acceptance_check.ok=false。",
+        "verify": "jq '.close_evidence_bundle.three_pieces_ok==true and .round_count==24 and .charter_ref!=null' close.json；jq -e 'if .close_acceptance.total==0 then .close_acceptance_check.ok==false else true end' close.json；jq '.contract_sync.contract_ok!=null' close.json；jq -r '.d91_marker.state!=\"unknown\"' chain-journal.jsonl；manifest.close_contract.ok=false 时 notify.status!=\"sent\"。",
+        "rollback": "按 close.json 1fde21c45a7eb872、manifest.json a9c1bfab99dc2799、notify_done.json f4832b02e2f3ccbe 快照回滚并重跑 close/notify。",
+        "owner_seat": "cho"
+      }
+    },
+    {
+      "opinion_id": "cfo-0",
+      "title": "dce 四步与 verify/score 段缺 cost 行·补阶段级账与 stage 索引",
+      "product_design": "产品面（标题）：dce 四步与 verify/score 段缺 cost 行·补阶段级账与 stage 索引；变更：为 dce 的 pull/migrate/commit/push 与 verify/score 段各写一行 cost-log（stage 必填、run_id/task_id/seat_count/started/finished/duration/delta_scope），并为每行加 stage_row_id；migrate 行按 item_id 关联 2 个迁移件。无金额时写 cost_method=unavailable + residual_face，禁把 null 写成 0。",
+      "tech_design": "技术面（目标）：/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/cost-log.jsonl；变更：为 dce 的 pull/migrate/commit/push 与 verify/score 段各写一行 cost-log（stage 必填、run_id/task_id/seat_count/started/finished/duration/delta_scope），并为每行加 stage_row_id；migrate 行按 item_id 关联 2 个迁移件。无金额时写 cost_method=unavailable + residual_face，禁把 null 写成 0。；回退：仅追加本轮新行；回退时删除新增 stage_row_id 行，恢复 cost-log 当前 3 行原值并校验行数=3。；校验：jq -s 断言 cost-log 行 stage 非空且覆盖 {plan_skill,migrate,commit,push,verify,score,close_skill}；每行 stage_row_id 唯一；全行 delta 为 null 时 residual_face 非空且不存在 delta=0。",
+      "change": "为 dce 的 pull/migrate/commit/push 与 verify/score 段各写一行 cost-log（stage 必填、run_id/task_id/seat_count/started/finished/duration/delta_scope），并为每行加 stage_row_id；migrate 行按 item_id 关联 2 个迁移件。无金额时写 cost_method=unavailable + residual_face，禁把 null 写成 0。",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/cost-log.jsonl",
+      "verify": "jq -s 断言 cost-log 行 stage 非空且覆盖 {plan_skill,migrate,commit,push,verify,score,close_skill}；每行 stage_row_id 唯一；全行 delta 为 null 时 residual_face 非空且不存在 delta=0。",
+      "rollback": "仅追加本轮新行；回退时删除新增 stage_row_id 行，恢复 cost-log 当前 3 行原值并校验行数=3。",
+      "owner_seat": "cfo",
+      "original_item": {
+        "opinion_id": "cfo-0",
+        "title": "dce 四步与 verify/score 段缺 cost 行·补阶段级账与 stage 索引",
+        "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/cost-log.jsonl",
+        "change": "为 dce 的 pull/migrate/commit/push 与 verify/score 段各写一行 cost-log（stage 必填、run_id/task_id/seat_count/started/finished/duration/delta_scope），并为每行加 stage_row_id；migrate 行按 item_id 关联 2 个迁移件。无金额时写 cost_method=unavailable + residual_face，禁把 null 写成 0。",
+        "verify": "jq -s 断言 cost-log 行 stage 非空且覆盖 {plan_skill,migrate,commit,push,verify,score,close_skill}；每行 stage_row_id 唯一；全行 delta 为 null 时 residual_face 非空且不存在 delta=0。",
+        "rollback": "仅追加本轮新行；回退时删除新增 stage_row_id 行，恢复 cost-log 当前 3 行原值并校验行数=3。",
+        "owner_seat": "cfo"
+      }
+    },
+    {
+      "opinion_id": "exp-cos-cos-flow-integrity",
+      "title": "暴露改进：cos-flow-integrity（cos 席 36%<40）",
+      "product_design": "产品面（标题）：暴露改进：cos-flow-integrity（cos 席 36%<40）；变更：低分暴露项：下轮强制改进（非补产物）",
+      "tech_design": "技术面（目标）：capability:cos-flow-integrity；变更：低分暴露项：下轮强制改进（非补产物）；回退：n/a（能力改进项）；校验：measurement: cos 席 cos-flow-integrity 维度分（0-100）",
+      "change": "低分暴露项：下轮强制改进（非补产物）",
+      "target": "capability:cos-flow-integrity",
+      "verify": "measurement: cos 席 cos-flow-integrity 维度分（0-100）",
+      "rollback": "n/a（能力改进项）",
+      "owner_seat": "cos",
+      "original_item": {
+        "opinion_id": "exp-cos-cos-flow-integrity",
+        "title": "暴露改进：cos-flow-integrity（cos 席 36%<40）",
+        "target": "capability:cos-flow-integrity",
+        "change": "低分暴露项：下轮强制改进（非补产物）",
+        "verify": "measurement: cos 席 cos-flow-integrity 维度分（0-100）",
+        "rollback": "n/a（能力改进项）",
+        "owner_seat": "cos",
+        "capability": true,
+        "exposure": true,
+        "seat": "cos",
+        "dimension_id": "cos-flow-integrity",
+        "current_score": 36,
+        "target_score": 60,
+        "measurement": "cos 席 cos-flow-integrity 维度分（0-100）",
+        "low_reason": "<40 暴露（36%）"
+      }
+    },
+    {
+      "opinion_id": "exp-cos-cos-ledger-sync",
+      "title": "暴露改进：cos-ledger-sync（cos 席 33%<40）",
+      "product_design": "产品面（标题）：暴露改进：cos-ledger-sync（cos 席 33%<40）；变更：低分暴露项：下轮强制改进（非补产物）",
+      "tech_design": "技术面（目标）：capability:cos-ledger-sync；变更：低分暴露项：下轮强制改进（非补产物）；回退：n/a（能力改进项）；校验：measurement: cos 席 cos-ledger-sync 维度分（0-100）",
+      "change": "低分暴露项：下轮强制改进（非补产物）",
+      "target": "capability:cos-ledger-sync",
+      "verify": "measurement: cos 席 cos-ledger-sync 维度分（0-100）",
+      "rollback": "n/a（能力改进项）",
+      "owner_seat": "cos",
+      "original_item": {
+        "opinion_id": "exp-cos-cos-ledger-sync",
+        "title": "暴露改进：cos-ledger-sync（cos 席 33%<40）",
+        "target": "capability:cos-ledger-sync",
+        "change": "低分暴露项：下轮强制改进（非补产物）",
+        "verify": "measurement: cos 席 cos-ledger-sync 维度分（0-100）",
+        "rollback": "n/a（能力改进项）",
+        "owner_seat": "cos",
+        "capability": true,
+        "exposure": true,
+        "seat": "cos",
+        "dimension_id": "cos-ledger-sync",
+        "current_score": 33,
+        "target_score": 60,
+        "measurement": "cos 席 cos-ledger-sync 维度分（0-100）",
+        "low_reason": "<40 暴露（33%）"
+      }
+    },
+    {
+      "opinion_id": "exp-cos-cos-review-discipline",
+      "title": "暴露改进：cos-review-discipline（cos 席 31%<40）",
+      "product_design": "产品面（标题）：暴露改进：cos-review-discipline（cos 席 31%<40）；变更：低分暴露项：下轮强制改进（非补产物）",
+      "tech_design": "技术面（目标）：capability:cos-review-discipline；变更：低分暴露项：下轮强制改进（非补产物）；回退：n/a（能力改进项）；校验：measurement: cos 席 cos-review-discipline 维度分（0-100）",
+      "change": "低分暴露项：下轮强制改进（非补产物）",
+      "target": "capability:cos-review-discipline",
+      "verify": "measurement: cos 席 cos-review-discipline 维度分（0-100）",
+      "rollback": "n/a（能力改进项）",
+      "owner_seat": "cos",
+      "original_item": {
+        "opinion_id": "exp-cos-cos-review-discipline",
+        "title": "暴露改进：cos-review-discipline（cos 席 31%<40）",
+        "target": "capability:cos-review-discipline",
+        "change": "低分暴露项：下轮强制改进（非补产物）",
+        "verify": "measurement: cos 席 cos-review-discipline 维度分（0-100）",
+        "rollback": "n/a（能力改进项）",
+        "owner_seat": "cos",
+        "capability": true,
+        "exposure": true,
+        "seat": "cos",
+        "dimension_id": "cos-review-discipline",
+        "current_score": 31,
+        "target_score": 60,
+        "measurement": "cos 席 cos-review-discipline 维度分（0-100）",
+        "low_reason": "<40 暴露（31%）"
+      }
+    },
+    {
+      "opinion_id": "exp-cos-cos-gate-compliance",
+      "title": "暴露改进：cos-gate-compliance（cos 席 32%<40）",
+      "product_design": "产品面（标题）：暴露改进：cos-gate-compliance（cos 席 32%<40）；变更：低分暴露项：下轮强制改进（非补产物）",
+      "tech_design": "技术面（目标）：capability:cos-gate-compliance；变更：低分暴露项：下轮强制改进（非补产物）；回退：n/a（能力改进项）；校验：measurement: cos 席 cos-gate-compliance 维度分（0-100）",
+      "change": "低分暴露项：下轮强制改进（非补产物）",
+      "target": "capability:cos-gate-compliance",
+      "verify": "measurement: cos 席 cos-gate-compliance 维度分（0-100）",
+      "rollback": "n/a（能力改进项）",
+      "owner_seat": "cos",
+      "original_item": {
+        "opinion_id": "exp-cos-cos-gate-compliance",
+        "title": "暴露改进：cos-gate-compliance（cos 席 32%<40）",
+        "target": "capability:cos-gate-compliance",
+        "change": "低分暴露项：下轮强制改进（非补产物）",
+        "verify": "measurement: cos 席 cos-gate-compliance 维度分（0-100）",
+        "rollback": "n/a（能力改进项）",
+        "owner_seat": "cos",
+        "capability": true,
+        "exposure": true,
+        "seat": "cos",
+        "dimension_id": "cos-gate-compliance",
+        "current_score": 32,
+        "target_score": 60,
+        "measurement": "cos 席 cos-gate-compliance 维度分（0-100）",
+        "low_reason": "<40 暴露（32%）"
+      }
+    },
+    {
+      "opinion_id": "exp-coo-coo-a1",
+      "title": "暴露改进：coo-a1（coo 席 37%<40）",
+      "product_design": "产品面（标题）：暴露改进：coo-a1（coo 席 37%<40）；变更：低分暴露项：下轮强制改进（非补产物）",
+      "tech_design": "技术面（目标）：capability:coo-a1；变更：低分暴露项：下轮强制改进（非补产物）；回退：n/a（能力改进项）；校验：measurement: coo 席 coo-a1 维度分（0-100）",
+      "change": "低分暴露项：下轮强制改进（非补产物）",
+      "target": "capability:coo-a1",
+      "verify": "measurement: coo 席 coo-a1 维度分（0-100）",
+      "rollback": "n/a（能力改进项）",
+      "owner_seat": "coo",
+      "original_item": {
+        "opinion_id": "exp-coo-coo-a1",
+        "title": "暴露改进：coo-a1（coo 席 37%<40）",
+        "target": "capability:coo-a1",
+        "change": "低分暴露项：下轮强制改进（非补产物）",
+        "verify": "measurement: coo 席 coo-a1 维度分（0-100）",
+        "rollback": "n/a（能力改进项）",
+        "owner_seat": "coo",
+        "capability": true,
+        "exposure": true,
+        "seat": "coo",
+        "dimension_id": "coo-a1",
+        "current_score": 37,
+        "target_score": 60,
+        "measurement": "coo 席 coo-a1 维度分（0-100）",
+        "low_reason": "<40 暴露（37%）"
+      }
+    },
+    {
+      "opinion_id": "exp-coo-coo-a2",
+      "title": "暴露改进：coo-a2（coo 席 31%<40）",
+      "product_design": "产品面（标题）：暴露改进：coo-a2（coo 席 31%<40）；变更：低分暴露项：下轮强制改进（非补产物）",
+      "tech_design": "技术面（目标）：capability:coo-a2；变更：低分暴露项：下轮强制改进（非补产物）；回退：n/a（能力改进项）；校验：measurement: coo 席 coo-a2 维度分（0-100）",
+      "change": "低分暴露项：下轮强制改进（非补产物）",
+      "target": "capability:coo-a2",
+      "verify": "measurement: coo 席 coo-a2 维度分（0-100）",
+      "rollback": "n/a（能力改进项）",
+      "owner_seat": "coo",
+      "original_item": {
+        "opinion_id": "exp-coo-coo-a2",
+        "title": "暴露改进：coo-a2（coo 席 31%<40）",
+        "target": "capability:coo-a2",
+        "change": "低分暴露项：下轮强制改进（非补产物）",
+        "verify": "measurement: coo 席 coo-a2 维度分（0-100）",
+        "rollback": "n/a（能力改进项）",
+        "owner_seat": "coo",
+        "capability": true,
+        "exposure": true,
+        "seat": "coo",
+        "dimension_id": "coo-a2",
+        "current_score": 31,
+        "target_score": 60,
+        "measurement": "coo 席 coo-a2 维度分（0-100）",
+        "low_reason": "<40 暴露（31%）"
+      }
+    },
+    {
+      "opinion_id": "exp-coo-coo-a3",
+      "title": "暴露改进：coo-a3（coo 席 30%<40）",
+      "product_design": "产品面（标题）：暴露改进：coo-a3（coo 席 30%<40）；变更：低分暴露项：下轮强制改进（非补产物）",
+      "tech_design": "技术面（目标）：capability:coo-a3；变更：低分暴露项：下轮强制改进（非补产物）；回退：n/a（能力改进项）；校验：measurement: coo 席 coo-a3 维度分（0-100）",
+      "change": "低分暴露项：下轮强制改进（非补产物）",
+      "target": "capability:coo-a3",
+      "verify": "measurement: coo 席 coo-a3 维度分（0-100）",
+      "rollback": "n/a（能力改进项）",
+      "owner_seat": "coo",
+      "original_item": {
+        "opinion_id": "exp-coo-coo-a3",
+        "title": "暴露改进：coo-a3（coo 席 30%<40）",
+        "target": "capability:coo-a3",
+        "change": "低分暴露项：下轮强制改进（非补产物）",
+        "verify": "measurement: coo 席 coo-a3 维度分（0-100）",
+        "rollback": "n/a（能力改进项）",
+        "owner_seat": "coo",
+        "capability": true,
+        "exposure": true,
+        "seat": "coo",
+        "dimension_id": "coo-a3",
+        "current_score": 30,
+        "target_score": 60,
+        "measurement": "coo 席 coo-a3 维度分（0-100）",
+        "low_reason": "<40 暴露（30%）"
+      }
+    },
+    {
+      "opinion_id": "exp-cao-cao-3",
+      "title": "暴露改进：cao-3（cao 席 34%<40）",
+      "product_design": "产品面（标题）：暴露改进：cao-3（cao 席 34%<40）；变更：低分暴露项：下轮强制改进（非补产物）",
+      "tech_design": "技术面（目标）：capability:cao-3；变更：低分暴露项：下轮强制改进（非补产物）；回退：n/a（能力改进项）；校验：measurement: cao 席 cao-3 维度分（0-100）",
+      "change": "低分暴露项：下轮强制改进（非补产物）",
+      "target": "capability:cao-3",
+      "verify": "measurement: cao 席 cao-3 维度分（0-100）",
+      "rollback": "n/a（能力改进项）",
+      "owner_seat": "cao",
+      "original_item": {
+        "opinion_id": "exp-cao-cao-3",
+        "title": "暴露改进：cao-3（cao 席 34%<40）",
+        "target": "capability:cao-3",
+        "change": "低分暴露项：下轮强制改进（非补产物）",
+        "verify": "measurement: cao 席 cao-3 维度分（0-100）",
+        "rollback": "n/a（能力改进项）",
+        "owner_seat": "cao",
+        "capability": true,
+        "exposure": true,
+        "seat": "cao",
+        "dimension_id": "cao-3",
+        "current_score": 34,
+        "target_score": 60,
+        "measurement": "cao 席 cao-3 维度分（0-100）",
+        "low_reason": "<40 暴露（34%）"
+      }
+    },
+    {
+      "opinion_id": "exp-cpo-cpo-1",
+      "title": "暴露改进：cpo-1（cpo 席 36%<40）",
+      "product_design": "产品面（标题）：暴露改进：cpo-1（cpo 席 36%<40）；变更：低分暴露项：下轮强制改进（非补产物）",
+      "tech_design": "技术面（目标）：capability:cpo-1；变更：低分暴露项：下轮强制改进（非补产物）；回退：n/a（能力改进项）；校验：measurement: cpo 席 cpo-1 维度分（0-100）",
+      "change": "低分暴露项：下轮强制改进（非补产物）",
+      "target": "capability:cpo-1",
+      "verify": "measurement: cpo 席 cpo-1 维度分（0-100）",
+      "rollback": "n/a（能力改进项）",
+      "owner_seat": "cpo",
+      "original_item": {
+        "opinion_id": "exp-cpo-cpo-1",
+        "title": "暴露改进：cpo-1（cpo 席 36%<40）",
+        "target": "capability:cpo-1",
+        "change": "低分暴露项：下轮强制改进（非补产物）",
+        "verify": "measurement: cpo 席 cpo-1 维度分（0-100）",
+        "rollback": "n/a（能力改进项）",
+        "owner_seat": "cpo",
+        "capability": true,
+        "exposure": true,
+        "seat": "cpo",
+        "dimension_id": "cpo-1",
+        "current_score": 36,
+        "target_score": 60,
+        "measurement": "cpo 席 cpo-1 维度分（0-100）",
+        "low_reason": "<40 暴露（36%）"
+      }
+    },
+    {
+      "opinion_id": "exp-cpo-cpo-2",
+      "title": "暴露改进：cpo-2（cpo 席 38%<40）",
+      "product_design": "产品面（标题）：暴露改进：cpo-2（cpo 席 38%<40）；变更：低分暴露项：下轮强制改进（非补产物）",
+      "tech_design": "技术面（目标）：capability:cpo-2；变更：低分暴露项：下轮强制改进（非补产物）；回退：n/a（能力改进项）；校验：measurement: cpo 席 cpo-2 维度分（0-100）",
+      "change": "低分暴露项：下轮强制改进（非补产物）",
+      "target": "capability:cpo-2",
+      "verify": "measurement: cpo 席 cpo-2 维度分（0-100）",
+      "rollback": "n/a（能力改进项）",
+      "owner_seat": "cpo",
+      "original_item": {
+        "opinion_id": "exp-cpo-cpo-2",
+        "title": "暴露改进：cpo-2（cpo 席 38%<40）",
+        "target": "capability:cpo-2",
+        "change": "低分暴露项：下轮强制改进（非补产物）",
+        "verify": "measurement: cpo 席 cpo-2 维度分（0-100）",
+        "rollback": "n/a（能力改进项）",
+        "owner_seat": "cpo",
+        "capability": true,
+        "exposure": true,
+        "seat": "cpo",
+        "dimension_id": "cpo-2",
+        "current_score": 38,
+        "target_score": 60,
+        "measurement": "cpo 席 cpo-2 维度分（0-100）",
+        "low_reason": "<40 暴露（38%）"
+      }
+    },
+    {
+      "opinion_id": "exp-cpo-cpo-3",
+      "title": "暴露改进：cpo-3（cpo 席 36%<40）",
+      "product_design": "产品面（标题）：暴露改进：cpo-3（cpo 席 36%<40）；变更：低分暴露项：下轮强制改进（非补产物）",
+      "tech_design": "技术面（目标）：capability:cpo-3；变更：低分暴露项：下轮强制改进（非补产物）；回退：n/a（能力改进项）；校验：measurement: cpo 席 cpo-3 维度分（0-100）",
+      "change": "低分暴露项：下轮强制改进（非补产物）",
+      "target": "capability:cpo-3",
+      "verify": "measurement: cpo 席 cpo-3 维度分（0-100）",
+      "rollback": "n/a（能力改进项）",
+      "owner_seat": "cpo",
+      "original_item": {
+        "opinion_id": "exp-cpo-cpo-3",
+        "title": "暴露改进：cpo-3（cpo 席 36%<40）",
+        "target": "capability:cpo-3",
+        "change": "低分暴露项：下轮强制改进（非补产物）",
+        "verify": "measurement: cpo 席 cpo-3 维度分（0-100）",
+        "rollback": "n/a（能力改进项）",
+        "owner_seat": "cpo",
+        "capability": true,
+        "exposure": true,
+        "seat": "cpo",
+        "dimension_id": "cpo-3",
+        "current_score": 36,
+        "target_score": 60,
+        "measurement": "cpo 席 cpo-3 维度分（0-100）",
+        "low_reason": "<40 暴露（36%）"
+      }
+    },
+    {
+      "opinion_id": "exp-cto-cto-5",
+      "title": "暴露改进：cto-5（cto 席 34%<40）",
+      "product_design": "产品面（标题）：暴露改进：cto-5（cto 席 34%<40）；变更：低分暴露项：下轮强制改进（非补产物）",
+      "tech_design": "技术面（目标）：capability:cto-5；变更：低分暴露项：下轮强制改进（非补产物）；回退：n/a（能力改进项）；校验：measurement: cto 席 cto-5 维度分（0-100）",
+      "change": "低分暴露项：下轮强制改进（非补产物）",
+      "target": "capability:cto-5",
+      "verify": "measurement: cto 席 cto-5 维度分（0-100）",
+      "rollback": "n/a（能力改进项）",
+      "owner_seat": "cto",
+      "original_item": {
+        "opinion_id": "exp-cto-cto-5",
+        "title": "暴露改进：cto-5（cto 席 34%<40）",
+        "target": "capability:cto-5",
+        "change": "低分暴露项：下轮强制改进（非补产物）",
+        "verify": "measurement: cto 席 cto-5 维度分（0-100）",
+        "rollback": "n/a（能力改进项）",
+        "owner_seat": "cto",
+        "capability": true,
+        "exposure": true,
+        "seat": "cto",
+        "dimension_id": "cto-5",
+        "current_score": 34,
+        "target_score": 60,
+        "measurement": "cto 席 cto-5 维度分（0-100）",
+        "low_reason": "<40 暴露（34%）"
+      }
+    },
+    {
+      "opinion_id": "exp-cho-cho-1",
+      "title": "暴露改进：cho-1（cho 席 38%<40）",
+      "product_design": "产品面（标题）：暴露改进：cho-1（cho 席 38%<40）；变更：低分暴露项：下轮强制改进（非补产物）",
+      "tech_design": "技术面（目标）：capability:cho-1；变更：低分暴露项：下轮强制改进（非补产物）；回退：n/a（能力改进项）；校验：measurement: cho 席 cho-1 维度分（0-100）",
+      "change": "低分暴露项：下轮强制改进（非补产物）",
+      "target": "capability:cho-1",
+      "verify": "measurement: cho 席 cho-1 维度分（0-100）",
+      "rollback": "n/a（能力改进项）",
+      "owner_seat": "cho",
+      "original_item": {
+        "opinion_id": "exp-cho-cho-1",
+        "title": "暴露改进：cho-1（cho 席 38%<40）",
+        "target": "capability:cho-1",
+        "change": "低分暴露项：下轮强制改进（非补产物）",
+        "verify": "measurement: cho 席 cho-1 维度分（0-100）",
+        "rollback": "n/a（能力改进项）",
+        "owner_seat": "cho",
+        "capability": true,
+        "exposure": true,
+        "seat": "cho",
+        "dimension_id": "cho-1",
+        "current_score": 38,
+        "target_score": 60,
+        "measurement": "cho 席 cho-1 维度分（0-100）",
+        "low_reason": "<40 暴露（38%）"
+      }
+    },
+    {
+      "opinion_id": "exp-cho-cho-2",
+      "title": "暴露改进：cho-2（cho 席 35%<40）",
+      "product_design": "产品面（标题）：暴露改进：cho-2（cho 席 35%<40）；变更：低分暴露项：下轮强制改进（非补产物）",
+      "tech_design": "技术面（目标）：capability:cho-2；变更：低分暴露项：下轮强制改进（非补产物）；回退：n/a（能力改进项）；校验：measurement: cho 席 cho-2 维度分（0-100）",
+      "change": "低分暴露项：下轮强制改进（非补产物）",
+      "target": "capability:cho-2",
+      "verify": "measurement: cho 席 cho-2 维度分（0-100）",
+      "rollback": "n/a（能力改进项）",
+      "owner_seat": "cho",
+      "original_item": {
+        "opinion_id": "exp-cho-cho-2",
+        "title": "暴露改进：cho-2（cho 席 35%<40）",
+        "target": "capability:cho-2",
+        "change": "低分暴露项：下轮强制改进（非补产物）",
+        "verify": "measurement: cho 席 cho-2 维度分（0-100）",
+        "rollback": "n/a（能力改进项）",
+        "owner_seat": "cho",
+        "capability": true,
+        "exposure": true,
+        "seat": "cho",
+        "dimension_id": "cho-2",
+        "current_score": 35,
+        "target_score": 60,
+        "measurement": "cho 席 cho-2 维度分（0-100）",
+        "low_reason": "<40 暴露（35%）"
+      }
+    },
+    {
+      "opinion_id": "exp-cho-cho-3",
+      "title": "暴露改进：cho-3（cho 席 32%<40）",
+      "product_design": "产品面（标题）：暴露改进：cho-3（cho 席 32%<40）；变更：低分暴露项：下轮强制改进（非补产物）",
+      "tech_design": "技术面（目标）：capability:cho-3；变更：低分暴露项：下轮强制改进（非补产物）；回退：n/a（能力改进项）；校验：measurement: cho 席 cho-3 维度分（0-100）",
+      "change": "低分暴露项：下轮强制改进（非补产物）",
+      "target": "capability:cho-3",
+      "verify": "measurement: cho 席 cho-3 维度分（0-100）",
+      "rollback": "n/a（能力改进项）",
+      "owner_seat": "cho",
+      "original_item": {
+        "opinion_id": "exp-cho-cho-3",
+        "title": "暴露改进：cho-3（cho 席 32%<40）",
+        "target": "capability:cho-3",
+        "change": "低分暴露项：下轮强制改进（非补产物）",
+        "verify": "measurement: cho 席 cho-3 维度分（0-100）",
+        "rollback": "n/a（能力改进项）",
+        "owner_seat": "cho",
+        "capability": true,
+        "exposure": true,
+        "seat": "cho",
+        "dimension_id": "cho-3",
+        "current_score": 32,
+        "target_score": 60,
+        "measurement": "cho 席 cho-3 维度分（0-100）",
+        "low_reason": "<40 暴露（32%）"
+      }
+    },
+    {
+      "opinion_id": "exp-cho-cho-4",
+      "title": "暴露改进：cho-4（cho 席 31%<40）",
+      "product_design": "产品面（标题）：暴露改进：cho-4（cho 席 31%<40）；变更：低分暴露项：下轮强制改进（非补产物）",
+      "tech_design": "技术面（目标）：capability:cho-4；变更：低分暴露项：下轮强制改进（非补产物）；回退：n/a（能力改进项）；校验：measurement: cho 席 cho-4 维度分（0-100）",
+      "change": "低分暴露项：下轮强制改进（非补产物）",
+      "target": "capability:cho-4",
+      "verify": "measurement: cho 席 cho-4 维度分（0-100）",
+      "rollback": "n/a（能力改进项）",
+      "owner_seat": "cho",
+      "original_item": {
+        "opinion_id": "exp-cho-cho-4",
+        "title": "暴露改进：cho-4（cho 席 31%<40）",
+        "target": "capability:cho-4",
+        "change": "低分暴露项：下轮强制改进（非补产物）",
+        "verify": "measurement: cho 席 cho-4 维度分（0-100）",
+        "rollback": "n/a（能力改进项）",
+        "owner_seat": "cho",
+        "capability": true,
+        "exposure": true,
+        "seat": "cho",
+        "dimension_id": "cho-4",
+        "current_score": 31,
+        "target_score": 60,
+        "measurement": "cho 席 cho-4 维度分（0-100）",
+        "low_reason": "<40 暴露（31%）"
+      }
+    },
+    {
+      "opinion_id": "exp-cho-cho-5",
+      "title": "暴露改进：cho-5（cho 席 39%<40）",
+      "product_design": "产品面（标题）：暴露改进：cho-5（cho 席 39%<40）；变更：低分暴露项：下轮强制改进（非补产物）",
+      "tech_design": "技术面（目标）：capability:cho-5；变更：低分暴露项：下轮强制改进（非补产物）；回退：n/a（能力改进项）；校验：measurement: cho 席 cho-5 维度分（0-100）",
+      "change": "低分暴露项：下轮强制改进（非补产物）",
+      "target": "capability:cho-5",
+      "verify": "measurement: cho 席 cho-5 维度分（0-100）",
+      "rollback": "n/a（能力改进项）",
+      "owner_seat": "cho",
+      "original_item": {
+        "opinion_id": "exp-cho-cho-5",
+        "title": "暴露改进：cho-5（cho 席 39%<40）",
+        "target": "capability:cho-5",
+        "change": "低分暴露项：下轮强制改进（非补产物）",
+        "verify": "measurement: cho 席 cho-5 维度分（0-100）",
+        "rollback": "n/a（能力改进项）",
+        "owner_seat": "cho",
+        "capability": true,
+        "exposure": true,
+        "seat": "cho",
+        "dimension_id": "cho-5",
+        "current_score": 39,
+        "target_score": 60,
+        "measurement": "cho 席 cho-5 维度分（0-100）",
+        "low_reason": "<40 暴露（39%）"
+      }
+    },
+    {
+      "opinion_id": "exp-cfo-cfo-cost-decomposability",
+      "title": "暴露改进：cfo-cost-decomposability（cfo 席 32%<40）",
+      "product_design": "产品面（标题）：暴露改进：cfo-cost-decomposability（cfo 席 32%<40）；变更：低分暴露项：下轮强制改进（非补产物）",
+      "tech_design": "技术面（目标）：capability:cfo-cost-decomposability；变更：低分暴露项：下轮强制改进（非补产物）；回退：n/a（能力改进项）；校验：measurement: cfo 席 cfo-cost-decomposability 维度分（0-100）",
+      "change": "低分暴露项：下轮强制改进（非补产物）",
+      "target": "capability:cfo-cost-decomposability",
+      "verify": "measurement: cfo 席 cfo-cost-decomposability 维度分（0-100）",
+      "rollback": "n/a（能力改进项）",
+      "owner_seat": "cfo",
+      "original_item": {
+        "opinion_id": "exp-cfo-cfo-cost-decomposability",
+        "title": "暴露改进：cfo-cost-decomposability（cfo 席 32%<40）",
+        "target": "capability:cfo-cost-decomposability",
+        "change": "低分暴露项：下轮强制改进（非补产物）",
+        "verify": "measurement: cfo 席 cfo-cost-decomposability 维度分（0-100）",
+        "rollback": "n/a（能力改进项）",
+        "owner_seat": "cfo",
+        "capability": true,
+        "exposure": true,
+        "seat": "cfo",
+        "dimension_id": "cfo-cost-decomposability",
+        "current_score": 32,
+        "target_score": 60,
+        "measurement": "cfo 席 cfo-cost-decomposability 维度分（0-100）",
+        "low_reason": "<40 暴露（32%）"
+      }
+    },
+    {
+      "opinion_id": "exp-cfo-cfo-guardrail-presence",
+      "title": "暴露改进：cfo-guardrail-presence（cfo 席 36%<40）",
+      "product_design": "产品面（标题）：暴露改进：cfo-guardrail-presence（cfo 席 36%<40）；变更：低分暴露项：下轮强制改进（非补产物）",
+      "tech_design": "技术面（目标）：capability:cfo-guardrail-presence；变更：低分暴露项：下轮强制改进（非补产物）；回退：n/a（能力改进项）；校验：measurement: cfo 席 cfo-guardrail-presence 维度分（0-100）",
+      "change": "低分暴露项：下轮强制改进（非补产物）",
+      "target": "capability:cfo-guardrail-presence",
+      "verify": "measurement: cfo 席 cfo-guardrail-presence 维度分（0-100）",
+      "rollback": "n/a（能力改进项）",
+      "owner_seat": "cfo",
+      "original_item": {
+        "opinion_id": "exp-cfo-cfo-guardrail-presence",
+        "title": "暴露改进：cfo-guardrail-presence（cfo 席 36%<40）",
+        "target": "capability:cfo-guardrail-presence",
+        "change": "低分暴露项：下轮强制改进（非补产物）",
+        "verify": "measurement: cfo 席 cfo-guardrail-presence 维度分（0-100）",
+        "rollback": "n/a（能力改进项）",
+        "owner_seat": "cfo",
+        "capability": true,
+        "exposure": true,
+        "seat": "cfo",
+        "dimension_id": "cfo-guardrail-presence",
+        "current_score": 36,
+        "target_score": 60,
+        "measurement": "cfo 席 cfo-guardrail-presence 维度分（0-100）",
+        "low_reason": "<40 暴露（36%）"
+      }
+    },
+    {
+      "opinion_id": "cap-cos-flow-integrity",
+      "title": "能力改进：cos-flow-integrity 36.5%→70%",
+      "product_design": "产品面（标题）：能力改进：cos-flow-integrity 36.5%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cos-flow-integrity；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cos-flow-integrity·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cos-flow-integrity",
+      "verify": "measurement: joint-review 维度均分（cos-flow-integrity·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cos-flow-integrity",
+        "title": "能力改进：cos-flow-integrity 36.5%→70%",
+        "target": "capability:cos-flow-integrity",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cos-flow-integrity·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cos-flow-integrity",
+        "current_score": 36.5,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cos-flow-integrity·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cos-ledger-sync",
+      "title": "能力改进：cos-ledger-sync 32%→70%",
+      "product_design": "产品面（标题）：能力改进：cos-ledger-sync 32%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cos-ledger-sync；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cos-ledger-sync·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cos-ledger-sync",
+      "verify": "measurement: joint-review 维度均分（cos-ledger-sync·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cos-ledger-sync",
+        "title": "能力改进：cos-ledger-sync 32%→70%",
+        "target": "capability:cos-ledger-sync",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cos-ledger-sync·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cos-ledger-sync",
+        "current_score": 32,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cos-ledger-sync·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cos-review-discipline",
+      "title": "能力改进：cos-review-discipline 30.5%→70%",
+      "product_design": "产品面（标题）：能力改进：cos-review-discipline 30.5%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cos-review-discipline；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cos-review-discipline·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cos-review-discipline",
+      "verify": "measurement: joint-review 维度均分（cos-review-discipline·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cos-review-discipline",
+        "title": "能力改进：cos-review-discipline 30.5%→70%",
+        "target": "capability:cos-review-discipline",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cos-review-discipline·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cos-review-discipline",
+        "current_score": 30.5,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cos-review-discipline·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cos-gate-compliance",
+      "title": "能力改进：cos-gate-compliance 31%→70%",
+      "product_design": "产品面（标题）：能力改进：cos-gate-compliance 31%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cos-gate-compliance；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cos-gate-compliance·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cos-gate-compliance",
+      "verify": "measurement: joint-review 维度均分（cos-gate-compliance·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cos-gate-compliance",
+        "title": "能力改进：cos-gate-compliance 31%→70%",
+        "target": "capability:cos-gate-compliance",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cos-gate-compliance·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cos-gate-compliance",
+        "current_score": 31,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cos-gate-compliance·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-coo-a1",
+      "title": "能力改进：coo-a1 37%→70%",
+      "product_design": "产品面（标题）：能力改进：coo-a1 37%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:coo-a1；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（coo-a1·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:coo-a1",
+      "verify": "measurement: joint-review 维度均分（coo-a1·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-coo-a1",
+        "title": "能力改进：coo-a1 37%→70%",
+        "target": "capability:coo-a1",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（coo-a1·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "coo-a1",
+        "current_score": 37,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（coo-a1·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-coo-a2",
+      "title": "能力改进：coo-a2 31%→70%",
+      "product_design": "产品面（标题）：能力改进：coo-a2 31%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:coo-a2；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（coo-a2·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:coo-a2",
+      "verify": "measurement: joint-review 维度均分（coo-a2·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-coo-a2",
+        "title": "能力改进：coo-a2 31%→70%",
+        "target": "capability:coo-a2",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（coo-a2·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "coo-a2",
+        "current_score": 31,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（coo-a2·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-coo-a3",
+      "title": "能力改进：coo-a3 30%→70%",
+      "product_design": "产品面（标题）：能力改进：coo-a3 30%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:coo-a3；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（coo-a3·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:coo-a3",
+      "verify": "measurement: joint-review 维度均分（coo-a3·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-coo-a3",
+        "title": "能力改进：coo-a3 30%→70%",
+        "target": "capability:coo-a3",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（coo-a3·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "coo-a3",
+        "current_score": 30,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（coo-a3·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-coo-b1",
+      "title": "能力改进：coo-b1 62%→80%",
+      "product_design": "产品面（标题）：能力改进：coo-b1 62%→80%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:coo-b1；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（coo-b1·0-100 口径·object=b）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:coo-b1",
+      "verify": "measurement: joint-review 维度均分（coo-b1·0-100 口径·object=b）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-coo-b1",
+        "title": "能力改进：coo-b1 62%→80%",
+        "target": "capability:coo-b1",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（coo-b1·0-100 口径·object=b）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "coo-b1",
+        "current_score": 62,
+        "target_score": 80,
+        "measurement": "joint-review 维度均分（coo-b1·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-coo-b2",
+      "title": "能力改进：coo-b2 42.5%→70%",
+      "product_design": "产品面（标题）：能力改进：coo-b2 42.5%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:coo-b2；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（coo-b2·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:coo-b2",
+      "verify": "measurement: joint-review 维度均分（coo-b2·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-coo-b2",
+        "title": "能力改进：coo-b2 42.5%→70%",
+        "target": "capability:coo-b2",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（coo-b2·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "coo-b2",
+        "current_score": 42.5,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（coo-b2·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cao-1",
+      "title": "能力改进：cao-1 42%→70%",
+      "product_design": "产品面（标题）：能力改进：cao-1 42%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cao-1；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cao-1·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cao-1",
+      "verify": "measurement: joint-review 维度均分（cao-1·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cao-1",
+        "title": "能力改进：cao-1 42%→70%",
+        "target": "capability:cao-1",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cao-1·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cao-1",
+        "current_score": 42,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cao-1·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cao-2",
+      "title": "能力改进：cao-2 57%→70%",
+      "product_design": "产品面（标题）：能力改进：cao-2 57%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cao-2；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cao-2·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cao-2",
+      "verify": "measurement: joint-review 维度均分（cao-2·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cao-2",
+        "title": "能力改进：cao-2 57%→70%",
+        "target": "capability:cao-2",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cao-2·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cao-2",
+        "current_score": 57,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cao-2·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cao-3",
+      "title": "能力改进：cao-3 32.5%→70%",
+      "product_design": "产品面（标题）：能力改进：cao-3 32.5%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cao-3；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cao-3·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cao-3",
+      "verify": "measurement: joint-review 维度均分（cao-3·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cao-3",
+        "title": "能力改进：cao-3 32.5%→70%",
+        "target": "capability:cao-3",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cao-3·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cao-3",
+        "current_score": 32.5,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cao-3·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cao-4",
+      "title": "能力改进：cao-4 43%→70%",
+      "product_design": "产品面（标题）：能力改进：cao-4 43%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cao-4；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cao-4·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cao-4",
+      "verify": "measurement: joint-review 维度均分（cao-4·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cao-4",
+        "title": "能力改进：cao-4 43%→70%",
+        "target": "capability:cao-4",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cao-4·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cao-4",
+        "current_score": 43,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cao-4·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cpo-1",
+      "title": "能力改进：cpo-1 38%→70%",
+      "product_design": "产品面（标题）：能力改进：cpo-1 38%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cpo-1；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cpo-1·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cpo-1",
+      "verify": "measurement: joint-review 维度均分（cpo-1·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cpo-1",
+        "title": "能力改进：cpo-1 38%→70%",
+        "target": "capability:cpo-1",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cpo-1·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cpo-1",
+        "current_score": 38,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cpo-1·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cpo-2",
+      "title": "能力改进：cpo-2 38%→70%",
+      "product_design": "产品面（标题）：能力改进：cpo-2 38%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cpo-2；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cpo-2·0-100 口径·object=b）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cpo-2",
+      "verify": "measurement: joint-review 维度均分（cpo-2·0-100 口径·object=b）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cpo-2",
+        "title": "能力改进：cpo-2 38%→70%",
+        "target": "capability:cpo-2",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cpo-2·0-100 口径·object=b）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cpo-2",
+        "current_score": 38,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cpo-2·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cpo-3",
+      "title": "能力改进：cpo-3 36%→70%",
+      "product_design": "产品面（标题）：能力改进：cpo-3 36%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cpo-3；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cpo-3·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cpo-3",
+      "verify": "measurement: joint-review 维度均分（cpo-3·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cpo-3",
+        "title": "能力改进：cpo-3 36%→70%",
+        "target": "capability:cpo-3",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cpo-3·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cpo-3",
+        "current_score": 36,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cpo-3·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cpo-4",
+      "title": "能力改进：cpo-4 41%→70%",
+      "product_design": "产品面（标题）：能力改进：cpo-4 41%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cpo-4；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cpo-4·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cpo-4",
+      "verify": "measurement: joint-review 维度均分（cpo-4·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cpo-4",
+        "title": "能力改进：cpo-4 41%→70%",
+        "target": "capability:cpo-4",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cpo-4·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cpo-4",
+        "current_score": 41,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cpo-4·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cto-1",
+      "title": "能力改进：cto-1 43.5%→70%",
+      "product_design": "产品面（标题）：能力改进：cto-1 43.5%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cto-1；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cto-1·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cto-1",
+      "verify": "measurement: joint-review 维度均分（cto-1·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cto-1",
+        "title": "能力改进：cto-1 43.5%→70%",
+        "target": "capability:cto-1",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cto-1·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cto-1",
+        "current_score": 43.5,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cto-1·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cto-2",
+      "title": "能力改进：cto-2 44.5%→70%",
+      "product_design": "产品面（标题）：能力改进：cto-2 44.5%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cto-2；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cto-2·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cto-2",
+      "verify": "measurement: joint-review 维度均分（cto-2·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cto-2",
+        "title": "能力改进：cto-2 44.5%→70%",
+        "target": "capability:cto-2",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cto-2·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cto-2",
+        "current_score": 44.5,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cto-2·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cto-3",
+      "title": "能力改进：cto-3 45.5%→70%",
+      "product_design": "产品面（标题）：能力改进：cto-3 45.5%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cto-3；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cto-3·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cto-3",
+      "verify": "measurement: joint-review 维度均分（cto-3·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cto-3",
+        "title": "能力改进：cto-3 45.5%→70%",
+        "target": "capability:cto-3",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cto-3·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cto-3",
+        "current_score": 45.5,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cto-3·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cto-4",
+      "title": "能力改进：cto-4 42%→70%",
+      "product_design": "产品面（标题）：能力改进：cto-4 42%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cto-4；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cto-4·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cto-4",
+      "verify": "measurement: joint-review 维度均分（cto-4·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cto-4",
+        "title": "能力改进：cto-4 42%→70%",
+        "target": "capability:cto-4",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cto-4·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cto-4",
+        "current_score": 42,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cto-4·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cto-5",
+      "title": "能力改进：cto-5 34%→70%",
+      "product_design": "产品面（标题）：能力改进：cto-5 34%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cto-5；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cto-5·0-100 口径·object=b）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cto-5",
+      "verify": "measurement: joint-review 维度均分（cto-5·0-100 口径·object=b）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cto-5",
+        "title": "能力改进：cto-5 34%→70%",
+        "target": "capability:cto-5",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cto-5·0-100 口径·object=b）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cto-5",
+        "current_score": 34,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cto-5·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cho-1",
+      "title": "能力改进：cho-1 34.5%→70%",
+      "product_design": "产品面（标题）：能力改进：cho-1 34.5%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cho-1；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cho-1·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cho-1",
+      "verify": "measurement: joint-review 维度均分（cho-1·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cho-1",
+        "title": "能力改进：cho-1 34.5%→70%",
+        "target": "capability:cho-1",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cho-1·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cho-1",
+        "current_score": 34.5,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cho-1·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cho-2",
+      "title": "能力改进：cho-2 38%→70%",
+      "product_design": "产品面（标题）：能力改进：cho-2 38%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cho-2；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cho-2·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cho-2",
+      "verify": "measurement: joint-review 维度均分（cho-2·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cho-2",
+        "title": "能力改进：cho-2 38%→70%",
+        "target": "capability:cho-2",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cho-2·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cho-2",
+        "current_score": 38,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cho-2·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cho-3",
+      "title": "能力改进：cho-3 31%→70%",
+      "product_design": "产品面（标题）：能力改进：cho-3 31%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cho-3；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cho-3·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cho-3",
+      "verify": "measurement: joint-review 维度均分（cho-3·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cho-3",
+        "title": "能力改进：cho-3 31%→70%",
+        "target": "capability:cho-3",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cho-3·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cho-3",
+        "current_score": 31,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cho-3·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cho-4",
+      "title": "能力改进：cho-4 37%→70%",
+      "product_design": "产品面（标题）：能力改进：cho-4 37%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cho-4；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cho-4·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cho-4",
+      "verify": "measurement: joint-review 维度均分（cho-4·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cho-4",
+        "title": "能力改进：cho-4 37%→70%",
+        "target": "capability:cho-4",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cho-4·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cho-4",
+        "current_score": 37,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cho-4·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cho-5",
+      "title": "能力改进：cho-5 34.5%→70%",
+      "product_design": "产品面（标题）：能力改进：cho-5 34.5%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cho-5；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cho-5·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cho-5",
+      "verify": "measurement: joint-review 维度均分（cho-5·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cho-5",
+        "title": "能力改进：cho-5 34.5%→70%",
+        "target": "capability:cho-5",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cho-5·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cho-5",
+        "current_score": 34.5,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cho-5·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cfo-cost-decomposability",
+      "title": "能力改进：cfo-cost-decomposability 36.5%→70%",
+      "product_design": "产品面（标题）：能力改进：cfo-cost-decomposability 36.5%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cfo-cost-decomposability；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cfo-cost-decomposability·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cfo-cost-decomposability",
+      "verify": "measurement: joint-review 维度均分（cfo-cost-decomposability·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cfo-cost-decomposability",
+        "title": "能力改进：cfo-cost-decomposability 36.5%→70%",
+        "target": "capability:cfo-cost-decomposability",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cfo-cost-decomposability·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cfo-cost-decomposability",
+        "current_score": 36.5,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cfo-cost-decomposability·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cfo-guardrail-presence",
+      "title": "能力改进：cfo-guardrail-presence 43%→70%",
+      "product_design": "产品面（标题）：能力改进：cfo-guardrail-presence 43%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cfo-guardrail-presence；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cfo-guardrail-presence·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cfo-guardrail-presence",
+      "verify": "measurement: joint-review 维度均分（cfo-guardrail-presence·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cfo-guardrail-presence",
+        "title": "能力改进：cfo-guardrail-presence 43%→70%",
+        "target": "capability:cfo-guardrail-presence",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cfo-guardrail-presence·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cfo-guardrail-presence",
+        "current_score": 43,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cfo-guardrail-presence·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cfo-unit-econ-computability",
+      "title": "能力改进：cfo-unit-econ-computability 40%→70%",
+      "product_design": "产品面（标题）：能力改进：cfo-unit-econ-computability 40%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cfo-unit-econ-computability；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cfo-unit-econ-computability·0-100 口径·object=b）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cfo-unit-econ-computability",
+      "verify": "measurement: joint-review 维度均分（cfo-unit-econ-computability·0-100 口径·object=b）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cfo-unit-econ-computability",
+        "title": "能力改进：cfo-unit-econ-computability 40%→70%",
+        "target": "capability:cfo-unit-econ-computability",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cfo-unit-econ-computability·0-100 口径·object=b）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cfo-unit-econ-computability",
+        "current_score": 40,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cfo-unit-econ-computability·0-100）"
+      }
+    },
+    {
+      "opinion_id": "cap-cfo-output-utilization",
+      "title": "能力改进：cfo-output-utilization 48%→70%",
+      "product_design": "产品面（标题）：能力改进：cfo-output-utilization 48%→70%；变更：能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "tech_design": "技术面（目标）：capability:cfo-output-utilization；变更：能力改进路线（非补产物）：针对该维度要件逐项补强；回退：n/a（能力改进项·非施工令）；校验：measurement: joint-review 维度均分（cfo-output-utilization·0-100 口径·object=a）",
+      "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+      "target": "capability:cfo-output-utilization",
+      "verify": "measurement: joint-review 维度均分（cfo-output-utilization·0-100 口径·object=a）",
+      "rollback": "n/a（能力改进项·非施工令）",
+      "owner_seat": "CTO",
+      "original_item": {
+        "opinion_id": "cap-cfo-output-utilization",
+        "title": "能力改进：cfo-output-utilization 48%→70%",
+        "target": "capability:cfo-output-utilization",
+        "change": "能力改进路线（非补产物）：针对该维度要件逐项补强",
+        "verify": "measurement: joint-review 维度均分（cfo-output-utilization·0-100 口径·object=a）",
+        "rollback": "n/a（能力改进项·非施工令）",
+        "owner_seat": "CTO",
+        "capability": true,
+        "dimension_id": "cfo-output-utilization",
+        "current_score": 48,
+        "target_score": 70,
+        "measurement": "joint-review 维度均分（cfo-output-utilization·0-100）"
+      }
+    }
+  ],
+  "owner_seat": "待补",
+  "product_face": "待补",
+  "cost_gate": "待补",
+  "source_wrap": {
+    "origin_run_dir": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z",
+    "origin_file": "C:\\Users\\jedih\\AppData\\Local\\Temp\\cto-r48-charter-original.json",
+    "origin_sha256_16": "76b0b78b6e5d40ad",
+    "items_count": 74,
+    "wrapped_at": "2026-11-29T11:59:29Z",
+    "generator_source": "TriRMC/src/fade001/charter_generator.ts"
+  }
+}
