@@ -33,6 +33,10 @@ LG-087 #7 现役席活体探针 token 落点：CTO 原指定 `/home/fleet/.dsh/w
 
 8791 web 启动行在 tmux 面恰 80 字符·token 末字符落 wrap 续接行——**capture 单行提取只拿到 42 字符→对表 401；wrap 续接拼接 43 字符→303 绿**。正形=从 tmux capture 提取长 token 必查 wrap 续接行（capture-pane 带换行上下文·断言长度达标再对表·401 先疑截断非值错）。与折3「候选链多副本」/D-46 掩码族同族=token 提取面中间层截断假读数。
 
+## 折6（2026-11-29 现役实锚·指针）
+
+D-54 的现役反例：sg TriMMC 11-21 03:13:15 +0800 重启后换了令牌，本机 8713 启动器 L11/L20 两键没跟——现行进程整个生命周期从未连上，八天无人见（healthz `ok:true` 不反映 `mc_link`·心跳失败静默不落日志）。定侧方法、三态分诊与时间锚坑见 upstream-link-silent-degradation.md；正身卷＝CTO workbench `mc-link-degraded-rootcause-20261129.md`。
+
 ## 纪律落点（CAO 铸条 2026-10-15·TC 74403e7）
 
 本条三折教训已条款化入纪律册：**D-54 凭证轮换施工纪律**（款1 消费对象三段链禁同名键顺手同换/款2 候选载入位全清点/款3 消费面四层含 cron payload/款4 施工正形互引/款5 PATCH 键面语义先读+附注 schtasks 跨 daemon 修法）；姊妹条 **D-46 含密值面打印路径防线**（探针四正形+族 8 例含第 7/8 例+BOD sg 段 payload 案·嵌套 payload 递归滤）。**两条 BOD 复核通过 2026-10-15 19:30:58 即生效**（落册 74403e7·状态笔 416aeb0）。整理注：CAO 曾平行另建 credential-rotation-consumption-chain.md 一件，防双写自查发现即撤并入本条（镜像侧残留候人工清理）。

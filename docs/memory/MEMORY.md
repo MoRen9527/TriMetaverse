@@ -85,7 +85,7 @@
 - [重启窗完工判据=进程内生效验证](restart-window-completion-criteria.md) — healthz 绿≠配置生效；完工锚必含目标变更值面探针；env 遗传族正解=冷起整树+父链断言
 - [席位启动器/重启件教训族](seat-launcher-restart-pitfalls.md) — 新进程 env 继承父链不读注册表（启动器须显式重建+进程内指纹对表）；WT 关旧 tab=TerminateProcess(h,0) 非注入 exit；try 内 Write-Error 被自吞；杀旧与拉起之间代码须真执行过；日志时间锚取拉起时刻；.fade 部署位对真源为复核标准
 - [PreToolUse 钩子可改写入参·占位符现填](pretooluse-updatedinput-placeholder-fill.md) — updatedInput 可改写 SendMessage 入参且不必带 allow（CC 2.1.332 实测）；语义化占位符 `{{NOW}}` 会被模型自填→须非语义记号+缺即拒；发端记录留原始入参·审计面转钩子日志；裁决门 check_ceo_ruling 判 continue 即写消费戳=禁对真目录试跑
-- [Copilot CLI 仓库钩子事实](copilot-cli-hooks-facts.md) — `.github/hooks/**/*.json` 可用（PascalCase 事件名被归一化）；Windows 下 command 由 PowerShell 执行；**stdout 先 JSON.parse·只认 additionalContext 五键**（systemMessage=静默丢弃·三红实锚）；仓库钩子须文件夹受信（trustedFolders）或提示模式开关（**开关仅提示模式生效·TUI 仍须受信**）；实测法=临时项目+开关开/关对照
+- [Copilot CLI 仓库钩子事实](copilot-cli-hooks-facts.md) — `.github/hooks/**/*.json` 可用（PascalCase 事件名被归一化）；Windows 下 command 由 PowerShell 执行；**stdout 先 JSON.parse·只认 additionalContext 五键**（systemMessage=静默丢弃·三红实锚）；仓库钩子须文件夹受信（trustedFolders·在 config.json）或提示模式开关（**开关仅提示模式生效·TUI 仍须受信**）；实测法=临时项目+开关开/关对照；**空测陷阱**（同席同信箱未读为 0 必答「无系统通知」）·零副作用探针=合成信箱+`TRIMC_NOTIFY_MAILBOX`+`TRILC_PORT=1`（11-29 勘正·运行体=自更新 copilot.exe）
 - [闸脚本改动＝在役行为变更](gate-script-change-reporting.md) — 闸脚本是现役消费面·改即全席生效：「CTO 裁＋显式呈报 BOD 转 CEO」·不因没动 settings 免呈（COS 口径·D-47 v1.1 实锚）；信尾识别=末行优先·末行勿放未来时刻数字形
 - [TriMMC 与 TriMLC cron addJob 行为分野](trimc-mlc-addjob-divergence.md) — 四 daemon cron 行为分野勿互套（F-3 家族性三查=201+next_run 值面+enabled=1）；造件 payload 形/ALLOWLIST/河源通道=ssh -J sg R-HY·repo git 操作必 sudo -u fleet；判读=源码先读后定性；术语精度注（11-04）见主题文件
 - [TriMLC 勘修窗 2026-10-11](trimlc-repair-window-20261011.md) — 三件独立 commit+重启链实操序（watchdog Disable→/shutdown→port FREE→schtasks 冷启→pid/CIM 对表→Enable）+Git Bash schtasks 路径转换坑
@@ -121,3 +121,5 @@
 - [D-47 闸·信内机械未来时戳误判倒挂](d47-gate-mechanical-future-ts-in-body.md) — 闸扫信面全文：授权类信内嵌机械未来值（expiry=+72h 字串）被判倒挂拦信（fade001 签发首犯·指纹不稳定）；正形=信面指值面原件不嵌字串·落款照常现查粘贴
 - [sudoers 参数白名单三族特殊字符](sudoers-command-args-special-chars.md) — Cmnd_Alias 参数面 `,`/`+`/`%` 全语法保留（列表分隔/netgroup/组引用）visudo 必红；正形=零参数脚本路径白名单+逻辑封 root 落地 0755 脚本（防篡改闭环）+visudo -cf 粘贴毕必跑（WO-RW2 v1 实锚 2026-11-20）
 - [FleetView 僵尸任务清理正形](fleet-stale-job-cleanup-recipe.md) — 列表残留旧子agent=jobs/ 僵尸记录（活体看 daemon roster）；正形=备份后 claude rm 按 short id 禁按名；transcript 默认 30 天保留期无声清（.last-cleanup 标记）·长存须自备份（11-27 实锚）
+- [上游链路静默降级·跨机凭据漂移](upstream-link-silent-degradation.md) — healthz ok:true 不反映 mc_link（8713 对 sg 凭据漂移八天·轮换漏启动器持有位）；三态分诊=隧道死/上游死/凭据拒（只读鉴权端点出状态码）；定侧=历史备份比 sha8；cron.degraded 计入设计内 exit 4=常驻假红；日志邻近时戳行不当「现在」（11-29 实锚）
+- [PowerShell 内置删除保护误拦斜杠记号](powershell-removeitem-builtin-guard-slash-token.md) — 宿主内置（claude.exe·非我方钩子）：脚本含 Remove-Item 且别处有 cmd /c、/d 等斜杠记号→整条命令被拒不执行；正形=拆成两条命令或不删·被拒不换道；自 09-30 即有（11-29 CTO 实锚·CAO 核）；连带=D-101 把 -ErrorAction 的值抽成伪目标级联误判

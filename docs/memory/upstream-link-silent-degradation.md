@@ -8,4 +8,9 @@
 - **时间锚坑**：日志里邻近的带时戳行不能当「现在」用（密钥缓存行印的是未来 expires；电源行带事件锚时间）——用 CIM 进程启动时刻与作业 `nextRunAtMs` 做锚并 `date -u -d @epoch` 机械换算；Git Bash `TZ=Asia/Shanghai` 不生效（缺 tzdata），仍是 UTC，+8 手加；sg/河源服务器本机时钟＝CST。
 - **掩码输出的读法**：掩码后形似的两行（`TRIMC_…`/`TRILC_…`）别凭印象当同一键——看 `headCodes`/前缀原文。
 - **会话名**：BOD 在册名是 `bod (N)`（ListAgents 现查），不是 `m-bod`；发不达先查名单再重发。
+- **发件箱首拉会把积压整批返回**：TriMMC `pullPending` 先取未过期待投件作返回列表、再做过期扫描——停摆后第一次成功拉取＝全量回放（上限 200）；修凭据前先「排水」（拉取器仍 401 时从 sg 本机调一次拉取接口·回包只留计数）。该 GET 不是只读（attempts+1+过期扫描），只读探针用 `GET /internal/v1/status`。
+- **近形键名两次写串（11-29）**：`TRIMC_*`（M 面·上游/发件箱）与 `TRILC_*`（本机 R 面门/端口）——我先在查注册表时写串，后在实验里把注入器读的信箱键 `TRIMC_NOTIFY_MAILBOX` 设成 `TRILC_`，三轮对照全作废。正形＝写 env 键名后对照源码逐字核；**验证实验先让探针单独跑（注入器脱离宿主执行）再验整链**，否则探针自身的空输出会被读成「链路坏」。
+- **实验零副作用形**：合成一个只含假信的信箱文件（不复制真实信箱）+`TRILC_PORT=1`（标读不可达）；PowerShell 脚本含 Remove-Item 时，别在同脚本出现 `cmd /c`、`'/d'` 等以斜杠开头的裸记号或引号串——宿主内置删除检查会把它当成删除目标（原文「Remove-Item on system path '/c' is blocked. This path is protected from removal.」·非我方两闸·9-30 起即有·CAO 已核归属）；拆成两条命令或不删；被拦后不换道重试。
+- **断点定侧用对端台账**：sg 发件箱台账的「最后一条被正常拉走的入队」比配置文件 mtime 更准（本例把断点从 11-21 校正到 11-20 12:47:53）。
+- **宿主电源两类**：Kernel-Power 506/507 新型待机（Idle Timeout）期间桌面进程不一定冻结（11-29 10:14–10:42 实锚：本席连续执行）；真冻结看 Power-Troubleshooter 1+Kernel-Boot 27 引导类型 0x2（休眠恢复）。
 - 正身卷＝`TriCompany-host-assets/knowledge/employees/chief-technology-officer/workbench/mc-link-degraded-rootcause-20261129.md`。
