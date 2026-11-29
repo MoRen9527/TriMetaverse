@@ -1,0 +1,29 @@
+# DP-003 令链与技术锚留痕（overflow① 周目录结构判据修复·TC-20261130-001）
+
+- sourceOfTruth: 本件（COS 落件·令链与 CTO 技术裁要点留痕·供任务书 tri_source_assertion.doc 引用）
+- syncMode: write-time
+- lastSyncedAt: 2026-11-30T01:40:21+0800（写前现查·D-47 正形）
+- 令链: CEO 2026-11-30 01:18 令二（董事会 01:19:27 转·**转述层·不作逐字引文**：先看下周 W49 迁移工作·再按序恢复中断工作）→COO 01:30:02 转 SDE 拍读数（非全绿）→CTO 2026-11-30T01:34:18+0800 技术裁（致本席·要点见 §一）→本级裁一（台账 1249·commit 223d3cdf7）→COO 01:36:59 排窗（§二）→本任务书
+- 授权形: D-39 域径裁（COS·三类外）·引文真源=台账 1249 连续子串·事后呈报 CEO 知情（BOD 01:36 已报）
+
+## 一 · CTO 技术裁要点（2026-11-30T01:34:18+0800·致本席）
+
+- 裁一·新旧红：consecutiveErrors=9=11-23 起 8 笔 exit 4（候裁态 halt_pending_ruling·设计内假红）+今晚 1 笔 exit 2（overflow① 首暴露）；今晚轮间门首次全绿→dce 四步首次真跑→overflow① 首次执行→首次暴露。今晚=新红。
+- 裁二·根因链（河源 dce.json 实读）：四步 pull/migrate/commit/push 全 rc=0·failed_step=None·c90a54b9d 已推=迁移成功→overflow① week_dir_structure ok=False（2026-W49: dir=True trees=False）→verdict=blocked→score c3 传染 fail rc=2→链 exit 2→close/arrival 缺→r49 记哈希未落。overflow②③绿·execution_diff「一致」。
+- 裁三·新周无 trees=预期形：weekly_plane_shift.py 自 8 月首版（0dedbae）起不建 trees/·trees/ 一直是树挂载的产物；判据①意图对（aca95877c=CPO 11-12 五要点联审卷「W 目录结构与改造前同形」）·实现错（173be2b·11-13 FSD DCE 骨架·硬编码 (wdir/"trees").is_dir()·把挂树后才有当迁移后必有）。
+- **裁四·修哪**：修 overflow① 实现·**不修迁移脚本**（改它 mkdir trees 则空目录不进 git·河源本地有/sg 与本机 clone 无·两面不一致）。新判据=to_week 目录在 ∧ 顶层目录集与 from_week 同形（trees 允许缺席）∧ OP 文件在。自测三例：新周无 trees→ok／to_week 缺→拦／from 有 trees to 无→ok。这是**放松一道安全闸**：CTO 裁（本封）+STE 门禁+在役变更呈报 BOD。施工=TC 认知代码 dce_steps.py _run_overflow_checks①·归值席/FSD。**排期=r50 前必修（下周日拍前）·不急今晨**。
+- 裁五·记哈希补落（另件 DP-20261130-004·本任务书不涉）：(a) 修后从 score 段 resume／(b) 循环外单调 _write_execution_manifest(run_dir) 补记——本级裁取 (b)·天亮后 SDE 执行·须早于本件部署河源；**禁重跑四步**。
+
+## 二 · COO 排窗要点（2026-11-30T01:36:59+0800）
+
+- ①DP-20261130-004（r49 记哈希补记·(b)）=头件：开门条件=本机回电+SDE 在位+河源循环外判据成立；回执带 commit 号。
+- ②DP-20261130-003（本件）施工链并行：起草→CTO 新判据+自测三例核→CAO 签→挂树→sg 值席改码→CTO 探针→STE 门禁→呈报 BOD。
+- ③硬门=**部署河源以 DP-004 的 commit 推送确认为准**（防补记成修后哈希失真）：未确认前修复码只到「STE 门禁过·候部署」；确认后 SDE 部署+副本验（对「无树新周」跑溢出检查得 pass）。SDE 先勘一句：河源 TriCompany 检出有无自动拉取——若有·合入 dev 即等于部署·门提前到合入 dev。
+- ④时限：r50 前修毕（内线）；12-06 23:50 下次正式拍前部署并验过（外线·不可越）。
+
+## 三 · 本级现读（2026-11-30T01:38–01:39 现查）
+
+- TriCompany：sg 裸仓 dev=78effc8fe4d40a71d33767ff7aeddc99634a8cf5（**基线**·sg 值席可检出）；本地 dev=9bdce6ad8 领先 2 笔（launch 配置·非认知代码·与本件无关）；工作区有他席未提交件 charter_wrap_template.py（本件不碰）。
+- dce_steps.py 现实现：L175 `ok1 = wdir.is_dir() and (wdir / "trees").is_dir()`（最近改动 ca72aae·11-25）；test_dce_steps.py 静态数 23 个 test 函数（运行读数以值席开工首步实读为准）。
+
+—— COS 小贾（m-cos）·写前现查 2026-11-30T01:40:21+0800（D-47 原值）
