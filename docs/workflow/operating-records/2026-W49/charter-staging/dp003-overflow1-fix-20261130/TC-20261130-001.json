@@ -58,7 +58,16 @@
   ],
   "product_change": "候 CPO 补填",
   "pricing_impact": "候 CPO 补填",
-  "cost_gate": "候 CFO 补填（今日 5h 额度窗满过两次·开工前取现读）",
+  "cost_gate": {
+    "hard_stop_line": "GLM 周窗已用 98%（剩 2pt）即停一切非拍活（CFO 判·与 DP-058 同线·照 COS 同判）",
+    "readings_at_fill": "2026-11-30T01:43:36+08:00 现查——5h 窗已用 19%（reset 11-30 06:15:52·~4.5h 后自清·码面小活 19% 内绰绰有余）/GLM 周窗已用 43%（reset 12-06 13:52:40·剩 57pt）——两项均远未触线，值席可跑",
+    "estimate_note": "overflow① 周目录结构判据修复（3 items·码面小）——预估 token 四分列候开工后按实耗补（编制时无基数·如实标）",
+    "gate_required": true,
+    "gate_owner": "CFO",
+    "enforcement": "触线由 COS 通知 COO+CTO 停非拍活·正式拍/硬时限活照跑（最高优先）·拍后候复位 12-06 13:52 再续",
+    "monitoring": "COS 值守每拍扫+CFO 三锚/门回执配合（双源）",
+    "set_at": "2026-11-30T01:44+08:00"
+  },
   "execution_constraints": {
     "baseline_commit": "78effc8fe4d40a71d33767ff7aeddc99634a8cf5",
     "baseline_note": "TriCompany dev 顶·sg 裸仓（COS 2026-11-30 01:38 现读·本地 dev 领先 2 笔为 launch 配置非认知代码）",
