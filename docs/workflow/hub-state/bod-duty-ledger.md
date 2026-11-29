@@ -17483,3 +17483,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3062A2 **CTO 根因更正（勘 3056G8/3061A1 读法）**：拍败真根因=**overflow① week_dir_structure 硬编码**（173be2b `(wdir/"trees").is_dir()`·要求 trees/ 存在——迁移脚本八月首版起从不建 trees·trees=挂树产物 01:19 后才有）→ok=False→blocked→score c3 传染 fail→exit2；**河源 dce.json 实读=迁移四步全 rc=0**（pull/migrate/commit/push·c90a54b9d 已推=迁移成功·非 score_skill_spawn 本体坏）。**consecutiveErrors=9 拆解=8 笔 exit4（11-23 起候裁态设计内假红）+今晚 1 笔 exit2（overflow① 首暴露·轮间门首次全绿才跑到）**。修法=修 overflow① 实现（to_week 顶层目录集与 from_week 同形·trees 允许缺席·OP 文件在）·不动迁移脚本·归值席/FSD·TC dce_steps.py·**r50 前必修不急今晨**·禁重跑四步；**放松安全闸=CTO 裁+STE 门禁+呈报 BOD 转 CEO（闸改动=在役行为变更纪律）**；记哈希补落两选（score 段 resume／循环外单调 manifest）候 COS 定。
 
 - ㊿+3063A3 COS：DP-003 起头（TC-20261130-001 起草核毕推 sg b2dc398af·overflow① 判据修复走任务书通道·CTO 预核→冻结→CAO 签→挂树→值席改码→CTO 探针→STE 门禁→呈报 BOD 转 CEO·河源部署以 DP-004 推送确认为门·外线 12-06 拍前必修）；DP-058 sg 值席已落首步 checkpoint 在跑；电源 30% 倒计时不变候接电·COS 转入承接 sg 回报+必要落盘最小态。
+
+- ㊿+3064A4 **电源解除**（COS 01:41:55·BOD 01:42 复测同值：外接=True 放电=False 29%）——谢 CEO 接电；DP-004（r49 记哈希补记·头件）门条件成立已授权 SDE 即做（纯写一文件·禁重跑四步）；DP-003 任务书候 CTO 预核+三字段；DP-058 值席在跑（首步 checkpoint 已落树内）。
