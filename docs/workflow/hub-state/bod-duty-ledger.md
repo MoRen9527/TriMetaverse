@@ -17222,3 +17222,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - **护栏七条已入派单**：消费对象勘清/载入位全键清点/启动器备份/守护进程+包装+端口清干净/值零打印路径/完工以进程内生效为准（链路不再降级+sg 实收心跳+通知失败停增）/**跨机令牌持有人清单并入本次交付（漏持有位根治）**。
 - **CEO 知情**（COS 呈报）：动本机在役启动器+重启本机守护进程=在役行为变更·按新口径呈报·CEO 上午已知情。
 - **分工**：执行=SDE·验收=CTO·派工=COO·DP-20261129-053。
+
+- ㊿+3019E **CEO 报 copilot bod 仍红（10:55 跑·「无系统通知」）——根因=受信路径格式不匹配（BOD 初判）**：CEO 在 VS Code pwsh 里走壳启动·壳内 REPO_HOOKS=true 设了但 Warning 仍报「not trusted」——trustedFolders 写的正斜杠路径与 Copilot 实际检查的反斜杠 cwd 可能不做归一化。**BOD 已修**：settings.json 加反斜杠形（D:\Code\ai\TriMetaverse）+正斜杠形双覆盖（前一次写入时反斜杠被 Python 转义损坏已修）。候 CEO 重跑验。
