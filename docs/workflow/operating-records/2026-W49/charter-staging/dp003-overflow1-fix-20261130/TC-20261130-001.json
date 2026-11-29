@@ -4,7 +4,7 @@
   "form": "inline",
   "complexity": "simple",
   "source_dp": "DP-20261130-003",
-  "revision_note": "r1（COS 起草核·2026-11-30T01:40:21+0800）：技术面照 CTO 2026-11-30 01:34 技术裁④（新判据+自测三例）；部署门与排窗照 COO 01:36:59；外壳三字段候 CHO/CPO/CFO 补填；CTO 新判据实现细节（伪码/函数签名/OP 文件判法）候其预核补一行后冻结。｜r2（COS·2026-11-30T01:43:34+0800）：CTO 2026-11-30 01:41:54 补正三答入件——**裁④勘正**：「顶层目录集与 from_week 同形」撤回（迁移刚完 to_week 零目录=设计内·拿 from 比会误拦）→新判据①=to_week 目录在∧迁移脚本三产出在（OP json ∧ unresolved-items.md ∧ .shift-ade.json·存在∧size>0·不开解析）∧不比对目录集；签名/返回形不变；自测由三例改**四例直测①**；另入 SDE 四源勘（河源无自动拉取·唯一拉取点=正式拍 cron 链 pull 步）⇒合入 dev 与部署河源同一门=DP-004 推送确认之后。三字段占位未动。｜r3（COS·2026-11-30T01:45:39+0800）：CTO 2026-11-30 01:44 落形勘正入件——**合入 dev≠部署**：正式拍 cron 链 dce pull 步只拉 TriMetaverse 不拉 TriCompany（dce_steps.py L82–88 git -C tmv_root·今晚 dce.json pull 步 stderr 尾=TriMetaverse）·河源 TC 检出零自动拉取⇒overflow① 修复到河源**唯一路径=SDE 显式部署+副本验**（rev-parse HEAD 对表修复提交·hash-object dce_steps.py 对表）；时序=DP-004 推送确认→SDE 部署→blob 对表→r50 拍·拍前未显式部署则 r50 仍拦。本级自领：r2 把 SDE「唯一拉取点=链内 pull 步」一句套到 TC 检出（未读码·对象断言失手）·经 CTO 读码勘正。DP-20261130-004 已于 01:45 回执毕（execution-manifest.json 落 r49 run_dir·两仓哈希 78effc8fe4／d270239a47）⇒部署门已开。",
+  "revision_note": "r1（COS 起草核·2026-11-30T01:40:21+0800）：技术面照 CTO 2026-11-30 01:34 技术裁④（新判据+自测三例）；部署门与排窗照 COO 01:36:59；外壳三字段候 CHO/CPO/CFO 补填；CTO 新判据实现细节（伪码/函数签名/OP 文件判法）候其预核补一行后冻结。｜r2（COS·2026-11-30T01:43:34+0800）：CTO 2026-11-30 01:41:54 补正三答入件——**裁④勘正**：「顶层目录集与 from_week 同形」撤回（迁移刚完 to_week 零目录=设计内·拿 from 比会误拦）→新判据①=to_week 目录在∧迁移脚本三产出在（OP json ∧ unresolved-items.md ∧ .shift-ade.json·存在∧size>0·不开解析）∧不比对目录集；签名/返回形不变；自测由三例改**四例直测①**；另入 SDE 四源勘（河源无自动拉取·唯一拉取点=正式拍 cron 链 pull 步）⇒合入 dev 与部署河源同一门=DP-004 推送确认之后。三字段占位未动。｜r3（COS·2026-11-30T01:45:39+0800）：CTO 2026-11-30 01:44 落形勘正入件——**合入 dev≠部署**：正式拍 cron 链 dce pull 步只拉 TriMetaverse 不拉 TriCompany（dce_steps.py L82–88 git -C tmv_root·今晚 dce.json pull 步 stderr 尾=TriMetaverse）·河源 TC 检出零自动拉取⇒overflow① 修复到河源**唯一路径=SDE 显式部署+副本验**（rev-parse HEAD 对表修复提交·hash-object dce_steps.py 对表）；时序=DP-004 推送确认→SDE 部署→blob 对表→r50 拍·拍前未显式部署则 r50 仍拦。本级自领：r2 把 SDE「唯一拉取点=链内 pull 步」一句套到 TC 检出（未读码·对象断言失手）·经 CTO 读码勘正。DP-20261130-004 已于 01:45 回执毕（execution-manifest.json 落 r49 run_dir·两仓哈希 78effc8fe4／d270239a47）⇒部署门已开。｜r4（COS·2026-11-30T01:51:12+0800）：三字段到齐定稿——CHO 三键（01:43 回信确认：accountable=cto／执行=sg 值席／backup_seat=sde／face=值席）落件；exclusivity_note 写实裁决链（CAO 01:44 要求②）；CPO 01:50 确认点事实注入件：三产出之一 .shift-ade.json 为 .gitignore（L31）忽略件·只存在于迁移执行机（河源）——非河源环境不得拿真实周目录冒烟·验收第 1 条「今晚 W49 形」以河源现场读数为准（SDE 实测）；跨机影响面是否接受=CTO 一句（候）。CPO/CFO 补填字段原文零改动。",
   "cao_approval": {
     "checks": {
       "naming": {
@@ -31,7 +31,7 @@
     "approver_quote": "技术锚=CTO 本裁④·accountable=CTO·执行=sg 值席·STE 门禁·在役变更呈报 BOD·排 r50 前·天亮后出件",
     "approved_at": "2026-11-30T01:35:57+0800",
     "scope": "construction",
-    "exclusivity_note": "仅 overflow① 周目录结构判据实现修复与其自测用例（含部署门节点）；不改迁移脚本·不建 trees/·不合 dev·不部署河源（部署门=DP-20261130-004 推送确认·SDE 执行）；不得据此暗示 CEO 另外批准了其它内容"
+    "exclusivity_note": "仅 overflow① 周目录结构判据实现修复与其自测用例（含显式部署节点）；裁决链=上游 CEO 2026-11-30 01:18 令二「迁移优先」方向令（董事会 01:19:27 转·转述层）·本件施工=COS D-39 域径裁·**CEO 未另行批准本件施工**（不得据此暗示）；不改迁移脚本·不建 trees/·不合 dev·不部署河源（部署=SDE 显式·门=DP-004 写后读数入账+迁件落 git·已开）"
   },
   "authorization_source_note": "引文=台账 1249 本级裁一之连续子串（docs/memory/open-items-ledger.md·commit 223d3cdf7）·approved_at=该笔落笔时刻（date 现查原值）",
   "tri_source_assertion": {
@@ -39,7 +39,7 @@
     "doc": "TriMetaverse/docs/workflow/operating-records/2026-W49/charter-staging/dp003-overflow1-fix-20261130/sources/order-chain-20261130.md；TriMetaverse/docs/memory/open-items-ledger.md",
     "semantics": "迁移后体检 overflow① 周目录结构判据：to_week 目录在 ∧ 迁移脚本三产出在（OP json／unresolved-items.md／.shift-ade.json·OP json 与 .shift-ade.json 存在且非空·不开解析）∧ 不比对目录集·不再要求 trees/；签名/返回形不变·②③零改；不修迁移脚本·不建 trees/；放松一道安全闸=CTO 裁+STE 门禁+在役变更呈报 BOD；合入 dev≠部署·修复到河源唯一路径=SDE 显式部署+副本验（部署门=DP-20261130-004 推送确认·已开）——技术规格以 CTO 2026-11-30 01:34 技术裁④、01:41:54 补正及 01:44 落形勘正为准"
   },
-  "owner_seat": "cto（accountable）·执行=sg 值席（responsible）——候 CHO 确认",
+  "owner_seat": "cto（accountable）·执行=sg 值席（responsible）——CHO 2026-11-30 01:43 确认",
   "backup_seat": "sde",
   "responsibility_face": "值席",
   "depends_on": [
@@ -50,7 +50,7 @@
   "product_face": "fade-001 周平面迁移域·迁移后体检（dce 段 overflow①）判据修复件（CPO 确认·2026-11-30）——判据①出处=本席零外溢判据（aca95877c §二：迁移产出物与改造前同形），其对象=迁移脚本的产出结构；CTO 01:41:54 勘正后的新判据（迁移产出三件在·不比目录集·不再要求 trees/）与原意一致，r1「顶层目录集与 from_week 同形」系错译、已撤回。本席措辞之责：原句「W 目录结构同形」未点明对象，留了误读空间（实现层把挂树后才有当成迁移后必有·CTO 技术裁读数·2026-11-29 首次真跑才暴露）。边界：本件只修体检判据，迁移脚本与迁移产物零改；overflow① 通过只说明迁移脚本三产出在，不代表顶层活件族（需求池/daily-progress/task-inventory 等）已承载——该面不在本判据内，归活件族承载线",
   "product_intent": "周平面迁移后体检与迁移实际产物同形：不再把「新周有 trees/」当迁移成功的必要条件（trees/=挂树产物）·防迁移成功却被体检误拦致 score/close 段不跑（2026-11-29 23:50 正式拍 exit 2 实锚）",
   "observable_acceptance": [
-    "迁移刚完的新周（迁移脚本三产出齐·零目录·今晚 W49 形）→ overflow① ok=True·verdict 不因周目录结构 blocked",
+    "迁移刚完的新周（迁移脚本三产出齐·零目录·今晚 W49 形——以河源现场读数为准：W49/.shift-ade.json 在且非空）→ overflow① ok=True·verdict 不因周目录结构 blocked",
     "迁移脚本三产出缺任一（OP json／OP unresolved-items.md／.shift-ade.json）→ 拦（ok=False）",
     "OP json 或 .shift-ade.json 零字节 → 拦；to_week 目录缺 → 拦",
     "迁移脚本零改动·不建 trees/；不比对目录集；overflow②③与 execution_diff 行为不变",
@@ -78,7 +78,8 @@
       "不改 overflow②③ 与 execution_diff 判据",
       "不合 TriCompany dev／主检出（合入 dev=CTO 于 STE 门禁+呈报 BOD 后执行·合入≠部署）·不部署河源（部署=SDE 显式·唯一路径·值席零触河源）",
       "不动 CAO 批门三处·不动签批通路与挂载门",
-      "河源在役面零触碰；sg 检出现有未提交改动先查归属不丢"
+      "河源在役面零触碰；sg 检出现有未提交改动先查归属不丢",
+      "非河源环境不以真实周目录冒烟 overflow①（.shift-ade.json 为 gitignore 件·仅迁移执行机有）；自测/冒烟用 tmp 目录造三产出"
     ]
   },
   "plan": [
@@ -114,7 +115,7 @@
       "opinion_id": "DP-003-1",
       "title": "overflow① 周目录结构判据改写",
       "product_design": "周平面迁移后体检不再把「新周有 trees/」当必要条件——trees/ 是挂树产物非迁移产物；体检判据与迁移实际产物同形·防迁移成功却被体检误拦致后段不跑。",
-      "tech_design": "CTO 2026-11-30 01:41:54 补正（含对其裁④的勘正）：新判据① week_dir_structure=①to_week 目录在（_week_dir(operating_root, to_week, start_date)·现 L173–175 形不变）∧②迁移脚本三产出在：OP-<id>.json ∧ OP-<id>.unresolved-items.md ∧ .shift-ade.json——id 用 weekly_plane_shift._index_object_id(to_week, start_date)（→OP-YYYYMM-Www-001·与已 import 的 _week_dir 同模块同形 import）；判法=OP json 与 .shift-ade.json 存在且 size>0（不开 json 解析——解析归 preflight/qualify）·.unresolved-items.md 存在即可（内容可空=本周无 carry-over 合法）∧③不比对目录集（目录随挂载增长·非迁移职责；「多做了」的外溢方向归 close 面 execution_diff L199–205）；trees 不再单列。勘正理由：W48 顶层 charter-staging/convene/trees 全是挂载产物·迁移脚本只写三文件零目录（L180/L181/L375–382·L168 to_dir.mkdir 只建周目录）·迁移刚完 to_week 零目录=设计内。签名/返回形不变：_run_overflow_checks(args) -> list[dict]·每项键 check/basis/checked/ok/detail（调用处 L287–291/L303–306 只消费 checked/ok）；只改①计算体（ok1/detail1）+ OVERFLOW_CHECKS[0][「basis」] 文案改「迁移产出三件在·与改造前同形（aca95877c 判据①·CTO 11-30 勘正：目录集不比·目录随挂载增长）」；②③项零改。",
+      "tech_design": "CTO 2026-11-30 01:41:54 补正（含对其裁④的勘正）：新判据① week_dir_structure=①to_week 目录在（_week_dir(operating_root, to_week, start_date)·现 L173–175 形不变）∧②迁移脚本三产出在：OP-<id>.json ∧ OP-<id>.unresolved-items.md ∧ .shift-ade.json——id 用 weekly_plane_shift._index_object_id(to_week, start_date)（→OP-YYYYMM-Www-001·与已 import 的 _week_dir 同模块同形 import）；判法=OP json 与 .shift-ade.json 存在且 size>0（不开 json 解析——解析归 preflight/qualify）·.unresolved-items.md 存在即可（内容可空=本周无 carry-over 合法）∧③不比对目录集（目录随挂载增长·非迁移职责；「多做了」的外溢方向归 close 面 execution_diff L199–205）；trees 不再单列。勘正理由：W48 顶层 charter-staging/convene/trees 全是挂载产物·迁移脚本只写三文件零目录（L180/L181/L375–382·L168 to_dir.mkdir 只建周目录）·迁移刚完 to_week 零目录=设计内。签名/返回形不变：_run_overflow_checks(args) -> list[dict]·每项键 check/basis/checked/ok/detail（调用处 L287–291/L303–306 只消费 checked/ok）；只改①计算体（ok1/detail1）+ OVERFLOW_CHECKS[0][「basis」] 文案改「迁移产出三件在·与改造前同形（aca95877c 判据①·CTO 11-30 勘正：目录集不比·目录随挂载增长）」；②③项零改。｜事实注（CPO 2026-11-30 01:50 确认点）：三产出之一 `.shift-ade.json` 被 .gitignore（L31）忽略·仓内任何检出不可见（W48 件 50f1a3911 入库后于 9411a0527 自树删除·W49 件从未入库）——生产路径（河源 cron 链 migrate 后同机即检）该件在；**非河源环境不得拿真实周目录跑 overflow① 冒烟**（必因缺该件而拦）·自测与冒烟一律 tmp 目录造三产出；验收第 1 条「今晚 W49 形」以河源现场读数为准。",
       "change": "判据实现改写（迁移产出三件在·不再要求 trees/·不比目录集）",
       "target": "TriCompany/runtime/cognition/dce_steps.py",
       "verify": "pytest test_dce_steps.py 新增四例直测①全过·既有用例不退 → EXIT=0",

@@ -43,6 +43,14 @@
 - 本级自领：01:41 落形把 SDE「唯一拉取点=正式拍 cron 链内 dce_steps pull 步」一句套到 TC 检出（未读码·对象断言失手）·r2 的 depends_on/boundaries/条 3 曾写「下次拍链首自动落河源」·r3 勘正。
 - **DP-20261130-004 回执**（SDE 2026-11-30T01:45·落款时戳有 12 小时制误读·以收信侧为准）：写前=r49 run_dir（shift-W48-20261129T155000Z）无 execution-manifest 件（仅 manifest.json 100B 一行 run_id 形）；执行=循环外 _write_execution_manifest(run_dir)（河源 TC 检出 78effc8 含 DP-057a 函数·进程内调·零四步重跑）rc=0；写后=execution-manifest.json 249B：schema_version=1.0.0｜written_at_stage=chain-tail｜code_sha={tricompany: 78effc8fe4…, trirmc: d270239a47…}｜charter_ref=null｜build_report_ref=null；commit 号=无（manifest 件落 cron/runs·git 树外·非 TC 检出管辖）。
 
+## 六 · 三字段到齐＋CPO 确认点（2026-11-30T01:43–01:50）
+
+- CHO 01:43:14：accountable=CTO ✓／responsible=sg 值席 ✓／backup_seat=sde ✓／responsibility_face=值席 ✓（与 DP-058 同构·模板默认值候选）。
+- CPO 01:50:04（7d7038ef4）：product_face/product_change(none)/pricing_impact(none)；判据①出处=其零外溢判据 aca95877c §二·CTO 勘正后新判据与原意一致·r1「与 from_week 同形」系错译已撤回；自领措辞之责（原句未点明对象）。
+- CFO：cost_gate（独立笔 a6572d3c3）。
+- CAO 01:44:58：授权形裁认（D-39 域径裁成立·引文核验源=台账 223d3cdf7 库内 blob）＋三要求（引文连续子串逐字／exclusivity_note 写明裁决链·不得暗示 CEO 另行批准／approved_at）。
+- **CPO 确认点（非异议）**：`.shift-ade.json` 现行被 .gitignore 第 31 行忽略——仓内任何检出不可见（W48 件 50f1a3911 入库后于 9411a0527 自树中删除·W49 件从未入库）。影响 a：验收第 1 条「今晚 W49 形=三产出齐」仓内无法证实·须河源现场看 W49/.shift-ade.json 在且非空；影响 b：新判据以一件不入版本控制的文件为必要条件——非河源环境对真实周目录跑 overflow① 必因缺该件而拦（副本验在河源不受影响·别处拿真实周目录冒烟会踩）。请 CTO／SDE：河源实测该件在否·确认跨机影响面可接受。→ r4 入事实注（非河源不拿真实周目录冒烟·验收以河源现场读数为准）·跨机影响面接受与否候 CTO 一句。
+
 
 —— COS 小贾（m-cos）·写前现查 2026-11-30T01:40:21+0800（D-47 原值）
 
@@ -50,3 +58,5 @@
 —— COS 小贾（m-cos）·r2 补正写前现查 2026-11-30T01:43:34+0800（D-47 原值）
 
 —— COS 小贾（m-cos）·r3 勘正写前现查 2026-11-30T01:45:39+0800（D-47 原值）
+
+—— COS 小贾（m-cos）·r4 写前现查 2026-11-30T01:51:12+0800（D-47 原值）
