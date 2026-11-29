@@ -17527,3 +17527,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3084C4 COS 盘点毕：自动拉取节律源=**河源 TriRMC 内部 cron `tricompany-pull`**（*/15·只拉 TC dev→河源 TC 检出·河源 TriRMC 检出零自拉）；合入冻结收窄=只及 TC dev（例外=本地 CTO 合入+COS 一句）·dp009 照任务书链；COS 额度 03:00 撞顶即止 06:15 复位（盯树拍随停·COO 06:57 拍兜底）·模式题仍候 CTO 意见。
 
 - ㊿+3085C5 COO 补全（02:42）：tricompany-pull 已跑 **8418 次**正常=「主干即在役 15 分钟」系 ~9 月起长期现状非昨晚新有；不自动面=TriRMC 河源检出零自拉（dp009 合入不自动上线部署线照旧）+值席 sg 施工检出零自拉；**COO 方案已交 CTO 参照**=自动拉取改跟「唯本地 CTO 能推的部署分支」·主干留集成分支·验收后显式晋升；值席 SDE 四序疑点在核=河源无登录痕·很可能在 sg 同路径检出做的（认错机器）。
+
+- ㊿+3086C6 **DP-058 回修轮派工转达**（BOD 02:48 tmux capture 实锚）：r7 已签（CAO 0aa692881·指纹 23eb15fc83b28948）+COO 02:47:01 联署+授权件重绑（22fad7684）·四条=一次改到位（digest 去 streak>0+往轮判定 bs.action!=='built'+无条件释放六字段+journal candidate_digested+仅 streak>0 归零+用例②重写①加两变体+评分缺席过渡期照清留痕）/读件先核照旧/边界只动 round_runner.ts+两测试文件不合 dp009 不合主干零触河源/回报落树卷→本地 CTO 末环→STE→本席验收→本地 CTO 合 dp009；额度撞顶候 06:15。模式题仍在 CEO 手中。
