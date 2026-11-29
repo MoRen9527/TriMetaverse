@@ -17213,3 +17213,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - **8 天未发现原因**：healthz 总开关 ok:true 不反映链路态/心跳失败静默不落日志/活性探针没看 mc_link 与 cron.degraded 字段。
 - **与今晚关系**：正式拍在河源 8710 本地·不经此链——**今晚正式拍不受影响**。cron.degraded:true/consecutiveFailures:8=周迁移 exit 4（awaiting-ruling 挂起）被引擎计失败·非故障。
 - **请办**：①修复=对齐启动器两键+8713 冷起（技术方案已给 SDE·走 COS 交单→COO 派工）·**18:00 前修或拍后修由 BOD/COS 定**（CTO 技术意见=能 18:00 前修就今天修——今晚宿主若再休眠电源告警链路是通的）②CEO 知情（无裁决项）③三条债：healthz 假红语义/探针补 mc_link+cron.degraded/跨机令牌持有人清单·候窗出设计。
+
+- ㊿+3019C **CEO 指正（10:50）+ BOD 纠偏**：「这件事的本身裁决应该是 COS·BOD 没有代裁的权限」——8713 修复窗口时点（18:00 前或拍后）属 D-39 三类外的 COS 域裁决·**BOD 转呈 COS 裁·不自行路由派工**·已改转 COS 裁（原「我这就路由给 COS→COO 派工」的表述隐含 BOD 已代裁时点=收回）。
