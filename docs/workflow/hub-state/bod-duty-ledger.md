@@ -17421,3 +17421,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3029D2 CEO 20:40 确认两件：②r50 输入套模板外壳=认（COS 裁维持）·③首次施工 CAO 门保留（不走 CEO 直令·走完整 CAO 批门流程）·已转 COS/CAO 知悉协调。
 
 - ㊿+3030F2 CEO 20:44 令：除 m-cos 外全席降 flash——档位表真源 TC d75d24a 落表（cto/cpo/cao opus→sonnet）+部署位 .fade 同步+14 席值面验证（唯一 opus=m-cos）；在途注=DP-057 段二签批已完成真签（降档前）不受影响·r50 影子施工/段一部署后续产出由 flash 档产出·质量观察加码。
+
+- ㊿+3031F3 CEO 21:18 手动 /model 三席回 opus（coo/cto/cpo·cao 保持 flash）——读数确认：三席 /model 落卷 21:17~21:18 本地✓·切换后均未行使请求（完工判据=下次请求对表）·cos=5.4 现役 MATCH；**漂移挂账（候 CEO 口谕再落表不动手）**：档位表真源+部署位现势=三席 sonnet 与现场不一致（下次滚动重启会拉回 flash）·reading 脚本硬编码 baseline（五席 opus）陈旧未同更（其头注要求与 psd1 同 commit 两处更新——20:44 落表时漏项）。
