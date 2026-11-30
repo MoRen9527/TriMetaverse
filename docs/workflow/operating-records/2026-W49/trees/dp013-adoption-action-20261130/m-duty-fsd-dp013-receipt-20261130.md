@@ -31,7 +31,7 @@
 
 - TriRMC 工作树 package-lock.json=**UD unmerged 残态**（「deleted by them」标注·plan[0] stash 面遗留——值席面 stash 域）
 - lock 文件在位=37634B（11-30 01:37 恢复版·a3e9ec1 lock 接线补齐谱系）——**npm ci GREEN 面无阻**（unmerged=index 面标注残·工作树文件实态在）
-- 停手令恪守=不擅动（值席 stash 域裁面）——CTO 裁后恢复正形候令（restore --staged 清标注/保留原样两形）
+- 停手令恪守=不擅动（值席 stash 域裁面）——**候裁面闭合（值席域内裁毕已执行 2026-11-30）**：裁=clean index 标注面（git restore --staged·零工作文件触零链影响）·执行毕读数=UD 标注消 ✓·lock 在位 37634B npm ci 无阻（本卷 §四 实锚同面互证）——CTO 裁面=值席域闭合零升级面
 
 ## 五 · 边界恪守自证
 
