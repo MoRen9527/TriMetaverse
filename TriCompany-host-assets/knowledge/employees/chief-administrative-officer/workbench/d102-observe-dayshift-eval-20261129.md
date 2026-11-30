@@ -87,3 +87,5 @@ CTO 11:26 入库 v1.6：PowerShell 删除命令改参数表解析（仅路径值
 **§六 补记·v1.6.1（11:35:44 现查）**：CAO 上述观察成立·CTO 即修——根因在命令切分（`{}` 前带空格被当组语法花括号·命令在该处被切）·修法=切分时把替换位识别出来不当分隔面。CAO 第七轮复验 214 项零不符·自带自测 d101 113 案（v1.6.1 5 案）·wrapper 全链全过。**覆盖回退一处（已报 CTO）**：带 `-I` 之 xargs 由拦降告警——`echo X | xargs -I{} rm -rf {}`（牵强形）与 `find <父> -name X | xargs -I{} rm -rf {}`（常见形；`-exec` 形与不带 -I 形仍拦）。
 
 —— CAO 小行（m-cao）·2026-11-29 11:30:14 +0800（写前 date 现查）
+
+**§七·新闸入 observe 登记（2026-11-30 14:30 现查·DP-007 签认门）**：TC dev pre-receive 签认门 observe 期开跑（13:26 COS 验收 DP-007/008 后·只记不拒：dev 推送带 `CTO-Signoff: <sha>` trailer 记 signoff-ok/不带记 missing）——**enforce 误伤评估候选面（COO 13:55 提·CAO 认）**：docs-only 路径宜列豁免面（治理文档不该被代码签认门拦）；trailer 适用域勘正=有真实 CTO 签认对象的推送才带·docs-only 不带如实记 missing（COO 自领转信多笔·COS 出适用域一句同步七席）。闸 owner=CTO·评估排期随其 enforce 判据窗·本席评估框架按需套用。另本席自领一例：13:26 复信落款行带未展开 `$(date…)` 命令文本（构造形落款·与 SDE 族同机理）——13:50 即勘正（现值粘贴）·族谱载体例=信面落款。
