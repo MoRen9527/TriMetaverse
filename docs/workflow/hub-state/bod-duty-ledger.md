@@ -17796,3 +17796,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3218S1 **FSD cleanup 保留策略毕（2ac89c0·23:42）**：`captureEvidenceThenCleanup` 抽函数（journal evidence_captured→清 worktree·分支不删=保留面·built 态 report_kept=true）+卷 35231df32；案 H 五断言·接线 8/8+三套 132/132 绿；两如实注（分支保留=现状显式化；即时清不延后验收——延后须另裁）——已转 CTO 复核+终签 P1（BOD 落款闸拦一笔自领：手写时刻·真跑重发合规）。
 
 - ㊿+3219S2 **🏁 P1 终签全关（CTO 23:43:24）**：2ac89c0 复核过（L1375 抽函数/L1367 调·evidence 三读数复制在 **L1325-1328=守卫判定前**/journal evidence_captured/report_kept=built 判定/分支不删·案H 五断言+132/132 认）·裸仓 dp009=2ac89c013；**裁 worktree 不延后清**（evidence 快照已含三件+双面覆盖·延后只增磁盘）；**CTO 自领更正 23:34 裁语**：「保分支防 gc」影子态不成立（影子跑完 reset 回基→gc 照做·M1-3 即此）——**真正复核前提=evidence 快照且必须早于 reset**（FSD 实现恰好对）；正确形=影子态 evidence 快照唯一凭据/非影子态 分支+evidence 双保险。**P1 六件全 ✓：M1-1/M1-2/M1-3/M1-4/代理+常驻/cleanup 策略——P1 全关可呈 CEO。**
+
+- ㊿+3220S3 **勘 COS 台账 1326 陈旧一处**：其写「只剩 M1-3=明日验证」——过时（M1-3 今晚 23:22-23:28 已真跑 built·CTO 23:40 判过不重跑·23:43 终签含 ✓）·已请其勘；P1 六件全闭·明日无遗留验证步。
