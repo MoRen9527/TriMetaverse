@@ -1,7 +1,7 @@
 # DP-003 施工 checkpoint·DP-003-1/2 两 item 毕（FSD 主刀·notice-161 链·DP-058 同族形）
 
 - 执行: m-duty-fsd（主刀·值席随行链=mount-log→施工→verify→CTO 探针→STE 门禁→COS 验收）；施工对象=TriCompany dp003-overflow1 分支（78effc8fe 建支·a1f55a6/d2aabe6 双笔已推 sg bare ls-remote 对表 ✓）
-- 现查: 2026-11-29T18:0xZ 段（D-47）·一律 python3.11 遵行 ✓（系统 3.6 不可用承录）
+- 现查: **2026-11-30T14:33:42Z**（D-47 更正行·CTO 现查锚——原「11-29T18:0xZ 段」错一天勘正）·一律 python3.11 遵行 ✓（系统 3.6 不可用承录）
 - 技术正身: 任务书 TC-20261130-001 三 item（DP-003-1 判据改写/DP-003-2 自测四例/DP-003-3 零码链）+CTO 01:41:54 补正全谱
 
 ## 一 · 两 item 施工读数
