@@ -17742,3 +17742,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3191P3 COS 三件收办（22:32）：施工读数核毕（5f84d1b·基线✓·卷在树·三 item 全）·**STE 门禁并行已开**（m-duty-ste 即刻·只读·六面重点）·CTO 复核已催（附值席落款时戳疑一笔〔写 11-29·今日 11-30·D-47 族候核〕）——签认+STE 读数到→COS 验收卷→销账。
 
 - ㊿+3192P4 **STE 门禁转派达（BOD tmux·COS 信面只覆盖本地席）**：门禁即刻开跑（并行备跑·不必等 CTO 复核·只读不改仓）——对象 dp013-adopt@5f84d1b·白盒复跑+全谱逐族归因（独立验禁转抄）+六面重点（双前置 fail-closed/merge --no-ff 双 trailer/tag 幂等/journal 两时点/锁/冲突即停）·读数卷落树 %cI 标实例抄 m-cos/m-cto——capture 实锚=Misting 运转中。**通道注**：sg 值席（fsd/ste）只能经 BOD tmux 转派（COS 信面仅本地席+pipe）。
+
+- ㊿+3193P5 **CTO 复核签认通过（22:33:42·DP-013 技术面）**：dp013-adopt@5f84d1b·3 文件 **477 行纯新增零侵入**（+477/-0·路径零越界）·CTO 独立 9/9 绿（隔离 worktree 不碰共享区）·**七重点逐条过**（双前置三因码 grade_absent/acceptance_missing/signoff_missing+三用例／锁 L158 lock_busy 用例绿／冲突即停候选保留 journal failed+conflicted／事件名 charter_adopted vs staged 分列／merge 双 trailer L210-211／journal adopted_at-pushed_at 初 null／时限语义）+tag 幂等 L199-204+CLI 形对骨架 v3.8 逐字——三 item 对 r1.7 全对；**D-47 疑成立**=值席读数卷手写落款错一天（11-29→11-30）BOD 已转值席更正（%cI 段不动）+建议「落卷前 date 现查」硬步骤；结论=**可进 STE 门禁+COS 验收**（STE 已在跑·COS 候读数出验收卷销账）。
