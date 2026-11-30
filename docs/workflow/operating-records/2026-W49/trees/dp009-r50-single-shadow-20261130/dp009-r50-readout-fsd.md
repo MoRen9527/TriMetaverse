@@ -44,3 +44,16 @@
 
 1. **`deepseek-flash[1m]` 后缀流入子进程** → `unrecognized_model` 警告（DS 轨 env 面新发现——[1M] 客户端开关后缀未被剥除即传 spawn 子进程·候 CTO 判归因）
 2. **rc=null**（非超时形·9:49 崩）——代理跑了一段但最终异常退出·具体信号不明（stderr 仅 unrecognized_model 一行·无更多线索）
+
+
+## 六 · 轮耗时表（COO 节律令 16:27·第五轮起每轮追加）
+
+| 轮 | 起止 | 时长 | 轮数(items) | rc | signal/error_code | 新红/判读 |
+|---|---|---|---|---|---|---|
+| 一（mcp 坏） | 15:00:17→15:00:47 | 30s | 3-3 | 3/guard-rejected | —（无三面） | `--mcp-config` JSON 字面量被 cmd 剥引号 |
+| 二（DS） | 15:40:13→15:50:02 | 9:49 | 3-3 | null | 无三面（修前） | reportOk=true 未提交·report 被清洁规则清 |
+| 三（DS·bee9236） | 15:56:59→15:57:11 | 12s | 3-3 | 1 | —（GLM 轨 400） | GLM 轨物理不可达（端点不认模型名·DS 单点） |
+| 四（DS·a176266） | 16:17:33→16:25:06 | 7:33 | 3-3 | null | **SIGTERM/ENOBUFS** | 1MiB maxBuffer 杀子进程·evidence-50 实录代理真做完（192 行·21 passed） |
+| 五（DS·25a893c） | 16:27:52→（在跑） | — | 3-3 | — | — | max-turns 80+骨架先行+stdout_tail·今天最后两轮之一 |
+
+（表体更新时刻：2026-11-30T08:38:11Z）
