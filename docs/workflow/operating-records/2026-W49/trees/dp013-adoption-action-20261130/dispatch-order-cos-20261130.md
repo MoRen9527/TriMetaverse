@@ -36,3 +36,13 @@ charter-id **TC-20261130-004**（r1.7·inline/simple·签批版 c078cc8d9）；�
 - **执行席改投=sg 值席 m-duty-fsd**（原本地 FSD 不再执行）——依据 CEO 21:49 施工新规「下回起施工不本地·任务书定好即扔 TriMMC/TriRMC 执行」；sg 侧有 claude 能干活（DP-058/DP-003 先例）。
 - 授权件 scope=[m-duty-fsd, sg-duty-crew]·authorized_at=2026-11-30T22:08:04+0800；COO 21:35:05 原联署=本地形·**COO 重联署候补**（CEO 直令=变更锚）。
 - **回报**：读数卷落本树（%cI 标席）·抄 m-cos/bod/m-cto；完工后 COS 验收卷→销账。
+
+## ⑦ 值席开工两点运营要求（COO 22:08:32 重联署附）
+
+- **①基线（关键）**：DP-013 是 TriRMC 侧码。sg 侧 /srv/fleet/TriRMC 检出 HEAD=d270239a（11-27 旧版·**不含 DP-058/回退引擎等依赖件**）——
+  **开工基线=dp009 顶 `e068638c5`**（=21d04d7db+r50 六轮修+3044a76 两修+e068638 L1214 修·CTO 22:09 更新：sg 检出旧顶 dc04b4389 缺上述修·CTO 即推裸仓；`git -C /srv/fleet/TriRMC fetch origin dp009` 后 `checkout -B dp013-adopt e068638c5`·不动 dp058-adoption）；
+  **开工前断言**：`git rev-parse HEAD`=e068638c5 ∧ `git rev-parse --abbrev-ref HEAD`=dp013-adopt-action ∧ 依赖件存在（`src/fade001/round_runner.ts` 内 grep `FADE_CHARTER_BUILD_ADOPT` ≥1）。**禁照旧检出动开工**。
+- **②交付通道（照今晚新规）**：树内卷（本树·%cI 标席）+ 本地 COS 转递（≤15 分钟拍）；施工读数与验收卷落树后报 m-cos / m-coo / m-cto / bod。
+- ③**工作区未跟踪件**（chain-journal.jsonl/dist-fade001/round-queue/）：归属未明——**只读不动·留原地**（同河源 token-run.sh 族纪律）。
+- ④tmux 若未见值席窗口：值席自报会话形态给 BOD/COS。
+- 权威补注：本两点（+③④）为 COO 重联署随附运营要求与 CTO 22:08 技术前置，与任务书 r1.7 并行不冲突。最后更新：2026-11-30T22:09:44+0800
