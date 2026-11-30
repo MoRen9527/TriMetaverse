@@ -32,12 +32,20 @@
 | 状态 | 判据（代码面） | 行为 | 批准面 |
 |---|---|---|---|
 | **prod** | `a>95 && b>95` | **不进化**（施工步跳过） | 不需要 |
-| **test** | `a<95 \|\| b<95`（含 null 处理见 §五） | **自动进化**·每次施工步+`evolve_attempts`+1·`evolve_attempts<=8` | **COS 代批任务书**（替代原 CAO 签批门·形待 COS 出） |
+| **test** | `a<95 \|\| b<95`（含 null 处理见 §五） | **自动进化**·**每轮 loop 只生成 1 件**（COS 21:49 径裁·见 §四.1）·每次施工步+`evolve_attempts`+1·`evolve_attempts<=8` | **COS 代批任务书**（双门并存：代批=授权层 COS／形检=CAO 不降标·五字段留痕） |
 | **prod 回归** | 进化后 `a>95 && b>95` | 回 prod·`evolve_attempts` 清零 | 无 |
 | **debug** | `evolve_attempts>=8` 且仍非 prod | **每轮任务书 CEO 手动批** | **CEO 手动**（不变） |
 | debug→test | `a>90 && b>90`（既有） | 回 test·`evolve_attempts` 清零 | 无 |
 
-## §四 唯一新件：`evolve_attempts` 计数器（**不能复用 failStreak**）
+## §四 计数口径与唯一新件
+
+### 4.1 每轮只生成 1 件（COS 21:49 径裁·CAO 21:48:52 提出）
+
+- **test 态每轮 loop 只生成 1 件任务书条目**——batch_no 记账与态转换判定可核可追；多件含糊
+- **对 `evolve_attempts` 的直接影响：按轮计=1:1**——每次 test 态进化轮次恰好 `+1`·**无并发歧义**（不存在"一轮内 3 件算 3 次"还是"算 1 次"的歧义）
+- **实现面**：loop 内自动取条目时只取 1 条（`--items` 单条形·同 r51 首轮 `3-3` 手工形）；cli 已有 `--items N-M` 参数·loop 内传 `K-K`
+
+### 4.2 `evolve_attempts` 计数器（**不能复用 failStreak**）
 
 - **`failStreak`=施工失败次数**（构建坏/守卫拒/回退）→ 驱动既有 `S7-test-to-debug`
 - **`evolve_attempts`=进化尝试次数**（施工**成功**但分数没上去也计 1）→ 驱动 CEO 裁的 8 次上限
@@ -60,7 +68,7 @@
 4. 施工步后：`evolve_attempts+1`（test 态）·回 prod/debug-to-test 时清零
 5. COS 代批面接线（**待 COS 出形**：批什么/怎么批/留什么痕——P2 任务书由 COS 代批=治理面新门）
 6. debug 态 CEO 手动批判据（任务书须带 CEO 签·缺则拒）
-7. 断言七条：prod 跳过／test 计数／第 8 次转 debug／8 次内回 prod 清零／failStreak 路径不受影响／null 走 test／journal 事件齐
+7. 断言八条：prod 跳过／test 计数／**每轮 1 件（多件输入应被拒或只取首条+警示）**／第 8 次转 debug／8 次内回 prod 清零／failStreak 路径不受影响／null 走 test／journal 事件齐
 
 ## §七 风险
 
