@@ -46,3 +46,18 @@
 - b. SDE 显式部署 → 对表齐+留痕
 - c. 不带 trailer 推 → observe 记 dp007.log 放行
 - （三读数活体见 DP-20261130-007 验收段·COS 10:03 令的③四读数=004 头件/055 余项/PATCH 形/落点面已分答）
+
+## 追补段·13:1x–13:2x 真推读回与三重根因修复链（COS 13:14:14 令·CEO 10:02「收口优先」窗内毕）
+
+- **读回实锤（COS 转呈起点）**: a′=1d13d5b（12:05:51·trailer e4782c004 真）真推过钩·dp007.log 零新行——门从未被调
+- **根因三重·各修各验**（活体字节级）:
+  1. **fix2·门调用移位**: 死段 L63–72 两重死因=stdin 在 dp032 循环（L19–31）已耗尽→`while read` 零迭代；段位又在 dev 早退（`[ "$dev_hit" -eq 0 ] && exit 0`）之后→docs 推送根本走不到。修=删死段·门调用移入循环体内判定后（L31·`"$old" "$new" "$ref"` 三参直传·变量名对齐循环 read）。活体: 3937B/76L/`945f5860…`→3691B/67L/`609508d1…`·备份 `pre-receive.bak-dp007-fix2-20261130T051721Z`
+  2. **fix3·隔离区可见性**: 主钩子 L11 unset 了 `GIT_OBJECT_DIRECTORY`/`GIT_ALTERNATE_OBJECT_DIRECTORIES`——sg git 2.43.7 quarantine 在役，推送时点新对象在隔离区→gate `git log -1 --format=%B newrev` 看不到新 commit→TRAILER 空（log `trailer_sha8=e3b0c442`=空串 sha256 头·a″=4cda0a2 实证）。**连带隐患同根修**: dp032 自身 `git diff --name-only old new` 同盲→D-91 拒推判据 files 恒空→dev_hit 恒 0→硬闸对象层面削弱——本次一并解除。修=unset 面单收窄（保 GIT_DIR/GIT_WORK_TREE/GIT_INDEX_FILE 三项 unset 不动）。活体: 3691B/67L→3825B/68L/`09386c2a…`·备份 `pre-receive.bak-dp007-fix3-*`
+  3. **gate v4·跨仓消毒**: fix3 保住的隔离区 env 被 gate 跨仓调用继承——`git -C /srv/git/TriMetaverse.git` 的对象目录被 TC incoming 隔离目录顶替→TMV 自身对象全盲→blob_ok/acc_ok 恒 false（a‴=c216f3a 实证 trailer_sha8=11910679=sha256("e4782c004") 前 8·提取已通·双验仍假）。修=TMV 两调用加 `env -u GIT_OBJECT_DIRECTORY -u GIT_ALTERNATE_OBJECT_DIRECTORIES`（gate 读 TC newrev 仍需隔离区 env·不动）·**D-30 先源后部**: 源=TC `scripts/ops/gate/dp007-signoff-gate.sh`（a⁵=eeb8845 落 TC dev）→`git show HEAD:` 取件部署（源=部同源）。活体: v3 1424B→v4 1875B/mode 755/`09415d04…`·备份 `dp007-signoff-gate.sh.bak-v3-*`
+- **验收三读（真推活体·sg bare TC dev 顶=b541349）**:
+  - **a ✓**: a⁶=1c56a51（trailer e4782c004·真 TMV commit=DP-058 CTO 签认卷·acc 路径 `trees/dp058-adoption-wiring-20261129/cto-dp058-23-signoff-20261130.md` 正则命中）→ log `2026-11-30T05:21:15Z blob_ok=true acc_ok=true state=signoff-ok`（**observe 首绿**）
+  - **c ✓**: c′=b541349（无 trailer 空提交·推前自核 trailer 零命中）→ log `2026-11-30T05:21:32Z trailer_sha8=e3b0c442 blob_ok=false acc_ok=false state=missing-or-bad-signoff`·**observe 放行**（push 成功·零拒推）
+  - **b 留痕**: 本段+deploy 记录分支在位（b2e8b9ba1）+三面对表读数（见下行）
+- **中间笔链**（真推逐级收敛证据·全在 log）: a″=4cda0a2（fix2 后门醒·隔离区盲→missing）→ a‴=c216f3a（fix3 后提取通·双验假）→ a⁵=eeb8845（v4 源侧落位笔·钩内门仍 v3→missing）→ a⁶=1c56a51（**signoff-ok**）
+- **嫌疑排除实录**: 消息字节面 `CTO-Signoff: e4782c004$`（cat -A 零 ^M）——CRLF 嫌疑灭；`git cat-file -t e4782c004`=commit+acc 路径回放命中——trailer 值本身真且合格式
+- **护栏**: 每步备份在位（fix2/fix3/v4 三件）·observe 全程零拒推·其余 17 job/河源检出/本机主检出零触·八例自测脚本未更新（CTO 已注·候另笔）·止损锚=三备份即时可回滚
