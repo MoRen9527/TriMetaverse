@@ -17583,3 +17583,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3112F2 **两段执行（CEO 11:27 令）**：①**九席已全部回 GLM**（argvModel=sonnet 对表✓·全域 GLM 恢复·sde 14:00 槽随常态表无需再动——槽目的事已被常态覆盖）；②真 DS 路由施工单已交 CTO 排（侦察毕：DS 键在河源 daemon 键系·模型码候选 deepseek-v4-pro（公司默认）/chat/flash 以真请求定谳·launcher per-seat env 三件·**铁律=试点席真请求验证后才滚**·跳板读键面已试=河源无明文 keys.json·键取归 CTO 键系图纸+D-46）·完工判据=试点席真请求读数+CFO 周窗烧速不升。
 
 - ㊿+3113F3 CTO 排期回执（11:39）：规格+派工单 12:30 前→试点 **m-rdt 13:30 前真请求读数**（transcript model=DS 码·非 argv）→过才滚（DS 席 18:00 不回切）·**规格偏差先报**=per-seat 不能靠启动器 $env（settings.json env 优先·bigmodel-h1 案实锚）→正解=启动器按席 `--settings <ds-seat.json>`（或 CLAUDE_CONFIG_DIR·重）——CTO 实测覆盖性后定；键位待勘（河源 config-cache 不在预期位·本机 daemon 或已 pull·D-46）·DS 官方 Anthropic 端点存在性禁凭记忆实测·三码真请求定谳（max_tokens=1 只投影 http 码+model）·派工 COS→COO（D-27 v4）。
+
+- ㊿+3114F4 **DS 键验证毕（CEO 亲供情报=cc-switch）**：cc-switch.db providers 实读——「DeepSeek-flash」与「DeepSeek TriMMC」两 DS 条目（base=api.deepseek.com/anthropic·model=deepseek-flash）**双键真请求双 200**（stop=max_tokens 正常回包）——**deepseek-flash 真实存在**（CEO 11:43 对·此前 400[1211]=走错 bigmodel 线）；TriMMC 名条目选主键→提取写 `.fade\ds-anthropic-seat.json`（600·252B·env 三件齐·值面零打印）交 CTO --settings 机制消费·试点 m-rdt 13:30 线照旧。
