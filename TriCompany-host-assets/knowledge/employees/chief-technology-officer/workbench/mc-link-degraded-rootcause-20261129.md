@@ -219,3 +219,13 @@
 - **本机外电断**：Kernel-Power 105 @08:48:20（电源来源变化）·电池 83%→79%（09:20→09:27·status=1 放电·~15%/h）·约 5h 到 20%；08:59–09:18 进 19 分钟现代待机（506/507）。昨夜「今夜本机电源设置」未裁·今早外电又断·本机 14 席靠这块电池。已报 BOD 请 CEO 插电（ed8e71a0）。
 - **8713 mc_link degraded 未自愈**：09:20 见 degraded（前 connected）；同窗 sg ssh 22 瞬态拒连（`kex_exchange_identification: Software caused connection abort`·20s 后重试通·疑本席高频 ssh 触发 MaxStartups）→隧道 18710 断→keeper 重建（ssh 进程 age 12s @09:26）→经隧道探 sg 8712 http 200 ok·**但 8713 mc_link 到 09:27 仍 degraded**=ConnectionManager 心跳定时器在隧道恢复后未重置——债记「慢心跳未重建定时器」实锚·**DP-053 凭据案同族**（那次凭据拒·这次瞬断·同一不自愈机理）。cron 面全绿。处置：再观 15 分钟·不翻回=SDE 按 DP-053 修法重启 8713（非拍窗）。本席降 ssh sg 频率（只读探针合批）。
 - **三态分诊实操**：隧道死（18710 不监听）／上游死（经隧道 http≠200）／凭据拒（401）——本案 18710 监听+http 200=隧道与上游均活·degraded 在 8713 内部态=第四态「链路恢复但消费者态未翻」·归 ConnectionManager 债。
+
+## §二十三 真 DS 路由（CEO 11:27 令·BOD 侦察件转·2026-11-30 11:3x–11:4x）
+
+- **规格**=`docs/execution/cto-ds-routing-spec-20261130.md` v1.1a（TMV 59951825c）。排期回执 BOD 11b3faa4·规格到 BOD 765321bd·派工 COS ce62c356。
+- **侦察事实**：本机席 ANTHROPIC_* 全在 `~/.claude/settings.json` env 段（bigmodel 专线·len49·档位→glm-5.4/flash）·**settings env 优先于进程 env**→启动器 `$env:` 覆盖无效·per-seat 正形=`claude --settings <json>`（覆盖生效待施工首步实测·不生效退 CLAUDE_CONFIG_DIR）；启动器 `.fade/launch-seat.ps1` 不设 ANTHROPIC_*（只 TRILC token+清 CLAUDE*+--model 钉档位）·插点 L39/L41。
+- **键源**：首侦察河源键系（`/var/lib/trirmc/config-cache.json`·S2 AES-256-GCM+PBKDF2 机器指纹·仅河源 daemon 可解·本机 daemon 无 TriModel face·config/pull 非分发端点·daemon 进程 env 启动快照无 DEEPSEEK_*）=本机无路径拿键→**CEO 11:43 亲供改道=本地 cc-switch**（河源路径作废留档）。BOD 提取 `.fade/ds-anthropic-seat.json`（252B·gitignored·env 四件：BASE_URL=api.deepseek.com/anthropic·AUTH_TOKEN len35·MODEL=deepseek-flash·DEFAULT_SONNET_MODEL=deepseek-flash）·本席形核过。**mode 实读 644 非 600**（SDE 施工首步 icacls 收紧）。
+- **码定谳**=deepseek-flash（BOD 两键真请求双 200·此前 400[1211] 是走了 bigmodel 线）。DS 官方 `/anthropic/v1/messages` 本席空键探测回 401 非 404=端点存在。
+- **限定**：ds-seat.json 只映射 SONNET→DS 席限 sonnet/haiku 档·opus 档席（五必用）滚前须补 OPUS/HAIKU/FABLE 映射（v4-pro 码待 DS 官方侧验）。
+- **派工**：SDE 三件（icacls/启动器分支 `$DsSeats=@('m-rdt')`/CLAUDE_CONFIG_DIR 退形）+FSD 覆盖探针（临时监听记请求头）+m-rdt 试点（transcript model=deepseek-flash 非 argv）→CTO 验收读数+COS。≈1h·13:00 前后。
+- **自领**：v1.1 落款 03:47:30Z 估写（未跑 date）晚于 commit 34 秒=卷面族铁证形·v1.1a 改 %cI 代引。`--settings` 覆盖两形探针未定（超时/脚本编码崩）归 FSD——**不在一个点上耗太多·能用别人的基建就交**。
