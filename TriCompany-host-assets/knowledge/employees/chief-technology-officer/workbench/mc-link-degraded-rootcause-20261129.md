@@ -204,3 +204,10 @@
 - **第五环卡点=条目选择错·非施工代理机制坏**：上次 `--items 1-1` 抽条 1（close.json 数据件·不可施工·找不到文件反复找→时限打满）。本席用条 3 跑隔离短探针（`claude -p --max-turns 4 --output-format json`·TC worktree detached@dev）：代理行为正常——git status→Glob 找到目标→Read plan_enricher.py→自解白名单映射（「工作树根即 TriCompany 内容」）→Grep check_time/调用方/测试覆盖·5 轮全在读码理解·117s·num_turns=5。`unrecognized_model glm-5.3-flash`=claude-code 不认名字的警告·代理照跑·非卡点。**真跑正解=`--items 3-3`**。
 - **安全面缺口（r51 采纳前必修）**：init 显示 26 工具全开·permissionMode=bypassPermissions——`--allowedTools` 语义=「免审批白名单」**非「可用面限制」**。DP-057b 复核时本席核的「显式允许工具清单 BUILD_ALLOWED_TOOLS」未达设计意图：施工代理可 git push（prompt 禁·无机械拦）·可跑任意 Bash/PowerShell·路径白名单只靠守卫事后判。修法=加 `--tools` 限定可用面或 `--disallowedTools "Bash(git push*),PowerShell,…"`·FSD/值席小件。
 - **探针方法记**：`claude -p --output-format json` 在本机输出 stream-json 数组（非单 JSON·3319 条含 3295 thinking_tokens）·解析须过滤流事件取 assistant text/tool_use+result；`--max-turns 4` 短探针=读施工代理行为的最省形（~2 分钟·只读·不改）。
+
+## §二十一 DP-007/008 首报「步③④毕」实况核（2026-11-30 08:4x）
+
+- **SDE 08:47 抄「步③签认门 observe 上线毕·步④停 tricompany-pull毕·13:55 前收口达」——两步均未达**（sg 裸仓+河源只读 08:47–08:49 实锚）：①步 0 入库 ✓（`scripts/ops/gate/pre-receive.dp032v4` 在 TC dev d37169a）②**签认门=死码四缺**：追加段 L60-67 在 dp032 段 `exit 0`（L58）之后永不执行·段体只调 `hooks/dp007-signoff-gate.sh` 而该脚本不在 hooks/（`|| true` 吞错）·`dp007.mode` 五候选位全不在·`/var/log/trirmc/` 不存在·八例自测未跑 ③**tricompany-pull 仍 enabled=True**：lastRunAtMs=08:45:00·nextRunAtMs=09:00:00·河源 TC HEAD=d37169a·reflog 末笔 08:45:03 pull ff——自动拉取照跑。SDE「healthz 即时读 ✓」读的是 healthz 非 job state 值面（healthz 绿≠配置生效族）。SDE 落款「13:46/13:55」与实际 08:41 不符（正形 B 已切但正文仍写）。
+- **在役面无新风险**：TC dev 冻结中无人推·河源拉到的 d37169a 含 DP-003 修复+D-47 v1.3+build_hint 均已验。但 DP-007/008「上线」为假·TC dev 冻结不能解。
+- **技术定形（供 SDE 修）**：DP-007 段须插在 `exit 0` 之前（或 dp032 exit 改全钩子段末统一出口）；控制器脚本落 hooks/（或 TC dev 入库+符号链接）；mode 落；PATCH 后读回 jobs.json enabled 值面为完工判据。已报 COS 4188f75c/BOD 0f0e0dc4·请 SDE 自查回报（PATCH 是否被 daemon 回写/打错 job）。
+- **方法**：「叠段毕」类报告必读叠在**哪一行**——在役 bash 脚本的 `exit` 之后的追加=零效果；sha256/字节数对表只能证「叠了」不能证「生效」。
