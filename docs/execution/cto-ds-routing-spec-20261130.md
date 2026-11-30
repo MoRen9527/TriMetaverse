@@ -7,7 +7,7 @@
 
 ## §零 结论先行
 
-- **键源已定（CEO 11:43 亲供·BOD 11:44 提取就位）**：DS 键在**本地 cc-switch**（非河源键系）·`.fade/ds-anthropic-seat.json`（252B·gitignored·env 四件：BASE_URL=api.deepseek.com/anthropic／AUTH_TOKEN len35／MODEL=deepseek-flash／DEFAULT_SONNET_MODEL=deepseek-flash）。本席 11:46 形核通过。端点+码定谳=**deepseek-flash**（两键真请求双 200·BOD 验）。河源键系路径（本席 11:37–11:45 侦察）作废不留。
+- **键源已定（CEO 11:43 亲供·11:48 令换源·BOD 11:48 重写就位）**：DS 键在**本地 cc-switch「DeepSeek-flash」条目**（非河源键系·「DeepSeek TriMMC」条目 11:44 曾为主键·11:48 令弃）·`.fade/ds-anthropic-seat.json`（419B·gitignored·env 七件：BASE_URL=api.deepseek.com/anthropic／AUTH_TOKEN len35 尾 c9b3／MODEL=deepseek-flash／四档 DEFAULT_*=deepseek-flash）。本席 11:50 形核通过。端点+码定谳=**deepseek-flash**（两键真请求双 200·BOD 验）。河源键系路径（本席 11:37–11:45 侦察）作废不留。
 - per-seat 覆盖**不能靠启动器 `$env:`**：全局 `settings.json` env 段设了全部 ANTHROPIC_* 且 settings env 优先于进程 env。正形=`claude --settings <ds-seat.json>`（覆盖生效待施工首步实测）或 per-seat `CLAUDE_CONFIG_DIR`。
 - DS 官方 Anthropic 兼容端点**存在**（`https://api.deepseek.com/anthropic/v1/messages`·空键探测回 401 非 404）；三枚模型码待真键实测定谳。
 - 试点 m-rdt 先行（BOD 建议·采）·过了才滚·滚席序与 18:00 回切窗协调。
@@ -25,29 +25,29 @@
 | 7 | DS 官方 `/anthropic/v1/messages` 空键→**HTTP 401**（端点存在·非 404） | 11:4x 探测 |
 | 8 | `--settings` 覆盖全局 env：11:44 两形探针未定（超时/脚本编码崩）→归施工首步 | — |
 
-## §二 键源（已定·11:44）
+## §二 键源（已定·11:48 换源 DeepSeek-flash 条目）
 
-- **来源**：本地 cc-switch「DeepSeek TriMMC」条目（公司命名意图·主键）；备选=cc-switch「DeepSeek-flash」条目（同端点·另一 token·也 200）。
-- **就位**：`.fade/ds-anthropic-seat.json`（BOD 提取·D-46 全程值面零打印）·`.gitignore:18 .fade/` 覆盖。
-- **本席形核（11:46·值掩）**：顶层 `env`·四键齐（BASE_URL/AUTH_TOKEN len35 尾 2782/ANTHROPIC_MODEL/ANTHROPIC_DEFAULT_SONNET_MODEL）；**mode 实读 644 非 600**（Windows stat 语义有限·SDE 施工时 `icacls` 收紧为仅本用户可读·完工判据=icacls 输出）。
+- **来源（CEO 11:48 令换源）**：本地 cc-switch「**DeepSeek-flash**」条目（主键·token 尾 4=c9b3·200 已证）；「DeepSeek TriMMC」条目弃（11:44 曾为主键·11:48 令改）。
+- **就位**：`.fade/ds-anthropic-seat.json`（BOD 11:48 重写·419B·D-46 全程值面零打印）·`.gitignore:18 .fade/` 覆盖·**四档映射已齐**（SONNET/OPUS/HAIKU/FABLE=deepseek-flash·本席 11:50 形核）。
+- **本席形核（11:50·值掩·重写后）**：顶层 `env`·七键齐（BASE_URL=api.deepseek.com/anthropic/AUTH_TOKEN 尾 c9b3/ANTHROPIC_MODEL=deepseek-flash/四档 DEFAULT_*=deepseek-flash）；**mode 实读 644 非 600**（Windows stat 语义有限·SDE 施工时 `icacls` 收紧为仅本用户可读·完工判据=icacls 输出）。
 - **河源键系路径作废**：S2 机器指纹加密仅河源 daemon 可解·本机 daemon 无 TriModel face·`config/pull` 非分发端点——侦察留档不入施工。
 - 键轮换：cc-switch 条目更新→重提取 ds-seat.json→重启 DS 席（手工·过渡形；长期=TriModel 卡面统一发 face·另件）。
 
 ## §三 per-seat 覆盖机制
 
 - 启动器 `launch-seat.ps1` 按席分支：L39（--resume 形）/L41（-n 形）两处 `claude … --model $ModelTier …` 前加 `--settings "$WorkingDir/.fade/ds-anthropic-seat.json"`·条件 `$Name -in $script:DsSeats`（试点=`@('m-rdt')`）
-- **ds-seat.json 只映射了 SONNET**→**SDE 施工时补三行 OPUS/HAIKU/FABLE=deepseek-flash**（BOD 11:47 裁：DS 窗内全档位落 deepseek-flash·档位名只是客户端路由键·CEO 明谕不用 v4-pro·不引 v4-pro 验证依赖）。不补则 opus 档席 `--model opus`→全局 OPUS 映射 glm-5.4→DS 端点请求 glm-5.4→400。
+- **ds-seat.json 四档映射已齐**（BOD 11:48 重写时补入·全档位=deepseek-flash·BOD 11:47 裁：档位名只是客户端路由键·CEO 明谕不用 v4-pro）。opus 档席滚 DS 零障碍。**SDE 不再改文件内容·只 icacls**。
 - `ds-seat.json`（`.fade/`·gitignored·若含键则 600）env 段：`ANTHROPIC_BASE_URL=https://api.deepseek.com/anthropic`·`ANTHROPIC_AUTH_TOKEN=<启动时从 §二 源读入·文件内不含或 600>`·`ANTHROPIC_MODEL=<DS 码>`·档位映射 `ANTHROPIC_DEFAULT_OPUS/SONNET/HAIKU/FABLE_MODEL`→DS 码
 - **施工首步=覆盖实测**（探针形：本机临时 HTTP 监听记请求头·token 掩·`--settings` 指向它+塞探针 token·看请求到否+带哪个 token）——不生效→退 `CLAUDE_CONFIG_DIR` per-seat（独立配置目录·最彻底·history/settings 全分）
 - `seat-model-tier.ps1` 加 DS 列（DS 席档位→DS 码·GLM 席不变）
 
 ## §四 模型码定谳（施工时）
 
-三枚候选 `deepseek-v4-pro`（key-cache 兜底 default_model）/`deepseek-chat`/`deepseek-flash`·用真键打 `/anthropic/v1/messages`·max_tokens=1·回包 `model` 字段定谳（bigmodel 侧 400 不代表 DS 官方侧）。建议映射：opus→v4-pro·sonnet→chat·haiku→flash（码定谳后调）。
+**已定谳=deepseek-flash**（BOD 11:44 两键真请求双 200·此前 400[1211] 是走了 bigmodel 线）。`deepseek-v4-pro`/`deepseek-chat` 不入（CEO 明谕不用 v4-pro）。四档映射全=deepseek-flash（BOD 11:48 已补入 ds-seat.json）。
 
 ## §五 试点 m-rdt
 
-1. SDE：①`icacls` 收紧 ds-seat-json＋**补 OPUS/HAIKU/FABLE=deepseek-flash 三行**（python load→改→dump·键值不进打印）②launch-seat.ps1 L39/L41 加 `--settings` DS 分支（`$script:DsSeats`）③覆盖实测（FSD 探针：临时监听记请求头·token 掩·`--settings` 指向它·看 BASE_URL/AUTH_TOKEN 覆盖到否；不生效→退 `CLAUDE_CONFIG_DIR` per-seat）
+1. SDE：①`icacls` 收紧 ds-seat-json（现 644·四档映射 BOD 已补·SDE 不再改文件内容）②launch-seat.ps1 L39/L41 加 `--settings` DS 分支（`$script:DsSeats`）③覆盖实测（FSD 探针：临时监听记请求头·token 掩·`--settings` 指向它·看 BASE_URL/AUTH_TOKEN 覆盖到否；不生效→退 `CLAUDE_CONFIG_DIR` per-seat）
 2. 重启 m-rdt（restart-seat-tier.ps1·正形=真宽窗+父环境 POWERSHELL_UPDATECHECK=Off）
 3. **真请求验证**：transcript 首回合 `message.model`=DS 码（非 argv 对表）+HTTP 200+工具调用正常一轮
 4. 试点期其余席零动（GLM 现状·周窗 74%·烧速 ~3pt/h）
