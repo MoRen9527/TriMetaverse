@@ -34,12 +34,19 @@
 - 退出脚本 `adopt-off.sh` 在役（TC 70051b1·rm+reload+restart+三面零断言）
 - CTO 19:51 独立核验：unit 精确行 1／进程精确行 1／healthz ok／HEAD 21d04d7db864／drop-in 49B 644——全绿
 
-## 自领事件入账（D-46·CTO 19:51:17 定性）
+## 既有红段（与本次动作分开记·CTO 21:02 令）
+
+- **cron.consecutiveFailures 9→12**：本窗涨 3=既有 cron 假红续涨（score_skill_spawn 每拍败·DP-005 待治面）·**非撤 env 造成**（CTO 21:02 独立读数同=12）。趋势 BOD/CTO 盯。
+- **healthz `degraded:true` + consecutiveFailures=9（点火基线时）→12（撤 env 时）**：既有态·与本动作无因果。
+
+## 自领事件入账（D-46·CTO 19:51:17 定性·21:02 二犯判）
 
 - **事件**: adopt-on.sh 断言 a 面初版 `systemctl show -p Environment` 全串直出未掩码——`TRIRMC_INTERNAL_TOKEN` 值面进过本席终端回显（可能 transcript 本地文件）。
 - **定性（CTO）**: 内部端点 token（X-Internal-Token 保护 /internal/v1/*）·非外部 API key·严重度中低（需河源网络边界才可利用）·CTO 已同呈 BOD。
 - **处置**: ①掩码补丁已落（TC `91c911e`·断言 a 面改键名面+ADOPT 键计数）②轮换不即做——按 token 轮换三折（先勘消费对象/候选载入位/全键清点）·候 CAO/COS 判时点 ③本行为事件入账。
 - 教训归族: 「值面字段禁进打印路径」族——断言脚本含密环境输出必须掩码前置（baseline 有掩码·adopt-on 初版漏=同人同窗双脚本不一致·写脚本时逐断言核对掩码面）。
+- **二犯入账（CTO 21:02 判=系统性）**: 第二次=adopt-off.sh 断言 a 面同族漏掩码（21:00 撤 drop-in 时）·同一 token `TRIRMC_INTERNAL_TOKEN`（暴露面×2）。补丁=`5a824ab`（候 CTO 抽验）。定性（CTO 21:02）：同人同窗 on/off 双脚本漏掩码=系统性。轮换提入待办不今夜做——消费方勘明=TriRLC 出站同值双注·轮换需双端同步+在跑集成断点·明早或下一维护窗由 CAO/COS 裁时点。
+- **正形入模板（CTO 21:02 令）**: 「凡 systemctl show / cat env / /proc environ 类断言一律先掩码后输出」——进 SDE 脚本模板强制条。
 
 ## 首轮读数（候）
 
