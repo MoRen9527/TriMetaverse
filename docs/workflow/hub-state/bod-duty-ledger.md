@@ -17587,3 +17587,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3114F4 **DS 键验证毕（CEO 亲供情报=cc-switch）**：cc-switch.db providers 实读——「DeepSeek-flash」与「DeepSeek TriMMC」两 DS 条目（base=api.deepseek.com/anthropic·model=deepseek-flash）**双键真请求双 200**（stop=max_tokens 正常回包）——**deepseek-flash 真实存在**（CEO 11:43 对·此前 400[1211]=走错 bigmodel 线）；TriMMC 名条目选主键→提取写 `.fade\ds-anthropic-seat.json`（600·252B·env 三件齐·值面零打印）交 CTO --settings 机制消费·试点 m-rdt 13:30 线照旧。
 
 - ㊿+3115F5 CTO 规格 v1.1a（59951825c）+BOD 解②：①seat 文件 mode 644（Windows stat 语义）→icacls 首步收紧判据=icacls 输出；②opus 档滚 DS 缺口→**BOD 解=ds-seat.json 补 OPUS/HAIKU/FABLE=deepseek-flash 同值三行**（DS 端点只认一码·档位名=客户端路由键·不引入 v4-pro 依赖）；per-seat 机制=launch-seat.ps1 $DsSeats 分支+--settings·**覆盖生效候 FSD 监听探针实测**（不生效退 CLAUDE_CONFIG_DIR）·排期=施工+探针+试点≈1h·13:00 前后读数·CTO 自领 v1.1 落款估写族（v1.1a 已改 %cI）。
+
+- ㊿+3116F6 **键换源（CEO 11:48 令）**：ds-anthropic-seat.json 重写=cc-switch「**DeepSeek-flash**」条目键（弃 TriMMC 条·token 尾 4=c9b3·即已验 200 之一）+四档映射（SONNET/OPUS/HAIKU/FABLE=deepseek-flash 同值）已并入文件（600·419B·BOD 亲写）——CTO 侧令 SDE 施工时补 icacls 即可（文件归属 BOD·v1.1b a0d2fc079 已出·COS 派工补注）；试点 m-rdt 13:30 线不变。
