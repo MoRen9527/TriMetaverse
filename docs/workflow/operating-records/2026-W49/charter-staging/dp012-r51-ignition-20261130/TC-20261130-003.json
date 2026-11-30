@@ -4,8 +4,8 @@
   "form": "index",
   "complexity": "complex",
   "source_dp": "DP-20261130-012",
-  "revision_note": "r1（COS 起草核·2026-11-30T19:38:52+0800）：CEO 19:37「批 r51，点火」；form=index/complex（CPO 判三条判据）；**prd_ref/techplan_ref 待 CPO PRD 与 CTO 技术方案今晚出件后填**——两件未到前骨架不签；三字段候补；CTO 预核冻结后放签。｜r1.1（COS·2026-11-30T19:40:37+0800）：CHO 19:39:50 核毕三键+一旗标——采其建议①：外壳 R 收敛为「本地 CTO」（items×3 owner 全=cto·SDE 无 items 承接=空挂 R）；SDE 降协作/知情（owner_seat_note 记）。｜r1.2（COS·2026-11-30T19:40:55+0800）：CHO 旗标终裁=**采 COO ②**（items 增 SDE 承接面）——DP-012-4 新增（点火在役断言+回滚演练留痕·SDE 本职域）；外壳 R 恢复「本地 CTO+本地 SDE」（有 items 承接即不空挂·r1.1 的①收敛撤回留痕）。",
-  "prd_ref": "",
+  "revision_note": "r1（COS 起草核·2026-11-30T19:38:52+0800）：CEO 19:37「批 r51，点火」；form=index/complex（CPO 判三条判据）；**prd_ref/techplan_ref 待 CPO PRD 与 CTO 技术方案今晚出件后填**——两件未到前骨架不签；三字段候补；CTO 预核冻结后放签。｜r1.1（COS·2026-11-30T19:40:37+0800）：CHO 19:39:50 核毕三键+一旗标——采其建议①：外壳 R 收敛为「本地 CTO」（items×3 owner 全=cto·SDE 无 items 承接=空挂 R）；SDE 降协作/知情（owner_seat_note 记）。｜r1.2（COS·2026-11-30T19:40:55+0800）：CHO 旗标终裁=**采 COO ②**（items 增 SDE 承接面）——DP-012-4 新增（点火在役断言+回滚演练留痕·SDE 本职域）；外壳 R 恢复「本地 CTO+本地 SDE」（有 items 承接即不空挂·r1.1 的①收敛撤回留痕）。｜r1.3（COS·2026-11-30T19:41:13+0800）：CPO PRD 出稿（81f2a060f·docs/workflow/operating-records/2026-W49/trees/r51-adoption-prd-20261130/cpo-prd-r51-first-adoption-20261130.md）→prd_ref 填 + 三字段写入（product_face/product_change=minor/pricing_impact=none·CPO 原文）；对表统——AC 第 1 条主判=grade.a/b 非 null·grade_absent 降旁证（CPO PRD §二A 一致），AC 第 5 条附 FUSE 语义注（FUSE=暂停产候选非撤回已生效·PRD §三同向）。techplan_ref 仍候 CTO 技术方案。",
+  "prd_ref": "docs/workflow/operating-records/2026-W49/trees/r51-adoption-prd-20261130/cpo-prd-r51-first-adoption-20261130.md",
   "techplan_ref": "",
   "cao_approval": {
     "checks": {
@@ -50,18 +50,18 @@
     "CTO 活体演练通过（~30min·隔离·四读数落卷）",
     "streak 消化清零=已闭（DP-058 条 2 r7·16/16）"
   ],
-  "product_face": "候 CPO 补填（随 PRD）",
+  "product_face": "fade-001 进化闭环·首次真采纳件（CPO 确认·2026-11-30）——进化产出首次离开候选分支进入主干并在役生效；此前 r1–r50 全部停在影子态。PRD 正身=r51-adoption-prd（承诺层四条）；边界：不含 enforce 切换/FUSE 语义变更/迁周主体部署/采纳频率策略。用户可感知行为不变（内部机制改动）",
   "product_intent": "r51 首次采纳：进化闭环从影子态进入真采纳——首次人工批次的候选经评分在位校验与回退引擎守后合入主干；评分缺席照清的过渡期妥协到此终止",
   "observable_acceptance": [
-    "评分缺席的候选不得合入主干（合入前校验 grade.a/b 非 null·违则拒）",
+    "评分缺席的候选不得合入主干（合入前校验 **grade.a!==null && grade.b!==null** 为主判·可机判；grade_absent 连续轮数降为旁证读数·CPO PRD 对表统一口径 2026-11-30）",
     "ADOPT=1 仅在 daemon/拍链 process env 内·一次性设置·非长期·非 settings/启动器",
     "首轮采纳运行状态读数产出（点火后首轮 run 状态）并报 BOD 转 CEO",
     "退出路径可验：还原 env+重启后 FADE_CHARTER_BUILD_ADOPT 不在进程 env",
     "失败退路：采纳候选受回退引擎守·失败回采影子态",
     "演练四读数留卷（注入点/致败计数变化/streak 清零/回退触发）"
   ],
-  "product_change": "候 CPO 补填",
-  "pricing_impact": "候 CPO 补填",
+  "product_change": "minor（CPO 判·理由：内部机制与发布路径变化——进化产出首次进主干；对终端用户无可感知变化，周迁移产物形与现役等价。minor 而非 none=主干与后续轮次 diff/回退基线将由此变更；minor 而非 major=不新增用户功能）",
+  "pricing_impact": "none（CPO 判：不涉定价/打包/额度）",
   "cost_gate": {
     "rail": "DS（deepseek-flash）——本件点火走 DS 轨",
     "hard_stop_line": "DS 余额 <20 CNY 即停（照 P2 护栏 ⓒ 既有形·DS 轨专属）",
