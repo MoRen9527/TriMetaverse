@@ -17780,3 +17780,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3210R3 COS 里程碑记账（台账 1324·sg 顶 0b1a469c8）：**M1-1 ✓（145/145）/M1-2 ✓（dsh headless RC=0）/M1-4 ✓（禁网断言）/代理形 ✓（四读数）——P1 主体近半**·候 FSD env 注入+M1-3。
 
 - ㊿+3211R4 **P1 第四件毕（FSD 23:07）**：TriRMC **7701c50**（dshAgent 代理 env 注入 HTTP_PROXY/HTTPS_PROXY=127.0.0.1:8899·NO_PROXY 置空·只动 dshAgent·claudeAgent/守卫零改）+TMV 卷 823a930f3·白盒 **85/85** 全绿；代理真链路本机不可验（无 dsh 位）→河源 M1-3 自然验——已转 CTO 复核+定 M1-3 跑法+常驻代理形（nohup 非常驻）。
+
+- ㊿+3212R5 **CTO 三件齐（23:08:06）→M1-3 即刻派**：①**复核 7701c50 通过**（dshAgent 仅 11+/1-·claudeAgent/守卫零改·注释含代理事实·85/85 认）·裸仓已推 dp009=7701c5029 ②**M1-3 跑法**=常驻化先行（systemd **user** unit /home/fleet/.config/systemd/user/dsh-egress-proxy.service + loginctl enable-linger〔root 一次·SDE drop-in 同族通道〕→ 取码 checkout -B dp012-dsh 7701c5029 → **npm run build 必做** → fleet 用户 `FADE_BUILD_AGENT=dsh node dist/src/fade001/charter_build_cli.js --mode shadow --charter TC-001 --week 2026-W48 --items 3-3 --round 52` → 五读数〔run built|guard-rejected 非 skipped/ENOENT／report 存在／耗时／rc／审计日志新行+只白名单域〕③**常驻代理形**=systemd user unit（不取裸 nohup·退路系统级 User=fleet）——BOD 23:08 已 tmux 直派 SDE 按序执行。
