@@ -1,7 +1,7 @@
 # DP-013 施工 checkpoint·charter_adopt 采纳动作本体毕（FSD 主刀·notice-161·TC-20261130-004 r1.7）
 
 - 执行: m-duty-fsd；施工面=TriRMC 运行器仓 dp013-adopt 分支（**基线=208ae2976 顶形**·BOD 紧急更正+COO 快裁同向收口·ls-remote 对表 ✓）·交付锚=**5f84d1b**（charter_adopt 本体+CLI 薄壳+白盒 9 件·单笔 revert 一键形）
-- 现查: 2026-11-29T18:5xZ 段（D-47）·读件先核全过（gate CAO 批门 PASS 15e178977b7f75d4+blob==tree_hash 53520a83 全等+授权件七步全过 scope 含本席+COO 重联署到 56ca8c5d1 闭环）
+- 现查: **2026-11-30T14:33:42Z**（D-47 更正行·CTO 现查锚——原「11-29T18:5xZ 段」错一天勘正）·读件先核全过（gate CAO 批门 PASS 15e178977b7f75d4+blob==tree_hash 53520a83 全等+授权件七步全过 scope 含本席+COO 重联署到 56ca8c5d1 闭环）
 - 边界恪守: 不含部署/不含点火面/合入主干实际发起=本地 CTO 显式 ✓（本件=动作本体）；三未跟踪件只读不动 ✓
 
 ## 一 · 施工读数（三 item 一体面·charter_adopt.ts 新件+CLI 薄壳）

@@ -3,7 +3,7 @@
 - 实例: **DP-013 采纳动作本体**（TC-20261130-004 r1.7 三 item·CEO 22:07 亲令改投 sg 值席·BOD 派工包 10de0aa74 四点承录）
 - 执行席: **m-duty-fsd**（sg 值席·独立 Claude Code 会话进程位·cc-socks 跨会话信面）
 - 分支/提交号: **TriRMC dp013-adopt @ 5f84d1b**（基线=208ae2976 顶形·BOD 紧急更正+COO 快裁同向收口·推 sg bare ls-remote 对表 ✓·单笔 revert 一键形）
-- 落款: %cI 代引（本卷 commit 时戳）·写前现查 2026-11-29T18:5x-19:0xZ 段（D-47）
+- 落款: %cI 代引（本卷 commit 时戳）·写前现查 **2026-11-30T14:33:42Z**（D-47 更正行·CTO 现查锚 22:3x 转——原手写「11-29T18:5x-19:0xZ 段」错一天勘正·施工跨 UTC 日边界混装面自省注随纪）
 
 ## 一 · 四读数（读件先核毕·首步回报承录互证）
 
@@ -31,7 +31,7 @@
 
 - TriRMC 工作树 package-lock.json=**UD unmerged 残态**（「deleted by them」标注·plan[0] stash 面遗留——值席面 stash 域）
 - lock 文件在位=37634B（11-30 01:37 恢复版·a3e9ec1 lock 接线补齐谱系）——**npm ci GREEN 面无阻**（unmerged=index 面标注残·工作树文件实态在）
-- 停手令恪守=不擅动（值席 stash 域裁面）——CTO 裁后恢复正形候令（restore --staged 清标注/保留原样两形）
+- 停手令恪守=不擅动（值席 stash 域裁面）——**候裁面闭合（值席域内裁毕已执行 2026-11-30）**：裁=clean index 标注面（git restore --staged·零工作文件触零链影响）·执行毕读数=UD 标注消 ✓·lock 在位 37634B npm ci 无阻（本卷 §四 实锚同面互证）——CTO 裁面=值席域闭合零升级面
 
 ## 五 · 边界恪守自证
 
