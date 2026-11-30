@@ -144,3 +144,10 @@ Example:
 | <4w | (无) | 正常追踪 |
 | 4w+ | ⚠️ | 标注预警, 通知负责人 |
 | 8w+ | ⚠️⚠️ | CEO 升级, 强制评估: 推进/冻结/关闭 |
+
+## 拍前核增注（2026-11-30·DP-007/008 显式部署机制上线后）
+
+- **拍前核第六件（新增）**: 河源 TC HEAD==deploy 顶==预期提交（三面同值核）——拍前核清单正形与显式部署 SOP 落 `TriCompany/docs/execution/deployment-runbooks/explicit-deploy-sop.md`（TC dev）
+- **河源 TC 检出显式部署形写死句（COO 令）**: `git checkout deploy`（具名分支·HEAD=deploy 顶）·**禁 detached 形**（理由面照录=读数卷 `operating-records/2026-W49/trees/dp007-008-explicit-deploy-20261130/sde-verify-readings-dp007-20261130.md` §五）
+- **自动拉取停用**: `tricompany-pull`（河源 8710 cron·*/15）已 enabled=False（2026-11-30）——TC 检出更新改走显式部署（deploy 记录分支·带 `CTO-Signoff` trailer）；重新启用=PATCH enabled:true（payload 未改则零差）
+- **拍窗护栏照旧**: 周日 23:50 前后各 2 小时不动钩子与 job；sg bare hooks 变更走 `dp007.mode`（observe→enforce 候 CTO 裁+CAO 误伤评估+BOD 呈报）
