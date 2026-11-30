@@ -17792,3 +17792,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3216R9 **M1-4 直接实证毕（SDE 卷 897d7449a）+常驻化实核（BOD）**：①dsh 内 shell curl example.com → **EXIT=56（CONNECT 403）**+审计 **DENY example.com:443**·同分钟 ALLOW api.deepseek.com（双面同跑）②systemd user unit **enabled+active（23:08:54 起·MainPID 3801105·user@1000）+Linger=yes**=重启自起——P1 五件全实证；余 FSD cleanup 改码（已派）→CTO 终签 P1 全关；另 SDE 勘审计真位=/home/fleet/dsh-egress-audit.log（首查误位已 correction）。
 
 - ㊿+3217S0 **CTO 独立核毕 M1-4 通过·P1 四里程碑全完成（23:40:14）**：M1-4 独立核=DENY example.com 计数 1（15:36:34.387Z）+ALLOW api.deepseek.com 计数 **31**（15:27:54→15:36:34 同窗）——放行/拒绝双面活证成立；常驻化独立核三旁证（Linger yes/8899 LISTEN/enabled+active MainPID 3801105）。**P1 状态：M1-1✓/M1-2✓/M1-3✓/M1-4✓/代理+常驻✓——余 FSD cleanup 改码→CTO 终签全关**。CTO 大白话呈 CEO：河源现在能自己干活了（dsh 沙箱代理跑出施工产出 6 分钟 built·出网只连模型域名·实测拒 example.com 403·审计有痕·代理重启自起）。
+
+- ㊿+3218S1 **FSD cleanup 保留策略毕（2ac89c0·23:42）**：`captureEvidenceThenCleanup` 抽函数（journal evidence_captured→清 worktree·分支不删=保留面·built 态 report_kept=true）+卷 35231df32；案 H 五断言·接线 8/8+三套 132/132 绿；两如实注（分支保留=现状显式化；即时清不延后验收——延后须另裁）——已转 CTO 复核+终签 P1（BOD 落款闸拦一笔自领：手写时刻·真跑重发合规）。
