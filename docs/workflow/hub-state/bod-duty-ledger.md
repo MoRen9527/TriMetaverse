@@ -17760,3 +17760,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3200Q2 **CFO 三档预测（CEO 22:45 谕）**：明 10:00 切前余额≈38 CNY（5.1/h 夜耗）；切后 10-14/h → ≤30 预警≈10:35-10:50·≤15 再催≈11:40-12:20·≤10（CEO 线）≈12:00-12:50——CFO 建议「明午 12:00 前后充值·提前 30-60 分钟动手稳妥」；另 CFO 越裁事件（22:48:20 改签批件）已回滚 281a814ad·TC-003/004 签批态 fp 原值实核零损（台账 1321）。
 
 - ㊿+3201Q3 **M1-2/M1-4 探针开跑（CEO 22:5x「开干」·BOD 22:50 tmux 直派 m-duty-sde）**：M1-2=`sudo -u fleet unshare -rn -- dsh --profile fade-build --json -`（stdin 最小任务·记 RC/stdout 事件/stderr）；M1-4=同 namespace 内禁网三断言（ip addr 仅 lo／curl api.deepseek.com 失败／getent 失败）；**特殊注**=若 dsh 无网连不上模型 API=设计面发现（allowlist 代理方案）如实报不硬凑；退路 unshare 禁→firejail→如实报 R1-1；读数卷落 dp012 树抄 m-cos/bod/m-cto——capture 实锚会话处理中（Spelunking）。
+
+- ㊿+3202Q4 **M1-2/M1-4 探针读数出（R1-1 风险面成立·SDE 卷 a3d5846ca）**：①**unshare 全禁实锚**（-rn/--pid/--mount 三形全 Operation not permitted·sysctl 28815 值面开→ECS 容器运行时 seccomp 面候选）②firejail 未装+fleet 无 sudo（退路零）③**dsh fade-build profile 在位**（非「dsh 不可跑」=「沙箱不可建」）④两探针受阻=设计面发现（零硬凑恪守）；三候选呈（a allowlist 代理/网关〔零特权·BOD 倾向〕b firejail 安装〔root+setuid 审计〕c ECS seccomp 面勘〔root 域〕）——已转 CTO 即裁+后续施工件。
