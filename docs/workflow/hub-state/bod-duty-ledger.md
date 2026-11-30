@@ -17740,3 +17740,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3190P2 **DP-013 进复核验收段（22:32）**：BOD 双令——①催 CTO 即刻复核（5f84d1b·重点=双前置 fail-closed/锁/冲突停/事件分列/双 trailer/journal/时限）②请 COS 组织 STE 门禁（sg m-duty-ste 在 dp013-adopt@5f84d1b 跑白盒+全谱+既有失败逐族归因）+候 CTO 签认→COS 验收卷→销账（各卷落本树 %cI 标实例）。
 
 - ㊿+3191P3 COS 三件收办（22:32）：施工读数核毕（5f84d1b·基线✓·卷在树·三 item 全）·**STE 门禁并行已开**（m-duty-ste 即刻·只读·六面重点）·CTO 复核已催（附值席落款时戳疑一笔〔写 11-29·今日 11-30·D-47 族候核〕）——签认+STE 读数到→COS 验收卷→销账。
+
+- ㊿+3192P4 **STE 门禁转派达（BOD tmux·COS 信面只覆盖本地席）**：门禁即刻开跑（并行备跑·不必等 CTO 复核·只读不改仓）——对象 dp013-adopt@5f84d1b·白盒复跑+全谱逐族归因（独立验禁转抄）+六面重点（双前置 fail-closed/merge --no-ff 双 trailer/tag 幂等/journal 两时点/锁/冲突即停）·读数卷落树 %cI 标实例抄 m-cos/m-cto——capture 实锚=Misting 运转中。**通道注**：sg 值席（fsd/ste）只能经 BOD tmux 转派（COS 信面仅本地席+pipe）。
