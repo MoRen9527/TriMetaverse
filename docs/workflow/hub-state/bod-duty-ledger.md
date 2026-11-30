@@ -17722,3 +17722,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3181N3 **CEO 22:07 令：DP-013 改投 sg 值席立即执行**（施工新规第一件试点）——BOD 勘树实况=树挂 `W49/trees/dp013-adoption-action-20261130/`（授权件+派工单·**scope=['m-fsd','fsd'] 本地旧口径**·expiry 12-03）；已 22:07:23 急转 COS 三件（①authorization scope 改含 sg-duty-crew+COS 签发+COO 联署重签（tree_hash 如绑则重算）②派工单补注改投③推 sg 回 commit 锚）→BOD 随即 tmux 直派 m-duty-fsd 立即开工。
 
 - ㊿+3182N4 **DP-013 改投直派毕·m-duty-fsd 立即开工**：COS 改投落 2e9ed753c（授权件 scope=[m-duty-fsd,sg-duty-crew]·authorized_at 22:08:04·派工单⑥补注·tree_hash 绑任务书 blob 53520a83 未变）；BOD 按派工单全文（六段：取件/读件先核/任务书+技术锚/施工面+关键 AC/边界/回报）tmux 直派 m-duty-fsd——capture 实锚=全文入对话流+会话运转中（Fluttering）——**施工新规（21:49）首件试点正式开跑（22:0x）**。
+
+- ㊿+3183N5 DP-013 派工两段均达：主派工（22:0x）+补四点（COO 重联署 22:08:32 co_sign_pending=false·基线 dp009 顶 e068638c5 断言·三未跟踪件只读·会话形态自报）——capture=「Press up to edit queued messages」排队处理中；COS「未见 m-duty-fsd 窗口」勘为查法有误（BOD list-sessions 实锚在·同机同用户）·已回执。
