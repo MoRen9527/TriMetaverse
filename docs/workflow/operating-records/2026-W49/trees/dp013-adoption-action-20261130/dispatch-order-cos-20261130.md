@@ -40,7 +40,10 @@ charter-id **TC-20261130-004**（r1.7·inline/simple·签批版 c078cc8d9）；�
 ## ⑦ 值席开工两点运营要求（COO 22:08:32 重联署附）
 
 - **①基线（关键）**：DP-013 是 TriRMC 侧码。sg 侧 /srv/fleet/TriRMC 检出 HEAD=d270239a（11-27 旧版·**不含 DP-058/回退引擎等依赖件**）——
-  **开工基线应为 dp009 顶 `21d04d7db`**（CTO 2026-11-30 19:46 已推 sg 裸仓·`git -C /srv/fleet/TriRMC fetch` 后 checkout -B dp013-adopt-action 21d04d7db）；
-  **开工前断言**：`git rev-parse HEAD`=21d04d7db ∧ `git rev-parse --abbrev-ref HEAD`=dp013-adopt-action ∧ 依赖件存在（`src/fade001/round_runner.ts` 内 grep `FADE_CHARTER_BUILD_ADOPT` ≥1）。**禁照旧检出动开工**。
+  **开工基线=dp009 顶 `208ae2976`**（CTO 22:10 终值·已推 sg 裸仓 ls-remote 对表：=e068638+r50 六轮修+3044a76+e068638 L1214+**DP-012 三笔 79ae1d2/b7d3a01/208ae29**——DP-012 改同文件 round_runner.ts·值席须在 208ae2976 上做才会零冲突；`git -C /srv/fleet/TriRMC fetch origin dp009` 后 `checkout -B dp013-adopt 208ae2976`·不动 dp058-adoption）；
+  **开工前断言**：`git rev-parse HEAD`=208ae2976 ∧ `git rev-parse --abbrev-ref HEAD`=dp013-adopt-action ∧ 依赖件存在（`src/fade001/round_runner.ts` 内 grep `FADE_CHARTER_BUILD_ADOPT` ≥1）。**禁照旧检出动开工**。
 - **②交付通道（照今晚新规）**：树内卷（本树·%cI 标席）+ 本地 COS 转递（≤15 分钟拍）；施工读数与验收卷落树后报 m-cos / m-coo / m-cto / bod。
-- 权威补注：本两点为 COO 重联署随附运营要求，与任务书 r1.7 并行不冲突。
+- ③**工作区未跟踪件**（chain-journal.jsonl/dist-fade001/round-queue/）：归属未明——**只读不动·留原地**（同河源 token-run.sh 族纪律）。
+- ④tmux 若未见值席窗口：值席自报会话形态给 BOD/COS。
+- 权威补注：本两点（+③④）为 COO 重联署随附运营要求与 CTO 22:08 技术前置，与任务书 r1.7 并行不冲突。最后更新：2026-11-30T22:09:44+0800
+- ⑤基线终值更新（CTO 22:10:10）：**208ae2976**（裸仓已推·ls-remote 对表）。最后更新：2026-11-30T22:10:48+0800
