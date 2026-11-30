@@ -17758,3 +17758,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3199Q1 **CFO 硬停线真值核实（22:46·CEO 认知更正）**：**「DS<20 全局硬停」=假**——`_BALANCE_FLOOR_CNY=20.0` 只在 fade001 四 spawn 脚本（plan/score/close/loop_joint_review）·停后=`return 3` 只挡该段 spawn·不挡席日常会话·TriRMC/TriRLC 零 DS 余额门；**真断供=DS 平台侧余额耗尽 402/insufficient balance**（无预警直接拒）；CEO「10 以内充」不撞我方门但**10 元→平台断供窗仅 0.7-2h·15 元预警→10 元仅 0.4-1h**——须预警即充；CFO 自领（把段级护栏当全局线写进 TC-003/TC-004 cost_gate·两份即勘正）·两级预警线已建（≤30 预告/≤15 催）。
 
 - ㊿+3200Q2 **CFO 三档预测（CEO 22:45 谕）**：明 10:00 切前余额≈38 CNY（5.1/h 夜耗）；切后 10-14/h → ≤30 预警≈10:35-10:50·≤15 再催≈11:40-12:20·≤10（CEO 线）≈12:00-12:50——CFO 建议「明午 12:00 前后充值·提前 30-60 分钟动手稳妥」；另 CFO 越裁事件（22:48:20 改签批件）已回滚 281a814ad·TC-003/004 签批态 fp 原值实核零损（台账 1321）。
+
+- ㊿+3201Q3 **M1-2/M1-4 探针开跑（CEO 22:5x「开干」·BOD 22:50 tmux 直派 m-duty-sde）**：M1-2=`sudo -u fleet unshare -rn -- dsh --profile fade-build --json -`（stdin 最小任务·记 RC/stdout 事件/stderr）；M1-4=同 namespace 内禁网三断言（ip addr 仅 lo／curl api.deepseek.com 失败／getent 失败）；**特殊注**=若 dsh 无网连不上模型 API=设计面发现（allowlist 代理方案）如实报不硬凑；退路 unshare 禁→firejail→如实报 R1-1；读数卷落 dp012 树抄 m-cos/bod/m-cto——capture 实锚会话处理中（Spelunking）。
