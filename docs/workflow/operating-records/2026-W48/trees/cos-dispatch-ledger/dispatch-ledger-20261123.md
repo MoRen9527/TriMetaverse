@@ -268,3 +268,5 @@
 **〔DP-057b 增项〕**（11-30 08:21·施工代理工具面限定：`--allowedTools`=免审批白名单非可用面限制·26 工具全开可 git push——修=`--tools`/`--disallowedTools`·FSD 小件·r51 前必修·在途豁免形）：**FSD 两笔 a5fc301+0bb230a·CTO 09:01 复核全过**（deny 执行前拒实锚·工具 26→6·MCP 关死）=DP-009 前置②达成；随 dp009 合 TriRMC dev 线（SDE 排·非拍窗）。**〔09:04 毕〕**锚=open-items 1288。
 
 **DP-20261130-010 取号**（11-30 08:24·**CEO 08:23 令·本地 CTO 两笔无句合入记缺陷**——414149b（06:45:59·D-47 闸 v1.3）／6dc27b5（06:49:41·build_hint）·冻结例外「COS 一句」程序要件缺失各自成笔·BLOCK 归责·对象=本地 CTO 席位账〔现势 85〕）：**CHO 08:28:57 落账毕 −4**（2 笔×2·自领减档 3→2·CTO 现势 81·连周线不触发·TMV ee7e12f45）。**〔08:31 销〕**锚=open-items 1282。
+
+**DP-20261130-011 取号**（11-30 11:51·**CEO 11:27 令「真 DS 路由」**——argvModel 仅改模型名·请求须走 per-seat DS 键：FSD 探针（--settings 覆盖实测·现在起）→SDE 三件（icacls/launcher --settings/三档映射·排 DP-007/008 真收口后）→m-rdt 试点（transcript model+HTTP 200）→过了再滚；验收=CTO+COS；规格 TMV 59951825c/a0d2fc079）：派工中（锚=open-items 1292 ④）。在途。
