@@ -17724,3 +17724,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3182N4 **DP-013 改投直派毕·m-duty-fsd 立即开工**：COS 改投落 2e9ed753c（授权件 scope=[m-duty-fsd,sg-duty-crew]·authorized_at 22:08:04·派工单⑥补注·tree_hash 绑任务书 blob 53520a83 未变）；BOD 按派工单全文（六段：取件/读件先核/任务书+技术锚/施工面+关键 AC/边界/回报）tmux 直派 m-duty-fsd——capture 实锚=全文入对话流+会话运转中（Fluttering）——**施工新规（21:49）首件试点正式开跑（22:0x）**。
 
 - ㊿+3183N5 DP-013 派工两段均达：主派工（22:0x）+补四点（COO 重联署 22:08:32 co_sign_pending=false·基线 dp009 顶 e068638c5 断言·三未跟踪件只读·会话形态自报）——capture=「Press up to edit queued messages」排队处理中；COS「未见 m-duty-fsd 窗口」勘为查法有误（BOD list-sessions 实锚在·同机同用户）·已回执。
+
+- ㊿+3184N6 **基线紧急更正达（CTO 22:10 终值 208ae2976）**：COS 勘 FSD 已施工 DP-012 三笔（79ae1d2/b7d3a01/208ae29）推 dp009 顶且同文件 round_runner.ts——e068638c5 开工必撞；BOD 22:1x 直派更正→capture 实锚：值席已 `checkout -B dp013-adopt 208ae2976`·**HEAD 断言 ✓**·在列 fade001 六件·会话 Thundering 施工中——**DP-013 施工新规首件真跑起来了**；教训入账=COS 基线改两次（21d04d7db→e068638c5→208ae2976）·派工基线须推给值席前最后一刻现查（今晚第三例）。BOD 侧 dev 末笔待合（本地树有他席未提交件·merge 暂阻·非丢件）。
