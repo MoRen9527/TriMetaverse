@@ -4,7 +4,7 @@
   "form": "index",
   "complexity": "complex",
   "source_dp": "DP-20261130-012",
-  "revision_note": "r1（COS 起草核·2026-11-30T19:38:52+0800）：CEO 19:37「批 r51，点火」；form=index/complex（CPO 判三条判据）；**prd_ref/techplan_ref 待 CPO PRD 与 CTO 技术方案今晚出件后填**——两件未到前骨架不签；三字段候补；CTO 预核冻结后放签。",
+  "revision_note": "r1（COS 起草核·2026-11-30T19:38:52+0800）：CEO 19:37「批 r51，点火」；form=index/complex（CPO 判三条判据）；**prd_ref/techplan_ref 待 CPO PRD 与 CTO 技术方案今晚出件后填**——两件未到前骨架不签；三字段候补；CTO 预核冻结后放签。｜r1.1（COS·2026-11-30T19:40:37+0800）：CHO 19:39:50 核毕三键+一旗标——采其建议①：外壳 R 收敛为「本地 CTO」（items×3 owner 全=cto·SDE 无 items 承接=空挂 R）；SDE 降协作/知情（owner_seat_note 记）。",
   "prd_ref": "",
   "techplan_ref": "",
   "cao_approval": {
@@ -40,7 +40,7 @@
     "doc": "TriMetaverse/docs/workflow/operating-records/2026-W49/charter-staging/dp012-r51-ignition-20261130/sources/ceo-order-20261130-1937.md；TriMetaverse/docs/workflow/operating-records/2026-W49/OP-202611-W49-001.unresolved-items.md",
     "semantics": "r51 首次采纳点火：①合入主干候选必须经「评分在位判」校验（grade.a/b 非 null·不可协商验收条——过渡期「评分缺席照清」到此终止）②ADOPT=1 设于 daemon/拍链 process env（非 settings/启动器）·一次性·退出=还原 env+重启+断言 FADE_CHARTER_BUILD_ADOPT 不在进程 env ③首次采纳分支受回退引擎守·失败退路=回采影子态 ④点火前 CTO 活体演练四读数与 streak 清零为前置"
   },
-  "owner_seat": "cto（accountable）·执行=本地 CTO+本地 SDE——候 CHO 确认",
+  "owner_seat": "cto（accountable）·执行=本地 CTO——CHO 2026-11-30 19:39 确认（items×3 owner 全=cto）",
   "backup_seat": "fsd",
   "responsibility_face": "construction",
   "responsibility_face_note": "点火=本地施工+在役动作面（construction·CAO 已转正裁候选）",
@@ -143,5 +143,6 @@
       "rollback": "还原 env+重启",
       "owner_seat": "cto"
     }
-  ]
+  ],
+  "owner_seat_note": "SDE=协作/知情面（落码部署线如需 SDE 执行·另在其件内注承接；本件三件皆技术判断+点火操作）"
 }
