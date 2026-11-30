@@ -4,7 +4,7 @@
   "form": "index",
   "complexity": "complex",
   "source_dp": "DP-20261130-012",
-  "revision_note": "r1（COS 起草核·2026-11-30T19:38:52+0800）：CEO 19:37「批 r51，点火」；form=index/complex（CPO 判三条判据）；**prd_ref/techplan_ref 待 CPO PRD 与 CTO 技术方案今晚出件后填**——两件未到前骨架不签；三字段候补；CTO 预核冻结后放签。｜r1.1（COS·2026-11-30T19:40:37+0800）：CHO 19:39:50 核毕三键+一旗标——采其建议①：外壳 R 收敛为「本地 CTO」（items×3 owner 全=cto·SDE 无 items 承接=空挂 R）；SDE 降协作/知情（owner_seat_note 记）。",
+  "revision_note": "r1（COS 起草核·2026-11-30T19:38:52+0800）：CEO 19:37「批 r51，点火」；form=index/complex（CPO 判三条判据）；**prd_ref/techplan_ref 待 CPO PRD 与 CTO 技术方案今晚出件后填**——两件未到前骨架不签；三字段候补；CTO 预核冻结后放签。｜r1.1（COS·2026-11-30T19:40:37+0800）：CHO 19:39:50 核毕三键+一旗标——采其建议①：外壳 R 收敛为「本地 CTO」（items×3 owner 全=cto·SDE 无 items 承接=空挂 R）；SDE 降协作/知情（owner_seat_note 记）。｜r1.2（COS·2026-11-30T19:40:55+0800）：CHO 旗标终裁=**采 COO ②**（items 增 SDE 承接面）——DP-012-4 新增（点火在役断言+回滚演练留痕·SDE 本职域）；外壳 R 恢复「本地 CTO+本地 SDE」（有 items 承接即不空挂·r1.1 的①收敛撤回留痕）。",
   "prd_ref": "",
   "techplan_ref": "",
   "cao_approval": {
@@ -40,7 +40,7 @@
     "doc": "TriMetaverse/docs/workflow/operating-records/2026-W49/charter-staging/dp012-r51-ignition-20261130/sources/ceo-order-20261130-1937.md；TriMetaverse/docs/workflow/operating-records/2026-W49/OP-202611-W49-001.unresolved-items.md",
     "semantics": "r51 首次采纳点火：①合入主干候选必须经「评分在位判」校验（grade.a/b 非 null·不可协商验收条——过渡期「评分缺席照清」到此终止）②ADOPT=1 设于 daemon/拍链 process env（非 settings/启动器）·一次性·退出=还原 env+重启+断言 FADE_CHARTER_BUILD_ADOPT 不在进程 env ③首次采纳分支受回退引擎守·失败退路=回采影子态 ④点火前 CTO 活体演练四读数与 streak 清零为前置"
   },
-  "owner_seat": "cto（accountable）·执行=本地 CTO——CHO 2026-11-30 19:39 确认（items×3 owner 全=cto）",
+  "owner_seat": "cto（accountable）·执行=本地 CTO+本地 SDE——CHO 2026-11-30 19:39 确认·COS 终裁 r1.2 采 COO ②（items 增 SDE 承接面 DP-012-4）",
   "backup_seat": "fsd",
   "responsibility_face": "construction",
   "responsibility_face_note": "点火=本地施工+在役动作面（construction·CAO 已转正裁候选）",
@@ -154,7 +154,18 @@
       "verify": "首轮 run 读数产出+退出断言通过",
       "rollback": "还原 env+重启",
       "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "DP-012-4",
+      "title": "SDE 承接：点火在役断言+回滚演练留痕",
+      "product_design": "ADOPT=1 生效后由部署席做在役断言（进程 env 与行为面）并按规程演练一次回滚（还原 env+重启+断言变量不在 env），留痕备查。",
+      "tech_design": "按 CTO 技术方案：①在役断言=daemon/拍链 process env 读回 FADE_CHARTER_BUILD_ADOPT=1 + 首轮 run 行为面读数；②回滚演练=还原 env+重启 daemon+断言变量不在进程 env（不动在役其它面）；③留痕入执行域树（读数卷）。串行在 DP-012-3 点火读数产出后执行。",
+      "change": "在役断言+回滚演练（零码·操作+读数）",
+      "target": "daemon/拍链 process env（R 面）",
+      "verify": "在役断言读数+回滚演练读数两卷在树 → EXIT=0",
+      "rollback": "不适用（演练本身即回滚验证）",
+      "owner_seat": "m-sde"
     }
   ],
-  "owner_seat_note": "SDE=协作/知情面（落码部署线如需 SDE 执行·另在其件内注承接；本件三件皆技术判断+点火操作）"
+  "owner_seat_note": "SDE 承接面=DP-012-4（点火在役断言+回滚演练留痕·部署/重启域本职）；其余三件=本地 CTO"
 }
