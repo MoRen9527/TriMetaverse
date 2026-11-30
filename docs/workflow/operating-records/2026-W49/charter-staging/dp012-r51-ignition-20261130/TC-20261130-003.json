@@ -62,7 +62,19 @@
   ],
   "product_change": "候 CPO 补填",
   "pricing_impact": "候 CPO 补填",
-  "cost_gate": "候 CFO 补填（DS 轨 7.2CNY/h·可撑 16h·CEO 已认可）",
+  "cost_gate": {
+    "rail": "DS（deepseek-flash）——本件点火走 DS 轨",
+    "hard_stop_line": "DS 余额 <20 CNY 即停（照 P2 护栏 ⓒ 既有形·DS 轨专属）",
+    "rail_clarification": "GLM 周窗 98% 硬停线不适用于本件（轨别不同·本件不消耗 GLM 周窗）——原 COO 转述「硬停线口径照旧（周窗 98% 即停）」系统述串轨·以本字段为准",
+    "ds_burn_rate": "7.2 CNY/h（CFO 2026-11-30 18:30 实测·15:39→18:30 余额差分）",
+    "balance_at_fill": "114.71 CNY（19:40:27 现查）→ 按 7.2 CNY/h 可撑约 13h·r51 点火（3 items）无虞",
+    "estimate_note": "r51 首次采纳点火（合入主干+评分在位判硬约束·3 items）——预估 token 四分列候开工后按实耗补（编制时无基数·如实标）",
+    "gate_required": true,
+    "gate_owner": "CFO",
+    "enforcement": "DS 余额 <20 即停（P2 ⓒ）；另设观察线 DS<40 CNY 时报 COO 预警（约剩 5.5h）",
+    "monitoring": "点火后每 2h 出 DS 余额读数（并入既有 v3 观察拍·与 GLM pct 并列双轨）",
+    "set_at": "2026-11-30T19:41+08:00"
+  },
   "execution_constraints": {
     "baseline_commit": "e65f60e",
     "baseline_note": "TriRMC dp009 顶（含 DP-058 条 2 r7 形）；r51 点火动作面=daemon/拍链 process env",
