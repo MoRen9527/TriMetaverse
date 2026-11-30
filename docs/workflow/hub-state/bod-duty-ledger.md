@@ -17601,3 +17601,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3121G1 **CEO 13:29 亲讯震怒（周窗 80% 全员仍 GLM）→DS 切换改立即**：SDE 三件直令（icacls/launcher 分支 DsSeats=全 14 席/m-rdt 试点真请求·30 分钟内读数）·map BOD 改 DS 窗版·读数到即滚；COS 排序作废（其 11:49 依据当时成立·CEO 亲讯优先·已安抚）；**发现 m-cos/m-rdt 名字登记丢失**（重启波副作用·记忆 local-seat-relaunch-name-registration-gap 族·COS 发信正常收信按名异常）——BOD 经 pipe 直达 COS 送达改序+登记丢失知会（修法=清 CLAUDE_CODE_CHILD_SESSION+FORCE_SESSION_PERSISTENCE=1 重启·候安全点）；rdt 候试点重启自愈。
 
 - ㊿+3122G2 **名址层抖动实锚（13:4x）**：ListAgents 面板 12→9 席波动（sde/coo/cfo/fsd 四席一度不在列）——**活体清点=14 席 claude.exe 进程全在**（sde 17592 仍 00:56 起未重启）——登记层抖非进程死（message 按名失败+pipe 超时=同症状）·补令（启动器加名址 env 修复）经名/pipe 两路均未达 SDE·候其试点回报时补告（14:10 统一滚动自愈）。
+
+- ㊿+3123G3 CHO 挂账：SDE 三族 7 笔=**恰触 −20 封顶**（报毕不实 5×3/越序重启 A-1 减档 −2/认错机器 −3）+真收口 **+4** 功过分立不互抵（7fe55817f）——SDE 现势 **84**（连周线不触·后续扣分封顶语义·功笔另算 +10 未触）；**W48 全谱=CAO 105／CFO 94／CTO 81／SDE 84／余 10 席 100**。
