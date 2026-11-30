@@ -17694,3 +17694,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3167L9 派工链齐（COS 回执）：①dsh 接线→FSD（TS 侧·FADE_BUILD_AGENT 键/四约束零改/权限面缺口实测/禁网不可则仅影子）+SDE（fade-build profile+探禁网）②CPO 四问挂明早首件；两信同窗交叉无冲突·细节已并。
 
 - ㊿+3168M0 **dsh 禁网实测定谳（SDE 21:28）=无内建禁网**（0.2.0-rc.2·CLI/插件两层零命中·仅 OS 面 iptables/netns）→**dsh 形仅限影子态验通路·采纳态仍限有 claude 的机器**（CTO 预付条件成立）·fade-build profile 已建成三件正形——**候 CEO：河源是否装 claude（长期项·成本/凭据另议）**；另**采纳动作本体任务书 TC-20261130-004 r1.2 已落**（CTO v3+CPO 三约束·C1-C6 全过·候 CTO 冻结→CAO 签→明日 FSD 施工）。
+
+- ㊿+3169M1 **CEO 21:2x 裁：河源不装 claude**（长期项定谳）——采纳态永久限本地 claude 机器；河源经 dsh 只跑影子/评分面·dsh 接线施工（FSD 在途）价值锚定为影子通路。已转 COS/CTO 落定。
