@@ -31,14 +31,14 @@ export interface BuildAgent { name: string; run(prompt: string, cwd: string, env
 ```
 - `claudeAgent`：现形（`-p --output-format json --max-turns N --allowedTools … --disallowedTools … --settings … --tools … --strict-mcp-config --mcp-config <file> --model <stripped>`）·保持既有全部加固
 - `dshAgent`：`--profile headless --json -`（stdin 喂 prompt）·**参数映射**：`maxTurns`/`tools`/`extraDeny` 在 dsh 形**无对应 CLI 参数**→由 §四 的 profile 面承载（能力清单不丢·落点变）
-- **切换**：`process.env.FADE_BUILD_AGENT`（`claude`|`dsh`·缺省 `claude`）+ `FADE_DSH_BIN`（缺省 `dsh`）——**不改既有默认行为**（本机/影子仍 claude·河源显式设 dsh）
+- **切换**：`process.env.FADE_BUILD_AGENT`（`claude`|`dsh`·缺省 `claude`）+ `TRIRMC_DSH_BIN`（复用现有·不自造新键）（缺省 `dsh`·**对齐 session-bridge 四段解析现有键名**）——**不改既有默认行为**（本机/影子仍 claude·河源显式设 dsh）
 - `runCharterBuild` 内 `spawnSync(claudeExe, …)` 一处改调 `getBuildAgent().run(...)`——**改动面=一个 spawn 点替换**（L1295 附近）·四约束与守卫零改
 
 ## §四 权限面迁移（关键·不可省）
 
 现状四约束里两档是 claude CLI 参数承载：`--allowedTools`（工具白名单）+ `--disallowedTools`/`--settings deny`（网络出口）。dsh 形无这些参数 → **必须落到 dsh profile**：
 1. **施工专用 profile**：`$DSH_HOME/profiles/fade-build/`（从 headless 模板 `--from-default-profile` 派生·本轮由 SDE 建·不入库）——能力集=只读/写文件+执行本地命令·**禁网**（若 dsh profile 支持网络开关则关；不支持则如实记录该缺口）
-2. **缺口如实标注**：若 dsh profile 无法等价禁用网络出口 → `dshAgent` 形**少一道网络闸**（现 claude 形的 `deny curl/wget/WebFetch` 无对应）——那时：①首期只允许在**隔离工作树+非采纳态**用 dsh 形（影子只验通路）②采纳态仍限 claude 形机器（本机）③该缺口入 DP-007 族或另立
+2. **缺口已坐实（SDE 21:26 实测）**：dsh **0.2.0-rc.2 无内建禁网**——CLI 面零开关（`--help` 无 network/offline/proxy/sandbox）+插件栈 `cordis.patch.yml` 无网络约束键（只有工具/plan-mode 规则）→**dshAgent 形少一道网络闸**（claude 形 `deny curl/wget/WebFetch` 无对应）。**裁定：①dsh 形仅限影子态验通路（隔离工作树+非采纳态）②采纳态仍限 claude 形机器（本机）③OS 面禁网（netns/firejail）列为后续选项**——netns 最干净但 daemon 内 spawn 需 root/CAP_NET_ADMIN·成本另评（真要做网络隔离=容器级另议）；**报 CEO 面照此**。
 3. **`--session-id` 不用**（每次新会话·防跨轮串态）；prompt 全部走 stdin（`-`）
 
 ## §五 超时/回执/错误分类
@@ -52,7 +52,7 @@ export interface BuildAgent { name: string; run(prompt: string, cwd: string, env
 1. `src/fade001/build_agent.ts`：接口+`claudeAgent`（搬现参数拼装）+`dshAgent`（`--profile headless --json -`）
 2. `round_runner.ts` L1295 附近一处：`spawnSync(claudeExe, args, opts)` → `getBuildAgent().run(...)`（四约束/守卫/evidence/rebuild 链零改）
 3. 断言测试（tmp/桩）：①env 缺省=claude 形·参数与现全同（对表）②`FADE_BUILD_AGENT=dsh` → 参数=`--profile headless --json -`+stdin③二进制缺→ENOENT 档④rc/超时/信号透传
-4. `dshAgent` 的 profile 名/二进制路径可配（`FADE_DSH_PROFILE` 缺省 `headless`；`FADE_DSH_BIN` 缺省 `dsh`）
+4. `dshAgent` 的 profile 名/二进制路径可配（`TRIRMC_DSH_PROFILE` 缺省 `fade-build`；`FADE_DSH_BIN` 缺省 `dsh`）
 
 ## §七 验收判据
 
@@ -63,7 +63,7 @@ export interface BuildAgent { name: string; run(prompt: string, cwd: string, env
 
 ## §八 排期
 
-FSD 施工（1-2 小时码面）→ 我复核+本机 claude 形回归 → SDE 河源建 fade-build profile → 河源影子态通路验证。**不阻明早 sg 切 DS**。若 §四.2 缺口坐实（dsh 无禁网能力）→ 该形**仅影子通信用**·采纳态仍限本机·报 CEO 定后续。
+FSD 施工（1-2 小时码面）→ 我复核+本机 claude 形回归 → **SDE 已建 `fade-build` profile**（`/home/fleet/.dsh/profiles/fade-build/`·模板 headless·bundles=dsh-base+dsh-headless·空 patch 层待接线时填）→ 河源影子态通路验证。**不阻明早 sg 切 DS**。§四.2 缺口**已坐实**→ 该形**仅影子通信用**·采纳态仍限本机·报 CEO 定后续（OS 面禁网=后续选项）。
 
 ---
 小狄（CTO·m-cto 本地域席）·落款=%cI 代引（本件 commit 时戳）
