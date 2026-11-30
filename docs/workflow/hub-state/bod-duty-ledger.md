@@ -17756,3 +17756,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3198Q0 **dsh 接线复核结论（CTO 22:10 技术记录实锚）=已通过**：DP-012 三笔（79ae1d2/b7d3a01/208ae29）·build_agent.ts **97 行双实现**（claudeAgent 现形全加固+dshAgent `--profile <TRIRMC_DSH_PROFILE||fade-build> --json -` **零凭据面**）·env FADE_BUILD_AGENT 缺省 claude=现行为不动·round_runner L1302 注引方案+L1304 getBuildAgent()·**全套 145/145 全绿→判 P1 M1-1 完成**；余 **M1-2 两探针待 SDE**（沙箱实测）；另 C4-b 代批批次核复核在案（charter_sign.py 条件分支·CTO 三提醒+六断言用例·COS 出单 7c1e4ed5）。
 
 - ㊿+3199Q1 **CFO 硬停线真值核实（22:46·CEO 认知更正）**：**「DS<20 全局硬停」=假**——`_BALANCE_FLOOR_CNY=20.0` 只在 fade001 四 spawn 脚本（plan/score/close/loop_joint_review）·停后=`return 3` 只挡该段 spawn·不挡席日常会话·TriRMC/TriRLC 零 DS 余额门；**真断供=DS 平台侧余额耗尽 402/insufficient balance**（无预警直接拒）；CEO「10 以内充」不撞我方门但**10 元→平台断供窗仅 0.7-2h·15 元预警→10 元仅 0.4-1h**——须预警即充；CFO 自领（把段级护栏当全局线写进 TC-003/TC-004 cost_gate·两份即勘正）·两级预警线已建（≤30 预告/≤15 催）。
+
+- ㊿+3200Q2 **CFO 三档预测（CEO 22:45 谕）**：明 10:00 切前余额≈38 CNY（5.1/h 夜耗）；切后 10-14/h → ≤30 预警≈10:35-10:50·≤15 再催≈11:40-12:20·≤10（CEO 线）≈12:00-12:50——CFO 建议「明午 12:00 前后充值·提前 30-60 分钟动手稳妥」；另 CFO 越裁事件（22:48:20 改签批件）已回滚 281a814ad·TC-003/004 签批态 fp 原值实核零损（台账 1321）。
