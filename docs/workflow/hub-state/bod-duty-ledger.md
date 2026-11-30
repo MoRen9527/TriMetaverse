@@ -17752,3 +17752,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3196P8 **GLM 时限升级（CFO 22:43 现查）**：GLM 周窗 90→91→**92%**（连续两拍 +1pt·斜率 0.5pt/h）→剩 6pt·**明午 10:43 量级触 98% 硬停线**——候选源①sg 十三席未切 DS 成立倾向；**sg 切 DS 硬约束=明早 10:00 前完成 +切换前后各记一次 GLM pct 对比**（切后不涨=确证 sg 唯一源）；DS 面 95.25（5.1 CNY/h·距 20 门槛 ~14.8h）——切后消耗叠加仍需 CEO 充值/限流一句。
 
 - ㊿+3197P9 **CEO 22:45 裁：DS 不现充·跌破 10 元以内他自己充**——转 CFO 三件：①两级预警（≤30 预告+≤15 再催·留「10 元内充」余量）②核硬停线真值（先前说 <20 硬停·若真则「到 10 再充」已过线·须核实 daemon/job 实际阈值与停后行为，有出入报 BOD）③sg 切 DS 明早 10:00 硬约束不变+切换前后 GLM pct 对比+切后按新耗率出 30/15/10 三档预测时点。
+
+- ㊿+3198Q0 **dsh 接线复核结论（CTO 22:10 技术记录实锚）=已通过**：DP-012 三笔（79ae1d2/b7d3a01/208ae29）·build_agent.ts **97 行双实现**（claudeAgent 现形全加固+dshAgent `--profile <TRIRMC_DSH_PROFILE||fade-build> --json -` **零凭据面**）·env FADE_BUILD_AGENT 缺省 claude=现行为不动·round_runner L1302 注引方案+L1304 getBuildAgent()·**全套 145/145 全绿→判 P1 M1-1 完成**；余 **M1-2 两探针待 SDE**（沙箱实测）；另 C4-b 代批批次核复核在案（charter_sign.py 条件分支·CTO 三提醒+六断言用例·COS 出单 7c1e4ed5）。
