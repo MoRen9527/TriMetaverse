@@ -29,8 +29,10 @@
 4. **回退**：`git revert -m 1 <merge_commit>`（保历史）+ journal `charter_adopt_reverted`
 5. **范围**：首版只做 TriCompany 单仓（施工基座）·TriRMC 运行器仓不涉
 6. **失败面**：merge 冲突/目标分支被并行改动/评分门缺→**全 fail-closed 停**（不自动重试·不自动解）；失败两级报法照 §四.4
-7. **并发锁**：采纳动作持锁文件（`runDir/adopt.lock`·存在即拒第二采纳·§四.3「同刻 ≤1」）；锁随动作结束（成/败）释放并留痕
+7. **并发锁=目标面锁（CPO 21:27 勘正·我原稿 runDir 锁锁不住跨 run 并发）**：主锁=`<TriCompany 仓>/.git/adopt.<target>.lock`（如 `.git/adopt.dev.lock`）——**存在即拒第二采纳**（跨 run 有效·这正是 §四.3「同刻在途 ≤1」要防的互踩）；`runDir/adopt.lock` **降为 run 级痕迹**（可选·不作主锁）；主锁成/败均释放并 journal 留痕
 8. **发起命令形（CTO 面）**：`charter_adopt`（CLI·`--candidate <branch> --run-id <id> --target dev|adopted [--dry-run]`）+**合前一行报 COS**（报「拟合 <candidate>→<target>·门读数：评分<g>/验收卷<卷>」·COS 无异议即执行——同冻结例外形）
+9. **target 钉法（CPO 21:27 勘正·我原稿双选项会把语义降级回 B）**：**默认且常态 `--target dev`**（采纳=真生效=进主检出）；`--target adopted` **仅限显式例外**（如 dev 冻结期）·须命令上显式确认+留痕·且**此时不得标「采纳完成」**——journal 事件名区分：`charter_adopted`（dev 真采纳）／`charter_staged`（adopted 归档·语义=候选已归档待合并）。
+10. **DP-007 签认门交互（CPO 21:27 提醒·我原稿未接）**：merge 进 dev **后**若要推远端（sg 裸仓），会撞 **DP-007 pre-receive 签认门**（dev 推送 commit 须含 `CTO-Signoff: <sha>` trailer·三验=trailer 在／TMV sha 可达／路径含 cto+signoff）。**采纳动作分两段**：a) 本地 merge 进 dev（技术动作·CTO 发起·本件范围）；b) 推 dev 远端（须 trailer）——**merge commit 构造时就带 trailer**：`CTO-Signoff: <本候选 COS 验收卷 commit>` + `COS-Acceptance: <验收卷 commit>`（同 DP-058 合入形）·不等 DP-007 enforce 才补（observe 期即带=习惯先立）。**推远端是否纳入采纳动作首版范围=待 COS 合成时定**（本地 merge 已满足「真生效」语义·推送可另步）。
 
 ## §四 CPO 四问定谳（2026-11-30 21:27·CPO 已定·替原待定面）
 
