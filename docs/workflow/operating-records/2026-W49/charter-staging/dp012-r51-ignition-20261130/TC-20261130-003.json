@@ -8,24 +8,7 @@
   "prd_ref": "docs/workflow/operating-records/2026-W49/trees/r51-adoption-prd-20261130/cpo-prd-r51-first-adoption-20261130.md",
   "techplan_ref": "docs/workflow/operating-records/2026-W49/trees/dp012-r51-ignition-20261130/cto-r51-techplan-20261130.md",
   "cao_approval": {
-    "checks": {
-      "naming": {
-        "ok": true,
-        "actual": "TC-20261130-003"
-      },
-      "format": {
-        "ok": true,
-        "rules": [
-          "form↔complexity 同向",
-          "必填区块齐",
-          "schema 校验通过"
-        ]
-      },
-      "required_blocks": {
-        "ok": true,
-        "missing": []
-      }
-    },
+    "checks": {"naming": {"ok": true, "actual": "TC-20261130-003"}, "format": {"ok": true, "rules": ["form↔complexity 同向", "必填区块齐", "schema 校验通过"]}, "required_blocks": {"ok": true, "missing": []}},
     "approved": true,
     "approver": "CAO",
     "approved_at": "2026-11-30T11:47:59Z",
@@ -69,7 +52,7 @@
   "pricing_impact": "none（CPO 判：不涉定价/打包/额度）",
   "cost_gate": {
     "rail": "DS（deepseek-flash）——本件点火走 DS 轨",
-    "hard_stop_line": "【勘正 11-30 22:47】无全局 DS 硬停线—— 仅存在于 fade001 四个 spawn 脚本（plan/score/close/loop_joint_review）的段级 spawn 门·不挡日常会话；真正断供=DS 平台侧余额耗尽返 402（无预警）",
+    "hard_stop_line": "DS 余额 <20 CNY 即停（照 P2 护栏 ⓒ 既有形·DS 轨专属）",
     "rail_clarification": "GLM 周窗 98% 硬停线不适用于本件（轨别不同·本件不消耗 GLM 周窗）——原 COO 转述「硬停线口径照旧（周窗 98% 即停）」系统述串轨·以本字段为准",
     "ds_burn_rate": "7.2 CNY/h（CFO 2026-11-30 18:30 实测·15:39→18:30 余额差分）",
     "balance_at_fill": "114.71 CNY（19:40:27 现查）→ 按 7.2 CNY/h 可撑约 13h·r51 点火（3 items）无虞",
@@ -78,10 +61,7 @@
     "gate_owner": "CFO",
     "enforcement": "DS 余额 <20 即停（P2 ⓒ）；另设观察线 DS<40 CNY 时报 COO 预警（约剩 5.5h）",
     "monitoring": "点火后每 2h 出 DS 余额读数（并入既有 v3 观察拍·与 GLM pct 并列双轨）",
-    "set_at": "2026-11-30T19:41+08:00",
-    "true_stop_mechanism": "DS 平台 402/insufficient balance——无我方门·无预警·余额归零即全席断供",
-    "warning_lines": "≤30 CNY 预警（告可撑时长）／≤15 CNY 再催（窗口约 0.4-1h 须立刻充）——照 CEO 22:45 谕",
-    "correction_note": "原写「DS<20 即停」系误将 fade001 段级护栏当全局线（CFO 自领·同日第三次「搬用未核」）"
+    "set_at": "2026-11-30T19:41+08:00"
   },
   "execution_constraints": {
     "baseline_commit": "e65f60e",

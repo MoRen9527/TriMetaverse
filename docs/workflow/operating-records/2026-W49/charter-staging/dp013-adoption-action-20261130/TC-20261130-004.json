@@ -6,24 +6,7 @@
   "source_dp": "DP-20261130-013",
   "revision_note": "r1（COS 起草核·2026-11-30T21:27:52+0800）：CEO 21:2x 两件之②；CPO 四问定谳逐字入件（A+B/CTO 发起/按需/两级报法+升级机械判据）；CTO 骨架 217a21527 为技术锚（动作序草案待其预核定稿）；AC 按 CPO ⑤ 分列两段；三字段候补；CTO 预核冻结后放签。｜r1.1（COS·2026-11-30T21:28:22+0800）：CTO v2 定稿（a80a98307）两技术补入件（发起命令形 charter_adopt/并发锁）+CPO 两条产品面约束入件（①主锁=目标仓按 target 分支锁·runDir 锁仅痕迹 ②target 主形钉 dev·adopted 仅显式例外 ③推远端撞 DP-007 签认门须 trailer）+C5 修（impl 改主检出实存 round_runner.ts——工作区根=D:/Code/ai·charter_build_cli.ts 在主检出 dev 不存在）。｜r1.2（COS·2026-11-30T21:28:44+0800）：CTO v3（b4c399022）三条入件——①锁精确形 `.git/adopt.<target>.lock` ②target 钉 dev+事件名分列（charter_adopted/charter_staged）③新增 DP-007 门交互（merge commit 构造时带双 trailer·不等 enforce）；**本级合成裁：推远端不入首版**（首版=本地 merge+tag+journal·推远端=SDE 显式步另线）。｜r1.3（COS·2026-11-30T21:30:47+0800）：CPO 21:29:20 时限界+CTO 21:30 两时点字段入件——AC[7] 改写为「推远端互认与时限」（1 个工作日或下次拍链 pull 前取先到者·超期降级 staged·待推 进 COS 周读数·不得报采纳完成）；DP-013-2 tech_design 补 journal 记 adopted_at/pushed_at（pushed_at 初 null）。CTO 技术面冻结已给（r1.2 基线+本补）。骨架引 v4=84255660f。｜r1.4（COS·2026-11-30T21:32:26+0800）：CAO 21:31:42 两处拦改毕——①quote 改 B 形=骨架件 §四.2 原文逐字连续子串（引源记明·「CEO 未另行批准本件细目」移 exclusivity_note 强化）②owner_seat 自查修正（执行=本地 FSD 非本地 CTO）③CPO 两值入件（product_change=none·与 TC-003 minor 不重复计／pricing_impact=none）。候 CHO 三键+CFO cost_gate 到即齐。｜r1.5（COS·2026-11-30T21:32:43+0800）：CAO 21:32:15 择 A 形落地——台账 1312 裁笔已落（四要素全：上游依据/裁定的件与范围/责任席与执行/CEO 未另行批准本件细目）·quote 改引该笔「②COS 裁」句逐字连续子串（引源记明）；CHO 21:32:10 三键入件（accountable=本地 CTO／responsible=本地 FSD／backup=本地 SDE·自代禁形）·**items owner×3 随 R 改 fsd**（R 空挂反面消解·A≠R 形保真·三件皆动作序/命令面/报法=施工面）。仅候 CFO cost_gate。｜r1.7（COS·2026-11-30T21:33:21+0800）：CFO 110bbfa12 已直改件填 cost_gate（rail=DS／硬停 DS<20CNY 沿用 P2 ⓒ／burn 6-7 CNY/h／balance 101.29@21:32:17 可撑 12-14h／本件估耗<2CNY／观察线 DS<40 报 COO）——**四候补字段全齐（owner/CHO 三键 · cost_gate/CFO · product_change+pricing_impact/CPO）·齐再签条件满足**。推 CAO 五项全量重跑。",
   "cao_approval": {
-    "checks": {
-      "naming": {
-        "ok": true,
-        "actual": "TC-20261130-004"
-      },
-      "format": {
-        "ok": true,
-        "rules": [
-          "form↔complexity 同向",
-          "必填区块齐",
-          "schema 校验通过"
-        ]
-      },
-      "required_blocks": {
-        "ok": true,
-        "missing": []
-      }
-    },
+    "checks": {"naming": {"ok": true, "actual": "TC-20261130-004"}, "format": {"ok": true, "rules": ["form↔complexity 同向", "必填区块齐", "schema 校验通过"]}, "required_blocks": {"ok": true, "missing": []}},
     "approved": true,
     "approver": "CAO",
     "approved_at": "2026-11-30T13:34:25Z",
@@ -66,7 +49,7 @@
   "pricing_impact": "none（CPO 定：不涉定价/打包/额度）",
   "cost_gate": {
     "rail": "DS（deepseek-flash）——本件执行面在本地 CTO 席·已切 DS 轨·不耗 GLM 周窗",
-    "hard_stop_line": "【勘正 11-30 22:47】无全局 DS 硬停线—— 仅存在于 fade001 四个 spawn 脚本（plan/score/close/loop_joint_review）的段级 spawn 门·不挡日常会话；真正断供=DS 平台侧余额耗尽返 402（无预警）",
+    "hard_stop_line": "DS 余额 <20 CNY 即停（沿用 P2 护栏 ⓒ·与本日 r51 同线·无需另设）",
     "rail_clarification": "GLM 周窗 98% 硬停线不适用本件（轨别不同·照 11-30 r51 同款纠偏口径）",
     "ds_burn_rate": "6-7 CNY/h 量级（沿用本日实测带：18:30 段 7.2／20:43 段 6.1）",
     "balance_at_fill": "101.29 CNY @2026-11-30T21:32:17 → 按 6-7 CNY/h 可撑 ~12-14h·本件工程量小（merge+tag/journal）预计实耗 <2 CNY",
@@ -75,10 +58,7 @@
     "gate_owner": "CFO",
     "enforcement": "DS 余额 <20 即停（P2 ⓒ）；观察线 DS<40 时报 COO 预警",
     "monitoring": "并入既有 v3 双轨观察拍（db174eb6·每 2h GLM pct + DS 余额）",
-    "set_at": "2026-11-30T21:33+08:00",
-    "true_stop_mechanism": "DS 平台 402/insufficient balance——无我方门·无预警·余额归零即全席断供",
-    "warning_lines": "≤30 CNY 预警（告可撑时长）／≤15 CNY 再催（窗口约 0.4-1h 须立刻充）——照 CEO 22:45 谕",
-    "correction_note": "原写「DS<20 即停」系误将 fade001 段级护栏当全局线（CFO 自领·同日第三次「搬用未核」）"
+    "set_at": "2026-11-30T21:33+08:00"
   },
   "execution_constraints": {
     "baseline_commit": "e068638",
