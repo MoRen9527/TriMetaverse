@@ -17778,3 +17778,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3209R2 **收口两件**：①COS 复（台账 1323）四读数已全过确认+D-47 更正已 tmux 转达（误投 COS pipe 自认）②**FSD dshAgent 代理 env 注入已派**（HTTP(S)_PROXY=127.0.0.1:8899·NO_PROXY 空·只动 dshAgent env 构造·白盒回归·CTO 复核后随 M1-3）——P1 余=FSD 接线复核+M1-3 daemon 影子真跑出 build-report。
 
 - ㊿+3210R3 COS 里程碑记账（台账 1324·sg 顶 0b1a469c8）：**M1-1 ✓（145/145）/M1-2 ✓（dsh headless RC=0）/M1-4 ✓（禁网断言）/代理形 ✓（四读数）——P1 主体近半**·候 FSD env 注入+M1-3。
+
+- ㊿+3211R4 **P1 第四件毕（FSD 23:07）**：TriRMC **7701c50**（dshAgent 代理 env 注入 HTTP_PROXY/HTTPS_PROXY=127.0.0.1:8899·NO_PROXY 置空·只动 dshAgent·claudeAgent/守卫零改）+TMV 卷 823a930f3·白盒 **85/85** 全绿；代理真链路本机不可验（无 dsh 位）→河源 M1-3 自然验——已转 CTO 复核+定 M1-3 跑法+常驻代理形（nohup 非常驻）。
