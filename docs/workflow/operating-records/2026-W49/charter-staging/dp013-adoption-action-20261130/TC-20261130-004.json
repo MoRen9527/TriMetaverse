@@ -4,7 +4,7 @@
   "form": "inline",
   "complexity": "simple",
   "source_dp": "DP-20261130-013",
-  "revision_note": "r1（COS 起草核·2026-11-30T21:27:52+0800）：CEO 21:2x 两件之②；CPO 四问定谳逐字入件（A+B/CTO 发起/按需/两级报法+升级机械判据）；CTO 骨架 217a21527 为技术锚（动作序草案待其预核定稿）；AC 按 CPO ⑤ 分列两段；三字段候补；CTO 预核冻结后放签。｜r1.1（COS·2026-11-30T21:28:22+0800）：CTO v2 定稿（a80a98307）两技术补入件（发起命令形 charter_adopt/并发锁）+CPO 两条产品面约束入件（①主锁=目标仓按 target 分支锁·runDir 锁仅痕迹 ②target 主形钉 dev·adopted 仅显式例外 ③推远端撞 DP-007 签认门须 trailer）+C5 修（impl 改主检出实存 round_runner.ts——工作区根=D:/Code/ai·charter_build_cli.ts 在主检出 dev 不存在）。｜r1.2（COS·2026-11-30T21:28:44+0800）：CTO v3（b4c399022）三条入件——①锁精确形 `.git/adopt.<target>.lock` ②target 钉 dev+事件名分列（charter_adopted/charter_staged）③新增 DP-007 门交互（merge commit 构造时带双 trailer·不等 enforce）；**本级合成裁：推远端不入首版**（首版=本地 merge+tag+journal·推远端=SDE 显式步另线）。",
+  "revision_note": "r1（COS 起草核·2026-11-30T21:27:52+0800）：CEO 21:2x 两件之②；CPO 四问定谳逐字入件（A+B/CTO 发起/按需/两级报法+升级机械判据）；CTO 骨架 217a21527 为技术锚（动作序草案待其预核定稿）；AC 按 CPO ⑤ 分列两段；三字段候补；CTO 预核冻结后放签。｜r1.1（COS·2026-11-30T21:28:22+0800）：CTO v2 定稿（a80a98307）两技术补入件（发起命令形 charter_adopt/并发锁）+CPO 两条产品面约束入件（①主锁=目标仓按 target 分支锁·runDir 锁仅痕迹 ②target 主形钉 dev·adopted 仅显式例外 ③推远端撞 DP-007 签认门须 trailer）+C5 修（impl 改主检出实存 round_runner.ts——工作区根=D:/Code/ai·charter_build_cli.ts 在主检出 dev 不存在）。｜r1.2（COS·2026-11-30T21:28:44+0800）：CTO v3（b4c399022）三条入件——①锁精确形 `.git/adopt.<target>.lock` ②target 钉 dev+事件名分列（charter_adopted/charter_staged）③新增 DP-007 门交互（merge commit 构造时带双 trailer·不等 enforce）；**本级合成裁：推远端不入首版**（首版=本地 merge+tag+journal·推远端=SDE 显式步另线）。｜r1.3（COS·2026-11-30T21:30:47+0800）：CPO 21:29:20 时限界+CTO 21:30 两时点字段入件——AC[7] 改写为「推远端互认与时限」（1 个工作日或下次拍链 pull 前取先到者·超期降级 staged·待推 进 COS 周读数·不得报采纳完成）；DP-013-2 tech_design 补 journal 记 adopted_at/pushed_at（pushed_at 初 null）。CTO 技术面冻结已给（r1.2 基线+本补）。骨架引 v4=84255660f。",
   "cao_approval": {
     "checks": {
       "naming": {
@@ -55,7 +55,7 @@
     "冲突即停不自动解→候选保留不丢（回退引擎照守·可重试/换基线）",
     "在途采纳 ≤1（**锁=`<TriCompany 仓>/.git/adopt.<target>.lock`**·跨 run 互斥；runDir/adopt.lock 仅痕迹）；采纳≠部署（部署仍 SDE 显式步）；target 主形钉 dev（adopted 分支=显式例外·不得标采纳完成·事件名 charter_adopted vs charter_staged）",
     "merge commit 构造时即带 `CTO-Signoff` + `COS-Acceptance` trailer（DP-007 门交互·不等 enforce）；**推远端不入首版**（首版到本地 merge+tag+journal；推远端=SDE 显式步另线）",
-    "推远端互认：merge 进 dev 后推送须带 `CTO-Signoff` trailer 过 DP-007 签认门（observe 期记不拒·enforce 后须真过）"
+    "推远端互认与时限（CPO 21:29:20 + CTO 21:30 机械界·骨架 v4 §四.6）：merge 进 dev 后推送须带 `CTO-Signoff`+`COS-Acceptance` 双 trailer 过 DP-007 签认门（observe 期记不拒·enforce 后须真过）；**推远端时限=采纳后 1 个工作日 或 下一次拍链 pull 之前（取先到者）**；超期→采纳状态降级标 `staged·待推` 并进 COS 周读数·**不得继续报「采纳完成」**"
   ],
   "product_change": "候 CPO 补填",
   "pricing_impact": "候 CPO 补填",
@@ -116,7 +116,7 @@
       "opinion_id": "DP-013-2",
       "title": "merge+tag+journal 动作序",
       "product_design": "采纳=真生效（merge 进主检出）+可审计（双 tag）+可追溯（journal）；冲突即停，候选保留不丢。",
-      "tech_design": "动作序：pre-adopt tag 打候选顶→目标分支 git merge --no-ff <候选>→冲突即停不自动解→adopted tag→journal 一条（候选 ref/结果/冲突文件清单/时刻·失败也记）。**并发锁**（CTO v3 定形）：`<TriCompany 仓>/.git/adopt.<target>.lock`（跨 run 互斥·防两候选同 merge 同一 dev）；runDir/adopt.lock 降为痕迹。**采纳≠部署**。**推远端注意**（CPO ③）：merge 进 dev 后推远端会撞 DP-007 签认门——须 `CTO-Signoff: <sha>` trailer（签认卷须覆盖本件推送内容·docs-only 豁免不适用）。｜**DP-007 门交互**（CTO v3 第 10 条）：merge commit **构造时即带** `CTO-Signoff: <sha>` + `COS-Acceptance: <sha>` trailer（不等 enforce）；**推远端不入首版**（本级合成裁：首版只到本地主检出 merge+tag+journal·推远端=SDE 显式步另线·DP-008 形照旧）。",
+      "tech_design": "动作序：pre-adopt tag 打候选顶→目标分支 git merge --no-ff <候选>→冲突即停不自动解→adopted tag→journal 一条（候选 ref/结果/冲突文件清单/时刻·失败也记）。**并发锁**（CTO v3 定形）：`<TriCompany 仓>/.git/adopt.<target>.lock`（跨 run 互斥·防两候选同 merge 同一 dev）；runDir/adopt.lock 降为痕迹。**采纳≠部署**。**推远端注意**（CPO ③）：merge 进 dev 后推远端会撞 DP-007 签认门——须 `CTO-Signoff: <sha>` trailer（签认卷须覆盖本件推送内容·docs-only 豁免不适用）。｜**DP-007 门交互**（CTO v3 第 10 条）：merge commit **构造时即带** `CTO-Signoff: <sha>` + `COS-Acceptance: <sha>` trailer（不等 enforce）；**推远端不入首版**（本级合成裁：首版只到本地主检出 merge+tag+journal·推远端=SDE 显式步另线·DP-008 形照旧）。｜**journal 两时点字段**（CTO 21:30 硬要求·骨架 v4 §四.6 判据载体）：记 `adopted_at` 与 `pushed_at`（**pushed_at 初值 null·推后回填**）——COS 按两时点判超期降级。",
       "change": "采纳动作序实现",
       "target": "TriRMC/src/fade001/（按 CTO 骨架定件位）",
       "verify": "成功/失败两路径 journal 齐+tag 对表 → EXIT=0",
