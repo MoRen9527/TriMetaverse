@@ -267,3 +267,9 @@
 - **六轮迭代全链（真因链四层·模型能力从未是瓶颈）**：r1 30s cmd 剥引号／r2 9:49 ENOBUFS（当时未定·r3 回溯）／r3 3:40 SIGTERM+ENOBUFS（定谳→maxBuffer 64MB）／r4 7:33 max-turns 40 打满（→80+prompt 调序+stdio_tail+无条件 evidence）／r5 19:03 rc=0 双提交·守卫误拒 build-report（→豁免）／**r6 6:53 built**。逐层修后一次通过——**五轮各前移一层·每层都是参数/判定面**。
 - **三处我裁的取证/观测面首用即兑现**：evidence 快照（r3 实录代理 done=true）／stdout_tail（r5 实录代理自述约束全对）／signal+error_code（r3 定谳 ENOBUFS）。**可观测面就是判因的生命线**——没有它们六轮会被读成「代理不行」。
 - 自领：6.6h 估算错（上限当实际）／`[1m]` 后缀是我 /model 副作用／`0bb230a` MCP 关死补在 cmd 下是坏的——三笔都记在案。
+
+## §二十六 r51 点火技术面（2026-11-30 19:38–19:41·CEO 19:37 令）
+
+- **活体演练 10/10 全过**（19:39·四读数全中）：形=临时真仓（git init+fetch 真 r50 分支 f991e175a·基线 1222f67e）+临时 state（flag=test）+**进程内 ADOPT=1**（settings/启动器 FADE_CHARTER_BUILD_ADOPT 计数 0=零触）+注入链败。读数：①注入点 chainRunner ok:false→链败路 exit=failed ②致败计数 0→1 ③streak 消化 2→0·candidate_digested·streak_cleared=true·from=2 ④回退触发=**分支回基线 1222f67e**·journal build_rollback(chain_fail·1·false)·pending/base/branch 清。附加：首次不致切态／二轮 streak=2 setFlag(debug) 真切态 debug/build-fail-streak:2／二轮分支再回基线／**原仓分支仍 f991e175a=零碰**。探针=用户临时目录下 cto-r51-drill-193838/drill2.mts。
+- **反斜杠家族自踩三形态**（同族累积）：①heredoc 内嵌 Windows 路径字面量被后续解析层吞反斜杠 ②正则双反斜杠塌单 ③Python 串内路径尾段触发 unicode 转义报错。正形=**路径与正则一律运行时从 env 取+String.fromCharCode(92) 构造+文本描述不用含反斜杠路径字面量**。
+- **技术方案 v2 complex 出件**=TMV **57604088f**·trees/dp012-r51-ignition-20261130/cto-r51-techplan-20261130.md（COS 骨架 TC-20261130-003 的 techplan_ref）。**L1 点火（采纳态运行·施工步放行+built 候选+回退引擎守+消化清零·不改主检出不合入）/L2 首次合入（点火后事件另线·COS 验收触发·本件只定义）**两级分界。**ADOPT 四问**=谁设(CTO+COS 一句)／何时(批后独占窗)／设在哪(**daemon 或拍链 process env**·不写 settings 不写启动器)／怎么退(还原 env+重启+三面断言)。DP-012-2 定稿=**L2 合入前置必须评分在位**（与消化照清不同）。验收七条。**自领**：方案初稿落款写未来 13 秒（估写·D-47 族）→已成 %cI 代引。出单 COS 0dfd9b88／COO 2b3d3d7f。
