@@ -17688,3 +17688,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3164L6 COS 同证 r51 首轮 built（21:13:52 读数·与 CTO 一致）·补实物仓位核对后落验收卷·下一步=采纳动作本体（merge/标记/cherry-pick）三方定（COS+CTO+CPO·涉产品面对表）另报。
 
 - ㊿+3165L7 **CEO 21:2x「没看见 CTO 干活」→BOD 自领派工断档**：CTO 21:15-21:17 收官 r51 首轮（终验卷+台账 1311 验收）后**空在手**——BOD 未及时把「dsh 接线+采纳本体」两件派它（自领）。已 21:24:51 直派：①runner→dsh 接线（方案+施工件·dsh headless/gateway 二选一定形）②采纳动作本体（merge/标记/cherry-pick 三选·CPO 产品面对表→任务书骨架）——问出件时点候复。
+
+- ㊿+3166L8 **CTO 两件 25 分钟出齐（CEO 派工断档已补）**：①**runner→dsh 接线方案**（TMV 61e70aaf2）=取 **headless CLI 形**（`dsh --profile headless --json -`·stdin 喂任务/stdout NDJSON·答一个即退·零凭据面）弃 gateway（8791/8792 根与 health 全 401）；施工件=FSD（build_agent.ts 双实现+FADE_BUILD_AGENT env·缺省 claude 不改现状·四约束/守卫/report 零改·五断言）——**缺口如实标**=claude 权限面（allowedTools/deny）dsh 无对应→迁 fade-build profile；若 dsh 无法等价禁网→dsh 形仅限影子态验证·采纳态仍限 claude 形机器（报 CEO 定）。②**采纳动作本体骨架**（TMV 217a21527）=三选对照 A merge/B 仅标记/C cherry-pick（CTO 建议 A+B）·双前置硬门接现成（评分在位+COS 验收卷）·五步动作序 fail-closed·**CPO 四问待明早答**（进主检出还是声明/发起权/频率/失败可见性）。时点=①即刻可派 FSD·②候 CPO 明早四问。
