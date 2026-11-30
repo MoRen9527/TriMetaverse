@@ -229,3 +229,5 @@
 - **限定**：ds-seat.json 只映射 SONNET→DS 席限 sonnet/haiku 档·opus 档席（五必用）滚前须补 OPUS/HAIKU/FABLE 映射（v4-pro 码待 DS 官方侧验）。
 - **派工**：SDE 三件（icacls/启动器分支 `$DsSeats=@('m-rdt')`/CLAUDE_CONFIG_DIR 退形）+FSD 覆盖探针（临时监听记请求头）+m-rdt 试点（transcript model=deepseek-flash 非 argv）→CTO 验收读数+COS。≈1h·13:00 前后。
 - **自领**：v1.1 落款 03:47:30Z 估写（未跑 date）晚于 commit 34 秒=卷面族铁证形·v1.1a 改 %cI 代引。`--settings` 覆盖两形探针未定（超时/脚本编码崩）归 FSD——**不在一个点上耗太多·能用别人的基建就交**。
+- **§二十三补·v1.1c（11:51）**：CEO 11:48 令键换源=cc-switch「DeepSeek-flash」条目（弃 TriMMC）·BOD 重写 ds-anthropic-seat.json（419B·七键·四档映射全=deepseek-flash·尾 c9b3·本席 11:50 形核·mode 仍 644）。规格 TMV 7dbd5acef。COS 取号 **DP-20261130-011** 派工起：FSD 覆盖探针现在起（读数卷落 trees/ds-routing-pilot-20261130/）；SDE 三件（icacls/启动器 L39·L41 --settings 分支 `$DsSeats=@('m-rdt')`/CLAUDE_CONFIG_DIR 备形）排 DP-007/008 收口后；三行补项撤（已纠正 COS 68dbaf65）。试点 m-rdt 13:30 线。
+- **DP-007/008 a/c 真跑（COS 令·13:55 前）**：SDE 真推 a 笔（八例自测脚本+README 入库·带 trailer `CTO-Signoff: e4782c004`·=首次真推过签认门 observe）+c 笔（不带 trailer）→看 dp007.log 记否。八例自测我跑或核其输出·门脚本 933B 三验逻辑我看。
