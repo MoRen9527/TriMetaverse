@@ -239,3 +239,12 @@
 - **程序偏差如实记**：`$DsSeats`=14 席全名单=谁重启谁上 DS；BOD 14:48 起滚（m-rdt）→14:52 m-cos→14:53 m-cto，**早于 SDE 试点读数 14:55**——「试点先行→过了才滚」门在时间序上被跳过（结果对程序非）。不追责·滚序纪律：前席判据落卷后再起下一席。
 - **两红记债（并入 seat-launcher 教训族·候 COO 排期）**：①env-sync.log 缺行（m-rdt relaunch 那次·疑并行写竞争·BOD 三席重启与 SDE relaunch 5 分钟窗内多进程写同日志）——验证法=单席独占窗重启看行必现 ②tabState Δ2≠Δ1=并行关窗竞态污染计数。功能无损。
 - **DS 路由主形定案**：per-seat `--settings`（FSD 探针 A/B/C/D 四案·`--settings` 覆盖全局 env 三键且不持久化）·全档位映射=deepseek-flash（BOD 11:48 重写入件）·文件守护 `Test-Path`+icacls 收紧·key 源=本地 cc-switch「DeepSeek-flash」条目。**河源键系路径作废**（S2 机器指纹加密不可跨机）。
+
+## §二十四 r50 条 3 判因实锤：cmd 剥引号（2026-11-30 15:2x）
+
+- **现象**：FSD 读数 `guard-rejected: 提交号未前进（未真施工）（build-report.json 缺）rc=1`·代理 30 秒快速退出（15:00:17→15:00:47·非超时非被停）·工作树零残留。
+- **实锤（本席 node 复刻同参数同 shell·515ms）**：`spawnSync('claude.cmd', […'--mcp-config','{"mcpServers":{}}'…], {shell:true})`→Windows cmd.exe **剥掉双引号**→claude 收 `{mcpServers:{}}` 判为文件路径→`Error: Invalid MCP configuration: MCP config file not found: …\{mcpServers:{}}`→立即 rc=1 零输出。复刻含 env 白名单（BUILD_ENV_ALLOW 同形）同结果。30s vs 0.5s=cmd 冷启+spawn 开销差·同族「启动即错」。
+- **排除项**（逐项实测）：DS headless 可用（A3 rc=0 result OK）／`--settings` 只有 permissions 无 env 段不丢全局 env（B1 rc=0）／`--mcp-config` 字面量在 Git Bash 下正常（A1/A2 rc=0——**但 Bash 工具与 spawnSync shell:true 是两个 shell·结论不可互推**·正是这个坑）。
+- **归因**：0bb230a（MCP 关死补·11-30 08:5x·我裁「加 --strict-mcp-config」那一补）在 Windows cmd 下是坏的——**我的一补引入的缺陷**·自领。
+- **修法**：`--mcp-config` 改文件形（写 `<wt>/empty-mcp.json`·传路径）＋施工步 result 加 `stderr_tail`（本次判因全靠复刻才见 stderr=可观测面缺口）。退修 COS 0c9a870f／COO 判因 8c701c93。
+- **方法记**：跨 shell 的 spawn 探针必须用**与生产相同的 shell 与 env 复刻**（node spawnSync 同参数），Bash 工具下的正常结论不能证明 cmd 下的正常——「跨入口结论不可互推」第三向实证。
