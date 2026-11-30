@@ -38,7 +38,7 @@ export interface BuildAgent { name: string; run(prompt: string, cwd: string, env
 
 现状四约束里两档是 claude CLI 参数承载：`--allowedTools`（工具白名单）+ `--disallowedTools`/`--settings deny`（网络出口）。dsh 形无这些参数 → **必须落到 dsh profile**：
 1. **施工专用 profile**：`$DSH_HOME/profiles/fade-build/`（从 headless 模板 `--from-default-profile` 派生·本轮由 SDE 建·不入库）——能力集=只读/写文件+执行本地命令·**禁网**（若 dsh profile 支持网络开关则关；不支持则如实记录该缺口）
-2. **缺口已坐实（SDE 21:26 实测）**：dsh **0.2.0-rc.2 无内建禁网**——CLI 面零开关（`--help` 无 network/offline/proxy/sandbox）+插件栈 `cordis.patch.yml` 无网络约束键（只有工具/plan-mode 规则）→**dshAgent 形少一道网络闸**（claude 形 `deny curl/wget/WebFetch` 无对应）。**裁定：①dsh 形仅限影子态验通路（隔离工作树+非采纳态）②采纳态仍限 claude 形机器（本机）③OS 面禁网（netns/firejail）列为后续选项**——netns 最干净但 daemon 内 spawn 需 root/CAP_NET_ADMIN·成本另评（真要做网络隔离=容器级另议）；**报 CEO 面照此**。
+2. **缺口已坐实（SDE 21:26 实测）**：dsh **0.2.0-rc.2 无内建禁网**——CLI 面零开关（`--help` 无 network/offline/proxy/sandbox）+插件栈 `cordis.patch.yml` 无网络约束键（只有工具/plan-mode 规则）→**dshAgent 形少一道网络闸**（claude 形 `deny curl/wget/WebFetch` 无对应）。**裁定：①dsh 形仅限影子态验通路（隔离工作树+非采纳态）②采纳态仍限 claude 形机器（本机）③OS 面禁网（netns/firejail）列为后续选项**——netns 最干净但 daemon 内 spawn 需 root/CAP_NET_ADMIN·成本另评（真要做网络隔离=容器级另议）；**报 CEO 面照此**。**CEO 2026-11-30 21:29 已裁准此形（BOD 转）**：①**采纳态永久限本地 claude 机器**（河源不装 claude）②dsh 接线施工价值锚=**影子通路**（照常干完）③**权限面禁网缺口不再追**（`fade-build` profile 保留备查）。本方案 §四.2 三裁定与 CEO 裁逐条一致·施工面不变。
 3. **`--session-id` 不用**（每次新会话·防跨轮串态）；prompt 全部走 stdin（`-`）
 
 ## §五 超时/回执/错误分类
