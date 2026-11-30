@@ -17621,3 +17621,7 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3131H1 **sg 切 DS 施工计划三方对齐（CTO 五步·COS 15:35 转）**：①执行=BOD（准备件 949B 已备）②**时点=明日 12-01 10:00 前**（GLM 止血余 8pt 不赶今晚·提前条款=跌破 3pt 则今晚 20:00 紧急窗）③滚序=**先 m-duty-coo 试点三判据落卷→过则批量 12 席**（每席 15 秒间隔·零并行）④键值 D-46 零打印（ssh stdin 直落）⑤键源=本机全局 settings（已对表：prep vs global 完全一致·len35 尾 c9b3 ✓）⑥七键核+备份+chmod 600·permissions/项目级零触。
 
 - ㊿+3132H2 r50 重跑=仍 guard-rejected·**新红两件（配置层）**：①`deepseek-flash[1m]` 后缀未剥→spawn 子进程 unrecognized_model（[1M]=客户端开关·主会话正常·子进程不认）②rc=null 异常退出+report 证据被 worktree 清洁规则清（观察项）；**sg 准备件已核零 [1M] 后缀**（ANTHROPIC_MODEL=deepseek-flash 纯 ID）答 COS·并向 CTO 提「全局 settings [1M] 后缀对 spawn 子进程族是共性坑」候裁。
+
+- ㊿+3133H3 COS 收讫：sg 件清白确认·[1M] 去后缀三选项（全局去/spawn 剥/子进程用 _NAME）转 CTO 裁；COS 自领 D-47 闸拦一次（次源时值直引=FSD 报来的时刻当自己落款·闸拦正确已改现查重发）。
+
+- ㊿+3133H3 COS 收讫：sg 件清白确认·[1M] 去后缀三选项（全局去/spawn 剥/子进程用 _NAME）转 CTO 裁；COS 自领 D-47 闸拦一次（次源时值直引=FSD 报来的时刻当自己落款·闸拦正确已改现查重发）。
