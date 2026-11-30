@@ -17684,3 +17684,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3162L4 **CEO 勘正：河源=dsd 不扯 claude（dsh=DeepSeek Harness）**：BOD 早前「河源无 claude→跑不了施工步」结论勘正——河源**有 dsh**（/srv/fleet/dsh·web 8791/8792 自 11-04 常驻·`dsh headless CLI` 系 D-27 定谳 spawn 形·chain_runner L12-14 注释实锚·dsh-gateway-client.mjs 可 HTTP 直投）；**真缺口=round_runner 施工步 spawn 硬编码 claude 二进制**（L1277-78）=**接线缺口非物理不可能**——R-HY 侧跑施工步需接 dsh 通道（新施工件候 CTO）；本地轮照跑（FSD 21:06:37 起·claude.cmd 通道成熟）读数今晚交付。
 
 - ㊿+3163L5 **🎯 r51 正式首轮=built·CTO 终验通过（CEO「跑一轮」交付达成）**：①run=**built**（--mode build 真放行·非 skipped 非 guard-rejected）②分支 fade001/evolve/r51/r52·双提交链=4450d6e 报告骨架先行（21:08:25 报告先行纪律生效）→40ab3ef 施工（21:09:39「fix(r51): coo-0 plan 窗口锚改点火前冻结值」）③守卫全过·report coo-0 done=True·totals 2 文件 218 行·23 测试（含 freeze 专项）④耗时 3m25s（快于 r6 6:53·rc=0）；**CTO 独立实物核**=vs 基线 5a824ab 差异 3 文件 212+/23-（plan_enricher.py+136/-23/test+82/report+17 豁免）路径零越界·语义逐点对应 coo-0（冻结锚三档优先级·禁 _gen_at 回填·缺侧 None 不估算）。**边界两句**：①本轮验=采纳态「施工步放行+产出」=DP-058 条 1 行为面生效 ②**采纳动作本体（merge/标记/cherry-pick）仍未实现**=另件（L2 线）；文案瑕疵=reason「影子态·不采纳」旧文本随下批改。
+
+- ㊿+3164L6 COS 同证 r51 首轮 built（21:13:52 读数·与 CTO 一致）·补实物仓位核对后落验收卷·下一步=采纳动作本体（merge/标记/cherry-pick）三方定（COS+CTO+CPO·涉产品面对表）另报。
