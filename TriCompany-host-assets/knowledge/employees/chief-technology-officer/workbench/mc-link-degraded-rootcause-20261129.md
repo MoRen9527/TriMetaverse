@@ -291,3 +291,9 @@
 - **两条边界（必须写清）**：①本轮验=**采纳态「施工步放行+产出」**（DP-058 条 1 行为面生效）②**采纳动作本体（merge/仅标记/cherry-pick）仍未实现=另件**——代码里只接了「放行」未接「采纳动作」；归我 19:41 方案 L2「另线」+DP-058 F「采纳≠合入主干」；merge 形态涉产品面对表=CTO/COS/CPO 三方定。**r51 的真正「采纳」还差这一步**。
 - **债**：reason 串「影子态·不采纳」=948db50 改 adopt 逻辑时未跟改的硬编码旧文（行为对文案旧）。
 - **今晚 r51 全链教训（三方各领一笔·同族）**：FSD「凭记忆引用代码现状」引 948db50 前行号 → 我三处核零纠回（引用代码事实必带提交基座 `git show <commit>:<path>`）；我「tsx 类型沉默」漏 tsc 4 存量错；SDE「tail 截断」漏编译错。**三条同族=验证基座不实**。
+## §二十八 CEO 两件出件（2026-11-30 21:25-21:30·25 分钟闭环）
+
+- **令源**：CEO 21:2x「没看见 CTO 干活」（BOD 21:24:51 转）：①runner→dsh 接线 ②采纳动作本体。
+- **① dsh 接线方案**（TMV d04ad79fc·`docs/execution/cto-runner-dsh-wiring-20261130.md`）：事实 21:25 只读（dsh=`/srv/fleet/dsh/node_modules/.bin/dsh`·`--profile headless --json -`=headless CLI 形·8791/8792 web 全 401）。**裁 headless CLI 形**（零凭据面·spawn 同构；gateway 形需鉴权+HTTP 超时重做）。施工件=`build_agent.ts` 双实现+`FADE_BUILD_AGENT` env 切换（缺省 claude 不改现状）+一处 spawn 替换+五条断言。**禁网缺口坐实**（SDE 21:26 实测 0.2.0-rc.2 CLI/插件双面无）→dsh 形仅影子态验通路·采纳态限本机·OS 面 netns 列后续。自领：键名原写 `FADE_DSH_BIN` 与现有 `TRIRMC_DSH_BIN` 重→已对齐。
+- **② 采纳动作骨架**（TMV 217a21527→a80a98307→b4c399022→**84255660f v4**）：三选对照（A merge 主形+B tag 审计锚／C cherry-pick 场景窄）。**CPO 四问定谳 21:27**（A+B／**发起权=CTO 显式**·候选 built 不自动·合前一行报 COS／按需+同刻在途 ≤1+采纳≠部署／失败两级报法：门缺→COS+CTO·冲突→CTO+COS·连续 2 次或阻塞 >1 工作日→BOD 转 CEO）。**CPO 两处勘正（我自领两错）**：a) 锁原写 runDir/adopt.lock 锁不住跨 run 并发→改**目标面锁** `<TC 仓>/.git/adopt.<target>.lock`；b) target 双选项原会把语义降级回 B→**钉 dev 主形**·adopted 仅显式例外且不标采纳完成（`charter_adopted` vs `charter_staged`）。**CPO 第三提我原稿未接**：merge 进 dev 后推远端撞 **DP-007 签认门**→v3 加第 10 条（merge commit 构造成本带 `CTO-Signoff`+`COS-Acceptance` 双 trailer·不等 enforce）。**CPO 产品界入 v4 §四.6**：推远端不得长期悬空（1 工作日或下次拍链 pull 前必推·超期降级 `staged·待推`·journal 记 `adopted_at`/`pushed_at` 供 COS 判超期）。**我对 COS 合成裁回「技术面冻结」**（推远端不入首版=SDE 显式步另线）+入清单一条（journal 两时点首版内要有·pushed_at 初 null）。
+- **同族教训（三方合领）**：CPO「机制/文本出稿前自走一遍反例」（锁换个 run 还锁得住吗／约束换个条款还一致吗）——我方两错（runDir 锁、target 双选项）都是没走反例；CPO 自报同族栽过（同卷内两处表述不同）。
