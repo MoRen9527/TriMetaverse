@@ -1,0 +1,137 @@
+{
+  "task_id": "TC-20261130-004",
+  "title": "r51 采纳动作本体（merge+tag 机械采纳·双前置 fail-closed）",
+  "form": "inline",
+  "complexity": "simple",
+  "source_dp": "DP-20261130-013",
+  "revision_note": "r1（COS 起草核·2026-11-30T21:27:52+0800）：CEO 21:2x 两件之②；CPO 四问定谳逐字入件（A+B/CTO 发起/按需/两级报法+升级机械判据）；CTO 骨架 217a21527 为技术锚（动作序草案待其预核定稿）；AC 按 CPO ⑤ 分列两段；三字段候补；CTO 预核冻结后放签。",
+  "cao_approval": {
+    "checks": {
+      "naming": {
+        "ok": false,
+        "actual": "TC-20261130-004"
+      },
+      "format": {
+        "ok": false,
+        "rules": []
+      },
+      "required_blocks": {
+        "ok": false,
+        "missing": []
+      }
+    },
+    "approved": false,
+    "approver": "CAO",
+    "approved_at": "",
+    "content_sha256_16": ""
+  },
+  "authorization": {
+    "status": "approved",
+    "approver": "COS（D-39 域径裁·上游=CEO 2026-11-30 21:2x「没看见 CTO 干活」两件之②·BOD 21:24:51 转）",
+    "approver_quote": "CTO 骨架 TMV 217a21527 + CPO 四问定谳 2026-11-30T21:27:14（A+B/CTO 发起/按需/两级报法）——本件施工=COS D-39 域径裁·CEO 未另行批准本件细目",
+    "approved_at": "2026-11-30T21:29+08:00",
+    "scope": "construction",
+    "exclusivity_note": "仅采纳动作本体（--adopt 命令面+merge/tag/journal+失败两级报法）；不含部署（SDE 显式步另线）、不含点火面（已交付）、不得据此暗示 CEO 另行批准其它内容"
+  },
+  "tri_source_assertion": {
+    "impl": "TriRMC/src/fade001/charter_build_cli.ts",
+    "doc": "TriMetaverse/docs/workflow/operating-records/2026-W49/charter-staging/dp013-adoption-action-20261130/sources/order-chain-20261130.md；TriMetaverse/docs/workflow/operating-records/2026-W49/trees/dp012-r51-ignition-20261130/cto-adoption-action-skeleton-20261130.md",
+    "semantics": "r51 采纳动作本体：ADOPT=1 施工步放行→built 候选（已验 40ab3ef）→本件补机械采纳动作——A merge 进主检出（--no-ff·冲突即停不自动解）+B tag 审计锚（pre-adopt/adopted）；发起=CTO 显式（--adopt <candidate>）·合前一行报 COS；双前置 fail-closed（评分在位 grade.a/b 非 null ＋ COS 验收卷落树）；频率按需·在途采纳 ≤1·采纳≠部署；失败两级报法（门缺→COS+CTO／冲突→CTO+COS 候选保留）·升级机械判据（连续 2 次失败或阻塞超 1 工作日→BOD 转 CEO）；每次尝试一条 journal（失败也记）"
+  },
+  "owner_seat": "cto（accountable）·执行=本地 CTO——候 CHO 确认",
+  "backup_seat": "fsd",
+  "responsibility_face": "construction",
+  "depends_on": [
+    "CTO 骨架 217a21527（技术锚·动作序草案待预核定稿）",
+    "CPO 四问定谳（本件语义来源）",
+    "r51 首轮 built 已验（40ab3ef·验收卷 cos-acceptance-r51-first-run）"
+  ],
+  "product_face": "fade-001 进化闭环·r51 采纳动作本体（CPO 四问定谳·2026-11-30 21:27）——进化产出从「候选分支留存等人工」升为「机械采纳动作」（merge+tag）；边界：不含部署、不含点火面",
+  "product_intent": "把 DP-058 定谳的「合入与部署走另线」补成机械动作：候选经双前置门后由 CTO 一命令采纳进主检出（真生效+审计锚），失败有机械升级判据",
+  "observable_acceptance": [
+    "【两段分列·CPO ⑤】第①段=点火跑通：采纳态施工步放行+built 候选产出（已验 40ab3ef·本件不重复计）",
+    "【两段分列·CPO ⑤】第②段=采纳动作执行：`--adopt <candidate>` 在双前置齐时完成 merge --no-ff+pre-adopt/adopted 双 tag+journal 一条（本件施工毕方成立）",
+    "双前置 fail-closed：评分缺席或 COS 验收卷未落树→拒采纳（系统校验·不靠人记）",
+    "冲突即停不自动解→候选保留不丢（回退引擎照守·可重试/换基线）",
+    "在途采纳 ≤1（并发 merge 互踩防护）；采纳≠部署（部署仍 SDE 显式步）",
+    "失败两级报法+升级机械判据（连续 2 次失败或阻塞超 1 工作日→BOD 转 CEO）；每次尝试 journal（失败也记）"
+  ],
+  "product_change": "候 CPO 补填",
+  "pricing_impact": "候 CPO 补填",
+  "cost_gate": "候 CFO 补填（DS 轨·r51 面 7.2CNY/h·硬停<20CNY）",
+  "execution_constraints": {
+    "baseline_commit": "e068638",
+    "baseline_note": "TriCompany 仓（施工基座）现 HEAD；TriRMC 运行器仓对应 40ab3ef 时期",
+    "branch": "dp013-adopt-action",
+    "no_force_push": true,
+    "boundaries": [
+      "不改点火面（ADOPT=1 放行逻辑·已交付）",
+      "不改四约束/守卫/report 面",
+      "不自动解冲突·不自动采纳（发起=CTO 显式）",
+      "不合入部署面（部署=SDE 显式步另线）",
+      "不动 CAO 批门/签批通路"
+    ]
+  },
+  "plan": [
+    "环境前置：只读核现状锚（runCharterBuild 候选产出路径/候选分支命名/journal 形）+CTO 骨架动作序草案定稿（其预核补正）",
+    "条 ①②③ 施工（--adopt 命令面+merge/tag/journal+失败报法与升级判据）",
+    "verify 三项（双前置 fail-closed/冲突即停+候选保留/journal 三件）→CTO 复核→STE 门禁→COS 验收"
+  ],
+  "verify": [
+    {
+      "item": "双前置 fail-closed",
+      "verify": "评分缺席（grade.a/b null）或 COS 验收卷缺→`--adopt` 拒（退因码可判）→ EXIT=0"
+    },
+    {
+      "item": "冲突即停+候选保留",
+      "verify": "构造冲突（目标分支并行改动）→merge 停（不自动解）·候选分支未动·journal 记冲突文件清单 → EXIT=0"
+    },
+    {
+      "item": "journal 与 tag",
+      "verify": "成功路径：pre-adopt/adopted 双 tag 在位 ∧ journal 一条（候选 ref/结果/时刻）∧ merge --no-ff 落主检出；失败路径亦有 journal → EXIT=0"
+    }
+  ],
+  "rollback_aggregate": [
+    {
+      "item": "采纳动作",
+      "rollback": "已采纳=revert merge commit+删 adopted tag（revert 形不重写历史）；未采纳=不动作"
+    }
+  ],
+  "deadline": "2026-12-06",
+  "deadline_note": "12-06 正式拍前落地可验（采纳本体=常态化动作）",
+  "items": [
+    {
+      "opinion_id": "DP-013-1",
+      "title": "--adopt 命令面（双前置 fail-closed）",
+      "product_design": "采纳发起须系统级校验双前置（评分在位＋COS 验收卷落树），缺一即拒——不靠人记得；发起=CTO 显式命令。",
+      "tech_design": "charter_build_cli 增 `--adopt <candidate>`：校验 ①grade.a!==null && grade.b!==null（评分在位）②COS 验收卷在树（路径断言）；缺一退因码可判并且 fail-closed；发起后合前一行报 COS（签批链形沿用）。",
+      "change": "新增 --adopt 命令面+双前置校验",
+      "target": "TriRMC/src/fade001/charter_build_cli.ts（或按 CTO 骨架定件位）",
+      "verify": "双前置各缺一→拒（退因码）；齐→放行 → EXIT=0",
+      "rollback": "git revert",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "DP-013-2",
+      "title": "merge+tag+journal 动作序",
+      "product_design": "采纳=真生效（merge 进主检出）+可审计（双 tag）+可追溯（journal）；冲突即停，候选保留不丢。",
+      "tech_design": "动作序（CTO 骨架·预核定稿）：pre-adopt tag 打候选顶→目标分支 git merge --no-ff <候选>→冲突即停不自动解→adopted tag→journal 一条（候选 ref/结果/冲突文件清单/时刻·失败也记）；在途采纳 ≤1（锁或状态断言）；采纳≠部署。",
+      "change": "采纳动作序实现",
+      "target": "TriRMC/src/fade001/（按 CTO 骨架定件位）",
+      "verify": "成功/失败两路径 journal 齐+tag 对表 → EXIT=0",
+      "rollback": "revert merge commit+删 tag",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "DP-013-3",
+      "title": "失败两级报法+升级机械判据",
+      "product_design": "CEO 常态只收「r51 首轮读数」与「升级件」·不收逐次失败噪音；失败分流=门缺类/技术阻塞类。",
+      "tech_design": "门缺类（评分/验收卷缺）→报 COS+CTO（可即刻补门重试）；冲突/并行改动→报 CTO（处置）+COS（知情）·候选保留；升级阈值机械判据=同一候选连续 2 次失败 或 阻塞超 1 个工作日→升级 BOD 转 CEO；每次尝试 journal。",
+      "change": "报法与判据（零/低码）",
+      "target": "TriRMC/src/fade001/（journal+报法）",
+      "verify": "失败两型各一次演练：门缺→报 COS+CTO；冲突→报 CTO+COS；连续 2 次→升级判据触发 → EXIT=0",
+      "rollback": "不适用（低码）",
+      "owner_seat": "cto"
+    }
+  ]
+}
