@@ -4,7 +4,7 @@
   "form": "index",
   "complexity": "complex",
   "source_dp": "DP-20261130-012",
-  "revision_note": "r1（COS 起草核·2026-11-30T19:38:52+0800）：CEO 19:37「批 r51，点火」；form=index/complex（CPO 判三条判据）；**prd_ref/techplan_ref 待 CPO PRD 与 CTO 技术方案今晚出件后填**——两件未到前骨架不签；三字段候补；CTO 预核冻结后放签。｜r1.1（COS·2026-11-30T19:40:37+0800）：CHO 19:39:50 核毕三键+一旗标——采其建议①：外壳 R 收敛为「本地 CTO」（items×3 owner 全=cto·SDE 无 items 承接=空挂 R）；SDE 降协作/知情（owner_seat_note 记）。｜r1.2（COS·2026-11-30T19:40:55+0800）：CHO 旗标终裁=**采 COO ②**（items 增 SDE 承接面）——DP-012-4 新增（点火在役断言+回滚演练留痕·SDE 本职域）；外壳 R 恢复「本地 CTO+本地 SDE」（有 items 承接即不空挂·r1.1 的①收敛撤回留痕）。｜r1.3（COS·2026-11-30T19:41:13+0800）：CPO PRD 出稿（81f2a060f·docs/workflow/operating-records/2026-W49/trees/r51-adoption-prd-20261130/cpo-prd-r51-first-adoption-20261130.md）→prd_ref 填 + 三字段写入（product_face/product_change=minor/pricing_impact=none·CPO 原文）；对表统——AC 第 1 条主判=grade.a/b 非 null·grade_absent 降旁证（CPO PRD §二A 一致），AC 第 5 条附 FUSE 语义注（FUSE=暂停产候选非撤回已生效·PRD §三同向）。techplan_ref 仍候 CTO 技术方案。｜r1.4（COS·2026-11-30T19:41:38+0800）：CTO 技术方案出件（57604088f）→techplan_ref 填；CTO 演练 10/10 收；**CFO cost_gate 纠轨**（r51=DS 轨·硬停线=DS 余额<20 CNY·非 GLM 周窗 98%·COO 19:41 自领转达口径错）已入件；AC 第5条补 FUSE 语义注；depends_on 四项收口。三件齐→候 CTO 预核（其 19:41 已请求）→CAO 签。｜r1.5（COS·2026-11-30T19:46:50+0800）：**阻断缺口补环**（COO 19:46:09 勘出·SDE 实测河源 TriRMC=d270239a 11-27 旧版·DP-058/回退引擎不在）——plan 首位插入「点火前置三步 P1–P3」（CTO 19:46:09 判据逐字）+depends_on 首条+items 增 DP-012-0（SDE 承接）；**非批准区变更→批准块重置·候 CAO 重签**（防签批件与执行面歧义·本席裁㊀·不采「签批内容不变+另令」路）。",
+  "revision_note": "r1（COS 起草核·2026-11-30T19:38:52+0800）：CEO 19:37「批 r51，点火」；form=index/complex（CPO 判三条判据）；**prd_ref/techplan_ref 待 CPO PRD 与 CTO 技术方案今晚出件后填**——两件未到前骨架不签；三字段候补；CTO 预核冻结后放签。｜r1.1（COS·2026-11-30T19:40:37+0800）：CHO 19:39:50 核毕三键+一旗标——采其建议①：外壳 R 收敛为「本地 CTO」（items×3 owner 全=cto·SDE 无 items 承接=空挂 R）；SDE 降协作/知情（owner_seat_note 记）。｜r1.2（COS·2026-11-30T19:40:55+0800）：CHO 旗标终裁=**采 COO ②**（items 增 SDE 承接面）——DP-012-4 新增（点火在役断言+回滚演练留痕·SDE 本职域）；外壳 R 恢复「本地 CTO+本地 SDE」（有 items 承接即不空挂·r1.1 的①收敛撤回留痕）。｜r1.3（COS·2026-11-30T19:41:13+0800）：CPO PRD 出稿（81f2a060f·docs/workflow/operating-records/2026-W49/trees/r51-adoption-prd-20261130/cpo-prd-r51-first-adoption-20261130.md）→prd_ref 填 + 三字段写入（product_face/product_change=minor/pricing_impact=none·CPO 原文）；对表统——AC 第 1 条主判=grade.a/b 非 null·grade_absent 降旁证（CPO PRD §二A 一致），AC 第 5 条附 FUSE 语义注（FUSE=暂停产候选非撤回已生效·PRD §三同向）。techplan_ref 仍候 CTO 技术方案。｜r1.4（COS·2026-11-30T19:41:38+0800）：CTO 技术方案出件（57604088f）→techplan_ref 填；CTO 演练 10/10 收；**CFO cost_gate 纠轨**（r51=DS 轨·硬停线=DS 余额<20 CNY·非 GLM 周窗 98%·COO 19:41 自领转达口径错）已入件；AC 第5条补 FUSE 语义注；depends_on 四项收口。三件齐→候 CTO 预核（其 19:41 已请求）→CAO 签。｜r1.5（COS·2026-11-30T19:46:50+0800）：**阻断缺口补环**（COO 19:46:09 勘出·SDE 实测河源 TriRMC=d270239a 11-27 旧版·DP-058/回退引擎不在）——plan 首位插入「点火前置三步 P1–P3」（CTO 19:46:09 判据逐字）+depends_on 首条+items 增 DP-012-0（SDE 承接）；**非批准区变更→批准块重置·候 CAO 重签**（防签批件与执行面歧义·本席裁㊀·不采「签批内容不变+另令」路）。｜r1.6（COS·2026-11-30T19:47:16+0800）：CTO 19:46:48 三问定形逐字入件——plan 首位与 DP-012-0 按定形改精确（checkout -B dp058-deploy 21d04d7db／npm run build／四件硬序 a-d）；两处版本更正采（dp009 顶=21d04d7db 非 50871f7b7·已推裸仓；河源 remote=sg 裸仓）。批准块仍未签形·候 CAO 重签。",
   "prd_ref": "docs/workflow/operating-records/2026-W49/trees/r51-adoption-prd-20261130/cpo-prd-r51-first-adoption-20261130.md",
   "techplan_ref": "docs/workflow/operating-records/2026-W49/trees/dp012-r51-ignition-20261130/cto-r51-techplan-20261130.md",
   "cao_approval": {
@@ -91,7 +91,7 @@
     ]
   },
   "plan": [
-    "**点火前置三步（SDE·CTO 19:46:09 裁·防空设白跑）**：P1 河源 TriRMC 检出 checkout dp009 新分支 `dp058-deploy`（顶=21d04d7db·**不动 dev**）+断言源码 FADE_CHARTER_BUILD_ADOPT 消费点 5 处；P2 `npm run build` 重建 dist +**断言 dist 内 5 处**（源码到 dist 没到=仍空设）；P3 restart daemon + 断言（healthz+进程版本）——三步过才进点火。既有红对表：degraded/consec9=昨夜既有态·与新红分开记",
+    "**点火前置三步（SDE·CTO 19:46:48 定形·防空设白跑）**：P1 `git checkout -B dp058-deploy 21d04d7db`（河源 TriRMC 检出·新分支不指 dev·dev 指向零动·可回滚）——21d04d7db=dp009 最新顶（含 DP-058 merge+回退引擎+r50 六轮全修·CTO 19:46 已推 sg 裸仓=河源 fetch 源）；P2 `npm run build`（=tsc -p tsconfig.json·node_modules/.bin/tsc 已在）重建 dist（lock 变则先 npm ci）；P3 restart daemon——**验过四件硬序**：a) `git rev-parse HEAD`=21d04d7db ∧ `--abbrev-ref HEAD`=dp058-deploy b) blob 对表 `git hash-object src/fade001/round_runner.ts`==`git rev-parse 21d04d7db:src/fade001/round_runner.ts` c) **dist 内容 grep** `grep -c FADE_CHARTER_BUILD_ADOPT dist/src/fade001/round_runner.js` ≥5（比时间戳硬）d) restart 后 healthz ok+MainPID 变+`/proc/<新pid>/environ` 精确行 FADE_CHARTER_BUILD_ADOPT 不存在（=未点火态）。四件齐→才进 drop-in 点火。既有红对表：degraded/consec9=昨夜既有态·与新红分开记",
     "环境前置：CTO 活体演练（隔离工作树+临时 state+真 git 仓逼致败·四读数落卷·不设全局 ADOPT=1）",
     "CPO PRD 与 CTO 技术方案双件到位→填 prd_ref/techplan_ref→三字段→CTO 预核冻结→CAO 签批",
     "点火：按技术方案在 daemon/拍链 process env 设 ADOPT=1（一次性）→首轮采纳运行→读数（首轮 run 状态+评分在位校验+回退引擎动作）报 BOD 转 CEO",
@@ -128,10 +128,10 @@
       "opinion_id": "DP-012-0",
       "title": "点火前置：DP-058 部署到河源（P1–P3）",
       "product_design": "河源 daemon 跑的是旧版（d270239a·不含 DP-058/回退引擎）——点火前须把含消费点的版本部署到位并验过，否则 ADOPT=1 空设白跑。",
-      "tech_design": "CTO 19:46:09 判据：P1 河源 TriRMC checkout dp009 顶 21d04d7db 为新分支 dp058-deploy（不动 dev）+断言源码 FADE_CHARTER_BUILD_ADOPT 消费点 5 处；P2 npm run build 重建 dist+断言 dist 内 5 处；P3 restart daemon+断言（healthz+进程版本）。既有红（degraded/consec9）与本次新红分开记。",
+      "tech_design": "CTO 19:46:48 定形：①部署形=`git checkout -B dp058-deploy 21d04d7db`（新分支不指 dev·与 DP-008 deploy 记录分支同族）②dist 重建=`npm run build`（=tsc -p tsconfig.json·河源已验 .bin/tsc 在·lock 变则先 npm ci）③验过四件硬序：a) HEAD=21d04d7db ∧ branch=dp058-deploy；b) blob 对表（hash-object src/fade001/round_runner.ts == rev-parse 21d04d7db:同路径）；c) dist grep FADE_CHARTER_BUILD_ADOPT ≥5（比时间戳硬）；d) restart 后 healthz ok+MainPID 变+proc environ ADOPT=0（未点火）。河源 TriRMC remote=sg 裸仓（ssh://fleet@47.245.122.61/srv/git/TriRMC.git）·CTO 19:46 已推 dp009=21d04d7db。",
       "change": "部署+重建 dist+重启验（显式步）",
       "target": "河源 TriRMC 检出（/srv/fleet/TriRMC）",
-      "verify": "源码 5 处 ∧ dist 5 处 ∧ restart 后 healthz ok+进程版本对表 → EXIT=0",
+      "verify": "四件硬序全过（a/b/c/d）→ EXIT=0",
       "rollback": "checkout 回 d270239a+重建+restart（恢复旧版）",
       "owner_seat": "m-sde"
     },
