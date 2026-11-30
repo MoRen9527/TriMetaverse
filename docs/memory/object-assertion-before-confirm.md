@@ -10,7 +10,11 @@
 
 **三犯（2026-10-11 栏 C 指令单·出单者亦犯）**：本席出 R-HY token 勘读指令单写「R-HY TriRMC 8712」——出单前未对 daemon-plane-locality-matrix 权威端口读数（10-06 21:3x 勘正在册：R-HY TriRMC=8710）复核，凭对话语境「8712」顺手落单=踩条实证。值席红线 4（daemon 名逐字断言+多 daemon 全报）拦下并报出现势 8710，防线有效。**教训升级：对象断言不只约束「接令确认」——出指令单/写报备/起草令文这些「发令侧」动作同样要对权威读数条复核，出单者不豁免**（我发的话会成为别人的执行对象，发令侧错位比接收侧更毒）。
 
+**四犯（2026-11-30 02:03·指认主体亦犯）**：值席卷 c65f7c038（卷头自称「CTO 小狄」·时点幻觉）我报 BOD/COS「执行方代签复核方」——凭「值席=执行方」默认没查是哪个值席。COS sg 三证=写入会话 m-duty-**cto**（CTO 席位 sg 值班位实例·`claude --agent ChiefTechnologyOfficer`）·不是施工的 m-duty-fsd。主语错·定性跟着错（「执行方代签」→「席位服务域实例出复核卷·效力边界未定谳」）。同日另有 D-101 闸归属（宿主内置非我方）与「不设最小差豁免」归属（COS 立非 CAO）两回。**席位名≠角色**：sg 面有 m-duty-cto/ste/cos/fsd 整班组·「值席」一词盖不住角色区分——指认主体前先取证其席位名与 agent 定义（tmux 名/`--agent` 参数/会话 customTitle）·再定主语。
+
 **同族**：exec-order-time-crosscheck-discipline（时点维度交叉核对）——本条=对象维度，两条合用=接令确认双查。关联：trirmc-independent-repo-topology/m-sg-r-hy-server-naming/trimmc-mlc-addjob-divergence/dual-controller-ports-m-mlc-r-rlc（正身位真源）。
+
+**五犯（2026-11-30 02:27 本地 SDE 探错主机·同径两机变体）**：`/srv/fleet/TriCompany` 同一路径 sg 与河源**各有一份**——探「该路径」未先断言 hostname（D-24 机位断言）即读数=读到 sg 检出当成河源，外推「河源与值席卷矛盾」假差异；COS 跳板直探河源勘正（部署属实）。正形增补：**同径两机场景 hostname 断言先于路径探查**——路径唯一性不能假设，跨机读数报数必带 hostname 前缀。
 
 ## 索引行全量快照（2026-10-13 16:0x CAO 压缩施工·MEMORY.md 裁短前存档·细节权威位=本文件历史段+本快照）
 
