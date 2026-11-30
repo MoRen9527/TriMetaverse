@@ -29,3 +29,18 @@
 ## 四 · 状态
 
 **CEO 停止令下就地收口 · 未起第二轮 · 零新开活 · 静默候令**（下一步等 COS/CEO 令）。
+
+
+## 五 · 重跑段（dcabc82 两修后·CTO 复刻验通过 15:38）
+
+- lastSyncedAt 续更新: 2026-11-30T07:50:35Z（本地 2026-11-30T15:50:35+0800）
+- 起跑 15:40:13 本地 → 结束 15:50:02 本地（**9 分 49 秒**·vs 修复前 30s=代理真跑起来了）
+- 结果: `guard-rejected`·rc=**null**（非超时——90min 上限未到·9:49 处崩/被信号杀）
+- **stderr_tail 生效**（可观测面修复 ✓）: `[claude-code:unrecognized_model] {"model":"deepseek-flash[1m]","query_source":"sdk"}`
+- **reportOk=true 推断**（reason 字符串无「（build-report.json 缺）」段）——代理写出了 build-report 但**未提交**（分支 HEAD=1222f67 未前进·实锚）
+- worktree 已随 cleanup-on-exit 清 → build-report 证据已丢失（**观察项：清洁规则与失败取证冲突**——reportOk=true 的产物随工作树删除不可取回·候 CTO 判是否留失败现场）
+
+### 重跑新红两件（如实报）
+
+1. **`deepseek-flash[1m]` 后缀流入子进程** → `unrecognized_model` 警告（DS 轨 env 面新发现——[1M] 客户端开关后缀未被剥除即传 spawn 子进程·候 CTO 判归因）
+2. **rc=null**（非超时形·9:49 崩）——代理跑了一段但最终异常退出·具体信号不明（stderr 仅 unrecognized_model 一行·无更多线索）
