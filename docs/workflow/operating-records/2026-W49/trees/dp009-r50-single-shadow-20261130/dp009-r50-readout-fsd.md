@@ -57,3 +57,26 @@
 | 五（DS·25a893c） | 16:27:52→（在跑） | — | 3-3 | — | — | max-turns 80+骨架先行+stdout_tail·今天最后两轮之一 |
 
 （表体更新时刻：2026-11-30T08:38:11Z）
+
+
+## 七 · r5/r6 读数与结论（r6=**built**·r50 单条影子验收通过）
+
+| 轮 | 起止 | 时长 | 轮数(items) | rc | signal/error_code | 新红/判读 |
+|---|---|---|---|---|---|---|
+| 五（DS·25a893c） | 16:27:52→16:46:55 | 19:03 | 3-3 | **0** | null/"" | **rc=0+双提交**（886f8a7 骨架先行+1a48700 施工）·report done=true 223 行·**唯一被拒=守卫把 build-report.json 当越白名单** |
+| 六（DS·21d04d7） | 16:57:31→17:04:24 | 6:53 | 3-3 | **0** | null/"" | **built**——守卫全过·提交 f991e17·report done=true 2 文件 190 行 |
+
+### r6 = r50 单条影子验收四样判据全中（COS 判据）
+
+1. **隔离工作树真实提交** ✓ `f991e17 fix(coo-0): plan 窗口锚改点火前冻结值——禁 _gen_at 回填 planned_at`（分支 fade001/evolve/r50-ds6-20261130/r54·基 1222f67e→f991e17·3 文件 207 行）
+2. **build-report 报告条目做完** ✓ coo-0 done=true·totals 2 文件 190 行
+3. **守卫给出判定** ✓ action=built（施工完成·影子态不采纳·基 1222f67e→f991e17·3 文件 207 行）
+4. **未碰白名单外路径** ✓ 守卫全过（build-report 豁免+白名单内文件）·worktree 已清·分支留
+
+### 全红真因链（五轮全闭·参数/判定面四层·模型能力从未是瓶颈）
+
+cmd 剥引号（mcp-config JSON 字面量）→ spawnSync 1MiB maxBuffer（ENOBUFS/SIGTERM）→ max-turns 40 打满 → 守卫误拒任务书强制产物。逐层修后 r6 一次通过。
+
+**观察项**：evidence 快照的 `git diff --stat`（工作区 vs HEAD）在「提交后」为空——应改 `git diff --stat base..HEAD` 方显示提交内容（下修候令）。
+
+（本节落卷时刻：2026-11-30T09:07:46Z）
