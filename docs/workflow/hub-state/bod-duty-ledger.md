@@ -17617,3 +17617,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3129G9 **GLM 漏口止血（sg 值席）**：COS/COO 核毕=漏口在 sg 值席 13 席（全 GLM 轨·m-duty-coo 15:13/m-duty-cho 15:04/m-duty-cos 15:03 三席近 30min 有写）——**BOD 15:33 tmux 停手令三发 PASS**·capture 实锚=**三席全空闲已止血**；sg 切 DS 准备件就绪（DS 版 fleet settings 949B·键=cc-switch DeepSeek-flash·零打印）·三问交 CTO 定形（切法/滚序/时点·其名址掉落中经 COS 转）·本地 14 席 DS 无漏。
 
 - ㊿+3130H0 COS 确认止血达成（15:32 读三席 mtime 15:03-15:13→停令后全静默·GLM 余 8pt 不再被消耗）·三问转达中·**键复用答**=本地 ds-anthropic-seat.json 已删（D-46 减面）·sg 不复用本地文件——sg 另置自己的 DS settings.json（键取自 cc-switch·600·fleet 属主·备份原件）——键只存在于使用它的机器。
+
+- ㊿+3131H1 **sg 切 DS 施工计划三方对齐（CTO 五步·COS 15:35 转）**：①执行=BOD（准备件 949B 已备）②**时点=明日 12-01 10:00 前**（GLM 止血余 8pt 不赶今晚·提前条款=跌破 3pt 则今晚 20:00 紧急窗）③滚序=**先 m-duty-coo 试点三判据落卷→过则批量 12 席**（每席 15 秒间隔·零并行）④键值 D-46 零打印（ssh stdin 直落）⑤键源=本机全局 settings（已对表：prep vs global 完全一致·len35 尾 c9b3 ✓）⑥七键核+备份+chmod 600·permissions/项目级零触。
