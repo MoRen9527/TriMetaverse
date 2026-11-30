@@ -36,7 +36,7 @@
 ## §三 per-seat 覆盖机制
 
 - 启动器 `launch-seat.ps1` 按席分支：L39（--resume 形）/L41（-n 形）两处 `claude … --model $ModelTier …` 前加 `--settings "$WorkingDir/.fade/ds-anthropic-seat.json"`·条件 `$Name -in $script:DsSeats`（试点=`@('m-rdt')`）
-- **ds-seat.json 只映射了 SONNET**：m-rdt（sonnet 档）够用；opus 档席（五必用）若滚 DS·`--model opus`→全局 OPUS 映射 glm-5.4→DS 端点请求 glm-5.4→400。**DS 席限 sonnet/haiku 档·或滚 opus 席前 ds-seat.json 补 OPUS/HAIKU/FABLE 映射**（码=v4-pro 待 DS 官方侧验·flash 不当 opus 用）
+- **ds-seat.json 只映射了 SONNET**→**SDE 施工时补三行 OPUS/HAIKU/FABLE=deepseek-flash**（BOD 11:47 裁：DS 窗内全档位落 deepseek-flash·档位名只是客户端路由键·CEO 明谕不用 v4-pro·不引 v4-pro 验证依赖）。不补则 opus 档席 `--model opus`→全局 OPUS 映射 glm-5.4→DS 端点请求 glm-5.4→400。
 - `ds-seat.json`（`.fade/`·gitignored·若含键则 600）env 段：`ANTHROPIC_BASE_URL=https://api.deepseek.com/anthropic`·`ANTHROPIC_AUTH_TOKEN=<启动时从 §二 源读入·文件内不含或 600>`·`ANTHROPIC_MODEL=<DS 码>`·档位映射 `ANTHROPIC_DEFAULT_OPUS/SONNET/HAIKU/FABLE_MODEL`→DS 码
 - **施工首步=覆盖实测**（探针形：本机临时 HTTP 监听记请求头·token 掩·`--settings` 指向它+塞探针 token·看请求到否+带哪个 token）——不生效→退 `CLAUDE_CONFIG_DIR` per-seat（独立配置目录·最彻底·history/settings 全分）
 - `seat-model-tier.ps1` 加 DS 列（DS 席档位→DS 码·GLM 席不变）
@@ -47,7 +47,7 @@
 
 ## §五 试点 m-rdt
 
-1. SDE：①`icacls` 收紧 ds-seat-json ②launch-seat.ps1 L39/L41 加 `--settings` DS 分支（`$script:DsSeats`）③覆盖实测（FSD 探针：临时监听记请求头·token 掩·`--settings` 指向它·看 BASE_URL/AUTH_TOKEN 覆盖到否；不生效→退 `CLAUDE_CONFIG_DIR` per-seat）
+1. SDE：①`icacls` 收紧 ds-seat-json＋**补 OPUS/HAIKU/FABLE=deepseek-flash 三行**（python load→改→dump·键值不进打印）②launch-seat.ps1 L39/L41 加 `--settings` DS 分支（`$script:DsSeats`）③覆盖实测（FSD 探针：临时监听记请求头·token 掩·`--settings` 指向它·看 BASE_URL/AUTH_TOKEN 覆盖到否；不生效→退 `CLAUDE_CONFIG_DIR` per-seat）
 2. 重启 m-rdt（restart-seat-tier.ps1·正形=真宽窗+父环境 POWERSHELL_UPDATECHECK=Off）
 3. **真请求验证**：transcript 首回合 `message.model`=DS 码（非 argv 对表）+HTTP 200+工具调用正常一轮
 4. 试点期其余席零动（GLM 现状·周窗 74%·烧速 ~3pt/h）
