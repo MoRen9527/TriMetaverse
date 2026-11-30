@@ -279,4 +279,6 @@
 
 - **r51 首轮口径**：SDE 河源跑（skipped 零产出）与 BOD 本地跑（pid 27240·预期同 skipped）**都不算首轮**——正式首轮=FSD 两修（cli fallback+类型声明）落地后本地 tsx 重跑。**价值锚重定**：施工步只能在有 CLI 的机器跑（本机）·"验 dist 通路"改由本机 dist 形验。
 
-- **SDE 自领收**：rebuild `tail -4` 截断错过 TS2551/2339=chained-command-assert-abort 纪律违反·正形=build 判据取 rc+全量错误行非空即停。**我同族自领**：tsx 全绿漏类型错。
+- **SDE 自领收**：rebuild `tail -4` 截断错过 TS2551/2339=chained-command-assert-abort 纪律违反·正形=build 判据取 rc+全量错误行非空即停。**我同族自领**：tsx 全绿漏类型错。- **河源回基线+根因根治点确认（21:02）**：撤 drop-in 我独立核验全对（目录余 4 件无 adopt-r51.conf·unit/进程键计数 0·healthz ok·**周拍雷解除**）·dp058-deploy@21d04d7db 保留。**charter 根因升格**：SDE 全扫 **6 件 staging 全 build_hint=0**——生产件由**旧版生成器**产（不产 BUILD_TARGET_HINT_KEY 字段）·r50 那次用探针副本（74 hint 版已作废）→**fallback target 不是权宜是唯一通路**；根治=生成器出模板形含 build_hint（设计债·已有记录）。
+- **cron consec 9→12 本窗涨 3**：既有 cron 假红续涨（score_skill_spawn 每拍败·河源无 CLI 真因候选已定）·非撤 env 造成（我独立读数同 12）·DP-005 容错形一并治。
+- **D-46 二犯（SDE 自领·同窗 on/off 双脚本漏掩码=系统性）**：同一 token 第二次进终端·补丁 5a824ab·**轮换提待办不今夜做**（消费方=TriRLC 出站同值双注·双端同步+在跑集成断点·明早或下维护窗 CAO/COS 裁时点）·自领正形「systemctl show/cat env 类断言一律先掩码后输出」进脚本模板。
