@@ -60,6 +60,19 @@
 
 **null 处理**（技术面自定·非 CEO 事项）：`a`/`b` 任一 null（评分缺席）=**不满足 prod 条件**→按 test 态走（保守·进化不冻结）·`evolve_attempts` 仍计（避免缺分无限循环）。此与既有 `bothPass` 语义一致。
 
+## §五之二 COS 代批门形复核（COS 21:49 定稿·CTO 判可实现+三处出入）
+
+**COS 定稿形**（b9510e579 §十二 + COS 21:49）：批什么=test 态 loop 生成的单件任务书（每轮 1 件）／怎么批=双门并存（CAO 形检 C1–C6 不降标 + COS 授权面签 authorization）／留痕=五字段 `mode=cos_delegated`+`delegated_by=CEO`+`delegation_ref=台账 1315`+`batch_no`/`batch_cap=8`+`state=test`/`score_at_entry`／硬界=COS 代批≠代 CAO 形检·停闸权三席任一·超 8=形检拒。
+
+**读到实锚**：`charterGateCheck(raw: Buffer)`（`charter_fingerprint.ts` L69-89）=纯函数·只读件字节·判定 cao_approval 在+approved===true+指纹在+命中≥1+比对——**拿不到 RunnerState**，故 `batch_no<8`/`state` 判定不能在它内做。
+
+**三处实现面出入（须入施工件）**：
+1. **判定分两层**：层 1 纯件面不变（CAO 形检照跑·不降标）；层 2 调用方（`runCharterBuild` 施工步前）在 `authorization.mode==='cos_delegated'` 时**再判三条**：`st.flag_state==='test'` ∧ `authorization.batch_no === st.evolve_attempts` ∧ `st.evolve_attempts < 8`。**CAO 签老路径零改·纯新增分支**。
+2. **`batch_no` 双写一真源**：生成器写 `authorization.batch_no = st.evolve_attempts`（留痕）；**运行期真源=`RunnerState.evolve_attempts`**；层 2 对照相等才放行（不等=拒·journal `evolve_batch_mismatch`）——防"件上写 1/state 已 5"绕过。
+3. **停闸不借 `flag_state`**：`flag_state` 是状态机态，停闸≠态转换→独立件 `runDir/stop_gate.json` `{stopped_by:'CAO|CTO|COS', reason, at}`；运行期读到即停施工步·journal `evolve_stopped_gate`；并发=先写者生效·后写者 append 不覆盖（三席全留痕）。
+
+**journal 四事件名**：`charter_delegated_approved{batch_no,batch_cap,score_at_entry,fingerprint,cos_sign_at}`／`evolve_attempt`／`evolve_batch_mismatch`／`evolve_stopped_gate`。
+
 ## §六 施工件清单（P2·待 P1 毕后施工）
 
 1. `RunnerState` 加 `evolve_attempts?: number`
@@ -74,7 +87,7 @@
 
 | 级 | 风险 | 缓解 |
 |---|---|---|
-| 高 | **COS 代批门的形未定**（P2 卡点）→ 代批=谁按/OBS 什么/留痕哪 | COS 出形·我复核判据可实现性 |
+| 高 | ~~COS 代批门的形未定~~ **已定（COS 21:49）·我判可实现+三处出入（§五之二）** | 剩余=施工件落三处出入 |
 | 高 | 8 次进化消耗成本（每轮真施工） | 频控（按需·非每拍）·evolve_attempts 达 8 即停自动 |
 | 中 | `evolve_attempts` 与 `failStreak` 双计数混淆 | 两字段分离+journal 分事件名 |
 | 中 | 分数体系本身不可靠（grade 缺席频繁） | null 处理走 test 保守·`gradeAbsent` 已在 chain journal |
