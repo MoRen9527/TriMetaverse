@@ -17726,3 +17726,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3183N5 DP-013 派工两段均达：主派工（22:0x）+补四点（COO 重联署 22:08:32 co_sign_pending=false·基线 dp009 顶 e068638c5 断言·三未跟踪件只读·会话形态自报）——capture=「Press up to edit queued messages」排队处理中；COS「未见 m-duty-fsd 窗口」勘为查法有误（BOD list-sessions 实锚在·同机同用户）·已回执。
 
 - ㊿+3184N6 **基线紧急更正达（CTO 22:10 终值 208ae2976）**：COS 勘 FSD 已施工 DP-012 三笔（79ae1d2/b7d3a01/208ae29）推 dp009 顶且同文件 round_runner.ts——e068638c5 开工必撞；BOD 22:1x 直派更正→capture 实锚：值席已 `checkout -B dp013-adopt 208ae2976`·**HEAD 断言 ✓**·在列 fade001 六件·会话 Thundering 施工中——**DP-013 施工新规首件真跑起来了**；教训入账=COS 基线改两次（21d04d7db→e068638c5→208ae2976）·派工基线须推给值席前最后一刻现查（今晚第三例）。BOD 侧 dev 末笔待合（本地树有他席未提交件·merge 暂阻·非丢件）。
+
+- ㊿+3185N7 COO 提交事故（22:09·自领已控）：隔离脚本卷走 COS 工作区未提交改的 DP-013 授权件/派工单→COS 推 dev 时带坏提交→授权件「重联署候补」标记错误置 true（意图 false）；COS 以 owner 提交修正中·COO 停全部 git 操作（首 reset 曾误退 COS 一笔·查已远端无损·后续 reset 被并行锁挡住即停）·根因=隔离脚本在「他席已暂存」时仍卷（手动复现不卷·机理未明）·三硬步即立（提交前查暂存面/他席暂存即停手/脚本降级）·明日候选=弃自建脚本改「干净窗+单文件提交+提交后核对」；COO 今日第五起同根事故（共享主检出多席并行）·台账行内容正确·DP-013 施工不受阻。
