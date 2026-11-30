@@ -4,7 +4,7 @@
   "form": "inline",
   "complexity": "simple",
   "source_dp": "DP-20261130-007;DP-20261130-008",
-  "revision_note": "r1（COS 起草核·2026-11-30T06:35:43+0800）：技术面照 CTO 评估件 TMV b8fd5de2a（§一/§二）；**部署形默认=CEO 02:53 裁①原形（裸停+SDE 显式部署）**——CTO 推荐改向形与裁①两处出入已请 CEO 一句（到则 r2）；COO 06:32 两句入件（拍前核第六件／部署留痕）；外壳三字段候 CHO/CPO/CFO；CTO 预核冻结后放签。｜r2（COS·2026-11-30T06:39:44+0800）：①CTO 2026-11-30 06:37:14「技术面冻结（裁①原形）」·两处补正认可；随签前入件一步 0 验收约束（回收入库版与 sg 裸仓现役 pre-receive 逐字节同·sha256 全 64 位对表·入库 commit 单独一笔先于 DP-007 改动）；②CHO 06:37:04 三键确认（accountable=CTO／responsible=本地 SDE／backup=fsd）·**face 不填「值席」（语义错位·本件零值席参与）→填 construction＋过渡注**（CAO 已裁候选·v1.0.3 窗前过渡形；格式门若拒则留空＋注）。｜r3（COS·2026-11-30T06:51:11+0800）：勘正 r2 自述——三字段实已齐（CPO 产品面随 r2 笔入库·CFO cost_gate 2439bdec0·CHO 三键 r2）；入 CPO 06:42 交叉依赖读数：河源 W49/.shift-ade.json 在·4577B·mtime 11-29 23:53:00（SDE 01:52 只读实测）·overflow① 对真实 W49 直调 ok=True（SDE 02:44）——验收第 2 条副本验第三件依据在卷（open-items 1263/1267）。",
+  "revision_note": "r1（COS 起草核·2026-11-30T06:35:43+0800）：技术面照 CTO 评估件 TMV b8fd5de2a（§一/§二）；**部署形默认=CEO 02:53 裁①原形（裸停+SDE 显式部署）**——CTO 推荐改向形与裁①两处出入已请 CEO 一句（到则 r2）；COO 06:32 两句入件（拍前核第六件／部署留痕）；外壳三字段候 CHO/CPO/CFO；CTO 预核冻结后放签。｜r2（COS·2026-11-30T06:39:44+0800）：①CTO 2026-11-30 06:37:14「技术面冻结（裁①原形）」·两处补正认可；随签前入件一步 0 验收约束（回收入库版与 sg 裸仓现役 pre-receive 逐字节同·sha256 全 64 位对表·入库 commit 单独一笔先于 DP-007 改动）；②CHO 06:37:04 三键确认（accountable=CTO／responsible=本地 SDE／backup=fsd）·**face 不填「值席」（语义错位·本件零值席参与）→填 construction＋过渡注**（CAO 已裁候选·v1.0.3 窗前过渡形；格式门若拒则留空＋注）。｜r3（COS·2026-11-30T06:51:11+0800）：勘正 r2 自述——三字段实已齐（CPO 产品面随 r2 笔入库·CFO cost_gate 2439bdec0·CHO 三键 r2）；入 CPO 06:42 交叉依赖读数：河源 W49/.shift-ade.json 在·4577B·mtime 11-29 23:53:00（SDE 01:52 只读实测）·overflow① 对真实 W49 直调 ok=True（SDE 02:44）——验收第 2 条副本验第三件依据在卷（open-items 1263/1267）。｜r4（COS·2026-11-30T08:08:05+0800）：CEO 2026-11-30 08:05 定形=照裁①原形·维持裸停形（BOD 08:05:25 转）——deploy_form 与 depends_on 落定·技术面/字段零改动。",
   "cao_approval": {
     "checks": {
       "naming": {
@@ -34,7 +34,7 @@
     "exclusivity_note": "仅 DP-007 pre-receive 签认门（observe 起步）+DP-008 显式部署机制（裁①原形：停 tricompany-pull·SDE 显式部署步·deploy 记录分支·拍前核第六件·部署留痕）；裁决链=上游 CEO 02:53 裁方向·本件施工=COS D-39 域径裁·CEO 未另行批准本件施工细目；不含 enforce 切换（另令）、不含 TC dev 冻结解禁（另令）、不含河源 TriRMC 主体部署；不得据此暗示 CEO 另外批准了其它内容"
   },
   "authorization_source_note": "引文=台账 1269 之连续子串（docs/memory/open-items-ledger.md·commit bfe5da241）·approved_at=该笔落笔时刻",
-  "deploy_form": "裁①原形（默认）：停 tricompany-pull→SDE 显式部署→deploy 记录分支；候 CEO 06:32 一句（若采 CTO 改向形=拉取器改跟 deploy·CTO 推 deploy 即部署·则出 r2）",
+  "deploy_form": "CEO 2026-11-30 08:05 定形：照裁①原形——**维持裸停形**（停 tricompany-pull→SDE 显式部署→deploy 记录分支）；改向形切换口保留（CTO 评估件已留·分席身份基建硬后再议·BOD 08:05:25 转）",
   "tri_source_assertion": {
     "impl": "TriRMC/src/cron/service.ts；TriRMC/src/cron/routes.ts；TriCompany/scripts/ops/gate/d100-tool-entry-gate.mjs",
     "doc": "TriMetaverse/docs/workflow/operating-records/2026-W49/charter-staging/dp007-008-explicit-deploy-20261130/sources/order-chain-20261130.md；TriMetaverse/docs/workflow/operating-records/2026-W49/trees/cto-dp005-007-008-assessment-20261130.md",
@@ -46,7 +46,7 @@
   "responsibility_face_note": "本件执行=本地域 SDE（零值席参与）——construction=CAO 已裁采纳入候选的责任面（施工执行类·v1.0.3 窗前过渡形·CHO 06:37 裁「不填值席·语义须与事实对齐」）；若格式门拒收则本键留空·以本注为准",
   "depends_on": [
     "CTO 预核冻结（技术面）→CAO 签批→COO 联署→本地 SDE 施工",
-    "部署形定形：CEO 06:32 一句（默认裁①原形·采改向形则 r2）",
+    "部署形已定形（CEO 08:05·裁①原形裸停形·BOD 08:05:25 转）",
     "施工窗=非拍窗（周日 23:50 正式拍前后各 2h 不动钩子与 job）；本周 observe 起步"
   ],
   "product_face": "TriCompany 在役变更控制面（认知代码的发布／部署路径）·显式部署机制+过渡期签认门件（CPO 确认·2026-11-30）——依据 CEO 02:53 裁五点：目标态=停自动拉取、部署为显式步并留痕，过渡期签认门 observe 起步。产品位置：与验收轴／进化轴两轴分立同向（CTO 设计稿 23a5764bf §一）——进化施工合入 dev 后不再即时改在役，须经验收窗口才上线；实锚见 product_intent（overflow① 修复推 dev 后自动上线）。边界：不改认知代码逻辑、不动迁移脚本与迁移产物，只改变更到达在役的路径与门禁；不含 enforce 切换、TC dev 合入解禁、河源 TriRMC 主体部署（均另令）。部署形（裁①原形或改向形）未定，两形下产品承诺一致（合入≠上线·上线须显式动作并留痕·拍前有机械锚），本字段不随形变",
