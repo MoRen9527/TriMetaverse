@@ -1,0 +1,147 @@
+{
+  "task_id": "TC-20261130-003",
+  "title": "r51 首次采纳点火（合入主干+评分在位判硬约束）",
+  "form": "index",
+  "complexity": "complex",
+  "source_dp": "DP-20261130-012",
+  "revision_note": "r1（COS 起草核·2026-11-30T19:38:52+0800）：CEO 19:37「批 r51，点火」；form=index/complex（CPO 判三条判据）；**prd_ref/techplan_ref 待 CPO PRD 与 CTO 技术方案今晚出件后填**——两件未到前骨架不签；三字段候补；CTO 预核冻结后放签。",
+  "prd_ref": "",
+  "techplan_ref": "",
+  "cao_approval": {
+    "checks": {
+      "naming": {
+        "ok": false,
+        "actual": "TC-20261130-003"
+      },
+      "format": {
+        "ok": false,
+        "rules": []
+      },
+      "required_blocks": {
+        "ok": false,
+        "missing": []
+      }
+    },
+    "approved": false,
+    "approver": "CAO",
+    "approved_at": "",
+    "content_sha256_16": ""
+  },
+  "authorization": {
+    "status": "approved",
+    "approver": "CEO",
+    "approver_quote": "批 r51，点火",
+    "approved_at": "2026-11-30T19:37+08:00",
+    "scope": "ignition",
+    "exclusivity_note": "仅 r51 首次采纳点火（含点火前小件：CTO 活体演练）与 ADOPT=1 动作面（daemon/拍链 process env·一次性·可退）；不含其它改动；点火执行须三件齐（任务书签批+演练过+streak 清零）后方可落地 ADOPT=1"
+  },
+  "tri_source_assertion": {
+    "impl": "TriRMC/src/fade001/round_runner.ts",
+    "doc": "TriMetaverse/docs/workflow/operating-records/2026-W49/charter-staging/dp012-r51-ignition-20261130/sources/ceo-order-20261130-1937.md；TriMetaverse/docs/workflow/operating-records/2026-W49/OP-202611-W49-001.unresolved-items.md",
+    "semantics": "r51 首次采纳点火：①合入主干候选必须经「评分在位判」校验（grade.a/b 非 null·不可协商验收条——过渡期「评分缺席照清」到此终止）②ADOPT=1 设于 daemon/拍链 process env（非 settings/启动器）·一次性·退出=还原 env+重启+断言 FADE_CHARTER_BUILD_ADOPT 不在进程 env ③首次采纳分支受回退引擎守·失败退路=回采影子态 ④点火前 CTO 活体演练四读数与 streak 清零为前置"
+  },
+  "owner_seat": "cto（accountable）·执行=本地 CTO+本地 SDE——候 CHO 确认",
+  "backup_seat": "fsd",
+  "responsibility_face": "construction",
+  "responsibility_face_note": "点火=本地施工+在役动作面（construction·CAO 已转正裁候选）",
+  "depends_on": [
+    "CPO PRD 出件（承诺层四要素·评分在位判=不可协商验收条）→ prd_ref",
+    "CTO 技术方案出件（ADOPT=1 动作面四问定形+演练四读数）→ techplan_ref",
+    "CTO 活体演练通过（~30min·隔离·四读数落卷）",
+    "streak 消化清零=已闭（DP-058 条 2 r7·16/16）"
+  ],
+  "product_face": "候 CPO 补填（随 PRD）",
+  "product_intent": "r51 首次采纳：进化闭环从影子态进入真采纳——首次人工批次的候选经评分在位校验与回退引擎守后合入主干；评分缺席照清的过渡期妥协到此终止",
+  "observable_acceptance": [
+    "评分缺席的候选不得合入主干（合入前校验 grade.a/b 非 null·违则拒）",
+    "ADOPT=1 仅在 daemon/拍链 process env 内·一次性设置·非长期·非 settings/启动器",
+    "首轮采纳运行状态读数产出（点火后首轮 run 状态）并报 BOD 转 CEO",
+    "退出路径可验：还原 env+重启后 FADE_CHARTER_BUILD_ADOPT 不在进程 env",
+    "失败退路：采纳候选受回退引擎守·失败回采影子态",
+    "演练四读数留卷（注入点/致败计数变化/streak 清零/回退触发）"
+  ],
+  "product_change": "候 CPO 补填",
+  "pricing_impact": "候 CPO 补填",
+  "cost_gate": "候 CFO 补填（DS 轨 7.2CNY/h·可撑 16h·CEO 已认可）",
+  "execution_constraints": {
+    "baseline_commit": "e65f60e",
+    "baseline_note": "TriRMC dp009 顶（含 DP-058 条 2 r7 形）；r51 点火动作面=daemon/拍链 process env",
+    "branch": "r51-ignition",
+    "no_force_push": true,
+    "boundaries": [
+      "ADOPT=1 仅在 daemon/拍链 process env·一次性·不写 settings/启动器/任务书",
+      "不设全局 ADOPT=1（演练与点火均在受控 env 内）",
+      "评分在位判不可协商——评分缺席候选不得合入主干",
+      "首轮采纳分支受回退引擎守·失败回采影子态",
+      "不动 CAO 批门/签批通路/挂载门",
+      "点火读数出即报 BOD 转 CEO；额度触 CFO 硬停线即停"
+    ]
+  },
+  "plan": [
+    "环境前置：CTO 活体演练（隔离工作树+临时 state+真 git 仓逼致败·四读数落卷·不设全局 ADOPT=1）",
+    "CPO PRD 与 CTO 技术方案双件到位→填 prd_ref/techplan_ref→三字段→CTO 预核冻结→CAO 签批",
+    "点火：按技术方案在 daemon/拍链 process env 设 ADOPT=1（一次性）→首轮采纳运行→读数（首轮 run 状态+评分在位校验+回退引擎动作）报 BOD 转 CEO",
+    "退出：还原 env+重启+断言 FADE_CHARTER_BUILD_ADOPT 不在进程 env"
+  ],
+  "verify": [
+    {
+      "item": "演练四读数",
+      "verify": "CTO 演练读数卷在树：注入点/致败计数变化/streak 清零/回退触发 四读数全 → EXIT=0"
+    },
+    {
+      "item": "评分在位判",
+      "verify": "点火前校验：评分缺席（grade.a/b null）候选被拒合入主干（单测或演练实证）→ EXIT=0"
+    },
+    {
+      "item": "点火首轮读数",
+      "verify": "ADOPT=1 设后首轮 run 状态读数产出（model/adopt 态/分支/守卫判定）·报 BOD 转 CEO"
+    },
+    {
+      "item": "退出可验",
+      "verify": "还原 env+重启后进程 env 无 FADE_CHARTER_BUILD_ADOPT（读回断言）"
+    }
+  ],
+  "rollback_aggregate": [
+    {
+      "item": "r51 点火",
+      "rollback": "还原 process env+重启 daemon→影子态恢复；采纳候选分支受回退引擎守（重置到基线）"
+    }
+  ],
+  "deadline": "2026-12-06",
+  "deadline_note": "点火今夜（CEO 19:37 令·三件齐即点火）；12-06 正式拍前完成首轮采纳验证",
+  "items": [
+    {
+      "opinion_id": "DP-012-1",
+      "title": "CTO 活体演练（点火前小件）",
+      "product_design": "以真 git 仓逼出致败（守卫拒或链败）观测回退引擎动作，证明回退与 streak 清零在真环境可用。",
+      "tech_design": "隔离工作树+临时 state+真 git 仓；注入点/致败计数变化/streak 清零/回退触发四读数落卷；不设全局 ADOPT=1（仅演练子进程 env）。",
+      "change": "演练（零码·读数）",
+      "target": "TriRMC（隔离工作树）",
+      "verify": "四读数卷在树 → EXIT=0",
+      "rollback": "不适用（隔离）",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "DP-012-2",
+      "title": "评分在位判接线（不可协商验收条）",
+      "product_design": "合入主干候选必须经评分在位校验（grade.a/b 非 null）；评分缺席照清的过渡期妥协到此终止。",
+      "tech_design": "按 CTO 技术方案落：合入主干前校验点（grade.a!==null && grade.b!==null）·缺则拒合入；可观测=grade_absent 连续轮数进轮读数（W49 已挂）。",
+      "change": "评分在位校验接线",
+      "target": "TriRMC/src/fade001/round_runner.ts（以技术方案为准）",
+      "verify": "评分缺席候选被拒合入主干（单测/演练实证）→ EXIT=0",
+      "rollback": "git revert",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "DP-012-3",
+      "title": "ADOPT=1 点火与退出",
+      "product_design": "一次性在 daemon/拍链 process env 设 ADOPT=1 启动首轮采纳；退出即还原可断言。",
+      "tech_design": "谁设=本地 CTO+COS 一句／何时=CEO 批后一次性／设在哪=daemon/拍链 process env（非 settings/启动器）／怎么退=还原 env+重启+断言变量不在进程 env。",
+      "change": "在役动作面（一次性）",
+      "target": "daemon/拍链 process env",
+      "verify": "首轮 run 读数产出+退出断言通过",
+      "rollback": "还原 env+重启",
+      "owner_seat": "cto"
+    }
+  ]
+}
