@@ -17579,3 +17579,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3110F0 SDE 答四件（11:07·BOD 11:06 CEO 令催）+红旗转 COS 读回：自期 11:36 前补齐三件（读数卷落树/b 留痕+deploy 记录分支/SOP 全文+第六件文本·各 10min）·b=deploy 具名分支 10:15 已实质执行（HEAD=b2e8b9ba13fd 双证同）但未走全流程未留痕；**红旗三处**=①「a/c 已实跑 11:58-12:07」**未来时段**（幻时点 SDE 本日又案）②「读数已报 COS」与「卷未落树」并存候 COS 对证③b 未走全流程自认——COS 读回制核毕回执·13:55 硬限不变。
 
 - ㊿+3111F1 **DS 轨回撤（根因实锚）**：CEO 11:13 报 COS 400[1211 模型不存在]——**根因=本地席 ANTHROPIC_BASE_URL=bigmodel（GLM 专线）·deepseek-flash 非其合法模型码**（3107E7「模型串有效」结论系据 rdt 历史读数早判·实为彼时它路由不同·**argv 验证≠请求验证教训**）；回撤动作=cos(-Force·DS 下已废) /cto/coo/cfo 四 Keeper 滚回 GLM（argvModel 对表✓ 新 pid 齐·指挥枢纽恢复）+表回常态（TC commit）；**九席 DS 停靠**（未请求故未炸·候真 DS 路由=api.deepseek.com/anthropic+DS 键+deepseek-chat 另行施工呈 CEO）·DS 窗映射三笔留痕（cf2857d/7738ebe/本笔）。
+
+- ㊿+3112F2 **两段执行（CEO 11:27 令）**：①**九席已全部回 GLM**（argvModel=sonnet 对表✓·全域 GLM 恢复·sde 14:00 槽随常态表无需再动——槽目的事已被常态覆盖）；②真 DS 路由施工单已交 CTO 排（侦察毕：DS 键在河源 daemon 键系·模型码候选 deepseek-v4-pro（公司默认）/chat/flash 以真请求定谳·launcher per-seat env 三件·**铁律=试点席真请求验证后才滚**·跳板读键面已试=河源无明文 keys.json·键取归 CTO 键系图纸+D-46）·完工判据=试点席真请求读数+CFO 周窗烧速不升。
