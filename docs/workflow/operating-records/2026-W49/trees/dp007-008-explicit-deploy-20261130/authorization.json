@@ -1,0 +1,28 @@
+{
+  "objectType": "TREE_AUTHORIZATION",
+  "schema": "tree-auth/v1",
+  "domain": "local-to-remote",
+  "domain_note": "本件执行席=本地 SDE（同机）·但施工对象含 sg 裸仓 hooks 与河源 job=跨机状态变更·故仍走 tree-auth/v1 授权件",
+  "tree": "docs/workflow/operating-records/2026-W49/trees/dp007-008-explicit-deploy-20261130",
+  "charter_ref": "docs/workflow/operating-records/2026-W49/charter-staging/dp007-008-explicit-deploy-20261130/TC-20261130-002.json",
+  "tree_hash": "blob-sha1:7dedf50b08ac713acf16d1cc4e1bdc9323bbe2b8",
+  "tree_hash_note": "git hash-object --path=<charter_ref> <file>（§八增补款形）；签批版任务书=CAO 实签 commit e9a26ad75·content_sha256_16=9a64e8c98bd16236",
+  "authorized_by": "cos",
+  "authorized_at": "2026-11-30T08:22:55+0800",
+  "co_signer": "coo",
+  "co_sign_note": "COO 2026-11-30 08:21:50 联署原句：「DP-20261130-007/008 联署派工·本地 SDE·observe 起步」；三值 COO 独立复核：签批版 e9a26ad75 在 dev 祖先链／库内 blob=7dedf50b08ac713acf16d1cc4e1bdc9323bbe2b8／指纹自算=9a64e8c98bd16236（单命中）／CAO 批准块 00:15:48Z 同指纹；原文直读：责任席（cto 值责·本地 SDE 执行·backup fsd·face construction）、成本门、deadline 12-06、施工窗非拍窗、停 job 款、只部署验收过的提交、enforce 另令全在位；**本联署只管三件**：施工派工、授权件落发、observe 起步——**不管**：enforce 切换、TC dev 冻结解禁、拍链与裁决门改动（均另令）",
+  "expiry": "2026-12-03T08:22:55+0800",
+  "expiry_note": "+72h from authorized_at（tree-auth/v1 规格·机械运算·超时重签不设续期）",
+  "scope": [
+    "m-sde",
+    "sde"
+  ],
+  "scope_note": "席名清单数组形（∈ 判定用）——执行席=本地 SDE（m-sde）；值席不涉",
+  "execution_permit": true,
+  "status": "authorized",
+  "order_msg_id": "2ee151e3-78ec-43ff-a4ff-0e79fd89dc19",
+  "order_msg_id_note": "COS 交单信 msg_id 原值整串（SendMessage 回执）",
+  "basis": "CEO 2026-11-30 02:53 裁（模式题取案二·董事会 02:53:28 转）+CEO 08:05 定形（照裁①原形·董事会 08:05:25 转）·COS D-39 域径裁（台账 1269）·D-78 树执行授权门禁制（规格终稿 TMV dccca15b2）·D-27 v9",
+  "limits_note": "本授权不含 enforce 切换／TC dev 冻结解禁／拍链与裁决门改动（均另令）",
+  "self_boot_note": "无·tree-auth/v1 先例形（W49 dp058-adoption-wiring-20261129／dp003-overflow1-fix-20261130）·本件照规格直落"
+}
