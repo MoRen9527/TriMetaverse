@@ -52,13 +52,30 @@
 - **两计数器并存不冲突**：两个独立退出路径（施工坏 3 次→debug ／ 进化 8 次无效→debug）·任一先到即转
 - **落点**：`RunnerState` 新字段 `evolve_attempts?: number`（初 0）·journal 事件 `evolve_attempt{from,to,attempts,grade}`·回 prod 或 debug→test 时清零
 - **新规则** `S7-test-to-debug-evolve`（条件 `evolve_attempts>=8 && !(a>95&&b>95)`）——与既有 `S7-test-to-debug` 并列
+- **既有近似件（他山）**：`test_consecutive_rounds >= FUSE_MAX_ROUNDS(8)` 已存在=**test 态 8 轮 FUSE 熔断候 CEO**（L~405）。**与 CEO 裁的差异**：FUSE=停（等令）·CEO 要=**转 debug 态继续跑（每轮 CEO 手动批）**。处置：`evolve_attempts>=8` 的降级路径**先于** FUSE 触发（转 debug 后 `test_consecutive_rounds` 清零·FUSE 保留作 debug/test 态最终安全网）。每轮 1 件下 `evolve_attempts` 与 `test_consecutive_rounds` 近 1:1，但语义分离（前者=进化次数·后者=连续 test 轮数）不合并。
 
-## §五 两处待 CEO 确准（COS 已转·有出入以 CEO 原话为准）
+## §五 CEO 两答（2026-11-30 21:59·台账 1316·已定·替原待确准面）
 
-1. **「>95」= 双维都>95 还是平均>95？**——既有代码=`a>95 && b>95`（双维·更严）；`prev_joint_avg=(a+b)/2`（平均）另有用途（分数下降回退）。**CTO 建议按既有代码（双维）**。
-2. **「批权限原来就按大于95」的读法**——CTO 理解=「**进化与否的门槛**」（>95 不进化故不需批）；若 CEO 原意是「>95 的模块由 CEO 批」请纠（那样批权限分配完全不同）。
+1. **「>95」= 双维口径确认**：`a>95 && b>95`（与代码 S7-test-to-prod 一致·非平均）。
+2. **「>95 不需批」对·但七席联审照跑**——每轮出分数/意见·**联审产出=意见不产任务书**（否则无分数无法判状态）。
 
-**null 处理**（技术面自定·非 CEO 事项）：`a`/`b` 任一 null（评分缺席）=**不满足 prod 条件**→按 test 态走（保守·进化不冻结）·`evolve_attempts` 仍计（避免缺分无限循环）。此与既有 `bothPass` 语义一致。
+**段二技术后果（重要·须处理既有 EXIT 路径）**：既有主循环 L~392 `if (verdict === 'loop_exit')`（**联审均分≥95**·`EXIT_GATE`）→ `setFlag('prod')` 退出。**均分口径与双维口径冲突**（均分 95 可能 a=100/b=90）：
+- 若保留均分 EXIT：均分 95 退出到 prod → S7-prod-to-test（b<95）立刻拉回 test → **下轮再跑·抖动/空转**
+- **CTO 裁：EXIT_GATE 统一改双维口径**（`a>95 && b>95`）——与 CEO 21:59 答一致·单一判据·消抖动。**这是既有代码的一处实质改动**（非纯新增），须在施工件里明确。
+
+## §五之一 七席联审面（既有已接·CEO 21:59「联审照跑」的实锚）
+
+**既有实现（每轮已跑·无需新造）**：
+- 主循环 L380 `for (;;)` 内 L391 `await runJointReviewHook(io, st, params)` = **每轮跑联审**（spawn 联审脚本→出 `joint-review.json`→`computeJointGrade(jr)`）
+- seat_means/dimensions 聚合：`doc.seat_means?.a/b`（L474）·`face.dimensions` 按 `object==='a'/'b'` 取分（L479-482）
+- 分数去向：`grade` → `nextStateTransition`（L585）+ `prev_joint_avg` + `maybeScoreDropRollback`
+
+**CEO「联审产出=意见不产任务书」的落地**：
+- 联审面职责=**每轮出分数/意见**（既有不动）
+- **任务书生成=独立动作**（P2 新件·只在 test 态进化时发生·每轮 1 件）
+- 链序：`联审 hook → grade → nextStateTransition 判态 → [test 态] 进化（生成 1 件→COS 代批→施工）→ 下轮联审 → ...`
+
+**七席具体名单**：基列制（`joint-review-orchestration-workflow.md` §3）=按内容域映射取内容 owner 席位·**CPO 默认入列**·BS 系 spawn 型——**具体哪七席随内容域定**（CEO 的「七席」=约数/特定域形·候 CAO 与我对齐定形·不作 P2 施工前置）。
 
 ## §五之二 COS 代批门形复核（COS 21:49 定稿·CTO 判可实现+三处出入）
 
@@ -90,6 +107,7 @@
 | 高 | ~~COS 代批门的形未定~~ **已定（COS 21:49）·我判可实现+三处出入（§五之二）** | 剩余=施工件落三处出入 |
 | 高 | 8 次进化消耗成本（每轮真施工） | 频控（按需·非每拍）·evolve_attempts 达 8 即停自动 |
 | 中 | `evolve_attempts` 与 `failStreak` 双计数混淆 | 两字段分离+journal 分事件名 |
+| 中 | **EXIT 均分口径与双维口径并存→抖动空转**（§五段二） | **EXIT_GATE 统一改双维**（本件裁·非纯新增） |
 | 中 | 分数体系本身不可靠（grade 缺席频繁） | null 处理走 test 保守·`gradeAbsent` 已在 chain journal |
 | 低 | debug 态 CEO 手动批成瓶颈 | CEO 已明示接受（"每轮CEO手动批"） |
 
