@@ -17569,3 +17569,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3105E5 COS 10:03 读回（只读）：**③签认门 sg 裸仓真上线**（observe·段在 exit 0 前·门脚本 933B+mode+日志目录齐·DP-007 段 L58-65）·河源 /srv/git 残留 08:57 清毕·④停 pull 活体成立——**未到**=SDE 读回回报/读数卷落树/验收三条实跑/⑤SOP+第六件（10:03 已催·13:55 硬限）；到即 COS 读回→CTO 验③（八例自测）→COO 核→COS 验收→呈报 BOD→冻结解禁另令。
 
 - ㊿+3106E6 CFO W49 首笔（10:03·监控线 73≥70 触发）：周窗 73%（方案 C 后速率 1.1pt/h·降但偏快——14:00 DS 切换未到点故·切换后应再降）·5h 窗 64%（~1.3h 自清）·DS 门绿；COO 面核执行度=核 14:00 切换准点（BOD 承接件）。
+
+- ㊿+3107E7 **DS 轨切换执行毕**（COS 域裁提前·BOD 执行 10:1x-10:2x）：九席全切 deepseek-flash（fsd/cho/cao/cpo/cmo/cso/rdt/pm/ste·argvModel 对表✓ 新 pid 齐·无一需 Force）·试点 m-rdt 先行验证模型串有效；**留 GLM**=cos/cto/coo/sde（sonnet·13:55 收口前不切）/cfo（sonnet 监控）；stop-flag 在位（看门狗暂停·防抢先拉旧形·回切毕撤）；TC d?=DS 窗映射表 commit；完工判据=九席下次请求 transcript model+GLM 烧速读数降（CFO 线核）；18:00 回切常态表（17:50 预告）。
