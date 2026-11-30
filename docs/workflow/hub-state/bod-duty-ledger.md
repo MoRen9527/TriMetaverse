@@ -17714,3 +17714,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3177M9 COS 落办回执：台账 1315（原话逐字+三段状态机解读+与既有件关系）·已转 CTO（P2 改写+「分」=grade 映射确认）/CAO（机器签件转废+代批规范）；**语义读法 COS 与 BOD 一致**（8 次后仍 ≤95→降 debug·每轮 CEO 手动批）·候 CEO 如另有含义一句；COS 承新职责=test 态代批（形面候 CAO 出留痕规范）。
 
 - ㊿+3178N0 CTO 对表（21:48:40）：**CEO 裁与代码既有状态机几乎逐条吻合**（nextStateTransition 已有 test→prod(>95)/prod→test(≤95)/debug→test(>90)/test→debug(failStreak) 四条）——两处请 CEO 确准：**问①批权限语义**=（>95=prod=不进化=根本不需要批·批只在 ≤95=COS 代批/test 与 debug=CEO 批）是否原意；**问②阈值维度**=（评分双维 a/b·代码现状 a>95 且 b>95·CEO 的「>95」=双维都过还是平均过）；附=唯一新件「8 次」计数器（evolve_attempts·与 failStreak 两退出路径并存）·已呈 CEO。
+
+- ㊿+3179N1 **CEO 21:59 两问确准=P2 状态机最终定案**：①「>95 prod 不进化不需批——对，**但要做 7 席联审，不然没有分数；产出意见不产任务书**」②「两维都要>95」——终版：prod(a>95&&b>95) 不进化不需批但联审照跑（产意见）；≤95 test 自动进化≤8 次 COS 代批；8 次内双维>95 回 prod；仍不达→debug 每轮 CEO 批；evolve_attempts 与 failStreak 双退出路径 CTO 定稿。记忆条已同步。
