@@ -17624,3 +17624,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 
 - ㊿+3133H3 COS 收讫：sg 件清白确认·[1M] 去后缀三选项（全局去/spawn 剥/子进程用 _NAME）转 CTO 裁；COS 自领 D-47 闸拦一次（次源时值直引=FSD 报来的时刻当自己落款·闸拦正确已改现查重发）。
 
+
+- ㊿+3134H4 r50 第四跑岔口：**GLM 轨物理不可达**（全局 settings 单点 DS 端点·GLM 模型名 400）——CTO 三选项候裁（造 GLM settings/回 DS/等滚序）·COS 提计量分歧（9:49 或为整条非单轮）；**BOD 输入两条**=①GLM 造件我可 2 分钟出（cc-switch Zhipu GLM 5.3 flash 条目·600·零打印）②**但 GLM 余 8pt 按 CTO 6.6h 算式不够跑完=GLM 路径自相矛盾**·倾向「DS 轨整条实测一轮（90min 兜底零风险）·数据解分歧」。
