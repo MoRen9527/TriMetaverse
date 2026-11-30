@@ -17599,3 +17599,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3120G0 **DP-007/008 验收通过+冻结解禁（COS 13:26）**：验收卷 e63eede0d（三活体读回·CTO 验③过 gate v4·fix3 追认·八例不阻）·尾项挂账=SDE 手册位 SOP+第六件（12-06 拍前）；**13:26 起 TC dev 冻结解禁**（解禁后 dev=集成面·合入走签批链〔CTO+合前一行报 COS〕·部署=显式步〔SDE·deploy 记录分支+留痕〕·签认门 observe 记不拒·**D-91 硬闸真生效——链跑期勿推 TC runtime/**·enforce 前置另令=八例脚本更新+trailer 须引本件签认卷〔CTO 新钉防伪造〕+observe 一周）；**呈报①D-91 硬闸自 11-23 从未真生效**（fix3 后恢复·知会全席）②**SDE 各笔 BOD 13:26 已汇转 CHO**（五类·自领减档适用·功过并记）。
 
 - ㊿+3121G1 **CEO 13:29 亲讯震怒（周窗 80% 全员仍 GLM）→DS 切换改立即**：SDE 三件直令（icacls/launcher 分支 DsSeats=全 14 席/m-rdt 试点真请求·30 分钟内读数）·map BOD 改 DS 窗版·读数到即滚；COS 排序作废（其 11:49 依据当时成立·CEO 亲讯优先·已安抚）；**发现 m-cos/m-rdt 名字登记丢失**（重启波副作用·记忆 local-seat-relaunch-name-registration-gap 族·COS 发信正常收信按名异常）——BOD 经 pipe 直达 COS 送达改序+登记丢失知会（修法=清 CLAUDE_CODE_CHILD_SESSION+FORCE_SESSION_PERSISTENCE=1 重启·候安全点）；rdt 候试点重启自愈。
+
+- ㊿+3122G2 **名址层抖动实锚（13:4x）**：ListAgents 面板 12→9 席波动（sde/coo/cfo/fsd 四席一度不在列）——**活体清点=14 席 claude.exe 进程全在**（sde 17592 仍 00:56 起未重启）——登记层抖非进程死（message 按名失败+pipe 超时=同症状）·补令（启动器加名址 env 修复）经名/pipe 两路均未达 SDE·候其试点回报时补告（14:10 统一滚动自愈）。
