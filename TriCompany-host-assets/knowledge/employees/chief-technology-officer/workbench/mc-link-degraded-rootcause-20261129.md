@@ -303,3 +303,13 @@
 - **两裁关系（如实标）**：21:29「采纳态永久限本地」→ **21:39 修正为短期**（长期要回河源）。21:26 收窄（只求影子通路/禁网不追）→ **21:39 替代**（禁网走 OS 面·dsh=自演化第一步）。
 - **件=TMV df0434e40**·`docs/execution/cto-self-evolution-three-phase-20261130.md`·三阶段：**P1 dsh+OS 沙箱**（1-2 周·首选 `unshare -rn` 零特权面·firejail 退路·M1-1..4 含禁网断言）／**P2 loop 自挂自施工**（2-4 周·**卡治理面：自挂任务书=自签批？三选项 a 自签批/b 人签/c 限定范围机器签·我建议 c·须 CEO 裁**）／**P3 自采纳**（4-8 周·首 3 次人工一键→报 CEO 裁无人值守·回退引擎兜"代码坏"兜不了"方向错"）。终局≈6-10 周·阶段门不自动放行（我复核+COS 验收+CEO 知情）。
 - **出单**：COS febc0389（含给 CEO 大白话摘要）／SDE 5df3cf28（P1 两探针待实测：unshare 能否起+禁网断言）。- **P2 治理面定谳（21:43·CAO c12ecdcbf／COS 台账 1314）**：采 c 形但**收紧=零修改既有字节+纯新增**（`git diff --unified=0` 中 `-` 行=0）+路径白名单+体量上限 300/5/200；人五保留权全在；机器签 **observe≥1 周达标才 enforce**。**我技术澄清三条**（随 P2 任务书给实现方）：①判据须排除 diff 头行（`grep -E '^-[^-]'` 正形·简单 `grep '^-'` 会误计 `--- a/path`）②rename/chmod 会产生 `-`/`+` 对（只算 hunk 内行或显式禁）③**二进制新增在 `--unified=0` 下无 `+`/`-` 行=会静默通过判据**（须显式拒或单列白名单）。**技术含义澄清**：「零 `-` 行」≠只在末尾追加——实际=禁删改既有行·允许任意位置插入。我认可 CAO 收紧（机器签信任半径越小越好·判据可完全机验）。P2 任务书待 P1 毕出（我技术面+CAO 方案附件）。
+## §三十 P2 自进化状态机方案 v3 定稿（2026-11-30 22:00·CEO 21:47/21:59 两裁）
+
+- **CEO 21:47 裁**（台账 1315·原话）：「P2批，批权限原来就按大于95，prod态不进化，小于等于95先进test态自动进化8次，cos代批任务书，不能回到大于95就降级debug，每轮CEO手动批」
+- **CEO 21:59 两答**（台账 1316）：①双维口径确认（`a>95 && b>95`）②「>95 不需批」对·但七席联审照跑（联审产意见不产任务书）。
+- **件=TMV ab006b4f9**·`docs/execution/cto-p2-self-evolve-state-machine-20261130.md`（v2→v2.1→v2.2→v3）。**核心发现**：CEO 的 >95 与既有 `nextStateTransition` S7-test-to-prod（`a>95&&b>95`）逐条吻合·「原来就按大于95」实指此。
+- **唯一新件**：`evolve_attempts` 计数器（≠`failStreak`·后者施工失败次数驱动既有 S7-test-to-debug·前者进化尝试次数驱动新规则 `S7-test-to-debug-evolve`·双路径并存）+ `evolve_attempts>=8` 先于 `test_consecutive_rounds>=FUSE_MAX_ROUNDS(8)` 触发（转 debug 后清零·FUSE 保留安全网·两计数语义分离不合并）。
+- **两处实质改动（非纯新增·我裁）**：①**EXIT_GATE 均分改双维**——既有 L~392 `verdict==='loop_exit'`（联审均分≥95）与 CEO 双维口径冲突（均分 95 可能 a=100/b=90）→退出到 prod 后 S7-prod-to-test 立刻拉回=**抖动空转**；统一改双维消抖动。②FUSE 与 evolve_attempts 关系（见上）。
+- **联审面实锚**：主循环 L391 `await runJointReviewHook` **每轮已跑**（spawn 联审脚本→joint-review.json→computeJointGrade）——「七席联审照跑」无需新造；联审只出分数·任务书生成=独立新件（test 态进化时每轮 1 件·`--items K-K` 单条形）。七席名单=基列制按内容域映射（CPO 默认入列·BS spawn 型）·候 CAO 与我定形·不作施工前置。
+- **COS 代批门形终版**（COS 21:49·我三处实现出入入件 §五之二）：判定两层（层1 `charterGateCheck` 纯函数不变·层2 `runCharterBuild` 施工步前三条）／`batch_no` 双写一真源（件上留痕+`RunnerState.evolve_attempts` 对照不等即拒 `evolve_batch_mismatch`）／停闸独立件 `runDir/stop_gate.json`（不借 flag_state·先写者生效后写 append）／journal 四事件名（`charter_delegated_approved`/`evolve_attempt`/`evolve_batch_mismatch`/`evolve_stopped_gate`）。
+- **P2 前置**=门形已定（本封终版）+CEO 两答已齐→P2 任务书候 P1 毕。出单 COS 281bd0b7。
