@@ -17718,3 +17718,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3179N1 **CEO 21:59 两问确准=P2 状态机最终定案**：①「>95 prod 不进化不需批——对，**但要做 7 席联审，不然没有分数；产出意见不产任务书**」②「两维都要>95」——终版：prod(a>95&&b>95) 不进化不需批但联审照跑（产意见）；≤95 test 自动进化≤8 次 COS 代批；8 次内双维>95 回 prod；仍不达→debug 每轮 CEO 批；evolve_attempts 与 failStreak 双退出路径 CTO 定稿。记忆条已同步。
 
 - ㊿+3180N2 COS 落办 1316：「审/批分离」理解=BOD 同读（联审产分数意见·批在 COS test/CEO debug）·已转 CTO 定稿 v3+CAO 合成规范·七席名单候与既有联审工作流对齐；>95 整数面=≥96 口径无歧义。
+
+- ㊿+3181N3 **CEO 22:07 令：DP-013 改投 sg 值席立即执行**（施工新规第一件试点）——BOD 勘树实况=树挂 `W49/trees/dp013-adoption-action-20261130/`（授权件+派工单·**scope=['m-fsd','fsd'] 本地旧口径**·expiry 12-03）；已 22:07:23 急转 COS 三件（①authorization scope 改含 sg-duty-crew+COS 签发+COO 联署重签（tree_hash 如绑则重算）②派工单补注改投③推 sg 回 commit 锚）→BOD 随即 tmux 直派 m-duty-fsd 立即开工。
