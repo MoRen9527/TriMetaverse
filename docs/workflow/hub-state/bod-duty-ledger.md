@@ -17573,3 +17573,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3107E7 **DS 轨切换执行毕**（COS 域裁提前·BOD 执行 10:1x-10:2x）：九席全切 deepseek-flash（fsd/cho/cao/cpo/cmo/cso/rdt/pm/ste·argvModel 对表✓ 新 pid 齐·无一需 Force）·试点 m-rdt 先行验证模型串有效；**留 GLM**=cos/cto/coo/sde（sonnet·13:55 收口前不切）/cfo（sonnet 监控）；stop-flag 在位（看门狗暂停·防抢先拉旧形·回切毕撤）；TC d?=DS 窗映射表 commit；完工判据=九席下次请求 transcript model+GLM 烧速读数降（CFO 线核）；18:00 回切常态表（17:50 预告）。
 
 - ㊿+3108E8 **DS 切换生效双证**：消费侧=CFO 干净窗三读 73→73→74（烧速尖峰后骤降至近零·尖峰系九席重启一次性瞬态）＋启动侧=argvModel 九席对表✓（读数器抽查：九席 PENDING 候下次请求·rdt 历史行 deepseek-flash 佐证模型串有效）——完工判据余「九席下次请求 transcript model」随自然行使累积闭。
+
+- ㊿+3109E9 **DS 扩面毕（CEO 10:55 令·除 BOD 外本地域全席 DS）**：cos/cto/coo/cfo 四席滚切 deepseek-flash（argvModel 对表✓ 新 pid 齐）——本地 14 席全 DS·**sde 唯一在途=13:55 收口后 14:00-14:10 槽切**（表已写 deepseek-flash·槽内重启即生效）；Default=deepseek-flash；GLM 本地消费归零候 5h 窗清。
