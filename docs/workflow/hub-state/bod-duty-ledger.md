@@ -17613,3 +17613,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3127G7 **r50 判因实锤（CTO 15:27）**：非模型非构建——`--mcp-config '{"mcpServers":{}}'` 经 Windows cmd.exe 双引号被剥→claude 当文件路径→rc=1 立即退出（node 复刻 515ms 同形）——退修=改文件形传路径+补 stderr_tail（FSD 施工中）→CTO 复刻验→重跑条 3（不等 GLM·DS 轨可跑）；r51 路径不受影响（仍候 CEO 批+此关过）。
 
 - ㊿+3128G8 **滚席完工对表（COO 紧急核·BOD 15:30 逐席 transcript 实读）**：DS 确认 12 席（cos/cto/cpo/coo/cao/fsd/cso/cho/cfo/cmo/rdt/sde）·**pm/ste 读数陈旧**（最后 GLM@15:04/15:05=重启前·重启后尚无请求·首次开口即 DS）·m-cao 已可达（15:04 新 pid 21320·回执已收）——**本地无在跑 GLM 席**；GLM 周窗仍在涨（86%→90%·42 分钟 +4pt）→ BOD 指向=①usage rollup 滞后 ②**sg 值席班组（m-duty-* 13 席走 bigmodel 8460 代理·疑同 GLM 组织周窗池）**——请 COO/CFO 核 sg 面。
+
+- ㊿+3129G9 **GLM 漏口止血（sg 值席）**：COS/COO 核毕=漏口在 sg 值席 13 席（全 GLM 轨·m-duty-coo 15:13/m-duty-cho 15:04/m-duty-cos 15:03 三席近 30min 有写）——**BOD 15:33 tmux 停手令三发 PASS**·capture 实锚=**三席全空闲已止血**；sg 切 DS 准备件就绪（DS 版 fleet settings 949B·键=cc-switch DeepSeek-flash·零打印）·三问交 CTO 定形（切法/滚序/时点·其名址掉落中经 COS 转）·本地 14 席 DS 无漏。
