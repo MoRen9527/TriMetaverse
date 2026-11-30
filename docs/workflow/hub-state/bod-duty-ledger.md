@@ -17776,3 +17776,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3208R1 **🎯 allowlist 代理建成·四读数全过（SDE·sde-egress-proxy-readout-20261130.md）**：件=/home/fleet/dsh-egress-proxy.js（~50 行·600·CONNECT-only·127.0.0.1:8899·pid 3800674 nohup）·白名单=api.deepseek.com/open.bigmodel.cn/registry.npmjs.org/pypi.org/files.pythonhosted.org·审计=/home/fleet/dsh-egress-audit.log 每连接一行（ALLOW|DENY）；**四读数**=a) dsh 经代理 RC=0+事件全载(text:"OK")✓ b) curl DS 401=隧道通✓ c) curl 百度 000 拒+审计 DENY 行✓ d) 审计见 ALLOW api.deepseek.com ×2（dsh 会话）✓；持久化=nohup（systemd 候 CTO 定形·需 root）；待面=FSD dshAgent env 注入+**M1-3 daemon 影子真跑出 build-report**。
 
 - ㊿+3209R2 **收口两件**：①COS 复（台账 1323）四读数已全过确认+D-47 更正已 tmux 转达（误投 COS pipe 自认）②**FSD dshAgent 代理 env 注入已派**（HTTP(S)_PROXY=127.0.0.1:8899·NO_PROXY 空·只动 dshAgent env 构造·白盒回归·CTO 复核后随 M1-3）——P1 余=FSD 接线复核+M1-3 daemon 影子真跑出 build-report。
+
+- ㊿+3210R3 COS 里程碑记账（台账 1324·sg 顶 0b1a469c8）：**M1-1 ✓（145/145）/M1-2 ✓（dsh headless RC=0）/M1-4 ✓（禁网断言）/代理形 ✓（四读数）——P1 主体近半**·候 FSD env 注入+M1-3。
