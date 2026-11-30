@@ -1,0 +1,24 @@
+{
+  "objectType": "TREE_AUTHORIZATION",
+  "schema": "tree-auth/v1",
+  "domain": "local-to-remote",
+  "tree": "docs/workflow/operating-records/2026-W49/trees/dp012-r51-ignition-20261130",
+  "charter_ref": "docs/workflow/operating-records/2026-W49/charter-staging/dp012-r51-ignition-20261130/TC-20261130-003.json",
+  "tree_hash": "blob-sha1:301c495ae99945a4fb7b5c83cd441dcce02700af",
+  "tree_hash_note": "签批版=CAO 实签 9ac590771·fp=a3b57ce1e89b4f81·r1.4 727b18b3 废序列",
+  "authorized_by": "cos",
+  "authorized_at": "2026-11-30T19:49:39+0800",
+  "co_signer": "coo",
+  "co_sign_note": "COO 2026-11-30 19:48:37 联署原句：「DP-20261130-012 联署·r1.6·点火含 P1–P3 前置条件·转 sg（SDE 执行）」。三值独立复核：9ac590771=sg 顶在 dev 祖先链／blob=301c495ae99945a4fb7b5c83cd441dcce02700af／指纹自算=a3b57ce1e89b4f81／CAO 11:47:59Z 同指纹。P1–P3 已验（两源同向：SDE 四件硬序全绿+CTO 独立 ssh 只读复核：branch dp058-deploy HEAD=21d04d7db／dev=d270239a4 零动／src=5 dist=5／MainPID=3783543／进程 ADOPT=0／healthz ok）。只管三件：drop-in 点火五步（SDE·CTO 脚本 70051b1）＋首轮读数（run 状态+评分在位+回退动作）＋退出脚本就位——不管合入主干（L2 另线）、方案外改动、ADOPT 外环境变更。附注（CTO 19:48:38·入联署）：token-run.sh 归属待查（非 CTO 面）·stash 1 file changed 0 insertions 0 deletions=零行变更·CTO 判可 pop、pop 后 SDE 断言文件 hash 回原值。",
+  "expiry": "2026-12-03T19:49:39+0800",
+  "expiry_note": "+72h",
+  "scope": [
+    "m-sde",
+    "sde"
+  ],
+  "execution_permit": true,
+  "status": "authorized",
+  "order_msg_id": "ffc8426c-6655-4199-8a11-c17e3a000985",
+  "basis": "CEO 19:37 令·CAO 19:47:59 签·COO 19:48:37 联署",
+  "limits_note": "只管 drop-in 点火五步+首轮读数+退出脚本；不含合入主干（L2 另线）/方案外改动/ADOPT 外环境变更"
+}
