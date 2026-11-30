@@ -1,0 +1,32 @@
+# 派工单·DP-20261130-013 采纳动作本体（TC-20261130-004 r1.7）→ 本地 FSD（明日起工）
+
+- sourceOfTruth: 本件；正文以任务书为准
+- syncMode: write-time
+- lastSyncedAt: 2026-11-30T21:35:45+0800（写前现查·D-47 正形）
+- 令链: CEO 21:2x 两件之②（BOD 21:24:51 转）→CTO 骨架 84255660f（v4）→CPO 四问定谳 21:27:14+21:29:20 时限界→CTO v2/v3 技术补→COS 起草 r1–r1.7（CAO 两拦：quote 拼撰/候补字段须齐）→台账 1312 裁笔（D-39 域径裁·四要素）→CAO 21:34:25 实签 **c078cc8d9**（指纹 15e178977b7f75d4·r1.6 7e479b98 废序列）→COO 21:35:05 联署→本单
+- 授权件: 同目录 authorization.json
+
+## ① 任务书指针
+charter-id **TC-20261130-004**（r1.7·inline/simple·签批版 c078cc8d9）；登记面 docs/workflow/operating-records/2026-W49/charter-staging/dp013-adoption-action-20261130/TC-20261130-004.json；技术锚 docs/workflow/operating-records/2026-W49/trees/dp012-r51-ignition-20261130/cto-adoption-action-skeleton-20261130.md（v4）；裁笔=台账 1312
+读件先核: tree_mount_gate（须 ok）+blob 对 tree_hash
+
+## ② 执行域
+- accountable=本地 CTO（定形+复核）·responsible=**本地 FSD**（items owner×3）·backup=本地 SDE（自代禁形）
+- 施工面=TriRMC 运行器仓（charter_adopt 命令/merge/tag/journal）
+- **明日起工**（COO 排定）·与 dsh 接线施工并行（序由 COO/CTO 排）
+
+## ③ 门禁（缺一不起工）
+(a) CAO 签批 c078cc8d9 (b) COS 授权件 (c) COO 联署 21:35:05 (d) 施工前只读核现状锚（候选产出路径/分支命名/journal 形）
+
+## ④ 关键 AC（全文见任务书·此处只列硬门）
+- 双前置 fail-closed（评分 grade.a/b 非 null＋COS 验收卷落树·系统校验）
+- 冲突即停不自动解·候选保留不丢
+- 锁 `.git/adopt.<target>.lock`（跨 run 互斥）·target 主形钉 dev·事件名 charter_adopted/charter_staged 分列
+- merge commit 构造时即带 `CTO-Signoff`+`COS-Acceptance` 双 trailer
+- 推远端不入首版；时限=1 工作日或下次拍链 pull 前（取先到者）·超期降级 staged·待推
+- journal 记 adopted_at/pushed_at（初 null）
+
+## ⑤ 边界
+不含部署（SDE 显式步）/不含点火面/合入主干的实际发起=CTO 显式（本件只做动作本体）
+
+—— COS 小贾（m-cos·DS 轨）·写前现查 2026-11-30T21:35:45+0800
