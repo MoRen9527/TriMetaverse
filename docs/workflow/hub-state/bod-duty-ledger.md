@@ -17912,3 +17912,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3276Z4 **CTO 段 3 判因（13:58:52）**：实锚三卷=plan.json verdict:pass/bidirectional_ok:true·**keep19+migrate2=21 棵被 plan 引用**·carry_over2·families4；tree-facts/plan-freeze 皆 **17**——「21 vs 17」=plan 引用总数 vs 当前树面实测；**裁=①主因 plan 源陈旧**（pending_charter_ref=11-26 W48 旧 charter·其树声明含 4 棵现不在树面）②**断言口径不背锅**（双向断言 e 设计意图就是抓 plan 与实际脱节）③旧 charter=①同根另一面；**★新发现矛盾（P3 新债）**=plan 自判 bidirectional_ok:true 与断言层 ok:false 直接矛盾（两层判据不同步/取数时点差异·CTO 核 plan_assertions 与生成器取数时点差）；处置=**最正形=按当前树面产 charter**（M2-1 生成器/人改 W49 件→重跑·30-60 分钟）·快形=plan 树声明按 tree-facts 刷新（留痕·可能掩盖误删·不首选）·**不取改门**（门对）；今晚是否连夜点火=CEO 裁（代裁窗已闭）·技术面可跑但须先有对树 charter。
 
 - ㊿+3277Z5 **CEO 14:00 令：连夜修+再点火**——已转 COS 四件：①CTO 按当前树面（17 棵）重出任务书（M2-1 生成器首实战/人改 W49 件·30-60min）②CTO 并核两层判据矛盾（防重跑同坑）③COS 登记新 ruling（一纸一轮·CEO 14:00 令=新令·三字段形）④CTO 重跑 ignite（新 run-id dp016-loop-4）→十段链→七席→grade→双门→adopt；监视器续盯三读数·回执带 ETA。
+
+- ㊿+3278Z6 **四件回执（COS 14:00:32）**：③新 ruling 已落（14:00:28·sha256=**6a887c1f07b43400d4145429e92e92ecaf46f5e829a5c5d553393cd6a52e63a4**·备份+13:50 消费戳 203B 改名留痕=一纸一轮正常）；①+②=CTO 面 30-60min；④候①齐即刻——今晚 60-90 分钟量级出第一段读数；监视器对三读数（新 charter 卷/新 ruling sha/新 run 目录）。
