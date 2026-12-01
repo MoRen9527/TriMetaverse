@@ -17854,3 +17854,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3247W2 **P3 首跑三轮同败·修毕重跑（COS 12:05）**：根因=旧建形 `claude.cmd+shell:true` 经 cmd 双层引号拆 `--allowedTools` 值串（r50 mcp 引号同族·claudeAgent 首真跑到 spawn 暴露）；FSD 修（win32 直连 `claude.exe`+shell:false argv 原样·**88/88 绿**·TriRMC 216d78c）→即刻重跑 3 轮（p3-adopt-1/2/3）；**副发现=回归绿≠真路径跑到**（build_agent 接线后三轮全死在前置=测试覆盖盲区·已记）·代裁授权仍就位。
 
 - ㊿+3248W3 **监视器首拍（12:09）三线状态**：①FSD=首跑三轮同败后修毕（216d78c·12:05:09）·**12:05:21 重跑 round1 已起**（p3b-adopt-1/2/3·每轮单条 items 3-3·round 55/56/57·三连跑）②CTO=**河源形适配件已交**（a22d650d7·deploy→dev 切/github 单 remote 故首版不推/staged 积压清而不删/charter_adopt 河源命令形+动作序草案+风险四条）③COS=代裁授权在档+**勘第 8 例跨仓混读**（adopt 目标=TriCompany dev 非 TriRMC dp009）；梗阻=无（两个质量发现入档=回归绿≠真路径跑到/跨仓混读第 8 例）。
+
+- ㊿+3249W4 **P3 关键裁决点呈 CEO（COS 12:17：评分门 vs 工具形冲突·涉 CEO 硬线不自裁）**：事实=charter_build_cli 系循环外单步入口（不走 runLoop→无 joint-review/grade 读数）——评分门在本形天然无对象；冲突=CEO 11:56 令「每轮 build→评分门+COS 验收→真合入」vs W49 硬线「合入主干必须评分在位」在 CLI 形不可同时满足；两选项=㊀CLI 形豁免（3 候选以「P3 工具演练样本」合入·验收卷标非正式进化采纳·事后 loop 形补评分）㊁不合入（候选+边界发现交付·真采纳候 loop 形）——COS 建议 ㊀ 但涉 CEO 硬约束口径不自裁·已呈 CEO 一句裁。
