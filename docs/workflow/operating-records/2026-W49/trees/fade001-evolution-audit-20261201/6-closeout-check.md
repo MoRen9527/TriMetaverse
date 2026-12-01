@@ -24,15 +24,27 @@
 - ③冲突列不自动解 ✓（与采纳四问「冲突即停」同族）
 - ④**只有 overall=ready 才回给程序** ✓（唯一出口·好）
 
-**缺环（产品面五条·其中两条我在时序形审已提·此处正式入卷）**：
+**缺环五条·其中 a/b/c 已由 COS r2 判据件吸收（`cos-closeout-criteria-r2-20261201.md`·三处补丁·真读）**：
 
-| # | 缺环 | 说明 | 级 |
+| # | 缺环 | 现状 | 级 |
 |---|---|---|---|
-| **a** | **`partial` 无处置规则** | 回执 status 有 `done|blocked|partial`，overall 只 `ready|blocked`——partial 条目谁裁、去哪未定义（不收口则静默变半成品进候选） | **高** |
-| **b** | **closeout 与采纳接口断点** | 草案 schema `{task_id, receipts[], missing_seats[], conflicts[], overall}`——**无候选分支名/基 sha/run_id**；采纳动作（`charter_adopt --candidate`）拿不到候选指针=收口完还要人找 | **高**（与 R1/P1 同链） |
-| **c** | **抽验形态未定** | ≥20% 抽验若不**实跑 verify 命令回放**、只读回执自述，则回执可编（self_test 读数无第三方效） | **高** |
-| **d** | **回执齐的时点界缺** | 「齐」须有时间界（超时=incomplete 还是照等？）——与施工轮超时界（时序形审缺环一）同源 | **中高** |
-| **e** | **收口≠采纳的边界未写** | `overall=ready` 只说明「可被采纳」（前置之一）；采纳仍由 CTO 显式发起（四问②）。若不写明=收口 ready 会被误读成「已采纳」 | **中**（文案级·但必写） |
+| **a** | `partial` 无处置规则 | **r2 已补**：ready 前置加「partial 逐项必有处置（延后下轮/退回改造/接受并标注·写不出=blocked）」 | 已闭（判据层） |
+| **b** | closeout 与采纳接口断点 | **r2 已补**：ready 前置加「候选可溯字段齐（候选分支名+基 sha+run_id·供 `charter_adopt --candidate` 直取）」 | 已闭（判据层） |
+| **c** | 抽验形态未定 | **r2 已补**：抽验=**verify 命令实跑回放**（非只读回执）·比例 ≥20% | 已闭（判据层） |
+| **d** | 回执齐的时点界缺 | **仍开**：r2 不变项未含 deadline（缺环一时间界属形件层·COS 接催办职责段）——收口侧「回执齐」须自己的界：建议 1 个工作日·超时=incomplete 报 COO | **中高** |
+| **e** | 收口≠采纳的边界未写 | **仍开**：`overall=ready` 只说明「可被采纳」（前置之一）·采纳仍由 CTO 显式发起——须在 closeout schema/文案写明，防 ready 被误读成「已采纳」 | **中**（文案级·必写） |
+
+### 必含项（COO 硬要求·两咬合点）
+
+1. **closeout 四判据入卷（引 r2 准形·四硬项+三前置+实跑）**：
+   - 回执**四硬项**齐（`changed_files`/`self_test`/`git 状态`/**`impact_scope`**）——缺失即 `incomplete` 不静默；
+   - 每 item verify **抽验 ≥20% 且=命令实跑回放**（非只读回执）；
+   - 同文件多席改→`conflict` 逐项列·不自动解；
+   - **只有 `overall=ready` 才回给程序**·ready 前置三条（partial 全处置／候选可溯三字段／四硬项齐）。
+2. **与 R1 交接物咬合（消费形）**：收口器**消费 `mount-manifest.json`（R1）**——
+   - **「应有回执席×item」的核对基=manifest.items**（按 owner_seat 去重·缺席=incomplete 的对照面）；
+   - **manifest 缺=回执齐判据不可判**→overall=blocked+报「R1 未落」（fail-closed·不以 charter json 猜·防两套权威）；
+   - 候选可溯三字段（分支/基 sha/run_id）=**manifest 与 closeout 同源字段**（R1 定义·Q3 引用·禁各写各的）。
 
 ## §三 · 实现判
 
@@ -54,7 +66,7 @@
 | **Q4** | **CPO 规程 + COS 执行 + CTO 实现** | **抽验实跑规程**：≥20% 项须 `self_test.cmd` 实跑回放（非只读回执）·结果对表 | 抽验记录含实跑输出·回执自述与实跑不一致=该席回执判假 |
 | **Q5** | **CPO 定判 + COS 执行** | **回执时点界**：回执齐 deadline（建议 1 个工作日·同施工轮超时界）；超时=incomplete 并报 COO | 超时即 incomplete·不静默等待 |
 
-**优先级**：**Q2/Q3（判据与 schema·纯文本可先行）＞Q1（实现·候 P4 回执形）＞Q4＞Q5**。
+**优先级（更新）**：Q2/Q3/Q4 判据面**已由 COS r2 成稿**（三补丁全采我审意见）→ Q 单转「**实现与执行**」：Q1（收口器实现·候 P4 回执形与 R1 manifest 消费形）＞Q5（回执时点界·纯文本可先行）＞Q2/Q3/Q4 落码执行。
 
 ## §六 · 一句话结论
 
