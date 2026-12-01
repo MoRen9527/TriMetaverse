@@ -4,7 +4,7 @@
   "form": "inline",
   "complexity": "simple",
   "source_dp": "DP-20261201-001",
-  "revision_note": "r1（COS 起草核·2026-12-01T09:40:40+0800）：CEO 12-01 09:39 催令→即刻起草（状态如实未起·不讳）；三引件齐（CTO df0434e40 §四／CEO 21:47+21:59 裁／C4-b caa8f71+三提醒+九案）；三 items（状态机计数器/代批机制/C4-b 实施）；complexity=simple 候 CTO 预核改判；三字段候补；CTO 预核冻结后放签。｜r1.1（COS·2026-12-01T09:41:10+0800）：BOD 09:40:30 转 CTO 实况对齐——①plan 补两件 ETA 与依赖序（C4-b=施工前置 FSD·ETA 2h／M2-1=设计件 CTO·ETA 3h·并行·L1/L2 面不动）②**新增 DP-014-4 M2-1 生成器骨架**（BOD 令 P2 任务书须含，r1 起草遗漏·如实补）；三字段仍候补。｜r1.2（COS·2026-12-01T09:41:42+0800）：M2-1 生成器骨架已出件（TMV cf2210aee）→①tri_source_assertion.doc 引该件（**inline 形无 techplan_ref 键**·C2 形检约束；改 index 需 prd_ref+techplan_ref 双件而 CPO 无 P2 PRD·故以 doc 面引用为正式引）②DP-014-4 tech_design 换为八节要点逐字承录。｜r1.3（COS·2026-12-01T09:42:08+0800）：C6 修——doc 面路径不得带括号注释（解析器整串当路径·C6 判「不存在」）·改为纯路径。｜r1.4（COS·2026-12-01T09:43:10+0800）：CTO 09:42:47 预核两裁+一更正入件——①complexity=simple/inline 维持（不升 complex·四件产品语义已由上级裁定不需新 PRD）②M2-1「设计件+最小实现面」可 ③**排期更正**：M2-1 设计=CTO 已交（cf2210aee·不占施工窗）／最小实现=FSD 写码（CEO 档位令）·DP-014-4 owner=fsd·件面 owner 改「执行=本地 FSD」④M2-1 product_design 采 CTO 建议措辞（非空）。预核通过→走 CAO 签（三字段候补中）。",
+  "revision_note": "r1（COS 起草核·2026-12-01T09:40:40+0800）：CEO 12-01 09:39 催令→即刻起草（状态如实未起·不讳）；三引件齐（CTO df0434e40 §四／CEO 21:47+21:59 裁／C4-b caa8f71+三提醒+九案）；三 items（状态机计数器/代批机制/C4-b 实施）；complexity=simple 候 CTO 预核改判；三字段候补；CTO 预核冻结后放签。｜r1.1（COS·2026-12-01T09:41:10+0800）：BOD 09:40:30 转 CTO 实况对齐——①plan 补两件 ETA 与依赖序（C4-b=施工前置 FSD·ETA 2h／M2-1=设计件 CTO·ETA 3h·并行·L1/L2 面不动）②**新增 DP-014-4 M2-1 生成器骨架**（BOD 令 P2 任务书须含，r1 起草遗漏·如实补）；三字段仍候补。｜r1.2（COS·2026-12-01T09:41:42+0800）：M2-1 生成器骨架已出件（TMV cf2210aee）→①tri_source_assertion.doc 引该件（**inline 形无 techplan_ref 键**·C2 形检约束；改 index 需 prd_ref+techplan_ref 双件而 CPO 无 P2 PRD·故以 doc 面引用为正式引）②DP-014-4 tech_design 换为八节要点逐字承录。｜r1.3（COS·2026-12-01T09:42:08+0800）：C6 修——doc 面路径不得带括号注释（解析器整串当路径·C6 判「不存在」）·改为纯路径。｜r1.4（COS·2026-12-01T09:43:10+0800）：CTO 09:42:47 预核两裁+一更正入件——①complexity=simple/inline 维持（不升 complex·四件产品语义已由上级裁定不需新 PRD）②M2-1「设计件+最小实现面」可 ③**排期更正**：M2-1 设计=CTO 已交（cf2210aee·不占施工窗）／最小实现=FSD 写码（CEO 档位令）·DP-014-4 owner=fsd·件面 owner 改「执行=本地 FSD」④M2-1 product_design 采 CTO 建议措辞（非空）。预核通过→走 CAO 签（三字段候补中）。｜r1.5（COS·2026-12-01T09:45:00+0800）：CHO 09:43:38 三键入件（形②·FSD 单 R：items 1-4 owner 全 fsd——写码面全归 FSD 从严·与 CEO 档位令及 TC-004 形同族；accountable=本地 CTO·backup=本地 SDE；R 集合与 items owner 同向）。仅候 CFO cost_gate+CPO 两值。",
   "cao_approval": {
     "checks": {
       "naming": {
@@ -38,8 +38,8 @@
     "doc": "TriMetaverse/docs/workflow/operating-records/2026-W49/charter-staging/dp014-p2-self-evolve-20261201/sources/order-chain-20261201.md；TriMetaverse/docs/execution/cto-p2-self-evolve-state-machine-20261130.md；TriMetaverse/docs/execution/cto-m21-generator-skeleton-20261201.md",
     "semantics": "P2=loop 自挂/自施工的使能件：①evolve_attempts 计数器+新规则 S7-test-to-debug-evolve（先于 FUSE·转 debug 后 test_consecutive_rounds 清零·两计数语义分离）+EXIT_GATE 统一双维口径（CTO v3 实质改动一·防均分口径抖动空转）②COS 代批机制（authorization 五字段 mode=cos_delegated/delegated_by=CEO/delegation_ref/batch_no+batch_cap=8/state+score_at_entry；层 1 件面 charterGateCheck 不变·层 2 调用方三判 flag_state==='test' ∧ batch_no===evolve_attempts ∧ <8；双门并存 COS 代批≠代 CAO 形检；每轮 1 件）③C4-b 实施（charter_sign.py _c4_schema 末尾条件分支·仅 mode==cos_delegated 触发·batch_no∈[1,min(cap,8)]+state==test·cap 缺省 8 且出现必=8·九案+L2-1 用例矩阵）"
   },
-  "owner_seat": "cto（accountable·设计定形与复核）·执行=本地 FSD（写码·CEO 档位令「写码归 FSD·CTO 只复核」）——候 CHO 三键",
-  "backup_seat": "候 CHO",
+  "owner_seat": "cto（accountable·设计定形与复核·CEO 档位令「CTO 只复核」）·执行=本地 FSD（m-fsd·写码归 FSD）——CHO 2026-12-01T09:43:38 三键确认（形②·FSD 单 R）",
+  "backup_seat": "m-sde（CHO 定·自代禁形：R/执行已含 FSD·backup 不得与其重合）",
   "responsibility_face": "construction",
   "depends_on": [
     "CTO 三阶段方案 df0434e40（§四 P2）",
@@ -135,7 +135,7 @@
       "target": "TriRMC/src/fade001/round_runner.ts",
       "verify": "见 verify 1-2 → EXIT=0",
       "rollback": "git revert",
-      "owner_seat": "cto"
+      "owner_seat": "fsd"
     },
     {
       "opinion_id": "DP-014-2",
@@ -146,7 +146,7 @@
       "target": "TriRMC/src/fade001/round_runner.ts+charter 生成侧",
       "verify": "见 verify 3+5-6 → EXIT=0",
       "rollback": "git revert",
-      "owner_seat": "cto"
+      "owner_seat": "fsd"
     },
     {
       "opinion_id": "DP-014-3",
@@ -157,7 +157,7 @@
       "target": "TriCompany/runtime/cognition/charter_sign.py",
       "verify": "见 verify 4 → EXIT=0",
       "rollback": "git revert",
-      "owner_seat": "cto"
+      "owner_seat": "fsd"
     },
     {
       "opinion_id": "DP-014-4",
@@ -168,7 +168,7 @@
       "target": "TriCompany/runtime/cognition/（生成器新件·按 CTO 定件位）",
       "verify": "生成器对测试内容域产出合规件（C1-C6 过）∧ 每轮 1 件 ∧ 去重生效 → EXIT=0",
       "rollback": "不适用（新增件·未接入即零影响）",
-      "owner_seat": "fsd（最小实现写码·CTO 复核设计面）"
+      "owner_seat": "fsd"
     }
   ]
 }
