@@ -23,7 +23,7 @@ const SKIP_EDIT_TOOLS = new Set(['Write', 'Edit']); // 路径豁免适用面
 const FUTURE_TOLERANCE_MS = 5000; // D-47 v1.2 容差
 
 const RE_FUZZY = /\d{1,2}:\d{2}:xx/; // 模糊段（xx 字面·区分大小写）
-const RE_CMD_DATE = /\$\([^)]*date[^)]*\)|`[^`]*date[^`]*`/; // 命令串时点
+const RE_CMD_DATE = /\$\([^)]*(?<![A-Za-z])date(?![A-Za-z])[^)]*\)|`[^`]*(?<![A-Za-z])date(?![A-Za-z])[^`]*`/; // 命令串时点（v1.0.1 词边界修：date 须独立成词——防英文单词含子串误伤·CEO 04:51 批）
 // HH:MM:SS（可带日期前缀）与 ISO8601（可带时区）
 const RE_HMS = /\b(\d{1,2}):(\d{2}):(\d{2})\b/g;
 const RE_ISO = /\b(\d{4})-(\d{2})-(\d{2})[T ](\d{2}):(\d{2}):(\d{2})(?:([+-])(\d{2}):?(\d{2})|Z)?/g;
@@ -141,6 +141,7 @@ function selftest() {
     ['4 ⟦TS⟧ 代填', { tool_name: 'SendMessage', tool_input: { message: '落款 ⟦TS⟧' } }, 'replace'],
     ['5 code 豁免（ts 含 $( ）', { tool_name: 'Write', tool_input: { file_path: 'a/xxx.ts', content: 'const t = $(date);' } }, 'pass'],
     ['6 旧文合法时刻', { tool_name: 'SendMessage', tool_input: { message: '落款 2026-12-01T09:00:00+0800（旧）' } }, 'pass'],
+    ['7 误伤面（英文词含工具名子串·v1.0.1 词边界修）', { tool_name: 'Write', tool_input: { file_path: 'x.md', content: '字段 update validate 候选 说明' } }, 'pass'],
   ];
   let fail = 0;
   for (const [name, env, want] of cases) {
