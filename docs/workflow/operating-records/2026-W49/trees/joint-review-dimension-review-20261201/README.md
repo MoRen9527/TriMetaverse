@@ -11,12 +11,13 @@
 | 席 | 卷 | 状态 |
 |---|---|---|
 | cos | `cos-dimension-review.md` | 候（COS 自卷·明日） |
-| coo | `coo-dimension-review.md` | 候 |
-| cto | `cto-dimension-review.md` | 候 |
-| cpo | `cpo-dimension-review.md` | 候 |
-| cfo | `cfo-dimension-review.md` | 候 |
-| cmo | `cmo-dimension-review.md` | 候 |
-| cho | `cho-dimension-review.md` | 候 |
+| coo | `coo-dimension-review.md` | **已交** 86a672a60 |
+| cto | `cto-dimension-review.md` | **已交** c870dd8de |
+| cpo | `cpo-dimension-review.md` | **已交** 76dcb8497 |
+| cfo | `cfo-dimension-review.md` | **已交** 3bdf4f0f7 |
+| cao | `cao-dimension-review.md` | 候（补派 20:56） |
+| ~~cmo~~ | 不适用·非七席 | COS 20:56 撤回（联审七席=COS/COO/CAO/CPO/CTO/CHO/CFO·CEO 11-23 14:29:49 令） |
+| cho | `cho-dimension-review.md` | **已交** 144f70970 |
 
 ## 判据自检（卷内必含）
 
