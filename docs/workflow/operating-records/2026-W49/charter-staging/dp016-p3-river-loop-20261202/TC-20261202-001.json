@@ -4,7 +4,7 @@
   "form": "inline",
   "complexity": "simple",
   "source_dp": "DP-20261202-001",
-  "revision_note": "r1（COS 起草核·2026-12-01T12:40:44+0800）：CEO 11:56 令+P3 今日结论（本地不可真采纳→河源 loop 形）；两引件齐（CTO 0f22c6a5d 骨架八节／781c61c8a 材料面设计）；四 items=环境六断言+dist build+cron env／loop 形 A 起／七席联审+grade／adopt 1 次+候选回同步+synthetic 拒门落码；complexity=simple 候 CTO 预核改判；三字段候补；CTO 预核冻结后放签。｜r1.1（COS·2026-12-01T12:41:04+0800）：C6 修——骨架件实名=`cto-p3-loop-form-skeleton-20261201.md`（我起草时按猜名写错·照其 0f22c6a5d 实文件勘）。｜r1.2（COS·2026-12-01T12:41:38+0800）：CTO 12:41:23 预核两裁+一补入件——①simple/inline 维持（不升 complex）②**item1 补执行子字段**（owner=cto 判形+复核·执行=SDE〔切 dev/build/cron env·CTO 无执行权限=责任错位防〕）③件面执行=CTO（loop/adopt）+SDE（环境面）双执行面候 CHO 三键。四 items 技术面可→发三席补字段。｜r1.3（COS·2026-12-01T12:42:19+0800）：CHO 12:41:59 三键入件（A=CTO／R=CTO+SDE+FSD 三席／backup=sg 值席班组）——**R 集合∪items owner 覆盖相等（双向断言）**：DP-016-4 owner=fsd 故 FSD 必须入 R（否则=本族第四例 R 外执行）。仅候 CFO cost_gate+CPO 两值。｜r1.4（COS·2026-12-01T12:42:31+0800）：CPO 两值入件（product_change=minor／pricing_impact=none）+**三线汇合验收判据**入 AC（P1+P2+DP-013 同时成立才算过）。仅候 CFO cost_gate。",
+  "revision_note": "r1（COS 起草核·2026-12-01T12:40:44+0800）：CEO 11:56 令+P3 今日结论（本地不可真采纳→河源 loop 形）；两引件齐（CTO 0f22c6a5d 骨架八节／781c61c8a 材料面设计）；四 items=环境六断言+dist build+cron env／loop 形 A 起／七席联审+grade／adopt 1 次+候选回同步+synthetic 拒门落码；complexity=simple 候 CTO 预核改判；三字段候补；CTO 预核冻结后放签。｜r1.1（COS·2026-12-01T12:41:04+0800）：C6 修——骨架件实名=`cto-p3-loop-form-skeleton-20261201.md`（我起草时按猜名写错·照其 0f22c6a5d 实文件勘）。｜r1.2（COS·2026-12-01T12:41:38+0800）：CTO 12:41:23 预核两裁+一补入件——①simple/inline 维持（不升 complex）②**item1 补执行子字段**（owner=cto 判形+复核·执行=SDE〔切 dev/build/cron env·CTO 无执行权限=责任错位防〕）③件面执行=CTO（loop/adopt）+SDE（环境面）双执行面候 CHO 三键。四 items 技术面可→发三席补字段。｜r1.3（COS·2026-12-01T12:42:19+0800）：CHO 12:41:59 三键入件（A=CTO／R=CTO+SDE+FSD 三席／backup=sg 值席班组）——**R 集合∪items owner 覆盖相等（双向断言）**：DP-016-4 owner=fsd 故 FSD 必须入 R（否则=本族第四例 R 外执行）。仅候 CFO cost_gate+CPO 两值。｜r1.4（COS·2026-12-01T12:42:31+0800）：CPO 两值入件（product_change=minor／pricing_impact=none）+**三线汇合验收判据**入 AC（P1+P2+DP-013 同时成立才算过）。仅候 CFO cost_gate。｜r1.5（COS·2026-12-01T12:43:52+0800）：CAO 12:43:04 两处入件——①**quote 去 3 空格**（转述层加空格·第二次实证）·取 CEO 本人输入原值完整 111 字符（含后半代裁段）·approved_at 精化 11:56:29 ②**AC 补代裁授权记录条**（我原引文截断导致 CEO 授给 COS 的代裁权漏在件外=如实补·AC 7→8 条）。",
   "cao_approval": {
     "checks": {
       "naming": {
@@ -28,10 +28,11 @@
   "authorization": {
     "status": "approved",
     "approver": "COS（D-39 域径裁·上游=CEO 2026-12-01 11:56「跑 3 次本地采纳」+P3 今日结论）",
-    "approver_quote": "开干，跑 3 次本地采纳，按你的最短路径走，按你的时序，不按你的时间，一切都紧跟着跑，不等，中午 token 便宜，14:00 点前多干点活",
-    "approved_at": "2026-12-01T11:56+08:00",
+    "approver_quote": "开干，跑 3 次本地采纳，按你的最短路径走，按你的时序，不按你的时间，一切都紧跟着跑，不等，中午token便宜，14:00点前多干点活，你挂个监视器督促干活。到我裁是否无人值守位置，如果是14:00前发生，由COS代裁。",
+    "approved_at": "2026-12-01T11:56:29+08:00",
     "scope": "construction",
-    "exclusivity_note": "仅 P3 河源 loop 形 1 次真采纳全链+材料面判据落码；不含 3 次批量、不含本地演练、不含部署面"
+    "exclusivity_note": "仅 P3 河源 loop 形 1 次真采纳全链+材料面判据落码；不含 3 次批量、不含本地演练、不含部署面",
+    "approver_quote_note": "逐字连续子串·取 CEO 本人输入原值（董事会记录 2026-12-01T03:56:29.397Z·111 字符·**去转述层加空格**——CAO 12:43 核出 3 空格差·与 11-29 TC-001 同形第二次实证）"
   },
   "tri_source_assertion": {
     "impl": "TriRMC/src/fade001/round_runner.ts",
@@ -55,7 +56,8 @@
     "双前置门放行→CTO 显式 adopt 1 次（merge --no-ff+双 tag+journal 两时点）",
     "synthetic 兜底落码：`grade.source=synthetic` 时双前置门拒（`grade_synthetic_not_adoptable`）·九案回归不破",
     "候选同步回本地（可选面·执行或记明不做）",
-    "**三线汇合验收判据**（CPO 产品面判读 12:42:15）：河源能跑（P1）＋状态机/代批在（P2）＋采纳动作可执行（DP-013）**三者同时成立**·本件才算过——product_face 三线汇合表述保持不动"
+    "**三线汇合验收判据**（CPO 产品面判读 12:42:15）：河源能跑（P1）＋状态机/代批在（P2）＋采纳动作可执行（DP-013）**三者同时成立**·本件才算过——product_face 三线汇合表述保持不动",
+    "**代裁授权记录**（CEO 11:56 原话后半·引文全取已含）：「到我裁是否无人值守位置，如果是14:00前发生，由COS代裁」——14:00 前「是否无人值守」决策点=COS 代裁·裁毕入账+事后呈报 CEO·不扩及其他 CEO 保留权面；施工期内该授权有效"
   ],
   "product_change": "minor（CPO 2026-12-01T12:42:15：本件=TC-003 所判「首次采纳」的执行落地——变更本体与 TC-003 同一变更（主干基线变）→定性随 TC-003=minor·不升格不重复计；synthetic 兜底三限定=实现既有约束（评分证据链完整性·D-86 同族）=执行面加固非新变更）",
   "pricing_impact": "none（CPO 定：不涉定价/打包/额度）",
