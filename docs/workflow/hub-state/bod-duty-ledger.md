@@ -17932,3 +17932,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3286a4 **🎯 loop-6 起跑成功（14:14:48·十段链在跑）**：chain_start 06:14:48→**stage_ok preflight 06:14:52**→**stage_ok qualify 06:14:52**→十段跑数（nohup 活）；loop-4/5 两 fail 根因=**COS 落的纸缺 round_count 字段**（DP-030 四绑=run_id+round_count+signed_at+decision→three-bind-missing→awaiting）·CTO 补 round_count:0 一次过；COS 自领「模板三字段≠schema 全字段·落纸未核 schema」（台账 1347=3632ba45d）；今晚读数 15:00 前后。
 
 - ㊿+3287a5 **监视器拍（14:17）**：loop-6 在跑（3 进程·journal=chain_start+preflight/qualify ok）·run 目录四卷齐——**正在段 3 plan_scope**（此前失败点）；**风险注**：采集器修件（FSD 30min 件·14:01 派）若未落，段 3 可能同点再败——候选待下拍验（若败=采集器未修先跑；若过=CTO 已热修/另法）。
+
+- ㊿+3288a6 **段 3 过了（采集器修 eba8ad8 首次实证）**：loop-6=preflight/qualify/**plan_scope**/dce **4 段全过**→`gate_fail: dce·dry_run_not_executed`（chain_runner L147-148 dce 执行开关未设·默认 dry_run 安全态）——**DCE_EXECUTE=1 系 CEO 2026-11-24 17:5x 既有批令**（「dce 开关和授权窗都开」·CTO 明标非新开）→**loop-7 已起**（14:21:31·pid 3851802·带 DCE_EXECUTE=1·余参数同）——十段链继续。
