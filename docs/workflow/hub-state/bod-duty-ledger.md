@@ -17950,3 +17950,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3295b3 **清场延后裁（COS 14:33）**：loop-10 正在跑（14:32:06 起·CTO 落 loop-8 纸后 preflight/qualify 过 06:30:10）——**现在清场会误移在跑轮**（判据缺「活进程/最近 mtime」维度=今日新缺口）；**裁=清场延后到 loop-10 终态**→统一清 loop-1..9→后续轮走 skip；若 loop-10 再拦→清场+loop-11；候 CTO 确认「runs 根空=skip」分支即动。
 
 - ㊿+3296b4 **★★六段全过（loop-10·14:36:43）**：preflight/qualify/**plan_scope**/**dce**/verify/**score** 全 stage_ok——`score.json verdict=pass·engine_state=executed_ok`（合规 run_id 生效·B/C 族不再 fail）→**下一段=段 7 score_skill（七席 dsh spawn·timeout 15min）——今日两次 absent（本地无 dsh）后第一次有 dsh 的真联审**；ETA 15min 出 grade→段 8-10→三线汇合（约 15:00）——**今日六门全破**：preflight（DP-030 三绑+loop-window）/qualify/plan_scope（采集器 eba8ad8）/dce（DCE_EXECUTE）/verify/score（T1-1 合规 run-id）。
+
+- ㊿+3297b5 **监视器拍（14:42）**：loop-10 journal 至 06:36:16 score ok 全六段在卷；**exam.json 已生成（联审原料在备）**·score-skill.json 未现·dsh spawn 进程未捕获（grep 形面）——段 7 进行中·15min 超时窗 ETA ~06:51Z（14:51）——候七席 grade。
