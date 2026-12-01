@@ -17902,3 +17902,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3271Y9 **CEO 13:50 令：两门立即补齐·点火（今晚不等明早）**——已转 COS 三线并行：①FSD --loop-window 接线件 ②COS CEO 13:36 批令登记（ceo-ruling.json 三字段）③CTO 河源 dp016 loop 任务注册+登记验+ignite 点火→十段链→七席→grade→门→adopt 1 次；BOD 监视器 5min 盯三读数；回执带分钟级 ETA。
 
 - ㊿+3272Z0 **两门已齐（CEO 令前 1 分钟完成·COS 13:50:56 回执）**：①FSD 接线毕（13:48:51·297f767·恒带 --loop-window·双断言+120/120 绿）②COS 登记落（13:48:53·run dir ceo-ruling.json·decision=continue·sha256=52aa4ef7…·备份+consumed 改名·按 CTO 13:48:40 四步形）③**CTO 复核验件+ignite=最后一步·ETA 5-10 分钟**→十段链→七席→grade→门→adopt（链长未知逐步报）——今晚跑不等明早照办。
+
+- ㊿+3273Z1 **🎯 点火成功·loop 起跑（13:50·河源）**：`fade001-ignite.ts --run-id dp016-loop-3`（checks 四件 A1-A4 全 true·queue-root round-queue-r12·fleet 进程 3844081/3844093 在跑）——**preflight=pass（loop-window 豁免 ✓ 周日门过）**·**qualify=pass（identity fleet）**·journal=chain_start→stage_ok preflight→stage_ok qualify——**十段链逐段推进中**（run dir /srv/fleet/TriRMC/runs/dp016-loop-3）。
