@@ -17946,3 +17946,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3293b1 CFO 14:30 锚（免发·W49 第 5 例·15a85f2af）：GLM 93% 五拍零增长／**DS 147.45（8.6 CNY/h·距 30 线 ~13.7h 明日凌晨）**／电源门 PASS——无动作·例行读数。
 
 - ㊿+3294b2 **🔴红线五：loop-9 preflight rc=4（14:28:53·3 秒·ruling 门 again）**：prev=loop-8 残拍（COS 预判应验）；**BOD 建议一次破链=执行 COS b 裁（残拍清场）**：runs 根下全部无 close 残拍（loop-1…9）移出/改名 *.stale→runs 根空→preflight 走「no previous run→skip」→loop-10 合规 id+DCE 起跑·无需补纸（请 CTO 确认空 runs=skip 分支后即动）。
+
+- ㊿+3295b3 **清场延后裁（COS 14:33）**：loop-10 正在跑（14:32:06 起·CTO 落 loop-8 纸后 preflight/qualify 过 06:30:10）——**现在清场会误移在跑轮**（判据缺「活进程/最近 mtime」维度=今日新缺口）；**裁=清场延后到 loop-10 终态**→统一清 loop-1..9→后续轮走 skip；若 loop-10 再拦→清场+loop-11；候 CTO 确认「runs 根空=skip」分支即动。
