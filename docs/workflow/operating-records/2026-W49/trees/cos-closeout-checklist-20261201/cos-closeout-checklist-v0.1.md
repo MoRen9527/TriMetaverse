@@ -30,7 +30,7 @@ COS 收口=链首（任何任务和树必须有 COS 收口）·四角色链=**CO
 | O | **版本号机械检查三校验点** | 点1 件头 `> **版本**:` 与 `> **version_approved_by**:` 两行存在／点2 正则 `v\d+\.\d+\.\d+`／点3 收口门 approved 非 pending | CTO 出形（`08cd13a31` 回执）·脚本实现候 FSD |
 | P | **写时刻机械闸（enforce 即日）** | 时刻位用**非语义记号 `2026-12-02T01:54:43+0800`**（钩子代填现查值）·可疑形态（模糊段/未来时点/date 命令串）无记号=**拒写**·**代码域豁免**（src/**scripts/**.ts/.py/.sh 不拦）·引用旧文 xx 段归抽检 | CEO 23:44「直接上」·CTO 上线五步·CAO 误伤读数面 |
 | Q | **ADR 判定与格式**（CEO 01:54 批·即生效） | **决策过程留痕（沿革/审注/变更段）入 ADR 块**——C 形（独立区块/子目录+**正文留指针**·零渲染依赖）·五字段=状态/上下文/决策/后果/**锚**；正文只留结论+当前有效规则；**验收判据=删全 ADR 块后正文仍能独立读懂「现在该怎么做」** | CAO 标准 TC `fe22bf3`（CEO 01:54「批这个标准」） |
-| R | **点火参数九项勾选表**（点火前必做·BOD 05:40 教训） | 逐项勾选：run-id／TRICO_TC_ROOT／TRIRMC_DSH_BIN／**DCE_EXECUTE=1**／--queue-root r12／--from-week W48／--to-week W49／**起始日期参数（原文参数名含日期英文词·闸第二条规则误伤面·族⑦在册）**／--tmv-root／--tri-company-root／--checks-json 四键 true——**缺项=拒点**（「参数不勾选=白点」·今晨两例实锚：队列根参数／DCE_EXECUTE） | CEO 04:52 总攻令面·BOD 05:40 教训登记 |
+| R | **点火参数九项勾选表**（点火前必做·BOD 05:40 教训） | 逐项勾选：run-id／TRICO_TC_ROOT／TRIRMC_DSH_BIN／**DCE_EXECUTE=1**／--queue-root r12／--from-week W48／--to-week W49／**起始日期参数（原文参数名含日期英文词·闸第二条规则误伤面·族⑦在册）**／--tmv-root／--tri-company-root／--checks-json 四键 true／**纸面 round_count=接续历史 max+1（多轮纸面约定·T2a 单调拒实锚）**——**缺项=拒点**（「参数不勾选=白点」·今晨两例实锚：队列根参数／DCE_EXECUTE） | CEO 04:52 总攻令面·BOD 05:40 教训登记 |
 
 ## 三 · 执行形
 
