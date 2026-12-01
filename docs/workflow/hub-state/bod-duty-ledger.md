@@ -17920,3 +17920,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3280Z8 **CTO ETA（14:00:53）**：①两层判据核对=15min（倾向时序问题非算法：树面 plan 生成时 21→断言时 17·疑迁移后树面变）②正形修两路=**b 人改/现有 W49 件 15min 先行（今日读数走此·确定性高）**／a M2-1 生成器首实战 30-60min 并行（合规即**下轮**用·不押今日）③④收（ruling sha 已交·新 run-id dp016-loop-4）⑤时间表=14:15-14:30 起跑→前 3 段 ~4min→十段估 20-40min→**约 15:00 见 ten-段完整读数**（到段 7 七席看链速）。
 
 - ㊿+3281Z9 **★CTO 判因更正（14:01:19·勘 13:58 判）**：真因=**tree-facts 采集器漏散文件**（非 plan 源陈旧）——W48 trees 实际=21 条目=**17 目录+4 散文件**（实核：coo-ops-duty-draft-20261124/cto-daemon-construction-intake-assessment-20261129/cto-dp058-tech-spec-ruling-20261129/round-gate-sop-施工读数卷-20261123）；**plan S=21 对**（判据要点 1 明写「目录+散文件混装形」）·tree-facts.json trees=dict 只收目录=17 →断言 e 拿 17 对 21 必差 4；**裁=断言 e 判据本人对·其独立源 tree-facts 覆盖面不全**——修法 b=**tree-facts 采集器也收散文件（17→21·十几行 Python·FSD 30min）**；不取 a（断言直接用 plan S=失交叉验证）/c（只目录=漏散文件=假绿）；**原「人改 charter」不必要**（charter 与 plan 都对）→修 b 后重跑 dp016-loop-4；CTO 自领=13:58 两判皆错（未核 tree-facts 17 的成分先下结论=「先有结论再找证据」今日第 7 次）。
+
+- ㊿+3282a0 COS 同证更正稿（14:01:36·与 CTO 一致）：不是任务书旧·是采集器漏散文件；修法=采集器 17→21（十几行·FSD 30min）·「人改 charter」取消；时间表=14:30 前修→重跑 dp016-loop-4→15:00-15:30 十段读数——已呈 CEO 无新增。
