@@ -82,3 +82,13 @@ writeFileSync(path.join(dir, 'mount-manifest.json'), JSON.stringify(manifest, nu
 
 ---
 小狄（CTO）·落款=%cI 代引（本件 commit 时戳）
+
+## §七 勘正（2026-12-01·FSD 如实注实证触发·CTO 自领）
+
+**原文 §二「与 staging 源件同」与 §四.2「== source.snapshot_sha256 前 16 位」前提错误**：签批回填 content_sha256_16 自身改变文件字节（charter_sign.py L306-308：指纹算于「content_sha256_16 键空+checks 插入后」形态）→ **签后文件 bytes sha 与内容指纹必然不等**。实证：11 份签过 charter 全部 `raw[:16] != content_sha256_16`（样本 145b412b…/716fd7c9…/a51c2d0a… vs 82a3aebf…/38392c8d…/8566533c…）。
+
+**勘正后口径**：
+- `charter_sha16` = 签批指纹前 16（=cao_approval.content_sha256_16）——**同源对表锚**（两处同：manifest 值 == approval 值）
+- `source.snapshot_sha256` = 源件**原始字节** sha256 **全值 64 hex**——**二进制对表锚**（验证器对源件重算比对，防 staging 后字节漂移）
+- Z2 对表 = 「两处同（指纹面）+ 一处重算（bytes 面）」，**不是三处同**
+
