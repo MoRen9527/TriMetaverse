@@ -1,7 +1,7 @@
 # 时序改造形 v2.3.1（勘误微修·§零表格自洽勘正｜v2.3 呈审链·CEO 20:40 令 + CPO 四缺环 + COS r2 + PM B1-B4 + PM v2.2 三纳四顺手 + CEO 22:24 重审令）
 
 > **版本**: `v2.3.1`（三段式·CAO 纪律册 L1082-1083 款1：docs 件版本号一律 major.minor.patch·**本版=勘误微修=patch 位**——CEO 22:49 令「屁大个事就从 v2.3 更新到 v2.4 这合理么」勘正）
-> **version_approved_by**: `cao`（**patch 级→CAO 批**——CEO 2026-12-01 23:21 分级令：major/minor→CEO 批·**patch→CAO 批**·本版=勘误微修=patch 位故归 CAO。沿革：原「候 CEO 批」表述系按 22:49 令写（当时未分级），分级令后 patch 归 CAO——**CAO 批注 2026-12-01T23:27:xx**·机械检查仍适用：COS 收口读段位→patch 查 CAO 章）
+> **version_approved_by**: `cao`（**patch 级→CAO 批**——CEO 2026-12-01 23:21 分级令：major/minor→CEO 批·**patch→CAO 批**·本版=勘误微修=patch 位故归 CAO。沿革：原「候 CEO 批」表述系按 22:49 令写（当时未分级），分级令后 patch 归 CAO——**CAO 批注 2026-12-01T15:34:14Z（现查原值·首写 23:27:xx 模糊段 D-47 自违·CTO 指正即勘）**·机械检查仍适用：COS 收口读段位→patch 查 CAO 章）
 
 ## §零 形件依据基线（**下游引用必先对表本段**）
 
