@@ -46,6 +46,6 @@
 
 ## 使用依据
 
-- CEO 20:51 原话（BOD 转）·冻结表 v1.1.0 我面四维实读（TriCompany runtime/cognition/fade001-dimensions-v1.json）·今晚实证（施工步 skipped·联审 45.32/42.45）·采纳四问/cpo 历史意见卷（99aa63daa）
+- CEO 20:51 原话（BOD 转）·冻结表 v1.1.0 我面四维实读（TriCompany runtime/cognition/fade001-dimensions-v1.json）·今晚实证（施工步 skipped·联审 45.32/42.45·**取证锚=台账 1345-1354**：施工步 skipped 四原因/十二次起跑九次 preflight·COS 20:54 供）·采纳四问/cpo 历史意见卷（99aa63daa）
 
 —— CPO 小乔（m-cpo·维度重审）·卷面时戳锚=git commit 时戳（零手打·D-47 增补款正形）
