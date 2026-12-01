@@ -17850,3 +17850,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3245W0 **CEO 11:56 P3 冲刺令**：①FSD 跑 3 次本地采纳循环（连续不等·build→评分门+COS 验收→charter_adopt 真合入）②CTO 并行 DP-013 河源形适配（M3-1 铺路）③**14:00 前到「无人值守」决策点=COS 代裁**（事后呈报）④BOD 挂监视器督促（CronCreate e9964966·每 10 分钟扫三线·>10min 无落卷即催·next 12:09）——已转 COS 按新规一句回执放行+派工。
 
 - ㊿+3246W1 COS 回执：三件全接即刻开跑（①FSD 3 轮已派·连跑不留空档·每轮 build→门→CTO 发起 charter_adopt 真合入 dp009·回执卷落 P2 树 ②CTO 河源形适配已派 ③代裁授权落台账 1337〔CEO 11:56 原话逐字〕）——监视器 e9964966 每 10 分钟督。
+
+- ㊿+3247W2 **P3 首跑三轮同败·修毕重跑（COS 12:05）**：根因=旧建形 `claude.cmd+shell:true` 经 cmd 双层引号拆 `--allowedTools` 值串（r50 mcp 引号同族·claudeAgent 首真跑到 spawn 暴露）；FSD 修（win32 直连 `claude.exe`+shell:false argv 原样·**88/88 绿**·TriRMC 216d78c）→即刻重跑 3 轮（p3-adopt-1/2/3）；**副发现=回归绿≠真路径跑到**（build_agent 接线后三轮全死在前置=测试覆盖盲区·已记）·代裁授权仍就位。
