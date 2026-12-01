@@ -1,0 +1,24 @@
+{
+  "objectType": "TREE_AUTHORIZATION",
+  "schema": "tree-auth/v1",
+  "domain": "local-to-remote",
+  "tree": "docs/workflow/operating-records/2026-W49/trees/dp014-p2-self-evolve-20261201",
+  "charter_ref": "docs/workflow/operating-records/2026-W49/charter-staging/dp014-p2-self-evolve-20261201/TC-20261201-001.json",
+  "tree_hash": "blob-sha1:3bde7475ce8eb46f858d67181d7fb16f2ff986e7",
+  "tree_hash_note": "签批版=CAO 实签 97bf49bd9·fp=f19f0aab217fe13f",
+  "authorized_by": "cos",
+  "authorized_at": "2026-12-01T09:56:51+0800",
+  "co_signer": "coo",
+  "co_sign_note": "COO 2026-12-01T09:56:28 联署原句：「DP-20261201-001 联署·r1.9·转 FSD 施工」；三值独立复核同；只管四 items 施工派工与转 FSD——不管批权本身（D-86 既有条款）/CEO 保留的 debug 批复/enforce 类切换；C4-b 先于联署形态请 FSD 报（准备 vs 真施工·真施工=记档不阻链）",
+  "expiry": "2026-12-04T09:56:51+0800",
+  "expiry_note": "+72h",
+  "scope": [
+    "m-fsd",
+    "fsd"
+  ],
+  "execution_permit": true,
+  "status": "authorized",
+  "order_msg_id": "fd36d4f9-d49b-48ed-be1c-4159adad6648",
+  "basis": "CEO 21:47「P2批」+21:59 两答+12-01 09:46 补义·CAO 09:55:35 实签·COO 09:56:28 联署",
+  "limits_note": "不含 P3 自采纳/部署面/CAO 批门老路径改动"
+}
