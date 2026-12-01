@@ -308,7 +308,9 @@ flowchart LR
 
 > **v2.3 变更清单**：标题/头注升版（本段）／§零 基线+重审段／§一 行号 5 处／§二 表三行+新件 A 状态／§三 3.1+3.2 行号／§七 7.2 行号／§九（新）=重审对表。CPO 面 §七 四缺环主核结果并入后合卷呈 CEO。
 
-> **v2.3 合卷（CPO 22:27 重审货 `cpo-v22-recheck-20261201.md`·`528a7c76f`·CTO 面核后并入 4 条）**：①**W-4 表述订正**（「hook 返回后态机判前」不成立——`nextStateTransition` L706 在 `runJointReviewHook` 体内 L650-778·实核成立→改「hook 返回后（态机判已内完成）、debug 块前」+与 `tryCharterMount` L541 钩位区分）②**fail-open 可见性行**（§六 风险表补·前提=journal 三态+原因五分类 S5）③**§七之二 #1 owner_seat 关闭**（CAO v1.2 C4-c 已裁）④**`closeout_stalled` 标新增件**（b776977 零命中=设计面）。CPO A 块（行号对表）=其读版晚于我 22:27 行号更新·现已全表一致。CPO 逐节签后呈 CEO。
+> **v2.3 合卷（CPO 22:27 重审货 `cpo-v22-recheck-20261201.md`·`528a7c76f`·CTO 面核后并入 4 条）**：①**W-4 表述订正**（「hook 返回后态机判前」不成立——`nextStateTransition` L706 在 `runJointReviewHook` 体内 L650-778·实核成立→改「hook 返回后（态机判已内完成）、debug 块前」+与 `tryCharterMount` L541 钩位区分）②**fail-open 可见性行**（§六 风险表补·前提=journal 三态+原因五分类 S5）③**§七之二 #1 owner_seat 关闭**（CAO v1.2 C4-c 已裁）④**`closeout_stalled` 标新增件**（b776977 零命中=设计面）。CPO A 块（行号对表）=其读版晚于我 22:27 行号更新·现已全表一致。
+
+> **★CPO 逐节签毕（`dc293120a`·§十 签段·2026-12-01 22:31）**：§九 对表 13 条逐条签认（#3/#4/#10 经 CPO 实读 b776977 独立复核一致；#8 `charter_pickup.py` 已存在件签认+注「已存在件=规则/状态基座·与 P1 adapter 客户端重定义不冲突」；#9 cos_closeout 维持新增；#13 无冲突）；合卷段 4 条全签。**v2.3=呈 CEO 版**；施工实施清单以「四缺环+`closeout_stalled` 新增件+`cos_closeout` 新增件」为准。→ **呈 CEO 审**。
 
 ## §十 CPO 逐节签（2026-12-01·联审面·逐条对表后签认）
 
