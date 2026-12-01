@@ -17976,3 +17976,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3308c6 **监视器降频切换（14:57）**：5min 拍（478b6cf2）撤→**每小时拍（929c5496·首拍 15:26）**——夜间值守面=河源异常进程/daemon healthz·sg 红线卷·DS 余额 30 预警·明日五债施工件进度；河源尚有 3 残留进程（joint_review 面·联审已产出卷·候自然退）。
 
 - ㊿+3309c7 **★最后一块拼图（COS 14:59:37·机制端到端实证）**：ignite 跑的是**多轮循环 runLoop**——journal 全链：①`chain_end ok:true`（06:43:41 第一轮十段全过）②**`state_transition test→debug basis:[45.46,44.78] rule:"S7-test-to-debug"`**（06:54:46·**状态机自动降 debug=CEO 21:47 裁「不能回到>95就降级debug」的活体实证**）③`state_violation`（runner-state=debug vs flag.json=test·COS 手改 flag 与状态机写侧不一致·**P3-v2 债**）④`charter_build skipped: TRICO_TC_ROOT 未设`（施工步面·非本迁移轮）⑤第二轮 chain_start（06:58:51）→**stage_fail preflight rc=4=debug 态要 CEO 手动批（设计非 bug）**；**真相=P3 loop 完整工作链=十段→七席→状态机按 S7 自动转 debug→第二轮需 CEO 手动批**——今晚=机制端到端完整实证·比 adopt 1 次更有价值；**⚠️系统现处 debug 态（等 CEO 批）**——明日施工轮须 CEO 手动批（或按裁定恢复 test）。
+
+- ㊿+3310c8 **夜间值守首拍（15:26）**：①河源 0 残留进程·daemon healthz ok ✓ ②sg 顶 14:59 后无新卷·收口档全绿无红线 ③DS 余额候 CFO 线（上次 147.45·30 预警预计明日凌晨）④明日五债施工件暂无提前出件——**夜间平静**。
