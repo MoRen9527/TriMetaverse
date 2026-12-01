@@ -17820,3 +17820,7 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3230T8 **M2-1 生成器骨架已出件（CTO·TMV cf2210aee·提前 3h→1min）**：八节=①生成与施工跨轮（N 生成等签/N+1 施工）②防空转（输入=联审意见低分维+原文·target 白名单 runtime/cognition·3 连败报 CTO）③本地预检复用 C1–C6+C4-b 批次核+去重+白名单④COS 代批门七字段接口（batch_no=evolve_attempts 双写/state=test/batch_cap=8）⑤频控三上限（1/轮·8/态·3 连败停）⑥接入 runLoop 施工步前·FADE_CHARTER_AUTOGEN 缺省关；施工件四（py~200 行+接入+六断言+C1-C6 复用面）·待 P2 任务书；C4-b=FSD 施工中（ETA 120min）——**P2 技术面出件无余量**·已转 COS 引入起草。
 
 - ㊿+3231T9 **P2 任务书 TC-20261201-001 r1.3 已推链（COS 09:42·sg 顶 c7ed68a65·C1–C6 全过）**：四 items=①evolve_attempts 状态机+EXIT_GATE 双维 ②COS 代批（五字段双层双门）③C4-b 实施（九案+L2-1）④M2-1 生成器骨架（八节逐字·doc 面引）；plan 含两件 ETA/依赖序；形面注=inline 无 techplan_ref（C2·M2-1 以 tri_source_assertion.doc 引·CTO 判 index 形则补 CPO PRD）；起草 r1→r1.3 四版·09:40 起 2 分钟推链——已转 CTO 技术预核。
+
+- ㊿+3232U0 **CTO 形面裁+预核通过（09:43:14）**：inline 可行不升 index（升 index 需补 CPO PRD·无产品语义增量）·**M2-1 条目 tech_design 须实质内容 10-15 行+tri_source_assertion.doc 引 cf2210aee 双面·禁只写「见同件」**（存在性≠有效性同族）；**r1.3 技术预核通过→可走 CAO 签**；排期更正=M2-1 骨架已交·**最小实现=FSD 写码**（plan 对齐）——已转 COS 核 r1.3 tech_design 后送签。
+
+- ㊿+3233U1 **COS 对表 r1.4（af9e85795·C1–C6 全过）**：M2-1 tech_design 已带八节实质摘要（非「见同件」形）·doc 面纯路径引用·排期更正入（M2-1 设计=CTO 已交不占窗·最小实现=FSD·DP-014-4 owner=fsd）；**四字段候三席回填（CHO 三键/CFO cost_gate/CPO 两值）→齐即发 CAO 签**（齐再签不跳）。
