@@ -18020,3 +18020,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3330e8 **CEO 17:56 批·TC-20261202-002 r4·点火（施工轮开跑）**——已转 COS：①落 ruling（四绑齐·round_count 显式·ruling_ref=CEO 17:56 批+令链）②派三席即刻（FSD seed→CTO 联审七席→grade→双门→charter_adopt 真合 TriCompany dev→flag 双面恢复）+SDE 支援③本轮首落 COS 汇总件（cos-summary.json+journal debug_summary_ready）④四条验证清单逐条读数·BOD 5min 拍盯——**不等明早**。
 
 - ㊿+3331e9 **点火执行回执（COS 17:56:53）**：①**ruling 已落**（四绑齐·落点=最近完整轮 shift-W48-loop-20261201T063002Z/ceo-ruling.json·decision=continue·round_count:0 显式·signed_at=17:56:38·**sha256=5ba8faaa104659832e970c906d8bbf9d84e438304f9440c208026a99f6a94b22**）②**三席已派**（FSD=seed 合规 run-id `shift-W48-construct-*`→CTO=联审 7 席显式→双门→adopt→flag 双面恢复·SDE 支援候令）③COS 汇总件形已备（本轮意见出后首落 `cos-summary.json`+journal `debug_summary_ready`）——首笔候 FSD/CTO。
+
+- ㊿+3332f0 **点火首笔（COS 17:57:50·如实）**：①**flag 双面恢复=已毕**（17:57·flag.json+runner-state.flag_state 双面 debug→test·journal 一条·双写者一致性 ✓·CEO 批令依据）②**联审+adopt 卡 seed 缺**——`fade001/evolve/*` 两仓均空（FSD DP-017-1 起手中·**r4 plan 未写 seed owner=BOD 草稿缺口**·已裁 seed=FSD 执行/SDE 支援急问进度）③**发现**：TC dev 已 98f507d15·河源 TC HEAD=tc-eba8@eba8ad897（旧）→adopt 前须更新 dev 顶（CTO/SDE 办理中）——首笔=「flag 恢复毕·seed 在产」。
