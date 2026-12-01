@@ -5,10 +5,11 @@
 | 项 | 值 |
 |---|---|
 | 仓 | **TriRMC** |
-| 分支 | **dp009** |
-| commit | **`2e3e0ce0b`**（=河源 dp017-loop 检出顶·含 DP-057b 回退引擎/DP-014-1/M2-1/今日 b+S7-ab+retry 三件） |
+| **运行基线（BOD 实锚·优先）** | **`dp017-loop@2e3e0ce0b`**——loop-12/13 **实际运行的检出**（`runCharterBuild` 命中 2·BOD 20:53 实跑） |
+| **同 commit 施工线分支** | **`dp009@2e3e0ce0b`**——与 dp017-loop **同一 commit**（`runCharterBuild`/`maybeAutogenDraft` 命中 4·本地 worktree `trmc-d7-wt-20261120`） |
+| commit | **`2e3e0ce0b`**（含 DP-057b 回退引擎/DP-014-1/M2-1/今日 b+S7-ab+retry 三件） |
 | 行号基准 | **全部行号按本 commit 实算**（v2 曾误用 dp016-loop2@297f767 行号·v2.1 已重算） |
-| 反例（勿用） | `dev@153b137ac`（11-27 旧版）——**不含上述全部**·`runCharterBuild`/`maybeAutogenDraft`/`charter_build`/`DP-057` 零命中（PM B1 实勘·COS 复核·我 20:52 三源对表） |
+| 反例（勿用） | `dev@153b137ac`（11-27 旧版·**主分支归档面**）——**不含上述全部**·`runCharterBuild`/`maybeAutogenDraft`/`charter_build`/`DP-057` 零命中（**PM B1 核的主分支归档面·非运行基线**·BOD 20:53 三基线实锚：dp009 命中 4/dev 命中 0/dp017-loop 命中 2） |
 
 > **v2.1 修订**：并入 CPO 四缺环（`cpo-timing-refactor-product-review-20261201.md`）+COS 收口 r2（`a65ca83f2`）+**PM B1-B4**（`76e6c40bb`·B1 基线差异核清·B2/B3/B4 全认）+**行号重算**。**呈 CEO 终态件以 v2.1 为齐**（v1/v2 留痕不撤）。
 
