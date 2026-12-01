@@ -3,6 +3,17 @@
 > **版本**: `v2.3.1`（三段式·CAO 纪律册 L1082-1083 款1：docs 件版本号一律 major.minor.patch·**本版=勘误微修=patch 位**——CEO 22:49 令「屁大个事就从 v2.3 更新到 v2.4 这合理么」勘正）
 > **version_approved_by**: `cao`（**patch 级→CAO 批**——CEO 2026-12-01 23:21 分级令：major/minor→CEO 批·**patch→CAO 批**·本版=勘误微修=patch 位故归 CAO。沿革：原「候 CEO 批」表述系按 22:49 令写（当时未分级），分级令后 patch 归 CAO——**CAO 批注 2026-12-01T15:34:14Z（现查原值·首写 23:27:xx 模糊段 D-47 自违·CTO 指正即勘）**·机械检查仍适用：COS 收口读段位→patch 查 CAO 章）
 
+## 文档同步元信息
+
+> **首案示范（CEO 23:31 令「文件标准的元信息头怎么还没看见」→ v2.3.1 即首案套用）**：按标准样例形（`host-object-publish-flow.md` 头部节·CAO 8d63062 分支条件必填定形）——本件=tree 工作记录（operating-records 面）·**source-only 分支**：
+
+- sourceOfTruth: TriMetaverse/docs/workflow/operating-records/2026-W49/trees/dp017-p3-construction-20261202/cto-timing-refactor-shape-20261201.md
+- syncMode: source-only
+- publishTier: source-only
+- lastSyncedAt: 2026-12-01T23:38:05+0800（套用动作现查原值）
+
+> **按 CAO 分支条件形免填并注（禁造假）**：`supportPublishedCopy`/`supportSyncRule`——本件无拷贝件·条件必填省（如 CAO 判断本件需拷贝面请补）；`publishedFrom`——仅 published-summary 拷贝件用·不适用。**不懂字段留待 CAO 确认但节已在**（CEO 令原话）。
+
 ## §零 形件依据基线（**下游引用必先对表本段**）
 
 > **行号重算终（v2.2 最终·2026-12-01 两次合入后）**：全文行号已按 **`dev@b776977`** 实算（`git -C TriRMC rev-parse dev` 现查=`b77697736cce543d270cae491aa94edac2aec19f`·dp013 合入后顶；dp009 合入时为 8ef5d05·**round_runner.ts 两次合入间未动·六符号行号不变·已复跑实测**）。旧 v2.1 行号（dp009@2e3e0ce0b）与 v2 行号（dp016-loop2@297f767）全部经两轮替换。**新实锚（六符号×新旧行号表见下方 v2.2 变更段）**。
