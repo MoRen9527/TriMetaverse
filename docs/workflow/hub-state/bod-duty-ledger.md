@@ -18024,3 +18024,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3332f0 **点火首笔（COS 17:57:50·如实）**：①**flag 双面恢复=已毕**（17:57·flag.json+runner-state.flag_state 双面 debug→test·journal 一条·双写者一致性 ✓·CEO 批令依据）②**联审+adopt 卡 seed 缺**——`fade001/evolve/*` 两仓均空（FSD DP-017-1 起手中·**r4 plan 未写 seed owner=BOD 草稿缺口**·已裁 seed=FSD 执行/SDE 支援急问进度）③**发现**：TC dev 已 98f507d15·河源 TC HEAD=tc-eba8@eba8ad897（旧）→adopt 前须更新 dev 顶（CTO/SDE 办理中）——首笔=「flag 恢复毕·seed 在产」。
 
 - ㊿+3333f1 **dsh 矛盾已解（BOD 17:58 直验）**：①`/srv/fleet/dsh/node_modules/.bin/dsh` 在（symlink→@deepseek-ai/dsh/lib/bin.js·10-14 建）②`which dsh` rc=1=**不在 fleet PATH**（FSD「零命中」真因=查法依赖 PATH·同族 CTO root 上下文误判）③**绝对路径直跑 0.2.0-rc.2 ✓**——**P1 结论不变·dsh 在位可跑**——转 CTO 关+告 FSD 用绝对路径/TRIRMC_DSH_BIN；另 seed 已起（17:58:17·run-id `shift-W48-construct-20261201T095900Z`·FSD 本地跑·河源 agent 面卡点后换仓）。
+
+- ㊿+3334f2 COS 关 dsh（双实证一致·P1 六件不变）·已告 FSD 用 TRIRMC_DSH_BIN 绝对路径；**现势=seed 本地在跑→CTO 本地 adopt（其面就绪）**；河源 TC 更新（98f507d15）=P3 河源 loop 面·本轮本地 adopt 不依赖——下一笔候 seed 产物。
