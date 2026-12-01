@@ -17898,3 +17898,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3269Y7 **监视器拍（13:47）**：CTO 新卷 3693d5f65=门二性质更正（缺登记非缺令·CEO 13:36 令在）+**ruling 登记形**（ceo-ruling.json 三字段·COS 落我验）+**两门齐才重跑**；FSD 接线件在途（本地顶仍 4cb8d1f）；三线=①②候门③毕；梗阻=两门（均已有解·明晨重跑）。
 
 - ㊿+3270Y8 **CEO 问 loop 起跑否·BOD 实查（13:49）**：**未起跑**——①河源 runs 无新目录（最新仍 11-30 夜轮）②cron 7 job 名单无 dp016 loop 任务注册③无 ignite/round_runner 进程④FSD --loop-window 接线件未落（本地顶仍 4cb8d1f）⑤CEO 令登记未落——两门未齐（13:46 已判明晨重跑）·可今晚补齐再点火（FSD 30min+COS 登记 1min+任务注册）候 CEO 一句。
+
+- ㊿+3271Y9 **CEO 13:50 令：两门立即补齐·点火（今晚不等明早）**——已转 COS 三线并行：①FSD --loop-window 接线件 ②COS CEO 13:36 批令登记（ceo-ruling.json 三字段）③CTO 河源 dp016 loop 任务注册+登记验+ignite 点火→十段链→七席→grade→门→adopt 1 次；BOD 监视器 5min 盯三读数；回执带分钟级 ETA。
