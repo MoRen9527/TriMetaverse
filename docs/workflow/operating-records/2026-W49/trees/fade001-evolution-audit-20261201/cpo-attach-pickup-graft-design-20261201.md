@@ -109,7 +109,7 @@ fade-001（进化 loop·调用方）                    fade-008（治理闭环�
 - **四道交接断言同构**：fade-008 不可用→**fail-closed 不点火**=与「closeout→生成」「链前 gate」同族（交接点必有失败面·不静默）。
 - **R1/R2 关系·CTO 分层形裁=采认（对表回卷）**：R1 **分层**而非全指针——**挂载事实字段**（`run_id`/`base_sha`/`mounted_at`/`source.staging_path`/`snapshot_sha256`/`charter_sha16`）**R1 独存不可指针化**（挂载动作本身的审计留痕·A 面不承载）；**任务书语义字段**（`task_id`/`items_count`/`charter_ref`）走 **`attach_ref={charter_id, registry_path}` 指针**（经指针取不复制）；**禁并行双记全字段**。R1 已销不返工；`attach_ref`=增量单（与 A 面二期拾取三校验同笔落）。**本席原 §四「若 A 面接管登记则 R1 须改指针形」收窄为分层形**——「挂载事实需审计留痕」与「语义字段不双记」两不误，CTO 判对。
 
-## §五 · ETA
+## §九 · ETA
 
 | 段 | 内容 | ETA |
 |---|---|---|
