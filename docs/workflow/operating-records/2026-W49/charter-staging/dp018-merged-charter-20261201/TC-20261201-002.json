@@ -8,12 +8,12 @@
   "generated_at": "2026-12-01T12:01:10Z",
   "authorization": {
     "status": "approved",
-    "approver": "COS（D-39 域径裁·上游=CEO 2026-12-01 20:00「把 w48 和新任务书合并，去重，很难么？」）",
-    "approver_quote": "把w48和新任务书合并，去重，很难么？",
-    "approved_at": "2026-12-01T20:05:52+0800",
+    "approver": "CEO",
+    "approver_quote": "批",
+    "approved_at": "2026-12-01T20:08:41+0800",
     "scope": "construction",
     "exclusivity_note": "仅合并件（甲 74 已签内容不变+乙 45 新增待签增量+20 冲突留痕不入本轮施工）；不含内容消解（冲突留 CAO 判/下一轮）",
-    "approved_at_note": "COS D-39 域径裁自签·真实签署时刻=2026-12-01T20:05:52+0800（原 r1 误填 2026-12-01T20:00+08:00=CEO 令语时刻·BOD 20:05:33 指出「借时刻」同族·已勘）；若 CEO 决定亲批本件（BOD 20:05 已呈提问），则以其批令时刻替换本值·令源引文=其原话逐字"
+    "approved_at_note": "CEO 亲批时刻（BOD 20:08:41 转 CEO 原话「批」）——原 COS D-39 自签时刻 20:05:52 已被其亲批取代；**注意：本条=批准块外变更→CAO 20:06:32 签批指纹（8a0eda69d6cd35bd）随之失效→须 CAO 重签**（r1.4）。"
   },
   "tri_source_assertion": {
     "impl": "TriRMC/src/fade001/charter_generator.ts; TriMetaverse/docs/workflow/operating-records/2026-W48/charter-staging/shift-W48-resume48-20261126T031308Z/sources/charter_generator.source.ts",
@@ -3205,7 +3205,24 @@
     }
   ],
   "cao_approval": {
-    "checks": {"naming": {"ok": true, "actual": "TC-20261201-002"}, "format": {"ok": true, "rules": ["form↔complexity 同向", "必填区块齐", "schema 校验通过"]}, "required_blocks": {"ok": true, "missing": []}},
+    "checks": {
+      "naming": {
+        "ok": true,
+        "actual": "TC-20261201-002"
+      },
+      "format": {
+        "ok": true,
+        "rules": [
+          "form↔complexity 同向",
+          "必填区块齐",
+          "schema 校验通过"
+        ]
+      },
+      "required_blocks": {
+        "ok": true,
+        "missing": []
+      }
+    },
     "approved": true,
     "approver": "CAO",
     "approved_at": "2026-12-01T12:06:32Z",
@@ -3213,5 +3230,5 @@
   },
   "form": "inline",
   "complexity": "simple",
-  "revision_note": "2026-12-01T20:02:35+0800 r1（COS 起草·CEO 20:00 令）：charter_merge.py 产物（merged_items=119/deduped=20/conflicts=100·CTO 20:01:49 预核通过）——语义=甲 74（已签不变）+乙 45（待签增量）+20 冲突留痕（乙修订不入本轮·供 CAO/下轮）；task_id=TC-20261201-002；待 CAO C1-C6 形检签。｜r1.1（COS·2026-12-01T20:03:37+0800）：C2 修——乙新增 45 条补 design 段实质说明（【源自乙件·待补】标注·非空占位）；甲 74 条原字段零动。｜r1.2（COS·2026-12-01T20:05:33+0800）：CAO 20:04:53 一口必补+建议1 入件——①`merged_from` 补乙件标识（件名+体量·件内自证）②三验据入件：merged_items=119／deduped=20／conflicts=100（charter_merge.py 产物·CTO 双预核）；**乙 45 条 design 段=归纳形非占位**（合并器从 target/change/verify 归纳·乙件 schema 1.0.0 无 design 字段=合并器能力极限·非起草遗漏·CAO 按归纳形记录）；AC=0 可接受（各行 verify 承担）。｜r1.3（COS·2026-12-01T20:05:52+0800）：BOD 20:05:33 ①处勘正——`authorization.approved_at` 由 20:00（CEO 令语时刻）改为**COS 真实签署时刻**（原值=2026-12-01T20:00+08:00=借时刻·与今晚假批文同族·本级自认）；CEO 若亲批则等其批令时刻。"
+  "revision_note": "2026-12-01T20:02:35+0800 r1（COS 起草·CEO 20:00 令）：charter_merge.py 产物（merged_items=119/deduped=20/conflicts=100·CTO 20:01:49 预核通过）——语义=甲 74（已签不变）+乙 45（待签增量）+20 冲突留痕（乙修订不入本轮·供 CAO/下轮）；task_id=TC-20261201-002；待 CAO C1-C6 形检签。｜r1.1（COS·2026-12-01T20:03:37+0800）：C2 修——乙新增 45 条补 design 段实质说明（【源自乙件·待补】标注·非空占位）；甲 74 条原字段零动。｜r1.2（COS·2026-12-01T20:05:33+0800）：CAO 20:04:53 一口必补+建议1 入件——①`merged_from` 补乙件标识（件名+体量·件内自证）②三验据入件：merged_items=119／deduped=20／conflicts=100（charter_merge.py 产物·CTO 双预核）；**乙 45 条 design 段=归纳形非占位**（合并器从 target/change/verify 归纳·乙件 schema 1.0.0 无 design 字段=合并器能力极限·非起草遗漏·CAO 按归纳形记录）；AC=0 可接受（各行 verify 承担）。｜r1.3（COS·2026-12-01T20:05:52+0800）：BOD 20:05:33 ①处勘正——`authorization.approved_at` 由 20:00（CEO 令语时刻）改为**COS 真实签署时刻**（原值=2026-12-01T20:00+08:00=借时刻·与今晚假批文同族·本级自认）；CEO 若亲批则等其批令时刻。｜r1.4（COS·2026-12-01T20:09:18+0800）：CEO 20:08 亲批「批」（BOD 20:08:41 转）→authorization 改为 CEO 亲批（approver=CEO／quote=「批」逐字／approved_at=20:08:41）；**此改动在批准块外→CAO 签批指纹 8a0eda69d6cd35bd 失效→候 CAO 重签**（cao_approval 段本身刻意不动·留其重签加新块）。"
 }
