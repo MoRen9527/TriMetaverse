@@ -17958,3 +17958,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3299b7 **监视器拍（14:43）**：loop-10 七段 ok 至 score_skill（06:40:36）·**opinions.json 已产（两席分数在卷·cos-1 I1=11/I2=6 等）**+score-skill/subjective-score/trend 齐——段 8-10 续跑中——候采纳门终判。
 
 - ㊿+3300b8 **★★★十段链全过·run_state="ok"——P3 loop 形首次完整跑通（历史首次·COS 14:44:49·台账 1349=dd0b9d770）**：十段 stage_ok 计数=10（preflight/qualify/plan_scope/dce/verify/score/score_skill/close_skill/close/notify_done）·manifest run_state="ok"·close_contract time_order ok=true·score verdict=pass·产物 18+ 件；**今日十门全破**（每门=今天新解决的真缺陷）；**九次起跑 loop-1…10·每败修一件·最终全过=今日最大成果·本周核心里程碑**；grade 面待核（joint-review 谁产·CTO 核中）→齐则门→adopt 1／缺=P3 债。
+
+- ㊿+3301b9 **grade 面判清（CTO 14:47:22）**：joint-review.json 由 loop_joint_review_spawn.py 产·**十段链（chain_runner）不含它**=runLoop 轮末钩（runJointReviewHook·ignite 只跑一次链不含轮末钩）；段 7 score_skill 用 score_skill_spawn.py（产 opinions.json 不产 joint-review）→**十段链跑完本无 joint-review·需轮末钩或手动补跑**；CTO 已补跑（pid 3860549·2 席缺省版·5-15min）→出卷时 grade a/b 应有值→门→adopt；**定性=非缺陷·入口形层次**（CLI=单步不评分／ignite=只链不含轮末钩／runLoop=全含）·P3-v2 债+1：「ignite 形要不要接轮末钩（或文档化手动补跑）」。
