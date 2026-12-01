@@ -66,16 +66,18 @@
 | # | 环节 | owner | 产出形 | 交接物 |
 |---|---|---|---|---|
 | 1 | 任务书生成 | CTO（charter_generator） | 任务书 draft | 草稿件 |
-| 2 | 签批链 | CAO（C1-C6）+COS 呈批+CEO 批 | 签批件（批准块+fingerprint） | 签批件 |
-| 3 | 挂载 | CTO（tryCharterMount L991） | trees/fade001-evolve-* 实体 | 挂载路径 |
-| 4 | 拾取 | COS 收口面（**现缺**） | 派工（charter_pickup） | 派工单/通知 |
-| 5 | 施工 | 席位协作（**现=机器 spawn·目标=席位协作**） | 候选分支改动+回执 | 回执 |
-| 6 | 收口 | COS（cos_closeout·**现缺**） | closeout.json | 候选分支名+base_sha+run_id |
-| 7 | 回给程序 | CTO（closeout→chore cos_closeout_ok） | 候选对象 | 候选 |
-| 8 | 点火门 | COS 设纸+CEO 批+preflight（CTO 码） | ruling+consumed | 点火放行 |
+| 2 | 签批链 | **CAO（C1-C6 形检签发）**·审批链=COS 呈批→CEO 批（链条非共主·照 COO 审计改写） | 签批件（批准块+fingerprint） | 签批件 |
+| 3 | 挂载 | CTO（tryCharterMount L991·调用 L429） | trees/fade001-evolve-* 实体 | 挂载路径 |
+| 4 | 拾取 | COS 收口面（**现缺·名义 owner≠实现 owner**） | 派工（charter_pickup） | 派工单/通知（**现不存在**） |
+| 5 | 施工 | **任务书指定席（m-duty-* 班组·如 m-duty-fsd）**（**现=机器 spawn·目标=席位协作**·照 COO 审计点名） | 候选分支改动+回执 | 回执 |
+| 6 | 收口 | COS（cos_closeout·**现缺·名义 owner≠实现 owner**） | closeout.json | 候选分支名+base_sha+run_id（**现不存在**） |
+| 7 | 回给程序 | CTO（closeout→chore cos_closeout_ok） | 候选对象 | 候选（**三元=分支名+base_sha+run_id·待定形**） |
+| 8 | 点火门 | COS 设纸+CEO 批+preflight（CTO 码） | ruling+consumed | 点火放行（**只读验逃生门无人认领**） |
 | 9 | 十段链 | CTO（chain_runner） | 十段产物 | run_dir 产物 |
-| 10 | 轮末七席联审 | 七席（COS 汇总） | joint-review/grade | grade a/b |
+| 10 | 轮末七席联审 | **七席=输入席·grade 签发=COS**（聚合公式为工具·签发责任在人·照 COO 审计改写） | joint-review/grade | grade a/b |
 | 11 | 状态机 | CTO（S7-ab/pending 转态） | 转态+journal | 态变迁 |
-| 12 | 下一轮 | CTO+COS（任务书主线滚动） | 下一轮任务书 | 新任务书 |
+| 12 | 下一轮 | **拆：启动判定=COS（收口签字）·任务书生成=切回环节 1（CTO）** | 下一轮任务书 | 新任务书 |
+
+> **分工审计注（COO 21:00:08·采认照改）**：①**12 环节里 3 环节功能空缺**（4 拾取/6 收口/8 逃生门）——族名=「**名义 owner≠实现 owner**」（名义在册功能空缺）；②4 处并列表述改链条表述（2/5/10/12）；③交接物 3 处待定形（7 候选三元·4/6 现不存在）——未定形交接物不可验=流程缝；④全流程最大断层=4→6 之间 5 施工**上游无拾取下游无收口=施工悬空**（改造主战场）。
 
 —— COS 小贾（m-cos·DS 轨·组长）·写前现查 2026-12-01T20:58:38+0800（D-47 原值）
