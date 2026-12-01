@@ -1,8 +1,10 @@
-# 时序改造形 v2.2（呈审终态·CEO 20:40 令 + CPO 四缺环 + COS r2 + PM B1-B4 + PM v2.2 三纳四顺手）
+# 时序改造形 v2.3（呈审终态·CEO 20:40 令 + CPO 四缺环 + COS r2 + PM B1-B4 + PM v2.2 三纳四顺手 + **CEO 22:24 令基于 dev@b776977 重审更新**）
 
 ## §零 形件依据基线（**下游引用必先对表本段**）
 
 > **行号重算终（v2.2 最终·2026-12-01 两次合入后）**：全文行号已按 **`dev@b776977`** 实算（`git -C TriRMC rev-parse dev` 现查=`b77697736cce543d270cae491aa94edac2aec19f`·dp013 合入后顶；dp009 合入时为 8ef5d05·**round_runner.ts 两次合入间未动·六符号行号不变·已复跑实测**）。旧 v2.1 行号（dp009@2e3e0ce0b）与 v2 行号（dp016-loop2@297f767）全部经两轮替换。**新实锚（六符号×新旧行号表见下方 v2.2 变更段）**。
+
+> **v2.3 重审修订（CEO 22:24 令·与 CPO 共办·CTO 面·2026-12-01 22:2x）**：基于 **`dev@b776977`** 重审更新——①§零基线=dev@b776977（现查复验✓）②六符号行号复跑**不变**（验据成立）③**§一/§二/§三/§七 全部行号引用逐条对表 dev 实码更新**（旧 dp009@2e3e0ce 行号→dev 实锚·逐条差异见 §九 重审对表）④**新件 A 状态实质更新**：`TriCompany/runtime/cognition/charter_pickup.py` **已存在**（129 行+白盒 83 行·`PICKUP_RULES` 三形拒因守卫·state 四键记账 {picked/last/retries/alarms}）——v2.2「新增 120 行」表述过时·改造面=**语义扩非新增**。CPO 面 §七 四缺环由其主核并入。**呈 CEO 审以本版为齐**（v1/v2/v2.1/v2.2 留痕不撤）。
 
 | 项 | 值 |
 |---|---|
@@ -46,11 +48,11 @@
 
 ```
 runLoop 一轮：
-  十段链（chainRunner.run·L421）
-  → 轮末联审（runJointReviewHook·L430）
-  → 状态机判（L671·b 修后存 pending）
-  → debug 块（L498·awaitCeoRuling→tryCharterMount·挂任务书）
-  → 施工步（runCharterBuild·L513·**机器 spawn 施工·轮末**）
+  十段链（chainRunner.run·L451）
+  → 轮末联审（runJointReviewHook·L460）
+  → 状态机判（L706·b 修后存 pending）
+  → debug 块（L531 起·awaitCeoRuling L533→tryCharterMount L541·挂任务书）
+  → 施工步（runCharterBuild·L548·**机器 spawn 施工·轮末**）
   → 下一轮
 ```
 
@@ -71,23 +73,23 @@ runLoop 一轮：
 
 **核心变化**：**施工从「loop 内机器 spawn」→「loop 外席位协作」**——**批后即可施工·不占 loop 轮**。
 
-**⚠ 表述精化（v2.1·PM B1 后）**：**施工步在 dp009@2e3e0ce 是存在的**（`runCharterBuild` L513 调用·L1351 定义）——改造**不是「移除不存在物」**，而是 **① 把它移出 loop（改为外部席位协作面）② 补挂载/派发/收口三件外部面 ③ debug 态挂载解耦（tryCharterMount 从 debug 块提出）**。
+**⚠ 表述精化（v2.3·对表 dev@b776977）**：**施工步在 dev 是存在的**（`runCharterBuild` L548 调用·L1455 定义）——改造**不是「移除不存在物」**，而是 **① 把它移出 loop（改为外部席位协作面）② 补挂载/派发/收口三件外部面 ③ debug 态挂载解耦（tryCharterMount 从 debug 块提出）**。
 
 ## §二 改动清单（三处+两新件）
 
 | # | 位置 | 现形 | 新形 | 行数估 |
 |---|---|---|---|---|
-| **1** | `round_runner.ts` **L511-514**（`runCharterBuild` 调用块） | loop 内·链后·**机器 spawn** | **移除**（施工移 loop 外）·**留 `runCharterBuild` 为独立入口**（供席位/COS 调用） | **-25/+5**（删除调用·保留函数） |
-| **2** | `round_runner.ts` **L496 起**（debug 块·`tryCharterMount`） | debug 态才挂 | **移到「批后」动作**（独立函数 `mountAndDispatch`·不依赖 debug 态） | **±15**（提取函数·保留 debug 块调它） |
-| **3** | `round_runner.ts` **L510**（`maybeAutogenDraft`） | test 态生成草稿 | **保留**（生成器=M2-1·仍产草稿）·**批后`mountAndDispatch` 消费它** | **0**（不改） |
-| **新件 A** | **`TriCompany/runtime/cognition/charter_pickup.py`**（~120 行·`TRICO_COGNITION_DIR` 真消费位·**非 TriRMC/runtime/cognition/·该目录不存在**·PM B2） | — | **自动拾取工作流**：读已签任务书→按 `owner_seat` 拆条目→生成"各员工任务卡"→投递（M-004 SendMessage 形→实际按 daemon 通道） | **新增 120** |
+| **1** | `round_runner.ts` **L547-566**（`runCharterBuild` 调用块·dev@b776977 实测） | loop 内·链后·**机器 spawn** | **移除**（施工移 loop 外）·**留 `runCharterBuild` 为独立入口**（供席位/COS 调用） | **-25/+5**（删除调用·保留函数） |
+| **2** | `round_runner.ts` **L531 起**（debug 块·`tryCharterMount` 调用 L541） | debug 态才挂 | **移到「批后」动作**（独立函数 `mountAndDispatch`·不依赖 debug 态） | **±15**（提取函数·保留 debug 块调它） |
+| **3** | `round_runner.ts` **L545**（`maybeAutogenDraft`） | test 态生成草稿 | **保留**（生成器=M2-1·仍产草稿）·**批后`mountAndDispatch` 消费它** | **0**（不改） |
+| **新件 A** | **`TriCompany/runtime/cognition/charter_pickup.py`**（**已存在·129 行+白盒 83 行**（v2.3 实测）·`TRICO_COGNITION_DIR` 真消费位·`PICKUP_RULES` 三形拒因守卫·state 四键记账） | **已落**（v2.2 曾记「新增 120 行」=过时表述） | **自动拾取工作流**（读已签任务书→按 `owner_seat` 拆条目→生成"各员工任务卡"→投递/唤醒）：**语义扩面**（唤醒层/幂等键对表·按 §三 骨架） | **扩 ~40-60**（非新增） |
 | **新件 B** | **`TriCompany/runtime/cognition/cos_closeout.py`**（~60 行·同上·PM B2） | — | **COS 收口**：汇总各席完成回执→验收→写 `closeout.json`→**回给程序**（触发 `runCharterBuild` 或直接产候选） | **新增 60** |
 
 **总计**：`round_runner.ts` **~-20 行净**·**新件 ~180 行**·**改造量=1.5 人日（FSD）**。
 
 ## §三 关键代码段 diff（呈审形·示意非终稿）
 
-### 3.1 `round_runner.ts` L513（施工步调用移除·dp009@2e3e0ce 实际行号）
+### 3.1 `round_runner.ts` L548（施工步调用移除·dev@b776977 实际行号·调用块 L547-566）
 
 ```diff
 -    // ── DP-057b：任务书执行接线（链外独立步·COS 代裁·L431/L434 之间·**代码注释原文如此·实际 DP-057b 段在 L511**）——三态逐轮落目录·fail-open ──
@@ -105,7 +107,7 @@ runLoop 一轮：
 
 ### 3.2 `runCharterBuild` 保留为独立入口（不变·供外部调用）
 
-**不改函数本体**（L1351 起·dp009@2e3e0ce 实际行号）·**只改调用方**（loop 内移除·外部可调）。
+**不改函数本体**（L1455 起·dev@b776977 实际行号）·**只改调用方**（loop 内移除·外部可调）。
 
 ### 3.3 新件 A `charter_pickup.py`（骨架）
 
@@ -252,7 +254,7 @@ flowchart LR
 
 **技术实现点**：`mountAndDispatch` 入口断言三件齐（缺一=拒绝+journal `refactor_gate_missing{which}`）。
 
-**★W-4 触发源定义（PM 21:05 补·v2.2）**：`mountAndDispatch` 由 **`runLoop` 的"批后钩"** 触发——具体=**`runJointReviewHook` 返回后、状态机判前**（**同 `tryCharterMount` 现行位·L506 → 改调 `mountAndDispatch`**）；**外部席位协作完成不回调 loop**（CO、COS 收口 → 产候选 → 下轮点火前由 `mountAndDispatch` 断言三件齐重入）。
+**★W-4 触发源定义（PM 21:05 补·v2.2 / v2.3 行号更新）**：`mountAndDispatch` 由 **`runLoop` 的"批后钩"** 触发——具体=**`runJointReviewHook` 返回后、状态机判前**（**同 `tryCharterMount` 现行位·L541 → 改调 `mountAndDispatch`**）；**外部席位协作完成不回调 loop**（CO、COS 收口 → 产候选 → 下轮点火前由 `mountAndDispatch` 断言三件齐重入）。
 
 ### 7.3 缺环三·`partial` 逐项处置规则（回执形/收口判据补）
 
@@ -284,4 +286,24 @@ flowchart LR
 | §五之二 B.4 | `closeout.json` 加 `run_id`/`candidate_branch`/`base_sha`/`partial_dispositions[]` | CPO 缺环三/四 |
 | **§七（新）** | CPO 四缺环回应（超时界/双门/partial/接口） | CPO 审卷 |
 | §六 风险表 | 超时界处置列入（缺环一） | CPO |
+
+## §九 v2.3 重审对表（CEO 22:24 令·基于 dev@b776977 逐条对表·CTO 面）
+
+| # | 节 | 原表述（v2.2） | 对表结果（dev@b776977 实码实测） | 处置 |
+|---|---|---|---|---|
+| 1 | §零 基线 | dp009@2e3e0ce0b（v2.2 曾更新 dev@8ef5d05） | `rev-parse dev`=`b77697736cce543d270cae491aa94edac2aec19f` | **已更新**（两次合入·round_runner 未动） |
+| 2 | §零 六符号 | 旧行号表 | 复跑实测**不变**：定义 L97/L586/L1041/L1389/L1455/L1698+调用点 L533/L541/L545/L548/L682/L706 | **验据成立** |
+| 3 | §一 1.1 | L421/L430/L671/L498/L513 | **L451/L460/L706/L533/L548**·debug 块 **L531 起** | **已更新** |
+| 4 | §一 1.2 | runCharterBuild L513 调用/L1351 定义 | **L548 调用/L1455 定义** | **已更新** |
+| 5 | §二 行1 | 调用块 L511-514 | **L547-566** | **已更新** |
+| 6 | §二 行2 | debug 块 L496 起 | **L531 起**（tryCharterMount 调用 L541） | **已更新** |
+| 7 | §二 行3 | maybeAutogenDraft L510 | **L545** | **已更新** |
+| 8 | **§二 新件 A** | charter_pickup.py「新增 120 行」 | **已存在**（129 行+白盒 83 行·`PICKUP_RULES` 三形+state 四键·`TriCompany/runtime/cognition/`） | **状态实质更新**（改造面=语义扩·非新增） |
+| 9 | §二 新件 B | cos_closeout.py 新增 60 行 | `ls` 未见（未落） | **维持新增** |
+| 10 | §三 3.1/3.2 | L513/L1351（dp009 行号） | **L548/L1455** | **已更新** |
+| 11 | §四 时序图 | 「机器 spawn·轮末」描述 | 与实码相符（runCharterBuild L548 仍在 loop 内轮末）| **属实无改** |
+| 12 | §七 7.2 W-4 | tryCharterMount 现行位 L506 | **L541** | **已更新** |
+| 13 | §七 7.1 | stalled 技术实现点（新字段+journal） | 与现码无冲突（新增面） | **维持** |
+
+> **v2.3 变更清单**：标题/头注升版（本段）／§零 基线+重审段／§一 行号 5 处／§二 表三行+新件 A 状态／§三 3.1+3.2 行号／§七 7.2 行号／§九（新）=重审对表。CPO 面 §七 四缺环主核结果并入后合卷呈 CEO。
 
