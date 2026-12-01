@@ -4,7 +4,7 @@
   "form": "inline",
   "complexity": "simple",
   "source_dp": "DP-20261201-001",
-  "revision_note": "r1（COS 起草核·2026-12-01T09:40:40+0800）：CEO 12-01 09:39 催令→即刻起草（状态如实未起·不讳）；三引件齐（CTO df0434e40 §四／CEO 21:47+21:59 裁／C4-b caa8f71+三提醒+九案）；三 items（状态机计数器/代批机制/C4-b 实施）；complexity=simple 候 CTO 预核改判；三字段候补；CTO 预核冻结后放签。",
+  "revision_note": "r1（COS 起草核·2026-12-01T09:40:40+0800）：CEO 12-01 09:39 催令→即刻起草（状态如实未起·不讳）；三引件齐（CTO df0434e40 §四／CEO 21:47+21:59 裁／C4-b caa8f71+三提醒+九案）；三 items（状态机计数器/代批机制/C4-b 实施）；complexity=simple 候 CTO 预核改判；三字段候补；CTO 预核冻结后放签。｜r1.1（COS·2026-12-01T09:41:10+0800）：BOD 09:40:30 转 CTO 实况对齐——①plan 补两件 ETA 与依赖序（C4-b=施工前置 FSD·ETA 2h／M2-1=设计件 CTO·ETA 3h·并行·L1/L2 面不动）②**新增 DP-014-4 M2-1 生成器骨架**（BOD 令 P2 任务书须含，r1 起草遗漏·如实补）；三字段仍候补。",
   "cao_approval": {
     "checks": {
       "naming": {
@@ -73,9 +73,10 @@
     ]
   },
   "plan": [
-    "环境前置：只读核现状锚（runCharterBuild ADOPT=1 面/L391 联审 hook/charter_sign _c4_schema）+CTO 预核定稿（complexity 判/实现面出入）",
-    "条 ①②③ 施工（状态机计数器+EXIT_GATE 双维／COS 代批机制／C4-b 实施）",
-    "verify 六项（见 observable_acceptance）→CTO 复核→STE 门禁→COS 验收"
+    "环境前置：只读核现状锚（runCharterBuild ADOPT=1 面/L391 联审 hook/charter_sign _c4_schema）——三方实况：C4-b 未实施（cos_delegated 计数=0）/M2-1 生成器未出件/无依赖卡点（P1 已全关）",
+    "两件并行（CTO 09:40 实况·ETA 已给数）：①C4-b 实施=施工前置（FSD·ETA 2h·~20 行条件分支+六断言）②M2-1 生成器骨架=设计件（CTO·ETA 3h·模板+74 条 schema/自检 C1-C6 复用/接入点=runLoop 施工步前/与 COS 代批门接口面/去重频控）——唯一约束=L1/L2 面不动",
+    "条 DP-014-1/2 施工（状态机计数器+EXIT_GATE 双维／COS 代批机制）+C4-b 落码+M2-1 设计件定稿",
+    "verify 六项 →CTO 复核→STE 门禁→COS 验收"
   ],
   "verify": [
     {
@@ -143,6 +144,17 @@
       "target": "TriCompany/runtime/cognition/charter_sign.py",
       "verify": "见 verify 4 → EXIT=0",
       "rollback": "git revert",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "DP-014-4",
+      "title": "M2-1 loop 自生成器骨架（设计件·CTO 出件）",
+      "product_design": "loop 自己生成任务书=自演化的入口件；生成器须受模板与范围约束、可去重、与 COS 代批门对接。",
+      "tech_design": "模板+74 条 schema；自检复用 C1-C6（生成即机检）；接入点=runLoop 施工步前；与 COS 代批门接口面（生成件→COS 代批→施工）；去重/频控（每轮 1 件·同内容去重）。**本件=设计件（CTO·ETA 3h·09:40 实况已派）**+最小实现面；细化实现可随 P2 v2 批。",
+      "change": "设计件+最小实现面",
+      "target": "TriCompany/runtime/cognition/（生成器新件·按 CTO 定件位）",
+      "verify": "生成器对测试内容域产出合规件（C1-C6 过）∧ 每轮 1 件 ∧ 去重生效 → EXIT=0",
+      "rollback": "不适用（新增件·未接入即零影响）",
       "owner_seat": "cto"
     }
   ]
