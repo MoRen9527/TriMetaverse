@@ -18038,3 +18038,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3339f7 监视器拍（18:09）：loop-11 preflight/qualify 过（10:05:08）·段 3 plan_scope 进行中（3 进程活·对照 loop-10 该段 ~5.8min）——无变化无红线。
 
 - ㊿+3340f8 监视器拍（18:14）：**loop-11 已过七段**（preflight/qualify/plan_scope 10:11:14/dce/verify/score 10:11:32/score_skill 10:13:56）·8 进程活——剩 close_skill/close/notify_done+施工步候·无红线。
+
+- ㊿+3341f9 **结构问题二（CTO 18:17:47·COS 18:18:01 呈 CEO）**：runLoop 顺序=十段链→联审→状态机判→**debug 块（absent 挂起）**→**施工步**——**联审 grade 低→转 debug→挂起→施工步不可达**；今晚两次半边（loop-10=test 但 TRICO_TC_ROOT 未设→施工 skipped／loop-11=设了但联审先跑→grade 低→debug→施工不可达）；**COS 裁 b（D-39）=test 态联审不立即转态·下一轮再判**（小改+语义顺）·记债明日施工；今晚预期=grade 45/44 级→转 debug→施工不可达→**今晚候选跑不出=可接受（机制实证已足）**·明日 b 改后跑真施工轮；**今日机制实证清册**=十段 10/10／7 席真联审 grade 非 null／状态机 S7（判据错已勘）／顺序结构（联审先于施工→debug 阻断）——四层全清。
