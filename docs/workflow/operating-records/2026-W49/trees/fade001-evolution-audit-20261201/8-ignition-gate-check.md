@@ -67,7 +67,7 @@
 |---|---|---|---|---|
 | 1 | 任务书生成 | CTO（charter_generator） | 任务书 draft | 草稿件 |
 | 2 | 签批链 | **CAO（C1-C6 形检签发）**·审批链=COS 呈批→CEO 批（链条非共主·照 COO 审计改写） | 签批件（批准块+fingerprint） | 签批件 |
-| 3 | 挂载 | CTO（tryCharterMount L991·调用 L429） | trees/fade001-evolve-* 实体 | 挂载路径 |
+| 3 | 挂载 | CTO（tryCharterMount L991·调用 **L506**·运行基线 dp009@2e3e0ce0b） | trees/fade001-evolve-* 实体 | 挂载路径 |
 | 4 | 拾取 | COS 收口面（**现缺·名义 owner≠实现 owner**） | 派工（charter_pickup） | 派工单/通知（**现不存在**） |
 | 5 | 施工 | **任务书指定席（m-duty-* 班组·如 m-duty-fsd）**（**现=机器 spawn·目标=席位协作**·照 COO 审计点名） | 候选分支改动+回执 | 回执 |
 | 6 | 收口 | COS（cos_closeout·**现缺·名义 owner≠实现 owner**） | closeout.json | 候选分支名+base_sha+run_id（**现不存在**） |
