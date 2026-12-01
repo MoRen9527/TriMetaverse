@@ -30,11 +30,11 @@
 | 项 | 值 |
 |---|---|
 | 仓 | **TriRMC** |
-| **运行基线（合入后·优先）** | **`dev@b776977`**——两次审批合入后 dev 主基线（APPROVE-dp009-dev-20261201 → merge `8ef5d05`；APPROVE-dp013-dev-20261201 → merge `b776977`·3 files +477 纯新增） |
+| **运行基线（合入后·优先）** | **`dev@c60c801`**——**三次审批合入后** dev 主基线（APPROVE-dp009-dev-20261201 → merge `8ef5d05`；APPROVE-dp013-dev-20261201 → merge `b776977`；**APPROVE-dp017-timing-dev-20261202 → merge `c60c801`·v2.4.0 施工五件 1 file 44+/18-**） |
 | 历史运行锚（loop-12/13 实跑时） | `dp017-loop@2e3e0ce0b` = `dp009@2e3e0ce0b`（同 commit·已随 dp009 合入 dev·`runCharterBuild` 命中 2·BOD 20:53 实跑） |
-| **commit（当前基线）** | **`b776977`**（=dev 顶·`git rev-parse dev` 现查=`b77697736cce543d270cae491aa94edac2aec19f`·含 dp009 全部施工 [DP-057b 回退引擎/DP-014-1/M2-1/b+S7-ab/retry/R1/R5/R3/V2/N 落实] + dp013 charter_adopt 三件 +477） |
-| **行号基准 commit** | **`8ef5d05`**（round_runner.ts 自 8ef5d05 至 b776977 **未动**——b776977 上六符号复跑同值 L97/L586/L1041/L1389/L1455/L1698=**不变即验据**；**行号按 8ef5d05 实算与 b776977 等价有效**·关系一句话：行号基准 commit 是当前基线的祖先·且被判行号文件在两者间无差） |
-| 反例（勿用） | `dev@153b137ac`（11-27 旧顶·**已被 b776977 取代**·历史归档面）——**不含上述全部**·`runCharterBuild`/`maybeAutogenDraft`/`charter_build`/`DP-057` 零命中（PM B1 核过·BOD 20:53 三基线实锚）。**以 153b137 为引的件一律重引本表基线** |
+| **commit（当前基线）** | **`c60c801`**（=dev 顶·`git rev-parse dev` 现查=`c60c801b20d778b3ad23466674951fc67897ce0e`·dp009 全部施工 + dp013 charter_adopt 三件 + **v2.4.0 施工五件**） |
+| **行号基准 commit** | **`c60c801`**（**本轮 round_runner.ts 变更（+44/-18）→行号全表重测**·六符号新值见 §十二：定义 L97/L580/L1067/L1415/L1481/L1724＋mountAndDispatch L1036 新符号；历史等价段（8ef5d05→b776977 无差）仅对旧版本有效） |
+| 反例（勿用） | `dev@153b137ac`（11-27 旧顶·**已被 c60c801 取代**·历史归档面）——**不含上述全部**·`runCharterBuild`/`maybeAutogenDraft`/`charter_build`/`DP-057` 零命中（PM B1 核过·BOD 20:53 三基线实锚）。**以 153b137 为引的件一律重引本表基线** |
 
 > **v2.2 变更段（2026-12-01 合入后·BOD 令收尾四步之 d）**：**基线随 dp009→dev 合入更新**——运行基线 `dp009@2e3e0ce0b`→**`dev@8ef5d05`**（`git -C TriRMC rev-parse dev` 现查=`8ef5d05a000eb50c517fa318eed71455a2bfa70f`）。六符号×新旧行号**实测对表**（dev@8ef5d05 工作区 `grep -n` 实算·合并偏移以实测为准·正文其余行号引用按本表对表换算）：
 
@@ -386,4 +386,28 @@ flowchart LR
 
 ---
 小狄（CTO）·ADR-001 落款=%cI 代引（本件 commit 时戳）
+
+## §十二 v2.4.0 施工合入后行号复跑表（dp017-timing→dev `c60c801` 合入后·2026-12-02 合入序）
+
+> `git -C TriRMC rev-parse dev` 现查=`c60c801b20d778b3ad23466674951fc67897ce0e`——round_runner.ts 本轮变更（1 file 44+/18-）→**六符号全表重测如下**（Δ 相对 §九 表=dev@b776977 时代值）：
+
+| 符号 | b776977 时代（§九） | **c60c801 实测** | Δ |
+|---|---|---|---|
+| `nextStateTransition` 定义 | L97 | **L97** | 0 |
+| `nextStateTransition` 调用 | L706 | **L700** | -6 |
+| `computeJointGrade` 定义 | L586 | **L580** | -6 |
+| `computeJointGrade` 调用 | L682 | **L676** | -6 |
+| `awaitCeoRuling` 定义 | L1698 | **L1724** | +26 |
+| `awaitCeoRuling` 调用 | L533 | **L536** | +3 |
+| `tryCharterMount` 定义 | L1041 | **L1067** | +26 |
+| `tryCharterMount` 调用 | L541 | **L1037**（mountAndDispatch 内） | — |
+| `maybeAutogenDraft` 定义 | L1389 | **L1415** | +26 |
+| `maybeAutogenDraft` 调用 | L545 | **L548** | +3 |
+| `runCharterBuild` 定义 | L1455 | **L1481** | +26 |
+| `runCharterBuild` 调用（loop 内） | L548 | **已移除**（§二 #1·改 build_pending_external 悬挂） | — |
+| **`mountAndDispatch` 定义（新）** | — | **L1036** | 新符号 |
+| **批后钩调用（新）** | — | **L463**（hook L460 返回后·debug 块前） | 新符号 |
+| `runJointReviewHook` 调用 | L460 | **L460** | 0 |
+
+> **§零 表格自洽核（三关：值正确/对表齐/内部自洽）**：运行基线行=c60c801／commit 行=c60c801／行号基准 commit 行=c60c801——三行同值自洽；六符号表（本 §十二）实测自证；「以 153b137 为引」反例注保持。
 
