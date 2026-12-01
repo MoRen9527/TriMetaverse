@@ -17886,3 +17886,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3263Y1 **开工三席已派（COS 13:36 回执）**：SDE=DP-016-1 环境面·CTO=DP-016-2+3·FSD=DP-016-4 并行；sg 值席暂不需（三席全本地·经 ssh/tmux 操作河源）；代裁剩 24 分钟窗口；**监视器升级 5 分钟拍（新 cron 478b6cf2·旧 10min e9964966 已撤）**。
 
 - ㊿+3264Y2 **COS 代裁第一件（13:37:58·14:00 窗口内·事后呈 CEO）**：CTO 核出 flag=debug（治理面）→**COS 裁「准转 test」**（理由三条=CEO 21:47 已立 test 态正常机制/本次只 1 次验证非批量/留痕可回退；条件三条=journal 留痕+只跑 1 次+验证后是否保留 test 候 CEO 定）；**可逆**（flag 可回退）——已呈 CEO 知情。另 CTO 四缺实况（TC 检出=deploy/TriRMC dist 无 charter_adopt/flag=debug/cron env 待核）→SDE 已派三缺即刻·CTO 不干等。
+
+- ㊿+3265Y3 **FSD DP-016-4 已交（13:39·TriRMC 4cb8d1f·sg 顶）**：①grade.source 标记（joint|synthetic）②adoptScoreGate 双前置拒因（grade_absent/grade_synthetic_not_adoptable）③synthetic-<kind>-<ts>.json 前缀；九案不破（C4-b 11/11+案L 五断言+三套 132/132）；落点 round_runner 导出面（charter_adopt 本体在建可直消费）——已转 CTO 复核。
