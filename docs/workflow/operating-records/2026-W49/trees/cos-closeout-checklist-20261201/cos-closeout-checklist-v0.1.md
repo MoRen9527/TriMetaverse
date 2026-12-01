@@ -14,7 +14,7 @@ COS 收口=链首（任何任务和树必须有 COS 收口）·四角色链=**CO
 | # | 项 | 判据形 | 真源/状态 |
 |---|---|---|---|
 | A | **版本合规** | 三段式 `v\d+\.\d+\.\d+`／段位语义（major 重大/minor 功能结构增改/**patch 勘误微修**）／`version_approved_by` 非 `pending` 非空（**呈审件可 pending·生效须批·批准权=CEO**）／**批准字段缺失=未批=不得生效**（CAO 建议·与 D-67 c 款一致） | CEO 22:49 令·CAO D-67 增补款 TC `7e769c9`·**候 CEO 批版本号后生效** |
-| B | **元信息头** | **七字段**（`sourceOfTruth`/`publishedFrom`/`syncMode`/`publishTier`/`supportPublishedCopy`/`supportSyncRule`/`lastSyncedAt`——**必填性按 syncMode 分支待发布规范 owner 定**）＋**CAO 审查标识**三键（`cao_reviewed_by`=`cao` 固定/`cao_review_at` ISO8601 且**晚于 lastSyncedAt**/`cao_review_ref` 非空可点开·**审在源件·拷贝随同步继承·ref 指源件审查锚**）——**三键要么全缺（未审=合法状态）·要么全齐·半写=退回·自填=伪造（按 D-15 处置）**；**存量件不追溯补标**（历史冻结·新件与改版件适用） | CEO 23:01/23:06 令·CAO 语义说明 TC `8524f93`（实读据 `host-object-publish-flow.md` L7-16+`source_publish_check.py` L2206-2216）·字段形 TC `51810c8`·**样例五件=纪律册附录 L1865（A 源件简形/B 常规形/C 员工发布面〔双宿主位强制〕/D 拷贝件/E 审查三键·照抄不靠悟）** |
+| B | **元信息头（合并单节）** | **`## 元信息头` 单节·12 字段**（版本/`version_approved_by`/`cao_reviewed_by`/`cao_review_at`/`cao_review_ref`/`sourceOfTruth`/`publishedFrom`/`syncMode`/`publishTier`/`supportPublishedCopy`/`supportSyncRule`/`lastSyncedAt`——**版本/审批/审查/同步四类都在一节·不分两块**〔CEO 23:42 定谳〕）；条件必填按 syncMode 分支（无拷贝=省·禁造假 D-15）；**章按档位核**（major/minor→CEO 章·patch→CAO 章）；三键全缺=未审合法·半写退·自填伪造；存量不追溯 | CEO 23:42 合并令·CAO 语义 `8524f93`·字段形 `51810c8`·**样例五件=L1865（按合并形更新）** |
 | C | **表格自洽核** | 同表多值联动·**禁裸多值并列**（如运行基线/commit/行号基准三值关系须一句话写死） | CEO 22:37 抓 v2.3 实锚·我面呈审三关 |
 | D | **基线对表+时效** | 形件依据 commit vs 实际检出顶对表·**漂移即行号/语义重核**（V8） | PM 监督形 v1.1 V8·今晚 v2.1 锚差 4 提交活案例 |
 | E | **回执四硬项** | `changed_files`/`self_test` 读数/`git` 状态/`impact_scope`——缺一=incomplete 不静默 | 我面 r2·A 条 |
@@ -28,6 +28,7 @@ COS 收口=链首（任何任务和树必须有 COS 收口）·四角色链=**CO
 | M | **分支治理** | 一任务一分支／提审包六字段／**合回来才算销账**／合入即退役 | version-governance.md·CTO 裁定 |
 | N | **写库形（D-94 五步形）** | add 显式→cached 核对→**无 --cached 先验空**→**`commit -m「…」-- <路径>`（-m 前置）**→post-check | D-94 增补款三 TC `0ac5b8a` |
 | O | **版本号机械检查三校验点** | 点1 件头 `> **版本**:` 与 `> **version_approved_by**:` 两行存在／点2 正则 `v\d+\.\d+\.\d+`／点3 收口门 approved 非 pending | CTO 出形（`08cd13a31` 回执）·脚本实现候 FSD |
+| P | **写时刻机械闸（enforce 即日）** | 时刻位用**非语义记号 `⟦TS⟧`**（钩子代填现查值）·可疑形态（模糊段/未来时点/date 命令串）无记号=**拒写**·**代码域豁免**（src/**scripts/**.ts/.py/.sh 不拦）·引用旧文 xx 段归抽检 | CEO 23:44「直接上」·CTO 上线五步·CAO 误伤读数面 |
 
 ## 三 · 执行形
 
