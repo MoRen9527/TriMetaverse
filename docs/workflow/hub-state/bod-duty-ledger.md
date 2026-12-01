@@ -17954,3 +17954,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3297b5 **监视器拍（14:42）**：loop-10 journal 至 06:36:16 score ok 全六段在卷；**exam.json 已生成（联审原料在备）**·score-skill.json 未现·dsh spawn 进程未捕获（grep 形面）——段 7 进行中·15min 超时窗 ETA ~06:51Z（14:51）——候七席 grade。
 
 - ㊿+3298b6 **段 7 过（机制通）·名实判（COS 14:42:08）**：①stage_ok 06:40:36=今日首 spawn 段真跑通·**但实际只 2 席**（score_skill_spawn.py L27 _DEFAULT_SEATS=("cos","coo")·SEATS 缺省 2）——真七席须显式 `SCORE_SKILL_SEATS=cos,coo,cto,cpo,cfo,cmo,cho`——**2 席≠7 席·不冒充**②grade 面 a/b=null（final_scores_basis=engine+joint-review·joint-review.json 未见·或段 8+ 产）→双前置门 grade 条件未满足③进程活（6）·段 8+ 在跑④CTO 建议 P3-v2 明确 loop 形七席=SCORE_SKILL_SEATS 显式配（或改缺省 7 候裁）·COS 同意显式配。
+
+- ㊿+3299b7 **监视器拍（14:43）**：loop-10 七段 ok 至 score_skill（06:40:36）·**opinions.json 已产（两席分数在卷·cos-1 I1=11/I2=6 等）**+score-skill/subjective-score/trend 齐——段 8-10 续跑中——候采纳门终判。
