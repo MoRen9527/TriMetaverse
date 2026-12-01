@@ -58,7 +58,20 @@
   ],
   "product_change": "候 CPO 补填",
   "pricing_impact": "候 CPO 补填",
-  "cost_gate": "候 CFO 补填（河源 DS 轨）",
+  "cost_gate": {
+    "rail": "河源 DS 轨（deepseek-flash）——本件=施工轮 1 次（seed+联审+adopt）·不耗 GLM 周窗",
+    "hard_stop_line": "【无我方全局 DS 停线】真断供=DS 平台侧余额耗尽返 402/insufficient balance（无预警）；若涉 fade001 四段 spawn 则另受其段级 _BALANCE_FLOOR_CNY=20 门（仅挡该段·非全局）",
+    "rail_clarification": "照 2026-12-01 新口径（CFO 11-30 22:47 勘正）：不写「DS<20 硬停」旧措辞",
+    "warning_lines": "≤30 CNY 预警／≤15 再催（窗口 0.4-1h 须立刻充）——照 CEO 2026-11-30 谕",
+    "ds_burn_rate": "本日实测带 0.5-26.4 CNY/h（静默 0.5／中活 8／高活 26.4）——本件 1-2h 全链估 16-53 CNY 区间",
+    "balance_at_fill": "130.44 CNY @2026-12-01T17:19:44（距 30 预警线 100.44）",
+    "estimate_note": "施工轮 1 次（seed+联审+adopt·估 1-2h）——预估 token 四分列候开工后按实耗补（编制时无基数·如实标）",
+    "gate_required": true,
+    "gate_owner": "CFO",
+    "enforcement": "平台 402 为真断供；30/15 两级预警达 COO+COS；常规三锚双轨读数照役",
+    "monitoring": "常规三锚（18:30）DS 读数·耗率>15 CNY/h 持续即加拍",
+    "set_at": "2026-12-01T17:20+08:00"
+  },
   "execution_constraints": {
     "baseline_commit": "5f84d1b90",
     "baseline_note": "河源 TriRMC dp016-loop 面（DP-013 charter_adopt 在 dp013-adopt·须并入 build）",
