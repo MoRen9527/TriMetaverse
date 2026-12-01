@@ -1,66 +1,70 @@
-# CPO 卷 · fade-001 挂载拾取工作流嫁接设计（TriMMC 实践 × fade-008 PACE·CEO 21:27 令）
+# CPO 卷 · fade-001 调用 fade-008 挂载拾取面·调用契约草案（CEO 21:27 令+21:29 勘正·三件之一二）
 
-- sourceOfTruth: 本件（三面对照表+嫁接设计·=charter_pickup 设计输入·接 P1/P2）
+- sourceOfTruth: 本件（调用契约草案五面+接入点图·=charter_pickup 设计输入·接 P1/P2）
 - syncMode: write-time
 - lastSyncedAt: 卷面时戳锚=git commit 时戳（零手打·D-47 增补款正形）
-- 令源: CEO 2026-12-01 21:27 原话「TriMMC 上挂在拾取是成熟的…CPO 去取过来，在咱们这设计成工作流和程序化的东西，也就是 fade-001 嫁接上 fade-008」（BOD 勘正：挂载拾取实例=**fade-008**·fade-007=上下文水库）
-- 取证面（真读）：fade-008 `docs/execution/fade-008-governance-loop.md` §2/§3/§4/§5 全文 · TriMMC 本地检出 `src/orchestration/employee-scheduler.ts`（5 态机）+`docs/engineering/employee-orchestration-design.md` §3.3（调度器设计）+`src/task-controller/`+`src/fade/`（closing-gate/driver/store/state-machine）· 本审计环节 3/4/5 卷（fade-001 现状）· **如实注：TriMMC sg 运行面实测未取**（BOD/值席通道可转读数·本卷基于本地码面+设计卷）
+- 令源: CEO 2026-12-01 21:27「TriMMC 上挂在拾取是成熟的…CPO 去取过来，设计成工作流和程序化」→**CEO 21:29 勘正**：「**fade-001 和 fade-008 仍旧是两套独立的 fade 实例，只是 fade-001 的进化 loop 嫁接了 fade-008（相当于调用）**」——BOD 勘正：挂载拾取实例=**fade-008**（fade-007=上下文水库）
+- **语义定谳（CEO 21:29）**：两套独立实例·**不是合并**；嫁接=**call/invoke**——fade-001（进化 loop）**调用** fade-008（治理闭环·挂载拾取面）。四条设计要求照办：①两套独立边界不动 ②定义调用契约五面 ③fade-001 侧只做调用接入（adapter/客户端·**不抄逻辑**）④三面对照表=样本→接口→接入点（不写「抄改」）。
+- 取证面（真读）：fade-008 §2/§3/§4/§5（拾取三校验/四面矩阵/分野/幂等键 charter-id/拆树权执行域/SLA≤1h）·TriMMC `employee-scheduler.ts`+design §3.3（5 态机/并发/超时/重试/DispatchResult 指名到人）·本审计环节 3/4/5 卷（fade-001 现状）·**如实注：TriMMC sg 运行面实测未取**
 
-## §一 · TriMMC 成熟实践摘录（工作流层面·样本+机制）
+## §一 · 三面对照表（样本 → 接口 → 接入点）
 
-| 面 | TriMMC 做法（实锚） |
-|---|---|
-| **挂载承载** | `src/fade/`（store/driver/state-machine/closing-gate）——任务记录程序面落 store，driver 驱动状态机；非「复制文件到某目录」形 |
-| **拾取** | `Employee Scheduler`：**5 态机 `queued → assigned / escalated → running / accepted / rejected → done`**（sub-task 递归调度）——拾取=从队列取并被调度器分配（程序面·全自动） |
-| **派工** | `RoutingDecision → DispatchRequest → DispatchResult{assignedTo: employeeId}`——派工结果**指名到人（employeeId）** |
-| **拆树** | sub-task 递归调度（任务可再分派子任务） |
-| **校验/护栏** | 每员工并发上限（默认 1·CTO/CPO 2-3）／全局并发上限（默认 10·防 token 爆炸）／优先级队列 P0 抢占>P1>P2／超时 30min→**自动 ESCALATE 上级**／失败重试 2 次→第 3 次**切换备选员工** |
-| **SLA** | 任务级超时 30min→escalate（**无「拾取校验 ≤1h」类显式 SLA**——对照缺口） |
+| 面 | TriMMC 实践（**工作流样本**·非实现来源） | fade-008 **调用面**（接口定义·被调方） | fade-001 **接入点**（调用契约·调用方） |
+|---|---|---|---|
+| 挂载 | 程序面 store 落记录（`src/fade/`） | 登记周平面·**三锚齐=备料毕**·跨域五素信封 | 批后→点火前，**调用 fade-008 挂载/登记面**；本地不复制登记逻辑 |
+| 拾取 | Scheduler 5 态机（queued→assigned→running→accepted/rejected→done·sub-task 递归） | **拾取三校验**（①原始态在周平面 ②charter-id 幂等查重 ③执行域值在四面矩阵·任一缺=fail-closed）＋四面路由矩阵（`M-service/M-local/R-service/R-local`）＋**分野**（服务域全自动/本地域值守） | **`charter_pickup`=adapter**：调 fade-008 拾取面，收「拾取结果」；**不实现拾取逻辑**（不在本地重建三校验/路由） |
+| 派工 | DispatchRequest→DispatchResult{**assignedTo: employeeId**} | 拆树权=**执行域**（charter-id:tree-id=1:n）·复核=COO·同工禁双树 | 收 fade-008 派工回执（指名到席）→转 COS 收口面（派工单/通知） |
+| 校验 | 并发上限/超时 escalate/重试 2 次切备选 | 三校验＋幂等键=**charter-id（登记面主键）** | adapter 侧只做**调用侧校验**：入参完整性（五面输入齐）＋**响应契约校验**（回执含 charter-id/指派席/结果码） |
+| SLA | 超时 30min→escalate（任务级） | **拾取校验≤1h**·登记当日·G1 分流≤当日 | adapter 侧超时/重试参数（建议：调用超时<N 分钟·失败重试 2 次·按 TriMMC 参数形候 CTO 定） |
 
-## §二 · 三面对照表（挂载/拾取/派工/校验/SLA）
+**一句判**：**TriMMC=程序面工作流样本（供参数形参考）·fade-008=被调的挂载拾取实例（接口定义方）·fade-001=调用方（只做 adapter）**——三者关系=样本参照/被调/调用，**不是抄改，也不是合并**。
 
-| 面 | TriMMC 实践 | fade-008 PACE 设计 | fade-001 现状（今晚环节 4 实锚） | 判 |
-|---|---|---|---|---|
-| **挂载（A）** | 程序面 store 落记录（自动） | 备料登记周平面登记面（charter-id+原始态件+台账挂行·**三锚齐=备料毕**·跨域五素信封）——人机协作面 | mount 复制到 `trees/`·**无消费者**（全仓零读取）·双路分裂（trees vs staging） | **参考面不同**：TriMMC 存程序面·fade-008 挂周平面·fade-001 挂了个没人读的树目录（fail） |
-| **拾取（C）** | 调度器从队列取→路由→assign（5 态机·全自动） | **拾取三校验**（①原始态在周平面②charter-id 幂等查重③执行域值在四面矩阵·任一缺=fail-closed）+四面路由矩阵+**分野**（服务域全自动/本地域值守·部署脚本层封装） | **功能零存在**（代码/消费面/owner 三空缺） | fade-001 缺；**fade-008=规范、TriMMC=程序**——恰好互补 |
-| **派工** | DispatchRequest→DispatchResult{assignedTo}·任务分到员工（employeeId） | 拆树权=**执行域**（charter-id:tree-id=1:n）·复核=COO·同工禁双树 | 机器 spawn 一体（无派工面） | TriMMC 指名到人=成熟；fade-001 直接「一人全做」（环节 5 错配） |
-| **校验** | 并发上限/超时 escalate/重试 2 次切备选/优先级队列 | 拾取三校验+**幂等键=charter-id（登记面主键）**+同工禁双树 | 链外零段门管辖（A1 无对应段·环节 9） | 三层各有一套·**fade-001 最薄（无）** |
-| **SLA** | 任务超时 30min→escalate | 备料→登记=当日·G1 分流≤当日·**拾取校验≤1h** | 无界（仅今晚我卷 6 补了回执 1 工作日界） | fade-008 最完整·TriMMC 缺拾取面 SLA |
+## §二 · 调用契约草案（五面·接 P1/P2）
 
-**一句话**：**TriMMC=程序面成熟（5 态机/并发/超时/重试全在）·fade-008=工作流面成熟（三校验/四面路由/分野/SLA 全有）·fade-001=两缺**——CEO 令的「嫁接」=把两者拼起来落下。
+| # | 面 | 契约内容 |
+|---|---|---|
+| **①** | **调用时点** | **fade-001 批后 → 点火前**（CEO 20:39 时序对位：任务书批→挂载→拾取→施工→点火跑十段；调用发生在「批后」这一跳，失败则不点火） |
+| **②** | **输入** | 已签任务书（`charter-id`+文件指针）·`target_week`（长格式 `2026-Wxx`·normWeek 同形）·`owner_seat` 面（`items[].owner_seat`·m-xxx 定名形）·来源指针（batch/轮次 run_id）——**输入即调用参数集·不传本地私有结构** |
+| **③** | **输出** | 拾取结果三件：①**派工回执**（charter-id×指派席×任务卡指针）②拾取状态（accepted/rejected+reason_code）③**charter-id 幂等键**（登记面主键·回执必带） |
+| **④** | **失败面** | **fade-008 不可用（调用失败/超时/契约不符）→ fade-001 侧 fail-closed：不点火**（journal `pickup_unavailable{charter_id, reason}`）；**不兜底自实现拾取**（兜底=悄悄变成第二套实现=两真源，禁） |
+| **⑤** | **幂等** | 同 `charter-id` 重复调用→**同结果**（被调方幂等·调用方不因重试产生双派工）；与 P2 状态机 `dup_pickup` 拒**一脉**（调用侧幂等记录=charter-id 已派则拒重投） |
 
-## §三 · 嫁接设计（fade-001 挂载拾取工作流+程序化件·=charter_pickup 设计输入）
+## §三 · 接入点图
 
-### 工作流六步（fade-008 C 面落形）
+```
+fade-001（进化 loop·调用方）                    fade-008（治理闭环·被调方 独立实例）
+┌─────────────────────────────┐              ┌──────────────────────────────┐
+│ ① 批（任务书签毕）            │              │  P Plan（台账筛选/任务书起草）│
+│      ↓                       │              │  A Attach（登记周平面·三锚齐）│
+│ ② charter_pickup（adapter）───┼──调用──────→ │  C Commission（拾取三校验→   │
+│    ·入参五面②                │  invoke      │    四面路由→拆树→派工）       │
+│    ·响应校验（③回执三件）     │←─回执────────│  E Echo（树执行→回声销账）    │
+│    ·失败=fail-closed ④不点火  │              │                              │
+│    ·幂等记录（charter-id）⑤   │              │  边界：自有生命周期·机制不改  │
+│      ↓                       │              └──────────────────────────────┘
+│ ③ 点火跑十段（链）            │
+└─────────────────────────────┘
+```
 
-1. **挂载登记（A）**：mount 产 `mount-manifest.json`（R1）→ 登记面（charter-id+原始态指针+台账挂行）——**三锚齐才可拾**（fade-008 A 面对位）。
-2. **拾取触发**：按**分野**——服务域（`M-service`/`R-service` 路由值）=**全自动**（DAEMON/cron 触发）；本地域（`M-local`/`R-local`）=**值守拾取**（值席）。分野封装=部署脚本层（CTO 三层合同照采·不混入契约）。
-3. **拾取三校验（fail-closed）**：①原始态在周平面（manifest/charter 件在且非空）②**charter-id 幂等查重**（已拾=拒·与 P2 dup 拒咬合）③**执行域值在四面矩阵内**（`M-service|M-local|R-service|R-local` 枚举）——任一缺=**不拾取**+journal `pickup_rejected{charter_id, reason_code}`（每拒有名字·同「拒因可分」）。
-4. **派工**：按 `owner_seat`（m-xxx·定名裁已结）拆任务卡（P1）→投递（P3 通道·notify 后必跟唤醒）→**DispatchResult 形=指名到席**（TriMMC 成熟形移植）。
-5. **拆树**：拆树权=**执行域**（charter-id:tree-id=1:n）·同工禁双树（canonical tree-id）·复核=COO。
-6. **留痕**：`charter_dispatched` journal（每席一条）+P4 回执起点（回执 seat 与 owner_seat 同源同形）。
+**边界三条（两套独立）**：①fade-008 机制不改（不被 fade-001 侵入）②fade-001 不重建拾取逻辑（adapter 只做调用/回执/幂等记录）③接口=契约五面（变更走契约版本·不走"顺手改被调方"）。
 
-### 程序化件（接 P1/P2 单）
+## §四 · 与既有单咬合
 
-- **状态机对齐（P2·在施）**：fade-001 pickup 态机建议按 TriMMC 5 态对齐命名——`queued(待拾) → dispatched(已派) → running/accepted/rejected → closed`——**不新造第二套态名**（两套=对表失基）；幂等键=`charter-id`（登记面主键·与 P2 dup 拒咬合）。
-- **并发/超时护栏（P1 附带）**：每席并发上限、全局上限、拾取校验超时（**SLA≤1h**·fail 后 escalate 到 COS）、派工失败重试 2 次后切备选席——TriMMC §3.3 参数形照采（值候 CTO 定）。
-- **落点**：`TriCompany/runtime/cognition/charter_pickup.py`（COS 面已定）+ 状态机持久位随 R1 manifest 同源。
+- **P1（charter_pickup 主实现）重定义**：不是「拾取器本体」而是 **adapter 客户端**（调 fade-008 拾取面+响应校验+幂等记录+失败 fail-closed）——总表 P1 行注「adapter 形」（COS 21:29 已注）。
+- **P2（幂等状态机）**：=**调用侧幂等**（同 charter-id 重复调用→同结果；已派=拒）——与 dup_pickup 一脉；fade-008 侧幂等由其自身保证（幂等键=charter-id 登记面主键）。
+- **四道交接断言同构**：fade-008 不可用→**fail-closed 不点火**=与「closeout→生成」「链前 gate」同族（交接点必有失败面·不静默）。
+- **R1/R2 关系**：R1 mount-manifest 仍属 fade-001 侧挂载登记产物（或改为调 fade-008 登记面的回执）——**待与 CTO 对表**（若 fade-008 A 面接管登记，R1 内容须改指针形）。
 
-### 与 COS 面咬合（COS 21:27 要求）
-
-- 拾取输出=**派工单/通知**（COS 收口面同链）；三校验输入与 r2 收口判据/manifest 消费同源（禁两套权威）；拾取 audit（P5）=COS 台账。
-
-## §四 · ETA（改造形）
+## §五 · ETA
 
 | 段 | 内容 | ETA |
 |---|---|---|
-| 本卷（设计形） | 三面对照+六步工作流+程序化件形 | **今晚交卷=本卷** |
-| P2 状态机（在施） | FSD 今晚在施→按本卷态名对齐（如未对齐=返工点） | 今晚核 |
-| P1 实现 | 候 R1（manifest）+R2（双路合一裁向）→ FSD 落码 | 依赖齐后 ~半天 |
-| 三校验+分野 | 随 P1 同批（fail-closed 拒绝码五分类） | 随 P1 |
+| 本卷（调用契约草案+接入点图） | 三件之二三·今晚交卷=本卷 | **今晚** |
+| P1 adapter 实现 | 候 R1/R2 对表+CTO 定调用参数→FSD 落码（~半天·比原 120 行小：只 adapter 面） | 依赖齐后 |
+| P2 态机对齐 | 今晚在施→核态名与调用侧幂等记录对齐（未对齐=返工点） | 今晚核 |
 
 ## 使用依据
 
-- CEO 21:27 令原话（BOD 勘正 fade-008）·fade-008 §2/§3/§4/§5（三校验/四面矩阵/分野/幂等键/拆树权/SLA）·TriMMC employee-scheduler.ts+design §3.3（5 态机/并发/超时/重试/DispatchResult）·本审计环节 3/4/5 卷
+- CEO 21:27 令+**21:29 勘正原话**（BOD 转）·fade-008 §2/§3/§4/§5·TriMMC employee-scheduler/design §3.3（样本参考）·本审计环节 3/4/5 卷
 
-—— CPO 小乔（m-cpo·挂载拾取嫁接设计）·卷面时戳锚=git commit 时戳（零手打·D-47 增补款正形）
+—— CPO 小乔（m-cpo·调用契约草案）·卷面时戳锚=git commit 时戳（零手打·D-47 增补款正形）
