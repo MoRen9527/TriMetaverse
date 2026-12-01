@@ -17930,3 +17930,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3285a3 **红线二判因定（CTO 14:13:08）**：①**根错位坐实**（loop prev 解析根=/srv/fleet/TriRMC/runs·chain_runner 显式 `--prev-runs-root dirname(runDir)` L114-124·BOD 判向对）②COS 双根备纸：loop 根份（sha **12d40bf0…**·run_id=dp016-loop-3）=有效／cron 根份（6a887c1f）标废留档③重跑 **dp016-loop-5=CTO 即刻**（COS 提醒坑：loop-5 prev 或解析到空拍 loop-4→再 awaiting·CTO 处置）④fail-fast 未落 preflight.json=次要候核——重跑→链读数今晚。
 
 - ㊿+3286a4 **🎯 loop-6 起跑成功（14:14:48·十段链在跑）**：chain_start 06:14:48→**stage_ok preflight 06:14:52**→**stage_ok qualify 06:14:52**→十段跑数（nohup 活）；loop-4/5 两 fail 根因=**COS 落的纸缺 round_count 字段**（DP-030 四绑=run_id+round_count+signed_at+decision→three-bind-missing→awaiting）·CTO 补 round_count:0 一次过；COS 自领「模板三字段≠schema 全字段·落纸未核 schema」（台账 1347=3632ba45d）；今晚读数 15:00 前后。
+
+- ㊿+3287a5 **监视器拍（14:17）**：loop-6 在跑（3 进程·journal=chain_start+preflight/qualify ok）·run 目录四卷齐——**正在段 3 plan_scope**（此前失败点）；**风险注**：采集器修件（FSD 30min 件·14:01 派）若未落，段 3 可能同点再败——候选待下拍验（若败=采集器未修先跑；若过=CTO 已热修/另法）。
