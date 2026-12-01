@@ -17934,3 +17934,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3287a5 **监视器拍（14:17）**：loop-6 在跑（3 进程·journal=chain_start+preflight/qualify ok）·run 目录四卷齐——**正在段 3 plan_scope**（此前失败点）；**风险注**：采集器修件（FSD 30min 件·14:01 派）若未落，段 3 可能同点再败——候选待下拍验（若败=采集器未修先跑；若过=CTO 已热修/另法）。
 
 - ㊿+3288a6 **段 3 过了（采集器修 eba8ad8 首次实证）**：loop-6=preflight/qualify/**plan_scope**/dce **4 段全过**→`gate_fail: dce·dry_run_not_executed`（chain_runner L147-148 dce 执行开关未设·默认 dry_run 安全态）——**DCE_EXECUTE=1 系 CEO 2026-11-24 17:5x 既有批令**（「dce 开关和授权窗都开」·CTO 明标非新开）→**loop-7 已起**（14:21:31·pid 3851802·带 DCE_EXECUTE=1·余参数同）——十段链继续。
+
+- ㊿+3289a7 **🔴红线三：loop-7 preflight rc=4（14:21:43·ruling 门·残拍链）**：chain_start 06:21:40Z→stage_fail preflight rc=4（仅一段）；判向=prev=dp016-loop-6 残拍（四段过后 gate_fail·无 ruling·<30min）→awaiting；已转 COS→CTO 三建议：①快速=loop-6 目录补 ruling（三绑+round_count 齐）→loop-8（带 DCE_EXECUTE=1）②**根治**=loop 形 preflight 对 gate_fail 型残拍的继承规则核对（DP-031 R2·否则每败一次补一张纸·今晚两度踩）③失败残拍清理策略。
