@@ -18016,3 +18016,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3328e6 **r4 呈批终版落树（888883c4c·114 行）**：含 ①七意见全录 ②四项 ③items 表 ④验收面（含 CEO 四检验+CPO 判据）⑤状态机终版 ⑥迁移语义 ⑦边界 ⑧两核结论 ⑨**CEO 17:52 两件=retry 让位进化四组合表+时序图（mermaid·批→seed→ignite→十段→7 席 a/b→判定点→retry/进化/prod→任务书生成（7 席意见→COS 汇总→新 MD）→下一轮 debug 待批/test 自动）**——BOD 已呈 CEO；**一处小瑕疵**：§五用旧名 S7-test-to-debug-score 与 §八 `S7-test-to-debug-ab` 不一致，已嘱 COS 勘（不阻塞批准）。
 
 - ㊿+3329e7 **r4 补四组合核（cd82f7d5f·COS 17:53:13）**：①四组合表核一致（CTO 逐格推演）——**两条独立判定线**（a/b=要不要进化／retry=迁移要不要重跑）·S7-ab 与 retry 两线并行不冲突②**新债**=「retry」触发件无代码（引擎只产 pass/fail·无 retry 动作）→施工 `migration_verdict=retry→触发重跑链`（P3-v2）——**开工轮形全齐·候 CEO 批**。
+
+- ㊿+3330e8 **CEO 17:56 批·TC-20261202-002 r4·点火（施工轮开跑）**——已转 COS：①落 ruling（四绑齐·round_count 显式·ruling_ref=CEO 17:56 批+令链）②派三席即刻（FSD seed→CTO 联审七席→grade→双门→charter_adopt 真合 TriCompany dev→flag 双面恢复）+SDE 支援③本轮首落 COS 汇总件（cos-summary.json+journal debug_summary_ready）④四条验证清单逐条读数·BOD 5min 拍盯——**不等明早**。
