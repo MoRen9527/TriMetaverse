@@ -1,18 +1,23 @@
 # 时序改造形 v2.3.1（勘误微修·§零表格自洽勘正｜v2.3 呈审链·CEO 20:40 令 + CPO 四缺环 + COS r2 + PM B1-B4 + PM v2.2 三纳四顺手 + CEO 22:24 重审令）
 
-> **版本**: `v2.3.1`（三段式·CAO 纪律册 L1082-1083 款1：docs 件版本号一律 major.minor.patch·**本版=勘误微修=patch 位**——CEO 22:49 令「屁大个事就从 v2.3 更新到 v2.4 这合理么」勘正）
-> **version_approved_by**: `cao`（**patch 级→CAO 批**——CEO 2026-12-01 23:21 分级令：major/minor→CEO 批·**patch→CAO 批**·本版=勘误微修=patch 位故归 CAO。沿革：原「候 CEO 批」表述系按 22:49 令写（当时未分级），分级令后 patch 归 CAO——**CAO 批注 2026-12-01T15:34:14Z（现查原值·首写 23:27:xx 模糊段 D-47 自违·CTO 指正即勘）**·机械检查仍适用：COS 收口读段位→patch 查 CAO 章）
+## 元信息头
 
-## 文档同步元信息
+> **合并形（CEO 23:42 令：版本/审批/审查都是元信息头组成部分·不分两块；12 字段全列·条件字段标 `—（…条件免填·合法）` 不留空——照抄不靠悟）**
 
-> **首案示范（CEO 23:31 令「文件标准的元信息头怎么还没看见」→ v2.3.1 即首案套用·照抄不靠悟）**：按纪律册附录（L1865 邻域）**样例 A·源件（source-only·无发布拷贝·最简形）**照抄——
-
+> 版本: `v2.3.1`（三段式·CAO 纪律册 L1082-1083 款1·本版=勘误微修=patch 位）
+> version_approved_by: `cao`（patch 级→CAO 批·CEO 23:21 分级令·CAO 批注 2026-12-01T15:34:14Z 现查原值）
+> cao_reviewed_by: —（未审·审查三键全缺=合法·机械检查点三）
+> cao_review_at: —（未审）
+> cao_review_ref: —（未审）
 > sourceOfTruth: TriMetaverse/docs/workflow/operating-records/2026-W49/trees/dp017-p3-construction-20261202/cto-timing-refactor-shape-20261201.md
+> publishedFrom: —（无发布拷贝·样例 A 条件免填·合法）
 > syncMode: source-only
 > publishTier: source-only
+> supportPublishedCopy: —（无发布拷贝·条件免填·禁造假）
+> supportSyncRule: —（无发布拷贝·条件免填）
 > lastSyncedAt: 2026-12-01T23:38:05+0800（date 现查原值·写前跑·D-47 正形）
 
-> **条件免填注（CAO 8d63062 分支形·禁造假）**：`publishedFrom`/`supportPublishedCopy`/`supportSyncRule`——本件无发布拷贝·样例 A 明示**全省=合法**；**审查三键**（`cao_reviewed_by`/`cao_review_at`/`cao_review_ref`）——本件未经 CAO 内容审·**全缺=合法**（未审态·机械检查点三）；如 CAO 判断需补请径补。
+> **首案沿革注**：CEO 23:31 令「文件标准的元信息头怎么还没看见」→本件首案（原两行+`## 文档同步元信息`节）；CEO 23:42 合并令→单节 `## 元信息头` 12 字段形（本形）。
 
 ## §零 形件依据基线（**下游引用必先对表本段**）
 
