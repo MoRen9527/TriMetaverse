@@ -1,0 +1,26 @@
+{
+  "objectType": "TREE_AUTHORIZATION",
+  "schema": "tree-auth/v1",
+  "domain": "local-to-remote",
+  "tree": "docs/workflow/operating-records/2026-W49/trees/dp016-p3-river-loop-20261202",
+  "charter_ref": "docs/workflow/operating-records/2026-W49/charter-staging/dp016-p3-river-loop-20261202/TC-20261202-001.json",
+  "tree_hash": "blob-sha1:7687c99be0784cb3eef20f8aa95906e4f0b5b768",
+  "tree_hash_note": "签批版=CAO 实签 e173cf6ee·fp=145b412be51153ca",
+  "authorized_by": "cos",
+  "authorized_at": "2026-12-01T12:46:49+0800",
+  "co_signer": "coo",
+  "co_sign_note": "COO 2026-12-01T12:46:26 联署原句：「DP-20261202-001 联署·r1.6·转河源施工」；三值独立复核同；只管四 items 施工派工与转河源施工——不管 adopt 发起（CTO 显式）/P1 代理沙箱面/批权；AC8 时限联动：14:00 前无人值守决策点 COS 代裁·COO 配合运营读数",
+  "expiry": "2026-12-04T12:46:49+0800",
+  "expiry_note": "+72h",
+  "scope": [
+    "m-cto",
+    "m-sde",
+    "m-fsd",
+    "m-duty-crew"
+  ],
+  "execution_permit": true,
+  "status": "authorized",
+  "order_msg_id": "14a4809a-707a-4bc1-a268-fb9e9f8b96c4",
+  "basis": "CEO 11:56 令·P3 今日结论·CAO 12:45:38 实签·COO 12:46:26 联署",
+  "limits_note": "不含 adopt 发起(CTO 显式)/P1 代理沙箱面/批权"
+}
