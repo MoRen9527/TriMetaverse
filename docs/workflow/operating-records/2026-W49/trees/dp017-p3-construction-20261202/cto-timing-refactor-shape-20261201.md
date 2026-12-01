@@ -1,4 +1,6 @@
-# 时序改造形（呈审·不经实施·CEO 20:40 令）
+# 时序改造形 v2（呈审终态·CEO 20:40 令 + CPO 四缺环 + COS r2）
+
+> **v2 修订**：并入 CPO 产品审四条缺环（`cpo-timing-refactor-product-review-20261201.md`）+COS 收口 r2（`cos-closeout-criteria-r2-20261201.md`·`a65ca83f2`）。**呈 CEO 终态件以 v2 为齐**（v1 呈审留痕不撤）。
 
 > 令源：CEO 2026-12-01 20:39/20:40（「批完任务书就先施工，这个地方走挂任务书·自动拾取的工作流，各员工按任务书分工配合改完，COS 收口，回给程序，再点火跑十段」）
 > 性质：**出形呈审·CEO 审后才落·不自动实施**
@@ -132,9 +134,9 @@ flowchart LR
 
 **结论**：**今晚不做**（CEO 审后才落·1.5 人日+复核+联调=明日/后日）。
 
-## §五之二 COS 收口判据草案（COS 面·2026-12-01 20:43·候 CEO 审）
+## §五之二 COS 收口判据 r2（COS 面·2026-12-01 20:50 修订·`a65ca83f2`·替 r1）
 
-> 来源：COS 小贾 2026-12-01T20:43:35 供件（**COS 面草案·本席并入呈审·标注候审**）
+> 来源：COS 小贾 2026-12-01T20:50 r2（`cos-closeout-criteria-r2-20261201.md`·`a65ca83f2`）——**CPO ③三处补丁 COS 面径裁接受**：回执三硬项→**四硬项**（+`impact_scope`）／ready 前置加 **partial 全有处置+候选可溯字段齐**／抽验=**verify 命令实跑回放**（非只读）。
 
 ### A. 回执形（每席交）
 
@@ -151,14 +153,14 @@ flowchart LR
 }
 ```
 
-**三硬项**：`changed_files`（改了什么）+`self_test`（跑了什么+读数）+git 状态（worktree 干净/未提交说明）。
+**四硬项（r2）**：`changed_files`（改了什么）+`self_test`（跑了什么+读数）+git 状态（worktree 干净/未提交说明）+**`impact_scope`**（影响面：改的模块/依赖下游）。
 
 ### B. 收口判据（`cos_closeout.py` 核）
 
 1. **回执齐**：应有席（按 `owner_seat` 去重）×实收 → **缺失即 `incomplete`**（不静默）
 2. **每 item verify 面过**：任务书 `verify` 字段·**COS 抽验不逐字核码**
 3. **冲突面**：同文件被多席改 → 标记 `conflict` 逐项列（**不自动解**）
-4. **总体 `closeout.json`**：`{task_id, receipts[], missing_seats[], conflicts[], overall: ready|blocked, closeout_at}`——**只有 `overall=ready` 才「回给程序」**
+4. **总体 `closeout.json`**：`{task_id, run_id, candidate_branch, base_sha, receipts[], missing_seats[], conflicts[], partial_dispositions[], overall: ready|blocked, closeout_at}`——**只有 `overall=ready` 才「回给程序」**；**r2 前置加两条**：**partial 全有处置**（缺环三）+**候选可溯字段齐**（`candidate_branch`/`base_sha`/`run_id`·缺环四）
 
 ### C. COS 面执行形
 
@@ -179,3 +181,50 @@ flowchart LR
 
 ---
 小狄（CTO）·落款=%cI 代引（本件 commit 时戳）
+
+## §七 CPO 产品审四缺环回应（2026-12-01 20:51·CPO 审卷 `cpo-timing-refactor-product-review-20261201.md`）
+
+### 7.1 缺环一·施工轮超时界（最要紧·入 §六 风险表处置列）
+
+| 情形 | 处置 | 责任 |
+|---|---|---|
+| **首席回执未齐超 1 个工作日** | **COS 催办+报 COO** | COS（催办段·COS 面认） |
+| **连续 2 个工作日不齐·或 blocked 未解除** | **标 `stalled`+升级 BOD/CEO** | COS→BOD→CEO |
+| **`stalled` 期** | **loop 不入下一轮**（挂起·fail-closed） | 程序（`runLoop` 检查 stalled 标记即停） |
+
+**技术实现点**（本席定形）：`stalled` 态=新 journal 事件 `closeout_stalled{reason, missing_seats, at}` + RunnerState 新字段 `closeout_stalled: boolean`；`runLoop` 轮首判 `if (st.closeout_stalled) return 挂起`（同 `awaitCeoRuling absent` 形）。
+
+### 7.2 缺环二·审后才动须双门（动工前三件齐）
+
+| # | 门 | 判据 | 谁验 |
+|---|---|---|---|
+| ① | **任务书批** | `charterGateCheck` PASS | 程序（批门） |
+| ② | **改造形批** | **经 CEO 审**（形件 v2 批准记录·如 CEO 一句「批」落卷） | COS 落卷+CEO 签 |
+| ③ | **基线确认** | 动工前该仓 `HEAD == 形件依据基线`（`git rev-parse HEAD` 对表形件 §一 依据 commit） | 程序（动工前断言） |
+
+**技术实现点**：`mountAndDispatch` 入口断言三件齐（缺一=拒绝+journal `refactor_gate_missing{which}`）。
+
+### 7.3 缺环三·`partial` 逐项处置规则（回执形/收口判据补）
+
+**收口时 `partial` 条目必须逐项给处置（三选一+理由）**：
+- **延后到下一轮任务书**（`deferred_to: <next_task_id>`）
+- **退回改造**（`rework`·原因）
+- **接受并标注**（`accepted_with_note`·风险说明）
+
+**写不出处置=该条转 `blocked`**（不能静默留 partial）。`partial_dispositions[]` 入 `closeout.json`（§五之二 B.4 已加）。
+
+### 7.4 缺环四·收口-采纳接口断点（两处·§五之二 B.4 已补字段）
+
+- **①`closeout.json` 带 `candidate_branch`+`base_sha`**——供 `charter_adopt --candidate <branch>` 直接对接（不再人找候选）
+- **②施工产物绑 `run_id`**（`closeout.json` 的 `run_id` 字段·`task_id` 之外）——采纳时能说清「这条候选哪轮产出」（与 TC-20261202-002 AC 对齐）
+
+## §八 v2 变更清单
+
+| 处 | 变更 | 来源 |
+|---|---|---|
+| 标题/头注 | v2 修订说明 | 本席 |
+| §五之二 | 换 r2（四硬项/ready 两前置/抽验实跑回放） | COS `a65ca83f2` |
+| §五之二 B.4 | `closeout.json` 加 `run_id`/`candidate_branch`/`base_sha`/`partial_dispositions[]` | CPO 缺环三/四 |
+| **§七（新）** | CPO 四缺环回应（超时界/双门/partial/接口） | CPO 审卷 |
+| §六 风险表 | 超时界处置列入（缺环一） | CPO |
+
