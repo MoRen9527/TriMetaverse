@@ -5,14 +5,14 @@
 
 ## 文档同步元信息
 
-> **首案示范（CEO 23:31 令「文件标准的元信息头怎么还没看见」→ v2.3.1 即首案套用）**：按标准样例形（`host-object-publish-flow.md` 头部节·CAO 8d63062 分支条件必填定形）——本件=tree 工作记录（operating-records 面）·**source-only 分支**：
+> **首案示范（CEO 23:31 令「文件标准的元信息头怎么还没看见」→ v2.3.1 即首案套用·照抄不靠悟）**：按纪律册附录（L1865 邻域）**样例 A·源件（source-only·无发布拷贝·最简形）**照抄——
 
-- sourceOfTruth: TriMetaverse/docs/workflow/operating-records/2026-W49/trees/dp017-p3-construction-20261202/cto-timing-refactor-shape-20261201.md
-- syncMode: source-only
-- publishTier: source-only
-- lastSyncedAt: 2026-12-01T23:38:05+0800（套用动作现查原值）
+> sourceOfTruth: TriMetaverse/docs/workflow/operating-records/2026-W49/trees/dp017-p3-construction-20261202/cto-timing-refactor-shape-20261201.md
+> syncMode: source-only
+> publishTier: source-only
+> lastSyncedAt: 2026-12-01T23:38:05+0800（date 现查原值·写前跑·D-47 正形）
 
-> **按 CAO 分支条件形免填并注（禁造假）**：`supportPublishedCopy`/`supportSyncRule`——本件无拷贝件·条件必填省（如 CAO 判断本件需拷贝面请补）；`publishedFrom`——仅 published-summary 拷贝件用·不适用。**不懂字段留待 CAO 确认但节已在**（CEO 令原话）。
+> **条件免填注（CAO 8d63062 分支形·禁造假）**：`publishedFrom`/`supportPublishedCopy`/`supportSyncRule`——本件无发布拷贝·样例 A 明示**全省=合法**；**审查三键**（`cao_reviewed_by`/`cao_review_at`/`cao_review_ref`）——本件未经 CAO 内容审·**全缺=合法**（未审态·机械检查点三）；如 CAO 判断需补请径补。
 
 ## §零 形件依据基线（**下游引用必先对表本段**）
 
