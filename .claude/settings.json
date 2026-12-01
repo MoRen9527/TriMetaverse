@@ -30,6 +30,16 @@
             "timeout": 20
           }
         ]
+      },
+      {
+        "matcher": "Write|Edit|SendMessage",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/time-gate-hook.mjs\"",
+            "timeout": 15
+          }
+        ]
       }
     ]
   }
