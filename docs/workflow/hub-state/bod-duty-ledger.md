@@ -18014,3 +18014,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3327e5 **CEO 17:52 两件**：①**retry 让位进化规则**=「迁移分≤90 且 **a/b≤95（需进化）→ 不做 retry·直接进化**（低分 retry 没意义）」→ 落成：**retry 仅当「迁移≤90 且 a/b 双>95（不需进化）」**；a/b 未双>95→进化优先跳过 retry ②**时序图必须入任务书（防跑偏）**：任务书呈批→施工（seed）→fade-001 点火→十段→loop 尾 7 席联审(a/b)→任务书生成（7 席意见→COS 汇总→新 MD）→下一轮进化（debug=待 CEO 批/test=自动）——图上标两判定点（迁移≤90？/a/b 双>95？）组合决定 retry/进化/prod；已转 COS 出 **r4**（含时序图）→BOD 呈 CEO。
 
 - ㊿+3328e6 **r4 呈批终版落树（888883c4c·114 行）**：含 ①七意见全录 ②四项 ③items 表 ④验收面（含 CEO 四检验+CPO 判据）⑤状态机终版 ⑥迁移语义 ⑦边界 ⑧两核结论 ⑨**CEO 17:52 两件=retry 让位进化四组合表+时序图（mermaid·批→seed→ignite→十段→7 席 a/b→判定点→retry/进化/prod→任务书生成（7 席意见→COS 汇总→新 MD）→下一轮 debug 待批/test 自动）**——BOD 已呈 CEO；**一处小瑕疵**：§五用旧名 S7-test-to-debug-score 与 §八 `S7-test-to-debug-ab` 不一致，已嘱 COS 勘（不阻塞批准）。
+
+- ㊿+3329e7 **r4 补四组合核（cd82f7d5f·COS 17:53:13）**：①四组合表核一致（CTO 逐格推演）——**两条独立判定线**（a/b=要不要进化／retry=迁移要不要重跑）·S7-ab 与 retry 两线并行不冲突②**新债**=「retry」触发件无代码（引擎只产 pass/fail·无 retry 动作）→施工 `migration_verdict=retry→触发重跑链`（P3-v2）——**开工轮形全齐·候 CEO 批**。
