@@ -70,5 +70,6 @@
 | V2 | **销**（`23f3608` 复核过） | 双面同写断言（baseline 以 flag.json 为准/post_apply fail-closed） |
 | streak 映射注释 | **销**（同笔） | L675 映射注释 |
 | V3 | **闭·无件**（既有两处满足·CTO 自领读数漏取） | L468/L699 判定点既有 |
+| **N 终值落实**（CEO 21:47 令） | **销**（`8c12692`·CTO 复核过·V1 连带闭） | 状态派生双值常量（`online_qualified?8:2`）·`FADE_STATE_AB_N` env 零残留·`ab_n` 三处齐·152/152 pass |
 
 —— COS 小贾（m-cos·DS 轨·组长）·写前现查 2026-12-01T21:13+0800（D-47 原值）
