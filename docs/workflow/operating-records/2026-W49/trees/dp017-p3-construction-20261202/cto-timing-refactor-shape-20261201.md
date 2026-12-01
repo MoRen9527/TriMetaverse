@@ -2,12 +2,12 @@
 
 ## §零 形件依据基线（**下游引用必先对表本段**）
 
-> **行号重算终（v2.2 最终·2026-12-01 合入后）**：全文行号已按 **`dev@8ef5d05`** 实算（`git -C TriRMC rev-parse dev` 现查=`8ef5d05a000eb50c517fa318eed71455a2bfa70f`·现查时点见 v2.2 变更段落款）。旧 v2.1 行号（dp009@2e3e0ce0b）与 v2 行号（dp016-loop2@297f767）全部经两轮替换。**新实锚（六符号×新旧行号表见下方 v2.2 变更段）**。
+> **行号重算终（v2.2 最终·2026-12-01 两次合入后）**：全文行号已按 **`dev@b776977`** 实算（`git -C TriRMC rev-parse dev` 现查=`b77697736cce543d270cae491aa94edac2aec19f`·dp013 合入后顶；dp009 合入时为 8ef5d05·**round_runner.ts 两次合入间未动·六符号行号不变·已复跑实测**）。旧 v2.1 行号（dp009@2e3e0ce0b）与 v2 行号（dp016-loop2@297f767）全部经两轮替换。**新实锚（六符号×新旧行号表见下方 v2.2 变更段）**。
 
 | 项 | 值 |
 |---|---|
 | 仓 | **TriRMC** |
-| **运行基线（合入后·优先）** | **`dev@8ef5d05`**——dp009→dev 合入后 **dev 转正为主基线**（批文 APPROVE-dp009-dev-20261201·merge commit `8ef5d05`·8 文件 1795+/87-） |
+| **运行基线（合入后·优先）** | **`dev@b776977`**——两次审批合入后 dev 主基线（APPROVE-dp009-dev-20261201 → merge `8ef5d05`；APPROVE-dp013-dev-20261201 → merge `b776977`·3 files +477 纯新增） |
 | 历史运行锚（loop-12/13 实跑时） | `dp017-loop@2e3e0ce0b` = `dp009@2e3e0ce0b`（同 commit·已随 dp009 合入 dev·`runCharterBuild` 命中 2·BOD 20:53 实跑） |
 | commit | **`8ef5d05`**（含 dp009 全部施工：DP-057b 回退引擎/DP-014-1/M2-1/b+S7-ab/retry/R1/R5/R3/V2/N 落实） |
 | 行号基准 | **全部行号按本 commit 实算**（六符号新旧对表见 v2.2 变更段） |
@@ -29,6 +29,8 @@
 | `maybeAutogenDraft` 定义 | L1285 | **L1389** | +104 |
 | `runCharterBuild` 定义 | L1351 | **L1455** | +104 |
 | `awaitCeoRuling` 定义 | L1594 | **L1698** | +104 |
+
+> **基线二次更新（dp013 合入后·BOD 四步照前单形）**：`git -C TriRMC rev-parse dev` 现查=`b77697736cce543d270cae491aa94edac2aec19f`——dp013 合入（b776977）只增 3 个新文件（charter_adopt 三件），**round_runner.ts 未动**·六符号行号复跑实测**不变**（L97/L586/L1041/L1389/L1455/L1698 与上表同）。
 
 > **v2.1 修订**：并入 CPO 四缺环（`cpo-timing-refactor-product-review-20261201.md`）+COS 收口 r2（`a65ca83f2`）+**PM B1-B4**（`76e6c40bb`·B1 基线差异核清·B2/B3/B4 全认）+**行号重算**。**呈 CEO 终态件以 v2.1 为齐**（v1/v2 留痕不撤）。
 
