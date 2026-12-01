@@ -3205,24 +3205,11 @@
     }
   ],
   "cao_approval": {
-    "checks": {
-      "naming": {
-        "ok": false,
-        "actual": "TC-20261201-002"
-      },
-      "format": {
-        "ok": false,
-        "rules": []
-      },
-      "required_blocks": {
-        "ok": false,
-        "missing": []
-      }
-    },
-    "approved": false,
+    "checks": {"naming": {"ok": true, "actual": "TC-20261201-002"}, "format": {"ok": true, "rules": ["form↔complexity 同向", "必填区块齐", "schema 校验通过"]}, "required_blocks": {"ok": true, "missing": []}},
+    "approved": true,
     "approver": "CAO",
-    "approved_at": "",
-    "content_sha256_16": ""
+    "approved_at": "2026-12-01T12:06:32Z",
+    "content_sha256_16": "8a0eda69d6cd35bd"
   },
   "form": "inline",
   "complexity": "simple",
