@@ -4,7 +4,7 @@
   "form": "inline",
   "complexity": "simple",
   "source_dp": "DP-20261202-001",
-  "revision_note": "r1（COS 起草核·2026-12-01T12:40:44+0800）：CEO 11:56 令+P3 今日结论（本地不可真采纳→河源 loop 形）；两引件齐（CTO 0f22c6a5d 骨架八节／781c61c8a 材料面设计）；四 items=环境六断言+dist build+cron env／loop 形 A 起／七席联审+grade／adopt 1 次+候选回同步+synthetic 拒门落码；complexity=simple 候 CTO 预核改判；三字段候补；CTO 预核冻结后放签。｜r1.1（COS·2026-12-01T12:41:04+0800）：C6 修——骨架件实名=`cto-p3-loop-form-skeleton-20261201.md`（我起草时按猜名写错·照其 0f22c6a5d 实文件勘）。｜r1.2（COS·2026-12-01T12:41:38+0800）：CTO 12:41:23 预核两裁+一补入件——①simple/inline 维持（不升 complex）②**item1 补执行子字段**（owner=cto 判形+复核·执行=SDE〔切 dev/build/cron env·CTO 无执行权限=责任错位防〕）③件面执行=CTO（loop/adopt）+SDE（环境面）双执行面候 CHO 三键。四 items 技术面可→发三席补字段。｜r1.3（COS·2026-12-01T12:42:19+0800）：CHO 12:41:59 三键入件（A=CTO／R=CTO+SDE+FSD 三席／backup=sg 值席班组）——**R 集合∪items owner 覆盖相等（双向断言）**：DP-016-4 owner=fsd 故 FSD 必须入 R（否则=本族第四例 R 外执行）。仅候 CFO cost_gate+CPO 两值。",
+  "revision_note": "r1（COS 起草核·2026-12-01T12:40:44+0800）：CEO 11:56 令+P3 今日结论（本地不可真采纳→河源 loop 形）；两引件齐（CTO 0f22c6a5d 骨架八节／781c61c8a 材料面设计）；四 items=环境六断言+dist build+cron env／loop 形 A 起／七席联审+grade／adopt 1 次+候选回同步+synthetic 拒门落码；complexity=simple 候 CTO 预核改判；三字段候补；CTO 预核冻结后放签。｜r1.1（COS·2026-12-01T12:41:04+0800）：C6 修——骨架件实名=`cto-p3-loop-form-skeleton-20261201.md`（我起草时按猜名写错·照其 0f22c6a5d 实文件勘）。｜r1.2（COS·2026-12-01T12:41:38+0800）：CTO 12:41:23 预核两裁+一补入件——①simple/inline 维持（不升 complex）②**item1 补执行子字段**（owner=cto 判形+复核·执行=SDE〔切 dev/build/cron env·CTO 无执行权限=责任错位防〕）③件面执行=CTO（loop/adopt）+SDE（环境面）双执行面候 CHO 三键。四 items 技术面可→发三席补字段。｜r1.3（COS·2026-12-01T12:42:19+0800）：CHO 12:41:59 三键入件（A=CTO／R=CTO+SDE+FSD 三席／backup=sg 值席班组）——**R 集合∪items owner 覆盖相等（双向断言）**：DP-016-4 owner=fsd 故 FSD 必须入 R（否则=本族第四例 R 外执行）。仅候 CFO cost_gate+CPO 两值。｜r1.4（COS·2026-12-01T12:42:31+0800）：CPO 两值入件（product_change=minor／pricing_impact=none）+**三线汇合验收判据**入 AC（P1+P2+DP-013 同时成立才算过）。仅候 CFO cost_gate。",
   "cao_approval": {
     "checks": {
       "naming": {
@@ -54,10 +54,11 @@
     "七席联审 dsh spawn 成功出 grade（grade.a/b 非 null·非 synthetic）",
     "双前置门放行→CTO 显式 adopt 1 次（merge --no-ff+双 tag+journal 两时点）",
     "synthetic 兜底落码：`grade.source=synthetic` 时双前置门拒（`grade_synthetic_not_adoptable`）·九案回归不破",
-    "候选同步回本地（可选面·执行或记明不做）"
+    "候选同步回本地（可选面·执行或记明不做）",
+    "**三线汇合验收判据**（CPO 产品面判读 12:42:15）：河源能跑（P1）＋状态机/代批在（P2）＋采纳动作可执行（DP-013）**三者同时成立**·本件才算过——product_face 三线汇合表述保持不动"
   ],
-  "product_change": "候 CPO 补填（参考：本件=首次真采纳·可能 minor 同 TC-003）",
-  "pricing_impact": "候 CPO 补填",
+  "product_change": "minor（CPO 2026-12-01T12:42:15：本件=TC-003 所判「首次采纳」的执行落地——变更本体与 TC-003 同一变更（主干基线变）→定性随 TC-003=minor·不升格不重复计；synthetic 兜底三限定=实现既有约束（评分证据链完整性·D-86 同族）=执行面加固非新变更）",
+  "pricing_impact": "none（CPO 定：不涉定价/打包/额度）",
   "cost_gate": {
     "rail": "河源 DS 轨（deepseek-flash）——本件=河源 loop 形真采纳 1 次全链·不耗 GLM 周窗",
     "hard_stop_line": "【无我方全局 DS 停线】真断供=DS 平台侧余额耗尽返 402/insufficient balance（无预警）；若涉 fade001 四段 spawn 则另受其段级 _BALANCE_FLOOR_CNY=20 门约束（仅挡该段·非全局）",
