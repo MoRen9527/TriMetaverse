@@ -1,11 +1,11 @@
-# 时序改造形 v2.3.1（勘误微修·§零表格自洽勘正｜v2.3 呈审链·CEO 20:40 令 + CPO 四缺环 + COS r2 + PM B1-B4 + PM v2.2 三纳四顺手 + CEO 22:24 重审令）
+# 时序改造形 v2.4.0（minor·runLoop×呈批→收口时序衔接写死｜前身 v2.3.1·CEO 20:40 令 + CPO 四缺环 + COS r2 + PM B1-B4 + PM v2.2 三纳四顺手 + CEO 22:24 重审令 + CEO 12-02 03:43 时序衔接令）
 
 ## 元信息头
 
 > **合并形（CEO 23:42 令：版本/审批/审查都是元信息头组成部分·不分两块；12 字段全列·条件字段标 `—（…条件免填·合法）` 不留空——照抄不靠悟）**
 
-> 版本: `v2.3.1`（三段式·CAO 纪律册 L1082-1083 款1·本版=勘误微修=patch 位）
-> version_approved_by: `cao`（patch 级→CAO 批·CEO 23:21 分级令·CAO 批注 2026-12-01T15:34:14Z 现查原值）
+> 版本: `v2.4.0`（三段式·CAO 纪律册 L1082-1083 款1·**本版=内容增改=minor 位**——CEO 12-02 03:43 时序衔接令新增 §一.3+ADR-001）
+> version_approved_by: `pending`（**minor 级→CEO 批**·CEO 23:21 分级令——报批 v2.4.0·批后回填）
 > cao_reviewed_by: —（未审·审查三键全缺=合法·机械检查点三）
 > cao_review_at: —（未审）
 > cao_review_ref: —（未审）
@@ -15,7 +15,7 @@
 > publishTier: source-only
 > supportPublishedCopy: —（无发布拷贝·条件免填·禁造假）
 > supportSyncRule: —（无发布拷贝·条件免填）
-> lastSyncedAt: 2026-12-01T23:38:05+0800（date 现查原值·写前跑·D-47 正形）
+> lastSyncedAt: 2026-12-02T03:44:35+0800（date 现查原值·写前跑·D-47 正形）
 
 > **首案沿革注**：CEO 23:31 令「文件标准的元信息头怎么还没看见」→本件首案（原两行+`## 文档同步元信息`节）；CEO 23:42 合并令→单节 `## 元信息头` 12 字段形（本形）。
 
@@ -96,6 +96,41 @@ runLoop 一轮：
 
 **⚠ 表述精化（v2.3·对表 dev@b776977）**：**施工步在 dev 是存在的**（`runCharterBuild` L548 调用·L1455 定义）——改造**不是「移除不存在物」**，而是 **① 把它移出 loop（改为外部席位协作面）② 补挂载/派发/收口三件外部面 ③ debug 态挂载解耦（tryCharterMount 从 debug 块提出）**。
 
+### 1.3 runLoop × 呈批→收口 时序衔接（CEO 12-02 03:43 令·**写死形**）
+
+**交接语义三板（写死）**：
+1. **交出点**：mountAndDispatch（批后钩·runJointReviewHook 返回后·debug 块前·每轮无条件）→ 派工即交——**runLoop 此刻状态=并行继续下一轮**（不等待·「不占 loop 轮」=施工不消耗轮次计数）。
+2. **防重复派工（穷尽语义）**：**两本账**——①picked 账（charter_pickup.py·charter-id 主键·同键在账→拒·幂等零副作用）②在途账（charter_dispatched journal·已派未收口→不重派）；**任一命中=不重复派工**；收口 ready 后关闭在途账。
+3. **回给程序点**：COS 收口 overall=ready + **候选三件齐**（候选分支字段／基线 sha／运行 id）→ **下一轮起跑前断言三件齐**（缺=拒点火 fail-closed+journal）→ 重入 runLoop（新候选为基线）。
+4. **串行例外（唯一）**：stalled 态（回执超时·§7.1）→ loop 挂起 fail-closed。
+
+```mermaid
+flowchart TD
+  subgraph LOOP["runLoop（fade-001 点火循环·每轮）"]
+    A[十段链 chainRunner.run] --> B[轮末七席联审 runJointReviewHook<br/>态机判在 hook 体内]
+    B --> C[批后钩 mountAndDispatch<br/>hook 返回后·debug 块前]
+    C --> D{有未拾取新件?<br/>两账幂等判定}
+    D -->|无| N[下一轮]
+    D -->|有| E[派工·交出点<br/>按 owner_seat 拆卡+投递+唤醒]
+    E --> N
+    N --> A
+  end
+  subgraph SIDE["外部席位分工施工（loop 外·与 runLoop 并行）"]
+    F[各席施工] --> G[COS 收口<br/>四硬项+抽验]
+    G --> H{overall=ready?}
+    H -->|否| H2[partial 三选一处置/<br/>退回/延后]
+    H2 --> F
+    H -->|是| I[候选三件齐<br/>候选分支+基线 sha+运行 id]
+  end
+  E --> F
+  I --> J{下一轮起跑前断言<br/>三件齐?}
+  J -->|齐| A
+  J -->|缺| K[拒点火 fail-closed+journal]
+  G -.stalled 超时.-> S[loop 挂起 fail-closed<br/>closeout_stalled]
+```
+
+**并行性总则（写死）**：外部施工链与 runLoop **并行跑**（默认）；无新件的轮次照跑十段链（保持 loop 活性·成本由 FUSE 8 轮熔断兜底 §六）；重复派工由本节第 2 条两账封死；超时由 stalled 兜底。
+
 ## §二 改动清单（三处+两新件）
 
 | # | 位置 | 现形 | 新形 | 行数估 |
@@ -174,7 +209,7 @@ flowchart LR
   F --> A
 ```
 
-### 4.2 新（Mermaid）
+### 4.2 新（Mermaid·v2.4.0 补注：本节图=改造后主链拓扑；**runLoop 与呈批→收口链的并行衔接与两账防重见 §一.3**）
 
 ```mermaid
 flowchart LR
@@ -340,4 +375,15 @@ flowchart LR
 **口径确认**：v2.3=呈 CEO 版；四缺环在新基线全成立（我 §七 判定）录本卷持；施工实施清单以「四缺环+`closeout_stalled` 新增件+cos_closeout 新增件」为准。
 
 —— CPO 小乔（m-cpo·逐节签·联审面）·写前现查 2026-12-01T22:31:05+0800（date 现查原值·D-47 正形）
+
+## §十一 ADR-001 时序衔接语义（runLoop × 呈批→收口）
+
+- **状态**: proposed（随 v2.4.0 报 CEO 批·minor 级）
+- **上下文**: CEO 2026-12-02 03:43 令「v2.3.1 在时序上再明确一下（图中也要画出）runLoop 和任务书呈批到 COS 收口的时序衔接关系」。v2.2/v2.3 链图只覆盖「挂任务书→席位施工→COS 收口→回给程序」工作流段，**与 runLoop 的交界（交出点/回给程序点/并行性）未写死**——下游无法机械判定 loop 在施工期间的状态。
+- **决策**: ①交出点=mountAndDispatch 派工即交·runLoop 并行继续跑轮；②防重复派工=两本账（picked 幂等账 + dispatched 在途账·任一命中不重派·收口关闭）；③回给程序=收口 ready+三件齐→下轮起跑前断言（缺拒点火）；④串行唯一例外=stalled 挂起 fail-closed；⑤无新件轮次照跑（FUSE 兜底）。
+- **后果**: loop 与施工链并行（默认）；幂等账封重派；超时由 stalled 兜底；现行规则正身=§一.3，本节为决策留痕（ADR C 形·正文留指针）。
+- **锚**: 本文档 §一.3；CEO 03:43 令；§七 7.1/7.2（W-4 钩位）；charter_pickup.py PICKUP_RULES（幂等）；fade-008 §3 三校验②（幂等键 charter-id）。
+
+---
+小狄（CTO）·ADR-001 落款=%cI 代引（本件 commit 时戳）
 
