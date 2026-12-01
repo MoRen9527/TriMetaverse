@@ -132,6 +132,42 @@ flowchart LR
 
 **结论**：**今晚不做**（CEO 审后才落·1.5 人日+复核+联调=明日/后日）。
 
+## §五之二 COS 收口判据草案（COS 面·2026-12-01 20:43·候 CEO 审）
+
+> 来源：COS 小贾 2026-12-01T20:43:35 供件（**COS 面草案·本席并入呈审·标注候审**）
+
+### A. 回执形（每席交）
+
+```json
+{
+  "seat": "cos",
+  "task_id": "TC-20261201-002",
+  "item_ids": ["coo-0", "cos-1"],
+  "status": "done|blocked|partial",
+  "changed_files": ["runtime/cognition/xxx.py"],
+  "self_test": {"cmd": "python -m unittest ...", "result": "N tests OK"},
+  "blocked_reason": null,
+  "receipt_at": "<ISO8601>"
+}
+```
+
+**三硬项**：`changed_files`（改了什么）+`self_test`（跑了什么+读数）+git 状态（worktree 干净/未提交说明）。
+
+### B. 收口判据（`cos_closeout.py` 核）
+
+1. **回执齐**：应有席（按 `owner_seat` 去重）×实收 → **缺失即 `incomplete`**（不静默）
+2. **每 item verify 面过**：任务书 `verify` 字段·**COS 抽验不逐字核码**
+3. **冲突面**：同文件被多席改 → 标记 `conflict` 逐项列（**不自动解**）
+4. **总体 `closeout.json`**：`{task_id, receipts[], missing_seats[], conflicts[], overall: ready|blocked, closeout_at}`——**只有 `overall=ready` 才「回给程序」**
+
+### C. COS 面执行形
+
+抓回执（读各席落卷/信）+抽验 verify（**≥20% 项**）+closeout 落卷+「回给程序」=把 `closeout.json` 交给 chore/点火面——**新件 B（`cos_closeout.py`）的接口面由 CTO 定形**（本席补：`cos_closeout.py` 的 `--out closeout.json` + 成功时 journal `cos_closeout_ok` 供 chore 拾取·与 `§3.4` 骨架一致）。
+
+### D. 首版形态（本席与 COS 同）
+
+**人工协作+脚本辅助**（先手工验证协作序·再上自动拾取）。
+
 ## §六 风险与前置
 
 | 级 | 风险 | 缓解 |
