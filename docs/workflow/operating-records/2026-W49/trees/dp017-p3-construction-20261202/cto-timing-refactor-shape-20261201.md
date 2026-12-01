@@ -29,7 +29,7 @@
 runLoop 一轮：
   十段链（chainRunner.run·L421）
   → 轮末联审（runJointReviewHook·L430）
-  → 状态机判（L600·b 修后存 pending）
+  → 状态机判（L671·b 修后存 pending）
   → debug 块（L498·awaitCeoRuling→tryCharterMount·挂任务书）
   → 施工步（runCharterBuild·L513·**机器 spawn 施工·轮末**）
   → 下一轮
@@ -71,7 +71,7 @@ runLoop 一轮：
 ### 3.1 `round_runner.ts` L513（施工步调用移除·dp009@2e3e0ce 实际行号）
 
 ```diff
--    // ── DP-057b：任务书执行接线（链外独立步·COS 代裁·L431/L434 之间）——三态逐轮落目录·fail-open ──
+-    // ── DP-057b：任务书执行接线（链外独立步·COS 代裁·L431/L434 之间·**代码注释原文如此·实际 DP-057b 段在 L511**）——三态逐轮落目录·fail-open ──
 -    try {
 -      const bs = await runCharterBuild(io, st, params, String(params.runDir ?? ''));
 -      appendStateJournal(String(params.runDir ?? ''), { event: 'charter_build', action: bs.action, reason: bs.reason, branch: bs.branch ?? null });

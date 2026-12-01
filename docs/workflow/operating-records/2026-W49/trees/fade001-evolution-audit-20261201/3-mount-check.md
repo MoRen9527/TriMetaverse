@@ -4,11 +4,12 @@
 - syncMode: write-time
 - lastSyncedAt: 卷面时戳锚=git commit 时戳（零手打·D-47 增补款正形）
 - 令源: CEO 20:56 大令→COS 工作组派（21:00·COO 审计放行·核件 SLA 10 分钟）
-- 取证面（本席亲读）：`TriRMC/src/fade001/round_runner.ts` L428-429（调用）·L815-841（`tryCharterMount` 全函数）·L843-880（`awaitCeoRuling` 三绑消费）·**全仓 grep `fade001-evolve-`：仅 L819 注释与 L829 路径构造两处=纯写入·零读取**·`charter_pickup.py`/`cos_closeout.py` 均不存在（ls 实证）
+- 取证面（本席亲读·**行锚已按基线 commit `2e3e0ce0b`（dp009·与运行基线同）复验勘正**）：`round_runner.ts` **L506（调用）·L991-1010（`tryCharterMount` 本体·L996 前置门 `charterGateCheck` PASS·L1009 路径构造·L1010 复制）**·L895（charter-staging 写入·同 week 变量）·L1294/L1368（施工读 charter-staging）·**全仓 grep `fade001-evolve-`：仅 L988 注释+L1009 路径构造两处=纯写入·零读取**·`charter_pickup.py`/`cos_closeout.py` 均不存在（ls 实证）
+- **勘正自领**：本席首轮引用 L428-429/L822-841 系**本地检出（HEAD 153b137·11-27）旧态**——基线 2e3e0ce0b 已含 L996 批门（本地旧态无此门）。**检出态≠基线态，行锚须按基线 commit 取**（同「取文件本体」纪律的又一形）
 
 ## §一 · 设计判（意图 vs 实现）
 
-**设计意图（L815-819 注释自书·方向正确）**：CEO 批准后挂树=**发布行为**（未批不发布）+ 三形照役（fail-closed／幂等 APPROVED_*／树规范 operating-records 周目录）。**这三形在产品上是对的**——发布语义清晰、失败不污染状态、落位合规。
+**设计意图（L988-990 注释自书·方向正确）**：CEO 批准后挂树=**发布行为**（未批不发布）+ 三形照役（fail-closed／幂等 APPROVED_*／树规范 operating-records 周目录）+**L996 前置批门 `charterGateCheck` PASS（基线版新增·本地旧态无此门）**。**这四件在产品上是对的**——发布语义清晰、批门在挂载前、失败不污染状态、落位形式合规。
 
 **但实现与设计链断裂·判：不成立（红线）**——核心一条：**设计了一个没有消费者的生产者**。
 - **实证**：全仓 `fade001-evolve-` 命中仅 2 处且**均为写侧**（L829 路径构造+L819 注释）；**全仓零读取**。拾取器（`charter_pickup.py`）不存在。
@@ -23,7 +24,7 @@
 | # | 问题 | 实证锚 | 级 |
 |---|---|---|---|
 | ① | **无消费者**（设计链断点） | 全仓零读取+拾取器不存在（§一） | **红线** |
-| ② | **周基准疑用 fromWeek**：mount 落到 `operating-records/<fromWeek>/trees/…`——charter 服务的是**下一轮（新周）**，挂到**已封存旧周**=天然无人扫 | L828 `week = params.fromWeek`；L829 路径 | **高**（请 CTO 核 fromWeek 在 loop 上下文语义，若确为旧周=红线级） |
+| ② | **周基准双错·实锤**：`week=params.fromWeek`（短格式 W48）→mount 落 `operating-records/W48/trees/…`——**①格式错**（规范=2026-W48）**②周错**（fromWeek=旧周·charter 服务的下一轮在 toWeek）。**实存目录实证**：`operating-records/W48/` 与 `operating-records/{week}/` 均在盘（字面量目录同族）；**今晚 charter-staging 已实落入短格式目录**——`W48/charter-staging/shift-W48-loop-20261201T063002Z|T100501Z|T103921Z`（commit a7ad794ce/179d9f5e1·20:36） | L1004 `week=params.fromWeek`·L1009 路径·L895 同变量·实存目录+今晚 commit | **红线**（CEO 点名「长短名」即此·挂载与暂存同踩） |
 | ③ | **双路分裂**：挂载写 `trees/`，施工扫 `charter-staging`——两条独立路，mount 实体与施工实体不是同一份 | 挂载 L829 vs 现有 charter-staging 目录（今 W49 实证在卷） | **高** |
 | ④ | **批权来源靠字段推导**：mount 时 `charter_approval==='COS'→APPROVED_COS` 否则 `APPROVED_CEO`——批权写的是「mount 时字段里是什么」，不是「实际是谁批的/哪张纸」 | L835 `st.charter_approval = st.charter_approval==='COS' ? 'APPROVED_COS':'APPROVED_CEO'` | **中高**（批权来源须绑定裁决策/纸·与环节 8 判据同源） |
 | ⑤ | **交接物未定形**：mount 只落一份 charter 副本，无 manifest（task_id/items/owner_seat/target_week/produced_at/拾取协议）——拾取实现者须猜 | L831-834 仅 mkdir+copyFile | **中**（4/6 交接物不存在=COS 已点） |
@@ -51,7 +52,9 @@
 
 ## §五 · 一句话结论
 
-**设计意图正确（发布语义+三形役），实现判 fail/红线（无消费者的生产者·全仓零读取实证）；分工判缺主（拾取无 owner）。** 改造以 R5 先行止损、R1 定交接物、R2 合一为骨架——不补齐「发布→拾取」链，挂载环节的产出永远是死件。
+**设计意图正确（发布语义+批门+三形役），实现判 fail/红线（无消费者的生产者·全仓零读取实证＋周基准双错实锤：W48 短格式目录+今晚 charter-staging 实落）；分工判缺主（拾取无 owner）。** 改造以 R5 先行止损、R1 定交接物、R2 合一、**R3 周基准修正升为首单之一（红线级·CEO 点名「长短名」）**——不补齐「发布→拾取」链与周基准，挂载环节的产出永远是死件。
+
+**R3 补强**（周基准）：统一 use 长格式 `2026-W48` 且**周取 toWeek**（charter 服务下一轮）；存量短格式目录（`W48/`、`{week}/`）须迁移或标注废弃（`{week}` 字面量目录=模板变量未展开同族）。
 
 ## 使用依据
 
