@@ -20,14 +20,16 @@
 ### ①转态规则 × CEO 17:39 语义对表（本卷核心）
 
 - **教训已修一半（确认）**：旧 `S7-test-to-debug`（判据=`failStreak>=n` 施工失败次数·历史 8>=3）**已废用**（L113-114 注释引台账 1351·CTO 18:22 施工单②），新规则 `S7-test-to-debug-ab` 直取 joint-review **a/b**——「转错对象」的**对象已从 failStreak 换到 a/b**。
-- **但对象可能仍非 CEO 所指（如实标·候 CTO 核）**：CEO 17:39 原话「**连续 8 轮 ≤95 才 debug**」，1351 修法原文=`current==='test' && **score<=95** 连续 N 轮（N=8）&& !(a>95&&b>95)`——**score（迁移总分 89.5 类）与 a/b（进化分 45.x）是两个主体**（CEO 同令勘正：「89.5=迁移总分决定过不过·a/b=进化分评是否进化·两主体不同」）。**基线实现只取了 a/b 面（`S7-test-to-debug-ab`），score 面规则（`S7-test-to-debug-score`）未在基线见到**——判据对象是否仍偏（从 failStreak 偏到 a/b·仍非 score）=**待 CTO 实核**（可能 score 面在别处/另件）。若不是：**同一教训（对表要追到判据的主观对象）第二次形态**。
-- **轮数 N**：基线 `N` 来源待核（COS 给「测试期临时 2」·CEO 令 8）；1351 记「b（8→2 临时）暂缓」——N 终值须 CEO 定。
+- **但对象可能仍非 CEO 所指（如实标·候 CTO 实核）→【实核结果：不成立·两线两对象】**（CTO 21:26 实核·dp009 顶 `5b2fedc` 行号）：S7-ab 判据=`testNoHighStreak >= _abN`（**L116-118**·basis [a,b]）；streak 维护 **L669**=`(grade.a>95&&grade.b>95)?0:+1`——**a/b=joint-review 双维·95=EXIT_GATE 既有口径（L32 常量／L143-159 dual-avg／L431-435 bothHighExit 同值同形）**；**迁移 retry=另一条线**：`score_cli.migration_verdict` 的 `total_score<=90→retry`（**L656-657** 注释锚·retry 动作只在 a/b 双>95 时触发）。**两线两对象分离有据=非「同一教训第二次」**——本席原「把 `!(a>95&&b>95)` 读成 score」系误读，**V1 判据对象终裁=a/b 双维（已闭）**。
+- **轮数 N**：`_abN=FADE_STATE_AB_N ?? 8`（L116·缺省 8）；测试期临时 2 已由 env 形承载（1351「b 暂缓」→现 env 可调）——N 终值 CEO 定（缺省 8 与 CEO 令一致）。
+- **本席自领（基线旧版·同 PM B1 族）**：首核 grep 用的 `2e3e0ce0b` 属 **dp017-loop 线**（b 修/pending 落在 `9a41bd6` 另一线·18:27），**当前权威基线=dp009 顶 `5b2fedc`（21:21·FSD 三单在施承）**——「两都对·对象不同」：线不同不是文件不同，**基线引用须指当前顶**。
 
 ### ②pending 双面写（b 修）
 
-- COS 给实锚：pending 存→下轮应用→journal `state_transition_applied`；**双面写=flag.json＋runner-state.flag_state**。
-- 本席基线 grep `pending_state_transition` **零命中**（仅 `state_transition` L567）——**字段名/落点待核**（b 修可能未入我核的基线 commit 或命名不同）。
-- **产品面要求**：双面写在应用点必须有**机械一致性断言**（两面不等=拒/告警）——`flag.json` 是值守探读面（值席 SOP 判据）、`runner-state` 是程序面；**两面分叉=值席看到的与程序跑的不是一个态**（同「收口两套形对不上」族）。
+- COS 给实锚 → **CTO 实核落位（dp009 顶 5b2fedc）**：字段逐字 `pending_state_transition`——**声明 L209**（`{from,to,rule,basis}`）／**轮首应用 L403-412**／**写入 L452（S7-test-to-prod）与 L680（通用 _tr）**；journal 面 `state_transition`（应用后事件）；**双面写=flag.json＋runner-state.flag_state**。
+- 本席首核 grep 零命中=`2e3e0ce0b` 旧线所致（见 §二① 自领）——**字段实核存在·待核关闭**。
+- **产品面要求**：双面写在应用点必须有**机械一致性断言**（两面不等=拒/告警）——`flag.json` 是值守探读面（值席 SOP 判据）、`runner-state` 是程序面；**两面分叉=值席看到的与程序跑的不是一个态**（同「收口两套形对不上」族）。**V2 已裁·转 FSD 施工**。
+- **命名分叉附注（真读·非缺陷但易错）**：状态字段=`test_no_high_streak`（snake·L211 声明/L669 写）／判定入参=`testNoHighStreak`（camel·L64 声明/L117 读）——**L675 有映射**（`testNoHighStreak: st.test_no_high_streak ?? 0`）＝两都对·对象不同（持久态 vs 纯函数入参）。建议加一行注释防误判（本席本轮差点误判为「streak 永不累积」）。
 
 ### ③evolve_attempts/retry 线（P3-v2）
 
@@ -45,7 +47,7 @@
 
 | 单 | owner | 内容 | 验收判据 |
 |---|---|---|---|
-| **V1** | **CTO 定判 + CPO 语义对表** | **S7 判据对象终裁**：`score<=95`（CEO 17:39 语义）vs `!(a>95&&b>95)`（现役 ab 面）vs 两者并列——实核 score 面是否存在·缺则补 `S7-test-to-debug-score` | 转态判据与 CEO 原话逐字对表·单测覆盖 score 主体 |
+| **V1** | **CTO 定判 + CPO 语义对表** | **S7 判据对象终裁＝已闭（CTO 21:26 实核）**：a/b 双维（L116-118/669）＋迁移 total_score≤90=retry 线（L656-657）**两线两对象分离有据**·本席「score 疑点」不成立 | 判据行号对表入卷·两线分离注释在位（已满足）；无需补 S7-test-to-debug-score |
 | **V2** | **CTO + FSD** | **pending 双面写机械断言**：应用点断言 flag.json 与 runner-state.flag_state 一致（不等=拒+告警） | 单测：两面不等→拒；正常应用→双面同值 journal |
 | **V3** | **CTO/FSD** | **转态 journal 三时点**：decided_at（判出）／applied_at（应用）／basis（读数）——审计可溯（今晚 pending 存到下轮应用之间有时间窗） | journal 三段在·可复算 |
 | **V4** | **CTO（技术债）** | 废用保留形退役时点（`failStreak`/`n` void 形·防永久化）+P3-v2 幂等三形引（FSD P2 幂等已落 TC 15d2f01=PICKUP_RULES·与环节 5 S2 咬合） | 退役时点落卷·幂等三形在环节 5 卷引用 |
