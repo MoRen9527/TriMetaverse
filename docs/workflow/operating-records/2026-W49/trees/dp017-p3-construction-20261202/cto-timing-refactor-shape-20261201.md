@@ -2,16 +2,33 @@
 
 ## §零 形件依据基线（**下游引用必先对表本段**）
 
-> **行号重算终（v2.1 最终）**：全文行号已按 `dp009@2e3e0ce0b` 实算·旧版（dp016-loop2@297f767）行号全部替换（实锚：chainRunner.run L421／runJointReviewHook L430／awaitCeoRuling L498／tryCharterMount L506（定义 L991）／maybeAutogenDraft L510／runCharterBuild L513（定义 L1351））。
+> **行号重算终（v2.2 最终·2026-12-01 合入后）**：全文行号已按 **`dev@8ef5d05`** 实算（`git -C TriRMC rev-parse dev` 现查=`8ef5d05a000eb50c517fa318eed71455a2bfa70f`·现查时点见 v2.2 变更段落款）。旧 v2.1 行号（dp009@2e3e0ce0b）与 v2 行号（dp016-loop2@297f767）全部经两轮替换。**新实锚（六符号×新旧行号表见下方 v2.2 变更段）**。
 
 | 项 | 值 |
 |---|---|
 | 仓 | **TriRMC** |
-| **运行基线（BOD 实锚·优先）** | **`dp017-loop@2e3e0ce0b`**——loop-12/13 **实际运行的检出**（`runCharterBuild` 命中 2·BOD 20:53 实跑） |
-| **同 commit 施工线分支** | **`dp009@2e3e0ce0b`**——与 dp017-loop **同一 commit**（`runCharterBuild`/`maybeAutogenDraft` 命中 4·本地 worktree `trmc-d7-wt-20261120`） |
-| commit | **`2e3e0ce0b`**（含 DP-057b 回退引擎/DP-014-1/M2-1/今日 b+S7-ab+retry 三件） |
-| 行号基准 | **全部行号按本 commit 实算**（v2 曾误用 dp016-loop2@297f767 行号·v2.1 已重算） |
-| 反例（勿用） | `dev@153b137ac`（11-27 旧版·**主分支归档面**）——**不含上述全部**·`runCharterBuild`/`maybeAutogenDraft`/`charter_build`/`DP-057` 零命中（**PM B1 核的主分支归档面·非运行基线**·BOD 20:53 三基线实锚：dp009 命中 4/dev 命中 0/dp017-loop 命中 2） |
+| **运行基线（合入后·优先）** | **`dev@8ef5d05`**——dp009→dev 合入后 **dev 转正为主基线**（批文 APPROVE-dp009-dev-20261201·merge commit `8ef5d05`·8 文件 1795+/87-） |
+| 历史运行锚（loop-12/13 实跑时） | `dp017-loop@2e3e0ce0b` = `dp009@2e3e0ce0b`（同 commit·已随 dp009 合入 dev·`runCharterBuild` 命中 2·BOD 20:53 实跑） |
+| commit | **`8ef5d05`**（含 dp009 全部施工：DP-057b 回退引擎/DP-014-1/M2-1/b+S7-ab/retry/R1/R5/R3/V2/N 落实） |
+| 行号基准 | **全部行号按本 commit 实算**（六符号新旧对表见 v2.2 变更段） |
+| 反例（勿用） | `dev@153b137ac`（11-27 旧顶·**已被 8ef5d05 取代**·历史归档面）——**不含上述全部**·`runCharterBuild`/`maybeAutogenDraft`/`charter_build`/`DP-057` 零命中（PM B1 核过·BOD 20:53 三基线实锚）。**以 153b137 为引的件一律重引本表基线** |
+
+> **v2.2 变更段（2026-12-01 合入后·BOD 令收尾四步之 d）**：**基线随 dp009→dev 合入更新**——运行基线 `dp009@2e3e0ce0b`→**`dev@8ef5d05`**（`git -C TriRMC rev-parse dev` 现查=`8ef5d05a000eb50c517fa318eed71455a2bfa70f`）。六符号×新旧行号**实测对表**（dev@8ef5d05 工作区 `grep -n` 实算·合并偏移以实测为准·正文其余行号引用按本表对表换算）：
+
+| 符号 | 旧（dp009@2e3e0ce） | 新（dev@8ef5d05） | Δ |
+|---|---|---|---|
+| `nextStateTransition` 定义 | L93 | **L97** | +4 |
+| `awaitCeoRuling` 调用 | L498 | **L533** | +35 |
+| `tryCharterMount` 调用 | L506 | **L541** | +35 |
+| `maybeAutogenDraft` 调用 | L510 | **L545** | +35 |
+| `runCharterBuild` 调用 | L513 | **L548** | +35 |
+| `computeJointGrade` 调用 | —（旧未锚） | **L682** | — |
+| `nextStateTransition` 调用 | L671 | **L706** | +35 |
+| `computeJointGrade` 定义 | L551 | **L586** | +35 |
+| `tryCharterMount` 定义 | L991 | **L1041** | +50 |
+| `maybeAutogenDraft` 定义 | L1285 | **L1389** | +104 |
+| `runCharterBuild` 定义 | L1351 | **L1455** | +104 |
+| `awaitCeoRuling` 定义 | L1594 | **L1698** | +104 |
 
 > **v2.1 修订**：并入 CPO 四缺环（`cpo-timing-refactor-product-review-20261201.md`）+COS 收口 r2（`a65ca83f2`）+**PM B1-B4**（`76e6c40bb`·B1 基线差异核清·B2/B3/B4 全认）+**行号重算**。**呈 CEO 终态件以 v2.1 为齐**（v1/v2 留痕不撤）。
 
