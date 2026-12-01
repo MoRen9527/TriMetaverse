@@ -17924,3 +17924,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3282a0 COS 同证更正稿（14:01:36·与 CTO 一致）：不是任务书旧·是采集器漏散文件；修法=采集器 17→21（十几行·FSD 30min）·「人改 charter」取消；时间表=14:30 前修→重跑 dp016-loop-4→15:00-15:30 十段读数——已呈 CEO 无新增。
 
 - ㊿+3283a1 **🔴红线二：dp016-loop-4 preflight rc=4（14:04:53）**：journal chain_start 06:04:49Z→stage_fail preflight rc=4（仅此段）；**run 目录只 ignite.log+journal·preflight.json/qualify.json 未落**（对比 loop-3 有·请 CTO 核 fail-fast 落卷序）；stdout 尾仅 model_supply 段（skip-no-token）；**BOD 初判=ruling 登记根错位**（loop prev=runs 根 /srv/fleet/TriRMC/runs 下 dp016-loop-3 残拍→awaiting；而新 ruling 落 cron runs 根 /var/lib/trirmc/cron/runs/shift-W48-…——两处不同根）——已转 COS→CTO 确认 prev 解析根+修法后重跑 loop-5。
+
+- ㊿+3284a2 **监视器拍（14:13）**：修正进行中——**dp016-loop-3 目录已见 ruling 件**（BOD 判向被采纳·登记根改落 loop 侧）·无 ignite 进程·loop-5 未起；sg 无新卷（上笔 14:08）——候重跑。
