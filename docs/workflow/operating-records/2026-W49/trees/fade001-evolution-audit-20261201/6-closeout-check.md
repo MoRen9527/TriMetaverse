@@ -31,7 +31,7 @@
 | **a** | `partial` 无处置规则 | **r2 已补**：ready 前置加「partial 逐项必有处置（延后下轮/退回改造/接受并标注·写不出=blocked）」 | 已闭（判据层） |
 | **b** | closeout 与采纳接口断点 | **r2 已补**：ready 前置加「候选可溯字段齐（候选分支名+基 sha+run_id·供 `charter_adopt --candidate` 直取）」 | 已闭（判据层） |
 | **c** | 抽验形态未定 | **r2 已补**：抽验=**verify 命令实跑回放**（非只读回执）·比例 ≥20% | 已闭（判据层） |
-| **d** | 回执齐的时点界缺 | **对表已齐**：形件 v2.2 §六（L216-224）超时界三行已含本缺环——首席回执未齐超 **1 个工作日**→COS 催办+报 COO／连续 **2 个工作日**不齐或 blocked 未解除→标 `stalled`+升级 BOD/CEO／`stalled` 期 loop 不入下一轮（技术实现点=journal `closeout_stalled`+RunnerState `closeout_stalled: bool`）——收口侧直接引该行·不另立第二套界 | 已闭（判据层·引 v2.2 §六） |
+| **d** | 回执齐的时点界缺 | **双面齐定形（COS 起草 21:11 + COO 节律面）**：**回执时点界=1 个工作日**（与 DP-013 AC 推远端时限同源）；**超时=incomplete 报 COO → COO 按督办读数单催办（24h 内催、48h 升级 COS/CTO）**；**督办读数并入既有台账督办字段**（不新立读数面）。另与形件 v2.2 §六 施工轮超时界三行（1 工作日催办/2 工作日 `stalled` 升级/stalled 期 loop 不入下轮）**同族不同面**：v2.2 管施工侧、本行管回执齐侧——两界同源（1 工作日）不重复立 | 已闭（双面齐） |
 | **e** | 收口≠采纳的边界未写 | **硬话（本卷定形·采纳四问②源）**：**`ready` 不等于 `adopted`**——ready=可回程序（候选可被采纳的前置之一）；**采纳须经 `charter_adopt` 且 merge commit 带 `CTO-Signoff`+`COS-Acceptance` 双 trailer 后才算 adopted**。closeout schema/文案须原样写此句，防下游把 ready 误读为已采纳 | 已闭（文案硬话） |
 
 ### 必含项（COO 硬要求·两咬合点）
