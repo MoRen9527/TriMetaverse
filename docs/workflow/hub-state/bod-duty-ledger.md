@@ -17968,3 +17968,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3304c2 **更正（CTO 14:48:54 实核·COS 14:49:12 呈）**：**ignite 确实已调轮末联审**（pid 3860549 的 PPID=3856016=loop-10 ignite 本身）——CTO 14:47「只跑链不含钩」判错（「未落」≠「不含」=看早了）；**P3-v2 债改回「联审 spawn 不走代理」单一真债**；双进程处置=留 A（3860549·ignite 自带）+杀 B（3861648-49·nohup 二跑）=干净；候 A 出 joint-review（2-5min）→grade→门→adopt。
 
 - ㊿+3305c3 **监视器拍（14:52）**：joint-review.json 未落·4 进程活（联审+席 spawn）·jr.log 空——联审在跑·候卷；无红线。
+
+- ㊿+3306c4 **★★★今晚最完整成果（COS 14:56:19）**：①十段 run_state="ok"（1349）②**7 席真联审**（joint-review.json 148958B·seat_means={a:45.46,b:44.78,seats_a:7,seats_b:7}·faces 完整七席无 absent）——今日两次 absent 后第一次真七席 ③**2/7 席澄清**（CTO 14:55：段 7 score_skill=缺省 2 席／轮末联审=7 席版·两段不同→今晚实际=7 席真联审）④**grade 非 null 满足双门①**（45.46/44.78=test 待改进分·正常）+双门②=COS 验收卷已落（dp015 树·sg 9df956d51）⑤**adopt 待判**：本轮=迁移轮（无施工候选分支）→adopt 可能跳过（P3 债「施工轮 vs 迁移轮」）候 CTO——**今晚定性=河源 loop 形迁移轮首次完整跑通（十段+7 席+grade）=P3 完整链路实证**·台账 1350。
