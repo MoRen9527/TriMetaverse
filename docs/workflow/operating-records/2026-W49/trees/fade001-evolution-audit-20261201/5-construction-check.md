@@ -26,7 +26,7 @@
 | **A1** | **代理真施工了却被守卫判 skipped**（守卫误判） | 跑前：施工代理可用性探针（CLI 在位+版本）；跑中：**build-report × worktree diff 双证**（有实际 diff 而 report 无 built=矛盾→fail 不 skip）；跑后：产物与 journal 对表 | 守卫判据+报告一致性 |
 | **A2** | **buffer 杀**（spawnSync maxBuffer ENOBUFS/SIGTERM·r50 实锤） | 跑前：maxBuffer 配置断言（≥历史峰值×2·峰值从台账取）；跑中：子进程退出信号分类（ENOBUFS/SIGTERM 单列·不混入通用失败）；跑后：stdout 截断检测（JSON parse 失败=截断信号→fail 不 skip） | 进程配置+IO 面 |
 | **A3** | **轮次打满**（round_count 达上限→FUSE/早停） | 跑前：当前轮次/上限读数断言（N<上限才允许起跑·达上限须显式报 FUSE 不静默跳过）；report 的 skip 原因须标 `round_exhausted`（不混入其他原因） | 状态机 |
-| **A4** | **week 格式双错**（施工步扫 `W48/` 短形·件在 `2026-W48/` 长形·第四原因实锚） | 跑前：**目标 charter 路径存在断言（长形 `2026-Wxx`）+短形目录存在即告警**；跑后：施工产物落位=长形周目录 | 路径解析（与环节 3 R3 同源·候 CTO 长格式字段定形） |
+| **A4** | **week 格式双错**（施工步扫 `W48/` 短形·件在 `2026-W48/` 长形·第四原因实锚） | 跑前：**`normWeek` 校验**（CTO 21:07:08 定形：短格式=null→**fail-closed+journal `week_format_invalid`·不猜年**·改四点取 toWeek）＋目标 charter 路径存在断言（长形 `2026-Wxx`）；跑后：施工产物落位=长形周目录 | 路径解析（R3 定形已齐·normWeek 形） |
 | **A5** | **施工代理不存在**（河源无 claude CLI·台账 1310 实锚） | 跑前：CLI 探针（which/版本）；**缺=fail-closed 明确报错·不静默 skipped** | 环境前置 |
 | **A6** | **空提示不猜闸挡**（build_hint 全零→skipped·零互踩设计） | 跑前：items build_hint 非空断言（或显式确认「无提示不猜」策略）；report 须**区分**「无提示不猜」与真实故障 | 输入面 |
 
@@ -42,7 +42,7 @@
 | **S4** | **CTO 定判 + FSD 施工** | **施工可执行性断言集 A1-A6 落码**（§二） | 六断言单测全过·每种失败形态可复现可归因 |
 | **S5** | **CTO + FSD** | build-report/守卫判据修订：区分 skip 原因（guard_skip/round_exhausted/no_hint/cli_absent/io_broke） | 原因字段齐·零混因 |
 
-**候单标注（COO 指定）**：**R5 施工单候 CTO 定「断言对象形」／R3 施工单候 CTO 定「长格式字段」**——两单入环节 3 卷序（R5＞R3），开工前须 CTO 两处定形落卷。
+**候单标注（更新·两处定形已齐）**：**R5 断言对象形=文件面**（`charter_pickup.py` 存在即在位·`TRICO_COGNITION_DIR`+existsSync·首版断言=永远不在位→永远不挂=**止损态**·CTO 21:06:40）／**R3 长格式=`normWeek` 转换函数**（短格式=null→fail-closed+journal `week_format_invalid`·不猜年·改四点取 toWeek·CTO 21:07:08）——两单入环节 3 卷序（R5＞R3），定形已齐可直接派 FSD。
 
 ## §四 · 分工判
 
