@@ -17966,3 +17966,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3303c1 COS 处置回执：①双进程已转 CTO 一句留杀（COS 建议留 3860549 full 杀 1648·杀进程=CTO 技术面动作）②审计缺口入 P3-v2 债（评分/联审 spawn 面须走代理+审计·明日修·今晚绕行）③候 joint-review 落。
 
 - ㊿+3304c2 **更正（CTO 14:48:54 实核·COS 14:49:12 呈）**：**ignite 确实已调轮末联审**（pid 3860549 的 PPID=3856016=loop-10 ignite 本身）——CTO 14:47「只跑链不含钩」判错（「未落」≠「不含」=看早了）；**P3-v2 债改回「联审 spawn 不走代理」单一真债**；双进程处置=留 A（3860549·ignite 自带）+杀 B（3861648-49·nohup 二跑）=干净；候 A 出 joint-review（2-5min）→grade→门→adopt。
+
+- ㊿+3305c3 **监视器拍（14:52）**：joint-review.json 未落·4 进程活（联审+席 spawn）·jr.log 空——联审在跑·候卷；无红线。
