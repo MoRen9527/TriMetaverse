@@ -1,4 +1,4 @@
-# 时序改造形 v2.1（呈审终态·CEO 20:40 令 + CPO 四缺环 + COS r2 + PM B1-B4）
+# 时序改造形 v2.2（呈审终态·CEO 20:40 令 + CPO 四缺环 + COS r2 + PM B1-B4 + PM v2.2 三纳四顺手）
 
 ## §零 形件依据基线（**下游引用必先对表本段**）
 
@@ -111,11 +111,15 @@ verdict = verify_receipts(receipts)         # 各席 selftest+diff 对表
 write_closeout(run_id, verdict)
 if verdict.ok:
     journal({"event": "cos_closeout_ok", "run_id": run_id})   # 程序可拾取
+    # W-3 钉死（PM 21:05 裁·v2.2）：回给程序 = **产候选分支 + bind 三字段**（candidate_branch/base_sha/run_id）
+    #   runCharterBuild 仅作兜底入口（席位协作主路·不双轨）
 ```
 
 ## §四 改造说明（时序图）
 
 ### 4.1 现行（Mermaid）
+
+> **W-6 标注（v2.2）**：下列时序图为**逻辑序非墙钟序**（并行/异步环节在图中串行呈现）
 
 ```mermaid
 flowchart LR
@@ -146,7 +150,7 @@ flowchart LR
 
 | 步 | 内容 | ETA |
 |---|---|---|
-| **形定稿（本件）** | 改动清单+diff 段+时序图 | **已完成（20:44）** |
+| **形定稿（本件）** | 改动清单+diff 段+时序图 | **已完成（20:44·v2.2 纳 PM 三+四=21:06）** |
 | **CEO 审** | 读本件·批/改 | **CEO 决定** |
 | **FSD 施工** | `round_runner.ts` ~-20 行+新件 A/B ~180 行 | **1.5 人日**（**今晚不够**·明日） |
 | **我复核** | 形对+白盒 | **2 小时** |
@@ -168,6 +172,8 @@ flowchart LR
   "status": "done|blocked|partial",
   "changed_files": ["runtime/cognition/xxx.py"],
   "self_test": {"cmd": "python -m unittest ...", "result": "N tests OK"},
+  "impact_scope": "改 runtime/cognition 模块·下游 close_skill 依赖",   // 四硬项④（r2）
+  "git_status": "clean|dirty: <未提交说明>",                        // 四硬项③（r2）
   "blocked_reason": null,
   "receipt_at": "<ISO8601>"
 }
@@ -196,10 +202,13 @@ flowchart LR
 |---|---|---|
 | **高** | **席位协作=人工门**（"各员工按任务书分工配合改完"要真席位真改·不是 mock） | 首版可"人工协作+脚本辅助"（先手工验证协作序·再机械化） |
 | **高** | **COS 收口的判据**（完成度怎么判·各席回执怎么验） | 需 CPO/COS 定（**收口语义=产品面**） |
-| 中 | **自动拾取的投递通道**（M-004 SendMessage vs daemon API） | 待核（daemon 有无命令投递 API） |
+| 中 | **自动拾取的投递通道**（**B3 实测：letter-store=SQLite·deliver 不唤醒·须 notify 后必跟唤醒+禁直写 DB**·见 §七之二 #2） | 唤醒层接口待定（daemon 命令投递 API 待核） |
 | 中 | **`build_pending_external` 悬挂语义**（谁消费、超时怎么办） | 需定（COS 面） |
 
 ---
+
+> **v2.2 变更（PM 21:05 走查）**：W-1 §六 真补超时界行（非仅措辞）／W-2 回执形补 `impact_scope`+`git_status`／W-3 回给程序钉死产候选+bind 三字段·runCharterBuild 仅兜底／W-4 `mountAndDispatch` 触发源定义（runJointReviewHook 后·L506⁻位）／W-5 §六 row3 回写 B3 实测／W-6 时序图标逻辑序／W-7 ETA 更新。
+
 小狄（CTO）·落款=%cI 代引（本件 commit 时戳）
 
 ## §七 CPO 产品审四缺环回应（2026-12-01 20:51·CPO 审卷 `cpo-timing-refactor-product-review-20261201.md`）
@@ -223,6 +232,8 @@ flowchart LR
 | ③ | **基线确认** | 动工前该仓 `HEAD == 形件依据基线`（`git rev-parse HEAD` 对表形件 §一 依据 commit） | 程序（动工前断言） |
 
 **技术实现点**：`mountAndDispatch` 入口断言三件齐（缺一=拒绝+journal `refactor_gate_missing{which}`）。
+
+**★W-4 触发源定义（PM 21:05 补·v2.2）**：`mountAndDispatch` 由 **`runLoop` 的"批后钩"** 触发——具体=**`runJointReviewHook` 返回后、状态机判前**（**同 `tryCharterMount` 现行位·L506 → 改调 `mountAndDispatch`**）；**外部席位协作完成不回调 loop**（CO、COS 收口 → 产候选 → 下轮点火前由 `mountAndDispatch` 断言三件齐重入）。
 
 ### 7.3 缺环三·`partial` 逐项处置规则（回执形/收口判据补）
 
