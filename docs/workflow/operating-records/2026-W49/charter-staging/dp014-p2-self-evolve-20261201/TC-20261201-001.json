@@ -59,7 +59,20 @@
   ],
   "product_change": "候 CPO 补填",
   "pricing_impact": "候 CPO 补填",
-  "cost_gate": "候 CFO 补填（DS 轨·平台 402 为准·我方无全局门）",
+  "cost_gate": {
+    "rail": "DS（deepseek-flash）——本件执行面走 DS 轨·不耗 GLM 周窗",
+    "hard_stop_line": "【无我方全局 DS 停线】真断供机制=DS 平台侧余额耗尽返 402/insufficient balance（无预警·请求直接拒）；本件若经 fade001 四段 spawn（plan_skill/score_skill/close_skill/loop_joint_review）则另受该四脚本段级 _BALANCE_FLOOR_CNY=20 门约束（仅挡该段 spawn·非全局）",
+    "rail_clarification": "照 2026-12-01 新口径（CFO 22:47 勘正）：不写「DS<20 硬停」旧措辞——那是 fade001 段级护栏被误当全局线的错误表述",
+    "warning_lines": "≤30 CNY 预警（告可撑时长）／≤15 CNY 再催（窗口约 0.4-1h 须立刻充）——照 CEO 2026-11-30 谕",
+    "ds_burn_rate": "待实耗（本日实测带参考：夜间 0.5／白天 5-14 CNY/h——按实际活强度分档）",
+    "balance_at_fill": "84.50 CNY @2026-12-01T09:43:44（距 30 预警线 54.50）",
+    "estimate_note": "P2 自演化（evolve_attempts 状态机+COS 代批机制+C4-b·4 items）——预估 token 四分列候开工后按实耗补（编制时无基数·如实标）",
+    "gate_required": true,
+    "gate_owner": "CFO",
+    "enforcement": "平台 402 为真断供；30/15 两级预警达 COO+COS；观察拍 db174eb6 每 2h 双轨读数",
+    "monitoring": "并入既有 v3 双轨观察拍（GLM pct + DS 余额）",
+    "set_at": "2026-12-01T09:44+08:00"
+  },
   "execution_constraints": {
     "baseline_commit": "7701c50",
     "baseline_note": "TriRMC dp009 顶（含 P1 第四件 7701c50+cleanup 2ac89c0）；施工前 fetch 现查",
