@@ -2,6 +2,8 @@
 
 ## §零 形件依据基线（**下游引用必先对表本段**）
 
+> **行号重算终（v2.1 最终）**：全文行号已按 `dp009@2e3e0ce0b` 实算·旧版（dp016-loop2@297f767）行号全部替换（实锚：chainRunner.run L421／runJointReviewHook L430／awaitCeoRuling L498／tryCharterMount L506（定义 L991）／maybeAutogenDraft L510／runCharterBuild L513（定义 L1351））。
+
 | 项 | 值 |
 |---|---|
 | 仓 | **TriRMC** |
@@ -25,11 +27,11 @@
 
 ```
 runLoop 一轮：
-  十段链（chainRunner.run·L391）
-  → 轮末联审（runJointReviewHook·L400）
-  → 状态机判（L585·b 修后存 pending）
-  → debug 块（L457·awaitCeoRuling→tryCharterMount·挂任务书）
-  → 施工步（runCharterBuild·L474·**机器 spawn 施工·轮末**）
+  十段链（chainRunner.run·L421）
+  → 轮末联审（runJointReviewHook·L430）
+  → 状态机判（L600·b 修后存 pending）
+  → debug 块（L498·awaitCeoRuling→tryCharterMount·挂任务书）
+  → 施工步（runCharterBuild·L513·**机器 spawn 施工·轮末**）
   → 下一轮
 ```
 
@@ -56,9 +58,9 @@ runLoop 一轮：
 
 | # | 位置 | 现形 | 新形 | 行数估 |
 |---|---|---|---|---|
-| **1** | `round_runner.ts` **L472-480**（`runCharterBuild` 调用块） | loop 内·链后·**机器 spawn** | **移除**（施工移 loop 外）·**留 `runCharterBuild` 为独立入口**（供席位/COS 调用） | **-25/+5**（删除调用·保留函数） |
-| **2** | `round_runner.ts` **L455-470**（debug 块·`tryCharterMount`） | debug 态才挂 | **移到「批后」动作**（独立函数 `mountAndDispatch`·不依赖 debug 态） | **±15**（提取函数·保留 debug 块调它） |
-| **3** | `round_runner.ts` **L471**（`maybeAutogenDraft`） | test 态生成草稿 | **保留**（生成器=M2-1·仍产草稿）·**批后`mountAndDispatch` 消费它** | **0**（不改） |
+| **1** | `round_runner.ts` **L511-514**（`runCharterBuild` 调用块） | loop 内·链后·**机器 spawn** | **移除**（施工移 loop 外）·**留 `runCharterBuild` 为独立入口**（供席位/COS 调用） | **-25/+5**（删除调用·保留函数） |
+| **2** | `round_runner.ts` **L496 起**（debug 块·`tryCharterMount`） | debug 态才挂 | **移到「批后」动作**（独立函数 `mountAndDispatch`·不依赖 debug 态） | **±15**（提取函数·保留 debug 块调它） |
+| **3** | `round_runner.ts` **L510**（`maybeAutogenDraft`） | test 态生成草稿 | **保留**（生成器=M2-1·仍产草稿）·**批后`mountAndDispatch` 消费它** | **0**（不改） |
 | **新件 A** | **`TriCompany/runtime/cognition/charter_pickup.py`**（~120 行·`TRICO_COGNITION_DIR` 真消费位·**非 TriRMC/runtime/cognition/·该目录不存在**·PM B2） | — | **自动拾取工作流**：读已签任务书→按 `owner_seat` 拆条目→生成"各员工任务卡"→投递（M-004 SendMessage 形→实际按 daemon 通道） | **新增 120** |
 | **新件 B** | **`TriCompany/runtime/cognition/cos_closeout.py`**（~60 行·同上·PM B2） | — | **COS 收口**：汇总各席完成回执→验收→写 `closeout.json`→**回给程序**（触发 `runCharterBuild` 或直接产候选） | **新增 60** |
 
