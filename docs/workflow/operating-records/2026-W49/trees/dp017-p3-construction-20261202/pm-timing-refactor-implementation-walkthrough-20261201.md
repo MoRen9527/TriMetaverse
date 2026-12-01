@@ -23,6 +23,7 @@
 
 **B3 · 派工通道未定 + 落箱不唤醒陷阱（形件 §六 风险 3 自列「待核」·本席补实测）**
 - 实测：M-004 SendMessage=claude 会话工具面，**python 脚本侧不可用**；本席 20:50 探 TriRLC src 未定位显式投递路由（**未测如实标**·候选核查面=TriRLC letter-store/daemon 路由·归技术面）。
+- **补测（20:51·COS 点名「对照 notify-mailbox 实际形」）**：TriRLC `src/letter-store/store.ts` 实读——信件层=**SQLite DB**（letters+ledger 分表·seq 全局单调·状态机 store 层门禁）：`deliver: pending→delivered（actor 须为组长——唯一投递执行者）`·`read: delivered→read（actor 须为收件人——唯一定读权·组长不得代标）`·escalate/done 终态冻结；ledger「一信多行」留痕支撑审计。**对 B3 的三点含义**：①投递有现成承载面且留痕可核（满足「投出/未投出可核」要求）；②但**「组长唯一投递执行者」**⇒`charter_pickup.py` 不得直写 DB（须经组长/daemon API·python 直写=绕过状态机+与 daemon 写库竞争）；③`deliver` 只是 DB 状态变更=**不唤醒收件进程**——「拾取通知→员工真去干」之间仍缺唤醒层（tmux 直发或 notify 后必跟唤醒·既有正形）。跨机面（本地 8711 / sg 8712 双侧 store）归技术面定。
 - 产品面硬要求（无论通道选谁）：①投递须**到人（唤醒 idle 席）**不只落箱——「normal notify 只落箱不唤醒 idle 值席·信到箱≠信到人」既有实锚；②投递结果可核（投出/未投出留痕）——否则「自动拾取」退化为自动落箱静默。
 - 建议：首版照 §五之二 D「人工协作+脚本辅助」——通道后置，先以「任务卡落树+席位轮巡自取」跑通协作序。
 
