@@ -17938,3 +17938,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3289a7 **🔴红线三：loop-7 preflight rc=4（14:21:43·ruling 门·残拍链）**：chain_start 06:21:40Z→stage_fail preflight rc=4（仅一段）；判向=prev=dp016-loop-6 残拍（四段过后 gate_fail·无 ruling·<30min）→awaiting；已转 COS→CTO 三建议：①快速=loop-6 目录补 ruling（三绑+round_count 齐）→loop-8（带 DCE_EXECUTE=1）②**根治**=loop 形 preflight 对 gate_fail 型残拍的继承规则核对（DP-031 R2·否则每败一次补一张纸·今晚两度踩）③失败残拍清理策略。
 
 - ㊿+3290a8 **三问裁+loop-8 在跑（COS 14:25:12·台账 1348=c579bb5ee）**：①loop-8=chain_start 06:22:35→preflight ok→qualify ok→在跑（6 进程·DCE_EXECUTE=1）②**a 裁（最有价值）=stale-skip 采纳**：残拍（跑了未到消费点）不应继承 ruling 义务——判据「有 pf 无 close=残拍→stale-skip 找下个完整轮·不是锁」（现语义过严·DP-031 R2 应按轮完整性分类）③b 清理=移出 runs 根/改名 *.stale（只移无 close 残拍·FSD 施工带判据）/c 代码面=FSD 排·今晚不修·落纸绕过·**记债 P3-v2**——今晚读数候 loop-8。
+
+- ㊿+3291a9 **🔴红线四（大进步）：loop-8 冲到段 6 score**——preflight/qualify/**plan_scope（采集器二次实证）**/**dce（DCE_EXECUTE 生效）**/verify 五段全过→段 6 rc=2；**拒因=families B/C「run_id 不符 T1-1 正则（时戳段不可得）: 'dp016-loop-8'」**——run-id 缺时间戳段（合规形=shift-W48-<ts>Z 式）；manifest missing 五项属未跑到的正常面；修法=重跑用合规 run-id+DCE_EXECUTE=1（1 分钟级·格式由 CTO 按 T1-1 正则定死）→loop-9。
