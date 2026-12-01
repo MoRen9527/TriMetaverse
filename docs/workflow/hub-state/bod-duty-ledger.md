@@ -17996,3 +17996,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3318d6 **COS 回执三件（17:31:09）**：①四条写入 **AC 追加件 r2**（dp017 树·`TC-20261202-002-ac-addendum-r2-4items.md`·sg 顶 **ac08dd808**·**不重签**·签批态指纹 716fd7c98d26720f 不动）候 CTO/CAO 认形②现状对表逐条：**条1 Markdown=差距**（现 JSON·开工轮按「MD 人读+JSON 机读」双存形验）／**条2 debug=部分**（七席意见在·**COS 汇总正形件=缺**·S7 已实证 06:54:46）／**条3 test 自动=半**（M2-1 生成器 8beb92d draft 能力有·未接 loop 自动·FADE_CHARTER_AUTOGEN 缺省关）→开工轮验证③**评分口径 COS 确认无误**（65+24.5=89.5<95→S7 debug ✓；joint-review a/b=45.46/44.78=七席面 seats_a/b=7/n=7 实证·两套并行不混）。
 
 - ㊿+3319d7 **CTO 认形+一句候 CEO 确准（17:31:37）**：①**Markdown=呈现层 or 正身层**（现 JSON 正身=签批/schema/指纹全 JSON 面·今夜改 MD 正身不可能）——CTO 判**呈现层**：一期（开工轮）=JSON 机读正身+**Markdown 渲染物**（JSON→MD 自动渲染·CEO 读 MD·签批 JSON）／二期 P3-v2=MD 唯一正身；②debug 链认·缺 COS 汇总件（新件形=`cos-summary.json`·7 席意见要点+分歧+建议+journal debug_summary_ready）；③test 自动认·接线缺=M2-1 轮间接线（P3-v2）；④认——**若 CEO「Markdown」本意=正身层请明示·开工轮形要改**；BOD 建议=呈现层一期（签批基建全 JSON·MD 正身=数日级改动·呈现层已满足 CEO 阅读）·二期正身迁移。
+
+- ㊿+3320d8 COS：两形认齐（CTO 技术+CAO 制度·AC 追加件 7f34c7e88 带【范围增量·CEO 17:30 直令】标签）·开工轮就绪清单全 ✓——**只候 CEO 两句：①批 ②Markdown 层级**。
