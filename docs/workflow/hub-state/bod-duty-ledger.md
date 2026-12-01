@@ -17990,3 +17990,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3315d3 **施工轮任务书 TC-20261202-002 已签批·呈 CEO 批**：CAO 17:21:36 实签（commit **ef810a6a3**·指纹 **716fd7c98d26720f**·C1–C6 全过·**80 秒签毕**）；要点=①seed 候选（cli build 产 fade001/evolve/*）②另跑联审（SCORE_SKILL_SEATS 显式 7 席）→grade ③双门（grade 非 null+COS 验收卷）④**charter_adopt 真合 TriCompany dev**（merge --no-ff+双 tag+双 trailer+journal 两时点）⑤**flag debug→test 恢复**（双面同写·CEO 批令为依据）；**如实**=CEO 原话「呈我批，」与「批后」间有 NBSP 隐形字符·件上 quote 去空白后子串通过·严格逐字差 1 NBSP（今日引文第四形·§9.y 覆盖）——候 CEO 一句「批」→COS 落 ruling+派三席即刻开跑。
 
 - ㊿+3316d4 夜间值守拍（17:26）：河源 0 进程·sg 无红线·**TC-20261202-002 在链**（施工轮候 CEO 批=当前唯一活动闸）——夜间平静（监视器「明日准备」题面已过时·施工轮转今日现场流程）。
+
+- ㊿+3317d5 **CEO 17:30 两件**：①**任务书/循环语义四条=开工轮必备功能检验**（任务书=Markdown 格式〔现状 JSON=差距〕／debug 态=本轮产出由 7 席改进意见组成→COS 汇总→待 CEO 批→进下一轮／test 态=同样产任务书不需 CEO 批自动进下一轮作进化输入／以上为验证清单）——已转 COS 三件（写入 TC-002 验证面 r2/现状逐条对表/开工轮按此验证跑）②**评分口径作答（fade-001 内部）**：**客观 65/65**（machine41+collection24·B/C/D/E/G pass+A/F/H 满分入账）·**主观 24.5/35**（I1=3.0/I2=2.0/I3=2.0·rationale「七席中位聚合」自证 **n=2 席=cos+coo**）·**总分 89.5<95→S7 转 debug** ✓；**七席联审 a/b=45.46/44.78=联审面另一套·勿混**。
