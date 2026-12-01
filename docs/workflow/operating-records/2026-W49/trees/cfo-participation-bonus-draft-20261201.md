@@ -45,6 +45,21 @@
 
 **取数责任席**：**COS 收口面**（周结算窗统一跑上述两条命令·输出直接入账·**零人工报数**）——与正身「COS 收口」既有分工一致。
 
+### 3.1 · 精确命令形（exact command·COS 收口脚本照落·CFO 2026-12-01 20:53 补）
+
+```bash
+# ① 产出件数（单席·周窗内·按 commit 数计不按文件数·防一次大 commit 虚高）
+cd /d/Code/ai/TriMetaverse
+git log --since="<周一>T00:00:00+08:00" --until="<周日>T23:59:59+08:00"   --oneline dev | grep -Ec "@(cfo|m-cfo)([^a-z-]|$)" | grep -v "^[0-9a-f]\{7,\} Merge" 
+# 席名双形必须覆盖：@<seat> 正名 / @m-<seat> 值席名（全席同此原则）
+# 排除 Merge 行（纯合并不计产出）
+
+# ② 评审次数（单席·周窗内·>200 字节防空卷）
+find docs/workflow/operating-records/<week>/trees -name "opinions-<seat>.md"   -newermt "<周一>" ! -newermt "<周日>T23:59:59" -size +200c | wc -l
+```
+
+**两处必注意**：①**产出按 commit 数**计（非文件数）——防一次大 commit 虚高 ②**席名双形态**（`@cfo`/`@m-cfo`）正则须覆盖·其余席同理（`@(cto|m-cto)` 等）。
+
 ## 四 · 封顶（字段 4）
 
 - 参与频次加分 **单周期封顶 +25**（算据：须 > 扣分封顶 −20·保证「最坏参与者 > 躺平者」）

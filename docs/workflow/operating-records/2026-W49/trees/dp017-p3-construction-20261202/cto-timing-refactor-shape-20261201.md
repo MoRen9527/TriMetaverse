@@ -1,4 +1,16 @@
-# 时序改造形 v2（呈审终态·CEO 20:40 令 + CPO 四缺环 + COS r2）
+# 时序改造形 v2.1（呈审终态·CEO 20:40 令 + CPO 四缺环 + COS r2 + PM B1-B4）
+
+## §零 形件依据基线（**下游引用必先对表本段**）
+
+| 项 | 值 |
+|---|---|
+| 仓 | **TriRMC** |
+| 分支 | **dp009** |
+| commit | **`2e3e0ce0b`**（=河源 dp017-loop 检出顶·含 DP-057b 回退引擎/DP-014-1/M2-1/今日 b+S7-ab+retry 三件） |
+| 行号基准 | **全部行号按本 commit 实算**（v2 曾误用 dp016-loop2@297f767 行号·v2.1 已重算） |
+| 反例（勿用） | `dev@153b137ac`（11-27 旧版）——**不含上述全部**·`runCharterBuild`/`maybeAutogenDraft`/`charter_build`/`DP-057` 零命中（PM B1 实勘·COS 复核·我 20:52 三源对表） |
+
+> **v2.1 修订**：并入 CPO 四缺环（`cpo-timing-refactor-product-review-20261201.md`）+COS 收口 r2（`a65ca83f2`）+**PM B1-B4**（`76e6c40bb`·B1 基线差异核清·B2/B3/B4 全认）+**行号重算**。**呈 CEO 终态件以 v2.1 为齐**（v1/v2 留痕不撤）。
 
 > **v2 修订**：并入 CPO 产品审四条缺环（`cpo-timing-refactor-product-review-20261201.md`）+COS 收口 r2（`cos-closeout-criteria-r2-20261201.md`·`a65ca83f2`）。**呈 CEO 终态件以 v2 为齐**（v1 呈审留痕不撤）。
 
@@ -37,6 +49,8 @@ runLoop 一轮：
 
 **核心变化**：**施工从「loop 内机器 spawn」→「loop 外席位协作」**——**批后即可施工·不占 loop 轮**。
 
+**⚠ 表述精化（v2.1·PM B1 后）**：**施工步在 dp009@2e3e0ce 是存在的**（`runCharterBuild` L513 调用·L1351 定义）——改造**不是「移除不存在物」**，而是 **① 把它移出 loop（改为外部席位协作面）② 补挂载/派发/收口三件外部面 ③ debug 态挂载解耦（tryCharterMount 从 debug 块提出）**。
+
 ## §二 改动清单（三处+两新件）
 
 | # | 位置 | 现形 | 新形 | 行数估 |
@@ -44,14 +58,14 @@ runLoop 一轮：
 | **1** | `round_runner.ts` **L472-480**（`runCharterBuild` 调用块） | loop 内·链后·**机器 spawn** | **移除**（施工移 loop 外）·**留 `runCharterBuild` 为独立入口**（供席位/COS 调用） | **-25/+5**（删除调用·保留函数） |
 | **2** | `round_runner.ts` **L455-470**（debug 块·`tryCharterMount`） | debug 态才挂 | **移到「批后」动作**（独立函数 `mountAndDispatch`·不依赖 debug 态） | **±15**（提取函数·保留 debug 块调它） |
 | **3** | `round_runner.ts` **L471**（`maybeAutogenDraft`） | test 态生成草稿 | **保留**（生成器=M2-1·仍产草稿）·**批后`mountAndDispatch` 消费它** | **0**（不改） |
-| **新件 A** | `runtime/cognition/charter_pickup.py`（~120 行） | — | **自动拾取工作流**：读已签任务书→按 `owner_seat` 拆条目→生成"各员工任务卡"→投递（M-004 SendMessage 形→实际按 daemon 通道） | **新增 120** |
-| **新件 B** | `runtime/cognition/cos_closeout.py`（~60 行） | — | **COS 收口**：汇总各席完成回执→验收→写 `closeout.json`→**回给程序**（触发 `runCharterBuild` 或直接产候选） | **新增 60** |
+| **新件 A** | **`TriCompany/runtime/cognition/charter_pickup.py`**（~120 行·`TRICO_COGNITION_DIR` 真消费位·**非 TriRMC/runtime/cognition/·该目录不存在**·PM B2） | — | **自动拾取工作流**：读已签任务书→按 `owner_seat` 拆条目→生成"各员工任务卡"→投递（M-004 SendMessage 形→实际按 daemon 通道） | **新增 120** |
+| **新件 B** | **`TriCompany/runtime/cognition/cos_closeout.py`**（~60 行·同上·PM B2） | — | **COS 收口**：汇总各席完成回执→验收→写 `closeout.json`→**回给程序**（触发 `runCharterBuild` 或直接产候选） | **新增 60** |
 
 **总计**：`round_runner.ts` **~-20 行净**·**新件 ~180 行**·**改造量=1.5 人日（FSD）**。
 
 ## §三 关键代码段 diff（呈审形·示意非终稿）
 
-### 3.1 `round_runner.ts` L472-480（施工步移除）
+### 3.1 `round_runner.ts` L513（施工步调用移除·dp009@2e3e0ce 实际行号）
 
 ```diff
 -    // ── DP-057b：任务书执行接线（链外独立步·COS 代裁·L431/L434 之间）——三态逐轮落目录·fail-open ──
@@ -69,7 +83,7 @@ runLoop 一轮：
 
 ### 3.2 `runCharterBuild` 保留为独立入口（不变·供外部调用）
 
-**不改函数本体**（L1309 起）·**只改调用方**（loop 内移除·外部可调）。
+**不改函数本体**（L1351 起·dp009@2e3e0ce 实际行号）·**只改调用方**（loop 内移除·外部可调）。
 
 ### 3.3 新件 A `charter_pickup.py`（骨架）
 
@@ -79,6 +93,9 @@ signed = load_signed_charter(staging_dir)   # charterGateCheck PASS 件
 for seat, items in group_by_owner_seat(signed).items():
     card = render_task_card(seat, items)     # 任务卡（条目+target+verify）
     deliver(card)                            # 走 daemon 通道/M-004 形
+    # PM B3：letter-store=SQLite·deliver 只 DB 状态变更**不唤醒收件进程**
+    #   → notify 后必跟唤醒（daemon API/组长通道）·pickup 不得直写 SQLite
+    wake(seat)                                # 唤醒层（必跟·否则通知=死信）
     journal({"event": "charter_dispatched", "seat": seat, "items": len(items)})
 ```
 
@@ -218,7 +235,14 @@ flowchart LR
 - **①`closeout.json` 带 `candidate_branch`+`base_sha`**——供 `charter_adopt --candidate <branch>` 直接对接（不再人找候选）
 - **②施工产物绑 `run_id`**（`closeout.json` 的 `run_id` 字段·`task_id` 之外）——采纳时能说清「这条候选哪轮产出」（与 TC-20261202-002 AC 对齐）
 
-## §八 v2 变更清单
+## §七之二 待定项（候 CPO/CAO 裁）
+
+| # | 项 | 说明 | 来源 |
+|---|---|---|---|
+| 1 | **owner_seat 定名规则** | TC-20261130-003 同件「cto」与「m-sde」混写→按字面分组投不出。**PM 起草·候 CPO/CAO 裁** | PM B4 |
+| 2 | **pickup 通道形** | 不得直写 SQLite·须经组长/daemon API·唤醒层接口面待定（daemon 有无命令投递 API 待核） | PM B3 |
+
+## §八 v2.1 变更清单
 
 | 处 | 变更 | 来源 |
 |---|---|---|
