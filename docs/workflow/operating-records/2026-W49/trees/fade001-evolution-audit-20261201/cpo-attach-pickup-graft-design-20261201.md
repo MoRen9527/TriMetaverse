@@ -89,7 +89,12 @@ fade-001（进化 loop·调用方）                    fade-008（治理闭环�
 │ 服务域：TriMMC sg 8712（fade-008 实例） │      │  R 本地域=TriRLC 8711（**未稳定**）│
 └────────────────────────────────────────┘      │   → 暂不参与（候稳定再调）     │
                                                  └───────────────────────────────┘
-接口=调用契约五面（§二）；跨面传输面须对表 org-flow 正形（R←M 经 BOD 各 COS 流转）与 fade-008 路由判据树（跨面件按主作业面定）——候 CTO/CAO 对表。
+**跨面传输腿·定谳（CAO 组织面+CTO 技术面两判一致·COS 21:34 转）**——**两层分离**：
+- **授权层**（跨面执行许可=谁允许 fade-008 在机位动资源/施工）=**org-flow 正形**（BOD→各 COS 流转）——**已闭**（CEO 21:27 嫁接令+21:32 服务域执行令+本卷）；**一次组织裁定 → N 次程序调用**。
+- **传输层**（调用本身=API 请求/事件投递）=**直连服务域接口**（不经 BOD/COS 人环）。理由三条（CTO）：①十段链必须自治（每次过人环=自动化链挂人环单点·SLA≤1h 不可保）②org-flow 管组织交互「发起」·程序机制调用对等物=接口契约+service-to-service 鉴权③先例同形（链内 spawn 直调不经人环）。
+- **直连四护栏**（CTO 复核面）：①接口契约登记（技术真源/Code Registry 面）②service-to-service 鉴权·**token 值面零落卷零回显（D-46）**③每次调用 journal 留痕（链路面可审计）④**fail-closed**——服务域不可达→挂载/施工步停并报·**禁回退人环临时通道**（＝本卷 §二④「禁兜底自实现」同构延伸）。
+- **术语分注两句（落图勿混）**：①**R 面/M 面=控制器机位**（TriRMC 河源 8710／TriMMC sg 8712）；②**服务域/本地域=作业域矩阵值**（`M-service/M-local/R-service/R-local`）——上图语义读作「**主作业面=服务域（作业域值）·执行机=TriRMC 河源 8710**」，两组术语不互换。
+- **CAO 组织面句（照录）**：「**授权在本地域批、执行在服务域跑、调用直连**」三段不混；门禁同构句「**机械门与人的判断是『与』不是『或』**」——本卷 §五「意见=附加必要条件非替代」即此。
 ```
 
 ## §七 · 与 TriMMC M 域模式对照（同构性）
@@ -109,7 +114,51 @@ fade-001（进化 loop·调用方）                    fade-008（治理闭环�
 - **四道交接断言同构**：fade-008 不可用→**fail-closed 不点火**=与「closeout→生成」「链前 gate」同族（交接点必有失败面·不静默）。
 - **R1/R2 关系·CTO 分层形裁=采认（对表回卷）**：R1 **分层**而非全指针——**挂载事实字段**（`run_id`/`base_sha`/`mounted_at`/`source.staging_path`/`snapshot_sha256`/`charter_sha16`）**R1 独存不可指针化**（挂载动作本身的审计留痕·A 面不承载）；**任务书语义字段**（`task_id`/`items_count`/`charter_ref`）走 **`attach_ref={charter_id, registry_path}` 指针**（经指针取不复制）；**禁并行双记全字段**。R1 已销不返工；`attach_ref`=增量单（与 A 面二期拾取三校验同笔落）。**本席原 §四「若 A 面接管登记则 R1 须改指针形」收窄为分层形**——「挂载事实需审计留痕」与「语义字段不双记」两不误，CTO 判对。
 
-## §九 · ETA
+## §九 · M 面取全取证＋按事实更正分工表（CEO 21:33 补令·每行可溯源）
+
+**机位与版本**：本地检出 `D:/Code/ai/TriMMC` @HEAD **`e812485`（2026-11-20T16:13:01+08:00）**；sg `/srv/fleet/TriMMC` 差分未取（候要再列清单转值席）。
+
+### 取全清单（8 件·读毕）
+
+| # | 文件 | 取用节 |
+|---|---|---|
+| 1 | `docs/engineering/DESIGN.md` | §1 两种部署形态对照（Copilot-host 本地手动 vs TriMMC 服务器）·§3.3 与赛博员工映射·L329/L354-355 本地域任务分发 |
+| 2 | `docs/engineering/employee-orchestration-design.md` | §3.1 Employee Registry（**唯一真源=TriCompany contracts/binding/source-agents**）·§3.2 Capability Router·§3.3 Scheduler 5 态·§3.4 Cost Controller 三层·§3.5 Dispatch Proxy·§4.3 员工生命周期集成·§4.4 IPD 十阶段映射 |
+| 3 | `docs/engineering/deployment-topology.md` | L28 本地域 TriRLC 联调=后续阶段（当时不覆盖） |
+| 4 | `docs/registry/business-state.md` | L10「TriMMC=服务域主控模块·统一运行面/任务控制/服务域执行/审计/事件聚合承接层」 |
+| 5 | `docs/trimc-module-baseline-guide.md` | 「服务域主控骨架」定义句 |
+| 6 | `src/orchestration/employee-scheduler.ts` | 5 态机实现（queued→assigned→running→accepted/rejected/escalated→done） |
+| 7 | `src/task-controller/`·`src/fade/`（closing-gate/driver/store/state-machine） | 任务控制与 FADE 实现面 |
+| 8 | `docs/registry/product-state.md`·`code-state.md` | 模块现势与代面清单 |
+
+### 事实 vs 我 21:32 草稿·更正三处
+
+| # | 草稿（按 CEO 口述片段） | **TriMMC 事实（溯源）** | 更正 |
+|---|---|---|---|
+| 1 | 「**交互讨论**=本地域」 | 本地域=**本地任务执行面**（文件操作/本地编译/本地测试·由服务域调度 TriRLC 执行·TriRLC=detached local runtime 独立于服务域——DESIGN L354-355）；**交互入口是另一维度**：Copilot-host（本地手动形态）或服务器形态的渠道/设置面板（DESIGN §1 表/§368） | **三层拆开**：交互面（宿主/渠道）≠本地域（本地执行）≠服务域（主执行）——口头「交互讨论」实指**宿主交互面**，不与「域」同层 |
+| 2 | 「服务域=主执行（挂载/拾取/派工/门禁/点火/十段）」 | 服务域事实构成：**Dispatch Proxy 单一入口**（注册→路由→调度→成本·§3.5）＋Scheduler 5 态（§3.3）＋Capability Router（§3.2）＋Cost Controller 三层预算（§3.4）＋审计/事件聚合（business-state L10） | **补齐四组件**：派发=单入口代理（非分散）；附并发上限/优先级队列/超时 escalate/重试切备选；成本三层预算在服务域 |
+| 3 | 未涉及员工治理面 | **员工生命周期属 TriCompany 治理面**：上岗=CHO 审批→Registry 注册；下线=直属上级或 CHO；技能=contract 热重载（§4.3）——Registry 唯一真源=TriCompany contracts/binding/source-agents（§3.1） | **补治理行**：员工注册/状态/技能=治理面生产·服务域只消费（不自行造 employee 记录） |
+
+### 更正后·角色×功能×域矩阵（fade-001·每行溯源）
+
+| 功能 | 面/域（依 TriMMC 事实） | fade-001 落位 | 溯源 |
+|---|---|---|---|
+| 任务接入与派发 | **服务域**（Dispatch Proxy 单入口） | 服务域（fade-008 C 面） | orchestration §3.5 |
+| 路由（按能力/负载） | **服务域**（Capability Router） | 服务域（四面路由矩阵） | §3.2／fade-008 §3 |
+| 调度/并发/超时/重试 | **服务域**（Scheduler 5 态） | 服务域 | §3.3 |
+| 成本控制（token/模型分层） | **服务域**（Cost Controller 三层） | 服务域+CFO 读数面 | §3.4 |
+| 审计/事件聚合 | **服务域** | 服务域（journal/事件） | business-state L10 |
+| 本地任务执行（文件/编译/测试） | **本地域**（TriRLC detached·由服务域调度） | 本地域（各席本机执行腿） | DESIGN L354-355 |
+| 交互讨论/任务澄清 | **宿主交互面**（Copilot-host 或渠道面板） | 宿主会话面（席会话） | DESIGN §1/§368 |
+| 测试验证（判读/走查） | **本地域（人判面）** | 本地域（席） | DESIGN L354＋本审计环节 5 |
+| 审件（任务书/产物判） | **本地域（治理/人判）** | 本地域（CAO/COS 意见） | §4.3＋本卷 §五 |
+| 员工上岗/下线/技能 | **治理面**（CHO→Registry） | TriCompany 治理面（CHO） | §4.3/§3.1 |
+| IPD 十阶段编排→worker | **服务域**（编排层调度各席 worker） | 服务域（loop/十段） | §4.4 |
+| Coordinator/Worker 层级 | Coordinator=协调/管理席（总助/CTO/CPO）·Worker=技术执行席（dev/tester/deployer） | 七席=Coordinator 面·施工席=Worker 面 | DESIGN §3.3 |
+
+**R 面搭配对表**：TriMMC 事实无 R 面概念（M 域=TriMMC/TriRLC）；CEO 令「R 面暂用 R 服务域+M 本地域」=**把 R 面任务中「本地任务执行腿」接到 M 本地域面（TriRLC/TriMLC 族）**·R 本地域（TriRLC 8711）未稳不参与——与 TriMMC「服务域调度本地域执行」同构（CEO「一样的」）。**适配差异一句**：TriMMC server 形态 worker 在服务域 7×24；fade-001 现役 worker=CC 宿主席（宿主交互面）——**现役落宿主面·候 TriMMC 化再迁服务域**（演进而非现状）。
+
+## §十 · ETA
 
 | 段 | 内容 | ETA |
 |---|---|---|
