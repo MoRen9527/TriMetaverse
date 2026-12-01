@@ -1,0 +1,142 @@
+{
+  "task_id": "TC-20261202-002",
+  "title": "P3 施工轮真采纳 1 次（seed 候选→7 席显式→双门→adopt 合入 TriCompany dev）",
+  "form": "inline",
+  "complexity": "simple",
+  "source_dp": "DP-20261202-002",
+  "revision_note": "r1（COS 起草核·2026-12-01T17:19:04+0800）：CEO 17:18 令（批后立即开跑）；今晚机制实证（迁移轮 loop-10 验收卷）为基；四步=seed 候选/7 席显式配/双门+adopt/flag 恢复+ruling；synthetic 拒门沿用（4cb8d1f 并入 build 面注明）；complexity=simple 候 CTO 预核；三字段候补。",
+  "cao_approval": {
+    "checks": {
+      "naming": {
+        "ok": false,
+        "actual": "TC-20261202-002"
+      },
+      "format": {
+        "ok": false,
+        "rules": []
+      },
+      "required_blocks": {
+        "ok": false,
+        "missing": []
+      }
+    },
+    "approved": false,
+    "approver": "CAO",
+    "approved_at": "",
+    "content_sha256_16": ""
+  },
+  "authorization": {
+    "status": "approved",
+    "approver": "COS（D-39 域径裁·上游=CEO 2026-12-01 17:18「任务书在哪里，呈我批，批后施工轮立即开跑，不等明早」）",
+    "approver_quote": "任务书在哪里，呈我批，批后施工轮立即开跑，不等明早",
+    "approved_at": "2026-12-01T17:18:27+08:00",
+    "scope": "construction",
+    "exclusivity_note": "仅施工轮 1 次（seed 候选→7 席→双门→adopt→flag 恢复）；不含 P3 批量 3 次、不含部署面"
+  },
+  "tri_source_assertion": {
+    "impl": "TriRMC/src/fade001/round_runner.ts",
+    "doc": "TriMetaverse/docs/workflow/operating-records/2026-W49/charter-staging/dp017-p3-construction-20261202/sources/order-chain-20261202.md；TriMetaverse/docs/workflow/operating-records/2026-W49/trees/dp015-p3-adoption-sprint-20261201/cos-acceptance-p3-loop10-migration-20261201.md",
+    "semantics": "P3 施工轮：①seed 施工候选（charter_build 产 fade001/evolve/*）②SCORE_SKILL_SEATS=cos,coo,cto,cpo,cfo,cmo,cho 显式 7 席+轮末联审 7 席版 ③grade→双前置门（a/b 非 null+COS 验收卷）→CTO 显式 charter_adopt 真合入 TriCompany dev（merge --no-ff+CTO-Signoff/COS-Acceptance 双 trailer+journal adopted_at/pushed_at 初 null）④CEO 批令=debug→test 恢复依据（落 ruling 一纸一轮）+synthetic 拒门沿用（grade_synthetic_not_adoptable·4cb8d1f 并入 build 面）"
+  },
+  "owner_seat": "cto（accountable·adopt 发起与复核）·执行=本地 CTO+本地 FSD（seed 候选）——候 CHO 三键",
+  "backup_seat": "候 CHO",
+  "responsibility_face": "construction",
+  "depends_on": [
+    "迁移轮机制实证（loop-10 验收卷·十段+7席+状态机）",
+    "TC-20261202-001 r1.6（迁移轮任务书·环境面已就位）",
+    "P3-v2 债五条（区分施工轮/迁移轮）"
+  ],
+  "product_face": "fade-001 进化闭环·P3 施工轮首次真采纳（seed→7席→双门→adopt 合入）——「3 次真采纳」的第一步",
+  "product_intent": "在河源跑一次施工轮：产 evolve 候选→7 席真评分→双门前履行→机械合入 TriCompany dev；同时验证 debug→test 恢复形与 synthetic 拒门",
+  "observable_acceptance": [
+    "seed 候选产出：`fade001/evolve/*` 分支在（build 形·charter_build_cli 或 loop 施工步·报告落 run 目录）",
+    "7 席显式：`SCORE_SKILL_SEATS=cos,coo,cto,cpo,cfo,cmo,cho` 生效（seats_a=7 实证）+轮末联审 7 席版",
+    "grade a/b 非 null（非 synthetic）+COS 验收卷落→双前置门放行",
+    "CTO 显式 adopt：merge --no-ff+双 tag+双 trailer+journal 两时点（adopted_at/pushed_at 初 null）·合入 TriCompany dev",
+    "flag debug→test 恢复：ruling 登记（一纸一轮·CEO 批令为依据）+journal state_transition",
+    "synthetic 拒门：`grade.source=synthetic`→拒 `grade_synthetic_not_adoptable`（4cb8d1f 并入 build 面或注明不在 dist）"
+  ],
+  "product_change": "候 CPO 补填",
+  "pricing_impact": "候 CPO 补填",
+  "cost_gate": "候 CFO 补填（河源 DS 轨）",
+  "execution_constraints": {
+    "baseline_commit": "5f84d1b90",
+    "baseline_note": "河源 TriRMC dp016-loop 面（DP-013 charter_adopt 在 dp013-adopt·须并入 build）",
+    "branch": "p3-construction",
+    "no_force_push": true,
+    "boundaries": [
+      "只在河源执行",
+      "seed 用既有 build 形（不新造入口）",
+      "adopt 1 次（非批量）",
+      "不动 P1 代理沙箱面",
+      "synthetic 纯新增拒因不破九案"
+    ]
+  },
+  "plan": [
+    "环境复用（迁移轮已就位：TC dev/dsh/代理/凭据/flag 处置）+seed 候选（build 形）+SCORE_SKILL_SEATS 显式 7 席",
+    "联审→grade→双前置门（a/b 非 null+COS 验收卷）",
+    "CTO 显式 charter_adopt→合入 TriCompany dev→验证（merge/tag/trailer/journal）",
+    "flag debug→test 恢复（ruling+journal）+synthetic 拒门验"
+  ],
+  "verify": [
+    {
+      "item": "seed 候选",
+      "verify": "`fade001/evolve/*` 分支在+产出报告落 run 目录 → EXIT=0"
+    },
+    {
+      "item": "7 席显式",
+      "verify": "SCORE_SKILL_SEATS 生效 seats_a=7 + 轮末联审 seats_b=7 → EXIT=0"
+    },
+    {
+      "item": "双门+adopt",
+      "verify": "grade a/b 非 null+COS 卷→merge --no-ff+双 tag+双 trailer+journal 两时点·TriCompany dev 含合入 → EXIT=0"
+    },
+    {
+      "item": "flag 恢复+synthetic",
+      "verify": "state_transition debug→test+journal／synthetic 拒门九案不破 → EXIT=0"
+    }
+  ],
+  "rollback_aggregate": [
+    {
+      "item": "施工轮采纳",
+      "rollback": "adopt 前=不动作；adopt 后=revert merge commit+删 tag（DP-013 形）"
+    }
+  ],
+  "deadline": "2026-12-02",
+  "deadline_note": "CEO 17:18 令·批后立即开跑（不等明早）",
+  "items": [
+    {
+      "opinion_id": "DP-017-1",
+      "title": "seed 施工候选+7 席显式配",
+      "product_design": "施工轮先有候选（evolve 分支）·七席显式配（不靠缺省）。",
+      "tech_design": "seed=build 形（charter_build_cli 或 loop 施工步·产出 `fade001/evolve/*`）；`SCORE_SKILL_SEATS=cos,coo,cto,cpo,cfo,cmo,cho` 显式（score_skill 段缺省 2 席→7 席）；轮末联审 7 席版（已缺省 7）。",
+      "change": "seed 候选+env 显式",
+      "target": "河源 /srv/fleet/TriRMC",
+      "verify": "见 verify 1-2 → EXIT=0",
+      "rollback": "候选分支删除",
+      "owner_seat": "fsd"
+    },
+    {
+      "opinion_id": "DP-017-2",
+      "title": "联审→grade→双门→adopt 合入 TriCompany dev",
+      "product_design": "完整双门前履行→机械合入（真采纳）。",
+      "tech_design": "联审→grade（a/b 非 null 非 synthetic）→双前置门（+COS 验收卷）→CTO 显式 `charter_adopt`（merge --no-ff+pre-adopt/adopted 双 tag+CTO-Signoff/COS-Acceptance 双 trailer+journal adopted_at/pushed_at）→合入 TriCompany dev。",
+      "change": "全链执行+合入",
+      "target": "河源→TriCompany dev",
+      "verify": "见 verify 3 → EXIT=0",
+      "rollback": "revert merge+删 tag",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "DP-017-3",
+      "title": "flag debug→test 恢复+synthetic 拒门验",
+      "product_design": "CEO 批令=恢复依据；synthetic 拒门沿用。",
+      "tech_design": "debug→test 恢复（ruling 登记一纸一轮·CEO 17:18 批令为依据+journal state_transition·**状态机写侧与文件侧双写者一致性=一并处理**）；synthetic 拒门（4cb8d1f 并入 build 面或注明不在 dp016-loop dist）。",
+      "change": "状态恢复+拒门验",
+      "target": "河源 runner-state+flag",
+      "verify": "见 verify 4 → EXIT=0",
+      "rollback": "转回 debug",
+      "owner_seat": "cto"
+    }
+  ]
+}
