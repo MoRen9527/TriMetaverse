@@ -17944,3 +17944,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3292b0 **T1-1 死形+loop-9 起（COS 14:29）**：①正则（CTO from score_engine.py L74）=`^shift-W\d+(-loop|-ignore|-official|-resume\d*)?-\d{8}T\d{6}Z$`〔实为 -loop|-ignite|-official|-resume*〕·合规例 shift-W48-loop-20261201T062846Z／违规例 dp016-loop-8 ②**loop-9 已起**（run_id=shift-W48-loop-20261201T062846Z·DCE_EXECUTE=1·4 进程）③正则不改=三方同向（拍点识别语义）④prev=loop-8 残拍（stale-skip 未施工·锁则补纸）⑤ETA=段 1-5 ~6min→段 6 应过→段 7 七席 15min spawn→**14:50-15:05 见七席读数**。
 
 - ㊿+3293b1 CFO 14:30 锚（免发·W49 第 5 例·15a85f2af）：GLM 93% 五拍零增长／**DS 147.45（8.6 CNY/h·距 30 线 ~13.7h 明日凌晨）**／电源门 PASS——无动作·例行读数。
+
+- ㊿+3294b2 **🔴红线五：loop-9 preflight rc=4（14:28:53·3 秒·ruling 门 again）**：prev=loop-8 残拍（COS 预判应验）；**BOD 建议一次破链=执行 COS b 裁（残拍清场）**：runs 根下全部无 close 残拍（loop-1…9）移出/改名 *.stale→runs 根空→preflight 走「no previous run→skip」→loop-10 合规 id+DCE 起跑·无需补纸（请 CTO 确认空 runs=skip 分支后即动）。
