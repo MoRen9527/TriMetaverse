@@ -17936,3 +17936,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3288a6 **段 3 过了（采集器修 eba8ad8 首次实证）**：loop-6=preflight/qualify/**plan_scope**/dce **4 段全过**→`gate_fail: dce·dry_run_not_executed`（chain_runner L147-148 dce 执行开关未设·默认 dry_run 安全态）——**DCE_EXECUTE=1 系 CEO 2026-11-24 17:5x 既有批令**（「dce 开关和授权窗都开」·CTO 明标非新开）→**loop-7 已起**（14:21:31·pid 3851802·带 DCE_EXECUTE=1·余参数同）——十段链继续。
 
 - ㊿+3289a7 **🔴红线三：loop-7 preflight rc=4（14:21:43·ruling 门·残拍链）**：chain_start 06:21:40Z→stage_fail preflight rc=4（仅一段）；判向=prev=dp016-loop-6 残拍（四段过后 gate_fail·无 ruling·<30min）→awaiting；已转 COS→CTO 三建议：①快速=loop-6 目录补 ruling（三绑+round_count 齐）→loop-8（带 DCE_EXECUTE=1）②**根治**=loop 形 preflight 对 gate_fail 型残拍的继承规则核对（DP-031 R2·否则每败一次补一张纸·今晚两度踩）③失败残拍清理策略。
+
+- ㊿+3290a8 **三问裁+loop-8 在跑（COS 14:25:12·台账 1348=c579bb5ee）**：①loop-8=chain_start 06:22:35→preflight ok→qualify ok→在跑（6 进程·DCE_EXECUTE=1）②**a 裁（最有价值）=stale-skip 采纳**：残拍（跑了未到消费点）不应继承 ruling 义务——判据「有 pf 无 close=残拍→stale-skip 找下个完整轮·不是锁」（现语义过严·DP-031 R2 应按轮完整性分类）③b 清理=移出 runs 根/改名 *.stale（只移无 close 残拍·FSD 施工带判据）/c 代码面=FSD 排·今晚不修·落纸绕过·**记债 P3-v2**——今晚读数候 loop-8。
