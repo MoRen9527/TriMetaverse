@@ -41,7 +41,7 @@
 ## §四 · 分工判
 
 - **根因=拾取无 owner**：挂载有主（CTO）、施工执行有席（任务书 owner_seat），**中间拾取段无人认领**——于是「批准→干」之间断了一节。
-- **建议分工**（供 COO 节奏表）：拾取=**工程件**（落 `TriCompany/runtime/cognition/charter_pickup.py`·COS 面已定落点）→实现 owner 建议 **CTO 底座面**（与挂载同侧·同一系统边界），**运营面（COS）管调用与巡检**；或按新时序形由 COS 收口面统管「拾取+收口」两端（一端进、一端出）。**二选一候 COO/CTO 定**——我面给判据不给指派。
+- **定案（COO 节奏表裁定 2026-12-01T21:04·卷内按此定方向）**：**拾取归属=COS 收口面**（拾取=派工动作·与下游派工单/通知同链·与收口同属「一端进一端出」）；**CTO 底座面留代码实现**（`TriCompany/runtime/cognition/charter_pickup.py` 落点不变）。我面原「二选一」建议作废，以 COO 裁定为准。
 
 ## §五 · 改造单（P1-P5·与 R1/R2 咬合）
 
@@ -53,6 +53,7 @@
 | **P4** | **拾取回执起点**：任务卡到达各席=回执链起点（对齐 COS 收口三硬项：回执须含 task_id+item_ids） | 各席回执与卡对表·缺卡=发现渠道断 | COS 收口形 |
 | **P5** | **失败面**：某席不可达→批次标 `partial_dispatch`+逐席列·不阻塞其他人；全不可达→`dispatch_failed`+报 COS | 失败留痕可查·不静默 | P3 |
 
+**owner（按 COO 21:04 裁定）**：P1/COS 收口面（设计+调用）+CTO（代码实现）／P2=CTO／P3=CTO／P4=COS／P5=COS。
 **优先级**：**P2（状态机·与 R2 无关可先行）＞P1（最小拾取·候 R1 交接物定形）＞P3（通道·CTO）＞P4/P5**。
 **落点建议（候 R2 裁向）**：
 - 若 R2 取 a（拾取扫 trees 弃 staging）→ P1 读 `mount-manifest`（R1）+ `trees/<week>/trees/fade001-evolve-*/charter-*.json`；

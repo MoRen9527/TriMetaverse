@@ -39,16 +39,16 @@
 
 ## §四 · 改造单（小步逐单·每单可独立验收）
 
-| 单 | 内容 | 验收判据 | 依赖 |
-|---|---|---|---|
-| **R1** | **交接物定形**：mount 产 `mount-manifest.json`（task_id/charter_ref/items[owner_seat,target]/target_week/produced_at/pickup_protocol_version）+ charter 副本 | manifest 字段齐·与 charter json 逐项对表 | 无 |
-| **R2** | **双路合一**二选一：a) 拾取改扫 `trees/<week>/trees/fade001-evolve-*`（保留 mount 为唯一发布点）；b) mount 直接复制到 charter-staging（放弃 trees 发布点）。**建议 a**（mount 的树规范设计是对的·废弃 stagin 双轨） | 全仓只留一条「批→施工」路径·另一路删除并留迁移注 | 需 CTO 裁 |
-| **R3** | **周基准修正**：若 ② 核实为 fromWeek→改 `toWeek` 或显式 `mountWeek` 参数 | mount 目录所在周=该 charter 执行周（与新周平面一致） | 需 CTO 核 fromWeek 语义 |
-| **R4** | **批权来源绑定**：mount 记 `approved_by`=实际裁决/纸来源（CEO 纸/COS 代批件 ref），不靠 charter_approval 字段推导 | manifest 的 approved_by 与落件/裁决件可对表 | 与环节 8 判据同源 |
-| **R5** | **消费方在位断言**：mount 前 assert 拾取入口；缺=warn+journal `pickup_absent`+manifest 标 `published_unsubscribed` | 无拾取器时 mount 留痕可查·不静默 | 无（R2 前先行=止损） |
-| **R6** | **生命周期**：旧 mount 随周迁移封存（确认迁移器族覆盖）或加归档规则 | 迁移后旧周 mount 在旧周留存·新周零残留 | 需核迁移器 |
+| 单 | owner | 内容 | 验收判据 | 依赖 |
+|---|---|---|---|---|
+| **R1** | **CTO** | **交接物定形**：mount 产 `mount-manifest.json`（task_id/charter_ref/items[owner_seat,target]/target_week/produced_at/pickup_protocol_version）+ charter 副本 | manifest 字段齐·与 charter json 逐项对表 | 无 |
+| **R2** | **CTO 裁后定** | **双路合一**二选一：a) 拾取改扫 `trees/<week>/trees/fade001-evolve-*`（保留 mount 为唯一发布点）；b) mount 直接复制到 charter-staging（放弃 trees 发布点）。**建议 a**（mount 的树规范设计是对的·废弃 staging 双轨） | 全仓只留一条「批→施工」路径·另一路删除并留迁移注 | 需 CTO 裁 |
+| **R3** | **CTO 定判 + FSD 施工** | **周基准修正**：`week=params.fromWeek` 双错（短格式+错周）→统一长格式 `2026-Wxx` + 取 `toWeek`（或显式 `mountWeek` 参数）；存量短格式目录（`W48/`、`{week}/`）迁移或标废弃 | mount 目录所在周=该 charter 执行周（与新周平面一致）·长短名零残留 | 无（红线级·今晚已实害） |
+| **R4** | **CTO** | **批权来源绑定**：mount 记 `approved_by`=实际裁决/纸来源（CEO 纸/COS 代批件 ref），不靠 charter_approval 字段推导 | manifest 的 approved_by 与落件/裁决件可对表 | 与环节 8 判据同源 |
+| **R5** | **CTO 定判 + FSD 施工** | **消费方在位断言**：mount 前 assert 拾取入口；缺=warn+journal `pickup_absent`+manifest 标 `published_unsubscribed` | 无拾取器时 mount 留痕可查·不静默 | 无（先行=止损） |
+| **R6** | **CTO + SDE（迁移器面）** | **生命周期**：旧 mount 随周迁移封存（确认迁移器族覆盖）或加归档规则 | 迁移后旧周 mount 在旧周留存·新周零残留 | 需核迁移器 |
 
-**优先级**：R5（今晚可做·止损）＞R1（交接物·拾取前置）＞R2（合一·CTO 裁）＞R3/R4＞R6。
+**优先级（COO 核件裁定 2026-12-01T21:04 版·卷内转述一版）**：**R5 ＞ R3（第 2 位·升首单红线级·周基准双错今晚已实害：`W48/` 长名污染存量两笔已在·止损面比 R1 更广）＞ R1 ＞ R2 ＞ R4 ＞ R6**。
 
 ## §五 · 一句话结论
 
