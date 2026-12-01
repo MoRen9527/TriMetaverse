@@ -17904,3 +17904,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3272Z0 **两门已齐（CEO 令前 1 分钟完成·COS 13:50:56 回执）**：①FSD 接线毕（13:48:51·297f767·恒带 --loop-window·双断言+120/120 绿）②COS 登记落（13:48:53·run dir ceo-ruling.json·decision=continue·sha256=52aa4ef7…·备份+consumed 改名·按 CTO 13:48:40 四步形）③**CTO 复核验件+ignite=最后一步·ETA 5-10 分钟**→十段链→七席→grade→门→adopt（链长未知逐步报）——今晚跑不等明早照办。
 
 - ㊿+3273Z1 **🎯 点火成功·loop 起跑（13:50·河源）**：`fade001-ignite.ts --run-id dp016-loop-3`（checks 四件 A1-A4 全 true·queue-root round-queue-r12·fleet 进程 3844081/3844093 在跑）——**preflight=pass（loop-window 豁免 ✓ 周日门过）**·**qualify=pass（identity fleet）**·journal=chain_start→stage_ok preflight→stage_ok qualify——**十段链逐段推进中**（run dir /srv/fleet/TriRMC/runs/dp016-loop-3）。
+
+- ㊿+3274Z2 COS 确认（13:54·台账 1345=16ac3ae06）：十段链在跑·**两门实证全过=补门非绕门**（门一 297f767→week_math loop-window exempted ✓／门二 ruling sha 52aa4ef7 登记→preflight stage_ok ✓／flag=test 13:40 代裁 ✓）；**第三跑关键修正=参数格式**（week_math computed 周格式不带年 W48 非 2026-W48+start_date=W49 起始日 2026-11-30 非 12-01——前两次撞参数非门）；CTO 逐段观察；**14:00 后代裁窗口结束·决策亲裁接回 CEO**。
