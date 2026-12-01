@@ -17802,3 +17802,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3221S4 COS 勘正落台账 1327（920c2de82·不改 1326 历史行以本笔为准）：M1-3 今晚真跑确认+P1 六件全闭·**河源首跑 built=服务器自演化第一端到端实证**——夜间收官确认。
 
 - ㊿+3222T0 **sg 值席切 DS 完成（12-01 09:27-09:36·10:00 硬约束前）**：①fleet settings.json 换 DS 版（base=api.deepseek.com/anthropic·model=deepseek-flash·tok 尾 c9b3·备份 settings.json.bak-pre-ds-20261201T092734·600）②**首版覆盖丢三键致全席卡同意屏**（skipDangerousModePermissionPrompt/crossSessionInbound/theme——settings 换写必须 merge 非 replace·自领）→从备份回填三键③14 席重启（launcher start-all 13 席+cos 单起+sde/pm 全新起〔sde resume 选择器多义·Esc 退出后新起〕）④**真请求验证=deepseek-flash**（m-duty-cos 回「通」·transcript model=deepseek-flash @01:32:32Z）——**sg 13+1 席 DS 在轨**；⑤GLM 端点不可达（bigmodel 四试 HTTP 000）→sg 切 DS 兼解可用性；⑥**BOD 自领 D-46 泄漏一笔**：读 settings 时 `head -c 400` 原文含 GLM API_KEY 明文入 transcript——须报 CFO/CAO 处置（轮换评估）。
+
+- ㊿+3223T1 COS 回执（台账 1329·sg 顶 ede242408）：切 DS 完成记+**D-46 第二起处置裁**（BOD head -c 泄漏 GLM 键：掩码纪律收紧〔读 settings 一律脱敏前置·head -c 非豁免〕+轮换转 CFO/CAO 三折 P2 从容+入账）+settings merge 非 replace 教训入纪律候选——**全公司 28 席单轨 DS**。
