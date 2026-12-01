@@ -18010,3 +18010,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3325e3 **TC-20261202-002 r3 Markdown 呈批版落树（ae1e53151·65 行·CEO 七意见全录并入）**：路径 `charter-staging/dp017-p3-construction-20261202/TC-20261202-002-r3-ceo-merged.md`（机器正身 JSON 不变·签批态 716fd7c98d26720f；渲染器 charter_render_md.py 将落地）——**BOD 已呈 CEO 全文**·候批。
 
 - ㊿+3326e4 **r3 补两核（641cb2301·COS 17:48:31）**：①**score 两层不矛盾**=verdict=pass（引擎层 score_engine.py L48-49 只判 pass/fail 不判 retry）／total_score=89.5（迁移总分层·CEO ≤90=retry 在此层）——两主体不同非引擎错判·债=score.json 加 `migration_verdict: pass|retry` 语义字段②**S7 新口径定型=`S7-test-to-debug-ab`**（a/b 未双>95 连续 N 轮·a/b 直取 joint-review·不跨层取 total_score·CTO 评 CEO 17:46 口径优于其原修法）·废弃旧 S7-test-to-debug（failStreak 面）·与迁移 retry 线 90 分开——**开工轮形齐候 CEO 批**。
+
+- ㊿+3327e5 **CEO 17:52 两件**：①**retry 让位进化规则**=「迁移分≤90 且 **a/b≤95（需进化）→ 不做 retry·直接进化**（低分 retry 没意义）」→ 落成：**retry 仅当「迁移≤90 且 a/b 双>95（不需进化）」**；a/b 未双>95→进化优先跳过 retry ②**时序图必须入任务书（防跑偏）**：任务书呈批→施工（seed）→fade-001 点火→十段→loop 尾 7 席联审(a/b)→任务书生成（7 席意见→COS 汇总→新 MD）→下一轮进化（debug=待 CEO 批/test=自动）——图上标两判定点（迁移≤90？/a/b 双>95？）组合决定 retry/进化/prod；已转 COS 出 **r4**（含时序图）→BOD 呈 CEO。
