@@ -225,6 +225,7 @@ flowchart LR
 | **高** | **COS 收口的判据**（完成度怎么判·各席回执怎么验） | 需 CPO/COS 定（**收口语义=产品面**） |
 | 中 | **自动拾取的投递通道**（**B3 实测：letter-store=SQLite·deliver 不唤醒·须 notify 后必跟唤醒+禁直写 DB**·见 §七之二 #2） | 唤醒层接口待定（daemon 命令投递 API 待核） |
 | 中 | **`build_pending_external` 悬挂语义**（谁消费、超时怎么办） | 需定（COS 面） |
+| 中 | **fail-open 可见性**（施工步 catch fail-open·L555-566） | **前提=journal 三态（built/skipped/failed）+原因五分类（S5）完整**；否则 fail-open 退化为静默 skipped 同族——复核按 journal 三态核（CPO 22:27 提·v2.3 补） |
 
 ---
 
@@ -242,7 +243,7 @@ flowchart LR
 | **连续 2 个工作日不齐·或 blocked 未解除** | **标 `stalled`+升级 BOD/CEO** | COS→BOD→CEO |
 | **`stalled` 期** | **loop 不入下一轮**（挂起·fail-closed） | 程序（`runLoop` 检查 stalled 标记即停） |
 
-**技术实现点**（本席定形）：`stalled` 态=新 journal 事件 `closeout_stalled{reason, missing_seats, at}` + RunnerState 新字段 `closeout_stalled: boolean`；`runLoop` 轮首判 `if (st.closeout_stalled) return 挂起`（同 `awaitCeoRuling absent` 形）。
+**技术实现点**（本席定形·v2.3 标新增件）：`stalled` 态=新 journal 事件 `closeout_stalled{reason, missing_seats, at}` + RunnerState 新字段 `closeout_stalled: boolean`（**新增件**——b776977 零命中=设计面·实施时新增·CPO 22:27 核）;`runLoop` 轮首判 `if (st.closeout_stalled) return 挂起`（同 `awaitCeoRuling absent` 形）。
 
 ### 7.2 缺环二·审后才动须双门（动工前三件齐）
 
@@ -254,7 +255,7 @@ flowchart LR
 
 **技术实现点**：`mountAndDispatch` 入口断言三件齐（缺一=拒绝+journal `refactor_gate_missing{which}`）。
 
-**★W-4 触发源定义（PM 21:05 补·v2.2 / v2.3 行号更新）**：`mountAndDispatch` 由 **`runLoop` 的"批后钩"** 触发——具体=**`runJointReviewHook` 返回后、状态机判前**（**同 `tryCharterMount` 现行位·L541 → 改调 `mountAndDispatch`**）；**外部席位协作完成不回调 loop**（CO、COS 收口 → 产候选 → 下轮点火前由 `mountAndDispatch` 断言三件齐重入）。
+**★W-4 触发源定义（PM 21:05 补·v2.2 / v2.3 行号+表述订正·CPO 22:27 核）**：`mountAndDispatch` 由 **`runLoop` 的"批后钩"** 触发——具体=**`runJointReviewHook` 返回后（态机判已在其内完成——`nextStateTransition` L706 在 hook 体内 L650-778）、debug 块前（L531 起）**。**与 `tryCharterMount`（L541·debug 态裁决批准后挂载）钩位不同**：批后钩=每轮无条件；debug 挂载=批准后条件——施工时防混（CPO 22:27 订正采纳·v2.3 实核成立）。**外部席位协作完成不回调 loop**（CO、COS 收口 → 产候选 → 下轮点火前由 `mountAndDispatch` 断言三件齐重入）。
 
 ### 7.3 缺环三·`partial` 逐项处置规则（回执形/收口判据补）
 
@@ -274,7 +275,7 @@ flowchart LR
 
 | # | 项 | 说明 | 来源 |
 |---|---|---|---|
-| 1 | **owner_seat 定名规则** | TC-20261130-003 同件「cto」与「m-sde」混写→按字面分组投不出。**PM 起草·候 CPO/CAO 裁** | PM B4 |
+| 1 | **owner_seat 定名规则——已裁毕·v2.3 关闭** | CAO v1.2 C4-c 裁毕·按裁执行（细节引 CAO 卷） | PM B4→CAO |
 | 2 | **pickup 通道形** | 不得直写 SQLite·须经组长/daemon API·唤醒层接口面待定（daemon 有无命令投递 API 待核） | PM B3 |
 
 ## §八 v2.1 变更清单
@@ -306,4 +307,6 @@ flowchart LR
 | 13 | §七 7.1 | stalled 技术实现点（新字段+journal） | 与现码无冲突（新增面） | **维持** |
 
 > **v2.3 变更清单**：标题/头注升版（本段）／§零 基线+重审段／§一 行号 5 处／§二 表三行+新件 A 状态／§三 3.1+3.2 行号／§七 7.2 行号／§九（新）=重审对表。CPO 面 §七 四缺环主核结果并入后合卷呈 CEO。
+
+> **v2.3 合卷（CPO 22:27 重审货 `cpo-v22-recheck-20261201.md`·`528a7c76f`·CTO 面核后并入 4 条）**：①**W-4 表述订正**（「hook 返回后态机判前」不成立——`nextStateTransition` L706 在 `runJointReviewHook` 体内 L650-778·实核成立→改「hook 返回后（态机判已内完成）、debug 块前」+与 `tryCharterMount` L541 钩位区分）②**fail-open 可见性行**（§六 风险表补·前提=journal 三态+原因五分类 S5）③**§七之二 #1 owner_seat 关闭**（CAO v1.2 C4-c 已裁）④**`closeout_stalled` 标新增件**（b776977 零命中=设计面）。CPO A 块（行号对表）=其读版晚于我 22:27 行号更新·现已全表一致。CPO 逐节签后呈 CEO。
 
