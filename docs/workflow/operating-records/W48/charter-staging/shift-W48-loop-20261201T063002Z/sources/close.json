@@ -1,0 +1,595 @@
+{
+  "close_version": "1.0.0",
+  "run_id": "shift-W48-loop-20261201T063002Z",
+  "from_week": "W48",
+  "to_week": "W49",
+  "upgrade_list_state": "extracted",
+  "upgrade_list": [
+    {
+      "item": "plan.json#/counts 记 migrate=2/keep=19/carry_over=2/top_level=12，而 families 为 A2+B19+C2+D10=33 项、top_level_items 仅 7 件；self_checks.counts_reconcile=true、bidirectional_ok=true 未消 12≠10≠7 的计数差。应统一 counts/families/top_level_items 三集合，由集合相等派生 counts_reconcile，并注明 top_level=12 的口径。",
+      "source": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T063002Z/plan.json",
+      "kind": "integrity_gap",
+      "clause_no": "U-01",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "plan.json#/migrate 两件 dest 均写 'W49/trees/<id>'，但 tree-facts.json 两树 path 仍在 2026-W48/trees/<id>；status=planned，actual_landed_at 两件同为 2026-12-01T06:35:58.808828Z（等于 tree-facts.generated_at），而 verify.json 的 migrate_vs_index 已记两件 status=landed；bod-fade001 的 tree_op_size=null 而 shot64 为 149。应改 dest 为 ../2026-W48/trees/<id> 指针或待 W49 索引登记后回填 landed，并补 tree_op_size 与迁前迁后 sha256_16。",
+      "source": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T063002Z/plan.json",
+      "kind": "evidence_anchor",
+      "clause_no": "U-02",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "plan.json#/staffing.raci 共 28 键，28/28 accountable=responsible=COS、due 全为 2026-11-23（早于 check_time 2026-12-01）、0 键有 consulted/informed；键集与 families 33 项不等（缺 CARRY-20260728-004/006、OP-202611-W48-001.json、OP-202611-W48-001.unresolved-items.md、cfo-quota-daily-w48.md、scoring-ledger-w48.md、task-inventory-20261123.md 共 7 项，另多 cfo-quota-daily-w49.md/task-inventory-20261130.md 2 项）；seat_load.COS=9 且 seat_overload=COS，无再平衡时点。应按 owner 分席补 R/A/C/I、对齐 33 项键集并落再平衡时点。",
+      "source": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T063002Z/plan.json",
+      "kind": "process_gap",
+      "clause_no": "U-03",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "plan.json#/backfill_owners 15/15 owner=unassigned，unassigned_items=[]，而 name_registry_table.unregistered 列 17 项（15 个 w49_backfill_ids 加 cfo-quota-daily-w49.md、task-inventory-20261130.md）；index_assertions.w49_expected_active_count=15 只等于 w49_backfill_ids 的 15 项，未计 w49_loose_files 的 7 项（合计面 22）。应逐项指派 owner 或显式入 unassigned_items/handoff，并统一 expected_active_count 口径为 15+7=22 或注明只计 backfill。",
+      "source": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T063002Z/plan.json",
+      "kind": "coverage_gap",
+      "clause_no": "U-04",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "plan.json#/agent_readings 33/33 条 evidence_ref 仅指 preflight.json#/assertions/week_math 与 qualify.json#/assertions/run_dir；两件不承载逐树/逐件的 path、file_count、sha256_16、mtime，0/33 条指 tree-facts.json#/trees/<id> 或顶层 observed，且条目无 observed/confidence。应逐条落 tree-facts 树锚或顶层 observed，补记录/活标签与 confidence。",
+      "source": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T063002Z/plan.json",
+      "kind": "evidence_anchor",
+      "clause_no": "U-05",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "plan.json#/top_level_items 7/7 仅有 name/observed/dest/actual_landed_at，无 item_id/source_observed/operator/迁前迁后 sha256_16；7/7 的 actual_landed_at 逐项等于 observed.mtime（如 .shift-ade.json 2026-12-01T06:26:42.305121Z、todo-list-20261123.md 2026-11-23T02:57:54.793811Z），不能证明迁移动作与原件指纹。应分列 source/dest observed、migrated_at、operator、sha256_16，禁以 mtime 充当落地证据。",
+      "source": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T063002Z/plan.json",
+      "kind": "evidence_anchor",
+      "clause_no": "U-06",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "plan.json#/carry_over 两件 CARRY-20260728-004/006 仅 status=planned、owner/accountable=CTO、pending_reason=frozen；无 status_to、dest 归位点、exit_criteria（解冻唯一出口=CEO 裁）与 observed/path/size/mtime/hash；evidence_ref 仅指 preflight.json#/assertions/ceo_ruling 与 qualify.json#/assertions/run_dir，未指 W35 CEO 冻结裁决件。应补 W35 裁决锚、W49 归位 observed 与解冻出口。",
+      "source": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T063002Z/plan.json",
+      "kind": "traceability_gap",
+      "clause_no": "U-07",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "plan-freeze.json#/trees 仅 17 棵，tree-facts.json#/trees 为 21 棵，缺 coo-ops-duty-draft-20261124.md、cto-daemon-construction-intake-assessment-20261129.md、cto-dp058-tech-spec-ruling-20261129.md、round-gate-sop-施工读数卷-20261123.md 4 棵；generated_at=2026-12-01T06:35:58.874970Z 与 tree-facts 同批生成却未取全。应按 tree-facts 补 4 树并重算 md5/size/counts，断言 tree_id 集相等。",
+      "source": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T063002Z/plan-freeze.json",
+      "kind": "coverage_gap",
+      "clause_no": "U-08",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "migration-pre-snapshot.json#/items 仅 4 件，含 daily-progress.md（families.D 判 keep/历史归档、不迁 W49），缺 OP-202611-W48-001.unresolved-items.md（families.D 判 migrate 的 W48 未决事项滚动件）；与「3 顶层迁件+1 死信」应集不符（应为 company-demand-pool/task-inventory/unresolved-items/OP-json）。应补 unresolved-items 快照、剔 daily-progress，并逐件断言 sha256_16/size 与源件相等。",
+      "source": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T063002Z/migration-pre-snapshot.json",
+      "kind": "coverage_gap",
+      "clause_no": "U-09",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "dce.json#/overflow_checks[2]（commit_message_shape）checked=true、ok=true，但 detail 自认『pre-commit 面不可判·close 面承接』，卷内无 commit 原文/正则/rc 证据；同批另两项均有实测 detail。应改 checked=false+not_applicable_reason，或补 commit 原文与断言，禁以不可判项落 ok。",
+      "source": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T063002Z/dce.json",
+      "kind": "integrity_gap",
+      "clause_no": "U-10",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "score.json#/score/families 的 A/F/H 仍为 state=manual、score=6/9/9，reasons 写『run_dir 不可得·不冒充机判』，但 collection/collection-A.json、collection-F.json、collection-H.json 均在盘且 run_id 同串、verdict=pass（A：迁移前源件快照 4 件；F：cron 日志 24h 339 件匹配 194；H：bod 拍中位 6.0min vs 声明 6m）；manual_domain_weight=24.0 未消费采集件。应读 collection-A/F/H 改判 pass 并回填 evidence_ref，禁以『run_dir 不可得』占位。",
+      "source": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T063002Z/score.json",
+      "kind": "scoring_gap",
+      "clause_no": "U-11",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "score.json#/exam_objective 的 O5（plan.bidirectional_ok eq:true）与 O12（preflight.assertions.week_math.ok eq:true）均记 result=fail、detail=「True != 'true'」，而 plan.bidirectional_ok=true、preflight.week_math.ok=true；同一 13 项客观题因此 11 pass/2 fail。应在断言层对 bool/字符串做同型归一（或统一 JSON 真值），并复算 O5/O12，禁把类型不匹配计为业务失败。",
+      "source": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T063002Z/score.json",
+      "kind": "scoring_gap",
+      "clause_no": "U-12",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "cost-log.jsonl 2 行（plan_skill/score_skill）balance_before/after/delta_cny 全 null、cost_channel=unavailable、token_fields 记不可得；score.json#/score/cost_attribution 三通道 in/out 全 0、channel_ok=false、fail_closed_note=『轮级成本不可得（全通道 null·≥1 通道须可得）』。应补至少一通道可得读数或显式记豁免锚，禁以 0 冒充可得成本。",
+      "source": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T063002Z/cost-log.jsonl",
+      "kind": "cost_gap",
+      "clause_no": "U-13",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "plan.json#/batch_timetable 仅 plan_skill 一行，planned_at=2026-12-01T06:35:58.808828Z 晚于 started_at=2026-12-01T06:30:10.403661Z 与 actual_at=2026-12-01T06:35:18.773898Z，违反 planned≤started≤actual；migrate/verify/score/close 批次均缺。应改 planned_at 为实际计划时点或置 null，并补齐各阶段时序。",
+      "source": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T063002Z/plan.json",
+      "kind": "integrity_gap",
+      "clause_no": "U-14",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "plan.json#/families 33/33 项 status=planned，acceptance 全为同一句『counts 对账零差额 + verify 全量门（plan_structure_full）pass』，depends_on 全为 []，timebox 全为『本周（W 内）』；CARRY 两件与 D 族 10 件无逐项 due/acceptance。应逐项补可判 acceptance、依赖与具体 due，或显式声明不适用。",
+      "source": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T063002Z/plan.json",
+      "kind": "process_gap",
+      "clause_no": "U-15",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "subjective-score.json#/entries 三条 rationale 均写『七席中位聚合（n=2）』，但 score-skill.json#/judge_faces 仅 cos/coo 两席，n=2 与『七席』矛盾；I1=3.0/I2=2.0/I3=2.0 实为两席 initial 3/2/2 与 joint 3/2/2 的中位。应改为『两席中位聚合（n=2）』并补 cao/cpo/cto/cho/cfo 缺席声明，或补足七席后重算。",
+      "source": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T063002Z/subjective-score.json",
+      "kind": "integrity_gap",
+      "clause_no": "U-16",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    }
+  ],
+  "check_time": "2026-12-01T06:43:16Z",
+  "cost_settlement": {
+    "stages": [
+      {
+        "stage": "plan_skill",
+        "duration_s": 308.4,
+        "seats": [
+          "cos"
+        ],
+        "delta_cny": null,
+        "status": "unavailable"
+      },
+      {
+        "stage": null,
+        "duration_s": 260.5,
+        "seats": [
+          "cos",
+          "coo"
+        ],
+        "delta_cny": null,
+        "status": "unavailable"
+      },
+      {
+        "stage": "close_skill",
+        "duration_s": 183.0,
+        "seats": [
+          "cos"
+        ],
+        "delta_cny": null,
+        "status": "unavailable"
+      }
+    ],
+    "total_duration_s": 751.9,
+    "total_delta_cny": null,
+    "unavailable_reason": "delta_cny unavailable for 3/3 stage(s): balance probe missing (DEEPSEEK_API_KEY/env face) — token level not projected by dsh",
+    "guard_hits": {
+      "a": 0,
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    "transcript_readout": {
+      "channel": "cfo-token-meter.py",
+      "query": "--from <run_start_iso> --to <run_end_iso> [--runid <run_id>]",
+      "status": "deferred",
+      "note": "session-level transcript readout is machine-local face only; cash face = platform balance deduction, not substitutable"
+    },
+    "settled_by": "CFO",
+    "settled_at": "2026-12-01T06:43:40.112000+00:00"
+  },
+  "seven_seats": {
+    "ok": true,
+    "degraded": true,
+    "present": [
+      "coo",
+      "cos"
+    ],
+    "missing": [
+      "cao",
+      "cpo",
+      "cto",
+      "cho",
+      "cfo"
+    ],
+    "source": "joint-missing",
+    "reason": "本轮 joint 缺且 prev 不可得（joint-missing·门降级留痕 WARN·非施工失败）"
+  },
+  "seven_seat_scope": "prev-degraded",
+  "run_state": "succeeded",
+  "upgrade_ledger": [
+    {
+      "item": "plan.json#/counts 记 migrate=2/keep=19/carry_over=2/top_level=12，而 families 为 A2+B19+C2+D10=33 项、top_level_items 仅 7 件；self_checks.counts_reconcile=true、bidirectional_ok=true 未消 12≠10≠7 的计数差。应统一 counts/families/top_level_items 三集合，由集合相等派生 counts_reconcile，并注明 top_level=12 的口径。",
+      "clause_no": "U-01",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "plan.json#/migrate 两件 dest 均写 'W49/trees/<id>'，但 tree-facts.json 两树 path 仍在 2026-W48/trees/<id>；status=planned，actual_landed_at 两件同为 2026-12-01T06:35:58.808828Z（等于 tree-facts.generated_at），而 verify.json 的 migrate_vs_index 已记两件 status=landed；bod-fade001 的 tree_op_size=null 而 shot64 为 149。应改 dest 为 ../2026-W48/trees/<id> 指针或待 W49 索引登记后回填 landed，并补 tree_op_size 与迁前迁后 sha256_16。",
+      "clause_no": "U-02",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "plan.json#/staffing.raci 共 28 键，28/28 accountable=responsible=COS、due 全为 2026-11-23（早于 check_time 2026-12-01）、0 键有 consulted/informed；键集与 families 33 项不等（缺 CARRY-20260728-004/006、OP-202611-W48-001.json、OP-202611-W48-001.unresolved-items.md、cfo-quota-daily-w48.md、scoring-ledger-w48.md、task-inventory-20261123.md 共 7 项，另多 cfo-quota-daily-w49.md/task-inventory-20261130.md 2 项）；seat_load.COS=9 且 seat_overload=COS，无再平衡时点。应按 owner 分席补 R/A/C/I、对齐 33 项键集并落再平衡时点。",
+      "clause_no": "U-03",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "plan.json#/backfill_owners 15/15 owner=unassigned，unassigned_items=[]，而 name_registry_table.unregistered 列 17 项（15 个 w49_backfill_ids 加 cfo-quota-daily-w49.md、task-inventory-20261130.md）；index_assertions.w49_expected_active_count=15 只等于 w49_backfill_ids 的 15 项，未计 w49_loose_files 的 7 项（合计面 22）。应逐项指派 owner 或显式入 unassigned_items/handoff，并统一 expected_active_count 口径为 15+7=22 或注明只计 backfill。",
+      "clause_no": "U-04",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "plan.json#/agent_readings 33/33 条 evidence_ref 仅指 preflight.json#/assertions/week_math 与 qualify.json#/assertions/run_dir；两件不承载逐树/逐件的 path、file_count、sha256_16、mtime，0/33 条指 tree-facts.json#/trees/<id> 或顶层 observed，且条目无 observed/confidence。应逐条落 tree-facts 树锚或顶层 observed，补记录/活标签与 confidence。",
+      "clause_no": "U-05",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "plan.json#/top_level_items 7/7 仅有 name/observed/dest/actual_landed_at，无 item_id/source_observed/operator/迁前迁后 sha256_16；7/7 的 actual_landed_at 逐项等于 observed.mtime（如 .shift-ade.json 2026-12-01T06:26:42.305121Z、todo-list-20261123.md 2026-11-23T02:57:54.793811Z），不能证明迁移动作与原件指纹。应分列 source/dest observed、migrated_at、operator、sha256_16，禁以 mtime 充当落地证据。",
+      "clause_no": "U-06",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "plan.json#/carry_over 两件 CARRY-20260728-004/006 仅 status=planned、owner/accountable=CTO、pending_reason=frozen；无 status_to、dest 归位点、exit_criteria（解冻唯一出口=CEO 裁）与 observed/path/size/mtime/hash；evidence_ref 仅指 preflight.json#/assertions/ceo_ruling 与 qualify.json#/assertions/run_dir，未指 W35 CEO 冻结裁决件。应补 W35 裁决锚、W49 归位 observed 与解冻出口。",
+      "clause_no": "U-07",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "plan-freeze.json#/trees 仅 17 棵，tree-facts.json#/trees 为 21 棵，缺 coo-ops-duty-draft-20261124.md、cto-daemon-construction-intake-assessment-20261129.md、cto-dp058-tech-spec-ruling-20261129.md、round-gate-sop-施工读数卷-20261123.md 4 棵；generated_at=2026-12-01T06:35:58.874970Z 与 tree-facts 同批生成却未取全。应按 tree-facts 补 4 树并重算 md5/size/counts，断言 tree_id 集相等。",
+      "clause_no": "U-08",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "migration-pre-snapshot.json#/items 仅 4 件，含 daily-progress.md（families.D 判 keep/历史归档、不迁 W49），缺 OP-202611-W48-001.unresolved-items.md（families.D 判 migrate 的 W48 未决事项滚动件）；与「3 顶层迁件+1 死信」应集不符（应为 company-demand-pool/task-inventory/unresolved-items/OP-json）。应补 unresolved-items 快照、剔 daily-progress，并逐件断言 sha256_16/size 与源件相等。",
+      "clause_no": "U-09",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "dce.json#/overflow_checks[2]（commit_message_shape）checked=true、ok=true，但 detail 自认『pre-commit 面不可判·close 面承接』，卷内无 commit 原文/正则/rc 证据；同批另两项均有实测 detail。应改 checked=false+not_applicable_reason，或补 commit 原文与断言，禁以不可判项落 ok。",
+      "clause_no": "U-10",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "score.json#/score/families 的 A/F/H 仍为 state=manual、score=6/9/9，reasons 写『run_dir 不可得·不冒充机判』，但 collection/collection-A.json、collection-F.json、collection-H.json 均在盘且 run_id 同串、verdict=pass（A：迁移前源件快照 4 件；F：cron 日志 24h 339 件匹配 194；H：bod 拍中位 6.0min vs 声明 6m）；manual_domain_weight=24.0 未消费采集件。应读 collection-A/F/H 改判 pass 并回填 evidence_ref，禁以『run_dir 不可得』占位。",
+      "clause_no": "U-11",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "score.json#/exam_objective 的 O5（plan.bidirectional_ok eq:true）与 O12（preflight.assertions.week_math.ok eq:true）均记 result=fail、detail=「True != 'true'」，而 plan.bidirectional_ok=true、preflight.week_math.ok=true；同一 13 项客观题因此 11 pass/2 fail。应在断言层对 bool/字符串做同型归一（或统一 JSON 真值），并复算 O5/O12，禁把类型不匹配计为业务失败。",
+      "clause_no": "U-12",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "cost-log.jsonl 2 行（plan_skill/score_skill）balance_before/after/delta_cny 全 null、cost_channel=unavailable、token_fields 记不可得；score.json#/score/cost_attribution 三通道 in/out 全 0、channel_ok=false、fail_closed_note=『轮级成本不可得（全通道 null·≥1 通道须可得）』。应补至少一通道可得读数或显式记豁免锚，禁以 0 冒充可得成本。",
+      "clause_no": "U-13",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "plan.json#/batch_timetable 仅 plan_skill 一行，planned_at=2026-12-01T06:35:58.808828Z 晚于 started_at=2026-12-01T06:30:10.403661Z 与 actual_at=2026-12-01T06:35:18.773898Z，违反 planned≤started≤actual；migrate/verify/score/close 批次均缺。应改 planned_at 为实际计划时点或置 null，并补齐各阶段时序。",
+      "clause_no": "U-14",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "plan.json#/families 33/33 项 status=planned，acceptance 全为同一句『counts 对账零差额 + verify 全量门（plan_structure_full）pass』，depends_on 全为 []，timebox 全为『本周（W 内）』；CARRY 两件与 D 族 10 件无逐项 due/acceptance。应逐项补可判 acceptance、依赖与具体 due，或显式声明不适用。",
+      "clause_no": "U-15",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    },
+    {
+      "item": "subjective-score.json#/entries 三条 rationale 均写『七席中位聚合（n=2）』，但 score-skill.json#/judge_faces 仅 cos/coo 两席，n=2 与『七席』矛盾；I1=3.0/I2=2.0/I3=2.0 实为两席 initial 3/2/2 与 joint 3/2/2 的中位。应改为『两席中位聚合（n=2）』并补 cao/cpo/cto/cho/cfo 缺席声明，或补足七席后重算。",
+      "clause_no": "U-16",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-01T06:43:40.114229+00:00"
+    }
+  ],
+  "upgrade_missing": [],
+  "refill_summary": {
+    "total": 0,
+    "by_status": {},
+    "items_consumed": 0,
+    "digest_rate": null,
+    "items_ok": null,
+    "missing": []
+  },
+  "divergence_detail": {
+    "pairs_ge2": [],
+    "count": 0
+  },
+  "wrong_order_verdict_ref": {
+    "ref": "score-skill.json",
+    "present": true,
+    "wrong_order_count": 21
+  },
+  "round_count": null,
+  "evidence_hashes": {
+    "close.json": {
+      "sha256_16": "47feddb8a4437da0",
+      "run_id": "shift-W48-loop-20261201T063002Z",
+      "run_id_match": true
+    },
+    "opinions.json": {
+      "sha256_16": "a9e665092ffc2938",
+      "run_id": "shift-W48-loop-20261201T063002Z",
+      "run_id_match": true
+    },
+    "verify.json": {
+      "sha256_16": "49bdc5cd63d5f4cc",
+      "run_id": "shift-W48-loop-20261201T063002Z",
+      "run_id_match": true
+    }
+  },
+  "closure_rate": {
+    "committed": 2,
+    "closed": 2,
+    "rate": 1.0
+  },
+  "closure_chain": {
+    "order": {
+      "present": true,
+      "ref": "plan.json"
+    },
+    "dispatch": {
+      "present": true,
+      "ref": "opinions.json"
+    },
+    "score": {
+      "present": true,
+      "ref": "score.json"
+    },
+    "close": {
+      "present": true,
+      "ref": "close.json"
+    },
+    "handoff": {
+      "present": false,
+      "ref": "close.json#handoff_items"
+    }
+  },
+  "verification_anchor": {
+    "composite_sha256_16": "ac8f56b52b22e659",
+    "ordering": "plan→score→opinions→close"
+  },
+  "dispositions": {
+    "by_status": {
+      "open": 2,
+      "consumed": 16
+    },
+    "dual_domain": {
+      "a": 0,
+      "b": 0
+    }
+  },
+  "requirement_trace": {
+    "items": [
+      {
+        "requirement": "plan.json#/counts 记 migrate=2/keep=19/carry_over=2/top_level=12，而 families 为 A2+B19+C2+D10=33 项、top_level_items 仅 7 件；self_checks.counts_reconcile=true、bidirectional_ok=true 未消 12≠10≠7 的计数差。应统一 counts/families/top_level_items 三集合，由集合相等派生 counts_reconcile，并注明 top_level=12 的口径。",
+        "fulfilled": true,
+        "evidence": "U-01"
+      },
+      {
+        "requirement": "plan.json#/migrate 两件 dest 均写 'W49/trees/<id>'，但 tree-facts.json 两树 path 仍在 2026-W48/trees/<id>；status=planned，actual_landed_at 两件同为 2026-12-01T06:35:58.808828Z（等于 tree-facts.generated_at），而 verify.json 的 migrate_vs_index 已记两件 status=landed；bod-fade001 的 tree_op_size=null 而 shot64 为 149。应改 dest 为 ../2026-W48/trees/<id> 指针或待 W49 索引登记后回填 landed，并补 tree_op_size 与迁前迁后 sha256_16。",
+        "fulfilled": true,
+        "evidence": "U-02"
+      },
+      {
+        "requirement": "plan.json#/staffing.raci 共 28 键，28/28 accountable=responsible=COS、due 全为 2026-11-23（早于 check_time 2026-12-01）、0 键有 consulted/informed；键集与 families 33 项不等（缺 CARRY-20260728-004/006、OP-202611-W48-001.json、OP-202611-W48-001.unresolved-items.md、cfo-quota-daily-w48.md、scoring-ledger-w48.md、task-inventory-20261123.md 共 7 项，另多 cfo-quota-daily-w49.md/task-inventory-20261130.md 2 项）；seat_load.COS=9 且 seat_overload=COS，无再平衡时点。应按 owner 分席补 R/A/C/I、对齐 33 项键集并落再平衡时点。",
+        "fulfilled": true,
+        "evidence": "U-03"
+      },
+      {
+        "requirement": "plan.json#/backfill_owners 15/15 owner=unassigned，unassigned_items=[]，而 name_registry_table.unregistered 列 17 项（15 个 w49_backfill_ids 加 cfo-quota-daily-w49.md、task-inventory-20261130.md）；index_assertions.w49_expected_active_count=15 只等于 w49_backfill_ids 的 15 项，未计 w49_loose_files 的 7 项（合计面 22）。应逐项指派 owner 或显式入 unassigned_items/handoff，并统一 expected_active_count 口径为 15+7=22 或注明只计 backfill。",
+        "fulfilled": true,
+        "evidence": "U-04"
+      },
+      {
+        "requirement": "plan.json#/agent_readings 33/33 条 evidence_ref 仅指 preflight.json#/assertions/week_math 与 qualify.json#/assertions/run_dir；两件不承载逐树/逐件的 path、file_count、sha256_16、mtime，0/33 条指 tree-facts.json#/trees/<id> 或顶层 observed，且条目无 observed/confidence。应逐条落 tree-facts 树锚或顶层 observed，补记录/活标签与 confidence。",
+        "fulfilled": true,
+        "evidence": "U-05"
+      },
+      {
+        "requirement": "plan.json#/top_level_items 7/7 仅有 name/observed/dest/actual_landed_at，无 item_id/source_observed/operator/迁前迁后 sha256_16；7/7 的 actual_landed_at 逐项等于 observed.mtime（如 .shift-ade.json 2026-12-01T06:26:42.305121Z、todo-list-20261123.md 2026-11-23T02:57:54.793811Z），不能证明迁移动作与原件指纹。应分列 source/dest observed、migrated_at、operator、sha256_16，禁以 mtime 充当落地证据。",
+        "fulfilled": true,
+        "evidence": "U-06"
+      },
+      {
+        "requirement": "plan.json#/carry_over 两件 CARRY-20260728-004/006 仅 status=planned、owner/accountable=CTO、pending_reason=frozen；无 status_to、dest 归位点、exit_criteria（解冻唯一出口=CEO 裁）与 observed/path/size/mtime/hash；evidence_ref 仅指 preflight.json#/assertions/ceo_ruling 与 qualify.json#/assertions/run_dir，未指 W35 CEO 冻结裁决件。应补 W35 裁决锚、W49 归位 observed 与解冻出口。",
+        "fulfilled": true,
+        "evidence": "U-07"
+      },
+      {
+        "requirement": "plan-freeze.json#/trees 仅 17 棵，tree-facts.json#/trees 为 21 棵，缺 coo-ops-duty-draft-20261124.md、cto-daemon-construction-intake-assessment-20261129.md、cto-dp058-tech-spec-ruling-20261129.md、round-gate-sop-施工读数卷-20261123.md 4 棵；generated_at=2026-12-01T06:35:58.874970Z 与 tree-facts 同批生成却未取全。应按 tree-facts 补 4 树并重算 md5/size/counts，断言 tree_id 集相等。",
+        "fulfilled": true,
+        "evidence": "U-08"
+      },
+      {
+        "requirement": "migration-pre-snapshot.json#/items 仅 4 件，含 daily-progress.md（families.D 判 keep/历史归档、不迁 W49），缺 OP-202611-W48-001.unresolved-items.md（families.D 判 migrate 的 W48 未决事项滚动件）；与「3 顶层迁件+1 死信」应集不符（应为 company-demand-pool/task-inventory/unresolved-items/OP-json）。应补 unresolved-items 快照、剔 daily-progress，并逐件断言 sha256_16/size 与源件相等。",
+        "fulfilled": true,
+        "evidence": "U-09"
+      },
+      {
+        "requirement": "dce.json#/overflow_checks[2]（commit_message_shape）checked=true、ok=true，但 detail 自认『pre-commit 面不可判·close 面承接』，卷内无 commit 原文/正则/rc 证据；同批另两项均有实测 detail。应改 checked=false+not_applicable_reason，或补 commit 原文与断言，禁以不可判项落 ok。",
+        "fulfilled": true,
+        "evidence": "U-10"
+      },
+      {
+        "requirement": "score.json#/score/families 的 A/F/H 仍为 state=manual、score=6/9/9，reasons 写『run_dir 不可得·不冒充机判』，但 collection/collection-A.json、collection-F.json、collection-H.json 均在盘且 run_id 同串、verdict=pass（A：迁移前源件快照 4 件；F：cron 日志 24h 339 件匹配 194；H：bod 拍中位 6.0min vs 声明 6m）；manual_domain_weight=24.0 未消费采集件。应读 collection-A/F/H 改判 pass 并回填 evidence_ref，禁以『run_dir 不可得』占位。",
+        "fulfilled": true,
+        "evidence": "U-11"
+      },
+      {
+        "requirement": "score.json#/exam_objective 的 O5（plan.bidirectional_ok eq:true）与 O12（preflight.assertions.week_math.ok eq:true）均记 result=fail、detail=「True != 'true'」，而 plan.bidirectional_ok=true、preflight.week_math.ok=true；同一 13 项客观题因此 11 pass/2 fail。应在断言层对 bool/字符串做同型归一（或统一 JSON 真值），并复算 O5/O12，禁把类型不匹配计为业务失败。",
+        "fulfilled": true,
+        "evidence": "U-12"
+      },
+      {
+        "requirement": "cost-log.jsonl 2 行（plan_skill/score_skill）balance_before/after/delta_cny 全 null、cost_channel=unavailable、token_fields 记不可得；score.json#/score/cost_attribution 三通道 in/out 全 0、channel_ok=false、fail_closed_note=『轮级成本不可得（全通道 null·≥1 通道须可得）』。应补至少一通道可得读数或显式记豁免锚，禁以 0 冒充可得成本。",
+        "fulfilled": true,
+        "evidence": "U-13"
+      },
+      {
+        "requirement": "plan.json#/batch_timetable 仅 plan_skill 一行，planned_at=2026-12-01T06:35:58.808828Z 晚于 started_at=2026-12-01T06:30:10.403661Z 与 actual_at=2026-12-01T06:35:18.773898Z，违反 planned≤started≤actual；migrate/verify/score/close 批次均缺。应改 planned_at 为实际计划时点或置 null，并补齐各阶段时序。",
+        "fulfilled": true,
+        "evidence": "U-14"
+      },
+      {
+        "requirement": "plan.json#/families 33/33 项 status=planned，acceptance 全为同一句『counts 对账零差额 + verify 全量门（plan_structure_full）pass』，depends_on 全为 []，timebox 全为『本周（W 内）』；CARRY 两件与 D 族 10 件无逐项 due/acceptance。应逐项补可判 acceptance、依赖与具体 due，或显式声明不适用。",
+        "fulfilled": true,
+        "evidence": "U-15"
+      },
+      {
+        "requirement": "subjective-score.json#/entries 三条 rationale 均写『七席中位聚合（n=2）』，但 score-skill.json#/judge_faces 仅 cos/coo 两席，n=2 与『七席』矛盾；I1=3.0/I2=2.0/I3=2.0 实为两席 initial 3/2/2 与 joint 3/2/2 的中位。应改为『两席中位聚合（n=2）』并补 cao/cpo/cto/cho/cfo 缺席声明，或补足七席后重算。",
+        "fulfilled": true,
+        "evidence": "U-16"
+      }
+    ],
+    "unfulfilled": []
+  },
+  "handoff_items": [
+    {
+      "item": "修正迁移落位与落地证据",
+      "target": "plan.json",
+      "owner_seat": "cos",
+      "receipt": "opinions"
+    },
+    {
+      "item": "补齐冻结快照缺树",
+      "target": "plan-freeze.json",
+      "owner_seat": "coo",
+      "receipt": "opinions"
+    }
+  ],
+  "fuse_trace": {
+    "cur": "unknown",
+    "prev": "unknown",
+    "prev_run": "dp016-loop-8",
+    "changed": false
+  },
+  "close_evidence_bundle": {
+    "runid_origin": null,
+    "charter_ref": null,
+    "opinions_in": null,
+    "approval_chain": null,
+    "three_pieces_ok": false
+  },
+  "contract_sync": {
+    "contract_ok": null,
+    "reds": [],
+    "ok": true
+  },
+  "close_acceptance": {
+    "schema_version": "1.0.0",
+    "generated_at": "2026-12-01T06:43:40.126043+00:00",
+    "source": null,
+    "total": 0,
+    "by_family": {},
+    "max_latency": 0.0
+  },
+  "close_acceptance_check": {
+    "ok": true,
+    "reason": "复算一致"
+  },
+  "patrol_check": {
+    "ok": true,
+    "degraded": true,
+    "reason": "patrol-log 无产出机制（设计缺口）·门降级留痕（WARN·非施工失败）"
+  },
+  "structure_export": {
+    "structural_count": 0,
+    "cap": 8,
+    "cap_ok": true,
+    "escalate": false,
+    "entries": [],
+    "prev_carry_rounds": 0
+  },
+  "runid_origin": "loop",
+  "charter_ref": null,
+  "opinions_in": 2,
+  "items_consumed": 0,
+  "digest_rate": 0.0,
+  "opinion_dispositions": [
+    {
+      "opinion_id": "cos-1",
+      "seat": "cos",
+      "state": "deferred",
+      "owner_seat": "cos",
+      "reason": "未入本轮 charter（候补件·五字段缺口面见 charter-hook 回退记录）",
+      "evidence_ref": "opinions.json"
+    },
+    {
+      "opinion_id": "coo-1",
+      "seat": "coo",
+      "state": "deferred",
+      "owner_seat": "coo",
+      "reason": "未入本轮 charter（候补件·五字段缺口面见 charter-hook 回退记录）",
+      "evidence_ref": "opinions.json"
+    }
+  ],
+  "undigested_note": "未消化意见见 opinions.json：修正迁移落位与落地证据; 补齐冻结快照缺树"
+}
