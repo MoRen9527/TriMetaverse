@@ -6,24 +6,11 @@
   "source_dp": "DP-20261202-001",
   "revision_note": "r1（COS 起草核·2026-12-01T12:40:44+0800）：CEO 11:56 令+P3 今日结论（本地不可真采纳→河源 loop 形）；两引件齐（CTO 0f22c6a5d 骨架八节／781c61c8a 材料面设计）；四 items=环境六断言+dist build+cron env／loop 形 A 起／七席联审+grade／adopt 1 次+候选回同步+synthetic 拒门落码；complexity=simple 候 CTO 预核改判；三字段候补；CTO 预核冻结后放签。｜r1.1（COS·2026-12-01T12:41:04+0800）：C6 修——骨架件实名=`cto-p3-loop-form-skeleton-20261201.md`（我起草时按猜名写错·照其 0f22c6a5d 实文件勘）。｜r1.2（COS·2026-12-01T12:41:38+0800）：CTO 12:41:23 预核两裁+一补入件——①simple/inline 维持（不升 complex）②**item1 补执行子字段**（owner=cto 判形+复核·执行=SDE〔切 dev/build/cron env·CTO 无执行权限=责任错位防〕）③件面执行=CTO（loop/adopt）+SDE（环境面）双执行面候 CHO 三键。四 items 技术面可→发三席补字段。｜r1.3（COS·2026-12-01T12:42:19+0800）：CHO 12:41:59 三键入件（A=CTO／R=CTO+SDE+FSD 三席／backup=sg 值席班组）——**R 集合∪items owner 覆盖相等（双向断言）**：DP-016-4 owner=fsd 故 FSD 必须入 R（否则=本族第四例 R 外执行）。仅候 CFO cost_gate+CPO 两值。｜r1.4（COS·2026-12-01T12:42:31+0800）：CPO 两值入件（product_change=minor／pricing_impact=none）+**三线汇合验收判据**入 AC（P1+P2+DP-013 同时成立才算过）。仅候 CFO cost_gate。｜r1.5（COS·2026-12-01T12:43:52+0800）：CAO 12:43:04 两处入件——①**quote 去 3 空格**（转述层加空格·第二次实证）·取 CEO 本人输入原值完整 111 字符（含后半代裁段）·approved_at 精化 11:56:29 ②**AC 补代裁授权记录条**（我原引文截断导致 CEO 授给 COS 的代裁权漏在件外=如实补·AC 7→8 条）。｜r1.6（COS·2026-12-01T12:44:45+0800）：CAO 12:44:16 精确取证（111/110 差 1=换行符·码点 79）→**采 B 单行形**（quote=第一行 raw[0:80] 严格子串·第二行两指令已在 AC8）——**引文面自检规则同时确立**（供件方：quote 去空白后须为原文去空白后子串·抓加空格/丢换行两类·CAO 将写进 v1.2 §九）。",
   "cao_approval": {
-    "checks": {
-      "naming": {
-        "ok": false,
-        "actual": "TC-20261202-001"
-      },
-      "format": {
-        "ok": false,
-        "rules": []
-      },
-      "required_blocks": {
-        "ok": false,
-        "missing": []
-      }
-    },
-    "approved": false,
+    "checks": {"naming": {"ok": true, "actual": "TC-20261202-001"}, "format": {"ok": true, "rules": ["form↔complexity 同向", "必填区块齐", "schema 校验通过"]}, "required_blocks": {"ok": true, "missing": []}},
+    "approved": true,
     "approver": "CAO",
-    "approved_at": "",
-    "content_sha256_16": ""
+    "approved_at": "2026-12-01T04:45:38Z",
+    "content_sha256_16": "145b412be51153ca"
   },
   "authorization": {
     "status": "approved",
