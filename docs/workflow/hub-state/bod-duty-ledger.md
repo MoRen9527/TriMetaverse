@@ -17840,3 +17840,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3240V2 **P2 全件门禁派 STE（COS 转派·CTO 10:11:35 判技术面全过）**：对象 TriRMC 6c48076（dp009 顶·items1+2+item4 接入）+TC 6df4579（charter_draft_gen.py）；跑=①全件白盒独立复跑（FSD 报 142/142）②全谱 npm test node22（既有失败逐族独立验禁转抄）③重点六面（状态机六形/EXIT 双维+fallback 两 journal/停闸件/层 2 三判+双写/一真源/C4-b 九案+L2-1/生成器 smoke 原位形）；卷落 trees/dp014-p2-self-evolve-20261201/·抄 m-cos/m-cto；CTO 三同形教训=先核自身环境再结论——BOD 10:11:56 tmux 直派毕。
 
 - ㊿+3241V3 **STE 门禁非断链·读数毕+代推（11:44）**：STE 早跑完（Sautéed 7m3s）·卷 commit 未 push（sg ahead 1）→BOD 代推·sg 顶 **a6d2034ff**·四卷在树；读数=白盒独立复跑 RMC 148/146/2+TC c4b 11/11·全谱逐族归因 26 fail 全 env/预存/形态差·**六面三重证全 ✓**（状态机 built∧test 双条件不越态/EXIT 双维+fallback/停闸活体/层2 三判+双写一真源四案/C4-b 11/11/生成器 smoke 双形原位）；两如实注=①dp014-2 停闸+层2 零专案（探针补证·专案候 FSD/CTO）②锚差（6c48076∉dp009 实勘在 origin/dev）——已转 CTO 定缺口是否阻塞验收。
+
+- ㊿+3242V4 COS 收回断链写法（将勘台账 1335「断链催办」→「卷未推已代推」）·代推按新规已报备=行；候 CTO 两句定（零专案探针够否/锚差是否补跑）→出验收卷或退 FSD 补。
