@@ -2112,7 +2112,9 @@
       "change": "requirement_trace 改由任务书 e0dfa6481 的 66 条逐条派生，evidence 填 file:field/hash；upgrade_ledger 的 consumed 不得在 landed_commit=pending 时为 true；closure_rate 改由 opinions/dispositions 派生，禁 carry_over 与 upgrade_ledger 混算 min。",
       "verify": "jq -e '[.requirement_trace.items[]|select(.fulfilled==true and (.evidence|test(\"^U-[0-9]+$\")))]|length==0' close.json；jq -e '[.upgrade_ledger[]|select(.consumed==true and .landed_commit==\"pending\")]|length==0' close.json；closure_rate.closed 与 dispositions.by_status 对表。",
       "rollback": "恢复 close.json 至本轮 0eec0878 快照，回退 close_skill_spawn.py 并重跑 close_skill。",
-      "owner_seat": "cos"
+      "owner_seat": "cos",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：requirement_trace 14 条 U 项充 66 条任务书·fulfilled 与 landed_commi",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriCompany/runtime/cognition/·change=requirement_trace 改由任务书 e0dfa6"
     },
     {
       "opinion_id": "cos-2",
@@ -2121,7 +2123,9 @@
       "change": "seven_seats.ok 仅在 source=this-round 且七席齐时为 true；prev-borrow 落 degraded=true/ok=false/run_state=partial，并写 escalation to CEO via BOD；score-skill.ab_columns 任一 a/b 为 null 时 fail-closed，禁 final.average 以 2 席充七席。",
       "verify": "jq -e '.seven_seats.ok==false and .seven_seat_scope==\"prev-degraded\"' close.json 对 prev-borrow 案；构造七席卷 ab_columns 非 null 正例应 ok=true。",
       "rollback": "回退 close_skill_spawn.py 并重跑 close_skill；保留本 run close.json 作审计。",
-      "owner_seat": "cos"
+      "owner_seat": "cos",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：close.seven_seats 以 prev-borrow 置 ok=true 且 A/B 双列缺列无门",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriCompany/runtime/cognition/·change=seven_seats.ok 仅在 source=this-"
     },
     {
       "opinion_id": "cos-3",
@@ -2130,7 +2134,9 @@
       "change": "把 manifest/close_contract 计算前移到 close 之前（或 close 读 run_dir 内 close_contract.json），contract_ok=null 视为 fail；close 增 gate_compliance.six_items（六项逐 verdict+evidence_ref）与 escalation_ref，红面不进 notify。",
       "verify": "jq -e '.contract_sync.contract_ok!=null and (.gate_compliance.six_items|length)==6 and (.escalation_ref!=null)' close.json；构造 contract ok=false 案 close.run_state=failed 且 notify 不触发。",
       "rollback": "回退 chain_runner.ts/close_skill_spawn.py 至本 run commit，重跑 close_skill。",
-      "owner_seat": "cos"
+      "owner_seat": "cos",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：manifest 后写致 close_contract 红面不可见（contract_ok=null→ok=true）",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriRMC/src/fade001/chain_runn·change=把 manifest/close_contract 计算前移"
     },
     {
       "opinion_id": "cos-4",
@@ -2139,7 +2145,9 @@
       "change": "evidence_hashes 覆盖 run_dir 全件（含 plan/score/score-skill/manifest/preflight/qualify/tree-facts/plan-freeze）；close 采用两遍写（先占位后复算自哈希），composite 在四件终稿落盘后重算；8 件缺 run_id 的段件补 run_id。",
       "verify": "重算 sha256_16：close.evidence_hashes.close.json 与 sha256sum close.json 一致；composite 与按 ordering 拼接实算一致；grep -L '\"run_id\"' *.json 为空。",
       "rollback": "恢复 close_skill_spawn.py 原版，close.json 回滚至本轮 0eec0878 快照。",
-      "owner_seat": "cos"
+      "owner_seat": "cos",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：证据哈希面仅 3 件且自哈希在终写前计算（close 3fd8c2af≠实测 0eec0878）",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriCompany/runtime/cognition/·change=evidence_hashes 覆盖 run_dir 全件（"
     },
     {
       "opinion_id": "cos-5",
@@ -2148,7 +2156,9 @@
       "change": "close 前断言 run_dir/opinions-<seat>.json 七件齐、joint-review.json 的 ab_columns 七席 a/b 非 null、divergence_detail.pairs_ge2 与 refill.missing 非空即 red；prev-borrow 仅可作读数不得放行 close；上轮 65 条→本轮逐条 settles/refill 守恒写入。",
       "verify": "jq -e '(.faces|length)==7 and ([.ab_columns[]|.a,.b]|all(.!=null)) and (.refill.items|length)==.refill.prev_total' joint-review.json；构造缺 1 席案 close 应 failed。",
       "rollback": "回退 close_skill_spawn.py/loop_joint_review_spawn.py 并重跑 close_skill；保留 prev-borrow 读数作审计。",
-      "owner_seat": "cos"
+      "owner_seat": "cos",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：七席独立卷/分歧/回填缺机械门（close 借 prev、refill=0）",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriCompany/runtime/cognition/·change=close 前断言 run_dir/opinions-<se"
     },
     {
       "opinion_id": "coo-2",
@@ -2157,7 +2167,9 @@
       "change": "closure_rate.committed/closed 从 opinions.json 与 refill 逐条派生，禁止自报 2/2；cos-1/coo-1 两条 deferred 写入 refill.missing 并给 owner/时限；补复盘件与 receipt，handoff.present 由实际 handoff 文件派生。",
       "verify": "closed 数=已消费意见数；digest_rate>0；refill.missing 含 2 条 deferred；handoff.present=true 且 receipt 可解析；closure_rate 与 items_consumed 一致。",
       "rollback": "恢复 close.json 当前版本与 opinions.json 原卷，保留派生脚本输出作审计。",
-      "owner_seat": "coo"
+      "owner_seat": "coo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：closure_rate 改由意见消费派生并补复盘闭环",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriRMC/runs/shift-W48-loop-20·change=closure_rate.committed/closed "
     },
     {
       "opinion_id": "coo-3",
@@ -2166,7 +2178,9 @@
       "change": "为 fade-001 两树补 migrate_start/migrate_end/readings_complete 三时点与实测静默期 duration_s，声明 window_s 并逐树判定；补 tree_op_size 实测，禁以 tree-facts.generated_at 充 actual_landed_at；把迁移拍写为独立事件而非阶段门时间。",
       "verify": "两树各 3 时点有序且 duration_s≤window_s；tree_op_size 非 null；迁移拍时点不等于 generated_at；chain-journal 有对应 migrate 事件。",
       "rollback": "恢复 tree-facts.json 与 plan.json 至 plan-freeze 快照 ee3619bd，重跑 plan_scope。",
-      "owner_seat": "coo"
+      "owner_seat": "coo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：fade-001 迁移拍独立时点链与静默窗实测",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriRMC/runs/shift-W48-loop-20·change=为 fade-001 两树补 migrate_start/m"
     },
     {
       "opinion_id": "coo-4",
@@ -2175,7 +2189,9 @@
       "change": "消费 collection-A/F/H 回填 families A/F/H 的 state/score/evidence_ref，刷新 artifacts_manifest（清 6 项 missing）；close-acceptance 补 by_family 三条；plan-freeze 补 4 树至 21；migration-pre-snapshot 按 migrate+dead_letter 应集修正（补 unresolved-items、剔 daily-progress）；B 面补 fade-001 十段台账/大表。",
       "verify": "manifest.missing=[]；acceptance.total=3 且 by_family 键齐；plan-freeze tree 集=tree-facts 21；snapshot 件集=plan migrate∪dead_letter；B 面十段记录可逐段解析。",
       "rollback": "回退四个文件至当前版本，保留本清单审计；重跑 verify 与 close_acceptance。",
-      "owner_seat": "coo"
+      "owner_seat": "coo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：刷新记录清单与验收面同步（A/B 双面）",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriRMC/runs/shift-W48-loop-20·change=消费 collection-A/F/H 回填 familie"
     },
     {
       "opinion_id": "coo-5",
@@ -2184,7 +2200,9 @@
       "change": "为 preflight/qualify/plan-freeze/migration-pre-snapshot/tree-facts 补 run_id；manifest 全量刷新 present/sha256_16/parse_ok/run_id_match；close_evidence_bundle 四件落值；agent_readings 33 条 evidence_ref 改指 tree-facts#/trees/<id> 或件级 path+sha256_16，B 面 fade-001 段落独立 hash。",
       "verify": "每件 present=true 且 sha256_16 非空、run_id_match=true、parse_ok=true；agent_readings evidence_ref 唯一组合>1 且逐条含树/件锚；close_evidence_bundle 无 null。",
       "rollback": "恢复 manifest.json/plan.json 当前版本，重跑 verify 与 hash 复核。",
-      "owner_seat": "coo"
+      "owner_seat": "coo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：全量证据 hash/runId 绑定与件级 evidence_ref",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriRMC/runs/shift-W48-loop-20·change=为 preflight/qualify/plan-freez"
     },
     {
       "opinion_id": "coo-7",
@@ -2193,7 +2211,9 @@
       "change": "任务书/裁决件补 round_count 并与 run_id/signed_at 三绑；close_evidence_bundle 的 runid_origin/charter_ref/opinions_in/approval_chain 落实际值，three_pieces_ok 由断言派生；chain-journal 的 d91_marker 与 ruling_receipt 落 consumed 状态，D-88 审批节点逐级留痕。",
       "verify": "三绑字段均非空且同值；three_pieces_ok=true；d91_marker.state≠unknown 且 ruling_receipt.consumed=true；审批链每节点有 signed_at。",
       "rollback": "恢复 close.json/preflight.json 当前版本，保留本清单审计，不删原链。",
-      "owner_seat": "coo"
+      "owner_seat": "coo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：三绑补齐与 D-91 审批链接通",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriRMC/runs/shift-W48-loop-20·change=任务书/裁决件补 round_count 并与 run_id"
     },
     {
       "opinion_id": "cao-1",
@@ -2202,7 +2222,9 @@
       "change": "四件补 run_id 同串字段；agent_readings 33 条 evidence_ref 改指 tree-facts.json#/trees/<id> 及件级 path/sha256_16/mtime，不再仅指 preflight/qualify 阶段门。",
       "verify": "四件 run_id 均等于 shift-W48-loop-20261201T100501Z；抽 5 条 agent_readings 的 evidence_ref 可解析且 sha256_16 实测一致。",
       "rollback": "删除新增 run_id 字段、恢复 evidence_ref 原值并重跑 verify。",
-      "owner_seat": "cao"
+      "owner_seat": "cao",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：补齐段产物 run_id 与逐件证据锚",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=preflight.json,qualify.json,plan-freeze.·change=四件补 run_id 同串字段；agent_readings"
     },
     {
       "opinion_id": "cao-2",
@@ -2211,7 +2233,9 @@
       "change": "补 cao/cpo/cto/cho/cfo 五席独立意见与 A/B 两列分数（object a/b 分开落卷），不得以 prev-borrow 借卷代本轮；记录 ≥2 档分歧 pairs_ge2 或显式无分歧理由。",
       "verify": "opinions.json 七席 opinion_id 齐；score-skill ab_columns 每席 a/b 均非 null；divergence_detail.pairs_ge2 有记录或理由。",
       "rollback": "回退 opinions.json 至 c098223386e27d31 快照，score-skill 回退到本轮 check_time 前版本。",
-      "owner_seat": "cao"
+      "owner_seat": "cao",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：七席与 A/B 双列回填",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=opinions.json,score-skill.json·change=补 cao/cpo/cto/cho/cfo 五席独立意见与 "
     },
     {
       "opinion_id": "cao-4",
@@ -2220,7 +2244,9 @@
       "change": "以写定后文件重算 close.json sha256_16（现报 3fd8c2af、实测 0eec0878）；补 score-skill.json/subjective-score.json 自身 hash 锚，确保清单与实测一致。",
       "verify": "sha256sum close.json 前 16 位等于 evidence_hashes.close.json.sha256_16；score-skill/subjective 均带锚且复算一致。",
       "rollback": "旧 hash 列表保留至 audit 字段后重算，不覆盖原始记录。",
-      "owner_seat": "cao"
+      "owner_seat": "cao",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：close 证据 hash 重算与闭包件补锚",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=close.json#/evidence_hashes·change=以写定后文件重算 close.json sha256_16（"
     },
     {
       "opinion_id": "cpo-1",
@@ -2229,7 +2255,9 @@
       "change": "requirement_trace 由 14 条 U 自查扩为 e0dfa6481 的 66 条 T1-T10 items，逐条 status∈done/deferred/rejected/missing+owner+due+evidence_ref；T6 用上轮 joint-review 65 条逐条 disposition，缺项写 refill.missing；trace 有未兑现即 run_state=partial、close_contract.ok=false。",
       "verify": "jq -e '(.requirement_trace|length)==66 and all(.requirement_trace[];.status!=\"\" and .evidence_ref!=\"\")' close.json；jq -e '(.refill_summary.missing==[] and .items_consumed==.opinions_in) or .run_state==\"partial\"'；注入缺 1 条负例 run_state!=succeeded。",
       "rollback": "写前 cp close.json close.json.pre-cpo1b 并记 sha256_16；断言红即恢复，不重发 notify。",
-      "owner_seat": "cpo"
+      "owner_seat": "cpo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：十段链按 e0dfa6481 66 条建 requirement_trace 并 fail-closed",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriRMC/runs/shift-W48-loop-20·change=requirement_trace 由 14 条 U 自查扩"
     },
     {
       "opinion_id": "cpo-2",
@@ -2238,7 +2266,9 @@
       "change": "activeTrees 仅 dp058；把 W49 unresolved-items L68 点名的 12 棵 W48 在途树逐棵登记（或写 missing_declared+owner+defer_reason）；plan.json 增 family_roster A2/B19/C2/D10 与 top_level 12 的 expected/actual/gap；W48/W49 demand pool 逐行 diff 注沿革，task-inventory W48 承接行逐行标 done/deferred。",
       "verify": "jq 断言 W49 .activeTrees|length>=13 或 12 棵逐棵有 owner+reason；jq plan .family_roster 覆盖 A/B/C/D 且 gap 非空项有 missing_declared；diff W48/W49 company-demand-pool.md 为零或每差异有沿革注。",
       "rollback": "写前 cp OP-202611-W49-001.json/plan.json 为 .pre-cpo2 并记 sha256_16；失败恢复两件，W48 树体零触碰。",
-      "owner_seat": "cpo"
+      "owner_seat": "cpo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：12 棵在途树入 W49 索引并补 family_roster 逐族核",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriMetaverse/docs/workflow/op·change=activeTrees 仅 dp058；把 W49 unre"
     },
     {
       "opinion_id": "cpo-3",
@@ -2247,7 +2277,9 @@
       "change": "score.json(89.5)/score-skill(75.72)/subjective-score(24.5) 三账只留一个 total_100=domain_breakdown 三项和；subjective-score 改『两席中位(n=2)』或补七席；opinions.json 增 response_matrix 覆盖 cos-1/coo-1 与上轮 cpo-0..11→adopted/deferred/rejected+reason+owner；score.json 消费 collection-A/F/H 回填 A/F/H，cross_check.ok=false 时 verdict≠pass。",
       "verify": "jq 断言 score.total_score==(.domain_breakdown|to_entries|map(.value)|add)；response_matrix 行数==上轮意见数且 missing==[]；grep 无『七席中位』；cross_check.ok==false 时 verdict!='pass'。",
       "rollback": "写前 cp score.json/score-skill.json/subjective-score.json/opinions.json 为 .pre-cpo3 并记 sha256_16；失败恢复四件，不重跑判卷。",
-      "owner_seat": "cpo"
+      "owner_seat": "cpo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：单一 100 制 + cos-1/coo-1 应答矩阵 + 采集件回填",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriRMC/runs/shift-W48-loop-20·change=score.json(89.5)/score-skill(7"
     },
     {
       "opinion_id": "cpo-4",
@@ -2256,7 +2288,9 @@
       "change": "S1-S4 每题增 assertion/regex|json_field、result∈pass/fail/na、evidence_ref、labeled/total；agent_readings 33 条逐条 label∈record/active/unknown+reason_code+item 级 evidence_ref（tree-facts 树锚或顶层 path+sha256），self_checks 增 label_rate/fallback_rate；补 object_letter_map={A,B}；A/F/H 的 manual 改由 collection 消费。",
       "verify": "jq 断言 S1-S4 4/4 有 assertion/result/evidence_ref；agent_readings 33/33 有 label/reason_code 且 evidence_ref 非同一模板；label_rate+fallback_rate==1；object_letter_map 两键非空。",
       "rollback": "写前 cp exam.json/plan.json 为 .pre-cpo4 并记 sha256_16；失败恢复两件，保留 score 原文。",
-      "owner_seat": "cpo"
+      "owner_seat": "cpo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：主观题 S1-S4 机械化 + agent_readings 逐案标签率",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriRMC/runs/shift-W48-loop-20·change=S1-S4 每题增 assertion/regex|json"
     },
     {
       "opinion_id": "cpo-6",
@@ -2265,7 +2299,9 @@
       "change": "evidence_hashes 覆盖 run_dir 全部 JSON/JSONL（含 preflight/qualify/tree-facts/plan-freeze/migration-pre-snapshot/exam/score/score-skill/subjective/opinions/collection/*），记 sha256_64+run_id+size；close 终写后复算自身，现记 3fd8c2af83c21063≠实测 0eec08789aa295d2 必消；tree-facts 21 树补 full_sha256+files[]，plan-freeze 17→21 树并断言 tree_id 集相等；6 件无 run_id 补或写 not_applicable_reason。",
       "verify": "python 逐件复算 close.evidence_hashes 全部匹配（close 自哈希用去字段后复算或写后二遍）；plan-freeze tree_id 集==tree-facts 21 集；6 件缺 run_id 均有原因；改一字节断言失败。",
       "rollback": "写前 cp close.json/tree-facts.json/plan-freeze.json 为 .pre-anchor1a 并记 sha256_16；失败恢复三件，不重跑迁移。",
-      "owner_seat": "cpo"
+      "owner_seat": "cpo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：全件 64hex/runId 清单并复算 close 自哈希",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriRMC/runs/shift-W48-loop-20·change=evidence_hashes 覆盖 run_dir 全部 "
     },
     {
       "opinion_id": "cpo-7",
@@ -2274,7 +2310,9 @@
       "change": "manifest.stages 补 score_skill/close_skill/notify_done 并置 close!=unknown；score.json artifacts_manifest 终卷后复算（现 score/score-skill/close/notify/manifest/opinions 6 件 present=false）；chain-journal 每段带 run_id+sha256 或原因；close 先算 hash 再落盘并实测复算。",
       "verify": "jq 断言 manifest.stages|length==10 且 .close!='unknown'；score.artifacts_manifest.missing==[]；全件 run_id 或原因非空；逐件复算匹配。",
       "rollback": "写前 cp manifest.json/score.json/chain-journal.jsonl 为 .pre-anchor1b 并记 sha256_16；失败恢复三件，不重发 notify。",
-      "owner_seat": "cpo"
+      "owner_seat": "cpo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：十段产物终卷 manifest 与写序自哈希",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriRMC/runs/shift-W48-loop-20·change=manifest.stages 补 score_skill/"
     },
     {
       "opinion_id": "cpo-8",
@@ -2283,7 +2321,9 @@
       "change": "loop_joint_review_spawn 强制 cos/coo/cao/cpo/cto/cho/cfo 各写 opinions-<seat>.json；每维 object=A/B 独立 score+rationale；close.seven_seats 只读本轮 joint（禁 prev-borrow）；score-skill ab_columns 填两列，divergence 逐条列 |Δ|≥2；refill 用上轮 65 条逐条 disposition，missing 非空则 rc!=0 且 close_contract.ok=false。",
       "verify": "ls opinions-*.json|wc -l==7；jq 每席每维含 A/B 两 object 分；seven_seats.source==run_id 且 degraded=false；refill.prev_total==65 且 missing==[] 或逐条 reason；缺 1 席负例 rc!=0。",
       "rollback": "写前 cp opinions.json/score-skill.json/close.json 为 .pre-anchor2 并记 sha256_16；失败恢复，保留现有 cos/coo 原文。",
-      "owner_seat": "cpo"
+      "owner_seat": "cpo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：七席本轮独立落卷 + A/B 双列 + 65→65 回填",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriRMC/runs/shift-W48-loop-20·change=loop_joint_review_spawn 强制 cos"
     },
     {
       "opinion_id": "cpo-9",
@@ -2292,7 +2332,9 @@
       "change": "close.seven_seats 只认 close.run_id 的本轮 joint-review；present<7 即 run_state=partial、close_contract.ok=false、notify_done 不落 sent；opinions_in 必须==7 且 opinions-<seat>.json 逐席在盘；撤销 source=prev-borrow/degraded=true 仍 succeeded 的路径。",
       "verify": "jq 断言 seven_seats.source==close.run_id、opinions_in==7、degraded==false；模拟缺 1 席 run_state=partial 且 notify_done.json 未生成；当前 prev-borrow 负例断言失败。",
       "rollback": "写前 cp close.json/manifest.json/notify_done.json 为 .pre-anchor2b 并记 sha256_16；失败恢复三件，不重跑评分。",
-      "owner_seat": "cpo"
+      "owner_seat": "cpo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：本轮七席缺席即 partial，禁借 prev 七席判过",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriRMC/runs/shift-W48-loop-20·change=close.seven_seats 只认 close.run"
     },
     {
       "opinion_id": "cpo-10",
@@ -2301,7 +2343,9 @@
       "change": "preflight.ceo_ruling 增 run_id=本轮/round_count/approved_by/charter_ref/task_book_sha；plan.batch_authority 同值补 round_count/signed_at/task_book_sha；close.charter_ref/round_count/close_evidence_bundle.approval_chain/three_pieces_ok 实算；chain-journal d91_marker 写 continue+round_count，ruling_receipt.consumed 写实；把 ceo-ruling.json/.ceo-ruling-consumed.json/e0dfa6481 任务书拷入 run_dir。",
       "verify": "jq 断言 preflight/plan/close 四字段非空同值；close_evidence_bundle.three_pieces_ok==true 且 approval_chain 非空；chain d91.state!='unknown' 且 receipt.consumed==true；git cat-file -e e0dfa6481。",
       "rollback": "写前 cp preflight.json/plan.json/close.json/chain-journal.jsonl 为 .pre-anchor3 并记 sha256_16；失败恢复，不点火。",
-      "owner_seat": "cpo"
+      "owner_seat": "cpo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：三绑补 round_count/signed_at/task_book_sha 与 D-88/D-91",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriRMC/runs/shift-W48-loop-20·change=preflight.ceo_ruling 增 run_id="
     },
     {
       "opinion_id": "cpo-11",
@@ -2310,7 +2354,9 @@
       "change": "close_evidence_bundle 五字段非 null：runid_origin/charter_ref/opinions_in/approval_chain/three_pieces_ok；approval_chain 含 task_book_ref/run_id/round_count/signed_at/dispatch_id/receipt_at/D91_claim；chain_end 写 consumption_receipt{consumed_by,consumed_at,ruling_run_id} 与 approval_chain；close.round_count 回填。",
       "verify": "jq 断言 bundle 五字段非 null 且 three_pieces_ok==true；chain_end receipt.consumed==true；D-88 dispatch_id/receipt_at 非空；close.round_count!=null。",
       "rollback": "写前 cp close.json/chain-journal.jsonl 为 .pre-anchor3b 并记 sha256_16；失败恢复两件，不重发 notify。",
-      "owner_seat": "cpo"
+      "owner_seat": "cpo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：close bundle 审批链与 D-88 回执落卷",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriRMC/runs/shift-W48-loop-20·change=close_evidence_bundle 五字段非 nul"
     },
     {
       "opinion_id": "cto-1",
@@ -2319,7 +2365,9 @@
       "change": "TS STAGES 为 preflight/qualify/plan_scope/dce/verify/score/score_skill/close_skill/close/notify_done，Python STAGES 为 plan/score_cli/score_rubric/close_cli 且无 notify；将 Python 件标 deprecated 或改为读同一 JSON 段序表，并加 parity 断言测试。",
       "verify": "node --import tsx --test test/fade001/chain_runner.test.ts 通过；新增测试比对两文件段名/顺序完全相等，或 Python 入口拒绝运行并打印指向 TS 件。",
       "rollback": "保留现两份文件与差异测试；若归一致测试红，恢复 Python 原表并显式注 legacy，不回退 TS 现役链。",
-      "owner_seat": "cto"
+      "owner_seat": "cto",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：TS/Python 双链驱动器段序归一到单一真源",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=src/fade001/chain_runner.ts;runtime/cogn·change=TS STAGES 为 preflight/qualify/"
     },
     {
       "opinion_id": "cto-2",
@@ -2328,7 +2376,9 @@
       "change": "manifest.close_contract.ok=false、run_state_source=null、stages.close=unknown，但 manifest.run_state=ok 且 notify_done.status=sent/to=[]；把 close_contract.ok 作为 close_cli 与 notify_done 的硬门，false→run_state=partial/failed 且不发通知，three_pieces_ok 由实件派生。",
       "verify": "jq 断言 close_contract.ok=true 且 run_state_source 非 null；close_contract=false 的 fixture 断言 notify_done 不生成或 status=blocked；run_state 与 close.json 同值。",
       "rollback": "保留现 manifest/notify 卷；以 env CLOSE_CONTRACT_GATE=0 回退旧形，仅新增断言不重跑迁移。",
-      "owner_seat": "cto"
+      "owner_seat": "cto",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：close_contract=false 时禁发 notify/禁写 run_state=ok",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=manifest.json#/close_contract;close.json·change=manifest.close_contract.ok=fal"
     },
     {
       "opinion_id": "cto-3",
@@ -2337,7 +2387,9 @@
       "change": "chain_runner.ts 在 preflight 后应追加 approval_chain 事件，但本卷 12 行仅 chain_start/stage_ok/chain_end，无 approval_chain；补写 ruling_state/refusal/prev_run 与 D-88 dispatch_id/receipt_at，并作为 chain_end 前置断言。",
       "verify": "jq 断言 chain-journal 至少 1 行 event=approval_chain；缺该事件的 fixture 链 fail-closed；chain_end.ruling_receipt.consumed 与 .ceo-ruling-consumed.json 一致。",
       "rollback": "保留现 12 行 journal 作差异证据；新增事件 append-only，不回改旧行。",
-      "owner_seat": "cto"
+      "owner_seat": "cto",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：chain-journal 审批链事件缺失补齐",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=chain-journal.jsonl;src/fade001/chain_ru·change=chain_runner.ts 在 preflight 后应"
     },
     {
       "opinion_id": "cto-4",
@@ -2346,7 +2398,9 @@
       "change": "close_acceptance.total=0、source=null、by_family={}，但 close_acceptance_check.ok=true 复算一致；改为 source 缺失或 total=0 时 check=not_applicable/fail，并要求 alerts.jsonl 或采集卷提供非空 source 后才可 ok。",
       "verify": "jq 断言 total=0 时 close_acceptance_check.ok 不得为 true；空卷 fixture 断言 check=fail/not_applicable。",
       "rollback": "保留现空卷与 check 记录；新增字段不改旧卷，失败时回退 check 原值。",
-      "owner_seat": "cto"
+      "owner_seat": "cto",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：close_acceptance 空卷不得判 ok",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=close.json#/close_acceptance;close.json#·change=close_acceptance.total=0、sourc"
     },
     {
       "opinion_id": "cto-5",
@@ -2355,7 +2409,9 @@
       "change": "本轮 run-dir 无测试执行卷，只有源码测试；在链尾 close 前跑 node --import tsx --test test/fade001/chain_runner.test.ts test/fade001/rollback_wiring.test.ts，落 test-report.json（run_id、命令、exit_code、用例数、sha256_16），缺则 close 门不 pass。",
       "verify": "test-report.json 可解析且 run_id 同串、exit_code=0；sha256sum 复算与卷内记录一致；删 report 的 fixture 断言 close 门拒。",
       "rollback": "保留现无测试卷状态并标 deferred；新增报告为只读产物，失败不阻断迁移重跑。",
-      "owner_seat": "cto"
+      "owner_seat": "cto",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：测试执行证据入 run-dir 并挂 runId/hash",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=test/fade001/chain_runner.test.ts;test/f·change=本轮 run-dir 无测试执行卷，只有源码测试；在链尾 c"
     },
     {
       "opinion_id": "cto-6",
@@ -2364,7 +2420,9 @@
       "change": "seat_load.COS=9、seat_overload=[COS]、backfill_owners 15/15=unassigned 未进 risk_grading；新增 risk register 条目（id/owner/mitigation/deadline/acceptance），指定 COS 代理席与 15 项 owner，D 族 high 逐项补缓解时点。",
       "verify": "jq 断言 risk_grading.entries 非空且 backfill_owners 的 owner 去重后多于 1 种；每个 high 条目有 owner/mitigation/deadline；COS 负载有减载时点。",
       "rollback": "保留现 risk_grading 分级与 rollback_order；新增 register 字段失败则删字段回原卷，不重跑 plan。",
-      "owner_seat": "cto"
+      "owner_seat": "cto",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：COS 过载与 15 项 backfill 未定责入风险台账",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=plan.json#/risk_grading;plan.json#/staff·change=seat_load.COS=9、seat_overload="
     },
     {
       "opinion_id": "cto-7",
@@ -2373,7 +2431,9 @@
       "change": "rollback_wiring 用临时 git repo+fake io 证明接线，但本 run 无回滚演练卷；补一条以本 run_id 为锚的故障注入演练（停链→回基线→pending 清→streak 计数），落 rollback-drill.json（trigger/rc/head_before/head_after/guard_hits）。",
       "verify": "rollback-drill.json 存在且 run_id 同串；head_after=last_build_base、pending=false、streak 递增；缺 drill 的 close 门告警。",
       "rollback": "保留现单测与 guard_hits.d=1 证据；演练卷失败仅记 deferred，不改生产回滚代码。",
-      "owner_seat": "cto"
+      "owner_seat": "cto",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：回滚演练从假 io 升为 run-dir 生产形演练锚",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=test/fade001/rollback_wiring.test.ts·change=rollback_wiring 用临时 git repo+f"
     },
     {
       "opinion_id": "cto-12",
@@ -2382,7 +2442,9 @@
       "change": "本轮 opinions.json 仅 cos-1/coo-1 两席，score-skill.ab_columns 全 null，divergence_detail.pairs_ge2=[]，refill_summary.total=0；把轮末七席 joint-review 前置到 close 之前（或 close 读本轮 joint 并等待），ab_columns 按席填双列，refill 逐条对表上轮意见并记 missing。",
       "verify": "joint-review.json 存在且 opinions_total 不少于 7、ab_columns 七席非 null、refill.items 对表上轮 opinions 无 missing；close.seven_seats.source=joint。",
       "rollback": "保留现两席 score-skill 卷与 prev-borrow 记录；joint 前置失败则 close 标 partial，不回退迁移产物。",
-      "owner_seat": "cto"
+      "owner_seat": "cto",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：joint-review 先于 close 并回填 A/B/分歧",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=runtime/cognition/loop_joint_review_spaw·change=本轮 opinions.json 仅 cos-1/coo-1"
     },
     {
       "opinion_id": "cto-13",
@@ -2391,7 +2453,9 @@
       "change": "ceo_ruling 有 state/signed_at/ruling_ref/prev_run_dir，但缺 run_id/round_count/approved_by，close.round_count=null、charter_ref=null，run-dir 无任务书 e0dfa6481；补任务书入卷（charter_ref 指 git commit e0dfa6481），三绑同串写入 preflight/close，chain 落 D-88 dispatch_id+receipt_at。",
       "verify": "jq 断言 close.round_count 非 null 且 charter_ref 非 null；preflight.ceo_ruling 的 run_id/round_count/signed_at 三件同串；git cat-file -e e0dfa6481 且卷内 charter_ref 指该 commit。",
       "rollback": "保留现 continue 裁决与 null 记录作差异证据；仅新增字段与卷，不推翻 CEO 裁。",
-      "owner_seat": "cto"
+      "owner_seat": "cto",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：任务书 e0dfa6481 三绑入卷并落 D-88 派工回执",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=preflight.json#/assertions/ceo_ruling;cl·change=ceo_ruling 有 state/signed_at/r"
     },
     {
       "opinion_id": "cto-14",
@@ -2400,7 +2464,9 @@
       "change": "chain_start 与 chain_end 的 d91_marker.state 均为 unknown、ruling_receipt.consumed=false；在 bare repo 可解析时写 absent/running/stale，不可解析写 check-failed（不得 unknown），并在消费 .ceo-ruling-consumed.json 后置 consumed=true、run_id 同串。",
       "verify": "jq 断言 chain_end 的 d91_marker.state 非 unknown 且 ruling_receipt.consumed=true；缺 bare 或 receipt 的 fixture 断言 check-failed/fail-closed。",
       "rollback": "保留现 unknown 与 consumed=false 作差异证据；新增态写失败仅记 WARN，不改链段判读。",
-      "owner_seat": "cto"
+      "owner_seat": "cto",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：D-91 marker 三态实写与裁决回执消费",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=chain-journal.jsonl#/chain_end.d91_marke·change=chain_start 与 chain_end 的 d91_"
     },
     {
       "opinion_id": "cho-2",
@@ -2409,7 +2475,9 @@
       "change": "close 段在链末七席联审之前运行，close.seven_seats 只能 prev-borrow，opinions_in 仅 score-skill 的 2 条，refill_summary.total=0、inherited_pending 未落卷，digest_rate 结构性为 0。改为 close 先写 interim close（opinions_in/七席=pending），链后七席联审落卷后再跑 final close：读本轮 7 席+上轮 N 条，写 refill N→N、missing、FUSE 逐条处置，final close 才置 digest_rate。",
       "verify": "断言 final close 的 opinions_in=7、refill.total=上轮 N、refill.missing 与逐条 disposition 对表；fuse_trace.cur!=unknown；digest_rate=items_consumed/opinions_in 可复算；interim close 与 final close 分两卷/两时点留痕。",
       "rollback": "保留当前 close.json 为 close.interim.json；final close 断言失败还原 interim，不重跑迁移/十段。",
-      "owner_seat": "cho"
+      "owner_seat": "cho",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：close 先于链后七席联审致 digest 结构性为 0",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriCompany/runtime/cognition/·change=close 段在链末七席联审之前运行，close.seven"
     },
     {
       "opinion_id": "cho-3",
@@ -2418,7 +2486,9 @@
       "change": "close.dispositions.by_status 记 open=2/consumed=14，把 opinions 的 2 条与 upgrade_ledger 的 14 条混在同一轴；closure_rate 用 plan.carry_over 2/2 报 1.0，items_consumed=0、digest_rate=0.0，refill_summary.digest_rate 又为 null。改为三轴分立：opinion_digest（分母 opinions_in）、upgrade_consumption（分母 upgrade_list 14，须 landed_commit≠pending 且 owner≠unassigned）、carry_closure（分母 plan.carry_over 2）；closure_rate 只读 carry_closure，digest_rate 只读 opinion_digest。",
       "verify": "断言 opinion_digest.items=2、consumed=0、rate=0.0；upgrade_consumption.consumed=0（14/14 landed_commit=pending 不得计 consumed）；carry_closure=2/2=1.0；三轴各自有 denominator/numerator；refill_summary.digest_rate 与 close.digest_rate 同源或显式标注口径。",
       "rollback": "写前复制 close.json 为 close.json.pre-axis；失败还原 dispositions/closure_rate/refill_summary 原值。",
-      "owner_seat": "cho"
+      "owner_seat": "cho",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：digest/closure/upgrade 三轴被混算",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=close.json·change=close.dispositions.by_status 记"
     },
     {
       "opinion_id": "cho-4",
@@ -2427,7 +2497,9 @@
       "change": "batch_authority.form_review.by=COS、at=plan.check_time=tree-facts.generated_at（2026-12-01T10:11:13.906071），与 plan 生成同刻同席，无独立形式审查签名；five_elements 缺回呈项、无 round_count/signed_at/charter_ref/task_book_sha，references 仅 rubric。改为记独立形式审查席与真实 signed_at（≠plan.check_time），补回呈项清单（逐项接收席/时限）、程序批准≠专业裁决两列、round_count 与任务书 sha。",
       "verify": "断言 form_review.at≠plan.check_time 且 form_review.by≠plan.generator；five_elements 含回呈项≥1、round_count!=null、signed_at!=null、charter_ref 指任务书；approval_chain 节点≥3 且各有席/时点。",
       "rollback": "写前复制 plan.json 为 plan.json.pre-auth；失败还原 batch_authority 原卷，不动 preflight CEO ruling。",
-      "owner_seat": "cho"
+      "owner_seat": "cho",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：form_review 与 plan 生成同刻同席自证",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=plan.json·change=batch_authority.form_review.by"
     },
     {
       "opinion_id": "cho-5",
@@ -2436,7 +2508,9 @@
       "change": "staffing.seat_load 列 8 席却无 CFO，且把 BOD/SDE 执行席与七席评审面混在一表；COS=9、seat_overload=[COS]、RACI 31/35 归 COS、15 项回填无主，属单席多职并载。改为分 review_seat_load（七席，含 CFO）与 execution_load（BOD/SDE）两表；COS 负载给出具名代理席、分周时点与承接件，确保不再四职并载。",
       "verify": "断言 review_seat_load 含 cao/cfo/cho/coo/cos/cpo/cto 7 席；COS 负载较 9 下降且 seat_overload 附 relief_owner/relief_at；RACI COS 主责占比<100%；15 项 backfill owner 非 unassigned。",
       "rollback": "写前复制 plan.json 为 plan.json.pre-load；失败还原 seat_load/seat_overload 原卷。",
-      "owner_seat": "cho"
+      "owner_seat": "cho",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：seat_load 缺 CFO 且混入执行席",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=plan.json·change=staffing.seat_load 列 8 席却无 CFO"
     },
     {
       "opinion_id": "cho-6",
@@ -2445,7 +2519,9 @@
       "change": "close.evidence_hashes.close.json 记 3fd8c2af83c21063，实测 close.json=0eec08789aa295d2；evidence_hashes 仅覆盖 close/opinions/verify 3 件；verification_anchor.composite_sha256_16=086dbf7d54d3ad25 无 recipe/输入件清单，无法复算；preflight/qualify/migration-pre-snapshot/tree-facts 无 run_id。改为终稿写盘后复算 close 自哈希（或排除自引用字段并注明），补 plan/dce/score/manifest 等全件 hash、composite recipe+按 recipe 复算、4 件补 run_id。",
       "verify": "断言 sha256_16(close.json)==evidence_hashes.close.json（或注 self-reference 豁免）；composite 按 recipe 复算==086dbf7d54d3ad25；evidence_hashes 覆盖 run-dir 全件；14/14 件 run_id 同串。",
       "rollback": "写前复制 close.json 为 close.json.pre-hash 并记 sha256；失败还原 evidence_hashes/verification_anchor。",
-      "owner_seat": "cho"
+      "owner_seat": "cho",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：close 自哈希与 composite 不可复算",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=close.json·change=close.evidence_hashes.close.js"
     },
     {
       "opinion_id": "cho-7",
@@ -2454,7 +2530,9 @@
       "change": "close.seven_seats 记 present=7/missing=[]/ok=true，但 source=prev-borrow、degraded=true、seven_seat_scope=prev-degraded，实际本轮只有 cos/coo 2 席；score-skill.ab_columns 的 a/b 全 null、divergence.pairs_ge2=[]、refill.total=0。改为 ok 仅当 source=joint∧degraded=false∧present=7∧本轮 opinions≥7 时为 true；prev-borrow 一律 ok=false 并写 missing/借席来源；同时补 A/B 双列与 |Δ|≥2 分歧原值。",
       "verify": "断言 source!=joint 或 degraded=true 时 seven_seats.ok=false；present=7 且 missing=[] 仅在本轮 7 席独立卷齐时成立；ab_columns 每席 a/b 非 null；divergence 对 |Δ|≥2 逐条列席不抹平；refill.total=上轮 N。",
       "rollback": "写前复制 close.json 为 close.json.pre-seats；失败还原 seven_seats/seven_seat_scope 原卷。",
-      "owner_seat": "cho"
+      "owner_seat": "cho",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：prev-borrow 七席被置 ok=true 的假绿",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=close.json·change=close.seven_seats 记 present=7/"
     },
     {
       "opinion_id": "cfo-1",
@@ -2463,7 +2541,9 @@
       "change": "在 _build_cost_settlement 内对每个 spawn 校验 started/finished/seat_count+至少一通道读数（余额差分、cost-log delta、cfo-token-meter 实读三选一）；全 null 时写 unit_econ_unavailable（owner=CFO、deadline、readout_attempts），排除出单位经济均值；有读数时按 seat 分摊并记 allocation_method，禁把 null 记 0 当可得成本。",
       "verify": "构造全 null 用例：close.json 出现 unit_econ_unavailable 且不产出 0 均值；构造 delta 用例：unit_econ_computable=true 且 per-seat 成本合计=总成本；pytest test_close_skill_spawn.py -q。",
       "rollback": "还原 _build_cost_settlement 校验与分摊块；保留原 cost_settlement 三行与 total_duration_s=630.0。",
-      "owner_seat": "cfo"
+      "owner_seat": "cfo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：单位经济双通道读数门+按席分摊",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriCompany/runtime/cognition/·change=在 _build_cost_settlement 内对每个 "
     },
     {
       "opinion_id": "cfo-2",
@@ -2472,7 +2552,9 @@
       "change": "close.json 的 items_consumed/digest_rate/dispositions.by_status 统一从 opinion_dispositions 单表派生；每条 opinion 落 who=owner_seat、how=consumed|deferred|dropped、when=ISO 时点、consumed 写 charter_ref、deferred/dropped 写 reason 与下一轮任务书 ref；upgrade_ledger 禁 owner=unassigned，禁以 consumed=true 充数。",
       "verify": "jq 断言 items_consumed==count(state=consumed)==opinions_in-deferred-dropped；digest_rate=consumed/opinions_in；每条 opinion_dispositions 四字段齐；upgrade_ledger 无 owner=unassigned。",
       "rollback": "恢复现版 close.json 三计数与 opinion_dispositions 原样，保留 opinions.json 不动。",
-      "owner_seat": "cfo"
+      "owner_seat": "cfo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：意见消费三计数同源+who/how/when 强制",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriCompany/runtime/cognition/·change=close.json 的 items_consumed/di"
     },
     {
       "opinion_id": "cfo-3",
@@ -2481,7 +2563,9 @@
       "change": "close 终稿写盘后统一重算 evidence-index（path/sha256_16/size/run_id/parse_ok）覆盖全部段产物并生成 manifest_digest；score.json artifacts_manifest 改为消费同一索引，消除把已存在 score/score-skill/close/notify/manifest/opinions 记为 missing 的假缺件；close 自哈希改二遍写后计算或排除自引用字段；preflight/qualify/plan-freeze/tree-facts/exam/migration-pre-snapshot 补 run_id 载体。",
       "verify": "重算全部段产物 sha256_16 与索引全等；missing=[]；close.evidence_hashes.close.json==实测 close.json；无 run_id 段产物=0；抽 3 条 plan.agent_readings evidence_ref 可解析到 tree-facts 节点。",
       "rollback": "保留原 score.json.artifacts_manifest 与 close.evidence_hashes 三件，删除 evidence-index 与新增 run_id 字段。",
-      "owner_seat": "cfo"
+      "owner_seat": "cfo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：单源证据索引+终稿哈希复算",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriCompany/runtime/cognition/·change=close 终稿写盘后统一重算 evidence-index"
     },
     {
       "opinion_id": "cfo-4",
@@ -2490,7 +2574,9 @@
       "change": "close 不得以 prev-borrow 七席写 run_state=succeeded：joint-review.json 缺失时 close 落 pending_joint=true/run_state=partial 并禁发 notify_done；轮末钩先跑 joint-review 再 close-final，由本轮 opinions-<seat>.json 七席、ab_columns 双列、divergence≥2、refill.items 逐条回填派生 seven_seats/opinion_dispositions；subjective-score 的 n 必须等于实际席数，禁写七席中位。",
       "verify": "构造 joint 缺失用例：close.run_state=partial 且 notify 不发；七席齐用例：seven_seats.source=current、ab_columns 无 null、refill.items_ok=true、subjective n=7；grep 无 prev-borrow 且 run_state=succeeded 组合。",
       "rollback": "恢复现版 prev-borrow 分支与 notify 逻辑，保留 opinions.json/subjective-score.json 原样。",
-      "owner_seat": "cfo"
+      "owner_seat": "cfo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：close 两段式：本轮 joint 未生成即 partial 禁发",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriCompany/runtime/cognition/·change=close 不得以 prev-borrow 七席写 run_"
     },
     {
       "opinion_id": "cfo-5",
@@ -2499,7 +2585,9 @@
       "change": "preflight 输出 ceo_ruling 时除 ruling_ref/signed_at 外，把 ruling 的 run_id/round_count 一并写入段产物，并与已消费 marker（.ceo-ruling-consumed.json）对表；chain-journal 起止 d91_marker 由 unknown 改为显式 {state, receipt_id, consumed_at}；close_evidence_bundle 从 preflight+chain-journal+opinions 读值填 runid_origin/charter_ref/opinions_in/approval_chain，three_pieces_ok 由三绑与 D-91 链计算，禁 null。",
       "verify": "jq 断言 preflight.ceo_ruling 三字段非空；chain-journal 起止 d91_marker.state!=unknown 且 receipt 可追；close_evidence_bundle.three_pieces_ok=true 且 approval_chain 含 COS 挂账号→CEO 签署节点。",
       "rollback": "保留现版 preflight.json/chain-journal/close_evidence_bundle，删除 round_count/run_id/d91 显式标记。",
-      "owner_seat": "cfo"
+      "owner_seat": "cfo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：round_count 入卷+D-91 链标记落证",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriCompany/runtime/cognition/·change=preflight 输出 ceo_ruling 时除 rul"
     },
     {
       "opinion_id": "cfo-6",
@@ -2508,7 +2596,9 @@
       "change": "把 _total_spent_cny 对 null delta 的处理从 0 改为 unknown 哨兵：全 null 时累计门不判过（置 unknown 并走 d 升级），有读数时正常累加；loop_joint_review_spawn 补 close_skill_spawn 同款 b0=None 分支（auto=无人值守 fail-safe、manual=fail-open），两处护栏同源。",
       "verify": "构造全 null cost-log：累计门返回 unknown 且触发 d 升级而非静默 0；构造 auto+无 balance：loop_joint_review_spawn paused=true；pytest test_close_skill_spawn.py -q。",
       "rollback": "还原 _total_spent_cny 与原 b0 分支，保留 cost-log 行。",
-      "owner_seat": "cfo"
+      "owner_seat": "cfo",
+      "product_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 product_design 字段）——产品面语义：累计门 null 语义修正+review spawn fail-safe 对齐",
+      "tech_design": "【源自乙件·待补】本项为 loop-11 轮末新产出新增条目（乙件 schema 1.0.0 未载 tech_design 字段）——技术面：target=/srv/fleet/TriCompany/runtime/cognition/·change=把 _total_spent_cny 对 null delt"
     }
   ],
   "conflicts": [
@@ -3135,5 +3225,5 @@
   },
   "form": "inline",
   "complexity": "simple",
-  "revision_note": "2026-12-01T20:02:35+0800 r1（COS 起草·CEO 20:00 令）：charter_merge.py 产物（merged_items=119/deduped=20/conflicts=100·CTO 20:01:49 预核通过）——语义=甲 74（已签不变）+乙 45（待签增量）+20 冲突留痕（乙修订不入本轮·供 CAO/下轮）；task_id=TC-20261201-002；待 CAO C1-C6 形检签。"
+  "revision_note": "2026-12-01T20:02:35+0800 r1（COS 起草·CEO 20:00 令）：charter_merge.py 产物（merged_items=119/deduped=20/conflicts=100·CTO 20:01:49 预核通过）——语义=甲 74（已签不变）+乙 45（待签增量）+20 冲突留痕（乙修订不入本轮·供 CAO/下轮）；task_id=TC-20261201-002；待 CAO C1-C6 形检签。｜r1.1（COS·2026-12-01T20:03:37+0800）：C2 修——乙新增 45 条补 design 段实质说明（【源自乙件·待补】标注·非空占位）；甲 74 条原字段零动。"
 }
