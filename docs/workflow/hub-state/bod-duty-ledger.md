@@ -18026,3 +18026,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3333f1 **dsh 矛盾已解（BOD 17:58 直验）**：①`/srv/fleet/dsh/node_modules/.bin/dsh` 在（symlink→@deepseek-ai/dsh/lib/bin.js·10-14 建）②`which dsh` rc=1=**不在 fleet PATH**（FSD「零命中」真因=查法依赖 PATH·同族 CTO root 上下文误判）③**绝对路径直跑 0.2.0-rc.2 ✓**——**P1 结论不变·dsh 在位可跑**——转 CTO 关+告 FSD 用绝对路径/TRIRMC_DSH_BIN；另 seed 已起（17:58:17·run-id `shift-W48-construct-20261201T095900Z`·FSD 本地跑·河源 agent 面卡点后换仓）。
 
 - ㊿+3334f2 COS 关 dsh（双实证一致·P1 六件不变）·已告 FSD 用 TRIRMC_DSH_BIN 绝对路径；**现势=seed 本地在跑→CTO 本地 adopt（其面就绪）**；河源 TC 更新（98f507d15）=P3 河源 loop 面·本轮本地 adopt 不依赖——下一笔候 seed 产物。
+
+- ㊿+3335f3 监视器拍（18:00）：**seed 候选分支已现**（本地 TriCompany `fade001/evolve/shift-W48-construct-20261201T095900Z/r2`·worktree 检出在跑）·CTO 技术记录§三十六（82dab63e3·三勘正核+债十条）——候 seed 提交+report 落卷。
