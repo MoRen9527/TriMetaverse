@@ -17988,3 +17988,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3314d2 COS：施工轮任务书四字段全齐（17:20·CHO/CFO/CPO 一分钟全回）·已发 CAO 可签（在途 5min）→**17:25-17:30 呈 CEO 批**（提前）；CFO=balance 130.44 覆盖预估绰绰有余。
 
 - ㊿+3315d3 **施工轮任务书 TC-20261202-002 已签批·呈 CEO 批**：CAO 17:21:36 实签（commit **ef810a6a3**·指纹 **716fd7c98d26720f**·C1–C6 全过·**80 秒签毕**）；要点=①seed 候选（cli build 产 fade001/evolve/*）②另跑联审（SCORE_SKILL_SEATS 显式 7 席）→grade ③双门（grade 非 null+COS 验收卷）④**charter_adopt 真合 TriCompany dev**（merge --no-ff+双 tag+双 trailer+journal 两时点）⑤**flag debug→test 恢复**（双面同写·CEO 批令为依据）；**如实**=CEO 原话「呈我批，」与「批后」间有 NBSP 隐形字符·件上 quote 去空白后子串通过·严格逐字差 1 NBSP（今日引文第四形·§9.y 覆盖）——候 CEO 一句「批」→COS 落 ruling+派三席即刻开跑。
+
+- ㊿+3316d4 夜间值守拍（17:26）：河源 0 进程·sg 无红线·**TC-20261202-002 在链**（施工轮候 CEO 批=当前唯一活动闸）——夜间平静（监视器「明日准备」题面已过时·施工轮转今日现场流程）。
