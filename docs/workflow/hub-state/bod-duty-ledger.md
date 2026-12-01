@@ -17980,3 +17980,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3310c8 **夜间值守首拍（15:26）**：①河源 0 残留进程·daemon healthz ok ✓ ②sg 顶 14:59 后无新卷·收口档全绿无红线 ③DS 余额候 CFO 线（上次 147.45·30 预警预计明日凌晨）④明日五债施工件暂无提前出件——**夜间平静**。
 
 - ㊿+3311c9 夜间值守二拍（16:26）：河源 0 进程·sg 顶仍 15:26（近一小时无新卷）——**夜间平静**。
+
+- ㊿+3312d0 **CEO 17:18 令：施工轮任务书呈批·批后立即开跑（不等明早）**——BOD 实查施工轮任务书**不存在**（staging 止 TC-20261202-001=迁移轮）；已转 COS 即刻起草（模板 1.0.0·CAO 批=true 形；要点=施工轮 loop（seed 施工候选→七席显式 SCORE_SKILL_SEATS=7→grade→双门→charter_adopt 真合 TriCompany dev·merge --no-ff+双 trailer+journal 两时点）+flag debug→test 处置随 CEO 批令+落 ruling 登记+synthetic 门沿用）；全链压 15-20min 起草核+CTO 预核+CAO 签→BOD 呈 CEO 摘要→CEO 一句批即点火。
