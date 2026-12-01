@@ -30,11 +30,11 @@
 | 项 | 值 |
 |---|---|
 | 仓 | **TriRMC** |
-| **运行基线（合入后·优先）** | **`dev@e766766`**——**四次审批合入后** dev 主基线（dp009→`8ef5d05`；dp013→`b776977`；dp017-timing→`c60c801`；**dp017-returnpoint→`e766766`·债① 2 files +64-0**） |
+| **运行基线（合入后·优先）** | **`dev@51f5778`**——**五次审批合入后** dev 主基线（dp009→`8ef5d05`；dp013→`b776977`；dp017-timing→`c60c801`；dp017-returnpoint→`e766766`；**dp017-rp-stamp→`51f5778`·D-1 戳 2 files +44-0**） |
 | 历史运行锚（loop-12/13 实跑时） | `dp017-loop@2e3e0ce0b` = `dp009@2e3e0ce0b`（同 commit·已随 dp009 合入 dev·`runCharterBuild` 命中 2·BOD 20:53 实跑） |
-| **commit（当前基线）** | **`e766766`**（=dev 顶·`git rev-parse dev` 现查=`e76676643183b10f07dc005a6b75d192d9dfa46e`·dp009 全部施工 + dp013 三件 + v2.4.0 五件 + 债①回给程序点段） |
-| **行号基准 commit** | **`e766766`**（round_runner 本轮再变（+34 全域偏移）→行号全表重测·六符号新值见 §十二：定义 L97/L614/L1101/L1449/L1515/L1758＋mountAndDispatch L1070＋回给程序点段 L410-445 区） |
-| 反例（勿用） | `dev@153b137ac`（11-27 旧顶·**已被 e766766 取代**·历史归档面）——**不含上述全部**·`runCharterBuild`/`maybeAutogenDraft`/`charter_build`/`DP-057` 零命中（PM B1 核过·BOD 20:53 三基线实锚）。**以 153b137 为引的件一律重引本表基线** |
+| **commit（当前基线）** | **`51f5778`**（=dev 顶·`git rev-parse dev` 现查=`51f577888edefb996d90e4bf9ef662e7f8c4f32f`·dp009 + dp013 三件 + v2.4.0 五件 + 债①回给程序点段 + D-1 消费戳） |
+| **行号基准 commit** | **`51f5778`**（round_runner 本轮再变（+21 全域偏移）→行号全表重测·六符号新值见 §十二：定义 L97/L635/L1122/L1470/L1536/L1779＋mountAndDispatch L1091＋回给程序点段 L431-466 区） |
+| 反例（勿用） | `dev@153b137ac`（11-27 旧顶·**已被 51f5778 取代**·历史归档面）——**不含上述全部**·`runCharterBuild`/`maybeAutogenDraft`/`charter_build`/`DP-057` 零命中（PM B1 核过·BOD 20:53 三基线实锚）。**以 153b137 为引的件一律重引本表基线** |
 
 > **v2.2 变更段（2026-12-01 合入后·BOD 令收尾四步之 d）**：**基线随 dp009→dev 合入更新**——运行基线 `dp009@2e3e0ce0b`→**`dev@8ef5d05`**（`git -C TriRMC rev-parse dev` 现查=`8ef5d05a000eb50c517fa318eed71455a2bfa70f`）。六符号×新旧行号**实测对表**（dev@8ef5d05 工作区 `grep -n` 实算·合并偏移以实测为准·正文其余行号引用按本表对表换算）：
 
@@ -389,26 +389,26 @@ flowchart LR
 
 ## §十二 v2.4.0 施工合入后行号复跑表（dp017-timing→dev `c60c801` 合入后·2026-12-02 合入序）
 
-> `git -C TriRMC rev-parse dev` 现查=`e76676643183b10f07dc005a6b75d192d9dfa46e`——**债①合入（dp017-returnpoint·round_runner +34）后全域偏移 +34**（L410 前不变·回给程序点段插入引起）→**六符号全表重测如下**（Δ 相对 c60c801 时代值）：
+> `git -C TriRMC rev-parse dev` 现查=`51f577888edefb996d90e4bf9ef662e7f8c4f32f`——**D-1 戳段并入（dp017-rp-stamp·round_runner +21）后全域偏移 +21**（L410 前不变）→**六符号全表重测如下**（Δ 相对 e766766 时代值）：
 
-| 符号 | c60c801 时代 | **e766766 实测（最新）** | Δ |
+| 符号 | e766766 时代 | **51f5778 实测（最新）** | Δ |
 |---|---|---|---|
 | `nextStateTransition` 定义 | L97 | **L97** | 0 |
-| `nextStateTransition` 调用 | L700 | **L734** | +34 |
-| `computeJointGrade` 定义 | L580 | **L614** | +34 |
-| `computeJointGrade` 调用 | L676 | **L710** | +34 |
-| `awaitCeoRuling` 定义 | L1724 | **L1758** | +34 |
-| `awaitCeoRuling` 调用 | L536 | **L570** | +34 |
-| `tryCharterMount` 定义 | L1067 | **L1101** | +34 |
-| `tryCharterMount` 调用 | L1037（mountAndDispatch 内） | **L1071** | +34 |
-| `maybeAutogenDraft` 定义 | L1415 | **L1449** | +34 |
-| `maybeAutogenDraft` 调用 | L548 | **L582** | +34 |
-| `runCharterBuild` 定义 | L1481 | **L1515** | +34 |
+| `nextStateTransition` 调用 | L734 | **L755** | +21 |
+| `computeJointGrade` 定义 | L614 | **L635** | +21 |
+| `computeJointGrade` 调用 | L710 | **L731** | +21 |
+| `awaitCeoRuling` 定义 | L1758 | **L1779** | +21 |
+| `awaitCeoRuling` 调用 | L570 | **L591** | +21 |
+| `tryCharterMount` 定义 | L1101 | **L1122** | +21 |
+| `tryCharterMount` 调用 | L1071（mountAndDispatch 内） | **L1092** | +21 |
+| `maybeAutogenDraft` 定义 | L1449 | **L1470** | +21 |
+| `maybeAutogenDraft` 调用 | L582 | **L603** | +21 |
+| `runCharterBuild` 定义 | L1515 | **L1536** | +21 |
 | `runCharterBuild` 调用（loop 内） | 已移除（build_pending_external） | **已移除** | — |
-| `mountAndDispatch` 定义 | L1036 | **L1070** | +34 |
-| 批后钩调用 | L463 | **L497** | +34 |
-| `runJointReviewHook` 调用 | L460 | **L494** | +34 |
-| **回给程序点段（新·债①）** | — | **L410-445 区**（`_returnConsumed` L410／断言 L417-428／`candidate_three_missing` L427-428／catch 尾~L445） | 新段 |
+| `mountAndDispatch` 定义 | L1070 | **L1091** | +21 |
+| 批后钩调用 | L497 | **L518** | +21 |
+| `runJointReviewHook` 调用 | L494 | **L515** | +21 |
+| **回给程序点段（含 D-1 戳）** | L410-445 区 | **L431-466 区**（戳先判后写并入后整体 +21） | +21 |
 
 > **§零 表格自洽核（三关：值正确/对表齐/内部自洽）**：运行基线行=c60c801／commit 行=c60c801／行号基准 commit 行=c60c801——三行同值自洽；六符号表（本 §十二）实测自证；「以 153b137 为引」反例注保持。
 
