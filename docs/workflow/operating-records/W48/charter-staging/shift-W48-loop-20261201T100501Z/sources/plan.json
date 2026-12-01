@@ -1,0 +1,1714 @@
+{
+  "plan_version": "1.0.0",
+  "run_id": "shift-W48-loop-20261201T100501Z",
+  "from_week": "W48",
+  "to_week": "W49",
+  "verdict": "pass",
+  "counts": {
+    "migrate": 2,
+    "keep": 19,
+    "carry_over": 2,
+    "top_level": 12
+  },
+  "migrate": [
+    {
+      "item_id": "shot64-dem009-20261123",
+      "desc": "W48 DEM-009 P0 告警补钉记录树；W49 大表载明 P0 补钉在钉，按活随人带走续迁 W49 索引层，树体原地封存。",
+      "status": "planned",
+      "owner": "SDE",
+      "entry": "shot64-dem009-20261123",
+      "dest": "W49/trees/shot64-dem009-20261123",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/shot64-dem009-20261123",
+        "file_count": 3,
+        "total_bytes": 13785,
+        "tree_op_size": 149,
+        "sha256_16": "e50479a506439067",
+        "mtime": "2026-11-23T02:57:54.796812+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/shot64-dem009-20261123",
+      "signature": {
+        "seat": "SDE",
+        "signed_at": "2026-12-01T10:11:13.906071+00:00"
+      }
+    },
+    {
+      "item_id": "bod-fade001-sprint-plan-20261120",
+      "desc": "W48 FADE-001 冲刺规划记录树；W49 大表载明 D7 修形候裁，索引元数据续迁 W49，树体原地封存保引用。",
+      "status": "planned",
+      "owner": "BOD",
+      "entry": "bod-fade001-sprint-plan-20261120",
+      "dest": "W49/trees/bod-fade001-sprint-plan-20261120",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/bod-fade001-sprint-plan-20261120",
+        "file_count": 2,
+        "total_bytes": 9679,
+        "tree_op_size": null,
+        "sha256_16": "c1ef6f7e74f6d5c3",
+        "mtime": "2026-11-29T15:52:56.238388+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/bod-fade001-sprint-plan-20261120",
+      "signature": {
+        "seat": "BOD",
+        "signed_at": "2026-12-01T10:11:13.906071+00:00"
+      }
+    }
+  ],
+  "keep": [
+    {
+      "item_id": "bod-tick",
+      "desc": "W48 周 BOD 值守作业记录树。",
+      "status": "planned",
+      "owner": "BOD",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/bod-tick",
+        "file_count": 5,
+        "total_bytes": 90112,
+        "tree_op_size": null,
+        "sha256_16": "5e0b2f9b7c9e4e43",
+        "mtime": "2026-11-29T15:52:56.239388+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/bod-tick"
+    },
+    {
+      "item_id": "cao-memory-to-asset-mechanism-20261124",
+      "desc": "W48 记忆转资产机制设计记录树。",
+      "status": "planned",
+      "owner": "CAO",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/cao-memory-to-asset-mechanism-20261124",
+        "file_count": 1,
+        "total_bytes": 8510,
+        "tree_op_size": null,
+        "sha256_16": "91aa8fc3fda8d5bf",
+        "mtime": "2026-11-24T09:55:22.063877+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/cao-memory-to-asset-mechanism-20261124"
+    },
+    {
+      "item_id": "cao-tick-selfcheck-design-20261124",
+      "desc": "W48 周 CAO 自检设计记录树。",
+      "status": "planned",
+      "owner": "CAO",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/cao-tick-selfcheck-design-20261124",
+        "file_count": 1,
+        "total_bytes": 11201,
+        "tree_op_size": null,
+        "sha256_16": "a2a4c407039a2a98",
+        "mtime": "2026-11-24T09:55:22.064877+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/cao-tick-selfcheck-design-20261124"
+    },
+    {
+      "item_id": "cao-w48-review-20261123",
+      "desc": "W48 周复盘记录树。",
+      "status": "planned",
+      "owner": "CAO",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/cao-w48-review-20261123",
+        "file_count": 2,
+        "total_bytes": 20291,
+        "tree_op_size": null,
+        "sha256_16": "0b8bc04f4eb5116b",
+        "mtime": "2026-11-23T02:57:54.793811+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/cao-w48-review-20261123"
+    },
+    {
+      "item_id": "coo-ops-duty-draft-20261124.md",
+      "desc": "W48 运营值守草案散件。",
+      "status": "planned",
+      "owner": "COO",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/coo-ops-duty-draft-20261124.md",
+        "file_count": 1,
+        "total_bytes": 5586,
+        "tree_op_size": null,
+        "sha256_16": "129e408d26040759",
+        "mtime": "2026-11-24T09:55:22.064877+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/coo-ops-duty-draft-20261124.md"
+    },
+    {
+      "item_id": "cos-dispatch-ledger",
+      "desc": "W48 COS 派工台账树。",
+      "status": "planned",
+      "owner": "COS",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/cos-dispatch-ledger",
+        "file_count": 14,
+        "total_bytes": 137322,
+        "tree_op_size": null,
+        "sha256_16": "eb201a6ac54d04b4",
+        "mtime": "2026-11-30T11:51:34.568800+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/cos-dispatch-ledger"
+    },
+    {
+      "item_id": "cos-patrol-timer",
+      "desc": "W48 COS 巡查计时树。",
+      "status": "planned",
+      "owner": "COS",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/cos-patrol-timer",
+        "file_count": 1,
+        "total_bytes": 11092,
+        "tree_op_size": null,
+        "sha256_16": "7de419a875879614",
+        "mtime": "2026-11-29T15:52:56.239388+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/cos-patrol-timer"
+    },
+    {
+      "item_id": "cto-daemon-construction-intake-assessment-20261129.md",
+      "desc": "W48 常驻构建受理评估散件。",
+      "status": "planned",
+      "owner": "CTO",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/cto-daemon-construction-intake-assessment-20261129.md",
+        "file_count": 1,
+        "total_bytes": 6424,
+        "tree_op_size": null,
+        "sha256_16": "81ac8997e4e83e1b",
+        "mtime": "2026-11-29T15:52:56.241388+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/cto-daemon-construction-intake-assessment-20261129.md"
+    },
+    {
+      "item_id": "cto-dp058-tech-spec-ruling-20261129.md",
+      "desc": "DP-058 技术规格裁决散件。",
+      "status": "planned",
+      "owner": "CTO",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/cto-dp058-tech-spec-ruling-20261129.md",
+        "file_count": 1,
+        "total_bytes": 16368,
+        "tree_op_size": null,
+        "sha256_16": "2f815921c2b4fc04",
+        "mtime": "2026-11-30T00:32:53.969660+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/cto-dp058-tech-spec-ruling-20261129.md"
+    },
+    {
+      "item_id": "dem018-output-utilization-20261124",
+      "desc": "DEM-018 产出利用记录树。",
+      "status": "planned",
+      "owner": "CPO",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/dem018-output-utilization-20261124",
+        "file_count": 1,
+        "total_bytes": 4792,
+        "tree_op_size": null,
+        "sha256_16": "37d5843620aa6bb5",
+        "mtime": "2026-11-24T16:32:39.415039+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/dem018-output-utilization-20261124"
+    },
+    {
+      "item_id": "fade001-evolve-20261123",
+      "desc": "W48 FADE-001 进化运行记录树。",
+      "status": "planned",
+      "owner": "CAO",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/fade001-evolve-20261123",
+        "file_count": 139,
+        "total_bytes": 859598,
+        "tree_op_size": null,
+        "sha256_16": "5f2750488672dd8e",
+        "mtime": "2026-11-30T00:32:53.969660+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/fade001-evolve-20261123"
+    },
+    {
+      "item_id": "fade011-ew-runs",
+      "desc": "W48 FADE-011 运行卷记录树。",
+      "status": "planned",
+      "owner": "CAO",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/fade011-ew-runs",
+        "file_count": 24,
+        "total_bytes": 20599,
+        "tree_op_size": null,
+        "sha256_16": "197e8c5f44917203",
+        "mtime": "2026-11-24T09:55:22.075878+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/fade011-ew-runs"
+    },
+    {
+      "item_id": "r12-raci-cho-confirm-20261125",
+      "desc": "R12 RACI CHO 确认记录树。",
+      "status": "planned",
+      "owner": "CHO",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/r12-raci-cho-confirm-20261125",
+        "file_count": 1,
+        "total_bytes": 5815,
+        "tree_op_size": null,
+        "sha256_16": "ede30f098f5620cd",
+        "mtime": "2026-11-24T20:52:52.921782+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/r12-raci-cho-confirm-20261125"
+    },
+    {
+      "item_id": "round-gate-sop-施工读数卷-20261123.md",
+      "desc": "轮门 SOP 施工读卷散件。",
+      "status": "planned",
+      "owner": "CAO",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/round-gate-sop-施工读数卷-20261123.md",
+        "file_count": 1,
+        "total_bytes": 2201,
+        "tree_op_size": null,
+        "sha256_16": "5896a3ebd00a5c9b",
+        "mtime": "2026-11-23T02:57:54.795811+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/round-gate-sop-施工读数卷-20261123.md"
+    },
+    {
+      "item_id": "source-agents-ops-duty-handoff-20261124",
+      "desc": "源席值守交接记录树。",
+      "status": "planned",
+      "owner": "COO",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/source-agents-ops-duty-handoff-20261124",
+        "file_count": 1,
+        "total_bytes": 4287,
+        "tree_op_size": null,
+        "sha256_16": "9969ecb8bf49877a",
+        "mtime": "2026-11-24T09:55:22.075878+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/source-agents-ops-duty-handoff-20261124"
+    },
+    {
+      "item_id": "w48-gate-semantics-review-20261123",
+      "desc": "W48 门禁语义复核记录树。",
+      "status": "planned",
+      "owner": "CTO",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/w48-gate-semantics-review-20261123",
+        "file_count": 1,
+        "total_bytes": 4621,
+        "tree_op_size": null,
+        "sha256_16": "1c85a70ddc3b9000",
+        "mtime": "2026-11-24T09:55:22.075878+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/w48-gate-semantics-review-20261123"
+    },
+    {
+      "item_id": "w48-migration-joint-review-20261123",
+      "desc": "W48 迁移联审记录树。",
+      "status": "planned",
+      "owner": "COS",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/w48-migration-joint-review-20261123",
+        "file_count": 6,
+        "total_bytes": 41715,
+        "tree_op_size": null,
+        "sha256_16": "43cae560402e5cda",
+        "mtime": "2026-11-23T11:55:40.038499+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/w48-migration-joint-review-20261123"
+    },
+    {
+      "item_id": "w48-migration-quality-review-20261123",
+      "desc": "W48 迁移质量复核记录树。",
+      "status": "planned",
+      "owner": "COS",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/w48-migration-quality-review-20261123",
+        "file_count": 2,
+        "total_bytes": 15669,
+        "tree_op_size": null,
+        "sha256_16": "a4d0e6e9e9107885",
+        "mtime": "2026-11-23T02:57:54.797812+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/w48-migration-quality-review-20261123"
+    },
+    {
+      "item_id": "w48-seven-seat-review-20261123",
+      "desc": "W48 七席复审记录树。",
+      "status": "planned",
+      "owner": "COS",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/w48-seven-seat-review-20261123",
+        "file_count": 1,
+        "total_bytes": 4947,
+        "tree_op_size": null,
+        "sha256_16": "693d57cabef6a975",
+        "mtime": "2026-11-23T11:55:40.038499+00:00"
+      },
+      "confidence": "high",
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00",
+      "evidence_ref": "tree-facts.json#/trees/w48-seven-seat-review-20261123"
+    }
+  ],
+  "carry_over": [
+    {
+      "item_id": "CARRY-20260728-004",
+      "desc": "trilc TUI 对齐 CC — P1 输入完整性；W35 CEO 裁 frozen 冻结维持，只归位不解冻，由 W49 账面承接。",
+      "status": "planned",
+      "owner": "CTO",
+      "accountable": "CTO",
+      "evidence_ref": [
+        "preflight.json#/assertions/ceo_ruling",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "consulted": [
+        "COS"
+      ],
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00"
+    },
+    {
+      "item_id": "CARRY-20260728-006",
+      "desc": "trilc TUI 对齐 CC — P2 安全+长会话+打磨；W35 CEO 裁 frozen 冻结维持，只归位不解冻，由 W49 账面承接。",
+      "status": "planned",
+      "owner": "CTO",
+      "accountable": "CTO",
+      "evidence_ref": [
+        "preflight.json#/assertions/ceo_ruling",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "consulted": [
+        "COS"
+      ],
+      "actual_landed_at": "2026-12-01T10:11:13.906071+00:00"
+    }
+  ],
+  "families": [
+    {
+      "family_id": "A",
+      "family_name": "W48 在途树索引续迁",
+      "items": [
+        {
+          "item_id": "shot64-dem009-20261123",
+          "desc": "W48 DEM-009 P0 告警补钉记录树；W49 大表载明 P0 补钉在钉，按活随人带走续迁 W49 索引层，树体原地封存。",
+          "status": "planned",
+          "owner": "SDE",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "bod-fade001-sprint-plan-20261120",
+          "desc": "W48 FADE-001 冲刺规划记录树；W49 大表载明 D7 修形候裁，索引元数据续迁 W49，树体原地封存保引用。",
+          "status": "planned",
+          "owner": "BOD",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        }
+      ]
+    },
+    {
+      "family_id": "B",
+      "family_name": "W48 记录树原地封存",
+      "items": [
+        {
+          "item_id": "bod-tick",
+          "desc": "W48 周 BOD 值守作业记录树。",
+          "status": "planned",
+          "owner": "BOD",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "cao-memory-to-asset-mechanism-20261124",
+          "desc": "W48 记忆转资产机制设计记录树。",
+          "status": "planned",
+          "owner": "CAO",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "cao-tick-selfcheck-design-20261124",
+          "desc": "W48 周 CAO 自检设计记录树。",
+          "status": "planned",
+          "owner": "CAO",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "cao-w48-review-20261123",
+          "desc": "W48 周复盘记录树。",
+          "status": "planned",
+          "owner": "CAO",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "coo-ops-duty-draft-20261124.md",
+          "desc": "W48 运营值守草案散件。",
+          "status": "planned",
+          "owner": "COO",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "cos-dispatch-ledger",
+          "desc": "W48 COS 派工台账树。",
+          "status": "planned",
+          "owner": "COS",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "cos-patrol-timer",
+          "desc": "W48 COS 巡查计时树。",
+          "status": "planned",
+          "owner": "COS",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "cto-daemon-construction-intake-assessment-20261129.md",
+          "desc": "W48 常驻构建受理评估散件。",
+          "status": "planned",
+          "owner": "CTO",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "cto-dp058-tech-spec-ruling-20261129.md",
+          "desc": "DP-058 技术规格裁决散件。",
+          "status": "planned",
+          "owner": "CTO",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "dem018-output-utilization-20261124",
+          "desc": "DEM-018 产出利用记录树。",
+          "status": "planned",
+          "owner": "CPO",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "fade001-evolve-20261123",
+          "desc": "W48 FADE-001 进化运行记录树。",
+          "status": "planned",
+          "owner": "CAO",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "fade011-ew-runs",
+          "desc": "W48 FADE-011 运行卷记录树。",
+          "status": "planned",
+          "owner": "CAO",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "r12-raci-cho-confirm-20261125",
+          "desc": "R12 RACI CHO 确认记录树。",
+          "status": "planned",
+          "owner": "CHO",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "round-gate-sop-施工读数卷-20261123.md",
+          "desc": "轮门 SOP 施工读卷散件。",
+          "status": "planned",
+          "owner": "CAO",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "source-agents-ops-duty-handoff-20261124",
+          "desc": "源席值守交接记录树。",
+          "status": "planned",
+          "owner": "COO",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "w48-gate-semantics-review-20261123",
+          "desc": "W48 门禁语义复核记录树。",
+          "status": "planned",
+          "owner": "CTO",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "w48-migration-joint-review-20261123",
+          "desc": "W48 迁移联审记录树。",
+          "status": "planned",
+          "owner": "COS",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "w48-migration-quality-review-20261123",
+          "desc": "W48 迁移质量复核记录树。",
+          "status": "planned",
+          "owner": "COS",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "w48-seven-seat-review-20261123",
+          "desc": "W48 七席复审记录树。",
+          "status": "planned",
+          "owner": "COS",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        }
+      ]
+    },
+    {
+      "family_id": "C",
+      "family_name": "跨周冻结台账承接",
+      "items": [
+        {
+          "item_id": "CARRY-20260728-004",
+          "desc": "trilc TUI 对齐 CC — P1 输入完整性；W35 CEO 裁 frozen 冻结维持，只归位不解冻，由 W49 账面承接。",
+          "status": "planned",
+          "owner": "CTO",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "CARRY-20260728-006",
+          "desc": "trilc TUI 对齐 CC — P2 安全+长会话+打磨；W35 CEO 裁 frozen 冻结维持，只归位不解冻，由 W49 账面承接。",
+          "status": "planned",
+          "owner": "CTO",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        }
+      ]
+    },
+    {
+      "family_id": "D",
+      "family_name": "W48 顶层件裁定与承接",
+      "items": [
+        {
+          "item_id": "OP-202611-W48-001.unresolved-items.md",
+          "desc": "W48 未决事项滚动件；W49 已落新件，按跨周在办入口迁 W49 索引面续接，W48 原件留档。",
+          "status": "planned",
+          "owner": "COS",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "task-inventory-20261123.md",
+          "desc": "W48 任务大表现役件；W49 补建新大表，跨周未完成行随入口迁 W49 续维护。",
+          "status": "planned",
+          "owner": "COS",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "company-demand-pool.md",
+          "desc": "需求池周期滚动在办件；W49 同址续收，入口迁 W49 现役面不断链。",
+          "status": "planned",
+          "owner": "CPO",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": ".shift-ade.json",
+          "desc": "W48 ADE 状态件属历史留档，原地封存可溯，不重复承接。",
+          "status": "planned",
+          "owner": "SDE",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": [],
+          "due": "迁移窗（已 ignore）"
+        },
+        {
+          "item_id": ".shift-ade.prev.json",
+          "desc": "W48 ADE 前态快照属历史留档，原地封存可溯。",
+          "status": "planned",
+          "owner": "SDE",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": [],
+          "due": "迁移窗（已 ignore）"
+        },
+        {
+          "item_id": "cfo-quota-daily-w48.md",
+          "desc": "W48 配额日报属历史记录，留 W48 归档，不迁 W49。",
+          "status": "planned",
+          "owner": "CPO",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "daily-progress.md",
+          "desc": "W48 进度快照属历史记录，留 W48 归档，不迁 W49。",
+          "status": "planned",
+          "owner": "CAO",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "scoring-ledger-w48.md",
+          "desc": "W48 评分台账属已结算记录，原地封存留审计。",
+          "status": "planned",
+          "owner": "CPO",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "todo-list-20261123.md",
+          "desc": "W48 待办清单属过程记录，随周封存，不迁 W49。",
+          "status": "planned",
+          "owner": "COS",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        },
+        {
+          "item_id": "OP-202611-W48-001.json",
+          "desc": "W48 周索引已被 W49 索引取代，按死信封存保留审计追溯，不重复承接。",
+          "status": "planned",
+          "owner": "COS",
+          "timebox": "本周（W 内）",
+          "acceptance": "counts 对账零差额 + verify 全量门（plan_structure_full）pass",
+          "depends_on": []
+        }
+      ]
+    }
+  ],
+  "staffing": {
+    "raci": {
+      "shot64-dem009-20261123": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "bod-fade001-sprint-plan-20261120": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "bod-tick": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "cao-memory-to-asset-mechanism-20261124": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "cao-tick-selfcheck-design-20261124": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "cao-w48-review-20261123": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "coo-ops-duty-draft-20261124.md": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "cos-dispatch-ledger": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "cos-patrol-timer": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "cto-daemon-construction-intake-assessment-20261129.md": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "cto-dp058-tech-spec-ruling-20261129.md": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "dem018-output-utilization-20261124": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "fade001-evolve-20261123": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "fade011-ew-runs": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "r12-raci-cho-confirm-20261125": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "round-gate-sop-施工读数卷-20261123.md": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "source-agents-ops-duty-handoff-20261124": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "w48-gate-semantics-review-20261123": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "w48-migration-joint-review-20261123": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "w48-migration-quality-review-20261123": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "w48-seven-seat-review-20261123": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "CARRY-20260728-004": {
+        "accountable": "CTO",
+        "responsible": "CTO"
+      },
+      "CARRY-20260728-006": {
+        "accountable": "CTO",
+        "responsible": "CTO"
+      },
+      "OP-202611-W48-001.unresolved-items.md": {
+        "accountable": "COS",
+        "responsible": "COS"
+      },
+      "task-inventory-20261123.md": {
+        "accountable": "COS",
+        "responsible": "COS"
+      },
+      "company-demand-pool.md": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      ".shift-ade.json": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      ".shift-ade.prev.json": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "cfo-quota-daily-w48.md": {
+        "accountable": "CPO",
+        "responsible": "CPO"
+      },
+      "daily-progress.md": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "scoring-ledger-w48.md": {
+        "accountable": "CPO",
+        "responsible": "CPO"
+      },
+      "todo-list-20261123.md": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "OP-202611-W48-001.json": {
+        "accountable": "COS",
+        "responsible": "COS"
+      },
+      "cfo-quota-daily-w49.md": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      },
+      "task-inventory-20261130.md": {
+        "accountable": "COS",
+        "responsible": "COS",
+        "due": "2026-11-23"
+      }
+    },
+    "seat_load": {
+      "SDE": 3,
+      "BOD": 2,
+      "CAO": 7,
+      "COO": 2,
+      "COS": 9,
+      "CTO": 5,
+      "CPO": 4,
+      "CHO": 1
+    },
+    "seat_overload": [
+      "COS"
+    ]
+  },
+  "agent_readings": [
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "migrate",
+      "item_id": "shot64-dem009-20261123",
+      "annotation": "tree_index_migrate",
+      "rationale": "DEM-009 P0 补钉仍在钉，按活随人带走，W49 仅迁索引元数据，树体原地封存。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "migrate",
+      "tree": "shot64-dem009-20261123"
+    },
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "migrate",
+      "item_id": "bod-fade001-sprint-plan-20261120",
+      "annotation": "tree_index_migrate",
+      "rationale": "FADE-001 D7 修形候裁，索引元数据续迁 W49，树体原地封存保引用。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "migrate",
+      "tree": "bod-fade001-sprint-plan-20261120"
+    },
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "keep",
+      "item_id": "bod-tick",
+      "annotation": "tree_archive_keep",
+      "rationale": "W48 周 BOD 值守作业记录树；记录面已收口，原地封存留档，不迁 W49 现役区。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "bod-tick"
+    },
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "keep",
+      "item_id": "cao-memory-to-asset-mechanism-20261124",
+      "annotation": "tree_archive_keep",
+      "rationale": "W48 记忆转资产机制设计记录树；记录面已收口，原地封存留档，不迁 W49 现役区。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "cao-memory-to-asset-mechanism-20261124"
+    },
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "keep",
+      "item_id": "cao-tick-selfcheck-design-20261124",
+      "annotation": "tree_archive_keep",
+      "rationale": "W48 周 CAO 自检设计记录树；记录面已收口，原地封存留档，不迁 W49 现役区。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "cao-tick-selfcheck-design-20261124"
+    },
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "keep",
+      "item_id": "cao-w48-review-20261123",
+      "annotation": "tree_archive_keep",
+      "rationale": "W48 周复盘记录树；记录面已收口，原地封存留档，不迁 W49 现役区。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "cao-w48-review-20261123"
+    },
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "keep",
+      "item_id": "coo-ops-duty-draft-20261124.md",
+      "annotation": "tree_archive_keep",
+      "rationale": "W48 运营值守草案散件；记录面已收口，原地封存留档，不迁 W49 现役区。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "coo-ops-duty-draft-20261124.md"
+    },
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "keep",
+      "item_id": "cos-dispatch-ledger",
+      "annotation": "tree_archive_keep",
+      "rationale": "W48 COS 派工台账树；记录面已收口，原地封存留档，不迁 W49 现役区。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "cos-dispatch-ledger"
+    },
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "keep",
+      "item_id": "cos-patrol-timer",
+      "annotation": "tree_archive_keep",
+      "rationale": "W48 COS 巡查计时树；记录面已收口，原地封存留档，不迁 W49 现役区。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "cos-patrol-timer"
+    },
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "keep",
+      "item_id": "cto-daemon-construction-intake-assessment-20261129.md",
+      "annotation": "tree_archive_keep",
+      "rationale": "W48 常驻构建受理评估散件；记录面已收口，原地封存留档，不迁 W49 现役区。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "cto-daemon-construction-intake-assessment-20261129.md"
+    },
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "keep",
+      "item_id": "cto-dp058-tech-spec-ruling-20261129.md",
+      "annotation": "tree_archive_keep",
+      "rationale": "DP-058 技术规格裁决散件；记录面已收口，原地封存留档，不迁 W49 现役区。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "cto-dp058-tech-spec-ruling-20261129.md"
+    },
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "keep",
+      "item_id": "dem018-output-utilization-20261124",
+      "annotation": "tree_archive_keep",
+      "rationale": "DEM-018 产出利用记录树；记录面已收口，原地封存留档，不迁 W49 现役区。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "dem018-output-utilization-20261124"
+    },
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "keep",
+      "item_id": "fade001-evolve-20261123",
+      "annotation": "tree_archive_keep",
+      "rationale": "W48 FADE-001 进化运行记录树；记录面已收口，原地封存留档，不迁 W49 现役区。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "fade001-evolve-20261123"
+    },
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "keep",
+      "item_id": "fade011-ew-runs",
+      "annotation": "tree_archive_keep",
+      "rationale": "W48 FADE-011 运行卷记录树；记录面已收口，原地封存留档，不迁 W49 现役区。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "fade011-ew-runs"
+    },
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "keep",
+      "item_id": "r12-raci-cho-confirm-20261125",
+      "annotation": "tree_archive_keep",
+      "rationale": "R12 RACI CHO 确认记录树；记录面已收口，原地封存留档，不迁 W49 现役区。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "r12-raci-cho-confirm-20261125"
+    },
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "keep",
+      "item_id": "round-gate-sop-施工读数卷-20261123.md",
+      "annotation": "tree_archive_keep",
+      "rationale": "轮门 SOP 施工读卷散件；记录面已收口，原地封存留档，不迁 W49 现役区。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "round-gate-sop-施工读数卷-20261123.md"
+    },
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "keep",
+      "item_id": "source-agents-ops-duty-handoff-20261124",
+      "annotation": "tree_archive_keep",
+      "rationale": "源席值守交接记录树；记录面已收口，原地封存留档，不迁 W49 现役区。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "source-agents-ops-duty-handoff-20261124"
+    },
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "keep",
+      "item_id": "w48-gate-semantics-review-20261123",
+      "annotation": "tree_archive_keep",
+      "rationale": "W48 门禁语义复核记录树；记录面已收口，原地封存留档，不迁 W49 现役区。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "w48-gate-semantics-review-20261123"
+    },
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "keep",
+      "item_id": "w48-migration-joint-review-20261123",
+      "annotation": "tree_archive_keep",
+      "rationale": "W48 迁移联审记录树；记录面已收口，原地封存留档，不迁 W49 现役区。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "w48-migration-joint-review-20261123"
+    },
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "keep",
+      "item_id": "w48-migration-quality-review-20261123",
+      "annotation": "tree_archive_keep",
+      "rationale": "W48 迁移质量复核记录树；记录面已收口，原地封存留档，不迁 W49 现役区。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "w48-migration-quality-review-20261123"
+    },
+    {
+      "agent": "cos",
+      "domain": "tree",
+      "disposition": "keep",
+      "item_id": "w48-seven-seat-review-20261123",
+      "annotation": "tree_archive_keep",
+      "rationale": "W48 七席复审记录树；记录面已收口，原地封存留档，不迁 W49 现役区。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "w48-seven-seat-review-20261123"
+    },
+    {
+      "agent": "cos",
+      "domain": "top_level",
+      "disposition": "migrate",
+      "item_id": "OP-202611-W48-001.unresolved-items.md",
+      "annotation": "w49_live_rollover",
+      "rationale": "W49 未决件已落新卷，W48 未决项按跨周入口迁 W49 续接，原件留档。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "migrate",
+      "tree": "OP-202611-W48-001.unresolved-items.md",
+      "sanction": "迁"
+    },
+    {
+      "agent": "cos",
+      "domain": "top_level",
+      "disposition": "migrate",
+      "item_id": "task-inventory-20261123.md",
+      "annotation": "w49_live_rollover",
+      "rationale": "W48 任务大表跨周未完成行随入口迁 W49，W49 新大表承接续维护。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "migrate",
+      "tree": "task-inventory-20261123.md",
+      "sanction": "迁"
+    },
+    {
+      "agent": "cos",
+      "domain": "top_level",
+      "disposition": "migrate",
+      "item_id": "company-demand-pool.md",
+      "annotation": "w49_live_rollover",
+      "rationale": "需求池为周期滚动在办件，W49 同址续收，入口迁移不断链。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "migrate",
+      "tree": "company-demand-pool.md",
+      "sanction": "迁"
+    },
+    {
+      "agent": "cos",
+      "domain": "top_level",
+      "disposition": "keep",
+      "item_id": ".shift-ade.json",
+      "annotation": "w48_record_archive",
+      "rationale": "W48 ADE 状态件属历史留档，原地封存留审计。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": ".shift-ade.json",
+      "sanction": "留"
+    },
+    {
+      "agent": "cos",
+      "domain": "top_level",
+      "disposition": "keep",
+      "item_id": ".shift-ade.prev.json",
+      "annotation": "w48_record_archive",
+      "rationale": "W48 ADE 前态快照属历史留档，原地封存留审计。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": ".shift-ade.prev.json",
+      "sanction": "留"
+    },
+    {
+      "agent": "cos",
+      "domain": "top_level",
+      "disposition": "keep",
+      "item_id": "cfo-quota-daily-w48.md",
+      "annotation": "w48_record_archive",
+      "rationale": "W48 配额日报属历史记录，留 W48 归档不迁 W49。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "cfo-quota-daily-w48.md",
+      "sanction": "留"
+    },
+    {
+      "agent": "cos",
+      "domain": "top_level",
+      "disposition": "keep",
+      "item_id": "daily-progress.md",
+      "annotation": "w48_record_archive",
+      "rationale": "W48 进度快照属历史记录，留 W48 归档不迁 W49。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "daily-progress.md",
+      "sanction": "留"
+    },
+    {
+      "agent": "cos",
+      "domain": "top_level",
+      "disposition": "keep",
+      "item_id": "scoring-ledger-w48.md",
+      "annotation": "w48_record_archive",
+      "rationale": "W48 评分台账已结算，原地封存留审计。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "scoring-ledger-w48.md",
+      "sanction": "留"
+    },
+    {
+      "agent": "cos",
+      "domain": "top_level",
+      "disposition": "keep",
+      "item_id": "todo-list-20261123.md",
+      "annotation": "w48_record_archive",
+      "rationale": "W48 待办清单属过程记录，随周封存不迁 W49。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "keep",
+      "tree": "todo-list-20261123.md",
+      "sanction": "留"
+    },
+    {
+      "agent": "cos",
+      "domain": "top_level",
+      "disposition": "dead_letter",
+      "item_id": "OP-202611-W48-001.json",
+      "annotation": "w48_index_retired",
+      "rationale": "W48 周索引已被 W49 索引取代，按死信封存保留审计追溯。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "dead_letter",
+      "tree": "OP-202611-W48-001.json",
+      "sanction": "封"
+    },
+    {
+      "agent": "cto",
+      "domain": "top_level",
+      "disposition": "carry",
+      "item_id": "CARRY-20260728-004",
+      "annotation": "carry_over_frozen",
+      "rationale": "W35 CEO 裁 frozen 维持，只归位不解冻，由 W49 账面承接。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "carry",
+      "tree": "CARRY-20260728-004",
+      "sanction": "封"
+    },
+    {
+      "agent": "cto",
+      "domain": "top_level",
+      "disposition": "carry",
+      "item_id": "CARRY-20260728-006",
+      "annotation": "carry_over_frozen",
+      "rationale": "W35 CEO 裁 frozen 维持，只归位不解冻，由 W49 账面承接。",
+      "evidence_ref": [
+        "preflight.json#/assertions/week_math",
+        "qualify.json#/assertions/run_dir"
+      ],
+      "action": "carry",
+      "tree": "CARRY-20260728-006",
+      "sanction": "封"
+    }
+  ],
+  "bidirectional_ok": true,
+  "patrol_plan": {
+    "who": "cos-duty",
+    "cadence": "15m",
+    "window": "weekly-shift 23:50-00:10",
+    "cadence_layers": {
+      "bod_patrol": {
+        "cadence": "6m"
+      },
+      "duty_patrol": {
+        "cadence": "15m"
+      },
+      "note": "两节律不混·H 判据按 seat 比同名层"
+    }
+  },
+  "check_time": "2026-12-01T10:11:13.906071+00:00",
+  "index_assertions": {
+    "w49_backfill_ids": [
+      "dp003-overflow1-fix-20261130",
+      "dp004-r49-manifest-backfill-20261130",
+      "dp007-008-explicit-deploy-20261130",
+      "dp009-r50-single-shadow-20261130",
+      "dp011-ds-seat-switch-20261130",
+      "dp012-r51-ignition-20261130",
+      "dp013-adoption-action-20261130",
+      "dp014-p2-self-evolve-20261201",
+      "dp015-p3-adoption-sprint-20261201",
+      "dp016-p3-river-loop-20261202",
+      "dp052-mount-pilot-20261130",
+      "dp058-adoption-wiring-20261129",
+      "ds-routing-pilot-20261130",
+      "duty-instance-authz-boundary-20261130",
+      "r51-adoption-prd-20261130"
+    ],
+    "w49_loose_files": [
+      ".shift-ade.json",
+      ".shift-ade.prev.json",
+      "cfo-quota-daily-w49.md",
+      "company-demand-pool.md",
+      "daily-progress.md",
+      "task-inventory-20261130.md",
+      "todo-list-20261123.md"
+    ],
+    "w49_expected_active_count": 15
+  },
+  "top_level_items": [
+    {
+      "name": ".shift-ade.json",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W49/.shift-ade.json",
+        "size": 2505,
+        "mtime": "2026-12-01T06:36:08.508801+00:00"
+      },
+      "dest": ".shift-ade.json",
+      "actual_landed_at": "2026-12-01T06:36:08.508801+00:00"
+    },
+    {
+      "name": ".shift-ade.prev.json",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W49/.shift-ade.prev.json",
+        "size": 2505,
+        "mtime": "2026-12-01T06:26:42.305121+00:00"
+      },
+      "dest": ".shift-ade.prev.json",
+      "actual_landed_at": "2026-12-01T06:26:42.305121+00:00"
+    },
+    {
+      "name": "cfo-quota-daily-w49.md",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W49/cfo-quota-daily-w49.md",
+        "size": 135333,
+        "mtime": "2026-12-01T06:36:04.458660+00:00"
+      },
+      "dest": "cfo-quota-daily-w49.md",
+      "actual_landed_at": "2026-12-01T06:36:04.458660+00:00"
+    },
+    {
+      "name": "company-demand-pool.md",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W49/company-demand-pool.md",
+        "size": 53484,
+        "mtime": "2026-11-29T15:52:56.238388+00:00"
+      },
+      "dest": "company-demand-pool.md",
+      "actual_landed_at": "2026-11-29T15:52:56.238388+00:00"
+    },
+    {
+      "name": "daily-progress.md",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W49/daily-progress.md",
+        "size": 1021,
+        "mtime": "2026-11-30T00:32:53.973660+00:00"
+      },
+      "dest": "daily-progress.md",
+      "actual_landed_at": "2026-11-30T00:32:53.973660+00:00"
+    },
+    {
+      "name": "task-inventory-20261130.md",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W49/task-inventory-20261130.md",
+        "size": 9260,
+        "mtime": "2026-11-30T11:51:34.570800+00:00"
+      },
+      "dest": "task-inventory-20261130.md",
+      "actual_landed_at": "2026-11-30T11:51:34.570800+00:00"
+    },
+    {
+      "name": "todo-list-20261123.md",
+      "observed": {
+        "path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W49/todo-list-20261123.md",
+        "size": 2246,
+        "mtime": "2026-11-23T02:57:54.793811+00:00"
+      },
+      "dest": "todo-list-20261123.md",
+      "actual_landed_at": "2026-11-23T02:57:54.793811+00:00"
+    }
+  ],
+  "hard_clock": {
+    "chain_time": "2026-12-01T10:11:13.906071+00:00",
+    "run_id": "shift-W48-loop-20261201T100501Z",
+    "source": "tree-facts.generated_at（实测·非前置阶段通过后占位）"
+  },
+  "batch_timetable": [
+    {
+      "stage": "plan_skill",
+      "planned_at": "2026-12-01T10:11:13.906071+00:00",
+      "started_at": "2026-12-01T10:05:09.063632+00:00",
+      "actual_at": "2026-12-01T10:10:21.300153+00:00",
+      "threshold_s": 480
+    }
+  ],
+  "silence_recompute": {
+    "gaps": [],
+    "recomputed": true
+  },
+  "window_conflicts": {
+    "conflicts": [],
+    "scanned_at": "2026-12-01T10:11:13.906071+00:00",
+    "note": "deterministic scan·none detected"
+  },
+  "stop_loss": {
+    "policy": "halt_on_rc_guard",
+    "threshold_s": 480,
+    "checked_at": "2026-12-01T10:11:13.906071+00:00"
+  },
+  "notify": {
+    "on_fail": [
+      "CEO",
+      "BOD",
+      "COO"
+    ],
+    "channel": "notify_done"
+  },
+  "risk_grading": {
+    "levels": [
+      "low",
+      "med",
+      "high"
+    ],
+    "by_family": {
+      "A": "low",
+      "B": "med",
+      "C": "med",
+      "D": "high"
+    },
+    "rollback_anchor": "halt_on_rc_guard→plan-snapshot→re-run_plan_stage"
+  },
+  "rollback_order": [
+    "stop_chain_on_guard_fail",
+    "restore_plan_snapshot(pre-timingfix)",
+    "re-run_plan_stage"
+  ],
+  "batch_authority": {
+    "five_elements": {
+      "run_id_binding": "shift-W48-loop-20261201T100501Z",
+      "authorizer": "CEO",
+      "window": "weekly-shift 23:50-00:10",
+      "basis": "ceo-ruling/任务书（三绑）",
+      "rollback": "halt_on_rc_guard→plan-snapshot→re-run_plan-stage"
+    },
+    "form_review": {
+      "by": "COS",
+      "at": "2026-12-01T10:11:13.906071+00:00"
+    }
+  },
+  "backfill_owners": [
+    {
+      "backfill_id": "dp003-overflow1-fix-20261130",
+      "owner": "unassigned"
+    },
+    {
+      "backfill_id": "dp004-r49-manifest-backfill-20261130",
+      "owner": "unassigned"
+    },
+    {
+      "backfill_id": "dp007-008-explicit-deploy-20261130",
+      "owner": "unassigned"
+    },
+    {
+      "backfill_id": "dp009-r50-single-shadow-20261130",
+      "owner": "unassigned"
+    },
+    {
+      "backfill_id": "dp011-ds-seat-switch-20261130",
+      "owner": "unassigned"
+    },
+    {
+      "backfill_id": "dp012-r51-ignition-20261130",
+      "owner": "unassigned"
+    },
+    {
+      "backfill_id": "dp013-adoption-action-20261130",
+      "owner": "unassigned"
+    },
+    {
+      "backfill_id": "dp014-p2-self-evolve-20261201",
+      "owner": "unassigned"
+    },
+    {
+      "backfill_id": "dp015-p3-adoption-sprint-20261201",
+      "owner": "unassigned"
+    },
+    {
+      "backfill_id": "dp016-p3-river-loop-20261202",
+      "owner": "unassigned"
+    },
+    {
+      "backfill_id": "dp052-mount-pilot-20261130",
+      "owner": "unassigned"
+    },
+    {
+      "backfill_id": "dp058-adoption-wiring-20261129",
+      "owner": "unassigned"
+    },
+    {
+      "backfill_id": "ds-routing-pilot-20261130",
+      "owner": "unassigned"
+    },
+    {
+      "backfill_id": "duty-instance-authz-boundary-20261130",
+      "owner": "unassigned"
+    },
+    {
+      "backfill_id": "r51-adoption-prd-20261130",
+      "owner": "unassigned"
+    }
+  ],
+  "name_registry_table": {
+    "backfill_ids": [
+      "dp003-overflow1-fix-20261130",
+      "dp004-r49-manifest-backfill-20261130",
+      "dp007-008-explicit-deploy-20261130",
+      "dp009-r50-single-shadow-20261130",
+      "dp011-ds-seat-switch-20261130",
+      "dp012-r51-ignition-20261130",
+      "dp013-adoption-action-20261130",
+      "dp014-p2-self-evolve-20261201",
+      "dp015-p3-adoption-sprint-20261201",
+      "dp016-p3-river-loop-20261202",
+      "dp052-mount-pilot-20261130",
+      "dp058-adoption-wiring-20261129",
+      "ds-routing-pilot-20261130",
+      "duty-instance-authz-boundary-20261130",
+      "r51-adoption-prd-20261130"
+    ],
+    "loose_files": [
+      ".shift-ade.json",
+      ".shift-ade.prev.json",
+      "cfo-quota-daily-w49.md",
+      "company-demand-pool.md",
+      "daily-progress.md",
+      "task-inventory-20261130.md",
+      "todo-list-20261123.md"
+    ],
+    "unregistered": [
+      "dp003-overflow1-fix-20261130",
+      "dp004-r49-manifest-backfill-20261130",
+      "dp007-008-explicit-deploy-20261130",
+      "dp009-r50-single-shadow-20261130",
+      "dp011-ds-seat-switch-20261130",
+      "dp012-r51-ignition-20261130",
+      "dp013-adoption-action-20261130",
+      "dp014-p2-self-evolve-20261201",
+      "dp015-p3-adoption-sprint-20261201",
+      "dp016-p3-river-loop-20261202",
+      "dp052-mount-pilot-20261130",
+      "dp058-adoption-wiring-20261129",
+      "ds-routing-pilot-20261130",
+      "duty-instance-authz-boundary-20261130",
+      "r51-adoption-prd-20261130",
+      "cfo-quota-daily-w49.md",
+      "task-inventory-20261130.md"
+    ]
+  },
+  "self_checks": {
+    "tree_facts_present": true,
+    "counts_reconcile": true,
+    "check_time_from_tree_facts": true
+  },
+  "resume_dedup": {
+    "key": "shift-W48-loop-20261201T100501Z@2026-12-01T10:11:13.906071+00:00",
+    "policy": "one-paper-one-round (ceo-ruling/consume)"
+  },
+  "unassigned_items": [],
+  "references": [
+    {
+      "file": "rubric-firstshoot.json",
+      "sha256_16": "912d92effa2abe33"
+    }
+  ]
+}
