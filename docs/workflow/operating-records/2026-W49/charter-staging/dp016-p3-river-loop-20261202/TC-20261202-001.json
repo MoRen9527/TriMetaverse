@@ -1,0 +1,158 @@
+{
+  "task_id": "TC-20261202-001",
+  "title": "P3 河源 loop 形真采纳（1 次全链·评分证据链完整）",
+  "form": "inline",
+  "complexity": "simple",
+  "source_dp": "DP-20261202-001",
+  "revision_note": "r1（COS 起草核·2026-12-01T12:40:44+0800）：CEO 11:56 令+P3 今日结论（本地不可真采纳→河源 loop 形）；两引件齐（CTO 0f22c6a5d 骨架八节／781c61c8a 材料面设计）；四 items=环境六断言+dist build+cron env／loop 形 A 起／七席联审+grade／adopt 1 次+候选回同步+synthetic 拒门落码；complexity=simple 候 CTO 预核改判；三字段候补；CTO 预核冻结后放签。",
+  "cao_approval": {
+    "checks": {
+      "naming": {
+        "ok": false,
+        "actual": "TC-20261202-001"
+      },
+      "format": {
+        "ok": false,
+        "rules": []
+      },
+      "required_blocks": {
+        "ok": false,
+        "missing": []
+      }
+    },
+    "approved": false,
+    "approver": "CAO",
+    "approved_at": "",
+    "content_sha256_16": ""
+  },
+  "authorization": {
+    "status": "approved",
+    "approver": "COS（D-39 域径裁·上游=CEO 2026-12-01 11:56「跑 3 次本地采纳」+P3 今日结论）",
+    "approver_quote": "开干，跑 3 次本地采纳，按你的最短路径走，按你的时序，不按你的时间，一切都紧跟着跑，不等，中午 token 便宜，14:00 点前多干点活",
+    "approved_at": "2026-12-01T11:56+08:00",
+    "scope": "construction",
+    "exclusivity_note": "仅 P3 河源 loop 形 1 次真采纳全链+材料面判据落码；不含 3 次批量、不含本地演练、不含部署面"
+  },
+  "tri_source_assertion": {
+    "impl": "TriRMC/src/fade001/round_runner.ts",
+    "doc": "TriMetaverse/docs/workflow/operating-records/2026-W49/charter-staging/dp016-p3-river-loop-20261202/sources/order-chain-20261201.md；TriMetaverse/docs/execution/cto-p3-river-loop-skeleton-20261201.md；TriMetaverse/docs/execution/cto-joint-review-material-fix-20261201.md",
+    "semantics": "P3 河源 loop 形真采纳：①环境六件断言（TC 切 dev/dsh/代理/凭据 fleet 用户/联审脚本/flag test 态）+**dist build 前置**+**cron env 补 TRIRMC_DSH_BIN** ②loop 首版形 A=cron 触发（runLoop 无 CLI 直达·调用方在 daemon 内）③七席联审（dsh spawn·材料面真实链产物 plan/exam/score/score-skill/close.json+acceptance-ledger 五件）→grade ④双前置门→CTO 显式 adopt 1 次+候选同步回本地（可选）+**synthetic 兜底三条限定落码**（`grade.source=synthetic`+双前置门拒 `grade_synthetic_not_adoptable`+`synthetic-*` 前缀）"
+  },
+  "owner_seat": "cto（accountable·环境判形与复核）·执行候 CHO 三键",
+  "backup_seat": "候 CHO",
+  "responsibility_face": "construction",
+  "depends_on": [
+    "CTO P3 河源 loop 形骨架 0f22c6a5d（八节）",
+    "CTO 材料面修复设计 781c61c8a（主形 b+兜底 a 三限定）",
+    "P1 M1-3 实证（河源 dsh+代理+built+29 ALLOW 审计）"
+  ],
+  "product_face": "fade-001 进化闭环·P3 首次真采纳（河源 loop 形·评分证据链完整）——P1（河源能跑施工步）+P2（状态机/代批）+DP-013（采纳动作本体）三条线的汇合点",
+  "product_intent": "在河源用完整循环跑一次真采纳：真实链产物→真实联审 grade→双前置门→机械采纳；同时把 synthetic 兜底限定落码（评分证据链完整性=可机械挡）",
+  "observable_acceptance": [
+    "环境六件断言全过（TC 切 dev/dsh/代理/凭据 fleet/联审脚本/flag test）+dist build 前置+`TRIRMC_DSH_BIN` cron env 已补（两高风险各一读数）",
+    "loop 形 A（cron 触发）起跑成功·十段链跑产 plan/exam/score/score-skill/close.json+acceptance-ledger（原料五件实锚）",
+    "七席联审 dsh spawn 成功出 grade（grade.a/b 非 null·非 synthetic）",
+    "双前置门放行→CTO 显式 adopt 1 次（merge --no-ff+双 tag+journal 两时点）",
+    "synthetic 兜底落码：`grade.source=synthetic` 时双前置门拒（`grade_synthetic_not_adoptable`）·九案回归不破",
+    "候选同步回本地（可选面·执行或记明不做）"
+  ],
+  "product_change": "候 CPO 补填（参考：本件=首次真采纳·可能 minor 同 TC-003）",
+  "pricing_impact": "候 CPO 补填",
+  "cost_gate": "候 CFO 补填（河源 DS 轨·平台 402 为准）",
+  "execution_constraints": {
+    "baseline_commit": "6c48076",
+    "baseline_note": "TriRMC dp009 顶 6c48076bb（P2 交付面）；河源检出须先切 dev+fetch 现查",
+    "branch": "p3-river-loop",
+    "no_force_push": true,
+    "boundaries": [
+      "只在河源执行（不本地硬造）",
+      "首版 loop=形 A cron 触发（不新造 CLI 入口）",
+      "adopt 1 次（非批量）",
+      "不动 P1 代理/沙箱面",
+      "synthetic 兜底不改既有九案行为（纯新增拒因）"
+    ]
+  },
+  "plan": [
+    "环境前置：河源 TC 切 dev+fetch／dist build（风险一）／cron env 补 TRIRMC_DSH_BIN（风险二）／六件断言全过",
+    "loop 形 A 起跑（cron 触发）→十段链产原料五件→七席联审→grade",
+    "双前置门→CTO 显式 adopt 1 次→验证（merge/tag/journal 两时点）→候选回同步（可选）",
+    "synthetic 兜底落码（FSD·三限定）+九案回归",
+    "验收六条→CTO 复核→STE 门禁→COS 验收"
+  ],
+  "verify": [
+    {
+      "item": "环境六件+两高",
+      "verify": "六件断言全过 ∧ dist build 基线对表 ∧ cron env 含 TRIRMC_DSH_BIN → EXIT=0"
+    },
+    {
+      "item": "loop 形 A 产料",
+      "verify": "十段链跑产 plan/exam/score/score-skill/close.json+acceptance-ledger（L29 五件实锚）→ EXIT=0"
+    },
+    {
+      "item": "七席 grade",
+      "verify": "dsh spawn 七席出 grade（a/b 非 null·非 synthetic）→ EXIT=0"
+    },
+    {
+      "item": "adopt 1 次",
+      "verify": "双前置门放行→merge --no-ff+双 tag+journal 两时点（adopted_at/pushed_at 初 null）→ EXIT=0"
+    },
+    {
+      "item": "synthetic 兜底",
+      "verify": "grade.source=synthetic→双前置门拒（grade_synthetic_not_adoptable）+九案回归全过 → EXIT=0"
+    }
+  ],
+  "rollback_aggregate": [
+    {
+      "item": "P3 真采纳",
+      "rollback": "adopt 前=不动作；adopt 后=revert merge commit+删 tag（DP-013 形）"
+    }
+  ],
+  "deadline": "2026-12-02",
+  "deadline_note": "明日交付（CEO 11:56 令·今日起草完毕·签批链下午或明晨）",
+  "items": [
+    {
+      "opinion_id": "DP-016-1",
+      "title": "河源环境六件断言+两高风险前置",
+      "product_design": "河源能跑 loop 的前置条件全部显式化（六断言+dist+cron env），两高风险各一读数。",
+      "tech_design": "环境六件：TC 检出切 dev／dsh 可用（TRIRMC_DSH_BIN）／allowlist 代理在位／凭据 fleet 用户／联审脚本在位／flag test 态；**风险一**：河源 dist 陈旧→先 `npm run build` + 断言（照 DP-058 P2 形）；**风险二**：cron job env 缺 `TRIRMC_DSH_BIN`→补 env（jobs.json 只改目标字段）。",
+      "change": "环境准备+断言",
+      "target": "河源 /srv/fleet/TriRMC + cron jobs.json",
+      "verify": "见 verify 1 → EXIT=0",
+      "rollback": "env 恢复/不适用",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "DP-016-2",
+      "title": "loop 形 A（cron 触发）十段链起跑",
+      "product_design": "首版用 cron 触发既有 runLoop（不新造入口）·真实链产物=联审原料。",
+      "tech_design": "`runLoop` 无 CLI 直达入口（只有 export）→首版取形 A：cron job 触发 daemon 内 runLoop；十段链跑产 plan/exam/score/score-skill/close.json+acceptance-ledger（L29 五件实锚）。",
+      "change": "cron 触发形",
+      "target": "河源 daemon cron",
+      "verify": "见 verify 2 → EXIT=0",
+      "rollback": "cron job 停/恢复",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "DP-016-3",
+      "title": "七席联审→grade→双前置门→adopt 1 次",
+      "product_design": "完整采纳链跑通一次：真实 grade→双门→机械采纳（两时点 journal）。",
+      "tech_design": "七席 dsh spawn（材料=真实链产物）→grade（a/b 非 null·非 synthetic）→双前置门（评分在位+COS 验收卷）→CTO 显式 `charter_adopt` 1 次（merge --no-ff+pre-adopt/adopted 双 tag+journal adopted_at/pushed_at）→候选回同步（可选）。",
+      "change": "全链执行",
+      "target": "河源→TriCompany dev",
+      "verify": "见 verify 3-4 → EXIT=0",
+      "rollback": "revert merge+删 tag",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "DP-016-4",
+      "title": "synthetic 兜底三限定落码（评分证据链完整性的机械挡）",
+      "product_design": "合成材料打分不得作为采纳依据——机械挡而非纪律要求。",
+      "tech_design": "①`grade.source=\"synthetic\"` 标记 ②**双前置门对 synthetic 拒**（`grade_synthetic_not_adoptable` 拒因）③`synthetic-*` 文件名前缀；纯新增拒因·九案回归不破。",
+      "change": "拒因落码",
+      "target": "TriRMC/src/fade001/（charter_adopt 检查器）",
+      "verify": "见 verify 5 → EXIT=0",
+      "rollback": "git revert",
+      "owner_seat": "fsd"
+    }
+  ]
+}
