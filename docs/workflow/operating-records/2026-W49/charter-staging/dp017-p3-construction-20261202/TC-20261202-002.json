@@ -4,7 +4,7 @@
   "form": "inline",
   "complexity": "simple",
   "source_dp": "DP-20261202-002",
-  "revision_note": "r1（COS 起草核·2026-12-01T17:19:04+0800）：CEO 17:18 令（批后立即开跑）；今晚机制实证（迁移轮 loop-10 验收卷）为基；四步=seed 候选/7 席显式配/双门+adopt/flag 恢复+ruling；synthetic 拒门沿用（4cb8d1f 并入 build 面注明）；complexity=simple 候 CTO 预核；三字段候补。｜r1.1（COS·2026-12-01T17:19:47+0800）：CTO 17:19:27 预核两裁+三必补入件——①simple/inline 维持 ②seed=cli 单步（最短路径）+**cli 单步不产 joint-review→另跑联审**顺序写入 plan ③**flag 恢复双面同写**（flag.json+runner-state.flag_state·state_violation 教训）④synthetic 不在 dist=注明。可发三席→CAO 签。",
+  "revision_note": "r1（COS 起草核·2026-12-01T17:19:04+0800）：CEO 17:18 令（批后立即开跑）；今晚机制实证（迁移轮 loop-10 验收卷）为基；四步=seed 候选/7 席显式配/双门+adopt/flag 恢复+ruling；synthetic 拒门沿用（4cb8d1f 并入 build 面注明）；complexity=simple 候 CTO 预核；三字段候补。｜r1.1（COS·2026-12-01T17:19:47+0800）：CTO 17:19:27 预核两裁+三必补入件——①simple/inline 维持 ②seed=cli 单步（最短路径）+**cli 单步不产 joint-review→另跑联审**顺序写入 plan ③**flag 恢复双面同写**（flag.json+runner-state.flag_state·state_violation 教训）④synthetic 不在 dist=注明。可发三席→CAO 签。｜r1.2（COS·2026-12-01T17:20:07+0800）：CHO 17:19:29 三键入件（A=CTO／R=CTO+FSD／backup=SDE·R 双向断言满足）+CPO 17:19:45 两值入件（minor/none·三件不重复计口径）+**CPO 附判据入 AC**（采纳痕迹可溯：git log 可证 dev 含 evolved 来源）。仅候 CFO cost_gate。",
   "cao_approval": {
     "checks": {
       "naming": {
@@ -38,8 +38,8 @@
     "doc": "TriMetaverse/docs/workflow/operating-records/2026-W49/charter-staging/dp017-p3-construction-20261202/sources/order-chain-20261202.md；TriMetaverse/docs/workflow/operating-records/2026-W49/trees/dp015-p3-adoption-sprint-20261201/cos-acceptance-p3-loop10-migration-20261201.md",
     "semantics": "P3 施工轮：①seed 施工候选（charter_build 产 fade001/evolve/*）②SCORE_SKILL_SEATS=cos,coo,cto,cpo,cfo,cmo,cho 显式 7 席+轮末联审 7 席版 ③grade→双前置门（a/b 非 null+COS 验收卷）→CTO 显式 charter_adopt 真合入 TriCompany dev（merge --no-ff+CTO-Signoff/COS-Acceptance 双 trailer+journal adopted_at/pushed_at 初 null）④CEO 批令=debug→test 恢复依据（落 ruling 一纸一轮）+synthetic 拒门沿用（grade_synthetic_not_adoptable·4cb8d1f 并入 build 面）"
   },
-  "owner_seat": "cto（accountable·adopt 发起与复核）·执行=本地 CTO+本地 FSD（seed 候选）——候 CHO 三键",
-  "backup_seat": "候 CHO",
+  "owner_seat": "cto（accountable·adopt 发起与复核）·responsible=本地 CTO+本地 FSD（seed 候选）·backup=本地 SDE（CHO 2026-12-01T17:19:29 三键·R 覆盖 items={cto×2,fsd×1} 双向断言满足）",
+  "backup_seat": "m-sde（CHO 定·自代禁形）",
   "responsibility_face": "construction",
   "depends_on": [
     "迁移轮机制实证（loop-10 验收卷·十段+7席+状态机）",
@@ -54,10 +54,11 @@
     "grade a/b 非 null（非 synthetic）+COS 验收卷落→双前置门放行",
     "CTO 显式 adopt：merge --no-ff+双 tag+双 trailer+journal 两时点（adopted_at/pushed_at 初 null）·合入 TriCompany dev",
     "flag debug→test 恢复：ruling 登记（一纸一轮·CEO 批令为依据）+journal state_transition",
-    "synthetic 拒门：`grade.source=synthetic`→拒 `grade_synthetic_not_adoptable`（4cb8d1f 并入 build 面或注明不在 dist）"
+    "synthetic 拒门：`grade.source=synthetic`→拒 `grade_synthetic_not_adoptable`（4cb8d1f 并入 build 面或注明不在 dist）",
+    "**采纳痕迹可溯**（CPO 17:19:45 产品判据）：采纳后 `git log` 可证 TriCompany dev 含 evolved 来源可溯（主干可反查是哪轮候选）——否则「机械合入」与「人工 push」事后无法区分"
   ],
-  "product_change": "候 CPO 补填",
-  "pricing_impact": "候 CPO 补填",
+  "product_change": "minor（CPO 2026-12-01T17:19:45：与 TC-003 同族同一变更「主干基线首次含进化产出」——本件=该变更首次由机械 adopt 在 TriCompany dev 真正执行；不升格·不降 none；三件不重复计：变的实质只有一件（首采纳）·各任务书承担各自执行段·定性同族一致=minor）",
+  "pricing_impact": "none（CPO 定）",
   "cost_gate": {
     "rail": "河源 DS 轨（deepseek-flash）——本件=施工轮 1 次（seed+联审+adopt）·不耗 GLM 周窗",
     "hard_stop_line": "【无我方全局 DS 停线】真断供=DS 平台侧余额耗尽返 402/insufficient balance（无预警）；若涉 fade001 四段 spawn 则另受其段级 _BALANCE_FLOOR_CNY=20 门（仅挡该段·非全局）",
