@@ -17836,3 +17836,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3238V0 **BOD 自领 C4-b 越序+接受新规**：FSD 09:40:43 真施工→3e6a874→CTO 复核→51d5d7a（09:42:12·11/11 绿）先于签批联署 15min——BOD 09:40 直派未先过 COS/COO 一句=今日第四起同根（门禁只约束守规矩路径）；**新规即日执行=BOD 直派前先经 COS 或 COO 一句（回执即放行）**·BOD 值守自则写入+转 CAO 制度面评；P2 全链已闭（签批 97bf49bd9→联署→挂树 bebc424935·四 items 施工中·C4-b 程序面随树闭合）。
 
 - ㊿+3239V1 **D-46 回退窗触发·备份清零（BOD 执行·10:0x）**：GLM 端点恢复（CFO 10:00:41 HTTP 200）→回退窗关闭→sg 侧 **4 份含键备份全删**（逐份留痕 md5：bak-pre-ds=9e5aee98…/bak-09-16=9a33e361…/bak-1787604868=7c4eb4f1…/bak-20260813=061a7e6a…）——剩 settings.json（现役 DS 键·600）+bak-ox-alpha（零键）；**泄漏键 9db51d3a03e5a180（len49·尾4 qwH7）待 GLM 控制台作废**（需 CEO 账号——已呈 CEO）；**GLM 93%（距 98 线 5pt）·sg 已切 DS 应无消耗·若快涨=未识别消耗源**（CFO 加密拍盯）。
+
+- ㊿+3240V2 **P2 全件门禁派 STE（COS 转派·CTO 10:11:35 判技术面全过）**：对象 TriRMC 6c48076（dp009 顶·items1+2+item4 接入）+TC 6df4579（charter_draft_gen.py）；跑=①全件白盒独立复跑（FSD 报 142/142）②全谱 npm test node22（既有失败逐族独立验禁转抄）③重点六面（状态机六形/EXIT 双维+fallback 两 journal/停闸件/层 2 三判+双写/一真源/C4-b 九案+L2-1/生成器 smoke 原位形）；卷落 trees/dp014-p2-self-evolve-20261201/·抄 m-cos/m-cto；CTO 三同形教训=先核自身环境再结论——BOD 10:11:56 tmux 直派毕。
