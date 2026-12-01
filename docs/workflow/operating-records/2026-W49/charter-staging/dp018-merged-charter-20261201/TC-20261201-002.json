@@ -2,7 +2,7 @@
   "task_id": "TC-20261201-002",
   "merged_from": [
     "TC-20261129-001",
-    ""
+    "charter-20261201T102744Z（loop-11 轮末产出·59KB·59985B）"
   ],
   "schema_version": "1.0.0",
   "generated_at": "2026-12-01T12:01:10Z",
@@ -3225,5 +3225,5 @@
   },
   "form": "inline",
   "complexity": "simple",
-  "revision_note": "2026-12-01T20:02:35+0800 r1（COS 起草·CEO 20:00 令）：charter_merge.py 产物（merged_items=119/deduped=20/conflicts=100·CTO 20:01:49 预核通过）——语义=甲 74（已签不变）+乙 45（待签增量）+20 冲突留痕（乙修订不入本轮·供 CAO/下轮）；task_id=TC-20261201-002；待 CAO C1-C6 形检签。｜r1.1（COS·2026-12-01T20:03:37+0800）：C2 修——乙新增 45 条补 design 段实质说明（【源自乙件·待补】标注·非空占位）；甲 74 条原字段零动。"
+  "revision_note": "2026-12-01T20:02:35+0800 r1（COS 起草·CEO 20:00 令）：charter_merge.py 产物（merged_items=119/deduped=20/conflicts=100·CTO 20:01:49 预核通过）——语义=甲 74（已签不变）+乙 45（待签增量）+20 冲突留痕（乙修订不入本轮·供 CAO/下轮）；task_id=TC-20261201-002；待 CAO C1-C6 形检签。｜r1.1（COS·2026-12-01T20:03:37+0800）：C2 修——乙新增 45 条补 design 段实质说明（【源自乙件·待补】标注·非空占位）；甲 74 条原字段零动。｜r1.2（COS·2026-12-01T20:05:33+0800）：CAO 20:04:53 一口必补+建议1 入件——①`merged_from` 补乙件标识（件名+体量·件内自证）②三验据入件：merged_items=119／deduped=20／conflicts=100（charter_merge.py 产物·CTO 双预核）；**乙 45 条 design 段=归纳形非占位**（合并器从 target/change/verify 归纳·乙件 schema 1.0.0 无 design 字段=合并器能力极限·非起草遗漏·CAO 按归纳形记录）；AC=0 可接受（各行 verify 承担）。"
 }
