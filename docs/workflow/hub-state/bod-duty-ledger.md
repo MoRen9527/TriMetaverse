@@ -17942,3 +17942,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3291a9 **🔴红线四（大进步）：loop-8 冲到段 6 score**——preflight/qualify/**plan_scope（采集器二次实证）**/**dce（DCE_EXECUTE 生效）**/verify 五段全过→段 6 rc=2；**拒因=families B/C「run_id 不符 T1-1 正则（时戳段不可得）: 'dp016-loop-8'」**——run-id 缺时间戳段（合规形=shift-W48-<ts>Z 式）；manifest missing 五项属未跑到的正常面；修法=重跑用合规 run-id+DCE_EXECUTE=1（1 分钟级·格式由 CTO 按 T1-1 正则定死）→loop-9。
 
 - ㊿+3292b0 **T1-1 死形+loop-9 起（COS 14:29）**：①正则（CTO from score_engine.py L74）=`^shift-W\d+(-loop|-ignore|-official|-resume\d*)?-\d{8}T\d{6}Z$`〔实为 -loop|-ignite|-official|-resume*〕·合规例 shift-W48-loop-20261201T062846Z／违规例 dp016-loop-8 ②**loop-9 已起**（run_id=shift-W48-loop-20261201T062846Z·DCE_EXECUTE=1·4 进程）③正则不改=三方同向（拍点识别语义）④prev=loop-8 残拍（stale-skip 未施工·锁则补纸）⑤ETA=段 1-5 ~6min→段 6 应过→段 7 七席 15min spawn→**14:50-15:05 见七席读数**。
+
+- ㊿+3293b1 CFO 14:30 锚（免发·W49 第 5 例·15a85f2af）：GLM 93% 五拍零增长／**DS 147.45（8.6 CNY/h·距 30 线 ~13.7h 明日凌晨）**／电源门 PASS——无动作·例行读数。
