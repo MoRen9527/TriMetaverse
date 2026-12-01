@@ -24,15 +24,15 @@
 - ③冲突列不自动解 ✓（与采纳四问「冲突即停」同族）
 - ④**只有 overall=ready 才回给程序** ✓（唯一出口·好）
 
-**缺环五条·其中 a/b/c 已由 COS r2 判据件吸收（`cos-closeout-criteria-r2-20261201.md`·三处补丁·真读）**：
+**缺环五条·其中 a/b/c 已由 COS r2 判据件吸收（`cos-closeout-criteria-r2-20261201.md`·三处补丁·真读）**——**两层分界注（COS 21:09 判·本席采认）**：a/b/c 的「已闭」仅限**判据层**；**实现层（`cos_closeout.py` 落地）仍候 Q1-Q5**——判据成稿≠代码在役，两层不混。
 
 | # | 缺环 | 现状 | 级 |
 |---|---|---|---|
 | **a** | `partial` 无处置规则 | **r2 已补**：ready 前置加「partial 逐项必有处置（延后下轮/退回改造/接受并标注·写不出=blocked）」 | 已闭（判据层） |
 | **b** | closeout 与采纳接口断点 | **r2 已补**：ready 前置加「候选可溯字段齐（候选分支名+基 sha+run_id·供 `charter_adopt --candidate` 直取）」 | 已闭（判据层） |
 | **c** | 抽验形态未定 | **r2 已补**：抽验=**verify 命令实跑回放**（非只读回执）·比例 ≥20% | 已闭（判据层） |
-| **d** | 回执齐的时点界缺 | **仍开**：r2 不变项未含 deadline（缺环一时间界属形件层·COS 接催办职责段）——收口侧「回执齐」须自己的界：建议 1 个工作日·超时=incomplete 报 COO | **中高** |
-| **e** | 收口≠采纳的边界未写 | **仍开**：`overall=ready` 只说明「可被采纳」（前置之一）·采纳仍由 CTO 显式发起——须在 closeout schema/文案写明，防 ready 被误读成「已采纳」 | **中**（文案级·必写） |
+| **d** | 回执齐的时点界缺 | **对表已齐**：形件 v2.2 §六（L216-224）超时界三行已含本缺环——首席回执未齐超 **1 个工作日**→COS 催办+报 COO／连续 **2 个工作日**不齐或 blocked 未解除→标 `stalled`+升级 BOD/CEO／`stalled` 期 loop 不入下一轮（技术实现点=journal `closeout_stalled`+RunnerState `closeout_stalled: bool`）——收口侧直接引该行·不另立第二套界 | 已闭（判据层·引 v2.2 §六） |
+| **e** | 收口≠采纳的边界未写 | **硬话（本卷定形·采纳四问②源）**：**`ready` 不等于 `adopted`**——ready=可回程序（候选可被采纳的前置之一）；**采纳须经 `charter_adopt` 且 merge commit 带 `CTO-Signoff`+`COS-Acceptance` 双 trailer 后才算 adopted**。closeout schema/文案须原样写此句，防下游把 ready 误读为已采纳 | 已闭（文案硬话） |
 
 ### 必含项（COO 硬要求·两咬合点）
 
