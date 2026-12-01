@@ -1,9 +1,10 @@
-# 环节 2 · 签批链定义面（骨架·准先行·候环节 1 卷交后正式化）
+# 环节 2 · 签批链定义面检查卷（正式卷）
 
-- sourceOfTruth: 本件（环节 2 骨架·签批链定义面三件：批准块冻结机制/fingerprint 语义/C1-C6 形检）
+- sourceOfTruth: 本件（环节 2 正式卷·签批链定义面三件：批准块冻结机制/fingerprint 语义/C1-C6 形检）
 - syncMode: write-time
 - lastSyncedAt: 卷面时戳锚=git commit 时戳（零手打·D-47 增补款正形）
-- 令源: COS 工作组准先行（21:13·「环节 2 签批链定义面你起骨架」）
+- 令源: COS 工作组准先行（21:13·骨架）→COO 核过（21:15·内容过）
+- **转正声明（COO 核过·2026-12-01T21:15）**：本件自本声明起=**环节 2 正式卷**——原「骨架/候转正」称号作废·文件名 `2-signchain-skeleton.md`→`2-signchain-check.md` 同步正名（名实相符·后续环节引用按正式卷）。
 - 正身真源：`TriCompany/docs/standard-templates/taskcharter-check-spec-v1.1.md`（G0-G3+C1-C6·判定序·指纹四步·拒因码四值·**本骨架只引不另定**）+ `charter_fingerprint.ts` 头注（三裁定 R-a/R-b/R-c）
 
 ## §一 · 三件定义面（骨架）
