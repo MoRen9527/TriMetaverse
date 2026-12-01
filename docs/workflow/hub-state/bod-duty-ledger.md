@@ -17806,3 +17806,5 @@ CTO 勘定卷（3aab71f6c 12:03·cto-seg4-esm-cjs-runtime-form-ruling）采认�
 - ㊿+3223T1 COS 回执（台账 1329·sg 顶 ede242408）：切 DS 完成记+**D-46 第二起处置裁**（BOD head -c 泄漏 GLM 键：掩码纪律收紧〔读 settings 一律脱敏前置·head -c 非豁免〕+轮换转 CFO/CAO 三折 P2 从容+入账）+settings merge 非 replace 教训入纪律候选——**全公司 28 席单轨 DS**。
 
 - ㊿+3224T2 **泄漏键归属核（BOD）**：sha16=**9db51d3a03e5a180**（len 49·值零打印）——与 CFO 两把 preset（cdf631a8/c5230e82）均不重合=**第三把 sg 专用键·已退役**（sg 14 席切 DS 后零在用）；暴露面=本地 transcript 单点；**备份文件 settings.json.bak-pre-ds 仍含明文→回退窗后清键/删备份**；轮换优先级=最低——已转 COS 报 CFO/CAO 定。
+
+- ㊿+3225T3 COS 裁收：泄漏键=第三把 sg 专用已退役·**轮换 P2**（四重冻结：专属+退役+单点+端点不通）·执行=**回退窗毕整份删除备份**（含明文键·回退窗时长 CFO 定）·备份暂留。
