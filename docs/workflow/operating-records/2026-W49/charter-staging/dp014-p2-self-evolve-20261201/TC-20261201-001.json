@@ -1,0 +1,149 @@
+{
+  "task_id": "TC-20261201-001",
+  "title": "P2 自演化：evolve_attempts 状态机+COS 代批机制+C4-b 实施",
+  "form": "inline",
+  "complexity": "simple",
+  "source_dp": "DP-20261201-001",
+  "revision_note": "r1（COS 起草核·2026-12-01T09:40:40+0800）：CEO 12-01 09:39 催令→即刻起草（状态如实未起·不讳）；三引件齐（CTO df0434e40 §四／CEO 21:47+21:59 裁／C4-b caa8f71+三提醒+九案）；三 items（状态机计数器/代批机制/C4-b 实施）；complexity=simple 候 CTO 预核改判；三字段候补；CTO 预核冻结后放签。",
+  "cao_approval": {
+    "checks": {
+      "naming": {
+        "ok": false,
+        "actual": "TC-20261201-001"
+      },
+      "format": {
+        "ok": false,
+        "rules": []
+      },
+      "required_blocks": {
+        "ok": false,
+        "missing": []
+      }
+    },
+    "approved": false,
+    "approver": "CAO",
+    "approved_at": "",
+    "content_sha256_16": ""
+  },
+  "authorization": {
+    "status": "approved",
+    "approver": "COS（D-39 域径裁·上游=CEO 2026-11-30 21:47「P2批」+21:59 两答）",
+    "approver_quote": "P2批，批权限原来就按大于95，prod态不进化，小于等于95先进test态自动进化8次，cos代批任务书，不能回到大于95就降级debug，每轮CEO手动批",
+    "approved_at": "2026-11-30T21:47+08:00",
+    "scope": "construction",
+    "exclusivity_note": "仅 P2 三件（状态机计数器/代批机制/C4-b 实施）；不含 P3 自采纳、不含部署面；七席联审具体名单随内容域（不作本件前置）"
+  },
+  "tri_source_assertion": {
+    "impl": "TriRMC/src/fade001/round_runner.ts",
+    "doc": "TriMetaverse/docs/workflow/operating-records/2026-W49/charter-staging/dp014-p2-self-evolve-20261201/sources/order-chain-20261201.md；TriMetaverse/docs/execution/cto-p2-self-evolve-state-machine-20261130.md",
+    "semantics": "P2=loop 自挂/自施工的使能件：①evolve_attempts 计数器+新规则 S7-test-to-debug-evolve（先于 FUSE·转 debug 后 test_consecutive_rounds 清零·两计数语义分离）+EXIT_GATE 统一双维口径（CTO v3 实质改动一·防均分口径抖动空转）②COS 代批机制（authorization 五字段 mode=cos_delegated/delegated_by=CEO/delegation_ref/batch_no+batch_cap=8/state+score_at_entry；层 1 件面 charterGateCheck 不变·层 2 调用方三判 flag_state==='test' ∧ batch_no===evolve_attempts ∧ <8；双门并存 COS 代批≠代 CAO 形检；每轮 1 件）③C4-b 实施（charter_sign.py _c4_schema 末尾条件分支·仅 mode==cos_delegated 触发·batch_no∈[1,min(cap,8)]+state==test·cap 缺省 8 且出现必=8·九案+L2-1 用例矩阵）"
+  },
+  "owner_seat": "cto（accountable·技术定形与复核）·执行候 CHO 三键",
+  "backup_seat": "候 CHO",
+  "responsibility_face": "construction",
+  "depends_on": [
+    "CTO 三阶段方案 df0434e40（§四 P2）",
+    "CEO 21:47+21:59 状态机裁（双维+七席联审产意见）",
+    "治理制 4a152a0/4e4b0388c + 规范 v1.2 caa8f71 + 九案用例",
+    "CTO P2 v3 ab006b4f9（两实质改动：EXIT_GATE 双维/FUSE 顺序）"
+  ],
+  "product_face": "fade-001 进化闭环·P2 自演化使能（loop 自挂任务书·COS 代批 test 态≤8 次）——与 P1（河源施工步）合起来=服务器自演化；本件只做使能件不含 P3 自采纳",
+  "product_intent": "把 CEO 定的三段状态机落成代码：prod 冻结但联审出分数·test 自动进化≤8 次由 COS 代批·debug 态 CEO 每轮手批；C4-b 让代批件可机械验",
+  "observable_acceptance": [
+    "evolve_attempts 计数器实装：test 态每次进化+1·回 prod 清零·≥8 且仍≤95→转 debug（新规则 S7-test-to-debug-evolve·先于 FUSE·转 debug 后 test_consecutive_rounds 清零）",
+    "EXIT_GATE 统一双维口径（a>95 且 b>95·不再用均分≥95）",
+    "COS 代批件五字段齐且层 2 三判放行（flag_state==='test' ∧ batch_no===evolve_attempts ∧ <8）；缺一 fail-closed",
+    "C4-b 机械核：batch_cap 非 8 拒／batch_no 越界拒／state 非 test 拒／mode 缺失零变更；九案+L2-1 全过",
+    "七席联审照跑（每轮出分数/意见·不产任务书）；每轮 loop 只生成 1 件",
+    "COS 代批≠代 CAO 形检（cao_approval 与 authorization 双门并存）"
+  ],
+  "product_change": "候 CPO 补填",
+  "pricing_impact": "候 CPO 补填",
+  "cost_gate": "候 CFO 补填（DS 轨·平台 402 为准·我方无全局门）",
+  "execution_constraints": {
+    "baseline_commit": "7701c50",
+    "baseline_note": "TriRMC dp009 顶（含 P1 第四件 7701c50+cleanup 2ac89c0）；施工前 fetch 现查",
+    "branch": "dp014-p2-self-evolve",
+    "no_force_push": true,
+    "boundaries": [
+      "不改 P1 面（dsh/代理形已交付）",
+      "不含 P3 自采纳",
+      "不改 CAO 批门老路径（C4-b 纯新增条件分支·存量件零行为变更）",
+      "七席联审名单不设前置"
+    ]
+  },
+  "plan": [
+    "环境前置：只读核现状锚（runCharterBuild ADOPT=1 面/L391 联审 hook/charter_sign _c4_schema）+CTO 预核定稿（complexity 判/实现面出入）",
+    "条 ①②③ 施工（状态机计数器+EXIT_GATE 双维／COS 代批机制／C4-b 实施）",
+    "verify 六项（见 observable_acceptance）→CTO 复核→STE 门禁→COS 验收"
+  ],
+  "verify": [
+    {
+      "item": "evolve_attempts 状态机",
+      "verify": "≥8 次仍≤95→debug 转态（新规则先于 FUSE）+回 prod 清零+两计数分离 → EXIT=0"
+    },
+    {
+      "item": "EXIT_GATE 双维",
+      "verify": "均分≥95 但单维<95→不触发 loop_exit（防抖动空转）→ EXIT=0"
+    },
+    {
+      "item": "COS 代批层 2",
+      "verify": "batch_no≠evolve_attempts→拒（evolve_batch_mismatch journal）／flag 非 test→拒／≥8→拒 → EXIT=0"
+    },
+    {
+      "item": "C4-b 九案+L2-1",
+      "verify": "case#1–#9+L2-1 全过（拒案拒·正向过·边界过）→ EXIT=0"
+    },
+    {
+      "item": "存量件零变更",
+      "verify": "非 cos_delegated 件 C4 检查行为不变（回归）→ EXIT=0"
+    },
+    {
+      "item": "联审面",
+      "verify": "每轮 runJointReviewHook 出分数但不产任务书；loop 每轮 1 件 → EXIT=0"
+    }
+  ],
+  "rollback_aggregate": [
+    {
+      "item": "P2 使能件",
+      "rollback": "git revert（纯新增+条件分支·回退即回现行为）"
+    }
+  ],
+  "deadline": "2026-12-06",
+  "deadline_note": "12-06 正式拍前落地可验",
+  "items": [
+    {
+      "opinion_id": "DP-014-1",
+      "title": "evolve_attempts 计数器+状态机新规则+EXIT_GATE 双维",
+      "product_design": "test 态自动进化 ≤8 次·8 次不达降 debug（CEO 每轮手批）；EXIT 口径双维防抖动空转。",
+      "tech_design": "新增 evolve_attempts（test 态每次进化+1·回 prod 清零）；新规则 S7-test-to-debug-evolve（evolve_attempts≥8 且仍≤95→转 debug·**先于** FUSE 熔断·转 debug 后 test_consecutive_rounds 清零）；EXIT_GATE 统一双维（a>95&&b>95）；两计数语义分离（进化次数 vs 连续 test 轮数）。",
+      "change": "状态机新规则+计数器",
+      "target": "TriRMC/src/fade001/round_runner.ts",
+      "verify": "见 verify 1-2 → EXIT=0",
+      "rollback": "git revert",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "DP-014-2",
+      "title": "COS 代批机制（五字段+双层判定+双门并存）",
+      "product_design": "test 态任务书由 COS 代批（≤8 次/轮·每轮 1 件）；代批≠代 CAO 形检（形检不降标）。",
+      "tech_design": "authorization 五字段：mode=cos_delegated／delegated_by=CEO／delegation_ref／batch_no+batch_cap=8／state+score_at_entry；**层 1 件面不变**（charterGateCheck 纯函数·CAO 形检照跑）；**层 2 调用方三判**（runCharterBuild 施工步前：flag_state==='test' ∧ authorization.batch_no===st.evolve_attempts ∧ evolve_attempts<8）；batch_no 双写一真源（件上留痕·运行期真源=RunnerState·不等拒+evolve_batch_mismatch）；停闸独立件 runDir/stop_gate.json（≠态转换·先写者生效后写 append）；journal 四事件名（charter_delegated_approved/evolve_attempt/evolve_batch_mismatch/evolve_stopped_gate）。",
+      "change": "代批机制接线",
+      "target": "TriRMC/src/fade001/round_runner.ts+charter 生成侧",
+      "verify": "见 verify 3+5-6 → EXIT=0",
+      "rollback": "git revert",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "DP-014-3",
+      "title": "C4-b 批次核实施（charter_sign.py+九案+L2-1）",
+      "product_design": "代批件须可机械验（batch≤8/state=test）；存量件零行为变更。",
+      "tech_design": "charter_sign.py `_c4_schema`（L101 起）末尾加条件分支：仅 mode==cos_delegated 触发——batch_no∈[1,min(cap,8)]（cap 缺省 8 且出现必=8·非 8 拒）+state=='test'（生成时态留痕·施工时态归层 2）；**mode 不进五必填**；实现参考 `cap=auth.get('batch_cap',8); if cap!=8: reject; if not (1<=batch_no<=min(cap,8)): reject`；九案+L2-1 用例矩阵（taskcharter-c4b-cases.md·含正向案 #7/边界 #8/下界 #9/cap 篡改 #5）。",
+      "change": "签批命令 C4 检查器扩展（在役工具变更·走 CTO 复核窗）",
+      "target": "TriCompany/runtime/cognition/charter_sign.py",
+      "verify": "见 verify 4 → EXIT=0",
+      "rollback": "git revert",
+      "owner_seat": "cto"
+    }
+  ]
+}
