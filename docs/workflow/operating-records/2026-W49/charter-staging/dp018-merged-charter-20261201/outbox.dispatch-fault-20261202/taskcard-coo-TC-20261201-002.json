@@ -1,0 +1,85 @@
+{
+  "seat": "coo",
+  "task_id": "TC-20261201-002",
+  "items": [
+    {
+      "opinion_id": "coo-0",
+      "title": "A｜plan 窗口锚改为点火前冻结值，禁 _gen_at 回填 planned_at",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/plan_enricher.py",
+      "verify": "python3 断言 batch_timetable 每行 planned_at 非空时 ≤ started_at ≤ actual_at，deviation_s=(actual-planned) 一致；注入 planned=actual+31s 负例，plan.window_conflicts 非空且 verdict=fail。"
+    },
+    {
+      "opinion_id": "coo-1",
+      "title": "A｜close 终卷前重读 manifest 红面，禁 close 早于 manifest 导致漏停",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "verify": "jq 断言 manifest.close_contract.ok=false 时 close.run_state≠succeeded 且 notify.status≠sent；注入 total=0/to=[] 负例 close 返回 rc=2 且 stop_record 非空。"
+    },
+    {
+      "opinion_id": "coo-6",
+      "title": "A｜tree-facts 补64hex全量hash与run_id/逐文件manifest",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/plan_enricher.py",
+      "verify": "jq 断言9树sha256长度=64、files覆盖file_count、tree-facts.run_id与run_id同值、migrate dest_observed.path在盘或missing_dest非空；改一字节负例hash不符。"
+    },
+    {
+      "opinion_id": "coo-9",
+      "title": "B｜close 读上轮62条opinions建refill，禁joint未生成即记0",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "verify": "jq 断言 refill_summary.prev_total=62、current_total=2、items长度=62、missing为空或显式列；joint-review.json缺席时refill_pending=true；注入prev_total=62/items=0负例close fail。"
+    },
+    {
+      "opinion_id": "coo-11",
+      "title": "B｜close_evidence_bundle 在 close_fields 之后装配并补 approval_chain 事件",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "verify": "jq 断言 close_evidence_bundle四字段非null且three_pieces_ok=true，或close.run_state=partial；chain-journal含approval_chain且ruling_receipt.consumed=true；注入bundle三空负例notify.status≠sent。"
+    },
+    {
+      "opinion_id": "exp-coo-coo-a1",
+      "title": "暴露改进：coo-a1（coo 席 37%<40）",
+      "target": "capability:coo-a1",
+      "verify": "measurement: coo 席 coo-a1 维度分（0-100）"
+    },
+    {
+      "opinion_id": "exp-coo-coo-a2",
+      "title": "暴露改进：coo-a2（coo 席 31%<40）",
+      "target": "capability:coo-a2",
+      "verify": "measurement: coo 席 coo-a2 维度分（0-100）"
+    },
+    {
+      "opinion_id": "exp-coo-coo-a3",
+      "title": "暴露改进：coo-a3（coo 席 30%<40）",
+      "target": "capability:coo-a3",
+      "verify": "measurement: coo 席 coo-a3 维度分（0-100）"
+    },
+    {
+      "opinion_id": "coo-2",
+      "title": "closure_rate 改由意见消费派生并补复盘闭环",
+      "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/close.json",
+      "verify": "closed 数=已消费意见数；digest_rate>0；refill.missing 含 2 条 deferred；handoff.present=true 且 receipt 可解析；closure_rate 与 items_consumed 一致。"
+    },
+    {
+      "opinion_id": "coo-3",
+      "title": "fade-001 迁移拍独立时点链与静默窗实测",
+      "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/tree-facts.json",
+      "verify": "两树各 3 时点有序且 duration_s≤window_s；tree_op_size 非 null；迁移拍时点不等于 generated_at；chain-journal 有对应 migrate 事件。"
+    },
+    {
+      "opinion_id": "coo-4",
+      "title": "刷新记录清单与验收面同步（A/B 双面）",
+      "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/score.json",
+      "verify": "manifest.missing=[]；acceptance.total=3 且 by_family 键齐；plan-freeze tree 集=tree-facts 21；snapshot 件集=plan migrate∪dead_letter；B 面十段记录可逐段解析。"
+    },
+    {
+      "opinion_id": "coo-5",
+      "title": "全量证据 hash/runId 绑定与件级 evidence_ref",
+      "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/manifest.json",
+      "verify": "每件 present=true 且 sha256_16 非空、run_id_match=true、parse_ok=true；agent_readings evidence_ref 唯一组合>1 且逐条含树/件锚；close_evidence_bundle 无 null。"
+    },
+    {
+      "opinion_id": "coo-7",
+      "title": "三绑补齐与 D-91 审批链接通",
+      "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/close.json",
+      "verify": "三绑字段均非空且同值；three_pieces_ok=true；d91_marker.state≠unknown 且 ruling_receipt.consumed=true；审批链每节点有 signed_at。"
+    }
+  ],
+  "card_at": "2026-12-02T01:23:01Z"
+}

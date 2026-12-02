@@ -1,0 +1,97 @@
+{
+  "seat": "cpo",
+  "task_id": "TC-20261201-002",
+  "items": [
+    {
+      "opinion_id": "cpo-0",
+      "title": "close 27/27 fulfilled 与 landed_commit=pending 分离并回填上轮 62 条",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq -e '[.upgrade_list[]|select(.landed_commit==\"pending\")]|length==0' close.json；requirement_trace.fulfilled 条数==landed_commit!=pending 条数；refill_summary.total==62 且 items_consumed>0；U-25..27 均有 owner!=unassigned。"
+    },
+    {
+      "opinion_id": "cpo-5",
+      "title": "close 终写后重算自哈希并扩 evidence_hashes 到全卷",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "sha256_16(close.json)==evidence_hashes.close.json；evidence_hashes 条目数==run-dir JSON 件数21且逐件 parse_ok；7件 run_id 与 run_id 同串；composite b212 可由清单复算。"
+    },
+    {
+      "opinion_id": "exp-cpo-cpo-1",
+      "title": "暴露改进：cpo-1（cpo 席 36%<40）",
+      "target": "capability:cpo-1",
+      "verify": "measurement: cpo 席 cpo-1 维度分（0-100）"
+    },
+    {
+      "opinion_id": "exp-cpo-cpo-2",
+      "title": "暴露改进：cpo-2（cpo 席 38%<40）",
+      "target": "capability:cpo-2",
+      "verify": "measurement: cpo 席 cpo-2 维度分（0-100）"
+    },
+    {
+      "opinion_id": "exp-cpo-cpo-3",
+      "title": "暴露改进：cpo-3（cpo 席 36%<40）",
+      "target": "capability:cpo-3",
+      "verify": "measurement: cpo 席 cpo-3 维度分（0-100）"
+    },
+    {
+      "opinion_id": "cpo-1",
+      "title": "十段链按 e0dfa6481 66 条建 requirement_trace 并 fail-closed",
+      "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/close.json",
+      "verify": "jq -e '(.requirement_trace|length)==66 and all(.requirement_trace[];.status!=\"\" and .evidence_ref!=\"\")' close.json；jq -e '(.refill_summary.missing==[] and .items_consumed==.opinions_in) or .run_state==\"partial\"'；注入缺 1 条负例 run_state!=succeeded。"
+    },
+    {
+      "opinion_id": "cpo-2",
+      "title": "12 棵在途树入 W49 索引并补 family_roster 逐族核",
+      "target": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W49/OP-202611-W49-001.json",
+      "verify": "jq 断言 W49 .activeTrees|length>=13 或 12 棵逐棵有 owner+reason；jq plan .family_roster 覆盖 A/B/C/D 且 gap 非空项有 missing_declared；diff W48/W49 company-demand-pool.md 为零或每差异有沿革注。"
+    },
+    {
+      "opinion_id": "cpo-3",
+      "title": "单一 100 制 + cos-1/coo-1 应答矩阵 + 采集件回填",
+      "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/score-skill.json",
+      "verify": "jq 断言 score.total_score==(.domain_breakdown|to_entries|map(.value)|add)；response_matrix 行数==上轮意见数且 missing==[]；grep 无『七席中位』；cross_check.ok==false 时 verdict!='pass'。"
+    },
+    {
+      "opinion_id": "cpo-4",
+      "title": "主观题 S1-S4 机械化 + agent_readings 逐案标签率",
+      "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/exam.json",
+      "verify": "jq 断言 S1-S4 4/4 有 assertion/result/evidence_ref；agent_readings 33/33 有 label/reason_code 且 evidence_ref 非同一模板；label_rate+fallback_rate==1；object_letter_map 两键非空。"
+    },
+    {
+      "opinion_id": "cpo-6",
+      "title": "全件 64hex/runId 清单并复算 close 自哈希",
+      "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/close.json",
+      "verify": "python 逐件复算 close.evidence_hashes 全部匹配（close 自哈希用去字段后复算或写后二遍）；plan-freeze tree_id 集==tree-facts 21 集；6 件缺 run_id 均有原因；改一字节断言失败。"
+    },
+    {
+      "opinion_id": "cpo-7",
+      "title": "十段产物终卷 manifest 与写序自哈希",
+      "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/manifest.json",
+      "verify": "jq 断言 manifest.stages|length==10 且 .close!='unknown'；score.artifacts_manifest.missing==[]；全件 run_id 或原因非空；逐件复算匹配。"
+    },
+    {
+      "opinion_id": "cpo-8",
+      "title": "七席本轮独立落卷 + A/B 双列 + 65→65 回填",
+      "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/opinions.json",
+      "verify": "ls opinions-*.json|wc -l==7；jq 每席每维含 A/B 两 object 分；seven_seats.source==run_id 且 degraded=false；refill.prev_total==65 且 missing==[] 或逐条 reason；缺 1 席负例 rc!=0。"
+    },
+    {
+      "opinion_id": "cpo-9",
+      "title": "本轮七席缺席即 partial，禁借 prev 七席判过",
+      "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/close.json",
+      "verify": "jq 断言 seven_seats.source==close.run_id、opinions_in==7、degraded==false；模拟缺 1 席 run_state=partial 且 notify_done.json 未生成；当前 prev-borrow 负例断言失败。"
+    },
+    {
+      "opinion_id": "cpo-10",
+      "title": "三绑补 round_count/signed_at/task_book_sha 与 D-88/D-91",
+      "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/preflight.json",
+      "verify": "jq 断言 preflight/plan/close 四字段非空同值；close_evidence_bundle.three_pieces_ok==true 且 approval_chain 非空；chain d91.state!='unknown' 且 receipt.consumed==true；git cat-file -e e0dfa6481。"
+    },
+    {
+      "opinion_id": "cpo-11",
+      "title": "close bundle 审批链与 D-88 回执落卷",
+      "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/close.json",
+      "verify": "jq 断言 bundle 五字段非 null 且 three_pieces_ok==true；chain_end receipt.consumed==true；D-88 dispatch_id/receipt_at 非空；close.round_count!=null。"
+    }
+  ],
+  "card_at": "2026-12-02T01:23:01Z"
+}

@@ -1,0 +1,193 @@
+{
+  "seat": "CTO",
+  "task_id": "TC-20261201-002",
+  "items": [
+    {
+      "opinion_id": "cap-cos-flow-integrity",
+      "title": "能力改进：cos-flow-integrity 36.5%→70%",
+      "target": "capability:cos-flow-integrity",
+      "verify": "measurement: joint-review 维度均分（cos-flow-integrity·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cos-ledger-sync",
+      "title": "能力改进：cos-ledger-sync 32%→70%",
+      "target": "capability:cos-ledger-sync",
+      "verify": "measurement: joint-review 维度均分（cos-ledger-sync·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cos-review-discipline",
+      "title": "能力改进：cos-review-discipline 30.5%→70%",
+      "target": "capability:cos-review-discipline",
+      "verify": "measurement: joint-review 维度均分（cos-review-discipline·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cos-gate-compliance",
+      "title": "能力改进：cos-gate-compliance 31%→70%",
+      "target": "capability:cos-gate-compliance",
+      "verify": "measurement: joint-review 维度均分（cos-gate-compliance·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-coo-a1",
+      "title": "能力改进：coo-a1 37%→70%",
+      "target": "capability:coo-a1",
+      "verify": "measurement: joint-review 维度均分（coo-a1·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-coo-a2",
+      "title": "能力改进：coo-a2 31%→70%",
+      "target": "capability:coo-a2",
+      "verify": "measurement: joint-review 维度均分（coo-a2·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-coo-a3",
+      "title": "能力改进：coo-a3 30%→70%",
+      "target": "capability:coo-a3",
+      "verify": "measurement: joint-review 维度均分（coo-a3·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-coo-b1",
+      "title": "能力改进：coo-b1 62%→80%",
+      "target": "capability:coo-b1",
+      "verify": "measurement: joint-review 维度均分（coo-b1·0-100 口径·object=b）"
+    },
+    {
+      "opinion_id": "cap-coo-b2",
+      "title": "能力改进：coo-b2 42.5%→70%",
+      "target": "capability:coo-b2",
+      "verify": "measurement: joint-review 维度均分（coo-b2·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cao-1",
+      "title": "能力改进：cao-1 42%→70%",
+      "target": "capability:cao-1",
+      "verify": "measurement: joint-review 维度均分（cao-1·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cao-2",
+      "title": "能力改进：cao-2 57%→70%",
+      "target": "capability:cao-2",
+      "verify": "measurement: joint-review 维度均分（cao-2·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cao-3",
+      "title": "能力改进：cao-3 32.5%→70%",
+      "target": "capability:cao-3",
+      "verify": "measurement: joint-review 维度均分（cao-3·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cao-4",
+      "title": "能力改进：cao-4 43%→70%",
+      "target": "capability:cao-4",
+      "verify": "measurement: joint-review 维度均分（cao-4·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cpo-1",
+      "title": "能力改进：cpo-1 38%→70%",
+      "target": "capability:cpo-1",
+      "verify": "measurement: joint-review 维度均分（cpo-1·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cpo-2",
+      "title": "能力改进：cpo-2 38%→70%",
+      "target": "capability:cpo-2",
+      "verify": "measurement: joint-review 维度均分（cpo-2·0-100 口径·object=b）"
+    },
+    {
+      "opinion_id": "cap-cpo-3",
+      "title": "能力改进：cpo-3 36%→70%",
+      "target": "capability:cpo-3",
+      "verify": "measurement: joint-review 维度均分（cpo-3·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cpo-4",
+      "title": "能力改进：cpo-4 41%→70%",
+      "target": "capability:cpo-4",
+      "verify": "measurement: joint-review 维度均分（cpo-4·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cto-1",
+      "title": "能力改进：cto-1 43.5%→70%",
+      "target": "capability:cto-1",
+      "verify": "measurement: joint-review 维度均分（cto-1·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cto-2",
+      "title": "能力改进：cto-2 44.5%→70%",
+      "target": "capability:cto-2",
+      "verify": "measurement: joint-review 维度均分（cto-2·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cto-3",
+      "title": "能力改进：cto-3 45.5%→70%",
+      "target": "capability:cto-3",
+      "verify": "measurement: joint-review 维度均分（cto-3·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cto-4",
+      "title": "能力改进：cto-4 42%→70%",
+      "target": "capability:cto-4",
+      "verify": "measurement: joint-review 维度均分（cto-4·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cto-5",
+      "title": "能力改进：cto-5 34%→70%",
+      "target": "capability:cto-5",
+      "verify": "measurement: joint-review 维度均分（cto-5·0-100 口径·object=b）"
+    },
+    {
+      "opinion_id": "cap-cho-1",
+      "title": "能力改进：cho-1 34.5%→70%",
+      "target": "capability:cho-1",
+      "verify": "measurement: joint-review 维度均分（cho-1·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cho-2",
+      "title": "能力改进：cho-2 38%→70%",
+      "target": "capability:cho-2",
+      "verify": "measurement: joint-review 维度均分（cho-2·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cho-3",
+      "title": "能力改进：cho-3 31%→70%",
+      "target": "capability:cho-3",
+      "verify": "measurement: joint-review 维度均分（cho-3·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cho-4",
+      "title": "能力改进：cho-4 37%→70%",
+      "target": "capability:cho-4",
+      "verify": "measurement: joint-review 维度均分（cho-4·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cho-5",
+      "title": "能力改进：cho-5 34.5%→70%",
+      "target": "capability:cho-5",
+      "verify": "measurement: joint-review 维度均分（cho-5·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cfo-cost-decomposability",
+      "title": "能力改进：cfo-cost-decomposability 36.5%→70%",
+      "target": "capability:cfo-cost-decomposability",
+      "verify": "measurement: joint-review 维度均分（cfo-cost-decomposability·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cfo-guardrail-presence",
+      "title": "能力改进：cfo-guardrail-presence 43%→70%",
+      "target": "capability:cfo-guardrail-presence",
+      "verify": "measurement: joint-review 维度均分（cfo-guardrail-presence·0-100 口径·object=a）"
+    },
+    {
+      "opinion_id": "cap-cfo-unit-econ-computability",
+      "title": "能力改进：cfo-unit-econ-computability 40%→70%",
+      "target": "capability:cfo-unit-econ-computability",
+      "verify": "measurement: joint-review 维度均分（cfo-unit-econ-computability·0-100 口径·object=b）"
+    },
+    {
+      "opinion_id": "cap-cfo-output-utilization",
+      "title": "能力改进：cfo-output-utilization 48%→70%",
+      "target": "capability:cfo-output-utilization",
+      "verify": "measurement: joint-review 维度均分（cfo-output-utilization·0-100 口径·object=a）"
+    }
+  ],
+  "card_at": "2026-12-02T01:23:01Z"
+}

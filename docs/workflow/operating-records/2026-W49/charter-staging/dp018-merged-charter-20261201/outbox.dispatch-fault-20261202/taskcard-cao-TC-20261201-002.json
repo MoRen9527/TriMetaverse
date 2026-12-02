@@ -1,0 +1,55 @@
+{
+  "seat": "cao",
+  "task_id": "TC-20261201-002",
+  "items": [
+    {
+      "opinion_id": "cao-0",
+      "title": "U-25..U-27 新条款补入册 commit/意见映射，27 条禁以同一 effective_at 充生效",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq -e '(.upgrade_list|length)==27' close.json；对 U-25..U-27 断言 register_commit 为 40 位且 git -C /srv/fleet/TriMetaverse cat-file -e 成功、opinion_ids 非空、landed_commit!=pending；断言 U-01..U-24 仍 pending 且 upgrade_list_state==extracted。"
+    },
+    {
+      "opinion_id": "cao-3",
+      "title": "四处 false-pass 显式降级：counts_reconcile/commit_message_shape/93 分/closure_rate",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq -e '.self_checks.counts_reconcile==false' plan.json；jq -e '.overflow_checks[2].ok==false or .overflow_checks[2].checked==false' dce.json；jq -e '.score.verdict!=pass or .score.total_pending_weight>0' score.json；jq -e '.closure_rate.rate<1.0' close.json。"
+    },
+    {
+      "opinion_id": "cao-5",
+      "title": "锚面板独立 A/B 双列与分歧 >=2 档落卷，回填 62 条且不重报 inherited_pending",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq -e '.per_seat|length==7' anchor-panel-20261126.json；每席每锚 a/b 均非 null；jq -e '(.divergence|length)>=1'；与 joint-review.anchor_dimensions 对表逐值一致。"
+    },
+    {
+      "opinion_id": "cao-6",
+      "title": "裁决件三绑入卷 + 修 ruling_ref T1115Z 晚于 signed_at 的时点倒挂 + D-88/D-91 链",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/preflight.json",
+      "verify": "jq -e '.ceo_ruling.run_id==run_id and .ceo_ruling.round_count==24 and (.ceo_ruling.signed_at|length)>0' preflight.json；jq -e '.round_count==24 and (.approval_chain|length)>0' close.json；jq -e '.d91_marker.state!=unknown' chain-journal.jsonl；git -C /srv/fleet/TriMetaverse cat-file -e e0dfa6481。"
+    },
+    {
+      "opinion_id": "exp-cao-cao-3",
+      "title": "暴露改进：cao-3（cao 席 34%<40）",
+      "target": "capability:cao-3",
+      "verify": "measurement: cao 席 cao-3 维度分（0-100）"
+    },
+    {
+      "opinion_id": "cao-1",
+      "title": "补齐段产物 run_id 与逐件证据锚",
+      "target": "preflight.json,qualify.json,plan-freeze.json,tree-facts.json",
+      "verify": "四件 run_id 均等于 shift-W48-loop-20261201T100501Z；抽 5 条 agent_readings 的 evidence_ref 可解析且 sha256_16 实测一致。"
+    },
+    {
+      "opinion_id": "cao-2",
+      "title": "七席与 A/B 双列回填",
+      "target": "opinions.json,score-skill.json",
+      "verify": "opinions.json 七席 opinion_id 齐；score-skill ab_columns 每席 a/b 均非 null；divergence_detail.pairs_ge2 有记录或理由。"
+    },
+    {
+      "opinion_id": "cao-4",
+      "title": "close 证据 hash 重算与闭包件补锚",
+      "target": "close.json#/evidence_hashes",
+      "verify": "sha256sum close.json 前 16 位等于 evidence_hashes.close.json.sha256_16；score-skill/subjective 均带锚且复算一致。"
+    }
+  ],
+  "card_at": "2026-12-02T01:23:01Z"
+}
