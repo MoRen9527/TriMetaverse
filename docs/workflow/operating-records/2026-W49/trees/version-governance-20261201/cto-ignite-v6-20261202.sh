@@ -4,12 +4,14 @@
 # v7 变化（相对 v6）：主闸参数 --run-dir→--charter-staging-root（evolution_gate b 单 1ca5adf 形）；消费戳 .evolution-consumed 由 gate 自带
 set -e
 export DCE_EXECUTE=1
+export FADE_PLAN_SPAWN=0
 export TRICO_TC_ROOT=/srv/fleet/TriCompany
 export TRIRMC_DSH_BIN=/srv/fleet/dsh/node_modules/.bin/dsh
 export TRICO_COGNITION_DIR=/srv/fleet/TriCompany/runtime/cognition
 RUN_ID="shift-W49-ignite-$(date -u +%Y%m%dT%H%M%SZ)"
 RUN_DIR=/srv/fleet/TriRMC/runs/$RUN_ID
 mkdir -p "$RUN_DIR"
+chown -R fleet:fleet "$RUN_DIR"
 SIGNED_AT=$(date +%Y-%m-%dT%H:%M:%S%z)
 printf '{\n "decision": "continue",\n "ruling_ref": "CEO 2026-12-02 08:25 三债令：修完再跑一轮（经 BOD-COS 转达·授权在案）",\n "run_id": "%s",\n "round_count": 14,\n "signed_at": "%s"\n}\n' "$RUN_ID" "$SIGNED_AT" > "$RUN_DIR/ceo-ruling.json"
 QROOT=/srv/fleet/TriRMC/round-queue-r13
@@ -24,19 +26,22 @@ if [ -f "$CHART" ] && [ -f /srv/fleet/TriMetaverse/scripts/cfo-charter-gate.py ]
   echo "GATE rc=$GATE_RC :: $(echo "$GATE_OUT" | head -c 400)"
   if [ "$GATE_RC" -ne 0 ]; then echo "GATE FAIL -> refuse ignition"; exit 9; fi
 fi
-# ② 进化闸主闸 v7（动态·施工做没做·批目录 closeout 直读·CEO 08:49/08:50 令·判据件 TC 1ca5adf 形）
-if [ -f /srv/fleet/TriCompany/runtime/cognition/evolution_gate.py ]; then
+# ② 进化闸主闸 v7f（动态·施工做没做·批目录 closeout 直读+上轮 journal 面·CEO 08:49/08:50 令·判据件 TC 1ca5adf 形）
+PREV_RUN=$(ls -td /srv/fleet/TriRMC/runs/*/ 2>/dev/null | sed 's:/$::' | grep -v "$RUN_ID" | head -1)
+if [ -n "$PREV_RUN" ]; then chown -R fleet:fleet "$PREV_RUN" 2>/dev/null || true; fi
+if [ -n "$PREV_RUN" ] && [ -f /srv/fleet/TriCompany/runtime/cognition/evolution_gate.py ]; then
   set +e
-  EVO_OUT=$(sudo -u fleet python3 /srv/fleet/TriCompany/runtime/cognition/evolution_gate.py --mode ignite --charter-staging-root /srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W49/charter-staging 2>&1); EVO_RC=$?
+  EVO_OUT=$(sudo -u fleet python3 /srv/fleet/TriCompany/runtime/cognition/evolution_gate.py --mode ignite --run-dir "$PREV_RUN" --charter-staging-root /srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W49/charter-staging 2>&1); EVO_RC=$?
   set -e
-  echo "EVOLUTION_GATE rc=$EVO_RC :: $(echo "$EVO_OUT" | head -c 300)"
+  echo "EVOLUTION_GATE prev=$PREV_RUN rc=$EVO_RC :: $(echo "$EVO_OUT" | head -c 300)"
   if [ "$EVO_RC" -ne 0 ]; then echo "EVOLUTION GATE FAIL -> refuse ignition (evolution_not_performed)"; exit 8; fi
 fi
 # ③ partial 轮纸单调修（T2a·rc=14 接历史 max 13+1）
-PART_DIR=/srv/fleet/TriRMC/runs/shift-W49-ignite-20261201T214156Z
+PART_DIR=/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z
 if [ -f "$PART_DIR/ceo-ruling.json" ]; then
   cp "$PART_DIR/ceo-ruling.json" "$PART_DIR/ceo-ruling.json.bak-$(date -u +%Y%m%dT%H%M%SZ)" 2>/dev/null || true
-  printf '{\n "decision": "continue",\n "ruling_ref": "CEO 2026-12-02 08:25 order (forwarded; T2a monotonic rc=14)",\n "run_id": "shift-W49-ignite-20261201T214156Z",\n "round_count": 14,\n "signed_at": "%s"\n}\n' "$SIGNED_AT" > "$PART_DIR/ceo-ruling.json"
+  rm -f "$PART_DIR/.ceo-ruling-consumed.json"
+  printf '{\n "decision": "continue",\n "ruling_ref": "CEO 2026-12-02 18:21 order (forwarded; T2a monotonic rc=15)",\n "run_id": "shift-W48-loop-20261201T100501Z",\n "round_count": 15,\n "signed_at": "%s"\n}\n' "$SIGNED_AT" > "$PART_DIR/ceo-ruling.json"
   chown fleet:fleet "$PART_DIR/ceo-ruling.json"
 fi
 chown -R fleet:fleet "$RUN_DIR" "$QROOT"

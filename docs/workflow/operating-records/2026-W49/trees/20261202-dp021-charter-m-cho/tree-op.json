@@ -1,0 +1,94 @@
+{
+  "tree_id": "20261202-dp021-charter-m-cho",
+  "parent_charter": "TC-20261201-002",
+  "week": "2026-W49",
+  "items": [
+    {
+      "item_id": "cho-0",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json",
+      "verify": "python3 断言 set(plan counts 三集合)==set(OP activeTrees)|set(OP topLevelSupplement.items) 且差集为空；jq '[.backfill_owners[]|select(.owner==\"unassigned\")]|length==0'；jq '[.staffing.raci[]|select(.consulted or "
+    },
+    {
+      "item_id": "cho-1",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq '[.upgrade_ledger[].owner]|unique|length>=5'；jq '[.upgrade_ledger[]|select(.owner==\"unassigned\")]|length==0'；jq '[.upgrade_ledger[].responsibility_face]|unique|length>=4'；jq '[.upgrade_list[]|selec"
+    },
+    {
+      "item_id": "cho-8",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/tree-facts.json",
+      "verify": "jq '[.trees[]|select(.sha256|length==64)]|length==9' tree-facts.json；逐树 manifest 条数==file_count；jq '[.agent_readings[].evidence_ref[]|select(startswith(\"tree-facts.json#/trees/\"))]|length==19' plan.js"
+    },
+    {
+      "item_id": "cho-9",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/score-skill.json",
+      "verify": "jq '.entries|length==7 and .check_time!=\"\" and (.ab_columns|to_entries|all(.value.a!=null and .value.b!=null))' score-skill.json；jq '.divergence_detail.count>=0 and (.pairs_ge2|type==\"array\")' close.j"
+    },
+    {
+      "item_id": "cho-10",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq '.close_evidence_bundle.three_pieces_ok==true and .round_count==24 and .charter_ref!=null' close.json；jq -e 'if .close_acceptance.total==0 then .close_acceptance_check.ok==false else true end' clos"
+    },
+    {
+      "item_id": "exp-cho-cho-1",
+      "target": "capability:cho-1",
+      "verify": "measurement: cho 席 cho-1 维度分（0-100）"
+    },
+    {
+      "item_id": "exp-cho-cho-2",
+      "target": "capability:cho-2",
+      "verify": "measurement: cho 席 cho-2 维度分（0-100）"
+    },
+    {
+      "item_id": "exp-cho-cho-3",
+      "target": "capability:cho-3",
+      "verify": "measurement: cho 席 cho-3 维度分（0-100）"
+    },
+    {
+      "item_id": "exp-cho-cho-4",
+      "target": "capability:cho-4",
+      "verify": "measurement: cho 席 cho-4 维度分（0-100）"
+    },
+    {
+      "item_id": "exp-cho-cho-5",
+      "target": "capability:cho-5",
+      "verify": "measurement: cho 席 cho-5 维度分（0-100）"
+    },
+    {
+      "item_id": "cho-2",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "verify": "断言 final close 的 opinions_in=7、refill.total=上轮 N、refill.missing 与逐条 disposition 对表；fuse_trace.cur!=unknown；digest_rate=items_consumed/opinions_in 可复算；interim close 与 final close 分两卷/两时点留痕。"
+    },
+    {
+      "item_id": "cho-3",
+      "target": "close.json",
+      "verify": "断言 opinion_digest.items=2、consumed=0、rate=0.0；upgrade_consumption.consumed=0（14/14 landed_commit=pending 不得计 consumed）；carry_closure=2/2=1.0；三轴各自有 denominator/numerator；refill_summary.digest_rate 与 cl"
+    },
+    {
+      "item_id": "cho-4",
+      "target": "plan.json",
+      "verify": "断言 form_review.at≠plan.check_time 且 form_review.by≠plan.generator；five_elements 含回呈项≥1、round_count!=null、signed_at!=null、charter_ref 指任务书；approval_chain 节点≥3 且各有席/时点。"
+    },
+    {
+      "item_id": "cho-5",
+      "target": "plan.json",
+      "verify": "断言 review_seat_load 含 cao/cfo/cho/coo/cos/cpo/cto 7 席；COS 负载较 9 下降且 seat_overload 附 relief_owner/relief_at；RACI COS 主责占比<100%；15 项 backfill owner 非 unassigned。"
+    },
+    {
+      "item_id": "cho-6",
+      "target": "close.json",
+      "verify": "断言 sha256_16(close.json)==evidence_hashes.close.json（或注 self-reference 豁免）；composite 按 recipe 复算==086dbf7d54d3ad25；evidence_hashes 覆盖 run-dir 全件；14/14 件 run_id 同串。"
+    },
+    {
+      "item_id": "cho-7",
+      "target": "close.json",
+      "verify": "断言 source!=joint 或 degraded=true 时 seven_seats.ok=false；present=7 且 missing=[] 仅在本轮 7 席独立卷齐时成立；ab_columns 每席 a/b 非 null；divergence 对 |Δ|≥2 逐条列席不抹平；refill.total=上轮 N。"
+    }
+  ],
+  "owner_seat": "m-cho",
+  "executor_domain": "M-local",
+  "deps": [],
+  "sla": "2026-12-03T12:00:00+0800",
+  "created_by": "COS",
+  "created_at": "2026-12-02T22:30:04+0800",
+  "note": "按 CEO 22:28 纠偏：119 条任务书拆树派工·一任务一分支·改 fade-001 代码→产候选；本树=seat 域条目全集"
+}

@@ -1,0 +1,54 @@
+{
+  "tree_id": "20261202-dp021-charter-m-cao",
+  "parent_charter": "TC-20261201-002",
+  "week": "2026-W49",
+  "items": [
+    {
+      "item_id": "cao-0",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq -e '(.upgrade_list|length)==27' close.json；对 U-25..U-27 断言 register_commit 为 40 位且 git -C /srv/fleet/TriMetaverse cat-file -e 成功、opinion_ids 非空、landed_commit!=pending；断言 U-01..U-24 仍 pending 且 upgr"
+    },
+    {
+      "item_id": "cao-3",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq -e '.self_checks.counts_reconcile==false' plan.json；jq -e '.overflow_checks[2].ok==false or .overflow_checks[2].checked==false' dce.json；jq -e '.score.verdict!=pass or .score.total_pending_weight>0"
+    },
+    {
+      "item_id": "cao-5",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq -e '.per_seat|length==7' anchor-panel-20261126.json；每席每锚 a/b 均非 null；jq -e '(.divergence|length)>=1'；与 joint-review.anchor_dimensions 对表逐值一致。"
+    },
+    {
+      "item_id": "cao-6",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/preflight.json",
+      "verify": "jq -e '.ceo_ruling.run_id==run_id and .ceo_ruling.round_count==24 and (.ceo_ruling.signed_at|length)>0' preflight.json；jq -e '.round_count==24 and (.approval_chain|length)>0' close.json；jq -e '.d91_ma"
+    },
+    {
+      "item_id": "exp-cao-cao-3",
+      "target": "capability:cao-3",
+      "verify": "measurement: cao 席 cao-3 维度分（0-100）"
+    },
+    {
+      "item_id": "cao-1",
+      "target": "preflight.json,qualify.json,plan-freeze.json,tree-facts.json",
+      "verify": "四件 run_id 均等于 shift-W48-loop-20261201T100501Z；抽 5 条 agent_readings 的 evidence_ref 可解析且 sha256_16 实测一致。"
+    },
+    {
+      "item_id": "cao-2",
+      "target": "opinions.json,score-skill.json",
+      "verify": "opinions.json 七席 opinion_id 齐；score-skill ab_columns 每席 a/b 均非 null；divergence_detail.pairs_ge2 有记录或理由。"
+    },
+    {
+      "item_id": "cao-4",
+      "target": "close.json#/evidence_hashes",
+      "verify": "破环 canonical 复算一致：python3 读 close.json→json.loads→pop('evidence_hashes')+pop('verification_anchor')→json.dumps(ensure_ascii=False,sort_keys=True,separators=(',',':'))→sha256 hexdigest 前16 == evidence_"
+    }
+  ],
+  "owner_seat": "m-cao",
+  "executor_domain": "M-local",
+  "deps": [],
+  "sla": "2026-12-03T12:00:00+0800",
+  "created_by": "COS",
+  "created_at": "2026-12-02T22:30:04+0800",
+  "note": "按 CEO 22:28 纠偏：119 条任务书拆树派工·一任务一分支·改 fade-001 代码→产候选；本树=seat 域条目全集"
+}

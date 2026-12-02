@@ -1,0 +1,79 @@
+{
+  "tree_id": "20261202-dp021-charter-m-coo",
+  "parent_charter": "TC-20261201-002",
+  "week": "2026-W49",
+  "items": [
+    {
+      "item_id": "coo-0",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/plan_enricher.py",
+      "verify": "python3 断言 batch_timetable 每行 planned_at 非空时 ≤ started_at ≤ actual_at，deviation_s=(actual-planned) 一致；注入 planned=actual+31s 负例，plan.window_conflicts 非空且 verdict=fail。"
+    },
+    {
+      "item_id": "coo-1",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "verify": "jq 断言 manifest.close_contract.ok=false 时 close.run_state≠succeeded 且 notify.status≠sent；注入 total=0/to=[] 负例 close 返回 rc=2 且 stop_record 非空。"
+    },
+    {
+      "item_id": "coo-6",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/plan_enricher.py",
+      "verify": "jq 断言9树sha256长度=64、files覆盖file_count、tree-facts.run_id与run_id同值、migrate dest_observed.path在盘或missing_dest非空；改一字节负例hash不符。"
+    },
+    {
+      "item_id": "coo-9",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "verify": "jq 断言 refill_summary.prev_total=62、current_total=2、items长度=62、missing为空或显式列；joint-review.json缺席时refill_pending=true；注入prev_total=62/items=0负例close fail。"
+    },
+    {
+      "item_id": "coo-11",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "verify": "jq 断言 close_evidence_bundle四字段非null且three_pieces_ok=true，或close.run_state=partial；chain-journal含approval_chain且ruling_receipt.consumed=true；注入bundle三空负例notify.status≠sent。"
+    },
+    {
+      "item_id": "exp-coo-coo-a1",
+      "target": "capability:coo-a1",
+      "verify": "measurement: coo 席 coo-a1 维度分（0-100）"
+    },
+    {
+      "item_id": "exp-coo-coo-a2",
+      "target": "capability:coo-a2",
+      "verify": "measurement: coo 席 coo-a2 维度分（0-100）"
+    },
+    {
+      "item_id": "exp-coo-coo-a3",
+      "target": "capability:coo-a3",
+      "verify": "measurement: coo 席 coo-a3 维度分（0-100）"
+    },
+    {
+      "item_id": "coo-2",
+      "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/close.json",
+      "verify": "closed 数=已消费意见数；digest_rate>0；refill.missing 含 2 条 deferred；handoff.present=true 且 receipt 可解析；closure_rate 与 items_consumed 一致。"
+    },
+    {
+      "item_id": "coo-3",
+      "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/tree-facts.json",
+      "verify": "两树各 3 时点有序且 duration_s≤window_s；tree_op_size 非 null；迁移拍时点不等于 generated_at；chain-journal 有对应 migrate 事件。"
+    },
+    {
+      "item_id": "coo-4",
+      "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/score.json",
+      "verify": "manifest.missing=[]；acceptance.total=3 且 by_family 键齐；plan-freeze tree 集=tree-facts 21；snapshot 件集=plan migrate∪dead_letter；B 面十段记录可逐段解析。"
+    },
+    {
+      "item_id": "coo-5",
+      "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/manifest.json",
+      "verify": "每件 present=true 且 sha256_16 非空、run_id_match=true、parse_ok=true；agent_readings evidence_ref 唯一组合>1 且逐条含树/件锚；close_evidence_bundle 无 null。"
+    },
+    {
+      "item_id": "coo-7",
+      "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/close.json",
+      "verify": "三绑字段均非空且同值；three_pieces_ok=true；d91_marker.state≠unknown 且 ruling_receipt.consumed=true；审批链每节点有 signed_at。"
+    }
+  ],
+  "owner_seat": "m-coo",
+  "executor_domain": "M-local",
+  "deps": [],
+  "sla": "2026-12-03T12:00:00+0800",
+  "created_by": "COS",
+  "created_at": "2026-12-02T22:30:04+0800",
+  "note": "按 CEO 22:28 纠偏：119 条任务书拆树派工·一任务一分支·改 fade-001 代码→产候选；本树=seat 域条目全集"
+}

@@ -1,0 +1,249 @@
+{
+  "tree_id": "20261202-dp021-charter-m-cto",
+  "parent_charter": "TC-20261201-002",
+  "week": "2026-W49",
+  "items": [
+    {
+      "item_id": "cto-0",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json",
+      "verify": "python3 断言：两 dest 目录存在且 sha 可复算，或 migrate 项带 not_landed_reason；set(D族)==set(top_level_items.name)；sum(counts.values())==sum(len(f.items))==len(flat items)；backfill_owners 无 unassigned 或 unassigned_ite"
+    },
+    {
+      "item_id": "cto-8",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq 断言 close_acceptance.total=0 时 close_acceptance_check.ok=false 且 reason 含 no_acceptance_source；total>0 时 source 非 null。"
+    },
+    {
+      "item_id": "cto-9",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq 断言 ref 指向的 JSON 路径存在且 4 项逐项有 verdict；present 与 path 存在性一致；wrong_order_count=4。"
+    },
+    {
+      "item_id": "cto-10",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq 断言 items_consumed 等于 upgrade_ledger 中 consumed=true 的条数；digest_rate 等于 items_consumed 除以上轮 opinions_total；disposition 与 consumed 字段一致。"
+    },
+    {
+      "item_id": "cto-11",
+      "target": "/srv/fleet/TriRMC/src/fade001/chain_runner.ts",
+      "verify": "逐段 diff 两 STAGES 表；断言 dual_form_gate.active_form 与回退形非空；pytest test_spawn_vs_cli_equivalence 通过；run-dir score-skill.ab_columns 非 null。"
+    },
+    {
+      "item_id": "exp-cto-cto-5",
+      "target": "capability:cto-5",
+      "verify": "measurement: cto 席 cto-5 维度分（0-100）"
+    },
+    {
+      "item_id": "cap-cos-flow-integrity",
+      "target": "capability:cos-flow-integrity",
+      "verify": "measurement: joint-review 维度均分（cos-flow-integrity·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cos-ledger-sync",
+      "target": "capability:cos-ledger-sync",
+      "verify": "measurement: joint-review 维度均分（cos-ledger-sync·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cos-review-discipline",
+      "target": "capability:cos-review-discipline",
+      "verify": "measurement: joint-review 维度均分（cos-review-discipline·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cos-gate-compliance",
+      "target": "capability:cos-gate-compliance",
+      "verify": "measurement: joint-review 维度均分（cos-gate-compliance·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-coo-a1",
+      "target": "capability:coo-a1",
+      "verify": "measurement: joint-review 维度均分（coo-a1·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-coo-a2",
+      "target": "capability:coo-a2",
+      "verify": "measurement: joint-review 维度均分（coo-a2·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-coo-a3",
+      "target": "capability:coo-a3",
+      "verify": "measurement: joint-review 维度均分（coo-a3·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-coo-b1",
+      "target": "capability:coo-b1",
+      "verify": "measurement: joint-review 维度均分（coo-b1·0-100 口径·object=b）"
+    },
+    {
+      "item_id": "cap-coo-b2",
+      "target": "capability:coo-b2",
+      "verify": "measurement: joint-review 维度均分（coo-b2·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cao-1",
+      "target": "capability:cao-1",
+      "verify": "measurement: joint-review 维度均分（cao-1·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cao-2",
+      "target": "capability:cao-2",
+      "verify": "measurement: joint-review 维度均分（cao-2·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cao-3",
+      "target": "capability:cao-3",
+      "verify": "measurement: joint-review 维度均分（cao-3·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cao-4",
+      "target": "capability:cao-4",
+      "verify": "measurement: joint-review 维度均分（cao-4·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cpo-1",
+      "target": "capability:cpo-1",
+      "verify": "measurement: joint-review 维度均分（cpo-1·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cpo-2",
+      "target": "capability:cpo-2",
+      "verify": "measurement: joint-review 维度均分（cpo-2·0-100 口径·object=b）"
+    },
+    {
+      "item_id": "cap-cpo-3",
+      "target": "capability:cpo-3",
+      "verify": "measurement: joint-review 维度均分（cpo-3·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cpo-4",
+      "target": "capability:cpo-4",
+      "verify": "measurement: joint-review 维度均分（cpo-4·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cto-1",
+      "target": "capability:cto-1",
+      "verify": "measurement: joint-review 维度均分（cto-1·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cto-2",
+      "target": "capability:cto-2",
+      "verify": "measurement: joint-review 维度均分（cto-2·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cto-3",
+      "target": "capability:cto-3",
+      "verify": "measurement: joint-review 维度均分（cto-3·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cto-4",
+      "target": "capability:cto-4",
+      "verify": "measurement: joint-review 维度均分（cto-4·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cto-5",
+      "target": "capability:cto-5",
+      "verify": "measurement: joint-review 维度均分（cto-5·0-100 口径·object=b）"
+    },
+    {
+      "item_id": "cap-cho-1",
+      "target": "capability:cho-1",
+      "verify": "measurement: joint-review 维度均分（cho-1·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cho-2",
+      "target": "capability:cho-2",
+      "verify": "measurement: joint-review 维度均分（cho-2·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cho-3",
+      "target": "capability:cho-3",
+      "verify": "measurement: joint-review 维度均分（cho-3·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cho-4",
+      "target": "capability:cho-4",
+      "verify": "measurement: joint-review 维度均分（cho-4·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cho-5",
+      "target": "capability:cho-5",
+      "verify": "measurement: joint-review 维度均分（cho-5·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cfo-cost-decomposability",
+      "target": "capability:cfo-cost-decomposability",
+      "verify": "measurement: joint-review 维度均分（cfo-cost-decomposability·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cfo-guardrail-presence",
+      "target": "capability:cfo-guardrail-presence",
+      "verify": "measurement: joint-review 维度均分（cfo-guardrail-presence·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cap-cfo-unit-econ-computability",
+      "target": "capability:cfo-unit-econ-computability",
+      "verify": "measurement: joint-review 维度均分（cfo-unit-econ-computability·0-100 口径·object=b）"
+    },
+    {
+      "item_id": "cap-cfo-output-utilization",
+      "target": "capability:cfo-output-utilization",
+      "verify": "measurement: joint-review 维度均分（cfo-output-utilization·0-100 口径·object=a）"
+    },
+    {
+      "item_id": "cto-1",
+      "target": "src/fade001/chain_runner.ts;runtime/cognition/chain_runner.py",
+      "verify": "node --import tsx --test test/fade001/chain_runner.test.ts 通过；新增测试比对两文件段名/顺序完全相等，或 Python 入口拒绝运行并打印指向 TS 件。"
+    },
+    {
+      "item_id": "cto-2",
+      "target": "manifest.json#/close_contract;close.json#/close_evidence_bundle;notify_done.json",
+      "verify": "jq 断言 close_contract.ok=true 且 run_state_source 非 null；close_contract=false 的 fixture 断言 notify_done 不生成或 status=blocked；run_state 与 close.json 同值。"
+    },
+    {
+      "item_id": "cto-3",
+      "target": "chain-journal.jsonl;src/fade001/chain_runner.ts",
+      "verify": "jq 断言 chain-journal 至少 1 行 event=approval_chain；缺该事件的 fixture 链 fail-closed；chain_end.ruling_receipt.consumed 与 .ceo-ruling-consumed.json 一致。"
+    },
+    {
+      "item_id": "cto-4",
+      "target": "close.json#/close_acceptance;close.json#/close_acceptance_check;runtime/cognition/close_skill_spawn.py",
+      "verify": "jq 断言 total=0 时 close_acceptance_check.ok 不得为 true；空卷 fixture 断言 check=fail/not_applicable。"
+    },
+    {
+      "item_id": "cto-5",
+      "target": "test/fade001/chain_runner.test.ts;test/fade001/rollback_wiring.test.ts",
+      "verify": "test-report.json 可解析且 run_id 同串、exit_code=0；sha256sum 复算与卷内记录一致；删 report 的 fixture 断言 close 门拒。"
+    },
+    {
+      "item_id": "cto-6",
+      "target": "plan.json#/risk_grading;plan.json#/staffing;plan.json#/backfill_owners",
+      "verify": "jq 断言 risk_grading.entries 非空且 backfill_owners 的 owner 去重后多于 1 种；每个 high 条目有 owner/mitigation/deadline；COS 负载有减载时点。"
+    },
+    {
+      "item_id": "cto-7",
+      "target": "test/fade001/rollback_wiring.test.ts",
+      "verify": "rollback-drill.json 存在且 run_id 同串；head_after=last_build_base、pending=false、streak 递增；缺 drill 的 close 门告警。"
+    },
+    {
+      "item_id": "cto-12",
+      "target": "runtime/cognition/loop_joint_review_spawn.py;runtime/cognition/close_skill_spawn.py",
+      "verify": "joint-review.json 存在且 opinions_total 不少于 7、ab_columns 七席非 null、refill.items 对表上轮 opinions 无 missing；close.seven_seats.source=joint。"
+    },
+    {
+      "item_id": "cto-13",
+      "target": "preflight.json#/assertions/ceo_ruling;close.json#/round_count;chain-journal.jsonl",
+      "verify": "jq 断言 close.round_count 非 null 且 charter_ref 非 null；preflight.ceo_ruling 的 run_id/round_count/signed_at 三件同串；git cat-file -e e0dfa6481 且卷内 charter_ref 指该 commit。"
+    },
+    {
+      "item_id": "cto-14",
+      "target": "chain-journal.jsonl#/chain_end.d91_marker;src/fade001/chain_runner.ts",
+      "verify": "jq 断言 chain_end 的 d91_marker.state 非 unknown 且 ruling_receipt.consumed=true；缺 bare 或 receipt 的 fixture 断言 check-failed/fail-closed。"
+    }
+  ],
+  "owner_seat": "m-cto",
+  "executor_domain": "M-local",
+  "deps": [],
+  "sla": "2026-12-03T12:00:00+0800",
+  "created_by": "COS",
+  "created_at": "2026-12-02T22:30:04+0800",
+  "note": "按 CEO 22:28 纠偏：119 条任务书拆树派工·一任务一分支·改 fade-001 代码→产候选；本树=seat 域条目全集"
+}
