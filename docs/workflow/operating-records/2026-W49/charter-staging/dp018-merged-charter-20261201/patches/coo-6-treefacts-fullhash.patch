@@ -1,0 +1,47 @@
+diff --git a/runtime/cognition/plan_enricher.py b/runtime/cognition/plan_enricher.py
+index 1aa21c7..8ea6342 100644
+--- a/runtime/cognition/plan_enricher.py
++++ b/runtime/cognition/plan_enricher.py
+@@ -55,6 +55,8 @@ def _tree_facts_for(tree_dir: Path) -> dict | None:
+             "total_bytes": len(data),
+             "tree_op_size": None,
+             "sha256_16": hashlib.sha256(data).hexdigest()[:16],
++            "sha256": hashlib.sha256(data).hexdigest(),   # coo-6：全量 64 hex
++            "manifest": [{"rel": Path(tree_dir).name, "bytes": len(data), "sha256_16": hashlib.sha256(data).hexdigest()[:16]}],
+             "mtime": datetime.fromtimestamp(tree_dir.stat().st_mtime, timezone.utc).isoformat(),
+         }
+     if not tree_dir.is_dir():
+@@ -70,12 +72,22 @@ def _tree_facts_for(tree_dir: Path) -> dict | None:
+         except OSError:
+             continue
+     mt = max([f.stat().st_mtime for f in files], default=tree_dir.stat().st_mtime)
++    _manifest: list[dict] = []   # coo-6：逐文件 manifest（条数==file_count）
++    for f in sorted(files, key=lambda x: str(x)):
++        try:
++            _b = f.read_bytes()
++            _manifest.append({"rel": str(f.relative_to(tree_dir)), "bytes": len(_b),
++                              "sha256_16": hashlib.sha256(_b).hexdigest()[:16]})
++        except OSError:
++            continue
+     return {
+         "path": str(tree_dir),
+         "file_count": len(files),
+         "total_bytes": total,
+         "tree_op_size": op.stat().st_size if op.is_file() else None,
+         "sha256_16": h.hexdigest()[:16],
++        "sha256": h.hexdigest(),   # coo-6：全量 64 hex
++        "manifest": _manifest,
+         "mtime": datetime.fromtimestamp(mt, timezone.utc).isoformat(),
+     }
+ 
+@@ -171,7 +183,9 @@ def enrich_plan(plan: dict, run_dir: Path, tmv_root: str | None) -> dict:
+             if tf:
+                 facts[tid] = tf
+     tf_doc = {"generated_at": datetime.now(timezone.utc).isoformat(),
+-              "source_week": from_week, "trees": facts}
++              "source_week": from_week,
++              "run_id": str(Path(run_dir).name),   # coo-6：tree-facts 携 run_id
++              "trees": facts}
+     (run_dir / "tree-facts.json").write_text(
+         __import__("json").dumps(tf_doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+     stats["tree_facts"] = len(facts)
