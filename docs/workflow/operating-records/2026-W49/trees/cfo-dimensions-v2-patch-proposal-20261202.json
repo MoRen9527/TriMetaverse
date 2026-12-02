@@ -1,0 +1,85 @@
+{
+  "_meta": {
+    "title": "CFO 维度表 v2 改造 patch 提案（候 CEO 批·不直接改冻结表）",
+    "proposer": "CFO (m-cfo)",
+    "proposed_at": "2026-12-02T10:31+0800",
+    "target_file": "TriCompany/runtime/cognition/fade001-dimensions-v1.json",
+    "current_version": "1.1.0",
+    "proposed_version": "2.0.0",
+    "version_bump_reason": "破坏性变更：删除 2 个维度 + 改造 3 个维度 + 新增 1 个（5→4·cfo 席）",
+    "依据": [
+      "CEO 2026-12-01 20:51 整改令（七席重审维度）",
+      "CFO 维度重审卷 trees/joint-review-dimension-review-20261201/cfo-dimension-review.md（判据自检：今晚 skipped 三项全 0）",
+      "CEO 2026-12-02 08:25 铁律（没有正确的任务书 CFO 直接拦）",
+      "本轮暴露读数：cfo-cost-decomposability 32%<40 · cfo-guardrail-presence 36%<40（dp018 item#2/#3 来源）"
+    ],
+    "approval_required": "CEO（冻结表变更）→ 批后由 CTO 面落盘",
+    "apply_note": "本 patch 为声明式提案；批准后由有权席按 §cfo.dimensions 全量替换（不做增量 merge·避免新旧混存）"
+  },
+  "cfo": {
+    "dimensions_replace_all": [
+      {
+        "id": "cfo-exec-guardrail-coverage",
+        "name": "执行护栏覆盖度",
+        "definition": "「挂载点存在 ⟹ 必须有消费方」：任务书/产出的每一处挂载/提交动作，必须能 grep 到 ≥1 处读取/消费代码或流程（如 trees/ 读取面、charter-staging 扫描面）；零读取=不达标（0 分）。跨周/跨面挂载另须当轮面断言（周目录=当周·或 week_exception 特批）。",
+        "object_scope": "both",
+        "replaces": ["cfo-guardrail-presence"],
+        "rationale": "原 guardrail-presence 只查预算护栏四件（余额门/累计门/读数行/告警字段）——对「挂载了没人取」这类致命问题完全盲。改造后直指 b（协议遵循与实现度）。",
+        "detection": "机械可验：grep 挂载路径的读取面；零命中即不达标",
+        "empirical": "今晚 skipped 案例：trees/ 零读取面 → 本维度 0 分（原维度 PASS）"
+      },
+      {
+        "id": "cfo-cost-closure",
+        "name": "成本-产出闭环度",
+        "definition": "「花的钱必有终态」：每个发生成本的阶段必有产出物，且产出物必有下游消费记录（谁消费/如何消费/何时——who/how/when 三要素）或显式丢弃处置；有成本无产出，或有产出无消费且无处置=不达标。",
+        "object_scope": "both",
+        "replaces": ["cfo-output-utilization"],
+        "rationale": "原 output-utilization 只查意见类产出的消费率——对「施工步 skipped 致零产出」盲。改造后直指 a（实际改进）。",
+        "detection": "机械可验：cost-log 非空的阶段 → 必须有产出指纹；产出 → 必须有消费/处置记录",
+        "empirical": "今晚 skipped：施工阶段产出 0 且无消费记录 → 本维度 0 分"
+      },
+      {
+        "id": "cfo-temporal-cost-attribution",
+        "name": "时序成本归因",
+        "definition": "「时间窗可对齐」：每阶段成本能对齐到起止时刻；阶段耗时为 0 或缺失却声称完成=不达标（说明未真跑）；跨日/跨周成本能分日拆且各日合计与总额一致。",
+        "object_scope": "both",
+        "replaces": [],
+        "rationale": "新增——CEO 定谳 a 含「时序」·原 5 维度无任何时序面。",
+        "detection": "机械可验：cost-log 每行 duration_s + started/finished；零耗时完成声明即不达标",
+        "empirical": "今晚 skipped：施工阶段零成本零产出却计入完成 → 不达标"
+      },
+      {
+        "id": "cfo-ledger-fidelity",
+        "name": "账目保真度（附列观测）",
+        "definition": "消费面账目覆盖度：spawn 面（cost-log 有账）/会话面（transcript usage 可采）/订阅其他面（可识别）三面中可归属项数 ≥2 且存在未归因残差时有升级路径；三面皆无可归属或无残差处置=不达标。**本维度仅作附列观测·不参与质量分**（D-86：成本不入质量分）。",
+        "object_scope": "both",
+        "replaces": ["cfo-cost-decomposability"],
+        "rationale": "原 cost-decomposability 语义保留但降为附列观测——它衡量账目保真（有价值的支撑面），但不该与交付质量同权参与评分（否则重演 D-86 违例）。",
+        "detection": "机械可验：cost-log 覆盖 + 残差处置字段",
+        "empirical": "本轮暴露 32%<40 —— 降为观测面后不再以质量分权重计"
+      }
+    ],
+    "dimensions_removed": [
+      {
+        "id": "cfo-unit-econ-computability",
+        "rationale": "商业模型分析维度（单位经济可算性）——置于 FADE-001 工程交付联审语境属错位维度；其关切在 BusinessStrategy / 商业面单独守。",
+        "disposition": "移出联审维度表·归档至 CFO 域内商业分析工具箱（不删知识·只是不入联审评分）"
+      },
+      {
+        "id": "cfo-two-axis-separation",
+        "rationale": "D-86 合规检查——属「元规则遵守」，应由制度闸（如 score breakdown 校验脚本）机械守，不该占一个质量评分维度位。",
+        "disposition": "转为机械校验项（建议入 score_engine 输出自检·非评分维度）"
+      }
+    ]
+  },
+  "_selfcheck": {
+    "判据自检（CEO 要求④·施工步不可达重演能否打下）": {
+      "cfo-exec-guardrail-coverage": "能——grep trees/ 读取面=0 处 → 0 分（今晚实证）",
+      "cfo-cost-closure": "能——skipped 阶段产出 0 无消费 → 0 分",
+      "cfo-temporal-cost-attribution": "能——施工阶段零耗时零成本却称完成 → 不达标",
+      "结论": "三个新维度任一即可打穿今晚案例·原 5 维度一个都不能"
+    },
+    "配套硬闸建议（跨席）": "任一维度不达标 → 总分硬顶 ≤40（今晚 45.32 正是多维度平均稀释致命项的产物）",
+    "不做的事": "本 patch 不改冻结表本体——候 CEO 批后由 CTO 面落盘；本席只出声明式提案"
+  }
+}
