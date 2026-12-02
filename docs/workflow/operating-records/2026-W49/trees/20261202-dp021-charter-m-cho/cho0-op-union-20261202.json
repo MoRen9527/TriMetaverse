@@ -1,0 +1,31 @@
+{
+ "sourceOfTruth": "cho-0 OP 侧并集供料件（dp021 树·W49）",
+ "prepared_by": "CHO",
+ "prepared_at": "2026-12-02 22:33 +0800",
+ "finding": "W49 OP 缺 topLevelSupplement 键（W48 有·隔周断档）——本件即补件提案；activeTrees 现势=1（['dp058-adoption-wiring-20261129']）",
+ "proposed_topLevelSupplement": {
+  "supplementedAt": "2026-12-02T22:33+0800",
+  "authority": "cho-0 四表并集化（dp021 树·供 COS 收口应用）",
+  "items": [
+   "OP-202611-W49-001.json",
+   "OP-202611-W49-001.unresolved-items.md",
+   "cfo-quota-daily-w49.md",
+   "company-demand-pool.md",
+   "daily-progress.md",
+   "scoring-ledger-w49.md",
+   "task-inventory-20261130.md",
+   "todo-list-20261123.md"
+  ],
+  "conveneDir": "convene/",
+  "missing_declared": [],
+  "note": "items=W49 根实盘文件集（实盘为准·auto）"
+ },
+ "activeTrees": [
+  "dp058-adoption-wiring-20261129"
+ ],
+ "assert_script": "python3: import json;op=json.load(open(OP));plan=json.load(open(plan_json));u=set(op['activeTrees'])|set(op['topLevelSupplement']['items']);c=set(plan['counts']['migrate_list'])|set(plan['counts']['keep_list'])|set(plan['counts']['carry_over_list']);assert not (u^c)",
+ "followup": [
+  "sg 侧 plan.json 落笔候数据面/值席",
+  "W50 OP 生成时须带 topLevelSupplement（防再断档·候 COS/COO 采纳）"
+ ]
+}
