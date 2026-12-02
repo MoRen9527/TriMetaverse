@@ -1,0 +1,61 @@
+{
+ "sourceOfTruth": "cho-1 规则表扩展（9 条待定 pattern→face/owner·供 FSD 二跑）",
+ "prepared_by": "CHO",
+ "prepared_at": "2026-12-02 22:38 +0800",
+ "note": "顺序敏感：specific 在前·general 在后；命中即停",
+ "rules": [
+  {
+   "pattern": "ceo_ruling",
+   "face": "批权",
+   "owner": "CHO"
+  },
+  {
+   "pattern": "credentials",
+   "face": "留痕",
+   "owner": "CTO"
+  },
+  {
+   "pattern": "ignite.log",
+   "face": "执行",
+   "owner": "COO"
+  },
+  {
+   "pattern": "batch_timetable",
+   "face": "迁移",
+   "owner": "COO"
+  },
+  {
+   "pattern": "week_math",
+   "face": "迁移",
+   "owner": "COO"
+  },
+  {
+   "pattern": "families",
+   "face": "迁移",
+   "owner": "COO"
+  },
+  {
+   "pattern": "score-skill",
+   "face": "评审",
+   "owner": "CPO"
+  },
+  {
+   "pattern": "exam",
+   "face": "评审",
+   "owner": "CPO"
+  },
+  {
+   "pattern": "opinions",
+   "face": "评审",
+   "owner": "CPO"
+  }
+ ],
+ "rationale": {
+  "ceo_ruling": "批权/授权面=CHO(cho-4 维)",
+  "credentials": "凭证留痕=CTO",
+  "ignite.log": "点火执行面=COO",
+  "batch_timetable/week_math/families": "迁移范围/排程面=COO",
+  "score-skill/exam/opinions": "评审落卷面=CPO"
+ },
+ "followup": "FSD 二跑后我复核 27/27 命中+断言；若仍有未命中=回退待定接受形（非 silent 合法）"
+}
