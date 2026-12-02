@@ -17,9 +17,9 @@
 - **CTO 复跑 gate+closeout 18 passed**·A4 微笔 `aa81ab6` 同批核过（warns absent）
 - **复核通过·收口放行**（CTO 22:37）
 
-## 三 · 四硬项（FSD 回执锚）
+## 三 · 四硬项（FSD 回执锚·PM M-1 勘正后）
 
-- changed_files=改闸+cos_closeout 扩+A4 微笔（TC `d2d15c0`+`aa81ab6`）
+- changed_files=**TC `d2d15c0` 单笔**（改闸+cos_closeout 扩+A4 微笔在内·**`aa81ab6` 已勘出**：实查不在 TC 仓——在 **TriRMC 仓**且属 **dp021-s4** A4 微笔·在候选支 `dp021-s4-a1a6-assertions@aa81ab6` 未合入 dev——**不属本包**·走其自身 dp021-s4 提审链·COS 自领：转述 CTO「aa81ab6 同批核过」进收口包未核仓向=跨仓混读族再一例）
 - self_test=18 passed+六案
 - git=TC 链（支/基待 FSD 补载）
 - impact=进化闸消费面+收口器字段面（v7 链生效面）
