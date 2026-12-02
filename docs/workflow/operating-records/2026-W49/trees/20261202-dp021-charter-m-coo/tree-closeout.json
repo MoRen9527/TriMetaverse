@@ -1,0 +1,75 @@
+{
+  "tree_id": "20261202-dp021-charter-m-coo",
+  "status": "closed",
+  "closed_by": "COS",
+  "closed_at": "2026-12-03T00:09:13+0800",
+  "items": [
+    {
+      "item_id": "coo-0",
+      "status": "done",
+      "evidence": "patch 全交+apply 落（f9162512 批1+b5e3c84 批2）"
+    },
+    {
+      "item_id": "coo-1",
+      "status": "done",
+      "evidence": "patch 全交+apply 落（f9162512 批1+b5e3c84 批2）"
+    },
+    {
+      "item_id": "coo-6",
+      "status": "done",
+      "evidence": "patch 全交+apply 落（f9162512 批1+b5e3c84 批2）"
+    },
+    {
+      "item_id": "coo-9",
+      "status": "done",
+      "evidence": "patch 全交+apply 落（f9162512 批1+b5e3c84 批2）"
+    },
+    {
+      "item_id": "coo-11",
+      "status": "done",
+      "evidence": "patch 全交+apply 落（f9162512 批1+b5e3c84 批2）"
+    },
+    {
+      "item_id": "exp-coo-coo-a1",
+      "status": "done",
+      "evidence": "能力改进卷 4286a49fc"
+    },
+    {
+      "item_id": "exp-coo-coo-a2",
+      "status": "done",
+      "evidence": "能力改进卷 4286a49fc"
+    },
+    {
+      "item_id": "exp-coo-coo-a3",
+      "status": "done",
+      "evidence": "能力改进卷 4286a49fc"
+    },
+    {
+      "item_id": "coo-2",
+      "status": "done",
+      "evidence": "patch 全交+apply 落（f9162512 批1+b5e3c84 批2）"
+    },
+    {
+      "item_id": "coo-3",
+      "status": "done",
+      "evidence": "patch 全交+apply 落（f9162512 批1+b5e3c84 批2）"
+    },
+    {
+      "item_id": "coo-4",
+      "status": "done",
+      "evidence": "patch 全交+apply 落（f9162512 批1+b5e3c84 批2）"
+    },
+    {
+      "item_id": "coo-5",
+      "status": "done",
+      "evidence": "patch 全交+apply 落（f9162512 批1+b5e3c84 批2）"
+    },
+    {
+      "item_id": "coo-7",
+      "status": "done",
+      "evidence": "patch 全交+apply 落（f9162512 批1+b5e3c84 批2）"
+    }
+  ],
+  "verify_ref": "coo 卡 10 items 全交 patch+三批 apply（f9162512+b5e3c84+c6??）·能力 3=4286a49fc",
+  "note": "13 条全 done（C 组五条批 2 落 b5e3c84）→满收口·候 BOD 验收销账（cpo-0-c 批次一并）"
+}
