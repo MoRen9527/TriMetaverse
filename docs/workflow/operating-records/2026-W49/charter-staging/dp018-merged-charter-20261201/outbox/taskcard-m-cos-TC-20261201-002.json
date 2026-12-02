@@ -1,0 +1,98 @@
+{
+  "seat": "m-cos",
+  "task_id": "TC-20261201-002",
+  "items": [
+    {
+      "opinion_id": "cos-0",
+      "title": "flow integrity｜迁移落点与 handoff 收据仍是同源时点回填",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "cd /srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z && jq -e '.closure_chain.handoff.present==true and (.handoff_items|length)==2 and ([.handoff_items[].receipt_at]|all(.!=null))' close.json；test -d /srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/release-rules-20261118 与 trirmc-orchestration-fact-20261119，且 jq '.migrate[].actual_landed_at' 与 tree-facts.generated_at 不同；重跑 close 后 closure_chain 五段 present 全 true。",
+      "state": "in_progress",
+      "evidence": "暂停令挂起中·18:00 复工候序（cos-0..6 施工未开工）"
+    },
+    {
+      "opinion_id": "cos-6",
+      "title": "anchor-3｜本轮裁决/任务书文件全缺导致三绑只剩 signed_at",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/preflight.json",
+      "verify": "git -C /srv/fleet/TriMetaverse cat-file -e e0dfa6481；cd /srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z && jq -e '.run_id==\"shift-W48-resume48-20261126T031308Z\" and .round_count!=null and .signed_at!=null' ceo-ruling.json；jq -e '.assertions.ceo_ruling.run_id!=null and .assertions.ceo_ruling.round_count!=null' preflight.json；jq -e '.charter_ref!=null and .round_count!=null and .close_evidence_bundle.three_pieces_ok==true' close.json；grep d91 continue。",
+      "state": "in_progress",
+      "evidence": "暂停令挂起中·18:00 复工候序（cos-0..6 施工未开工）"
+    },
+    {
+      "opinion_id": "exp-cos-cos-flow-integrity",
+      "title": "暴露改进：cos-flow-integrity（cos 席 36%<40）",
+      "target": "capability:cos-flow-integrity",
+      "verify": "measurement: cos 席 cos-flow-integrity 维度分（0-100）",
+      "state": "completed",
+      "completed_at": "2026-12-02T15:36:03+0800",
+      "evidence": "cos-exp-measurements-20261202.md（TMV 571b054c6·四维测量+措施机械锚）"
+    },
+    {
+      "opinion_id": "exp-cos-cos-ledger-sync",
+      "title": "暴露改进：cos-ledger-sync（cos 席 33%<40）",
+      "target": "capability:cos-ledger-sync",
+      "verify": "measurement: cos 席 cos-ledger-sync 维度分（0-100）",
+      "state": "completed",
+      "completed_at": "2026-12-02T15:36:03+0800",
+      "evidence": "cos-exp-measurements-20261202.md（TMV 571b054c6·四维测量+措施机械锚）"
+    },
+    {
+      "opinion_id": "exp-cos-cos-review-discipline",
+      "title": "暴露改进：cos-review-discipline（cos 席 31%<40）",
+      "target": "capability:cos-review-discipline",
+      "verify": "measurement: cos 席 cos-review-discipline 维度分（0-100）",
+      "state": "in_progress",
+      "evidence": "暂停令挂起中·18:00 复工候序（cos-0..6 施工未开工）"
+    },
+    {
+      "opinion_id": "exp-cos-cos-gate-compliance",
+      "title": "暴露改进：cos-gate-compliance（cos 席 32%<40）",
+      "target": "capability:cos-gate-compliance",
+      "verify": "measurement: cos 席 cos-gate-compliance 维度分（0-100）",
+      "state": "in_progress",
+      "evidence": "暂停令挂起中·18:00 复工候序（cos-0..6 施工未开工）"
+    },
+    {
+      "opinion_id": "cos-1",
+      "title": "requirement_trace 14 条 U 项充 66 条任务书·fulfilled 与 landed_commit=pending 并存",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "verify": "jq -e '[.requirement_trace.items[]|select(.fulfilled==true and (.evidence|test(\"^U-[0-9]+$\")))]|length==0' close.json；jq -e '[.upgrade_ledger[]|select(.consumed==true and .landed_commit==\"pending\")]|length==0' close.json；closure_rate.closed 与 dispositions.by_status 对表。",
+      "state": "in_progress",
+      "evidence": "暂停令挂起中·18:00 复工候序（cos-0..6 施工未开工）"
+    },
+    {
+      "opinion_id": "cos-2",
+      "title": "close.seven_seats 以 prev-borrow 置 ok=true 且 A/B 双列缺列无门",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "verify": "jq -e '.seven_seats.ok==false and .seven_seat_scope==\"prev-degraded\"' close.json 对 prev-borrow 案；构造七席卷 ab_columns 非 null 正例应 ok=true。",
+      "state": "in_progress",
+      "evidence": "暂停令挂起中·18:00 复工候序（cos-0..6 施工未开工）"
+    },
+    {
+      "opinion_id": "cos-3",
+      "title": "manifest 后写致 close_contract 红面不可见（contract_ok=null→ok=true）",
+      "target": "/srv/fleet/TriRMC/src/fade001/chain_runner.ts",
+      "verify": "jq -e '.contract_sync.contract_ok!=null and (.gate_compliance.six_items|length)==6 and (.escalation_ref!=null)' close.json；构造 contract ok=false 案 close.run_state=failed 且 notify 不触发。",
+      "state": "in_progress",
+      "evidence": "暂停令挂起中·18:00 复工候序（cos-0..6 施工未开工）"
+    },
+    {
+      "opinion_id": "cos-4",
+      "title": "证据哈希面仅 3 件且自哈希在终写前计算（close 3fd8c2af≠实测 0eec0878）",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "verify": "重算 sha256_16：close.evidence_hashes.close.json 与 sha256sum close.json 一致；composite 与按 ordering 拼接实算一致；grep -L '\"run_id\"' *.json 为空。",
+      "state": "in_progress",
+      "evidence": "暂停令挂起中·18:00 复工候序（cos-0..6 施工未开工）"
+    },
+    {
+      "opinion_id": "cos-5",
+      "title": "七席独立卷/分歧/回填缺机械门（close 借 prev、refill=0）",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "verify": "jq -e '(.faces|length)==7 and ([.ab_columns[]|.a,.b]|all(.!=null)) and (.refill.items|length)==.refill.prev_total' joint-review.json；构造缺 1 席案 close 应 failed。",
+      "state": "in_progress",
+      "evidence": "暂停令挂起中·18:00 复工候序（cos-0..6 施工未开工）"
+    }
+  ],
+  "card_at": "2026-12-02T01:29:10Z",
+  "backfill_note": "COS 卡面回填（COO 令截止 17:30·2026-12-02T15:36:03+0800）：exp×4=completed（测量卷交付）·cos-0..6=in_progress（暂停令挂起待 18:00 复工）"
+}
