@@ -1,0 +1,64 @@
+{
+  "seat": "m-cfo",
+  "task_id": "TC-20261201-002",
+  "items": [
+    {
+      "opinion_id": "cfo-0",
+      "title": "dce 四步与 verify/score 段缺 cost 行·补阶段级账与 stage 索引",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/cost-log.jsonl",
+      "verify": "jq -s 断言 cost-log 行 stage 非空且覆盖 {plan_skill,migrate,commit,push,verify,score,close_skill}；每行 stage_row_id 唯一；全行 delta 为 null 时 residual_face 非空且不存在 delta=0。"
+    },
+    {
+      "opinion_id": "exp-cfo-cfo-cost-decomposability",
+      "title": "暴露改进：cfo-cost-decomposability（cfo 席 32%<40）",
+      "target": "capability:cfo-cost-decomposability",
+      "verify": "measurement: cfo 席 cfo-cost-decomposability 维度分（0-100）"
+    },
+    {
+      "opinion_id": "exp-cfo-cfo-guardrail-presence",
+      "title": "暴露改进：cfo-guardrail-presence（cfo 席 36%<40）",
+      "target": "capability:cfo-guardrail-presence",
+      "verify": "measurement: cfo 席 cfo-guardrail-presence 维度分（0-100）"
+    },
+    {
+      "opinion_id": "cfo-1",
+      "title": "单位经济双通道读数门+按席分摊",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "verify": "构造全 null 用例：close.json 出现 unit_econ_unavailable 且不产出 0 均值；构造 delta 用例：unit_econ_computable=true 且 per-seat 成本合计=总成本；pytest test_close_skill_spawn.py -q。"
+    },
+    {
+      "opinion_id": "cfo-2",
+      "title": "意见消费三计数同源+who/how/when 强制",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "verify": "jq 断言 items_consumed==count(state=consumed)==opinions_in-deferred-dropped；digest_rate=consumed/opinions_in；每条 opinion_dispositions 四字段齐；upgrade_ledger 无 owner=unassigned。"
+    },
+    {
+      "opinion_id": "cfo-3",
+      "title": "单源证据索引+终稿哈希复算",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "verify": "重算全部段产物 sha256_16 与索引全等；missing=[]；close.evidence_hashes.close.json==实测 close.json；无 run_id 段产物=0；抽 3 条 plan.agent_readings evidence_ref 可解析到 tree-facts 节点。"
+    },
+    {
+      "opinion_id": "cfo-4",
+      "title": "close 两段式：本轮 joint 未生成即 partial 禁发",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "verify": "构造 joint 缺失用例：close.run_state=partial 且 notify 不发；七席齐用例：seven_seats.source=current、ab_columns 无 null、refill.items_ok=true、subjective n=7；grep 无 prev-borrow 且 run_state=succeeded 组合。"
+    },
+    {
+      "opinion_id": "cfo-5",
+      "title": "round_count 入卷+D-91 链标记落证",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/preflight.py",
+      "verify": "jq 断言 preflight.ceo_ruling 三字段非空；chain-journal 起止 d91_marker.state!=unknown 且 receipt 可追；close_evidence_bundle.three_pieces_ok=true 且 approval_chain 含 COS 挂账号→CEO 签署节点。"
+    },
+    {
+      "opinion_id": "cfo-6",
+      "title": "累计门 null 语义修正+review spawn fail-safe 对齐",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/loop_joint_review_spawn.py",
+      "verify": "构造全 null cost-log：累计门返回 unknown 且触发 d 升级而非静默 0；构造 auto+无 balance：loop_joint_review_spawn paused=true；pytest test_close_skill_spawn.py -q。"
+    }
+  ],
+  "card_at": "2026-12-02T01:29:10Z",
+  "claimed_at": "2026-12-02T09:35:00+0800",
+  "claimed_by": "m-cfo",
+  "claim_note": "认领确认（COS 会话发信失败·改走卷面认领·ListAgents 实核 m-cos 不在列表疑重启中）。9 items 全接。开工序：1/4/9(成本读数类·与拦截闸 cost_gate 面同源)→2/3(维度改进·与维度重审卷衔接)→5/6/7/8(证据与流程类)。跨域改动(5/6/7/8 涉 TriRMC/TriCompany 代码)先勘再动手·遇跨域先报不擅改。回执四硬项(changed_files/self_test/git状态/impact_scope)施工毕一次交。"
+}
