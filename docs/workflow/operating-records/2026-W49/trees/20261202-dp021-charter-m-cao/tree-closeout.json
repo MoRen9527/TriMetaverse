@@ -1,0 +1,51 @@
+{
+  "tree_id": "20261202-dp021-charter-m-cao",
+  "status": "closed",
+  "closed_by": "COS",
+  "closed_at": "2026-12-02T22:33:39+0800",
+  "items": [
+    {
+      "item_id": "cao-0",
+      "status": "done",
+      "evidence": "patch 已收口/应用（finalize 双证·cos-closeout-bwave-dp018）；cao-5=partial（数据源缺·joint-review 无 anchor_dimensions 实读）"
+    },
+    {
+      "item_id": "cao-3",
+      "status": "done",
+      "evidence": "patch 已收口/应用（finalize 双证·cos-closeout-bwave-dp018）；cao-5=partial（数据源缺·joint-review 无 anchor_dimensions 实读）"
+    },
+    {
+      "item_id": "cao-5",
+      "status": "partial",
+      "evidence": "patch 已收口/应用（finalize 双证·cos-closeout-bwave-dp018）；cao-5=partial（数据源缺·joint-review 无 anchor_dimensions 实读）"
+    },
+    {
+      "item_id": "cao-6",
+      "status": "done",
+      "evidence": "patch 已收口/应用（finalize 双证·cos-closeout-bwave-dp018）；cao-5=partial（数据源缺·joint-review 无 anchor_dimensions 实读）"
+    },
+    {
+      "item_id": "exp-cao-cao-3",
+      "status": "done",
+      "evidence": "patch 已收口/应用（finalize 双证·cos-closeout-bwave-dp018）；cao-5=partial（数据源缺·joint-review 无 anchor_dimensions 实读）"
+    },
+    {
+      "item_id": "cao-1",
+      "status": "done",
+      "evidence": "patch 已收口/应用（finalize 双证·cos-closeout-bwave-dp018）；cao-5=partial（数据源缺·joint-review 无 anchor_dimensions 实读）"
+    },
+    {
+      "item_id": "cao-2",
+      "status": "done",
+      "evidence": "patch 已收口/应用（finalize 双证·cos-closeout-bwave-dp018）；cao-5=partial（数据源缺·joint-review 无 anchor_dimensions 实读）"
+    },
+    {
+      "item_id": "cao-4",
+      "status": "done",
+      "evidence": "patch 已收口/应用（finalize 双证·cos-closeout-bwave-dp018）；cao-5=partial（数据源缺·joint-review 无 anchor_dimensions 实读）"
+    }
+  ],
+  "verify_ref": "tree-verify-cao-20261202.md（TMV 6addb10b3）",
+  "patch_ref": "河源 run dir 施工（今晨 10:15-10:40·COS 收口/应用含 finalize）",
+  "note": "首棵收口树·按树收形照 CTO 定谳（树级明细[] 汇批 closeout）"
+}
