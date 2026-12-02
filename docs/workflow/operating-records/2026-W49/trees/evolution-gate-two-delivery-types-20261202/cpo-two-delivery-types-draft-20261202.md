@@ -1,4 +1,4 @@
-# CPO 卷 · 进化闸「两型交付面」术语与判据定义（草稿 v0.1·候 COO 会签→CTO 改闸）
+# CPO 卷 · 进化闸「两型交付面」术语与判据定义（v0.2·COO 会签毕·候 CTO 改闸）
 
 - sourceOfTruth: 本件（两型交付面术语/判据/证据链/PASS 形定义·产品面）
 - syncMode: write-time
@@ -41,14 +41,18 @@
 - **任务卡型 PASS ＝ closeout ready（四判据）+ 回执齐（completed_at/evidence 全填）+ 证据链（commit+测试链读数）**——**候选三件可空**（允许 `null`，闸不因缺三件而 fail）。
 - **候选分支型 PASS ＝ 三件齐（candidate_branch/base_sha/run_id 均非空）+ 验收卷到位 + closeout ready（同求）**。
 - **混型件兜底**：一任务里同时含修复与候选改动=**按最高门槛型判（候选分支型）**，或拆两卡/两任务分别走型——禁一卡混两型。
+- **闸面字段（COO 确认·COS 2026-12-02T22:26 确认转达）**：两字段名=**`delivery_type`**（型别：taskcard／candidate_branch）＋**`evidence_chain`**（证据链：commit+测试链／三件+验收卷）；两预设计=**型别双路**（闸按 delivery_type 分路判 PASS）＋**无 closeout skip**（缺 closeout 不跳过判——无 closeout=不判过）。**均经 COO 确认**。
 
-## §四 · 选择指引（产品面一句）
+## §四 · 选择指引（产品面一句＋COO 会签两补充）
 
 **修复/回填/小改→任务卡型；改产品面/评分语义/协议/需验证轮→候选分支型。** 判断口诀：**改的是「已有账的笔误」还是「规则本身」——前者任务卡，后者候选支。**
 
+- **补充①·判型自检从严兜底（COO 会签 949783c4a 并入）**：任务卡型交付前问一句「**改的是账·还是改规则**」；**拿不准一律按候选型（从严兜底）**——任务卡型直落主分支（TC dev=河源在役），判型错误后果=错改直落。
+- **补充②·码面限界（同并入）**：**改动触及 runtime 码（`runtime/cognition` 面）→一律候选型**；任务卡型限 docs／账目／回填面（今日 dp018 的 runtime 码走 FSD 施工+CTO 复核+STE·非直落=此界实证）。
+
 ## §五 · 状态与流程
 
-- 本稿 v0.1＝CPO 面草稿；**候 COO 会签**（经营面/门禁面确认）→**CTO 改闸**（进化闸判据落码：识别型别→选 PASS 形）。
+- **v0.2＝COO 会签毕**（会签段见 §六·两补充已并入 §四）→**CTO 改闸在办**（FSD 单 `dp022-gate-two-types`·落码形=识别 delivery_type→选 PASS 形→evidence_chain 存证）。
 - 术语冻结后回写：进化闸 spec 真源（CTO 域）+本卷标定稿。
 
 ## 使用依据
