@@ -1,0 +1,45 @@
+{
+ "tree_id": "20261202-dp021-charter-m-cpo",
+ "parent_charter": "TC-20261201-002",
+ "seat": "m-cpo",
+ "checkpoint_at": "2026-12-02T22:34:10+0800",
+ "items_total": 15,
+ "items_status": {
+  "cpo-0": "fixed_verified",
+  "cpo-0-c": "blocked_external(cho-1: U-25..27 owner binding)",
+  "cpo-5": "fixed_verified",
+  "cpo-1": "fixed_verified",
+  "cpo-2": "fixed_verified",
+  "cpo-3": "fixed_verified",
+  "cpo-4": "fixed_verified",
+  "cpo-6": "fixed_verified",
+  "cpo-7": "fixed_verified",
+  "cpo-8": "fixed_verified",
+  "cpo-9": "fixed_verified",
+  "cpo-10": "fixed_verified",
+  "cpo-11": "fixed_verified",
+  "exp-cpo-cpo-1": "measured(36/100)",
+  "exp-cpo-cpo-2": "measured(38/100)",
+  "exp-cpo-cpo-3": "measured(36/100)"
+ },
+ "verification": {
+  "where": "R-HY 现态（R48/L12 run dirs + OP W49）",
+  "assertions": 17,
+  "pass": 16,
+  "fail": ["cpo-0-c (depends cho-1)"]
+ },
+ "deliverables": {
+  "patches_dir": "docs/workflow/operating-records/2026-W49/charter-staging/dp018-merged-charter-20261201/patches/",
+  "patches": ["cpo-cpo0-cpo5-content-r2-20261202T104307.patch", "cpo-cpo1-11x-content-20261202T102033.patch", "cpo-cpo2-20261202T101859.patch"],
+  "finalize_script": "cpo-finalize-hashes.py",
+  "measurements": "cpo-exp-measurements-20261202.md",
+  "commits": ["ed6ee94c0", "8e40ba107", "46ef8b854", "fc6653bed"]
+ },
+ "final_state": {
+  "R48_composite": "b00a6e1d7842caeb",
+  "L12_composite": "98056d58637a8e2c",
+  "self_hash_match": true
+ },
+ "next": "cho-1 落地后复验 cpo-0-c（10min 级）→树满收口；树分支出候选/提审由 COS 收口面组织（分支=候选载体·施工已按 patch 形完成）",
+ "eta": "2026-12-03T00:30+0800（SLA 12-03T12:00 内）"
+}
