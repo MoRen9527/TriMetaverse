@@ -331,3 +331,15 @@
 - **入池**: 2026-12-02T01:27:15+0800（COS 代写·BOD 转 CEO 令）
 
 —— 公司需求池追加（COS 2026-12-02）
+
+
+### DEM-026 TriModel 全盘梳理与验证（五问·需求池待审）
+
+- **来源**: CEO 2026-12-02T22:13 原话「先放入公司需求池待审，我们回到 fade-001 的进化」（BOD 22:14 转）——前承 CEO 21:50 大令「TriModel 的 web 配置页面极其难用…让 COS、COO 组织任务书记录…我在验证后按 RDT 教程来使用」。
+- **需求陈述**: TriModel（统一配置层 `/d/Code/ai/TriModel/`）web 配置页面五问——①秘钥可见性断裂（TriRMC 卡「4fcd」不见·cos 初判：`card-faces.ts` 四卡齐而 `src/api/` 卡读 API 仅 trimmc-card.ts）②「当前模型启用状态」关联面（UI 不可关 vs 文件面可改）③策略条目删除死锁（文案源 `ui/index.html` L1835·真源=策略引用链）④PM 产品边界图（四域卡/策略/兜底/当前状态）⑤RDT 教程（→`TriCompany/docs/trainning/`）。**任务书草案**（COS+COO 双签 `a25e256fa`·trees/trimodel-verify-20261202/task-charter-draft.md）=附件指针。
+- **验证三问**: 谁会买=CEO（难用页面要能用）+PM/RDT/STE（有边界图有教程有实测）；为什么现在买=CEO 实测五问卡点、不提则 UI 不可用；最小验证=CEO 按 RDT 教程完成五问场景操作。
+- **承接**: CPO（审核）+PM（设计主笔）+RDT（教程）+CTO（技术方案）+FSD（实现）+STE（按教程实测）·组织=COS+COO。
+- **优先级**: 待审（候周评审四态裁）·**批前零动工**（含 PM 梳理草稿候批后或 CEO 许可只读勘）。
+- **入池**: 2026-12-02T22:16:18+0800（COS 代写·BOD 转 CEO 令）
+
+—— 公司需求池追加（COS 2026-12-02）
