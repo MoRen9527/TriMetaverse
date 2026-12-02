@@ -867,3 +867,13 @@
 - **施工期陪跑**：余额 09:12 读 **54.48**（距 30 线 24.48）·挂 1h 复读拍 `906f4ac9`（10:37/11:37/12:37/13:37）·触 30 即两级预警。
 
 〔落款 2026-12-02T09:22:12+0800 现查〕
+
+## 2026-12-02（周三）09:53 **dp018 施工卡 9 items 勘毕（只读·写改动候派工令双签）**
+- **认领**：卷面 `2a8a68d8f`（COS 会话瞬时段发信失败改卷面·BOD 09:42 勘正 m-cos 在线）。
+- **准位（COS 实勘给）**：DCE 四步=`TriCompany/runtime/cognition/dce_steps.py`／verify 段=`verify.py`／score 段=`score_cli.py`+`score_engine.py`+`score_rubric.py`+`score_skill_spawn.py`。**我先前猜的 `TriRMC/runtime/cognition/` 不存在=COS 明示「错位猜」**（印证不猜是对的）。
+- **勘结果（实证）**：①**`dce_steps.py` grep cost 零命中**（19924B·`render_steps`/`_run_overflow_checks`/`_execution_diff`/`run_dce` 六函数）——**缺 cost 行属实·`_execution_diff` 为自然插入点** ②**`verify.py` grep cost 零命中**（18945B）——同缺 ③`score_cli.py` cost 2 处（部分有） ④`fade001-dimensions-v1.json` cfo 维度仍**5 个旧版**（我昨晚 5→4 提案候 CEO 批·未入册）。
+- **令面（COS 报）**：CAO 09:31 **fail-closed〔卡无授权字段〕** → 派工令 '<批>/cos-coo-dispatch-order-20261202.md' 四锚+COS+COO 双签候——**我凭令开工防歧义**。
+- **本席执行纪律**：**只读勘已完成·任何写改动候令**（树执行授权面照守·COS 说「凭令开工」）。
+- **第 2/3 项衔接**：维度改进（cost-decomposability 32%<40／guardrail-presence 36%<40）**与昨晚维度重审卷 5→4 直接同源**——改造提案已在卷（`cfo-dimension-review.md`），施工时按重审卷口径落。
+
+〔落款 2026-12-02T09:52:56+0800 现查〕
