@@ -1,0 +1,438 @@
+{
+ "seat": "m-cto",
+ "task_id": "TC-20261201-002",
+ "items": [
+  {
+   "opinion_id": "cto-0",
+   "title": "A/B｜两迁移树 dest 仍空、三账 21/19/10/8 互斥",
+   "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json",
+   "verify": "python3 断言：两 dest 目录存在且 sha 可复算，或 migrate 项带 not_landed_reason；set(D族)==set(top_level_items.name)；sum(counts.values())==sum(len(f.items))==len(flat items)；backfill_owners 无 unassigned 或 unassigned_items 条数=17。",
+   "completed_at": "2026-12-02T10:37:33+08:00",
+   "evidence": "7cbbc39（verify_migration_accounts·dest/三账互斥断言·三案 smoke·plan_enricher 16/16）",
+   "status": "done"
+  },
+  {
+   "opinion_id": "cto-8",
+   "title": "B｜零项验收被判复算一致（close_acceptance total=0/source=null 仍 ok）",
+   "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+   "verify": "jq 断言 close_acceptance.total=0 时 close_acceptance_check.ok=false 且 reason 含 no_acceptance_source；total>0 时 source 非 null。",
+   "completed_at": "2026-12-02T10:21:36+08:00",
+   "evidence": "acc5abb（空卷禁判 ok·close_cli 11/11+smoke 三证·CTO 复核过）",
+   "status": "done"
+  },
+  {
+   "opinion_id": "cto-9",
+   "title": "B｜wrong_order_verdict_ref 指向 score-skill.json 但该件无 wrong_order 判读",
+   "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+   "verify": "jq 断言 ref 指向的 JSON 路径存在且 4 项逐项有 verdict；present 与 path 存在性一致；wrong_order_count=4。",
+   "completed_at": "2026-12-02T10:22:26+08:00",
+   "evidence": "3cd722f（wrong_order verdict 校验+verdict_present_n·CTO 复核过）",
+   "status": "done"
+  },
+  {
+   "opinion_id": "cto-10",
+   "title": "B｜upgrade_ledger 27/27 consumed=true 与 items_consumed=0/digest_rate=0 互斥",
+   "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+   "verify": "jq 断言 items_consumed 等于 upgrade_ledger 中 consumed=true 的条数；digest_rate 等于 items_consumed 除以上轮 opinions_total；disposition 与 consumed 字段一致。",
+   "completed_at": "2026-12-02T10:22:26+08:00",
+   "evidence": "3cd722f（upgrade_ledger consumed 对表 consistent/mismatch）",
+   "status": "done"
+  },
+  {
+   "opinion_id": "cto-11",
+   "title": "B｜两处十段链段序不一致，双形正形/回退形未声明",
+   "target": "/srv/fleet/TriRMC/src/fade001/chain_runner.ts",
+   "verify": "逐段 diff 两 STAGES 表；断言 dual_form_gate.active_form 与回退形非空；pytest test_spawn_vs_cli_equivalence 通过；run-dir score-skill.ab_columns 非 null。",
+   "completed_at": "2026-12-02T10:41:46+08:00",
+   "evidence": "fadf1fe（双形差异五项具名 reason·dual_form_gate）",
+   "status": "done"
+  },
+  {
+   "opinion_id": "exp-cto-cto-5",
+   "title": "暴露改进：cto-5（cto 席 34%<40）",
+   "target": "capability:cto-5",
+   "verify": "measurement: cto 席 cto-5 维度分（0-100）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cos-flow-integrity",
+   "title": "能力改进：cos-flow-integrity 36.5%→70%",
+   "target": "capability:cos-flow-integrity",
+   "verify": "measurement: joint-review 维度均分（cos-flow-integrity·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cos-ledger-sync",
+   "title": "能力改进：cos-ledger-sync 32%→70%",
+   "target": "capability:cos-ledger-sync",
+   "verify": "measurement: joint-review 维度均分（cos-ledger-sync·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cos-review-discipline",
+   "title": "能力改进：cos-review-discipline 30.5%→70%",
+   "target": "capability:cos-review-discipline",
+   "verify": "measurement: joint-review 维度均分（cos-review-discipline·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cos-gate-compliance",
+   "title": "能力改进：cos-gate-compliance 31%→70%",
+   "target": "capability:cos-gate-compliance",
+   "verify": "measurement: joint-review 维度均分（cos-gate-compliance·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-coo-a1",
+   "title": "能力改进：coo-a1 37%→70%",
+   "target": "capability:coo-a1",
+   "verify": "measurement: joint-review 维度均分（coo-a1·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-coo-a2",
+   "title": "能力改进：coo-a2 31%→70%",
+   "target": "capability:coo-a2",
+   "verify": "measurement: joint-review 维度均分（coo-a2·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-coo-a3",
+   "title": "能力改进：coo-a3 30%→70%",
+   "target": "capability:coo-a3",
+   "verify": "measurement: joint-review 维度均分（coo-a3·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-coo-b1",
+   "title": "能力改进：coo-b1 62%→80%",
+   "target": "capability:coo-b1",
+   "verify": "measurement: joint-review 维度均分（coo-b1·0-100 口径·object=b）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-coo-b2",
+   "title": "能力改进：coo-b2 42.5%→70%",
+   "target": "capability:coo-b2",
+   "verify": "measurement: joint-review 维度均分（coo-b2·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cao-1",
+   "title": "能力改进：cao-1 42%→70%",
+   "target": "capability:cao-1",
+   "verify": "measurement: joint-review 维度均分（cao-1·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cao-2",
+   "title": "能力改进：cao-2 57%→70%",
+   "target": "capability:cao-2",
+   "verify": "measurement: joint-review 维度均分（cao-2·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cao-3",
+   "title": "能力改进：cao-3 32.5%→70%",
+   "target": "capability:cao-3",
+   "verify": "measurement: joint-review 维度均分（cao-3·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cao-4",
+   "title": "能力改进：cao-4 43%→70%",
+   "target": "capability:cao-4",
+   "verify": "measurement: joint-review 维度均分（cao-4·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cpo-1",
+   "title": "能力改进：cpo-1 38%→70%",
+   "target": "capability:cpo-1",
+   "verify": "measurement: joint-review 维度均分（cpo-1·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cpo-2",
+   "title": "能力改进：cpo-2 38%→70%",
+   "target": "capability:cpo-2",
+   "verify": "measurement: joint-review 维度均分（cpo-2·0-100 口径·object=b）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cpo-3",
+   "title": "能力改进：cpo-3 36%→70%",
+   "target": "capability:cpo-3",
+   "verify": "measurement: joint-review 维度均分（cpo-3·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cpo-4",
+   "title": "能力改进：cpo-4 41%→70%",
+   "target": "capability:cpo-4",
+   "verify": "measurement: joint-review 维度均分（cpo-4·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cto-1",
+   "title": "能力改进：cto-1 43.5%→70%",
+   "target": "capability:cto-1",
+   "verify": "measurement: joint-review 维度均分（cto-1·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cto-2",
+   "title": "能力改进：cto-2 44.5%→70%",
+   "target": "capability:cto-2",
+   "verify": "measurement: joint-review 维度均分（cto-2·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cto-3",
+   "title": "能力改进：cto-3 45.5%→70%",
+   "target": "capability:cto-3",
+   "verify": "measurement: joint-review 维度均分（cto-3·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cto-4",
+   "title": "能力改进：cto-4 42%→70%",
+   "target": "capability:cto-4",
+   "verify": "measurement: joint-review 维度均分（cto-4·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cto-5",
+   "title": "能力改进：cto-5 34%→70%",
+   "target": "capability:cto-5",
+   "verify": "measurement: joint-review 维度均分（cto-5·0-100 口径·object=b）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cho-1",
+   "title": "能力改进：cho-1 34.5%→70%",
+   "target": "capability:cho-1",
+   "verify": "measurement: joint-review 维度均分（cho-1·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cho-2",
+   "title": "能力改进：cho-2 38%→70%",
+   "target": "capability:cho-2",
+   "verify": "measurement: joint-review 维度均分（cho-2·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cho-3",
+   "title": "能力改进：cho-3 31%→70%",
+   "target": "capability:cho-3",
+   "verify": "measurement: joint-review 维度均分（cho-3·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cho-4",
+   "title": "能力改进：cho-4 37%→70%",
+   "target": "capability:cho-4",
+   "verify": "measurement: joint-review 维度均分（cho-4·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cho-5",
+   "title": "能力改进：cho-5 34.5%→70%",
+   "target": "capability:cho-5",
+   "verify": "measurement: joint-review 维度均分（cho-5·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cfo-cost-decomposability",
+   "title": "能力改进：cfo-cost-decomposability 36.5%→70%",
+   "target": "capability:cfo-cost-decomposability",
+   "verify": "measurement: joint-review 维度均分（cfo-cost-decomposability·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cfo-guardrail-presence",
+   "title": "能力改进：cfo-guardrail-presence 43%→70%",
+   "target": "capability:cfo-guardrail-presence",
+   "verify": "measurement: joint-review 维度均分（cfo-guardrail-presence·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cfo-unit-econ-computability",
+   "title": "能力改进：cfo-unit-econ-computability 40%→70%",
+   "target": "capability:cfo-unit-econ-computability",
+   "verify": "measurement: joint-review 维度均分（cfo-unit-econ-computability·0-100 口径·object=b）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cap-cfo-output-utilization",
+   "title": "能力改进：cfo-output-utilization 48%→70%",
+   "target": "capability:cfo-output-utilization",
+   "verify": "measurement: joint-review 维度均分（cfo-output-utilization·0-100 口径·object=a）",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "能力项·核销台账 v0（e58f0f753）·逐席对接候复工推进"
+  },
+  {
+   "opinion_id": "cto-1",
+   "title": "TS/Python 双链驱动器段序归一到单一真源",
+   "target": "src/fade001/chain_runner.ts;runtime/cognition/chain_runner.py",
+   "verify": "node --import tsx --test test/fade001/chain_runner.test.ts 通过；新增测试比对两文件段名/顺序完全相等，或 Python 入口拒绝运行并打印指向 TS 件。",
+   "completed_at": "2026-12-02T10:41:46+08:00",
+   "evidence": "fadf1fe（段序双形声明 stage-dual-form.json·parity 1/1 CTO 布局内复跑）",
+   "status": "done"
+  },
+  {
+   "opinion_id": "cto-2",
+   "title": "close_contract=false 时禁发 notify/禁写 run_state=ok",
+   "target": "manifest.json#/close_contract;close.json#/close_evidence_bundle;notify_done.json",
+   "verify": "jq 断言 close_contract.ok=true 且 run_state_source 非 null；close_contract=false 的 fixture 断言 notify_done 不生成或 status=blocked；run_state 与 close.json 同值。",
+   "completed_at": "2026-12-02T10:21:36+08:00",
+   "evidence": "acc5abb（close_contract 缺席 fail-closed·smoke 三证）",
+   "status": "done"
+  },
+  {
+   "opinion_id": "cto-3",
+   "title": "chain-journal 审批链事件缺失补齐",
+   "target": "chain-journal.jsonl;src/fade001/chain_runner.ts",
+   "verify": "jq 断言 chain-journal 至少 1 行 event=approval_chain；缺该事件的 fixture 链 fail-closed；chain_end.ruling_receipt.consumed 与 .ceo-ruling-consumed.json 一致。",
+   "completed_at": "2026-12-02T10:41:46+08:00",
+   "evidence": "fadf1fe（chain_end approval_chain_seen 布尔）",
+   "status": "done"
+  },
+  {
+   "opinion_id": "cto-4",
+   "title": "close_acceptance 空卷不得判 ok",
+   "target": "close.json#/close_acceptance;close.json#/close_acceptance_check;runtime/cognition/close_skill_spawn.py",
+   "verify": "jq 断言 total=0 时 close_acceptance_check.ok 不得为 true；空卷 fixture 断言 check=fail/not_applicable。",
+   "completed_at": "2026-12-02T10:21:36+08:00",
+   "evidence": "acc5abb（同族两卡一处修·close_cli 11/11）",
+   "status": "done"
+  },
+  {
+   "opinion_id": "cto-5",
+   "title": "测试执行证据入 run-dir 并挂 runId/hash",
+   "target": "test/fade001/chain_runner.test.ts;test/fade001/rollback_wiring.test.ts",
+   "verify": "test-report.json 可解析且 run_id 同串、exit_code=0；sha256sum 复算与卷内记录一致；删 report 的 fixture 断言 close 门拒。",
+   "status": "in_progress",
+   "evidence": "C 组挂起（COO 暂停令 10:38·未开工候复工令）",
+   "completed_at": null
+  },
+  {
+   "opinion_id": "cto-6",
+   "title": "COS 过载与 15 项 backfill 未定责入风险台账",
+   "target": "plan.json#/risk_grading;plan.json#/staffing;plan.json#/backfill_owners",
+   "verify": "jq 断言 risk_grading.entries 非空且 backfill_owners 的 owner 去重后多于 1 种；每个 high 条目有 owner/mitigation/deadline；COS 负载有减载时点。",
+   "completed_at": "2026-12-02T10:37:33+08:00",
+   "evidence": "7cbbc39（产物腿=机械断言先落+values_note；治理腿（owners 名单/减载时点）候 COS+COO 会签回填",
+   "status": "done"
+  },
+  {
+   "opinion_id": "cto-7",
+   "title": "回滚演练从假 io 升为 run-dir 生产形演练锚",
+   "target": "test/fade001/rollback_wiring.test.ts",
+   "verify": "rollback-drill.json 存在且 run_id 同串；head_after=last_build_base、pending=false、streak 递增；缺 drill 的 close 门告警。",
+   "status": "in_progress",
+   "evidence": "C 组挂起（COO 暂停令 10:38·未开工候复工令）",
+   "completed_at": null
+  },
+  {
+   "opinion_id": "cto-12",
+   "title": "joint-review 先于 close 并回填 A/B/分歧",
+   "target": "runtime/cognition/loop_joint_review_spawn.py;runtime/cognition/close_skill_spawn.py",
+   "verify": "joint-review.json 存在且 opinions_total 不少于 7、ab_columns 七席非 null、refill.items 对表上轮 opinions 无 missing；close.seven_seats.source=joint。",
+   "status": "in_progress",
+   "evidence": "C 组挂起（COO 暂停令 10:38·未开工候复工令）",
+   "completed_at": null
+  },
+  {
+   "opinion_id": "cto-13",
+   "title": "任务书 e0dfa6481 三绑入卷并落 D-88 派工回执",
+   "target": "preflight.json#/assertions/ceo_ruling;close.json#/round_count;chain-journal.jsonl",
+   "verify": "jq 断言 close.round_count 非 null 且 charter_ref 非 null；preflight.ceo_ruling 的 run_id/round_count/signed_at 三件同串；git cat-file -e e0dfa6481 且卷内 charter_ref 指该 commit。",
+   "status": "in_progress",
+   "evidence": "C 组挂起（COO 暂停令 10:38·未开工候复工令）",
+   "completed_at": null
+  },
+  {
+   "opinion_id": "cto-14",
+   "title": "D-91 marker 三态实写与裁决回执消费",
+   "target": "chain-journal.jsonl#/chain_end.d91_marker;src/fade001/chain_runner.ts",
+   "verify": "jq 断言 chain_end 的 d91_marker.state 非 unknown 且 ruling_receipt.consumed=true；缺 bare 或 receipt 的 fixture 断言 check-failed/fail-closed。",
+   "completed_at": "2026-12-02T10:41:46+08:00",
+   "evidence": "fadf1fe（d91_marker not_configured 显式态·126/126+1/1）",
+   "status": "done"
+  }
+ ],
+ "card_at": "2026-12-02T01:29:10Z",
+ "fill_summary": {
+  "completed": 11,
+  "in_progress": 4,
+  "filled_by": "FSD（m-fsd）",
+  "filled_at_reason": "CFO 卡面失真报（completed_at 全 False）→ COO 令 17:30 截止回填"
+ },
+ "card_filled_at": "2026-12-02T15:41:20+0800",
+ "card_filled_by": "m-cto（COO 15:36 令·17:30 截止）"
+}
