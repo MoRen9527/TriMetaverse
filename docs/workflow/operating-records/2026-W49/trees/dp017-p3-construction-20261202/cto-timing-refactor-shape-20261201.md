@@ -30,11 +30,11 @@
 | 项 | 值 |
 |---|---|
 | 仓 | **TriRMC** |
-| **运行基线（合入后·优先）** | **`dev@51f5778`**——**五次审批合入后** dev 主基线（dp009→`8ef5d05`；dp013→`b776977`；dp017-timing→`c60c801`；dp017-returnpoint→`e766766`；**dp017-rp-stamp→`51f5778`·D-1 戳 2 files +44-0**） |
+| **运行基线（合入后·优先）** | **`dev@d00646c`**——**六件审批合入后** dev 主基线（dp009→`8ef5d05`；dp013→`b776977`；dp017-timing→`c60c801`；dp017-returnpoint→`e766766`；dp017-rp-stamp→`51f5778`；**dp017-three-debts→`d00646c`·三债修 2 files +72-5**） |
 | 历史运行锚（loop-12/13 实跑时） | `dp017-loop@2e3e0ce0b` = `dp009@2e3e0ce0b`（同 commit·已随 dp009 合入 dev·`runCharterBuild` 命中 2·BOD 20:53 实跑） |
-| **commit（当前基线）** | **`51f5778`**（=dev 顶·`git rev-parse dev` 现查=`51f577888edefb996d90e4bf9ef662e7f8c4f32f`·dp009 + dp013 三件 + v2.4.0 五件 + 债①回给程序点段 + D-1 消费戳） |
-| **行号基准 commit** | **`51f5778`**（round_runner 本轮再变（+21 全域偏移）→行号全表重测·六符号新值见 §十二：定义 L97/L635/L1122/L1470/L1536/L1779＋mountAndDispatch L1091＋回给程序点段 L431-466 区） |
-| 反例（勿用） | `dev@153b137ac`（11-27 旧顶·**已被 51f5778 取代**·历史归档面）——**不含上述全部**·`runCharterBuild`/`maybeAutogenDraft`/`charter_build`/`DP-057` 零命中（PM B1 核过·BOD 20:53 三基线实锚）。**以 153b137 为引的件一律重引本表基线** |
+| **commit（当前基线）** | **`d00646c`**（=dev 顶·`git rev-parse dev` 现查=`d00646caa7ce2dafe2a521dd30b253de8fe1a338`·dp009 + dp013 三件 + v2.4.0 五件 + 债① + D-1 戳 + 三债修） |
+| **行号基准 commit** | **`d00646c`**（三债修=双段偏移：≤L1087 不变·mount 区后 +43·resolveWeekDir 新符号 L1088·mountAndDispatch L1108·详见 §十二） |
+| 反例（勿用） | `dev@153b137ac`（11-27 旧顶·**已被 d00646c 取代**·历史归档面）——**不含上述全部**·`runCharterBuild`/`maybeAutogenDraft`/`charter_build`/`DP-057` 零命中（PM B1 核过·BOD 20:53 三基线实锚）。**以 153b137 为引的件一律重引本表基线** |
 
 > **v2.2 变更段（2026-12-01 合入后·BOD 令收尾四步之 d）**：**基线随 dp009→dev 合入更新**——运行基线 `dp009@2e3e0ce0b`→**`dev@8ef5d05`**（`git -C TriRMC rev-parse dev` 现查=`8ef5d05a000eb50c517fa318eed71455a2bfa70f`）。六符号×新旧行号**实测对表**（dev@8ef5d05 工作区 `grep -n` 实算·合并偏移以实测为准·正文其余行号引用按本表对表换算）：
 
