@@ -1,6 +1,7 @@
 #!/bin/bash
-# 点火执行脚本 v6（运维件留档·CEO 08:25 三债令后重跑形）
-# 接线条：①CFO 闸（R1-R6 FAIL=exit9）②进化闸主闸（FAIL=exit8）③partial 纸 T2a rc=14 ④env 四件
+# 点火执行脚本 v7（运维件留档·B 方案升形：进化闸改批目录读+信号形·CEO 08:49/08:50 令）
+# 接线条：①CFO 闸（R1-R6 FAIL=exit9）②进化闸主闸（批目录 closeout 直读·FAIL=exit8）③partial 纸 T2a rc=14 ④env 四件
+# v7 变化（相对 v6）：主闸参数 --run-dir→--charter-staging-root（evolution_gate b 单 1ca5adf 形）；消费戳 .evolution-consumed 由 gate 自带
 set -e
 export DCE_EXECUTE=1
 export TRICO_TC_ROOT=/srv/fleet/TriCompany
@@ -23,13 +24,12 @@ if [ -f "$CHART" ] && [ -f /srv/fleet/TriMetaverse/scripts/cfo-charter-gate.py ]
   echo "GATE rc=$GATE_RC :: $(echo "$GATE_OUT" | head -c 400)"
   if [ "$GATE_RC" -ne 0 ]; then echo "GATE FAIL -> refuse ignition"; exit 9; fi
 fi
-# ② 进化闸主闸（动态·施工做没做·CEO 08:40 令·判据件 TC a48aeca）
-PREV_RUN=$(ls -td /srv/fleet/TriRMC/runs/*/ 2>/dev/null | sed 's:/$::' | grep -v "$RUN_ID" | head -1)
-if [ -n "$PREV_RUN" ] && [ -f /srv/fleet/TriCompany/runtime/cognition/evolution_gate.py ]; then
+# ② 进化闸主闸 v7（动态·施工做没做·批目录 closeout 直读·CEO 08:49/08:50 令·判据件 TC 1ca5adf 形）
+if [ -f /srv/fleet/TriCompany/runtime/cognition/evolution_gate.py ]; then
   set +e
-  EVO_OUT=$(sudo -u fleet python3 /srv/fleet/TriCompany/runtime/cognition/evolution_gate.py --mode ignite --run-dir "$PREV_RUN" 2>&1); EVO_RC=$?
+  EVO_OUT=$(sudo -u fleet python3 /srv/fleet/TriCompany/runtime/cognition/evolution_gate.py --mode ignite --charter-staging-root /srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W49/charter-staging 2>&1); EVO_RC=$?
   set -e
-  echo "EVOLUTION_GATE prev=$PREV_RUN rc=$EVO_RC :: $(echo "$EVO_OUT" | head -c 300)"
+  echo "EVOLUTION_GATE rc=$EVO_RC :: $(echo "$EVO_OUT" | head -c 300)"
   if [ "$EVO_RC" -ne 0 ]; then echo "EVOLUTION GATE FAIL -> refuse ignition (evolution_not_performed)"; exit 8; fi
 fi
 # ③ partial 轮纸单调修（T2a·rc=14 接历史 max 13+1）
