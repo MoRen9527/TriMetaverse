@@ -78,9 +78,10 @@
   "note": "按 CEO 22:28 纠偏：119 条任务书拆树派工·一任务一分支·改 fade-001 代码→产候选；本树=seat 域条目全集",
   "authorization": {
     "cos_by": "COS",
-    "coo_countersign": "COO（候签）",
+    "coo_countersign": "COO·已签·2026-12-02T22:33:17+08:00",
     "authorized_at": "2026-12-02T22:32:20+0800",
     "order_ref": "CEO 2026-12-02T22:28 纠偏令（BOD 22:29 转）——「按意见书改 fade-001 代码」主线的树派工令源",
-    "note": "COS 侧签发+COO 联署候签·门禁 fail-closed 照 CTO 纪律形补"
+    "note": "COS 侧签发+COO 联署候签·门禁 fail-closed 照 CTO 纪律形补",
+    "coo_sign_note": "联署依据=CEO 2026-12-02 22:28 纠偏令（BOD 22:29 转）·七树批次同签·树执行门禁 COS+COO 联署形"
   }
 }
