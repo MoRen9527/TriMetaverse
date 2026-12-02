@@ -15,11 +15,13 @@
 
 ## 二、三条入册表
 
-| clause_no | effective_at | register_path | register_commit | opinion_ids | kind |
-|---|---|---|---|---|---|
-| **U-25** | 2026-12-02（入册时点·非历史生效时点） | `TriMetaverse/docs/workflow/operating-records/2026-W48/upgrade-register-W48.md` | 见本件 commit（`git log -1 --format=%H` 可取） | `coo-10, cto-7, cfo-6` | 条款补入册（ceo_ruling 三绑缺 round_count） |
-| **U-26** | 2026-12-02 | 同上 | 同上 | `coo-11, cfo-1` | 条款补入册（凭据三布尔不足） |
-| **U-27** | 2026-12-02 | 同上 | 同上 | `coo-0, coo-3` | 条款补入册（loop-window 周归属） |
+| clause_no | effective_at | validation_run_id | register_path | register_commit | opinion_ids | kind |
+|---|---|---|---|---|---|---|
+| **U-25** | **2026-12-02T05:42:03+0800**（consumed_at 实证·修复验证通过时点） | **`shift-W49-ignite-20261201T214156Z`**（验证轮） | `TriMetaverse/docs/workflow/operating-records/2026-W48/upgrade-register-W48.md` | 见本件 commit（`git log -1 --format=%H` 可取） | `coo-10, cto-7, cfo-6` | 条款补入册（ceo_ruling 三绑缺 round_count） |
+| **U-26** | **null**（凭据三布尔补全未验·pending） | **null** | 同上 | 同上 | `coo-11, cfo-1` | 条款补入册（凭据三布尔不足） |
+| **U-27** | **null**（loop-window 归属未验·pending） | **null** | 同上 | 同上 | `coo-0, coo-3` | 条款补入册（loop-window 周归属） |
+
+**effective_at 定稿形（CTO amend 2026-12-02·COO 令复序）**：`effective_at` + `validation_run_id` **成对必填**——effective_at=该条修复被**验证轮**判过的时点·validation_run_id=该轮 run_id（**「合入≠生效」门：无 run 锚的时戳不可溯=假绿族**）；未验=双 null + disposition pending（禁同值充生效）。U-25 已达（v5 纸 rc=13 · 两值来源=`W49-ignite ceo-ruling.json` 的 consumed_at 实证）·U-26/U-27 候验证轮产锚。
 
 ## 三、opinion_ids 映射依据（宁窄勿宽·每条 1-3 个直接相关）
 
