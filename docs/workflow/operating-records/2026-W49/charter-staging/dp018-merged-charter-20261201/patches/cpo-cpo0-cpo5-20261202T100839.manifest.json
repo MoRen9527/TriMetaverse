@@ -1,0 +1,50 @@
+{
+ "seat": "m-cpo",
+ "task": "TC-20261201-002",
+ "items": [
+  "cpo-0",
+  "cpo-5"
+ ],
+ "targets": [
+  {
+   "file": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+   "base_sha256": "6bacd7afe639cb22b4dd1e24251d9b002e7fa30c379bd0c1a217f29de758458b",
+   "patched_sha256": "7bec0269f977e989344ddb1fd3caa477f79d100b5bd94325984bacc919d01e01"
+  },
+  {
+   "file": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/preflight.json",
+   "base_sha256": "2602210910407f7afe1f13b08f2cd22d9d9e006c19ca2d22c60a443f91e6ff83",
+   "patched_sha256": "5850d8213391f9de530f804e8d6c4814dc288c1e556342bc92293e28ca65e6b8"
+  },
+  {
+   "file": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/qualify.json",
+   "base_sha256": "886518cab5585adda07a6084e00531f3233c0fc56e620c01b301b2fb73a169aa",
+   "patched_sha256": "bdb5304d01f39dc2fb2605a0ebb5b26f71ce617f66782e65debeb82f1e7f61e1"
+  },
+  {
+   "file": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/tree-facts.json",
+   "base_sha256": "75d82526de6dcd4d0fbbc81e39fe341fbea7f488d2a825c87670aed85295396a",
+   "patched_sha256": "95b52c6640b2d9a03649bfa25c34cf527d234599e419a7f1fbddb00bdb0181ce"
+  },
+  {
+   "file": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan-freeze.json",
+   "base_sha256": "3d08f187e2b81533177899a4ba2b80c4d8394c387d02a3a2292a4c99709eb898",
+   "patched_sha256": "e114dc95067540d074765f5f8a3efc98c5997bb280ef6bcf9c51bf5739362a17"
+  },
+  {
+   "file": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/exam.json",
+   "base_sha256": "32cf31c8b78d409ab8ee0f343c71793474cffbb79f9f5ece670e1fd52e740658",
+   "patched_sha256": "0f2471bd83e3a8ac0bdc6119b91da9f262f54c720e1950f4abe5db5d15de6b40"
+  },
+  {
+   "file": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close-acceptance.json",
+   "base_sha256": "3dce97707371be94df2f3981c82b32885d01eefc16f2fc9a8f8673b0666b71ab",
+   "patched_sha256": "081023ef883454920ee8b2f7dc0a34dd679568215fcb605c2ab242088dd83d95"
+  },
+  {
+   "file": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/structure-export-debt.json",
+   "base_sha256": "b8fe1aa5dbbc771566c44b29f954c10bea2295783ff299b4d2f5b527ee07061a",
+   "patched_sha256": "068d3de6b61031261f86584e451507b57b64dedef437242ce29e77b99ccc40c6"
+  }
+ ]
+}

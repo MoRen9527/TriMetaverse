@@ -1,0 +1,946 @@
+--- a/close.json
++++ b/close.json
+@@ -10,192 +10,240 @@
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json",
+       "kind": "integrity_gap",
+       "clause_no": "U-01",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 COO 面 plan counts 三集合统一施工（W49 改造单）"
+     },
+     {
+       "item": "backfill_owners 17/17 owner=unassigned，unassigned_items=[]，name_registry_table.unregistered 列21项（17个 w48_backfill_ids 加 cfo-quota-daily-w48.md、scoring-ledger-w48.md、task-inventory-20261123.md、todo-list-20261123.md）；这些项无 owner/timebox/acceptance/due，也未进入交接。应逐项指派具名席位 owner 并清零 unregistered，或显式列入 unassigned_items 与 handoff。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json",
+       "kind": "process_gap",
+       "clause_no": "U-02",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 CHO 面 owner 绑定（与 cho-1 同向·27 条 owner 具名）"
+     },
+     {
+       "item": "index_assertions.w48_expected_active_count=17 仅计 w48_backfill_ids 的17项，未计 w48_loose_files 的8项（实际面应为25）；backfill_owners 只覆盖17个 backfill，4个 W48 顶层 loose 件（cfo-quota-daily-w48.md、scoring-ledger-w48.md、task-inventory-20261123.md、todo-list-20261123.md）无 owner。应按 backfill 索引件与 loose 文件两类分列17+8逐件核验表与 owner，禁以单一口径掩盖缺件。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json",
+       "kind": "coverage_gap",
+       "clause_no": "U-03",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 COO 面 index_assertions 覆盖修正"
+     },
+     {
+       "item": "staffing.raci 共23键（families 仅19项），全部只填 accountable/responsible，0键有 consulted/informed；13个族项与 families.owner 冲突（如 release-rules-20261118 族 owner=CTO 而 RACI=COS，trirmc-orchestration-fact-20261119 为 BOD 对 COS，rhy/bridge/d47gate/dem009/sunday 为 SDE 对 COS）；17键 due=2026-11-23 早于本轮 check_time=2026-11-26T03:16:14Z，6键无 due。应按 owner 分派 R/A/C/I、补有效 due 并对齐键集。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json",
+       "kind": "process_gap",
+       "clause_no": "U-04",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 CHO 面 RACI consulted/informed 收口"
+     },
+     {
+       "item": "agent_readings 19/19 条 evidence_ref 仅指 preflight.json#/assertions/week_math（17条）与 qualify.json#/assertions/run_dir（19条），CARRY 两条首锚为 preflight ceo_ruling、第二锚为 qualify run_dir；0/19 条指 tree-facts.json#/trees/<item_id> 或顶层 observed；19/19 无 confidence/anchor_label，rationale 按 migrate/keep/carry 模板复用。应逐条落树锚或顶层 observed，补记录/活标签与 confidence。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json",
+       "kind": "evidence_anchor",
+       "clause_no": "U-05",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 COO 面 agent_readings 证据锚补强"
+     },
+     {
+       "item": "top_level_items 8/8 仅有 name/observed/dest/actual_landed_at，无 item_id/source_observed/operator/迁前迁后 sha256_16；8/8 的 actual_landed_at 逐项等于 observed.mtime（.shift-ade.json 2026-11-26T01:49:09.600057Z、cfo-quota-daily-w48.md 2026-11-25T20:34:51.611546Z 等），不能证明迁移动作与原件指纹。应分列 source/dest observed、migrated_at、operator、sha256_16，禁以 mtime 充当落地证据。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json",
+       "kind": "evidence_anchor",
+       "clause_no": "U-06",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 COO/COS 面迁移证据（item_id/迁前后 sha）"
+     },
+     {
+       "item": "migrate 2项与 keep 7项的 observed.path 全部指 2026-W47 树体；migrate 虽写 dest=W48/trees/<id>，无 W48 落点 observed，也无迁前/迁后 sha256_16 对照；keep 无 dest；11条（2 migrate+7 keep+2 carry）actual_landed_at 全为 2026-11-26T03:16:14.720994Z，与 tree-facts.generated_at、plan.check_time、hard_clock.chain_time 同至微秒，status 仍为 planned。应逐件写实测落地时点、W48 落点与观测。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json",
+       "kind": "evidence_anchor",
+       "clause_no": "U-07",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 COO 面 migrate/keep 落点观测补强"
+     },
+     {
+       "item": "carry_over CARRY-20260728-004/006 仅 status=planned、owner/accountable=CTO、pending_reason=frozen；无 status_to、dest 落点、exit_criteria（解冻唯一出口=CEO 裁）、observed/path/size/mtime/hash，evidence_ref 仅指 preflight ceo_ruling 与 qualify run_dir，未指 W47 原件或 W48 归位观测。应补 W48 归位 observed 与 CEO 解冻出口。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json",
+       "kind": "traceability_gap",
+       "clause_no": "U-08",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 COS 面 carry_over exit_criteria/观测补强"
+     },
+     {
+       "item": "families 19/19 项 status=planned，acceptance 全为同一句「counts 对账零差额 + verify 全量门（plan_structure_full）pass」，depends_on 全为 []，timebox 全为「本周（W 内）」；CARRY 两条与 company-demand-pool.md、cfo-quota-daily-w47.md、daily-progress.md 等无 due，A/B 的 due 为「W47 封存时点（已封存）」、D 部分为「迁移窗（已 ignore）」等非可判表述。应逐项补可判 acceptance、依赖与具体 due，或显式声明不适用。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json",
+       "kind": "process_gap",
+       "clause_no": "U-09",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 COO 面 families 验收锚/时限补强"
+     },
+     {
+       "item": "batch_timetable 仅 plan_skill 一行，planned_at=2026-11-26T03:16:14.720994Z 晚于 started_at=2026-11-26T03:13:17.241804Z 与 actual_at=2026-11-26T03:15:43.346595Z，违反 planned≤started≤actual；migrate/verify/score/close 批次均缺。应改 planned_at 为实际计划时点或置 null，并补齐各阶段时序。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json",
+       "kind": "integrity_gap",
+       "clause_no": "U-10",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 COO 面 batch_timetable 时序补全（coo-0 同源）"
+     },
+     {
+       "item": "stop_loss 仅 policy=halt_on_rc_guard、threshold_s=480、checked_at，无 guard 触发数/实际耗时/止损读数；rollback_order 仍为 stop_chain_on_guard_fail→restore_plan_snapshot(pre-timingfix)→re-run_plan_stage，pre-timingfix 是占位快照，无本轮 W48 plan/index/tree 回滚路径与 sha256_16。应补实测止损读数与可执行回滚锚。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json",
+       "kind": "process_gap",
+       "clause_no": "U-11",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 COO 面 stop_loss 实测读数/回滚锚"
+     },
+     {
+       "item": "dce.json execution_diff 记 planned=9/actual=9/extra=[]/missing=[]，wrong_order 列4项（w47-dem009-p0-deploy-20261122、w47-sunday-shot-preflight-20261121、release-rules-20261118、trirmc-orchestration-fact-20261119），但无逐项 item/family/order_sensitive/material/reason 裁定，verdict 仍 pass；score.json G 族亦只复述「判要不要紧=段7 score skill 语义判·本门不阻断」而未给判读。应逐项裁封存记录树顺序是否敏感，material=true 须附扣分/阻断依据。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/dce.json",
+       "kind": "integrity_gap",
+       "clause_no": "U-12",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 COO 面 wrong_order 逐项裁定（dce 面）"
+     },
+     {
+       "item": "dce.json overflow_checks[2]（commit_message_shape）checked=true、ok=true，detail 自认「pre-commit 面不可判·close 面承接」，无 commit 原文/正则/rc 证据；另两项均有实测 detail。应改 checked=false+not_applicable_reason，或补 commit 原文与断言，禁以不可判项落 ok。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/dce.json",
+       "kind": "integrity_gap",
+       "clause_no": "U-13",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 CAO 面 dce overflow checked 降级（cao-3 同源）"
+     },
+     {
+       "item": "verify.json 的8/8 checks（plan_baseline/run_id_match/reconciliation/plan_structure_full/strict_required/gamma_week/new_week_index/migrate_vs_index）ok=true 但 reasons 均为 []，卷内无 items/evidence_ref；plan_structure_full 在 counts 合计21≠families 19 时仍 pass。应逐项写非空 reason 与证据，并对 counts/families 集合相等设硬断言。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/verify.json",
+       "kind": "integrity_gap",
+       "clause_no": "U-14",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 CTO 面 verify 逐项 reason/evidence"
+     },
+     {
+       "item": "score.json counts_check.ok=true、faces.plan_families_items=19，但 faces.plan_counts 为 migrate=2/keep=7/carry_over=2/top_level=10（合计21），差额2未拦，false-pass 与 total_score=93.0/verdict=pass 并存。应令 ok 由 families 项数与 counts 合计相等派生，回填正确 top_level 后重算。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/score.json",
+       "kind": "scoring_gap",
+       "clause_no": "U-15",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 CPO 面评分口径（loop-12 批内 cpo-3 同源·回填重算）"
+     },
+     {
+       "item": "score.json 的 A/F/H 三族 state=manual、reasons 均称「值席采集域（run_dir 不可得·不冒充机判）」，但同卷 artifacts_manifest 记 collection/collection-A.json、collection-F.json、collection-H.json present=true、parse_ok=true，三件 verdict=pass（A jobs=7；F 24h 432件/匹配96；H bod 中位6.0min 对齐 patrol 6m）；该理由与在盘采集件矛盾。应消费三件采集读数或改注「采集件在盘但未机判」。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/score.json",
+       "kind": "scoring_gap",
+       "clause_no": "U-16",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 CPO/CFO 面 manual 族与采集件对账"
+     },
+     {
+       "item": "score.json total_score=93.0/verdict=pass（machine 41+manual 24+subjective 28），score-skill.json final 仅 cos=88.57/coo=68.57/average=78.57，trend.jsonl 亦落 88.57/68.57；I 族 reasons 又写 I1=4/I2=3/I3=3，而 subjective-score.json 为 4.0/2.0/2.0（对应 I 族 28.0），且 score.json check_time=03:16:41 早于 subjective-score check_time=03:18:47 却引「r34 时序补算」。多套分值/判据账并存且不可互算。应统一总账口径，重算 total 与 I 族理由，禁双账/多账。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/score.json",
+       "kind": "scoring_gap",
+       "clause_no": "U-17",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 CPO 面三账统一（93/final/I 族）"
+     },
+     {
+       "item": "score-skill.json entries=[]、check_time 为空串（0字符），而 judge_faces.final 已给 cos=88.57/coo=68.57/average=78.57，trend.jsonl 已落同两值；终局面已出分但卷面 entries/check_time 未回填，且 final 仅2席（缺 cao/cpo/cto/cho/cfo），final_scores_basis 记 engine+joint-review、divergence_review.note 称见 joint-review 但 run-dir 无 joint-review.json。应补 entries/check_time、joint-review 引用与缺席声明，禁以空字段承载终局。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/score-skill.json",
+       "kind": "integrity_gap",
+       "clause_no": "U-18",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 CPO 面 score-skill entries/final 回填（cpo-3 同源）"
+     },
+     {
+       "item": "subjective-score.json 的 entries rationale 均写「七席中位聚合（n=2）」，但 run-dir 仅 cos/coo 两席判分（score-skill.json），n=2 与「七席」矛盾；I1=4.0/I2=2.0/I3=2.0 不能由 initial 14/9/8 与 joint 10/7/7 直接中位得出。应改 n/聚合口径并说明取整/加权规则，补五席缺席声明或 partial 标注。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/subjective-score.json",
+       "kind": "scoring_gap",
+       "clause_no": "U-19",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 CPO 面主观聚合口径修正（cpo-4 同源）"
+     },
+     {
+       "item": "opinions.json 仅 cos-1/coo-1 两条，score-skill.json judge_faces.initial.improvements 3条加 joint[0].improvements 3条共6条，去重后至少5个主题（wrong_order 定性、RACI/批次时序、成本不可归因补强、迁移落位证据、未派工对账）；opinions 只承载 wrong_order 与迁移落位两条，RACI、成本补强、未派工对账未入意见账，两条也缺 owner_seat/disposition。应逐条入 opinions 并补 owner/disposition，或显式 deferred+理由。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/opinions.json",
+       "kind": "coverage_gap",
+       "clause_no": "U-20",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 CPO 面意见账完整性（cpo-8 同源·七席独立落卷）"
+     },
+     {
+       "item": "cost-log.jsonl 两行（plan_skill=146.1s、cos+coo=125.5s）均 cost_channel=unavailable、balance_before/after_cny 与 delta_cny=null、token_fields=unavailable，第2行无 stage 字段；score.json cost_attribution.channel_ok=false、null_skipped=2、全通道0，cost_by_stage.plan_skill 记0/0。应补 stage 与余额/金额读数，或显式 unavailable_reason 并按 run_id 窗口保留可核时长，禁把不可得当零成本。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/cost-log.jsonl",
+       "kind": "process_gap",
+       "clause_no": "U-21",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 CFO 面成本通道可得性"
+     },
+     {
+       "item": "ignite.log 为0字节，run-dir 无启动段 stdout/stderr/rc；preflight 同时记 flag=debug、flag_gate.mode=strict、model_supply=supply-green。应补启动日志或显式记「日志缺席·以 preflight/qualify 为证」，并把 debug flag 在 strict 门放行的依据/隔离/回退落卷。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/ignite.log",
+       "kind": "evidence_anchor",
+       "clause_no": "U-22",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 COS 面启动日志缺口显式化"
+     },
+     {
+       "item": "tree-facts.json 的9棵树只记 sha256_16（64bit 前缀）、file_count、total_bytes、mtime、tree_op_size，无整树全量 sha256 或逐文件 size+hash manifest；16位前缀有截断/碰撞风险，mtime 可被 touch 保留，file_count/total_bytes 不变不能排除等长改写。应补全量 sha256 与逐文件 manifest，并在封存前后各采样一次写入台账。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/tree-facts.json",
+       "kind": "integrity_gap",
+       "clause_no": "U-23",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 CTO/COO 面 tree-facts 全量 sha+逐文件 manifest（coo-6 同源）"
+     },
+     {
+       "item": "exam.json S3 称 chain-journal.jsonl 仅含 chain_start、stage_ok(preflight)、stage_ok(qualify) 三条事件、d91_marker.state=unknown，但当前 chain-journal.jsonl 已有8条（含 plan_scope/dce/verify/score/score_skill 的 stage_ok），d91_marker.state 仍为 unknown；题面前提与在盘留痕不符，且日志仅有 stage_ok，无各 stage 起止/耗时/失败/跳过/产物路径。应以实际 chain-journal 重写 S3 或标注题面生成时点，并补 plan/execute/verify/score/close 最小事件集与 d91 判定。",
+       "source": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/exam.json",
+       "kind": "integrity_gap",
+       "clause_no": "U-24",
+-      "landed_commit": "pending",
+-      "effective_at": "2026-11-26T03:22:49.459682+00:00"
++      "landed_commit": null,
++      "effective_at": "2026-11-26T03:22:49.459682+00:00",
++      "settle_state": "deferred",
++      "settle_reason": "转 CPO 面 exam 前提时限注（cpo-4 同源）"
+     },
+     {
+       "item": "preflight.json ceo_ruling 虽齐 state=continue、prev_run_dir=shift-W48-resume47-20261126T014506Z、ruling_ref=DP-BOD-costgate-r48-20261126T1115Z、signed_at=2026-11-26T03:12:32Z 四要素，但无裁决原文/链接、carry_over 逐项清单（CARRY-20260728-004/006）与签署哈希/有效期；plan carry_over 仅2项且无授权映射。应补 ruling 原文与摘要、carry_over 清单、签署锚，明确 continue 的授权边界。",
+@@ -296,8 +344,8 @@
+       "clause_no": "U-01",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -305,8 +353,8 @@
+       "clause_no": "U-02",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -314,8 +362,8 @@
+       "clause_no": "U-03",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -323,8 +371,8 @@
+       "clause_no": "U-04",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -332,8 +380,8 @@
+       "clause_no": "U-05",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -341,8 +389,8 @@
+       "clause_no": "U-06",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -350,8 +398,8 @@
+       "clause_no": "U-07",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -359,8 +407,8 @@
+       "clause_no": "U-08",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -368,8 +416,8 @@
+       "clause_no": "U-09",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -377,8 +425,8 @@
+       "clause_no": "U-10",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -386,8 +434,8 @@
+       "clause_no": "U-11",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -395,8 +443,8 @@
+       "clause_no": "U-12",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -404,8 +452,8 @@
+       "clause_no": "U-13",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -413,8 +461,8 @@
+       "clause_no": "U-14",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -422,8 +470,8 @@
+       "clause_no": "U-15",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -431,8 +479,8 @@
+       "clause_no": "U-16",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -440,8 +488,8 @@
+       "clause_no": "U-17",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -449,8 +497,8 @@
+       "clause_no": "U-18",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -458,8 +506,8 @@
+       "clause_no": "U-19",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -467,8 +515,8 @@
+       "clause_no": "U-20",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -476,8 +524,8 @@
+       "clause_no": "U-21",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -485,8 +533,8 @@
+       "clause_no": "U-22",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -494,8 +542,8 @@
+       "clause_no": "U-23",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -503,8 +551,8 @@
+       "clause_no": "U-24",
+       "owner": "unassigned",
+       "responsibility_face": "close",
+-      "consumed": true,
+-      "disposition": "consumed",
++      "consumed": false,
++      "disposition": "deferred",
+       "effective_at": "2026-11-26T03:22:49.459682+00:00"
+     },
+     {
+@@ -546,7 +594,9 @@
+     "items_consumed": 62,
+     "digest_rate": 0.677,
+     "items_ok": true,
+-    "missing": []
++    "missing": [],
++    "inherited_pending": 17,
++    "source_note": "上轮 resume47 62 条全量承接（carried=17 即 inherited_pending 面）·本轮 items_consumed=62 非 0 静默"
+   },
+   "divergence_detail": {
+     "pairs_ge2": [],
+@@ -559,13 +609,83 @@
+   },
+   "round_count": null,
+   "evidence_hashes": {
+-    "close.json": {
+-      "sha256_16": "e2d55f64f6867bf6",
++    "close-acceptance.json": {
++      "sha256_16": "081023ef88345492",
++      "run_id": "shift-W48-resume48-20261126T031308Z",
++      "run_id_match": true
++    },
++    "dce.json": {
++      "sha256_16": "68b3ce0cdc53de7c",
++      "run_id": "shift-W48-resume48-20261126T031308Z",
++      "run_id_match": true
++    },
++    "exam.json": {
++      "sha256_16": "0f2471bd83e3a8ac",
++      "run_id": "shift-W48-resume48-20261126T031308Z",
++      "run_id_match": true
++    },
++    "joint-review.json": {
++      "sha256_16": "ec5343783c2120e0",
++      "run_id": "shift-W48-resume48-20261126T031308Z",
++      "run_id_match": true
++    },
++    "manifest.json": {
++      "sha256_16": "a9c1bfab99dc2799",
++      "run_id": "shift-W48-resume48-20261126T031308Z",
++      "run_id_match": true
++    },
++    "notify_done.json": {
++      "sha256_16": "f4832b02e2f3ccbe",
+       "run_id": "shift-W48-resume48-20261126T031308Z",
+       "run_id_match": true
+     },
+     "opinions.json": {
+-      "sha256_16": "c3cc48805302ce17",
++      "sha256_16": "ba5c485001ed64a2",
++      "run_id": "shift-W48-resume48-20261126T031308Z",
++      "run_id_match": true
++    },
++    "plan.json": {
++      "sha256_16": "332f466401d510df",
++      "run_id": "shift-W48-resume48-20261126T031308Z",
++      "run_id_match": true
++    },
++    "plan-freeze.json": {
++      "sha256_16": "e114dc95067540d0",
++      "run_id": "shift-W48-resume48-20261126T031308Z",
++      "run_id_match": true
++    },
++    "preflight.json": {
++      "sha256_16": "5850d8213391f9de",
++      "run_id": "shift-W48-resume48-20261126T031308Z",
++      "run_id_match": true
++    },
++    "qualify.json": {
++      "sha256_16": "bdb5304d01f39dc2",
++      "run_id": "shift-W48-resume48-20261126T031308Z",
++      "run_id_match": true
++    },
++    "score.json": {
++      "sha256_16": "23e014ba2649b9fd",
++      "run_id": "shift-W48-resume48-20261126T031308Z",
++      "run_id_match": true
++    },
++    "score-skill.json": {
++      "sha256_16": "61d5d65cd8d1321f",
++      "run_id": "shift-W48-resume48-20261126T031308Z",
++      "run_id_match": true
++    },
++    "structure-export-debt.json": {
++      "sha256_16": "068d3de6b6103126",
++      "run_id": "shift-W48-resume48-20261126T031308Z",
++      "run_id_match": true
++    },
++    "subjective-score.json": {
++      "sha256_16": "45578a01bbb018ee",
++      "run_id": "shift-W48-resume48-20261126T031308Z",
++      "run_id_match": true
++    },
++    "tree-facts.json": {
++      "sha256_16": "95b52c6640b2d9a0",
+       "run_id": "shift-W48-resume48-20261126T031308Z",
+       "run_id_match": true
+     },
+@@ -573,6 +693,26 @@
+       "sha256_16": "5c92b5ce7053a9fe",
+       "run_id": "shift-W48-resume48-20261126T031308Z",
+       "run_id_match": true
++    },
++    "collection/collection-A.json": {
++      "sha256_16": "64f9ff82a4793c83",
++      "run_id": "shift-W48-resume48-20261126T031308Z",
++      "run_id_match": true
++    },
++    "collection/collection-F.json": {
++      "sha256_16": "ca5af92ef65a1672",
++      "run_id": "shift-W48-resume48-20261126T031308Z",
++      "run_id_match": true
++    },
++    "collection/collection-H.json": {
++      "sha256_16": "e2e536ad6e5f665d",
++      "run_id": "shift-W48-resume48-20261126T031308Z",
++      "run_id_match": true
++    },
++    "close.json": {
++      "sha256_16": "0c9c1d4fd04665d0",
++      "run_id": "shift-W48-resume48-20261126T031308Z",
++      "run_id_match": true
+     }
+   },
+   "closure_rate": {
+@@ -603,13 +743,38 @@
+     }
+   },
+   "verification_anchor": {
+-    "composite_sha256_16": "b212faa12c29962e",
+-    "ordering": "plan→score→opinions→close"
++    "composite_sha256_16": "ff72ea574475f2ff",
++    "ordering": "plan→score→opinions→close",
++    "inputs": [
++      "close-acceptance.json",
++      "close.json",
++      "collection/collection-A.json",
++      "collection/collection-F.json",
++      "collection/collection-H.json",
++      "dce.json",
++      "exam.json",
++      "joint-review.json",
++      "manifest.json",
++      "notify_done.json",
++      "opinions.json",
++      "plan-freeze.json",
++      "plan.json",
++      "preflight.json",
++      "qualify.json",
++      "score-skill.json",
++      "score.json",
++      "structure-export-debt.json",
++      "subjective-score.json",
++      "tree-facts.json",
++      "verify.json"
++    ],
++    "algorithm": "sha256_16=sha256(file bytes)[:16]；close.json 自哈希=去除 evidence_hashes 与 verification_anchor 两段后 json.dumps(ensure_ascii=False,sort_keys=True,separators=(, \":\")) 复算（破环定义）；composite=sha256_16(json.dumps({file:sha16},sort_keys=True,separators=(, \":\")))"
+   },
+   "dispositions": {
+     "by_status": {
+       "open": 2,
+-      "consumed": 27
++      "deferred": 24,
++      "consumed": 3
+     },
+     "dual_domain": {
+       "a": 0,
+@@ -889,5 +1054,152 @@
+     "conclusion": "终裁 L2，不收口：A 40.86 / B 40.49（七席均分，非机检 93 分），close 初版退回重制。联审程序面已补齐（7/7 席、65 条意见、refill 62→65、comparability 1.0），但审批与实体收口未闭：①charter 115 项仍 pending_approval（CEO 未批）；②27/27 U 项 consumed 与 landed_commit=pending、items_consumed=0 互斥；③迁移 2 树 0/2 落点，handoff 无收件人/时点，manifest.close_contract.ok=false 仍写 succeeded；④close 自哈希与 composite anchor 不可复算，close_acceptance total=0/source=null 仍判 ok；⑤cost 4/4 行 delta_cny=null、迁移段零成本行，且结算未含联审 816.1s。以 joint-review 65 条为基线重制 close，A/B 均达 L3（≥50）且四账同源、落点/收据/审批链齐备后方可再收口。",
+     "diff_vs_initial": "①七席面：初版 close 03:22 早于联审 state_check 03:36，source=prev-borrow、degraded=true、scope=prev-degraded、仅 cos/coo 2 席 2 条，且 ok=true 与 degraded=true 并存；终版按本轮 joint 7/7 席、65 条意见、seat_source 单表对齐、comparability=1.0（同版本构造）。②回填与成本：初版 refill_summary.total=0（对上轮 62 条不守恒）、items_consumed=0、digest_rate=0、结算仅 3 段 513.4s；终版以 joint 62→65 为基线（fixed42/carried17/deferred3），并记联审第 4 行 7 席/816.1s，但 close 卷数字仍停在 2 条意见/0 消化/27 条 U 记 consumed 而 landed_commit=pending，故 final 不沿用其自报数。③分歧：初版 divergence_detail.count=0；终版列 4 组实质分歧（anchor 跨席 30 分、A 档位 33→49.75、B 列 COO 53.5 vs CHO 31.4、close 自报可信度）。④评分与结论：初版只有 score.json 93/pass、closure_rate=1.0、run_state=succeeded；终版取 A40.86/B40.49（L2），判 close 初版不收口、退回重制。",
+     "rationale": "判断方法：逐席读 opinions-*.json 的独立分与 joint-review.faces/anchor_scores，并对关键事实做只读复核——close 自记 sha256_16=e2d55f64 对现卷实算 1fde21c4（opinions 记录 c3cc4880 对实算 ba5c4850 亦失配）；W48/trees 两迁移目录实测不存在；plan counts 21 与 families 19、top_level 10/8 不等；manifest.close_contract.ok=false 而 run_state=ok/close.run_state=succeeded；close_acceptance.source=null/total=0 仍 ok=true；cost-log 4/4 delta_cny=null，且 close 结算未含联审 816.1s；charter 115 项 status=pending_approval；dce 判 pass 但 wrong_order 4 项未定性、commit_message_shape 自认 pre-commit 不可判。chain-journal 10 个 stage_ok/chain_end ok 只证执行链走完，不证收口证据成立。七席在实体缺陷上高度共识（收据链、自哈希、假 consumed、迁移 0/2），分歧仅在档位与局部高分；高单项（CFO 两轴 88、COO 停机窗 62、CAO 留痕 54、CFO 护栏 50）不能抵补 charter/收据/落点/自哈希/验收五类收口要件，故不取均值掩盖、不以机检 93 替代七席判断，按 L2 判不收口。全程只读，未创建/修改/删除任何文件（DP-019）。"
+-  }
++  },
++  "settle_matrix": [
++    {
++      "clause_no": "U-01",
++      "state": "deferred",
++      "reason": "转 COO 面 plan counts 三集合统一施工（W49 改造单）",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-02",
++      "state": "deferred",
++      "reason": "转 CHO 面 owner 绑定（与 cho-1 同向·27 条 owner 具名）",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-03",
++      "state": "deferred",
++      "reason": "转 COO 面 index_assertions 覆盖修正",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-04",
++      "state": "deferred",
++      "reason": "转 CHO 面 RACI consulted/informed 收口",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-05",
++      "state": "deferred",
++      "reason": "转 COO 面 agent_readings 证据锚补强",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-06",
++      "state": "deferred",
++      "reason": "转 COO/COS 面迁移证据（item_id/迁前后 sha）",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-07",
++      "state": "deferred",
++      "reason": "转 COO 面 migrate/keep 落点观测补强",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-08",
++      "state": "deferred",
++      "reason": "转 COS 面 carry_over exit_criteria/观测补强",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-09",
++      "state": "deferred",
++      "reason": "转 COO 面 families 验收锚/时限补强",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-10",
++      "state": "deferred",
++      "reason": "转 COO 面 batch_timetable 时序补全（coo-0 同源）",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-11",
++      "state": "deferred",
++      "reason": "转 COO 面 stop_loss 实测读数/回滚锚",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-12",
++      "state": "deferred",
++      "reason": "转 COO 面 wrong_order 逐项裁定（dce 面）",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-13",
++      "state": "deferred",
++      "reason": "转 CAO 面 dce overflow checked 降级（cao-3 同源）",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-14",
++      "state": "deferred",
++      "reason": "转 CTO 面 verify 逐项 reason/evidence",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-15",
++      "state": "deferred",
++      "reason": "转 CPO 面评分口径（loop-12 批内 cpo-3 同源·回填重算）",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-16",
++      "state": "deferred",
++      "reason": "转 CPO/CFO 面 manual 族与采集件对账",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-17",
++      "state": "deferred",
++      "reason": "转 CPO 面三账统一（93/final/I 族）",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-18",
++      "state": "deferred",
++      "reason": "转 CPO 面 score-skill entries/final 回填（cpo-3 同源）",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-19",
++      "state": "deferred",
++      "reason": "转 CPO 面主观聚合口径修正（cpo-4 同源）",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-20",
++      "state": "deferred",
++      "reason": "转 CPO 面意见账完整性（cpo-8 同源·七席独立落卷）",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-21",
++      "state": "deferred",
++      "reason": "转 CFO 面成本通道可得性",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-22",
++      "state": "deferred",
++      "reason": "转 COS 面启动日志缺口显式化",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-23",
++      "state": "deferred",
++      "reason": "转 CTO/COO 面 tree-facts 全量 sha+逐文件 manifest（coo-6 同源）",
++      "landed_commit": null
++    },
++    {
++      "clause_no": "U-24",
++      "state": "deferred",
++      "reason": "转 CPO 面 exam 前提时限注（cpo-4 同源）",
++      "landed_commit": null
++    }
++  ],
++  "settle_note": "settle_matrix：U-01..U-24 逐条处置 deferred（未落地不记 done·landed_commit=null 表未落地；done 才填 commit）。U-25..U-27 入册按 cao-0 面（不在本 patch 段内·顺位 CAO 施工）。"
+ }
+--- a/preflight.json
++++ b/preflight.json
+@@ -73,5 +73,6 @@
+       "delta_len": 2
+     }
+   },
+-  "check_time": "2026-11-26T03:13:16.957351+00:00"
++  "check_time": "2026-11-26T03:13:16.957351+00:00",
++  "run_id": "shift-W48-resume48-20261126T031308Z"
+ }
+--- a/qualify.json
++++ b/qualify.json
+@@ -30,5 +30,6 @@
+       "min_free_mb": 500
+     }
+   },
+-  "check_time": "2026-11-26T03:13:17.108055+00:00"
++  "check_time": "2026-11-26T03:13:17.108055+00:00",
++  "run_id": "shift-W48-resume48-20261126T031308Z"
+ }
+--- a/tree-facts.json
++++ b/tree-facts.json
+@@ -74,5 +74,6 @@
+       "sha256_16": "22a01cc1466dbf4d",
+       "mtime": "2026-11-22T16:10:21.291841+00:00"
+     }
+-  }
++  },
++  "run_id": "shift-W48-resume48-20261126T031308Z"
+ }
+--- a/plan-freeze.json
++++ b/plan-freeze.json
+@@ -133,5 +133,6 @@
+   ],
+   "artifacts": {
+     "plan.json": "332f466401d510df"
+-  }
++  },
++  "run_id": "shift-W48-resume48-20261126T031308Z"
+ }
+--- a/exam.json
++++ b/exam.json
+@@ -74,5 +74,6 @@
+       "rubric": "须说明 loop 触发日非周日却豁免 gate 的理由与真实 cron gate 不受影响；须识别 11-26 落在 W48 的归属依据及跨周重跑/补跑场景风险；须提出以 run_id 周标记与 start_date 双锚定的防混算建议；未处理 gate 豁免与归属关系者不得分。",
+       "weight": 11
+     }
+-  ]
++  ],
++  "run_id": "shift-W48-resume48-20261126T031308Z"
+ }
+--- a/close-acceptance.json
++++ b/close-acceptance.json
+@@ -4,5 +4,6 @@
+   "source": null,
+   "total": 0,
+   "by_family": {},
+-  "max_latency": 0.0
++  "max_latency": 0.0,
++  "run_id": "shift-W48-resume48-20261126T031308Z"
+ }
+--- a/structure-export-debt.json
++++ b/structure-export-debt.json
+@@ -4,5 +4,6 @@
+   "cap_ok": true,
+   "escalate": false,
+   "entries": [],
+-  "prev_carry_rounds": 0
++  "prev_carry_rounds": 0,
++  "run_id": "shift-W48-resume48-20261126T031308Z"
+ }
