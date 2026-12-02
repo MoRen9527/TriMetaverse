@@ -490,3 +490,4 @@
 - **coo 卡十件全清收（00:06）**：coo-3/coo-4/coo-5 三新 patch+批 1（b7693fdd4）·真 patch 形——批 1 已 apply→TC f9162512；**批量应用后我面复核门**（应用 clean/无交叉冲突/测试绿·应用完成汇总读数抄我）。S4/S5 收口包到（6dd8c438f 核过·批文预写候 PM）。
 - **coo 卡十件全清收（00:06）**：coo-3/coo-4/coo-5 三新 patch+批 1（b7693fdd4）·真 patch 形——批 1 已 apply→TC f9162512；**批量应用后我面复核门**（应用 clean/无交叉冲突/测试绿·应用完成汇总读数抄我）。S4/S5 收口包到（6dd8c438f 核过·批文预写候 PM）。
 - **★S4/S5 已批已合（00:09·d9454d3）**：批文 6a265b9e2（APPROVE·PM ffcca7611 引）+TriRMC merge d9454d3（--no-ff+双 trailer·3 files 307+/13- 对表·推 sg ce76dd3..d9454d3）+支退役（留档 4fd5c15）。**树支 rebase 到 dev 成**（新顶 253d6e5←1256c5a←d9454d3·推 sg）——树支后续基 dev 干净。S4/S5 线闭。
+- **树支 rebase 后推成（00:10）**：sg 裸仓拒非 ff（防非快进）→删支重推（delete+push）成——树支新 sha 253d6e5（基 dev d9454d3）在 sg。**形记**：rebase 后支推送=删支重推（sg 无 force 面）。COS 收班报=m-coo 树终版 7adbc14df 候 BOD 签（收记）。
