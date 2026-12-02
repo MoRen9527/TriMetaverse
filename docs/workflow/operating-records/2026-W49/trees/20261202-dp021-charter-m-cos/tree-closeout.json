@@ -1,0 +1,65 @@
+{
+  "tree_id": "20261202-dp021-charter-m-cos",
+  "status": "closed",
+  "closed_by": "COS",
+  "closed_at": "2026-12-02T22:34:37+0800",
+  "items": [
+    {
+      "item_id": "cos-0",
+      "status": "done",
+      "evidence": "dp018 施工（河源 close.json 改·备份 .bak-cos*-<ts>）·verify 断言过"
+    },
+    {
+      "item_id": "cos-6",
+      "status": "done",
+      "evidence": "R48 无纸不补+卡 verify 纠错形改形 244169e03（L12 纸三绑齐已证）"
+    },
+    {
+      "item_id": "exp-cos-cos-flow-integrity",
+      "status": "done",
+      "evidence": "cos-exp-measurements-20261202.md（TMV 571b054c6）"
+    },
+    {
+      "item_id": "exp-cos-cos-ledger-sync",
+      "status": "done",
+      "evidence": "cos-exp-measurements-20261202.md（TMV 571b054c6）"
+    },
+    {
+      "item_id": "exp-cos-cos-review-discipline",
+      "status": "done",
+      "evidence": "cos-exp-measurements-20261202.md（TMV 571b054c6）"
+    },
+    {
+      "item_id": "exp-cos-cos-gate-compliance",
+      "status": "done",
+      "evidence": "cos-exp-measurements-20261202.md（TMV 571b054c6）"
+    },
+    {
+      "item_id": "cos-1",
+      "status": "done",
+      "evidence": "dp018 施工（河源 close.json 改·备份 .bak-cos*-<ts>）·verify 断言过"
+    },
+    {
+      "item_id": "cos-2",
+      "status": "done",
+      "evidence": "dp018 施工（河源 close.json 改·备份 .bak-cos*-<ts>）·verify 断言过"
+    },
+    {
+      "item_id": "cos-3",
+      "status": "partial",
+      "evidence": "contract_ok+escalation 已落·gate six 候 CTO 六项门语义（six_items_state=partial）"
+    },
+    {
+      "item_id": "cos-4",
+      "status": "done",
+      "evidence": "dp018 施工（河源 close.json 改·备份 .bak-cos*-<ts>）·verify 断言过"
+    },
+    {
+      "item_id": "cos-5",
+      "status": "done",
+      "evidence": "dp018 施工（河源 close.json 改·备份 .bak-cos*-<ts>）·verify 断言过"
+    }
+  ],
+  "verify_ref": "cos-closeout-bwave-dp018-20261202.md（复序收口卷）",
+  "note": "COS 自领树（11 条：exp×4 done+cos-0/1/2/4/5/6 done+cos-3 partial 候 CTO）"
+}
