@@ -14,9 +14,10 @@
       "opinion_id": "cos-6",
       "title": "anchor-3｜本轮裁决/任务书文件全缺导致三绑只剩 signed_at",
       "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/preflight.json",
-      "verify": "git -C /srv/fleet/TriMetaverse cat-file -e e0dfa6481；cd /srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z && jq -e '.run_id==\"shift-W48-resume48-20261126T031308Z\" and .round_count!=null and .signed_at!=null' ceo-ruling.json；jq -e '.assertions.ceo_ruling.run_id!=null and .assertions.ceo_ruling.round_count!=null' preflight.json；jq -e '.charter_ref!=null and .round_count!=null and .close_evidence_bundle.three_pieces_ok==true' close.json；grep d91 continue。",
+      "verify": "jq -e '.run_id==\"shift-W48-loop-20261201T100501Z\" and .round_count!=null and .signed_at!=null' /srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/ceo-ruling.json；jq -e '.round_count==10 and .signed_at!=null' close.json（loop12 close.round_count 入卷面）",
       "state": "in_progress",
-      "evidence": "暂停令挂起中·18:00 复工候序（cos-0..6 施工未开工）"
+      "evidence": "暂停令挂起中·18:00 复工候序（cos-0..6 施工未开工）",
+      "verify_amended_note": "原 verify 指 resume48（历史无纸轮·CTO 判不补纸防虚构）→改指 loop12 实证纸（rc=10·signed 2026-12-01T12:15:42Z·三绑齐）。COS 2026-12-02T18:19 批（D-39 径裁·错值清单第 5 项·照 CAO 第 4 项先例）"
     },
     {
       "opinion_id": "exp-cos-cos-flow-integrity",
