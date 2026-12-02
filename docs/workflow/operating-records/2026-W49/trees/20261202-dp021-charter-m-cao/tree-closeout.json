@@ -7,45 +7,47 @@
     {
       "item_id": "cao-0",
       "status": "done",
-      "evidence": "patch 已收口/应用（finalize 双证·cos-closeout-bwave-dp018）；cao-5=partial（数据源缺·joint-review 无 anchor_dimensions 实读）"
+      "evidence": "upgrade-register-W48.md（TMV e9e17ec27b99·40位·河源 cat-file 可达）+close upgrade_list U-25..27 回填·中间核7验证PASS"
     },
     {
       "item_id": "cao-3",
       "status": "done",
-      "evidence": "patch 已收口/应用（finalize 双证·cos-closeout-bwave-dp018）；cao-5=partial（数据源缺·joint-review 无 anchor_dimensions 实读）"
+      "evidence": "plan.self_checks.counts_reconcile→false／dce.overflow_checks[2].checked/ok→false／score verdict 不手工改(dispositions.score_verdict=partial)／closure_rate→null+partial"
     },
     {
       "item_id": "cao-5",
-      "status": "partial",
-      "evidence": "patch 已收口/应用（finalize 双证·cos-closeout-bwave-dp018）；cao-5=partial（数据源缺·joint-review 无 anchor_dimensions 实读）"
+      "status": "done",
+      "evidence": "anchor-panel-20261126.json 已建（从 score-skill.ab_columns·七席 a/b·divergence 6席≥1·1804B）·3/4 验证 PASS·第4项「与 joint-review.anchor_dimensions 对表」=PENDING（该字段实读不存在·数据源缺·非施工失败）"
     },
     {
       "item_id": "cao-6",
       "status": "done",
-      "evidence": "patch 已收口/应用（finalize 双证·cos-closeout-bwave-dp018）；cao-5=partial（数据源缺·joint-review 无 anchor_dimensions 实读）"
+      "evidence": "preflight.ceo_ruling=null+_era_note（resume48 无纸·不补纸防虚构历史）／close.round_count=null+note／close.approval_chain=四节点+note"
     },
     {
       "item_id": "exp-cao-cao-3",
       "status": "done",
-      "evidence": "patch 已收口/应用（finalize 双证·cos-closeout-bwave-dp018）；cao-5=partial（数据源缺·joint-review 无 anchor_dimensions 实读）"
+      "evidence": "dispositions.item5_cao3={recorded·measure cao 34%<40·self_review 维度设计不足·改进入 cao-A 五要件}"
     },
     {
       "item_id": "cao-1",
       "status": "done",
-      "evidence": "patch 已收口/应用（finalize 双证·cos-closeout-bwave-dp018）；cao-5=partial（数据源缺·joint-review 无 anchor_dimensions 实读）"
+      "evidence": "四件 run_id 补齐（preflight/qualify/plan-freeze/tree-facts）·**原按卡面填 loop12 id 经 CPO 探测改正为 resume48 id**（run_id_repair_note 留痕）"
     },
     {
       "item_id": "cao-2",
       "status": "done",
-      "evidence": "patch 已收口/应用（finalize 双证·cos-closeout-bwave-dp018）；cao-5=partial（数据源缺·joint-review 无 anchor_dimensions 实读）"
+      "evidence": "opinions 七席齐(65条)／score-skill ab_columns 七席 a/b 全非 null／divergence_detail.pairs_ge2=5 实算"
     },
     {
       "item_id": "cao-4",
       "status": "done",
-      "evidence": "patch 已收口/应用（finalize 双证·cos-closeout-bwave-dp018）；cao-5=partial（数据源缺·joint-review 无 anchor_dimensions 实读）"
+      "evidence": "破环 canonical 复算一致：R48=8974071bdf1b9de3／L12=7ffbc44c79103997（两 close 自洽·verify 已改形）"
     }
   ],
   "verify_ref": "tree-verify-cao-20261202.md（TMV 6addb10b3）",
   "patch_ref": "河源 run dir 施工（今晨 10:15-10:40·COS 收口/应用含 finalize）",
-  "note": "首棵收口树·按树收形照 CTO 定谳（树级明细[] 汇批 closeout）"
+  "note": "首棵收口树·按树收形照 CTO 定谳（树级明细[] 汇批 closeout）",
+  "evidence_note": "CAO 2026-12-02T23:57 逐条填各自验证锚（COS 23:56 准改·原 8 条同段文字）",
+  "cao5_note": "cao-5 补件：anchor-panel-20261126.json 已建（COS 23:56 裁锚语义=score-skill.ab_columns a/b）·状态 partial→done（3/4 验证 PASS·第4项数据源缺 PENDING）"
 }
