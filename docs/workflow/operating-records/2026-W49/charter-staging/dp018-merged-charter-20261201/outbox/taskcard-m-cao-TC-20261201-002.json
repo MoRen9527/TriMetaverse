@@ -68,9 +68,10 @@
       "opinion_id": "cao-4",
       "title": "close 证据 hash 重算与闭包件补锚",
       "target": "close.json#/evidence_hashes",
-      "verify": "sha256sum close.json 前 16 位等于 evidence_hashes.close.json.sha256_16；score-skill/subjective 均带锚且复算一致。",
+      "verify": "破环 canonical 复算一致：python3 读 close.json→json.loads→pop('evidence_hashes')+pop('verification_anchor')→json.dumps(ensure_ascii=False,sort_keys=True,separators=(',',':'))→sha256 hexdigest 前16 == evidence_hashes['close.json'].sha256_16；（原断言 raw sha256==记录值=自指悖论形·COS 2026-12-02T18:14 批改形·错值清单第4项·算法=CPO cpo-finalize-hashes.py 破环定义同形）",
       "state": "in_progress",
-      "evidence": "暂停令挂起中·候 COO 复工令→最后跑 CPO cpo-finalize-hashes.py（破环形·路径=fade001-runs/resume48+runs/loop12·loop12 真身 34 件 sha=7d6933b5）"
+      "evidence": "暂停令挂起中·候 COO 复工令→最后跑 CPO cpo-finalize-hashes.py（破环形·路径=fade001-runs/resume48+runs/loop12·loop12 真身 34 件 sha=7d6933b5）",
+      "verify_amended_note": "原 verify 为 raw sha 自指悖论形·按裁 b 改破环 canonical（2026-12-02T18:14·COS 批）"
     }
   ],
   "card_at": "2026-12-02T01:29:10Z",
