@@ -26,7 +26,7 @@
 | cto-9/cto-10 | 3cd722f（TC） | 同上批复跑 | **verified** |
 | cto-0 | 7cbbc39（TC） | plan_enricher 16/16·三案 smoke·CTO 复核 | **verified** |
 | cto-6（产物腿） | 7cbbc39 + 8279d1c（TC） | structure_ok/mitigation_complete 两布尔案 | **verified** |
-| cto-6（治理腿） | —（owners 名单/减载时点） | 候 COS+COO 会签值回填 | **pending（候会签）** |
+| cto-6（治理腿） | —（owners 名单/减载时点） | **会签齐**：COS 定值双锚（周拍+事件触发）+COO 认可两补（三子面/独立判据）——`781589a58`（v0.2）·governance-draft | **verified（会签齐）** |
 | cto-1/cto-11/cto-3/cto-14 | fadf1fe（TriRMC） | parity 1/1（布局内复跑）·126/126 | **verified** |
 | cto-12/cto-13/cto-5 | 5393778（TC） | close_cli 11/11·缺件 rc=2 实证 | **verified** |
 | cto-7 | 32f5295（TriRMC）+337e778（TC） | 95/95·drill 落卷+门拒 | **verified** |
@@ -45,7 +45,7 @@
 
 ## §五 汇总
 
-- 47 items：**verified 14**（A 段 15 条中 cto-6 治理腿 pending 拆出）／**pending 33**（cto-6 治理腿 1 + cap/exp 32）／**真新代码 0**。
+- 47 items：**verified 15**（A 段 15 条全闭·含 cto-6 治理腿会签齐）／**pending 32**（cap/exp 追踪面·各席自改进）／**真新代码 1**（树内首条=runner·1c25375+26181de）。
 
 ## §六 首条新代码（CEO 22:41 催办·即刻落）
 
