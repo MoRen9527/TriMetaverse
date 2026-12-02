@@ -46,8 +46,9 @@
     },
     {
       "item_id": "cos-3",
-      "status": "partial",
-      "evidence": "contract_ok+escalation 已落·gate six 候 CTO 六项门语义（six_items_state=partial）"
+      "status": "done",
+      "evidence": "six_items 照 CTO 裁落（cos-0/1/2/4/5/6 六条·jq length==6 断言过·备份 .bak-cos3fix-20261202T223604）",
+      "fixed_at": "2026-12-02T22:36:13+0800"
     },
     {
       "item_id": "cos-4",
@@ -61,5 +62,6 @@
     }
   ],
   "verify_ref": "cos-closeout-bwave-dp018-20261202.md（复序收口卷）",
-  "note": "COS 自领树（11 条：exp×4 done+cos-0/1/2/4/5/6 done+cos-3 partial 候 CTO）"
+  "note": "COS 自领树（11 条全 done：exp×4+cos-0/1/2/4/5/6 done+cos-3 补后 done〔CTO 六项门语义裁〕）",
+  "amended_at": "2026-12-02T22:36:13+0800"
 }
