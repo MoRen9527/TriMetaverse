@@ -1,0 +1,152 @@
+{
+ "seat": "m-cho",
+ "task_id": "TC-20261201-002",
+ "items": [
+  {
+   "opinion_id": "cho-0",
+   "title": "迁移四表并集化：OP activeTrees 18 + topLevelSupplement 9 对表，D 族改 W48 名并给 2 个 trees md 补主责",
+   "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/plan.json",
+   "verify": "python3 断言 set(plan counts 三集合)==set(OP activeTrees)|set(OP topLevelSupplement.items) 且差集为空；jq '[.backfill_owners[]|select(.owner==\"unassigned\")]|length==0'；jq '[.staffing.raci[]|select(.consulted or .informed)]|length>=1'；ls /srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees | wc -l 为 19 且 name_registry_table 覆盖两 md。",
+   "status": "in_progress",
+   "completed_at": null,
+   "evidence": "未开工（COO 暂停令 10:38 挂起·候复工令·COS/COO 数据面到时我复核 owner_seat 段）"
+  },
+  {
+   "opinion_id": "cho-1",
+   "title": "27 条 U 缺陷逐条落 owner_seat/responsibility_face，禁全 unassigned/close",
+   "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+   "verify": "jq '[.upgrade_ledger[].owner]|unique|length>=5'；jq '[.upgrade_ledger[]|select(.owner==\"unassigned\")]|length==0'；jq '[.upgrade_ledger[].responsibility_face]|unique|length>=4'；jq '[.upgrade_list[]|select(.landed_commit==\"pending\")]|length' 与 '[.upgrade_ledger[]|select(.disposition==\"consumed\")]|length' 相等为 0。",
+   "status": "done",
+   "completed_at": "2026-12-02T10:06:28+0800",
+   "evidence": "TMV@ef1905170（批1:cho-tc002-delivery-20261202.md+cho1-upgrade-ledger-mapping-20261202.json）"
+  },
+  {
+   "opinion_id": "cho-8",
+   "title": "tree-facts 全量 sha256/逐文件 manifest + 19/19 agent_readings 树锚 + 7 件 runId",
+   "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/tree-facts.json",
+   "verify": "jq '[.trees[]|select(.sha256|length==64)]|length==9' tree-facts.json；逐树 manifest 条数==file_count；jq '[.agent_readings[].evidence_ref[]|select(startswith(\"tree-facts.json#/trees/\"))]|length==19' plan.json；grep -L run_id tree-facts.json plan-freeze.json 为空；close 自哈希==实算。",
+   "status": "done",
+   "completed_at": "2026-12-02T10:24:19+0800",
+   "evidence": "TMV@c91898a11（批3:cho-tc002-delivery-batch3-20261202.md·cho-2/4/6/7/8 规格）"
+  },
+  {
+   "opinion_id": "cho-9",
+   "title": "本轮七席独立落卷 + A/B 双列 + divergence + refill 守恒（禁 prev-borrow）",
+   "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/score-skill.json",
+   "verify": "jq '.entries|length==7 and .check_time!=\"\" and (.ab_columns|to_entries|all(.value.a!=null and .value.b!=null))' score-skill.json；jq '.divergence_detail.count>=0 and (.pairs_ge2|type==\"array\")' close.json；jq '.seven_seats.source==\"joint\" and (.seven_seats.ok and (.seven_seats.degraded|not))' close.json；ls opinions-cao.json opinions-cfo.json opinions-cho.json opinions-coo.json opinions-cos.json opinions-cpo.json opinions-cto.json 共 7 件。",
+   "status": "done",
+   "completed_at": "2026-12-02T10:15:53+0800",
+   "evidence": "TMV@c4841ef34（批2:cho-tc002-delivery-batch2-20261202.md·cho-3/5/9/10 规格）"
+  },
+  {
+   "opinion_id": "cho-10",
+   "title": "证据束三绑与 false-pass 阻断：close_evidence_bundle/round_count/approval_chain/d91/receipt",
+   "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+   "verify": "jq '.close_evidence_bundle.three_pieces_ok==true and .round_count==24 and .charter_ref!=null' close.json；jq -e 'if .close_acceptance.total==0 then .close_acceptance_check.ok==false else true end' close.json；jq '.contract_sync.contract_ok!=null' close.json；jq -r '.d91_marker.state!=\"unknown\"' chain-journal.jsonl；manifest.close_contract.ok=false 时 notify.status!=\"sent\"。",
+   "status": "done",
+   "completed_at": "2026-12-02T10:15:53+0800",
+   "evidence": "TMV@c4841ef34（批2:cho-tc002-delivery-batch2-20261202.md·cho-3/5/9/10 规格）"
+  },
+  {
+   "opinion_id": "exp-cho-cho-1",
+   "title": "暴露改进：cho-1（cho 席 38%<40）",
+   "target": "capability:cho-1",
+   "verify": "measurement: cho 席 cho-1 维度分（0-100）",
+   "status": "done",
+   "completed_at": "2026-12-01T20:53:24+0800",
+   "evidence": "TMV@144f70970（维度重审卷 cho-dimension-review.md·A 组五项一次覆盖）"
+  },
+  {
+   "opinion_id": "exp-cho-cho-2",
+   "title": "暴露改进：cho-2（cho 席 35%<40）",
+   "target": "capability:cho-2",
+   "verify": "measurement: cho 席 cho-2 维度分（0-100）",
+   "status": "done",
+   "completed_at": "2026-12-01T20:53:24+0800",
+   "evidence": "TMV@144f70970（维度重审卷 cho-dimension-review.md·A 组五项一次覆盖）"
+  },
+  {
+   "opinion_id": "exp-cho-cho-3",
+   "title": "暴露改进：cho-3（cho 席 32%<40）",
+   "target": "capability:cho-3",
+   "verify": "measurement: cho 席 cho-3 维度分（0-100）",
+   "status": "done",
+   "completed_at": "2026-12-01T20:53:24+0800",
+   "evidence": "TMV@144f70970（维度重审卷 cho-dimension-review.md·A 组五项一次覆盖）"
+  },
+  {
+   "opinion_id": "exp-cho-cho-4",
+   "title": "暴露改进：cho-4（cho 席 31%<40）",
+   "target": "capability:cho-4",
+   "verify": "measurement: cho 席 cho-4 维度分（0-100）",
+   "status": "done",
+   "completed_at": "2026-12-01T20:53:24+0800",
+   "evidence": "TMV@144f70970（维度重审卷 cho-dimension-review.md·A 组五项一次覆盖）"
+  },
+  {
+   "opinion_id": "exp-cho-cho-5",
+   "title": "暴露改进：cho-5（cho 席 39%<40）",
+   "target": "capability:cho-5",
+   "verify": "measurement: cho 席 cho-5 维度分（0-100）",
+   "status": "done",
+   "completed_at": "2026-12-01T20:53:24+0800",
+   "evidence": "TMV@144f70970（维度重审卷 cho-dimension-review.md·A 组五项一次覆盖）"
+  },
+  {
+   "opinion_id": "cho-2",
+   "title": "close 先于链后七席联审致 digest 结构性为 0",
+   "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+   "verify": "断言 final close 的 opinions_in=7、refill.total=上轮 N、refill.missing 与逐条 disposition 对表；fuse_trace.cur!=unknown；digest_rate=items_consumed/opinions_in 可复算；interim close 与 final close 分两卷/两时点留痕。",
+   "status": "done",
+   "completed_at": "2026-12-02T10:24:19+0800",
+   "evidence": "TMV@c91898a11（批3:cho-tc002-delivery-batch3-20261202.md·cho-2/4/6/7/8 规格）"
+  },
+  {
+   "opinion_id": "cho-3",
+   "title": "digest/closure/upgrade 三轴被混算",
+   "target": "close.json",
+   "verify": "断言 opinion_digest.items=2、consumed=0、rate=0.0；upgrade_consumption.consumed=0（14/14 landed_commit=pending 不得计 consumed）；carry_closure=2/2=1.0；三轴各自有 denominator/numerator；refill_summary.digest_rate 与 close.digest_rate 同源或显式标注口径。",
+   "status": "done",
+   "completed_at": "2026-12-02T10:15:53+0800",
+   "evidence": "TMV@c4841ef34（批2:cho-tc002-delivery-batch2-20261202.md·cho-3/5/9/10 规格）"
+  },
+  {
+   "opinion_id": "cho-4",
+   "title": "form_review 与 plan 生成同刻同席自证",
+   "target": "plan.json",
+   "verify": "断言 form_review.at≠plan.check_time 且 form_review.by≠plan.generator；five_elements 含回呈项≥1、round_count!=null、signed_at!=null、charter_ref 指任务书；approval_chain 节点≥3 且各有席/时点。",
+   "status": "done",
+   "completed_at": "2026-12-02T10:24:19+0800",
+   "evidence": "TMV@c91898a11（批3:cho-tc002-delivery-batch3-20261202.md·cho-2/4/6/7/8 规格）"
+  },
+  {
+   "opinion_id": "cho-5",
+   "title": "seat_load 缺 CFO 且混入执行席",
+   "target": "plan.json",
+   "verify": "断言 review_seat_load 含 cao/cfo/cho/coo/cos/cpo/cto 7 席；COS 负载较 9 下降且 seat_overload 附 relief_owner/relief_at；RACI COS 主责占比<100%；15 项 backfill owner 非 unassigned。",
+   "status": "done",
+   "completed_at": "2026-12-02T10:15:53+0800",
+   "evidence": "TMV@c4841ef34（批2:cho-tc002-delivery-batch2-20261202.md·cho-3/5/9/10 规格）"
+  },
+  {
+   "opinion_id": "cho-6",
+   "title": "close 自哈希与 composite 不可复算",
+   "target": "close.json",
+   "verify": "断言 sha256_16(close.json)==evidence_hashes.close.json（或注 self-reference 豁免）；composite 按 recipe 复算==086dbf7d54d3ad25；evidence_hashes 覆盖 run-dir 全件；14/14 件 run_id 同串。",
+   "status": "done",
+   "completed_at": "2026-12-02T10:24:19+0800",
+   "evidence": "TMV@c91898a11（批3:cho-tc002-delivery-batch3-20261202.md·cho-2/4/6/7/8 规格）"
+  },
+  {
+   "opinion_id": "cho-7",
+   "title": "prev-borrow 七席被置 ok=true 的假绿",
+   "target": "close.json",
+   "verify": "断言 source!=joint 或 degraded=true 时 seven_seats.ok=false；present=7 且 missing=[] 仅在本轮 7 席独立卷齐时成立；ab_columns 每席 a/b 非 null；divergence 对 |Δ|≥2 逐条列席不抹平；refill.total=上轮 N。",
+   "status": "done",
+   "completed_at": "2026-12-02T10:24:19+0800",
+   "evidence": "TMV@c91898a11（批3:cho-tc002-delivery-batch3-20261202.md·cho-2/4/6/7/8 规格）"
+  }
+ ],
+ "card_at": "2026-12-02T01:29:10Z",
+ "filled_at": "2026-12-02 15:39 +0800（CHO 卡面回填·COO 令 17:30 截）"
+}
