@@ -1,0 +1,68 @@
+{
+ "seat": "m-cpo",
+ "task": "TC-20261201-002",
+ "items": [
+  "cpo-1",
+  "cpo-3",
+  "cpo-4",
+  "cpo-6",
+  "cpo-7",
+  "cpo-8",
+  "cpo-9",
+  "cpo-10",
+  "cpo-11"
+ ],
+ "kind": "content（cpo-6 哈希由 finalize 脚本终化）",
+ "targets": [
+  {
+   "file": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/close.json",
+   "base_sha256": "7d6933b59bb55319eb2586d298219ea9f67b50cc9523e647f216553b03d3709a",
+   "patched_sha256": "c973c03edecd6820874697efd2b879792c8d32120fa522d0933fce9f547ee7b5"
+  },
+  {
+   "file": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/plan-freeze.json",
+   "base_sha256": "79d5ea7e0b4240c1e3a24eca50f20de9fac727bb45d354df34018e2ad693e416",
+   "patched_sha256": "f7a7000dce9979cfa72511478cdf42bb7c900e07a31e3bd21eb92b11c372ca8e"
+  },
+  {
+   "file": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/plan.json",
+   "base_sha256": "ee3619bd2ff3f0c2779b9550b0b46cbdb5809b7c390816288b06a93b8e3175f6",
+   "patched_sha256": "1ec7c50522fdc125f5e4ab6788848ee2a41a8aac1d1b51cd42221f77a4bb0014"
+  },
+  {
+   "file": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/preflight.json",
+   "base_sha256": "2545870aa2cda2794e1b2107515777738a7dcd4c8ec839ecbbeba475dbfa22cf",
+   "patched_sha256": "e003338afa8a70779f96c7e52fbb44005c874740e0df8b943784755234fbf27f"
+  },
+  {
+   "file": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/manifest.json",
+   "base_sha256": "6b550481762378fa197b47cfe60c21ed29c112815dcd26de2d8688135aba4daa",
+   "patched_sha256": "934c8d227f252fb54c398f16138d5dfc223ec61b661e968bb3bb0a6503813507"
+  },
+  {
+   "file": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/score-skill.json",
+   "base_sha256": "4806b086b4c57fde23dcc0195b8b0b616f8724ea1f55a50d103f5fbd26c4ad5a",
+   "patched_sha256": "ec6d828c87ba2d19dbf8375a3ca82504c661fa323c67dc724512204a76b9c0d4"
+  },
+  {
+   "file": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/score.json",
+   "base_sha256": "b447631fce483476ab9d676af5a9544a173d124b27197a284afe3d785acb60a7",
+   "patched_sha256": "12b08967b30c75e4e3f7c5afabaf77ccfa9f244c0a4e1c56c71ab5fd369b29fc"
+  },
+  {
+   "file": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/exam.json",
+   "base_sha256": "aeb18b282bc848c7a6e2eb53e18fcd1e7912eb199152711c45b8583c6ef4f81d",
+   "patched_sha256": "233947c8541dcb95f195a68d010ed8e405e25394fdfe1f93aa359fafa21a9eca"
+  },
+  {
+   "file": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/opinions.json",
+   "base_sha256": "d70995eeef8990c5a979dfdafd7dfaa7c8f0e6132d56e946a811aff7a15443e6",
+   "patched_sha256": "6d73a8c7e4199f87f9ac5a8ea03415199dd38e9e0a92042102cd3b2332356e4c"
+  },
+  {
+   "file": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/chain-journal.jsonl",
+   "base_sha256": "11488ddb4af99ed086b5d1c25647920803dda0c09480224bce9059829944e832",
+   "patched_sha256": "8850b83fb69ddbc935be130ee3dfd8238e7a5d03058f479ec1dc2daa73ce6c7e"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "seat": "m-cpo",
+ "task": "TC-20261201-002",
+ "items": [
+  "cpo-2"
+ ],
+ "targets": [
+  {
+   "file": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W49/OP-202611-W49-001.json",
+   "base_sha256": "226915adbf4b6cf1bf662c9346fc172aa26feb9cbcbbc59261ceaae9a7f80275",
+   "patched_sha256": "de62d85f98eded8601de2ecca9aa9d439d1c193a0c372128d6e3e32eb6b3613a"
+  }
+ ]
+}

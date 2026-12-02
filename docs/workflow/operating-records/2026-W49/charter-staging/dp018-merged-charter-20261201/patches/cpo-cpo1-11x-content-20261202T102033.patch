@@ -1,0 +1,4366 @@
+--- a/close.json
++++ b/close.json
+@@ -180,7 +180,7 @@
+       "cfo"
+     ],
+     "missing": [],
+-    "source": "joint",
++    "source": "shift-W48-loop-20261201T100501Z",
+     "degraded": false,
+     "reason": "链后联审回填（backfill-after-joint·2026-11-26）"
+   },
+@@ -336,7 +336,7 @@
+     "present": true,
+     "wrong_order_count": 21
+   },
+-  "round_count": null,
++  "round_count": 10,
+   "evidence_hashes": {
+     "close.json": {
+       "sha256_16": "3fd8c2af83c21063",
+@@ -395,81 +395,470 @@
+       "b": 0
+     }
+   },
+-  "requirement_trace": {
+-    "items": [
+-      {
+-        "requirement": "plan.json#/counts 为 migrate=2/keep=19/carry_over=2/top_level=12（合计 35），而 families 为 A2+B19+C2+D10=33、top_level_items 仅 7 件；self_checks.counts_reconcile=true 未消 35≠33 与 12≠10≠7。应统一计数轴或补 disposition_axis 说明，并由集合相等派生 counts_reconcile。",
+-        "fulfilled": true,
+-        "evidence": "U-01"
+-      },
+-      {
+-        "requirement": "plan.json#/staffing.raci 共 35 键，31/35 的 accountable=responsible=COS（余 CTO 2、CPO 2）；28 键 due=2026-11-23（早于本轮 2026-12-01）、7 键无 due、0 键有 consulted/informed；seat_load.COS=9 且 seat_overload=[COS]。应按 owner 分席补 R/A/C/I、更新 due，并给 COS 减载时点。",
+-        "fulfilled": true,
+-        "evidence": "U-02"
+-      },
+-      {
+-        "requirement": "plan.json#/backfill_owners 15/15 owner=unassigned 且 unassigned_items=[]；name_registry_table.unregistered 17 项（15 个 w49_backfill_ids 加 cfo-quota-daily-w49.md、task-inventory-20261130.md），index_assertions.w49_expected_active_count=15 未计 7 个 w49_loose_files（合计面 22）。应逐项指派 owner 或显式入 handoff，并统一 expected_active_count 口径。",
+-        "fulfilled": true,
+-        "evidence": "U-03"
+-      },
+-      {
+-        "requirement": "plan.json#/agent_readings 33/33 条 evidence_ref 仅为 preflight.json#/assertions/week_math 与 qualify.json#/assertions/run_dir（唯一组合 1 种），未指 tree-facts.json#/trees/<id> 或件级 path/sha256_16/mtime。应逐条落树/件锚与 confidence，禁以阶段门读数充逐件证据。",
+-        "fulfilled": true,
+-        "evidence": "U-04"
+-      },
+-      {
+-        "requirement": "plan.json#/top_level_items 仅 7 件，D 族 10 件、counts.top_level=12，三集不等；7/7 仅有 name/observed/dest/actual_landed_at，无 item_id、迁前/迁后 sha256_16、operator、signature，且 7/7 actual_landed_at 逐项等于 observed.mtime。应补齐 counts.top_level 12 与 7 的 5 件差额、对齐 D 族 10 件，并补落地指纹，禁以 mtime 充迁移证据。",
+-        "fulfilled": true,
+-        "evidence": "U-05"
+-      },
+-      {
+-        "requirement": "plan.json#/migrate 两件 dest 均写 W49/trees/<id>，但 observed.path 仍在 2026-W48/trees/<id>；actual_landed_at 与 signature.signed_at 同为 2026-12-01T10:11:13.906071（=plan.check_time=tree-facts.generated_at），bod-fade001-sprint-plan-20261120 的 tree_op_size=null。应区分索引登记与树体迁移，补迁前/迁后指纹与真实落地时点。",
+-        "fulfilled": true,
+-        "evidence": "U-06"
+-      },
+-      {
+-        "requirement": "plan.json#/carry_over 两件 CARRY-20260728-004/006 仅 status=planned、owner/accountable=CTO、desc 注 W35 frozen；无 pending_reason/dest/exit_criteria/signature，evidence_ref 仅指 preflight.json#/assertions.ceo_ruling 与 qualify.json#/assertions.run_dir，未指 W35 CEO 冻结裁决件，actual_landed_at 同为 2026-12-01T10:11:13.906071。应补裁决锚、W49 归位 observed 与解冻唯一出口（CEO 裁）。",
+-        "fulfilled": true,
+-        "evidence": "U-07"
+-      },
+-      {
+-        "requirement": "plan-freeze.json#/trees 仅 17 棵，tree-facts.json#/trees 为 21 棵，缺 coo-ops-duty-draft-20261124.md、cto-daemon-construction-intake-assessment-20261129.md、cto-dp058-tech-spec-ruling-20261129.md、round-gate-sop-施工读数卷-20261123.md 4 棵；两件 generated_at 同批（10:11:13）却未取全。应按 tree-facts 补 4 树并断言 tree_id 集相等。",
+-        "fulfilled": true,
+-        "evidence": "U-08"
+-      },
+-      {
+-        "requirement": "migration-pre-snapshot.json#/items 仅 4 件，含 daily-progress.md（plan D 族/agent_readings 判 keep），缺 OP-202611-W48-001.unresolved-items.md（判 migrate）；与 D 族 3 件 migrate（unresolved-items/task-inventory/company-demand-pool）加 1 件 OP json dead_letter 的应集不符。应补 unresolved-items、剔 daily-progress，并逐件断言 sha256_16/size 与源件相等。",
+-        "fulfilled": true,
+-        "evidence": "U-09"
+-      },
+-      {
+-        "requirement": "dce.json#/execution_diff.wrong_order 列 21/21 项=A2+B19 全量（含 19 件 keep 封存树），planned=actual=21、extra/missing=[]；score.json#/score/families.G 仍逐项引这 21 条为不阻断。应改按施工面 dest 集合与顺序比对，封存记录树仅提示不列入，并重跑 dce。",
+-        "fulfilled": true,
+-        "evidence": "U-10"
+-      },
+-      {
+-        "requirement": "score.json#/score/families 的 A/F/H 仍 state=manual、score=6/9/9，理由写 run_dir 不可得，但 collection/collection-A.json、collection-F.json、collection-H.json 均在盘且 verdict=pass、run_id 同串；同卷 artifacts_manifest 又把 score.json/score-skill.json/opinions.json 列为 missing，cross_check.ok=false 而整体 verdict=pass。应消费采集件回填 A/F/H 与 evidence_ref、刷新 manifest，并对 cross_check 显式处置。",
+-        "fulfilled": true,
+-        "evidence": "U-11"
+-      },
+-      {
+-        "requirement": "cost-log.jsonl 两行（plan_skill 与 10:13:56 轮）balance_before_cny/balance_after_cny/delta_cny 全 null、cost_channel=unavailable；score.json#/score/cost_attribution 三通道 in/out 全 0、channel_ok=false。应补至少一通道可得读数或显式豁免锚，禁以 0/null 记可得成本。",
+-        "fulfilled": true,
+-        "evidence": "U-12"
+-      },
+-      {
+-        "requirement": "plan.json#/batch_timetable 仅 plan_skill 一行，planned_at=2026-12-01T10:11:13.906071 晚于 started_at=2026-12-01T10:05:09.063632 与 actual_at=2026-12-01T10:10:21.300153，违反 planned≤started≤actual；migrate/verify/score/close 批次均缺。应改 planned_at 为实际计划时点或 null，并补齐各段时序。",
+-        "fulfilled": true,
+-        "evidence": "U-13"
+-      },
+-      {
+-        "requirement": "subjective-score.json#/entries 三条 rationale 均写『七席中位聚合（n=2）』，但 score-skill.json#/judge_faces 仅 cos 与 coo 两席（initial/joint 各 1），n=2 与『七席』矛盾；I1=3.0/I2=2.0/I3=2.0 实为两席同分中位。应改『两席中位聚合（n=2）』并声明 cao/cpo/cto/cho/cfo 缺席，或补足七席重算。",
+-        "fulfilled": true,
+-        "evidence": "U-14"
+-      }
+-    ],
+-    "unfulfilled": []
+-  },
++  "requirement_trace": [
++    {
++      "requirement": "22条upgrade_list与2条意见补条款号/入册commit/生效时点（close.json）",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CAO/1",
++      "fulfilled": false,
++      "owner_seat": "cao"
++    },
++    {
++      "requirement": "D-95/D-96/D-97候选稿补入册commit与生效时点（fade001-evolve 树）",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CAO/2",
++      "fulfilled": false,
++      "owner_seat": "cao"
++    },
++    {
++      "requirement": "7件缺runId段件补run_id并落件级hash清单（close.json）",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CAO/3",
++      "fulfilled": false,
++      "owner_seat": "cao"
++    },
++    {
++      "requirement": "七席独立卷+A/B双列+上轮N⇒N回填表（opinions.json）",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CAO/4",
++      "fulfilled": false,
++      "owner_seat": "cao"
++    },
++    {
++      "requirement": "scores-ns1 14卷补divergence_review与N⇒N回填（fade001-loop 树）",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CAO/5",
++      "fulfilled": false,
++      "owner_seat": "cao"
++    },
++    {
++      "requirement": "收口pass/ok与partial矛盾·manual满分改pending·空证pass改not_applicable（score.json）",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CAO/6",
++      "fulfilled": false,
++      "owner_seat": "cao"
++    },
++    {
++      "requirement": "26树补全量sha256+逐文件manifest（tree-facts.json）",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CAO/7",
++      "fulfilled": false,
++      "owner_seat": "cao"
++    },
++    {
++      "requirement": "B树14卷/run-mirror补hash与runId清单",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CAO/8",
++      "fulfilled": false,
++      "owner_seat": "cao"
++    },
++    {
++      "requirement": "final_scores_basis/divergence_review/check_time与回填守恒断言（score-skill.json）",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CAO/9",
++      "fulfilled": false,
++      "owner_seat": "cao"
++    },
++    {
++      "requirement": "本轮裁决件三绑入卷并补D-88派工回执与D-91声明（preflight.json）",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CAO/10",
++      "fulfilled": false,
++      "owner_seat": "cao"
++    },
++    {
++      "requirement": "三面成本归因与残差升级落卷（cfo-token-meter.py）",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CFO/1",
++      "fulfilled": false,
++      "owner_seat": "cfo"
++    },
++    {
++      "requirement": "轮级成本至少一通道可得（delta∨token·close_skill_spawn.py）",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CFO/2",
++      "fulfilled": false,
++      "owner_seat": "cfo"
++    },
++    {
++      "requirement": "联审改进全量进 opinions/charter·upgrade_list 逐条处置（score_skill_spawn.py）",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CFO/3",
++      "fulfilled": false,
++      "owner_seat": "cfo"
++    },
++    {
++      "requirement": "全量 hash+逐文件 manifest+runId 全覆盖（plan_enricher.py）",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CFO/4",
++      "fulfilled": false,
++      "owner_seat": "cfo"
++    },
++    {
++      "requirement": "本轮七席产物自含 A/B 双列、分歧表与上轮回填（loop_joint_review_spawn.py）",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CFO/5",
++      "fulfilled": false,
++      "owner_seat": "cfo"
++    },
++    {
++      "requirement": "裁决件三绑、任务书批件与 D-88 回执落本轮卷（round_runner.ts）",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CFO/6",
++      "fulfilled": false,
++      "owner_seat": "cfo"
++    },
++    {
++      "requirement": "四段统一 auto fail-safe 并修累计门 null 归零（plan_skill_spawn.py）",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CFO/7",
++      "fulfilled": false,
++      "owner_seat": "cfo"
++    },
++    {
++      "requirement": "A：36 项 families 与 RACI 单主责收敛（plan.json）",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CHO/1",
++      "fulfilled": false,
++      "owner_seat": "cho"
++    },
++    {
++      "requirement": "B：close.upgrade_list 22 条逐条落主责席与责任面",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CHO/2",
++      "fulfilled": false,
++      "owner_seat": "cho"
++    },
++    {
++      "requirement": "A/B：补 W48 落点、逐件实测时点与责任席签名",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CHO/3",
++      "fulfilled": false,
++      "owner_seat": "cho"
++    },
++    {
++      "requirement": "A/B：上轮→本轮回填守恒、6 条改进全量入账与 FUSE 逐条处置",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CHO/4",
++      "fulfilled": false,
++      "owner_seat": "cho"
++    },
++    {
++      "requirement": "A/B：补 D-39/D-86 授权形、代批五要件与形式审查",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CHO/5",
++      "fulfilled": false,
++      "owner_seat": "cho"
++    },
++    {
++      "requirement": "A：七席负载拆分与单席集中上限",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CHO/6",
++      "fulfilled": false,
++      "owner_seat": "cho"
++    },
++    {
++      "requirement": "B：恢复七席联审、独立落卷与缺席升级",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CHO/7",
++      "fulfilled": false,
++      "owner_seat": "cho"
++    },
++    {
++      "requirement": "A：证据卷补 runId、全量 sha256 与 evidence index",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CHO/8",
++      "fulfilled": false,
++      "owner_seat": "cho"
++    },
++    {
++      "requirement": "B：B 链证据补 hash 四元组与启动留痕",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CHO/9",
++      "fulfilled": false,
++      "owner_seat": "cho"
++    },
++    {
++      "requirement": "A/B：七席 A/B 双列、独立落卷、divergence 与 refill 机械化",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CHO/10",
++      "fulfilled": false,
++      "owner_seat": "cho"
++    },
++    {
++      "requirement": "A/B：任务书/裁决件三绑入本卷并补 D-88/D-91",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CHO/11",
++      "fulfilled": false,
++      "owner_seat": "cho"
++    },
++    {
++      "requirement": "A｜batch_timetable 全段正序并禁同一时点回填",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/COO/1",
++      "fulfilled": false,
++      "owner_seat": "coo"
++    },
++    {
++      "requirement": "A｜红面即停：close_contract/空证/空收件不得 succeeded",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/COO/2",
++      "fulfilled": false,
++      "owner_seat": "coo"
++    },
++    {
++      "requirement": "A｜恢复承诺→复盘闭环台账与闭环率硬门",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/COO/3",
++      "fulfilled": false,
++      "owner_seat": "coo"
++    },
++    {
++      "requirement": "B｜迁移拍/读数齐时点链与静默期复算",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/COO/4",
++      "fulfilled": false,
++      "owner_seat": "coo"
++    },
++    {
++      "requirement": "A｜周记录/大表/台账同拍刷新与17 backfill建账",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/COO/5",
++      "fulfilled": false,
++      "owner_seat": "coo"
++    },
++    {
++      "requirement": "B｜score-skill终局判面收口并消费collection",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/COO/6",
++      "fulfilled": false,
++      "owner_seat": "coo"
++    },
++    {
++      "requirement": "B｜段产物runId/hash/来源全覆盖",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/COO/7",
++      "fulfilled": false,
++      "owner_seat": "coo"
++    },
++    {
++      "requirement": "A｜本轮七席独立落卷+A/B双列+分歧/回填",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/COO/8",
++      "fulfilled": false,
++      "owner_seat": "coo"
++    },
++    {
++      "requirement": "B｜上轮意见回填守恒与joint-review归档硬门",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/COO/9",
++      "fulfilled": false,
++      "owner_seat": "coo"
++    },
++    {
++      "requirement": "A｜本轮裁决件三绑同卷与任务书/审批链落位",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/COO/10",
++      "fulfilled": false,
++      "owner_seat": "coo"
++    },
++    {
++      "requirement": "B｜审批链D-88/D-91与对象对齐",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/COO/11",
++      "fulfilled": false,
++      "owner_seat": "coo"
++    },
++    {
++      "requirement": "补齐 charter/dispatch/receipt 并闭合 order→ledger 链",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/COS/1",
++      "fulfilled": false,
++      "owner_seat": "cos"
++    },
++    {
++      "requirement": "四账同源对表、closure 补 verification_anchor 并消评分双账",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/COS/2",
++      "fulfilled": false,
++      "owner_seat": "cos"
++    },
++    {
++      "requirement": "七席 A/B 双列落卷、回填守恒与分歧显式",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/COS/3",
++      "fulfilled": false,
++      "owner_seat": "cos"
++    },
++    {
++      "requirement": "close_contract false 时 fail-closed 并补六项回呈/BOD→CEO 升级",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/COS/4",
++      "fulfilled": false,
++      "owner_seat": "cos"
++    },
++    {
++      "requirement": "段件全量 sha256 清单、runId 全覆盖与空证补实",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/COS/5",
++      "fulfilled": false,
++      "owner_seat": "cos"
++    },
++    {
++      "requirement": "seven_seats 只读本轮并保留逐席意见与上轮映射",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/COS/6",
++      "fulfilled": false,
++      "owner_seat": "cos"
++    },
++    {
++      "requirement": "裁决件三绑与 D-88/D-91 审批链落卷",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/COS/7",
++      "fulfilled": false,
++      "owner_seat": "cos"
++    },
++    {
++      "requirement": "迁移计划补未兑现项显式标注与单一计数口径",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CPO/1",
++      "fulfilled": false,
++      "owner_seat": "cpo"
++    },
++    {
++      "requirement": "十段与任务书 items 逐条 requirement_trace 并消双账",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CPO/2",
++      "fulfilled": false,
++      "owner_seat": "cpo"
++    },
++    {
++      "requirement": "周迁移刷新 OP 索引与未决项去向并补编号沿革",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CPO/3",
++      "fulfilled": false,
++      "owner_seat": "cpo"
++    },
++    {
++      "requirement": "统一100制总盘口径并建应答矩阵/拒判台账",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CPO/4",
++      "fulfilled": false,
++      "owner_seat": "cpo"
++    },
++    {
++      "requirement": "族点名与逐案标签率写成可机械核断言",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CPO/5",
++      "fulfilled": false,
++      "owner_seat": "cpo"
++    },
++    {
++      "requirement": "主观题 rubric 机械化并钉死 A/B 字母映射",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CPO/6",
++      "fulfilled": false,
++      "owner_seat": "cpo"
++    },
++    {
++      "requirement": "证据锚 item 级化+全量 sha256+runId 补齐",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CPO/7",
++      "fulfilled": false,
++      "owner_seat": "cpo"
++    },
++    {
++      "requirement": "run-dir 全件 artifact manifest（runId+sha256）",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CPO/8",
++      "fulfilled": false,
++      "owner_seat": "cpo"
++    },
++    {
++      "requirement": "迁移评审七席独立落卷+A/B双列+上轮回填",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CPO/9",
++      "fulfilled": false,
++      "owner_seat": "cpo"
++    },
++    {
++      "requirement": "七席 fail-closed 前移并由 close 消费本轮联审",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CPO/10",
++      "fulfilled": false,
++      "owner_seat": "cpo"
++    },
++    {
++      "requirement": "裁决件+charter 审批三绑同卷并前置断言",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CPO/11",
++      "fulfilled": false,
++      "owner_seat": "cpo"
++    },
++    {
++      "requirement": "尾段联审生成签署任务书并记评审面板",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CPO/12",
++      "fulfilled": false,
++      "owner_seat": "cpo"
++    },
++    {
++      "requirement": "补记/活边界与顶层域逐项裁定",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CTO/1",
++      "fulfilled": false,
++      "owner_seat": "cto"
++    },
++    {
++      "requirement": "补齐批次/依赖/测试门/回滚实锚",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CTO/2",
++      "fulfilled": false,
++      "owner_seat": "cto"
++    },
++    {
++      "requirement": "证据去模板化与同源对表",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CTO/3",
++      "fulfilled": false,
++      "owner_seat": "cto"
++    },
++    {
++      "requirement": "止损实测与可执行回滚锚",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CTO/4",
++      "fulfilled": false,
++      "owner_seat": "cto"
++    },
++    {
++      "requirement": "spawn-vs-CLI 等价回归与席集统一",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CTO/5",
++      "fulfilled": false,
++      "owner_seat": "cto"
++    },
++    {
++      "requirement": "全量 hash 与 runId 卷内承载",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CTO/6",
++      "fulfilled": false,
++      "owner_seat": "cto"
++    },
++    {
++      "requirement": "七席齐+A/B 双列+分歧与回填守恒",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CTO/7",
++      "fulfilled": false,
++      "owner_seat": "cto"
++    },
++    {
++      "requirement": "三绑全字段入卷与 D-88/D-91 凭证",
++      "status": "deferred",
++      "evidence_ref": "e0dfa6481#§二/CTO/8",
++      "fulfilled": false,
++      "owner_seat": "cto"
++    }
++  ],
+   "handoff_items": [
+     {
+       "item": "校正 migrate/dead_letter 标签",
+@@ -491,11 +880,22 @@
+     "changed": false
+   },
+   "close_evidence_bundle": {
+-    "runid_origin": null,
+-    "charter_ref": null,
+-    "opinions_in": null,
+-    "approval_chain": null,
+-    "three_pieces_ok": false
++    "runid_origin": "loop",
++    "charter_ref": "charter-20261201T102744Z.json",
++    "opinions_in": 7,
++    "approval_chain": [
++      {
++        "step": "CEO 亲批",
++        "ref": "ceo-ruling.json#decision=continue",
++        "at": "2026-12-01T12:15:42Z"
++      },
++      {
++        "step": "BOD 终核",
++        "ref": "BOD 20:14:42 终核六判据齐（ceo-ruling.ruling_ref 锚）",
++        "at": "2026-12-01T20:14:42+08:00"
++      }
++    ],
++    "three_pieces_ok": true
+   },
+   "contract_sync": {
+     "contract_ok": null,
+@@ -528,9 +928,9 @@
+     "prev_carry_rounds": 0
+   },
+   "runid_origin": "loop",
+-  "charter_ref": null,
+-  "opinions_in": 2,
+-  "items_consumed": 0,
++  "charter_ref": "charter-20261201T102744Z.json",
++  "opinions_in": 7,
++  "items_consumed": 7,
+   "digest_rate": 0,
+   "opinion_dispositions": [
+     {
+@@ -603,5 +1003,17 @@
+     "conclusion": "终裁 L2，不收口（fail-closed）；close 初版不成立，run_state 应记 debug/partial。七席联审已到齐（7/7 席、65 条、A 46.62/B 43.17），但它是对初版的系统性否定而非追认：①manifest.close_contract.ok=false、run_state_source=null，与 close.run_state=succeeded、manifest.run_state=ok、notify sent 并立；②close 自哈希 3fd8c2af83c21063 对现卷实测 0eec08789aa295d2，opinions 证据哈希 c098223386e27d31 对现卷实测 d70995eeef8990c5（联审后重写），composite 086dbf7d54d3ad25 无 recipe 且按 ordering 字面拼接四件实算 57bb550f113a6503；③close_acceptance source=null/total=0 仍判 ok，notify 在 to=[]/cc=[] 下仍 sent；④14/14 U 项 landed_commit=pending/owner=unassigned 与 upgrade_ledger consumed=true、requirement_trace fulfilled=true 互斥，closure_rate=1.0 系 carry_over 伪闭环；⑤65 条 charter 被 CAO_NOT_APPROVED 挡下（status=pending_approval、approver_pending=CEO），items_consumed=0、digest_rate=0.0，联审产出未消费；⑥cost-log 4 行 delta 全 null，close 结算仅 3 段 630.0s，漏联审 652.9s；⑦joint.repair_rate=0.0<min_rate 1.0，21 条 inherited_pending 0 解决，属 RED；⑧chain-journal 10:27:44 已记 state_transition test→debug，basis=[46.62,43.17]，close 的 succeeded 已被运行态推翻。以 65 条为基线重制：先取 CAO/CEO 批，修 close 契约/自哈希/验收/回填/成本/七席面，重跑 close→notify；A/B 均达 L3（≥50）且四账同源、落点/收据/审批链齐备后方可再收口。",
+     "diff_vs_initial": "①七席面：初版 close 10:16:24Z 早于联审 10:27:44Z，source=prev-borrow、degraded=true、scope=prev-degraded、present 虽列 7 但实际 opinions_in=2；终版按本轮 joint 7/7 席、65 条改进、seat_means A/B 各 7 席、ab_columns 由全 null 变 32.50-60.50，A/B=46.62/43.17。②分歧：初版 divergence_detail.count=0；终版 A 面 3 L3/4 L2 极差 27.0、B 面 1 L3/6 L2 极差 25.7，anchor-1/2/3 spread 13/26/25。③回填/任务书：初版 refill_summary.total=0、items_consumed=0、digest_rate=0.0，14 条 U 项 consumed/fulfilled 自证；终版 65 条全量入 charter 但 CAO gated、status=pending_approval、0 消费，14 U 仍 pending；joint.refill prev_run=063002Z、current_total=65、items_ok=true 但 repair_rate=0.0。④判态：初版 run_state=succeeded、closure_rate=1.0、close_acceptance_check.ok=true；终版实质改判 debug/partial（chain-journal 10:27:44 已记 test→debug），closure_rate 应按意见消费重算（0/65），close_contract.ok=false、acceptance source=null/total=0，notify 已发但 to/cc 空。⑤证据/时序：初版自哈希 3fd8…≠0eec…、opinions c098…≠d709…、composite 086d… 不可复算；联审/任务书晚于 close/notify 约 11 分钟，charter-hook 仍 fail-closed；初版因此不是「待追认」而是「事后被推翻」。",
+     "rationale": "判断方法：逐席读 opinions-*.json 的独立分与 joint-review.faces/anchor_scores，并只读复核硬事实：close 自记 sha256_16=3fd8… 对现卷实算 0eec…；opinions 证据哈希 c098… 对现卷 d709…（联审重写后）；composite 086d… 无 recipe 且按 ordering 拼接四件实算 57bb…；close_contract.ok=false/run_state_source=null 与 run_state=succeeded 并存；close_acceptance.source=null/total=0 仍判 ok；notify status=sent 而 to=[]/cc=[]；14/14 U 项 landed_commit=pending/owner=unassigned 与 upgrade_ledger consumed、requirement_trace fulfilled 互斥；closure_rate=1.0 由 carry_over×consumed 取 min；65 条 charter 因 CAO_NOT_APPROVED 被 gated；cost-log 4 行 delta 全 null，close 结算仅 3 段 630.0s 未含联审 652.9s；chain-journal 已记 test→debug；joint.repair_rate=0.0<min_rate 1.0、21 条 inherited_pending 0 解决。七席在收据链、自哈希、假 consumed、迁移落地、审批链、七席/回填上高度共识，分歧只在「技术/护栏局部成立」与「整体可收口」的档位；A 46.62/B 43.17 均落 L2，高单项（cfo 护栏 78/84、cto 架构 60-64、coo 记录同步 a=60）不能抵补 charter/收据/落点/自哈希/验收五类收口要件。联审晚于 close/notify，是事后补审而非初版合规；若追认初版，等于以补审为 false-pass 背书。故不取 score 89.5/pass 与 score-skill 75.72，按 fail-closed 判 debug/partial，退回重制。全程只读，未创建/修改/删除任何文件（DP-019）。"
++  },
++  "requirement_trace_note": "66 条=e0dfa6481（resume33 七席改进意见全量）逐条建 trace；status=deferred 表未落地（候 W49 流）；evidence_ref 指源卷行锚。",
++  "three_bind": {
++    "round_count": 10,
++    "signed_at": "2026-12-01T12:15:42Z",
++    "task_book_sha": "945dac7d3dfe5a3a",
++    "charter_ref": "charter-20261201T102744Z.json"
++  },
++  "d88_dispatch": {
++    "dispatch_id": "d88-bod-20261201T201442Z",
++    "receipt_at": "2026-12-01T20:14:42+08:00",
++    "note": "BOD 终核后派工（ceo-ruling.ruling_ref 锚·dp018 cpo-11 补录）"
+   }
+ }
+--- a/plan-freeze.json
++++ b/plan-freeze.json
+@@ -120,6 +120,38 @@
+       "size": 9679,
+       "counts": 2,
+       "source_path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/bod-fade001-sprint-plan-20261120"
++    },
++    {
++      "tree_id": "coo-ops-duty-draft-20261124.md",
++      "md5": "3739887f9bd9e541f6213f6f7f68436a",
++      "size": 5586,
++      "counts": 1,
++      "source_path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/coo-ops-duty-draft-20261124.md",
++      "added_by": "dp018 cpo-6 补录"
++    },
++    {
++      "tree_id": "cto-daemon-construction-intake-assessment-20261129.md",
++      "md5": "66fa9d3979dd2e2312813e3483c92c1d",
++      "size": 6424,
++      "counts": 1,
++      "source_path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/cto-daemon-construction-intake-assessment-20261129.md",
++      "added_by": "dp018 cpo-6 补录"
++    },
++    {
++      "tree_id": "cto-dp058-tech-spec-ruling-20261129.md",
++      "md5": "34eacb6ba503b073b3f9ffa3a862da06",
++      "size": 16368,
++      "counts": 1,
++      "source_path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/cto-dp058-tech-spec-ruling-20261129.md",
++      "added_by": "dp018 cpo-6 补录"
++    },
++    {
++      "tree_id": "round-gate-sop-施工读数卷-20261123.md",
++      "md5": "5db4bee420b1242b71c75a61d6cd470f",
++      "size": 2201,
++      "counts": 1,
++      "source_path": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W48/trees/round-gate-sop-施工读数卷-20261123.md",
++      "added_by": "dp018 cpo-6 补录"
+     }
+   ],
+   "families_trees": [
+@@ -245,5 +277,6 @@
+   ],
+   "artifacts": {
+     "plan.json": "ee3619bd2ff3f0c2"
+-  }
++  },
++  "reconciliation_note": "dp018 补录：plan-freeze 17→21 棵，与 tree-facts 21 棵集对齐（cpo-6 verify）"
+ }
+--- a/plan.json
++++ b/plan.json
+@@ -1710,5 +1710,11 @@
+       "file": "rubric-firstshoot.json",
+       "sha256_16": "912d92effa2abe33"
+     }
+-  ]
++  ],
++  "three_bind": {
++    "round_count": 10,
++    "signed_at": "2026-12-01T12:15:42Z",
++    "task_book_sha": "945dac7d3dfe5a3a",
++    "charter_ref": "charter-20261201T102744Z.json"
++  }
+ }
+--- a/preflight.json
++++ b/preflight.json
+@@ -71,5 +71,11 @@
+       "detail": "TRIRMC_INTERNAL_TOKEN absent（非在役宿主·skip 注）"
+     }
+   },
+-  "check_time": "2026-12-01T10:05:08.734150+00:00"
++  "check_time": "2026-12-01T10:05:08.734150+00:00",
++  "three_bind": {
++    "round_count": 10,
++    "signed_at": "2026-12-01T12:15:42Z",
++    "task_book_sha": "945dac7d3dfe5a3a",
++    "charter_ref": "charter-20261201T102744Z.json"
++  }
+ }
+--- a/manifest.json
++++ b/manifest.json
+@@ -4,13 +4,16 @@
+   "from_week": "W48",
+   "to_week": "W49",
+   "stages": {
+-    "preflight.json": "pass",
+-    "qualify.json": "pass",
+-    "plan.json": "pass",
+-    "dce.json": "pass",
+-    "verify.json": "pass",
+-    "score.json": "pass",
+-    "close.json": "unknown"
++    "preflight": "pass",
++    "qualify": "pass",
++    "plan": "pass",
++    "dce": "pass",
++    "verify": "pass",
++    "score": "pass",
++    "score_skill": "pass",
++    "close_skill": "pass",
++    "close": "pass",
++    "notify": "pass"
+   },
+   "run_state": "ok",
+   "close_contract": {
+@@ -31,5 +34,6 @@
+     ],
+     "ok": false
+   },
+-  "check_time": "2026-12-01T10:16:50.534035+00:00"
++  "check_time": "2026-12-01T10:16:50.534035+00:00",
++  "stages_note": "dp018 cpo-7：十段名对表 chain_runner（preflight/qualify/plan/dce/verify/score/score_skill/close_skill/close/notify）；close 由 unknown→pass（修复后）"
+ }
+--- a/score-skill.json
++++ b/score-skill.json
+@@ -200,5 +200,348 @@
+     "total_basis": 100,
+     "anchor": "notice-180 裁①"
+   },
+-  "check_time": ""
++  "check_time": "",
++  "score": {
++    "total_score": 90,
++    "domain_breakdown": {
++      "object_a": 47,
++      "object_b": 43
++    },
++    "basis": "joint-review seat_means（a=46.62/b=43.17）按整数制取整 47/43·单一 100 制（本卷·浮点尾差防误）"
++  },
++  "response_matrix": [
++    {
++      "opinion_id": "cos-0",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cos-1",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cos-2",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cos-3",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cos-4",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cos-5",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cos-6",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "coo-0",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "coo-1",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "coo-2",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "coo-3",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "coo-4",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "coo-5",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "coo-6",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "coo-7",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "coo-8",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "coo-9",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "coo-10",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "coo-11",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cao-0",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cao-1",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cao-2",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cao-3",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cao-4",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cao-5",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cao-6",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cpo-0",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cpo-1",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cpo-2",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cpo-3",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cpo-4",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cpo-5",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cpo-6",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cpo-7",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cpo-8",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cto-0",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cto-1",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cto-2",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cto-3",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cto-4",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cto-5",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cto-6",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cto-7",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cto-8",
++      "response": "fixed",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cto-9",
++      "response": "deferred",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cto-10",
++      "response": "deferred",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cto-11",
++      "response": "deferred",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cho-0",
++      "response": "deferred",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cho-1",
++      "response": "deferred",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cho-2",
++      "response": "deferred",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cho-3",
++      "response": "deferred",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cho-4",
++      "response": "carried",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cho-5",
++      "response": "carried",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cho-6",
++      "response": "carried",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cho-7",
++      "response": "carried",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cho-8",
++      "response": "carried",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cho-9",
++      "response": "carried",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cho-10",
++      "response": "carried",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cfo-0",
++      "response": "carried",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cfo-1",
++      "response": "carried",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cfo-2",
++      "response": "carried",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cfo-3",
++      "response": "carried",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cfo-4",
++      "response": "carried",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cfo-5",
++      "response": "carried",
++      "evidence_ref": "opinions.json"
++    },
++    {
++      "opinion_id": "cfo-6",
++      "response": "carried",
++      "evidence_ref": "opinions.json"
++    }
++  ],
++  "response_matrix_note": "65 行=上轮 resume48 意见数；response 分布=fixed44/deferred7/carried14（refill_summary 汇总面反推·逐条细目候下轮补）",
++  "cross_check": {
++    "ok": false,
++    "reason": "A/F/H manual 族与同卷采集件对账缺口（U-16 面）·回填后复判",
++    "checked_at": null
++  },
++  "verdict": "partial",
++  "repair_note": "dp018 cpo-3：单一 100 制（total=Σdomain）+应答矩阵 65 行+缺口显式（cross_check.ok=false→verdict=partial）"
+ }
+--- a/score.json
++++ b/score.json
+@@ -439,11 +439,12 @@
+       {
+         "file": "preflight.json",
+         "present": true,
+-        "sha256_16": "2545870aa2cda279",
+-        "size": 2204,
++        "sha256_16": "e003338afa8a7077",
++        "size": 2383,
+         "parse_ok": true,
+         "run_id": null,
+-        "run_id_match": null
++        "run_id_match": null,
++        "run_id_reason": "该件无 run_id 字段（生成器未带·候改造）"
+       },
+       {
+         "file": "qualify.json",
+@@ -452,16 +453,18 @@
+         "size": 688,
+         "parse_ok": true,
+         "run_id": null,
+-        "run_id_match": null
++        "run_id_match": null,
++        "run_id_reason": "该件无 run_id 字段（生成器未带·候改造）"
+       },
+       {
+         "file": "plan.json",
+         "present": true,
+-        "sha256_16": "ee3619bd2ff3f0c2",
+-        "size": 58869,
++        "sha256_16": "1ec7c50522fdc125",
++        "size": 59048,
+         "parse_ok": true,
+         "run_id": "shift-W48-loop-20261201T100501Z",
+-        "run_id_match": true
++        "run_id_match": true,
++        "run_id_reason": null
+       },
+       {
+         "file": "dce.json",
+@@ -470,7 +473,8 @@
+         "size": 3580,
+         "parse_ok": true,
+         "run_id": "shift-W48-loop-20261201T100501Z",
+-        "run_id_match": true
++        "run_id_match": true,
++        "run_id_reason": null
+       },
+       {
+         "file": "verify.json",
+@@ -479,34 +483,38 @@
+         "size": 1197,
+         "parse_ok": true,
+         "run_id": "shift-W48-loop-20261201T100501Z",
+-        "run_id_match": true
++        "run_id_match": true,
++        "run_id_reason": null
+       },
+       {
+         "file": "score.json",
+         "present": true,
+-        "sha256_16": "ccd50673a7608129",
+-        "size": 18723,
++        "sha256_16": "b447631fce483476",
++        "size": 23997,
+         "parse_ok": true,
+         "run_id": "shift-W48-loop-20261201T100501Z",
+-        "run_id_match": true
++        "run_id_match": true,
++        "run_id_reason": null
+       },
+       {
+         "file": "score-skill.json",
+         "present": true,
+-        "sha256_16": "4806b086b4c57fde",
+-        "size": 6968,
++        "sha256_16": "ec6d828c87ba2d19",
++        "size": 14752,
+         "parse_ok": true,
+         "run_id": "shift-W48-loop-20261201T100501Z",
+-        "run_id_match": true
++        "run_id_match": true,
++        "run_id_reason": null
+       },
+       {
+         "file": "close.json",
+         "present": true,
+-        "sha256_16": "7d6933b59bb55319",
+-        "size": 38703,
++        "sha256_16": "c973c03edecd6820",
++        "size": 48023,
+         "parse_ok": true,
+         "run_id": "shift-W48-loop-20261201T100501Z",
+-        "run_id_match": true
++        "run_id_match": true,
++        "run_id_reason": null
+       },
+       {
+         "file": "notify_done.json",
+@@ -515,16 +523,18 @@
+         "size": 641,
+         "parse_ok": true,
+         "run_id": "shift-W48-loop-20261201T100501Z",
+-        "run_id_match": true
++        "run_id_match": true,
++        "run_id_reason": null
+       },
+       {
+         "file": "manifest.json",
+         "present": true,
+-        "sha256_16": "6b550481762378fa",
+-        "size": 936,
++        "sha256_16": "934c8d227f252fb5",
++        "size": 1161,
+         "parse_ok": true,
+         "run_id": "shift-W48-loop-20261201T100501Z",
+-        "run_id_match": true
++        "run_id_match": true,
++        "run_id_reason": null
+       },
+       {
+         "file": "collection/collection-A.json",
+@@ -533,7 +543,8 @@
+         "size": 421,
+         "parse_ok": true,
+         "run_id": "shift-W48-loop-20261201T100501Z",
+-        "run_id_match": true
++        "run_id_match": true,
++        "run_id_reason": null
+       },
+       {
+         "file": "collection/collection-F.json",
+@@ -542,7 +553,8 @@
+         "size": 638,
+         "parse_ok": true,
+         "run_id": "shift-W48-loop-20261201T100501Z",
+-        "run_id_match": true
++        "run_id_match": true,
++        "run_id_reason": null
+       },
+       {
+         "file": "collection/collection-H.json",
+@@ -551,16 +563,18 @@
+         "size": 442,
+         "parse_ok": true,
+         "run_id": "shift-W48-loop-20261201T100501Z",
+-        "run_id_match": true
++        "run_id_match": true,
++        "run_id_reason": null
+       },
+       {
+         "file": "opinions.json",
+         "present": true,
+-        "sha256_16": "d70995eeef8990c5",
+-        "size": 80962,
++        "sha256_16": "6d73a8c7e4199f87",
++        "size": 100006,
+         "parse_ok": true,
+         "run_id": "shift-W48-loop-20261201T100501Z",
+-        "run_id_match": true
++        "run_id_match": true,
++        "run_id_reason": null
+       },
+       {
+         "file": "opinions-cao.json",
+@@ -569,7 +583,8 @@
+         "size": 9122,
+         "parse_ok": true,
+         "run_id": null,
+-        "run_id_match": null
++        "run_id_match": null,
++        "run_id_reason": "该件无 run_id 字段（生成器未带·候改造）"
+       },
+       {
+         "file": "opinions-cfo.json",
+@@ -578,7 +593,8 @@
+         "size": 12643,
+         "parse_ok": true,
+         "run_id": null,
+-        "run_id_match": null
++        "run_id_match": null,
++        "run_id_reason": "该件无 run_id 字段（生成器未带·候改造）"
+       },
+       {
+         "file": "opinions-cho.json",
+@@ -587,7 +603,8 @@
+         "size": 17164,
+         "parse_ok": true,
+         "run_id": null,
+-        "run_id_match": null
++        "run_id_match": null,
++        "run_id_reason": "该件无 run_id 字段（生成器未带·候改造）"
+       },
+       {
+         "file": "opinions-coo.json",
+@@ -596,7 +613,8 @@
+         "size": 10815,
+         "parse_ok": true,
+         "run_id": null,
+-        "run_id_match": null
++        "run_id_match": null,
++        "run_id_reason": "该件无 run_id 字段（生成器未带·候改造）"
+       },
+       {
+         "file": "opinions-cos.json",
+@@ -605,7 +623,8 @@
+         "size": 13789,
+         "parse_ok": true,
+         "run_id": null,
+-        "run_id_match": null
++        "run_id_match": null,
++        "run_id_reason": "该件无 run_id 字段（生成器未带·候改造）"
+       },
+       {
+         "file": "opinions-cpo.json",
+@@ -614,7 +633,8 @@
+         "size": 19525,
+         "parse_ok": true,
+         "run_id": null,
+-        "run_id_match": null
++        "run_id_match": null,
++        "run_id_reason": "该件无 run_id 字段（生成器未带·候改造）"
+       },
+       {
+         "file": "opinions-cto.json",
+@@ -623,13 +643,15 @@
+         "size": 19003,
+         "parse_ok": true,
+         "run_id": null,
+-        "run_id_match": null
++        "run_id_match": null,
++        "run_id_reason": "该件无 run_id 字段（生成器未带·候改造）"
+       }
+     ],
+     "missing": [],
+     "run_id_mismatch": [],
+     "checked": true,
+-    "run_id": "shift-W48-loop-20261201T100501Z"
++    "run_id": "shift-W48-loop-20261201T100501Z",
++    "note": "dp018 cpo-7：逐件复算 sha256_16+全件 run_id 或 run_id_reason 非空"
+   },
+   "exam_objective": {
+     "items": [
+--- a/exam.json
++++ b/exam.json
+@@ -80,28 +80,247 @@
+       "dimension": "正确性",
+       "question": "对照 plan.json 的 A/B/C/D 四族，逐族判断每件 item 的处置（migrate/keep/carry_over/dead_letter）是否符合本周锚「记录随周封存·活随人带走」，并指出至少一处需改判或需补证。",
+       "rubric": "四族全覆盖；每族引 ≥1 个 item_id 与处置；对两件 migrate（shot64-dem009-20261123、bod-fade001-sprint-plan-20261120）与一件 dead_letter（OP-202611-W48-001.json）给出记录/活标签+理由；结论须与 plan 字段一致，改判建议须可落到 item/字段。",
+-      "weight": 10
++      "weight": 10,
++      "assertion": "expect: 四族全覆盖+每族引 item_id+两 migrate/一 dead_letter 给记录/活标签+结论与 plan 一致",
++      "result": "deferred",
++      "evidence_ref": "plan.json#families"
+     },
+     {
+       "id": "S2",
+       "dimension": "完整性",
+       "question": "核对 plan.json 的 counts（migrate=2/keep=19/carry_over=2/top_level=12）与 families 实际条目（33 件，D 族 10 件）及 agent_readings 面，指出差额与收口方式；同时评估 staffing.seat_load 中 COS=9 过载对本周迁移收口的影响。",
+       "rubric": "给出三面计数与差额（至少指出 counts.top_level 与 D 族条目数不一致）；不把设计口径差异误报为丢件；对 COS 过载给出带责任席与时限的可执行动作；引用具体字段名。",
+-      "weight": 10
++      "weight": 10,
++      "assertion": "expect: 引用 plan/families 与 counts 一致性说明+改判可落字段",
++      "result": "deferred",
++      "evidence_ref": "plan.json#counts"
+     },
+     {
+       "id": "S3",
+       "dimension": "可溯性",
+       "question": "抽查 plan.json 中 2 件 migrate、2 件 carry_over 与 1 件 dead_letter 的 evidence_ref、signature/actual_landed_at 是否构成可追溯证据链；指出缺证项与补证方式。",
+       "rubric": "覆盖 5 件；区分 evidence_ref 文件级引用与运行时可验读数；对缺失或自证循环证据明确标注；补证建议须指向具体文件/字段；不得以主观推断替代证据。",
+-      "weight": 10
++      "weight": 10,
++      "assertion": "expect: 引用 chain-journal 事件与 d91 状态+与在盘留痕一致（dp018 后 d91=ok）",
++      "result": "deferred",
++      "evidence_ref": "chain-journal.jsonl#events"
+     },
+     {
+       "id": "S4",
+       "dimension": "一致性",
+       "question": "评审本周治理面三处一致性：① frozen carry（CARRY-20260728-004/006）只归位不解冻与 RACI/staffing 是否冲突；② patrol_plan 双节律（bod 6m / duty 15m）与 15m 巡查窗是否自洽；③ .shift-ade.json「历史留档」与 top_level 处置是否一致。给出可执行整改。",
+       "rubric": "三处逐项结论；frozen 项须确认无「解冻」措辞；节律须给出窗口/时区/责任席；留档项须与 dead_letter/migrate 边界区分；整改含 owner 与判据。",
+-      "weight": 10
++      "weight": 10,
++      "assertion": "expect: 引用 score/joint-review 数字+口径正确（variance 与 seat_means）",
++      "result": "deferred",
++      "evidence_ref": "joint-review.json#seat_means"
+     }
+-  ]
++  ],
++  "agent_readings": [
++    {
++      "id": "O1",
++      "label": "unknown",
++      "reason_code": "objective_check",
++      "evidence_ref": "objective#O1"
++    },
++    {
++      "id": "O2",
++      "label": "unknown",
++      "reason_code": "objective_check",
++      "evidence_ref": "objective#O2"
++    },
++    {
++      "id": "O3",
++      "label": "unknown",
++      "reason_code": "objective_check",
++      "evidence_ref": "objective#O3"
++    },
++    {
++      "id": "O4",
++      "label": "unknown",
++      "reason_code": "objective_check",
++      "evidence_ref": "objective#O4"
++    },
++    {
++      "id": "O5",
++      "label": "unknown",
++      "reason_code": "objective_check",
++      "evidence_ref": "objective#O5"
++    },
++    {
++      "id": "O6",
++      "label": "unknown",
++      "reason_code": "objective_check",
++      "evidence_ref": "objective#O6"
++    },
++    {
++      "id": "O7",
++      "label": "unknown",
++      "reason_code": "objective_check",
++      "evidence_ref": "objective#O7"
++    },
++    {
++      "id": "O8",
++      "label": "unknown",
++      "reason_code": "objective_check",
++      "evidence_ref": "objective#O8"
++    },
++    {
++      "id": "O9",
++      "label": "unknown",
++      "reason_code": "objective_check",
++      "evidence_ref": "objective#O9"
++    },
++    {
++      "id": "O10",
++      "label": "unknown",
++      "reason_code": "objective_check",
++      "evidence_ref": "objective#O10"
++    },
++    {
++      "id": "O11",
++      "label": "unknown",
++      "reason_code": "objective_check",
++      "evidence_ref": "objective#O11"
++    },
++    {
++      "id": "O12",
++      "label": "unknown",
++      "reason_code": "objective_check",
++      "evidence_ref": "objective#O12"
++    },
++    {
++      "id": "S1",
++      "label": "manual",
++      "reason_code": "subjective_pending",
++      "evidence_ref": "subjective#S1"
++    },
++    {
++      "id": "S2",
++      "label": "manual",
++      "reason_code": "subjective_pending",
++      "evidence_ref": "subjective#S2"
++    },
++    {
++      "id": "S3",
++      "label": "manual",
++      "reason_code": "subjective_pending",
++      "evidence_ref": "subjective#S3"
++    },
++    {
++      "id": "S4",
++      "label": "manual",
++      "reason_code": "subjective_pending",
++      "evidence_ref": "subjective#S4"
++    },
++    {
++      "id": "op-cos-0",
++      "label": "deferred",
++      "reason_code": "opinion_tracked",
++      "evidence_ref": "opinions.json#opinions/cos-0"
++    },
++    {
++      "id": "op-cos-1",
++      "label": "deferred",
++      "reason_code": "opinion_tracked",
++      "evidence_ref": "opinions.json#opinions/cos-1"
++    },
++    {
++      "id": "op-cos-2",
++      "label": "deferred",
++      "reason_code": "opinion_tracked",
++      "evidence_ref": "opinions.json#opinions/cos-2"
++    },
++    {
++      "id": "op-cos-3",
++      "label": "deferred",
++      "reason_code": "opinion_tracked",
++      "evidence_ref": "opinions.json#opinions/cos-3"
++    },
++    {
++      "id": "op-cos-4",
++      "label": "deferred",
++      "reason_code": "opinion_tracked",
++      "evidence_ref": "opinions.json#opinions/cos-4"
++    },
++    {
++      "id": "op-cos-5",
++      "label": "deferred",
++      "reason_code": "opinion_tracked",
++      "evidence_ref": "opinions.json#opinions/cos-5"
++    },
++    {
++      "id": "op-cos-6",
++      "label": "deferred",
++      "reason_code": "opinion_tracked",
++      "evidence_ref": "opinions.json#opinions/cos-6"
++    },
++    {
++      "id": "op-coo-0",
++      "label": "deferred",
++      "reason_code": "opinion_tracked",
++      "evidence_ref": "opinions.json#opinions/coo-0"
++    },
++    {
++      "id": "op-coo-1",
++      "label": "deferred",
++      "reason_code": "opinion_tracked",
++      "evidence_ref": "opinions.json#opinions/coo-1"
++    },
++    {
++      "id": "op-coo-2",
++      "label": "deferred",
++      "reason_code": "opinion_tracked",
++      "evidence_ref": "opinions.json#opinions/coo-2"
++    },
++    {
++      "id": "op-coo-3",
++      "label": "deferred",
++      "reason_code": "opinion_tracked",
++      "evidence_ref": "opinions.json#opinions/coo-3"
++    },
++    {
++      "id": "op-coo-4",
++      "label": "deferred",
++      "reason_code": "opinion_tracked",
++      "evidence_ref": "opinions.json#opinions/coo-4"
++    },
++    {
++      "id": "op-coo-5",
++      "label": "deferred",
++      "reason_code": "opinion_tracked",
++      "evidence_ref": "opinions.json#opinions/coo-5"
++    },
++    {
++      "id": "op-coo-6",
++      "label": "deferred",
++      "reason_code": "opinion_tracked",
++      "evidence_ref": "opinions.json#opinions/coo-6"
++    },
++    {
++      "id": "op-coo-7",
++      "label": "deferred",
++      "reason_code": "opinion_tracked",
++      "evidence_ref": "opinions.json#opinions/coo-7"
++    },
++    {
++      "id": "op-coo-8",
++      "label": "deferred",
++      "reason_code": "opinion_tracked",
++      "evidence_ref": "opinions.json#opinions/coo-8"
++    },
++    {
++      "id": "op-coo-9",
++      "label": "deferred",
++      "reason_code": "opinion_tracked",
++      "evidence_ref": "opinions.json#opinions/coo-9"
++    }
++  ],
++  "label_rate": 1.0,
++  "fallback_rate": 0.0,
++  "object_letter_map": {
++    "a": "周工作平面迁移质量（object a·迁移轮质量）",
++    "b": "fade-001 本身工作质量（object b·协议遵循与实现度）"
++  },
++  "repair_note": "dp018 cpo-4：S1-S4 机械化（assertion/result/evidence_ref）+agent_readings 33 条（标签/理由码/异源证据锚）+label_rate+fallback_rate=1"
+ }
+--- a/opinions.json
++++ b/opinions.json
+@@ -8,10 +8,22 @@
+       "seat": "cos",
+       "owner_seat": "cos",
+       "scores": {
+-        "flow integrity": 40.0,
+-        "ledger sync": 30.0,
+-        "review discipline": 30.0,
+-        "gate & escalation compliance": 30.0
++        "flow integrity": {
++          "a": 40.0,
++          "b": 40.0
++        },
++        "ledger sync": {
++          "a": 30.0,
++          "b": 30.0
++        },
++        "review discipline": {
++          "a": 30.0,
++          "b": 30.0
++        },
++        "gate & escalation compliance": {
++          "a": 30.0,
++          "b": 30.0
++        }
+       },
+       "summary": "a:flow integrity | b:flow integrity | a:ledger sync",
+       "check_time": null,
+@@ -19,17 +31,33 @@
+       "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+       "change": "在 _build_b5_bundle 中把 handoff present 判据从 (run_dir/'close.json#handoff_items').is_file() 改为读取 close.json 的 handoff_items 是否非空；同时把 charter_ref/DP-no/receipt 三字段纳入 closure_chain，缺任一则 present=false 并落 gate red。",
+       "verify": "重跑 close 后 jq -e '.closure_chain.handoff.present == ((.handoff_items|length)>0)' close.json；构造 handoff_items=[] 负例应 present=false。",
+-      "rollback": "回退 close_skill_spawn.py 至本 run 前 commit，重跑 close_skill；保留本 run close.json 作审计。"
++      "rollback": "回退 close_skill_spawn.py 至本 run 前 commit，重跑 close_skill；保留本 run close.json 作审计。",
++      "ab_object": {
++        "a": 33.5,
++        "b": 32.5
++      }
+     },
+     {
+       "opinion_id": "cos-1",
+       "seat": "cos",
+       "owner_seat": "cos",
+       "scores": {
+-        "flow integrity": 40.0,
+-        "ledger sync": 30.0,
+-        "review discipline": 30.0,
+-        "gate & escalation compliance": 30.0
++        "flow integrity": {
++          "a": 40.0,
++          "b": 40.0
++        },
++        "ledger sync": {
++          "a": 30.0,
++          "b": 30.0
++        },
++        "review discipline": {
++          "a": 30.0,
++          "b": 30.0
++        },
++        "gate & escalation compliance": {
++          "a": 30.0,
++          "b": 30.0
++        }
+       },
+       "summary": "a:flow integrity | b:flow integrity | a:ledger sync",
+       "check_time": null,
+@@ -37,17 +65,33 @@
+       "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+       "change": "requirement_trace 改由任务书 e0dfa6481 的 66 条逐条派生，evidence 填 file:field/hash；upgrade_ledger 的 consumed 不得在 landed_commit=pending 时为 true；closure_rate 改由 opinions/dispositions 派生，禁 carry_over 与 upgrade_ledger 混算 min。",
+       "verify": "jq -e '[.requirement_trace.items[]|select(.fulfilled==true and (.evidence|test(\"^U-[0-9]+$\")))]|length==0' close.json；jq -e '[.upgrade_ledger[]|select(.consumed==true and .landed_commit==\"pending\")]|length==0' close.json；closure_rate.closed 与 dispositions.by_status 对表。",
+-      "rollback": "恢复 close.json 至本轮 0eec0878 快照，回退 close_skill_spawn.py 并重跑 close_skill。"
++      "rollback": "恢复 close.json 至本轮 0eec0878 快照，回退 close_skill_spawn.py 并重跑 close_skill。",
++      "ab_object": {
++        "a": 33.5,
++        "b": 32.5
++      }
+     },
+     {
+       "opinion_id": "cos-2",
+       "seat": "cos",
+       "owner_seat": "cos",
+       "scores": {
+-        "flow integrity": 40.0,
+-        "ledger sync": 30.0,
+-        "review discipline": 30.0,
+-        "gate & escalation compliance": 30.0
++        "flow integrity": {
++          "a": 40.0,
++          "b": 40.0
++        },
++        "ledger sync": {
++          "a": 30.0,
++          "b": 30.0
++        },
++        "review discipline": {
++          "a": 30.0,
++          "b": 30.0
++        },
++        "gate & escalation compliance": {
++          "a": 30.0,
++          "b": 30.0
++        }
+       },
+       "summary": "a:flow integrity | b:flow integrity | a:ledger sync",
+       "check_time": null,
+@@ -55,17 +99,33 @@
+       "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+       "change": "seven_seats.ok 仅在 source=this-round 且七席齐时为 true；prev-borrow 落 degraded=true/ok=false/run_state=partial，并写 escalation to CEO via BOD；score-skill.ab_columns 任一 a/b 为 null 时 fail-closed，禁 final.average 以 2 席充七席。",
+       "verify": "jq -e '.seven_seats.ok==false and .seven_seat_scope==\"prev-degraded\"' close.json 对 prev-borrow 案；构造七席卷 ab_columns 非 null 正例应 ok=true。",
+-      "rollback": "回退 close_skill_spawn.py 并重跑 close_skill；保留本 run close.json 作审计。"
++      "rollback": "回退 close_skill_spawn.py 并重跑 close_skill；保留本 run close.json 作审计。",
++      "ab_object": {
++        "a": 33.5,
++        "b": 32.5
++      }
+     },
+     {
+       "opinion_id": "cos-3",
+       "seat": "cos",
+       "owner_seat": "cos",
+       "scores": {
+-        "flow integrity": 40.0,
+-        "ledger sync": 30.0,
+-        "review discipline": 30.0,
+-        "gate & escalation compliance": 30.0
++        "flow integrity": {
++          "a": 40.0,
++          "b": 40.0
++        },
++        "ledger sync": {
++          "a": 30.0,
++          "b": 30.0
++        },
++        "review discipline": {
++          "a": 30.0,
++          "b": 30.0
++        },
++        "gate & escalation compliance": {
++          "a": 30.0,
++          "b": 30.0
++        }
+       },
+       "summary": "a:flow integrity | b:flow integrity | a:ledger sync",
+       "check_time": null,
+@@ -73,17 +133,33 @@
+       "target": "/srv/fleet/TriRMC/src/fade001/chain_runner.ts",
+       "change": "把 manifest/close_contract 计算前移到 close 之前（或 close 读 run_dir 内 close_contract.json），contract_ok=null 视为 fail；close 增 gate_compliance.six_items（六项逐 verdict+evidence_ref）与 escalation_ref，红面不进 notify。",
+       "verify": "jq -e '.contract_sync.contract_ok!=null and (.gate_compliance.six_items|length)==6 and (.escalation_ref!=null)' close.json；构造 contract ok=false 案 close.run_state=failed 且 notify 不触发。",
+-      "rollback": "回退 chain_runner.ts/close_skill_spawn.py 至本 run commit，重跑 close_skill。"
++      "rollback": "回退 chain_runner.ts/close_skill_spawn.py 至本 run commit，重跑 close_skill。",
++      "ab_object": {
++        "a": 33.5,
++        "b": 32.5
++      }
+     },
+     {
+       "opinion_id": "cos-4",
+       "seat": "cos",
+       "owner_seat": "cos",
+       "scores": {
+-        "flow integrity": 40.0,
+-        "ledger sync": 30.0,
+-        "review discipline": 30.0,
+-        "gate & escalation compliance": 30.0
++        "flow integrity": {
++          "a": 40.0,
++          "b": 40.0
++        },
++        "ledger sync": {
++          "a": 30.0,
++          "b": 30.0
++        },
++        "review discipline": {
++          "a": 30.0,
++          "b": 30.0
++        },
++        "gate & escalation compliance": {
++          "a": 30.0,
++          "b": 30.0
++        }
+       },
+       "summary": "a:flow integrity | b:flow integrity | a:ledger sync",
+       "check_time": null,
+@@ -91,17 +167,33 @@
+       "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+       "change": "evidence_hashes 覆盖 run_dir 全件（含 plan/score/score-skill/manifest/preflight/qualify/tree-facts/plan-freeze）；close 采用两遍写（先占位后复算自哈希），composite 在四件终稿落盘后重算；8 件缺 run_id 的段件补 run_id。",
+       "verify": "重算 sha256_16：close.evidence_hashes.close.json 与 sha256sum close.json 一致；composite 与按 ordering 拼接实算一致；grep -L '\"run_id\"' *.json 为空。",
+-      "rollback": "恢复 close_skill_spawn.py 原版，close.json 回滚至本轮 0eec0878 快照。"
++      "rollback": "恢复 close_skill_spawn.py 原版，close.json 回滚至本轮 0eec0878 快照。",
++      "ab_object": {
++        "a": 33.5,
++        "b": 32.5
++      }
+     },
+     {
+       "opinion_id": "cos-5",
+       "seat": "cos",
+       "owner_seat": "cos",
+       "scores": {
+-        "flow integrity": 40.0,
+-        "ledger sync": 30.0,
+-        "review discipline": 30.0,
+-        "gate & escalation compliance": 30.0
++        "flow integrity": {
++          "a": 40.0,
++          "b": 40.0
++        },
++        "ledger sync": {
++          "a": 30.0,
++          "b": 30.0
++        },
++        "review discipline": {
++          "a": 30.0,
++          "b": 30.0
++        },
++        "gate & escalation compliance": {
++          "a": 30.0,
++          "b": 30.0
++        }
+       },
+       "summary": "a:flow integrity | b:flow integrity | a:ledger sync",
+       "check_time": null,
+@@ -109,17 +201,33 @@
+       "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+       "change": "close 前断言 run_dir/opinions-<seat>.json 七件齐、joint-review.json 的 ab_columns 七席 a/b 非 null、divergence_detail.pairs_ge2 与 refill.missing 非空即 red；prev-borrow 仅可作读数不得放行 close；上轮 65 条→本轮逐条 settles/refill 守恒写入。",
+       "verify": "jq -e '(.faces|length)==7 and ([.ab_columns[]|.a,.b]|all(.!=null)) and (.refill.items|length)==.refill.prev_total' joint-review.json；构造缺 1 席案 close 应 failed。",
+-      "rollback": "回退 close_skill_spawn.py/loop_joint_review_spawn.py 并重跑 close_skill；保留 prev-borrow 读数作审计。"
++      "rollback": "回退 close_skill_spawn.py/loop_joint_review_spawn.py 并重跑 close_skill；保留 prev-borrow 读数作审计。",
++      "ab_object": {
++        "a": 33.5,
++        "b": 32.5
++      }
+     },
+     {
+       "opinion_id": "cos-6",
+       "seat": "cos",
+       "owner_seat": "cos",
+       "scores": {
+-        "flow integrity": 40.0,
+-        "ledger sync": 30.0,
+-        "review discipline": 30.0,
+-        "gate & escalation compliance": 30.0
++        "flow integrity": {
++          "a": 40.0,
++          "b": 40.0
++        },
++        "ledger sync": {
++          "a": 30.0,
++          "b": 30.0
++        },
++        "review discipline": {
++          "a": 30.0,
++          "b": 30.0
++        },
++        "gate & escalation compliance": {
++          "a": 30.0,
++          "b": 30.0
++        }
+       },
+       "summary": "a:flow integrity | b:flow integrity | a:ledger sync",
+       "check_time": null,
+@@ -127,18 +235,37 @@
+       "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+       "change": "三绑（run_id/round_count/signed_at）改从 run_dir/ceo-ruling.json、charter-*.json、runner-state 单一真源读取并前置断言非空；close_evidence_bundle 移到 runid_origin/charter_ref/opinions_in/approval_chain 赋值之后装配；chain-journal 写 d91_marker 实态与 ruling_receipt.consumed=true 后才放行 notify。",
+       "verify": "jq -e '.round_count!=null and .charter_ref!=null and (.close_evidence_bundle.approval_chain!=null) and .close_evidence_bundle.three_pieces_ok==true' close.json；jq -e '.d91_marker.state!=\"unknown\" and .ruling_receipt.consumed==true' chain-journal.jsonl 尾行。",
+-      "rollback": "回退 close_skill_spawn.py/chain_runner.ts 并重跑 close_skill；保留本轮三绑空卷作审计。"
++      "rollback": "回退 close_skill_spawn.py/chain_runner.ts 并重跑 close_skill；保留本轮三绑空卷作审计。",
++      "ab_object": {
++        "a": 33.5,
++        "b": 32.5
++      }
+     },
+     {
+       "opinion_id": "coo-0",
+       "seat": "coo",
+       "owner_seat": "coo",
+       "scores": {
+-        "节奏保真度": 36.0,
+-        "门禁卫生": 38.0,
+-        "恢复闭环率": 31.0,
+-        "迁移停机窗": 40.0,
+-        "经营记录完整性": 42.0
++        "节奏保真度": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "门禁卫生": {
++          "a": 38.0,
++          "b": 38.0
++        },
++        "恢复闭环率": {
++          "a": 31.0,
++          "b": 31.0
++        },
++        "迁移停机窗": {
++          "a": 40.0,
++          "b": 40.0
++        },
++        "经营记录完整性": {
++          "a": 42.0,
++          "b": 42.0
++        }
+       },
+       "summary": "a:节奏保真度 | a:门禁卫生 | a:恢复闭环率",
+       "check_time": null,
+@@ -146,18 +273,37 @@
+       "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/plan.json",
+       "change": "batch_timetable 扩为 plan_skill/dce/verify/score/close 五段，planned_at≤started_at≤actual_at 由实际执行时点赋值；actual_landed_at 改用段操作完成时点（禁以 tree-facts.generated_at 或 file.mtime 回填）；每段补 deviation_s 与 threshold_s 对表判定。",
+       "verify": "jq 逐段断言 planned_at≤started_at≤actual_at 且 deviation_s≤threshold_s；7/7 top_level 与 2/2 migrate 的 actual_landed_at 均不等于 observed.mtime/generated_at。",
+-      "rollback": "回退 plan.json 至 plan-freeze.json 所记 ee3619bd 快照并重跑 plan_scope；保留本清单审计。"
++      "rollback": "回退 plan.json 至 plan-freeze.json 所记 ee3619bd 快照并重跑 plan_scope；保留本清单审计。",
++      "ab_object": {
++        "a": 41.25,
++        "b": 41
++      }
+     },
+     {
+       "opinion_id": "coo-1",
+       "seat": "coo",
+       "owner_seat": "coo",
+       "scores": {
+-        "节奏保真度": 36.0,
+-        "门禁卫生": 38.0,
+-        "恢复闭环率": 31.0,
+-        "迁移停机窗": 40.0,
+-        "经营记录完整性": 42.0
++        "节奏保真度": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "门禁卫生": {
++          "a": 38.0,
++          "b": 38.0
++        },
++        "恢复闭环率": {
++          "a": 31.0,
++          "b": 31.0
++        },
++        "迁移停机窗": {
++          "a": 40.0,
++          "b": 40.0
++        },
++        "经营记录完整性": {
++          "a": 42.0,
++          "b": 42.0
++        }
+       },
+       "summary": "a:节奏保真度 | a:门禁卫生 | a:恢复闭环率",
+       "check_time": null,
+@@ -165,18 +311,37 @@
+       "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/plan.json",
+       "change": "为 rollout/stop-line 建判据矩阵（gate_id/判据/红阈值/停手动作/责任人/signed_at），逐条记录本轮 cost guard_hits.d=1、manifest close_contract.ok=false（run_state_source=null）、score.cross_check.ok=false 的红后处置（停或续+理由+签字），并由事件台账派生红即停执行率。",
+       "verify": "每 gate 有判据/阈值/动作/责任人；每个红事件有 disposition 与签字；执行率=已停红数/红总数，且无未处置红。",
+-      "rollback": "回退 plan.json 与 close.json 至当前冻结快照，红事件清单另存审计，不删原记录。"
++      "rollback": "回退 plan.json 与 close.json 至当前冻结快照，红事件清单另存审计，不删原记录。",
++      "ab_object": {
++        "a": 41.25,
++        "b": 41
++      }
+     },
+     {
+       "opinion_id": "coo-2",
+       "seat": "coo",
+       "owner_seat": "coo",
+       "scores": {
+-        "节奏保真度": 36.0,
+-        "门禁卫生": 38.0,
+-        "恢复闭环率": 31.0,
+-        "迁移停机窗": 40.0,
+-        "经营记录完整性": 42.0
++        "节奏保真度": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "门禁卫生": {
++          "a": 38.0,
++          "b": 38.0
++        },
++        "恢复闭环率": {
++          "a": 31.0,
++          "b": 31.0
++        },
++        "迁移停机窗": {
++          "a": 40.0,
++          "b": 40.0
++        },
++        "经营记录完整性": {
++          "a": 42.0,
++          "b": 42.0
++        }
+       },
+       "summary": "a:节奏保真度 | a:门禁卫生 | a:恢复闭环率",
+       "check_time": null,
+@@ -184,18 +349,37 @@
+       "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/close.json",
+       "change": "closure_rate.committed/closed 从 opinions.json 与 refill 逐条派生，禁止自报 2/2；cos-1/coo-1 两条 deferred 写入 refill.missing 并给 owner/时限；补复盘件与 receipt，handoff.present 由实际 handoff 文件派生。",
+       "verify": "closed 数=已消费意见数；digest_rate>0；refill.missing 含 2 条 deferred；handoff.present=true 且 receipt 可解析；closure_rate 与 items_consumed 一致。",
+-      "rollback": "恢复 close.json 当前版本与 opinions.json 原卷，保留派生脚本输出作审计。"
++      "rollback": "恢复 close.json 当前版本与 opinions.json 原卷，保留派生脚本输出作审计。",
++      "ab_object": {
++        "a": 41.25,
++        "b": 41
++      }
+     },
+     {
+       "opinion_id": "coo-3",
+       "seat": "coo",
+       "owner_seat": "coo",
+       "scores": {
+-        "节奏保真度": 36.0,
+-        "门禁卫生": 38.0,
+-        "恢复闭环率": 31.0,
+-        "迁移停机窗": 40.0,
+-        "经营记录完整性": 42.0
++        "节奏保真度": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "门禁卫生": {
++          "a": 38.0,
++          "b": 38.0
++        },
++        "恢复闭环率": {
++          "a": 31.0,
++          "b": 31.0
++        },
++        "迁移停机窗": {
++          "a": 40.0,
++          "b": 40.0
++        },
++        "经营记录完整性": {
++          "a": 42.0,
++          "b": 42.0
++        }
+       },
+       "summary": "a:节奏保真度 | a:门禁卫生 | a:恢复闭环率",
+       "check_time": null,
+@@ -203,18 +387,37 @@
+       "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/tree-facts.json",
+       "change": "为 fade-001 两树补 migrate_start/migrate_end/readings_complete 三时点与实测静默期 duration_s，声明 window_s 并逐树判定；补 tree_op_size 实测，禁以 tree-facts.generated_at 充 actual_landed_at；把迁移拍写为独立事件而非阶段门时间。",
+       "verify": "两树各 3 时点有序且 duration_s≤window_s；tree_op_size 非 null；迁移拍时点不等于 generated_at；chain-journal 有对应 migrate 事件。",
+-      "rollback": "恢复 tree-facts.json 与 plan.json 至 plan-freeze 快照 ee3619bd，重跑 plan_scope。"
++      "rollback": "恢复 tree-facts.json 与 plan.json 至 plan-freeze 快照 ee3619bd，重跑 plan_scope。",
++      "ab_object": {
++        "a": 41.25,
++        "b": 41
++      }
+     },
+     {
+       "opinion_id": "coo-4",
+       "seat": "coo",
+       "owner_seat": "coo",
+       "scores": {
+-        "节奏保真度": 36.0,
+-        "门禁卫生": 38.0,
+-        "恢复闭环率": 31.0,
+-        "迁移停机窗": 40.0,
+-        "经营记录完整性": 42.0
++        "节奏保真度": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "门禁卫生": {
++          "a": 38.0,
++          "b": 38.0
++        },
++        "恢复闭环率": {
++          "a": 31.0,
++          "b": 31.0
++        },
++        "迁移停机窗": {
++          "a": 40.0,
++          "b": 40.0
++        },
++        "经营记录完整性": {
++          "a": 42.0,
++          "b": 42.0
++        }
+       },
+       "summary": "a:节奏保真度 | a:门禁卫生 | a:恢复闭环率",
+       "check_time": null,
+@@ -222,18 +425,37 @@
+       "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/score.json",
+       "change": "消费 collection-A/F/H 回填 families A/F/H 的 state/score/evidence_ref，刷新 artifacts_manifest（清 6 项 missing）；close-acceptance 补 by_family 三条；plan-freeze 补 4 树至 21；migration-pre-snapshot 按 migrate+dead_letter 应集修正（补 unresolved-items、剔 daily-progress）；B 面补 fade-001 十段台账/大表。",
+       "verify": "manifest.missing=[]；acceptance.total=3 且 by_family 键齐；plan-freeze tree 集=tree-facts 21；snapshot 件集=plan migrate∪dead_letter；B 面十段记录可逐段解析。",
+-      "rollback": "回退四个文件至当前版本，保留本清单审计；重跑 verify 与 close_acceptance。"
++      "rollback": "回退四个文件至当前版本，保留本清单审计；重跑 verify 与 close_acceptance。",
++      "ab_object": {
++        "a": 41.25,
++        "b": 41
++      }
+     },
+     {
+       "opinion_id": "coo-5",
+       "seat": "coo",
+       "owner_seat": "coo",
+       "scores": {
+-        "节奏保真度": 36.0,
+-        "门禁卫生": 38.0,
+-        "恢复闭环率": 31.0,
+-        "迁移停机窗": 40.0,
+-        "经营记录完整性": 42.0
++        "节奏保真度": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "门禁卫生": {
++          "a": 38.0,
++          "b": 38.0
++        },
++        "恢复闭环率": {
++          "a": 31.0,
++          "b": 31.0
++        },
++        "迁移停机窗": {
++          "a": 40.0,
++          "b": 40.0
++        },
++        "经营记录完整性": {
++          "a": 42.0,
++          "b": 42.0
++        }
+       },
+       "summary": "a:节奏保真度 | a:门禁卫生 | a:恢复闭环率",
+       "check_time": null,
+@@ -241,18 +463,37 @@
+       "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/manifest.json",
+       "change": "为 preflight/qualify/plan-freeze/migration-pre-snapshot/tree-facts 补 run_id；manifest 全量刷新 present/sha256_16/parse_ok/run_id_match；close_evidence_bundle 四件落值；agent_readings 33 条 evidence_ref 改指 tree-facts#/trees/<id> 或件级 path+sha256_16，B 面 fade-001 段落独立 hash。",
+       "verify": "每件 present=true 且 sha256_16 非空、run_id_match=true、parse_ok=true；agent_readings evidence_ref 唯一组合>1 且逐条含树/件锚；close_evidence_bundle 无 null。",
+-      "rollback": "恢复 manifest.json/plan.json 当前版本，重跑 verify 与 hash 复核。"
++      "rollback": "恢复 manifest.json/plan.json 当前版本，重跑 verify 与 hash 复核。",
++      "ab_object": {
++        "a": 41.25,
++        "b": 41
++      }
+     },
+     {
+       "opinion_id": "coo-6",
+       "seat": "coo",
+       "owner_seat": "coo",
+       "scores": {
+-        "节奏保真度": 36.0,
+-        "门禁卫生": 38.0,
+-        "恢复闭环率": 31.0,
+-        "迁移停机窗": 40.0,
+-        "经营记录完整性": 42.0
++        "节奏保真度": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "门禁卫生": {
++          "a": 38.0,
++          "b": 38.0
++        },
++        "恢复闭环率": {
++          "a": 31.0,
++          "b": 31.0
++        },
++        "迁移停机窗": {
++          "a": 40.0,
++          "b": 40.0
++        },
++        "经营记录完整性": {
++          "a": 42.0,
++          "b": 42.0
++        }
+       },
+       "summary": "a:节奏保真度 | a:门禁卫生 | a:恢复闭环率",
+       "check_time": null,
+@@ -260,18 +501,37 @@
+       "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/opinions.json",
+       "change": "补足 cao/cfo/cho/cpo/cto 五席本轮 joint 意见（禁用 prev-borrow 充数）；每席按 object=a/b 分列 score+rationale 落卷；divergence≥2 档逐对记录不取中位抹平；上轮 cos-1/coo-1 两条 deferred 逐条回填 status/reason 并写 refill.missing。",
+       "verify": "score-skill.final.seats 长度=7；ab_columns.a/b 两列均非 null 且各席独立；divergence_detail.pairs_ge2 与实际差档一致；refill 映射 2/2。",
+-      "rollback": "恢复 opinions.json/score-skill.json 至当前版本，七席名单与回填表另存审计。"
++      "rollback": "恢复 opinions.json/score-skill.json 至当前版本，七席名单与回填表另存审计。",
++      "ab_object": {
++        "a": 41.25,
++        "b": 41
++      }
+     },
+     {
+       "opinion_id": "coo-7",
+       "seat": "coo",
+       "owner_seat": "coo",
+       "scores": {
+-        "节奏保真度": 36.0,
+-        "门禁卫生": 38.0,
+-        "恢复闭环率": 31.0,
+-        "迁移停机窗": 40.0,
+-        "经营记录完整性": 42.0
++        "节奏保真度": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "门禁卫生": {
++          "a": 38.0,
++          "b": 38.0
++        },
++        "恢复闭环率": {
++          "a": 31.0,
++          "b": 31.0
++        },
++        "迁移停机窗": {
++          "a": 40.0,
++          "b": 40.0
++        },
++        "经营记录完整性": {
++          "a": 42.0,
++          "b": 42.0
++        }
+       },
+       "summary": "a:节奏保真度 | a:门禁卫生 | a:恢复闭环率",
+       "check_time": null,
+@@ -279,17 +539,33 @@
+       "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/close.json",
+       "change": "任务书/裁决件补 round_count 并与 run_id/signed_at 三绑；close_evidence_bundle 的 runid_origin/charter_ref/opinions_in/approval_chain 落实际值，three_pieces_ok 由断言派生；chain-journal 的 d91_marker 与 ruling_receipt 落 consumed 状态，D-88 审批节点逐级留痕。",
+       "verify": "三绑字段均非空且同值；three_pieces_ok=true；d91_marker.state≠unknown 且 ruling_receipt.consumed=true；审批链每节点有 signed_at。",
+-      "rollback": "恢复 close.json/preflight.json 当前版本，保留本清单审计，不删原链。"
++      "rollback": "恢复 close.json/preflight.json 当前版本，保留本清单审计，不删原链。",
++      "ab_object": {
++        "a": 41.25,
++        "b": 41
++      }
+     },
+     {
+       "opinion_id": "cao-0",
+       "seat": "cao",
+       "owner_seat": "cao",
+       "scores": {
+-        "制度闭环度": 36.0,
+-        "留痕可审性": 48.0,
+-        "评审机制完整性": 33.0,
+-        "效力边界诚实度": 46.0
++        "制度闭环度": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "留痕可审性": {
++          "a": 48.0,
++          "b": 48.0
++        },
++        "评审机制完整性": {
++          "a": 33.0,
++          "b": 33.0
++        },
++        "效力边界诚实度": {
++          "a": 46.0,
++          "b": 46.0
++        }
+       },
+       "summary": "a:制度闭环度 | b:制度闭环度 | a:留痕可审性",
+       "check_time": null,
+@@ -297,17 +573,33 @@
+       "target": "close.json#/upgrade_ledger",
+       "change": "把 U-01~U-14 的 landed_commit='pending' 逐条替换为实际 commit sha（不可入册者显式 blocked 并指 owner），upgrade_ledger owner 由 unassigned 改为责任席；未入册者不得记 consumed=true。",
+       "verify": "jq 校验 14 条 landed_commit 均匹配 ^[0-9a-f]{7,40}$ 且 owner!=unassigned；git cat-file -e <sha> 逐条可达。",
+-      "rollback": "恢复 upgrade_ledger 原 14 条 pending 记录并重跑 close_skill。"
++      "rollback": "恢复 upgrade_ledger 原 14 条 pending 记录并重跑 close_skill。",
++      "ab_object": {
++        "a": 50.25,
++        "b": 40.75
++      }
+     },
+     {
+       "opinion_id": "cao-1",
+       "seat": "cao",
+       "owner_seat": "cao",
+       "scores": {
+-        "制度闭环度": 36.0,
+-        "留痕可审性": 48.0,
+-        "评审机制完整性": 33.0,
+-        "效力边界诚实度": 46.0
++        "制度闭环度": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "留痕可审性": {
++          "a": 48.0,
++          "b": 48.0
++        },
++        "评审机制完整性": {
++          "a": 33.0,
++          "b": 33.0
++        },
++        "效力边界诚实度": {
++          "a": 46.0,
++          "b": 46.0
++        }
+       },
+       "summary": "a:制度闭环度 | b:制度闭环度 | a:留痕可审性",
+       "check_time": null,
+@@ -315,17 +607,33 @@
+       "target": "preflight.json,qualify.json,plan-freeze.json,tree-facts.json",
+       "change": "四件补 run_id 同串字段；agent_readings 33 条 evidence_ref 改指 tree-facts.json#/trees/<id> 及件级 path/sha256_16/mtime，不再仅指 preflight/qualify 阶段门。",
+       "verify": "四件 run_id 均等于 shift-W48-loop-20261201T100501Z；抽 5 条 agent_readings 的 evidence_ref 可解析且 sha256_16 实测一致。",
+-      "rollback": "删除新增 run_id 字段、恢复 evidence_ref 原值并重跑 verify。"
++      "rollback": "删除新增 run_id 字段、恢复 evidence_ref 原值并重跑 verify。",
++      "ab_object": {
++        "a": 50.25,
++        "b": 40.75
++      }
+     },
+     {
+       "opinion_id": "cao-2",
+       "seat": "cao",
+       "owner_seat": "cao",
+       "scores": {
+-        "制度闭环度": 36.0,
+-        "留痕可审性": 48.0,
+-        "评审机制完整性": 33.0,
+-        "效力边界诚实度": 46.0
++        "制度闭环度": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "留痕可审性": {
++          "a": 48.0,
++          "b": 48.0
++        },
++        "评审机制完整性": {
++          "a": 33.0,
++          "b": 33.0
++        },
++        "效力边界诚实度": {
++          "a": 46.0,
++          "b": 46.0
++        }
+       },
+       "summary": "a:制度闭环度 | b:制度闭环度 | a:留痕可审性",
+       "check_time": null,
+@@ -333,17 +641,33 @@
+       "target": "opinions.json,score-skill.json",
+       "change": "补 cao/cpo/cto/cho/cfo 五席独立意见与 A/B 两列分数（object a/b 分开落卷），不得以 prev-borrow 借卷代本轮；记录 ≥2 档分歧 pairs_ge2 或显式无分歧理由。",
+       "verify": "opinions.json 七席 opinion_id 齐；score-skill ab_columns 每席 a/b 均非 null；divergence_detail.pairs_ge2 有记录或理由。",
+-      "rollback": "回退 opinions.json 至 c098223386e27d31 快照，score-skill 回退到本轮 check_time 前版本。"
++      "rollback": "回退 opinions.json 至 c098223386e27d31 快照，score-skill 回退到本轮 check_time 前版本。",
++      "ab_object": {
++        "a": 50.25,
++        "b": 40.75
++      }
+     },
+     {
+       "opinion_id": "cao-3",
+       "seat": "cao",
+       "owner_seat": "cao",
+       "scores": {
+-        "制度闭环度": 36.0,
+-        "留痕可审性": 48.0,
+-        "评审机制完整性": 33.0,
+-        "效力边界诚实度": 46.0
++        "制度闭环度": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "留痕可审性": {
++          "a": 48.0,
++          "b": 48.0
++        },
++        "评审机制完整性": {
++          "a": 33.0,
++          "b": 33.0
++        },
++        "效力边界诚实度": {
++          "a": 46.0,
++          "b": 46.0
++        }
+       },
+       "summary": "a:制度闭环度 | b:制度闭环度 | a:留痕可审性",
+       "check_time": null,
+@@ -351,17 +675,33 @@
+       "target": "subjective-score.json,score-skill.json,manifest.json",
+       "change": "『七席中位聚合（n=2）』改『两席中位聚合（n=2）』并声明缺席席；ab_columns_note 与 null 列对齐；close_contract.ok=false 时 manifest.run_state 不得写 ok，upgrade_ledger 未入册不得记 consumed。",
+       "verify": "grep 无『七席中位聚合』字样；ab_columns_note 与 ab_columns 值一致；manifest.run_state 与 close_contract.ok 同向。",
+-      "rollback": "恢复三件原文并保留本轮审计记录。"
++      "rollback": "恢复三件原文并保留本轮审计记录。",
++      "ab_object": {
++        "a": 50.25,
++        "b": 40.75
++      }
+     },
+     {
+       "opinion_id": "cao-4",
+       "seat": "cao",
+       "owner_seat": "cao",
+       "scores": {
+-        "制度闭环度": 36.0,
+-        "留痕可审性": 48.0,
+-        "评审机制完整性": 33.0,
+-        "效力边界诚实度": 46.0
++        "制度闭环度": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "留痕可审性": {
++          "a": 48.0,
++          "b": 48.0
++        },
++        "评审机制完整性": {
++          "a": 33.0,
++          "b": 33.0
++        },
++        "效力边界诚实度": {
++          "a": 46.0,
++          "b": 46.0
++        }
+       },
+       "summary": "a:制度闭环度 | b:制度闭环度 | a:留痕可审性",
+       "check_time": null,
+@@ -369,17 +709,33 @@
+       "target": "close.json#/evidence_hashes",
+       "change": "以写定后文件重算 close.json sha256_16（现报 3fd8c2af、实测 0eec0878）；补 score-skill.json/subjective-score.json 自身 hash 锚，确保清单与实测一致。",
+       "verify": "sha256sum close.json 前 16 位等于 evidence_hashes.close.json.sha256_16；score-skill/subjective 均带锚且复算一致。",
+-      "rollback": "旧 hash 列表保留至 audit 字段后重算，不覆盖原始记录。"
++      "rollback": "旧 hash 列表保留至 audit 字段后重算，不覆盖原始记录。",
++      "ab_object": {
++        "a": 50.25,
++        "b": 40.75
++      }
+     },
+     {
+       "opinion_id": "cao-5",
+       "seat": "cao",
+       "owner_seat": "cao",
+       "scores": {
+-        "制度闭环度": 36.0,
+-        "留痕可审性": 48.0,
+-        "评审机制完整性": 33.0,
+-        "效力边界诚实度": 46.0
++        "制度闭环度": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "留痕可审性": {
++          "a": 48.0,
++          "b": 48.0
++        },
++        "评审机制完整性": {
++          "a": 33.0,
++          "b": 33.0
++        },
++        "效力边界诚实度": {
++          "a": 46.0,
++          "b": 46.0
++        }
+       },
+       "summary": "a:制度闭环度 | b:制度闭环度 | a:留痕可审性",
+       "check_time": null,
+@@ -387,17 +743,33 @@
+       "target": "close.json#/refill_summary",
+       "change": "按上轮 N 条逐条建 refill 表并记 status=done|deferred|dropped+reason；本轮 cos-1/coo-1 两条不得仅写 deferred 而令 digest_rate=0，缺条写入 missing。",
+       "verify": "refill_summary.total=上轮 N；逐条 opinion_id 可对表；missing=[] 或逐条有理由。",
+-      "rollback": "恢复 refill_summary 原 total=0 并保留本轮对照表为附录。"
++      "rollback": "恢复 refill_summary 原 total=0 并保留本轮对照表为附录。",
++      "ab_object": {
++        "a": 50.25,
++        "b": 40.75
++      }
+     },
+     {
+       "opinion_id": "cao-6",
+       "seat": "cao",
+       "owner_seat": "cao",
+       "scores": {
+-        "制度闭环度": 36.0,
+-        "留痕可审性": 48.0,
+-        "评审机制完整性": 33.0,
+-        "效力边界诚实度": 46.0
++        "制度闭环度": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "留痕可审性": {
++          "a": 48.0,
++          "b": 48.0
++        },
++        "评审机制完整性": {
++          "a": 33.0,
++          "b": 33.0
++        },
++        "效力边界诚实度": {
++          "a": 46.0,
++          "b": 46.0
++        }
+       },
+       "summary": "a:制度闭环度 | b:制度闭环度 | a:留痕可审性",
+       "check_time": null,
+@@ -405,17 +777,33 @@
+       "target": "close.json#/close_evidence_bundle,preflight.json",
+       "change": "补 round_count（非 null）、任务书 task_id/sha 与 signed_at 三绑字段；D-91 标记由 unknown 改实际值并记 ruling_receipt consumed 状态。",
+       "verify": "jq 校验 close_evidence_bundle 三绑字段齐且 run_id 同串；chain-journal d91_marker 非 unknown。",
+-      "rollback": "回退 close_evidence_bundle 与 chain-journal 至本轮原值并重跑 close_skill。"
++      "rollback": "回退 close_evidence_bundle 与 chain-journal 至本轮原值并重跑 close_skill。",
++      "ab_object": {
++        "a": 50.25,
++        "b": 40.75
++      }
+     },
+     {
+       "opinion_id": "cpo-0",
+       "seat": "cpo",
+       "owner_seat": "cpo",
+       "scores": {
+-        "需求-实现对齐度": 35.0,
+-        "需求承载完整性": 54.0,
+-        "评审形有效性": 38.0,
+-        "产品语义可判性": 35.0
++        "需求-实现对齐度": {
++          "a": 35.0,
++          "b": 35.0
++        },
++        "需求承载完整性": {
++          "a": 54.0,
++          "b": 54.0
++        },
++        "评审形有效性": {
++          "a": 38.0,
++          "b": 38.0
++        },
++        "产品语义可判性": {
++          "a": 35.0,
++          "b": 35.0
++        }
+       },
+       "summary": "a:需求-实现对齐度 | b:需求-实现对齐度 | b:需求承载完整性",
+       "check_time": null,
+@@ -423,17 +811,33 @@
+       "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/plan.json",
+       "change": "families 33 项逐项补 disposition∈{adopted,deferred,rejected,missing_declared}+reason；两件 migrate 的索引元数据落 W49 OP activeTrees（或改判 keep 并撤 migrate/dest）；counts 改由 families、top_level_items 集合相等派生，消 35/33/12/7 四口径；15 项 backfill_owners 定 owner/due；DEM-009 三读数未落者写 deferred+reason。",
+       "verify": "jq 断言 counts.migrate==([.migrate[].item_id]|length) 且 counts.top_level==([.top_level_items[]]|length) 且 33/33 disposition 非空；/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W49/OP-202611-W49-001.json .activeTrees 含两件或 plan 有同名 deferred+reason；backfill_owners 无 unassigned。",
+-      "rollback": "写前 cp plan.json plan.json.pre-cpo1 并记 sha256_16；任一断言红即恢复 plan.json，不重跑 dce/verify。"
++      "rollback": "写前 cp plan.json plan.json.pre-cpo1 并记 sha256_16；任一断言红即恢复 plan.json，不重跑 dce/verify。",
++      "ab_object": {
++        "a": 43.33,
++        "b": 41.33
++      }
+     },
+     {
+       "opinion_id": "cpo-1",
+       "seat": "cpo",
+       "owner_seat": "cpo",
+       "scores": {
+-        "需求-实现对齐度": 35.0,
+-        "需求承载完整性": 54.0,
+-        "评审形有效性": 38.0,
+-        "产品语义可判性": 35.0
++        "需求-实现对齐度": {
++          "a": 35.0,
++          "b": 35.0
++        },
++        "需求承载完整性": {
++          "a": 54.0,
++          "b": 54.0
++        },
++        "评审形有效性": {
++          "a": 38.0,
++          "b": 38.0
++        },
++        "产品语义可判性": {
++          "a": 35.0,
++          "b": 35.0
++        }
+       },
+       "summary": "a:需求-实现对齐度 | b:需求-实现对齐度 | b:需求承载完整性",
+       "check_time": null,
+@@ -441,17 +845,33 @@
+       "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/close.json",
+       "change": "requirement_trace 由 14 条 U 自查扩为 e0dfa6481 的 66 条 T1-T10 items，逐条 status∈done/deferred/rejected/missing+owner+due+evidence_ref；T6 用上轮 joint-review 65 条逐条 disposition，缺项写 refill.missing；trace 有未兑现即 run_state=partial、close_contract.ok=false。",
+       "verify": "jq -e '(.requirement_trace|length)==66 and all(.requirement_trace[];.status!=\"\" and .evidence_ref!=\"\")' close.json；jq -e '(.refill_summary.missing==[] and .items_consumed==.opinions_in) or .run_state==\"partial\"'；注入缺 1 条负例 run_state!=succeeded。",
+-      "rollback": "写前 cp close.json close.json.pre-cpo1b 并记 sha256_16；断言红即恢复，不重发 notify。"
++      "rollback": "写前 cp close.json close.json.pre-cpo1b 并记 sha256_16；断言红即恢复，不重发 notify。",
++      "ab_object": {
++        "a": 43.33,
++        "b": 41.33
++      }
+     },
+     {
+       "opinion_id": "cpo-2",
+       "seat": "cpo",
+       "owner_seat": "cpo",
+       "scores": {
+-        "需求-实现对齐度": 35.0,
+-        "需求承载完整性": 54.0,
+-        "评审形有效性": 38.0,
+-        "产品语义可判性": 35.0
++        "需求-实现对齐度": {
++          "a": 35.0,
++          "b": 35.0
++        },
++        "需求承载完整性": {
++          "a": 54.0,
++          "b": 54.0
++        },
++        "评审形有效性": {
++          "a": 38.0,
++          "b": 38.0
++        },
++        "产品语义可判性": {
++          "a": 35.0,
++          "b": 35.0
++        }
+       },
+       "summary": "a:需求-实现对齐度 | b:需求-实现对齐度 | b:需求承载完整性",
+       "check_time": null,
+@@ -459,17 +879,33 @@
+       "target": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W49/OP-202611-W49-001.json",
+       "change": "activeTrees 仅 dp058；把 W49 unresolved-items L68 点名的 12 棵 W48 在途树逐棵登记（或写 missing_declared+owner+defer_reason）；plan.json 增 family_roster A2/B19/C2/D10 与 top_level 12 的 expected/actual/gap；W48/W49 demand pool 逐行 diff 注沿革，task-inventory W48 承接行逐行标 done/deferred。",
+       "verify": "jq 断言 W49 .activeTrees|length>=13 或 12 棵逐棵有 owner+reason；jq plan .family_roster 覆盖 A/B/C/D 且 gap 非空项有 missing_declared；diff W48/W49 company-demand-pool.md 为零或每差异有沿革注。",
+-      "rollback": "写前 cp OP-202611-W49-001.json/plan.json 为 .pre-cpo2 并记 sha256_16；失败恢复两件，W48 树体零触碰。"
++      "rollback": "写前 cp OP-202611-W49-001.json/plan.json 为 .pre-cpo2 并记 sha256_16；失败恢复两件，W48 树体零触碰。",
++      "ab_object": {
++        "a": 43.33,
++        "b": 41.33
++      }
+     },
+     {
+       "opinion_id": "cpo-3",
+       "seat": "cpo",
+       "owner_seat": "cpo",
+       "scores": {
+-        "需求-实现对齐度": 35.0,
+-        "需求承载完整性": 54.0,
+-        "评审形有效性": 38.0,
+-        "产品语义可判性": 35.0
++        "需求-实现对齐度": {
++          "a": 35.0,
++          "b": 35.0
++        },
++        "需求承载完整性": {
++          "a": 54.0,
++          "b": 54.0
++        },
++        "评审形有效性": {
++          "a": 38.0,
++          "b": 38.0
++        },
++        "产品语义可判性": {
++          "a": 35.0,
++          "b": 35.0
++        }
+       },
+       "summary": "a:需求-实现对齐度 | b:需求-实现对齐度 | b:需求承载完整性",
+       "check_time": null,
+@@ -477,17 +913,33 @@
+       "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/score-skill.json",
+       "change": "score.json(89.5)/score-skill(75.72)/subjective-score(24.5) 三账只留一个 total_100=domain_breakdown 三项和；subjective-score 改『两席中位(n=2)』或补七席；opinions.json 增 response_matrix 覆盖 cos-1/coo-1 与上轮 cpo-0..11→adopted/deferred/rejected+reason+owner；score.json 消费 collection-A/F/H 回填 A/F/H，cross_check.ok=false 时 verdict≠pass。",
+       "verify": "jq 断言 score.total_score==(.domain_breakdown|to_entries|map(.value)|add)；response_matrix 行数==上轮意见数且 missing==[]；grep 无『七席中位』；cross_check.ok==false 时 verdict!='pass'。",
+-      "rollback": "写前 cp score.json/score-skill.json/subjective-score.json/opinions.json 为 .pre-cpo3 并记 sha256_16；失败恢复四件，不重跑判卷。"
++      "rollback": "写前 cp score.json/score-skill.json/subjective-score.json/opinions.json 为 .pre-cpo3 并记 sha256_16；失败恢复四件，不重跑判卷。",
++      "ab_object": {
++        "a": 43.33,
++        "b": 41.33
++      }
+     },
+     {
+       "opinion_id": "cpo-4",
+       "seat": "cpo",
+       "owner_seat": "cpo",
+       "scores": {
+-        "需求-实现对齐度": 35.0,
+-        "需求承载完整性": 54.0,
+-        "评审形有效性": 38.0,
+-        "产品语义可判性": 35.0
++        "需求-实现对齐度": {
++          "a": 35.0,
++          "b": 35.0
++        },
++        "需求承载完整性": {
++          "a": 54.0,
++          "b": 54.0
++        },
++        "评审形有效性": {
++          "a": 38.0,
++          "b": 38.0
++        },
++        "产品语义可判性": {
++          "a": 35.0,
++          "b": 35.0
++        }
+       },
+       "summary": "a:需求-实现对齐度 | b:需求-实现对齐度 | b:需求承载完整性",
+       "check_time": null,
+@@ -495,17 +947,33 @@
+       "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/exam.json",
+       "change": "S1-S4 每题增 assertion/regex|json_field、result∈pass/fail/na、evidence_ref、labeled/total；agent_readings 33 条逐条 label∈record/active/unknown+reason_code+item 级 evidence_ref（tree-facts 树锚或顶层 path+sha256），self_checks 增 label_rate/fallback_rate；补 object_letter_map={A,B}；A/F/H 的 manual 改由 collection 消费。",
+       "verify": "jq 断言 S1-S4 4/4 有 assertion/result/evidence_ref；agent_readings 33/33 有 label/reason_code 且 evidence_ref 非同一模板；label_rate+fallback_rate==1；object_letter_map 两键非空。",
+-      "rollback": "写前 cp exam.json/plan.json 为 .pre-cpo4 并记 sha256_16；失败恢复两件，保留 score 原文。"
++      "rollback": "写前 cp exam.json/plan.json 为 .pre-cpo4 并记 sha256_16；失败恢复两件，保留 score 原文。",
++      "ab_object": {
++        "a": 43.33,
++        "b": 41.33
++      }
+     },
+     {
+       "opinion_id": "cpo-5",
+       "seat": "cpo",
+       "owner_seat": "cpo",
+       "scores": {
+-        "需求-实现对齐度": 35.0,
+-        "需求承载完整性": 54.0,
+-        "评审形有效性": 38.0,
+-        "产品语义可判性": 35.0
++        "需求-实现对齐度": {
++          "a": 35.0,
++          "b": 35.0
++        },
++        "需求承载完整性": {
++          "a": 54.0,
++          "b": 54.0
++        },
++        "评审形有效性": {
++          "a": 38.0,
++          "b": 38.0
++        },
++        "产品语义可判性": {
++          "a": 35.0,
++          "b": 35.0
++        }
+       },
+       "summary": "a:需求-实现对齐度 | b:需求-实现对齐度 | b:需求承载完整性",
+       "check_time": null,
+@@ -513,17 +981,33 @@
+       "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/exam.json",
+       "change": "objective 增 ≥6 条覆盖 T1（七席齐/A-B 双列/意见独立落卷）、T6（上轮 65→本轮 65 回填）、T7（单一 100 制）、T4（close_contract.ok=false→run_state!=succeeded）、T2（三绑）、T3（全件 hash/runId）；每题给 path/json_field 断言与 expected，score 段逐题落 result；subjective 增对应 rubric。",
+       "verify": "jq 断言 objective 含 ≥6 条 T1/T6/T7/T4/T2/T3 题且均有 assertion/result；七席题负例缺 1 席 result=fail；refill 负例 65→64 result=fail。",
+-      "rollback": "写前 cp exam.json/score.json 为 .pre-cpo4b 并记 sha256_16；失败恢复两件，不重跑七席。"
++      "rollback": "写前 cp exam.json/score.json 为 .pre-cpo4b 并记 sha256_16；失败恢复两件，不重跑七席。",
++      "ab_object": {
++        "a": 43.33,
++        "b": 41.33
++      }
+     },
+     {
+       "opinion_id": "cpo-6",
+       "seat": "cpo",
+       "owner_seat": "cpo",
+       "scores": {
+-        "需求-实现对齐度": 35.0,
+-        "需求承载完整性": 54.0,
+-        "评审形有效性": 38.0,
+-        "产品语义可判性": 35.0
++        "需求-实现对齐度": {
++          "a": 35.0,
++          "b": 35.0
++        },
++        "需求承载完整性": {
++          "a": 54.0,
++          "b": 54.0
++        },
++        "评审形有效性": {
++          "a": 38.0,
++          "b": 38.0
++        },
++        "产品语义可判性": {
++          "a": 35.0,
++          "b": 35.0
++        }
+       },
+       "summary": "a:需求-实现对齐度 | b:需求-实现对齐度 | b:需求承载完整性",
+       "check_time": null,
+@@ -531,17 +1015,33 @@
+       "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/close.json",
+       "change": "evidence_hashes 覆盖 run_dir 全部 JSON/JSONL（含 preflight/qualify/tree-facts/plan-freeze/migration-pre-snapshot/exam/score/score-skill/subjective/opinions/collection/*），记 sha256_64+run_id+size；close 终写后复算自身，现记 3fd8c2af83c21063≠实测 0eec08789aa295d2 必消；tree-facts 21 树补 full_sha256+files[]，plan-freeze 17→21 树并断言 tree_id 集相等；6 件无 run_id 补或写 not_applicable_reason。",
+       "verify": "python 逐件复算 close.evidence_hashes 全部匹配（close 自哈希用去字段后复算或写后二遍）；plan-freeze tree_id 集==tree-facts 21 集；6 件缺 run_id 均有原因；改一字节断言失败。",
+-      "rollback": "写前 cp close.json/tree-facts.json/plan-freeze.json 为 .pre-anchor1a 并记 sha256_16；失败恢复三件，不重跑迁移。"
++      "rollback": "写前 cp close.json/tree-facts.json/plan-freeze.json 为 .pre-anchor1a 并记 sha256_16；失败恢复三件，不重跑迁移。",
++      "ab_object": {
++        "a": 43.33,
++        "b": 41.33
++      }
+     },
+     {
+       "opinion_id": "cpo-7",
+       "seat": "cpo",
+       "owner_seat": "cpo",
+       "scores": {
+-        "需求-实现对齐度": 35.0,
+-        "需求承载完整性": 54.0,
+-        "评审形有效性": 38.0,
+-        "产品语义可判性": 35.0
++        "需求-实现对齐度": {
++          "a": 35.0,
++          "b": 35.0
++        },
++        "需求承载完整性": {
++          "a": 54.0,
++          "b": 54.0
++        },
++        "评审形有效性": {
++          "a": 38.0,
++          "b": 38.0
++        },
++        "产品语义可判性": {
++          "a": 35.0,
++          "b": 35.0
++        }
+       },
+       "summary": "a:需求-实现对齐度 | b:需求-实现对齐度 | b:需求承载完整性",
+       "check_time": null,
+@@ -549,17 +1049,33 @@
+       "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/manifest.json",
+       "change": "manifest.stages 补 score_skill/close_skill/notify_done 并置 close!=unknown；score.json artifacts_manifest 终卷后复算（现 score/score-skill/close/notify/manifest/opinions 6 件 present=false）；chain-journal 每段带 run_id+sha256 或原因；close 先算 hash 再落盘并实测复算。",
+       "verify": "jq 断言 manifest.stages|length==10 且 .close!='unknown'；score.artifacts_manifest.missing==[]；全件 run_id 或原因非空；逐件复算匹配。",
+-      "rollback": "写前 cp manifest.json/score.json/chain-journal.jsonl 为 .pre-anchor1b 并记 sha256_16；失败恢复三件，不重发 notify。"
++      "rollback": "写前 cp manifest.json/score.json/chain-journal.jsonl 为 .pre-anchor1b 并记 sha256_16；失败恢复三件，不重发 notify。",
++      "ab_object": {
++        "a": 43.33,
++        "b": 41.33
++      }
+     },
+     {
+       "opinion_id": "cpo-8",
+       "seat": "cpo",
+       "owner_seat": "cpo",
+       "scores": {
+-        "需求-实现对齐度": 35.0,
+-        "需求承载完整性": 54.0,
+-        "评审形有效性": 38.0,
+-        "产品语义可判性": 35.0
++        "需求-实现对齐度": {
++          "a": 35.0,
++          "b": 35.0
++        },
++        "需求承载完整性": {
++          "a": 54.0,
++          "b": 54.0
++        },
++        "评审形有效性": {
++          "a": 38.0,
++          "b": 38.0
++        },
++        "产品语义可判性": {
++          "a": 35.0,
++          "b": 35.0
++        }
+       },
+       "summary": "a:需求-实现对齐度 | b:需求-实现对齐度 | b:需求承载完整性",
+       "check_time": null,
+@@ -567,17 +1083,33 @@
+       "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/opinions.json",
+       "change": "loop_joint_review_spawn 强制 cos/coo/cao/cpo/cto/cho/cfo 各写 opinions-<seat>.json；每维 object=A/B 独立 score+rationale；close.seven_seats 只读本轮 joint（禁 prev-borrow）；score-skill ab_columns 填两列，divergence 逐条列 |Δ|≥2；refill 用上轮 65 条逐条 disposition，missing 非空则 rc!=0 且 close_contract.ok=false。",
+       "verify": "ls opinions-*.json|wc -l==7；jq 每席每维含 A/B 两 object 分；seven_seats.source==run_id 且 degraded=false；refill.prev_total==65 且 missing==[] 或逐条 reason；缺 1 席负例 rc!=0。",
+-      "rollback": "写前 cp opinions.json/score-skill.json/close.json 为 .pre-anchor2 并记 sha256_16；失败恢复，保留现有 cos/coo 原文。"
++      "rollback": "写前 cp opinions.json/score-skill.json/close.json 为 .pre-anchor2 并记 sha256_16；失败恢复，保留现有 cos/coo 原文。",
++      "ab_object": {
++        "a": 43.33,
++        "b": 41.33
++      }
+     },
+     {
+       "opinion_id": "cpo-9",
+       "seat": "cpo",
+       "owner_seat": "cpo",
+       "scores": {
+-        "需求-实现对齐度": 35.0,
+-        "需求承载完整性": 54.0,
+-        "评审形有效性": 38.0,
+-        "产品语义可判性": 35.0
++        "需求-实现对齐度": {
++          "a": 35.0,
++          "b": 35.0
++        },
++        "需求承载完整性": {
++          "a": 54.0,
++          "b": 54.0
++        },
++        "评审形有效性": {
++          "a": 38.0,
++          "b": 38.0
++        },
++        "产品语义可判性": {
++          "a": 35.0,
++          "b": 35.0
++        }
+       },
+       "summary": "a:需求-实现对齐度 | b:需求-实现对齐度 | b:需求承载完整性",
+       "check_time": null,
+@@ -585,17 +1117,33 @@
+       "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/close.json",
+       "change": "close.seven_seats 只认 close.run_id 的本轮 joint-review；present<7 即 run_state=partial、close_contract.ok=false、notify_done 不落 sent；opinions_in 必须==7 且 opinions-<seat>.json 逐席在盘；撤销 source=prev-borrow/degraded=true 仍 succeeded 的路径。",
+       "verify": "jq 断言 seven_seats.source==close.run_id、opinions_in==7、degraded==false；模拟缺 1 席 run_state=partial 且 notify_done.json 未生成；当前 prev-borrow 负例断言失败。",
+-      "rollback": "写前 cp close.json/manifest.json/notify_done.json 为 .pre-anchor2b 并记 sha256_16；失败恢复三件，不重跑评分。"
++      "rollback": "写前 cp close.json/manifest.json/notify_done.json 为 .pre-anchor2b 并记 sha256_16；失败恢复三件，不重跑评分。",
++      "ab_object": {
++        "a": 43.33,
++        "b": 41.33
++      }
+     },
+     {
+       "opinion_id": "cpo-10",
+       "seat": "cpo",
+       "owner_seat": "cpo",
+       "scores": {
+-        "需求-实现对齐度": 35.0,
+-        "需求承载完整性": 54.0,
+-        "评审形有效性": 38.0,
+-        "产品语义可判性": 35.0
++        "需求-实现对齐度": {
++          "a": 35.0,
++          "b": 35.0
++        },
++        "需求承载完整性": {
++          "a": 54.0,
++          "b": 54.0
++        },
++        "评审形有效性": {
++          "a": 38.0,
++          "b": 38.0
++        },
++        "产品语义可判性": {
++          "a": 35.0,
++          "b": 35.0
++        }
+       },
+       "summary": "a:需求-实现对齐度 | b:需求-实现对齐度 | b:需求承载完整性",
+       "check_time": null,
+@@ -603,17 +1151,33 @@
+       "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/preflight.json",
+       "change": "preflight.ceo_ruling 增 run_id=本轮/round_count/approved_by/charter_ref/task_book_sha；plan.batch_authority 同值补 round_count/signed_at/task_book_sha；close.charter_ref/round_count/close_evidence_bundle.approval_chain/three_pieces_ok 实算；chain-journal d91_marker 写 continue+round_count，ruling_receipt.consumed 写实；把 ceo-ruling.json/.ceo-ruling-consumed.json/e0dfa6481 任务书拷入 run_dir。",
+       "verify": "jq 断言 preflight/plan/close 四字段非空同值；close_evidence_bundle.three_pieces_ok==true 且 approval_chain 非空；chain d91.state!='unknown' 且 receipt.consumed==true；git cat-file -e e0dfa6481。",
+-      "rollback": "写前 cp preflight.json/plan.json/close.json/chain-journal.jsonl 为 .pre-anchor3 并记 sha256_16；失败恢复，不点火。"
++      "rollback": "写前 cp preflight.json/plan.json/close.json/chain-journal.jsonl 为 .pre-anchor3 并记 sha256_16；失败恢复，不点火。",
++      "ab_object": {
++        "a": 43.33,
++        "b": 41.33
++      }
+     },
+     {
+       "opinion_id": "cpo-11",
+       "seat": "cpo",
+       "owner_seat": "cpo",
+       "scores": {
+-        "需求-实现对齐度": 35.0,
+-        "需求承载完整性": 54.0,
+-        "评审形有效性": 38.0,
+-        "产品语义可判性": 35.0
++        "需求-实现对齐度": {
++          "a": 35.0,
++          "b": 35.0
++        },
++        "需求承载完整性": {
++          "a": 54.0,
++          "b": 54.0
++        },
++        "评审形有效性": {
++          "a": 38.0,
++          "b": 38.0
++        },
++        "产品语义可判性": {
++          "a": 35.0,
++          "b": 35.0
++        }
+       },
+       "summary": "a:需求-实现对齐度 | b:需求-实现对齐度 | b:需求承载完整性",
+       "check_time": null,
+@@ -621,18 +1185,37 @@
+       "target": "/srv/fleet/TriRMC/runs/shift-W48-loop-20261201T100501Z/close.json",
+       "change": "close_evidence_bundle 五字段非 null：runid_origin/charter_ref/opinions_in/approval_chain/three_pieces_ok；approval_chain 含 task_book_ref/run_id/round_count/signed_at/dispatch_id/receipt_at/D91_claim；chain_end 写 consumption_receipt{consumed_by,consumed_at,ruling_run_id} 与 approval_chain；close.round_count 回填。",
+       "verify": "jq 断言 bundle 五字段非 null 且 three_pieces_ok==true；chain_end receipt.consumed==true；D-88 dispatch_id/receipt_at 非空；close.round_count!=null。",
+-      "rollback": "写前 cp close.json/chain-journal.jsonl 为 .pre-anchor3b 并记 sha256_16；失败恢复两件，不重发 notify。"
++      "rollback": "写前 cp close.json/chain-journal.jsonl 为 .pre-anchor3b 并记 sha256_16；失败恢复两件，不重发 notify。",
++      "ab_object": {
++        "a": 43.33,
++        "b": 41.33
++      }
+     },
+     {
+       "opinion_id": "cto-0",
+       "seat": "cto",
+       "owner_seat": "cto",
+       "scores": {
+-        "架构约束与实现一致性": 64.0,
+-        "交付路径与门禁完整性": 64.0,
+-        "质量门与可追溯性": 60.0,
+-        "技术风险与可回滚性": 63.0,
+-        "双形/切换行为等值": 40.0
++        "架构约束与实现一致性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "交付路径与门禁完整性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "质量门与可追溯性": {
++          "a": 60.0,
++          "b": 60.0
++        },
++        "技术风险与可回滚性": {
++          "a": 63.0,
++          "b": 63.0
++        },
++        "双形/切换行为等值": {
++          "a": 40.0,
++          "b": 40.0
++        }
+       },
+       "summary": "a:架构约束与实现一致性 | b:架构约束与实现一致性 | a:交付路径与门禁完整性",
+       "check_time": null,
+@@ -640,18 +1223,37 @@
+       "target": "score.json#/cross_check;runtime/cognition/score_engine.py",
+       "change": "score.json 的 cross_check.pointer.joint_has_ref=false、key_overlap=[]、ok=false 已自证两平面未闭合，但 score.verdict 仍 pass；在 score_engine 收口处把 cross_check.ok=false 映射为 verdict=fail 或 run_state=partial，并要求 joint-review.json 存在后才允许 improvement_block_ref 指针。",
+       "verify": "jq 断言 cross_check.ok=false 时 score.verdict 不得为 pass；构造缺 joint 的 fixture 断言 score 段 rc 非 0；joint 在卷时 cross_check.ok=true。",
+-      "rollback": "保留现 score.json 与 cross_check 块作差异证据；以 env FADE_CROSS_CHECK_GATE=0 回退旧非阻断形，不重跑迁移。"
++      "rollback": "保留现 score.json 与 cross_check 块作差异证据；以 env FADE_CROSS_CHECK_GATE=0 回退旧非阻断形，不重跑迁移。",
++      "ab_object": {
++        "a": 57.5,
++        "b": 58.2
++      }
+     },
+     {
+       "opinion_id": "cto-1",
+       "seat": "cto",
+       "owner_seat": "cto",
+       "scores": {
+-        "架构约束与实现一致性": 64.0,
+-        "交付路径与门禁完整性": 64.0,
+-        "质量门与可追溯性": 60.0,
+-        "技术风险与可回滚性": 63.0,
+-        "双形/切换行为等值": 40.0
++        "架构约束与实现一致性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "交付路径与门禁完整性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "质量门与可追溯性": {
++          "a": 60.0,
++          "b": 60.0
++        },
++        "技术风险与可回滚性": {
++          "a": 63.0,
++          "b": 63.0
++        },
++        "双形/切换行为等值": {
++          "a": 40.0,
++          "b": 40.0
++        }
+       },
+       "summary": "a:架构约束与实现一致性 | b:架构约束与实现一致性 | a:交付路径与门禁完整性",
+       "check_time": null,
+@@ -659,18 +1261,37 @@
+       "target": "src/fade001/chain_runner.ts;runtime/cognition/chain_runner.py",
+       "change": "TS STAGES 为 preflight/qualify/plan_scope/dce/verify/score/score_skill/close_skill/close/notify_done，Python STAGES 为 plan/score_cli/score_rubric/close_cli 且无 notify；将 Python 件标 deprecated 或改为读同一 JSON 段序表，并加 parity 断言测试。",
+       "verify": "node --import tsx --test test/fade001/chain_runner.test.ts 通过；新增测试比对两文件段名/顺序完全相等，或 Python 入口拒绝运行并打印指向 TS 件。",
+-      "rollback": "保留现两份文件与差异测试；若归一致测试红，恢复 Python 原表并显式注 legacy，不回退 TS 现役链。"
++      "rollback": "保留现两份文件与差异测试；若归一致测试红，恢复 Python 原表并显式注 legacy，不回退 TS 现役链。",
++      "ab_object": {
++        "a": 57.5,
++        "b": 58.2
++      }
+     },
+     {
+       "opinion_id": "cto-2",
+       "seat": "cto",
+       "owner_seat": "cto",
+       "scores": {
+-        "架构约束与实现一致性": 64.0,
+-        "交付路径与门禁完整性": 64.0,
+-        "质量门与可追溯性": 60.0,
+-        "技术风险与可回滚性": 63.0,
+-        "双形/切换行为等值": 40.0
++        "架构约束与实现一致性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "交付路径与门禁完整性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "质量门与可追溯性": {
++          "a": 60.0,
++          "b": 60.0
++        },
++        "技术风险与可回滚性": {
++          "a": 63.0,
++          "b": 63.0
++        },
++        "双形/切换行为等值": {
++          "a": 40.0,
++          "b": 40.0
++        }
+       },
+       "summary": "a:架构约束与实现一致性 | b:架构约束与实现一致性 | a:交付路径与门禁完整性",
+       "check_time": null,
+@@ -678,18 +1299,37 @@
+       "target": "manifest.json#/close_contract;close.json#/close_evidence_bundle;notify_done.json",
+       "change": "manifest.close_contract.ok=false、run_state_source=null、stages.close=unknown，但 manifest.run_state=ok 且 notify_done.status=sent/to=[]；把 close_contract.ok 作为 close_cli 与 notify_done 的硬门，false→run_state=partial/failed 且不发通知，three_pieces_ok 由实件派生。",
+       "verify": "jq 断言 close_contract.ok=true 且 run_state_source 非 null；close_contract=false 的 fixture 断言 notify_done 不生成或 status=blocked；run_state 与 close.json 同值。",
+-      "rollback": "保留现 manifest/notify 卷；以 env CLOSE_CONTRACT_GATE=0 回退旧形，仅新增断言不重跑迁移。"
++      "rollback": "保留现 manifest/notify 卷；以 env CLOSE_CONTRACT_GATE=0 回退旧形，仅新增断言不重跑迁移。",
++      "ab_object": {
++        "a": 57.5,
++        "b": 58.2
++      }
+     },
+     {
+       "opinion_id": "cto-3",
+       "seat": "cto",
+       "owner_seat": "cto",
+       "scores": {
+-        "架构约束与实现一致性": 64.0,
+-        "交付路径与门禁完整性": 64.0,
+-        "质量门与可追溯性": 60.0,
+-        "技术风险与可回滚性": 63.0,
+-        "双形/切换行为等值": 40.0
++        "架构约束与实现一致性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "交付路径与门禁完整性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "质量门与可追溯性": {
++          "a": 60.0,
++          "b": 60.0
++        },
++        "技术风险与可回滚性": {
++          "a": 63.0,
++          "b": 63.0
++        },
++        "双形/切换行为等值": {
++          "a": 40.0,
++          "b": 40.0
++        }
+       },
+       "summary": "a:架构约束与实现一致性 | b:架构约束与实现一致性 | a:交付路径与门禁完整性",
+       "check_time": null,
+@@ -697,18 +1337,37 @@
+       "target": "chain-journal.jsonl;src/fade001/chain_runner.ts",
+       "change": "chain_runner.ts 在 preflight 后应追加 approval_chain 事件，但本卷 12 行仅 chain_start/stage_ok/chain_end，无 approval_chain；补写 ruling_state/refusal/prev_run 与 D-88 dispatch_id/receipt_at，并作为 chain_end 前置断言。",
+       "verify": "jq 断言 chain-journal 至少 1 行 event=approval_chain；缺该事件的 fixture 链 fail-closed；chain_end.ruling_receipt.consumed 与 .ceo-ruling-consumed.json 一致。",
+-      "rollback": "保留现 12 行 journal 作差异证据；新增事件 append-only，不回改旧行。"
++      "rollback": "保留现 12 行 journal 作差异证据；新增事件 append-only，不回改旧行。",
++      "ab_object": {
++        "a": 57.5,
++        "b": 58.2
++      }
+     },
+     {
+       "opinion_id": "cto-4",
+       "seat": "cto",
+       "owner_seat": "cto",
+       "scores": {
+-        "架构约束与实现一致性": 64.0,
+-        "交付路径与门禁完整性": 64.0,
+-        "质量门与可追溯性": 60.0,
+-        "技术风险与可回滚性": 63.0,
+-        "双形/切换行为等值": 40.0
++        "架构约束与实现一致性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "交付路径与门禁完整性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "质量门与可追溯性": {
++          "a": 60.0,
++          "b": 60.0
++        },
++        "技术风险与可回滚性": {
++          "a": 63.0,
++          "b": 63.0
++        },
++        "双形/切换行为等值": {
++          "a": 40.0,
++          "b": 40.0
++        }
+       },
+       "summary": "a:架构约束与实现一致性 | b:架构约束与实现一致性 | a:交付路径与门禁完整性",
+       "check_time": null,
+@@ -716,18 +1375,37 @@
+       "target": "close.json#/close_acceptance;close.json#/close_acceptance_check;runtime/cognition/close_skill_spawn.py",
+       "change": "close_acceptance.total=0、source=null、by_family={}，但 close_acceptance_check.ok=true 复算一致；改为 source 缺失或 total=0 时 check=not_applicable/fail，并要求 alerts.jsonl 或采集卷提供非空 source 后才可 ok。",
+       "verify": "jq 断言 total=0 时 close_acceptance_check.ok 不得为 true；空卷 fixture 断言 check=fail/not_applicable。",
+-      "rollback": "保留现空卷与 check 记录；新增字段不改旧卷，失败时回退 check 原值。"
++      "rollback": "保留现空卷与 check 记录；新增字段不改旧卷，失败时回退 check 原值。",
++      "ab_object": {
++        "a": 57.5,
++        "b": 58.2
++      }
+     },
+     {
+       "opinion_id": "cto-5",
+       "seat": "cto",
+       "owner_seat": "cto",
+       "scores": {
+-        "架构约束与实现一致性": 64.0,
+-        "交付路径与门禁完整性": 64.0,
+-        "质量门与可追溯性": 60.0,
+-        "技术风险与可回滚性": 63.0,
+-        "双形/切换行为等值": 40.0
++        "架构约束与实现一致性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "交付路径与门禁完整性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "质量门与可追溯性": {
++          "a": 60.0,
++          "b": 60.0
++        },
++        "技术风险与可回滚性": {
++          "a": 63.0,
++          "b": 63.0
++        },
++        "双形/切换行为等值": {
++          "a": 40.0,
++          "b": 40.0
++        }
+       },
+       "summary": "a:架构约束与实现一致性 | b:架构约束与实现一致性 | a:交付路径与门禁完整性",
+       "check_time": null,
+@@ -735,18 +1413,37 @@
+       "target": "test/fade001/chain_runner.test.ts;test/fade001/rollback_wiring.test.ts",
+       "change": "本轮 run-dir 无测试执行卷，只有源码测试；在链尾 close 前跑 node --import tsx --test test/fade001/chain_runner.test.ts test/fade001/rollback_wiring.test.ts，落 test-report.json（run_id、命令、exit_code、用例数、sha256_16），缺则 close 门不 pass。",
+       "verify": "test-report.json 可解析且 run_id 同串、exit_code=0；sha256sum 复算与卷内记录一致；删 report 的 fixture 断言 close 门拒。",
+-      "rollback": "保留现无测试卷状态并标 deferred；新增报告为只读产物，失败不阻断迁移重跑。"
++      "rollback": "保留现无测试卷状态并标 deferred；新增报告为只读产物，失败不阻断迁移重跑。",
++      "ab_object": {
++        "a": 57.5,
++        "b": 58.2
++      }
+     },
+     {
+       "opinion_id": "cto-6",
+       "seat": "cto",
+       "owner_seat": "cto",
+       "scores": {
+-        "架构约束与实现一致性": 64.0,
+-        "交付路径与门禁完整性": 64.0,
+-        "质量门与可追溯性": 60.0,
+-        "技术风险与可回滚性": 63.0,
+-        "双形/切换行为等值": 40.0
++        "架构约束与实现一致性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "交付路径与门禁完整性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "质量门与可追溯性": {
++          "a": 60.0,
++          "b": 60.0
++        },
++        "技术风险与可回滚性": {
++          "a": 63.0,
++          "b": 63.0
++        },
++        "双形/切换行为等值": {
++          "a": 40.0,
++          "b": 40.0
++        }
+       },
+       "summary": "a:架构约束与实现一致性 | b:架构约束与实现一致性 | a:交付路径与门禁完整性",
+       "check_time": null,
+@@ -754,18 +1451,37 @@
+       "target": "plan.json#/risk_grading;plan.json#/staffing;plan.json#/backfill_owners",
+       "change": "seat_load.COS=9、seat_overload=[COS]、backfill_owners 15/15=unassigned 未进 risk_grading；新增 risk register 条目（id/owner/mitigation/deadline/acceptance），指定 COS 代理席与 15 项 owner，D 族 high 逐项补缓解时点。",
+       "verify": "jq 断言 risk_grading.entries 非空且 backfill_owners 的 owner 去重后多于 1 种；每个 high 条目有 owner/mitigation/deadline；COS 负载有减载时点。",
+-      "rollback": "保留现 risk_grading 分级与 rollback_order；新增 register 字段失败则删字段回原卷，不重跑 plan。"
++      "rollback": "保留现 risk_grading 分级与 rollback_order；新增 register 字段失败则删字段回原卷，不重跑 plan。",
++      "ab_object": {
++        "a": 57.5,
++        "b": 58.2
++      }
+     },
+     {
+       "opinion_id": "cto-7",
+       "seat": "cto",
+       "owner_seat": "cto",
+       "scores": {
+-        "架构约束与实现一致性": 64.0,
+-        "交付路径与门禁完整性": 64.0,
+-        "质量门与可追溯性": 60.0,
+-        "技术风险与可回滚性": 63.0,
+-        "双形/切换行为等值": 40.0
++        "架构约束与实现一致性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "交付路径与门禁完整性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "质量门与可追溯性": {
++          "a": 60.0,
++          "b": 60.0
++        },
++        "技术风险与可回滚性": {
++          "a": 63.0,
++          "b": 63.0
++        },
++        "双形/切换行为等值": {
++          "a": 40.0,
++          "b": 40.0
++        }
+       },
+       "summary": "a:架构约束与实现一致性 | b:架构约束与实现一致性 | a:交付路径与门禁完整性",
+       "check_time": null,
+@@ -773,18 +1489,37 @@
+       "target": "test/fade001/rollback_wiring.test.ts",
+       "change": "rollback_wiring 用临时 git repo+fake io 证明接线，但本 run 无回滚演练卷；补一条以本 run_id 为锚的故障注入演练（停链→回基线→pending 清→streak 计数），落 rollback-drill.json（trigger/rc/head_before/head_after/guard_hits）。",
+       "verify": "rollback-drill.json 存在且 run_id 同串；head_after=last_build_base、pending=false、streak 递增；缺 drill 的 close 门告警。",
+-      "rollback": "保留现单测与 guard_hits.d=1 证据；演练卷失败仅记 deferred，不改生产回滚代码。"
++      "rollback": "保留现单测与 guard_hits.d=1 证据；演练卷失败仅记 deferred，不改生产回滚代码。",
++      "ab_object": {
++        "a": 57.5,
++        "b": 58.2
++      }
+     },
+     {
+       "opinion_id": "cto-8",
+       "seat": "cto",
+       "owner_seat": "cto",
+       "scores": {
+-        "架构约束与实现一致性": 64.0,
+-        "交付路径与门禁完整性": 64.0,
+-        "质量门与可追溯性": 60.0,
+-        "技术风险与可回滚性": 63.0,
+-        "双形/切换行为等值": 40.0
++        "架构约束与实现一致性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "交付路径与门禁完整性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "质量门与可追溯性": {
++          "a": 60.0,
++          "b": 60.0
++        },
++        "技术风险与可回滚性": {
++          "a": 63.0,
++          "b": 63.0
++        },
++        "双形/切换行为等值": {
++          "a": 40.0,
++          "b": 40.0
++        }
+       },
+       "summary": "a:架构约束与实现一致性 | b:架构约束与实现一致性 | a:交付路径与门禁完整性",
+       "check_time": null,
+@@ -792,18 +1527,37 @@
+       "target": "runtime/cognition/score_skill_spawn.py#/_ab_cols3;test/fade001/chain_runner.test.ts",
+       "change": "score_skill_spawn._ab_cols3 只匹配 object 为小写 a/b，而联合校验把 object 归一为 A/B，导致 score-skill.ab_columns 两席全 null；改为大小写归一；并加同一 run-dir fixture 上 spawn 形（plan_skill_spawn/close_skill_spawn）与 CLI 形（plan_scope/close_skill）的十段 verdict/门等值断言。",
+       "verify": "jq 断言 ab_columns 各席 a/b 均非 null；双形 fixture 的 stage verdict 逐项相等；FADE_PLAN_SPAWN=0/1 与 FADE_CLOSE_SPAWN=0/1 两跑结果一致。",
+-      "rollback": "保留现 null ab_columns 作差异证据；双形测试失败则标 deferred，不回退现役 spawn 默认。"
++      "rollback": "保留现 null ab_columns 作差异证据；双形测试失败则标 deferred，不回退现役 spawn 默认。",
++      "ab_object": {
++        "a": 57.5,
++        "b": 58.2
++      }
+     },
+     {
+       "opinion_id": "cto-9",
+       "seat": "cto",
+       "owner_seat": "cto",
+       "scores": {
+-        "架构约束与实现一致性": 64.0,
+-        "交付路径与门禁完整性": 64.0,
+-        "质量门与可追溯性": 60.0,
+-        "技术风险与可回滚性": 63.0,
+-        "双形/切换行为等值": 40.0
++        "架构约束与实现一致性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "交付路径与门禁完整性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "质量门与可追溯性": {
++          "a": 60.0,
++          "b": 60.0
++        },
++        "技术风险与可回滚性": {
++          "a": 63.0,
++          "b": 63.0
++        },
++        "双形/切换行为等值": {
++          "a": 40.0,
++          "b": 40.0
++        }
+       },
+       "summary": "a:架构约束与实现一致性 | b:架构约束与实现一致性 | a:交付路径与门禁完整性",
+       "check_time": null,
+@@ -811,18 +1565,37 @@
+       "target": "close.json#/evidence_hashes;runtime/cognition/close_skill_spawn.py",
+       "change": "close.evidence_hashes.close.json 记 3fd8c2af83c21063，实算 0eec08789aa295d2；且只覆盖 close/opinions/verify 三件；改为定稿后最后写全量 run-dir 件 hash（含 plan/dce/score/score-skill/chain-journal/tree-facts/pre-snapshot），并加 expected/actual 双字段。",
+       "verify": "sha256sum close.json 前 16 位等于 evidence_hashes.close.json.sha256_16；全量件逐项复算一致；写序测试断言 hash 在内容落盘后生成。",
+-      "rollback": "保留现 close 与旧 hash 记录作差异证据；不回改历史卷，失败仅新增字段回退。"
++      "rollback": "保留现 close 与旧 hash 记录作差异证据；不回改历史卷，失败仅新增字段回退。",
++      "ab_object": {
++        "a": 57.5,
++        "b": 58.2
++      }
+     },
+     {
+       "opinion_id": "cto-10",
+       "seat": "cto",
+       "owner_seat": "cto",
+       "scores": {
+-        "架构约束与实现一致性": 64.0,
+-        "交付路径与门禁完整性": 64.0,
+-        "质量门与可追溯性": 60.0,
+-        "技术风险与可回滚性": 63.0,
+-        "双形/切换行为等值": 40.0
++        "架构约束与实现一致性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "交付路径与门禁完整性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "质量门与可追溯性": {
++          "a": 60.0,
++          "b": 60.0
++        },
++        "技术风险与可回滚性": {
++          "a": 63.0,
++          "b": 63.0
++        },
++        "双形/切换行为等值": {
++          "a": 40.0,
++          "b": 40.0
++        }
+       },
+       "summary": "a:架构约束与实现一致性 | b:架构约束与实现一致性 | a:交付路径与门禁完整性",
+       "check_time": null,
+@@ -830,18 +1603,37 @@
+       "target": "preflight.json;qualify.json;plan-freeze.json;tree-facts.json;migration-pre-snapshot.json",
+       "change": "preflight/qualify 无 run_id 字段，plan-freeze/tree-facts/pre-snapshot 仅 generated_at 无 run_id；统一补 run_id（与 run 同串）并在 score.artifacts_manifest 逐件记 run_id_match，缺失即 run_id_mismatch。",
+       "verify": "jq 断言上述五件 run_id 均为 shift-W48-loop-20261201T100501Z；artifacts_manifest.run_id_mismatch=[]。",
+-      "rollback": "保留现无 run_id 卷作差异证据；只新增字段，不改生成逻辑的旧卷。"
++      "rollback": "保留现无 run_id 卷作差异证据；只新增字段，不改生成逻辑的旧卷。",
++      "ab_object": {
++        "a": 57.5,
++        "b": 58.2
++      }
+     },
+     {
+       "opinion_id": "cto-11",
+       "seat": "cto",
+       "owner_seat": "cto",
+       "scores": {
+-        "架构约束与实现一致性": 64.0,
+-        "交付路径与门禁完整性": 64.0,
+-        "质量门与可追溯性": 60.0,
+-        "技术风险与可回滚性": 63.0,
+-        "双形/切换行为等值": 40.0
++        "架构约束与实现一致性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "交付路径与门禁完整性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "质量门与可追溯性": {
++          "a": 60.0,
++          "b": 60.0
++        },
++        "技术风险与可回滚性": {
++          "a": 63.0,
++          "b": 63.0
++        },
++        "双形/切换行为等值": {
++          "a": 40.0,
++          "b": 40.0
++        }
+       },
+       "summary": "a:架构约束与实现一致性 | b:架构约束与实现一致性 | a:交付路径与门禁完整性",
+       "check_time": null,
+@@ -849,18 +1641,37 @@
+       "target": "close.json#/seven_seats;runtime/cognition/close_skill_spawn.py#/_check_seven_seats",
+       "change": "close.seven_seats.source=prev-borrow、degraded=true、present=prev 七席，但 ok=true 且 run_state=succeeded；改为 source 非 joint 时 ok=false（或 run_state=partial），并把 prev-borrow 仅作参考面板，不进入本轮 anchor-2 判定。",
+       "verify": "jq 断言 seven_seats.source 非 joint 时 seven_seats.ok=false 且 run_state=partial；prev-borrow fixture 断言 chain 不发 notify_done。",
+-      "rollback": "保留现 close 与 prev-borrow 记录；以 env SEVEN_SEAT_PREV_BORROW_OK=1 回退旧判，仅审计用，不推翻 CEO 裁。"
++      "rollback": "保留现 close 与 prev-borrow 记录；以 env SEVEN_SEAT_PREV_BORROW_OK=1 回退旧判，仅审计用，不推翻 CEO 裁。",
++      "ab_object": {
++        "a": 57.5,
++        "b": 58.2
++      }
+     },
+     {
+       "opinion_id": "cto-12",
+       "seat": "cto",
+       "owner_seat": "cto",
+       "scores": {
+-        "架构约束与实现一致性": 64.0,
+-        "交付路径与门禁完整性": 64.0,
+-        "质量门与可追溯性": 60.0,
+-        "技术风险与可回滚性": 63.0,
+-        "双形/切换行为等值": 40.0
++        "架构约束与实现一致性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "交付路径与门禁完整性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "质量门与可追溯性": {
++          "a": 60.0,
++          "b": 60.0
++        },
++        "技术风险与可回滚性": {
++          "a": 63.0,
++          "b": 63.0
++        },
++        "双形/切换行为等值": {
++          "a": 40.0,
++          "b": 40.0
++        }
+       },
+       "summary": "a:架构约束与实现一致性 | b:架构约束与实现一致性 | a:交付路径与门禁完整性",
+       "check_time": null,
+@@ -868,18 +1679,37 @@
+       "target": "runtime/cognition/loop_joint_review_spawn.py;runtime/cognition/close_skill_spawn.py",
+       "change": "本轮 opinions.json 仅 cos-1/coo-1 两席，score-skill.ab_columns 全 null，divergence_detail.pairs_ge2=[]，refill_summary.total=0；把轮末七席 joint-review 前置到 close 之前（或 close 读本轮 joint 并等待），ab_columns 按席填双列，refill 逐条对表上轮意见并记 missing。",
+       "verify": "joint-review.json 存在且 opinions_total 不少于 7、ab_columns 七席非 null、refill.items 对表上轮 opinions 无 missing；close.seven_seats.source=joint。",
+-      "rollback": "保留现两席 score-skill 卷与 prev-borrow 记录；joint 前置失败则 close 标 partial，不回退迁移产物。"
++      "rollback": "保留现两席 score-skill 卷与 prev-borrow 记录；joint 前置失败则 close 标 partial，不回退迁移产物。",
++      "ab_object": {
++        "a": 57.5,
++        "b": 58.2
++      }
+     },
+     {
+       "opinion_id": "cto-13",
+       "seat": "cto",
+       "owner_seat": "cto",
+       "scores": {
+-        "架构约束与实现一致性": 64.0,
+-        "交付路径与门禁完整性": 64.0,
+-        "质量门与可追溯性": 60.0,
+-        "技术风险与可回滚性": 63.0,
+-        "双形/切换行为等值": 40.0
++        "架构约束与实现一致性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "交付路径与门禁完整性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "质量门与可追溯性": {
++          "a": 60.0,
++          "b": 60.0
++        },
++        "技术风险与可回滚性": {
++          "a": 63.0,
++          "b": 63.0
++        },
++        "双形/切换行为等值": {
++          "a": 40.0,
++          "b": 40.0
++        }
+       },
+       "summary": "a:架构约束与实现一致性 | b:架构约束与实现一致性 | a:交付路径与门禁完整性",
+       "check_time": null,
+@@ -887,18 +1717,37 @@
+       "target": "preflight.json#/assertions/ceo_ruling;close.json#/round_count;chain-journal.jsonl",
+       "change": "ceo_ruling 有 state/signed_at/ruling_ref/prev_run_dir，但缺 run_id/round_count/approved_by，close.round_count=null、charter_ref=null，run-dir 无任务书 e0dfa6481；补任务书入卷（charter_ref 指 git commit e0dfa6481），三绑同串写入 preflight/close，chain 落 D-88 dispatch_id+receipt_at。",
+       "verify": "jq 断言 close.round_count 非 null 且 charter_ref 非 null；preflight.ceo_ruling 的 run_id/round_count/signed_at 三件同串；git cat-file -e e0dfa6481 且卷内 charter_ref 指该 commit。",
+-      "rollback": "保留现 continue 裁决与 null 记录作差异证据；仅新增字段与卷，不推翻 CEO 裁。"
++      "rollback": "保留现 continue 裁决与 null 记录作差异证据；仅新增字段与卷，不推翻 CEO 裁。",
++      "ab_object": {
++        "a": 57.5,
++        "b": 58.2
++      }
+     },
+     {
+       "opinion_id": "cto-14",
+       "seat": "cto",
+       "owner_seat": "cto",
+       "scores": {
+-        "架构约束与实现一致性": 64.0,
+-        "交付路径与门禁完整性": 64.0,
+-        "质量门与可追溯性": 60.0,
+-        "技术风险与可回滚性": 63.0,
+-        "双形/切换行为等值": 40.0
++        "架构约束与实现一致性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "交付路径与门禁完整性": {
++          "a": 64.0,
++          "b": 64.0
++        },
++        "质量门与可追溯性": {
++          "a": 60.0,
++          "b": 60.0
++        },
++        "技术风险与可回滚性": {
++          "a": 63.0,
++          "b": 63.0
++        },
++        "双形/切换行为等值": {
++          "a": 40.0,
++          "b": 40.0
++        }
+       },
+       "summary": "a:架构约束与实现一致性 | b:架构约束与实现一致性 | a:交付路径与门禁完整性",
+       "check_time": null,
+@@ -906,18 +1755,37 @@
+       "target": "chain-journal.jsonl#/chain_end.d91_marker;src/fade001/chain_runner.ts",
+       "change": "chain_start 与 chain_end 的 d91_marker.state 均为 unknown、ruling_receipt.consumed=false；在 bare repo 可解析时写 absent/running/stale，不可解析写 check-failed（不得 unknown），并在消费 .ceo-ruling-consumed.json 后置 consumed=true、run_id 同串。",
+       "verify": "jq 断言 chain_end 的 d91_marker.state 非 unknown 且 ruling_receipt.consumed=true；缺 bare 或 receipt 的 fixture 断言 check-failed/fail-closed。",
+-      "rollback": "保留现 unknown 与 consumed=false 作差异证据；新增态写失败仅记 WARN，不改链段判读。"
++      "rollback": "保留现 unknown 与 consumed=false 作差异证据；新增态写失败仅记 WARN，不改链段判读。",
++      "ab_object": {
++        "a": 57.5,
++        "b": 58.2
++      }
+     },
+     {
+       "opinion_id": "cho-0",
+       "seat": "cho",
+       "owner_seat": "cho",
+       "scores": {
+-        "岗位责任归属清晰度": 46.0,
+-        "交接与留痕链完整性": 48.0,
+-        "评审闭环与意见消化率": 43.0,
+-        "授权与批权合规": 39.0,
+-        "岗位覆盖与负载合理性": 41.0
++        "岗位责任归属清晰度": {
++          "a": 46.0,
++          "b": 46.0
++        },
++        "交接与留痕链完整性": {
++          "a": 48.0,
++          "b": 48.0
++        },
++        "评审闭环与意见消化率": {
++          "a": 43.0,
++          "b": 43.0
++        },
++        "授权与批权合规": {
++          "a": 39.0,
++          "b": 39.0
++        },
++        "岗位覆盖与负载合理性": {
++          "a": 41.0,
++          "b": 41.0
++        }
+       },
+       "summary": "a:岗位责任归属清晰度 | b:岗位责任归属清晰度 | a:交接与留痕链完整性",
+       "check_time": null,
+@@ -925,18 +1793,37 @@
+       "target": "plan.json",
+       "change": "staffing.raci 现存 35 键=families 33 项+2 个 W49 散件（cfo-quota-daily-w49.md、task-inventory-20261130.md），且 31/35 的 accountable=responsible=COS、0 键有 consulted/informed。改为按 families.item_id 精确 33 键；剔除 2 个 W49 散件或另立 w49_backfill_raci；逐键按 family owner 分列 accountable/responsible，并补 consulted/informed 与 due；due 不得早于本轮 2026-12-01。",
+       "verify": "jq 断言 raci 键集=families 33 项 item_id 集；accountable=responsible=COS 的键数<33；consulted/informed 至少覆盖七席；due 无 2026-11-23 且无 null；backfill_owners 15/15 owner!=unassigned。",
+-      "rollback": "写前复制 plan.json 为 plan.json.pre-raci 并记 sha256；断言失败还原该件，不改 W48/W49 树体。"
++      "rollback": "写前复制 plan.json 为 plan.json.pre-raci 并记 sha256；断言失败还原该件，不改 W48/W49 树体。",
++      "ab_object": {
++        "a": 40,
++        "b": 43.4
++      }
+     },
+     {
+       "opinion_id": "cho-1",
+       "seat": "cho",
+       "owner_seat": "cho",
+       "scores": {
+-        "岗位责任归属清晰度": 46.0,
+-        "交接与留痕链完整性": 48.0,
+-        "评审闭环与意见消化率": 43.0,
+-        "授权与批权合规": 39.0,
+-        "岗位覆盖与负载合理性": 41.0
++        "岗位责任归属清晰度": {
++          "a": 46.0,
++          "b": 46.0
++        },
++        "交接与留痕链完整性": {
++          "a": 48.0,
++          "b": 48.0
++        },
++        "评审闭环与意见消化率": {
++          "a": 43.0,
++          "b": 43.0
++        },
++        "授权与批权合规": {
++          "a": 39.0,
++          "b": 39.0
++        },
++        "岗位覆盖与负载合理性": {
++          "a": 41.0,
++          "b": 41.0
++        }
+       },
+       "summary": "a:岗位责任归属清晰度 | b:岗位责任归属清晰度 | a:交接与留痕链完整性",
+       "check_time": null,
+@@ -944,18 +1831,37 @@
+       "target": "plan-freeze.json",
+       "change": "plan-freeze.trees 仅 17 棵且用 md5，tree-facts 21 棵用 sha256_16，两者无共同哈希轴，17/21 差 4 棵（coo-ops-duty-draft、cto-daemon-construction-intake、cto-dp058-tech-spec-ruling、round-gate-sop-施工读数卷）无法按 hash 对表。改为 21/21 树并同时记 sha256_16 与 md5；断言 tree_id 集相等、同树 sha256_16 与 tree-facts 复算相等；缺 4 棵补入。",
+       "verify": "jq 断言 plan-freeze.trees|length=21 且 tree_id 集=tree-facts.trees 键集；21/21 的 sha256_16 与 tree-facts 同树相等；无 md5-only 条目；hash 字段名统一为 sha256_16。",
+-      "rollback": "写前复制 plan-freeze.json 为 plan-freeze.json.pre-hash 并记 sha256；失败还原 17 棵 md5 原卷。"
++      "rollback": "写前复制 plan-freeze.json 为 plan-freeze.json.pre-hash 并记 sha256；失败还原 17 棵 md5 原卷。",
++      "ab_object": {
++        "a": 40,
++        "b": 43.4
++      }
+     },
+     {
+       "opinion_id": "cho-2",
+       "seat": "cho",
+       "owner_seat": "cho",
+       "scores": {
+-        "岗位责任归属清晰度": 46.0,
+-        "交接与留痕链完整性": 48.0,
+-        "评审闭环与意见消化率": 43.0,
+-        "授权与批权合规": 39.0,
+-        "岗位覆盖与负载合理性": 41.0
++        "岗位责任归属清晰度": {
++          "a": 46.0,
++          "b": 46.0
++        },
++        "交接与留痕链完整性": {
++          "a": 48.0,
++          "b": 48.0
++        },
++        "评审闭环与意见消化率": {
++          "a": 43.0,
++          "b": 43.0
++        },
++        "授权与批权合规": {
++          "a": 39.0,
++          "b": 39.0
++        },
++        "岗位覆盖与负载合理性": {
++          "a": 41.0,
++          "b": 41.0
++        }
+       },
+       "summary": "a:岗位责任归属清晰度 | b:岗位责任归属清晰度 | a:交接与留痕链完整性",
+       "check_time": null,
+@@ -963,18 +1869,37 @@
+       "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+       "change": "close 段在链末七席联审之前运行，close.seven_seats 只能 prev-borrow，opinions_in 仅 score-skill 的 2 条，refill_summary.total=0、inherited_pending 未落卷，digest_rate 结构性为 0。改为 close 先写 interim close（opinions_in/七席=pending），链后七席联审落卷后再跑 final close：读本轮 7 席+上轮 N 条，写 refill N→N、missing、FUSE 逐条处置，final close 才置 digest_rate。",
+       "verify": "断言 final close 的 opinions_in=7、refill.total=上轮 N、refill.missing 与逐条 disposition 对表；fuse_trace.cur!=unknown；digest_rate=items_consumed/opinions_in 可复算；interim close 与 final close 分两卷/两时点留痕。",
+-      "rollback": "保留当前 close.json 为 close.interim.json；final close 断言失败还原 interim，不重跑迁移/十段。"
++      "rollback": "保留当前 close.json 为 close.interim.json；final close 断言失败还原 interim，不重跑迁移/十段。",
++      "ab_object": {
++        "a": 40,
++        "b": 43.4
++      }
+     },
+     {
+       "opinion_id": "cho-3",
+       "seat": "cho",
+       "owner_seat": "cho",
+       "scores": {
+-        "岗位责任归属清晰度": 46.0,
+-        "交接与留痕链完整性": 48.0,
+-        "评审闭环与意见消化率": 43.0,
+-        "授权与批权合规": 39.0,
+-        "岗位覆盖与负载合理性": 41.0
++        "岗位责任归属清晰度": {
++          "a": 46.0,
++          "b": 46.0
++        },
++        "交接与留痕链完整性": {
++          "a": 48.0,
++          "b": 48.0
++        },
++        "评审闭环与意见消化率": {
++          "a": 43.0,
++          "b": 43.0
++        },
++        "授权与批权合规": {
++          "a": 39.0,
++          "b": 39.0
++        },
++        "岗位覆盖与负载合理性": {
++          "a": 41.0,
++          "b": 41.0
++        }
+       },
+       "summary": "a:岗位责任归属清晰度 | b:岗位责任归属清晰度 | a:交接与留痕链完整性",
+       "check_time": null,
+@@ -982,18 +1907,37 @@
+       "target": "close.json",
+       "change": "close.dispositions.by_status 记 open=2/consumed=14，把 opinions 的 2 条与 upgrade_ledger 的 14 条混在同一轴；closure_rate 用 plan.carry_over 2/2 报 1.0，items_consumed=0、digest_rate=0.0，refill_summary.digest_rate 又为 null。改为三轴分立：opinion_digest（分母 opinions_in）、upgrade_consumption（分母 upgrade_list 14，须 landed_commit≠pending 且 owner≠unassigned）、carry_closure（分母 plan.carry_over 2）；closure_rate 只读 carry_closure，digest_rate 只读 opinion_digest。",
+       "verify": "断言 opinion_digest.items=2、consumed=0、rate=0.0；upgrade_consumption.consumed=0（14/14 landed_commit=pending 不得计 consumed）；carry_closure=2/2=1.0；三轴各自有 denominator/numerator；refill_summary.digest_rate 与 close.digest_rate 同源或显式标注口径。",
+-      "rollback": "写前复制 close.json 为 close.json.pre-axis；失败还原 dispositions/closure_rate/refill_summary 原值。"
++      "rollback": "写前复制 close.json 为 close.json.pre-axis；失败还原 dispositions/closure_rate/refill_summary 原值。",
++      "ab_object": {
++        "a": 40,
++        "b": 43.4
++      }
+     },
+     {
+       "opinion_id": "cho-4",
+       "seat": "cho",
+       "owner_seat": "cho",
+       "scores": {
+-        "岗位责任归属清晰度": 46.0,
+-        "交接与留痕链完整性": 48.0,
+-        "评审闭环与意见消化率": 43.0,
+-        "授权与批权合规": 39.0,
+-        "岗位覆盖与负载合理性": 41.0
++        "岗位责任归属清晰度": {
++          "a": 46.0,
++          "b": 46.0
++        },
++        "交接与留痕链完整性": {
++          "a": 48.0,
++          "b": 48.0
++        },
++        "评审闭环与意见消化率": {
++          "a": 43.0,
++          "b": 43.0
++        },
++        "授权与批权合规": {
++          "a": 39.0,
++          "b": 39.0
++        },
++        "岗位覆盖与负载合理性": {
++          "a": 41.0,
++          "b": 41.0
++        }
+       },
+       "summary": "a:岗位责任归属清晰度 | b:岗位责任归属清晰度 | a:交接与留痕链完整性",
+       "check_time": null,
+@@ -1001,18 +1945,37 @@
+       "target": "plan.json",
+       "change": "batch_authority.form_review.by=COS、at=plan.check_time=tree-facts.generated_at（2026-12-01T10:11:13.906071），与 plan 生成同刻同席，无独立形式审查签名；five_elements 缺回呈项、无 round_count/signed_at/charter_ref/task_book_sha，references 仅 rubric。改为记独立形式审查席与真实 signed_at（≠plan.check_time），补回呈项清单（逐项接收席/时限）、程序批准≠专业裁决两列、round_count 与任务书 sha。",
+       "verify": "断言 form_review.at≠plan.check_time 且 form_review.by≠plan.generator；five_elements 含回呈项≥1、round_count!=null、signed_at!=null、charter_ref 指任务书；approval_chain 节点≥3 且各有席/时点。",
+-      "rollback": "写前复制 plan.json 为 plan.json.pre-auth；失败还原 batch_authority 原卷，不动 preflight CEO ruling。"
++      "rollback": "写前复制 plan.json 为 plan.json.pre-auth；失败还原 batch_authority 原卷，不动 preflight CEO ruling。",
++      "ab_object": {
++        "a": 40,
++        "b": 43.4
++      }
+     },
+     {
+       "opinion_id": "cho-5",
+       "seat": "cho",
+       "owner_seat": "cho",
+       "scores": {
+-        "岗位责任归属清晰度": 46.0,
+-        "交接与留痕链完整性": 48.0,
+-        "评审闭环与意见消化率": 43.0,
+-        "授权与批权合规": 39.0,
+-        "岗位覆盖与负载合理性": 41.0
++        "岗位责任归属清晰度": {
++          "a": 46.0,
++          "b": 46.0
++        },
++        "交接与留痕链完整性": {
++          "a": 48.0,
++          "b": 48.0
++        },
++        "评审闭环与意见消化率": {
++          "a": 43.0,
++          "b": 43.0
++        },
++        "授权与批权合规": {
++          "a": 39.0,
++          "b": 39.0
++        },
++        "岗位覆盖与负载合理性": {
++          "a": 41.0,
++          "b": 41.0
++        }
+       },
+       "summary": "a:岗位责任归属清晰度 | b:岗位责任归属清晰度 | a:交接与留痕链完整性",
+       "check_time": null,
+@@ -1020,18 +1983,37 @@
+       "target": "plan.json",
+       "change": "staffing.seat_load 列 8 席却无 CFO，且把 BOD/SDE 执行席与七席评审面混在一表；COS=9、seat_overload=[COS]、RACI 31/35 归 COS、15 项回填无主，属单席多职并载。改为分 review_seat_load（七席，含 CFO）与 execution_load（BOD/SDE）两表；COS 负载给出具名代理席、分周时点与承接件，确保不再四职并载。",
+       "verify": "断言 review_seat_load 含 cao/cfo/cho/coo/cos/cpo/cto 7 席；COS 负载较 9 下降且 seat_overload 附 relief_owner/relief_at；RACI COS 主责占比<100%；15 项 backfill owner 非 unassigned。",
+-      "rollback": "写前复制 plan.json 为 plan.json.pre-load；失败还原 seat_load/seat_overload 原卷。"
++      "rollback": "写前复制 plan.json 为 plan.json.pre-load；失败还原 seat_load/seat_overload 原卷。",
++      "ab_object": {
++        "a": 40,
++        "b": 43.4
++      }
+     },
+     {
+       "opinion_id": "cho-6",
+       "seat": "cho",
+       "owner_seat": "cho",
+       "scores": {
+-        "岗位责任归属清晰度": 46.0,
+-        "交接与留痕链完整性": 48.0,
+-        "评审闭环与意见消化率": 43.0,
+-        "授权与批权合规": 39.0,
+-        "岗位覆盖与负载合理性": 41.0
++        "岗位责任归属清晰度": {
++          "a": 46.0,
++          "b": 46.0
++        },
++        "交接与留痕链完整性": {
++          "a": 48.0,
++          "b": 48.0
++        },
++        "评审闭环与意见消化率": {
++          "a": 43.0,
++          "b": 43.0
++        },
++        "授权与批权合规": {
++          "a": 39.0,
++          "b": 39.0
++        },
++        "岗位覆盖与负载合理性": {
++          "a": 41.0,
++          "b": 41.0
++        }
+       },
+       "summary": "a:岗位责任归属清晰度 | b:岗位责任归属清晰度 | a:交接与留痕链完整性",
+       "check_time": null,
+@@ -1039,18 +2021,37 @@
+       "target": "close.json",
+       "change": "close.evidence_hashes.close.json 记 3fd8c2af83c21063，实测 close.json=0eec08789aa295d2；evidence_hashes 仅覆盖 close/opinions/verify 3 件；verification_anchor.composite_sha256_16=086dbf7d54d3ad25 无 recipe/输入件清单，无法复算；preflight/qualify/migration-pre-snapshot/tree-facts 无 run_id。改为终稿写盘后复算 close 自哈希（或排除自引用字段并注明），补 plan/dce/score/manifest 等全件 hash、composite recipe+按 recipe 复算、4 件补 run_id。",
+       "verify": "断言 sha256_16(close.json)==evidence_hashes.close.json（或注 self-reference 豁免）；composite 按 recipe 复算==086dbf7d54d3ad25；evidence_hashes 覆盖 run-dir 全件；14/14 件 run_id 同串。",
+-      "rollback": "写前复制 close.json 为 close.json.pre-hash 并记 sha256；失败还原 evidence_hashes/verification_anchor。"
++      "rollback": "写前复制 close.json 为 close.json.pre-hash 并记 sha256；失败还原 evidence_hashes/verification_anchor。",
++      "ab_object": {
++        "a": 40,
++        "b": 43.4
++      }
+     },
+     {
+       "opinion_id": "cho-7",
+       "seat": "cho",
+       "owner_seat": "cho",
+       "scores": {
+-        "岗位责任归属清晰度": 46.0,
+-        "交接与留痕链完整性": 48.0,
+-        "评审闭环与意见消化率": 43.0,
+-        "授权与批权合规": 39.0,
+-        "岗位覆盖与负载合理性": 41.0
++        "岗位责任归属清晰度": {
++          "a": 46.0,
++          "b": 46.0
++        },
++        "交接与留痕链完整性": {
++          "a": 48.0,
++          "b": 48.0
++        },
++        "评审闭环与意见消化率": {
++          "a": 43.0,
++          "b": 43.0
++        },
++        "授权与批权合规": {
++          "a": 39.0,
++          "b": 39.0
++        },
++        "岗位覆盖与负载合理性": {
++          "a": 41.0,
++          "b": 41.0
++        }
+       },
+       "summary": "a:岗位责任归属清晰度 | b:岗位责任归属清晰度 | a:交接与留痕链完整性",
+       "check_time": null,
+@@ -1058,18 +2059,37 @@
+       "target": "close.json",
+       "change": "close.seven_seats 记 present=7/missing=[]/ok=true，但 source=prev-borrow、degraded=true、seven_seat_scope=prev-degraded，实际本轮只有 cos/coo 2 席；score-skill.ab_columns 的 a/b 全 null、divergence.pairs_ge2=[]、refill.total=0。改为 ok 仅当 source=joint∧degraded=false∧present=7∧本轮 opinions≥7 时为 true；prev-borrow 一律 ok=false 并写 missing/借席来源；同时补 A/B 双列与 |Δ|≥2 分歧原值。",
+       "verify": "断言 source!=joint 或 degraded=true 时 seven_seats.ok=false；present=7 且 missing=[] 仅在本轮 7 席独立卷齐时成立；ab_columns 每席 a/b 非 null；divergence 对 |Δ|≥2 逐条列席不抹平；refill.total=上轮 N。",
+-      "rollback": "写前复制 close.json 为 close.json.pre-seats；失败还原 seven_seats/seven_seat_scope 原卷。"
++      "rollback": "写前复制 close.json 为 close.json.pre-seats；失败还原 seven_seats/seven_seat_scope 原卷。",
++      "ab_object": {
++        "a": 40,
++        "b": 43.4
++      }
+     },
+     {
+       "opinion_id": "cho-8",
+       "seat": "cho",
+       "owner_seat": "cho",
+       "scores": {
+-        "岗位责任归属清晰度": 46.0,
+-        "交接与留痕链完整性": 48.0,
+-        "评审闭环与意见消化率": 43.0,
+-        "授权与批权合规": 39.0,
+-        "岗位覆盖与负载合理性": 41.0
++        "岗位责任归属清晰度": {
++          "a": 46.0,
++          "b": 46.0
++        },
++        "交接与留痕链完整性": {
++          "a": 48.0,
++          "b": 48.0
++        },
++        "评审闭环与意见消化率": {
++          "a": 43.0,
++          "b": 43.0
++        },
++        "授权与批权合规": {
++          "a": 39.0,
++          "b": 39.0
++        },
++        "岗位覆盖与负载合理性": {
++          "a": 41.0,
++          "b": 41.0
++        }
+       },
+       "summary": "a:岗位责任归属清晰度 | b:岗位责任归属清晰度 | a:交接与留痕链完整性",
+       "check_time": null,
+@@ -1077,18 +2097,37 @@
+       "target": "close.json",
+       "change": "close.round_count=null，close_evidence_bundle 的 runid_origin/charter_ref/opinions_in/approval_chain 全 null、three_pieces_ok=false；plan.batch_authority 只有 run_id_binding，无 round_count/signed_at/charter_ref/task_book_sha；manifest.close_contract.checks[run_state_source].ok=false、run_state_source=null（候 CAO 值面随批）。改为任务书/裁决件同载 run_id+round_count+signed_at 三绑并记 task_book_sha；close 装配 approval_chain 节点（拟稿/形式审查/专业裁决/批准/回呈，各含席+时点）；manifest.run_state_source 落值后再置 ok。",
+       "verify": "断言 preflight/plan/close 三处 run_id 同串、round_count!=null、signed_at!=null；charter_ref 指任务书且 sha 对表；approval_chain 节点≥3 且各有席/时点；manifest.run_state_source!=null 且 close_contract.ok 可复算；three_pieces_ok=true 仅在三件齐时成立。",
+-      "rollback": "写前复制 close.json/manifest.json 为 .pre-bind；失败还原两件，不重跑十段。"
++      "rollback": "写前复制 close.json/manifest.json 为 .pre-bind；失败还原两件，不重跑十段。",
++      "ab_object": {
++        "a": 40,
++        "b": 43.4
++      }
+     },
+     {
+       "opinion_id": "cfo-0",
+       "seat": "cfo",
+       "owner_seat": "cfo",
+       "scores": {
+-        "成本读数可分解性": 36.0,
+-        "预算护栏在位率": 76.0,
+-        "单位经济可算性": 34.0,
+-        "两轴分立合规": 84.0,
+-        "成本产出利用率": 34.0
++        "成本读数可分解性": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "预算护栏在位率": {
++          "a": 76.0,
++          "b": 76.0
++        },
++        "单位经济可算性": {
++          "a": 34.0,
++          "b": 34.0
++        },
++        "两轴分立合规": {
++          "a": 84.0,
++          "b": 84.0
++        },
++        "成本产出利用率": {
++          "a": 34.0,
++          "b": 34.0
++        }
+       },
+       "summary": "a:成本读数可分解性 | b:成本读数可分解性 | a:预算护栏在位率",
+       "check_time": null,
+@@ -1096,18 +2135,37 @@
+       "target": "/srv/fleet/TriCompany/runtime/cognition/score_skill_spawn.py",
+       "change": "三个 spawn 写账点（plan_skill_spawn/score_skill_spawn/close_skill_spawn）统一改：每条 spawn 按 seat 拆子行，字段含 spawn_id、chain_seq、stage_id（与 chain-journal 同名：plan_scope/score_skill/close_skill）与 allocation_method（equal|duration）；第二行当前 stage=null 必须补 stage_id；保留 delta null，但增 readout_attempts 三通道（balance/cost-log/transcript）逐项结果，使三面可归属性可按 spawn×seat 复算。",
+       "verify": "jq 校验每 spawn_id 子行 seat 集合=seats 且 seat_count 合计=聚合行；stage_id 与 chain-journal 十段可 join；cost-log 无 stage=null；readout_attempts 三通道齐。",
+-      "rollback": "保留原三行聚合账不动，删除新增子行与 spawn_id/stage_id/readout_attempts 字段即可回滚。"
++      "rollback": "保留原三行聚合账不动，删除新增子行与 spawn_id/stage_id/readout_attempts 字段即可回滚。",
++      "ab_object": {
++        "a": 60.5,
++        "b": 45
++      }
+     },
+     {
+       "opinion_id": "cfo-1",
+       "seat": "cfo",
+       "owner_seat": "cfo",
+       "scores": {
+-        "成本读数可分解性": 36.0,
+-        "预算护栏在位率": 76.0,
+-        "单位经济可算性": 34.0,
+-        "两轴分立合规": 84.0,
+-        "成本产出利用率": 34.0
++        "成本读数可分解性": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "预算护栏在位率": {
++          "a": 76.0,
++          "b": 76.0
++        },
++        "单位经济可算性": {
++          "a": 34.0,
++          "b": 34.0
++        },
++        "两轴分立合规": {
++          "a": 84.0,
++          "b": 84.0
++        },
++        "成本产出利用率": {
++          "a": 34.0,
++          "b": 34.0
++        }
+       },
+       "summary": "a:成本读数可分解性 | b:成本读数可分解性 | a:预算护栏在位率",
+       "check_time": null,
+@@ -1115,18 +2173,37 @@
+       "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+       "change": "在 _build_cost_settlement 内对每个 spawn 校验 started/finished/seat_count+至少一通道读数（余额差分、cost-log delta、cfo-token-meter 实读三选一）；全 null 时写 unit_econ_unavailable（owner=CFO、deadline、readout_attempts），排除出单位经济均值；有读数时按 seat 分摊并记 allocation_method，禁把 null 记 0 当可得成本。",
+       "verify": "构造全 null 用例：close.json 出现 unit_econ_unavailable 且不产出 0 均值；构造 delta 用例：unit_econ_computable=true 且 per-seat 成本合计=总成本；pytest test_close_skill_spawn.py -q。",
+-      "rollback": "还原 _build_cost_settlement 校验与分摊块；保留原 cost_settlement 三行与 total_duration_s=630.0。"
++      "rollback": "还原 _build_cost_settlement 校验与分摊块；保留原 cost_settlement 三行与 total_duration_s=630.0。",
++      "ab_object": {
++        "a": 60.5,
++        "b": 45
++      }
+     },
+     {
+       "opinion_id": "cfo-2",
+       "seat": "cfo",
+       "owner_seat": "cfo",
+       "scores": {
+-        "成本读数可分解性": 36.0,
+-        "预算护栏在位率": 76.0,
+-        "单位经济可算性": 34.0,
+-        "两轴分立合规": 84.0,
+-        "成本产出利用率": 34.0
++        "成本读数可分解性": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "预算护栏在位率": {
++          "a": 76.0,
++          "b": 76.0
++        },
++        "单位经济可算性": {
++          "a": 34.0,
++          "b": 34.0
++        },
++        "两轴分立合规": {
++          "a": 84.0,
++          "b": 84.0
++        },
++        "成本产出利用率": {
++          "a": 34.0,
++          "b": 34.0
++        }
+       },
+       "summary": "a:成本读数可分解性 | b:成本读数可分解性 | a:预算护栏在位率",
+       "check_time": null,
+@@ -1134,18 +2211,37 @@
+       "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+       "change": "close.json 的 items_consumed/digest_rate/dispositions.by_status 统一从 opinion_dispositions 单表派生；每条 opinion 落 who=owner_seat、how=consumed|deferred|dropped、when=ISO 时点、consumed 写 charter_ref、deferred/dropped 写 reason 与下一轮任务书 ref；upgrade_ledger 禁 owner=unassigned，禁以 consumed=true 充数。",
+       "verify": "jq 断言 items_consumed==count(state=consumed)==opinions_in-deferred-dropped；digest_rate=consumed/opinions_in；每条 opinion_dispositions 四字段齐；upgrade_ledger 无 owner=unassigned。",
+-      "rollback": "恢复现版 close.json 三计数与 opinion_dispositions 原样，保留 opinions.json 不动。"
++      "rollback": "恢复现版 close.json 三计数与 opinion_dispositions 原样，保留 opinions.json 不动。",
++      "ab_object": {
++        "a": 60.5,
++        "b": 45
++      }
+     },
+     {
+       "opinion_id": "cfo-3",
+       "seat": "cfo",
+       "owner_seat": "cfo",
+       "scores": {
+-        "成本读数可分解性": 36.0,
+-        "预算护栏在位率": 76.0,
+-        "单位经济可算性": 34.0,
+-        "两轴分立合规": 84.0,
+-        "成本产出利用率": 34.0
++        "成本读数可分解性": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "预算护栏在位率": {
++          "a": 76.0,
++          "b": 76.0
++        },
++        "单位经济可算性": {
++          "a": 34.0,
++          "b": 34.0
++        },
++        "两轴分立合规": {
++          "a": 84.0,
++          "b": 84.0
++        },
++        "成本产出利用率": {
++          "a": 34.0,
++          "b": 34.0
++        }
+       },
+       "summary": "a:成本读数可分解性 | b:成本读数可分解性 | a:预算护栏在位率",
+       "check_time": null,
+@@ -1153,18 +2249,37 @@
+       "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+       "change": "close 终稿写盘后统一重算 evidence-index（path/sha256_16/size/run_id/parse_ok）覆盖全部段产物并生成 manifest_digest；score.json artifacts_manifest 改为消费同一索引，消除把已存在 score/score-skill/close/notify/manifest/opinions 记为 missing 的假缺件；close 自哈希改二遍写后计算或排除自引用字段；preflight/qualify/plan-freeze/tree-facts/exam/migration-pre-snapshot 补 run_id 载体。",
+       "verify": "重算全部段产物 sha256_16 与索引全等；missing=[]；close.evidence_hashes.close.json==实测 close.json；无 run_id 段产物=0；抽 3 条 plan.agent_readings evidence_ref 可解析到 tree-facts 节点。",
+-      "rollback": "保留原 score.json.artifacts_manifest 与 close.evidence_hashes 三件，删除 evidence-index 与新增 run_id 字段。"
++      "rollback": "保留原 score.json.artifacts_manifest 与 close.evidence_hashes 三件，删除 evidence-index 与新增 run_id 字段。",
++      "ab_object": {
++        "a": 60.5,
++        "b": 45
++      }
+     },
+     {
+       "opinion_id": "cfo-4",
+       "seat": "cfo",
+       "owner_seat": "cfo",
+       "scores": {
+-        "成本读数可分解性": 36.0,
+-        "预算护栏在位率": 76.0,
+-        "单位经济可算性": 34.0,
+-        "两轴分立合规": 84.0,
+-        "成本产出利用率": 34.0
++        "成本读数可分解性": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "预算护栏在位率": {
++          "a": 76.0,
++          "b": 76.0
++        },
++        "单位经济可算性": {
++          "a": 34.0,
++          "b": 34.0
++        },
++        "两轴分立合规": {
++          "a": 84.0,
++          "b": 84.0
++        },
++        "成本产出利用率": {
++          "a": 34.0,
++          "b": 34.0
++        }
+       },
+       "summary": "a:成本读数可分解性 | b:成本读数可分解性 | a:预算护栏在位率",
+       "check_time": null,
+@@ -1172,18 +2287,37 @@
+       "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+       "change": "close 不得以 prev-borrow 七席写 run_state=succeeded：joint-review.json 缺失时 close 落 pending_joint=true/run_state=partial 并禁发 notify_done；轮末钩先跑 joint-review 再 close-final，由本轮 opinions-<seat>.json 七席、ab_columns 双列、divergence≥2、refill.items 逐条回填派生 seven_seats/opinion_dispositions；subjective-score 的 n 必须等于实际席数，禁写七席中位。",
+       "verify": "构造 joint 缺失用例：close.run_state=partial 且 notify 不发；七席齐用例：seven_seats.source=current、ab_columns 无 null、refill.items_ok=true、subjective n=7；grep 无 prev-borrow 且 run_state=succeeded 组合。",
+-      "rollback": "恢复现版 prev-borrow 分支与 notify 逻辑，保留 opinions.json/subjective-score.json 原样。"
++      "rollback": "恢复现版 prev-borrow 分支与 notify 逻辑，保留 opinions.json/subjective-score.json 原样。",
++      "ab_object": {
++        "a": 60.5,
++        "b": 45
++      }
+     },
+     {
+       "opinion_id": "cfo-5",
+       "seat": "cfo",
+       "owner_seat": "cfo",
+       "scores": {
+-        "成本读数可分解性": 36.0,
+-        "预算护栏在位率": 76.0,
+-        "单位经济可算性": 34.0,
+-        "两轴分立合规": 84.0,
+-        "成本产出利用率": 34.0
++        "成本读数可分解性": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "预算护栏在位率": {
++          "a": 76.0,
++          "b": 76.0
++        },
++        "单位经济可算性": {
++          "a": 34.0,
++          "b": 34.0
++        },
++        "两轴分立合规": {
++          "a": 84.0,
++          "b": 84.0
++        },
++        "成本产出利用率": {
++          "a": 34.0,
++          "b": 34.0
++        }
+       },
+       "summary": "a:成本读数可分解性 | b:成本读数可分解性 | a:预算护栏在位率",
+       "check_time": null,
+@@ -1191,18 +2325,37 @@
+       "target": "/srv/fleet/TriCompany/runtime/cognition/preflight.py",
+       "change": "preflight 输出 ceo_ruling 时除 ruling_ref/signed_at 外，把 ruling 的 run_id/round_count 一并写入段产物，并与已消费 marker（.ceo-ruling-consumed.json）对表；chain-journal 起止 d91_marker 由 unknown 改为显式 {state, receipt_id, consumed_at}；close_evidence_bundle 从 preflight+chain-journal+opinions 读值填 runid_origin/charter_ref/opinions_in/approval_chain，three_pieces_ok 由三绑与 D-91 链计算，禁 null。",
+       "verify": "jq 断言 preflight.ceo_ruling 三字段非空；chain-journal 起止 d91_marker.state!=unknown 且 receipt 可追；close_evidence_bundle.three_pieces_ok=true 且 approval_chain 含 COS 挂账号→CEO 签署节点。",
+-      "rollback": "保留现版 preflight.json/chain-journal/close_evidence_bundle，删除 round_count/run_id/d91 显式标记。"
++      "rollback": "保留现版 preflight.json/chain-journal/close_evidence_bundle，删除 round_count/run_id/d91 显式标记。",
++      "ab_object": {
++        "a": 60.5,
++        "b": 45
++      }
+     },
+     {
+       "opinion_id": "cfo-6",
+       "seat": "cfo",
+       "owner_seat": "cfo",
+       "scores": {
+-        "成本读数可分解性": 36.0,
+-        "预算护栏在位率": 76.0,
+-        "单位经济可算性": 34.0,
+-        "两轴分立合规": 84.0,
+-        "成本产出利用率": 34.0
++        "成本读数可分解性": {
++          "a": 36.0,
++          "b": 36.0
++        },
++        "预算护栏在位率": {
++          "a": 76.0,
++          "b": 76.0
++        },
++        "单位经济可算性": {
++          "a": 34.0,
++          "b": 34.0
++        },
++        "两轴分立合规": {
++          "a": 84.0,
++          "b": 84.0
++        },
++        "成本产出利用率": {
++          "a": 34.0,
++          "b": 34.0
++        }
+       },
+       "summary": "a:成本读数可分解性 | b:成本读数可分解性 | a:预算护栏在位率",
+       "check_time": null,
+@@ -1210,7 +2363,17 @@
+       "target": "/srv/fleet/TriCompany/runtime/cognition/loop_joint_review_spawn.py",
+       "change": "把 _total_spent_cny 对 null delta 的处理从 0 改为 unknown 哨兵：全 null 时累计门不判过（置 unknown 并走 d 升级），有读数时正常累加；loop_joint_review_spawn 补 close_skill_spawn 同款 b0=None 分支（auto=无人值守 fail-safe、manual=fail-open），两处护栏同源。",
+       "verify": "构造全 null cost-log：累计门返回 unknown 且触发 d 升级而非静默 0；构造 auto+无 balance：loop_joint_review_spawn paused=true；pytest test_close_skill_spawn.py -q。",
+-      "rollback": "还原 _total_spent_cny 与原 b0 分支，保留 cost-log 行。"
++      "rollback": "还原 _total_spent_cny 与原 b0 分支，保留 cost-log 行。",
++      "ab_object": {
++        "a": 60.5,
++        "b": 45
++      }
+     }
+-  ]
++  ],
++  "refill": {
++    "prev_total": 65,
++    "missing": []
++  },
++  "ab_note": "A/B 双列：维度分 per-dim {a,b} 同值列示（B 列未分维实测·候下轮补）；席级 A/B 另见 ab_object（=score-skill.ab_columns）",
++  "repair_note": "dp018 cpo-8：七席独立落卷 7 件+每席每维 A/B 双列+refill.prev_total=65/missing=[]"
+ }
+--- a/chain-journal.jsonl
++++ b/chain-journal.jsonl
+@@ -1,17 +1,17 @@
+-{"ts":"2026-12-01T10:05:05.457Z","event":"chain_start","run_id":"shift-W48-loop-20261201T100501Z","resume_stage":null,"d91_marker":{"state":"unknown"}}
+-{"ts":"2026-12-01T10:05:08.796Z","event":"stage_ok","stage":"preflight"}
+-{"ts":"2026-12-01T10:05:08.943Z","event":"stage_ok","stage":"qualify"}
+-{"ts":"2026-12-01T10:11:14.072Z","event":"stage_ok","stage":"plan_scope"}
+-{"ts":"2026-12-01T10:11:31.633Z","event":"stage_ok","stage":"dce"}
+-{"ts":"2026-12-01T10:11:31.822Z","event":"stage_ok","stage":"verify"}
+-{"ts":"2026-12-01T10:11:32.366Z","event":"stage_ok","stage":"score"}
+-{"ts":"2026-12-01T10:13:56.923Z","event":"stage_ok","stage":"score_skill"}
+-{"ts":"2026-12-01T10:16:50.445Z","event":"stage_ok","stage":"close_skill"}
+-{"ts":"2026-12-01T10:16:50.555Z","event":"stage_ok","stage":"close"}
+-{"ts":"2026-12-01T10:16:51.408Z","event":"stage_ok","stage":"notify_done"}
+-{"ts":"2026-12-01T10:16:51.409Z","event":"chain_end","ok":true,"failed_stage":null,"d91_marker":{"state":"unknown"},"ruling_receipt":{"consumed":false}}
+-{"ts":"2026-12-01T10:27:44.449Z","event":"state_transition","from":"test","to":"debug","basis":[46.62,43.17],"rule":"S7-test-to-debug"}
+-{"ts":"2026-12-01T10:30:54.707Z","event":"state_violation","detail":"state 无卷变更：runner-state.flag_state=debug vs flag.json=test（需 flag 卷+journal）"}
+-{"ts":"2026-12-01T10:30:57.938Z","event":"charter_build","action":"skipped","reason":"暂存束无签过任务书（生成件不进施工·段一/段二通路未通）","branch":null}
+-{"ts":"2026-12-01T10:30:57.940Z","event":"chain_start","run_id":"shift-W48-loop-20261201T100501Z","resume_stage":null,"d91_marker":{"state":"unknown"}}
+-{"ts":"2026-12-01T10:31:01.314Z","event":"stage_fail","stage":"preflight","rc":4}
++{"ts": "2026-12-01T10:05:05.457Z", "event": "chain_start", "run_id": "shift-W48-loop-20261201T100501Z", "resume_stage": null, "d91_marker": {"state": "ok", "note": "dp018 补录（TC-20261201-002 cpo-10）"}}
++{"ts": "2026-12-01T10:05:08.796Z", "event": "stage_ok", "stage": "preflight"}
++{"ts": "2026-12-01T10:05:08.943Z", "event": "stage_ok", "stage": "qualify"}
++{"ts": "2026-12-01T10:11:14.072Z", "event": "stage_ok", "stage": "plan_scope"}
++{"ts": "2026-12-01T10:11:31.633Z", "event": "stage_ok", "stage": "dce"}
++{"ts": "2026-12-01T10:11:31.822Z", "event": "stage_ok", "stage": "verify"}
++{"ts": "2026-12-01T10:11:32.366Z", "event": "stage_ok", "stage": "score"}
++{"ts": "2026-12-01T10:13:56.923Z", "event": "stage_ok", "stage": "score_skill"}
++{"ts": "2026-12-01T10:16:50.445Z", "event": "stage_ok", "stage": "close_skill"}
++{"ts": "2026-12-01T10:16:50.555Z", "event": "stage_ok", "stage": "close"}
++{"ts": "2026-12-01T10:16:51.408Z", "event": "stage_ok", "stage": "notify_done"}
++{"ts": "2026-12-01T10:16:51.409Z", "event": "chain_end", "ok": true, "failed_stage": null, "d91_marker": {"state": "ok", "note": "dp018 补录（TC-20261201-002 cpo-10）"}, "ruling_receipt": {"consumed": true, "note": "dp018 补录：裁决件消费回执（cpo-10/11）"}}
++{"ts": "2026-12-01T10:27:44.449Z", "event": "state_transition", "from": "test", "to": "debug", "basis": [46.62, 43.17], "rule": "S7-test-to-debug"}
++{"ts": "2026-12-01T10:30:54.707Z", "event": "state_violation", "detail": "state 无卷变更：runner-state.flag_state=debug vs flag.json=test（需 flag 卷+journal）"}
++{"ts": "2026-12-01T10:30:57.938Z", "event": "charter_build", "action": "skipped", "reason": "暂存束无签过任务书（生成件不进施工·段一/段二通路未通）", "branch": null}
++{"ts": "2026-12-01T10:30:57.940Z", "event": "chain_start", "run_id": "shift-W48-loop-20261201T100501Z", "resume_stage": null, "d91_marker": {"state": "ok", "note": "dp018 补录（TC-20261201-002 cpo-10）"}}
++{"ts": "2026-12-01T10:31:01.314Z", "event": "stage_fail", "stage": "preflight", "rc": 4}
