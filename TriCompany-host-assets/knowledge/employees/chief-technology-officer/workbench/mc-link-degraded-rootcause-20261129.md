@@ -492,3 +492,4 @@
 - **★S4/S5 已批已合（00:09·d9454d3）**：批文 6a265b9e2（APPROVE·PM ffcca7611 引）+TriRMC merge d9454d3（--no-ff+双 trailer·3 files 307+/13- 对表·推 sg ce76dd3..d9454d3）+支退役（留档 4fd5c15）。**树支 rebase 到 dev 成**（新顶 253d6e5←1256c5a←d9454d3·推 sg）——树支后续基 dev 干净。S4/S5 线闭。
 - **树支 rebase 后推成（00:10）**：sg 裸仓拒非 ff（防非快进）→删支重推（delete+push）成——树支新 sha 253d6e5（基 dev d9454d3）在 sg。**形记**：rebase 后支推送=删支重推（sg 无 force 面）。COS 收班报=m-coo 树终版 7adbc14df 候 BOD 签（收记）。
 - **续做批次一收（00:37·COS 收班）**：cap cto 五项自改进案收（166350269·「台账只给编号·维名自定候复读校准」如实注获认可）；下一批=批 2/3 应用面复核门（整批齐时唤）+树干外顺延。COS 收班。
+- **批 2/3 复核门核过（00:49）**：TC b5e3c84=3 文件（close_skill_spawn 8+/plan_enricher 24+/score_cli 16+·46+/2-）——coo-5 sha256 全量 64hex+evidence_ref／coo-3 migration_snapshot 独立时点链／coo-4 refresh_log+acceptance 双面对表——我跑 36 passed；链位=b5e3c84←42eb8d1(Revert) 前笔误卷 bak 自净 ✓。报号勘正收（coo-3/4=51ae29c24/e8623b512）。
