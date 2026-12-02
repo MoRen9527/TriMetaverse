@@ -1,0 +1,6 @@
+{"ts": "2026-12-02T23:40:09+0800", "tree_id": "20261202-dp021-charter-m-cao", "node": "铸单", "actor": "COS", "state": "done", "receipt_id": "", "content_ref": "TC-20261201-002", "recorded_by": "COS", "note": "22:31 拆树（tree-op 落周平面）"}
+{"ts": "2026-12-02T23:40:09+0800", "tree_id": "20261202-dp021-charter-m-cao", "node": "流转", "actor": "COS", "state": "done", "receipt_id": "", "content_ref": "周平面 trees/", "recorded_by": "COS", "note": "放树目录"}
+{"ts": "2026-12-02T23:40:09+0800", "tree_id": "20261202-dp021-charter-m-cao", "node": "拆派", "actor": "m-cao", "state": "done", "receipt_id": "", "content_ref": "tree-op 认领令", "recorded_by": "COS", "note": "各席树领回执"}
+{"ts": "2026-12-02T23:40:09+0800", "tree_id": "20261202-dp021-charter-m-cao", "node": "执行·回报", "actor": "m-cao", "state": "done", "receipt_id": "", "content_ref": "各席施工/验证", "recorded_by": "COS", "note": "dp018+树施工"}
+{"ts": "2026-12-02T23:40:09+0800", "tree_id": "20261202-dp021-charter-m-cao", "node": "汇录", "actor": "COS", "state": "done", "receipt_id": "", "content_ref": "tree-closeout.json", "recorded_by": "COS", "note": "树收口"}
+{"ts": "2026-12-02T23:40:09+0800", "tree_id": "20261202-dp021-charter-m-cao", "node": "验收销账", "actor": "BOD", "state": "pending", "receipt_id": "", "content_ref": "—", "recorded_by": "COS", "note": "候 BOD 签"}

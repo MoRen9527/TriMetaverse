@@ -1,0 +1,85 @@
+{
+  "tree_id": "20261202-dp021-charter-m-cpo",
+  "status": "closed",
+  "closed_by": "COS",
+  "closed_at": "2026-12-02T23:40:47+0800",
+  "items": [
+    {
+      "item_id": "cpo-0",
+      "status": "done",
+      "evidence": "dp018 交+17/17 PASS 复验（d6348df9e）"
+    },
+    {
+      "item_id": "cpo-5",
+      "status": "done",
+      "evidence": "dp018 交+17/17 PASS 复验（d6348df9e）"
+    },
+    {
+      "item_id": "exp-cpo-cpo-1",
+      "status": "done",
+      "evidence": "dp018 交+17/17 PASS 复验（d6348df9e）"
+    },
+    {
+      "item_id": "exp-cpo-cpo-2",
+      "status": "done",
+      "evidence": "dp018 交+17/17 PASS 复验（d6348df9e）"
+    },
+    {
+      "item_id": "exp-cpo-cpo-3",
+      "status": "done",
+      "evidence": "dp018 交+17/17 PASS 复验（d6348df9e）"
+    },
+    {
+      "item_id": "cpo-1",
+      "status": "done",
+      "evidence": "dp018 交+17/17 PASS 复验（d6348df9e）"
+    },
+    {
+      "item_id": "cpo-2",
+      "status": "done",
+      "evidence": "dp018 交+17/17 PASS 复验（d6348df9e）"
+    },
+    {
+      "item_id": "cpo-3",
+      "status": "done",
+      "evidence": "dp018 交+17/17 PASS 复验（d6348df9e）"
+    },
+    {
+      "item_id": "cpo-4",
+      "status": "done",
+      "evidence": "dp018 交+17/17 PASS 复验（d6348df9e）"
+    },
+    {
+      "item_id": "cpo-6",
+      "status": "done",
+      "evidence": "dp018 交+17/17 PASS 复验（d6348df9e）"
+    },
+    {
+      "item_id": "cpo-7",
+      "status": "done",
+      "evidence": "dp018 交+17/17 PASS 复验（d6348df9e）"
+    },
+    {
+      "item_id": "cpo-8",
+      "status": "done",
+      "evidence": "dp018 交+17/17 PASS 复验（d6348df9e）"
+    },
+    {
+      "item_id": "cpo-9",
+      "status": "done",
+      "evidence": "dp018 交+17/17 PASS 复验（d6348df9e）"
+    },
+    {
+      "item_id": "cpo-10",
+      "status": "done",
+      "evidence": "dp018 交+17/17 PASS 复验（d6348df9e）"
+    },
+    {
+      "item_id": "cpo-11",
+      "status": "done",
+      "evidence": "dp018 交+17/17 PASS 复验（d6348df9e）"
+    }
+  ],
+  "verify_ref": "brief+checkpoint 17/17 PASS（d6348df9e）",
+  "note": "满收口 15/15·cpo-0-c 复验闭（两 run 41 条全具名）"
+}
