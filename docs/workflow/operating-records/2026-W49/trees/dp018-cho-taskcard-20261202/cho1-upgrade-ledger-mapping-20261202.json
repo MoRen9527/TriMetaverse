@@ -1,0 +1,163 @@
+{
+ "sourceOfTruth": "cho-1 upgrade_ledger 映射件（18 条样例·规则可套 resume48 27 条）",
+ "prepared_by": "CHO",
+ "prepared_at": "2026-12-02 10:05 +0800",
+ "rule": {
+  "path_prefix_map": {
+   "plan.json#/staffing.raci|backfill_owners|seat_load": [
+    "岗位",
+    "CHO"
+   ],
+   "tree-facts|plan-freeze|sha256|evidence|hash": [
+    "留痕",
+    "CTO"
+   ],
+   "cost-log|balance": [
+    "成本",
+    "CFO"
+   ],
+   "score.json|subjective-score|exam_objective": [
+    "评审",
+    "CPO"
+   ],
+   "dce.json": [
+    "执行",
+    "COO"
+   ],
+   "plan.json|migration-pre-snapshot": [
+    "迁移",
+    "COO"
+   ],
+   "uncategorized": "unassigned+reason 显式(禁 silent default)"
+  }
+ },
+ "dispositions_rule": "owner=unassigned 时 disposition 不得=consumed（改 open/deferred+reason）",
+ "rows": [
+  {
+   "clause_no": "U-01",
+   "owner_seat": "COO",
+   "responsibility_face": "迁移",
+   "disposition": "consumed",
+   "note": "consumed 而 owner 未分=假消化·须随本映射改"
+  },
+  {
+   "clause_no": "U-02",
+   "owner_seat": "CHO",
+   "responsibility_face": "岗位",
+   "disposition": "consumed",
+   "note": "consumed 而 owner 未分=假消化·须随本映射改"
+  },
+  {
+   "clause_no": "U-03",
+   "owner_seat": "CHO",
+   "responsibility_face": "岗位",
+   "disposition": "consumed",
+   "note": "consumed 而 owner 未分=假消化·须随本映射改"
+  },
+  {
+   "clause_no": "U-04",
+   "owner_seat": "CTO",
+   "responsibility_face": "留痕",
+   "disposition": "consumed",
+   "note": "consumed 而 owner 未分=假消化·须随本映射改"
+  },
+  {
+   "clause_no": "U-05",
+   "owner_seat": "CTO",
+   "responsibility_face": "留痕",
+   "disposition": "consumed",
+   "note": "consumed 而 owner 未分=假消化·须随本映射改"
+  },
+  {
+   "clause_no": "U-06",
+   "owner_seat": "CTO",
+   "responsibility_face": "留痕",
+   "disposition": "consumed",
+   "note": "consumed 而 owner 未分=假消化·须随本映射改"
+  },
+  {
+   "clause_no": "U-07",
+   "owner_seat": "CTO",
+   "responsibility_face": "留痕",
+   "disposition": "consumed",
+   "note": "consumed 而 owner 未分=假消化·须随本映射改"
+  },
+  {
+   "clause_no": "U-08",
+   "owner_seat": "CTO",
+   "responsibility_face": "留痕",
+   "disposition": "consumed",
+   "note": "consumed 而 owner 未分=假消化·须随本映射改"
+  },
+  {
+   "clause_no": "U-09",
+   "owner_seat": "CTO",
+   "responsibility_face": "留痕",
+   "disposition": "consumed",
+   "note": "consumed 而 owner 未分=假消化·须随本映射改"
+  },
+  {
+   "clause_no": "U-10",
+   "owner_seat": "CPO",
+   "responsibility_face": "评审",
+   "disposition": "consumed",
+   "note": "consumed 而 owner 未分=假消化·须随本映射改"
+  },
+  {
+   "clause_no": "U-11",
+   "owner_seat": "COO",
+   "responsibility_face": "执行",
+   "disposition": "consumed",
+   "note": "consumed 而 owner 未分=假消化·须随本映射改"
+  },
+  {
+   "clause_no": "U-12",
+   "owner_seat": "CTO",
+   "responsibility_face": "留痕",
+   "disposition": "consumed",
+   "note": "consumed 而 owner 未分=假消化·须随本映射改"
+  },
+  {
+   "clause_no": "U-13",
+   "owner_seat": "CFO",
+   "responsibility_face": "成本",
+   "disposition": "consumed",
+   "note": "consumed 而 owner 未分=假消化·须随本映射改"
+  },
+  {
+   "clause_no": "U-14",
+   "owner_seat": "COO",
+   "responsibility_face": "迁移",
+   "disposition": "consumed",
+   "note": "consumed 而 owner 未分=假消化·须随本映射改"
+  },
+  {
+   "clause_no": "U-15",
+   "owner_seat": "CPO",
+   "responsibility_face": "评审",
+   "disposition": "consumed",
+   "note": "consumed 而 owner 未分=假消化·须随本映射改"
+  },
+  {
+   "clause_no": "U-16",
+   "owner_seat": "COO",
+   "responsibility_face": "迁移",
+   "disposition": "consumed",
+   "note": "consumed 而 owner 未分=假消化·须随本映射改"
+  },
+  {
+   "clause_no": "U-17",
+   "owner_seat": "CPO",
+   "responsibility_face": "评审",
+   "disposition": "consumed",
+   "note": "consumed 而 owner 未分=假消化·须随本映射改"
+  },
+  {
+   "clause_no": "U-18",
+   "owner_seat": "CPO",
+   "responsibility_face": "评审",
+   "disposition": "consumed",
+   "note": "consumed 而 owner 未分=假消化·须随本映射改"
+  }
+ ]
+}
