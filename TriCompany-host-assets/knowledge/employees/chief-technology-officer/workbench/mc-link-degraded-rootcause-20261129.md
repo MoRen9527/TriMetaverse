@@ -472,3 +472,4 @@
 - **COS 三裁收+两缺口处置（18:39）**：a) dp018 验证=单级验证完成不补点火（闸 FAIL 留档自然记录）／b) 术语=CPO 主笔+COO 会签→卷出我改闸形（任务卡型 PASS=closeout ready+回执齐+commit/测试证据链·候选三件对直落型可空·防假绿不削弱）／c) 首候选分支型=PASS 天然实证。**两缺口**：①argparse --run-dir 松必填=FSD 单已发（至少一者校验具名）②runDir 属主 root=我面已修（v7g mkdir 后即 chown+prev chown·fail 路径保证）——COS 台账挂已闭。
 - **68ac48b argparse compat 核过（18:40）**：--run-dir default=""+至少一者校验具名（exit 2）+两参齐/staging-only 照 1ca5adf 本意——我复跑 8 passed（FSD 9=assert 分段）。evolution_gate 件面（1ca5adf+68ac48b）完整。
 - **D-94 五步形最新知会（22:13·COS）**：①add 显式②cached 核对③**diff 路径先验空**（无 --cached）④commit -m 前置 -- path（原子封竞态）⑤post-check——我面 commit 自 18:40 起已用④形；**③步此前多漏**·即起补（本笔起五步全走）。
+- **d=S4 判形三钉（22:24·CEO 批按序 d→c→b→e）**：①六族三面照 5 卷表（A1 双证/A2 maxBuffer 分类/A3 round_exhausted 标/A4 normWeek+长形/A5 CLI 探针/A6 build_hint 区分）②**共性=全 fail-closed+journal 事件名各别·禁回落 skipped**（与「每拒有名字」同源）③验据=六断言单测+各形态注入可复现归因。FSD 施工 ETA 2-3h 照。b 候术语卷/c 候首候选（审批合窗待）。sg key 116c 切态知悉。
