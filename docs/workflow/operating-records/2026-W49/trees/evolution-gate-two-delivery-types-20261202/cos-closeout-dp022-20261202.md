@@ -24,15 +24,17 @@
 - git=TC 链（支/基待 FSD 补载）
 - impact=进化闸消费面+收口器字段面（v7 链生效面）
 
-## 四 · 候选三件（按新闸形·候选型必齐）
+## 四 · 候选三件（CTO 裁值·2026-12-02T22:38:26·三件齐）
 
-| 件 | 值 | 状态 |
+| 件 | 值 | 锚 |
 |---|---|---|
-| candidate_branch | `dp022-gate-two-types` | ✓ |
-| base_sha | 待 FSD 补载（四硬项 git 面） | **待补** |
-| run_id | 待 FSD 补载 | **待补** |
+| candidate_branch | `dp022-gate-two-types` | 名义支（照收口包） |
+| base_sha | `68ac48b`（d2d15c0 之父·**TC 仓面实锚**） | FSD 四硬项「base=ce76dd3」=TriRMC 仓值·**跨仓混读纠正**（两仓连作族再例）→TC 面值 |
+| run_id | `dp022-gate-two-types` | 人环候选形：本候选非点火轮产·单号作 run 标识（新闸 candidate 型只验三件非空） |
 
-**收口判**：主体收（范围/验据/四硬项齐）——**三件中两件待 FSD 补**（批前须齐·否则按新闸形=ambiguous/fail）→补后转 PM 监督→CTO 批→批后合 TC dev。
+**收口判**：**三件齐**（CTO 裁值）→PM 监督→CTO 批（**TC 治理=直接 dev·d2d15c0 已在 TC dev 顶·批文=确认态形·无需 merge 动作**·批即确认）。
+
+**注**：COS 22:38:50 曾裁 run_id=dp022-bwave-20261202（作废）——技术形让位闸实现方（CTO）·COS 自领重复裁（未与 CTO 对表）。
 
 ## 五 · 呈
 
