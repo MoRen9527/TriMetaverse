@@ -118,6 +118,32 @@ def check_r6(doc):
     return True, "rail/停线语义一致"
 
 
+def check_r7(path):
+    """当周面：周目录须为当周（CEO 2026-12-02「合并任务书不在当轮扫描面」正是白点火主因之一）.
+
+    跨周施工须显式特批：卷内 `week_exception` 非空且含批准人字样方放行。
+    """
+    import datetime
+    norm = path.replace("\\", "/")
+    weeks = re.findall(r"(?<!\d)(\d{4}-W\d{2})(?!\d)", norm)
+    if not weeks:
+        return True, "路径无长格式周目录段（不适用）"
+    iso = datetime.date.today().isocalendar()
+    cur = "%d-W%02d" % (iso[0], iso[1])
+    if cur in weeks:
+        return True, "当周=%s" % cur
+    # 跨周：须有特批标记（由 check_r7 直接读文件·此处只判路径·特批在 run() 内合并）
+    return False, "周目录=%s 非当周=%s（跨周须 week_exception 特批）" % (",".join(sorted(set(weeks))), cur)
+
+
+def check_r7_exception(doc):
+    """跨周特批：卷内 week_exception 非空且含批准人字样。"""
+    exc = doc.get("week_exception")
+    if exc and isinstance(exc, dict) and (exc.get("approved_by") or "").strip():
+        return True, "跨周特批=%s" % exc.get("approved_by")
+    return False, "无 week_exception 特批"
+
+
 def run(path, rid=None):
     doc = _load(path)
     results = []
@@ -127,6 +153,12 @@ def run(path, rid=None):
     results.append(("R4",) + check_r4(doc))
     results.append(("R5",) + check_r5(doc))
     results.append(("R6",) + check_r6(doc))
+    r7p, r7d = check_r7(path)
+    if not r7p:  # 跨周：查特批·有则放行并注明
+        r7e, r7ed = check_r7_exception(doc)
+        if r7e:
+            r7p, r7d = True, r7d + " → " + r7ed
+    results.append(("R7", r7p, r7d))
     return results
 
 
