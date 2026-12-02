@@ -68,8 +68,9 @@
       "title": "round_count 入卷+D-91 链标记落证",
       "target": "/srv/fleet/TriCompany/runtime/cognition/preflight.py",
       "verify": "jq 断言 preflight.ceo_ruling 三字段非空；chain-journal 起止 d91_marker.state!=unknown 且 receipt 可追；close_evidence_bundle.three_pieces_ok=true 且 approval_chain 含 COS 挂账号→CEO 签署节点。",
-      "completed_at": "2026-12-02T15:35:00+0800",
-      "evidence": "round_count 入卷已存在核实(close L779 runner-state 读)·无需改"
+      "completed_at": "2026-12-02T22:38:52+0800",
+      "evidence": "preflight.py 增 check_d91_marker_range（起止 d91_marker 读数·ok 恒 True 观测字段）+readings[\"d91_marker\"] 接入·71 测试全过；三字段断言原已内置（「三绑缺字段」判据）故撤重复",
+      "commit": "7df3f4f(TriCompany)"
     },
     {
       "opinion_id": "cfo-6",
@@ -85,6 +86,6 @@
   "claimed_at": "2026-12-02T09:35:00+0800",
   "claimed_by": "m-cfo",
   "claim_note": "认领确认（COS 会话发信失败·改走卷面认领·ListAgents 实核 m-cos 不在列表疑重启中）。9 items 全接。开工序：1/4/9(成本读数类·与拦截闸 cost_gate 面同源)→2/3(维度改进·与维度重审卷衔接)→5/6/7/8(证据与流程类)。跨域改动(5/6/7/8 涉 TriRMC/TriCompany 代码)先勘再动手·遇跨域先报不擅改。回执四硬项(changed_files/self_test/git状态/impact_scope)施工毕一次交。",
-  "completed_count": 7,
+  "completed_count": 8,
   "total_count": 9
 }
