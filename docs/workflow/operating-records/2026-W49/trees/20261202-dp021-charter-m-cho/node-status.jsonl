@@ -3,4 +3,4 @@
 {"ts": "2026-12-02T23:40:09+0800", "tree_id": "20261202-dp021-charter-m-cho", "node": "拆派", "actor": "m-cho", "state": "done", "receipt_id": "", "content_ref": "tree-op 认领令", "recorded_by": "COS", "note": "各席树领回执"}
 {"ts": "2026-12-02T23:40:09+0800", "tree_id": "20261202-dp021-charter-m-cho", "node": "执行·回报", "actor": "m-cho", "state": "done", "receipt_id": "", "content_ref": "各席施工/验证", "recorded_by": "COS", "note": "dp018+树施工"}
 {"ts": "2026-12-02T23:40:09+0800", "tree_id": "20261202-dp021-charter-m-cho", "node": "汇录", "actor": "COS", "state": "done", "receipt_id": "", "content_ref": "tree-closeout.json", "recorded_by": "COS", "note": "树收口"}
-{"ts": "2026-12-02T23:40:09+0800", "tree_id": "20261202-dp021-charter-m-cho", "node": "验收销账", "actor": "BOD", "state": "pending", "receipt_id": "", "content_ref": "—", "recorded_by": "COS", "note": "候 BOD 签"}
+{"ts": "2026-12-03T00:50:46+0800", "tree_id": "20261202-dp021-charter-m-cho", "node": "验收销账", "actor": "BOD", "state": "done", "receipt_id": "e39dadf67", "content_ref": "—", "recorded_by": "COS（BOD 签认 12-03 batch3）", "note": "候 BOD 签"}
