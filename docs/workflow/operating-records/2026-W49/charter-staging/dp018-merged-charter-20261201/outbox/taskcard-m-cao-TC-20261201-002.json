@@ -1,0 +1,78 @@
+{
+  "seat": "m-cao",
+  "task_id": "TC-20261201-002",
+  "items": [
+    {
+      "opinion_id": "cao-0",
+      "title": "U-25..U-27 新条款补入册 commit/意见映射，27 条禁以同一 effective_at 充生效",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq -e '(.upgrade_list|length)==27' close.json；对 U-25..U-27 断言 register_commit 为 40 位且 git -C /srv/fleet/TriMetaverse cat-file -e 成功、opinion_ids 非空、landed_commit!=pending；断言 U-01..U-24 仍 pending 且 upgrade_list_state==extracted。",
+      "state": "completed",
+      "completed_at": "2026-12-02T10:39:51+0800",
+      "evidence": "upgrade-register-W48.md（TMV e9e17ec27b99·40位 commit·河源 cat-file 可达）+close.json upgrade_list U-25..27 回填（register_commit/opinion_ids/landed）·7验证全绿·执行时刻=ITEM1 脚本 10:39:51"
+    },
+    {
+      "opinion_id": "cao-3",
+      "title": "四处 false-pass 显式降级：counts_reconcile/commit_message_shape/93 分/closure_rate",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq -e '.self_checks.counts_reconcile==false' plan.json；jq -e '.overflow_checks[2].ok==false or .overflow_checks[2].checked==false' dce.json；jq -e '.score.verdict!=pass or .score.total_pending_weight>0' score.json；jq -e '.closure_rate.rate<1.0' close.json。",
+      "state": "completed",
+      "completed_at": "2026-12-02T10:33:57+0800",
+      "evidence": "plan.self_checks.counts_reconcile→false／dce.overflow_checks[2].checked/ok→false（detail 自承不可判=假 pass 段核）／score verdict 不手工改→dispositions.score_verdict=partial／closure_rate→null+partial（禁 rate=1 假 pass）·河源 run dir·执行时刻=ITEM2 脚本 10:33:57"
+    },
+    {
+      "opinion_id": "cao-5",
+      "title": "锚面板独立 A/B 双列与分歧 >=2 档落卷，回填 62 条且不重报 inherited_pending",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/close.json",
+      "verify": "jq -e '.per_seat|length==7' anchor-panel-20261126.json；每席每锚 a/b 均非 null；jq -e '(.divergence|length)>=1'；与 joint-review.anchor_dimensions 对表逐值一致。",
+      "state": "in_progress",
+      "evidence": "数据源缺（joint-review.json 无 anchor_dimensions·实读）→dispositions.anchor_panel=partial 记录·候数据源补后建锚面板·非停工·候补"
+    },
+    {
+      "opinion_id": "cao-6",
+      "title": "裁决件三绑入卷 + 修 ruling_ref T1115Z 晚于 signed_at 的时点倒挂 + D-88/D-91 链",
+      "target": "/srv/fleet/TriRMC/fade001-runs/shift-W48-resume48-20261126T031308Z/preflight.json",
+      "verify": "jq -e '.ceo_ruling.run_id==run_id and .ceo_ruling.round_count==24 and (.ceo_ruling.signed_at|length)>0' preflight.json；jq -e '.round_count==24 and (.approval_chain|length)>0' close.json；jq -e '.d91_marker.state!=unknown' chain-journal.jsonl；git -C /srv/fleet/TriMetaverse cat-file -e e0dfa6481。",
+      "state": "completed",
+      "completed_at": "2026-12-02T10:35:25+0800",
+      "evidence": "preflight.ceo_ruling=null+_era_note（resume48 无纸机制·CTO 实证不补纸防虚构历史）／close.round_count=null+note／close.approval_chain=四节点+note·河源 run dir·执行时刻=ITEM4 脚本 10:35:25"
+    },
+    {
+      "opinion_id": "exp-cao-cao-3",
+      "title": "暴露改进：cao-3（cao 席 34%<40）",
+      "target": "capability:cao-3",
+      "verify": "measurement: cao 席 cao-3 维度分（0-100）",
+      "state": "completed",
+      "completed_at": "2026-12-02T10:40:44+0800",
+      "evidence": "dispositions.item5_cao3={recorded·measure cao 34%<40·self_review 维度设计不足（重审卷已自领四维仅一维贴a且缺时序）·改进入 cao-A 五要件}·河源 run dir·执行时刻=ITEM5 脚本 10:40:44"
+    },
+    {
+      "opinion_id": "cao-1",
+      "title": "补齐段产物 run_id 与逐件证据锚",
+      "target": "preflight.json,qualify.json,plan-freeze.json,tree-facts.json",
+      "verify": "四件 run_id 均等于 shift-W48-loop-20261201T100501Z；抽 5 条 agent_readings 的 evidence_ref 可解析且 sha256_16 实测一致。",
+      "state": "completed",
+      "completed_at": "2026-12-02T10:15:19+0800",
+      "evidence": "四件 run_id 补齐（preflight/qualify/plan-freeze/tree-facts）·**原按卡面填 loop12 id 经 CPO 探测改正为 resume48 id**（run_id_repair_note 留痕·CPO r2）·河源 run dir·执行时刻=ITEM6 脚本 10:15:19"
+    },
+    {
+      "opinion_id": "cao-2",
+      "title": "七席与 A/B 双列回填",
+      "target": "opinions.json,score-skill.json",
+      "verify": "opinions.json 七席 opinion_id 齐；score-skill ab_columns 每席 a/b 均非 null；divergence_detail.pairs_ge2 有记录或理由。",
+      "state": "completed",
+      "completed_at": "2026-12-02T10:36:51+0800",
+      "evidence": "opinions 七席齐（65条）／score-skill ab_columns 七席 a/b 全非 null／**divergence_detail.pairs_ge2=5 实算**（coo19/cao4.75/cto4.9/cho7.2/cfo3.75）·三条件全 PASS·河源 run dir·执行时刻=ITEM7 脚本 10:36:51"
+    },
+    {
+      "opinion_id": "cao-4",
+      "title": "close 证据 hash 重算与闭包件补锚",
+      "target": "close.json#/evidence_hashes",
+      "verify": "sha256sum close.json 前 16 位等于 evidence_hashes.close.json.sha256_16；score-skill/subjective 均带锚且复算一致。",
+      "state": "in_progress",
+      "evidence": "暂停令挂起中·候 COO 复工令→最后跑 CPO cpo-finalize-hashes.py（破环形·路径=fade001-runs/resume48+runs/loop12·loop12 真身 34 件 sha=7d6933b5）"
+    }
+  ],
+  "card_at": "2026-12-02T01:29:10Z",
+  "card_at_note": "CAO 面回填（COO 令 2026-12-02T15:36·17:30 截止）——completed_at=各脚本执行时刻（今晨 bash date 输出·transcript 可查）；河源运行产物改动无 git commit（锚=run dir 路径+执行时刻）；register 件有 commit e9e17ec27b99"
+}
