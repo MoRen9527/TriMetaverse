@@ -1,0 +1,46 @@
+{
+  "schema_version": "v0.1",
+  "batch_id": "dp018-merged-charter-20261201",
+  "charter": {
+    "task_id": "TC-20261201-002",
+    "revision": "r1.5",
+    "fingerprint": "43b31222a5d60516",
+    "items": 119
+  },
+  "overall": "ready",
+  "trees": [],
+  "tree_note": "旧拆卡形（无树清单·CTO 08:55 定谳 dp018 验证轮兼容）",
+  "candidates": {
+    "state": "n/a（本批=数据/文档施工波·非代码候选分支）",
+    "note": "候选三件字段面=空·候代码波适用"
+  },
+  "receipts_summary": {
+    "cos": "5 PASS+2 partial(71%)",
+    "cfo": "7/9+2 pending_approval",
+    "cho": "15/16",
+    "cto": "11 done+36 in_progress",
+    "cpo": "15/15",
+    "cao": "7/8(ITEM8 终核 PASS)",
+    "fsd": "照办·0 交付"
+  },
+  "partial": [
+    {
+      "item": "cos-3",
+      "state": "pending",
+      "reason": "gate six_items 0/6=候 CTO 六项门清单语义（形已明逐 verdict+evidence_ref）"
+    },
+    {
+      "item": "cos-6",
+      "state": "resolved",
+      "reason": "R48 无纸不补·卡 verify 纠错形改形 244169e03（L12 纸三绑齐已证）"
+    }
+  ],
+  "evolution_signal": {
+    "ready": true,
+    "produced_by": "COS 收口",
+    "at": "2026-12-02T18:21:32+0800",
+    "source_note": "B 方案：evolution_gate --mode ignite 直读本件·消费戳防重（一信号一轮）"
+  },
+  "closeout_ref": "cos-closeout-bwave-dp018-20261202.md",
+  "at": "2026-12-02T18:21:32+0800"
+}
