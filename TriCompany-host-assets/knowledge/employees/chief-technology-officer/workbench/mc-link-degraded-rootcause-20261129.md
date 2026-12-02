@@ -460,3 +460,4 @@
 - **cto-6 产物腿已派（10:36·并入 dp020→15 条）**：plan 段补 risk_grading.entries（high 条 owner/mitigation/deadline 字段位）+staffing；jq 断言机械部分 FSD 落（非空/去重>1 先落形·owners 名单+减载时点候 COS+COO 会签回填·注「候会签值」）。COS 已发 COO 会签请求。
 - **COO 暂停令·已挂起（10:40）**：dp018 波新开工即停（DS 成本止损·38.21/11:10 触线说）。我面：B 组（在起）在途收口继续·C 组+dp019 扩笔挂起留原位·cap-31 核销（零成本读卷评审）照做不增。候 COO 复工令。
 - **dp020 B 组核过+跑法盲区自领（10:43）**：fadf1fe（d91 not_configured 显式态/dual_form_gate{diffs_count}/stage-dual-form.json 在 TC 1376B/approval_chain_seen）+94a9093=核过；**parity 1/1 我复跑（布局内）**——首次 FAIL=TEMP worktree 跑（测试按 dirname 推兄弟仓 TriCompany·异布局 ENOENT）**我面跑法盲区自领**（布局依赖测试勿在异布局 worktree 跑）；**C 组 4 条已提醒 FSD 挂起**（COO 令·新开工停·B 组在途已收口不受影响）。
+- **收编自领第六例（10:43·commit 8e40ba107）**：我落卷 commit 忘带 `<path>` 限定→**误卷 CPO 两件 patch 产物**（cpo-cpo0-cpo5-content-r2 .manifest/.patch·其刚落盘未提交）——内容有效不回滚·已如实知会 CPO（归属注形）+COS（台账）。**根因再犯**（22:33 立过「commit -- path」形）——**加固=commit 模板固化带 `-- "$F"`**（本行起立即执行）。族谱：CPO 1387/我 1427/CPO patch 2（本笔）——互踩族跨夜持续。
