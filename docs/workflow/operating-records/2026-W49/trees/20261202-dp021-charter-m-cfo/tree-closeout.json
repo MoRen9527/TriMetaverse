@@ -1,0 +1,55 @@
+{
+  "tree_id": "20261202-dp021-charter-m-cfo",
+  "status": "closed",
+  "closed_by": "COS",
+  "closed_at": "2026-12-02T22:40:06+0800",
+  "items": [
+    {
+      "item_id": "cfo-0",
+      "status": "done",
+      "evidence": "dp018 施工+8/9（cfo-5=7df3f4f D-91 链标记·cfo-2/3=Python 侧接入明日 30min）"
+    },
+    {
+      "item_id": "exp-cfo-cfo-cost-decomposability",
+      "status": "partial",
+      "evidence": "候 CEO 批维度表（900ad8032 patch）"
+    },
+    {
+      "item_id": "exp-cfo-cfo-guardrail-presence",
+      "status": "partial",
+      "evidence": "候 CEO 批维度表（900ad8032 patch）"
+    },
+    {
+      "item_id": "cfo-1",
+      "status": "done",
+      "evidence": "dp018 施工+8/9（cfo-5=7df3f4f D-91 链标记·cfo-2/3=Python 侧接入明日 30min）"
+    },
+    {
+      "item_id": "cfo-2",
+      "status": "done",
+      "evidence": "dp018 施工+8/9（cfo-5=7df3f4f D-91 链标记·cfo-2/3=Python 侧接入明日 30min）"
+    },
+    {
+      "item_id": "cfo-3",
+      "status": "done",
+      "evidence": "dp018 施工+8/9（cfo-5=7df3f4f D-91 链标记·cfo-2/3=Python 侧接入明日 30min）"
+    },
+    {
+      "item_id": "cfo-4",
+      "status": "done",
+      "evidence": "dp018 施工+8/9（cfo-5=7df3f4f D-91 链标记·cfo-2/3=Python 侧接入明日 30min）"
+    },
+    {
+      "item_id": "cfo-5",
+      "status": "done",
+      "evidence": "dp018 施工+8/9（cfo-5=7df3f4f D-91 链标记·cfo-2/3=Python 侧接入明日 30min）"
+    },
+    {
+      "item_id": "cfo-6",
+      "status": "done",
+      "evidence": "dp018 施工+8/9（cfo-5=7df3f4f D-91 链标记·cfo-2/3=Python 侧接入明日 30min）"
+    }
+  ],
+  "verify_ref": "dp018 卡面回填（82c27fa0f）+cfo-5（7df3f4f）",
+  "note": "8 done+1 partial（exp×2 候批）+cfo-2/3 Python 侧接入明日（CFO 判避疲劳赶工·COS 裁准）"
+}
