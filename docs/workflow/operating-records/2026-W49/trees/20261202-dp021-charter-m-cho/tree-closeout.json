@@ -1,90 +1,97 @@
 {
-  "tree_id": "20261202-dp021-charter-m-cho",
-  "status": "closed",
-  "closed_by": "COS",
-  "closed_at": "2026-12-02T22:35:36+0800",
-  "items": [
-    {
-      "item_id": "cho-0",
-      "status": "partial",
-      "evidence": "OP 侧毕（cho0-delivery+cho0-op-union·TMV 6b664bc9d）·sg 侧 plan.json 落笔候数据面/值席（外部依赖）"
-    },
-    {
-      "item_id": "cho-1",
-      "status": "done",
-      "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
-    },
-    {
-      "item_id": "cho-8",
-      "status": "done",
-      "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
-    },
-    {
-      "item_id": "cho-9",
-      "status": "done",
-      "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
-    },
-    {
-      "item_id": "cho-10",
-      "status": "done",
-      "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
-    },
-    {
-      "item_id": "exp-cho-cho-1",
-      "status": "done",
-      "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
-    },
-    {
-      "item_id": "exp-cho-cho-2",
-      "status": "done",
-      "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
-    },
-    {
-      "item_id": "exp-cho-cho-3",
-      "status": "done",
-      "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
-    },
-    {
-      "item_id": "exp-cho-cho-4",
-      "status": "done",
-      "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
-    },
-    {
-      "item_id": "exp-cho-cho-5",
-      "status": "done",
-      "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
-    },
-    {
-      "item_id": "cho-2",
-      "status": "done",
-      "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
-    },
-    {
-      "item_id": "cho-3",
-      "status": "done",
-      "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
-    },
-    {
-      "item_id": "cho-4",
-      "status": "done",
-      "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
-    },
-    {
-      "item_id": "cho-5",
-      "status": "done",
-      "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
-    },
-    {
-      "item_id": "cho-6",
-      "status": "done",
-      "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
-    },
-    {
-      "item_id": "cho-7",
-      "status": "done",
-      "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
-    }
-  ],
-  "verify_ref": "cho-0 交付件（cho0-delivery-20261202.md）+三批规格卷",
-  "note": "15 done+cho-0 partial（OP 侧毕·sg 侧面外部依赖候）；两真发现入台账（W49 OP 缺 topLevelSupplement 断档/activeTrees 期差）"
+ "tree_id": "20261202-dp021-charter-m-cho",
+ "status": "closed",
+ "closed_by": "COS",
+ "closed_at": "2026-12-02T22:35:36+0800",
+ "items": [
+  {
+   "item_id": "cho-0",
+   "status": "done",
+   "evidence": "OP 侧毕（cho0-delivery+cho0-op-union·6b664bc9d·本机复核 topLevelSupplement 8 件在位）＋sg 侧落笔毕（2589f541c OP 键·plan D 族 W49 名 7 处·SDE 读）＋CHO 复核（7e388878f 断言形 v2：跨周差集空不成立→三断言取代·todo-list-20261123 由 COS 裁留 W49）",
+   "carve_out": "「2 trees md 补主责」树名卡面未列·候卡面补明后补（非本树可闭项·不阻树闭）"
+  },
+  {
+   "item_id": "cho-1",
+   "status": "done",
+   "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
+  },
+  {
+   "item_id": "cho-8",
+   "status": "done",
+   "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
+  },
+  {
+   "item_id": "cho-9",
+   "status": "done",
+   "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
+  },
+  {
+   "item_id": "cho-10",
+   "status": "done",
+   "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
+  },
+  {
+   "item_id": "exp-cho-cho-1",
+   "status": "done",
+   "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
+  },
+  {
+   "item_id": "exp-cho-cho-2",
+   "status": "done",
+   "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
+  },
+  {
+   "item_id": "exp-cho-cho-3",
+   "status": "done",
+   "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
+  },
+  {
+   "item_id": "exp-cho-cho-4",
+   "status": "done",
+   "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
+  },
+  {
+   "item_id": "exp-cho-cho-5",
+   "status": "done",
+   "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
+  },
+  {
+   "item_id": "cho-2",
+   "status": "done",
+   "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
+  },
+  {
+   "item_id": "cho-3",
+   "status": "done",
+   "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
+  },
+  {
+   "item_id": "cho-4",
+   "status": "done",
+   "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
+  },
+  {
+   "item_id": "cho-5",
+   "status": "done",
+   "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
+  },
+  {
+   "item_id": "cho-6",
+   "status": "done",
+   "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
+  },
+  {
+   "item_id": "cho-7",
+   "status": "done",
+   "evidence": "三批规格交（144f70970/ef1905170/c4841ef34/c91898a11）·卡面回填 197b2098a"
+  }
+ ],
+ "verify_ref": "cho-0 交付件（cho0-delivery-20261202.md）+三批规格卷",
+ "note": "15 done+cho-0 partial（OP 侧毕·sg 侧面外部依赖候）；两真发现入台账（W49 OP 缺 topLevelSupplement 断档/activeTrees 期差）",
+ "cho_review": {
+  "by": "m-cho",
+  "at": "2026-12-03 00:49 +0800",
+  "verdict": "核改通过（cho-0 partial→done）",
+  "note": "16 条面齐·evidence 锚全载·carve_out 一项如实列；呈 BOD 补签"
+ }
 }
