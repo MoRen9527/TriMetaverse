@@ -1,12 +1,12 @@
 # TriMetaverse Project Workflow
 
-版本：1.0.0
+版本：2.0.0
 
-日期：2026-09-11
+日期：2026-12-03
 
-- sourceOfTruth: 本文件（TriMetaverse 项目流程书，LG-034 B2 批换代版）
+- sourceOfTruth: 本文件（TriMetaverse 项目流程书；LG-034 B2 批换代版 → 2026-12-03 IPD 定形版 v2.0.0）
 - syncMode: manual-governed（裁决面人工明示门；事实回填走 fade 自动链+commit 留痕）
-- lastSyncedAt: 2026-09-11
+- lastSyncedAt: 2026-12-03T21:24:04+0800（写前 date 现查原值）
 
 目标：以 TriMetaverse 为实验场，完成一整套 AI 原生的自动化工程交付流程。
 
@@ -18,10 +18,22 @@
 | --- | --- | --- |
 | 「TriMC 统一运行面」 | 服务域=`TriMMC`+`TriRMC`（M/R 双面），本地域=`TriMLC`+`TriRLC` | `docs/三元宇宙架构与模块说明.md` §2/§4 |
 | 「copilot chat shadow/正式接管」「`TriMetaverse V1 正式上线切换阶段`」 | 宿主切换叙事整体退役：M面=claude code runtime（实然·现役 write 面），R面=agent-core（应然·主开发中）；宿主切换仅 M面经 fade 渲染链 | LG-034 首件组审⑤（2026-09-11） |
-| 「`TriPilot → TriLC` 直连」「以 `TriLC` 为本地主入口」 | IDE 入口=`TriPilot`，CLI 入口=`trilc chat`，PC 端=`TriCade`（TriRLC 层） | 同上 |
+| 「`TriPilot → TriLC` 直连」「以 `TriLC` 为本地主入口」 | IDE 入口=`TriPilot`，CLI 入口=**`trirlc chat`**（`trilc` 保留兼容别名·沿革注见修订说明 v2.0.0），PC 端=`TriCade`（TriRLC 层） | 同上 |
 | 「`Tride` 不再作为切换后的正式宿主」 | `Tride` 已更名 `TriCode`（本地域 glue 层） | `TriMetaverse/CLAUDE.md` |
 | 本文件承载商业真源 | 商业真源=`docs/tmv-whitepaper.md`；本文件为项目流程书，不承载商业裁决 | LG-034 B2 组审（BS P1） |
 | 「未来 `ChiefProductOfficer` 上岗后转为由其主责」句式 | 现状事实句：CPO 已上岗（2026-08-01 宪章 V1.0 名册），产品域收口职责经 CEO 2026-09-11 裁按授权矩阵程序落格 | LG-034 B2 挂起项①（CEO 09-11 晨报裁后追平） |
+
+## 修订说明（2026-12-03，v2.0.0 IPD 定形版）
+
+本版按 CEO 2026-12-03 IPD 定形（十阶段骨架与时序不变·fade 填肉·四段保持）更新；旧口径逐条带新口径出处：
+
+| 退役口径 | 新口径 | 出处 |
+| --- | --- | --- |
+| 「`TriDev` 承接 phase engine＋`TriCompany` 组织参与」（分工二分） | **十阶段推进＝fade 框架工作流实例编排**（工作流编排器＝现役调度面〔TriMMC/TriRMC daemon+cron+树 deps〕正式命名·不新造）；**13 席在链内当节点执行者/裁判（不设流程外参与层）**；TriDev 旧物**三分判**：人工 gate package 递送＝作废／门禁推进+分支执行+版本签发＝并入 fade〔已在役〕／编排器＝保留升格 | IPD 联合设计 2026-12-03（CEO 修正定形·CPO+CTO 联合卷） |
+| 「`TriDev init` 执行模块初始化」 | **模块就绪检查/初始化工作流实例**（fade 形·原 TriDev init 动作工作流化） | 同上 |
+| 十阶段每段＝独立大动作（旧理解） | **十阶段骨架与时序不变**；每段内「能标准化流程的细节工作」用 fade 工作流实现（**fade 填肉**·fade-008 即示例）；**段内细节不改变阶段门** | CEO 2026-12-03 定形 |
+| 「REDTEAM/QA 并入 VERIFY-INTEGRATION」→八阶段案（曾为改善提案） | **撤**：VERIFY-INTEGRATION/REDTEAM/QA/ASSURANCE **四段保持独立·执行并行化**（fade 并行+同一收口窗+**门分设**：集成门/安全门/质量签收门/运行时保障门） | CEO 2026-12-03 拍板（CPO+CTO 联署终答） |
+| CLI 入口＝`trilc chat`（旧命令名） | 正名 **`trirlc chat`**（`trilc` 保留兼容别名） | TriRLC `package.json` bin（2026-12-03 实查） |
 
 `Development Main Controller` 等旧主控名保留为【历史】别名映射，不作现役标准名。
 
@@ -34,9 +46,9 @@
 - 每阶段必须定义输入、输出、质量门禁、失败回流。
 - 主链与阶段产物命名统一以 `docs/workflow/terminology.md` 为准（单一词汇源）。
 - 文档执行“严格模式”：正式章节禁止使用非标准别名（仅术语表、变更记录、自检命令可出现历史别名）。
-- 对开发型产品项目，项目级十阶段默认作为 canonical 流程主线，由 `TriDev` 承接 phase engine、门禁推进、版本签发与分支执行承接；`TriCompany` 负责组织 CEO / 总助 / CMO / COO / CFO / CPO / CTO 等员工在各阶段参与、补齐资料、形成可签核的版本化 gate package。
-- 对涉及既有正式模块的事项，`DISCOVERY` 阶段必须先形成 `ModuleTargetingReport`，并由 `TriDev` 对命中模块执行 `ModuleReadinessInit`（标配审计与缺口 init）后，才进入后续开发阶段。
-- 对涉及新增正式模块的事项，`DISCOVERY` 阶段必须先形成 `NewModuleBaselineRelease`（模块标配单项发布）：明确模块归属、标配件套骨架、CodeGraph 初始化与 `vendor-extraction-profile`；通过签核后由 `TriDev init` 执行模块初始化。
+- 对开发型产品项目，项目级十阶段默认作为 canonical 流程主线；**十阶段推进＝fade 框架工作流实例编排**（编排器＝现役调度面正式命名）；**13 席在链内当节点执行者/裁判**（不设流程外参与层）；`TriDev` 旧物按三分判处置（人工 gate package 递送＝作废／门禁推进+分支执行+版本签发＝并入 fade〔已在役〕／编排器＝保留升格）——详见修订说明 v2.0.0 与 IPD 联合设计（2026-12-03）。
+- 对涉及既有正式模块的事项，`DISCOVERY` 阶段必须先形成 `ModuleTargetingReport`，并由**模块就绪检查工作流实例**（fade 形·原 `TriDev init` 动作工作流化）对命中模块执行 `ModuleReadinessInit`（标配审计与缺口 init）后，才进入后续开发阶段。
+- 对涉及新增正式模块的事项，`DISCOVERY` 阶段必须先形成 `NewModuleBaselineRelease`（模块标配单项发布）：明确模块归属、标配件套骨架、CodeGraph 初始化与 `vendor-extraction-profile`；通过签核后由**模块初始化工作流实例**（fade 形·原 `TriDev init`）执行模块初始化。
 - `INTELLIGENCE` 之后每个已审核 PRD 分支，统一通过其归属模块或归属项目的模块文档协同系统落地；在 docs bootstrap 前必须先拿到 PRD 归属路由结论，不得把当前工作区根仓默认当成 docs 落点。当前阶段该路由由 `CEOChiefOfStaff` 组织；CPO 已上岗（2026-08-01 宪章 V1.0 名册），产品域收口职责经 CEO 2026-09-11 裁按授权矩阵程序落格。十阶段负责流程推进和门禁，该系统负责承接分支真源、执行记录、状态回写、流程机制和培训导读。
 - 支持两种执行形态：
   - 形态 A：主控 + 子 Agent 并行协作（推荐）
@@ -55,7 +67,7 @@
 - runtime 基线：M面=claude code runtime（实然·现役 write 面）；R面=agent-core，与 `TriRLC` 共用的自研内核（应然·主开发中）。
 - 服务域=`TriMMC`（元虚拟主控，M面）+`TriRMC`（元现实主控，R面）；本地域=`TriMLC`+`TriRLC`。
 - `TriModel`=Provider/Model 统一配置层，不承载宿主切换语义；宿主切换仅发生在 M面，经 fade 标准真源发布渲染链落项目根 `.github/`/`.claude/`。
-- PC 端=`TriCade`（TriRLC 层本地自动化+编码工具）；IDE 入口=`TriPilot`，CLI 入口=`trilc chat`。
+- PC 端=`TriCade`（TriRLC 层本地自动化+编码工具）；IDE 入口=`TriPilot`，CLI 入口=**`trirlc chat`**（`trilc` 保留兼容别名）。
 - TWF-001 任务树恢复机制保留：触发与恢复语义以 `docs/三元宇宙架构与模块说明.md` 为活文档锚；原「崩溃自动切换云端 fallback」表述随宿主切换叙事退役，本文件不再固化其触发细节。
 
 ---
@@ -99,8 +111,8 @@
 
 - 对开发型产品项目，`IPD` 不再被理解为一条独立于十阶段之外的第二套流程。
 - 更准确地说，`IPD` 是赛博公司围绕项目级十阶段的员工参与、资料组织、门禁完善和书面核签机制。
-- `TriDev` 负责十阶段 phase engine 本身；`TriCompany` 负责控制哪些员工在什么阶段参与、提交什么资料、形成什么版本化 gate package，并由总助 / CEO 决定是否放行下一阶段。
-- 当前 TriCompany source-side runtime 已开始按 `DISCOVERY -> INTELLIGENCE -> DESIGNING -> CODING -> VERIFY-INTEGRATION -> REDTEAM -> QA -> DEPLOYMENT -> ASSURANCE -> DELIVERY` 提供一比一的 ten-phase case line，并把公司员工参与、资料与核签要求挂到各 phase；当前仍未完成 PRD 分叉并行、多分支 delivery 聚合、独立 phase package schema 族和完整岗位 adapter。
+- 十阶段推进＝**fade 框架工作流实例编排**（见 §2.1 编排层口径）；**TriDev/TriCompany 分工二分退役**——TriDev 旧物三分判（递送作废／门禁+分支+版本签发并入 fade／编排器保留升格）；`TriCompany` 组织参与改为**链内节点矩阵**（13 席作为执行/裁判/编排/治理节点挂在各工作流实例内）；放行决策＝链内门节点（核签）+程序断言门。
+- 现状（过渡中）：十阶段骨架不变；段内细节按「**fade 填肉**」逐步工作流化（fade-008＝首个标准化实例·CODING/VERIFY 段已 fade 形）；旧机制描述（ten-phase case line／独立 phase package schema 族／岗位 adapter）随分工二分退役——新设计输入＝IPD 联合设计（2026-12-03 卷·`trees/ipd-optimization-20261203/`）。
 
 ## Phase 1 - DISCOVERY（需求前准备）
 
@@ -118,7 +130,7 @@
 - ModuleReadinessInitReport（如涉及既有正式模块）
 - NewModuleBaselineRelease（如涉及新增正式模块）
 
-通过条件：白皮书仅在人工审核通过后由审核人签发版本号（`WP-v*`）。阶段推进必须满足：首次发布存在版本号，或非首次发布时版本号已变更；若涉及既有正式模块，还需 `ModuleTargetingReport` 与 `ModuleReadinessInit` 已完成；若涉及新增正式模块，还需 `NewModuleBaselineRelease=approved` 且 `TriDev init` 已完成，方可进入 INTELLIGENCE。
+通过条件：白皮书仅在人工审核通过后由审核人签发版本号（`WP-v*`）。阶段推进必须满足：首次发布存在版本号，或非首次发布时版本号已变更；若涉及既有正式模块，还需 `ModuleTargetingReport` 与 `ModuleReadinessInit` 已完成；若涉及新增正式模块，还需 `NewModuleBaselineRelease=approved` 且**模块初始化工作流实例**（原 `TriDev init`）已完成，方可进入 INTELLIGENCE。
 
 ## Phase 2 - INTELLIGENCE（需求阶段）
 
@@ -152,7 +164,7 @@
 
 - 分支 docs bootstrap 的承接标准以 `../TriCompany/docs/registry/company-governance-state.md` 模块标配节（模块 docs 标准件套）为现行规范真源；本节仅保留流程视角的承接关系与推导链，件套明细不在此重述。
 - 这套系统不是十阶段主线的替代品，而是十阶段在模块仓内的具体文档与执行实现面；两者关系应理解为“主线定义流程，模块文档协同系统承接流程产物”。
-- 在创建任何 PRD 分支的 docs bootstrap 前，必须先拿到该 PRD 的归属路由结论与目标落位仓：当前阶段由 `CEOChiefOfStaff` 组织路由到正确真源并形成结论；CPO 已上岗（2026-08-01 宪章 V1.0 名册），产品域收口职责经 CEO 2026-09-11 裁按授权矩阵程序落格。若描述的是既有模块能力，则落在对应模块根下，并在 `DISCOVERY` 先完成 `ModuleTargetingReport` 与 `ModuleReadinessInit`；若描述的是 TriMetaverse 自身项目级 / 中央层能力，才允许落在 `TriMetaverse/docs/`；若描述的是尚未存在的新模块，则应在 `DISCOVERY` 先完成 `NewModuleBaselineRelease` 签核并由 `TriDev init` 落下骨架，再进入分支 docs bootstrap。
+- 在创建任何 PRD 分支的 docs bootstrap 前，必须先拿到该 PRD 的归属路由结论与目标落位仓：当前阶段由 `CEOChiefOfStaff` 组织路由到正确真源并形成结论；CPO 已上岗（2026-08-01 宪章 V1.0 名册），产品域收口职责经 CEO 2026-09-11 裁按授权矩阵程序落格。若描述的是既有模块能力，则落在对应模块根下，并在 `DISCOVERY` 先完成 `ModuleTargetingReport` 与 `ModuleReadinessInit`；若描述的是 TriMetaverse 自身项目级 / 中央层能力，才允许落在 `TriMetaverse/docs/`；若描述的是尚未存在的新模块，则应在 `DISCOVERY` 先完成 `NewModuleBaselineRelease` 签核并由**模块初始化工作流实例**（原 `TriDev init`）落下骨架，再进入分支 docs bootstrap。
 - 如涉及新的长期主模块、既有模块边界变化或中央层范围争议，当前阶段总助应先询问 `BusinessStrategy` 做范围裁决，再继续形成落位结论。
 - 若尚未形成路由结论，分支初始化必须阻断，不能因为当前打开的是某个工作区根仓就默认把样板建在该仓的 `docs/` 下。
 - 流程视角的对接关系如下（件套标准以 governance-state 模块标配节为准）：
@@ -289,6 +301,8 @@
 - 每阶段内部并行拆分
 - 更可控，便于审计与干预
 
+> 口径注（2026-12-03 v2.0.0）：模式 A/B 为执行形态历史描述；新口径＝十阶段大时序不变＋段内 fade 工作流并行编排（门分设·见修订说明 v2.0.0 与 §3 顶注）。
+
 ### 模式 B：10 Agent 全自动（实验）
 
 - 各阶段执行体自动接力（10 阶段）
@@ -336,7 +350,7 @@
 本实验重点（按 `docs/tmv-whitepaper.md` §3.1 当前实验口径重述，实然/应然不混写）：
 
 1. 建立可复用的主控编排方法（M面 claude code runtime 现役验证，实然；R面 agent-core 为主控演进目标，应然·主开发中）
-2. 沉淀 AI 原生自动化工具配置（IDE 入口=`TriPilot`，CLI 入口=`trilc chat`，PC 端=`TriCade`）
+2. 沉淀 AI 原生自动化工具配置（IDE 入口=`TriPilot`，CLI 入口=`trirlc chat`〔`trilc` 兼容别名〕，PC 端=`TriCade`）
 3. 验证“从需求到交付再到专项测试”的全链路可执行性
 
 商业真源指针：总商业模式、模块边界与宿主基线以 `docs/tmv-whitepaper.md` 为唯一商业真源；本文件为项目流程书，不承载商业裁决。
