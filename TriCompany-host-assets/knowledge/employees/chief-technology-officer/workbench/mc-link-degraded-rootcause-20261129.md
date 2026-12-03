@@ -493,3 +493,4 @@
 - **树支 rebase 后推成（00:10）**：sg 裸仓拒非 ff（防非快进）→删支重推（delete+push）成——树支新 sha 253d6e5（基 dev d9454d3）在 sg。**形记**：rebase 后支推送=删支重推（sg 无 force 面）。COS 收班报=m-coo 树终版 7adbc14df 候 BOD 签（收记）。
 - **续做批次一收（00:37·COS 收班）**：cap cto 五项自改进案收（166350269·「台账只给编号·维名自定候复读校准」如实注获认可）；下一批=批 2/3 应用面复核门（整批齐时唤）+树干外顺延。COS 收班。
 - **批 2/3 复核门核过（00:49）**：TC b5e3c84=3 文件（close_skill_spawn 8+/plan_enricher 24+/score_cli 16+·46+/2-）——coo-5 sha256 全量 64hex+evidence_ref／coo-3 migration_snapshot 独立时点链／coo-4 refresh_log+acceptance 双面对表——我跑 36 passed；链位=b5e3c84←42eb8d1(Revert) 前笔误卷 bak 自净 ✓。报号勘正收（coo-3/4=51ae29c24/e8623b512）。
+- **晨间模式·月节奏表落卷（08:10·BOD 08:10 令）**：d38b55039——§一 32 项（本月=cto 5 项自改进序〔5 传播起手/3 门禁入周报/2 裁决留痕/4 风险卷月尾/1 季版图框架〕+26 项各席面+月末复读）；§二 树干外顺延 8 件（refspec/日志/双父/备份认领=闭·s2 观察中·P3 候·cto-6 首个执行点周日 23:50·点火候令）；§三 五问式已定。回执 COS。
