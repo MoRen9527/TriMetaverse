@@ -59,13 +59,30 @@
 | 3 DESIGNING | 架构/Spec/接口文档 | **转化**：=技术方案九面子集 → 门=技术方案评审节点（评审段在链内） |
 | 4 CODING | 代码+单测·阻断即止 | **成立（已 fade 形）**：任务书→树→十段链=标准施工工作流；门=build_assertions 六族 |
 | 5 VERIFY-INTEGRATION | 测试报告 | **成立（已 fade 形·并入红队题集+评分门）**：STE 用例集+门禁·fail-closed |
-| ~~6 REDTEAM~~ | 对抗审查 | **并入 VERIFY**（CPO 段 §二 提案·技术判可行：红队=对抗题集入 verify 考卷） |
-| ~~7 QA~~ | 质量门 | **并入 VERIFY**（评分门=外围观察者机制） |
+| 6 REDTEAM | 对抗审查 | **转化**：段内 fade 工作流（对抗扫描+漏洞分级）·独立阶段保留（CEO 修正） |
+| 7 QA | 质量门 | **转化**：段内 fade 工作流（评分/门禁执行）·独立阶段保留（CEO 修正） |
 | 8 DEPLOYMENT | 发布 | **成立**（SDE 发布链现役·fade 产物承载） |
 | 9 ASSURANCE | 保障验证 | **转化**：=fade 段 10 notify+后验观测 |
 | 10 DELIVERY | 聚合交付 | **转化**：=fade 段 8-9 close 产物汇卷（cos_closeout 扩展） |
 
-- **总判**：八阶段版（REDTEAM/QA 并入 VERIFY 按 CPO 提案）——门/产物全部映射为 fade 工作流段/节点，已有复用、无则一工作流。
+- **总判（CEO 21:1x 修正·十阶段时序不变）**：**十阶段骨架与时序全不动**（八阶段并段案撤）——fade=**填肉**：每阶段内「能标准化流程的细节工作」=fade 工作流（fade-008 即示例）；人判类不进工作流（轻量直办）——门/产物映射为**段内**工作流/节点，不重构骨架。
+
+### 3.1b 段内可标准化细节工作 → fade 工作流候选（fade 填肉主体）
+
+| 阶段 | 可标准化细节工作（→fade 工作流候选） | 不强 fade 化（人判类） |
+|---|---|---|
+| 1 DISCOVERY | 模块就绪检查（targeting/readiness/init）／白皮书版本签发链／市场情报采集整理 | 方向判断·机会识别（CEO/CMO） |
+| 2 INTELLIGENCE | PRD 起草-审校链（CPO 框架→PM 完成→CPO 审）／路由落位判定／docs bootstrap | 需求优先级·用户价值（CPO） |
+| 3 DESIGNING | 技术方案评审（九面完整性+PRD 一致机检）／架构一致性校验（CodeGraph 自动）／设计资产完整性 | 架构选型·技术路线（CTO） |
+| 4 CODING | **任务书→树→十段链（已 fade·fade-008 示例）**／单测门／分支与版本签发 | 实现层架构裁决（CTO/FSD） |
+| 5 VERIFY-INTEGRATION | 测试集执行（STE 用例集）／缺陷分类复现链／集成验证 | 测试策略（STE）·风险接受（CTO） |
+| 6 REDTEAM | 对抗扫描（探针族）／漏洞分级入库 | 红队策略·攻击面（裁判席） |
+| 7 QA | 质量门执行（评分/门禁）／质量报告 | 质量方针 |
+| 8 DEPLOYMENT | 发布链（SDE 自动化）／部署验证 | 发布窗口·Go/NoGo（COO/CTO） |
+| 9 ASSURANCE | 后验观测·监控巡检（cron 族）／告警处置链 | 事故定级·止损（人判） |
+| 10 DELIVERY | 收口聚合（cos_closeout 扩展）／交付清单核对 | 交付验收签字 |
+
+- 接驳形=**「段内工作流」非「段重构」**：十阶段=大时序骨架；每段内=若干 fade 工作流实例（按 deps 串/并）+人判节点；四要件（input/output/门禁/close·可登记·可组合·失败归因）判 fade 化资格。
 
 ### 3.2 TriDev phase engine 三分判
 
