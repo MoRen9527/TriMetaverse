@@ -47,13 +47,53 @@
 | 门形 | 阶段通过条件（人工核签为主） | **产物+断言门×核签节点入链**（两句式） |
 | 席位置 | TriCompany 组织参与（流程外） | **链内节点**（执行者/裁判·裁在链内·候 CTO 段引擎形） |
 
-## §三 · 技术段（CTO 署·候其初稿并入）
+## §三 · 技术段（CTO 署·初稿 v0.1 已并入·详见同树 `cto-tech-section-20261203.md`）
 
-> 占位：CODING→DELIVERY 段设计（fade 十段嵌段/引擎合流/TriDev phase engine 三分判〔作废/并入 fade/保留编排器〕）＋「每工作=fade 工作流」可判定条件＋编排器层定义——候 CTO 技术段初稿（其 21:07 告知今晚先出·呈 BOD 前与 CPO 对齐措辞一次）。
+### 3.1 十阶段转化表（「一切 fade 工作流化」后逐段判）
 
-## §四 · 技术段（续）（CTO 署·候）
+| 阶段 | 旧门/产物 | 新形判 |
+|---|---|---|
+| 1 DISCOVERY | ModuleTargetingReport/ReadinessInit/BaselineRelease | **成立**（真前置）→「模块就绪检查」fade 工作流（一工作流产报告+判定） |
+| 2 INTELLIGENCE | 白皮书版本门/PRD 路由落位 | **转化**（产品段裁）→门=工作流节点 |
+| 3 DESIGNING | 架构/Spec/接口文档 | **转化**：=技术方案九面子集 → 门=技术方案评审节点（评审段在链内） |
+| 4 CODING | 代码+单测·阻断即止 | **成立（已 fade 形）**：任务书→树→十段链=标准施工工作流；门=build_assertions 六族 |
+| 5 VERIFY-INTEGRATION | 测试报告 | **成立（已 fade 形·并入红队题集+评分门）**：STE 用例集+门禁·fail-closed |
+| ~~6 REDTEAM~~ | 对抗审查 | **并入 VERIFY**（CPO 段 §二 提案·技术判可行：红队=对抗题集入 verify 考卷） |
+| ~~7 QA~~ | 质量门 | **并入 VERIFY**（评分门=外围观察者机制） |
+| 8 DEPLOYMENT | 发布 | **成立**（SDE 发布链现役·fade 产物承载） |
+| 9 ASSURANCE | 保障验证 | **转化**：=fade 段 10 notify+后验观测 |
+| 10 DELIVERY | 聚合交付 | **转化**：=fade 段 8-9 close 产物汇卷（cos_closeout 扩展） |
 
-> 占位：门禁程序断言与核签节点接口（与 §2.2 产品门两句式对接）／REDTEAM/QA 并入后的对抗题集与评分门接口（接 §2.1 删减提案）／与 fade-001/fade-008/DEM-027 接驳点。
+- **总判**：八阶段版（REDTEAM/QA 并入 VERIFY 按 CPO 提案）——门/产物全部映射为 fade 工作流段/节点，已有复用、无则一工作流。
+
+### 3.2 TriDev phase engine 三分判
+
+| 旧能力 | 判 |
+|---|---|
+| 人工 gate package 递送 | **作废**（fade close/receipt 已代） |
+| 门禁推进 | **并入 fade**（build_assertions/evolution_gate·已实现） |
+| 分支执行 | **并入 fade**（树支/候选支·已实现） |
+| 版本签发 | **并入 fade**（sha/tag/close 契约·已实现） |
+| 工作流编排本身 | **保留·升格「工作流编排器」层**（=现役调度面〔TriRMC cron/daemon+树 deps〕正式命名·不新造） |
+
+### 3.3 「每工作=fade 工作流」四要件
+
+①input/output/门禁/close（十段形）②可登记（编排器/树账）③可组合（deps）④失败有归因（fail-closed+journal）。**反例**：纯咨询/一次性判断/会议——不强工作流化。
+
+### 3.4 编排器层定义
+
+编排器=调度/时序/依赖解析（N 工作流按 deps 组合成 IPD 大流程）·载体=现役调度面升格·**fade 链=内环执行器**——两层一栈不新造。
+
+### 3.5 13 席链内角色
+
+执行席（FSD/SDE/STE/RDT）=执行节点；裁决席（CTO/CPO/COO）=评审/门节点；协调席（COS/总助）=编排调度节点；治理席（CAO/CHO/CFO）=裁判/审计节点。
+
+## §四 · 技术段（续）（CTO 署）
+
+- **门禁程序断言×核签节点接口**（接 §2.2 产品门两句式）：断言门=机械判（build_assertions/四门·fail-closed）；核签节点=人判（席节点在链内·签=close 契约字段）——**两句式**=「机器断言过 + 席核签过」双条件（缺一不推进）。
+- **REDTEAM/QA 并入接口**（接 §2.1 删减提案）：对抗题集=verify 考卷的「对抗题区」（样本注入形·现役对抗探针族）；评分门=外围观察者（a/b 评分 in-chain·grade 非 null）——**并入后省两独立阶段门**。
+- **与 fade-001/fade-008/DP-058 接驳点**：fade-001=十段链本体（基线）；fade-008=标准化改造（PACE→十段/四表互证/自进化）；DP-058=采纳链（候选→验证→merge+tag）——三者=CODING/VERIFY 段内实现面。
+- **风险**：全工作流化形式主义膨胀（以 3.3 反例封）；迁移分期=先 CODING/VERIFY（已 fade）→DISCOVERY 前置→ASSURANCE/DELIVERY。**工作量≈3-4 周**。
 
 ## §五 · 联合提交
 
