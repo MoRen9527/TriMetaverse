@@ -24,13 +24,13 @@
 | 1 DISCOVERY | 白皮书 WP-v*·模块基线件 | ①白皮书起草/版本签发流 ②模块就绪检查流（ModuleTargetingReport/ReadinessInit/BaselineRelease 判据化） | CEO 方向拍板 |
 | 2 INTELLIGENCE | PRD（需求正身）·原型/用户故事 | ①PRD 起草流（plan skill 化·CPO 框架→PM 完成→CPO 审）②需求拆 N 产品矩阵流 ③测试集引用位校验流 | 需求价值判断/优先级拍板 |
 | 3 DESIGNING | 技术方案/Spec/接口文档 | ①技术方案起草流（CTO）②架构评审联审流（节点化）③接口文档生成/校验流 | 架构方向取舍 |
-| 4 CODING | 代码+单测 | （候 CTO 段详化：任务书→树→十段链已 fade 形） | — |
-| 5 VERIFY-INTEGRATION | 测试报告 | （候 CTO 段：STE 用例集+门禁流） | — |
-| 6 REDTEAM | 红队扫描报告 | （候 CTO 段：对抗题集/探针流·**段保留不并**） | — |
-| 7 QA | 质量门 | （候 CTO 段：评分门流·**段保留不并**） | — |
-| 8 DEPLOYMENT | 部署结果+运维手册 | （候 CTO 段：SDE 发布链） | — |
-| 9 ASSURANCE | 保障验证报告 | （候 CTO 段：后验观测流） | — |
-| 10 DELIVERY | 统一交付包 | （候 CTO 段：聚合交付流·销账=BOD todo 划项） | — |
+| 4 CODING | 代码+单测 | ①**任务书→树→十段链流（已 fade 形·fade-008 即示例）** ②单测门流（build_assertions 六族） ③分支/版本签发流 | 实现层架构裁决（CTO/FSD） |
+| 5 VERIFY-INTEGRATION | 测试报告 | ①STE 用例集执行流 ②缺陷分类/复现链 ③集成验证流 | 测试策略取舍（STE）/风险接受（CTO） |
+| 6 REDTEAM | 红队扫描报告 | ①对抗扫描流（探针族） ②漏洞分级入库（**段保留不并**） | 红队策略/攻击面取舍（裁判席） |
+| 7 QA | 质量门 | ①质量门执行流（评分/门禁） ②质量报告生成（**段保留不并**） | 质量方针 |
+| 8 DEPLOYMENT | 部署结果+运维手册 | ①SDE 发布链流（自动化） ②部署验证流 | 发布窗口·Go/NoGo（COO/CTO） |
+| 9 ASSURANCE | 保障验证报告 | ①后验观测/监控巡检流（cron 族） ②告警处置链 | 事故定级·止损决策 |
+| 10 DELIVERY | 统一交付包 | ①收口聚合流（cos_closeout 扩展） ②交付清单核对（销账=BOD todo 划项） | 交付验收签字 |
 
 ### 2.2 产品门（不变·两句式）
 
