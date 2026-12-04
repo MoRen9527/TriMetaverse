@@ -41,3 +41,21 @@
 ## 使用依据
 
 charter.md（CEO 10:4x 批）；FSD 预勘卷；本席开工前置（dev@521a7fb·src 缺省 8710 实锚·8710 零监听/8712 活体实勘）；CPO 产品定义 4fcb9a6cd（session-bridge 留 daemon 明）；D-39/D-46/D-47。
+
+---
+
+## 补裁 R2·下沉对表语义分级（E2E 实证字面缺口勘正·2026-12-04 12:0x CST）
+
+**缺口实证**：Q3 裁文「版本+双哈希全匹配=apply·任一不齐=拒用」按字面实现→正常升版（v1→v2）必然拒载→SinkConsumer 只能首拉不能升级（FSD E2E 实锚：publish v2→rejected:version_mismatch）。**裁文勘正=（三值语义分级）**：
+
+| 条件 | 判定 |
+|---|---|
+| fetched.version **>** held.version | **升级面**：selfConsistent(fetched) 自洽即 apply（原子落盘+held 更新）——版本单调来源=OS publish 单调+1 保证 |
+| fetched.version **==** held.version ∧ 双哈希全等 | 同版本同体=幂等 no-op（不重复落盘） |
+| fetched.version == held.version ∧ 哈希异 | 拒载+告警（同版本异体=篡改/损坏面） |
+| fetched.version **<** held.version | 拒载+告警（版本倒退/错序防回滚） |
+| 不可达 | 不阻塞·保留现值（既有形） |
+
+**实现形裁**：SinkConsumer 判定面加版本分级；verifySnapshot 保留为「同版本对表」工具（纯等值判定不掺版本语义——职责分离）。fail-closed 总基调不变（任何拒载=保留现值+告警不被清除）。
+**白盒要求**：升级 v1→v2 applied／同版本同体 no-op／同版本异体拒／倒退拒／跳版 v1→v3 applied（拉取总是最新体，无需中间版本）五例。
+**注**：本次=裁文工程语义勘正（非设计翻案）——真值源以本补裁为准（E2E 抓出的语义缺口=验收②价值实证，FSD 测试盲区自省如实记）。
