@@ -1,0 +1,47 @@
+# DEM-028 FSD checkpoint·验收④审计链毕+⑤基线读数（六验收件全谱达）
+
+- 执行: m-duty-fsd（主码席）；令面=CTO ④点名启（三锚裁形）+⑤基线对读数指示
+- 交付锚: **TriRMC dev a39e926**（推 sg ✓·单笔 revert 一键形）
+- 现查: **2026-12-04T04:0xZ**（D-47）
+
+## 一 · ④三锚落地对表
+
+| 锚 | 落地 |
+|---|---|
+| ①append-only journal | src/os/audit-journal.ts（三事件型 executor_registered/config_published/task_dispatched·时间戳+三值+任务 id·D-46 载荷零敏感·零 throw） |
+| ②读面机器可读 JSON | GET /v1/audit?limit=N（未启用=404 audit_not_enabled·CLI 直读=journal.read API） |
+| ③对账锚 | executor onAudit 载荷 **daemon_task_id**（OS task_id ↔ daemon 回执 task id 同事件链） |
+
+## 二 · E2E 证据链（8715 b 实例实测）
+
+register + config_published + task_dispatched 三事件全落 → GET /v1/audit 读面通 → **对账锚：os_task_id=tk-os-audit-1 ↔ daemon_task_id=task_3**（真派发 ok:true reply=AUDITOK）——证据链一条成立（CTO 裁「不必全量对账系统」）。
+
+## 三 · ⑤基线对比读数（8710 基线 pid 1110066）
+
+- healthz：**ok=true·service=trirmc·mcLedger=ok**
+- cron：**enabled=true·jobCount=0·degraded=false·consecutiveFailures=0**
+- 存活性：pid 1110066 在役 19m+（cmd=node dist/src/index.js）
+- 回归面证据：本席全部改动（OS 新件+挂接缺省 off）后基线实例在役零扰——全仓测试 145/115/6/24 同款（6 fail=SSE/chat 预存族）
+- 8710 桥面 502=dsh 环境面缺（基线实例未配 dsh 依赖·非本席链·b 实例已证全链）
+
+## 四 · 六验收件全谱现势
+
+| # | 件 | 现势 |
+|---|---|---|
+| 1 | OS 独立起停（断网照动） | OS 侧自证✓（双向完整联测候 STE/CM 面） |
+| 2 | 配置下沉闭环 | **端到端通✓**（publish→拉→apply→noop） |
+| 3 | dsh 驱动通 | ✓（E2E ok:true AUDITOK/PONG·T2 前缀修） |
+| 4 | 审计链 OS 侧可读 | **✓**（journal+读面+对账锚证据链） |
+| 5 | 回归不破 | 基线侧读数✓（healthz/cron/存活性）+全仓测试同款——完整门候 STE 判 |
+| 6 | 跨域实证 | ✓（全程 TriMMC 席组远程） |
+
+## 五 · 残面
+
+1. STE 门禁/验收判读面（六件收口裁定归 STE+COS）
+2. 瘦身第二段=候验收销账后独立窗（CTO 裁）
+3. OS 服务宿主化（systemd/tmux 常驻）=部署窗面候 SDE
+4. 8710 基线 dsh 环境面（旁路观测·非本席链）
+
+## 六 · 使用依据
+
+CTO ④点名+⑤指示令面；audit 白盒 4 例+E2E 实录；TriRMC a39e926 diff；8710/8715 实探读数
