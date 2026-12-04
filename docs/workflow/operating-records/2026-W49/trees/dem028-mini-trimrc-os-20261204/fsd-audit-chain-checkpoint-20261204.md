@@ -45,3 +45,12 @@ register + config_published + task_dispatched 三事件全落 → GET /v1/audit 
 ## 六 · 使用依据
 
 CTO ④点名+⑤指示令面；audit 白盒 4 例+E2E 实录；TriRMC a39e926 diff；8710/8715 实探读数
+
+## 七 · 口径注（STE 门反馈回填·2026-12-04）
+
+1. **测试口径如实注**：本卷及前卷「全仓 145/115/6/24」= `test/` **顶层 *.test.ts 子集**跑法
+   （`find test -maxdepth 1`·不含 test/fade001|test/orchestration|test/e2e 子目录）；
+   字面 `npm test` 全量=731 tests（STE 以字面+基线对照 521a7fb（690/683/7）证零新增=权威判）。
+   后续 checkpoint 增列双口径（顶层子集+字面全量）。
+2. **main auditPath 注入面**：`start:os` 起法 /v1/audit=404（auditPath 仅测试/E2E 构造注入）——
+   env 注入一行形（TRIRMC_OS_AUDIT_PATH→opts.auditPath）候 CTO 裁是否销账前补。
