@@ -2,7 +2,7 @@
 
 ## 元信息头
 
-> 版本: `v0.1.0`（方案·候 COS/BOD 核·施工=SDE）
+> 版本: `v0.2.0`（COS 硬要求采纳·未运行不起副本只告警）
 > version_approved_by: `pending`
 > cao_reviewed_by: —
 > cao_review_at: —
@@ -13,7 +13,7 @@
 > publishTier: source-only
 > supportPublishedCopy: —（无发布拷贝·条件免填·禁造假）
 > supportSyncRule: —（无发布拷贝·条件免填）
-> lastSyncedAt: `2026-12-04T09:27:03+0800`（现查原值）
+> lastSyncedAt: `2026-12-04T09:30:10+0800`（现查原值）
 
 - 令源：COS 09:24 派工（BOD 令转）——会话级 cron 三次丢跳（12-03 09:28／12-04 08:27／09:07）·根因之一=S0 低电量待机（Kernel-Power 506/507·如 08:12:52→08:42:04）期间会话级 cron 不跑·且随会话结束消失。
 - 约束：①信到箱≠信到人·须唤醒 ②避开 :00/:30 ③无窗纪律（D-29）④会话重启后可用·投递目标唯一 ⑤待机态下 schtasks 执行/唤醒须答。
@@ -37,7 +37,8 @@ schtasks「COS-Patrol-Tick」(每 20min·:07/:27/:47·WakeToRun)
   → wscript launcher.vbs（D-29 无窗）
     → powershell tick.ps1：
         1) 读「COS 会话 id」真源位（文件·由 COS 启动器写入·席位重启后重写=约束④唯一）
-        2) `claude --resume <cos_session_id> -p "<巡检 prompt 原文>"`（运行中=投递唤醒；未运行=起副本并落「需人工」告警）
+        2) **前置探测**（COS 硬要求 09:28·未运行不起副本只告警）：进程面核该会话活（运行中才投；不活=跳过投递+log 告警「COS 会话不活·候 Seat-Watchdog」——**永不主动起副本**〔授权面归 CEO 明示〕）
+        3) `claude --resume <cos_session_id> -p "<巡检 prompt 原文>"`（运行中=投递唤醒）
         3) 落 tick.log（时戳/RC/会话 id）+失败 toast
 ```
 
