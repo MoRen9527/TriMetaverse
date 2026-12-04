@@ -47,6 +47,15 @@
 | ⑤回归不破 | **基线对比门协作**（SDE 基线实例）+daemon 侧全量只增不减门 |
 | ⑥跨域施工实证 | 过程面（COS 汇录·非测试断言） |
 
+### U-P1 影子运行零触断言（CTO 补案·评审面）
+
+- **P1-1** 施工分支 diff 面零触现役源：本批施工分支相对 charter 树基线 commit 的 diff 路径集 ∩ TriRMC **现役源路径**（src/ 在役面）= **∅**（机判形：`git diff --name-only <基线>...<施工分支> | grep '^src/'` 零命中，或命中面全部经 CTO 裁定的例外清单显式豁免）。
+- **P1-2** 8710 进程前后对表：起基线实例前后——8710 pid 不变+healthz 响应逐次同形（零崩零重启）。
+
+### U-P2 端口矩阵断言（CTO 补案·评审面）
+
+- **P2-1** OS 起停案内硬断言：OS 进程 **LISTEN=8714 ∧ 非 {8710/8711/8712/8713}**（ss 面读 LISTEN 端口集对表；断占 8710-8713 即红——矩阵锁死机判化·防顺延误占）。
+
 ## §二 门禁框架（照前令·python3.11/Node 按仓·白盒+只增不减）
 
 - **Node 面（TriRMC）**：`node --import /srv/fleet/.tsx-tool/node_modules/tsx/dist/loader.mjs --test <files>`（loader 直引形同前门禁口径）；全量 `npm test` node22 形。
