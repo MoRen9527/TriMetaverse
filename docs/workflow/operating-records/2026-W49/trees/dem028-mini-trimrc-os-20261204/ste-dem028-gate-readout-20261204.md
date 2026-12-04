@@ -53,3 +53,10 @@ U1 切分 4 案 ✓（7 件在位/index 依赖闭包∩{session-bridge}=∅ 机�
 CTO 门禁令面+评审终裁；五 Q 裁定卷 ac7a51890；FSD checkpoint 八卷；本席实跑 log（/tmp/dem028-{full,base}.log+probe-audit-e2e 输出）；基线 521a7fb 对照跑；用例卷 ste-test-case-preset-20261204（18 案）。
 
 —— STE 小柯（m-ste·测试席）·2026-12-04T03:50Z
+
+## §十 附记·候裁项补笔复核（2026-12-04T03:54Z·CTO 裁「销账前补」后）
+
+- **补笔锚**：TriRMC dev **30a98aa**（resolveOsAuditPath 导出+main 注入·env TRIRMC_OS_AUDIT_PATH 可覆/缺省 cwd data/os/audit.jsonl 绝对路径自动创建·data/ gitignore 实锚 :19）。
+- **白盒对表**：audit 族 5/5·**OS 白盒总 45/45** 独立复跑 ✓（44+1 与 FSD 咬合）；`build:os` rc=0。
+- **生产起法复核（30 秒级一项·本席独立跑）**：`TRIRMC_OS_PORT=8716 TRIRMC_OS_ADMIN_TOKEN=<probe> node dist/src/os/server.js` →①GET /v1/audit **200**（起态可见既有 config_published 条=缺省 data/os/audit.jsonl 跨实例累积 append-only 设计内）→②POST /v1/config/publish 200（manifest 三值）→③再 GET /v1/audit **200 新增 config_published 条可见**（sink_version=2+三值+ts）→④data/os/audit.jsonl 落盘实锚（488B·git-ignored 零入库）→⑤停 8716 干净（端口拒）。**复核 PASS**——验收④生产判据面至此=生产起法 200+事件可读成立 ✓。
+- 实例清理毕（8716 拒·零残留进程）；仓已跟踪面零改动。
