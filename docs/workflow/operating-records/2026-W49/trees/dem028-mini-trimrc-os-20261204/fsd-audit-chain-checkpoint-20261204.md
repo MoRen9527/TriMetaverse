@@ -54,3 +54,11 @@ CTO ④点名+⑤指示令面；audit 白盒 4 例+E2E 实录；TriRMC a39e926 d
    后续 checkpoint 增列双口径（顶层子集+字面全量）。
 2. **main auditPath 注入面**：`start:os` 起法 /v1/audit=404（auditPath 仅测试/E2E 构造注入）——
    env 注入一行形（TRIRMC_OS_AUDIT_PATH→opts.auditPath）候 CTO 裁是否销账前补。
+
+## 八 · CTO 补笔令回填（2026-12-04·销账前最后一件）
+
+- **交付锚：TriRMC dev 30a98aa**（推 sg ✓·单笔 revert 形）
+- 补形：resolveOsAuditPath 导出函数（env TRIRMC_OS_AUDIT_PATH 可覆·缺省 cwd data/os/audit.jsonl 绝对路径自动创建·data/ gitignore 零入库）+main 注入——**生产起法 /v1/audit 可读**（验收④判据生产形成立）
+- 白盒 +1（env 可覆/缺省形）——audit 族 5/5·OS 白盒总 **45/45**
+- **生产形稳态实测**：build:os→TRIRMC_OS_PORT=8714 start:os→GET /v1/audit **200**→publish→entries=[config_published] 可见→data/os/audit.jsonl 落盘→stop 干净
+- 全仓顶层子集 145/115/6/24 零新增
