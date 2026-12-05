@@ -1,0 +1,46 @@
+{
+  "tree_id": "20261205-tcos-persist",
+  "parent_charter": "CEO 令 OS 六件序③常驻生产形态（CTO 设计 a5c1f7cea：systemd tcos.service·影子→常驻三验切门·回滚单命令）",
+  "week": "2026-W49",
+  "items": [
+    {
+      "id": "tp-1",
+      "title": "systemd 独立 unit `tcos.service` 落纸（该 repo 路径两档←A 档前/后·照 CTO 设计卷）",
+      "target": "unit 文件（落纸态·不安装）",
+      "owner_seat": "m-sde",
+      "verify": "unit 文件内容=设计卷逐条对表（路径两档/启动命令/User=fleet/日志位）·落纸不安装",
+      "rollback": "删文件",
+      "depends": []
+    },
+    {
+      "id": "tp-2",
+      "title": "影子→常驻三验切门执行（候 CEO 定点+拍后窗）",
+      "target": "8714 OS 服务起停",
+      "owner_seat": "m-sde",
+      "verify": "三验齐（起验双字段 tri-company-os/legacy·L1 探针 8714·回滚单命令实测可回）→ 切常驻",
+      "rollback": "单命令回滚（设计卷载形）",
+      "depends": ["tp-1"]
+    },
+    {
+      "id": "tp-3",
+      "title": "8714 入 L1 探针（候 SDE 探针矩阵）",
+      "target": "L1 探针配置",
+      "owner_seat": "m-sde",
+      "verify": "8714 探针条目生效（健康面纳入监控环）",
+      "rollback": "移除条目",
+      "depends": ["tp-2"]
+    }
+  ],
+  "owner_seat": "sde（执行）/ cto（设计）",
+  "executor_domain": "SDE 执行·CTO 设计 a5c1f7cea",
+  "deps": "**件面（tp-1 unit 落纸）=即时可拆可做**；**施工面（tp-2/tp-3 systemd 起停）=候 CEO 定点（CTO 设计呈 CEO 定）+12-06 23:50 拍后**（拍前只读纪律·部署面）；顺序执行不排窗（CEO 令）。",
+  "sla": "件面即时·施工面候 CEO 定+拍后",
+  "created_by": "m-coo（D-27 拆树派工）",
+  "created_at": "2026-12-05T16:29+0800",
+  "authorization": {
+    "cos_by": "COS（令流转·CEO 六件序）",
+    "coo_countersign": "COO·已签·本树即派工令（D-27 v4）",
+    "authorized_at": "2026-12-05T16:29+0800",
+    "order_ref": "CEO 令 OS 六件序③（BOD 转）·CTO 设计 a5c1f7cea（呈 CEO 定）"
+  }
+}
