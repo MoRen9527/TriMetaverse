@@ -1,0 +1,46 @@
+{
+  "tree_id": "20261205-ipd-stage-machine-v0",
+  "parent_charter": "CEO 2026-12-05 IPD 十阶段程序化令（BOD 11:37 转·CTO 方案 ipd_stage_machine.py·ETA 3-4 天）",
+  "week": "2026-W49",
+  "items": [
+    {
+      "id": "ipd-sm-1",
+      "title": "ipd_stage_machine.py v0 最小件（状态机+门挂点+stage journal+CLI status/advance/receipt）",
+      "target": "TriCompany/runtime/cognition/ipd_stage_machine.py",
+      "owner_seat": "m-fsd",
+      "verify": "白盒五案可跑：①顺序通过②跳段拒③门缺断言拒④核签缺拒⑤journal 三事件（enter/gate/receipt）齐全 → EXIT=0",
+      "rollback": "git revert 本笔（分支上·不触主检出）",
+      "depends": []
+    },
+    {
+      "id": "ipd-sm-2",
+      "title": "白盒五案测试集（STE 独立复跑形）",
+      "target": "TriCompany/runtime/cognition/test_ipd_stage_machine.py",
+      "owner_seat": "m-ste",
+      "verify": "pytest 五案全绿+独立复跑（非作者手测·STE 自跑）",
+      "rollback": "git revert 本笔",
+      "depends": ["ipd-sm-1"]
+    },
+    {
+      "id": "ipd-sm-3",
+      "title": "stage 1-2 实通试跑（Discovery→Intelligence 两段按序跑通）",
+      "target": "运行记录卷（trees/20261205-ipd-stage-machine-v0/stage1-2-run-log.md）",
+      "owner_seat": "m-fsd",
+      "verify": "CLI status 显示 stage=2·advance 两次均通过门户·journal 落三事件·测试读数在卷",
+      "rollback": "重跑（无副作用·状态机可重置）",
+      "depends": ["ipd-sm-2"]
+    }
+  ],
+  "owner_seat": "cto（ accountable·技术面裁决）",
+  "executor_domain": "本地 FSD 主笔（2-3 天）+ STE 测试（1 天）——CTO 点将照 BOD 转",
+  "deps": "企业十段清单源=COS workbench archived-cases/IPD-20260527-034923/autopilot-packages/（01-discovery 至 10-*）·段间依赖=严格顺序（跳段拒）·无并行段",
+  "sla": "一段一段推进：stage 1-2 通→逐段扩 3-10（每段一收口）；本树只承 stage1-2 首件",
+  "created_by": "m-coo（D-27 拆树派工）",
+  "created_at": "2026-12-05T11:52+0800",
+  "authorization": {
+    "cos_by": "COS（令流转 11:37）",
+    "coo_countersign": "COO·已签·本树即派工令（D-27 v4·COS 交单 BOD 转）",
+    "authorized_at": "2026-12-05T11:52+0800",
+    "order_ref": "CEO 2026-12-05 IPD 令原文（BOD 11:37/11:51 转）——「先把 IPD 十段的时序用程序化做出来，卡住时序……一个段一个段的实现测试落地」"
+  }
+}
