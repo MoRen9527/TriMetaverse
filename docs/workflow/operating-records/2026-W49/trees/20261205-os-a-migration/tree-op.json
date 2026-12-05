@@ -1,0 +1,55 @@
+{
+  "tree_id": "20261205-os-a-migration",
+  "parent_charter": "CEO 令 OS 六件序②二期 A 档迁移（BOD 转·CTO checklist 4ffffb436：TriRMC/src/os→TriCompany/src/os）",
+  "week": "2026-W49",
+  "items": [
+    {
+      "id": "am-1",
+      "title": "源码平移：TriRMC/src/os 11 件+README → TriCompany/src/os（dist 不迁·new TS 工具链面=TriCompany 建 src/+package.json）",
+      "target": "TriCompany/src/os/ + TriRMC/src/os 移除",
+      "owner_seat": "m-sde",
+      "verify": "§一清单 11 件+README 全到位·dist 未迁·文件级逐一核（checklist §一）",
+      "rollback": "双仓双 revert 对称（§三）",
+      "depends": []
+    },
+    {
+      "id": "am-2",
+      "title": "引用面扫描与随迁：env 名不动/start:os 迁/systemd 接口注/文档随迁（实锚=OS 自含零跨仓 import）",
+      "target": "引用点清单（checklist §二 五项逐一核）",
+      "owner_seat": "m-sde",
+      "verify": "grep 实锚复核零跨仓 import·env/start/systemd/文档四处核（checklist §二）",
+      "rollback": "git revert am-1 连带",
+      "depends": ["am-1"]
+    },
+    {
+      "id": "am-3",
+      "title": "双仓构建过（TS 工具链面新建后两端构建绿）",
+      "target": "两仓构建输出",
+      "owner_seat": "m-sde",
+      "verify": "TriRMC 构建绿 + TriCompany 构建绿（新 src/+package.json 生效）",
+      "rollback": "git revert",
+      "depends": ["am-2"]
+    },
+    {
+      "id": "am-4",
+      "title": "verify 五条（A 档口径照 BOD 勘正〔终位 TriCompany/src/os〕/双仓构建/起验双字段/接口真链路/8710 零扰+真根零触）",
+      "target": "verify 记录卷",
+      "owner_seat": "m-ste",
+      "verify": "五条逐一读数落卷——其中「8710 零扰+真根零触」=8710 部署面验收**排 12-06 23:50 拍后**（拍前只读纪律）",
+      "rollback": "—",
+      "depends": ["am-3"]
+    }
+  ],
+  "owner_seat": "sde（执行）/ cto（checklist 与门禁）/ ste（verify 独立位）",
+  "executor_domain": "SDE 执行·估≈1-2 天（纯平移强锚）",
+  "deps": "起跑=即时（源码面 am-1/2/3 即刻推进·CEO 令「顺序执行·不排窗」）·**8710 部署/起验面（am-4 尾项）=排 12-06 23:50 拍后**（拍前只读纪律·与改名窗拍窗保护款同形）；CTO checklist=4ffffb436（§五施工形·单独任务书）",
+  "sla": "≈1-2 天（源码面即时·部署面拍后）",
+  "created_by": "m-coo（D-27 拆树派工）",
+  "created_at": "2026-12-05T16:30+0800",
+  "authorization": {
+    "cos_by": "COS（令流转·CEO 六件序）",
+    "coo_countersign": "COO·已签·本树即派工令（D-27 v4）",
+    "authorized_at": "2026-12-05T16:30+0800",
+    "order_ref": "CEO 令 OS 六件序②（BOD 转·「没有明日交付只有顺序执行」）·CTO checklist 4ffffb436"
+  }
+}
