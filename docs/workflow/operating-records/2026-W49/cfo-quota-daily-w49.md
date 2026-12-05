@@ -1457,3 +1457,21 @@
 - **⑥⑦ 免发**（LG-097 W49 第 17 例·通道 C·双轨全可读）。
 
 〔落款 2026-12-05T14:30:25+0800 现查〕
+
+## 2026-12-05（周五）16:34 **dsh 凭据值面确认（CTO 裁前置·SDE/CRO 双问）**
+- **问**：dsh 的 `DEEPSEEK_API_KEY` 需更新为现役 DS key（现=旧 revoke 6863 位）·CTO 判 7cdb 位·请 CFO 一句确认（消费面最终权）。
+- **★实测指纹表（16:34:26 现查·D-46 只给尾4/sha16·全值不回显）**：
+  | 位 | len | 前8 | **尾4** | **sha16** | 判 |
+  |---|---|---|---|---|---|
+  | **`settings.json` ANTHROPIC_AUTH_TOKEN** | 35 | **sk-1e2d4** | **7cdb** | **423d918ce078fae6** | **现役 DS key ✓**（base=api.deepseek.com/anthropic） |
+  | `.env` DEEPSEEK_API_KEY | 35 | sk-01afb | **6863** | 7c310041469d7d76 | **旧 revoke ✗** |
+  | `settings.presets/deepseek.txt` | 35 | sk-01afb | 6863 | 7c310041469d7d76 | 同上（同把） |
+  | `sg-glm-direct` | 49 | f56c1e3c | **Dmsf** | cdf631a8416e7a72 | **GLM·与 DS 无关** |
+- **★确认结论**：**a) 7cdb = DS 原生 key ✓**／**b) 无别的有效位**（6863 已 revoke）。
+- **★★纠正两处（防落错值）**：
+  1. **SDE 问的「d9Tx」= GLM 那把**（12-04 CEO 切 GLM 时 len=49·已退出）——**现 GLM 尾4=Dmsf·与 DS 无关**
+  2. **★★「ANTHROPIC_AUTH_TOKEN 与 DEEPSEEK_API_KEY 同值同源」= 不成立**——`.env` 的 6863（旧 revoke）vs `settings.json` 的 7cdb（现役）**完全不同**·**若 SDE 按「同源」从 `.env` 取值会落旧 key·dsh 重探仍 AUTH invalid**
+- **落值正形（已告 SDE）**：**从 `settings.json` 的 `env.ANTHROPIC_AUTH_TOKEN` 取**（尾4=7cdb·sha16=423d918ce078fae6）→ 落 `.dsh/.credentials.yaml` → **重探 AUTH 应通过**（我的活体旁证：同 key 打 DS balance=200·余额 112.30）。
+- **★这是今日第三处「位错」风险点**（前两处=我早 401/GLM 切）——**「同源」这个说法本身就是位错的温床**（两个名字相近的 key 位·值却不同）。
+
+〔落款 2026-12-05T16:34:55+0800 现查〕
