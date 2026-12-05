@@ -5,10 +5,10 @@
   "items": [
     {
       "id": "am-1",
-      "title": "源码平移：TriRMC/src/os 11 件+README → TriCompany/src/os（dist 不迁·new TS 工具链面=TriCompany 建 src/+package.json）",
+      "title": "源码复制平移：TriRMC/src/os 11 件+README → TriCompany/src/os（dist 不迁·new TS 工具链面=TriCompany 建 src/+package.json·**复制非移动·TriRMC 原面不动·删源候二期**〔CTO 16:29 裁五项追认注〕）",
       "target": "TriCompany/src/os/ + TriRMC/src/os 移除",
       "owner_seat": "m-sde",
-      "verify": "§一清单 11 件+README 全到位·dist 未迁·文件级逐一核（checklist §一）",
+      "verify": "§一清单 11 件+README 全到位·dist 未迁·文件级逐一核（checklist §一）·**TriRMC 原面零动（复制形·非移除·删源候二期）**",
       "rollback": "双仓双 revert 对称（§三）",
       "depends": []
     },
@@ -28,7 +28,7 @@
       "title": "双仓构建过（TS 工具链面新建后两端构建绿）",
       "target": "两仓构建输出",
       "owner_seat": "m-sde",
-      "verify": "TriRMC 构建绿 + TriCompany 构建绿（新 src/+package.json 生效）",
+      "verify": "TriRMC 构建绿 + TriCompany 构建绿（新 src/+package.json 生效）·**口径=dist 可用+债具名（TS2307 等如实记）·非 tsc 零错**",
       "rollback": "git revert",
       "depends": [
         "am-2"
@@ -58,6 +58,6 @@
     "authorized_at": "2026-12-05T16:30+0800",
     "order_ref": "CEO 令 OS 六件序②（BOD 转·「没有明日交付只有顺序执行」）·CTO checklist 4ffffb436"
   },
-  "updated_at": "2026-12-05T19:30+0800",
-  "update_note": "CEO 改裁即刻推：am-4 由「拍后」改「即刻」（避拍窗±1h）"
+  "updated_at": "2026-12-05T19:33+0800",
+  "update_note": "勘注：am-1 形=追认复制形（复制非移动·原面不动·删源候二期）；am-3 构建绿口径=dist 可用+债具名非 tsc 零错（CTO 裁·COS 转）"
 }
