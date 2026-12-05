@@ -571,3 +571,4 @@
 - **stage3-4 精化核过（16:54·9238f1e·14/14）**：段 3 四断言（_NINE_FACES 九面逐面机检缺面具名/CodeGraph modules_consistent+refs/评审核签 signer）+段 4 五断言（chain.running+run_id 不改链/build 六族/单测门/分支签发）——白盒我复跑 14/14（含段 3 跳段拒）→STE 序照。即时窗 40min。5-10 合卷补纪律节（b3ea213a3）。
 - stage3-4 门禁毕（16:55·STE PASS 0ca6b5463）：14/14 复现+独立 8/8+四探全绿（不改链 ZERO 字样强证）→转 COS 验收；5-10 实装单已发 FSD；CPU 批+COS 代裁授权照。
 - 5-10 实装核过（16:57·2656a56·17/17）：段 6 具名豁免三齐（approver/reason/journal_ref·无具名 fail-closed）/段 10 全链回执齐——白盒我复跑 17/17→STE 序照。
+- da-2 STE 三齐复验好（ok-ste）；preset 观察判 da-3 两阶（阶一 echo 通/阶二 preset 服务起后带 preset）；STE 备形照两阶+⑥锚复用 tj 形。
