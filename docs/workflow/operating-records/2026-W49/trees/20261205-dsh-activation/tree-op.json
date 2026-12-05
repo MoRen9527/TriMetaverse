@@ -28,7 +28,10 @@
       "owner_seat": "m-sde",
       "verify": "真任务走通 spawn→output 回→audit 双 id 落→task_journal 见条目（⑥反查首写验收锚同此）",
       "rollback": "dispatch 侧开关（TCOS_* 系）",
-      "depends": ["da-1", "da-2"]
+      "depends": [
+        "da-1",
+        "da-2"
+      ]
     },
     {
       "id": "da-4",
@@ -42,7 +45,7 @@
   ],
   "owner_seat": "sde（执行）/ cto（方案）/ ste（测）",
   "executor_domain": "SDE 0.5-1 天+STE 测（照 CTO 方案 1b508abd5）",
-  "deps": "**da-1 接线核+da-2 探针=只读+子进程（不改 daemon 码不重启·拍前可跑·即时起）**；da-3 真链路=视接线判定（真任务走 daemon dispatch 面·不改码可跑）；**da-4 补件（码变）=候拍后窗**（拍前只读纪律）；风险三条照 CTO（工具集受限/@tricompany 包缺/会话文件增长清理）。",
+  "deps": "**CEO 改裁（撤销拍后窗待命）：da-4 即刻启动**——da-1/2 只读+子进程即时；**da-4 补件（码变）即刻起**（FSD·spawn args 移 employeeId+注释+session 映射+白盒探针→CTO 门禁）·**只避 12-06 23:00-23:59 拍窗（重启/部署避窗±1h）**·真根/周拍纸不碰；da-3 真链路视接线判定。CTO 展开单 faaf12a0e 为依据。",
   "sla": "0.5-1 天（只读+子进程面即时·码变面拍后）",
   "created_by": "m-coo（D-27 拆树派工）",
   "created_at": "2026-12-05T16:32+0800",
@@ -51,5 +54,7 @@
     "coo_countersign": "COO·已签·本树即派工令（D-27 v4）",
     "authorized_at": "2026-12-05T16:32+0800",
     "order_ref": "CEO 令 OS 六件序④（BOD 转）·CTO 方案 1b508abd5"
-  }
+  },
+  "updated_at": "2026-12-05T19:30+0800",
+  "update_note": "CEO 改裁即刻推：da-4 由「拍后」改「即刻」（避拍窗±1h）"
 }

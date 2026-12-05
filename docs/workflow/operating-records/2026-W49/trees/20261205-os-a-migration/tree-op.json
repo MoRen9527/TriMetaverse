@@ -19,7 +19,9 @@
       "owner_seat": "m-sde",
       "verify": "grep 实锚复核零跨仓 import·env/start/systemd/文档四处核（checklist §二）",
       "rollback": "git revert am-1 连带",
-      "depends": ["am-1"]
+      "depends": [
+        "am-1"
+      ]
     },
     {
       "id": "am-3",
@@ -28,7 +30,9 @@
       "owner_seat": "m-sde",
       "verify": "TriRMC 构建绿 + TriCompany 构建绿（新 src/+package.json 生效）",
       "rollback": "git revert",
-      "depends": ["am-2"]
+      "depends": [
+        "am-2"
+      ]
     },
     {
       "id": "am-4",
@@ -37,12 +41,14 @@
       "owner_seat": "m-ste",
       "verify": "五条逐一读数落卷——其中「8710 零扰+真根零触」=8710 部署面验收**排 12-06 23:50 拍后**（拍前只读纪律）",
       "rollback": "—",
-      "depends": ["am-3"]
+      "depends": [
+        "am-3"
+      ]
     }
   ],
   "owner_seat": "sde（执行）/ cto（checklist 与门禁）/ ste（verify 独立位）",
   "executor_domain": "SDE 执行·估≈1-2 天（纯平移强锚）",
-  "deps": "起跑=即时（源码面 am-1/2/3 即刻推进·CEO 令「顺序执行·不排窗」）·**8710 部署/起验面（am-4 尾项）=排 12-06 23:50 拍后**（拍前只读纪律·与改名窗拍窗保护款同形）；CTO checklist=4ffffb436（§五施工形·单独任务书）",
+  "deps": "起跑=即时（源码面 am-1/2/3 已 done）·**am-4 verify 五条=CEO 改裁即刻启动**（STE·避 12-06 23:00-23:59 拍窗·重启/部署避窗±1h·真根/周拍纸不碰）；CTO checklist=4ffffb436。",
   "sla": "≈1-2 天（源码面即时·部署面拍后）",
   "created_by": "m-coo（D-27 拆树派工）",
   "created_at": "2026-12-05T16:30+0800",
@@ -51,5 +57,7 @@
     "coo_countersign": "COO·已签·本树即派工令（D-27 v4）",
     "authorized_at": "2026-12-05T16:30+0800",
     "order_ref": "CEO 令 OS 六件序②（BOD 转·「没有明日交付只有顺序执行」）·CTO checklist 4ffffb436"
-  }
+  },
+  "updated_at": "2026-12-05T19:30+0800",
+  "update_note": "CEO 改裁即刻推：am-4 由「拍后」改「即刻」（避拍窗±1h）"
 }
