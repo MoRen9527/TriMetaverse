@@ -2,7 +2,7 @@
 
 ## 元信息头
 
-> 版本: `v0.2.0`（COS 硬要求采纳·未运行不起副本只告警）
+> 版本: `v0.3.0`（+CT-记录：电池策略 WakeToRun 禁用形实锚·12-05）
 > version_approved_by: `pending`
 > cao_reviewed_by: —
 > cao_review_at: —
@@ -13,7 +13,7 @@
 > publishTier: source-only
 > supportPublishedCopy: —（无发布拷贝·条件免填·禁造假）
 > supportSyncRule: —（无发布拷贝·条件免填）
-> lastSyncedAt: `2026-12-04T09:30:10+0800`（现查原值）
+> lastSyncedAt: `2026-12-05T09:14:35+0800`（现查原值）
 
 - 令源：COS 09:24 派工（BOD 令转）——会话级 cron 三次丢跳（12-03 09:28／12-04 08:27／09:07）·根因之一=S0 低电量待机（Kernel-Power 506/507·如 08:12:52→08:42:04）期间会话级 cron 不跑·且随会话结束消失。
 - 约束：①信到箱≠信到人·须唤醒 ②避开 :00/:30 ③无窗纪律（D-29）④会话重启后可用·投递目标唯一 ⑤待机态下 schtasks 执行/唤醒须答。
@@ -52,6 +52,7 @@ schtasks「COS-Patrol-Tick」(每 20min·:07/:27/:47·WakeToRun)
 - **schtasks 待机行为（Windows 实义）**：默认「仅在计算机使用交流电源时运行」+**「唤醒计算机运行此任务」（WakeToRun）**——现代待机（S0 低电量）下 **WakeToRun 可把系统拉出待机执行任务**（条件=电源策略允许·AC 供电时可靠；电池供电时部分策略禁唤醒）。
 - **本次实锚**：08:12→08:42 待机 30min 期间会话级 cron 零跑=schtasks 是否也停须一次实测——**方案内置探针**：tick.ps1 每拍落 log·**待机后首拍核对 log 缺口**（缺口=schtasks 亦停→升级电源面）。
 - **结论**：**B 方+WakeToRun=待机下最大概率执行**；若实测仍缺→**电源面候 CEO 裁**（「不睡眠/仅屏幕关」=根治·与今晨 power 面同族）。
+- **CT-记录（12-05 09:13 巡检实锚·电池策略 WakeToRun 禁用形）**：healthz `power={percent:81, acOnline:false, lastReadAt:2026-12-04T14:56, lastWakeSeenAt:2026-12-05T01:12}`——**AC 未接**；COS 面实锚=昨夜 8.5h 待机（506/507 22:57→07:25）+07:25 醒后至 09:13 约 1h48m 无巡检落卷（醒后恢复延迟同族）——**WakeToRun 在电池供电下被禁=由「可能」升「高度可能」**。**探针判据（待机窗验）**：待机后首拍核对 tick.log 缺口（缺口≥2 拍=电池策略禁唤醒实证）；**该实锚随本卷上报**（电源面裁件补强料=acOnline:false 原始读数）。
 
 ## §四 排期（SDE 施工）
 
