@@ -21,7 +21,7 @@
 ## §一 激活链（三步）
 
 1. **接线核**（SDE 首步·只读）：daemon `agents message` 桥（tj 联调正例入口）→ **是否真调 session-bridge spawn**——读 `src/server/app.ts` message 桥段+`src/orchestration/session-bridge.ts` spawn 调用链**接线真接**（非桩）；若接线缺=**补一小件**（桥→spawn 一次调用）。
-2. **探针**（不启真任务）：`dsh --version`=0.2.0-rc.2 ✓／`dsh --profile headless -n probe "echo ok"` 单跑→output=ok（headless 会话 boot+受限工具集实证）。
+2. **探针**（不启真任务·**v1.1 勘正：无 `-n`**——SDE/STE 实测 CLI `dsh [--profile] <name> [options]`·生产 buildArgs=`['--profile','headless',employeeId,task]` 无 -n——**v1.0 的「-n」=照 session-bridge 旧注释抄录笔误·自领**）：`dsh --version`=0.2.0-rc.2 ✓／`dsh --profile headless probe "Reply with exactly one word: ok2"` 单跑→output=ok（headless 会话 boot+受限工具集实证）。**注**：探针另暴露**凭据面**（dsh 实际送达 key=已 revoke 旧位 6863——与 refs.值分歧=读取位待勘〔DSH_HOME/.env/profile config/env 遗传三面〕）。
 3. **真链路**（最小真任务）：daemon dispatch 一真任务（时间/回显类命令·非 echo 桩）→session-bridge spawn dsh headless→**output 回**→audit 双 id（task_id/daemon_task_id·接 tj 台账面）。
 
 ## §二 健康面/回滚
