@@ -43,4 +43,9 @@
 
 - 审计卷/起日志 /tmp 面全清（0 件余）·STE driver 其自清·daemon 终态=新码+开关 off（留关）
 
+## 补记（CTO 16:25 判 a·改名窗同源）
+
+- **改名窗=已随 tj 窗合流完成**（CTO 判 a·不采独立门禁卷·卷面锚=其上线确认卷 `trees/20261205-task-journal-v1/cto-launch-confirm-20261205.md` 516d7dca2 §一+本卷七验①）。
+- **改名 restart 需求由 BOD 上线 restart（16:17:58）一并覆盖**=「改名窗与上线窗同源」事实照（daemon 现跑新 dist·OS healthz 双字段已实证）。
+
 —— SDE 小布（m-sde）·落款=见收信方 hook 现戳（正形 B）
