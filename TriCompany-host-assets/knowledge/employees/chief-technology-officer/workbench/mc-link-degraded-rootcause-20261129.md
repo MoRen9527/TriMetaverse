@@ -583,3 +583,4 @@
 - da-4 线闭 19:32：部署四验复核过（healthz ok ActiveEnter=19:32:07 真根 NO_STAMP 仓顶 4f77c49；fleet 面探针 ok6 真答=FSD root HOME MISSING 反证）；支错位自报收；链续 am-4（STE 主）→fe-2/3→119；da-3 真链路+⑥锚候。
 - am-4 两裁 19:33：am-1 追认复制形（我 16-29 裁明示复制非移动；tree-op verify 移除=旧文勘注不补移除）；am-3 构建绿口径确认（dist 可用+债具名非 tsc 零错）；起验照。
 - am-4 五绿+6锚裁 19:34：verify 五条全绿（双字段独立复+跨仓真链路 task_1 3889ms+零扰）；6锚裁=b（回调类 task_2 正例已验=锚达成）；message 桥不写 journal=两链分化事实，OS dispatch 挂 journal=候窗增补入接驳后续。
+- am-4 收口 19:34：四绿（跨仓真链路 task_1 3889ms）+停清；6锚统一定义=daemon 任一信面落账（回调类 journal 行 OR message 桥 audit 双 id）两信面已达成=锚达成；链序 da-4✓am-4✓→本体 fe-2/3 候→119。
