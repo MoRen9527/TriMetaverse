@@ -570,3 +570,4 @@
 - **IPD 推进（16:53·CEO 令最速接 fade-001）**：①stage3-4 实施单发 FSD（3 DESIGNING=九面结构断言+CodeGraph 对照+评审联审节点；4 CODING=十段链接入点〔不改链〕+build_assertions 六族+单测门+分支签发；段 1-4 asserter 骨架→真+白盒回归）②stage5-10 最小化=我起草（六段三件形：产物/门/核签/回执）+CPO 补语义·合卷我落·当日出③顺序链照（3-4→5-10→OS 施工验证→接 fade-001→119 首跑）。
 - **stage3-4 精化核过（16:54·9238f1e·14/14）**：段 3 四断言（_NINE_FACES 九面逐面机检缺面具名/CodeGraph modules_consistent+refs/评审核签 signer）+段 4 五断言（chain.running+run_id 不改链/build 六族/单测门/分支签发）——白盒我复跑 14/14（含段 3 跳段拒）→STE 序照。即时窗 40min。5-10 合卷补纪律节（b3ea213a3）。
 - stage3-4 门禁毕（16:55·STE PASS 0ca6b5463）：14/14 复现+独立 8/8+四探全绿（不改链 ZERO 字样强证）→转 COS 验收；5-10 实装单已发 FSD；CPU 批+COS 代裁授权照。
+- 5-10 实装核过（16:57·2656a56·17/17）：段 6 具名豁免三齐（approver/reason/journal_ref·无具名 fail-closed）/段 10 全链回执齐——白盒我复跑 17/17→STE 序照。
