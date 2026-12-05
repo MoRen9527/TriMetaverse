@@ -575,3 +575,4 @@
 - **树三件门禁过（16:59·转 COS 验收）**：2656a56（17/17）+STE ipd510-2 PASS（67067b847·26/26+43/43）+ipd510-3 试跑（5638799c4：负 2 拒/正 2..10 全过/final=10/journal 29 行六字段/命令可复现）——IPD 十段端到端实通实证。
 - 门禁终版（16:59）：ipd510-3 读数面 STE 独立 PASS（4bb974f8e·六面逐位·断言 28/signer 九席/journal 29 行自洽）——三件全过→COS 验收；落点错位追认（实落 machine-v0 为真值·target 候树收口注·不搬件）。
 - **版本面收口（17:45·COS 代裁·我主）**：TC 支并 dev 7 笔（a0521b9）+43/43 回归+merge 支入 dev c795f59（双 trailer）+推 sg（17ec52c..c795f59 对表同顶）——版本真源=两件齐（src/os+stage machine）；河源部署裁 b（一次 ff·SDE 候信号已发）。
+- 河源部署收口（17:46·SDE 对表全绿）：ff 337e778→c795f59b1·对表四绿（stage machine=1/src-os=11/contracts=2/8710 active 零扰）——**接 fade-001/119 前提面齐**（版本真源两件+运行时两件+da-2 绿+IPD 十段树闭环）·链序候 COS/BOD 令（v0.2 正环照）。
