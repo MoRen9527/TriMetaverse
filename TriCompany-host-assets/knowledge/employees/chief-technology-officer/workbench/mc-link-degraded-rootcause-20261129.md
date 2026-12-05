@@ -573,3 +573,4 @@
 - 5-10 实装核过（16:57·2656a56·17/17）：段 6 具名豁免三齐（approver/reason/journal_ref·无具名 fail-closed）/段 10 全链回执齐——白盒我复跑 17/17→STE 序照。
 - da-2 STE 三齐复验好（ok-ste）；preset 观察判 da-3 两阶（阶一 echo 通/阶二 preset 服务起后带 preset）；STE 备形照两阶+⑥锚复用 tj 形。
 - **树三件门禁过（16:59·转 COS 验收）**：2656a56（17/17）+STE ipd510-2 PASS（67067b847·26/26+43/43）+ipd510-3 试跑（5638799c4：负 2 拒/正 2..10 全过/final=10/journal 29 行六字段/命令可复现）——IPD 十段端到端实通实证。
+- 门禁终版（16:59）：ipd510-3 读数面 STE 独立 PASS（4bb974f8e·六面逐位·断言 28/signer 九席/journal 29 行自洽）——三件全过→COS 验收；落点错位追认（实落 machine-v0 为真值·target 候树收口注·不搬件）。
