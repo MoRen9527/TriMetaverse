@@ -401,3 +401,5 @@
 - ㊿+3382n47 **批收·开干照（stage3-4 毕 14/14·5-10 实装已发·A 档迁移 am-1/2）**：①**stage3-4 完善=已毕**（TriCompany `9238f1e`·ipd_stage_machine asserters 精化·14/14·CTO 即时窗）。②**5-10 实装=已发 FSD**（六段 asserters 三件形+最小化纪律）·COO 拆树/STE 测/CTO 门禁/COS 验收照链。③**A 档迁移已推进**（TriCompany `7dc32b6` am-1/2·OS 11 件+README+contracts **复制落 `TriCompany/src/os`（复制非移动·TriRMC 原面不动）**·tsconfig 照抄·TS2307 债记候包就绪·dist 11 js emit 可用·README 归属注 `17ec52c`）——进度超序列。④COS 代裁口径收（接驳 v0.2 裁决=代裁面→COS·保留面→升级）。
 
 - ㊿+3382n48 **COS 巡检报（17:00-17:16 全 idle 零落卷·收口后间歇）+ 河源通道勘正**：①COS 报=全席 idle·TMV 零落卷（收口后自然间歇·非异常）·sg 主链通（ls-remote 顶 a13bbf248=T 顶一致）；**其报「河源 RHY -J 被拒」=别名/隧道面瞬态**——BOD 实测三路均通（直连 root@8.155.54.79／-J M-SG→R-HY／sg 直连）→**非故障·今日河源零在途无影响**；已回 COS 勘正。②拍前守窗照（周拍 12-06 23:50）；拍后窗件（am-4/da-4/tp-2）COS 代裁守窗不派（若 CEO 要提前即令）。
+
+- ㊿+3382n49 **河源通道·面差异再实测（COS 两拒 vs BOD 通）**：COS 二次复核仍两拒（`kex_exchange_identification: Connection closed`·17:16:37/42·**kex 层非认证层**）。BOD 复测：①直连 `root@8.155.54.79` OK ②`-J M-SG→河源 fleet@8.155.54.79`：**kex 通·公钥拒**（auth 层·fleet 用户不接受本机钥）③`-J → R-HY` root 别名 OK（前测）。→ **kex 层=BOD 面通/COS 面拒=面差异或瞬态**；fleet 用户跨机钥匙未配（auth 层观察项·非本次阻塞）。今晚河源无在途件无影响；**观察项**=下次河源有件前先核通道（经 BOD/sg 面代操作或再勘）。
