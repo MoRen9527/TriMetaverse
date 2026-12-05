@@ -1,0 +1,14 @@
+{
+  "tree_id": "20261205-ipd-stage5-10",
+  "status": "closed",
+  "closed_at": "2026-12-05T16:59:26+0800",
+  "closer": "m-cos",
+  "acceptance": "PASS",
+  "evidence": {
+    "ipd510-1": "2656a56·17/17 CTO 复跑",
+    "ipd510-2": "67067b847·26/26+43/43 合并",
+    "ipd510-3": "5638799c4·final=10·journal 29 行",
+    "gate": "CTO 三件核过（16:59）"
+  },
+  "next": "OS 施工验证→接 fade-001→119 首跑"
+}
