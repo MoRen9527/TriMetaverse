@@ -7,8 +7,9 @@
   "evidence": {
     "ipd510-1": "2656a56·17/17 CTO 复跑",
     "ipd510-2": "67067b847·26/26+43/43 合并",
-    "ipd510-3": "5638799c4·final=10·journal 29 行",
+    "ipd510-3": "5638799c4·final=10·journal 29 行（实落 machine-v0 目录·落点错位追认·CTO 16:59）",
     "gate": "CTO 三件核过（16:59）"
   },
-  "next": "OS 施工验证→接 fade-001→119 首跑"
+  "next": "OS 施工验证→接 fade-001→119 首跑",
+  "notes": "追认注：ipd510-3 卷落点错位（内容正确·真值=实落 path·tree-op target 已勘正不搬件）"
 }

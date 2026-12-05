@@ -24,7 +24,7 @@
     {
       "id": "ipd510-3",
       "title": "stage5-10 链式实通试跑（stage1→10 全链按序跑通）",
-      "target": "运行记录卷（trees/20261205-ipd-stage5-10/stage1-10-run-log.md）",
+      "target": "运行记录卷（**实落= trees/20261205-ipd-stage-machine-v0/stage1-10-run-log.md**·落点错位追认〔CTO 16:59 终版·STE 4bb974f8e 读数面·内容正确不搬件防破锚〕·原 target 形照留痕）",
       "owner_seat": "m-fsd",
       "verify": "CLI status=10·九次 advance 全过门户·journal 十段事件齐·STE 读数在卷",
       "rollback": "重跑（状态机可重置）",
