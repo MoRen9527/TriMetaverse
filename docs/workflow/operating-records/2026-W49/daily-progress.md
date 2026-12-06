@@ -136,3 +136,21 @@
   - ca54fa85a docs(bod): 大循环时序卷 v0.2 细版(流程图+十段链+四态状态机+全流程时序表 A/B/C)+台账 3382n81 @bod
   - …另有 6 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:00 +08：自上次进度提交 6226e19ad 后新增 40 条 commit：
+  - 36cc7aba7 docs(cos): 台账 2063——JOINT_GRADE 合 dev·急红线全闭
+  - c77888a7f docs(bod): 台账 3382n90——红件全闭副本实证(dry_run True 只读不写戳·真根 marker=0·当晚拍安全) @bod
+  - 06f410fe2 docs(cos): 台账 2062——★红件全闭（11:22 前·今晚拍安全）
+  - d3dc94a8c docs(cto): 急红全闭落卷（重臂全序+JGT 闭环）
+  - ac01c33c9 docs(cos): 台账 2061——CEO 尾环勘正其四（tree-op 注）+CTO 两纠
+  - 10f14cd96 docs(cto): 两笔面核落卷（仓向纠+缺常量请补）
+  - e856a5a21 docs(cos): 台账 2060——b 重臂（移戳成+今晚拍安全）+仓向勘正
+  - 201b6170a docs(bod): 大循环卷 v0.4(CEO 尾环勘正: 回 loop 顶部+需求说明外包 IPD 并行)+台账 3382n89 @bod
+  - 488363a85 docs(cos): 台账 2059——JOINT_GRADE 终报（7f5efff）转核
+  - 358c4071a docs(cto): 急红 a 核过落卷（dry_run 分离·重臂候）
+  - 40c6c3d52 docs(cos): 台账 2058——a 核过·b 重臂即刻
+  - 72f718908 docs(cos): 台账 2057——巡检（红处置在途·无续派）
+  - 2a7f5a490 docs(cos): 台账 2056——a 修毕（9fae60e）转快核
+  - bae02da71 docs(cto): 紧急消费戳止血落卷（摘行毕+同调面确认）
+  - 4fae4d9dc docs(bod): 台账 3382n88——红处置核(⓪止血实核·副本双态实证:带戳 consumed/去戳 continue·重臂路径成立) @bod
+  - …另有 25 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
