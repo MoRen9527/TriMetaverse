@@ -700,3 +700,4 @@
 - 作废件 skip 定形 16:24：CEO 裁第 7 跑意见书作废，INVALIDATED 件留痕；联锁扫 pending 时 INVALIDATED 标记存在则 skip 加 journal 注，无标记仍拒保守；FSD 修后 SDE 实测 plain 可重跑。
 - 作废后实测双实证 16:25：plain exit 4 拒 cost preauth missing，联锁作废 skip 工作加 cost 门工作；研发阶段跑带 mock 标记 FADE MOCK 加 devmock 前缀 cost preauth 免，cost preauth json 属 CFO 预授权预发布面候形。
 - cost preauth 会同四判 16:25：mock exempt 面 devmock 前缀或 manifest mock 或 env 免；上限 max cny 硬顶十元不可放大；失效判 run id 加期限加签署；放置 run dir 面；CFO 金额期限其定形面。
+- 作废 skip 核过 16:25：ab853e9 INVALIDATED 判加 skip 加 journal 留痕，无标记仍拒，100 役；SDE 实测面照。
