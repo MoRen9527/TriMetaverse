@@ -6,18 +6,18 @@
     "objectId": "OP-202611-W49-001",
     "title": "TriMetaverse W49 周经营维护索引",
     "ownerRole": "CEOChiefOfStaff",
-    "status": "active",
+    "status": "closed",
     "summary": "W49 周经营维护。任务从上周迁移，新任务待规划。",
     "metadata": {
         "updatedBy": "CEOChiefOfStaff",
         "version": "1.0.0",
-        "lastUpdated": "2026-11-29T15:52:59.524239+00:00",
+        "lastUpdated": "2026-12-06T04:36:59.868983+00:00",
         "workflowTags": [
             "每周维护",
             "CEO 总助维护面",
             "经营维护计划单"
         ],
-        "latestActiveWeek": true,
+        "latestActiveWeek": false,
         "phase": "ceo-copilot-host-coordination",
         "previousWeekRef": "docs/workflow/operating-records/2026-W48/OP-202611-W48-001.json",
         "cos_registration_20261130": {
@@ -25,7 +25,8 @@
             "by": "CEOChiefOfStaff",
             "note": "W49 首日承接登记：activeTrees 补 DP-058 挂载树·W48 在途树指针登记于 unresolved-items·迁周器缺陷三条",
             "r51ConstraintBookedAt": "2026-11-30T02:39:25+0800"
-        }
+        },
+        "nextWeekRef": "docs/workflow/operating-records/2026-W50/OP-202612-W50-001.json"
     },
     "priority": "high",
     "timebox": {
@@ -42,9 +43,7 @@
         "TriMC"
     ],
     "updatedAt": "2026-11-30T01:32:49+08:00",
-    "activeTrees": [
-        "dp058-adoption-wiring-20261129"
-    ],
+    "activeTrees": [],
     "doneTreesFromPreviousWeek": [
         {
             "treeId": "w33-weekly-migration-ade",
