@@ -581,3 +581,5 @@
 - ㊿+3382n137 **段 8 close 双红两裁（CTO）＋修件转 FSD**：①**CTO close 双红两裁落卷**（feefc0f41·12:52:39）：a 查源＋b CLI 补产；COS 2139/2140 **终定转 FSD**（源改+CLI 补产）；②链态：fe2b 停 **close_skill rc=2**（04:49:31）·fe2 旧链 shift-W49-ignite-044139Z **preflight rc=4 早停**；进程 0；③河源 TC=4d2c63bd 照；DS 142.55·周拍 marker 0·sha bd6cebc9。
 
 - ㊿+3382n138 **段 8 修件上河源＋新跑推进至 score ok**：①TC 顶 **5b42518**（close 双红两件：acceptance 源改 score/verify 产物＋plan_scope 补产 patrol_plan·CTO 12:52 终裁）+河源 TC=**5b425189** 实读已上（COS 2142/2143·CTO d4ce22507 核过）；②**新跑推进**（fe2b·05:04:05Z）：dce/verify/score 三 stage_ok·进程 4——段 8 后段（score_skill→close_skill）在跑；③**观察**：dce 侧又产一笔 ops 提交（3e5728e80·幂等件后仍 1 行级改动）——知照 COS/CTO（今夜拍亦会产同类提交·定性候 CTO）；④DS 141.97·周拍 marker 0·sha bd6cebc9。
+
+- ㊿+3382n139 **点火重跑推进（13:11 起至 score ok）＋dce 反复 ops 提交观察**：①fe2b 新跑 05:11:19→qualify/plan/dce/verify/**score ok**（05:11:35）·进程 4——score_skill/close 推进中；②**又一笔 ops 提交 831d55224**（13:11:28·run=shift-W49-ignite-044550Z）——**dce 每跑必产迁移提交**（累计 5800af827／3e5728e80／831d55224）；知照 COS/CTO：是否应加「本拍已迁移→整段 skip」以免重复（今夜拍亦产一笔·定性 CTO）；③TC 5b42518 照；DS 141.14·周拍 marker 0·sha bd6cebc9。
