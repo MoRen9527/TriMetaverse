@@ -596,3 +596,4 @@
 - fe2-4 二批核 10:21：984ae8d（chain_end 接驳信号+cto-3 approval_chain_seen 补落·12+/1-）核过；FSD 自领 dp020-B cto-3 实证丢；我批面观察项自领（批=顶核非内容实证核）；95-95 全绿；剩 43-43+fe2-5。
 - 三支归一 10:22：dev 顶 48c1de8（merge da-4 4f77c49+fe2-4 984ae8d·两线无交集）推 sg 同顶；拍后部署裁（fe2 改 chain_runner 只增字段但拍链不可逆面→河源今晚拍跑旧链·拍后 23:59 后 ff/build/restart）；SDE 部署通道候拍窗。
 - 仓号补正自领 10:23：河源 TriRMC 现顶=da4-deploy@4f77c492b（非 c795f59=TC 仓号）——跨仓 hash 混读家族照警；今晚序 23:20 核六件→23:50 拍→拍后 48c1de8 ff+build+restart+da-2 复验→fe2-5+STE assurance。
+- fe2-5 代码面门禁过 10:24：STE 卷 cca7487b7（182-182+43 OK+12-12·三面实证·stage machine 零触·假红归因·缺口如实 4 条 dp020-B 承载）+独立件 8519ab5；链 fe2-4✓→fe2-5 代码面✓→部署窗（今晚拍后 23:59 后 ff 48c1de8+build+restart+端到端探针 TC-fe2-A8B8-01）→fe2-6 点火（CEO 保留）。
