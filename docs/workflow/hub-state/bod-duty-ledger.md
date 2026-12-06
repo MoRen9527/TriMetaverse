@@ -805,3 +805,5 @@
 - ㊿+3382n250 **答 CEO：m-duty-sde 信任文件夹提示原因＋处置**：①**原因（BOD 实读屏）**：sde 重启拉新后 cwd 被解析为 **`/home/fleet`**（fleet 家目录·非 /srv/fleet）——Claude Code 对**新 cwd 首次打开**弹「信任此文件夹？」安全确认（内置门·每新目录首过）＝COS 所报「sde 重启后 pane 目录错位」；②**处置**：选 1 信任可先活（但 cwd 错位工作面不对·仍须纠）；**正形＝respawn-pane 显式带 cwd**（`tmux respawn-pane -k -t m-duty-sde -c /srv/fleet "claude --resume m-duty-sde …"`）→ 起在 /srv/fleet；③其余 13 席同检（重拉 cwd 是否都对·错的一并纠）。
 
 - ㊿+3382n251 **COS 实测修正照（cwd 面）**：①**14 席 cwd 实测**（19:37:44 /proc 只读）：其余 **12 席全对**（cao/cfo/cho/cmo/coo/cos/cpo/cso/cto/fsd/rdt/ste cwd 均 **`/srv/fleet/TriMetaverse`**）·**仅 m-duty-sde 错位**（pid 1030927·19:35:47 起·cwd=/home/fleet·第三次 respawn 仍错＝该席重拉命令漏带工作目录·非系统性）；②**修正 BOD 建议②**：正形＝`tmux respawn-pane -k -c /srv/fleet/TriMetaverse -t m-duty-sde <原重拉命令>`（与其余 12 席一致·**非 /srv/fleet**）——照收；实测读数＋修正正形已投执行者会话（19:38 入队·轮毕即处理）·修完回读＋落清单归账。COS 2308。
+
+- ㊿+3382n252 **CEO 报「sde 停在选择会话」——实读已自解（观测时点差）**：①BOD 实读 m-duty-sde 屏（19:41）：**/model「Kept model as glm-5.3-flash」＋回读探针在跑（Shenaniganing 18s）**——**非选择会话屏**（CEO 看屏时点=重拉中/选择列表一闪面·现已过）；②模型=glm-5.3-flash ✓（Kept）·探针已发候答；③处置转执行者：若再现选择屏——方向键选中 m-duty-sde 回车或 Esc 后按 n251 正形重拉（显式 `-c /srv/fleet/TriMetaverse`）·勿挂选择屏占进程。
