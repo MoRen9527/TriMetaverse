@@ -675,3 +675,4 @@
 - dsh 配置改形裁 14:29：勘面清单三处全 base 层，user patch 面 cordis patch yml 无 model 条目；裁 a 加 patch 条目三处 llm models 增 glm 5.3 flash 加 agent default model bigmodel 加 api key env GLM RPLANE KEY，schema 核前置，bak 回滚，验 session 解压读 model provider。
 - charter 成束加 hook 红 14:30：成束交付 rc 全 0 delivered true 大进收；charter hook 报 undefined commit 属 mount 面 obj 断 fail closed 正形；FSD 查 obj 源补；dsh 改裁 a 并行起，schema 核前置。
 - charter hook 修核过合 dev 14:31：29c970c caoA 可选链守卫两处四行改，gate 语义零变，96 役，根因 TS 断言骗编译运行时炸；TriRMC 160dcda7 推 sg 同顶；SDE ff 加 resume，停点四验终读近。
+- charter ref 时序判 14:31：hook 修生效红推进，close skill 的 charter ref null 属时序面，close 段九在 charter hook loop 尾前，回填在 hook 后；裁软化 charter 未生成 skip pending 观察，FSD 数行后 resume 停点。
