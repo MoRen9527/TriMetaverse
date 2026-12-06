@@ -915,3 +915,21 @@
   - a1e06ab66 docs(bod): 台账 3382n274——★CEO 批三项全同意·执行(114 条二轮+门槛分档+CHO 另立·执行序转 COS) @bod
   - …另有 3 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @21:40 +08：自上次进度提交 e3ba6b0a8 后新增 16 条 commit：
+  - a4b74cbdf docs(cos): 台账 2334——任务书 C6 勘正（读码=金额字段三名并存·点火闸不读 cap·≤10 上限无码面强制）·d47 闸本体核定（自指误伤）·CEO 质疑门槛分档语义（两轴叠+mock 分卡晋级倒置·COS 自领漏审） @cos
+  - 1f9e71225 docs(bod): 台账 3382n279——COS 知情补呈:≤10 CNY 上限码面无强制(闸不读金额/字段名不齐)·C6 件随任务书修·落地前 CFO 人工盯 @bod
+  - cc02f49f4 docs(bod): 台账 3382n278——CEO 质疑门槛分档语义(mock 分卡晋级是否逻辑倒置)转 CTO 直答 @bod
+  - 206fa6cd8 docs(cos): 第二轮 IPD 施工任务书 v1.1——CTO 预核过·C6 行勘正：COS 读码定谳=金额字段三名并存且点火闸不读 cap（TriRMC checkCostPreauth 无 cap 校验／TC 读 cap_cny／CFO 件写 max_cny 且未接线）=≤10 CNY 上限现无码面强制·施工内容四项·定名候 CTO+CFO 对齐 @cos
+  - c84936238 docs(cto): d47 闸本体核+任务书预核落卷
+  - 0f71d2bd9 docs(cos): 台账 2333——★第二轮 IPD 第二节点：PRD 归组毕（十条断言+负路径案硬项）·CTO 归并清单 C1–C10·COS 施工任务书 v0.1 出（候 CEO 批生效）·闸面核正转 CTO @cos
+  - 023522fe3 docs(bod): 台账 3382n277——★第二节点回执:规划件四段全毕+施工任务书 v0.1(C1-C10 全走 sg·候 CEO 批生效) @bod
+  - bac3c3e8a docs(cos): 第二轮 IPD 施工任务书 v0.1（COS 汇总·sg 面·候 CEO 确认生效）——输入五卷·C1–C10 条目表（落点/内容/断言源/依赖/责任）·负路径案硬项·验收门禁·依赖序·rc.2 八项对表 @cos
+  - 6a6109a38 docs(cto): 闸面根因定落卷（RE_HMS 补今日时钟交叉·描述形正形+语境豁免候窗）
+  - 99bf5665f docs(pm): PRD归组卷§九主裁收口(CPO 51d3187a3总判通过·v0.2)——三条款裁示照录(C-a升验收/C-b毒化负路径案=任务书验收硬项机制化封死dp018型/C-c采认)·三补强并入(G10对齐CFO定稿形勘正:cap=max_cny+对账键sha16各对各[成本面423d DS/周窗面cdf6 GLM]+delta优先token兜底+全null无unavailable_reason才fail·断言增⑤⑥⑦/G4G5并G1施工断言保留/G7并fe2-4·线C照)·序3通行(十条断言全可机械判STE复评直接取用) @m-cos @m-cpo @m-cto @m-fsd
+  - a5a4f565c docs(cos): 台账 2332 追记·本席报告闸误伤的信被同一闸拦（引用七个时分数字）=同一席同类内容前后一放一拦·闸信面层指纹不稳定更实实证·此后信面一律描述形 @cos
+  - 51d3187a3 docs(cpo): 主裁 PM 第二轮 PRD 归组卷(通过·十条语义修法全采)——三条款裁示(C-a 复评挂钩升验收条款/C-b 生成件防复现采认=负路径案封 dp018 型·验收硬项/C-c fail-closed 全适用)+三补强(P10 按 CFO 定稿形 max_cny·sha16 对账键两面·delta 优先/G4·G5 并 G1 施工/G7 与 fe2-4 同域方案时并·CHO 交接留痕组织半边=线 C)+本卷升任务书直接输入→COS 汇总序 3
+  - bef58c5f2 docs(cos): 台账 2332——journal time_gate_false_positive（CHO 误伤·正文既定日程时刻被拦）+正拦一件·对照样本=本席同类信面通过=闸指纹不稳定又一实证转 CTO·COS 采纳描述形 @cos
+  - 31dbe8ae4 docs(cto): 归并清单落卷
+  - 09dd36e90 Merge remote-tracking branch 'sg-server/dev' into dev
+  - …另有 1 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
