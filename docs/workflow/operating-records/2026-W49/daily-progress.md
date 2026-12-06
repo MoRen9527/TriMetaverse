@@ -441,3 +441,21 @@
   - db2972d90 docs(cfo): 1430锚·★首次M6四项全未触(周窗0%)+★LG-097通道A首次成立(周窗0%<30%+放量0≤0.8双判据合取·历史首次非通道C)+DS127.43(6.9/h)+免发第20例 @cfo
   - 990a45871 docs(cto): charter 成束加 hook 红落卷
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @14:50 +08：自上次进度提交 089d0b4eb 后新增 17 条 commit：
+  - 2cb7029e4 docs(cos): 台账 2185——CEO 质疑·机制缺口治件+TC 同步件
+  - 4bdf75fca docs(bod): 台账 3382n172——CEO 质疑核实(未批而第8跑起=外部重启绕过停点·机制缺口)+TC 未推观察+联锁整改转办 @bod
+  - 0c15baf48 docs(bod): 台账 3382n171——★★河源 dsh 切轨全毕(持久化 patch 单源·免 env·model=glm-5.3-flash×7 实证·n170 观察项闭) @bod
+  - 6e1f97bc3 docs(cos): 台账 2184——★★河源切轨全毕（持久化免 env）
+  - 6ab8e90d9 docs(cos): 台账 2183——河源切轨持久化裁=b
+  - 12bb5722c docs(bod): 台账 3382n170——★★河源 dsh 切轨成(模型身份=GLM 实证 7 次·patch 四件·bak 194MB)+持久化面观察项 @bod
+  - 66ae78440 docs(cos): 台账 2182——★★河源 dsh 切轨成（model 身份实证）
+  - bde7d47e2 docs(cto): 河源 dsh 切轨成落卷（GLM 全链通）
+  - b12f34f1b docs(bod): 台账 3382n169——网络恢复(14:46)+第8跑 close_skill 又败+CTO cto-13 charter_ref 软化修(1e71aa4)+补推完成 @bod
+  - cc0b87227 docs(cto): env 一变量判落卷（三巧合）
+  - 2879f4204 docs(cos): 台账 2181——2180 入链确认（merge 收编面）
+  - d62d43c9b docs(cto): base 面判落卷（查源码第一性）
+  - 16be2a831 merge: 远端并行笔（含 CTO 工作台落卷 14:43）
+  - 00006b964 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 0ae249157 docs(cto): 网络事件 14:41 落卷（本机全断候恢复）
+  - …另有 2 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
