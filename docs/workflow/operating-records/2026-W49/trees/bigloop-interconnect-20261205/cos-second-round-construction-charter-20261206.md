@@ -27,7 +27,7 @@
 | **C5** | TriRMC `round_runner.ts`（+preflight 段序） | charter_hook **首份成束分判**（首份照产·`--re-verify` 只 skip 第二份·判据=同 run_id 已有 charter 才 skip）·run_state 单源（manifest/close/notify 三账同源）·retry_seq/retry_of/failure_class 补·审批链事件落 chain-journal·D-91 marker 落证·**rc.2 前置⑧ runner-state 归零**（独立 queue-root 或重置·防 r12 遗留假熔断）·**【v1.5 增补】裁决件消费戳后移至全断言过后（或失败回滚戳）**——周拍 shift-W49-20261206T155001Z 实锚：消费戳写在 ceo_ruling 段（前）·model_supply 判在后→拍失败也耗件（一纸一轮设计缺口）·CTO 2026-12-07 裁修向=消费戳后移（preflight 段序） | P7（审批链面）·P9（retry 字段面）+修向⑥⑧+**v1.5 增补（CTO 周拍定性）** | C1 | sg FSD |
 | **C10** | `fade001/chain_runner.ts` | chain_end 信号补 retry/failure_class（与 C5 run_state 同源）·ipd_bridge_signal 入 IPD 派发面（接驳 v0.2） | P9（信号面） | C5 | sg FSD |
 | **C6** | `src/os/`+`cost_preauth_schema.py`（+TriRMC `round_runner.ts` checkCostPreauth） | 每 spawn 事件 cost-log 必有行（含 stage/seat/sha16）·`assert_cost_preauth` 接线入链·preauth 记账轨与 spawn 实跑轨一致（**前置⑦ spawn model 实证**）。**★现状如实（21:36 COS 读码）**：金额字段**三名并存且上限闸未实装**——TriRMC 点火闸 `checkCostPreauth`（d76de17 L405-430）**只校验 approved_by/expires_at/run_id·不读任何 cap 字段**（注释称「金额统一 cap_cny」但无 cap 校验分支）；TC `close_skill_spawn.py` L189 读 `cap_cny`·CFO rc.1 件实写 `max_cny`（键不匹配）·且该段未接线入链——即 **「≤10 CNY 单次上限」现无码面强制**（rc.1 未超=量级小·非闸保证）。**施工内容**=①字段名统一=**`cap_cny`（定名已落：CTO 16:26 裁·CFO 21:38 认·rc.2 预授权件照此签·CFO 件模板 f1c6e3ef4 同步改）** ②点火闸实装 cap 校验（`cap_exceeded` 分支·run 累计>cap→拒·≤10 硬上限不可放大）③TC 断言接线 ④记账轨=spawn 实跑轨 | P10（CFO 口径定稿·**字段名=cap_cny 已定**） | spawn 实证⑦ | sg FSD+CFO 口径 |
-| **C9** | `weekly_plane.py`+`plan_scope.py` | 周迁移幂等补面：execution_diff 纳 .shift-ade·快照带 run_id/dest_sha256·OP 随迁移刷新/pre-image/rollback 段·W49 索引原地退休·幂等 skip 留痕 | P9（迁移面） | C5/C10 | sg FSD |
+| **C9** | `weekly_plane.py`+`plan_scope.py`（+`dce_steps.py` 迁移段） | **【v1.6 扩面】周迁移「完美迁移」七读数 M1–M7 机械判（CTO c9580c83b）**：M1 五必迁件齐（含 trees 承接·现绿）／M2 幂等 skip（重入 already_exists→skipped·零重迁·**留痕=snapshot skip 段+journal**·现半=行为在留痕未落码）／M3 rollback 段（独立 pre-image 目录+单命令 `weekly_plane.py rollback`·未落码）／M4 execution_diff 纳 .shift-ade（未落码）／M5 快照 dest_sha256+run_id（未落码）／M6 OP 随迁移刷新（未落码）／M7 W49 索引原地退休（未落码）——**现缺 M1/M3/M4/M5/M6/M7 六面＝本件施工范围**（CEO 定谳「完美标准＝W49 完美迁到 W50」·验收=rc.2 真跑首次收敛+12-13 周拍同表复验·两次全绿=达标·COO 卷 coo-perfect-migration-criteria-20261207） | P9（迁移面）+CTO c9580c83b 七读数 | C5/C10 | sg FSD |
 | **C7** | overlay 配置件 | **overlay 模型行随轨切换**（切 GLM/DS 时 profile+overlay 同改·防漏切）——配置件非码·运维手册+脚本 | 修向⑧（无 P 号） | 即时 | **SDE**（运维件） |
 
 **非码面（不入施工清单）**：C11=CHO 组织制度件（规则表制度面/覆盖矩阵治理面/留痕制度面·CHO 主笔+CAO 会签·**仅其机械面已入 C1/C2/C4**）；C12=CHO 能力建设（C 类 45 条·CHO 既有线）。
@@ -50,9 +50,9 @@
 
 C8（档值表）→C2（读档）→C1/C3/C4（账面·可并行）→C5/C10（loop 信号·依赖 C1 run_state）→C6（成本·依赖 spawn 实证⑦）→C9（幂等补面）；C7 随轨切换即时。
 
-## 六 · rc.2 点火前置八项对表（CTO）
+## 六 · rc.2 点火前置九项对表（CTO·v1.6）
 
-①B17 联审账面修=C1+C3 ②修向七条=C3/C5/C8 ③A15 产物修=C4+C9 ④rc.1 首份成束入仓=C5 ⑤STE 门禁+COS 验收 ⑥CFO 预授权 rc.2 件（cap≤10·记账面与 spawn 实跑轨一致）⑦spawn model 实证=C6/C7 ⑧runner-state 归零=C5。
+①B17 联审账面修=C1+C3 ②修向七条=C3/C5/C8 ③A15 产物修=C4+C9 ④rc.1 首份成束入仓=C5 ⑤STE 门禁+COS 验收 ⑥CFO 预授权 rc.2 件（cap≤10·记账面与 spawn 实跑轨一致）⑦spawn model 实证=C6/C7 ⑧runner-state 归零=C5 **⑨【v1.6 增】8710 供给面探针绿**——preflight `model_supply` 断言通过（验活形=`loop_end done 且 delta_len>0`）·源=周拍 `shift-W49-20261206T155001Z` exit 2 实锚：GLM 窗（每日常驻）命中路由卡禁用 GLM entry 仍用→GLM 名打 DS 端点 400=**白天窗期 spawn 同红**·CTO 裁 a（GLM entry 启用+端点 8460·窗形保义）·SDE 执行+探针 done·TriModel 3333 守护化同窗（裸进程=trimmc 同族第二员·运维件归 SDE·C7 同族不入 sg FSD 队列）。
 
 ## 七 · 纯净性与生效
 
@@ -67,5 +67,6 @@ C8（档值表）→C2（读档）→C1/C3/C4（账面·可并行）→C5/C10（
 - 2026-12-06 21:39 v1.2（COS）：C6 字段**定名落定=`cap_cny`**（CTO 16:26 裁·CFO 21:38 认·两席一致·rc.2 件照此签）。**C8 行候改**：CEO 质疑门槛分档语义（3382n278·mock 分卡晋级=逻辑倒置·两轴叠）·CTO 直答修正形到后随改。
 - 2026-12-06 21:41 v1.3（COS）：**C8 行改两轴分离**（CTO 勘正卷 a5fe2a86b·自领逻辑倒置）——版本层晋级=门一/门二四件不含分；运行态晋级按 flag 态卡分（debug→test 双>70／test→prod 双>95）；撤 dev 50／rc 85／tier 档值表。C2 行「读档」措辞随改。**门槛值变更候 CEO 确认**。C6 字段名两席一致收（CTO 21:40 定=cap_cny·CFO 改卷毕 2439e504f·含 rc.1 件键名事后统一·值不变）。
 - 2026-12-07 00:07 v1.5（COS）：**C5 行增补**——裁决件消费戳后移至全断言过后（或失败回滚戳）。源=周拍 `shift-W49-20261206T155001Z` exit 2 实锚（preflight model_supply 红·迁移面无损·continue 件拍时已消费·拍失败也耗件=一纸一轮设计缺口）·CTO 定性裁修向（preflight 段序）·COS 台账 2365–2368。**增补面属已生效任务书内的施工补项**（CTO 裁·非候裁件·不改任务书边界）。关联（非本任务书件·SDE 拍后窗修）：model_supply 红根因经 CTO 源上移定谳=**TriModel router card 层三层旧配置**（active_strategy 仍为旧测试策略／默认 rule 指向已禁用的 GLM entry／默认模型名仍为 GLM）+EF 回退链 GLM 残留段·令五后未随切；CTO 裁三处（切生产策略／默认 entry 改 DS／默认名改 deepseek-flash）·EF 链修 b 保留。
+- 2026-12-07 00:13 v1.6（COS）：**C9 行扩面**——周迁移「完美迁移」七读数 M1–M7（CTO c9580c83b·现缺六面=本件施工范围·CEO 定谳完美标准=W49 完美迁到 W50·验收=rc.2 首收敛+12-13 周拍复验同表两次分）；**§六 增前置⑨**＝8710 供给面探针绿（周拍 exit 2 实锚·GLM 窗每日常驻=白天 spawn 同红·CTO 裁 a·3333 守护化同窗归 SDE 运维件）；前置清单八项→九项。（改卷过程一记：§六 首改凭记忆写旧文未命中·Grep 读准后改·D-26 简介形照）
 
 —— COS 小贾（m-cos）·写前现查 2026-12-06T21:33:19+0800（D-47 原值）
