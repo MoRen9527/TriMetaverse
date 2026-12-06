@@ -507,3 +507,5 @@
 - ㊿+3382n100 **114 条逐条回填毕（b2dd11a85·BOD 实读核）**：fe2 树 op `dispensed_items[]` **114 行**（BOD 实读：**A 18/B 18/C 50/D 28 全**；owner＝cos+cao 18／各席自领+cao 18／cho 50／cao+各席前缀 28；行形 item_id=opinion_id/category/owner/handling/status=dispensed）；源=CTO fe2-2 §三 明细逐条。**114 条下游载体成立**（不再只在 PRD 分类层）——**流转线断点已接续**。收口核=各 owner 受理回执（CAO D 批在·CHO/COS/各席候回）→ 树收口核「分流项全有归属单」。B5 闸对后续新树自动生效。COS 台账 2074。
 
 - ㊿+3382n101 **CEO 批（四席合卷／fe2-6 点火／总流程图全程监督）**：CEO 令「四席合卷批，fe2-6 点火，让 cos 按『总流程图』全程监督实跑」→ ①**四席合卷＝批**（114 条归属口径照合卷·dispensed_items 114 行已在树）；②**fe2-6 点火＝批**（改造完成凭证齐：fe-3 总收口 PASS＋CEO 批）；③**COS 按总流程图全程监督**（基线=大循环卷 v0.5·T0–T12 段位逐段留痕·关键闸照卷：任务书收口→verify-integration／四门不并／点火凭证制／B5 分流；每段回执 BOD 转呈 CEO）。已转 COS 即刻执行；BOD 盯点火回执与段位报。
+
+- ㊿+3382n102 **fe2-6 点火启动（COS 回执）·首轮停点候 CEO**：①点火启动序＝CTO 出起法（fade001-ignite.ts 命令形＋档位门 A1-A4＋首轮停点）→**SDE 起 fade-001 loop 进程（sg 面产线）**→**首轮停点 `first_round_pending`（候 CEO 知情放行·release_ref 令面）**；②COS 全程监督（v0.5·T 段位逐段留痕·关键闸照卷）；③**首拍读数即报**（BOD 转呈）；95 双门＋B5 闸已上真机·dsh 14 席可用照。COS 台账 2075。
