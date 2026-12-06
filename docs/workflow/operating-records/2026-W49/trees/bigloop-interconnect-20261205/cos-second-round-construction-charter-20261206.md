@@ -19,8 +19,8 @@
 
 | # | 落点（文件:模块） | 内容要点 | PRD 条目（断言源） | 依赖 | 责任 |
 |---|---|---|---|---|---|
-| **C8** | `version_tier_gate`+`rubric-thresholds.json` | 门槛分档落码：研发双>50／预发布双>70→85／生产双>95·单源表·门一/二断言读 tier 档·门二前达线断言·防放水（升层分须在机制修好后的账上算） | CTO 1b 档值表（PRD 卷 §附） | 首 | sg FSD |
-| **C2** | `score_engine.py`+`score_rubric.py` | score/score-skill 同源对表·ab_columns 每席 a/b 必填（null=fail）·**seven_seats 实到**（本 run 真实 opinions 件计数派生·禁 prev-borrow 记 ok）·两轴分立·refresh_log 终值同源·spawn fail→partial 非 pass·**读 C8 档值**·CHO B 覆盖矩阵=score-skill 源头禁手填 | P2·P3（seven_seats 面） | C8 | sg FSD |
+| **C8** | `version_tier_gate`+`nextStateTransition`/JGT（两轴分离落码·**CTO 勘正卷 a5fe2a86b 为准·替 1b ec8686e0f 档值表**） | **两轴分离**：①**版本层晋级**（研发 R→预发布 P→生产）=`version_tier_gate`=**门一/门二四件断言·不含分**（R 层 mock 分不作晋级依据·P 层「合格 run」=有一次真跑出分〔score 类〕·非 A/B 门槛）；②**运行态晋级才卡分且仅认真跑**：门槛按 **flag 态**读（非 tier）——debug→test=真跑联审 A/B **双>70**／test→prod=**双>95**（CEO 原令维持）；③**撤** dev 50／rc 85／tier 档值表（死门消）；防放水=升态的分须在评分机制修好后的账上算。**门槛值变更候 CEO 确认**（原 debug→test=95 为 CEO 定·修正形属保留面） | CTO 勘正卷 a5fe2a86b（替 PRD 卷 §附档值表） | 首 | sg FSD |
+| **C2** | `score_engine.py`+`score_rubric.py` | score/score-skill 同源对表·ab_columns 每席 a/b 必填（null=fail）·**seven_seats 实到**（本 run 真实 opinions 件计数派生·禁 prev-borrow 记 ok）·两轴分立·refresh_log 终值同源·spawn fail→partial 非 pass·**读 C8 运行态门槛（flag 态 70/95·非 tier 档）**·CHO B 覆盖矩阵=score-skill 源头禁手填 | P2·P3（seven_seats 面） | C8 | sg FSD |
 | **C1** | `close_skill_spawn.py` | close 生成：自哈希终写后复算·recheck 全件含 close·three_pieces_ok/three_bindings 由字段派生禁硬写·closure_rate 真消费（禁 1.0 假闭合）·refill 真转·upgrade_ledger owner 必填·**notify 回执面**（to 非空才 sent·partial 禁发·handoff=receipt_ref）·**evidence_hashes 扩全卷+逐件 sha256_16/size**·三绑派生·**CHO C 留痕 minimum set 入 fail-closed** | P1·P4·P5·P6（ledger owner 面）·P7（三绑派生面） | C8（间接） | sg FSD |
 | **C3** | `loop_joint_review_spawn.py`+`joint_review_trigger.py` | joint prev 排 mock 轮（与 preflight 0b3bd91 同形）·refill 基线取真意见书·refill.prev_run 禁指 devmock·改进率门阈值改形（min_rate=1.0 恒红→可表达改进） | P3 | C8 | sg FSD |
 | **C4** | `plan_enricher.py`+`dce_steps.py` | agent_readings owner/batch_no/due_at 落·confidence/label 必填·超界件入 pending_review·窗口锚=点火前冻结值·snapshot hash+run_id+dest_sha·**CHO A 规则表版本化入正身（owner 指派机械面）** | P6（规则表面）·P8 | C8 | sg FSD |
@@ -65,5 +65,6 @@ C8（档值表）→C2（读档）→C1/C3/C4（账面·可并行）→C5/C10（
 - 2026-12-06 21:33 v0.1（COS）：输入五卷汇总·C1–C10 条目表（落点/内容/断言源/依赖/责任）·施工面·验收门禁·依赖序·八项对表·纯净性声明。候 CTO 细化方案（如有）→v1.1 增补。
 - 2026-12-06 21:37 v1.1（COS）：**CTO 预核=过·C6 行勘正**——CTO 指「max_cny 应为 cap_cny」与 PRD 卷 P10（CFO 定稿=max_cny）相反·COS 读码定谳=**三名并存且点火闸不读 cap**（TriRMC checkCostPreauth 无 cap 校验分支／TC 读 cap_cny／CFO 件写 max_cny 且未接线）→C6 行改写如实现状+施工内容四项·**字段定名候 CTO+CFO 对齐一句**。
 - 2026-12-06 21:39 v1.2（COS）：C6 字段**定名落定=`cap_cny`**（CTO 16:26 裁·CFO 21:38 认·两席一致·rc.2 件照此签）。**C8 行候改**：CEO 质疑门槛分档语义（3382n278·mock 分卡晋级=逻辑倒置·两轴叠）·CTO 直答修正形到后随改。
+- 2026-12-06 21:41 v1.3（COS）：**C8 行改两轴分离**（CTO 勘正卷 a5fe2a86b·自领逻辑倒置）——版本层晋级=门一/门二四件不含分；运行态晋级按 flag 态卡分（debug→test 双>70／test→prod 双>95）；撤 dev 50／rc 85／tier 档值表。C2 行「读档」措辞随改。**门槛值变更候 CEO 确认**。C6 字段名两席一致收（CTO 21:40 定=cap_cny·CFO 改卷毕 2439e504f·含 rc.1 件键名事后统一·值不变）。
 
 —— COS 小贾（m-cos）·写前现查 2026-12-06T21:33:19+0800（D-47 原值）
