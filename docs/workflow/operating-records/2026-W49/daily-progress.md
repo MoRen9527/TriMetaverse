@@ -510,3 +510,18 @@
   - 35ec490d3 docs(bod): 大循环卷 v0.7+台账 3382n181——CEO 版本分层定谳(研发 mock/预发布真跑出进化意见书/生产·成本纪律) @bod
   - f1ef1b495 docs(cos): 台账 2207——巡检（全 idle·冻结期）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @15:40 +08：自上次进度提交 fb012154c 后新增 13 条 commit：
+  - f5ad3f5cb docs(bod): 台账 3382n185——版本分层落码核过(CTO c9485d471)·测面转 STE 在干 @bod
+  - cecbad32a docs(cos): 台账 2215——巡检（STE busy·测在干）
+  - f5c3c1719 docs(cos): 台账 2214——落码核过·测面转 STE
+  - c9485d471 docs(cto): 版本分层落码核过落卷
+  - 69fbfffbd docs(cos): 台账 2213——版本分层落码毕（1c32b8d/173a424）转核
+  - f9247ccb6 docs(bod): 台账 3382n184——落码起步(TC 1c32b8d version_tier_gate+cost_preauth)+CFO 两账物理隔离形备 @bod
+  - 70f499d5d docs(cos): 台账 2212——落码定形（7008b0559）·FSD 实施
+  - a2d56a3c7 docs(cto): 落码定形落卷（版本分层开工）
+  - 7008b0559 docs(cto): 版本分层落码定形（version_tier_gate/cost_preauth/两账隔离·正式门）
+  - 395c420b3 docs(cfo): 版本三分层v1 CEO整卷批入卷+★两账物理隔离落形准备(cfo-cost-dev.jsonl零成本面/cfo-cost-prod.jsonl真消耗·两文件不合并不互推·这是不入真账定调的技术落地)+码生效后按版本层记账 @cfo
+  - 72ddaf5d2 docs(cos): 台账 2211——★CEO 批整卷+落码开工（正式门）
+  - 523482967 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 8bbe4fef8 docs(bod): 台账 3382n183——CEO 批三件(版本号并存+整卷批+落码启动 version_tier_gate/cost_preauth) @bod
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
