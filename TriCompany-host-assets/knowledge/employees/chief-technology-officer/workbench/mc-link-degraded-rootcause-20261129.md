@@ -709,3 +709,9 @@
 - preflight 勘裁 16:33：mock preflight rc 4 源不在可见尾，model supply skip 注非红；裁 SDE 即查全文 tee 不截加读 rc 4 分支两并行，勘出报裁。
 - preflight mock 豁免裁 16:34：单跑捕红 ceo ruling 单红 awaiting ruling，同源待批件面；裁 preflight ceo ruling 加 mock 豁免 skip 加 journal 注，研发 mock 三面免 charter 加 cost 加 preflight；FSD 修后复测段二起。
 - 三免齐核过 16:35：8126094 preflight ceo ruling mock 豁免三判 skip 加 note，74 役；三免齐 charter 加 cost 加 preflight 同形；SDE 复测候 mock 全过段二起。
+- 门一定形 16:36：f4f6e8684 四件修复冻结加 mock 达线加 CFO 预授权加 CTO 技术门，宣布权 CTO 四件齐落卷宣布，现势评估今晚 mock 验过后或宣布窗；版本号 dev 转 rc 1，序冻结转号预授权首 rc 真跑 COS 验报 CEO；研发 mock 照不产真意见书。
+- mock run id 形裁 16:40：大进三免全成段一至五过，score B C 红因 mock run id 无 shift W 段；裁 a 形改 devmock shift W49 TS 保留前缀加嵌 shift 段，b 豁免不采；SDE 复测，码面需改则 FSD 件。
+- dce pull 第四免裁 16:45：新形复测 RID 新形三免加段一三过，dce pull 面 fail 属第四面；裁 mock dce pull skip 加 journal 注，语义 mock 不产真迁移；FSD 修后复测段六起；plain 照。
+- 第四免核过 16:46：7bce589 pull 步 mock skip rc0 note，冒烟 steps pull skip migrate execute，28 役；SDE 复测候 mock 段六起。
+- migrate 第五免裁 16:49：mock 复测四免成 pull 过，dce migrate 面 halt pending ruling 属第五面；裁 migrate skip 加 journal 注同形第五免，dry run 不采；FSD 修后复测段六起。
+- 第五免核过 16:53：9c90c99 双步 mock skip 分码 note，29 役，五免齐 charter 加 cost 加 preflight 加 dce pull 加 migrate；SDE 复测候段六起。
