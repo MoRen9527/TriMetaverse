@@ -21,8 +21,8 @@
 ## §一 · v1.3 修点（cwd/workspace 归属面）
 
 1. **主修**：session-bridge send/spawnSession 调 dsh 时 **cwd 切到该席 workspace**（child_process spawn/exec 的 `options.cwd`）。
-2. **workspace 派生**：`resolveSeatWorkspace(seat)`——**以 dsh 报错原文形 `/home/fleet/.dsh-workspaces/<seat>` 为真位基准**（注意：与 v1.1 backfill 扫的 `.dsh/workspaces`、SDE a 裁 mkdir 位存在两形差——**SDE/STE 现探真位后落值**·禁推定）。
-3. **参数面深探**（并行）：`dsh --help`/headless app 参数面查是否有 cwd/resume 专属参数——**有则优先用参数形**（不改 cwd 亦可）；无则 options.cwd（本条默认）。
+2. **workspace 派生（真位落值·STE 探毕 2026-12-06）**：`resolveSeatWorkspace(seat)='/home/fleet/.dsh-workspaces/'+seat`——**形 1=真位**（13 席目录全在·席内 AGENTS.md 席标·dsh 报错原文形）。**形 2** `/home/fleet/.dsh/workspaces/`=2 席（`r-duty-cos` Nov 18 旧残留+**`r-duty-pm` SDE a 裁 mkdir 落此=不同形**）——**pm 并位裁**：**mkdir 形 1 的 r-duty-pm→pm 起一次（形 1 cwd）→新 session 绑形 1→backfill pm 重跑**（旧形 2 pm 会话弃·目录删防混）；旧残留形 2 `r-duty-cos`=清理（SDE 执行·两目录删）。
+3. **参数面深探（STE 已探·结果）**：`--session-id <id>`=adopt persisted Session（**resume 语义实锤**）·**无 cwd 专属参数**（grep 零命中）→cwd 只能走进程 cwd（bridge `options.cwd` 注入=本条唯一形）。
 4. **形**：`--session-id=<扁平件 UUID>` + `cwd=<席 workspace>` 同席配对（跨席串用=断言拒）。
 
 ## §二 · 验（b 面复验）
