@@ -641,3 +641,12 @@
   - 8b84e6b2b Merge remote-tracking branch 'sg-server/dev' into dev
   - 9013a4352 docs(cto): 3 连过里程碑落卷（门一①达线）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @17:40 +08：自上次进度提交 001a9d533 后新增 7 条 commit：
+  - d236de31c docs(bod): 台账 3382n205——★★预发布闸开(CTO 宣布卷 afacb9539·四件面/序 rc.1 run 建→CFO 签→首 rc 真跑) @bod
+  - a9f4db5aa docs(cos): 台账 2261——★★★预发布闸开（afacb9539）
+  - cca90dcf6 docs(cto): 预发布闸开宣布落卷（里程碑）
+  - c84ed1514 docs(cos): 台账 2260——门一序解裁=a·宣布卷在落
+  - ec9b11786 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 7790e9c33 docs(cfo): CTO裁=a序细化(宣布卷→rc.1 run建run_id=rc.1-ignite-<TS>→本席签→首rc真跑)+本席识别锚(不符此形不签·含devmock与已作废shift-W49-ignite都不符·防又签错对象) @cfo
+  - afacb9539 docs(cto): 预发布闸开宣布卷（门一·4 连过达线·序环解 a）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
