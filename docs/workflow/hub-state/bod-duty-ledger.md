@@ -751,3 +751,5 @@
 - ㊿+3382n222 **CEO 追加：COO 入 glm-5.4 对照名单（四席）**——CPO/CTO/COS/**COO** 切 glm-5.4；COO 面（运营节律/排窗/督办）同入本周对照观察（规划与审查维度照）；CFO 知悉并纳评估面；切换执行照链。
 
 - ㊿+3382n223 **rc.1 卡点定性＋glm-5.4 四席生效照＋CFO 评估 v2**：①**rc.1 起跑被拦**＝联锁拦的是「下午已裁作废的第 7 跑意见书」（**不劳 CEO**·COS 退回两席错挂「候签批/作废」请裁）——根＝河源仓未拿到作废标记（标记在 dev 链 204d99716·识别码在跑支）→ SDE 正读三读数同步后起跑；②**连带隐患自领**：下午隔离的 2 件 mock 件未回写 git（河源同步会复活再拦）→ CTO 定 SDE 河源面一体回写；③**glm-5.4 四席（含 COO）生效**：系统面读数均=glm-5.4（宿主切换已生效）·**如实一处**：env ANTHROPIC_MODEL 仍 flash（新会话默认）→重启拉新会回退·候 CTO 定启动器覆盖形；④**CFO 评估 v2**（f3ff5fd95）：双盲抽卷＋两维六判据＋噪声带三档·三件三类外径裁（评分组=CFO/RDT/CAO·PM 利害换出／抹席名双盲=是／弱优档照呈·**CEO 有异可覆**）·CFO 诚实标注四席分属四职能面=方向性结论；⑤样本如实：切换约 0.5-1h·5.4 期尚无实质新件·本周持续留件锚。COS 2277-2279。
+
+- ㊿+3382n224 **rc.1 起跑＋preflight rc=4 停（BOD 实读）＋mock 隔离回写落**：①**18:23:21 rc.1 chain_start**（作废标记/隔离回写同步后起跑✓）→ **preflight stage_fail rc=4**（18:23:24）·进程 0——rc=4＝awaiting-ruling 形（prev 指 devmock/旧 run 无裁决面）或三绑面·候 CTO/SDE 取 preflight.json 定性；②**mock 隔离回写已落**（a9ba22483：devmock 两束移 `mock-charter-staging`＋mock:true 标注·真面隔离·联锁待批清零面✓）；③rc.1 run-dir 三件在（chain-journal/cost-preauth/version-manifest）；④周拍 marker 0·sha bd6cebc9。
