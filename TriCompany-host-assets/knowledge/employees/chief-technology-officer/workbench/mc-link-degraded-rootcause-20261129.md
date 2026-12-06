@@ -662,3 +662,4 @@
 - 里程碑 13:22：fe2-6 点火链十段全过，chain end ok true failed stage null，close skill 过 source total 9，IPD 桥五信号全 true 接驳面活，首轮停点四验候，fail streak 归零面候。
 - 首轮联审三判 13:29：联审 A46 B44.05 七席齐，debug 态维持加 charter 产生属正形；week format invalid 等于 charter 生成周传参短形错，期望长形 2026 W50；停点序列等于 debug 裁决后 charter 后停点，red 中断序列非路径错；charter 候 CEO 批照。
 - week format 修点定 13:31：normWeek 仅 long 窄面拒短形 W50，修复用件内 resolveWeekDir 两处，短形后缀推不猜年 ambiguous 照拒零放松；FSD 两处后 SDE ff 加 resume，停点四验终读近。
+- week 修核过合 dev 13:31：7c146fb 两处 resolveWeekDir 替换零放松，96 役，TriRMC dev 顶 56745006 推 sg 同顶；SDE 河源 ff 加 resume，停点四验终读近。
