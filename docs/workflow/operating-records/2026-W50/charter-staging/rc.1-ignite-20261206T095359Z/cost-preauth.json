@@ -3,7 +3,6 @@
     "version": "1.0",
     "run_id": "rc.1-ignite-20261206T095359Z",
     "version_tier": "prerelease",
-    "max_cny": 10.0,
     "issued_at": "2026-12-06T17:58:47+0800",
     "expires_at": "2026-12-06T21:58:47+0800",
     "issued_by": "m-cfo",
@@ -12,6 +11,7 @@
     "basis": "CEO 版本分层批·预发布真跑准入（v1 整卷批）",
     "stop_condition": "cap_exceeded OR expired OR run_id_mismatch",
     "sha16_of_key_in_use": "423d918ce078fae6",
-    "tier_note": "首 rc 真跑·值席 dsh 面·计费落 GLM bigmodel 账户（sha16=cdf631a8416e7a72 同本席读的周窗账户）"
+    "tier_note": "首 rc 真跑·值席 dsh 面·计费落 GLM bigmodel 账户（sha16=cdf631a8416e7a72 同本席读的周窗账户）",
+    "cap_cny": 10.0
   }
 }
