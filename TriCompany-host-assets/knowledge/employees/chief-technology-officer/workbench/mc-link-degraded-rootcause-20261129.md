@@ -682,3 +682,4 @@
 - base 面判 14:43：adapter 清单仅 deepseek 系无 GLM，b 形 base url 面 dump 不可见疑硬编码；裁查插件源码 base 定义面，可 env 注入则 b 形 env 指 8460，硬编码则代理面适配反推；网络恢复推成 16be2a831。
 - env 一变量判 14:44：源码 base url env 注入面在，三巧合 dsh 默认 anthropic 形与 8460 代理同形加代理 key 重写省第四处 patch；裁起 dsh 带 DEEPSEEK BASE URL 指 8460 api anthropic，验 session 解压读字段加真答，最小改动正。
 - 河源 dsh 切轨成 14:46：rc 0 真答 GLM OK FINAL model glm 5.3 flash 七次 provider deepseek official 复用，四件最小改加 8460 三巧合全链通；持久化裁 b patch config baseURL 源码优先正位，SDE 执行中，回滚 bak 照。
+- 治三件定形 14:50：启动联锁待批件未签拒 exit 4 加 re verify 只读例外；重跑带 fix ref 锚审批门不动；唯一待批件同 run 重跑禁产第二份 charter，写面守卫；生效点 rig 启动面加写面，FSD 实施中。
