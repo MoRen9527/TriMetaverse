@@ -732,3 +732,4 @@
 - 嵌套解包核过 18:11：d76de17 TS 兼容嵌套平铺两形加 a9c4fa3 TC 同形候收口，104 役；SDE ff 加同件重跑 rc.1 ignite 面，零 CFO 动作形差假拒闭环。
 - 18:18-18:19 三件：rc.1 重跑读数收（嵌套解包生效假拒闭环·联锁拒真链 charter 1 件=防叉批正形候 CEO 签批或作废）；a 件 trimmc service 核过（EnvironmentFile 600 正形·verify 过）排期准今晚 20:00-21:30 窗四验前置 pid 对表；三席切 glm-5.4 双角色回（env 优先坑照·本席进程内 glm-5.4 自报·留件锚供 CFO 对照）。
 - 18:22 COS 复核退回四点回：候裁错挂自领（CEO 令已裁作废件再挂候 CEO）；读数核源自领（作废识别转述 SDE 未河源实读）；隔离回写归属定 SDE 河源面一体 commit push（定形漏回写步自领）；SDE 三读数请（标记件在否/TMV 顶对表/journal 识别行）。
+- 18:26 两件：rc.1 preflight rc 4 定性候选一（河源单跑 awaiting ruling·prev 解析取 fe2b 最新完整轮=devmock 092137Z mock 轮·ruling absent·mock 轮误作真跑 prev 语义错位）→裁 FSD prev 排除 mock 轮（devmock 前缀或 manifest mock 不入 candidates）；施工迁 sg 定形会签 COO 55440fbe0（sg 施工可行·门禁读卷加抽验一件加可复算锚足·GLM 8460 记 sg 账·跑链河源例外不迁显式注·岗位合同不改）。
