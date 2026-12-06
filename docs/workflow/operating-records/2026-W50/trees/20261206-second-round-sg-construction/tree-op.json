@@ -21,7 +21,9 @@
       "owner_seat": "r-duty-fsd（sg）",
       "verify": "断言原文=PRD 卷 P2+归并清单·负路径案必过（a/b 缺=null fail·seven_seats 不足=拒）",
       "rollback": "git revert",
-      "depends": ["C8"]
+      "depends": [
+        "C8"
+      ]
     },
     {
       "id": "C1",
@@ -30,7 +32,9 @@
       "owner_seat": "r-duty-fsd（sg）",
       "verify": "断言原文=PRD 卷 P1+归并清单·负路径案必过（closure_rate 1.0 假闭合=拒·owner 缺=拒）",
       "rollback": "git revert",
-      "depends": ["C2"]
+      "depends": [
+        "C2"
+      ]
     },
     {
       "id": "C3",
@@ -39,7 +43,9 @@
       "owner_seat": "r-duty-fsd（sg）",
       "verify": "断言原文=PRD 卷 P3+归并清单·负路径案必过（prev_run 指 devmock=拒·min_rate 恒红=拒）",
       "rollback": "git revert",
-      "depends": ["C2"]
+      "depends": [
+        "C2"
+      ]
     },
     {
       "id": "C4",
@@ -48,7 +54,9 @@
       "owner_seat": "r-duty-fsd（sg）",
       "verify": "断言原文=PRD 卷 P4+归并清单·负路径案必过（窗口锚回填=拒·confidence 缺=拒）",
       "rollback": "git revert",
-      "depends": ["C2"]
+      "depends": [
+        "C2"
+      ]
     },
     {
       "id": "C7",
@@ -66,7 +74,9 @@
       "owner_seat": "r-duty-fsd（sg）",
       "verify": "断言原文=PRD 卷 P5+归并清单·负路径案必过（第二份重产=拒·三账不同源=拒）",
       "rollback": "git revert",
-      "depends": ["C1"]
+      "depends": [
+        "C1"
+      ]
     },
     {
       "id": "C10",
@@ -75,7 +85,9 @@
       "owner_seat": "r-duty-fsd（sg）",
       "verify": "断言原文=PRD 卷 P9（信号面）+归并清单·负路径案必过（与 C5 不同源=拒）",
       "rollback": "git revert",
-      "depends": ["C5"]
+      "depends": [
+        "C5"
+      ]
     },
     {
       "id": "C6",
@@ -84,21 +96,26 @@
       "owner_seat": "r-duty-fsd（sg）",
       "verify": "断言原文=PRD 卷 P6+归并清单·字段名 cap_cny（CTO 16:26 裁/CFO 21:38 认）·负路径案必过（spawn 无 cost-log 行=拒·两轨不一致=拒）",
       "rollback": "git revert",
-      "depends": ["C5"]
+      "depends": [
+        "C5"
+      ]
     },
     {
       "id": "C9",
-      "title": "weekly_plane.py+plan_scope.py（周迁移幂等补面：execution_diff 纳 .shift-ade·快照带 run_id/dest_sha256·OP 随迁移刷新/pre-image/rollback 段·W49 索引原地退休·幂等 skip 留痕）",
-      "target": "TriCompany runtime/cognition weekly_plane+plan_scope",
+      "title": "weekly_plane.py+plan_scope.py（周迁移幂等补面：execution_diff 纳 .shift-ade·快照带 run_id/dest_sha256·OP 随迁移刷新/pre-image/rollback 段·W49 索引原地退休·幂等 skip 留痕）——**v1.6 扩面（任务书 d2372aae2·CEO 新目标「完美迁移 W49→W50」）：COO 四读数面（R1 必迁件齐/R2 幂等 skip 留痕/R3 rollback 段/R4 execution_diff）与 CTO 七读数 M1–M7 合表·现缺六面（M1/M3/M4/M5/M6/M7）=本件施工范围**",
+      "target": "TriCompany runtime/cognition weekly_plane+plan_scope（+2026-W50/.migration-pre-image/ 独立目录形）",
       "owner_seat": "r-duty-fsd（sg）",
-      "verify": "断言原文=PRD 卷 P9（迁移面）+归并清单·负路径案必过（重入重迁=拒·skip 无留痕=拒）",
+      "verify": "断言原文=PRD 卷 P9（迁移面）+归并清单+**CTO 迁移完美性读数面卷 c9580c83b（M1–M7）+COO 对表卷 054936079 §七**·负路径案必过（重入重迁=拒·**skip 段不可被 preflight 读到=拒**·回滚命令演练失败=拒）；**留痕形**=`migration-pre-snapshot.json` skip 段（{skipped:already_exists,week,at}）+chain-journal 一行（weekly_plane_skip）；**回滚形**=pre-image 独立目录 `2026-W50/.migration-pre-image/`（三件+sha256_16 清单）+单命令 `weekly_plane.py rollback --to-week W49 --run-id <RID>`；**验收=rc.2 首收敛+12-13 周拍同表两次分两次全绿**",
       "rollback": "git revert",
-      "depends": ["C5", "C10"]
+      "depends": [
+        "C5",
+        "C10"
+      ]
     }
   ],
   "owner_seat": "sg r-duty-fsd（C1–C6/C9/C10 施工）/ m-sde（C7 运维件）/ cto（门禁）/ cos（交单与验收）",
   "executor_domain": "sg 面（迁移执行单 v1.3 已触发·20:20 分界）·C7 本地 SDE",
-  "deps": "依赖序=C8→C2→C1/C3/C4（并行）→C5/C10→C6→C9·C7 即时；断言原文以 PRD 卷 P1–P10 与 CTO 归并清单为准（本表为索引不重抄·防转抄失真）；每件附负路径案必过；门槛值变更 CEO 已确认（两轴分离定形：debug→test 双>70／test→prod 双>95·版本层四件不含分）",
+  "deps": "依赖序=C8→C2→C1/C3/C4（并行）→C5/C10→C6→C9·C7 即时；断言原文以 PRD 卷 P1–P10 与 CTO 归并清单为准（本表为索引不重抄·防转抄失真）；每件附负路径案必过；门槛值变更 CEO 已确认（两轴分离定形：debug→test 双>70／test→prod 双>95·版本层四件不含分）；**v1.6 扩面注（任务书 d2372aae2）**：C9 扩面=完美迁移四读数×CTO 七读数合表（现缺六面 M1/M3/M4/M5/M6/M7=施工范围）·工作量增·依赖序不变（队尾）；**rc.2 前置九项**（⑨=8710 供给面探针绿〔loop_end reason=done ∧ delta_len>0〕·周拍 exit 2 直接产出·供给面独立于 C9 可并行·**rc.2 点火门=供给绿∧C9 落码∧CEO 批**）；验收=rc.2 首收敛+12-13 周拍同表两次分两次全绿",
   "sla": "顺序推进不排窗（依赖即门槛·收口即放行）·里程碑逐段回执",
   "dispensed_items": [],
   "created_by": "m-coo（D-27 拆树·sg 面任务书）",
@@ -109,5 +126,10 @@
     "authorized_at": "2026-12-06T21:52+0800",
     "authorized_at_note": "D-47 值面勘正（COS 21:49 核出·原值晚于现钟=估读非现查）：authorized_at/created_at 两值=估读·非 date 现查（python 落值面闸不拦·本席知悉层）。联署动作真实时刻=拆树落链 commit 85ef37440 的 2026-12-06T13:49:08Z（+8=21:49:08·git %cI 代引·禁手写）；勘正时现查值=2026-12-06T21:52:24+0800（date 原串）。授权效力不受影响（三要素齐·COS 已核已交单）。",
     "order_ref": "任务书 v1.4（703dd9990·sg dev 顶一致）·CEO 批两件=门槛值变更确认+任务书生效（3382n282）"
+  },
+  "v1_6_update": {
+    "at": "2026-12-07T00:15:28+0800",
+    "by": "m-coo",
+    "note": "C9 扩面注+rc.2 前置九项对表（任务书 v1.6 d2372aae2·COS 00:15 知会）"
   }
 }
