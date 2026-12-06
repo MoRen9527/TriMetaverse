@@ -642,3 +642,4 @@
 - GLM 切换定形 11:51（CEO 令/BOD n117）：sg 面 settings.json 三键整栈换，MODEL 族变 glm-5.3-flash，BASE 变 GLM 基址，TOKEN 变 GLM key，注意现栈是 deepseek 整栈；形等于备份改键重启席加新会话探针生效验证，13 点 52 前；SDE 执行面照。
 - 段三 verdict 判 11:53：大进 tree_facts TRUE keep73 migrate4 合77，两修全效；新红等于 plan verdict fail 席自评，gate 拦正形；裁 a 等于 prompt 增 verdict 判定句，pass 当 counts 齐加 bidirectional true 加列全，禁保守 fail，FSD 三行修，resume 判据 stage_ok 加 gate 过。
 - verdict 判据核过合 dev 11:54：TC fec2f10c（verdict 判定段，pass 当三项全足，禁保守 fail，58 役）推 sg 同顶；SDE 河源 ff 加 resume，判据 stage_ok 加 gate 过，续段四起；段三四层修全齐。
+- 段三 c 面判 11:56：席固执 verdict fail 加 L214 单向盲区，疑钻 L50 豁免口，两真一假自评矛盾；裁 a 双件，L214 补双向断言，L50 语义改封豁免口，FSD 五行修，resume 判据 stage_ok 加 gate 过。
