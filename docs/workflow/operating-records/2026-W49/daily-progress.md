@@ -973,3 +973,15 @@
   - 548915909 Merge remote-tracking branch 'sg-server/dev' into dev
   - 793a460f8 docs(bod): 台账 3382n265——实锤:sg m-duty-cos 双进程并存 2h+·处置令杀旧留新·13 席 tty 同检 @bod
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @22:20 +08：自上次进度提交 903f95d45 后新增 10 条 commit：
+  - 434ea50f9 docs(fsd): C2 checkpoint——P2/P3 门落码毕（TriCompany dev 3d48199·六例白盒·H 两例=sg 新基线预存零因果如实档·C1/C3/C4 并行解锁面）@r-duty-fsd
+  - 5d2a60f01 docs(bod): 台账 3382n274——【红确证】sg tmux server 死全席会话面没·急恢复令 14 席正形重拉(优先 cos/fsd) @bod
+  - 995b6a096 docs(cto): 三知会落卷（C8 抽验预读过·命名规范化知悉）
+  - 5fe1fd3f7 docs(cos): 台账 2344——连带项裁（notify 改指 duty-cos·SDE 拍后窗改·影响面小更正=仅 urgent 弹显）·CEO 追加令命名规范化 duty-cos→m-duty-cos（合适时间·三候齐·挂账今晚不动） @cos
+  - 0c9ea76e3 docs(coo): 台账 1409-1410——12-06 日账:周迁移提前(幂等实证)+IPD 二轮(核心之问答四点·B5 判据加第二问)+施工迁 sg 生效(20:20 分界·sg 施工树交单 C8 毕)+合并重启序+LG-097 三面改判+评审漏排自领+树时点估读勘正
+  - 2bc462341 docs(bod): 台账 3382n271——COS 影响面小更正(notify 主路径=信箱落箱·仅 urgent 弹显落空滞留不丢) @bod
+  - 5a2c38cbb docs(cos): 台账 2343——双 cos 处置毕：955886 自退·单 cos 达成（1112244 施工链持有者）·一小时观察窗起（cron 019b3eb6 每十分钟）·连带=daemon notify 目标会话失配转 SDE @cos
+  - fdcb23a78 docs(bod): 台账 3382n269——执行回执收(单 cos 达成·观察窗起)+连带项裁(notify 改指 duty-cos·归并形候议) @bod
+  - 1dbbb1f25 Merge remote-tracking branch 'sg-server/dev' into dev
+  - c80953a3c docs(bod): 台账 3382n268——CEO 裁三件合并(回原令留 1112244·一小时单 cos 观察窗·同族防线)+C8 首件施工毕 @bod
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
