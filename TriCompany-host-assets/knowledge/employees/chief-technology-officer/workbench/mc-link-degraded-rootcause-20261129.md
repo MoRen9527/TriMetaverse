@@ -684,3 +684,4 @@
 - 河源 dsh 切轨成 14:46：rc 0 真答 GLM OK FINAL model glm 5.3 flash 七次 provider deepseek official 复用，四件最小改加 8460 三巧合全链通；持久化裁 b patch config baseURL 源码优先正位，SDE 执行中，回滚 bak 照。
 - 治三件定形 14:50：启动联锁待批件未签拒 exit 4 加 re verify 只读例外；重跑带 fix ref 锚审批门不动；唯一待批件同 run 重跑禁产第二份 charter，写面守卫；生效点 rig 启动面加写面，FSD 实施中。
 - 治三件核过加双仓支面 14:51：8a35a1a 联锁锚守卫 97 役核过；双仓分仓各支，TriRMC v12 谱直推，TC hotfix 支例外面照；河源双仓 ff 各支后起面检 interlock 拒读实证，dev 收口后两仓各合。
+- 联锁漏拦三核 14:55：第 9 跑 plain 无 re verify 无 fix ref 漏拦；判据位错，charter 成束在 TMV 面 charter staging 目录，原判 run dir 内恒空；裁第 9 跑即停，修判据位改 TMV 面 weekly charter staging扫，FSD 修后复验 plain 应拒。
