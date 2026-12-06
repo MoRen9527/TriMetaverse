@@ -1,0 +1,54 @@
+# rc.1 预发布首真跑 · COS 验收卷（2026-12-06·记录席亲读验收）
+
+- sourceOfTruth: 本卷（COS 验收判）；实读锚=河源 run-dir `/srv/fleet/TriRMC/fade001-runs-fe2b/rc.1-ignite-20261206T095359Z/`（19:53 本机 ssh 只读投影 chain-journal.jsonl 逐行／joint-review.json 结构／close-acceptance.json／cost-log.jsonl）+TMV sg dev 面（rc.1 dce ops commit cc6072e32·04ba8a257）+CTO 落卷 952d734cd+SDE 现场读数
+- syncMode: write-time
+- lastSyncedAt: 2026-12-06T20:19:28+0800（写前现查·D-47 正形）
+- 令源: CEO 口径「研发→预发布受控推进·时点 CTO 定」（门一四件→宣布卷 afacb9539→rc.1 run 建→CFO 签→首 rc 真跑→**COS 验**→报 CEO）
+- 性质: 验收卷——**迁移执行单 v1.2 触发点**（rc.1 链 COS 验收+报 CEO 毕→迁移生效）
+
+## 一 · 验收判
+
+**链面＝PASS**（预发布版首真跑贯通）；**收口面带缺口二**（如实列·均不阻链面判·候定形/候读数）。
+
+## 二 · 读数链（亲读）
+
+| 面 | 读数 | 锚 |
+|---|---|---|
+| 预检至链终 | 五次 chain_start：10:23Z preflight rc4／10:48Z rc3／10:54Z rc4／11:09Z 过 preflight..verify 停 score rc2／**11:19Z 十段 stage_ok→chain_end ok=True（11:25:37Z）** | chain-journal.jsonl 逐行（19:53 亲读） |
+| 十段 | preflight✓（Y tier 隔离 skip·approval_chain 行在）qualify✓ plan_scope✓ dce✓ verify✓ **score✓** score_skill✓ close_skill✓ close✓ notify_done✓ | 同上 |
+| 评分（段 6+7·两项总分） | close-acceptance total=9·by_family A6/B6/C9/D6/E6/F9/G14/H9/I24.5·score total=89.5·verdict=pass（SDE/CTO 读数） | close-acceptance.json（亲读）+CTO 952d734cd |
+| 轮末联审（7 席评进化） | **a_score_100=44.44／b_score_100=40.08**·seats 7/7·opinions_total=75（new 75·inherited_pending 24）·low_dim_count=54·**refill.prev_run=devmock-…092137Z（mock 轮）**·improvement min_rate=1.0/repair_rate=0 | joint-review.json 结构（亲读）·意见件 7 席全在（ls 亲读） |
+| 联审进程 | loop_joint_review 11:36:13Z 起·进程 0＝联审毕·prev_joint_avg=42.26 | SDE 现场读数 |
+| 周平面 dce | ops commit cc6072e32（19:10:01）+04ba8a257（19:19:29）·各 1 文件 1 行=幂等重入·非重迁 | TMV sg dev（亲读）+COO 核 |
+| 成本面 | CFO 预授权件在位（run_id 精确匹配·cap_cny 10.0）；**cost-log.jsonl 三行无金额字段（SUM=0）**·实际消耗读数候 CFO（GLM 周窗/dsh usage 面） | cost-log.jsonl（亲读） |
+
+## 三 · 五起四停逐停定性（每停皆真闸·修复后过）
+
+| 起 | 停点 | 根因 | 修 |
+|---|---|---|---|
+| r7（10:23Z） | preflight rc4 awaiting-ruling | prev 解析把 mock 轮当真跑 prev·其无 ceo-ruling | 0b3bd91 prev 排 mock 轮 |
+| —（10:48Z） | preflight rc3 diverge | 河源 TC 检出 hotfix 支领先 dev 2（left>0） | CTO 合 dev 推·ff |
+| —（10:54Z） | preflight rc4 awaiting-ruling | 93df272 只认「prev 有 manifest 且 tier=prerelease」·shift-W49 无 manifest 不命中（**COS 读码拦下**） | f3c848f tier 隔离（只认同 tier prev） |
+| r9（11:09Z） | score rc2 | T1-1 正则只认 shift-W 形·rc.1-ignite 不命中（B/C 双 0） | 30960f4 正则扩+0336a38 标尺四处同步 |
+| **r10（11:19Z）** | **无停·十段全过** | — | — |
+
+## 四 · 缺口二（如实）
+
+1. **进化意见书未成束入仓**：journal `charter_staging_skip_reverify`（11:36:13Z）——rc.1 每次重起带 `--re-verify`·成束 hook 判重跑 skip·而 rc.1 首份意见书从未成束（前四起未到 close_skill）→**rc.1 无意见书入待批面·联锁门等于被绕**。**机理定（CTO）**=改分判：首份照产·`--re-verify` 只 skip 第二份（判据=同 run_id 已有 charter 才 skip）——列为 rc.2 点火前置④。TMV 面 `charter-staging/rc.1-…/` 仅 cost-preauth.json（亲读）。
+2. **成本读数缺**：cost-log 无金额字段·run 内实际消耗（联审 7 席 spawn+score_skill 2 席+close_skill·dsh 面 glm-5.3-flash）读数候 CFO；上限面=预授权件 cap 10.0 在位·无超限迹象。
+
+## 五 · 评分面注记（非本卷判·引双审）
+
+联审 a=44.44/b=40.08 未达晋级门（debug→test=双>95）——**debug 维持**。分数可信度与「119 改完为何不涨」见 CEO 之问双审（CTO a4058dc17·CPO 30d2e6cab+2c0e77c5b·COS 亲读台账 2311）及立项评估 v1（cos-114-relitigate-feasibility-20261206.md）。
+
+## 六 · 验收结论与触发
+
+- **rc.1 链 COS 验收＝链面 PASS·debug 维持·收口面缺口二（成束入仓候 CTO 定形·成本读数候 CFO）**。
+- **迁移执行单 v1.2 触发点成立**（rc.1 链 COS 验收+报 CEO 毕）：验收毕随本卷报 BOD 转 CEO——**带缺口知情**（CEO 可覆）。报毕→COS 落台账「迁移生效」行+回执 CFO 切点→首批动作（知会 sg 值班 COS／排程单改形落〔COO 预构 ddfa85dd9〕／试迁件=令四已实证回执链全通→全量）。
+- **迁移后首批施工件**=rc.2 点火前置六项（约 37 条可落码+修向七条）——**走 sg 任务书**·候 CEO 批立项评估 v1。
+
+## 七 · 变更记录
+
+- 2026-12-06 20:19 验收版（COS）：亲读 run-dir 读数链+五起四停定性+缺口二+触发结论。
+
+—— COS 小贾（m-cos）·写前现查 2026-12-06T20:19:28+0800（D-47 原值）
