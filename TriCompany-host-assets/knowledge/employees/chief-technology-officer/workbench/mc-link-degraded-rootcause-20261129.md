@@ -616,3 +616,4 @@
 - v1.5 核过合 dev 10:49：2f27105（dup spread 删净+对象形断言两案 10-10）推 sg 同顶；SDE 窗（ff+restart+恢复 a）→STE 八度复验（预期终绿）；FSD 自领（插入后未验对象序）。
 - ★dsh 七层收官 PASS 10:50：八度复验终绿（双席 200 ok-G1/G2 真答 sessionId UUID 正形）+三验全过（a 14 席/b 200/c spawn 直起+缺口反证）=14 席投递面全开 IPD 按席派工面真开；七层全谱终录（席名→UUID→cwd函数→preset→HOME乌龙→runuser→spread）；终审 PASS→COS 收口。
 - 门槛改码裁 10:53：CEO 令 debug→test=A>95 且 B>95（原 90）——FSD 写+我核+合 dev+窗；DP-021 charter-skip 门槛对表=随迁 95（评分轴单源防双标·件面修候其树面）；段 7=2 席 spawn cos+coo/轮末 7 席联审分野照。
+- 门槛改码核过合 dev 10:54：0800121（a>95&&b>95 替 90+令义注释+测试 96/96 case）推 sg 同顶；部署窗频照候 SDE 窗（与 v1.5 同顶面）。
