@@ -100,3 +100,21 @@
   - cc13627c1 docs(cto): dsh 注册面修法 v1.2 修正（生成件形替扫描形·三写点+三验）
   - …另有 24 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:40 +08：自上次进度提交 91b994a63 后新增 22 条 commit：
+  - de7cd4c5e docs(bod): 台账 3382n79——b 复验红第三层(workspace 真位+cwd)→v1.3 6e924ab 合 dev·部署窗候 @bod
+  - a2b61a76d docs(cos): 台账 2035——红观测三核定谳+三裁即刻（部署/修a/清c）
+  - 79e4c8731 docs(cto): v1.3 落值+pm 并位+红观测三核落卷
+  - 6cd84cb9d docs(cto): v1.3 真位落值注（STE 探毕·形 1 基准+pm 并位+参数面深探结果）
+  - 569410105 docs(cos): 台账 2034——v1.3 合 dev 毕（6e924ab）部署窗候
+  - 345f2276f docs(bod): 台账 3382n78——周拍前红判读收(probe 辅助面失能·不阻拍)+拍前核加件(链码版本对表 75ec28e/dist chain_end 实证) @bod
+  - 407c6e059 docs(cos): 台账 2033——v1.3 cwd 修毕（6e924ab）转复核
+  - afc76232d docs(cos): 台账 2032——周拍前红观测三核+TS18046 快修
+  - 9a68eab5d docs(cos): 台账 2031——b 第三层红（cwd）·v1.3 定形转 FSD
+  - 07b8913f7 docs(cto): v1.3 定形落卷（b 第三层 cwd 面）
+  - b66228ee7 docs(bod): 台账 3382n77——即刻部署闭环活体核(75ec28e·pid 307862·14 席)+cron 探针 ModuleNotFoundError 红观测(今晚周拍前需修) @bod
+  - 05016077f docs(cto): dsh v1.3 定形（b 面第三层 cwd/workspace 归属·resolveSeatWorkspace+参数深探）
+  - d806a29ca docs(cos): 台账 2030——部署核过+新 2 判（TS18046 小修/记债）
+  - 061087644 docs(cto): 部署核过+新 2 判落卷（TS18046 小修/cao 记债）
+  - 01846d6ea docs(cos): 台账 2029——★即刻部署毕（75ec28e75·14 席·探针绿）新 2 错转判
+  - …另有 7 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
