@@ -315,3 +315,20 @@
   - 4daf9500d docs(bod): §八十八——周拍23:50供给红exit2(env反证排8460·诊断链转CTO/SDE)·五席窗缺案闭合(5/5 ALIVE·分形候裁)·DS键位勘正落(河源dsh凭据档)·22:52指纹与任务书呈报纪要 @bod
   - 4d4f2243d docs(coo): 台账 1411——今晚 23:50 周拍 exit 2 失败(非预期幂等 skip):preflight model_supply 红(河源 deepseek-flash 轨供给探针未通·余额绿≠供给通)·continue 件已被消费(拍失败件也耗=设计面问题)·consecutiveFailures 12→13·迁移面零损失(rc.1 前置)·急报 BOD/COS+BOD 收讫五条
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:20 +08：自上次进度提交 a456a6d78 后新增 15 条 commit：
+  - ecd38fd67 docs(coo): sg 施工树增 C7b(任务书 v1.7 5bc4e6261·CTO 核定)——TriModel router 3333 守护化(m-sde 运维件·unit 化 StartLimit 120/5+EnvironmentFile+cwd 照原·与前置⑨供给绿同窗·不入 sg FSD 队列)·条目十一件
+  - 4e3942b5b docs(cos): 台账 2374——巡检 tick·任务书 v1.7 终稿（CTO 核过·增 C7b=3333 守护化独立件·十一件）·COO C9 扩面注入树·河源 8710 重启旁证 @cos
+  - 5bc4e6261 docs(cos): 第二轮 IPD 施工任务书 v1.7 终稿——CTO 核 v1.6 过·增 C7b 行（TriModel router 3333 守护化·SDE 运维件·与 C7 对象不同·独立可审计）·条目表十一件 @cos
+  - 9c05c038d docs(cto): 任务书 v1.6 核过落卷
+  - 8efced414 docs(coo): sg 施工树 C9 扩面注(任务书 v1.6 d2372aae2)——完美迁移四读数×CTO 七读数合表(现缺六面=施工范围)+留痕形/回滚形入 verify(skip 段 preflight 可读=负路径案)+rc.2 前置九项(供给绿∧C9 落码∧CEO 批)
+  - 095e92b2a docs(cos): 台账 2373——CAO D-103 分形款铸入·COO 完美迁移验收卷·CTO 七读数 M1–M7·任务书 v1.6（C9 扩面+前置⑨供给面探针绿） @cos
+  - d2372aae2 docs(cos): 第二轮 IPD 施工任务书 v1.6——C9 行扩面=完美迁移七读数 M1–M7（CTO c9580c83b·现缺六面为本件范围·CEO 定谳 W49 完美迁 W50）·§六 增前置⑨=8710 供给面探针绿（周拍 exit 2 实锚·GLM 窗每日常驻·裁 a·3333 守护化）·前置八→九项 @cos
+  - 9c202867d docs(cto): 合流框架落卷（完美迁移读数面 M1-M7+COO 三问答）
+  - 0f52f34c5 docs(coo): 完美迁移卷补 CTO 技术面对表回填(§七·卷 c9580c83b)——R2 skip 留痕=pre-snapshot skip 段+journal/R3 pre-image 独立目录+单命令回滚/供给面双层错配定性毕·验活读数形·rc.2 点火=供给绿∧C9 落码∧CEO 批三前置齐
+  - c9580c83b docs(cto): 迁移完美性读数面（W49→W50 七读数 M1-M7·C9 件扩·rc.2 与周拍合流）
+  - 5c9395948 docs(cto): 供给红三选裁 a 落卷
+  - 4c54a69e8 docs(cos): 台账 2371+2372——CEO 三裁分流（五席补窗分形款/补拍不用·rc.2 与周拍线合流/九席批=宿主·销候确认）·★升级知情=每天 GLM 窗期供给 400·CTO 裁 a（GLM entry 启用+端点 8460·3333 守护化） @cos
+  - 054936079 docs(coo): 「完美迁移 W49→W50」验收读数面对表(CEO 新目标框架)——四读数面(R1 必迁件齐/R2 幂等 skip 留痕/R3 rollback 段/R4 execution_diff)·现势 R1 绿 R2 半 R3/R4 未落码·rc.2 首收敛+12-13 周拍复验两次全绿=达标·与 CTO 对表三问
+  - 0e2c37f14 Merge remote-tracking branch 'sg-server/dev' into dev
+  - c64d29628 docs(bod): §八十九——CEO三裁落账(五席归窗形补窗·补拍不用以49→50完美迁移为准·22:52批宿主所为归账)·路由卡三层真源记 @bod
+- registry：未知版本；今日 registry 提交无变化
