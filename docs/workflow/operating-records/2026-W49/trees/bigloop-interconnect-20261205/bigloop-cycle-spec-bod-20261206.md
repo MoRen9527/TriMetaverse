@@ -1,9 +1,9 @@
-# 大循环全流程时序卷 v0.3（细版·BOD 集散·CEO 令汇编）
+# 大循环全流程时序卷 v0.4（细版·BOD 集散·CEO 令汇编）
 
 - sourceOfTruth: 本件（大循环全流程细版：流程图＋时序表＋参与人＋输入产出）
 - syncMode: write-time
 - lastSyncedAt: 卷面时戳锚=git commit 时戳（零手打·D-47 增补款正形）
-- 令源: CEO 2026-12-06 10:3x 三令（BOD 转·台账 3382n76）＋ 10:4x 细化令（「全流程时序表不够细…画出流程图，给出时序表，包括每个阶段参与人和输入产出」·台账 3382n81）＋ **10:5x 勘正令**（「段 7 score_skill_spawn=**2 席 spawn（cos+coo 主观题）**·客观分由 score_cli 评·两项总分决定 fade-001 本身（周迁移工作非 loop）是否 retry；**轮末 7 席联审才 7 席 spawn**，评 fade-001 是否进化；**debug→test 门槛改 A>95 且 B>95**（新改）——台账 3382n85）
+- 令源: CEO 2026-12-06 10:3x 三令（BOD 转·台账 3382n76）＋ 10:4x 细化令（「全流程时序表不够细…画出流程图，给出时序表，包括每个阶段参与人和输入产出」·台账 3382n81）＋ **10:5x 勘正令**（「段 7 score_skill_spawn=**2 席 spawn（cos+coo 主观题）**·客观分由 score_cli 评·两项总分决定 fade-001 本身（周迁移工作非 loop）是否 retry；**轮末 7 席联审才 7 席 spawn**，评 fade-001 是否进化；**debug→test 门槛改 A>95 且 B>95**（新改）——台账 3382n85）＋ **尾环勘正令**（「再点火→下一轮 loop→再产评分与需求说明书→**回到 loop 顶部**→需求说明外包给 IPD」·2026-12-06·台账 3382n89）
 - 基座: 大循环接驳联合设计 v0.2（72eae852a）／IPD 可执行形 v1（ec836abc5）／fade-001 loop 章（TC docs/training/fade-001/08-loop-evolution.md·v2.3.0）／round_runner.ts・chain_runner.ts・score_skill_spawn.py（TriRMC/TC·2026-12-06 实读）／CEO 12-06 系列勘正
 - 定性: BOD 集散/规范表述·不做判断；代码事实以 TriRMC/TC 现役件为准
 
@@ -52,7 +52,7 @@
    │
    │ 改造完成凭证 = IPD 收口 + CEO 批（无凭证拒点火 ignition_refused_no_change_evidence）
    ▼
-[CEO 批] → [再点火] fade-001（已进化）点火 → 下一轮 loop（回到顶部）→ 再产评分与需求说明书 …
+[CEO 批] → [再点火] fade-001（已进化）点火 → 下一轮 loop → 再产评分与需求说明书 → 回到 loop 顶部（loop 持续）→ 需求说明外包给 IPD …
 ```
 
 > 注：图中「IPD 十阶段」编号为流程序展开（DISCOVERY→INTELLIGENCE→DESIGNING→CODING→VERIFY-INTEGRATION→REDTEAM→QA→DEPLOYMENT→ASSURANCE→DELIVERY 十阶段；任务书=CODING 前汇总步，收口=CODING 后、VERIFY 前，不计为独立阶段）。
@@ -128,7 +128,7 @@
 |---|---|---|---|---|---|
 | C1 | CEO 批 | **CEO**（保留权） | IPD 收口＋交付件 | 批准凭证 | 改造完成凭证=IPD 收口+CEO 批 |
 | C2 | 再点火 | CEO（点火）/COS（签号）/SDE（部署） | 已进化 fade-001 码面＋凭证 | 新 runDir·loop 起跑 | 无凭证拒点火（ignition_refused_no_change_evidence） |
-| C3 | 循环 | — | 新一轮 loop | 新评分＋新需求说明书 | 回到 A 段 |
+| C3 | 循环 | — | 新一轮 loop | 新评分＋新需求说明书 | **回到 loop 顶部（loop 持续跑）**；**需求说明书外包给 IPD（并行分支）** |
 
 ## §五 · 参与人总表（按席）
 
@@ -151,7 +151,7 @@
 
 ## §六 · 输入产出物链（一条线）
 
-评分＋意见集 → **需求说明书（唯一·119 形）** → 白皮书 WP → **PRD** → **实施方案** → **任务书（唯一·COS 汇总）** → 代码＋单测＋回执 → **收口对账** → 测试报告 → 红队报告 → QA 报告 → 部署＋手册 → 保障报告 → 交付包/manifest → **CEO 批（改造完成凭证）** → 点火 → 下一轮评分＋意见集 …
+评分＋意见集 → **需求说明书（唯一·119 形）** → 白皮书 WP → **PRD** → **实施方案** → **任务书（唯一·COS 汇总）** → 代码＋单测＋回执 → **收口对账** → 测试报告 → 红队报告 → QA 报告 → 部署＋手册 → 保障报告 → 交付包/manifest → **CEO 批（改造完成凭证）** → 点火 → 下一轮 loop → 再产评分＋需求说明书 → **回到 loop 顶部（loop 持续）＋需求说明外包给 IPD（并行分支）** …
 
 ## §七 · 现状口径注（如实）
 
@@ -162,6 +162,7 @@
 - 任务书收口（coding 收口）→ 方可进 verify-integration（CEO 12-06 勘正）。
 - dsh 14 席：注册 14/14 已达；按席名投递（b 面）**已收官 PASS**（STE 三验：a=14／b=双 200 精确真答／c=spawn 直起·COS 收口卷在）。
 - **状态门槛 CEO 12-06 新改**：**debug→test 双>95**（原码 >90·round_runner 现役仍 90 实读）——候 CTO/FSD 改码＋部署；**DP-021 charter-skip 门槛（90）是否随迁请 CTO 对表**（BOD 只记不动）。
+- **loop↔IPD 并行语义（尾环勘正·CEO 12-06）**：点火后 **loop 回顶继续多轮**；loop 产出的**需求说明书外包给 IPD（并行分支）**；IPD 收口+CEO 批后**再点火**进入下一轮 loop——两线接续/并行，非串成一条直线。
 
 ---
 
