@@ -734,3 +734,4 @@
 - 18:22 COS 复核退回四点回：候裁错挂自领（CEO 令已裁作废件再挂候 CEO）；读数核源自领（作废识别转述 SDE 未河源实读）；隔离回写归属定 SDE 河源面一体 commit push（定形漏回写步自领）；SDE 三读数请（标记件在否/TMV 顶对表/journal 识别行）。
 - 18:26 两件：rc.1 preflight rc 4 定性候选一（河源单跑 awaiting ruling·prev 解析取 fe2b 最新完整轮=devmock 092137Z mock 轮·ruling absent·mock 轮误作真跑 prev 语义错位）→裁 FSD prev 排除 mock 轮（devmock 前缀或 manifest mock 不入 candidates）；施工迁 sg 定形会签 COO 55440fbe0（sg 施工可行·门禁读卷加抽验一件加可复算锚足·GLM 8460 记 sg 账·跑链河源例外不迁显式注·岗位合同不改）。
 - 18:28 prev 排除 mock 修件核过 8ee02b6（devmock 前缀或 manifest mock continue 不入两集·双向白盒 76 役）；一补=排除留痕不静默（reading detail 或 journal 注 prev mock excluded）候补毕后 SDE ff 加 rc.1 重起。
+- 18:31 留痕补核过 0b3bd91（prev mock skipped 计数加名 skip detail 注加真轮面 reading 注可审计·真轮 awaiting 闸零削弱断言·76 役）；COS 三条件全落；SDE 重起请（TC ff 加 rc.1 带 re verify fix ref 0b3bd91 前锚 preflight rc4 18:23:24）。
