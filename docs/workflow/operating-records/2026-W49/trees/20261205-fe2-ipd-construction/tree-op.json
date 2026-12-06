@@ -70,7 +70,7 @@
   ],
   "owner_seat": "fsd（IPD 流程施工）/ fade-001（指挥控制+点火验证端）/ cto（方案与门禁）/ cos（终验）",
   "executor_domain": "IPD 流程形：需求说明书（fe-1 已在）→PRD→技术方案→施工任务书→施工→部署+assurance→点火验证；fade-001=统一指挥和控制+点火验证端（CEO 保留点火）",
-  "deps": "**CEO 12-06 叙事正形**：不存在第二份需求说明书（唯一=119 项改进意见形·IPD 入口）；**唯一任务书在 IPD 内**——INTELLIGENCE（CPO 主导·PM 产 PRD）→DESIGNING（CTO 主导·FSD 产实施方案）→资料齐 **COS 汇总成任务书**→挂拆树→自动拾取→执行→继续 IPD 其余流程；原「无第二来源」表述作废（概念倒置·历史不回改）。fe-1 卷 521ff29d0=IPD 入口需求说明书；约束=只避 12-06 23:00-23:59 拍窗·真根/周拍纸不碰·顺序即时推进。 **IPD 口径正形（CEO 12-06）：执行完成→任务书收口→才能走 IPD 其余流程；coding 收口进入 verify-integration。** **B5 分流分派固化（CEO 12-06·BOD n96 转）：挂拆树步内置分流分派环节——树 op 强制 dispensed_items[]（条目号/类别/归属 owner/处理形）·可落代码/测试/部署→入树·否→按域分流·收口核归属单；stage machine/任务书门 fail-closed（缺表缺单拒进 CODING）；CAO D 类批量铸条·COS 台账跟踪。**",
+  "deps": "**CEO 12-06 叙事正形**：不存在第二份需求说明书（唯一=119 项改进意见形·IPD 入口）；**唯一任务书在 IPD 内**——INTELLIGENCE（CPO 主导·PM 产 PRD）→DESIGNING（CTO 主导·FSD 产实施方案）→资料齐 **COS 汇总成任务书**→挂拆树→自动拾取→执行→继续 IPD 其余流程；原「无第二来源」表述作废（概念倒置·历史不回改）。fe-1 卷 521ff29d0=IPD 入口需求说明书；约束=只避 12-06 23:00-23:59 拍窗·真根/周拍纸不碰·顺序即时推进。 **IPD 口径正形（CEO 12-06）：执行完成→任务书收口→才能走 IPD 其余流程；coding 收口进入 verify-integration。** **B5 分流分派固化（CEO 12-06·BOD n96 转）：挂拆树步内置分流分派环节——树 op 强制 dispensed_items[]（条目号/类别/归属 owner/处理形）·可落代码/测试/部署→入树·否→按域分流·收口核归属单；stage machine/任务书门 fail-closed（缺表缺单拒进 CODING）；CAO D 类批量铸条·COS 台账跟踪。** **机位口径勘正（CEO 12-06·BOD n103 核·防再犯）：fade-001 loop 真跑面=河源（TriRMC 河源矩阵·dsh/95/fe2-4 齐·93 历史 run）——旧卷/头注「产线=sg」=旧注误导（今晨 sg 三笔尝试 preflight rc=2 留档不删·sg 无 dsh/95 未上）。**",
   "sla": "IPD 十段形顺序推进（PRD→方案→任务书→施工→部署+assurance→点火验证）·点火=CEO 保留",
   "created_by": "m-coo（D-27 拆树派工）",
   "created_at": "2026-12-06T10:14+0800",
@@ -92,6 +92,11 @@
       "at": "2026-12-06T11:14:13+0800",
       "by": "m-cos",
       "note": "CEO B5 固化：分流分派内置于挂拆树步（dispensed_items 强制·fail-closed 闸·CAO D 铸条·COS 跟踪）"
+    },
+    {
+      "at": "2026-12-06T11:22:58+0800",
+      "by": "m-cos",
+      "note": "机位口径勘正：fade-001 真跑面=河源（旧注 sg=误导·sg 三笔尝试留档）"
     }
   ],
   "dispensed_items": [
