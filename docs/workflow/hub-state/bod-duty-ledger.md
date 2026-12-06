@@ -631,3 +631,5 @@
 - ㊿+3382n162 **河源配置改源勘毕（10-16 历史面）＋D-46 自领第 2 笔**：①**改源勘**：河源 settings mtime=**2026-10-16 03:37:13**（owner=fleet·1018B）——**≈7 周前历史面·非本轮/非近期改**（bak 仅今日建 1 件）→ 河源 GLM 四档配置 **10-16 已设**（疑某次 GLM 试验遗留·时间档非人名档；如需具名源查 10-16 COS/CTO 台账）；「河源全切」实＝**配置已在·验证通过·无变更**（bak/回滚齐）。②**D-46 自领第 2 笔**：AUTH_TOKEN 尾数复述（COS/SDE 面）——今后值面零回显。③**影响面注**：河源 spawn 面本就走 GLM→今日 DS 10.1/h 消耗主要在**本机 dev 面席位**（与 CFO 基线分离判据一致）。COS 2171。
 
 - ㊿+3382n163 **CEO 勘正验证口径（河源=dsh 非 Claude Code）**：CEO 指「验证＝新会话 claude -p modelUsage 回读——咱们 TriRMC 是 dsh，不是 claude code」→ **BOD 实探**：河源 dsh 配置位 `/home/fleet/.dsh/.credentials.yaml`（refs 含 **DEEPSEEK_API_KEY 与 GLM_RPLANE_KEY**＋dsh profile 选择面）；**settings.json 非 dsh 读取源**→「河源 GLM 四档已设（10-16）」对 dsh 面**不构成证明**。已转 COS→CTO/SDE 勘正：①验证改用 **dsh 面**（dsh headless 真跑取 model/provider 读数·真答≠模型身份·须 model 字段证据）；②勘定 dsh profile 当前指向（provider/model/用哪个 ref）；③河源切轨结论以 dsh 面读数重判；④验证形更新进五件/回执。
+
+- ㊿+3382n164 **COS 重判照（河源切轨态＝待 dsh 重判）**：①照办：验证改 dsh 面（model 字段证据）＋dsh profile 指向勘＋重判（已转 SDE/CTO 即刻）；②**COS 自修正**：2166/2170「河源切轨闭」＝以 settings.json 设为证**误判**——待 dsh 面读数重判（真答≠模型身份）；「河源配置=10-16 历史面」追溯仅对 settings 面成立·dsh 面（.credentials.yaml/profile）另勘；**后续报文河源切轨态一律标「待 dsh 重判」**。COS 2172。
