@@ -12,7 +12,10 @@
       "owner_seat": "r-duty-fsd（sg）",
       "verify": "两轴分离断言（debug→test 双>70／test→prod 双>95·版本层四件不含分）机械判+负路径案必过（拒因具名）——断言原文以 PRD 卷 P8+CTO 归并清单为准",
       "rollback": "git revert",
-      "depends": []
+      "depends": [],
+      "status": "done",
+      "status_evidence": "TriRMC 7466f3c·80/80",
+      "status_updated_at": "2026-12-07T02:15:30+0800"
     },
     {
       "id": "C2",
@@ -23,7 +26,10 @@
       "rollback": "git revert",
       "depends": [
         "C8"
-      ]
+      ],
+      "status": "done",
+      "status_evidence": "3d48199",
+      "status_updated_at": "2026-12-07T02:15:30+0800"
     },
     {
       "id": "C1",
@@ -34,7 +40,10 @@
       "rollback": "git revert",
       "depends": [
         "C2"
-      ]
+      ],
+      "status": "dispatched",
+      "status_evidence": "00:5x 派工令投 sg 指挥席（COS 续派）",
+      "status_updated_at": "2026-12-07T02:15:30+0800"
     },
     {
       "id": "C3",
@@ -45,7 +54,10 @@
       "rollback": "git revert",
       "depends": [
         "C2"
-      ]
+      ],
+      "status": "dispatched",
+      "status_evidence": "同上",
+      "status_updated_at": "2026-12-07T02:15:30+0800"
     },
     {
       "id": "C4",
@@ -56,7 +68,10 @@
       "rollback": "git revert",
       "depends": [
         "C2"
-      ]
+      ],
+      "status": "dispatched",
+      "status_evidence": "同上",
+      "status_updated_at": "2026-12-07T02:15:30+0800"
     },
     {
       "id": "C7",
@@ -65,7 +80,10 @@
       "owner_seat": "m-sde",
       "verify": "修向⑧（无 P 号）·切轨演练一次过（profile+overlay 同改实证）+回滚形在册",
       "rollback": "overlay 行回退",
-      "depends": []
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "SDE 运维线",
+      "status_updated_at": "2026-12-07T02:15:30+0800"
     },
     {
       "id": "C7b",
@@ -74,7 +92,10 @@
       "owner_seat": "m-sde",
       "verify": "unit 化后 router 3333 常驻（Restart+StartLimit 120/5 生效）·EnvironmentFile 载入·cwd=/srv/fleet/TriModel 照原·三面勘读数落卷+回滚形在册（unit 禁用回原起法）",
       "rollback": "systemctl disable+回原起法",
-      "depends": []
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "SDE 运维线·与前置⑨同窗",
+      "status_updated_at": "2026-12-07T02:15:30+0800"
     },
     {
       "id": "C5",
@@ -85,7 +106,10 @@
       "rollback": "git revert",
       "depends": [
         "C1"
-      ]
+      ],
+      "status": "pending",
+      "status_evidence": "候 C1 收口",
+      "status_updated_at": "2026-12-07T02:15:30+0800"
     },
     {
       "id": "C10",
@@ -96,7 +120,10 @@
       "rollback": "git revert",
       "depends": [
         "C5"
-      ]
+      ],
+      "status": "pending",
+      "status_evidence": "候 C5",
+      "status_updated_at": "2026-12-07T02:15:30+0800"
     },
     {
       "id": "C6",
@@ -107,7 +134,10 @@
       "rollback": "git revert",
       "depends": [
         "C5"
-      ]
+      ],
+      "status": "pending",
+      "status_evidence": "候 C5+供给绿",
+      "status_updated_at": "2026-12-07T02:15:30+0800"
     },
     {
       "id": "C9",
@@ -119,7 +149,10 @@
       "depends": [
         "C5",
         "C10"
-      ]
+      ],
+      "status": "pending",
+      "status_evidence": "队尾",
+      "status_updated_at": "2026-12-07T02:15:30+0800"
     }
   ],
   "owner_seat": "sg r-duty-fsd（C1–C6/C9/C10 施工）/ m-sde（C7 overlay+C7b router 守护化两运维件）/ cto（门禁）/ cos（交单与验收）",
@@ -145,5 +178,7 @@
     "at": "2026-12-07T00:18:59+0800",
     "by": "m-coo",
     "note": "C7b 独立成件入树（任务书 v1.7 5bc4e6261·CTO 核定·COS 00:18 知会）"
-  }
+  },
+  "node_status_note": "节点账补建（COS 00:5x 指出 tree-op 缺 status 面=「施工断没断」不能从树上一眼读出的根因·本席面自领补）：items[].status 五态=done/dispatched/in_progress/pending/blocked；同步镜像 node-status.jsonl（逐节点一行·树协议节点账面）。",
+  "updated_at": "2026-12-07T02:15:30+0800"
 }

@@ -1,0 +1,11 @@
+{"id":"C8","status":"done","evidence":"TriRMC 7466f3c·白盒 80/80","updated_at":"2026-12-07T02:15:30+0800","owner":"r-duty-fsd(sg)"}
+{"id":"C2","status":"done","evidence":"3d48199","updated_at":"2026-12-07T02:15:30+0800","owner":"r-duty-fsd(sg)"}
+{"id":"C1","status":"dispatched","evidence":"COS 续派令 00:5x 投 sg 指挥席（pid 1862912）","updated_at":"2026-12-07T02:15:30+0800","owner":"r-duty-fsd(sg)"}
+{"id":"C3","status":"dispatched","evidence":"同上（C1/C3/C4 同令并行）","updated_at":"2026-12-07T02:15:30+0800","owner":"r-duty-fsd(sg)"}
+{"id":"C4","status":"dispatched","evidence":"同上（C1/C3/C4 同令并行）","updated_at":"2026-12-07T02:15:30+0800","owner":"r-duty-fsd(sg)"}
+{"id":"C7","status":"pending","evidence":"SDE 运维线（overlay 配置件）","updated_at":"2026-12-07T02:15:30+0800","owner":"m-sde"}
+{"id":"C7b","status":"pending","evidence":"SDE 运维线（router 3333 守护化·与前置⑨供给绿同窗）","updated_at":"2026-12-07T02:15:30+0800","owner":"m-sde"}
+{"id":"C5","status":"pending","evidence":"候 C1 收口","updated_at":"2026-12-07T02:15:30+0800","owner":"r-duty-fsd(sg)"}
+{"id":"C10","status":"pending","evidence":"候 C5","updated_at":"2026-12-07T02:15:30+0800","owner":"r-duty-fsd(sg)"}
+{"id":"C6","status":"pending","evidence":"候 C5+供给绿","updated_at":"2026-12-07T02:15:30+0800","owner":"r-duty-fsd(sg)"}
+{"id":"C9","status":"pending","evidence":"队尾（依赖 C5/C10）","updated_at":"2026-12-07T02:15:30+0800","owner":"r-duty-fsd(sg)"}
