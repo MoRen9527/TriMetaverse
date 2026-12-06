@@ -673,3 +673,4 @@
 - 验证形勘正 14:27：河源等于 dsh 消费面，settings 非 dsh 读源，claude -p 验撤；验证改 dsh headless 真跑取 model provider 字段，creds refs 指向勘，结论以 dsh 读数重判；SDE 同步。
 - dsh 面切轨定形 14:28：重判未切，dsh 现役 DS 轨实证；真切三处 profile 选择面加 provider 块加 model 字段，值面 GLM RPLANE KEY 零回显，bak 回滚，验 session 解压读 model provider 字段；SDE 先勘配置面清单报后细定。
 - dsh 配置改形裁 14:29：勘面清单三处全 base 层，user patch 面 cordis patch yml 无 model 条目；裁 a 加 patch 条目三处 llm models 增 glm 5.3 flash 加 agent default model bigmodel 加 api key env GLM RPLANE KEY，schema 核前置，bak 回滚，验 session 解压读 model provider。
+- charter 成束加 hook 红 14:30：成束交付 rc 全 0 delivered true 大进收；charter hook 报 undefined commit 属 mount 面 obj 断 fail closed 正形；FSD 查 obj 源补；dsh 改裁 a 并行起，schema 核前置。
