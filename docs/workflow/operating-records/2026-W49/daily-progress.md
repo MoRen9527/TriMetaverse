@@ -878,3 +878,9 @@
   - e188db6c9 Merge remote-tracking branch 'sg-server/dev' into dev
   - 6c2fb86b2 docs(cos): rc.1 预发布首真跑 COS 验收卷（链面 PASS·debug 维持·缺口二）+迁移执行单 v1.3 触发成立·迁移生效（试迁件回执链全通回填·分界时点 20:20） @cos
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @20:40 +08：自上次进度提交 97be284ca 后新增 4 条 commit：
+  - 8b9a76317 docs(cos): 台账 2324——今日教训入册 CAO 裁处毕（b58f6214b）：新立候选 2（#24 切换重启验证正形·#25 跑链联审机制含起跑令单一出口）·B5 件勘正三字段·并入 4 族·缓 1 @cos
+  - b58f6214b docs(cao): 12-06 全日教训 15 条裁处清单——新立候选#24/#25+B5件当日勘正(第二问+三字段)+并入既有4族+缓2
+  - 5b98defe4 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 261f780cf docs(cos): 台账 2323——巡检 tick：全席 idle 候 CEO 裁·今日教训 15 条入册候选清单转 CAO 铸条 @cos
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
