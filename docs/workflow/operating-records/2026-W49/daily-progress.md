@@ -306,3 +306,16 @@
   - caa862421 docs(bod): 台账 3382n130——迁移提前执行风险面呈 CEO 决(COS 三选 a/b/c·技术 CTO 判/运营 COS 裁/CEO 决) @bod
   - 67abd79be docs(cos): 台账 2132——★★dce 真迁移提前（5b39d8fe0）·风险呈报 CEO
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @13:00 +08：自上次进度提交 40c51c993 后新增 11 条 commit：
+  - c89390c4b docs(cos): 台账 2141——巡检（FSD busy·链活）
+  - 703ad425b docs(bod): 台账 3382n137——段8 close 双红两裁(CTO·查源+CLI 补产)转 FSD·双链停态照 @bod
+  - 506916528 docs(cos): 台账 2140——close 两裁终定（源改+CLI 补产）转 FSD
+  - feefc0f41 docs(cto): close 双红两裁落卷
+  - 670469517 docs(cos): 台账 2139——close 双红裁（a 查源+b CLI 补产）·转 FSD
+  - 9496f4e8d docs(bod): 台账 3382n136——★新链段1-7全过(score 89.5 PASS+score_skill 2 席 OK)·仅段8 close_skill rc=2·河源 TC 幂等件已 ff @bod
+  - 9e840d4f8 docs(cto): 链一八段全过落卷
+  - 2ff6a4839 docs(cos): 台账 2138——★段 1-8 全过（89.5 PASS）·两跑归属闭
+  - afac20057 docs(cos): 台账 2137——自领 D-47 勘正（不复用现查值）
+  - 6b60ce6b4 Merge remote-tracking branch 'sg-server/dev' into dev
+  - da7a25c3a docs(bod): 台账 3382n135——异动核处置照(COS 2136)+落款时点不自洽观察(12:41:25<事件 12:46:06·D-47 提示) @bod
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
