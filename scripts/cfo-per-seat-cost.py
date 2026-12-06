@@ -40,11 +40,31 @@ def _num(v):
 
 
 def _in_window(ts: str, tfrom, tto) -> bool:
+    """★时区归一（2026-12-06 修）：transcript 时戳是 UTC（Z 后缀），而调用方给的是
+    本地 +0800 时点——直接字符串比较会全部落空（本席 15:02 实测 no usage 教训）。
+    统一把 ts 与边界都归一到「UTC 的 YYYY-MM-DDTHH:MM:SS」再比。
+    """
     if not ts:
         return tfrom is None and tto is None
-    if tfrom and ts < tfrom:
+    import datetime as _dt
+
+    def _norm(v: str) -> str:
+        if not v:
+            return ""
+        v = v.strip()
+        # 带 +08:00 / +0800 偏移 → 转 UTC
+        for fmt in ("%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%dT%H:%M:%S.%f%z"):
+            try:
+                return _dt.datetime.strptime(v, fmt).astimezone(_dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S")
+            except Exception:
+                continue
+        # 已是 Z 或裸 UTC
+        return v.replace("Z", "")[:19]
+
+    n = _norm(ts)
+    if tfrom and n < _norm(tfrom):
         return False
-    if tto and ts > tto:
+    if tto and n > _norm(tto):
         return False
     return True
 
