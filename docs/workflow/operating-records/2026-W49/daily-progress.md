@@ -815,3 +815,10 @@
   - 566ac25df Merge remote-tracking branch 'sg-server/dev' into dev
   - 7a2f832db docs(bod): 台账 3382n248——CEO 追问 m-duty-cos 无收件·实探屏无令四痕迹+COS 报未达·直发测试/SSH 代投两面 @bod
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @19:50 +08：自上次进度提交 5f82ff831 后新增 5 条 commit：
+  - 31bd0a88e docs(cos): sg 14 席模型审计落卷——13 m-duty 席重启拉新 glm-5.3-flash 全实证+回执（CEO 令 c2dd0c525·3382n238 口径·duty-cos 执行）
+  - f976275d1 docs(bod): 台账 3382n253——m-duty-sde 正形重拉成功(cwd 纠正/1037259/Kept flash)·CEO 屏刷新即见 @bod
+  - 4b3128802 docs(cos): 台账 2309——m-duty-sde 已不在选择屏（cwd 已纠正 /srv/fleet/TriMetaverse·新进程 1037259·模型 glm-5.3-flash·回读中）·CEO 屏未刷新 @cos
+  - 97061d920 Merge remote-tracking branch 'sg-server/dev' into dev
+  - b5ee6c40f docs(bod): 台账 3382n252——sde 停选择会话实读已自解(/model Kept flash+探针在跑·观测时点差) @bod
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
