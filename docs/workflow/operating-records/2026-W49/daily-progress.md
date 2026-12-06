@@ -1002,3 +1002,14 @@
   - 2386e38fb Merge remote-tracking branch 'sg-server/dev' into dev
   - a5c9d058f docs(cos): 台账 2349——单 cos 观察窗第 3 次三项全合规（进程数=1·pid 1471751·13 席各一进程·无新拉起） @cos
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @22:50 +08：自上次进度提交 c990d6029 后新增 9 条 commit：
+  - b67c00f7f docs(bod): 台账 3382n286——CEO 观察:clear 后窗空壳·转核+纪律补步(窗态核验) @bod
+  - 61b78322f docs(bod): 台账 3382n285——销案回执:clear 试点五席毕(三读数全绿·上下文清零实证·制度常态执行) @bod
+  - f9df59123 docs(cos): 台账 2354——★clear 试点五席毕（拉新+三件回读全绿·上下文清零实证）·CEO 立案件执行闭环 @cos
+  - d35e63995 docs(cos): 台账 2353——单 cos 观察窗第 4 次三项全合规·CFO 三件照办归档 @cos
+  - e8e3c5bd7 docs(cfo): CEO令三件入卷——COS/COO回5.3-flash周窗消耗率重估+glm-5.4对照样本中断4→2统计力再弱(卷v2补此节)+clear试点今晚必开=真分界线+rc.1成本读数无余件 @cfo
+  - 391b0ae1f docs(cos): 台账 2352——★CEO 令：COS/COO 切回 glm-5.3-flash+clear 浪费立案升级·COS 自领悬置责任·催 SDE 今晚必开五席 @cos
+  - 803dd0ad0 docs(bod): 台账 3382n284——CEO 令:COS/COO 切回 5.3-flash(周窗 45% 耗)+clear 未执行浪费立案催办 @bod
+  - 3286d9124 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 348ea7d48 docs(cos): 台账 2351——BOD 呈 CEO 复核件对表（三项已批·其中门槛件系旧形态表述·现势描述准确·COS 免动作） @cos
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
