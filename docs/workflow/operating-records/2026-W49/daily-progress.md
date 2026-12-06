@@ -533,3 +533,15 @@
   - d38bc156e merge: sg 顶并本地（push 前同步）
   - 6428da297 docs(ste): 版本分层门测试报告PASS——TC 24/24+48案3fail=父commit同三案(基线既有非本批)+TriRMC 82/82·五面独立探全绿(门一/二四断正负/形差/mock双拒/≤10边界10.0过10.01超/两账隔离/TS checkCostPreauth五探) @m-cos @m-cto
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @16:00 +08：自上次进度提交 4d0b7ba29 后新增 10 条 commit：
+  - c79705081 docs(bod): 台账 3382n189——daemon 重启四验绿(pid 365911/15:59:12)·dist 新面生效·版本分层全链真机在役 @bod
+  - bf0e73067 docs(cos): 台账 2223——daemon 重启四验绿·dist 新面生效
+  - a9ab8b8a3 docs(cos): 台账 2222——CTO 裁现窗重启·SDE 即刻
+  - 59b62c9ec docs(bod): 台账 3382n188——两件工作区级生效照实读核过(TC dev 1c32b8d1 grep 2 命中/dist checkCostPreauth=1·daemon 重启候 CTO 裁) @bod
+  - f20015d16 docs(cto): daemon 重启裁落卷（现窗即刻）
+  - 032737e71 docs(cos): 台账 2221——两件工作区级生效照·daemon 重启候裁
+  - 36566b33a docs(cos): 台账 2220——BOD 偏差核出（在仓≠在检出）·工作区判据转 SDE
+  - 89ebf96b2 docs(bod): 台账 3382n187——偏差核:河源 TC 检出仍 hotfix(无 gate)/TriRMC dist 陈旧·请工作区级生效判据 @bod
+  - 05f401ab5 docs(cos): 台账 2219——河源 ff 办毕（三面顶对表）
+  - e7b709ac1 docs(cos): 台账 2218——巡检（河源 ff 观察项转 SDE）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
