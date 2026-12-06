@@ -102,11 +102,12 @@
   "sla": "顺序推进不排窗（依赖即门槛·收口即放行）·里程碑逐段回执",
   "dispensed_items": [],
   "created_by": "m-coo（D-27 拆树·sg 面任务书）",
-  "created_at": "2026-12-06T21:52+0800",
+  "created_at": "2026-12-06T21:48+0800（估读·勘正注见 authorized_at）",
   "authorization": {
     "cos_by": "COS（放行 21:48·CEO 批任务书生效 3382n282）",
     "coo_countersign": "COO·已签·本树即 sg 面派工令（D-27 v4·COS+COO 联署）",
     "authorized_at": "2026-12-06T21:52+0800",
+    "authorized_at_note": "D-47 值面勘正（COS 21:49 核出·原值晚于现钟=估读非现查）：authorized_at/created_at 两值=估读·非 date 现查（python 落值面闸不拦·本席知悉层）。联署动作真实时刻=拆树落链 commit 85ef37440 的 2026-12-06T13:49:08Z（+8=21:49:08·git %cI 代引·禁手写）；勘正时现查值=2026-12-06T21:52:24+0800（date 原串）。授权效力不受影响（三要素齐·COS 已核已交单）。",
     "order_ref": "任务书 v1.4（703dd9990·sg dev 顶一致）·CEO 批两件=门槛值变更确认+任务书生效（3382n282）"
   }
 }
