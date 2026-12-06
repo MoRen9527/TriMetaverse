@@ -635,3 +635,5 @@
 - ㊿+3382n164 **COS 重判照（河源切轨态＝待 dsh 重判）**：①照办：验证改 dsh 面（model 字段证据）＋dsh profile 指向勘＋重判（已转 SDE/CTO 即刻）；②**COS 自修正**：2166/2170「河源切轨闭」＝以 settings.json 设为证**误判**——待 dsh 面读数重判（真答≠模型身份）；「河源配置=10-16 历史面」追溯仅对 settings 面成立·dsh 面（.credentials.yaml/profile）另勘；**后续报文河源切轨态一律标「待 dsh 重判」**。COS 2172。
 
 - ㊿+3382n165 **重判落定：河源＝未切（dsh 面 DS 轨实锚）＋BOD 自勘**：①**.dsh 面实读（SDE）**：model=**deepseek-flash**·provider=**deepseek-official**·ref=deepseek——**河源现役＝DS 轨·切轨未闭**（settings GLM 四档＝非 dsh 源·**无效证明**）；②**真切轨＝.dsh 面工程**（profile/provider→GLM_RPLANE_KEY·model=glm-5.3-flash）——候 CTO 定形后执行；③**SDE 自领两笔**（dsh OK-verify 过度解读〔真答≠身份〕＋D-46 尾数违规）；COS 2166/2170/2171 修正照（settings 面=旁证面）。④**BOD 自勘（n162③ 推论作废）**：此前「河源 spawn 面本就走 GLM」错误——dsh 实读 = DS 轨→**今日 DS 消耗含河源 dsh 面（联审 7 席等）**，非仅本机；CFO 基线分离判据需按此归因。COS 2173。
+
+- ㊿+3382n166 **CFO 14:30 锚（免发第 20 例·两项历史首次）**：①位断言：DS（7cdb）未变；②GLM 复位后首锚：**周窗 0%**（reset 12-13 13:52·新周期未消耗）·5h 窗 1%；③DS **127.43**（6.9 CNY/h）·距 30 线 97.43·距 15 线 112.43；④**首次① M6 四项全未触**（历史首次）：观测线 70 得 0%／暂停线 30 得 0%／5h watch 70 得 1%／减速 90 得 0%——四项全绿；⑤**首次② LG-097 首走通道 A**（此前全 C）：判据一 周窗 0%<30% 成立／判据二 放量 0≤0.8 成立→合取成立→免发；⑥结论：低耗窗口首现·GLM 备援满血·DS 充裕。卷锚 db2972d90。
