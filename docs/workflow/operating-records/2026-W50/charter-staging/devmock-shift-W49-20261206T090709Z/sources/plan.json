@@ -1,0 +1,2749 @@
+{
+  "plan_version": "1.2.0",
+  "run_id": "devmock-shift-W49-20261206T090709Z",
+  "from_week": "W49",
+  "to_week": "W50",
+  "migrate": [],
+  "keep": [
+    {
+      "entry": "20261202-dp021-charter-m-cao",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "20261202-dp021-charter-m-cfo",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "20261202-dp021-charter-m-cho",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "20261202-dp021-charter-m-coo",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "20261202-dp021-charter-m-cos",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "20261202-dp021-charter-m-cpo",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "20261202-dp021-charter-m-cto",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "20261205-dsh-activation",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "20261205-fade001-self-evolve",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "20261205-fe2-ipd-construction",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "20261205-ipd-stage-machine-v0",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "20261205-ipd-stage5-10",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "20261205-os-a-migration",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "20261205-os-rename-window-1",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "20261205-task-journal-v1",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "20261205-tcos-persist",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "auth-mechanism-design-20261202",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "bigloop-interconnect-20261205",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "bod-tick",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "cfo-charter-gate-draft-20261202.md",
+      "kind": "file",
+      "reason_codes": [
+        "scatter_file_archive"
+      ]
+    },
+    {
+      "entry": "cfo-cmo-joint-brief-ceo-20261203.md",
+      "kind": "file",
+      "reason_codes": [
+        "scatter_file_archive"
+      ]
+    },
+    {
+      "entry": "cfo-context-governance-cost-20261204.md",
+      "kind": "file",
+      "reason_codes": [
+        "scatter_file_archive"
+      ]
+    },
+    {
+      "entry": "cfo-digital-human-cost-model-p1-20261203.md",
+      "kind": "file",
+      "reason_codes": [
+        "scatter_file_archive"
+      ]
+    },
+    {
+      "entry": "cfo-dimensions-v2-impact-page-20261203.md",
+      "kind": "file",
+      "reason_codes": [
+        "scatter_file_archive"
+      ]
+    },
+    {
+      "entry": "cfo-dimensions-v2-patch-proposal-20261202.json",
+      "kind": "file",
+      "reason_codes": [
+        "scatter_file_archive"
+      ]
+    },
+    {
+      "entry": "cfo-item5-guard-cli-contract-20261202.md",
+      "kind": "file",
+      "reason_codes": [
+        "scatter_file_archive"
+      ]
+    },
+    {
+      "entry": "cfo-participation-bonus-draft-20261201.md",
+      "kind": "file",
+      "reason_codes": [
+        "scatter_file_archive"
+      ]
+    },
+    {
+      "entry": "cfo-public-benchmark-cost-research-20261203.md",
+      "kind": "file",
+      "reason_codes": [
+        "scatter_file_archive"
+      ]
+    },
+    {
+      "entry": "cfo-weekly-quota-plan-20261130.md",
+      "kind": "file",
+      "reason_codes": [
+        "scatter_file_archive"
+      ]
+    },
+    {
+      "entry": "cho-next-batch-20261202",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "coo-119-unapplicable-dispatch-opinion-20261206.md",
+      "kind": "file",
+      "reason_codes": [
+        "scatter_file_archive"
+      ]
+    },
+    {
+      "entry": "coo-ledger-system-assessment-20261205.md",
+      "kind": "file",
+      "reason_codes": [
+        "scatter_file_archive"
+      ]
+    },
+    {
+      "entry": "coo-sg-misrun-cleanup-20261206.md",
+      "kind": "file",
+      "reason_codes": [
+        "scatter_file_archive"
+      ]
+    },
+    {
+      "entry": "coo-tree-op-schema-supplement-20261206.md",
+      "kind": "file",
+      "reason_codes": [
+        "scatter_file_archive"
+      ]
+    },
+    {
+      "entry": "cos-closeout-checklist-20261201",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "cos-patrol-timer",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "cto-dp005-007-008-assessment-20261130.md",
+      "kind": "file",
+      "reason_codes": [
+        "scatter_file_archive"
+      ]
+    },
+    {
+      "entry": "dem028-mini-trimrc-os-20261204",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "dem028-r1-ignition",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "dem028-r51-ignition-20261204",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "dp003-overflow1-fix-20261130",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "dp004-r49-manifest-backfill-20261130",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "dp007-008-explicit-deploy-20261130",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "dp009-r50-single-shadow-20261130",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "dp011-ds-seat-switch-20261130",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "dp012-r51-ignition-20261130",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "dp013-adoption-action-20261130",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "dp014-p2-self-evolve-20261201",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "dp015-p3-adoption-sprint-20261201",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "dp016-p3-river-loop-20261202",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "dp017-p3-construction-20261202",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "dp018-cho-taskcard-20261202",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "dp021-bod-acceptance-20261202.md",
+      "kind": "file",
+      "reason_codes": [
+        "scatter_file_archive"
+      ]
+    },
+    {
+      "entry": "dp021-bod-acceptance-batch2-20261203.md",
+      "kind": "file",
+      "reason_codes": [
+        "scatter_file_archive"
+      ]
+    },
+    {
+      "entry": "dp021-bod-acceptance-batch3-20261203.md",
+      "kind": "file",
+      "reason_codes": [
+        "scatter_file_archive"
+      ]
+    },
+    {
+      "entry": "dp021-trees-index-20261202.md",
+      "kind": "file",
+      "reason_codes": [
+        "scatter_file_archive"
+      ]
+    },
+    {
+      "entry": "dp052-mount-pilot-20261130",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "dp058-adoption-wiring-20261129",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "ds-routing-pilot-20261130",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "duty-instance-authz-boundary-20261130",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "evolution-gate-two-delivery-types-20261202",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "fade001-evolution-audit-20261201",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "fade008-standardization-20261202",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "fade011-ew-runs",
+      "kind": "dir",
+      "reason_codes": [
+        "agent_call_failed:HTTPError"
+      ]
+    },
+    {
+      "entry": "ipd-optimization-20261203",
+      "kind": "dir",
+      "reason_codes": [
+        "skipped_over_limit"
+      ]
+    },
+    {
+      "entry": "ipd-tensage-optimization-20261203",
+      "kind": "dir",
+      "reason_codes": [
+        "skipped_over_limit"
+      ]
+    },
+    {
+      "entry": "joint-review-dimension-review-20261201",
+      "kind": "dir",
+      "reason_codes": [
+        "skipped_over_limit"
+      ]
+    },
+    {
+      "entry": "ledger-governance-assess-20261205",
+      "kind": "dir",
+      "reason_codes": [
+        "skipped_over_limit"
+      ]
+    },
+    {
+      "entry": "market-benchmark-public-projects-20261203",
+      "kind": "dir",
+      "reason_codes": [
+        "skipped_over_limit"
+      ]
+    },
+    {
+      "entry": "os-deploytest-20261205",
+      "kind": "dir",
+      "reason_codes": [
+        "skipped_over_limit"
+      ]
+    },
+    {
+      "entry": "os-module-naming-20261205",
+      "kind": "dir",
+      "reason_codes": [
+        "skipped_over_limit"
+      ]
+    },
+    {
+      "entry": "perf-granularity-tree-20261201",
+      "kind": "dir",
+      "reason_codes": [
+        "skipped_over_limit"
+      ]
+    },
+    {
+      "entry": "r51-adoption-prd-20261130",
+      "kind": "dir",
+      "reason_codes": [
+        "skipped_over_limit"
+      ]
+    },
+    {
+      "entry": "ste-testcase-suite-template-20261203",
+      "kind": "dir",
+      "reason_codes": [
+        "skipped_over_limit"
+      ]
+    },
+    {
+      "entry": "trimodel-verify-20261202",
+      "kind": "dir",
+      "reason_codes": [
+        "skipped_over_limit"
+      ]
+    },
+    {
+      "entry": "version-governance-20261201",
+      "kind": "dir",
+      "reason_codes": [
+        "skipped_over_limit"
+      ]
+    },
+    {
+      "entry": "version-governance-20261204",
+      "kind": "dir",
+      "reason_codes": [
+        "skipped_over_limit"
+      ]
+    }
+  ],
+  "carry_over": [
+    {
+      "carry_id": "CARRY-20260728-004",
+      "cells": [
+        "`CARRY-20260728-004`",
+        "P1",
+        "trilc TUI 对齐 CC — P1 输入完整性",
+        "CTO→FSD→STE",
+        "**frozen——冻结维持**（W35 8/24 CEO 裁）·只归位不解冻",
+        "原裁在卷+后续零解冻令对表（本批）；解冻=CEO 裁决链非本批范围"
+      ],
+      "status_to": "frozen",
+      "source": "unresolved-items §1 现役区",
+      "dest": "frozen",
+      "pending_reason": "冻结挂账（行内 frozen/冻结 词面）"
+    },
+    {
+      "carry_id": "CARRY-20260728-006",
+      "cells": [
+        "`CARRY-20260728-006`",
+        "P2",
+        "trilc TUI 对齐 CC — P2 安全+长会话+打磨",
+        "CTO→FSD→STE",
+        "**frozen——冻结维持**（W35 8/24 CEO 裁）·只归位不解冻",
+        "同上（本批对表）"
+      ],
+      "status_to": "frozen",
+      "source": "unresolved-items §1 现役区",
+      "dest": "frozen",
+      "pending_reason": "冻结挂账（行内 frozen/冻结 词面）"
+    }
+  ],
+  "counts": {
+    "migrate": 0,
+    "keep": 77,
+    "carry_over": 2,
+    "top_level": 13
+  },
+  "bidirectional_ok": true,
+  "violations": [],
+  "other_unresolved_count": 15,
+  "index_drift": {
+    "index_file": "OP-202611-W49-001.json",
+    "index_activeTrees": 0,
+    "index_doneTreesThisWeek": 0,
+    "plan_migrate": 0,
+    "note": "index 与实盘脱节为现势常态（W46 实锚 activeTrees=0 vs 实盘 20+）——旁证读数非分类基准"
+  },
+  "agent_readings": [
+    {
+      "tree": "cfo-charter-gate-draft-20261202.md",
+      "domain": "tree",
+      "family": "keep",
+      "confidence": null,
+      "reasons": "scatter_file_archive",
+      "source": "fast_path",
+      "plan_family": "keep",
+      "annotation": "fast_path_rule_based",
+      "rationale": "快道机械判读（classify_dir degrade 链直出）→keep：scatter_file_archive",
+      "evidence_ref": [
+        "classify_dir:scatter_file_archive"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "cfo-cmo-joint-brief-ceo-20261203.md",
+      "domain": "tree",
+      "family": "keep",
+      "confidence": null,
+      "reasons": "scatter_file_archive",
+      "source": "fast_path",
+      "plan_family": "keep",
+      "annotation": "fast_path_rule_based",
+      "rationale": "快道机械判读（classify_dir degrade 链直出）→keep：scatter_file_archive",
+      "evidence_ref": [
+        "classify_dir:scatter_file_archive"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "cfo-context-governance-cost-20261204.md",
+      "domain": "tree",
+      "family": "keep",
+      "confidence": null,
+      "reasons": "scatter_file_archive",
+      "source": "fast_path",
+      "plan_family": "keep",
+      "annotation": "fast_path_rule_based",
+      "rationale": "快道机械判读（classify_dir degrade 链直出）→keep：scatter_file_archive",
+      "evidence_ref": [
+        "classify_dir:scatter_file_archive"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "cfo-digital-human-cost-model-p1-20261203.md",
+      "domain": "tree",
+      "family": "keep",
+      "confidence": null,
+      "reasons": "scatter_file_archive",
+      "source": "fast_path",
+      "plan_family": "keep",
+      "annotation": "fast_path_rule_based",
+      "rationale": "快道机械判读（classify_dir degrade 链直出）→keep：scatter_file_archive",
+      "evidence_ref": [
+        "classify_dir:scatter_file_archive"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "cfo-dimensions-v2-impact-page-20261203.md",
+      "domain": "tree",
+      "family": "keep",
+      "confidence": null,
+      "reasons": "scatter_file_archive",
+      "source": "fast_path",
+      "plan_family": "keep",
+      "annotation": "fast_path_rule_based",
+      "rationale": "快道机械判读（classify_dir degrade 链直出）→keep：scatter_file_archive",
+      "evidence_ref": [
+        "classify_dir:scatter_file_archive"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "cfo-dimensions-v2-patch-proposal-20261202.json",
+      "domain": "tree",
+      "family": "keep",
+      "confidence": null,
+      "reasons": "scatter_file_archive",
+      "source": "fast_path",
+      "plan_family": "keep",
+      "annotation": "fast_path_rule_based",
+      "rationale": "快道机械判读（classify_dir degrade 链直出）→keep：scatter_file_archive",
+      "evidence_ref": [
+        "classify_dir:scatter_file_archive"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "cfo-item5-guard-cli-contract-20261202.md",
+      "domain": "tree",
+      "family": "keep",
+      "confidence": null,
+      "reasons": "scatter_file_archive",
+      "source": "fast_path",
+      "plan_family": "keep",
+      "annotation": "fast_path_rule_based",
+      "rationale": "快道机械判读（classify_dir degrade 链直出）→keep：scatter_file_archive",
+      "evidence_ref": [
+        "classify_dir:scatter_file_archive"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "cfo-participation-bonus-draft-20261201.md",
+      "domain": "tree",
+      "family": "keep",
+      "confidence": null,
+      "reasons": "scatter_file_archive",
+      "source": "fast_path",
+      "plan_family": "keep",
+      "annotation": "fast_path_rule_based",
+      "rationale": "快道机械判读（classify_dir degrade 链直出）→keep：scatter_file_archive",
+      "evidence_ref": [
+        "classify_dir:scatter_file_archive"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "cfo-public-benchmark-cost-research-20261203.md",
+      "domain": "tree",
+      "family": "keep",
+      "confidence": null,
+      "reasons": "scatter_file_archive",
+      "source": "fast_path",
+      "plan_family": "keep",
+      "annotation": "fast_path_rule_based",
+      "rationale": "快道机械判读（classify_dir degrade 链直出）→keep：scatter_file_archive",
+      "evidence_ref": [
+        "classify_dir:scatter_file_archive"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "cfo-weekly-quota-plan-20261130.md",
+      "domain": "tree",
+      "family": "keep",
+      "confidence": null,
+      "reasons": "scatter_file_archive",
+      "source": "fast_path",
+      "plan_family": "keep",
+      "annotation": "fast_path_rule_based",
+      "rationale": "快道机械判读（classify_dir degrade 链直出）→keep：scatter_file_archive",
+      "evidence_ref": [
+        "classify_dir:scatter_file_archive"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "coo-119-unapplicable-dispatch-opinion-20261206.md",
+      "domain": "tree",
+      "family": "keep",
+      "confidence": null,
+      "reasons": "scatter_file_archive",
+      "source": "fast_path",
+      "plan_family": "keep",
+      "annotation": "fast_path_rule_based",
+      "rationale": "快道机械判读（classify_dir degrade 链直出）→keep：scatter_file_archive",
+      "evidence_ref": [
+        "classify_dir:scatter_file_archive"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "coo-ledger-system-assessment-20261205.md",
+      "domain": "tree",
+      "family": "keep",
+      "confidence": null,
+      "reasons": "scatter_file_archive",
+      "source": "fast_path",
+      "plan_family": "keep",
+      "annotation": "fast_path_rule_based",
+      "rationale": "快道机械判读（classify_dir degrade 链直出）→keep：scatter_file_archive",
+      "evidence_ref": [
+        "classify_dir:scatter_file_archive"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "coo-sg-misrun-cleanup-20261206.md",
+      "domain": "tree",
+      "family": "keep",
+      "confidence": null,
+      "reasons": "scatter_file_archive",
+      "source": "fast_path",
+      "plan_family": "keep",
+      "annotation": "fast_path_rule_based",
+      "rationale": "快道机械判读（classify_dir degrade 链直出）→keep：scatter_file_archive",
+      "evidence_ref": [
+        "classify_dir:scatter_file_archive"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "coo-tree-op-schema-supplement-20261206.md",
+      "domain": "tree",
+      "family": "keep",
+      "confidence": null,
+      "reasons": "scatter_file_archive",
+      "source": "fast_path",
+      "plan_family": "keep",
+      "annotation": "fast_path_rule_based",
+      "rationale": "快道机械判读（classify_dir degrade 链直出）→keep：scatter_file_archive",
+      "evidence_ref": [
+        "classify_dir:scatter_file_archive"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "cto-dp005-007-008-assessment-20261130.md",
+      "domain": "tree",
+      "family": "keep",
+      "confidence": null,
+      "reasons": "scatter_file_archive",
+      "source": "fast_path",
+      "plan_family": "keep",
+      "annotation": "fast_path_rule_based",
+      "rationale": "快道机械判读（classify_dir degrade 链直出）→keep：scatter_file_archive",
+      "evidence_ref": [
+        "classify_dir:scatter_file_archive"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "dp021-bod-acceptance-20261202.md",
+      "domain": "tree",
+      "family": "keep",
+      "confidence": null,
+      "reasons": "scatter_file_archive",
+      "source": "fast_path",
+      "plan_family": "keep",
+      "annotation": "fast_path_rule_based",
+      "rationale": "快道机械判读（classify_dir degrade 链直出）→keep：scatter_file_archive",
+      "evidence_ref": [
+        "classify_dir:scatter_file_archive"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "dp021-bod-acceptance-batch2-20261203.md",
+      "domain": "tree",
+      "family": "keep",
+      "confidence": null,
+      "reasons": "scatter_file_archive",
+      "source": "fast_path",
+      "plan_family": "keep",
+      "annotation": "fast_path_rule_based",
+      "rationale": "快道机械判读（classify_dir degrade 链直出）→keep：scatter_file_archive",
+      "evidence_ref": [
+        "classify_dir:scatter_file_archive"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "dp021-bod-acceptance-batch3-20261203.md",
+      "domain": "tree",
+      "family": "keep",
+      "confidence": null,
+      "reasons": "scatter_file_archive",
+      "source": "fast_path",
+      "plan_family": "keep",
+      "annotation": "fast_path_rule_based",
+      "rationale": "快道机械判读（classify_dir degrade 链直出）→keep：scatter_file_archive",
+      "evidence_ref": [
+        "classify_dir:scatter_file_archive"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "dp021-trees-index-20261202.md",
+      "domain": "tree",
+      "family": "keep",
+      "confidence": null,
+      "reasons": "scatter_file_archive",
+      "source": "fast_path",
+      "plan_family": "keep",
+      "annotation": "fast_path_rule_based",
+      "rationale": "快道机械判读（classify_dir degrade 链直出）→keep：scatter_file_archive",
+      "evidence_ref": [
+        "classify_dir:scatter_file_archive"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "20261202-dp021-charter-m-cao",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "20261202-dp021-charter-m-cfo",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "20261202-dp021-charter-m-cho",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "20261202-dp021-charter-m-coo",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "20261202-dp021-charter-m-cos",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "20261202-dp021-charter-m-cpo",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "20261202-dp021-charter-m-cto",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "20261205-dsh-activation",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "20261205-fade001-self-evolve",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "20261205-fe2-ipd-construction",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "20261205-ipd-stage-machine-v0",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "20261205-ipd-stage5-10",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "20261205-os-a-migration",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "20261205-os-rename-window-1",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "20261205-task-journal-v1",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "20261205-tcos-persist",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "auth-mechanism-design-20261202",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "bigloop-interconnect-20261205",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "bod-tick",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "cho-next-batch-20261202",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "cos-closeout-checklist-20261201",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "cos-patrol-timer",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "dem028-mini-trimrc-os-20261204",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "dem028-r1-ignition",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "dem028-r51-ignition-20261204",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "dp003-overflow1-fix-20261130",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "expiry_dir=keep",
+        "expiry_raw=2026-12-03T01:58:40+0800"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "dp004-r49-manifest-backfill-20261130",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "dp007-008-explicit-deploy-20261130",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "expiry_dir=keep",
+        "expiry_raw=2026-12-03T08:22:55+0800"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "dp009-r50-single-shadow-20261130",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "dp011-ds-seat-switch-20261130",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "dp012-r51-ignition-20261130",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "expiry_dir=keep",
+        "expiry_raw=2026-12-03T19:49:39+0800"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "dp013-adoption-action-20261130",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "expiry_dir=keep",
+        "expiry_raw=2026-12-03T22:08:04+0800"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "dp014-p2-self-evolve-20261201",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "expiry_dir=keep",
+        "expiry_raw=2026-12-04T09:56:51+0800"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "dp015-p3-adoption-sprint-20261201",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "dp016-p3-river-loop-20261202",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "expiry_dir=keep",
+        "expiry_raw=2026-12-04T12:46:49+0800"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "dp017-p3-construction-20261202",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "dp018-cho-taskcard-20261202",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "dp052-mount-pilot-20261130",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "dp058-adoption-wiring-20261129",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "expiry_dir=keep",
+        "expiry_raw=2026-12-03T02:47:37+0800"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "ds-routing-pilot-20261130",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "duty-instance-authz-boundary-20261130",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "evolution-gate-two-delivery-types-20261202",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "fade001-evolution-audit-20261201",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "fade008-standardization-20261202",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "fade011-ew-runs",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:agent_call_failed",
+      "rationale": "agent 慢道判断失败降级保守 keep（agent_call_failed: HTTPError·重试 1 次毕仍败→候裁分支·零动作候人工）",
+      "evidence_ref": [
+        "evidence:none_markers（无 tree-op/authorization 证据面）"
+      ],
+      "disposition": "keep",
+      "reasons": "agent_call_failed: HTTPError",
+      "pending_review": true
+    },
+    {
+      "tree": "ipd-optimization-20261203",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "reasons": "skipped_over_limit（慢道总界 45=15×3·fail-closed keep）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:skipped_over_limit",
+      "rationale": "慢道树数超总界（批次数上界保险丝·WP3 批次拆分形）降级保守 keep 零动作候人工",
+      "evidence_ref": [
+        "slow_path_limit:45"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "ipd-tensage-optimization-20261203",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "reasons": "skipped_over_limit（慢道总界 45=15×3·fail-closed keep）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:skipped_over_limit",
+      "rationale": "慢道树数超总界（批次数上界保险丝·WP3 批次拆分形）降级保守 keep 零动作候人工",
+      "evidence_ref": [
+        "slow_path_limit:45"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "joint-review-dimension-review-20261201",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "reasons": "skipped_over_limit（慢道总界 45=15×3·fail-closed keep）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:skipped_over_limit",
+      "rationale": "慢道树数超总界（批次数上界保险丝·WP3 批次拆分形）降级保守 keep 零动作候人工",
+      "evidence_ref": [
+        "slow_path_limit:45"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "ledger-governance-assess-20261205",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "reasons": "skipped_over_limit（慢道总界 45=15×3·fail-closed keep）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:skipped_over_limit",
+      "rationale": "慢道树数超总界（批次数上界保险丝·WP3 批次拆分形）降级保守 keep 零动作候人工",
+      "evidence_ref": [
+        "slow_path_limit:45"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "market-benchmark-public-projects-20261203",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "reasons": "skipped_over_limit（慢道总界 45=15×3·fail-closed keep）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:skipped_over_limit",
+      "rationale": "慢道树数超总界（批次数上界保险丝·WP3 批次拆分形）降级保守 keep 零动作候人工",
+      "evidence_ref": [
+        "slow_path_limit:45"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "os-deploytest-20261205",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "reasons": "skipped_over_limit（慢道总界 45=15×3·fail-closed keep）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:skipped_over_limit",
+      "rationale": "慢道树数超总界（批次数上界保险丝·WP3 批次拆分形）降级保守 keep 零动作候人工",
+      "evidence_ref": [
+        "slow_path_limit:45"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "os-module-naming-20261205",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "reasons": "skipped_over_limit（慢道总界 45=15×3·fail-closed keep）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:skipped_over_limit",
+      "rationale": "慢道树数超总界（批次数上界保险丝·WP3 批次拆分形）降级保守 keep 零动作候人工",
+      "evidence_ref": [
+        "slow_path_limit:45"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "perf-granularity-tree-20261201",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "reasons": "skipped_over_limit（慢道总界 45=15×3·fail-closed keep）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:skipped_over_limit",
+      "rationale": "慢道树数超总界（批次数上界保险丝·WP3 批次拆分形）降级保守 keep 零动作候人工",
+      "evidence_ref": [
+        "slow_path_limit:45"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "r51-adoption-prd-20261130",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "reasons": "skipped_over_limit（慢道总界 45=15×3·fail-closed keep）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:skipped_over_limit",
+      "rationale": "慢道树数超总界（批次数上界保险丝·WP3 批次拆分形）降级保守 keep 零动作候人工",
+      "evidence_ref": [
+        "slow_path_limit:45"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "ste-testcase-suite-template-20261203",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "reasons": "skipped_over_limit（慢道总界 45=15×3·fail-closed keep）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:skipped_over_limit",
+      "rationale": "慢道树数超总界（批次数上界保险丝·WP3 批次拆分形）降级保守 keep 零动作候人工",
+      "evidence_ref": [
+        "slow_path_limit:45"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "trimodel-verify-20261202",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "reasons": "skipped_over_limit（慢道总界 45=15×3·fail-closed keep）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:skipped_over_limit",
+      "rationale": "慢道树数超总界（批次数上界保险丝·WP3 批次拆分形）降级保守 keep 零动作候人工",
+      "evidence_ref": [
+        "slow_path_limit:45"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "version-governance-20261201",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "reasons": "skipped_over_limit（慢道总界 45=15×3·fail-closed keep）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:skipped_over_limit",
+      "rationale": "慢道树数超总界（批次数上界保险丝·WP3 批次拆分形）降级保守 keep 零动作候人工",
+      "evidence_ref": [
+        "slow_path_limit:45"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": "version-governance-20261204",
+      "domain": "tree",
+      "family": null,
+      "confidence": null,
+      "reasons": "skipped_over_limit（慢道总界 45=15×3·fail-closed keep）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:skipped_over_limit",
+      "rationale": "慢道树数超总界（批次数上界保险丝·WP3 批次拆分形）降级保守 keep 零动作候人工",
+      "evidence_ref": [
+        "slow_path_limit:45"
+      ],
+      "disposition": "keep"
+    },
+    {
+      "tree": ".shift-ade.json",
+      "domain": "top_level",
+      "family": null,
+      "confidence": null,
+      "reasons": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:pending_ledger",
+      "rationale": "顶层件 agent 批量判断失败降级（零动作≠静默——WP2 显式挂账 pending_ledger候 COS 规划核·HTTPError）",
+      "evidence_ref": [
+        "top_level_file_list"
+      ],
+      "disposition": "pending_ledger",
+      "sanction": "封",
+      "pending_review": true
+    },
+    {
+      "tree": ".shift-ade.prev.json",
+      "domain": "top_level",
+      "family": null,
+      "confidence": null,
+      "reasons": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:pending_ledger",
+      "rationale": "顶层件 agent 批量判断失败降级（零动作≠静默——WP2 显式挂账 pending_ledger候 COS 规划核·HTTPError）",
+      "evidence_ref": [
+        "top_level_file_list"
+      ],
+      "disposition": "pending_ledger",
+      "sanction": "封",
+      "pending_review": true
+    },
+    {
+      "tree": "OP-202611-W49-001.json",
+      "domain": "top_level",
+      "family": null,
+      "confidence": null,
+      "reasons": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:pending_ledger",
+      "rationale": "顶层件 agent 批量判断失败降级（零动作≠静默——WP2 显式挂账 pending_ledger候 COS 规划核·HTTPError）",
+      "evidence_ref": [
+        "top_level_file_list"
+      ],
+      "disposition": "pending_ledger",
+      "sanction": "封",
+      "pending_review": true
+    },
+    {
+      "tree": "OP-202611-W49-001.unresolved-items.md",
+      "domain": "top_level",
+      "family": null,
+      "confidence": null,
+      "reasons": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:pending_ledger",
+      "rationale": "顶层件 agent 批量判断失败降级（零动作≠静默——WP2 显式挂账 pending_ledger候 COS 规划核·HTTPError）",
+      "evidence_ref": [
+        "top_level_file_list"
+      ],
+      "disposition": "pending_ledger",
+      "sanction": "封",
+      "pending_review": true
+    },
+    {
+      "tree": "cfo-quota-daily-w49.md",
+      "domain": "top_level",
+      "family": null,
+      "confidence": null,
+      "reasons": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:pending_ledger",
+      "rationale": "顶层件 agent 批量判断失败降级（零动作≠静默——WP2 显式挂账 pending_ledger候 COS 规划核·HTTPError）",
+      "evidence_ref": [
+        "top_level_file_list"
+      ],
+      "disposition": "pending_ledger",
+      "sanction": "封",
+      "pending_review": true
+    },
+    {
+      "tree": "company-demand-pool.md",
+      "domain": "top_level",
+      "family": null,
+      "confidence": null,
+      "reasons": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:pending_ledger",
+      "rationale": "顶层件 agent 批量判断失败降级（零动作≠静默——WP2 显式挂账 pending_ledger候 COS 规划核·HTTPError）",
+      "evidence_ref": [
+        "top_level_file_list"
+      ],
+      "disposition": "pending_ledger",
+      "sanction": "封",
+      "pending_review": true
+    },
+    {
+      "tree": "cos-patrol-tick-prompt-20261204.md",
+      "domain": "top_level",
+      "family": null,
+      "confidence": null,
+      "reasons": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:pending_ledger",
+      "rationale": "顶层件 agent 批量判断失败降级（零动作≠静默——WP2 显式挂账 pending_ledger候 COS 规划核·HTTPError）",
+      "evidence_ref": [
+        "top_level_file_list"
+      ],
+      "disposition": "pending_ledger",
+      "sanction": "封",
+      "pending_review": true
+    },
+    {
+      "tree": "daily-progress.md",
+      "domain": "top_level",
+      "family": null,
+      "confidence": null,
+      "reasons": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:pending_ledger",
+      "rationale": "顶层件 agent 批量判断失败降级（零动作≠静默——WP2 显式挂账 pending_ledger候 COS 规划核·HTTPError）",
+      "evidence_ref": [
+        "top_level_file_list"
+      ],
+      "disposition": "pending_ledger",
+      "sanction": "封",
+      "pending_review": true
+    },
+    {
+      "tree": "domain-split-clarification-20261202.md",
+      "domain": "top_level",
+      "family": null,
+      "confidence": null,
+      "reasons": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:pending_ledger",
+      "rationale": "顶层件 agent 批量判断失败降级（零动作≠静默——WP2 显式挂账 pending_ledger候 COS 规划核·HTTPError）",
+      "evidence_ref": [
+        "top_level_file_list"
+      ],
+      "disposition": "pending_ledger",
+      "sanction": "封",
+      "pending_review": true
+    },
+    {
+      "tree": "four-table-mutual-verification-design-draft-20261203.md",
+      "domain": "top_level",
+      "family": null,
+      "confidence": null,
+      "reasons": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:pending_ledger",
+      "rationale": "顶层件 agent 批量判断失败降级（零动作≠静默——WP2 显式挂账 pending_ledger候 COS 规划核·HTTPError）",
+      "evidence_ref": [
+        "top_level_file_list"
+      ],
+      "disposition": "pending_ledger",
+      "sanction": "封",
+      "pending_review": true
+    },
+    {
+      "tree": "scoring-ledger-w49.md",
+      "domain": "top_level",
+      "family": null,
+      "confidence": null,
+      "reasons": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:pending_ledger",
+      "rationale": "顶层件 agent 批量判断失败降级（零动作≠静默——WP2 显式挂账 pending_ledger候 COS 规划核·HTTPError）",
+      "evidence_ref": [
+        "top_level_file_list"
+      ],
+      "disposition": "pending_ledger",
+      "sanction": "封",
+      "pending_review": true
+    },
+    {
+      "tree": "task-inventory-20261130.md",
+      "domain": "top_level",
+      "family": null,
+      "confidence": null,
+      "reasons": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:pending_ledger",
+      "rationale": "顶层件 agent 批量判断失败降级（零动作≠静默——WP2 显式挂账 pending_ledger候 COS 规划核·HTTPError）",
+      "evidence_ref": [
+        "top_level_file_list"
+      ],
+      "disposition": "pending_ledger",
+      "sanction": "封",
+      "pending_review": true
+    },
+    {
+      "tree": "todo-list-20261123.md",
+      "domain": "top_level",
+      "family": null,
+      "confidence": null,
+      "reasons": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）",
+      "source": "failed_fallback",
+      "plan_family": "keep",
+      "annotation": "fallback_keep_unjudged:pending_ledger",
+      "rationale": "顶层件 agent 批量判断失败降级（零动作≠静默——WP2 显式挂账 pending_ledger候 COS 规划核·HTTPError）",
+      "evidence_ref": [
+        "top_level_file_list"
+      ],
+      "disposition": "pending_ledger",
+      "sanction": "封",
+      "pending_review": true
+    }
+  ],
+  "reconciliation": {
+    "ok": true,
+    "diffs": []
+  },
+  "fallback_governance": {
+    "wp": "WP3 兜底治理（2026-11-18·拆解任务书获批面）",
+    "batching": {
+      "batch_size": 15,
+      "batch_max": 3,
+      "batches_run": 3,
+      "beyond_limit_skipped": [
+        "ipd-optimization-20261203",
+        "ipd-tensage-optimization-20261203",
+        "joint-review-dimension-review-20261201",
+        "ledger-governance-assess-20261205",
+        "market-benchmark-public-projects-20261203",
+        "os-deploytest-20261205",
+        "os-module-naming-20261205",
+        "perf-granularity-tree-20261201",
+        "r51-adoption-prd-20261130",
+        "ste-testcase-suite-template-20261203",
+        "trimodel-verify-20261202",
+        "version-governance-20261201",
+        "version-governance-20261204"
+      ]
+    },
+    "slow_order": [
+      {
+        "tree": "20261202-dp021-charter-m-cao",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "20261202-dp021-charter-m-cfo",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "20261202-dp021-charter-m-cho",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "20261202-dp021-charter-m-coo",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "20261202-dp021-charter-m-cos",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "20261202-dp021-charter-m-cpo",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "20261202-dp021-charter-m-cto",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "20261205-dsh-activation",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "20261205-fade001-self-evolve",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "20261205-fe2-ipd-construction",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "20261205-ipd-stage-machine-v0",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "20261205-ipd-stage5-10",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "20261205-os-a-migration",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "20261205-os-rename-window-1",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "20261205-task-journal-v1",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "20261205-tcos-persist",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "auth-mechanism-design-20261202",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "bigloop-interconnect-20261205",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "bod-tick",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "cho-next-batch-20261202",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "cos-closeout-checklist-20261201",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "cos-patrol-timer",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "dem028-mini-trimrc-os-20261204",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "dem028-r1-ignition",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "dem028-r51-ignition-20261204",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "dp003-overflow1-fix-20261130",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "dp004-r49-manifest-backfill-20261130",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "dp007-008-explicit-deploy-20261130",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "dp009-r50-single-shadow-20261130",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "dp011-ds-seat-switch-20261130",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "dp012-r51-ignition-20261130",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "dp013-adoption-action-20261130",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "dp014-p2-self-evolve-20261201",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "dp015-p3-adoption-sprint-20261201",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "dp016-p3-river-loop-20261202",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "dp017-p3-construction-20261202",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "dp018-cho-taskcard-20261202",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "dp052-mount-pilot-20261130",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "dp058-adoption-wiring-20261129",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "ds-routing-pilot-20261130",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "duty-instance-authz-boundary-20261130",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "evolution-gate-two-delivery-types-20261202",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "fade001-evolution-audit-20261201",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "fade008-standardization-20261202",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "fade011-ew-runs",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "ipd-optimization-20261203",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "ipd-tensage-optimization-20261203",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "joint-review-dimension-review-20261201",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "ledger-governance-assess-20261205",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "market-benchmark-public-projects-20261203",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "os-deploytest-20261205",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "os-module-naming-20261205",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "perf-granularity-tree-20261201",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "r51-adoption-prd-20261130",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "ste-testcase-suite-template-20261203",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "trimodel-verify-20261202",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "version-governance-20261201",
+        "priority": 2,
+        "tier": "default_keep"
+      },
+      {
+        "tree": "version-governance-20261204",
+        "priority": 2,
+        "tier": "default_keep"
+      }
+    ],
+    "retry": {
+      "max": 1,
+      "retry_enabled_trees": 0
+    },
+    "pending_review": [
+      {
+        "tree": "20261202-dp021-charter-m-cao",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "20261202-dp021-charter-m-cfo",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "20261202-dp021-charter-m-cho",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "20261202-dp021-charter-m-coo",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "20261202-dp021-charter-m-cos",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "20261202-dp021-charter-m-cpo",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "20261202-dp021-charter-m-cto",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "20261205-dsh-activation",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "20261205-fade001-self-evolve",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "20261205-fe2-ipd-construction",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "20261205-ipd-stage-machine-v0",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "20261205-ipd-stage5-10",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "20261205-os-a-migration",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "20261205-os-rename-window-1",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "20261205-task-journal-v1",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "20261205-tcos-persist",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "auth-mechanism-design-20261202",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "bigloop-interconnect-20261205",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "bod-tick",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "cho-next-batch-20261202",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "cos-closeout-checklist-20261201",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "cos-patrol-timer",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "dem028-mini-trimrc-os-20261204",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "dem028-r1-ignition",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "dem028-r51-ignition-20261204",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "dp003-overflow1-fix-20261130",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "dp004-r49-manifest-backfill-20261130",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "dp007-008-explicit-deploy-20261130",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "dp009-r50-single-shadow-20261130",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "dp011-ds-seat-switch-20261130",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "dp012-r51-ignition-20261130",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "dp013-adoption-action-20261130",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "dp014-p2-self-evolve-20261201",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "dp015-p3-adoption-sprint-20261201",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "dp016-p3-river-loop-20261202",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "dp017-p3-construction-20261202",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "dp018-cho-taskcard-20261202",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "dp052-mount-pilot-20261130",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "dp058-adoption-wiring-20261129",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "ds-routing-pilot-20261130",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "duty-instance-authz-boundary-20261130",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "evolution-gate-two-delivery-types-20261202",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "fade001-evolution-audit-20261201",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "fade008-standardization-20261202",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": "fade011-ew-runs",
+        "domain": "tree",
+        "disposition": "keep",
+        "why": "agent_call_failed: HTTPError"
+      },
+      {
+        "tree": ".shift-ade.json",
+        "domain": "top_level",
+        "disposition": "pending_ledger",
+        "why": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）"
+      },
+      {
+        "tree": ".shift-ade.prev.json",
+        "domain": "top_level",
+        "disposition": "pending_ledger",
+        "why": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）"
+      },
+      {
+        "tree": "OP-202611-W49-001.json",
+        "domain": "top_level",
+        "disposition": "pending_ledger",
+        "why": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）"
+      },
+      {
+        "tree": "OP-202611-W49-001.unresolved-items.md",
+        "domain": "top_level",
+        "disposition": "pending_ledger",
+        "why": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）"
+      },
+      {
+        "tree": "cfo-quota-daily-w49.md",
+        "domain": "top_level",
+        "disposition": "pending_ledger",
+        "why": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）"
+      },
+      {
+        "tree": "company-demand-pool.md",
+        "domain": "top_level",
+        "disposition": "pending_ledger",
+        "why": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）"
+      },
+      {
+        "tree": "cos-patrol-tick-prompt-20261204.md",
+        "domain": "top_level",
+        "disposition": "pending_ledger",
+        "why": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）"
+      },
+      {
+        "tree": "daily-progress.md",
+        "domain": "top_level",
+        "disposition": "pending_ledger",
+        "why": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）"
+      },
+      {
+        "tree": "domain-split-clarification-20261202.md",
+        "domain": "top_level",
+        "disposition": "pending_ledger",
+        "why": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）"
+      },
+      {
+        "tree": "four-table-mutual-verification-design-draft-20261203.md",
+        "domain": "top_level",
+        "disposition": "pending_ledger",
+        "why": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）"
+      },
+      {
+        "tree": "scoring-ledger-w49.md",
+        "domain": "top_level",
+        "disposition": "pending_ledger",
+        "why": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）"
+      },
+      {
+        "tree": "task-inventory-20261130.md",
+        "domain": "top_level",
+        "disposition": "pending_ledger",
+        "why": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）"
+      },
+      {
+        "tree": "todo-list-20261123.md",
+        "domain": "top_level",
+        "disposition": "pending_ledger",
+        "why": "agent_call_failed: HTTPError（顶层件判断失败·显式挂账候 COS）"
+      }
+    ],
+    "fast_path_failure_rate": 1.0,
+    "alert": {
+      "threshold": 0.2,
+      "slow_total": 58,
+      "failed_total": 58,
+      "rate": 1.0,
+      "triggered": true,
+      "throttled": true,
+      "note": "同日已发（节流形·限流循环根面降噪·state 文件面可审计）"
+    }
+  },
+  "top_expansion": {
+    "notice": "notice-207 ②一款扩围读数（纯机械面·零清单触）",
+    "demand_pool": [
+      {
+        "file": "company-demand-pool.md",
+        "reviewed_mark": true,
+        "migrate_candidate": false
+      }
+    ],
+    "task_inventory": {
+      "file": "task-inventory-20261130.md",
+      "done_marks": 0,
+      "todo_marks": 0,
+      "recon_note": "完成/未完成对账读数（词面计数面）"
+    },
+    "co_learning": {
+      "suggest_dir": "W50 周共学目录（co-learning）",
+      "in_place": false
+    }
+  },
+  "from_week_dir": "2026-W49",
+  "check_time": "2026-12-06T09:07:16.096416+00:00",
+  "verdict": "pass",
+  "patrol_plan": {
+    "who": "duty",
+    "cadence_layers": {
+      "bod_patrol": {
+        "cadence": "6m"
+      },
+      "duty_patrol": {
+        "cadence": "15m"
+      },
+      "note": "两节律不混·H 判据按 seat 比同名层"
+    },
+    "window": {
+      "from": "W49",
+      "to": "W50"
+    }
+  }
+}
+
