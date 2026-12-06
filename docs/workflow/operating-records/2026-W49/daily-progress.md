@@ -997,3 +997,8 @@
   - ee45aa3fe Merge remote-tracking branch 'sg-server/dev' into dev
   - 32720d3d7 docs(bod): 台账 3382n275——红观测再更正(BOD 二次实读:su-fleet 见 tmux 活 14 会话/claude 15·我 root+sock-1000 读法三连错)·急恢复令撤·双 cos 处置按实况续 @bod
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @22:40 +08：自上次进度提交 4cedb572f 后新增 3 条 commit：
+  - 0af447eec docs(cos): 台账 2350——巡检 tick：全席 idle·无需续派·sg 施工 C2 在途候 checkpoint @cos
+  - 2386e38fb Merge remote-tracking branch 'sg-server/dev' into dev
+  - a5c9d058f docs(cos): 台账 2349——单 cos 观察窗第 3 次三项全合规（进程数=1·pid 1471751·13 席各一进程·无新拉起） @cos
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
