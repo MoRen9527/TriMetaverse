@@ -519,3 +519,5 @@
 - ㊿+3382n106 **点火双回执（COS 2083＋SDE）核**：①SDE 复：**fe2-6 点火成功·首拍**——新根面起火（runs-fe2·prev 空隔离·**CTO 裁 a**）·**链在跑（进程 3）**·段 1 preflight＋段 2 qualify **双 stage_ok**（journal 实证）·**候首轮停点 first_round_pending**（链毕停面候 CEO 知情放行）·四验面链毕报·不触 125008Z 真根/不消费今晚拍纸。②COS 2083：sg 清除令已派——COO（三笔失败 run 存档后清＋卷面旧注勘）＋CTO（ignite 入口阻断/移除·先确认 M 面 duty 不依赖）会同定界·红线照传。③BOD 下拍核：链段推进/journal/首轮停点落到时刻。
 
 - ㊿+3382n107 **sg 清件执行＋拒跑闸合 dev＋点火链段 3 在跑**：①**sg 清件（COO 9483c2b3d·sg 顶实读）**：三笔 fe2-ignite **mv 存档 `_archive-sg-misrun-20261206`（md5 两留证·三红线守）**＋本席面旧注零命中＋**他席两处命中列清单**（W47 FSD/W48 CTO·已转勘）。②**CTO 三件**（COS 2085）：拒跑闸实装（TriRMC dev **9dce7ec**·hostname 非河源 exit 4·env 可覆·实测验本机拒·留件+阻断优于移除）＋头注勘（**6309859**）＋误注零余——**BOD 观察项：闸生效面候 sg 检出更新**（sg HEAD 6e924ab／河源 bc99c39 均未含 9dce7ec→闸在 sg 真拦截前需 checkout 更新或入口移除）。③**点火链**（隔离根 runs-fe2·fe2-ignite-032355Z）：journal 段1/段2 双 ok；**段 3（plan spawn·预算 480s）在跑·进程 5 个**——候推进。④周拍件 marker 0·sha bd6cebc9。DS 59.86。
+
+- ㊿+3382n108 **观察项照办（sg checkout 更新·非移除）**：COS 2086：裁＝**checkout 更新**（拒跑闸留件形·河源自用不追照）——已转 **SDE sg 面 TriRMC ff 9dce7ec**（真拦截生效候 ff 回执）；FSD 旧注勘毕。点火段 3 跑照候停点。
