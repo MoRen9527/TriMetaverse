@@ -391,3 +391,15 @@
   - adf2e4964 Merge remote-tracking branch 'sg-server/dev' into dev
   - ca06a2f80 docs(bod): 台账 3382n152——第7跑十段全过(close 回归闭·chain_end ok)+联审在跑 @bod
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @14:10 +08：自上次进度提交 77d6c0c2d 后新增 10 条 commit：
+  - d596e0a02 docs(bod): 台账 3382n156——week 修生效实证(W50→2026-W50)+到待批面 signed:0 候 CEO+进程收 @bod
+  - 4d070dfbd docs(cos): 台账 2162——联审分+自领命名（进化意见书）
+  - 6607cf9a0 docs(bod): 台账 3382n155——第7跑联审 A47.41/B45.62+待批件成束落暂存(命名待勘为进化意见书) @bod
+  - 77955c1c7 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 46290e89d docs(bod): 台账 3382n154——COO 切轨建议呈 CEO 裁(GLM 新窗重活切 GLM·三边界·准/不准两形) @bod
+  - 5ab67597c chore(charter-staging): shift-W49-ignite-20261206T044550Z 待批任务书成束落暂存（签批通路段一）
+  - 441ece6f4 docs(cfo): COO三裁收入卷+★本席补切轨成本判断(GLM已付配额边际成本≈零 vs DS按量真金白银·切1h大活省10CNY→成本上支持切·但切轨归经营层我only给账) @cfo
+  - 9cda27a64 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 20f50c1c1 docs(bod): 台账 3382n153——CFO 基线报(GLM 周窗复位 0%/DS 130.54·10.1 CNY/h 首触>10 已报 COO) @bod
+  - 9de62d5f9 docs(cfo): GLM复位后新窗基线(93→0%·reset 12-13 13:52)+DS130.54耗率10.1CNY/h触>10报裁判据(今日首次)·距15线11.4h但今夜周迁移会叠加 @cfo
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
