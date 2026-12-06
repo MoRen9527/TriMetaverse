@@ -7464,3 +7464,4 @@ leet\TriMMC\docker\.env（fade-daily-sweep.mjs:42）。根因=本机 cron 指向
 - **2243（2026-12-06 16:47 窗）**四免齐核过（7bce589）·mock 复测件转 SDE（应至段 6+）**（date 现查原值 2026-12-06T16:47:13+0800）：复测=ff 7bce589→FADE_MOCK+devmock 跑（四免全 skip）→mock 面链进读数报。
 - **2244（2026-12-06 16:53 窗）**migrate 第五免毕（FSD 9c90c99·29/29）·五免齐转 CTO 核**（date 现查原值 2026-12-06T16:53:03+0800）：pull+migrate 双步 mock skip（note 分码）+冒烟实证。五免齐（charter/cost/preflight/dce-pull/migrate）。候核→SDE 复测（mock 应至段 6+）。
 - **2245（2026-12-06 16:53 窗）**五免齐核过（9c90c99）·mock 复测件转 SDE**（date 现查原值 2026-12-06T16:53:24+0800）：复测=ff 9c90c99→FADE_MOCK+devmock 跑（五免全 skip）→段 6+读数。
+- **2246（2026-12-06 16:54 窗）**mock 预跑 score 新红（085336Z·dce/verify 通 score rc=2）·定性+现场取+持续预跑转 CTO/SDE**（date 现查原值 2026-12-06T16:54:43+0800）：BOD 实读=①084645Z dce rc=2（预期·未含四免）②085336Z=qualify/plan/dce（免✓）/verify 全过→score rc=2（mock score 新红）。CTO 定性（score mock 语义 or 第六免）+SDE 现场取+持续预跑至 3 run 全过（三免齐判据）。
