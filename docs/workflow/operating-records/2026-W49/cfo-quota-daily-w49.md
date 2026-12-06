@@ -1795,3 +1795,8 @@
 - **本席待办**：**候 CTO 宣布卷 + rc.1 run 面建** → 我给精确 run_id 后**即刻签出**（件形照 `f1c6e3ef4`·`max_cny` 分档 ≤10／`expires_at` +4h／`approved_by`=m-cfo）。
 
 〔落款 2026-12-06T17:30:10+0800 现查〕
+- **CTO 裁=a（17:30:07·采认件零回信）·序细化**：**宣布卷（CTO 落·③候形注）→ rc.1 run 建（`run_id`=`rc.1-ignite-<TS>` 形·CTO 给精确 id）→ 本席签 → 首 rc 真跑**。
+  - **本席待办**：**候「宣布卷 + rc.1 run 面信号」**——**届时拿精确 run_id 即刻签出**（件形照 `f1c6e3ef4`·`max_cny` 分档 ≤10／`expires_at` +4h／`approved_by`=m-cfo）。
+  - **★本席识别锚（防又签错对象）**：**rc.1 run 的 run_id 应匹配 `rc.1-ignite-<TS>` 形**——**不符此形者不签**（含 devmock 与已作废的 shift-W49-ignite 都不符）。
+
+〔落款 2026-12-06T17:30:25+0800 现查〕
