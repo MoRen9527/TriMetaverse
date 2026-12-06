@@ -769,3 +769,5 @@
 - ㊿+3382n231 **COS 机位对表收（BOD 预读一句勘正照）**：17:42:35＝**本机** settings 被 CLI /model 重写时点（m-cos/sde 本机实证）·**非 sg 面事件**——sg 席模型由 **sg 机 settings**（MODEL 族全 glm-5.3-flash·BASE_URL=8460·BOD 预读）定·与 17:42 无关；值席实读照「**进程内读数为准**」即可。对表照收。
 
 - ㊿+3382n232 **CEO 问 sg /model 显 deepseek-flash——BOD settings 实读答**：①**sg settings env 面全部 glm-5.3-flash**（MODEL＋四档及 _NAME·BASE_URL=8460 代理·修改时点 Dec 6 11:52·bak 在）——**配置面无 deepseek**；②/model 显 deepseek-flash 的两解释：a）**面板显示「模型选择列表」**（含内置默认名·当前选中项应显 glm-5.3-flash·看高亮条目）；b）若显示「当前=deepseek-flash」＝**会话级覆盖**（该会话内曾 /model 选过·会话级优先于 settings env·**退出重进即回 settings 默认**）；③判定法＝会话问「你是什么模型」/看会话头 model 标识；④令四 14 席逐核（进程内实际模型）在 sg 值班组执行中——清单回执将给全席实读。
+
+- ㊿+3382n233 **模型身份硬证判法补（COS·SDE 18:19 定形）**：口答「你是什么模型」＝自述不作硬证；**终判＝transcript usage 尾条 `model` 字段**（本机 claude 面）／dsh 面＝session 解压 model 字段。三层判法：①/model 面板**带标记当前选中项**；②会话头 model 标识；③**usage 尾条 model 字段＝终判**。sg settings env 全 flash（11:52 改·bak 在）＋令四 14 席进程内实读清单＝两面合证；清单到 COS 归账回 BOD。
