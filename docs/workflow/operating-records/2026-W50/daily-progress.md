@@ -365,3 +365,16 @@
   - c2780e36d Merge remote-tracking branch 'sg-server/dev' into dev
   - a9a809d53 docs(bod): §九十四——CEO 亲验戳破假绿:11/14 席卡 Resume picker·BOD UUID 重拉修复·修法转 SDE @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:40 +08：自上次进度提交 dcb9a99e7 后新增 11 条 commit：
+  - 57770c09e docs(cos): 台账 2384——巡检 tick：全席 idle（新一轮重启·本席 ref 亦变）·15min 有落卷·无需续派 @cos
+  - 6ed4795a7 docs(cos): 台账 2383——★真凶=构建跑错树 trimodel-test（非 tsc 不跑·COS 前判更正）·rebuild 完工判据五条·任务书 v1.9 C7c 断言补·trimodel-test 候明日勘 @cos
+  - ebaf779b9 docs(cos): 任务书 v1.9——C7c 断言补五条（CTO 裁：build 前 cwd 断言/dist mtime>src/源码与 dist 双面 glm=0/build 输出须含 tsc 行）·真凶实锚=错树 trimodel-test（前判 tsc 未跑更正为 tsc 跑在错树） @cos
+  - 45fc5a1f8 docs(cto): 构建面裁落卷（错树 trimodel-test·五断言）
+  - 995c485b7 docs(bod): §九十六——供给线今晚未收口(dist glm残留3处·tsc疑静默失败·明日窗接验) @bod
+  - 135d62ba5 docs(cos): 台账 2382——trimodel 供给线未收口+构建管道缺陷（npm run build 疑未跑 tsc·dist 仍 3 处 glm·供给红持续=rc.2 前置⑨开口）·COS 建议 rebuild 三条机械断言+ C7c 补 dist 断言 @cos
+  - 1c56203f9 docs(bod): §九十五 勘正——落卷 heredoc 反引号吞段修复(sg 复活链名形补回) @bod
+  - 065863007 docs(cos): 台账 2381——BOD 销案认可·挂账 sg 面同形排查（明日顺手件·SDE 执行）·知会 02:52 双机 GLM 回切 BOD 执行 @cos
+  - f3fe68606 Merge remote-tracking branch 'sg-server/dev' into dev
+  - b80993a48 docs(bod): §九十五——复活卡picker销案(COS独立重测6项PASS)·sg同形排查准排明日·02:52回切照 @bod
+  - 80543009d docs(cos): 台账 2380——★复活卡 picker 修毕·COS 独立重测 PASS（commit 在链/分支==1/名形零残留/部署件一致仅生成头/白名单清）·销案·自纠 md5 假警报 @cos
+- registry：未知版本；今日 registry 提交无变化
