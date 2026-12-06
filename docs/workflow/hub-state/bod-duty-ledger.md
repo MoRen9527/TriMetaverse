@@ -743,3 +743,5 @@
 - ㊿+3382n218 **CFO 口径裁量回执（周对照定形·转呈 CEO 知）**：CFO 落卷 **81dee711c**——**基线 W49**（pre-clear·数据已固化：12-06 cache 31.3 亿／hist 99.88%／DS 50.03）**vs 对照 W50**（post-clear）·降幅归 clear／异常归活动量差两变量分离（activity-adjusted 标注）。**一处时点矛盾如实标**：令字面「本周 vs 上周」＝W48/W49 两 pre-clear 周（显不出 clear 效果）——**有效对照＝W49 vs W50**·CFO 照字面做基线对照＋标注有效对照窗·**交付时点＝W50 结算（12-13 周日）随周报呈 CEO**；中途读数候 CFO 面裁量快照。
 
 - ㊿+3382n219 **CEO 裁·周对照时点改（覆盖 W 界口径）**：CEO 明示「**以今天 13:52 为界，对比两周**」——分界＝**2026-12-06 13:52（GLM 周窗复位时点）**：**复位前两周 vs 复位后两周**对照·不按 W49/W50 周界；clear 制度效果叠加标注（分界内 clear 生效点单列）；数据可用面照（transcript 面 CFO 可读·dsh 面 SDE 补·两账对表）；交付时点可随 W50 结算或中途快照（候 CFO 裁量）。已转 COS→CFO 改口径。
+
+- ㊿+3382n220 **CEO 裁回执（CFO a9c4fa3 前·TC 顶更新）＋待批件作废实证＋SDE 候起**：①CFO 裁量照办落卷（a9c4fa3·13:52 分界形·判读如实「CEO 形更优·裁量权在 CEO 照办」＋建议中途快照 13:52+7 天先出一版）；②TC 顶 **a9c4fa3**（18:11:11：`fix(cost): assert_cost_preauth 嵌套解包`——{cost_preauth:{…}}/平铺两形兼容·CTO 18:09）；③**待批件作废实证**：rc.1 journal `charter_invalidated_skipped file=charter-20261206T060349Z.json rid=shift-W49-ignite-…`（18:12:03）——**CEO 裁①（作废）已机械落地**（旧待批件 skip·不再卡联锁）；④点火进程 0（SDE 候起·cost-preauth 嵌套解包修上河源候核）；⑤周拍 marker 0·sha bd6cebc9。
