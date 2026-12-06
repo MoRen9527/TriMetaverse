@@ -719,3 +719,5 @@
 - ㊿+3382n206 **【红观测】DS balance API 认证拒（key 尾 0cEs invalid）**：①BOD 实测：`{"error":{"message":"Authentication Fails, Your api key: ****0cEs is invalid","code":"authentication_error"}}`——**现役 settings.json `ANTHROPIC_AUTH_TOKEN`（尾 0cEs）被判 invalid**（服务面活·401 认证拒·非网络面）；②与 CFO 所记 7cdb 不一致＝**疑 key 已轮换/被改**——已转 CFO/SDE 核（轮换时点/新 key 位/受影响面）；③**影响面**：本机 dev 面席位若仍走 DS 则须换 key 恢复；sg/河源已切 GLM 不受影响（BOD 本席亦在影响面）；④rc.1 run 尚未建（闸开序候）·点火进程 0·周拍 marker 0·sha bd6cebc9。
 
 - ㊿+3382n207 **DS key 红复测（17:44）＝仍 invalid（状态未变·非瞬态）**：重测同读 `****0cEs is invalid`——**持续性认证拒**（非瞬时故障）；候 CFO/SDE 核（轮换时点/新 key 位/受影响面：本机 dev 席位 DS 面＋BOD 本席）。链态照：rc.1 run 候建·点火进程 0·周拍 marker 0·sha bd6cebc9·sg/河源 daemon Δ0。
+
+- ㊿+3382n208 **DS key 红定位（BOD 实测三证）**：①**面/域**＝**本机 dev 宿主用户级 `C:/Users/jedih/.claude/settings.json` 的 `env.ANTHROPIC_AUTH_TOKEN`**（len=49·head6=4cb055·**tail4=0cEs**·sha16=659e9c13c2e5e19b）——**非** sg 面（sg settings tail4=**Dmsf**＝GLM key 面·不动）·非河源 dsh 面；②**settings.json 修改时点＝今日 17:45**（BOD 17:44 复测 invalid 后的时点·即**本机 settings 近期被改写**，改写后 key 被判 invalid——疑改写时误换/覆盖了 DS key）；③对照 CFO 记录 7cdb（14:30 锚三证一致）→ **本机现 key ≠ 7cdb 且 ≠有效 key**。处置：候 CFO/SDE 定（本机 key 恢复回 7cdb 或换新 key·消费面=本机 dev 席位＋BOD 本席）。
