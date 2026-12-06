@@ -676,3 +676,4 @@
 - charter 成束加 hook 红 14:30：成束交付 rc 全 0 delivered true 大进收；charter hook 报 undefined commit 属 mount 面 obj 断 fail closed 正形；FSD 查 obj 源补；dsh 改裁 a 并行起，schema 核前置。
 - charter hook 修核过合 dev 14:31：29c970c caoA 可选链守卫两处四行改，gate 语义零变，96 役，根因 TS 断言骗编译运行时炸；TriRMC 160dcda7 推 sg 同顶；SDE ff 加 resume，停点四验终读近。
 - charter ref 时序判 14:31：hook 修生效红推进，close skill 的 charter ref null 属时序面，close 段九在 charter hook loop 尾前，回填在 hook 后；裁软化 charter 未生成 skip pending 观察，FSD 数行后 resume 停点。
+- dsh 改生效验 14:39：session 双证 model glm 5.3 flash provider bigmodel 三处 patch 成；rc 1 判序先 stderr 细面确认真因，确认 key 拒则第四处 api key env 改 GLM RPLANE KEY；回滚 194MB 全备在。
