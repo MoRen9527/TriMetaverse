@@ -715,3 +715,4 @@
 - 第四免核过 16:46：7bce589 pull 步 mock skip rc0 note，冒烟 steps pull skip migrate execute，28 役；SDE 复测候 mock 段六起。
 - migrate 第五免裁 16:49：mock 复测四免成 pull 过，dce migrate 面 halt pending ruling 属第五面；裁 migrate skip 加 journal 注同形第五免，dry run 不采；FSD 修后复测段六起。
 - 第五免核过 16:53：9c90c99 双步 mock skip 分码 note，29 役，五免齐 charter 加 cost 加 preflight 加 dce pull 加 migrate；SDE 复测候段六起。
+- score 第六免定性 16:54：085336Z 跑 verify 过 score 红，mock 面 score 段新红；裁 mock score 参考分语义第六免，score cli mock 判据造数零 token 加 journal 注，参考值不晋级；FSD 修后复测段七起。
