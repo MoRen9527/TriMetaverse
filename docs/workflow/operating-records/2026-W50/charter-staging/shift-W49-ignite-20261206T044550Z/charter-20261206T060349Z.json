@@ -1,0 +1,753 @@
+{
+  "schema_version": "1.0.0",
+  "charter_id": "rN-task-20261206",
+  "source": {
+    "run_id": "shift-W49-ignite-20261206T044550Z",
+    "round": null,
+    "opinion_ids": [
+      "cos-0",
+      "cos-1",
+      "cos-2",
+      "cos-3",
+      "cos-4",
+      "cos-5",
+      "cos-6",
+      "coo-0",
+      "coo-1",
+      "coo-2",
+      "coo-3",
+      "coo-4",
+      "coo-5",
+      "coo-6",
+      "coo-7",
+      "coo-8",
+      "coo-9",
+      "cao-0",
+      "cao-1",
+      "cao-2",
+      "cao-3",
+      "cao-4",
+      "cao-5",
+      "cao-6",
+      "cao-7",
+      "cao-8",
+      "cao-9",
+      "cpo-0",
+      "cpo-1",
+      "cpo-2",
+      "cpo-3",
+      "cpo-4",
+      "cpo-5",
+      "cpo-6",
+      "cpo-7",
+      "cpo-8",
+      "cpo-9",
+      "cto-0",
+      "cto-1",
+      "cto-2",
+      "cto-3",
+      "cto-4",
+      "cto-5",
+      "cto-6",
+      "cto-7",
+      "cto-8",
+      "cto-9",
+      "cto-10",
+      "cto-11",
+      "cto-12",
+      "cto-13",
+      "cto-14",
+      "cto-15",
+      "cto-16",
+      "cho-0",
+      "cho-1",
+      "cho-2",
+      "cho-3",
+      "cho-4",
+      "cho-5",
+      "cho-6",
+      "cho-7",
+      "cho-8",
+      "cho-9",
+      "cfo-0",
+      "cfo-1",
+      "cfo-2",
+      "cfo-3",
+      "cfo-4",
+      "cfo-5",
+      "cfo-6"
+    ]
+  },
+  "approver_pending": "CEO",
+  "status": "pending_approval",
+  "items": [
+    {
+      "opinion_id": "cos-0",
+      "title": "flow：补齐 charter/DP-no 与 handoff 回执，闭合 order→ledger",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "change": "本轮新发现：closure_chain.order/dispatch/score/close 四段 present=true，但 handoff.present=false、全卷零 DP-no；charter 仅 top-level charter_ref 指向 pending_approval/gated 的 charter-20261206T052819Z.json，three_bindings.charter_ref=null；handoff_items 60 条为 charter 条目复制，receipt 统一写 charter:rN-task-20261206，无 receipt_at/received_by/evidence_ref。在 close.json 的 closure_chain 增 charter（DP-no/草稿 ref）与 handoff 两节点并置 present=true，three_bindings 写 charter_ref+dp_no，handoff_items 逐条补 receipt_at/received_by/evidence_ref；plan.json 顶层补 dp_no，charter 先取 CAO 批后再挂。",
+      "verify": "jq -e '.closure_chain|(.order.present and .dispatch.present and .score.present and .close.present and .handoff.present)' close.json；jq -e '.three_bindings.all_bound==true and .three_bindings.charter_ref!=null and .three_bindings.dp_no!=null' close.json；jq -e '[.handoff_items[]|select(.receipt_at!=null and .received_by!=null and .evidence_ref!=null)]|length==(.handoff_items|length)' close.json；grep -q 'DP-' plan.json。",
+      "rollback": "写前 cp close.json close.json.pre-cos-flow、cp plan.json plan.json.pre-cos-flow 并记 sha256_16；任断言红即恢复两件，不重跑迁移。",
+      "owner_seat": "cos"
+    },
+    {
+      "opinion_id": "cos-1",
+      "title": "ledger：四账同源并消 run_state/verdict 双账",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "change": "本轮新发现：dispositions={open:2,consumed:9}、requirement_trace 9/9 fulfilled=true 但 upgrade_ledger 9/9 landed_commit=pending，refill_summary.total=0/items_consumed=0/opinions_in_count=null 与 close.opinions_in=2/items_consumed=2 冲突且 items_consumed_vs_ledger=mismatch，opinion_dispositions 的 evidence_ref 指向 charter items[1]/[8]（实为 cos-1/coo-1 改进项而非两席意见）；run_state=partial 与 manifest=ok、score.verdict=pass 与 migration_verdict=retry 双账。以 opinions_in=2、upgrade_ledger=9 重建 refill_summary，逐条写 done/deferred/missing；requirement_trace 的 fulfilled 仅按 landed_commit/证据派生，pending 一律 deferred 且 consumed=false；opinion_dispositions 改指 opinions.json 原意见；run_state 统一取 close_contract 实值，migration_verdict 单轴驱动 acceptance 并回填 B_face。",
+      "verify": "jq -e '.refill_summary.opinions_in==2 and (.refill_summary.items|length)==2' close.json；jq -e '[.requirement_trace.items[]|select(.fulfilled==true and (.landed_commit==null or .landed_commit==\"pending\"))]|length==0' close.json；test \"$(jq -r .run_state close.json)\" = \"$(jq -r .run_state manifest.json)\"；jq -e '.migration_verdict==.acceptance.B_face.migration_verdict' score.json。",
+      "rollback": "写前 cp close.json manifest.json score.json 为 .pre-cos-ledger 并记 sha；断言红恢复三件，不重跑判卷。",
+      "owner_seat": "cos"
+    },
+    {
+      "opinion_id": "cos-2",
+      "title": "review：补 A/B 双列与 refill 守恒，撤七席虚标",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score-skill.json",
+      "change": "本轮新发现：score-skill.ab_columns.cos/coo 的 a/b 全 null，refill_summary.total=0/items_consumed=0 对 close.opinions_in=2，subjective-score 三条写“七席中位聚合（n=2）”而终稿实到 2 席（cao/cpo/cto/cho/cfo 缺），divergence_review.seats=2 与 joint-review 七席不一致，rejected 无处置表。score-skill 两席 ab_columns 的 a/b 各填本席独立分与 verdict；subjective-score 改 n=2 并显列缺席五席；close.refill_summary 按 2 条意见逐条记 done/deferred/missing，不以 0/null 充数；补 rejected 处置表并落 divergence≥2 档。",
+      "verify": "jq -e '[.ab_columns[]|.a!=null and .b!=null]|all' score-skill.json；jq -e '[.entries[]|.rationale|contains(\"n=2\") and (contains(\"cao\") or contains(\"cpo\") or contains(\"cto\") or contains(\"cho\") or contains(\"cfo\"))]|all' subjective-score.json；jq -e '.refill_summary.opinions_in==2 and (.refill_summary.items|length)==2' close.json；jq -e '.rejected|type==\"array\"' close.json。",
+      "rollback": "写前 cp score-skill.json subjective-score.json close.json 为 .pre-cos-review 并记 sha；断言红恢复，不删意见。",
+      "owner_seat": "cos"
+    },
+    {
+      "opinion_id": "cos-3",
+      "title": "gate：落六项回呈门件并补 BOD→CEO 升级",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/notify_done.json",
+      "change": "本轮新发现：notify_done.status=sent 而 to=[]/cc=[]，close 无六项回呈 gate_receipt（仅 handoff_items[3] 标题提及），chain-journal 无 BOD→CEO 升级事件、approval_chain 三值全 null、d91_marker=not_configured，close.run_state=partial 仍发通知。close.json 增设 gate_receipt 六项清单（逐项 evidence_ref/status/owner_seat）；notify 前断言 close_contract.ok=true、run_state=ok 且 to 非空；不满足则写 stop_record、status=blocked、不发通知；升级链落 BOD→CEO 与 ruling_receipt。",
+      "verify": "jq -e '.gate_receipt|length==6 and ([.[]|select(.evidence_ref!=null and .status!=null)]|length)==6' close.json；jq -e '(.status!=\"sent\") or (.to|length>0)' notify_done.json；test \"$(jq -r .run_state close.json)\" = ok；grep -q 'escalation' close.json；grep -q '\"state\": \"continue\"' chain-journal.jsonl。",
+      "rollback": "写前 cp close.json notify_done.json chain-journal.jsonl 为 .pre-cos-gate 并记 sha；断言红恢复，不重发通知。",
+      "owner_seat": "cos"
+    },
+    {
+      "opinion_id": "cos-4",
+      "title": "anchor-1：终稿后重算哈希并补五件 run_id",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score.json",
+      "change": "本轮新发现：score.json#/artifacts_manifest 对 score/score-skill/close/notify/opinions 记 d2261668/ebb98eb6/bfd63170/23895d97/9966c00d，实测 67841a46/564aa8fc/80b41622/7642f56a/3532442d；close 自哈希 d43afc… 实测 80b41622，evidence_hash_recheck 只检 2 件且排除 close；preflight/qualify/migration-pre-snapshot/close-acceptance/structure-export-debt 无 run_id。改为 close 终写后最后一步重算 artifacts_manifest 与 evidence_hashes（close 自哈希移卷外或写 expected/actual 双字段），recheck 覆盖除自哈希外全部件；上述五件补同串 run_id。",
+      "verify": "sha256sum score-skill.json opinions.json close.json 前 16 位分别等于终稿记录值；jq -e '.evidence_hash_recheck.checked>=8 and .evidence_hash_recheck.mismatch==[]' close.json；jq -e '.run_id!=null' preflight.json qualify.json migration-pre-snapshot.json close-acceptance.json structure-export-debt.json。",
+      "rollback": "写前 cp score.json close.json 及五件为 .pre-cos-anchor1 并记 sha；断言红恢复，不改历史卷。",
+      "owner_seat": "cos"
+    },
+    {
+      "opinion_id": "cos-5",
+      "title": "anchor-2：七席齐、A/B 双列、分歧与回填机械门",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "change": "本轮新发现：终稿 opinions_in=2 而 close.seven_seats.present=7 且 seven_seat_scope=prev-degraded，joint_review.ok=false（opinions_in=None != 7）；score-skill.ab_columns 两席 a/b 全 null；refill_summary.total=0 对 opinions_in=2；divergence_detail.pairs_ge2 12 组虽在卷但未被终态门消费；subjective 虚标七席。joint-review 落卷前强制 opinions 七席各有独立 opinion_id，score-skill.ab_columns 七席 a/b 非 null，divergence 按实差列 pairs_ge2，refill 读 inherited_pending/opinions 逐条写 N→N/missing，seven_seat_scope 与本轮同源；任一缺则 joint.ok=false、close.run_state=partial、notify 不发。",
+      "verify": "jq -e '.seven_seats.present|length==7 and .seven_seats.missing==[] and .seven_seat_scope==\"current\"' close.json；jq -e '[.ab_columns[]|.a!=null and .b!=null]|all' score-skill.json；jq -e '.refill_summary.opinions_in==2 and (.refill_summary.items|length)==2' close.json；构造 2 席负例应 joint.ok=false。",
+      "rollback": "写前 cp close.json score-skill.json opinions.json 为 .pre-cos-anchor2 并记 sha；断言红恢复，不删上轮意见。",
+      "owner_seat": "cos"
+    },
+    {
+      "opinion_id": "cos-6",
+      "title": "anchor-3：三绑与 D-88/D-91 审批链入卷",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "change": "本轮新发现：three_bindings.round_count/charter_ref/runid_origin 全 null、all_bound=false、signed_at 全卷未见；top-level charter_ref 指向的 charter-20261206T052819Z.json 仍 status=pending_approval/gated；approval_link.linked=true 但 chain.ruling_state/refusal/prev_run 全 null；D-91 marker=not_configured、chain_end.approval_chain_seen=false、ruling_receipt.consumed=false；close_evidence_bundle.three_pieces_ok=true 属自证。three_bindings 补 round_count/charter_ref/signed_at（run_id 已有）并置 all_bound=true；approval_link 落拟稿→形式审查→专业裁决→批准→回呈五节点与 ruling 回执；chain-journal d91_marker 写实际三态并带 signed_at；D-88 派工号/回执入卷。",
+      "verify": "jq -e '.three_bindings.all_bound==true and (.three_bindings.run_id!=null and .three_bindings.round_count!=null and .three_bindings.charter_ref!=null and .three_bindings.signed_at!=null)' close.json；jq -e '.approval_link.linked==true and (.approval_link.ruling_state!=null or .approval_link.refusal!=null)' close.json；grep -q '\"state\": \"continue\"' chain-journal.jsonl。",
+      "rollback": "写前 cp close.json chain-journal.jsonl 为 .pre-cos-anchor3 并记 sha；断言红恢复，不改 CEO 裁决。",
+      "owner_seat": "cos"
+    },
+    {
+      "opinion_id": "coo-0",
+      "title": "7 次重启致 66m35s 落卷跨度，plan 无 window_ledger 可对表",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/plan.json#/window_ledger",
+      "change": "plan.json 无 window_ledger/planned_at/deviation_s/threshold。新增逐阶段 planned_at/actual_at/deviation_s/threshold，按 chain-journal 记 7 次 chain_start（04:45:53Z→05:46:55Z，末次 05:52:28Z 收口，跨 66m35s）、plan_scope 首拍 04:45:57Z 与终稿 05:46:58Z 的约 61m 偏差，以及 preflight start_date=2026-12-07 与实际 12-06 的窗口漂移。",
+      "verify": "jq 断言 window_ledger 每阶段四字段齐；任取一段可由 actual_at 减 planned_at 复算 deviation_s；7 次 chain_start 与 12-06/12-07 偏差均有条目。",
+      "rollback": "删除 window_ledger 节并还原 plan.json 旧字节与 sha256_16。",
+      "owner_seat": "coo"
+    },
+    {
+      "opinion_id": "coo-1",
+      "title": "5 次 close_skill rc=2 仍 pass/close：三红未触发停手",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score.json#/score/regime_check",
+      "change": "把 fallback alert.triggered=true（rate=1.0，58/58 失败，threshold=0.2）、score.regime_check.ok=false、migration_verdict=retry（89.5<90）设为硬停条件；5 次 close_skill rc=2 后不得续试。阻断 pass/close/notify，落 red_stop_action{ts,owner,action,threshold}，并令 manifest.close_contract/run_state 与终判同源。",
+      "verify": "以本轮三红回放，终判必须 retry 且 close 不执行；red_stop_action 四字段齐；5 次失败均有停手记录；manifest close_contract 与 run_state 不再一红一绿。",
+      "rollback": "恢复原 gate 配置与 verdict 计算，保留旧哈希与 diff。",
+      "owner_seat": "coo"
+    },
+    {
+      "opinion_id": "coo-2",
+      "title": "5 次恢复仅记 rc=2 无 retry_of，closure_rate 1.0 与 digest 矛盾",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json#/closure_rate",
+      "change": "verify.retry_of/retry_seq 均 null；5 次 close_skill 失败（04:49:31Z/05:09:16Z/05:16:11Z/05:37:03Z/05:44:18Z）后 05:52:28Z 成功，但 close.closure_rate 记 committed=2/closed=2/rate=1.0，by_opinions.items_consumed=0/opinions_in=null/digest_rate=null，顶层 items_consumed=2/digest_rate=1.0，retro_closure.present=false；opinions 2 条无 state/reason 却在 opinion_dispositions 记 consumed。改为按 items_consumed/opinions_in 复算，deferred 不计 closed，补 retro_closure 与逐条 reason/owner/due。",
+      "verify": "jq 断言 closure_rate=(items_consumed/opinions_in) 且 deferred 不计 closed；retro_closure.present=true 或 not_applicable；5 次失败均有 retry_of/retry_seq；opinion_dispositions 的 consumed 有落地证据。",
+      "rollback": "还原 closure_rate/verification 旧块并保留 diff。",
+      "owner_seat": "coo"
+    },
+    {
+      "opinion_id": "coo-3",
+      "title": "W50 三件齐但 .shift-ade.runId=null、index activeTrees=0 与 65 done 漂移",
+      "target": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W50/.shift-ade.json",
+      "change": "W50 OP-202612-W50-001.json（98,624B）、unresolved-items.md（18,427B）、.shift-ade.json（2,411B）均在，但 .shift-ade.runId/run_id 均 null；plan.index_drift activeTrees=0/doneTreesThisWeek=0 而 W50 OP doneTreesFromPreviousWeek=65；migration-pre-snapshot 4 件中 daily-progress（snapshot 31,945/62b640b5 vs 现值 40,935/db52edaf）与 W49 OP（0179b2c9 vs a3ae5035）2/4 源哈希已漂。补 runId、迁移前重拍快照、消 index 漂移并在 OP 落实盘树集。",
+      "verify": "jq 断言 .shift-ade.runId==run_id；snapshot 4/4 源件哈希与迁移前现值一致且带 captured_at；W50 OP activeTrees 与实盘树集对表；plan.index_drift 与 OP 计数同源。",
+      "rollback": "还原本轮 .shift-ade/snapshot/OP 旧件与哈希，保留 diff。",
+      "owner_seat": "coo"
+    },
+    {
+      "opinion_id": "coo-4",
+      "title": "cost-log 15/15 unavailable、score-skill 空卷、7 份 opinions 无 runId",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/cost-log.jsonl",
+      "change": "B 面记录面缺失：cost-log 15 行全部 cost_channel=unavailable/delta_cny=null（无 ≥1 通道可得）；score-skill.json entries=[]/check_time=''/final=null/ab_columns 仅 cos/coo 且 a/b 全 null；7 份 opinions-*.json 均无 run_id；subjective-score 三条写『七席中位聚合（n=2）』；joint-review/opinions 定稿 05:29Z 早于最终 close 05:52Z 未刷新。补成本通道或逐 stage reason+ts、score-skill 终稿、opinions runId、n=2 显列缺席席，并在终稿后重跑 joint-review。",
+      "verify": "cost-log 至少 1 行非 null 或逐行 reason+ts；score-skill entries 非空且 ab_columns 两列非 null；7 份 opinions 均带 run_id；subjective n 与 opinions 一致；joint-review.check_time 晚于 close.check_time。",
+      "rollback": "还原 cost-log/score-skill/opinions/subjective 旧行，保留 diff 与旧哈希。",
+      "owner_seat": "coo"
+    },
+    {
+      "opinion_id": "coo-5",
+      "title": "score.artifacts_manifest 5 件哈希过期+manifest 假 missing，close 自哈希 d43afc≠80b416",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score.json#/artifacts_manifest",
+      "change": "终稿后未重算哈希：artifacts_manifest 记 score.json 19,262/d2261668、close.json 32,227/bfd63170、opinions.json 1,995/9966c00d、score-skill 7,222/ebb98eb6、notify 23895d97，实测分别 18,966/67841a46、43,194/80b41622、2,002/3532442d、7,534/564aa8fc、7642f56a；manifest.json 记 present=false 但实存 942B。close.evidence_hashes.close.json 记 d43afc22，实测 80b41622；evidence_hash_recheck 仅 checked=2 且 excluded close。preflight/qualify/7 份 opinions/close-acceptance/structure-export-debt/migration-pre-snapshot 共 12 件无 run_id。终写后两遍复算并全件补 runId。",
+      "verify": "对每件重算 sha256_16/size 与 manifest 一致；manifest.json 不再假 missing；close 自哈希与实测一致且纳入 recheck；12 件 run_id 全非空。",
+      "rollback": "还原本轮 manifest/evidence_hashes 旧哈希与 run_id 空缺，保留新旧 diff。",
+      "owner_seat": "coo"
+    },
+    {
+      "opinion_id": "coo-6",
+      "title": "七席文件在但 close.joint_review.ok=false、refill total=0、inherited_pending=null",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json#/refill_summary",
+      "change": "7 份 opinions-* 与 joint-review.ab_columns 七席 a/b 非 null、divergence 38 对已落；但 close.joint_review.ok=false（opinions_in=None!=7）、seven_seat_scope=prev-degraded、opinions_in=2、items_consumed=2、refill_summary.total=0/opinions_in_count=null/missing=[]/items_consumed_vs_ledger=mismatch、inherited_pending=null；score-skill.ab_columns 仅 cos/coo 且全 null；opinions.json 2 条无 state 却在 opinion_dispositions 记 consumed。把上轮 N 条逐条 done/deferred/dropped 入 refill，joint.ok 与 opinions_in 联动，score-skill 补七席双列，终稿后重跑 joint-review。",
+      "verify": "jq 断言 refill.total==上轮 N 且 items+missing==total；joint.ok=(opinions_in==7)；score-skill.ab_columns 七席 a/b 非 null；deferred 不计 consumed。",
+      "rollback": "还原 refill_summary/joint_review/score-skill 旧块，保留 diff。",
+      "owner_seat": "coo"
+    },
+    {
+      "opinion_id": "coo-7",
+      "title": "three_bindings 全 null、D-91 not_configured、ceo_ruling=skip 与 7 次 chain_start 矛盾",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json#/three_bindings",
+      "change": "close.three_bindings round_count/charter_ref/runid_origin 全 null/all_bound=false；approval_link.chain ruling_state/refusal/prev_run 全 null；preflight.ceo_ruling.state=skip（no previous run）而 chain-journal 同一 run_id 有 7 次 chain_start；d91_marker 全 not_configured、chain_end approval_chain_seen=false、ruling_receipt.consumed=false；任务书 e0dfa6481 三绑（run_id/round_count/signed_at）与 D-88 dispatch_id/receipt_at、D-91 声明未入卷。补三绑与五节点审批链，ceo_ruling 按同 run_id 历史判续跑。",
+      "verify": "jq 断言 three_bindings 三字段非空且 all_bound=true；approval_chain≥3 节点带 signed_at；d91_marker≠not_configured；ruling_receipt.consumed=true；ceo_ruling 不再以 no previous run skip。",
+      "rollback": "还原本轮 three_bindings/approval_chain 空值并保留 diff。",
+      "owner_seat": "coo"
+    },
+    {
+      "opinion_id": "coo-8",
+      "title": "close_evidence_bundle three_pieces_ok=true 与 approval_chain 全 null 并存",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json#/close_evidence_bundle",
+      "change": "close_evidence_bundle.three_pieces_ok=true 但 charter_ref 指向的 charter 仍 status=pending_approval/gated=true/cao_gate approved!=true；approval_chain 的 ruling_state/refusal/prev_run 全 null、approve=null；chain_end.ruling_receipt.consumed=false；manifest close_contract.ok=false 与 run_state=ok 并存。改为 close 字段赋值后装配 bundle，三件非空且 receipt consumed 才 three_pieces_ok=true；D-91 收据入卷。",
+      "verify": "jq 断言 bundle 三件非空；charter.status=approved 且 cao_gate.approved=true；approval_chain 五节点齐；ruling_receipt.consumed=true 才 ok。",
+      "rollback": "还原 bundle/charter 状态旧值，保留 diff。",
+      "owner_seat": "coo"
+    },
+    {
+      "opinion_id": "coo-9",
+      "title": "B 面任务书 e0dfa6481 未入卷三绑，signed_at 全卷未见",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/preflight.json#/assertions/ceo_ruling",
+      "change": "B 面任务书 e0dfa6481 未入 run_dir；preflight.ceo_ruling 仅 state=skip，无 run_id/round_count/signed_at/task_book_sha；close.round_count=null、charter_ref=null；全卷未见 signed_at。把 e0dfa6481 的 sha256/round_count/signed_at 同值写入 preflight.ceo_ruling、plan.batch_authority 与 close.three_bindings/charter_ref，并落 D-88 dispatch_id/receipt_at 与 D-91 声明。",
+      "verify": "jq 断言 preflight/plan/close 三处 run_id/round_count/signed_at 同值非空；task_book_sha 与 git show e0dfa6481 一致；D-88/D-91 字段非空。",
+      "rollback": "还原 preflight/plan/close 旧空值并保留 diff。",
+      "owner_seat": "coo"
+    },
+    {
+      "opinion_id": "cao-0",
+      "title": "cao-1｜补 opinion→clause 映射与入册 commit，effective_at 改由审批事件派生",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "change": "现卷 U-01..U-09 有 clause_no/effective_at 但 landed_commit 9/9=pending、owner=unassigned、无 source_opinion_id；charter 60 项 status=pending_approval/gated=true，0 入册。逐条补 source_opinion_id+clause_no（无则 not_claused_reason）；U-01..U-09 增 register_path、40-hex register_commit（git cat-file -e 可达）、owner、approved_by；effective_at 仅取审批/入册事件时点（现 2026-12-06T05:52:28.009094 为写卷时点）；consumed 仅当 commit 可达。",
+      "verify": "jq 断言 upgrade_ledger 9/9 的 landed_commit 为 40-hex 且 git cat-file -e 逐条成功；opinion_dispositions 每条含 source_opinion_id 且 clause_no/not_claused_reason 二选一；consumed 条数==commit 可达条数；effective_at>=审批 signed_at。",
+      "rollback": "写前 cp close.json close.json.pre-cao1.$(date -u +%Y%m%dT%H%M%SZ) 并记 sha256_16；任一断言红即恢复，不动 plan/score。",
+      "owner_seat": "cao"
+    },
+    {
+      "opinion_id": "cao-1",
+      "title": "cao-1 B｜charter 60 条 opinion_id 与上轮同 ID 不同文，opinions.json 仅 2 条且 cos-1 内容错位",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/charter-20261206T052819Z.json",
+      "change": "charter 的 cos-0..cfo-6 共 60 个 opinion_id 与 W48-resume48 上轮同 ID 段重叠但标题/内容不同；opinions.json 只有 cos-1/coo-1 两条，且 cos-1='71件未判…' 与 charter cos-1='ledger：四账同源…' 不一致，无法逐条溯源。改为 round 前缀（W49-<seat>-<n>）+ source_opinion_id + source_sha256_16；charter item 数与 opinions 记录数对表；禁按位置合成 ID。",
+      "verify": "charter items 每条含 source_opinion_id 且可在 opinions.json 或 joint-review.faces[].improvements 中按 title+hash 解析；跨轮 ID 无重合；charter items 60 == joint-review new_discoveries 60 且每条 source_sha256_16 复算一致。",
+      "rollback": "写前 cp charter-20261206T052819Z.json opinions.json 为 .pre-cao1b 并记 sha；断言红恢复。",
+      "owner_seat": "cao"
+    },
+    {
+      "opinion_id": "cao-2",
+      "title": "cao-2｜close 自哈希/复合锚改终写后二遍复算，并补 manifest 5 件 stale",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "change": "_build_b5_bundle 在写 close 前读 close.json 原始字节算 evidence_hashes.close.json（现记 d43afc22，终稿实测 80b41622），又把 close 排除出 evidence_hash_recheck（checked=2/ok=true）；verification_anchor 用写前 close 原始字节拼接（现 d3be895c，按 raw 复算 29ad8054、按 sha16 复算 0c7fe54f 均不符，且无 hash_algo/inputs）。改为：先落全部字段→读回终稿→仅 patch evidence_hashes.close.json/verification_anchor（含 hash_algo='sha256'、inputs 四件、computed_at）→再落盘；recheck 纳入 close（checked>=3），或显式写 self_hash_not_verifiable 不填 stale 值；score.artifacts_manifest 对 score/score-skill/close/opinions/notify 5 件终稿重算，manifest.json present 改 true。",
+      "verify": "复算 sha256(close.json)==evidence_hashes.close.json.sha256；复算 concat(plan,score,opinions,close raw) 的 sha256==verification_anchor.composite_sha256_16；recheck.checked>=3 且 mismatch 为空；artifacts_manifest 30/30 hash+size 相等。",
+      "rollback": "写前 cp close.json score.json manifest.json 为 .pre-cao2.<ts> 并记 sha；断言红恢复三件，不重跑链。",
+      "owner_seat": "cao"
+    },
+    {
+      "opinion_id": "cao-3",
+      "title": "cao-2 A｜migration-pre-snapshot 2/4 漂移，补 run_id/captured_at 与迁移后复算",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/migration-pre-snapshot.json",
+      "change": "4 件快照中 daily-progress 记 62b640b5/size31945 实测 db52edaf/40935，OP 记 0179b2c9 实测 a3ae5035（company-demand-pool、task-inventory 相符）；快照无 run_id/captured_at。改为迁移开始即冻结并写 run_id/captured_at/full sha256；迁移后逐件复算，mismatch 非空则 close 记 evidence_drift 并禁 pass；源件变动窗口单独记 pre/post 双哈希。",
+      "verify": "复算 4/4 相符；jq 断言 run_id==本轮且 captured_at!=null；close.evidence_drift.mismatch==[]；若源件在窗口变动，pre/post 双哈希均落卷。",
+      "rollback": "写前 cp migration-pre-snapshot.json 为 .pre-cao2a 并记 sha；断言红恢复，不改源件。",
+      "owner_seat": "cao"
+    },
+    {
+      "opinion_id": "cao-4",
+      "title": "cao-3｜refill 65→0 且 joint gate 读错字段（opinions_total vs opinions_in）",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "change": "joint-review.refill={prev_run:null,prev_total:null,current_total:60,ok:null} 且无 items；inherited_pending=[]；close 侧 _build_b5_bundle 只读 refill.items，得 total=0/missing=[]；_check_joint_review 只认 opinions_in，而 joint-review 用 opinions_total=60/faces 7，故 ok=false 与 seven_seats.ok=true 并存。改：refill 以最近 joint-review（W48-resume48：opinions_total=65、inherited_pending=20）为 prev，落 65 行 done/deferred/dropped+missing；total==65；items 缺时 total=null/ok=false，禁 0；_check_joint_review 接受 opinions_total 或 len(faces)==7，与 _check_seven_seats 同源。",
+      "verify": "jq 断言 refill.prev_run!=null、prev_total==65、items+missing==65；close.refill_summary.total==65；close.joint_review.ok==close.seven_seats.ok；七席文件/faces 数==7。",
+      "rollback": "写前 cp joint-review.json close.json 为 .pre-cao3.<ts> 并记 sha；断言红恢复，不删意见。",
+      "owner_seat": "cao"
+    },
+    {
+      "opinion_id": "cao-5",
+      "title": "cao-4｜消 pass/retry 双账、manual 族停记满分、修 close_acceptance total=9 假复算",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/score_engine.py",
+      "change": "score.json 同卷 verdict=pass 与 migration_verdict=retry（89.5<90）并存；A/F/H state=manual 却按 6/9/9 满分计入 total（manual_domain_weight=24、total_pending_weight=0），理由称 run_dir 不可得而 collection-A/F/H present=true；close_acceptance.total=9 是 families 条数，by_family 合计 89.5，_verify_close_acceptance 只对同源重建逐字段比对故判 ok。改：verdict 以 migration_verdict 单轴；manual 族置 pending/not_evaluated 不计分或消费 collection-A/F/H 回填（H 依 plan.patrol_plan 的 duty/bod 两节律，不再称无声明）；close_acceptance 增 family_count 并把 total 改 sum(by_family)（或断言 total==sum）；mismatch 时 check.ok=false。",
+      "verify": "jq 断言 score.verdict==score.migration_verdict；manual 权重和<=total_pending_weight；close_acceptance.total==by_family 求和；collection-H.evidence_ref 指 plan.json#/patrol_plan 且 rationale 含 duty/bod。",
+      "rollback": "写前 cp score.json close-acceptance.json collection/collection-H.json 为 .pre-cao4.<ts> 并记 sha；断言红恢复，不改 plan 原始读数。",
+      "owner_seat": "cao"
+    },
+    {
+      "opinion_id": "cao-6",
+      "title": "cao-4 B｜closure_rate=1.0 与 items_consumed=0 并存，handoff 60 条无 ack/commit",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "change": "_build_b5_bundle 的 closure_rate 用 plan.carry_over=2 作分母、upgrade_ledger consumed=9 截到 min(9,2)=2，得 rate=1.0；同卷 items_consumed=0/refill.total=0/digest_rate=null。handoff_items 60 条只有 receipt='charter:rN-task-20261206'，无 ack_at/received_by/landed_commit/evidence_ref；requirement_trace 9/9 fulfilled 仅引 U-xx。改：closure_rate 双维显式（carry_over 与 opinions 分列，禁 min 造 1.0）；items_consumed==0 时 opinions rate 记 null/insufficient 不记 1.0；handoff 每条补四字段，未签收不计 consumed；requirement_trace fulfilled 仅由 landed_commit 可达/件级证据派生。",
+      "verify": "jq 断言 closure_rate.rate!=1.0 或 by_opinions.items_consumed>0；handoff_items 每条含 ack_at/received_by/landed_commit/evidence_ref；requirement_trace 无 fulfilled=true 且 evidence 仅为 U-xx 的条目。",
+      "rollback": "写前 cp close.json 为 .pre-cao4b.<ts> 并记 sha；断言红恢复，不改 handoff 原条目。",
+      "owner_seat": "cao"
+    },
+    {
+      "opinion_id": "cao-7",
+      "title": "anchor-1｜30 件中 9 件无 run_id、9 件未入 manifest，manifest.json 被记 present=false",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/manifest.json",
+      "change": "manifest 仅 stages；score.artifacts_manifest 只 21 项且缺 chain-journal/charter/close-acceptance/cost-log/joint-review/migration-pre-snapshot/structure-export-debt/subjective-score/trend；21 项中 9 件 run_id=null（opinions-* 7 + preflight/qualify）、5 件 hash stale；manifest.json 实存 942B 却记 present=false。改：manifest.artifacts 覆盖 30/30（path/full sha256/size/run_id/parse_ok/captured_at）；opinions-<seat> 7 件与 preflight/qualify/migration-pre-snapshot 补 run_id（jsonl 用行级 run_id）；manifest.json present=true 并纳入自哈希复算。",
+      "verify": "脚本遍历 run_dir：artifacts 30/30、full sha256 复算一致、run_id 非空 30/30（jsonl 行级）、present 标志与 is_file 一致；joint-review/charter 均在册。",
+      "rollback": "写前 cp manifest.json 为 .pre-anchor1.<ts> 并记 sha；仅增 artifacts 字段，断言红恢复。",
+      "owner_seat": "cao"
+    },
+    {
+      "opinion_id": "cao-8",
+      "title": "anchor-2｜dual_domain 恒 0/0 且 joint gate 与 seven_seats 自相矛盾",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "change": "_build_b5_bundle 的 dispositions.dual_domain 循环里 any(True for _k in o['scores']) 后只有 pass，从不自增 a/b，故恒 {a:0,b:0}；joint_review.ok 由 _check_joint_review（只认 opinions_in）判 false，seven_seats.ok 由 _check_seven_seats（扫 opinions-*）判 true。改为按意见/维度的 object 字段自增 dual_domain，并输出 per-seat a/b；joint gate 接受 opinions_total/faces 并与 seven_seats 同源；refill 缺 items 时 total=null 不记 0。",
+      "verify": "jq 断言 dispositions.dual_domain.a>0 且 b>0；close.joint_review.ok==close.seven_seats.ok；refill_summary.total 为 null 或 65。",
+      "rollback": "写前 cp close.json 为 .pre-anchor2.<ts> 并记 sha；断言红恢复。",
+      "owner_seat": "cao"
+    },
+    {
+      "opinion_id": "cao-9",
+      "title": "anchor-3｜three_bindings 全 null（close 本体有值与 D-91 空链）",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "change": "_build_b5_bundle 在 _build_close_fields 之前装配 three_bindings，故 sheet.runid_origin/charter_ref 尚 null；round_count 读 run_dir.parent/state/runner-state.json 不存在→null；signed_at 无字段；preflight.ceo_ruling state=skip 称 no previous run，但 chain-journal 同 run_id 有 7 次 chain_start；d91_marker=not_configured、approval_chain 6 次全 null、close_evidence_bundle.three_pieces_ok 仅判 runid_origin。改：three_bindings 移至 close_fields 之后，补 round_count/signed_at/charter_ref/runid_origin；preflight 扫同 run_id 历史 chain_start 与上轮 W48，>=1 即 resume_required 并读 ceo-ruling；落 D-88 派工号/D-91 continue 回执；three_pieces_ok=三绑齐且 ruling_state!=null。",
+      "verify": "jq 断言 three_bindings.all_bound==true 且 round_count/charter_ref/runid_origin 均非 null；preflight.ceo_ruling.state!=skip 且含 run_id/round_count/signed_at；chain-journal approval_chain_seen=true/ruling_receipt.consumed=true；three_pieces_ok==three_bindings.all_bound。",
+      "rollback": "写前 cp close.json preflight.json chain-journal.jsonl 为 .pre-anchor3.<ts> 并记 sha；断言红恢复，不重跑 preflight。",
+      "owner_seat": "cao"
+    },
+    {
+      "opinion_id": "cpo-0",
+      "title": "A｜终稿 migrate=0/carry_over skip 与 counts=2 不守恒，W50 activeTrees=[] 对不上盘上 3 棵树",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/plan.json",
+      "change": "本轮终稿复核新发现：.shift-ade.json 记 create=already_exists、migrate.trees_migrated=0、carry_over step=skip/carry_over_items=[]，plan.counts.carry_over 仍=2；W50 OP activeTrees=[] 而 2026-W50/trees 有 casting-supply-20261204/context-governance-20261204/ledger-governance-assess-20261205 三棵。将 counts.carry_over 由 .shift-ade.carry_over_items 与 W50 unresolved 实增行派生；每棵 keep/migrate 件写 dest_observed{path,exists,sha256_16,checked_at}/not_landed_reason；13 棵 beyond_limit 逐棵写 batch_no/owner/due_at 并列入 pending_review；co_learning.in_place=false 写 deferred/rejected 显式态。",
+      "verify": "jq -e '.counts.carry_over == ((input.carry_over_items)|length)' plan.json .shift-ade.json；W50 activeTrees 与 2026-W50/trees 目录计数相等或逐棵 deferred 理由非空；jq -e '[.agent_readings[]|select(.family==null)]|length==0 or all(.disposition|test(\"deferred|rejected\"))' plan.json；13 棵 beyond_limit 各四字段齐。",
+      "rollback": "写前 cp plan.json plan.json.pre-cpo1a.$(date +%s) 并记 sha256_16；断言红恢复 plan.json，不重跑 dce/verify。",
+      "owner_seat": "cpo"
+    },
+    {
+      "opinion_id": "cpo-1",
+      "title": "B｜requirement_trace 9/9 fulfilled 仅挂 U-id；upgrade_list 9/9 pending 与 ledger 9/9 consumed 互抬，manifest 仅 7/10 段",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "change": "本轮终稿复核新发现：close.requirement_trace 9/9 fulfilled=true，evidence 仅为 U-01..U-09 标签；upgrade_list 9/9 landed_commit=pending；upgrade_ledger 9/9 consumed=true；refill_summary.items_consumed=0，顶层 items_consumed=2。改为 fulfilled 仅由 landed_commit!=pending 且 evidence path#pointer@sha256_16 可达派生；9 条 pending 改 deferred/rejected 并补 owner/due_at；manifest.stages 覆盖 preflight/qualify/plan_scope/dce/verify/score/score_skill/close_skill/close/notify_done 十段含三次 rc=2 重试序；migration_verdict 单轴决定 verdict。",
+      "verify": "jq -e '([.requirement_trace.items[]|select(.fulfilled)]|length) == ([.upgrade_list[]|select(.landed_commit!=\"pending\")]|length)' close.json；jq -e '[.requirement_trace.items[]|select(.fulfilled==true and (.landed_commit==null or .landed_commit==\"pending\"))]|length==0' close.json；jq -e '.stages|length==10' manifest.json；抽查 3 条 evidence path 可解析且 sha256_16 复算一致。",
+      "rollback": "写前 cp close.json manifest.json 为 .pre-cpo1b.$(date +%s) 并记 sha256_16；断言红恢复，不重发 notify。",
+      "owner_seat": "cpo"
+    },
+    {
+      "opinion_id": "cpo-2",
+      "title": "B｜W50 需求池与 W49 同哈希且头仍 W48；索引 21 行/详情 24 条缺 DEM-018/019/026；task-inventory 6 行无族点名",
+      "target": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W50/company-demand-pool.md",
+      "change": "本轮终稿复核新发现：W50 池 sha256_16=78b9b073a9a79853、65371B，与 W49 逐字节同；头部仍『公司需求池（2026-W48）』、sourceOfTruth 指 W48；入池索引 21 行 vs 详情 24 条，DEM-018/019/026 有详情无索引行；W50 task-inventory 仅 6 条数据行（W49 17 行）且无『承接毕行点名』族点名节；W50 unresolved 仅刷标题/继承链，正文无 W50 增量；OP activeTrees=[]。刷新 W50 池头与 sourceOfTruth，补 3 条索引行，恢复 17+ 行/族点名节，补 W50 unresolved 增量登记，把 3 棵树逐棵入 activeTrees 或 deferred。",
+      "verify": "test $(sha256sum W50/company-demand-pool.md|cut -c1-16) != 78b9b073a9a79853；grep -c '^| DEM-' W50/company-demand-pool.md == 24 且 DEM-018/019/026 在索引区命中；W50 task-inventory 数据行>=17 且含『承接毕行点名』；W50 unresolved 有『W50 增量登记』；OP activeTrees 与 trees 目录计数对表。",
+      "rollback": "写前 git -C /srv/fleet/TriMetaverse diff -- W50 三件留档；失败 git checkout -- 2026-W50/company-demand-pool.md 2026-W50/task-inventory-20261206.md 2026-W50/OP-202612-W50-001.unresolved-items.md，不动树体。",
+      "owner_seat": "cpo"
+    },
+    {
+      "opinion_id": "cpo-3",
+      "title": "A｜终稿四账并存：89.5/pass/succeeded、retry、score-skill 61.42、close partial；manual A/F/H 按满分计入",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score.json",
+      "change": "本轮终稿复核新发现：score.total_score=89.5/verdict=pass/run_state=succeeded、migration_verdict=retry(89.5<90)、score-skill.final.average=61.42、close.run_state=partial 四账并存；acceptance.B_face.migration_verdict=null、synchronized=false；score-skill.weight_face 仍 14/11/10（regime_check.ok=false）；A/F/H state=manual 却按 6/9/9 满分计入 89.5。改为 migration_verdict 单轴驱动 verdict/run_state/B_face；manual/pending 族不计满分（权重挂 pending 或 0）；score-skill 与 score 同 100 制同源复算并纳入七席；closure_rate 由 opinion_dispositions 派生。",
+      "verify": "jq -e 'if .migration_verdict==\"retry\" then .verdict!=\"pass\" and .run_state!=\"succeeded\" else true end' score.json；jq -e '.acceptance.B_face.migration_verdict==.migration_verdict' score.json；jq -e '.score.families[]|select(.state==\"manual\")|.score==0' score.json 或 pending 权重；jq -e '.final.seats|length==7' score-skill.json；weight_face 与 score 的 subjective 权重同值。",
+      "rollback": "写前 cp score.json score-skill.json close.json 为 .pre-cpo3.$(date +%s) 并记 sha256_16；失败逐件恢复，不重跑判卷。",
+      "owner_seat": "cpo"
+    },
+    {
+      "opinion_id": "cpo-4",
+      "title": "A｜collection A/F/H 已 present/parse_ok 却仍判 manual 满分；H 称无 patrol_plan 与 plan 实有 duty/bod 冲突",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score.json",
+      "change": "本轮终稿复核新发现：collection-A/F/H 均 present=true/parse_ok=true（A pass counts=4、F pass 92/336、H na），score.families A/F/H 仍 state=manual（6/9/9）且按满分计入；collection-H 称 plan 无 patrol_plan，而 plan.json#/patrol_plan 有 duty_patrol 15m/bod_patrol 6m。消费三卷回填 A/F/H；H 判据按 seat 比同名层并改为 pass/na 实值；manual 未采集族改 pending 权重；给 agent_readings 补逐案 label∈record/active/unknown 与 label_rate，出族点名清单。",
+      "verify": "jq -e '.score.families[]|select(.family_id==\"A\" or .family_id==\"F\" or .family_id==\"H\")|.state!=\"manual\"' score.json；grep -q 'duty_patrol' plan.json 且 collection-H verdict 与 plan.patrol_plan 对表；jq -e '[.agent_readings[]|select(.label!=null)]|length==90' plan.json 或 label_rate 非空；族点名清单逐族命中。",
+      "rollback": "写前 cp score.json plan.json collection/collection-H.json 为 .pre-cpo4a.$(date +%s) 并记 sha256_16；失败恢复，不重跑迁移。",
+      "owner_seat": "cpo"
+    },
+    {
+      "opinion_id": "cpo-5",
+      "title": "B｜十段/T1/T6/T7 未转成逐题机械断言；score-skill.entries=[]、无 exam.json、71/90 family=null",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score-skill.json",
+      "change": "本轮终稿复核新发现：score-skill.entries=[]、final.seats=[cos,coo]，subjective-score 仍写『七席中位聚合（n=2）』；run_dir 无 exam.json，agent_readings 71/90 family=null、45 条同一模板，无逐案 label/label_rate。建 exam.json：T1a/T1b/T1c/T2..T10 逐条 objective 断言 + subjective 判据，逐案标签 record/active/unknown 与 label_rate；score-skill 每席 entries 逐题回填，subjective-score 按实际 n 改写并显列缺席席。",
+      "verify": "test -f exam.json；jq -e '.items|length>=10' exam.json；jq -e '[.agent_readings[]|select(.label!=null)]|length==90' plan.json；jq -e '.entries|length>0' score-skill.json；subjective-score 的 rationale 含 n=2 且列缺席五席。",
+      "rollback": "写前 cp score-skill.json plan.json subjective-score.json 为 .pre-cpo4b.$(date +%s) 并记 sha256_16；失败恢复，不重跑判卷。",
+      "owner_seat": "cpo"
+    },
+    {
+      "opinion_id": "cpo-6",
+      "title": "A/B｜终稿 close 自哈希 d43a≠实测 80b4、composite d3be 不可复算、artifacts_manifest 五件过期且 manifest 假 missing",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "change": "本轮终稿复核新发现：close.evidence_hashes 记 close.json 为 d43afc2211fa12d3，实测 80b416223484f44a；verification_anchor.composite=d3be895ccedda68d，按 plan→score→opinions→close 整件 sha 串接复算=ed652460f16d7674（16 位串接=0c7fe54f4a526552），均不符且无算法/输入清单；score.artifacts_manifest 中 score/score-skill/close/opinions/notify_done 五件 hash+size 与现卷不符，manifest.json 记 present=false 而实测在盘；preflight/qualify/.shift-ade/opinions-* 无 run_id。改为终稿写后二阶段复算 close 自哈希/composite 并附算法+输入清单；manifest 全件重扫；runId 逐件承载或写 run_id_na_reason。",
+      "verify": "sha256sum close.json 前 16 位与 close.evidence_hashes 的 close.json 值逐字相等；按 close.verification_anchor 算法复算 composite 等于记录值；jq -e '.artifacts_manifest.missing==[]' score.json；score.artifacts_manifest 中 manifest.json 的 present==true；preflight/qualify/.shift-ade runId 非空或 run_id_na_reason。",
+      "rollback": "写前 cp close.json score.json manifest.json 为 .pre-anchor1.$(date +%s) 并记 sha256_16；失败逐件恢复，不重发 notify。",
+      "owner_seat": "cpo"
+    },
+    {
+      "opinion_id": "cpo-7",
+      "title": "A/B｜终稿 close 同时报 seven_seats.ok=true/source=joint 与 joint_review.ok=false/opinions_in=None/scope=prev-degraded；score-skill 仅 2 席、ab_columns 全 null、refill=0",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "change": "本轮终稿复核新发现：close.seven_seats.present=7/source=joint，但 close.joint_review.ok=false（opinions_in=None !=7）、seven_seat_scope=prev-degraded；score-skill.final.seats=[cos,coo]、ab_columns 的 a/b 全 null；opinions.json 仅 2 条；refill_summary.total=0/prev_run=null/inherited_pending=[]，items_consumed=2 vs upgrade_consumed_ledger=9、three_count_same_source=no-opinions-in。把 joint-review 七席作为 opinions.json 唯一来源，逐席落 opinion_id；score-skill.ab_columns 七席 a/b 非 null；refill 按上轮 N 逐条 done/deferred/dropped 并写 missing；total=null 或不等于 N 时 joint.ok=false 且 run_state=partial。",
+      "verify": "jq -e '.seven_seats.present|length==7 and .joint_review.ok==true' close.json；jq -e '.ab_columns|to_entries|all(.value.a!=null and .value.b!=null)' score-skill.json；refill_summary.total==opinions_in 且 missing 逐条列；jq -e '.opinions|length==7' opinions.json。",
+      "rollback": "写前 cp close.json score-skill.json opinions.json subjective-score.json 为 .pre-anchor2.$(date +%s) 并记 sha256_16；失败恢复，不重跑分。",
+      "owner_seat": "cpo"
+    },
+    {
+      "opinion_id": "cpo-8",
+      "title": "A/B｜三绑仍空（round_count/charter_ref/runid_origin null）；charter pending_approval/CAO gate missing；D-91 not_configured/approval_chain null",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/preflight.json",
+      "change": "本轮终稿复核新发现：close.three_bindings={round_count:null,charter_ref:null,runid_origin:null,all_bound:false}；顶层 runid_origin=ignite/charter_ref 路径存在但未传入三绑；round_count=null、无 signed_at/task_book_sha；charter status=pending_approval、approver_pending=CEO、gated=true、cao_gate_missing=['approved!=true']；chain-journal 四次 chain_start d91_marker=not_configured，chain_end ruling_receipt.consumed=false，approval_chain 三值全 null。点火前把任务书/裁决件三绑同值写 preflight/close，补 CAO approval 与 CEO signed_at，D-88 dispatch_id/receipt_at、D-91 三态实值入 chain-journal，consumed=true 才 notify。",
+      "verify": "jq -e '.three_bindings.all_bound==true' close.json；jq -e '.three_bindings.round_count==.round_count and .three_bindings.run_id==.run_id' close.json；charter status==approved 且 cao_approval.approved==true；chain-journal chain_end.d91_marker.state!=not_configured 且 ruling_receipt.consumed==true；D-88 dispatch_id/receipt_at 非空。",
+      "rollback": "写前 cp preflight.json close.json charter-*.json chain-journal.jsonl 为 .pre-anchor3.$(date +%s) 并记 sha256_16；失败恢复，不重发 notify。",
+      "owner_seat": "cpo"
+    },
+    {
+      "opinion_id": "cpo-9",
+      "title": "B｜close_evidence_bundle three_pieces_ok=true 与三绑全空/approval_chain null 并存；manifest.run_state=ok vs close.run_state=partial",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "change": "本轮终稿复核新发现：close.close_evidence_bundle.three_pieces_ok=true、assembled_after_close_fields=true，同卷 three_bindings.all_bound=false、charter_ref 三绑 null、approval_chain.ruling_state/refusal/prev_run 全 null、approve=null；manifest.run_state=ok 而 close.run_state=partial，manifest.close_contract.ok=true 仍放行 notify。把 three_pieces_ok 改为由三绑非空+approval_chain 实值+D-88 receipt 派生；manifest.run_state 与 close 同源；close_contract.ok=false/三绑空时 run_state!=ok 且 notify 门闭。",
+      "verify": "jq -e '.close_evidence_bundle.three_pieces_ok == (.three_bindings.all_bound and (.three_bindings.charter_ref!=null) and (.close_evidence_bundle.approval_chain.ruling_state!=null))' close.json；manifest.json 与 close.json 的 run_state 同值；jq -e 'if .close_contract.ok==false then .run_state!=\"ok\" else true end' manifest.json；approval_chain 三值非 null 才 linked=true。",
+      "rollback": "写前 cp close.json manifest.json 为 .pre-anchor3b.$(date +%s) 并记 sha256_16；失败恢复，不重发 notify。",
+      "owner_seat": "cpo"
+    },
+    {
+      "opinion_id": "cto-0",
+      "title": "A｜W50/trees 实产 3 目录与 plan.migrate=0/dce.actual=0 不守恒，补输出归属对表",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/plan.json",
+      "change": "W50/trees 现有 3 目录（casting-supply-20261204、context-governance-20261204、ledger-governance-assess-20261205），其中 2 个不在 W49 keep 集、mtime 04:34Z 早于本轮 chain_start 04:45Z；plan.migrate=0 且 dce.execution_diff.actual=0/extra=[]。把该 3 目录登记为 pre-run/external output，plan 增 output_provenance 与 migrate_actual；dce.execution_diff 落 extra 或 explicit baseline，禁以 0 掩盖非本 run 产出；keep/migrate 分类以 W49/trees 58 dir+19 file 实盘为基线复算。",
+      "verify": "jq -e '.output_provenance|length==3' plan.json；jq -e '.execution_diff.actual==(.output_provenance|length) and (.execution_diff.extra|length)==3' dce.json；逐目录断言归属（in W49 keep 或 external）。",
+      "rollback": "cp plan.json plan.json.pre-cto-1a、cp dce.json dce.json.pre-cto-1a 并记 sha256_16；断言红即恢复两件，不动 W49/W50 树体。",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "cto-1",
+      "title": "B｜score.families A/F/H 仍 manual，未消费 collection-A/F/H 且 H 误判 patrol_plan",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score.json",
+      "change": "score.artifacts_manifest 记 collection-A/F/H present/parse_ok，families 仍 A/F/H=manual(6/9/9) 并称 run_dir 不可得；collection-H 称 plan 无 patrol_plan，而 plan.patrol_plan 有 bod_patrol/duty_patrol 两节律。改为消费三卷回填（A=pass counts=4、F=pass 92/336、H 按 patrol_plan duty 15m/bod 6m 判），并把 score-skill weight_face 升到当前 regime。",
+      "verify": "jq -e '.score.families[]|select(.family_id==\"A\" or .family_id==\"F\" or .family_id==\"H\")|.state!=\"manual\"' score.json；jq -e '.score.regime_check.ok==true' score.json；H rationale 含 duty_patrol/bod_patrol。",
+      "rollback": "cp score.json score.json.pre-cto-1b 并记 sha256_16；断言红即恢复，保留 collection 三卷原值。",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "cto-2",
+      "title": "A｜W49 索引原地退休无 pre-image/回滚段，补 pre-image 与 push 失败恢复",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/dce.json",
+      "change": "dce.steps 仅 pull/migrate/commit/push，migrate 原地 _save_json 退休 W49 索引（activeTrees=[]），无 index_preimage 与 rollback 段；migration-pre-snapshot 仅 4 carry 件，不覆盖索引。migrate 前落 W49 索引 path+sha256_16+size，steps 增 rollback（commit/push 失败用 pre-image 恢复并重跑）。",
+      "verify": "jq -e '.index_preimage.sha256_16!=null and (.steps|map(.step)|index(\"rollback\")!=null)' dce.json；模拟 push 失败演练后 W49 索引 sha 回 pre-image。",
+      "rollback": "cp dce.json dce.json.pre-cto-2a 并记 sha；pre-image 仅新增，不覆盖源件。",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "cto-3",
+      "title": "B｜七次 chain_start/五次 close_skill 失败无 retry_of，终跑与旧轮产物混卷",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/verify.json",
+      "change": "chain-journal 有 7 次 chain_start、5 次 close_skill stage_fail(rc=2)、2 次成功 close；verify.retry_seq/retry_of=null、failure_class=[]；score(05:47:15)早于 score_skill(05:50:50)。补 retry_seq/retry_of/failure_class 指向每次失败与终跑，close 增 attempt_id/landed_attempt，score 与 score_skill 次序对调；test-report/contract_sync 与 partial 态 fail-closed 一并落卷。",
+      "verify": "jq -e '.retry_seq!=null and .retry_of!=null and (.failure_class|length)>0' verify.json；chain-journal 失败条与 retry_of 对表；score 与 score_skill ts 判序；test-report.run_id=本 run 且 exit_code=0。",
+      "rollback": "cp verify.json verify.json.pre-cto-2b、cp close.json close.json.pre-cto-2b 并记 sha；chain-journal 原行不动。",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "cto-4",
+      "title": "A｜快照 4 件仅源哈希、无 post/dest 双读，3/4 目标与源不一致",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/migration-pre-snapshot.json",
+      "change": "当前实算：company-demand-pool 78b9/65371 源=dest；daily-progress 源 db52/40935 vs dest b880/30741；task-inventory 源 f78b/10211 vs dest 76af/2879；OP 源 a3ae/100406 vs dest 22f8/98624。snapshot 无 run_id/captured_at/post_items/full sha。补 post_items[{src_before,src_after,dest_sha256_16,full_sha256}] 与迁移后双读；源变即 abort/重拍。",
+      "verify": "jq -e '.run_id!=null and .captured_at!=null and (.post_items|length)==4' migration-pre-snapshot.json；4/4 复算 src_before==src_after 且 dest 与配方一致；不一致即 fail。",
+      "rollback": "cp migration-pre-snapshot.json migration-pre-snapshot.json.pre-cto-3a 并记 sha；不覆盖源件。",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "cto-5",
+      "title": "B｜requirement_trace 9/9 fulfilled 与 landed_commit=pending/consumed=true 自证互抬",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "change": "close.requirement_trace 9 条 fulfilled=true、evidence 仅 U-01..U-09；upgrade_list 9 条 landed_commit=pending，upgrade_ledger 9 条 consumed=true；closure_rate committed=2/closed=2/rate=1.0 而 refill opinions_in=null/items_consumed=0。fulfilled 只由 landed_commit/可解析证据派生，未落地写 deferred；closure_rate 按 items_consumed/opinions_in 复算。",
+      "verify": "jq -e '[.requirement_trace.items[]|select(.fulfilled==true and (.evidence|test(\"^U-\")))]|length==0' close.json；jq -e '.closure_rate.by_opinions.items_consumed==.refill_summary.items_consumed' close.json；9 条 upgrade 有 owner/commit/effective_at。",
+      "rollback": "cp close.json close.json.pre-cto-3b 并记 sha；断言红恢复 requirement_trace/upgrade_ledger/closure_rate。",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "cto-6",
+      "title": "B｜score 早于 score_skill 且 I 族三账并存，判分单源未落",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score.json",
+      "change": "chain-journal score=05:47:15 早于 score_skill=05:50:50；score.families.I=24.5 由 score.reasons I1=4/I2=3/I3=3 派生，subjective-score 为 3/2/2，score-skill initial 为 10/7/6，三账并存。改十段序为 score_skill 先于 score；score.families.I 只由本轮 subjective-score 派生，删 score.reasons 与 score-skill 第三账；subjective 写实际席 n 并显式列缺席席。",
+      "verify": "jq 断言 chain-journal score_skill ts<score ts；score.I 的 I1/I2/I3 与 subjective-score entries 逐项相等；subjective rationale 含 n=2 且列缺席五席；无第二个 I 总账。",
+      "rollback": "cp score.json/subjective-score.json/score-skill.json 为 .pre-cto5 并记 sha；保留旧三账 diff 供复核。",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "cto-7",
+      "title": "A｜源突变窗口未识别：daily-progress/OP 在快照后迁移前变哈希",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/migration-pre-snapshot.json",
+      "change": "snapshot 记 daily-progress 62b640b5/31945、OP 0179b2c9/100406；当前源为 db52edaf/40935、a3ae5035/100406；源 mtime 05:40Z/05:47Z，迁移 dce 05:47:15Z。迁移前逐件比对 sha/mtime，任一变化 abort 或重拍并落 source_mutation{path,before,after,detected_at}，升级为 A 面高风险。",
+      "verify": "jq -e '.source_mutation|length>=1' migration-pre-snapshot.json；snapshot.check_time>=源 mtime；source_mutation=[] 时才允许 migrate 完成。",
+      "rollback": "cp migration-pre-snapshot.json ...pre-cto-4a；不覆盖源件，迁移步骤可重跑。",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "cto-8",
+      "title": "B｜成本 13/13/15 三账全 unavailable 仍 pass，guard_hits.d=1 无 stop_record",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/cost-log.jsonl",
+      "change": "dce.cost/verify.cost 各 13 行、close.cost_settlement 15 行，全部 status=unavailable/delta_cny=null；score.cost_attribution.channel_ok=false 而 verdict=pass；guard_hits={d:1} 无 stop_record。统一 stage 口径，每行补 reason+ts+seat；channel_ok=false 时 score/close fail-closed 标 cost_unavailable，guard d=1 落 stop_record。",
+      "verify": "jq -e '(.cost_settlement.stages|length)==(.cost.stages|length)' close/verify 对表；每 unavailable 行有 reason+ts；channel_ok=false ⇒ verdict!=pass；guard_hits.d>0 ⇒ stop_record 存在。",
+      "rollback": "cp cost-log.jsonl/score.json/close.json 为 .pre-cto-4b 并记 sha；断言红恢复。",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "cto-9",
+      "title": "B｜七次 chain_start 的 dual_form_gate 仍只记 diffs_count=5，无逐项 diff 与 spawn-vs-CLI 等值",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/chain-journal.jsonl",
+      "change": "7 条 chain_start 均 dual_form_gate{active_form=ts,fallback_form=python,diffs_count=5}，无 diffs[]/阈值/两形同输入对照；score-skill.spawn_form 仅 notice-207 声明。展开 diffs[{path,field,ts_value,python_value,severity,exemption}]，设 gate.ok=(未豁免 diff==0)，补 spawn 与 CLI 同输入 rc/verdict/产物 sha256_16 对照及切换回退回执。",
+      "verify": "jq 断言每条 chain_start dual_form_gate.diffs 长度=5 且每项 path/field/severity 齐；gate.ok 仅在未豁免 diff=0；两形 rc/verdict 同值、产物 sha 差异逐项有豁免单。",
+      "rollback": "cp chain-journal.jsonl chain-journal.jsonl.pre-cto-5b、cp score-skill.json score-skill.json.pre-cto-5b 并记 sha；保留 diffs_count 原值。",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "cto-10",
+      "title": "A｜终稿后快照/段件哈希不可复算，补 runId+post 全量 sha",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/migration-pre-snapshot.json",
+      "change": "collection-A.evidence_ref 指向 snapshot，但 snapshot 无 run_id/captured_at、仅 4 源 sha16、无 dest/post/full sha；当前 daily-progress/OP 源哈希已变（62b6→db52、0179→a3ae），快照不可复核。补 run_id/captured_at/post_items[dest,src_after,full_sha256]，并在终写后重算 4 件；collection-A.evidence_ref 指向新块。",
+      "verify": "jq -e '.run_id!=null and (.items|length)==4 and (.post_items|length)==4' migration-pre-snapshot.json；4/4 full sha 长度=64 且复算一致；collection-A.evidence_ref 可解析。",
+      "rollback": "cp migration-pre-snapshot.json ...pre-anchor1a、cp collection-A.json ...pre-anchor1a 并记 sha；不写树体。",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "cto-11",
+      "title": "B｜终写后哈希腐烂：score/close 自哈希与 manifest 均对不上，manifest.json 假 missing",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score.json",
+      "change": "实算 score.json=67841a467cf6b7b2 vs score.artifacts_manifest.score=d2261668b35bcc23；close.json=80b416223484f44a vs close.evidence_hashes.close=d43afc2211fa12d3、score.manifest.close=bfd6317037bf4a8f；manifest.json 实在盘但 score 记 present=false；7 席 opinions-*.json 无 run_id。close/notify 写完后二遍复算全部件（含 close 自哈希），manifest 去假 missing，opinions-* 补 run_id。",
+      "verify": "jq 断言 score 自记=sha256sum 实测、close 自记=实测、manifest close=实测；manifest.json present=true；7 个 opinions-* run_id=本 run；recheck.checked>=16 且 mismatch=[]。",
+      "rollback": "cp score.json/close.json 为 .pre-anchor1b 并记 sha；保留旧 manifest 供比对。",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "cto-12",
+      "title": "A｜七席卷缺 run_id 且 score-skill A/B 双列全 null，refill 未接上轮",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/joint-review.json",
+      "change": "7 个 opinions-*.json 无 run_id 字段；score-skill.ab_columns cos/coo 全 null；joint-review refill.prev_run=null/prev_total=null/ok=null，inherited_pending=[]，而 close 有 2 条 opinion、60 条 joint opinions。补每席 run_id；joint-review 落 A/B 双列均值与上轮 N→N 回填表（items_consumed+missing=N）；total=null 不得判 ok。",
+      "verify": "jq 断言 7 个 opinions-* 均 .run_id=本 run；joint-review.ab_columns 每席 a/b 非 null；refill.items_consumed+missing==prev_total 且 prev_total!=null。",
+      "rollback": "cp joint-review.json ...pre-anchor2a、7 个 opinions-* 备份并记 sha；断言红恢复。",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "cto-13",
+      "title": "B｜终跑 seven_seats.ok=true 借 05:28 旧 joint-review，close 三处 opinions_in 互斥",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "change": "close.seven_seats.ok=true/source=joint/present=7，但 close.joint_review.ok=false reason=opinions_in=None!=7；同卷 top opinions_in=2、closure_rate.by_opinions.opinions_in=null；joint-review 与 opinions-* 均生成于 05:28（早于终跑 05:46），plan/score/close 已换版。改为只消费本轮 joint-review，seven_seats.ok 与 joint_review.ok/missing 联动，opinions_in 单源，refill total 与 items_consumed 对表；partial 禁发 notify。",
+      "verify": "jq -e '.seven_seats.ok==.joint_review.ok and .opinions_in==.joint_review.opinions_in' close.json；jq -e '.refill_summary.total==(.opinion_dispositions|length)' close.json；终跑 joint-review mtime>=终跑 chain_start。",
+      "rollback": "cp close.json close.json.pre-anchor2b、cp joint-review.json ...pre-anchor2b 并记 sha；保留 05:28 旧卷供比对。",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "cto-14",
+      "title": "A｜三绑全空：任务书 e0dfa6481/裁决件 run_id/round_count/signed_at 未入卷",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "change": "close.three_bindings={round_count:null,charter_ref:null,runid_origin:null,all_bound:false}（顶层 charter_ref/runid_origin 未传入）；preflight.ceo_ruling 仅 state=skip/detail，无 run_id/round_count/signed_at/task_book_sha；run_dir 无任务书 e0dfa6481/ceo-ruling.json；D-91 not_configured。把任务书与裁决件三绑同值写 preflight/close，charter pending_approval/CAO 未批前不得放行迁移。",
+      "verify": "jq -e '.three_bindings.all_bound==true and .three_bindings.round_count!=null and .three_bindings.charter_ref!=null and .three_bindings.runid_origin!=null' close.json；preflight.ceo_ruling 三绑非空；git cat-file -e e0dfa6481。",
+      "rollback": "cp preflight.json/close.json 为 .pre-anchor3a 并记 sha；不改裁决原件。",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "cto-15",
+      "title": "B｜three_pieces_ok=true 与三绑全空/approval_chain 全 null 并存，自证假绿",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "change": "close.close_evidence_bundle.three_pieces_ok=true、assembled_after_close_fields=true，但 approval_chain 三值 null、approve=null、three_bindings.all_bound=false；approval_link.linked=true 仅 source=chain-journal.approval_chain，链值仍 null；chain_end d91_marker=not_configured、ruling_receipt.consumed=false。bundle 在字段赋值后装配，三绑/审批链有 null 即 three_pieces_ok=false，notify 阻断；D-88 dispatch_id/receipt_at 与 D-91 三态实值入 chain-journal。",
+      "verify": "jq -e 'if ([.three_bindings.round_count,.three_bindings.charter_ref,.three_bindings.runid_origin]|any(.==null)) then .close_evidence_bundle.three_pieces_ok==false else true end' close.json；chain_end d91_marker.state!=not_configured and ruling_receipt.consumed==true；approval_chain 三值非 null。",
+      "rollback": "cp close.json close.json.pre-anchor3b、cp chain-journal.jsonl ...pre-anchor3b 并记 sha；保留旧 bundle 供比对。",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "cto-16",
+      "title": "B｜preflight 以 no previous run 判 skip，未接历史 runs 与任务书",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/preflight.json",
+      "change": "preflight.ceo_ruling.state=skip/detail='no previous run（首拍/空 runs·skip 注）'，但 /srv/fleet/TriRMC/runs 有 W49 前轮、本轮 chain-journal 已有 7 次 chain_start；未传 --prev-runs-root，未读裁决件三绑；d91_marker 仍 not_configured。接 prev-runs-root（含 /srv/fleet/TriRMC/runs 与 fade001-runs*），有前轮须读 run_id/round_count/signed_at 三绑并落 awaiting-ruling 或校验，禁以空根 skip 放行迁移。",
+      "verify": "jq 断言存在前轮时 preflight.ceo_ruling.state!=skip；三绑非空且与 close.three_bindings 同值；d91_marker.state!=not_configured 或带 not_applicable 依据。",
+      "rollback": "cp preflight.json preflight.json.pre-cto12 并记 sha；不改裁决原件与 chain-journal。",
+      "owner_seat": "cto"
+    },
+    {
+      "opinion_id": "cho-0",
+      "title": "同一 U 缺陷两处主责账打架：upgrade_ledger 9/9 owner=unassigned，handoff_items 却分派 cho/cpo/cto/cfo/coo/cao/cos；60 条收据挂未批 charter",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json#/upgrade_ledger",
+      "change": "以 handoff_items 的 owner_seat 回填 upgrade_ledger 9 条并补 responsibility_face（A迁移/B评审分列）；receipt 改为 charter:<id>@approved，仅当 charter.status=approved 且 gated=false 才生效，否则写 pending_approval；同一 clause_no 只许一个主责，禁 owner=unassigned/责任面一律 close。",
+      "verify": "jq -e '.upgrade_ledger|length==9'；jq -e '[.upgrade_ledger[]|select(.owner==\"unassigned\")]|length==0'；jq -e '[.handoff_items[].receipt]|all(test(\"approved\"))' close.json；charter.status=approved 与 gated=false 同真。",
+      "rollback": "写前 cp close.json close.json.pre-owner2 并记 sha256_16；断言红恢复该件，不改 charter/opinions。",
+      "owner_seat": "cho"
+    },
+    {
+      "opinion_id": "cho-1",
+      "title": "dce 以 planned=0/actual=0 判迁移一致，但本轮 commit 1dfb036eb 仅改 W49 OP 1 行，W50 在 04:34 前已存在且无 prestate/contribution",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/dce.json#/execution_diff",
+      "change": "落 observed_prestate（W50 三件已存在、create.result.status=already_exists、trees_migrated=0）与 run_contribution（git show --stat 1dfb036eb=1 file/1 line），actual 由 run_contribution 派生；overflow_checks 增产出归属项；禁止以 planned=0/actual=0 等同迁移完成。",
+      "verify": "jq -e '.execution_diff.observed_prestate!=null and .execution_diff.run_contribution!=null' dce.json；git show --stat 1dfb036eb 断言 1 file changed；W50 .shift-ade create.result.status=already_exists 同卷注。",
+      "rollback": "写前 cp dce.json dce.json.pre-provenance 并记 sha256_16；失败恢复该件，不重跑 migrate。",
+      "owner_seat": "cho"
+    },
+    {
+      "opinion_id": "cho-2",
+      "title": "终态三账并存：manifest.run_state=ok / close.run_state=partial / notify.run_state=ok；5 次 close_skill 失败无 retry 链且 notify.to/cc=[] 仍 sent",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/manifest.json#/run_state",
+      "change": "run_state 单源由 close 派生并同步 manifest/notify；close.run_state=partial 或 score.migration_verdict=retry 时 notify 落 blocked 不发送；为 7 次 chain_start/5 次 stage_fail 落 retry_of/retry_seq/prev_run_id，verify 回填。",
+      "verify": "jq -e '.run_state==\"partial\"' manifest.json；jq -e '.run_state==\"partial\" and .notify_result.status!=\"sent\"' close.json notify_done.json；verify.retry_seq!=null 且 5 个 retry_of 逐次指向前一 chain_start。",
+      "rollback": "写前 cp manifest.json close.json notify_done.json verify.json 为 .pre-state 并记 sha；失败逐件恢复，不重发通知。",
+      "owner_seat": "cho"
+    },
+    {
+      "opinion_id": "cho-3",
+      "title": "refill 分母置零：joint-review 60 条 vs refill.total=0/missing=[]，同卷 items_consumed=2/digest_rate=1.0 与 refill 0/null 打架",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json#/refill_summary",
+      "change": "refill 以 joint-review.opinions_total=60 为分母，逐条对 60 条 handoff_items 落 status=done|deferred|dropped；items_consumed=done 数、digest_rate=done/60、missing 列未处置 id；closure_rate 只保留同源口径并注明 opinions.json 2 条为子集。",
+      "verify": "jq -e '.refill_summary.total==60 and (.refill_summary.missing|length)==0' close.json；jq -e '.refill_summary.items_consumed==([.handoff_items[]|select(.status==\"done\")]|length)'；digest_rate==done/60；closure_rate.by_opinions.basis 引 refill。",
+      "rollback": "写前 cp close.json close.json.pre-refill2 并记 sha256_16；失败恢复该件，不改 opinions.json。",
+      "owner_seat": "cho"
+    },
+    {
+      "opinion_id": "cho-4",
+      "title": "charter_ref 双账：close.charter_ref 指向 rN-task-20261206，three_bindings.charter_ref 却 null；未批 charter（CAO gate 缺）被当作批权证据",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json#/three_bindings",
+      "change": "把 charter_ref/charter_id/status 同步入 three_bindings；仅当 charter.status=approved、approval_chain 非 null、round_count/signed_at/task_book_sha 齐才 all_bound=true；charter pending 时 close_evidence_bundle.three_pieces_ok=false、notify 阻断；补 D-39/D-86 五要件与 form_review 席/时点。",
+      "verify": "jq -e '.three_bindings.charter_ref==.charter_ref' close.json；jq -e 'if .charter.status!=\"approved\" then .three_bindings.all_bound==false else true end'；jq -e '.close_evidence_bundle.three_pieces_ok==.three_bindings.all_bound'；five_elements 五键非空。",
+      "rollback": "写前 cp close.json preflight.json 为 .pre-bind2 并记 sha；失败恢复两件，不重发通知。",
+      "owner_seat": "cho"
+    },
+    {
+      "opinion_id": "cho-5",
+      "title": "席位账三处不一：joint-review 7 席 / score-skill.final 2 席 / cost-log 2 席；cos 独担 7/7 close_skill",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score-skill.json#/judge_faces/final/seats",
+      "change": "final.seats 由 joint-review 七席派生；score-skill.ab_columns 按七席回填；cost-log 每行标 seat 并给 close_skill 负载表，cos 的 7 次分派 CAO/CTO 复核或注明 relief；settled_by=CFO 须 cfo 在 seven_seats.present。",
+      "verify": "jq -e '.judge_faces.final.seats|length==7' score-skill.json；jq -e '[.ab_columns[]|select(.a==null or .b==null)]|length==0'；cost-log close_skill 单席<=2/7；settled_by=CFO 时 cfo 在 present。",
+      "rollback": "写前 cp score-skill.json close.json cost-log.jsonl 为 .pre-load2 并记 sha；失败恢复，不改已发通知。",
+      "owner_seat": "cho"
+    },
+    {
+      "opinion_id": "cho-6",
+      "title": "终稿未重扫：artifacts_manifest 5 件 hash/size 失配（score/score-skill/close/notify/opinions）、manifest 记 missing；close 自哈希失配却以 exclude 通过 recheck",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score.json#/artifacts_manifest",
+      "change": "终写后两遍重扫全件 sha256（64hex）+size+parse_ok+run_id，覆盖 score/score-skill/close/notify/opinions/manifest；close 自哈希终写后复算，exclude 仅允许自指并在卷内注明；补 preflight/qualify/opinions-* 的 run_id。",
+      "verify": "对 artifacts_manifest 21 件逐件 sha256sum 前 16 位与 size 复算，mismatch=[]；manifest.present=true；close.evidence_hash_recheck.excluded 为空或注明自指规则；preflight/qualify/opinions-* 等 10 件 run_id 非 null。",
+      "rollback": "写前 cp score.json close.json 为 .pre-hash2 并记 sha256_16；失败恢复两件，保留旧 manifest 供 diff。",
+      "owner_seat": "cho"
+    },
+    {
+      "opinion_id": "cho-7",
+      "title": "跨周快照/ADE runId 仍空：migration-pre-snapshot 无 run_id/captured_at、round_tag 为空，W50 .shift-ade.runId=null，4 件仅 sha256_16",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/migration-pre-snapshot.json",
+      "change": "为 snapshot 补 run_id/captured_at/source_commit 与 4 件 64hex sha256；把 dest_rel 的 task-inventory-*.md 落为实际目标名；W50 .shift-ade 写 runId=本 run_id 并与 snapshot 对表。",
+      "verify": "jq -e '.run_id!=null and .captured_at!=null and .round_tag!=\"\"' migration-pre-snapshot.json；4 件 sha256 长度 64 且与源件 sha256sum 一致；.shift-ade.runId==run_id；dest_rel 不含 *。",
+      "rollback": "写前 cp migration-pre-snapshot.json 为 .pre-anchor2 并记 sha；失败恢复该件，不改 W50 盘面。",
+      "owner_seat": "cho"
+    },
+    {
+      "opinion_id": "cho-8",
+      "title": "A/B 双列三账：joint-review 每席 a/b 非 null，score-skill.ab_columns 全 null、subjective 仍写『七席中位聚合（n=2）』；close.joint_review.ok=false",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score-skill.json#/ab_columns",
+      "change": "score-skill.ab_columns 从 joint-review.faces 按 object=a/b 均值回填七席；subjective-score 三条 rationale 改 n=7 或显式列缺席；close 以 joint-review.opinions_total 作为 opinions_in，joint_review.ok 与 seven_seats.ok 联动。",
+      "verify": "jq -e '[.ab_columns[]|select(.a==null or .b==null)]|length==0' score-skill.json；subjective rationale 含 n=7；close.joint_review.ok==true 且 opinions_in==7；seven_seats.ok==joint_review.ok。",
+      "rollback": "写前 cp score-skill.json subjective-score.json close.json 为 .pre-ab2 并记 sha；失败恢复三件。",
+      "owner_seat": "cho"
+    },
+    {
+      "opinion_id": "cho-9",
+      "title": "三绑仍空但自证绿：three_pieces_ok=true、approval_link.linked=true（chain 三值全 null）；D-91 not_configured、ruling_receipt.consumed=false",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json#/close_evidence_bundle",
+      "change": "three_pieces_ok 由 three_bindings.all_bound + approval_chain 非 null + D-91 consumed 派生；linked 仅在 ruling_state/refusal/prev_run 非全 null 时为 true；补 round_count/signed_at/task_book_sha 与 D-88 dispatch/receipt。",
+      "verify": "jq -e '.close_evidence_bundle.three_pieces_ok==.three_bindings.all_bound' close.json；jq -e 'if .approval_link.chain.ruling_state==null then .approval_link.linked==false else true end'；chain-journal chain_end.d91_marker.state!=not_configured 且 ruling_receipt.consumed==true。",
+      "rollback": "写前 cp close.json chain-journal.jsonl 为 .pre-bind3 并记 sha；失败恢复两件，保留旧链。",
+      "owner_seat": "cho"
+    },
+    {
+      "opinion_id": "cfo-0",
+      "title": "dsh 会话面 usage 未入账：cfo-token-meter 增 zstd 读取并写 session 面归因",
+      "target": "/srv/fleet/TriMetaverse/scripts/cfo-token-meter.py",
+      "change": "现脚本只扫 ~/.claude/projects 的 *.jsonl；本 run 的 36 个 dsh session（/home/fleet/.dsh/sessions/--srv-fleet-TriRMC-fade001-runs-fe2b-shift-W49-ignite-20261206T044550Z--/session-*/session.v4.jsonl.zstd）含 900+ 条 data.usage（inputTokens/outputTokens/cacheReadTokens，合计 5,000 万+ tokens；本席截至读取为 915 条/51,515,151）却零命中，close 因此写 transcript_readout=deferred。增 --dsh-sessions 路径，zstd 解压逐行取 data.usage，按 run_id/cwd 过滤，输出 {face:'session', records, tokens, run_id_match}；close 落 cost_face={spawn:15,session:<n>,subscription:'unavailable'}、attributable_faces>=2、residual 台账 {owner,due_at,reason}。",
+      "verify": "对上述 session 目录跑 cfo-token-meter.py --dsh-sessions ... --runid shift-W49-ignite-20261206T044550Z --json：断言 records>=900、tokens>=50000000、run_id_match=true；重跑 close 断言 cost_face.attributable_faces>=2 且 residual.owner 非空。",
+      "rollback": "删除 --dsh-sessions 分支与 cost_face/residual 字段，保留原 jsonl 扫描路径与 deferred 文案。",
+      "owner_seat": "cfo"
+    },
+    {
+      "opinion_id": "cfo-1",
+      "title": "四段护栏常量/余额探针不同源：抽 cost_guard 公共模块并补 plan/score fail-safe",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "change": "四脚本各自硬编码 _ROUND_CAP/_TOTAL_CAP/_BALANCE_FLOOR 与 _deepseek_balance_cny；仅 close_skill_spawn.py L51-83 有 settings.json deepseek 回退，plan/score/loop 仍只读 DEEPSEEK_API_KEY（本次 settings BASE_URL=127.0.0.1:8460 非 deepseek，回退正确跳过）。抽 runtime/cognition/cost_guard.py 导出常量+probe+auto fail-safe 判定，plan_skill_spawn.py L735-744、score_skill_spawn.py L393-401 接入 b0=None 的 auto>=1 轮 fail-safe，暂停分支先写 paused 读数行再 return 3。",
+      "verify": "grep 四脚本不再各自定义 _BALANCE_FLOOR_CNY；pytest test_plan_skill_spawn.py test_score_skill_spawn.py 新增用例：FADE_TRIGGER=auto、b0=None、cost-log 已有 1 行 auto → plan/score rc=3 且新增 paused 行 guard='c'；manual 同条件 rc!=3。",
+      "rollback": "恢复四脚本本地常量与 _deepseek_balance_cny，删除 cost_guard.py 引用与 paused 行写入。",
+      "owner_seat": "cfo"
+    },
+    {
+      "opinion_id": "cfo-2",
+      "title": "spawn 级席时/单位经济块缺失：close 增 unit_econ.per_spawn 与 seat_seconds",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "change": "现 close.cost_settlement 只有 15 行 stages、total_duration_s=2185.1，delta_per_seat_cny=null、allocation_note=null；verify/dce 各 13 行、total_duration_s=1872.5，轮级 rollup 不可对表。增 unit_econ={per_spawn:[{stage,row_key,seats,seat_count,started,finished,duration_s,seat_seconds,delta_cny,source}], total_seat_seconds, computable, unavailable_reason, channels:{cost_log,balance_delta,transcript_usage}}；按 row_key=sha256(run_id+started+stage) 与 verify/dce 对表；session 面读数接入后 computable=true，否则 false（禁 null 记 0）。",
+      "verify": "jq 断言 unit_econ.per_spawn|length==15、Σ(seat_seconds)==Σ(duration_s*seat_count)、row_key 与 cost-log 15 行一一对应；全 null delta 用例 computable=false、total_delta_cny=null；接入 session 用例 computable=true、channels.transcript_usage=true。",
+      "rollback": "删除 unit_econ 块与 row_key 计算，恢复 cost_settlement 原 15 行 stages。",
+      "owner_seat": "cfo"
+    },
+    {
+      "opinion_id": "cfo-3",
+      "title": "60 条 handoff 用占位 charter:rN-task 记账：分母改 60 并落 who/how/when",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "change": "close.handoff_items 60 条 receipt 全为 'charter:rN-task-20261206'（charter_id 本身即 rN 占位），无 ack_at/landed_commit/source_opinion_id；charter 60 条 status=pending_approval、gated=true、cao_gate_missing=['approved!=true']，但 close.items_consumed=2/digest_rate=1.0 只按 opinions_in=2 计。改：receipt 写真实 charter_id+item index；items_consumed/digest_rate 分母=charter.aggregation.items_included(60)；gated 未批条记 deferred 并填 owner_seat/due_at/landed_commit 三要素；消费率<100% 禁写 digest_rate=1.0。",
+      "verify": "jq 断言 handoff_items[].receipt 含 'rN' 的条数=0；items_consumed+deferred+dropped==60；digest_rate==items_consumed/60；每条 deferred 的 owner_seat/due_at/landed_commit 非空。",
+      "rollback": "恢复 close.handoff_items 与 items_consumed/digest_rate 原计算（opinions_in 分母）。",
+      "owner_seat": "cfo"
+    },
+    {
+      "opinion_id": "cfo-4",
+      "title": "意见卷无 runId、A 面快照脱锚：补 opinions run_id 与 evidence_hashes 覆盖",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "change": "7 个 opinions-<seat>.json 全部无 run_id（score.artifacts_manifest 记 run_id=null）；migration-pre-snapshot.json 无 run_id/round_tag；close.evidence_hashes 只覆盖 close/opinions/verify，cost-log/plan/dce/score 未纳入，close 自哈希 d43afc22… 与实测 80b41622… 不符且 recheck 以 excluded=['close.json'] 得 ok=true。改：意见卷 schema 增 run_id/round/check_time；A 面快照增 run_id 并纳入 hash；evidence_hashes 覆盖 close/opinions/verify/plan/dce/score/cost-log/migration-pre-snapshot，终写后二遍复算 close 自哈希，checked>=8、excluded=[]，mismatch 即 fail-closed。",
+      "verify": "jq 断言 7 个 opinions 文件的 run_id 均等于 run_id；close.evidence_hashes|keys|length>=8 且 excluded==[]；sha256_16(close.json)==evidence_hashes.close.json；迁移快照 run_id 非空。",
+      "rollback": "删除意见卷/snapshot 新增字段与 expanded evidence_hashes，恢复 checked=2、excluded=['close.json']。",
+      "owner_seat": "cfo"
+    },
+    {
+      "opinion_id": "cfo-5",
+      "title": "joint_review/score-skill 仍停 2 席旧制：统一七席 opinions_in 与回填表",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/joint-review.json",
+      "change": "joint-review.faces 已含 7 席、pairs_ge2=38，但 joint_review.ok=false（opinions_in=None!=7）、refill.prev_run=null/prev_total=null/total=0、inherited_pending=[]；score-skill.final=null、ab_columns 全 null、weight_face 仍 14/11/10 触发 regime_check.ok=false。改：opinions_in=len(faces)=7；refill 从 inherited_pending 逐条写 N→N/status/missing；score-skill 由 7 个 opinions-<seat>.json 重生成 final.seats/ab_columns，weight_face 换当前 rubric；joint.ok 与 refill.missing==[] 联动。",
+      "verify": "jq 断言 joint_review.opinions_in==7、.refill.missing==[]、.refill.current_total==60；score-skill.final.seats|length==7 且 ab_columns 七席 a/b 非 null；score.regime_check.ok==true。",
+      "rollback": "恢复 joint-review refill/opinions_in 与 score-skill 旧 2 席块；保留原 check_time。",
+      "owner_seat": "cfo"
+    },
+    {
+      "opinion_id": "cfo-6",
+      "title": "gated charter 冒充批件：three_pieces_ok 须绑 approved+CAO 批与三绑字段",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "change": "close.close_evidence_bundle 的 charter_ref 指向 status=pending_approval、gated=true、cao_gate_missing=['approved!=true'] 的 charter，approve=null、approval_chain 全 null 却 three_pieces_ok=true；close.three_bindings 全 null、round_count=null，chain-journal d91_marker=not_configured。改：three_pieces_ok 仅当 charter.status=='approved'∧cao_gate_missing==[]∧round_count/signed_at/run_id 三绑齐；gated 时 three_pieces_ok=false、run_state=partial、notify 前置门 suppressed_reason=charter_gated；three_bindings 从 charter_id/round_count/signed_at 派生。",
+      "verify": "对当前 gated charter 断言 three_pieces_ok=false、notify 未发、three_bindings.all_bound=false；构造 approved+三绑 charter 断言 three_pieces_ok=true 且三字段非空；jq 断言 approve!=null。",
+      "rollback": "恢复 close_evidence_bundle.three_pieces_ok 原布尔与 three_bindings 原 null 块，撤回 notify 前置门。",
+      "owner_seat": "cfo"
+    }
+  ],
+  "aggregation": {
+    "items_before": 71,
+    "items_included": 71,
+    "dropped": [],
+    "excluded_status": [],
+    "capability_items": 0,
+    "capability_ratio": 0
+  },
+  "gated": true,
+  "gate_reason": "cao_not_approved",
+  "cao_gate_missing": [
+    "approved!=true"
+  ],
+  "cao_gate": {
+    "code": "CAO_NOT_APPROVED",
+    "reason": "CAO 批缺失·拒挂任务书",
+    "detail": "cao_approval 块缺失",
+    "expected": "approved: true",
+    "fix": "请 CAO 批后写 cao_approval 块（approved: true·余字段供核不供判）"
+  },
+  "source_assertion": {
+    "charter": "TriMetaverse/docs/workflow/operating-records/2026-W50/charter-staging/shift-W49-ignite-20261206T044550Z/charter-20261206T060349Z.json",
+    "sources_dir": "TriMetaverse/docs/workflow/operating-records/2026-W50/charter-staging/shift-W49-ignite-20261206T044550Z/sources",
+    "origin_trace": {
+      "run_dir": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z",
+      "origin_file": "charter-20261206T060349Z.json"
+    },
+    "staged_at": "2026-12-06T06:03:49Z"
+  }
+}

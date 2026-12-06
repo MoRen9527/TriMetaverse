@@ -1,0 +1,1069 @@
+{
+  "close_version": "1.0.0",
+  "run_id": "shift-W49-ignite-20261206T044550Z",
+  "from_week": "W49",
+  "to_week": "W50",
+  "upgrade_list_state": "extracted",
+  "upgrade_list": [
+    {
+      "item": "plan.json#/agent_readings 的 90 条记录中有 45 条为 fallback_keep_unjudged:agent_call_failed：disposition=keep、family/confidence=null、rationale 为同一模板；evidence_ref 仅有 38 条 evidence:none_markers 与 7 条 expiry_dir/expiry_raw，均无 tree-op/authorization 或件级 sha256 锚；fallback_governance.fast_path_failure_rate=1.0（58/58）、alert.triggered=true。应逐条重跑慢道并补 rationale/evidence_ref。",
+      "source": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/plan.json",
+      "kind": "coverage_gap",
+      "clause_no": "U-01",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-06T05:52:28.009094+00:00"
+    },
+    {
+      "item": "plan.json#/fallback_governance/batching.beyond_limit_skipped 列 13 棵树（ipd-optimization-20261203 等），batch_size=15、batch_max=3、batches_run=3 封顶；对应 13 条 fallback_keep_unjudged:skipped_over_limit 均 family=null、evidence_ref 仅 slow_path_limit:45、未置 pending_review，无 batch_no/owner/due_at。应解除上限或分轮续跑并逐棵登记批次与到期。",
+      "source": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/plan.json",
+      "kind": "coverage_gap",
+      "clause_no": "U-02",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-06T05:52:28.009094+00:00"
+    },
+    {
+      "item": "plan.json#/fallback_governance.pending_review 仅 58 件（45 tree + 13 top_level），13 棵 beyond_limit_skipped 不在其中；agent_readings 的 fallback_keep_unjudged 合计 71/90（45+13+13），pending_review 条目仅 tree/domain/disposition/why，缺 batch_no/owner/due_at。应逐件登记续判批次与到期并与 agent_readings 对表。",
+      "source": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/plan.json",
+      "kind": "process_gap",
+      "clause_no": "U-03",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-06T05:52:28.009094+00:00"
+    },
+    {
+      "item": "plan.json#/agent_readings 的 13/13 条顶层件 pending_ledger 记录 evidence_ref 全为 top_level_file_list，rationale 为同一模板，confidence 全 null，仅 disposition=pending_ledger、sanction=封、pending_review=true；无件级路径、sha256_16、行号或 check_time。应逐件引用具体源件证据并补复核时点。",
+      "source": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/plan.json",
+      "kind": "evidence_anchor",
+      "clause_no": "U-04",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-06T05:52:28.009094+00:00"
+    },
+    {
+      "item": "plan.json#/index_drift 记 index_activeTrees=0、index_doneTreesThisWeek=0、plan_migrate=0，note 自认 index 与实盘脱节；migrate=0 仅有 index 旁证，keep 的 58 dir/19 file（合计 77）未与活跃树集实盘对账。应补实盘对账字段并为 migrate=0 落独立证据。",
+      "source": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/plan.json",
+      "kind": "evidence_anchor",
+      "clause_no": "U-05",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-06T05:52:28.009094+00:00"
+    },
+    {
+      "item": "cost-log.jsonl 读取时点 14 行均 cost_channel=unavailable、delta_cny=null、token_fields=unavailable；score.json#/score/cost_attribution channel_ok=false、null_skipped=26、fail_closed_note=轮级成本不可得；dce.json 与 verify.json 的 cost stages（各 13 条）亦全 status=unavailable 且 total_delta_cny=null。应按阶段补 in/out token 与耗时，无法采集时显式落 unavailable_reason 与时间戳。",
+      "source": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/cost-log.jsonl",
+      "kind": "cost_gap",
+      "clause_no": "U-06",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-06T05:52:28.009094+00:00"
+    },
+    {
+      "item": "subjective-score.json#/entries 三条 rationale 均写「七席中位聚合（n=2）」，但 opinions.json 仅 cos-1（10/7/6）与 coo-1（9/6/5）两席、score-skill.json#/final.seats=[cos,coo]，cao/cpo/cto/cho/cfo 五席缺席；条目 3.0/2.0/2.0 与两席分数不同制，聚合/换算口径未落。应按 n=2 改写并显式列缺席五席，或补足七席。",
+      "source": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/subjective-score.json",
+      "kind": "integrity_gap",
+      "clause_no": "U-07",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-06T05:52:28.009094+00:00"
+    },
+    {
+      "item": "score.json 同卷 score.verdict=pass、total_score=89.5，但 migration_verdict=retry（89.5<threshold=90），acceptance.synchronized=false 且 B_face.migration_verdict=null；score.json#/score/regime_check.ok=false 仍未阻断 pass。应以 migration_verdict 单轴驱动终判并回填 B_face/acceptance，消 pass 与 retry 双账。",
+      "source": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score.json",
+      "kind": "scoring_gap",
+      "clause_no": "U-08",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-06T05:52:28.009094+00:00"
+    },
+    {
+      "item": "score.json#/score/families 的 A/F/H 三族仍 state=manual（6/9/9），理由均称值席采集域 run_dir 不可得；但同卷 artifacts_manifest 记 collection/collection-A/F/H.json present=true、parse_ok=true，A=pass（counts=4）、F=pass（92 匹配/336 扫描）、H=na（称 plan 无 patrol_plan，而 plan.json#/patrol_plan 实有 duty/bod 两节律声明）。应消费三卷回填或改判 A/F/H。",
+      "source": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score.json",
+      "kind": "scoring_gap",
+      "clause_no": "U-09",
+      "landed_commit": "pending",
+      "effective_at": "2026-12-06T05:52:28.009094+00:00"
+    }
+  ],
+  "check_time": "2026-12-06T05:52:22Z",
+  "cost_settlement": {
+    "stages": [
+      {
+        "stage": null,
+        "duration_s": 105.4,
+        "seats": [
+          "cos",
+          "coo"
+        ],
+        "delta_cny": null,
+        "status": "unavailable"
+      },
+      {
+        "stage": "close_skill",
+        "duration_s": 92.5,
+        "seats": [
+          "cos"
+        ],
+        "delta_cny": null,
+        "status": "unavailable"
+      },
+      {
+        "stage": null,
+        "duration_s": 178.9,
+        "seats": [
+          "cos",
+          "coo"
+        ],
+        "delta_cny": null,
+        "status": "unavailable"
+      },
+      {
+        "stage": "close_skill",
+        "duration_s": 131.6,
+        "seats": [
+          "cos"
+        ],
+        "delta_cny": null,
+        "status": "unavailable"
+      },
+      {
+        "stage": null,
+        "duration_s": 216.3,
+        "seats": [
+          "cos",
+          "coo"
+        ],
+        "delta_cny": null,
+        "status": "unavailable"
+      },
+      {
+        "stage": "close_skill",
+        "duration_s": 58.9,
+        "seats": [
+          "cos"
+        ],
+        "delta_cny": null,
+        "status": "unavailable"
+      },
+      {
+        "stage": null,
+        "duration_s": 91.5,
+        "seats": [
+          "cos",
+          "coo"
+        ],
+        "delta_cny": null,
+        "status": "unavailable"
+      },
+      {
+        "stage": "close_skill",
+        "duration_s": 99.3,
+        "seats": [
+          "cos"
+        ],
+        "delta_cny": null,
+        "status": "unavailable"
+      },
+      {
+        "stage": "loop_joint_review",
+        "duration_s": 456.4,
+        "seats": [
+          "cos",
+          "coo",
+          "cao",
+          "cpo",
+          "cto",
+          "cho",
+          "cfo"
+        ],
+        "delta_cny": null,
+        "status": "unavailable"
+      },
+      {
+        "stage": null,
+        "duration_s": 158.0,
+        "seats": [
+          "cos",
+          "coo"
+        ],
+        "delta_cny": null,
+        "status": "unavailable"
+      },
+      {
+        "stage": "close_skill",
+        "duration_s": 52.4,
+        "seats": [
+          "cos"
+        ],
+        "delta_cny": null,
+        "status": "unavailable"
+      },
+      {
+        "stage": null,
+        "duration_s": 106.7,
+        "seats": [
+          "cos",
+          "coo"
+        ],
+        "delta_cny": null,
+        "status": "unavailable"
+      },
+      {
+        "stage": "close_skill",
+        "duration_s": 124.6,
+        "seats": [
+          "cos"
+        ],
+        "delta_cny": null,
+        "status": "unavailable"
+      },
+      {
+        "stage": null,
+        "duration_s": 215.5,
+        "seats": [
+          "cos",
+          "coo"
+        ],
+        "delta_cny": null,
+        "status": "unavailable"
+      },
+      {
+        "stage": "close_skill",
+        "duration_s": 97.1,
+        "seats": [
+          "cos"
+        ],
+        "delta_cny": null,
+        "status": "unavailable"
+      }
+    ],
+    "total_duration_s": 2185.1,
+    "total_delta_cny": null,
+    "unavailable_reason": "delta_cny unavailable for 15/15 stage(s): balance probe missing (DEEPSEEK_API_KEY/env face) — token level not projected by dsh",
+    "guard_hits": {
+      "a": 0,
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    "transcript_readout": {
+      "channel": "cfo-token-meter.py",
+      "query": "--from <run_start_iso> --to <run_end_iso> [--runid <run_id>]",
+      "status": "deferred",
+      "note": "session-level transcript readout is machine-local face only; cash face = platform balance deduction, not substitutable"
+    },
+    "settled_by": "CFO",
+    "settled_at": "2026-12-06T05:52:28.005271+00:00"
+  },
+  "seven_seats": {
+    "ok": true,
+    "present": [
+      "cao",
+      "cfo",
+      "cho",
+      "coo",
+      "cos",
+      "cpo",
+      "cto"
+    ],
+    "missing": [],
+    "source": "joint",
+    "detail": "七席齐（本轮 joint-review/opinions-*）"
+  },
+  "seven_seat_scope": "prev-degraded",
+  "run_state": "partial",
+  "run_state_source": "manifest",
+  "joint_review": {
+    "ok": false,
+    "reason": "opinions_in=None != 7",
+    "opinions_in": null
+  },
+  "upgrade_ledger": [
+    {
+      "item": "plan.json#/agent_readings 的 90 条记录中有 45 条为 fallback_keep_unjudged:agent_call_failed：disposition=keep、family/confidence=null、rationale 为同一模板；evidence_ref 仅有 38 条 evidence:none_markers 与 7 条 expiry_dir/expiry_raw，均无 tree-op/authorization 或件级 sha256 锚；fallback_governance.fast_path_failure_rate=1.0（58/58）、alert.triggered=true。应逐条重跑慢道并补 rationale/evidence_ref。",
+      "clause_no": "U-01",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-06T05:52:28.009094+00:00"
+    },
+    {
+      "item": "plan.json#/fallback_governance/batching.beyond_limit_skipped 列 13 棵树（ipd-optimization-20261203 等），batch_size=15、batch_max=3、batches_run=3 封顶；对应 13 条 fallback_keep_unjudged:skipped_over_limit 均 family=null、evidence_ref 仅 slow_path_limit:45、未置 pending_review，无 batch_no/owner/due_at。应解除上限或分轮续跑并逐棵登记批次与到期。",
+      "clause_no": "U-02",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-06T05:52:28.009094+00:00"
+    },
+    {
+      "item": "plan.json#/fallback_governance.pending_review 仅 58 件（45 tree + 13 top_level），13 棵 beyond_limit_skipped 不在其中；agent_readings 的 fallback_keep_unjudged 合计 71/90（45+13+13），pending_review 条目仅 tree/domain/disposition/why，缺 batch_no/owner/due_at。应逐件登记续判批次与到期并与 agent_readings 对表。",
+      "clause_no": "U-03",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-06T05:52:28.009094+00:00"
+    },
+    {
+      "item": "plan.json#/agent_readings 的 13/13 条顶层件 pending_ledger 记录 evidence_ref 全为 top_level_file_list，rationale 为同一模板，confidence 全 null，仅 disposition=pending_ledger、sanction=封、pending_review=true；无件级路径、sha256_16、行号或 check_time。应逐件引用具体源件证据并补复核时点。",
+      "clause_no": "U-04",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-06T05:52:28.009094+00:00"
+    },
+    {
+      "item": "plan.json#/index_drift 记 index_activeTrees=0、index_doneTreesThisWeek=0、plan_migrate=0，note 自认 index 与实盘脱节；migrate=0 仅有 index 旁证，keep 的 58 dir/19 file（合计 77）未与活跃树集实盘对账。应补实盘对账字段并为 migrate=0 落独立证据。",
+      "clause_no": "U-05",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-06T05:52:28.009094+00:00"
+    },
+    {
+      "item": "cost-log.jsonl 读取时点 14 行均 cost_channel=unavailable、delta_cny=null、token_fields=unavailable；score.json#/score/cost_attribution channel_ok=false、null_skipped=26、fail_closed_note=轮级成本不可得；dce.json 与 verify.json 的 cost stages（各 13 条）亦全 status=unavailable 且 total_delta_cny=null。应按阶段补 in/out token 与耗时，无法采集时显式落 unavailable_reason 与时间戳。",
+      "clause_no": "U-06",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-06T05:52:28.009094+00:00"
+    },
+    {
+      "item": "subjective-score.json#/entries 三条 rationale 均写「七席中位聚合（n=2）」，但 opinions.json 仅 cos-1（10/7/6）与 coo-1（9/6/5）两席、score-skill.json#/final.seats=[cos,coo]，cao/cpo/cto/cho/cfo 五席缺席；条目 3.0/2.0/2.0 与两席分数不同制，聚合/换算口径未落。应按 n=2 改写并显式列缺席五席，或补足七席。",
+      "clause_no": "U-07",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-06T05:52:28.009094+00:00"
+    },
+    {
+      "item": "score.json 同卷 score.verdict=pass、total_score=89.5，但 migration_verdict=retry（89.5<threshold=90），acceptance.synchronized=false 且 B_face.migration_verdict=null；score.json#/score/regime_check.ok=false 仍未阻断 pass。应以 migration_verdict 单轴驱动终判并回填 B_face/acceptance，消 pass 与 retry 双账。",
+      "clause_no": "U-08",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-06T05:52:28.009094+00:00"
+    },
+    {
+      "item": "score.json#/score/families 的 A/F/H 三族仍 state=manual（6/9/9），理由均称值席采集域 run_dir 不可得；但同卷 artifacts_manifest 记 collection/collection-A/F/H.json present=true、parse_ok=true，A=pass（counts=4）、F=pass（92 匹配/336 扫描）、H=na（称 plan 无 patrol_plan，而 plan.json#/patrol_plan 实有 duty/bod 两节律声明）。应消费三卷回填或改判 A/F/H。",
+      "clause_no": "U-09",
+      "owner": "unassigned",
+      "responsibility_face": "close",
+      "consumed": true,
+      "disposition": "consumed",
+      "effective_at": "2026-12-06T05:52:28.009094+00:00"
+    }
+  ],
+  "upgrade_missing": [],
+  "refill_summary": {
+    "total": 0,
+    "by_status": {},
+    "items_consumed": 0,
+    "digest_rate": null,
+    "items_ok": null,
+    "missing": [],
+    "upgrade_consumed_ledger": 9,
+    "items_consumed_vs_ledger": "mismatch",
+    "opinions_in_count": null,
+    "three_count_same_source": "no-opinions_in"
+  },
+  "divergence_detail": {
+    "pairs_ge2": [
+      {
+        "pair": [
+          "cao",
+          "cfo"
+        ],
+        "object": "a",
+        "delta": 14
+      },
+      {
+        "pair": [
+          "cao",
+          "cfo"
+        ],
+        "object": "b",
+        "delta": 5.25
+      },
+      {
+        "pair": [
+          "cao",
+          "cho"
+        ],
+        "object": "a",
+        "delta": 11
+      },
+      {
+        "pair": [
+          "cao",
+          "cho"
+        ],
+        "object": "b",
+        "delta": 4.85
+      },
+      {
+        "pair": [
+          "cao",
+          "coo"
+        ],
+        "object": "a",
+        "delta": 2.25
+      },
+      {
+        "pair": [
+          "cao",
+          "coo"
+        ],
+        "object": "b",
+        "delta": 25.25
+      },
+      {
+        "pair": [
+          "cao",
+          "cos"
+        ],
+        "object": "a",
+        "delta": 5.25
+      },
+      {
+        "pair": [
+          "cao",
+          "cpo"
+        ],
+        "object": "a",
+        "delta": 3
+      },
+      {
+        "pair": [
+          "cao",
+          "cto"
+        ],
+        "object": "a",
+        "delta": 6.5
+      },
+      {
+        "pair": [
+          "cao",
+          "cto"
+        ],
+        "object": "b",
+        "delta": 8.75
+      },
+      {
+        "pair": [
+          "cfo",
+          "cho"
+        ],
+        "object": "a",
+        "delta": 25
+      },
+      {
+        "pair": [
+          "cfo",
+          "cho"
+        ],
+        "object": "b",
+        "delta": 10.1
+      }
+    ],
+    "count": 38
+  },
+  "wrong_order_verdict_ref": {
+    "ref": "score-skill.json",
+    "present": true,
+    "wrong_order_count": 0,
+    "sk_wrong_order_n": 0,
+    "verdict_present_n": 0,
+    "dce_ok": true
+  },
+  "round_count": null,
+  "evidence_hashes": {
+    "close.json": {
+      "sha256_16": "d43afc2211fa12d3",
+      "sha256": "d43afc2211fa12d37cf5d7cdfd51d1a10a809cfbd4ddabdcce8f45dbdb37c0d9",
+      "run_id": "shift-W49-ignite-20261206T044550Z",
+      "run_id_match": true,
+      "evidence_ref": "close.json@sha256:d43afc2211fa12d37cf5d7cdfd51d1a10a809cfbd4ddabdcce8f45dbdb37c0d9"
+    },
+    "opinions.json": {
+      "sha256_16": "3532442d3bec07a4",
+      "sha256": "3532442d3bec07a46dba7b5e19cd647560937c9eb7cb08068cf548112d5224ae",
+      "run_id": "shift-W49-ignite-20261206T044550Z",
+      "run_id_match": true,
+      "evidence_ref": "opinions.json@sha256:3532442d3bec07a46dba7b5e19cd647560937c9eb7cb08068cf548112d5224ae"
+    },
+    "verify.json": {
+      "sha256_16": "f07ade475166e40a",
+      "sha256": "f07ade475166e40ac81caec690d3ca8e9607178b5c13aa0c2da7c09926aa43a1",
+      "run_id": "shift-W49-ignite-20261206T044550Z",
+      "run_id_match": true,
+      "evidence_ref": "verify.json@sha256:f07ade475166e40ac81caec690d3ca8e9607178b5c13aa0c2da7c09926aa43a1"
+    }
+  },
+  "evidence_hash_recheck": {
+    "ok": true,
+    "mismatch": [],
+    "missing": [],
+    "checked": 2,
+    "excluded": [
+      "close.json"
+    ]
+  },
+  "closure_rate": {
+    "committed": 2,
+    "closed": 2,
+    "rate": 1.0,
+    "by_opinions": {
+      "opinions_in": null,
+      "items_consumed": 0,
+      "digest_rate": null,
+      "basis": "opinions(refill items_consumed/opinions_in)·coo-2"
+    },
+    "retro_closure": {
+      "present": false,
+      "ref": null
+    }
+  },
+  "closure_chain": {
+    "order": {
+      "present": true,
+      "ref": "plan.json"
+    },
+    "dispatch": {
+      "present": true,
+      "ref": "opinions.json"
+    },
+    "score": {
+      "present": true,
+      "ref": "score.json"
+    },
+    "close": {
+      "present": true,
+      "ref": "close.json"
+    },
+    "handoff": {
+      "present": false,
+      "ref": "close.json#handoff_items"
+    }
+  },
+  "three_bindings": {
+    "round_count": null,
+    "charter_ref": null,
+    "runid_origin": null,
+    "all_bound": false
+  },
+  "approval_link": {
+    "chain": {
+      "ruling_state": null,
+      "refusal": null,
+      "prev_run": null
+    },
+    "linked": true,
+    "source": "chain-journal.approval_chain"
+  },
+  "verification_anchor": {
+    "composite_sha256_16": "d3be895ccedda68d",
+    "ordering": "plan→score→opinions→close"
+  },
+  "dispositions": {
+    "by_status": {
+      "open": 2,
+      "consumed": 9
+    },
+    "dual_domain": {
+      "a": 0,
+      "b": 0
+    }
+  },
+  "requirement_trace": {
+    "items": [
+      {
+        "requirement": "plan.json#/agent_readings 的 90 条记录中有 45 条为 fallback_keep_unjudged:agent_call_failed：disposition=keep、family/confidence=null、rationale 为同一模板；evidence_ref 仅有 38 条 evidence:none_markers 与 7 条 expiry_dir/expiry_raw，均无 tree-op/authorization 或件级 sha256 锚；fallback_governance.fast_path_failure_rate=1.0（58/58）、alert.triggered=true。应逐条重跑慢道并补 rationale/evidence_ref。",
+        "fulfilled": true,
+        "evidence": "U-01"
+      },
+      {
+        "requirement": "plan.json#/fallback_governance/batching.beyond_limit_skipped 列 13 棵树（ipd-optimization-20261203 等），batch_size=15、batch_max=3、batches_run=3 封顶；对应 13 条 fallback_keep_unjudged:skipped_over_limit 均 family=null、evidence_ref 仅 slow_path_limit:45、未置 pending_review，无 batch_no/owner/due_at。应解除上限或分轮续跑并逐棵登记批次与到期。",
+        "fulfilled": true,
+        "evidence": "U-02"
+      },
+      {
+        "requirement": "plan.json#/fallback_governance.pending_review 仅 58 件（45 tree + 13 top_level），13 棵 beyond_limit_skipped 不在其中；agent_readings 的 fallback_keep_unjudged 合计 71/90（45+13+13），pending_review 条目仅 tree/domain/disposition/why，缺 batch_no/owner/due_at。应逐件登记续判批次与到期并与 agent_readings 对表。",
+        "fulfilled": true,
+        "evidence": "U-03"
+      },
+      {
+        "requirement": "plan.json#/agent_readings 的 13/13 条顶层件 pending_ledger 记录 evidence_ref 全为 top_level_file_list，rationale 为同一模板，confidence 全 null，仅 disposition=pending_ledger、sanction=封、pending_review=true；无件级路径、sha256_16、行号或 check_time。应逐件引用具体源件证据并补复核时点。",
+        "fulfilled": true,
+        "evidence": "U-04"
+      },
+      {
+        "requirement": "plan.json#/index_drift 记 index_activeTrees=0、index_doneTreesThisWeek=0、plan_migrate=0，note 自认 index 与实盘脱节；migrate=0 仅有 index 旁证，keep 的 58 dir/19 file（合计 77）未与活跃树集实盘对账。应补实盘对账字段并为 migrate=0 落独立证据。",
+        "fulfilled": true,
+        "evidence": "U-05"
+      },
+      {
+        "requirement": "cost-log.jsonl 读取时点 14 行均 cost_channel=unavailable、delta_cny=null、token_fields=unavailable；score.json#/score/cost_attribution channel_ok=false、null_skipped=26、fail_closed_note=轮级成本不可得；dce.json 与 verify.json 的 cost stages（各 13 条）亦全 status=unavailable 且 total_delta_cny=null。应按阶段补 in/out token 与耗时，无法采集时显式落 unavailable_reason 与时间戳。",
+        "fulfilled": true,
+        "evidence": "U-06"
+      },
+      {
+        "requirement": "subjective-score.json#/entries 三条 rationale 均写「七席中位聚合（n=2）」，但 opinions.json 仅 cos-1（10/7/6）与 coo-1（9/6/5）两席、score-skill.json#/final.seats=[cos,coo]，cao/cpo/cto/cho/cfo 五席缺席；条目 3.0/2.0/2.0 与两席分数不同制，聚合/换算口径未落。应按 n=2 改写并显式列缺席五席，或补足七席。",
+        "fulfilled": true,
+        "evidence": "U-07"
+      },
+      {
+        "requirement": "score.json 同卷 score.verdict=pass、total_score=89.5，但 migration_verdict=retry（89.5<threshold=90），acceptance.synchronized=false 且 B_face.migration_verdict=null；score.json#/score/regime_check.ok=false 仍未阻断 pass。应以 migration_verdict 单轴驱动终判并回填 B_face/acceptance，消 pass 与 retry 双账。",
+        "fulfilled": true,
+        "evidence": "U-08"
+      },
+      {
+        "requirement": "score.json#/score/families 的 A/F/H 三族仍 state=manual（6/9/9），理由均称值席采集域 run_dir 不可得；但同卷 artifacts_manifest 记 collection/collection-A/F/H.json present=true、parse_ok=true，A=pass（counts=4）、F=pass（92 匹配/336 扫描）、H=na（称 plan 无 patrol_plan，而 plan.json#/patrol_plan 实有 duty/bod 两节律声明）。应消费三卷回填或改判 A/F/H。",
+        "fulfilled": true,
+        "evidence": "U-09"
+      }
+    ],
+    "unfulfilled": []
+  },
+  "handoff_items": [
+    {
+      "item": "flow：补齐 charter/DP-no 与 handoff 回执，闭合 order→ledger",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "owner_seat": "cos",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "ledger：四账同源并消 run_state/verdict 双账",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "owner_seat": "cos",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "review：补 A/B 双列与 refill 守恒，撤七席虚标",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score-skill.json",
+      "owner_seat": "cos",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "gate：落六项回呈门件并补 BOD→CEO 升级",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/notify_done.json",
+      "owner_seat": "cos",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "anchor-1：终稿后重算哈希并补五件 run_id",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score.json",
+      "owner_seat": "cos",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "anchor-2：七席齐、A/B 双列、分歧与回填机械门",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "owner_seat": "cos",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "anchor-3：三绑与 D-88/D-91 审批链入卷",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "owner_seat": "cos",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "补计划窗口—落卷时点偏差台账",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/plan.json#/window_ledger",
+      "owner_seat": "coo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "红态硬停与终判单轴化",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score.json#/score/regime_check",
+      "owner_seat": "coo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "闭环率按意见消耗复算并补复盘",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json#/closure_rate",
+      "owner_seat": "coo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "补成本通道与七席记录面",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/cost-log.jsonl",
+      "owner_seat": "coo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "重建哈希基线并全卷承载 runId",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/migration-pre-snapshot.json#/items",
+      "owner_seat": "coo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "七席齐、A/B 双列与上轮回填守恒",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/opinions.json#/opinions",
+      "owner_seat": "coo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "三绑与 D-88/D-91 审批链落地",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json#/three_bindings",
+      "owner_seat": "coo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "意见→条款映射与入册 commit 双补，consumed 只由 commit 可达派生",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "owner_seat": "cao",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "score/close 哈希改终写后两遍复算并补 9 件缺 hash",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "owner_seat": "cao",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "补 A/B 双列与上轮 N⇒N 回填表，total=null 不得判 ok",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "owner_seat": "cao",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "消 pass/retry 双账，manual 族改 pending，修 total=9 假复算",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score.json",
+      "owner_seat": "cao",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "补 5 件 run_id、9 件 hash 与 verification_anchor 算法/输入清单",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/manifest.json",
+      "owner_seat": "cao",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "本轮七席独立落卷、A/B 双列与回填守恒入 joint-review",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/opinions.json",
+      "owner_seat": "cao",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "任务书/裁决件三绑与 D-88/D-91 审批链入卷",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/preflight.json",
+      "owner_seat": "cao",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "A｜counts.carry_over=2 与 .shift-ade carry_over_items=[] 不守恒，migrate=0 仅索引旁证",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/plan.json",
+      "owner_seat": "cpo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "B｜requirement_trace 9/9 fulfilled 只挂 U-id，与 upgrade_ledger 9/9 consumed 自证互抬",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "owner_seat": "cpo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "B｜W50 需求池与 W49 逐字节同且索引丢 DEM-018/019/026；W50 task-inventory 17→6 行、族点名节缺失",
+      "target": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W50/company-demand-pool.md",
+      "owner_seat": "cpo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "A｜89.5 pass / migration_verdict retry / score-skill average 70.0 三账并存；deferred 意见被 closure_rate=1.0 计为已闭",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score.json",
+      "owner_seat": "cpo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "A/B｜collection-A/F/H 已产 pass/na 却仍判 manual；H 称 plan 无 patrol_plan 而 plan.json 有 duty/bod；无 exam.json 与逐案标签率",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score.json",
+      "owner_seat": "cpo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "A/B｜close 自哈希 657e≠实测 093a、composite 0b9a≠7baa、artifacts_manifest 4 件 hash 过期且 2 件假 missing",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "owner_seat": "cpo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "A/B｜七席仅 2 席落卷、A/B 双列全 null、refill joint_absent",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score-skill.json",
+      "owner_seat": "cpo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "A｜三绑全空（round_count/charter_ref/runid_origin null）；D-91 not_configured、ruling_receipt.consumed=false",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/preflight.json",
+      "owner_seat": "cpo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "B｜close_evidence_bundle three_pieces_ok=true 与三绑全空/approval_chain null 并存（自证假绿）",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "owner_seat": "cpo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "A｜keep/migrate 分类补实盘基线，消 index_drift 单源",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/plan.json",
+      "owner_seat": "cto",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "B｜消费 collection-A/F/H 并修正 H 的 patrol_plan 判据",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score.json",
+      "owner_seat": "cto",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "A｜W49 索引原地退休补 pre-image 与回滚步骤",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/dce.json",
+      "owner_seat": "cto",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "B｜补 test-report 与 close contract_sync，红面 fail-closed",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "owner_seat": "cto",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "A｜迁移后 source/dest 双读复算并修 glob/改名 dest 解析",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/score_engine.py",
+      "owner_seat": "cto",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "B｜score 与 score_skill 次序对调，I 族判分单源",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/subjective-score.json",
+      "owner_seat": "cto",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "A｜源突变窗口识别，迁移前重拍快照",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/migration-pre-snapshot.json",
+      "owner_seat": "cto",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "B｜成本 6/8 阶段对账与不可得 fail-closed",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/cost-log.jsonl",
+      "owner_seat": "cto",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "B｜dual_form_gate 5 diffs 逐项裁读并设阈值",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/chain-journal.jsonl",
+      "owner_seat": "cto",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "A｜迁移后 dest 指纹入快照，补 runId 与全量 sha",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/migration-pre-snapshot.json",
+      "owner_seat": "cto",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "B｜定稿后重拍 artifacts_manifest 与 evidence_hashes",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score.json",
+      "owner_seat": "cto",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "B｜joint-missing 不得判 seven_seats.ok，补 fail-closed",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json",
+      "owner_seat": "cto",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "B｜preflight 接 prev-runs-root，禁以空根判首拍",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/preflight.json",
+      "owner_seat": "cto",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "handoff receipt=opinions 与 opinion_dispositions=deferred 互斥，2 条收据冒充已交",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json#/handoff_items",
+      "owner_seat": "cho",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "3 次 close_skill 失败重跑无 retry_of，W50 落地归属不可追",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/chain-journal.jsonl",
+      "owner_seat": "cho",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "refill total=null 且未接上轮联合评审 inherited_pending",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json#/refill_summary",
+      "owner_seat": "cho",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "无授权卷面：preflight ceo_ruling=skip 但 migration 已执行",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/preflight.json#/assertions/ceo_ruling",
+      "owner_seat": "cho",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "2/7 席跑十段且 cos 单席 4 次 close_skill",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score-skill.json#/judge_faces/final/seats",
+      "owner_seat": "cho",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "score manifest 记 opinions.json hash 31f0../1851 与实际 4f2f../1843 不符",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score.json#/artifacts_manifest",
+      "owner_seat": "cho",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "ab_columns 两席全 null 且 subjective 写 n=2 冒充七席",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score-skill.json#/ab_columns",
+      "owner_seat": "cho",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "three_bindings 全 false 且 approval_chain 仅空占位",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/close.json#/three_bindings",
+      "owner_seat": "cho",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "migration-pre-snapshot 4 件无 run_id/captured_at，跨周快照不可审",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/migration-pre-snapshot.json",
+      "owner_seat": "cho",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "dce.execution_diff actual=0 掩盖 W50 非本 run 产出",
+      "target": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/dce.json#/execution_diff",
+      "owner_seat": "cho",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "cost_channel 按实测余额探针派生，禁按 env key 单键判可用",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "owner_seat": "cfo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "护栏暂停轮补落读数行与 guard_hits，防触发即失明",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/plan_skill_spawn.py",
+      "owner_seat": "cfo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "轮级成本终稿复算块：verify.cost 6 行快照与 close 8 行对表",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "owner_seat": "cfo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "handoff_items 增下游签收三要素，未签收不计 consumed",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "owner_seat": "cfo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "evidence_hash_recheck 纳入 close 自哈希并在终写后二遍复算",
+      "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
+      "owner_seat": "cfo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "seven_seats.ok 与 missing 联动，partial 态禁发 notify",
+      "target": "/srv/fleet/TriRMC/src/fade001/chain_runner.ts",
+      "owner_seat": "cfo",
+      "receipt": "charter:rN-task-20261206"
+    },
+    {
+      "item": "preflight 按同 run_id 历史 chain_start 判续跑，禁以 no previous run skip 裁决",
+      "target": "/srv/fleet/TriRMC/src/fade001/chain_runner.ts",
+      "owner_seat": "cfo",
+      "receipt": "charter:rN-task-20261206"
+    }
+  ],
+  "fuse_trace": {
+    "cur": "not_configured",
+    "prev": null,
+    "prev_run": null,
+    "changed": false
+  },
+  "close_acceptance": {
+    "schema_version": "1.0.0",
+    "generated_at": "2026-12-06T05:52:28.018218+00:00",
+    "source": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/score.json",
+    "total": 9,
+    "by_family": {
+      "A": 6,
+      "B": 6,
+      "C": 9,
+      "D": 6,
+      "E": 6,
+      "F": 9,
+      "G": 14,
+      "H": 9,
+      "I": 24.5
+    },
+    "max_latency": 0.0
+  },
+  "close_acceptance_check": {
+    "ok": true,
+    "reason": "复算一致"
+  },
+  "patrol_check": {
+    "ok": true,
+    "degraded": true,
+    "reason": "patrol-log 无产出机制（设计缺口）·门降级留痕（WARN·非施工失败）"
+  },
+  "structure_export": {
+    "structural_count": 0,
+    "cap": 4,
+    "cap_ok": true,
+    "escalate": false,
+    "entries": [],
+    "prev_carry_rounds": 0
+  },
+  "runid_origin": "ignite",
+  "charter_ref": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/charter-20261206T052819Z.json",
+  "opinions_in": 2,
+  "items_consumed": 2,
+  "digest_rate": 1.0,
+  "opinion_dispositions": [
+    {
+      "opinion_id": "cos-1",
+      "seat": "cos",
+      "state": "consumed",
+      "owner_seat": "cos",
+      "reason": "charter 收录·item=cos-1",
+      "evidence_ref": "charter-20261206T052819Z.json#items[1]"
+    },
+    {
+      "opinion_id": "coo-1",
+      "seat": "coo",
+      "state": "consumed",
+      "owner_seat": "coo",
+      "reason": "charter 收录·item=coo-1",
+      "evidence_ref": "charter-20261206T052819Z.json#items[8]"
+    }
+  ],
+  "close_evidence_bundle": {
+    "runid_origin": "ignite",
+    "charter_ref": "/srv/fleet/TriRMC/fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z/charter-20261206T052819Z.json",
+    "opinions_in": 2,
+    "approval_chain": {
+      "ts": "2026-12-06T05:46:58.849Z",
+      "event": "approval_chain",
+      "ruling_state": null,
+      "refusal": null,
+      "prev_run": null
+    },
+    "approve": null,
+    "three_pieces_ok": true,
+    "assembled_after_close_fields": true
+  }
+}
