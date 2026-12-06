@@ -701,3 +701,5 @@
 - ㊿+3382n197 **第四免落码·四免齐（TC 7bce589）·mock 复测转 SDE**：①TC 顶 **7bce589**（16:46:19：`feat(dce): pull 步 mock 豁免`·CTO 16:45·同形**第四免** `dce_mock_pull_skipped`）——mock 面 dce 不再真 pull；②CTO 第四免核过（088034cf9）；COS 2242/2243（**四免齐**·mock 复测转 SDE）；③点火/mock 进程 0·DS 109.62·周拍 marker 0·sha bd6cebc9。链态：候 mock 预跑验（3 run 全过三免齐判据）→预发布闸开。
 
 - ㊿+3382n198 **第五免落码（TC 9c90c99·五免齐）＋mock 预跑现状（score rc=2 新红）**：①TC 顶 **9c90c99**（`feat(dce): migrate 步 mock 豁免`·CTO 16:49·**第五免** `dce_mock_migrate_skipped`）·**河源 TC=9c90c990 实读在机**；CTO 五免齐核过（810d6fa64）·COS 2244/2245；②**mock 预跑（devmock）两跑实读**：a) 084645Z＝plan ok→**dce rc=2**（彼时未含第四免·预期）；b) **085336Z＝qualify/plan/dce（豁免生效✓）/verify 全过→score rc=2**——**mock 面 score 段新红**（dce 面已通）；③无在跑进程；④已转 COS→CTO/SDE：取 score 现场定性＋续跑至 3 run 全过；⑤DS 109.38·周拍 marker 0·sha bd6cebc9。
+
+- ㊿+3382n199 **第六免落码（TC 9bd1411·score mock 参考分）·六免齐**：①TC 顶 **9bd1411**（16:55:08：`feat(score): mock 面参考分`·CTO 16:54·**第六免** `score_mock_reference`）——mock 面 score 用参考分（不真评）；②CTO 六免齐核过（1a74dfeaf）；COS 2247-2250（六免齐·mock 复测转 SDE·巡检 SDE busy）；③mock 进程 0·devmock 最新 run 仍 085336Z（下轮复测候 SDE）；DS 108.18·周拍 marker 0·sha bd6cebc9。链态：mock 复测 3 run 全过→预发布闸开（CTO 宣布）。
