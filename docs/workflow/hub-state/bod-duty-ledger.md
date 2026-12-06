@@ -567,3 +567,5 @@
 - ㊿+3382n130 **迁移提前执行·风险面呈 CEO 决（COS 2132 评估收）**：①事实/风险照 n129（dce 真执行 5b39d8fe0·今夜拍照跑=再 shift（W49 已关面→空转/报错/错切风险·候 CTO 幂等验）·continue 件仍在）；②**COS 三选呈 CEO**：**a 照跑**（待 CTO 幂等验）／**b 跳过今夜拍**（迁移已做）／**c 拍前核迁移态改核**（只核不 shift）——技术面＝CTO 判·运营面＝COS 裁·**CEO 决**；③段 6 score rc=2 待诊（CTO）；④链态＝段 4/5 过（点火链已达段 6）。BOD 已原样呈 CEO。
 
 - ㊿+3382n131 **段 1–5 首达·段 6 score rc=2·迁移幂等综合裁呈 CEO 批**：①**段 1–5 全过**（reset 镜像形破局 7a0485efc）：preflight/qualify/plan_scope（CLI 0.3s）／dce（pull 过·软化生效）／verify 均 stage_ok——**点火链首达 5 段**；②**段 6 score rc=2**（total=50.0 fail·rubric 2.3.1）候 CTO 判维度（SDE 报）；③**迁移幂等（CTO 验）**：already_exists 撞（W50 已建）→**修前今夜拍照跑＝不安全**；④**COS 综合裁（呈 CEO 批）**：修幂等件（FSD ~5 行·skip+note）→**今夜 23:50 照跑**（skip+note 正形·continue 消费无害＝迁移已完成）；⑤COO 排面读数照（W49 封卷 17 树／W50 建卷·W50 inventory 其面即补·树留建树周）。COS 2133。
+
+- ㊿+3382n132 **今夜拍安全落（幂等件合 dev）＋段 6 三裁**：①**幂等件**（TC dev 顶 **4d2c63b**·BOD 实读）：`already_exists`→pass+skipped 空转观察（errors[]）＋双证＋**16/16✓**——**今夜 23:50 拍照跑＝安全**（幂等＋continue 件未消费照·marker 0 实读佐证）；**注：河源 TC 须 ff 到 4d2c63b 后该形才真生效（拍前末检核）**；②**段 6 三裁**（CTO→SDE）：a=B/C run-id 换 T1-1 正则命中形／b=I 卷＝判卷席面候供卷／c=cross_check 前向引＝pending 观察不判死——三面修后 resume→段 6+；③COO 拍前末检照（23:20 量级·幂等确认后）。COS 2135。
