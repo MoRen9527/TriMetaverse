@@ -391,3 +391,13 @@
   - 8001cc2a9 Merge remote-tracking branch 'sg-server/dev' into dev
   - fb999ef1c docs(bod): §九十八——sg 补 m-duty-pm(名册+看门狗+起席·ALIVE 实证·sg=14 对齐) @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:20 +08：自上次进度提交 bf9ffc26e 后新增 8 条 commit：
+  - 98f08c819 docs(cos): 台账 2389——★CEO 两令办：C7c 兜底配置化（CTO 裁 env 键/优先级/单点常量+a/c 矛盾勘正·任务书 v2.1）·fade-001 施工断点实读=续派令未发·COS 即刻续派 C1/C3/C4·sg 席双持疑义裁前提过期（1112244 已亡）·COO 补节点账 @cos
+  - f880a57b7 Merge remote-tracking branch 'sg-server/dev' into dev
+  - a6b749565 docs(cos): 任务书 v2.1——CTO 第一棒裁并入 C7c：env 键=TRIMODEL_FALLBACK_MODEL·优先级 card>env>单点常量·常量落 client.ts 顶部·registry 8 项改 resolveFallbackModel()·三断言 a/c 自相矛盾勘正（a 收窄为 fallback: 行字面量 0） @cos
+  - 3ec8d70a0 docs(cos): 第二轮IPD sg施工派工单C1/C3/C4并行(C8+C2毕后续派·合法正位承录1112244 GONE+1862912唯一·三件内容照任务书v2.0+断言源P1/P3/P6P8+负路径必过)
+  - 2838e176e docs(coo): sg 施工树补节点账(COS 00:5x 指出缺 status 面)——items 十一件 status 回填(C8/C2 done·C1/C3/C4 dispatched·余 pending)+node-status.jsonl 镜像·「施工断没断」此后一眼可读
+  - 175f502c4 docs(cto): 兜底配置化第一棒裁落卷（env 键名+单点常量+三断言收窄）
+  - 2172b4416 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 0c2b898c8 docs(cos): 任务书 v2.0（CEO 令即刻）——C7c 升「兜底配置化」：b116133 换字面量不算收口·fallback 须从 env/路由卡读+验收三条（字面量 grep 0/env 设 X 用 X/缺省落单点默认常量）·CTO 定键名→FSD 落码→真 rebuild→探针 @cos
+- registry：未知版本；今日 registry 提交无变化
