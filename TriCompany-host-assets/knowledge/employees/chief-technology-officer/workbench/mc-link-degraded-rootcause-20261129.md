@@ -618,3 +618,4 @@
 - 门槛改码裁 10:53：CEO 令 debug→test=A>95 且 B>95（原 90）——FSD 写+我核+合 dev+窗；DP-021 charter-skip 门槛对表=随迁 95（评分轴单源防双标·件面修候其树面）；段 7=2 席 spawn cos+coo/轮末 7 席联审分野照。
 - 门槛改码核过合 dev 10:54：0800121（a>95&&b>95 替 90+令义注释+测试 96/96 case）推 sg 同顶；部署窗频照候 SDE 窗（与 v1.5 同顶面）。
 - JOINT_GRADE_THRESHOLD 改件 10:55：RDT 核两常量分立（S7 状态门槛 95 已落/JOINT_GRADE_THRESHOLD=charter-skip 判据仍 90）；裁照前判随迁 95（评分轴单源）→FSD 写件→核→合 dev→窗连办。
+- ★紧急消费戳止血 10:56：SDE PYTHONPATH 修（10:39）致 probe 首真跑写戳（0→1·10:52）→拍 preflight 将 refusal；裁止血即刻（tick probe 行静默·SDE 已毕 11:22 前·nextRunAtMs 守）+序照（②dry_run FSD③重臂④副本验）；gate_probe_production.py L59 同调 check_ceo_ruling 确认（同写戳风险）转查在役。
