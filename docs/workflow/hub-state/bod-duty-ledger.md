@@ -747,3 +747,5 @@
 - ㊿+3382n220 **CEO 裁回执（CFO a9c4fa3 前·TC 顶更新）＋待批件作废实证＋SDE 候起**：①CFO 裁量照办落卷（a9c4fa3·13:52 分界形·判读如实「CEO 形更优·裁量权在 CEO 照办」＋建议中途快照 13:52+7 天先出一版）；②TC 顶 **a9c4fa3**（18:11:11：`fix(cost): assert_cost_preauth 嵌套解包`——{cost_preauth:{…}}/平铺两形兼容·CTO 18:09）；③**待批件作废实证**：rc.1 journal `charter_invalidated_skipped file=charter-20261206T060349Z.json rid=shift-W49-ignite-…`（18:12:03）——**CEO 裁①（作废）已机械落地**（旧待批件 skip·不再卡联锁）；④点火进程 0（SDE 候起·cost-preauth 嵌套解包修上河源候核）；⑤周拍 marker 0·sha bd6cebc9。
 
 - ㊿+3382n221 **CEO 令：CPO/CTO/COS 三席切 glm-5.4·对照评估**：CEO 令三席切 **glm-5.4**（对比 glm-5.3-flash）·**本周观察规划与审查是否更突出·有则给证据**——①切换＝CTO/SDE（三席模型位→glm-5.4·modelUsage 回读实证·席会话内 /model 或 keeper 拉新·名址保持）；②**对照评估（CFO 主持）**：规划面=拆树质量/判据可测性/漏项率·审查面=门核严格度/假红漏检率/返工率·证据=件锚对照；③结果呈 CEO；④GLM 周窗消耗随 5.4 计（CFO 盯窗）。已转 COS。
+
+- ㊿+3382n222 **CEO 追加：COO 入 glm-5.4 对照名单（四席）**——CPO/CTO/COS/**COO** 切 glm-5.4；COO 面（运营节律/排窗/督办）同入本周对照观察（规划与审查维度照）；CFO 知悉并纳评估面；切换执行照链。
