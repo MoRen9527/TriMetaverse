@@ -348,3 +348,8 @@
   - 323d49431 Merge remote-tracking branch 'sg-server/dev' into dev
   - d2323615b docs(bod): §九十——双机 27 席切 DS-flash 实施(settings+正门重启)·Seat-Watchdog 正门发现(BOD wt 自造轮子自领)·注册面异常备案·02:52 回切 GLM 预备 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:10 +08：自上次进度提交 6db19d18e 后新增 3 条 commit：
+  - 51aad7f18 docs(bod): §九十二——窗卫生根治三件(-w new/closeOnExit/shell-hygiene)·两轮误伤自领(9席已全复活)·残余混窗候 CEO 处置 @bod
+  - 6bb66be1b Merge remote-tracking branch 'sg-server/dev' into dev
+  - ea23e3e02 docs(bod): §九十一——看门狗窗壳卫生补丁(CEO 两令·真源+部署位同版·首跑清9壳)·时钟标注自领 @bod
+- registry：未知版本；今日 registry 提交无变化
