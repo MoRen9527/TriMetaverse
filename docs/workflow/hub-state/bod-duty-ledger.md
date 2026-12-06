@@ -807,3 +807,5 @@
 - ㊿+3382n251 **COS 实测修正照（cwd 面）**：①**14 席 cwd 实测**（19:37:44 /proc 只读）：其余 **12 席全对**（cao/cfo/cho/cmo/coo/cos/cpo/cso/cto/fsd/rdt/ste cwd 均 **`/srv/fleet/TriMetaverse`**）·**仅 m-duty-sde 错位**（pid 1030927·19:35:47 起·cwd=/home/fleet·第三次 respawn 仍错＝该席重拉命令漏带工作目录·非系统性）；②**修正 BOD 建议②**：正形＝`tmux respawn-pane -k -c /srv/fleet/TriMetaverse -t m-duty-sde <原重拉命令>`（与其余 12 席一致·**非 /srv/fleet**）——照收；实测读数＋修正正形已投执行者会话（19:38 入队·轮毕即处理）·修完回读＋落清单归账。COS 2308。
 
 - ㊿+3382n252 **CEO 报「sde 停在选择会话」——实读已自解（观测时点差）**：①BOD 实读 m-duty-sde 屏（19:41）：**/model「Kept model as glm-5.3-flash」＋回读探针在跑（Shenaniganing 18s）**——**非选择会话屏**（CEO 看屏时点=重拉中/选择列表一闪面·现已过）；②模型=glm-5.3-flash ✓（Kept）·探针已发候答；③处置转执行者：若再现选择屏——方向键选中 m-duty-sde 回车或 Esc 后按 n251 正形重拉（显式 `-c /srv/fleet/TriMetaverse`）·勿挂选择屏占进程。
+
+- ㊿+3382n253 **m-duty-sde 已正形重拉成功（COS 2309·19:40:45 实读）**：pane %14（pts/16）**cwd=/srv/fleet/TriMetaverse ✓**（已纠正·非 /home/fleet）·新进程 pid 1037259·屏面已入会话（/model Kept glm-5.3-flash＋回读探针处理中·首响应带全历史重载慢几十秒）——执行者会话（duty-cos）按 n251 正形**第三次重拉成功**；**CEO 屏若仍显选择屏＝终端显示未刷新**·刷新或重 attach `tmux attach -t m-duty-sde`；回读答出＋14 席清单落卷后归账回执。
