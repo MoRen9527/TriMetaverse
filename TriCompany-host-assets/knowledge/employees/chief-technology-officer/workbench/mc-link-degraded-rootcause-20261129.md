@@ -624,3 +624,4 @@
 - 急红全闭 10:59：SDE 重臂全序（TC ff 9fae60ec4 dry_run 实+移戳+副本验+probe 恢复=只读零消费·11:22 前毕·今晚拍安全）；JGT 常量补笔 bc99c39 核过合 dev（9fae60e/7f5efff/bc99c39 三笔闭环·两自领照：跨仓混读+限路径漏 src）。
 - CEO 提问答卷 11:09：0ed839a2f（119 落点不适用 114 一页内）——四类依据（A 卷面/B 流程代码 TC 仓/C 评分/D 治理）+范围判非能力判（本体源码路径外）+分派建议（A 不分/B COS-COO/C CHO/D CAO-COS·总不新拆树）；转 COS 汇 BOD 呈。
 - ★fe-3 CTO 验 PASS 11:11：59e4142d6（五件全链核 fe2-1 PRD/fe2-2 方案/fe2-3 铸单/fe2-4 施工双批/fe2-5 双卷+部署实证 bc99c398a dist 95 实核）→COS 终验（第二半）→IPD 总收口→报 CEO→fe2-6 点火（CEO 保留）。
+- B5 机械校验件 11:14：CODING 入口闸（assert_stage4_coding 加 dispensed_items_present+dispensed_owners_all 两断·缺/空 fail-closed）+测试 CTX 补+新案三段 18-18 绿——TC d1981cf 推 sg（其门待 ff 生效）。
