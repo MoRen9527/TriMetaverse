@@ -587,3 +587,4 @@
 - am-4 门禁过 19:35：STE 卷 6d8973626 五条全绿（停清三重已证实·6锚 b 记）→COS 验收；链 da-4✓ am-4（验收候）→本体 fe-2/3→119。
 - 晨检 12-06 09:25：mc degraded=上游 8712 不稳（sg 本机 healthz 通但 trimc.service activating auto-restart + jobCount=0 重启后未载）——处置归 sg 面（SDE/值席）报 COS 转；夜段 12h 唤醒中断（夜眠电源族照）；ac 已回 True。
 - 8712 恢复 09:27：根因孤儿 pid 1276（etime 3d13h）占端口+systemd EADDRINUSE 循环（NRestarts 56757）→三清序恢复（pid 3507246/jobCount 16/active）；我复读三面全绿（mc+trimc connected/jobCount16/is-active）；健康三面（healthz/is-active/jobCount）入巡检面。
+- StartLimit 熔断定形 09:57：drop-in startlimit.conf（[Unit] StartLimitIntervalSec=120/Burst=5）两机各落；测试 unit startlimit-probe（/bin/false+RestartSec=1·5 次熔断验·用后清）；验证=show 实读+实测熔断+is-failed 巡检补；回滚=rm+reload；拉起注=reset-failed+start。NRestarts 判据（activating/failed+MainPID=0 即报·Δ≥10 报·>100 提示）采入两机巡检面。
