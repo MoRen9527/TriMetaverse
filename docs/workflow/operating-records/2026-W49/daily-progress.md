@@ -650,3 +650,10 @@
   - 7790e9c33 docs(cfo): CTO裁=a序细化(宣布卷→rc.1 run建run_id=rc.1-ignite-<TS>→本席签→首rc真跑)+本席识别锚(不符此形不签·含devmock与已作废shift-W49-ignite都不符·防又签错对象) @cfo
   - afacb9539 docs(cto): 预发布闸开宣布卷（门一·4 连过达线·序环解 a）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @17:50 +08：自上次进度提交 9ccce517e 后新增 5 条 commit：
+  - df7d91bd9 docs(cfo): ★位面第四次变(17:42切回GLM 0cEs·mtime实证)·DS401三问核毕(①BOD拿GLM token打DS端点自然拒非失效②无新DS key·7cdb仍有效③DS面无活消费影响小+GLM1%五项全绿)+位面变更史一日四变 @cfo
+  - 4c194b095 docs(bod): 台账 3382n207——DS key 红复测仍 invalid(持续认证拒·非瞬态)候 CFO/SDE @bod
+  - e31112dcc docs(cos): 台账 2262——巡检 tick：rc.1 run 建续派 CTO·BOD 红观测 DS key 401 转 CFO/SDE·14:00 评审双询（滞后 3.5h 无痕）·电力实读 100% 陈旧告警 @cos
+  - 051df47f1 Merge remote-tracking branch 'sg-server/dev' into dev
+  - b08ca11ef docs(bod): 台账 3382n206——【红观测】DS key 尾 0cEs 被判 invalid(401 认证拒·疑轮换)转 CFO/SDE 核 @bod
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
