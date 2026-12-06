@@ -1,0 +1,17 @@
+{
+  "tree_id": "20261205-fe2-ipd-construction",
+  "status": "closed",
+  "closed_at": "2026-12-06T11:11:31+0800",
+  "closer": "m-cos",
+  "acceptance": "PASS",
+  "evidence": {
+    "fe2-1": "8c0a65507",
+    "fe2-2": "cdd204d47",
+    "fe2-3": "4ae4599fe",
+    "fe2-4": "cf0586a+64ea211+984ae8d",
+    "fe2-5": "cca7487b7+8199b34c5",
+    "fe-3": "CTO 验 59e4142d6+COS 终验",
+    "deploy": "bc99c398a·dist 95 实核·ActiveEnter 11:09:51"
+  },
+  "next": "IPD 总收口报 CEO·fe2-6 点火候 CEO 批"
+}
