@@ -663,3 +663,5 @@
 - ㊿+3382n178 **联锁负例自测通过（双验齐）＋解冻候 CEO 裁**：①**SDE 复测**：ff TriRMC **d2ad9b05b**（修 ignite 联锁拒绝分支 exit 4·CTO 15:01·原 exit=0 非 fail-closed）；plain ignite 复测 **exit_code=4（期望 4）＋拒读打印 `ignite_refused_pending_charter：待批件未签 1 件`**·进程 0 秒退——**双验齐·负例自测通过 ✓**；**BOD 实读：河源 HEAD=d2ad9b0·点火进程 0**。②**冻结可解候裁（CEO）**——且解冻后 plain 仍被机械拒（待批未签）·只 `--re-verify`（须 `--fix-ref`）例外；重跑照审批形（CTO 建议→COS 裁→首次点火 CEO 批·带锚·窗次照）。COS 2200（里程碑）。
 
 - ㊿+3382n179 **CFO 成本口径定形＋能力边界如实标（COS 2202）**：①**链总账＝窗口①**（1470 msgs／1.11M／0.94M／**7.94 亿**）·联审消耗**不在 transcript**（dsh 独立会话面）·评分段含窗口①不单列·互斥＝①为总；②**今日全量**＝**5528 msgs／cache 31.3 亿／DS 50.03 CNY**；③**能力边界（CFO 如实标）**：**dsh 值席 spawn 消耗其读不到**（不在 transcript＋不在其账户面）→完整账需 **SDE 从 dsh 侧给读数**（已转 SDE 核记账落点）——即「今日 50.03 CNY」仅为可读面·dsh 面另计；④CFO 自认时区坑照（94291fd7f UTC 归一）。
+
+- ㊿+3382n180 **CFO 三账并齐（dsh 小池塘）＋账户面关键追问（COS 2204-2206）**：①CFO 卷 **38eb91c6c**（SDE 核报收＋B 两账对表口径定形：**钱账可读/token 账 SDE 给·两账对表才完整**）＋**★关键追问**：**dsh 经 8460 代理计费落 bigmodel——该账户是否＝本席读的周窗账户**（位断言在账户面的延伸·待 SDE/CTO 证）；②COS 2204（usage 汇总卷件＋账户确认转 SDE）/2205（usage 汇总＋账户半答转 CFO）/2206（**CFO 三账并齐·dsh 小池塘·能力边界升级**）；③本拍：点火进程 0（冻结态照）·TC 1e71aa4/TriRMC 160dcda 无变化·DS **119.39**·周拍 marker 0·sha bd6cebc9。
