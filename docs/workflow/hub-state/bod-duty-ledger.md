@@ -715,3 +715,5 @@
 - ㊿+3382n204 **★4 连过＋隔离正形（门一 3/4·候 CFO ③签）**：①SDE：**第 4 跑全过**（3.3min·**4 连过超判据**）＋**隔离正形**（真面 devmock 件=0／mock 面 0 新件〔skip 面零产物〕）——4f4fe24 双面复测成；②**门一四件＝3/4✓**（①3 连过 ②mock 达线 ④技术门）——**候 ③CFO 预授权首 rc 签**（已转 CFO；签出即四件齐→CTO 宣布卷落「预发布闸开」·宣布窗今晚照）；③CTO 4 连过加隔离正形落卷（5cba5c17c）；COS 2258；④mock 进程 7·DS 98.18·周拍 marker 0·sha bd6cebc9。
 
 - ㊿+3382n205 **★★预发布闸开（CTO 宣布卷 afacb9539·BOD 实读在卷）**：①CTO 序环解 a 落卷：`trees/bigloop-interconnect-20261205/cto-prerelease-gate-open-20261206.md`（2081B·17:30）；②**四件面**：①修复冻结＝**4 连过达** ②mock 达线达 ③CFO 预授权＝件形齐·**签候 rc.1 run 建后** ④技术门达；③**序**：宣布→**rc.1 run 建**（`rc.1-ignite-<TS>` 形＋转号 `-rc.1`）→**CFO 签**→**首 rc 真跑**→COS 验→报 CEO；④**fade-001 研发→预发布受控推进＝闸开**（呈 CEO 知情照·COS 2261）。
+
+- ㊿+3382n206 **【红观测】DS balance API 认证拒（key 尾 0cEs invalid）**：①BOD 实测：`{"error":{"message":"Authentication Fails, Your api key: ****0cEs is invalid","code":"authentication_error"}}`——**现役 settings.json `ANTHROPIC_AUTH_TOKEN`（尾 0cEs）被判 invalid**（服务面活·401 认证拒·非网络面）；②与 CFO 所记 7cdb 不一致＝**疑 key 已轮换/被改**——已转 CFO/SDE 核（轮换时点/新 key 位/受影响面）；③**影响面**：本机 dev 面席位若仍走 DS 则须换 key 恢复；sg/河源已切 GLM 不受影响（BOD 本席亦在影响面）；④rc.1 run 尚未建（闸开序候）·点火进程 0·周拍 marker 0·sha bd6cebc9。
