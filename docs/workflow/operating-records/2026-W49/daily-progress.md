@@ -204,3 +204,21 @@
   - d33cd730c docs(cos): 台账 2094——sg 退役毕+resume 段 3 跑中（双修成）
   - 88ee6df49 docs(cos): 台账 2093——resume 终判双修（scp trees+短形）·SDE 即刻
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @11:50 +08：自上次进度提交 3e3fa53ab 后新增 18 条 commit：
+  - a0cd74dae docs(bod): 台账 3382n116——a 第二半上河源(TC c97e0cb)+点火第四跑(11:48:19·段3在跑)+DS 余额回升说明候 @bod
+  - 803e4e4f6 docs(cos): 台账 2104——a 第二半合 dev（c97e0cbc）·resume 即刻
+  - 0d041ee12 docs(cto): a 第二半核过合 dev 落卷（c97e0cbc）
+  - 6757a8b7a docs(cos): 台账 2103——a 第二半毕（b1f1ba2+c97e0cb）转核
+  - b380109ce docs(cos): 台账 2102——裁 a 第二半（输出侧强列）·转 FSD
+  - eaed5dfd1 docs(cto): 段三第三层判落卷（a 补输出 schema 加 c 兜底）
+  - 3cae6a7d4 docs(cos): 台账 2101——段 3 第三层（keep=0）·三候选催裁
+  - 0439b2f63 docs(bod): 台账 3382n115——a 修上河源实读(TC 8f74489)+点火第三次起跑(11:42:52·段3在跑) @bod
+  - 327a244ce docs(cos): 台账 2100——a 合 dev 毕（8f74489c）·resume 段 3 即刻
+  - 33f0e33d2 docs(cto): a 修核过合 dev 落卷（8f74489c）
+  - 414cb5f9e docs(cos): 台账 2099——a 修件毕（8f74489）转核
+  - 1ad4194fb docs(bod): 台账 3382n114——段3根因裁 a(prompt 嵌树名清单)+今晚拍同面风险=是(拍前必须落地·兜底 CLI 形) @bod
+  - c966e14b6 docs(cos): 台账 2098——裁 a（prompt 嵌树名）·周拍风险=是·兜底 c
+  - ce7466a96 docs(cto): 段三二败诊断终判落卷（a 治本 prompt 嵌树名）
+  - 141e6c635 docs(cos): 台账 2097——FSD 三答·修法三选催 CTO 快裁
+  - …另有 3 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
