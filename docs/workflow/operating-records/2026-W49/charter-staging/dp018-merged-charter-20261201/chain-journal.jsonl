@@ -1,0 +1,14 @@
+{"event": "seat_wake", "seat": "m-cos", "task_id": "TC-20261201-002", "at": "2026-12-02T01:29:10Z"}
+{"event": "charter_dispatched", "task_id": "TC-20261201-002", "seat": "m-cos", "items": 11, "at": "2026-12-02T01:29:10Z"}
+{"event": "seat_wake", "seat": "m-coo", "task_id": "TC-20261201-002", "at": "2026-12-02T01:29:10Z"}
+{"event": "charter_dispatched", "task_id": "TC-20261201-002", "seat": "m-coo", "items": 13, "at": "2026-12-02T01:29:10Z"}
+{"event": "seat_wake", "seat": "m-cao", "task_id": "TC-20261201-002", "at": "2026-12-02T01:29:10Z"}
+{"event": "charter_dispatched", "task_id": "TC-20261201-002", "seat": "m-cao", "items": 8, "at": "2026-12-02T01:29:10Z"}
+{"event": "seat_wake", "seat": "m-cpo", "task_id": "TC-20261201-002", "at": "2026-12-02T01:29:10Z"}
+{"event": "charter_dispatched", "task_id": "TC-20261201-002", "seat": "m-cpo", "items": 15, "at": "2026-12-02T01:29:10Z"}
+{"event": "seat_wake", "seat": "m-cto", "task_id": "TC-20261201-002", "at": "2026-12-02T01:29:10Z"}
+{"event": "charter_dispatched", "task_id": "TC-20261201-002", "seat": "m-cto", "items": 47, "at": "2026-12-02T01:29:10Z"}
+{"event": "seat_wake", "seat": "m-cho", "task_id": "TC-20261201-002", "at": "2026-12-02T01:29:10Z"}
+{"event": "charter_dispatched", "task_id": "TC-20261201-002", "seat": "m-cho", "items": 16, "at": "2026-12-02T01:29:10Z"}
+{"event": "seat_wake", "seat": "m-cfo", "task_id": "TC-20261201-002", "at": "2026-12-02T01:29:10Z"}
+{"event": "charter_dispatched", "task_id": "TC-20261201-002", "seat": "m-cfo", "items": 9, "at": "2026-12-02T01:29:10Z"}

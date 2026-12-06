@@ -15,32 +15,32 @@
       "title": "A｜close 终卷前重读 manifest 红面，禁 close 早于 manifest 导致漏停",
       "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
       "verify": "jq 断言 manifest.close_contract.ok=false 时 close.run_state≠succeeded 且 notify.status≠sent；注入 total=0/to=[] 负例 close 返回 rc=2 且 stop_record 非空。",
-      "status": "in_progress",
-      "evidence": "dispatched to FSD (coo-to-fsd-construction-order-20261202.md@497c307e8)"
+      "status": "pending_approval",
+      "evidence": "patches/coo-1-9-11-close-fixes.patch (FSD 交付·候COS apply)"
     },
     {
       "opinion_id": "coo-6",
       "title": "A｜tree-facts 补64hex全量hash与run_id/逐文件manifest",
       "target": "/srv/fleet/TriCompany/runtime/cognition/plan_enricher.py",
       "verify": "jq 断言9树sha256长度=64、files覆盖file_count、tree-facts.run_id与run_id同值、migrate dest_observed.path在盘或missing_dest非空；改一字节负例hash不符。",
-      "status": "in_progress",
-      "evidence": "dispatched to FSD (coo-to-fsd-construction-order-20261202.md@497c307e8)"
+      "status": "pending_approval",
+      "evidence": "patches/coo-6-treefacts-fullhash.patch (FSD 交付·候COS apply)·差集形(64hex全量+run_id+逐文件manifest·eba8ad8部分覆盖差集)"
     },
     {
       "opinion_id": "coo-9",
       "title": "B｜close 读上轮62条opinions建refill，禁joint未生成即记0",
       "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
       "verify": "jq 断言 refill_summary.prev_total=62、current_total=2、items长度=62、missing为空或显式列；joint-review.json缺席时refill_pending=true；注入prev_total=62/items=0负例close fail。",
-      "status": "in_progress",
-      "evidence": "dispatched to FSD (coo-to-fsd-construction-order-20261202.md@497c307e8)"
+      "status": "pending_approval",
+      "evidence": "patches/coo-1-9-11-close-fixes.patch (FSD 交付·候COS apply)"
     },
     {
       "opinion_id": "coo-11",
       "title": "B｜close_evidence_bundle 在 close_fields 之后装配并补 approval_chain 事件",
       "target": "/srv/fleet/TriCompany/runtime/cognition/close_skill_spawn.py",
       "verify": "jq 断言 close_evidence_bundle四字段非null且three_pieces_ok=true，或close.run_state=partial；chain-journal含approval_chain且ruling_receipt.consumed=true；注入bundle三空负例notify.status≠sent。",
-      "status": "in_progress",
-      "evidence": "dispatched to FSD (coo-to-fsd-construction-order-20261202.md@497c307e8)"
+      "status": "pending_approval",
+      "evidence": "patches/coo-1-9-11-close-fixes.patch (FSD 交付·候COS apply)"
     },
     {
       "opinion_id": "exp-coo-coo-a1",
@@ -111,6 +111,6 @@
     }
   ],
   "card_at": "2026-12-02T01:29:10Z",
-  "backfilled_at": "2026-12-02T15:36:08+08:00",
-  "backfilled_by": "m-coo"
+  "backfilled_at": "2026-12-02T23:53:52+08:00",
+  "backfilled_by": "m-coo(2nd)"
 }
