@@ -1722,3 +1722,41 @@
   - **本席待办**：**码生效后**（`FADE_MOCK`/journal mock 字段随码落）→ 本席按标记分账写入 → **两文件各自独立对表**。
 
 〔落款 2026-12-06T15:32:20+0800 现查〕
+
+## 2026-12-06（周六）16:25 **cost-preauth.json 件面定形（CFO 主·版本分层门一真跑准入）**
+- **背景（SDE 实测）**：plain ignite `exit=4`=`cost_preauth_missing`——**cost_preauth 新门工作 ✓**·**研发 mock 面免**（`FADE_MOCK`+`devmock` 前缀=`mock_exempt`）。
+- **★本席定形四要件（会同 CTO 码面判据）**：
+  **①件形（JSON·落 run_dir/cost-preauth.json）**：
+  ```json
+  {
+    "cost_preauth": {
+      "version": "1.0",
+      "run_id": "<精确匹配·不匹配即 mismatch>",
+      "version_tier": "prerelease",
+      "cap_cny": 10.0,
+      "issued_at": "<date 现查原值>",
+      "expires_at": "<issued_at + 4h>",
+      "issued_by": "m-cfo",
+      "signed_at": "<date 现查原值·D-47 原值整串>",
+      "basis": "CEO 版本分层批·预发布真跑准入",
+      "stop_condition": "cap_exceeded OR expired OR run_id_mismatch"
+    }
+  }
+  ```
+  **②出件时点**：**预发布 run 启动前·本席签出**（run 前落件·run 中不补签）。
+  **③放置位**：**`<run_dir>/cost-preauth.json`**（**跟 run 走·非全局位**）——理由=**一 run 一授权·不跨 run 复用**。
+  **④失效判据（四态）**：
+  | 态 | 判据 | 错误码 |
+  |---|---|---|
+  | 缺失 | 文件不存在 | `cost_preauth_missing`（SDE 已实测） |
+  | **过期** | now > `expires_at` | `cost_preauth_expired` |
+  | **超限** | 消耗 > `cap_cny` | `cost_cap_exceeded` |
+  | **不匹配** | run_id 不符 | `cost_preauth_mismatch` |
+- **★三条设计理由（本席给 CTO 码面核）**：
+  1. **默认 4h 期限**：预发布 run 通常 <4h·超期即失效**防「签了忘了」**
+  2. **一 run 一授权**：**不复用**·防「签一次跑十轮」
+  3. **version_tier 必填**：**强制区分**·防「预发布授权被用在生产」
+- **★mock_exempt 面照（研发免）**：`FADE_MOCK=1` 或 `devmock` 前缀 → **不走本件**（零成本面不需预授权）。
+- **落照**：形出 → CTO 码面核 → 落照。
+
+〔落款 2026-12-06T16:25:35+0800 现查〕
