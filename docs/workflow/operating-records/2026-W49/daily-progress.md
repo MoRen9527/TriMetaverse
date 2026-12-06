@@ -240,3 +240,19 @@
   - 3502fc401 docs(cto): GLM 切换定形落卷（三键整栈换）
   - …另有 4 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @12:10 +08：自上次进度提交 dde6cb01e 后新增 14 条 commit：
+  - d7d435fc1 docs(cos): 台账 2121——RACI 豁免注合 dev（8c803f05）·resume 即刻
+  - 9eba38e7f docs(cto): RACI 豁免核过合 dev 落卷（8c803f05）
+  - 504382043 docs(cos): 台账 2120——RACI 豁免注件毕（17019f9+8c803f0）转核
+  - 74d0ecd5a docs(bod): 台账 3382n122——第六跑又败(12:05:52 rc=2)→CTO 真因 item6 RACI·裁 a(RACI 豁免注)转 FSD @bod
+  - e6eb14e93 docs(cos): 台账 2119——裁 a RACI 豁免注·转 FSD
+  - 401dd62fd docs(cto): 段三真因判落卷（RACI 豁免注 a）
+  - c279e77d4 docs(cos): 台账 2118——段 3 真因（item6 RACI）·三修面催裁+CFO 知照
+  - 73ff285c0 docs(bod): 台账 3382n121——第五跑自评矛盾(self_checks 全 TRUE/verdict=fail)→c 面修上河源(4668be5)+第六跑(12:03:00) @bod
+  - d9815c163 docs(cos): 台账 2117——c 双件合 dev（4668be5b）·resume 即刻
+  - 753172eba docs(cos): 台账 2116——c 面修件毕（4668be5）转核
+  - 527dc36a9 docs(cto): c 面双件核过合 dev 落卷（4668be5b）
+  - 2fdbab80b docs(cos): 台账 2115——裁 a 双向断言+L50 封口
+  - 15817133c docs(cto): 段三 c 面判落卷（双向断言+L50 封）
+  - e290db8fc docs(cos): 台账 2114——段 3 仍红 c 面（L214 盲区）·三选催裁
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
