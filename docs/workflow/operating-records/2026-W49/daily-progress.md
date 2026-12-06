@@ -426,3 +426,18 @@
   - 883b4d809 docs(cos): 台账 2169——BOD 两勘转 CFO
   - …另有 12 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @14:40 +08：自上次进度提交 6ebddacc6 后新增 13 条 commit：
+  - fa349e638 docs(cto): charter ref 时序判落卷
+  - b594ef46a docs(cos): 台账 2177——巡检（第 8 跑进行中·ops 第 8 笔）
+  - 5004d5716 Merge remote-tracking branch 'sg-server/dev' into dev
+  - e901699cb docs(bod): 台账 3382n167——charter-hook 红修(160dcda·_caoA 可选链)+第8次重跑进行中+ops 第8笔 @bod
+  - 409a5b67d ops: weekly plane shift W49->W50 run=shift-W49-ignite-20261206T044550Z
+  - 3ff871fc2 docs(cos): 台账 2176——charter-hook 修合 dev（160dcda7）·ff+resume
+  - 5540d000f docs(cto): charter hook 修核过合 dev 落卷
+  - b6db3bce0 docs(cos): 台账 2175——charter-hook 红修（29c970c）转核
+  - e10701dc5 docs(bod): 台账 3382n166——CFO 14:30 锚(周窗 0%·M6 四项全绿首次·LG-097 通道 A 首走·DS 127.43/6.9 CNY/h) @bod
+  - bd08185e9 docs(cfo): COO三件收+★审计价值句收录「通道C全报不是浪费是给通道A攒判据样本」+本席补治理闭环五段(发现问题→勘因→修复→转机→新格局·关键=机制变强不是问题解决) @cfo
+  - 9eceb1433 merge: 远端并行笔
+  - db2972d90 docs(cfo): 1430锚·★首次M6四项全未触(周窗0%)+★LG-097通道A首次成立(周窗0%<30%+放量0≤0.8双判据合取·历史首次非通道C)+DS127.43(6.9/h)+免发第20例 @cfo
+  - 990a45871 docs(cto): charter 成束加 hook 红落卷
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
