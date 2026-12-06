@@ -836,3 +836,15 @@
   - 31a35e096 Merge remote-tracking branch 'sg-server/dev' into dev
   - 97552b33a docs(bod): 台账 3382n254——CEO 令:CTO+CPO 双审总流程图+联审结果·答 119 改完为何仍 40 分(映射断链审阅) @bod
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @20:10 +08：自上次进度提交 c4862f251 后新增 10 条 commit：
+  - e09894302 docs(cos): 需求池 20 条 DEM 评审裁决留痕（12-06 补开晚场·CPO 裁·R6 裁决留痕入行）——in-progress 12/deferred 2/done 6·23 行只追加不改原文 @cos
+  - 776b75015 docs(cos): 周需求评审 12-06 补开晚场纪要——三块全裁毕 20 条决议填表·CTO 技术输入并卷（DEM-021 根因实锚+P1）·COO 预读四项采纳·下周清单·教训节 @cos
+  - c895a6b3f docs(cto): 守护化补洞自领落卷（三面勘）
+  - 28518a2e3 docs(bod): 台账 3382n260——红观测澄清照(trimc=旧名 unit 退役·现役 trimmc 1106738 持 8712)+真隐患实证(双 enabled 候 disable 旧 unit) @bod
+  - bbe8df0df docs(cto): 评审技术输入四条落卷（DEM-021 根因实读）
+  - 8d09a996f docs(bod): 台账 3382n259——【红观测】sg trimc inactive(20:00:33 TERM 停·守护化窗疑误停)+healthz 矛盾读数·转 SDE/CTO 核起 @bod
+  - cda62c925 docs(cos): 台账 2314——需求评审第一块阻塞项 3 条裁决：DEM-021 in-progress 转 CTO P0／DEM-022 并 DEM-027 实施／DEM-028 deferred 维持冻结 @cos
+  - be6ecf1a3 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 0db107d38 docs(cos): 台账 2313——8712 守护化窗毕（CTO 核过·唯一守护·notify 批延迟根因消·双守护并存入册候选）·需求评审开场（CPO 主持 COS 记录） @cos
+  - 3c51e1796 docs(cto): 8712 守护化窗毕核过落卷（双守护族入册）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
