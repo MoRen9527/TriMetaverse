@@ -386,3 +386,8 @@
   - e9ed89897 docs(bod): 台账 3382n147——CEO 三令(周形 2026-W50/charter→需求说明书/点火仅一次-6 次同 run 重跑解释) @bod
   - …另有 3 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @14:00 +08：自上次进度提交 6e9a458a0 后新增 3 条 commit：
+  - 5aeeeaa89 docs(cos): 台账 2161——巡检（第 7 跑十段全过·联审跑）
+  - adf2e4964 Merge remote-tracking branch 'sg-server/dev' into dev
+  - ca06a2f80 docs(bod): 台账 3382n152——第7跑十段全过(close 回归闭·chain_end ok)+联审在跑 @bod
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
