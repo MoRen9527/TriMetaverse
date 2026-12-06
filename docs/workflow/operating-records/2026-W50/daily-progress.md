@@ -382,3 +382,12 @@
   - 3ba492859 Merge remote-tracking branch 'sg-server/dev' into dev
   - e6fcc8959 docs(bod): §九十七——sg 13 席功能实测 13/13 ALIVE(含修 sde picker)·sg 复活链同形缺陷实证 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:00 +08：自上次进度提交 c3a13d42e 后新增 7 条 commit：
+  - 2254ed39d docs(cos): 台账 2388——巡检 tick：全席 idle·自上一拍无新增重启（BOD「重拉后复归零动作」初证）·无需续派 @cos
+  - 84af60b6c docs(cos): 台账 2387——BOD 三点对齐（三态分支已落本机照抄/·-n 清零风险确认）·★COS 观察自纠：重启频度主因=BOD 事故链非看门狗节奏（归因未排除已知事故源即指向机制=错误） @cos
+  - 47986f3db docs(cos): 台账 2386——CTO 复核 sg 看门狗过·关键技术注=-n 纯注册=上下文清零（今夜 13 席靠 UUID 形保住）·明日修须落 count==1→--resume id·验收补 transcript 同 id 续写 @cos
+  - 01f6e019f docs(cto): sg 看门狗改动复核落卷
+  - 61a0d7486 docs(cos): 台账 2385——sg 补 PM 席（seats 13→14+watchdog SEATS 追加·实测 ALIVE）·明日 sg 同形修范围扩 14 席全量·看门狗改动呈 CTO 知悉 @cos
+  - 8001cc2a9 Merge remote-tracking branch 'sg-server/dev' into dev
+  - fb999ef1c docs(bod): §九十八——sg 补 m-duty-pm(名册+看门狗+起席·ALIVE 实证·sg=14 对齐) @bod
+- registry：未知版本；今日 registry 提交无变化
