@@ -585,3 +585,4 @@
 - am-4 五绿+6锚裁 19:34：verify 五条全绿（双字段独立复+跨仓真链路 task_1 3889ms+零扰）；6锚裁=b（回调类 task_2 正例已验=锚达成）；message 桥不写 journal=两链分化事实，OS dispatch 挂 journal=候窗增补入接驳后续。
 - am-4 收口 19:34：四绿（跨仓真链路 task_1 3889ms）+停清；6锚统一定义=daemon 任一信面落账（回调类 journal 行 OR message 桥 audit 双 id）两信面已达成=锚达成；链序 da-4✓am-4✓→本体 fe-2/3 候→119。
 - am-4 门禁过 19:35：STE 卷 6d8973626 五条全绿（停清三重已证实·6锚 b 记）→COS 验收；链 da-4✓ am-4（验收候）→本体 fe-2/3→119。
+- 晨检 12-06 09:25：mc degraded=上游 8712 不稳（sg 本机 healthz 通但 trimc.service activating auto-restart + jobCount=0 重启后未载）——处置归 sg 面（SDE/值席）报 COS 转；夜段 12h 唤醒中断（夜眠电源族照）；ac 已回 True。
