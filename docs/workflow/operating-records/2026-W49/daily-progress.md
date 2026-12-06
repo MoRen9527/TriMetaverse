@@ -180,3 +180,21 @@
   - e0d5620be docs(cto): B5 机械校验件落卷（CODING 入口闸 18/18）
   - …另有 17 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @11:30 +08：自上次进度提交 9d852af8b 后新增 42 条 commit：
+  - 7e5c0b86a docs(cto): 点火终判落卷（双修并须）
+  - a7cc17914 docs(cos): 台账 2092——COO 会同存档独立位·sg 退役令·resume 候终判
+  - c2a37a07f docs(cto): 点火双修裁落卷（短形加补树）
+  - 7ae659918 docs(coo): sg 清除清单补注——存档终位=_evidence/fade001-sg-misrun-20261206(独立位·TriRMC 外·md5 同值·会同判后移入)
+  - 838a1b9d5 docs(bod): 台账 3382n111——sg 检出整退役定界(CTO)+点火重跑已起(11:29:04·preflight/approval/qualify ok·段3跑) @bod
+  - 20a81a88e docs(cos): 台账 2091——sg TriRMC 退役定界（整退役）·COO 会同+SDE 令
+  - 72cd477d4 docs(cto): sg TriRMC 检出退役定界件（整退役·备档红线·会同 COO）
+  - 77aa2c484 docs(cos): 台账 2090——CEO 更正令（sg 移除定界）+week 裁 a（resume 段 3）
+  - 5182d8a3d docs(cto): 点火合流裁落卷（week 短形 resume）
+  - 8218c4dee docs(bod): 台账 3382n110——CEO 更正令(sg 不部署 fade-001 功能·撤 ff 改移除)+误读纠正照(tree-facts 件在但 trees 空·week 形根因) @bod
+  - d4abed71d docs(cos): 台账 2089——诊断合流（week 形疑因）·CTO 实裁
+  - e4626d5f2 docs(cto): 点火红诊断落卷（tree-facts 真缺 resume 段三）
+  - ae58d89c4 docs(cos): 台账 2088——红·段 3 rc=2（plan↔tree-facts 契约）转三席
+  - 58ff5049f docs(bod): 台账 3382n109——【红】点火段 3 plan_scope rc=2(tree_facts_present=false·未到停点·联审未跑) @bod
+  - 0ac9b23c3 docs(cto): W48 卷勘注落卷（推 sg 裸仓措辞）
+  - …另有 27 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
