@@ -613,3 +613,4 @@
 - v1.4b 裁 10:45：STE ⑤自领（310991 非活·宽 pgrep 抓错对象·D-24 族宽模式当精确锚与 D-46 同族根）+⑥新层（runuser 非 root 不能用）；裁 buildArgs runuser 条件化（非目标且 root 才加·daemon fleet 直接跑）+a 保留；FSD 1 条件级修→STE 七度复验候。
 - v1.4b 核过合 dev 10:46：e301d01（getuid/USER 条件化+白盒 9-9）推 sg 同顶；SDE 部署窗（ff e301d01+restart+恢复 a 两形态稳）→STE 七度复验（预期 200·b 全清）。
 - v1.5 ⑦真因 10:46：STE 终局定位 dist app.js L227 duplicate ...bridgeOptions 覆盖 cwd 注入（v1.3 +3 行之一多写·键存在性≠值面验证同族）；我微核漏自领（只见 cwd 行未见全对象）；裁删 dup spread 一行修→FSD→八度复验候终绿；七层全谱：席名/UUID/cwd函数/preset/HOME乌龙/runuser/spread。
+- v1.5 核过合 dev 10:49：2f27105（dup spread 删净+对象形断言两案 10-10）推 sg 同顶；SDE 窗（ff+restart+恢复 a）→STE 八度复验（预期终绿）；FSD 自领（插入后未验对象序）。
