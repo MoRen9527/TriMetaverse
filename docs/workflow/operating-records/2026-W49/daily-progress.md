@@ -593,3 +593,21 @@
   - 498f3f551 merge: 远端并行笔
   - b3c758e40 docs(cto): mock run-id 形裁落卷
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @17:00 +08：自上次进度提交 af0e3b240 后新增 18 条 commit：
+  - d6d887902 docs(bod): 台账 3382n199——第六免落码(TC 9bd1411 score mock 参考分)·六免齐·mock 复测候 @bod
+  - 5bac9d01e docs(cos): 台账 2250——巡检（SDE busy·六免复测·里程碑笔）
+  - 404e421d6 docs(cos): 台账 2249——六免齐核过·mock 复测转 SDE
+  - dc1825e25 docs(cos): 台账 2248——score 第六免毕·六免齐
+  - 1a74dfeaf docs(cto): score 第六免核过落卷（六免齐）
+  - 158ba5242 docs(cos): 台账 2247——mock score 参考分定性（第六免）·FSD 修件
+  - 9c5c060cb docs(cto): score 第六免定性落卷
+  - 923662860 docs(cos): 台账 2246——mock score 新红·定性+现场取+持续预跑
+  - fc8af9c9a Merge remote-tracking branch 'sg-server/dev' into dev
+  - fabea32d3 docs(bod): 台账 3382n198——第五免落码(TC 9c90c99·五免齐)+mock 预跑 dce 通/score rc=2 新红转诊 @bod
+  - b478b65c4 Merge branch 'dev' of ssh://47.245.122.61/srv/git/TriMetaverse into dev
+  - e20ee8e5f docs(cos): 台账 2245——五免齐核过·mock 复测转 SDE
+  - 810d6fa64 docs(cto): 第五免核过落卷（9c90c99·五免齐）
+  - 58b680d6b docs(cos): 台账 2244——migrate 第五免毕·五免齐
+  - 3bcf78b45 merge: 远端并行笔
+  - …另有 3 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
