@@ -760,3 +760,19 @@
   - c38a8ad5f Merge remote-tracking branch 'sg-server/dev' into dev
   - 5d943d0e3 docs(cos): 台账 2291——★rc.1 换停码 rc=3=COS 读码定性 diverge 断言（left>0 本地领先）·指向 hotfix 支检出 ahead dev 2·处置候 CTO 裁 @cos
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @19:10 +08：自上次进度提交 59887cdec 后新增 14 条 commit：
+  - 622269288 docs(cto): f3c848f 核过落卷（tier 隔离+X）
+  - f4ca2e230 docs(bod): 台账 3382n241——DS 段现金账补记(两天 115.79 CNY·9.5 CNY/h)+tc 顶 f3c848f 作废件 prev 排除 @bod
+  - a8659509c docs(cfo): 时长口径更正入卷(本机DS段=51.2h非43.5h·12-06日期串了·均速2.26非2.7)+★DS段115.76两天漏记入卷(此前全记GLM面·DS段是更直接现金账)·建议随周报补记呈CEO @cfo
+  - c0ca80f93 docs(cos): 台账 2298——★DS 消耗归因判别实验定谳（95.15 持平·源=本机白天 DS 段·COS 推断证伪如实更正呈报）·rc.1 候 tier 隔离修放行 @cos
+  - d3f264c14 docs(bod): 台账 3382n240——更正呈报(sg 席烧 DS 证伪撤回·消耗源=本机 43h DS 段)+rc.1 tier 隔离修中 @bod
+  - eb5f51b69 docs(cos): 台账 2297——r8 全断言读数仅余 ceo_ruling 一道·COS 拦重起成立（93df272 不覆盖无 manifest prev·改 tier 隔离）·CEO 更正口径投 sg·DS 归因三候选+判别实验 @cos
+  - 8665145c0 docs(cto): 判据缺口自领落卷（tier 隔离改正·止剥洋葱读数）
+  - bcf58830a docs(bod): 台账 3382n239——COS 照办回执+坑预知(老 tmux shell env 继承=半切态风险·重拉须显式重建 env) @bod
+  - 44c312041 docs(cto): rc.1 r8 定谳裁 b 落卷（prerelease prev 豁免）
+  - 73fb478ce docs(bod): 台账 3382n238——CEO 口径:重启 sg 14 席生效·执行形更正(退旧+keeper 拉新·与 clear 试点合并) @bod
+  - a40a15dc2 docs(cos): 台账 2296——DS 余额代读 95.15 CNY（绿区·令五闸门读数齐）·转 CFO 拆入账/消耗两线·转 COO 候 rc.1 毕即切 @cos
+  - 118902e3c Merge remote-tracking branch 'sg-server/dev' into dev
+  - ff0092474 docs(cos): 台账 2295——巡检 tick：sg 值班 COS 令四执行中·★CFO 重大勘正「DS 面无活消费」撤（74.54 CNY/46h 疑 sg 老进程·配置切≠活体切） @cos
+  - 69a422bbe docs(cfo): ★★重大勘正入卷——「DS面无活消费」错(COS活体实读sg老进程12-02起仍跑DS flash·配置面切了≠活体切了·与沉默不是信息/位面会变同族第四层)+数值链支持推断(74.54与本机量级不符大头来自sg)+三条修正+候令四清单归因 @cfo
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
