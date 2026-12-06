@@ -541,3 +541,5 @@
 - ㊿+3382n117 **CEO 令（充值对账＋sg 切 glm-5.3-flash·13:52 周额度重置前用掉）**：①CEO 确认**充值 100**——DS 余额跳变（54.56→153.26）**对账闭环**（前问销账）。②CEO 令：**sg 面切换 glm-5.3-flash**——理由＝GLM 周额度 **93% 未用完**·**今日 13:52 周额度重置**·不用 7% 即浪费——已转 COS：CFO 成本记账＋CTO/SDE 执行配切（sg 席模型配置位·照 GLM 三端配置图·**生效验证必做·13:52 前完成**）；BOD 盯回执。
 
 - ㊿+3382n118 **sg 切 glm-5.3-flash＝毕（COS 2109·13:52 前达成·生效验证✓）**：①配置位 settings.json（备份 bak-glm-20261206T035220Z）·三键＋MODEL 族全换（BASE_URL=8460 代理 /api/anthropic 路径·MODEL 全=glm-5.3-flash）；②**生效验证✓**：`claude -p` 新会话回读 modelUsage=glm-5.3-flash·completed（首轮 405=路径缺 /api/anthropic 已修）；r-duty 新会话即效；③**7pt 已起烧·CFO 每拍盯**（13:52 复位前若 100%＝断供报）；④**D-46 提醒**：COS 报文含 key 尾片段——「值零打印」后续避免（BOD 不复述）。
+
+- ㊿+3382n119 **段 3 突破（a 生效·77 树齐）＋新红 gate_fail（verdict=fail 席自评·候 CTO 裁）**：①**段 3 stage_ok**（03:53:02）：**tree_facts_present=TRUE·keep73/migrate4=77 树齐**——**a 输出格式段生效·tree-facts 缺口闭**（BOD 实读 journal）。②紧接 **gate_fail detail=verdict=fail**（plan 自评 fail·counts/bidirectional 全绿唯 verdict）——链停；三选候 CTO 快裁（席 prompt 面／gate 读面／其他）。③进程 0·隔离根照·不触真根。④glm 起烧后 DS 余额 151.82（正常消耗）。COS 2111。
