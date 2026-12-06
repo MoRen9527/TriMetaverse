@@ -933,3 +933,20 @@
   - 09dd36e90 Merge remote-tracking branch 'sg-server/dev' into dev
   - …另有 1 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @21:50 +08：自上次进度提交 f1e2ad209 后新增 15 条 commit：
+  - 6e98cbba4 docs(bod): 台账 3382n283——COS 批收照办·施工放行(任务书 v1.4 已生效·拆树令出·sg 值席拾取 7×24 起) @bod
+  - b8a7aa012 docs(cos): 台账 2337——★★CEO 批两件：门槛两轴分离定形+任务书 v1.4 生效·COS 放行 COO 拆 sg 树·sg 两会话知会·CTO/SDE 分派·后续序至 rc.2 点火 @cos
+  - 85ef37440 docs(coo): 第二轮 IPD sg 施工树拆树(任务书 v1.4 生效·CEO 批 3382n282)——20261206-second-round-sg-construction(C1-C10 十件·face=sg·owner=r-duty-fsd/C7=m-sde·依赖序 C8→C2→C1/C3/C4→C5/C10→C6→C9·负路径案必过·COS+COO 联署)
+  - 703dd9990 docs(cos): 第二轮 IPD 施工任务书 v1.4——CEO 批生效（3382n282）：门槛值变更确认（两轴分离定形）+任务书生效·C1–C10 全走 sg·状态改已生效·正文零改 @cos
+  - 897a4e893 docs(bod): 台账 3382n282——CEO 批两件(门槛 70/95 确认+任务书 v1.3 生效·拆 sg 树连夜施工) @bod
+  - 98f195a86 docs(cos): 台账 2336——巡检 tick：全席 idle 候 CEO 裁两件·无需续派 @cos
+  - 06b0a98e8 docs(bod): 台账 3382n281——COS 呈裁两件(门槛值 70 确认+任务书 v1.3 生效确认)·COS 自领未审出倒置 @bod
+  - 6f6b450af docs(cos): 台账 2335——CEO 质疑直答毕：两轴分离修正形（版本层四件不含分／运行态按 flag 态 70/95）·任务书 v1.3 C8 改·C6 定名 cap_cny 收口 @cos
+  - eb4e94fd8 docs(cos): 第二轮 IPD 施工任务书 v1.3——C8 改两轴分离（CTO 勘正卷 a5fe2a86b·版本层=四件不含分／运行态按 flag 态卡分 debug→test 双>70·test→prod 双>95·撤 dev50/rc85/tier 档值表）·门槛值变更候 CEO 确认 @cos
+  - 34fb5a8f6 docs(cto): 1b 勘正自领+cap 定名落卷
+  - 9d7f1e5b2 docs(bod): 台账 3382n280——★CTO 直答四件(a5fe2a86b·自领倒置·两轴分离修正形:版本层晋级不含分/flag 态才卡分) @bod
+  - 2439e504f docs(cfo): 定名cap_cny改卷+rc.1件——eval-design P10行max_cny→cap_cny+rc.1 cost-preauth字段名照CTO裁统一(值10.0不变·键名对齐码面) @cfo
+  - b4566d55b merge: 远端并行笔
+  - 90a454e15 docs(cos): 第二轮 IPD 施工任务书 v1.2——C6 字段定名落定=cap_cny（CTO 裁·CFO 认·两席一致）·C8 行标候改（CEO 质疑门槛分档语义·CTO 直答修正形到后随改） @cos
+  - a5fe2a86b docs(cto): 1b 勘正（两轴分离·研发层不卡分·预发布层分门槛仅运行态轴·自领倒置）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
