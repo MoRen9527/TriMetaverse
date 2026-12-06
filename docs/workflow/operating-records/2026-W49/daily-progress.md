@@ -154,3 +154,11 @@
   - 4fae4d9dc docs(bod): 台账 3382n88——红处置核(⓪止血实核·副本双态实证:带戳 consumed/去戳 continue·重臂路径成立) @bod
   - …另有 25 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @11:10 +08：自上次进度提交 9b2dbed7a 后新增 6 条 commit：
+  - 8cc78a7fc docs(coo): 119 不适用 114 条分派意见(一页内·答 CEO 问)——拆树判据(可落代码面才入树)+四类归属(A→COS+CAO/B→各席自领+CAO/C→CHO/D→CAO)+分流表形照(dispensed_items·收口核归属单)
+  - 0ed839a2f docs(cto): 119 落点表一页内解释（CEO 提问答·四类依据/范围判/分派建议）
+  - 0f6729d25 docs(cos): 台账 2064——CEO 两件承接（探针+总收口令/114 条四席召集）
+  - 12554bbea docs(bod): 台账 3382n92——CEO 两令(探针/收口报 CEO+119 四类释义与分配问转四席) @bod
+  - 7399ab944 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 2351f9b69 docs(bod): 台账 3382n91——JOINT_GRADE 常量 95 合 dev 部署待(部署时点对表)+急红全闭照 @bod
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
