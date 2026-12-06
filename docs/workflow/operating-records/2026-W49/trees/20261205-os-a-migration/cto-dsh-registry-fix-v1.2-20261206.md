@@ -38,5 +38,15 @@
 - 回滚=删 `<seat>.json` 生成件（原深扫面不变）。
 - 实装=FSD/SDE；验证=STE 独立读数；门禁=CTO。
 
+## §四 · 修点定形（STE 三验 b 红根因·2026-12-06 增补）
+
+- **b 红实锚**（STE 0610770b）：POST /internal/v1/agents/{seat}/message→502 `bridge_failed`·body=`dsh ... --session-id r-duty-ste ...`——**bridge 把席名当 session-id 传 dsh**；而扁平件 `r-duty-rdt.json` session_id=真 UUID（…6c8c44f1）——**读/用两面不一致**（listAgents 读扁平层·sendMessage 用席名）。
+- **修点**：session-bridge 的 **sessionId 解析三阶**（`resolveSessionId(seat)` 纯函数·可测）：
+  1. registrySnapshot.sessionId（daemon 读扁平件时带出）
+  2. 直读 `<seat>.json` 的 session_id（UUID）
+  3. 回退席名（旧形·兼容）
+- 改动面=一取面（send/spawnSession 的 `--session-id` 参数值来源）·纯函数+单测；c 绿（spawn 直起健康）不动。
+- 落点=TriRMC 面（排拍后部署窗·同 v1.2 码面三写点连办）。
+
 ---
 小狄（CTO·m-cto）·落款=本件 commit 时戳（%cI 代引）
