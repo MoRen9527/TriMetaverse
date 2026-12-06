@@ -80,8 +80,8 @@
     "authorized_at": "2026-12-06T10:14+0800",
     "order_ref": "CEO 12-06 流程归属勘正（BOD 转）·fe-1 卷 521ff29d0（CTO 签发 v1.0.0）"
   },
-  "updated_at": "2026-12-06T11:18+0800",
-  "update_note": "B5 回填 dispensed_items（批次形 4 行·114 全计）·逐条明细候源卷·不臆造",
+  "updated_at": "2026-12-06T11:19+0800",
+  "update_note": "B5 逐条回填 114 行（批次行→逐条行·count 拆）·源=CTO fe2-2 §三",
   "amendments": [
     {
       "at": "2026-12-06T10:35:31+0800",
@@ -96,37 +96,1031 @@
   ],
   "dispensed_items": [
     {
-      "item_id": "A-run-vol-batch(18)",
+      "item_id": "cos-0",
       "category": "A 运行卷",
       "owner": "cos+cao",
-      "handling": "运行卷收口（COS 主责·CAO 卷制度）·逐条明细候 119 落点表源卷补",
-      "count": 18,
-      "status": "batch_registered"
+      "handling": "运行卷收口（COS 主责·CAO 卷制度）",
+      "title": "flow integrity｜迁移落点与 handoff 收据仍是同源时点回填",
+      "reason": "运行卷数据面·改造后新卷自循·历史卷不回改",
+      "status": "dispensed"
     },
     {
-      "item_id": "B-flow-batch(18)",
+      "item_id": "cos-6",
+      "category": "A 运行卷",
+      "owner": "cos+cao",
+      "handling": "运行卷收口（COS 主责·CAO 卷制度）",
+      "title": "anchor-3｜本轮裁决/任务书文件全缺导致三绑只剩 signed_at",
+      "reason": "运行卷数据面·改造后新卷自循·历史卷不回改",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "coo-0",
       "category": "B 流程",
       "owner": "各席自领+cao",
-      "handling": "各席 workspace 自领·CAO 核流程制度·逐条明细候源卷",
-      "count": 18,
-      "status": "batch_registered"
+      "handling": "各席 workspace 自领·CAO 核流程制度",
+      "title": "A｜plan 窗口锚改为点火前冻结值，禁 _gen_at 回填 planned_at",
+      "reason": "Cognition 施工面（COS/COO 流程件）·非 fade-001 本体",
+      "status": "dispensed"
     },
     {
-      "item_id": "C-capability-batch(50)",
+      "item_id": "coo-1",
+      "category": "B 流程",
+      "owner": "各席自领+cao",
+      "handling": "各席 workspace 自领·CAO 核流程制度",
+      "title": "A｜close 终卷前重读 manifest 红面，禁 close 早于 manifest 导致漏停",
+      "reason": "Cognition 施工面（COS/COO 流程件）·非 fade-001 本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "coo-6",
+      "category": "B 流程",
+      "owner": "各席自领+cao",
+      "handling": "各席 workspace 自领·CAO 核流程制度",
+      "title": "A｜tree-facts 补64hex全量hash与run_id/逐文件manifest",
+      "reason": "Cognition 施工面（COS/COO 流程件）·非 fade-001 本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "coo-9",
+      "category": "B 流程",
+      "owner": "各席自领+cao",
+      "handling": "各席 workspace 自领·CAO 核流程制度",
+      "title": "B｜close 读上轮62条opinions建refill，禁joint未生成即记0",
+      "reason": "Cognition 施工面（COS/COO 流程件）·非 fade-001 本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "coo-11",
+      "category": "B 流程",
+      "owner": "各席自领+cao",
+      "handling": "各席 workspace 自领·CAO 核流程制度",
+      "title": "B｜close_evidence_bundle 在 close_fields 之后装配并补 appr",
+      "reason": "Cognition 施工面（COS/COO 流程件）·非 fade-001 本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cao-0",
+      "category": "A 运行卷",
+      "owner": "cos+cao",
+      "handling": "运行卷收口（COS 主责·CAO 卷制度）",
+      "title": "U-25..U-27 新条款补入册 commit/意见映射，27 条禁以同一 effective_a",
+      "reason": "运行卷数据面·改造后新卷自循·历史卷不回改",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cao-3",
+      "category": "A 运行卷",
+      "owner": "cos+cao",
+      "handling": "运行卷收口（COS 主责·CAO 卷制度）",
+      "title": "四处 false-pass 显式降级：counts_reconcile/commit_message",
+      "reason": "运行卷数据面·改造后新卷自循·历史卷不回改",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cao-5",
+      "category": "A 运行卷",
+      "owner": "cos+cao",
+      "handling": "运行卷收口（COS 主责·CAO 卷制度）",
+      "title": "锚面板独立 A/B 双列与分歧 >=2 档落卷，回填 62 条且不重报 inherited_pend",
+      "reason": "运行卷数据面·改造后新卷自循·历史卷不回改",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cao-6",
+      "category": "A 运行卷",
+      "owner": "cos+cao",
+      "handling": "运行卷收口（COS 主责·CAO 卷制度）",
+      "title": "裁决件三绑入卷 + 修 ruling_ref T1115Z 晚于 signed_at 的时点倒挂 +",
+      "reason": "运行卷数据面·改造后新卷自循·历史卷不回改",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cpo-0",
+      "category": "A 运行卷",
+      "owner": "cos+cao",
+      "handling": "运行卷收口（COS 主责·CAO 卷制度）",
+      "title": "close 27/27 fulfilled 与 landed_commit=pending 分离并回",
+      "reason": "运行卷数据面·改造后新卷自循·历史卷不回改",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cpo-5",
+      "category": "A 运行卷",
+      "owner": "cos+cao",
+      "handling": "运行卷收口（COS 主责·CAO 卷制度）",
+      "title": "close 终写后重算自哈希并扩 evidence_hashes 到全卷",
+      "reason": "运行卷数据面·改造后新卷自循·历史卷不回改",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cto-0",
+      "category": "A 运行卷",
+      "owner": "cos+cao",
+      "handling": "运行卷收口（COS 主责·CAO 卷制度）",
+      "title": "A/B｜两迁移树 dest 仍空、三账 21/19/10/8 互斥",
+      "reason": "运行卷数据面·改造后新卷自循·历史卷不回改",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cto-8",
+      "category": "A 运行卷",
+      "owner": "cos+cao",
+      "handling": "运行卷收口（COS 主责·CAO 卷制度）",
+      "title": "B｜零项验收被判复算一致（close_acceptance total=0/source=null ",
+      "reason": "运行卷数据面·改造后新卷自循·历史卷不回改",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cto-9",
+      "category": "A 运行卷",
+      "owner": "cos+cao",
+      "handling": "运行卷收口（COS 主责·CAO 卷制度）",
+      "title": "B｜wrong_order_verdict_ref 指向 score-skill.json 但该件无",
+      "reason": "运行卷数据面·改造后新卷自循·历史卷不回改",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cto-10",
+      "category": "A 运行卷",
+      "owner": "cos+cao",
+      "handling": "运行卷收口（COS 主责·CAO 卷制度）",
+      "title": "B｜upgrade_ledger 27/27 consumed=true 与 items_consu",
+      "reason": "运行卷数据面·改造后新卷自循·历史卷不回改",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cho-0",
+      "category": "A 运行卷",
+      "owner": "cos+cao",
+      "handling": "运行卷收口（COS 主责·CAO 卷制度）",
+      "title": "迁移四表并集化：OP activeTrees 18 + topLevelSupplement 9 对",
+      "reason": "运行卷数据面·改造后新卷自循·历史卷不回改",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cho-1",
+      "category": "A 运行卷",
+      "owner": "cos+cao",
+      "handling": "运行卷收口（COS 主责·CAO 卷制度）",
+      "title": "27 条 U 缺陷逐条落 owner_seat/responsibility_face，禁全 una",
+      "reason": "运行卷数据面·改造后新卷自循·历史卷不回改",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cho-8",
+      "category": "A 运行卷",
+      "owner": "cos+cao",
+      "handling": "运行卷收口（COS 主责·CAO 卷制度）",
+      "title": "tree-facts 全量 sha256/逐文件 manifest + 19/19 agent_re",
+      "reason": "运行卷数据面·改造后新卷自循·历史卷不回改",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cho-9",
+      "category": "A 运行卷",
+      "owner": "cos+cao",
+      "handling": "运行卷收口（COS 主责·CAO 卷制度）",
+      "title": "本轮七席独立落卷 + A/B 双列 + divergence + refill 守恒（禁 prev-",
+      "reason": "运行卷数据面·改造后新卷自循·历史卷不回改",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cho-10",
+      "category": "A 运行卷",
+      "owner": "cos+cao",
+      "handling": "运行卷收口（COS 主责·CAO 卷制度）",
+      "title": "证据束三绑与 false-pass 阻断：close_evidence_bundle/round_c",
+      "reason": "运行卷数据面·改造后新卷自循·历史卷不回改",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cfo-0",
+      "category": "A 运行卷",
+      "owner": "cos+cao",
+      "handling": "运行卷收口（COS 主责·CAO 卷制度）",
+      "title": "dce 四步与 verify/score 段缺 cost 行·补阶段级账与 stage 索引",
+      "reason": "运行卷数据面·改造后新卷自循·历史卷不回改",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "exp-cos-cos-flow-integrity",
       "category": "C 能力",
       "owner": "cho",
-      "handling": "CHO 能力项清单→优先级→承接排期（非一次全改·其面能力项已挂）·逐条明细候源卷",
-      "count": 50,
-      "status": "batch_registered"
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "暴露改进：cos-flow-integrity（cos 席 36%<40）",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
     },
     {
-      "item_id": "D-governance-batch(28)",
+      "item_id": "exp-cos-cos-ledger-sync",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "暴露改进：cos-ledger-sync（cos 席 33%<40）",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "exp-cos-cos-review-discipline",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "暴露改进：cos-review-discipline（cos 席 31%<40）",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "exp-cos-cos-gate-compliance",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "暴露改进：cos-gate-compliance（cos 席 32%<40）",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "exp-coo-coo-a1",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "暴露改进：coo-a1（coo 席 37%<40）",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "exp-coo-coo-a2",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "暴露改进：coo-a2（coo 席 31%<40）",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "exp-coo-coo-a3",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "暴露改进：coo-a3（coo 席 30%<40）",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "exp-cao-cao-3",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "暴露改进：cao-3（cao 席 34%<40）",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "exp-cpo-cpo-1",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "暴露改进：cpo-1（cpo 席 36%<40）",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "exp-cpo-cpo-2",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "暴露改进：cpo-2（cpo 席 38%<40）",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "exp-cpo-cpo-3",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "暴露改进：cpo-3（cpo 席 36%<40）",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "exp-cto-cto-5",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "暴露改进：cto-5（cto 席 34%<40）",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "exp-cho-cho-1",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "暴露改进：cho-1（cho 席 38%<40）",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "exp-cho-cho-2",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "暴露改进：cho-2（cho 席 35%<40）",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "exp-cho-cho-3",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "暴露改进：cho-3（cho 席 32%<40）",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "exp-cho-cho-4",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "暴露改进：cho-4（cho 席 31%<40）",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "exp-cho-cho-5",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "暴露改进：cho-5（cho 席 39%<40）",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "exp-cfo-cfo-cost-decomposability",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "暴露改进：cfo-cost-decomposability（cfo 席 32%<40）",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "exp-cfo-cfo-guardrail-presence",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "暴露改进：cfo-guardrail-presence（cfo 席 36%<40）",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cos-flow-integrity",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cos-flow-integrity 36.5%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cos-ledger-sync",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cos-ledger-sync 32%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cos-review-discipline",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cos-review-discipline 30.5%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cos-gate-compliance",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cos-gate-compliance 31%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-coo-a1",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：coo-a1 37%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-coo-a2",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：coo-a2 31%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-coo-a3",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：coo-a3 30%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-coo-b1",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：coo-b1 62%→80%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-coo-b2",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：coo-b2 42.5%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cao-1",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cao-1 42%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cao-2",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cao-2 57%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cao-3",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cao-3 32.5%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cao-4",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cao-4 43%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cpo-1",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cpo-1 38%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cpo-2",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cpo-2 38%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cpo-3",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cpo-3 36%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cpo-4",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cpo-4 41%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cto-1",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cto-1 43.5%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cto-2",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cto-2 44.5%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cto-3",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cto-3 45.5%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cto-4",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cto-4 42%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cto-5",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cto-5 34%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cho-1",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cho-1 34.5%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cho-2",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cho-2 38%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cho-3",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cho-3 31%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cho-4",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cho-4 37%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cho-5",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cho-5 34.5%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cfo-cost-decomposability",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cfo-cost-decomposability 36.5%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cfo-guardrail-presence",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cfo-guardrail-presence 43%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cfo-unit-econ-computability",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cfo-unit-econ-computability 40%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cap-cfo-output-utilization",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期",
+      "title": "能力改进：cfo-output-utilization 48%→70%",
+      "reason": "能力面（席能力建设）·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cos-1",
+      "category": "B 流程",
+      "owner": "各席自领+cao",
+      "handling": "各席 workspace 自领·CAO 核流程制度",
+      "title": "requirement_trace 14 条 U 项充 66 条任务书·fulfilled 与 la",
+      "reason": "Cognition 施工面（COS/COO 流程件）·非 fade-001 本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cos-2",
+      "category": "B 流程",
+      "owner": "各席自领+cao",
+      "handling": "各席 workspace 自领·CAO 核流程制度",
+      "title": "close.seven_seats 以 prev-borrow 置 ok=true 且 A/B 双列",
+      "reason": "Cognition 施工面（COS/COO 流程件）·非 fade-001 本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cos-4",
+      "category": "B 流程",
+      "owner": "各席自领+cao",
+      "handling": "各席 workspace 自领·CAO 核流程制度",
+      "title": "证据哈希面仅 3 件且自哈希在终写前计算（close 3fd8c2af≠实测 0eec0878）",
+      "reason": "Cognition 施工面（COS/COO 流程件）·非 fade-001 本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cos-5",
+      "category": "B 流程",
+      "owner": "各席自领+cao",
+      "handling": "各席 workspace 自领·CAO 核流程制度",
+      "title": "七席独立卷/分歧/回填缺机械门（close 借 prev、refill=0）",
+      "reason": "Cognition 施工面（COS/COO 流程件）·非 fade-001 本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "coo-2",
       "category": "D 治理",
       "owner": "cao+各席前缀",
-      "handling": "CAO 铸条（D 批 8bccdbb36 已对照·五席清单口径）·逐条明细候 CAO 卷 D 28 清单",
-      "count": 28,
-      "status": "batch_registered"
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "closure_rate 改由意见消费派生并补复盘闭环",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "coo-3",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "fade-001 迁移拍独立时点链与静默窗实测",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "coo-4",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "刷新记录清单与验收面同步（A/B 双面）",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "coo-5",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "全量证据 hash/runId 绑定与件级 evidence_ref",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "coo-7",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "三绑补齐与 D-91 审批链接通",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cao-1",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "补齐段产物 run_id 与逐件证据锚",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cao-2",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "七席与 A/B 双列回填",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cao-4",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "close 证据 hash 重算与闭包件补锚",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cpo-1",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "十段链按 e0dfa6481 66 条建 requirement_trace 并 fail-clos",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cpo-2",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "12 棵在途树入 W49 索引并补 family_roster 逐族核",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cpo-3",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "单一 100 制 + cos-1/coo-1 应答矩阵 + 采集件回填",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cpo-4",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "主观题 S1-S4 机械化 + agent_readings 逐案标签率",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cpo-6",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "全件 64hex/runId 清单并复算 close 自哈希",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cpo-7",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "十段产物终卷 manifest 与写序自哈希",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cpo-8",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "七席本轮独立落卷 + A/B 双列 + 65→65 回填",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cpo-9",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "本轮七席缺席即 partial，禁借 prev 七席判过",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cpo-10",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "三绑补 round_count/signed_at/task_book_sha 与 D-88/D-9",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cpo-11",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "close bundle 审批链与 D-88 回执落卷",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cto-2",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "close_contract=false 时禁发 notify/禁写 run_state=ok",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cto-4",
+      "category": "B 流程",
+      "owner": "各席自领+cao",
+      "handling": "各席 workspace 自领·CAO 核流程制度",
+      "title": "close_acceptance 空卷不得判 ok",
+      "reason": "Cognition 施工面（COS/COO 流程件）·非 fade-001 本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cto-5",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "测试执行证据入 run-dir 并挂 runId/hash",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cto-6",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "COS 过载与 15 项 backfill 未定责入风险台账",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cto-7",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "回滚演练从假 io 升为 run-dir 生产形演练锚",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cto-12",
+      "category": "B 流程",
+      "owner": "各席自领+cao",
+      "handling": "各席 workspace 自领·CAO 核流程制度",
+      "title": "joint-review 先于 close 并回填 A/B/分歧",
+      "reason": "Cognition 施工面（COS/COO 流程件）·非 fade-001 本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cto-13",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "任务书 e0dfa6481 三绑入卷并落 D-88 派工回执",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cho-2",
+      "category": "B 流程",
+      "owner": "各席自领+cao",
+      "handling": "各席 workspace 自领·CAO 核流程制度",
+      "title": "close 先于链后七席联审致 digest 结构性为 0",
+      "reason": "Cognition 施工面（COS/COO 流程件）·非 fade-001 本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cho-3",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "digest/closure/upgrade 三轴被混算",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cho-4",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "form_review 与 plan 生成同刻同席自证",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cho-5",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "seat_load 缺 CFO 且混入执行席",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cho-6",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "close 自哈希与 composite 不可复算",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cho-7",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 对照·五席清单口径）",
+      "title": "prev-borrow 七席被置 ok=true 的假绿",
+      "reason": "治理/流程具名·非本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cfo-1",
+      "category": "B 流程",
+      "owner": "各席自领+cao",
+      "handling": "各席 workspace 自领·CAO 核流程制度",
+      "title": "单位经济双通道读数门+按席分摊",
+      "reason": "Cognition 施工面（COS/COO 流程件）·非 fade-001 本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cfo-2",
+      "category": "B 流程",
+      "owner": "各席自领+cao",
+      "handling": "各席 workspace 自领·CAO 核流程制度",
+      "title": "意见消费三计数同源+who/how/when 强制",
+      "reason": "Cognition 施工面（COS/COO 流程件）·非 fade-001 本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cfo-3",
+      "category": "B 流程",
+      "owner": "各席自领+cao",
+      "handling": "各席 workspace 自领·CAO 核流程制度",
+      "title": "单源证据索引+终稿哈希复算",
+      "reason": "Cognition 施工面（COS/COO 流程件）·非 fade-001 本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cfo-4",
+      "category": "B 流程",
+      "owner": "各席自领+cao",
+      "handling": "各席 workspace 自领·CAO 核流程制度",
+      "title": "close 两段式：本轮 joint 未生成即 partial 禁发",
+      "reason": "Cognition 施工面（COS/COO 流程件）·非 fade-001 本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cfo-5",
+      "category": "B 流程",
+      "owner": "各席自领+cao",
+      "handling": "各席 workspace 自领·CAO 核流程制度",
+      "title": "round_count 入卷+D-91 链标记落证",
+      "reason": "Cognition 施工面（COS/COO 流程件）·非 fade-001 本体",
+      "status": "dispensed"
+    },
+    {
+      "item_id": "cfo-6",
+      "category": "B 流程",
+      "owner": "各席自领+cao",
+      "handling": "各席 workspace 自领·CAO 核流程制度",
+      "title": "累计门 null 语义修正+review spawn fail-safe 对齐",
+      "reason": "Cognition 施工面（COS/COO 流程件）·非 fade-001 本体",
+      "status": "dispensed"
     }
   ],
-  "dispensed_note": "B5 强制字段回填（12-06）：**批次形回填 4 行（A18/B18/C50/D28=114 行全计）**——逐条明细（item_id 逐条号）候源卷（119 落点表卷/CTO fe2-2 §三 分类清单/CAO D28 卷）到手后补；**不臆造条目号**（能对上即填·对不上不造·同族纪律）。归属按四席合卷口径（候 CEO 批后微勘）。收口核：分流项全有归属单（批次归属单=各 owner 受理回执）。"
+  "dispensed_note": "B5 逐条回填（12-06 11:19·源=CTO fe2-2 卷 §三 119 落点表 L50 起明细表）——**114 行逐条**（{'A 运行卷': 18, 'B 流程': 18, 'C 能力': 50, 'D 治理': 28}）；item_id=opinion_id 原形·四类归属按四席合卷口径（候 CEO 批后微勘）；收口核：分流项全有归属单（各 owner 受理回执）。"
 }
