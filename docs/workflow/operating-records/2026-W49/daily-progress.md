@@ -495,3 +495,18 @@
   - cd51f9954 docs(cos): 台账 2199——exit 4 修毕（d2ad9b0）转核
   - …另有 12 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @15:20 +08：自上次进度提交 dbf24358a 后新增 13 条 commit：
+  - 8a7ec7f39 docs(bod): 台账 3382n182——版本三分层正式设计卷 v1 呈 CEO 批(三层定义/mock 红线/两门四件/≤10 CNY 闸·未批不动码) @bod
+  - 9aa6e28d8 docs(cos): 台账 2210——★版本分层正式设计卷 v1（三面合体）呈批
+  - 7b8cac17b docs(cto): 版本分层合体落卷（CPO 三处+CFO 三件）
+  - be8cb6d10 docs(cto): 版本分层设计增 §四-六（mock 沙盒/真跑准入/两门落码·CPO 会同+CFO 三件）
+  - 4d6079cfb docs(cfo): COS三答入卷+本席判据补全(三判据层次:标记分类FADE_MOCK/journal mock:true→实读兜底有无真provider调用→上限拦截≤10CNY/run·标记最快实读最准上限最硬·三层缺一不可) @cfo
+  - bfd8ef355 docs(cos): 台账 2209——版本分层三面材料齐·候 CPO 汇正式
+  - 6cd625632 docs(cto): 版本分层出形落卷
+  - c78a797cb docs(cpo): 版本三分层产品语义(CEO 定谳)——§一版本号规则(R<seq>研发/P<seq>预发布/P 同号转正 prod 不换号·R→P 不继承号)+§二 mock 评审形(合成数据沙盒·mock:true 水印·参考分零成本·红线=mock 分不得作晋级依据·物理隔离防洗白)+§三切换门判据(研发→预发布四件含 mock 非晋级+真跑准入清单 CFO 预授权/预发布→生产四件含真跑达线+critical=0+进化意见书入队+CEO 批)+成本两账隔离·候 CTO 会同
+  - 4b58a9391 docs(cfo): CEO版本分层记账定形(研发零成本面/预发布真跑入账/生产照)+★必提陷阱(mock两型:真mock不调模型真零/假mock仍调模型真金白银·判据靠有无真调用不靠名字)+★预发布设单次上限建议(闸前移到版本层) @cfo
+  - 994578818 docs(cto): 版本分层设计技术面出形（三层号/mock 评审/切换门+成本纪律）
+  - b78fd533f docs(cos): 台账 2208——CEO 版本分层定谳·设计件+记账分级
+  - 35ec490d3 docs(bod): 大循环卷 v0.7+台账 3382n181——CEO 版本分层定谳(研发 mock/预发布真跑出进化意见书/生产·成本纪律) @bod
+  - f1ef1b495 docs(cos): 台账 2207——巡检（全 idle·冻结期）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
