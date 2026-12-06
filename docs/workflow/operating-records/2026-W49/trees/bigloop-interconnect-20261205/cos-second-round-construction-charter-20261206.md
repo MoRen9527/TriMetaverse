@@ -1,10 +1,10 @@
-# 第二轮 IPD · 施工任务书 v0.1（COS 汇总·sg 面·候 CEO 确认生效）
+# 第二轮 IPD · 施工任务书 v1.4（COS 汇总·sg 面·**CEO 批生效**）
 
-- sourceOfTruth: 本件（COS 汇总）；输入真源=映射表 `cpo-second-round-mapping-table-20261206.md`（15fb934cd）／PRD 条目 `cpo-second-round-prd-entries-20261206.md`（62e140ae9）+`pm-second-round-prd-grouping-20261206.md`（105adadbb·主裁 51d3187a3）／归并施工清单 `cto-merge-ipd-cho-codelist-20261206.md`（87b280ecd）／门槛分档值 `cto-1b-threshold-tier-values-20261206.md`（ec8686e0f）／CHO 三维立项 `cho-three-dim-org-project-20261206.md`（f32d521e0）
+- sourceOfTruth: 本件（COS 汇总）；输入真源=映射表 `cpo-second-round-mapping-table-20261206.md`（15fb934cd）／PRD 条目 `cpo-second-round-prd-entries-20261206.md`（62e140ae9）+`pm-second-round-prd-grouping-20261206.md`（105adadbb·主裁 51d3187a3）／归并施工清单 `cto-merge-ipd-cho-codelist-20261206.md`（87b280ecd）／**门槛两轴分离勘正卷 `cto-1b` 勘正 a5fe2a86b（替 ec8686e0f 档值表）**／CHO 三维立项 `cho-three-dim-org-project-20261206.md`（f32d521e0）
 - syncMode: write-time
-- lastSyncedAt: 2026-12-06T21:33:19+0800（写前现查·D-47 正形）
-- 令源: CEO 批立项评估三件（3382n274·BOD 21:24 转）——「37 条可落码走 IPD 任务书→sg 施工」+门槛按版本层分档+CHO 三维另立
-- 性质: **施工任务书（sg 面·D-27 任务书挂周平面→face 路由→自动拾取→拆树→节点收口）**——**生效＝候 CEO 确认**（真任务书生效=CEO 保留面·D-39 11-04 收窄款）；批前不交 sg
+- lastSyncedAt: 2026-12-06T21:46:59+0800（写前现查·D-47 正形）
+- 令源: CEO 批立项评估三件（3382n274）+**CEO 批生效（3382n282·BOD 21:46 转）——「任务书 v1.3 生效＝批·C1–C10 全走 sg·COS 即令 COO 拆 sg 施工树·sg 值席拾取·今晚起 7×24 施工」+门槛值变更确认（debug→test 双>70／test→prod 双>95·两轴分离定形）**
+- 性质: **施工任务书（sg 面·D-27 任务书挂周平面→face 路由→自动拾取→拆树→节点收口）**——**已生效（CEO 批 3382n282）**
 - 授权: COS 签发+COO 联署（树协议 authorization 段值于 COO 拆树时入 tree-op.json·缺任一即不得执行）
 
 ## 一 · 施工范围（落点）
@@ -56,8 +56,8 @@ C8（档值表）→C2（读档）→C1/C3/C4（账面·可并行）→C5/C10（
 
 ## 七 · 纯净性与生效
 
-- **任务书内无候裁件**：立项三件 CEO 已批·门槛档值 CEO 知情可覆·归并去重已定——形成任务书=已裁可执行。
-- **生效＝候 CEO 确认**（真任务书生效=CEO 保留面）——批后 COO 拆树·未批不交 sg。
+- **任务书内无候裁件**：立项三件 CEO 已批·门槛值变更 CEO 已确认（两轴分离定形）·归并去重已定——形成任务书=已裁可执行。
+- **生效＝CEO 批（3382n282·2026-12-06）**——已生效·COO 拆 sg 树·sg 值席拾取施工。
 - **D-91**：rc.1 链已毕·施工期间链未在跑；施工件走 sg 分支·主分支合入照 D-91。
 
 ## 八 · 变更记录
@@ -66,5 +66,6 @@ C8（档值表）→C2（读档）→C1/C3/C4（账面·可并行）→C5/C10（
 - 2026-12-06 21:37 v1.1（COS）：**CTO 预核=过·C6 行勘正**——CTO 指「max_cny 应为 cap_cny」与 PRD 卷 P10（CFO 定稿=max_cny）相反·COS 读码定谳=**三名并存且点火闸不读 cap**（TriRMC checkCostPreauth 无 cap 校验分支／TC 读 cap_cny／CFO 件写 max_cny 且未接线）→C6 行改写如实现状+施工内容四项·**字段定名候 CTO+CFO 对齐一句**。
 - 2026-12-06 21:39 v1.2（COS）：C6 字段**定名落定=`cap_cny`**（CTO 16:26 裁·CFO 21:38 认·两席一致·rc.2 件照此签）。**C8 行候改**：CEO 质疑门槛分档语义（3382n278·mock 分卡晋级=逻辑倒置·两轴叠）·CTO 直答修正形到后随改。
 - 2026-12-06 21:41 v1.3（COS）：**C8 行改两轴分离**（CTO 勘正卷 a5fe2a86b·自领逻辑倒置）——版本层晋级=门一/门二四件不含分；运行态晋级按 flag 态卡分（debug→test 双>70／test→prod 双>95）；撤 dev 50／rc 85／tier 档值表。C2 行「读档」措辞随改。**门槛值变更候 CEO 确认**。C6 字段名两席一致收（CTO 21:40 定=cap_cny·CFO 改卷毕 2439e504f·含 rc.1 件键名事后统一·值不变）。
+- 2026-12-06 21:46 v1.4（COS）：**CEO 批生效（3382n282）**——门槛值变更确认+任务书生效·状态改「已生效」·正文零改（v1.3 即生效版）。
 
 —— COS 小贾（m-cos）·写前现查 2026-12-06T21:33:19+0800（D-47 原值）
