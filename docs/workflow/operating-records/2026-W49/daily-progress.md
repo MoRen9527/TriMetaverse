@@ -616,3 +616,17 @@
   - 372282bcd docs(cto): mock 十段全过大胜落卷（里程碑）
   - 60db89832 docs(cos): 台账 2251——★★★mock 面十段全过（六免齐·第 1 跑）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @17:20 +08：自上次进度提交 26f339b6f 后新增 12 条 commit：
+  - 8ae3b5b40 chore(charter-staging): devmock-shift-W49-20261206T090709Z 待批任务书成束落暂存（签批通路段一）
+  - 6bbce9e11 docs(bod): 台账 3382n202——mock 隔离件核过(4f4fe24·CTO 双面核)+mock 第2跑全过(091359Z·3-run 差第3跑) @bod
+  - 58d2b33fe docs(cos): 台账 2256——巡检（SDE busy·无续派）
+  - c34738689 docs(cos): 台账 2255——mock 隔离核过·处置+复测转 SDE
+  - 15f7336fa docs(cto): mock 隔离双面核过落卷
+  - cd1c651c0 docs(cos): 台账 2254——mock 产物隔离双面毕（4f4fe24）转核
+  - f6fbee0a5 docs(cos): 台账 2253——mock 产物隔离定形·修件+本件处置双转
+  - ce6f975d1 docs(cto): mock 产物隔离定形落卷
+  - 38ace7078 docs(cos): 台账 2252——红·mock 产物待批件·落点隔离定形转 CTO/SDE
+  - ac852d9e9 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 3dd1f171c docs(bod): 台账 3382n201——红观测:mock 跑产出待批任务书成束(32ffb1740·应不产·或触联锁)转 COS/CTO·mock 第3/4跑进行中 @bod
+  - 32ffb1740 chore(charter-staging): devmock-shift-W49-20261206T085954Z 待批任务书成束落暂存（签批通路段一）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
