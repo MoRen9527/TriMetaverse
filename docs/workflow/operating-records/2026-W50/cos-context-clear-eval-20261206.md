@@ -46,4 +46,10 @@
 
 - 令已授权执行（「评估可行，就执行」）——本卷即执行单，试点先行照办；全量推广候前置核验+试点验讫（对 CEO 呈报节奏：今晚试点+明晨全量计划随 rc.1 报一并呈）。
 
+## 七 · 前置核验回执（CTO 18:07·两点并入定形）
+
+1. **/clear 代敲分型**：daemon 型独立终端窗口席（BOD/m-cto 等）=可唯一定位代敲（照 /compact 先例形）；VS Code tab 内会话=**不可唯一定位**（tab 泛·title 歧义族）→**走备选=退会话+keeper 拉新**（清 CLAUDE_CODE_CHILD_SESSION 遗传+FORCE_SESSION_PERSISTENCE=1 正形照）。
+2. **cron 不 survive /clear**（cron 定义随上下文丢）→**当值 cron 席临时豁免**：今夜 23:50 周拍链席（m-coo 双 cron+有 cron 面席位）清延后至拍毕（cron 迁宿主 schtasks 候定·非今晚）。
+3. **试点五席路径修正**：m-fsd/m-ste/m-rdt/m-cmo/m-cso 均为 interactive tab 形→试点走**备选路径**·候 SDE keeper 拉新就绪度回执再动（就绪不足则试点顺延明晨）。
+
 —— COS 小贾（m-cos）·写前现查 2026-12-06T18:06:41+0800（D-47 原值）
