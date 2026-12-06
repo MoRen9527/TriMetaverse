@@ -8,7 +8,7 @@
 
 ## 一 · 验收判
 
-**链面＝PASS**（预发布版首真跑贯通）；**收口面带缺口二**（如实列·均不阻链面判·候定形/候读数）。
+**链面＝PASS**（预发布版首真跑贯通）；**收口面带缺口一**（成束入仓未触发·候 CTO 定形·不阻链面判）**+面差知情一项**（预授权记账面≠实跑轨·候 CTO/CFO 修正）。成本面已闭（上限未超·余额差分实证）。
 
 ## 二 · 读数链（亲读）
 
@@ -20,7 +20,7 @@
 | 轮末联审（7 席评进化） | **a_score_100=44.44／b_score_100=40.08**·seats 7/7·opinions_total=75（new 75·inherited_pending 24）·low_dim_count=54·**refill.prev_run=devmock-…092137Z（mock 轮）**·improvement min_rate=1.0/repair_rate=0 | joint-review.json 结构（亲读）·意见件 7 席全在（ls 亲读） |
 | 联审进程 | loop_joint_review 11:36:13Z 起·进程 0＝联审毕·prev_joint_avg=42.26 | SDE 现场读数 |
 | 周平面 dce | ops commit cc6072e32（19:10:01）+04ba8a257（19:19:29）·各 1 文件 1 行=幂等重入·非重迁 | TMV sg dev（亲读）+COO 核 |
-| 成本面 | CFO 预授权件在位（run_id 精确匹配·cap_cny 10.0）；**cost-log.jsonl 三行无金额字段（SUM=0）**·实际消耗读数候 CFO（GLM 周窗/dsh usage 面） | cost-log.jsonl（亲读） |
+| 成本面 | **dsh 面 session usage 实读（SDE·12 session·11:21–11:53Z·末条验证跑勿计）**：in=834,334／out=539,922／cache_read=20,724,992——分段①score_skill 2 席 in 90,678/out 43,439/cache 1,440,000 ②close_skill in 61,513/out 31,310/cache 1,102,208 ③loop_joint 8 session in 681,417/out 465,167/cache 18,182,784；**实跑轨=DS（12 session 全 model=deepseek-flash）·记账账户面=DS 7cdb**；**≤10 CNY 上限面=未超（实证：DS 余额 19:07=95.15／19:52=95.15 持平→rc.1 消耗<0.01 CNY 量级）**；CFO 预授权件在位（run_id 精确匹配·cap_cny 10.0） | SDE session usage 实读+CFO 余额读数；run-dir cost-log.jsonl 无金额字段（亲读） |
 
 ## 三 · 五起四停逐停定性（每停皆真闸·修复后过）
 
@@ -32,10 +32,10 @@
 | r9（11:09Z） | score rc2 | T1-1 正则只认 shift-W 形·rc.1-ignite 不命中（B/C 双 0） | 30960f4 正则扩+0336a38 标尺四处同步 |
 | **r10（11:19Z）** | **无停·十段全过** | — | — |
 
-## 四 · 缺口二（如实）
+## 四 · 缺口一+面差知情一项（如实）
 
 1. **进化意见书未成束入仓**：journal `charter_staging_skip_reverify`（11:36:13Z）——rc.1 每次重起带 `--re-verify`·成束 hook 判重跑 skip·而 rc.1 首份意见书从未成束（前四起未到 close_skill）→**rc.1 无意见书入待批面·联锁门等于被绕**。**机理定（CTO）**=改分判：首份照产·`--re-verify` 只 skip 第二份（判据=同 run_id 已有 charter 才 skip）——列为 rc.2 点火前置④。TMV 面 `charter-staging/rc.1-…/` 仅 cost-preauth.json（亲读）。
-2. **成本读数缺**：cost-log 无金额字段·run 内实际消耗（联审 7 席 spawn+score_skill 2 席+close_skill·dsh 面 glm-5.3-flash）读数候 CFO；上限面=预授权件 cap 10.0 在位·无超限迹象。
+2. **成本面已闭（20:26 并入）·附面差知情一项**：dsh 面消耗读数已到（§二成本面）·上限未超有余额差分实证。**面差知情**：cost-preauth 件 tier_note 记「GLM bigmodel 面」·而 rc.1 三段 spawn 实跑 **DS（deepseek-flash×12 session）**——**预授权件记账面与实跑轨不符**（非超支·面差）；机理候 CTO/FSD（spawn 层显式 model 参覆 profile 默认·「joint_review DS 席组形」）·记账面修正与 spawn/cost-preauth 轨一致性列为 rc.2 前置知情项。
 
 ## 五 · 评分面注记（非本卷判·引双审）
 
@@ -43,12 +43,13 @@
 
 ## 六 · 验收结论与触发
 
-- **rc.1 链 COS 验收＝链面 PASS·debug 维持·收口面缺口二（成束入仓候 CTO 定形·成本读数候 CFO）**。
+- **rc.1 链 COS 验收＝链面 PASS·debug 维持·收口面缺口一（成束入仓候 CTO 定形）+面差知情一项（预授权记账面≠实跑轨·候 CTO/CFO 修正）**。成本面已闭（上限未超·余额差分实证）。
 - **迁移执行单 v1.2 触发点成立**（rc.1 链 COS 验收+报 CEO 毕）：验收毕随本卷报 BOD 转 CEO——**带缺口知情**（CEO 可覆）。报毕→COS 落台账「迁移生效」行+回执 CFO 切点→首批动作（知会 sg 值班 COS／排程单改形落〔COO 预构 ddfa85dd9〕／试迁件=令四已实证回执链全通→全量）。
 - **迁移后首批施工件**=rc.2 点火前置六项（约 37 条可落码+修向七条）——**走 sg 任务书**·候 CEO 批立项评估 v1。
 
 ## 七 · 变更记录
 
 - 2026-12-06 20:19 验收版（COS）：亲读 run-dir 读数链+五起四停定性+缺口二+触发结论。
+- 2026-12-06 20:26 补（COS）：成本面并入（SDE dsh session usage 实读·实跑轨=DS·上限未超有余额差分实证）·缺口②闭·附面差知情一项（CFO 20:22 本机 transcript 读数经 COS 审=对象错位未采·建议其改标迁移基线样本）。
 
 —— COS 小贾（m-cos）·写前现查 2026-12-06T20:19:28+0800（D-47 原值）
