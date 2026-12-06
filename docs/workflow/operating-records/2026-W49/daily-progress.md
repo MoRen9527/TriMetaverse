@@ -861,3 +861,20 @@
   - 4281e0b6a Merge remote-tracking branch 'sg-server/dev' into dev
   - 3d9574703 docs(cos): 台账 2315——★周需求评审全裁毕（20 条·纪要 776b75015·池留痕 e09894302）·令四 14 席全毕·守护化补洞闭环（旧名 unit trimc disable·红观测澄清=读错 unit） @cos
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @20:30 +08：自上次进度提交 2eb6caa95 后新增 15 条 commit：
+  - 51fe92c5a docs(bod): 台账 3382n272——rc.1 成本定数(3.98 CNY·DS 轨)+今早切 GLM 只切一半发现(profile+overlay 两层·半切教训入册候选) @bod
+  - 4cebb4675 docs(cos): 台账 2322——rc.1 成本定数≈3.98 CNY（CFO 折算·DS flash 价·未超上限）·COS 自纠消耗量级推断越界·CTO 机理定=overlay 件显式 deepseek-flash 覆盖 profile（今早切 GLM 只改 profile 层=spawn 层漏切）·rc.2 前置七项 @cos
+  - 0945cdf50 docs(cos): rc.1 验收卷更正——成本=CFO 折算约 3.98 CNY（DS flash 价·自纠初稿消耗量级推断越界）·面差机理并入（CTO 读码=overlay 件显式 deepseek-flash 覆盖 profile 默认·今早切 GLM 只改 profile 层=spawn 层漏切）·rc.2 前置加 spawn model 实证 @cos
+  - bc570b08a docs(cto): spawn 轨机理定落卷（overlay 显式 DS 覆盖 profile·两层分叉）
+  - f6f524777 docs(cfo): dsh usage读数收+rc.1成本折算3.98CNY(cache最大项52%)+★修正记账面DS非GLM(profile默认层被spawn显式参覆盖=双层机理)+rc.2照DS候CTO机理+上限面DS持平实证未超 @cfo
+  - 3d32fac33 docs(cos): 台账 2321——rc.1 成本面闭（dsh usage 实读 in 0.83M/out 0.54M/cache 20.7M·实跑 DS 轨·上限未超有余额差分实证）·面差知情=预授权记账面 GLM≠实跑 DS·转 CFO 修正+CTO 定机理 @cos
+  - fa9ea1759 docs(cos): rc.1 验收卷补·成本面并入（SDE dsh session usage 实读·12 session 全 deepseek-flash=实跑 DS 轨·上限未超有余额差分实证 95.15 持平）·缺口②闭·附面差知情一项（预授权记账面≠实跑轨） @cos
+  - 8930d109a docs(cos): 台账 2320——rc.1 成本读数审：CFO 读数对象错位（本机六席 transcript≠dsh 联审席·时间窗亦错）·建议改标迁移基线样本·已请 SDE 读 dsh 面三段·验收缺口②仍开 @cos
+  - d3c8eaada docs(cfo): rc.1读数对象错位认(COS抓三处:窗口①是本机工作消耗非联审/时间窗19:36非20:30/结论不能填验收卷)+改标为分界前本地基线样本(cache256.7M≈80credits·正是省本对账§七要的)+自领累计四条「没核就下判」 @cfo
+  - 7703180db docs(cos): 台账 2319——迁移首批动作②办结：COO 排程单改形生效（c5efb4768·分界 20:20·改形即行三条·首批施工件候 CEO 批后拆 sg 树） @cos
+  - c5efb4768 docs(coo): 排程单改形生效——迁移触发点达成(20:20 rc.1 验收+报 CEO 毕)·本地排程单只排规划/审查件·施工件转 sg 任务书·分界时点=CFO 省本切点·两列随拍读
+  - 3f3d67b88 docs(bod): 台账 3382n264——★rc.1 验收链面 PASS(debug 维持·两缺口如实)+迁移生效(v1.3·分界 20:20·首批三件办) @bod
+  - b39674365 docs(cos): 台账 2317+2318——巡检 tick·★★rc.1 预发布首真跑 COS 验收毕（链面 PASS·debug 维持·缺口二）·★迁移执行单 v1.3 触发成立=迁移生效（分界 20:20·试迁件回执链全通·首批动作三件） @cos
+  - e188db6c9 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 6c2fb86b2 docs(cos): rc.1 预发布首真跑 COS 验收卷（链面 PASS·debug 维持·缺口二）+迁移执行单 v1.3 触发成立·迁移生效（试迁件回执链全通回填·分界时点 20:20） @cos
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
