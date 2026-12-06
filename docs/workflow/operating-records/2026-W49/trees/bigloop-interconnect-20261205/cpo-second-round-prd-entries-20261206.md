@@ -60,12 +60,12 @@
 - **修法**：execution_diff 纳 .shift-ade·快照带 run_id/dest hash·chain-journal 补 retry_seq/retry_of/failure_class·W49 索引原地退休补 pre-image。
 - **验收断言**：`.shift-ade` 变更入 execution_diff；快照件全带 `dest_sha256`；stage_fail 事件含 `retry_of/failure_class`；拒因：`execution_diff_leak`/`snapshot_hashless`。
 
-## P10 · cost 面（G10·2 条·**候 CFO 口径回执定稿**）
+## P10 · cost 面（G10·2 条·**CFO 口径定稿 21:29**）
 
-- **缺陷**：cost 行不随 spawn 落·assert_cost_preauth 未接线·cap 字段错名·unit_econ 两通道 null（意见：cfo-1/cfo-2；rc.1 cfo-69/70/71）。
-- **修法（拟·候 CFO 核）**：spawn 处挂 cost 行（stage/seat/sha16）·assert_cost_preauth 接线入链·unit_econ 双通道（delta∨token）必填·按席分摊。
-- **验收断言（拟·候 CFO 核）**：①每 spawn 事件 cost-log 必有对应行（缺=`cost_row_missing`）②assert_cost_preauth 被调用且 cap 字段名对齐预授权件③unit_econ 两通道至少一非 null（全 null=fail）。
-- **状态**：口径已发 CFO 对一眼（21:28）·回后定稿。
+- **缺陷**：cost 行不随 spawn 落·assert_cost_preauth 未接线·cap 字段错名·unit_econ 两通道 null·预授权账户 sha16≠计费账户（意见：cfo-1/cfo-2；rc.1 cfo-69/70/71）。
+- **修法（CFO 精化定稿）**：①spawn 处挂 cost 行（含 **stage/seat/sha16**·字段名统一即可）②`assert_cost_preauth` 接线入链·cap 字段名照码面判=**`max_cny`**（非 cap_cny·≤10 硬上限）·preauth 件 **`version_tier=prerelease` 必填**③unit_econ 双通道（delta∨token）——**delta 优先（有余额差分用差分）·token 兜底（无差分用 token 折算）**④按席分摊⑤**sha16 对账键各对各**：成本面（计费走哪个 DS 账户）=**`sha16_of_key_in_use`=423d918ce078fae6**（DS 面）／周窗余量（GLM 周窗余额·三面共用账户）=**tier_note 内 GLM 面 sha16=cdf631a8416e7a72**——非二选一·按对什么取什么。
+- **验收断言（CFO 精化·机械可判）**：①每 spawn 事件 cost-log 必有对应行（缺=`cost_row_missing`·行含 stage/seat/sha16）②`assert_cost_preauth` 被调用·cap 对齐 `max_cny`（≤10）·preauth 件 `version_tier=prerelease` 在（缺=`preauth_unwired`/`cap_field_mismatch`）③unit_econ **delta 优先/token 兜底**——全 null **且无 unavailable_reason 才 fail**（null+有原因=如实标注不 fail·`unit_econ_unavailable` 具名）④**sha16 取位统一=sha256_16**（sha256 十六进制前 16 字符·全仓统一·不用 sha1/不全长）；对账键按面取（成本面 423d…／周窗面 cdf6…）。
+- **复评维**：成本产出利用率 31／单位经济可算性 34／成本读数可分解性 35。
 
 ## §附 · 门槛分档（CTO 定·落码入任务书·本卷引用）
 
