@@ -605,3 +605,4 @@
 - v1.2 码面核过合 dev 10:31：75ec28e（resolveSessionId 三阶 stage 审计+双 RE UUID 校验/三写点/send 502 明报+下划线键）推 sg 同顶；SDE 夜窗一次 ff（同顶含 fe2-4+v1.2）→STE b 复验；拍后窗连办。
 - 部署核过 10:36：ff 75ec28e75（fe2+v1.2 齐顶）ActiveEnter=10:36:27/healthz ok/扁平件 14 三探同向；新 2 判=chain_runner TS18046 小修（FSD 1 行级→拍后同窗）+cao_approval 记债；SDE 自领 .git root 污→fetch 静默败→旧码假部署面（部署清单加 .git 属主核）。
 - dsh b 第三层+v1.3 定形 10:37：05016077f（cwd 注入 options.cwd 切席 workspace+真位现探禁推定+参数深探并行）；三层递进=席名(v1.2 修✓)→UUID✓→cwd 归属(现行红)·非回归；拍后部署窗连办。
+- v1.3 落值+合 dev 10:38：STE 真位探（形 1 .dsh-workspaces 13 席真位/形 2 .dsh/workspaces 仅 cos+pm store 面/无 cwd 参数 resume 语义）；pm 并位 a 执行毕（形 1 mkdir+重起+扁平件新 sid+14 席+形 2 清）；FSD 6e924ab 复核过合 dev 同顶；红观测三核回（a=probe PYTHONPATH 修/b 周拍不依赖/c degraded 假红 12 已废 job 累积）。
