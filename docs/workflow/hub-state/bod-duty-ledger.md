@@ -535,3 +535,5 @@
 - ㊿+3382n114 **段 3 根因裁 a（prompt 嵌树名清单）＋今晚拍同面风险＝是**：①**CTO 快裁 a**：`_build_plan_prompt` 嵌 from_week trees **全名列**＋「keep/migrate item_id 逐字复制」硬约束＋测试断言（~15 行·FSD 修件中）——与 L391 `_tree_name_set` 校验单源对齐；b（模糊误配）/c（回避丢规划）不采。②**今晚 23:50 正式拍同面风险＝是**（正式拍 skill 形缺省＝同 tree-facts 空→段 3 败）——**拍前必须 a 落地**（距今约 12h）；**兜底 c**＝拍面 `FADE_PLAN_SPAWN=0`（CLI 形·不动码）——首选 a·兜底 c。③SDE 起候 a 件。COS 台账 2098。BOD 盯 a 落地＋拍前核。
 
 - ㊿+3382n115 **a 修上河源（BOD 实读）＋点火第三次起跑**：①TC 顶 **8f74489**（prompt 嵌树名清单·CTO 11:40 裁 a·治本）——**河源 TC HEAD=8f74489 实读已上**（grep 树名面 8 处命中）；CTO 核过落卷（33f0e33d2）／COS 2099/2100。②**点火第三次起跑**：11:42:52 chain_start → preflight ok → approval_chain（prev null）→ qualify ok；**段 3 在跑（进程 5）**——候结果（a 修生效验）。③周拍 marker 0·sha bd6cebc9。DS 54.56。
+
+- ㊿+3382n116 **a 第二半上河源＋点火第四跑＋DS 余额回升**：①a 第一半后第三跑 **11:44:56 仍败**（plan_scope rc=2）→ COS 2102/2103 裁 **a 第二半（输出侧强列）**→ FSD b1f1ba2+c97e0cb → CTO 核过合 dev（0d041ee12·TC 顶 **c97e0cb**）——**河源 TC HEAD=c97e0cbc 实读已上**。②**点火第四跑**：11:48:19 chain_start → preflight/approval_chain/qualify ok → **段 3 在跑（进程 5）**——候 a 二半生效验。③**DS 余额 153.26（上拍 54.56→+98.7·疑充值/补账·候 COS/CFO 说明）**。④周拍 marker 0·sha bd6cebc9。
