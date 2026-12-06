@@ -265,3 +265,17 @@
   - d916a72eb Merge remote-tracking branch 'sg-server/dev' into dev
   - 0b869b49e docs(bod): 台账 3382n123——RACI 豁免修上河源(TC 8c803f0·61/61)+点火第七跑(12:09:59·段3跑) @bod
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @12:30 +08：自上次进度提交 834090212 后新增 12 条 commit：
+  - bee7e85de docs(cos): 台账 2130——dce 软化核过·河源已合（809ef9a）·resume 段 4
+  - da3ffd384 docs(cto): dce 软化核过落卷
+  - 9c7e2b602 docs(cos): 台账 2129——dce 软化件毕（809ef9a）转核
+  - 2bddc6ee6 docs(bod): 台账 3382n127——段4 dce 再败(12:26:43·7s 速败)+CTO 段四软化裁落卷(75f5f82b6) @bod
+  - 75f5f82b6 docs(cto): 段四软化裁落卷
+  - c9d1bccc8 docs(cos): 台账 2128——pull 挡 a（trees 收纳）·SDE 即刻
+  - d23b381a3 docs(cto): 段三过加段四判落卷
+  - ca264e09b docs(cos): 台账 2127——CTO 两判（锁笔自推·S4 观察）
+  - fd7bd356a docs(cos): 台账 2126——段 3 过+段 4 pull 挡·修法快裁
+  - 8c586fd37 docs(bod): 台账 3382n126——段4 dce 真跑(DCE_EXECUTE=1 生效)但 pull 步 rc=1(河源 TMV 本地件挡 ff)·候 CTO 裁 @bod
+  - e245b26d6 docs(bod): 台账 3382n125——cost-guard 根因修(CFO d96264f·spawn env 空→回退 settings 读·None→149.39 护栏真生效) @bod
+  - c15d3fef4 docs(cos): 台账 2125——cost-guard 根因修（d96264f）·锁笔/S4 转 CTO
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
