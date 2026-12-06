@@ -403,3 +403,8 @@
   - 20f50c1c1 docs(bod): 台账 3382n153——CFO 基线报(GLM 周窗复位 0%/DS 130.54·10.1 CNY/h 首触>10 已报 COO) @bod
   - 9de62d5f9 docs(cfo): GLM复位后新窗基线(93→0%·reset 12-13 13:52)+DS130.54耗率10.1CNY/h触>10报裁判据(今日首次)·距15线11.4h但今夜周迁移会叠加 @cfo
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @14:20 +08：自上次进度提交 77b4b0886 后新增 3 条 commit：
+  - 0622d0e45 docs(cos): 台账 2163——巡检（首轮链到待批面）
+  - c456c08b2 merge: 远端并行笔
+  - 2fcb4b8c6 docs(cto): 巡检 14:13 落卷
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
