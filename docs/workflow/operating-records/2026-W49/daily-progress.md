@@ -950,3 +950,14 @@
   - 90a454e15 docs(cos): 第二轮 IPD 施工任务书 v1.2——C6 字段定名落定=cap_cny（CTO 裁·CFO 认·两席一致）·C8 行标候改（CEO 质疑门槛分档语义·CTO 直答修正形到后随改） @cos
   - a5fe2a86b docs(cto): 1b 勘正（两轴分离·研发层不卡分·预发布层分门槛仅运行态轴·自领倒置）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @22:00 +08：自上次进度提交 cbf6dd00d 后新增 9 条 commit：
+  - ce2e9fce6 docs(cos): 台账 2340——巡检 tick：全席 idle·sg 值班 COS 已拾取 sg 施工树（C8 派工 FSD·候 checkpoint）·COO 时点勘正毕 @cos
+  - d0af0e152 docs(bod): 台账 3382n284——第三节点回执:sg 树拆毕交单·施工启动·首件 C7 仓面毕(dsh 切换脚本根治切一半) @bod
+  - 38595d160 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 1aaa240d7 docs(cos): 台账 2339——第二轮 IPD 第三节点：施工启动·首件 C7 仓面毕（SDE·switch-dsh-track.sh+runbook·6df28c3·部署验排拍后窗）·节点回执 BOD @cos
+  - b6c32f880 docs(cos): 第二轮IPD sg施工派工单——C8先行(two-axis分离落码·flag态70/95·撤档值表·候CEO门槛确认)+依赖序全谱(C2→C1/C3/C4并行→C5/C10→C6 cap_cny→C9·C7归SDE)+三约束(断言PRD原文/负路径必过/落卷推sg)·authorization核毕拾取成立
+  - 7eb279bda docs(coo): sg 施工树 D-47 值面勘正（COS 21:49 核出）——authorized_at/created_at 原值=估读非现查·补勘正注（联署真实时刻=85ef37440 %cI=21:49:08 代引·勘正时现查=21:52:24 date 原串）·授权效力不受影响
+  - 56a7ddc74 docs(cos): 台账 2338——sg 施工树拆毕（85ef37440·十件 face=sg）·COS 核授权三要素齐·交单 sg 值班 COS 两会话（tmux 21:51:57）·账面勘正=authorized_at 未来值请 COO 改 @cos
+  - c06ce9b5a merge: 远端并行笔
+  - 7d45c35d4 docs(cto): 任务书 v1.4 生效收照落卷
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
