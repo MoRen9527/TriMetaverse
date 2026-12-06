@@ -82,3 +82,21 @@
   - cc4962f03 docs(cto): fe-2 重定义留痕照落卷
   - …另有 7 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:30 +08：自上次进度提交 616d9160f 后新增 39 条 commit：
+  - 9425c2a5a docs(bod): 台账 3382n74——COS 口径对齐照('码面补款'=定形在卷·FSD 码在写·夜窗一次 ff)·2022/2023 核过 @bod
+  - b56d0a395 docs(cos): 台账 2024——跨仓归属口径对齐（定形卷≠码件）
+  - 8128ca10e docs(cos): 台账 2023——两裁（夜窗一次 ff·归属 a）+v1.2 码面转 FSD
+  - b5846d53e docs(bod): 台账 3382n73——dsh 三验回执核(a✓/c✓·b 红修点定形 ae9b5d15d=TMV 文档·TriRMC 实装候窗) @bod
+  - 0827be01b docs(cos): 台账 2022——v1.2 补款入（ae9b5d15d）·拍后窗连办清单派
+  - f1fe822f9 docs(cto): dsh b 红修点定形落卷（resolveSessionId 三阶）
+  - ae9b5d15d docs(cto): dsh v1.2 增 §四 修点定形（sessionId 三阶解析 resolveSessionId·纯函数可测）
+  - 111488fff docs(cos): 台账 2021——dsh 三验 a✓c✓b 红（bridge session-id 缺口）转 CTO
+  - 34d74c605 docs(bod): 台账 3382n72——dsh 14/14 达成活体核(n70 缺口闭·14 名全在·STE 三验/CTO 门候) @bod
+  - e6ec44373 docs(cos): 台账 2020——★dsh 14/14 达成·STE 三验起
+  - adf01aae0 docs(cto): dsh 14/14 达成落卷（IPD 按席派工面打开）
+  - 1f96faaca docs(cos): 台账 2019——pm 缺口 a 裁落（起 r-duty-pm→14/14）
+  - b1a728270 docs(cto): dsh backfill 13/14+三判落卷（pm=a·13 件保留）
+  - b4cb0d39d docs(cos): 台账 2018——dsh backfill 13/14·pm 候裁·v1.2 出
+  - cc13627c1 docs(cto): dsh 注册面修法 v1.2 修正（生成件形替扫描形·三写点+三验）
+  - …另有 24 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
