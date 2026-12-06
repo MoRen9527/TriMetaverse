@@ -584,3 +584,12 @@
   - e04ed85f1 docs(cos): 台账 2237——★CEO 裁解冻/周拍照跑
   - …另有 5 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @16:50 +08：自上次进度提交 815c97ed6 后新增 7 条 commit：
+  - a8f194b68 docs(bod): 台账 3382n197——第四免 dce pull mock 豁免落码(TC 7bce589)·四免齐·mock 复测转 SDE @bod
+  - 087d54fbf docs(cos): 台账 2243——四免齐核过·mock 复测转 SDE
+  - 088034cf9 docs(cto): 第四免核过落卷（7bce589）
+  - 1037cdf50 docs(cos): 台账 2242——dce pull 第四免毕·四免齐
+  - 4ef9b48b8 docs(cto): dce pull 第四免裁落卷
+  - 498f3f551 merge: 远端并行笔
+  - b3c758e40 docs(cto): mock run-id 形裁落卷
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
