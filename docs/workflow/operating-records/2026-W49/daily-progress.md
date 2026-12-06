@@ -339,3 +339,14 @@
   - d592329a0 docs(bod): 台账 3382n139——点火重跑(13:11 起至 score ok)+dce 反复 ops 提交观察(3 笔累计·候 CTO 定性) @bod
   - 831d55224 ops: weekly plane shift W49->W50 run=shift-W49-ignite-20261206T044550Z
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @13:30 +08：自上次进度提交 710e2bae1 后新增 9 条 commit：
+  - 29651e53e docs(cos): 台账 2149——★首轮联审出分（A46/B44）+week_format 三判
+  - 86a8b5b7e docs(bod): 台账 3382n144——首轮联审 A46/B44.05+charter 后 week_format_invalid(W50 周形)转判 @bod
+  - 4ce7e1665 docs(bod): 台账 3382n143——advance2_out 判=首轮正形(CTO/COS 2148·停点语义互扣) @bod
+  - d68ea2100 docs(cos): 台账 2148——advance2_out 判首轮正形
+  - 99bb2256f docs(bod): 台账 3382n142——COS 两处自领(转述失真/落款第2次复用)+advance2_out 转 CTO 判 @bod
+  - a223f273f docs(cos): 台账 2147——自领两处（转述/落款手写）·advance2 转判
+  - 93a2881b0 docs(bod): 台账 3382n141——★★里程碑:点火链十段全过(chain_end ok:true)+联审中+两处纠正(advance2_out=false/落款时点) @bod
+  - d7c9bb3d1 docs(cto): ★★★十段全过里程碑落卷（fe2-6 点火链）
+  - 63d5c1f26 docs(cos): 台账 2146——★★★里程碑：点火链十段全过
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
