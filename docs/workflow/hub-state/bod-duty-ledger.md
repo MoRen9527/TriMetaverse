@@ -553,3 +553,5 @@
 - ㊿+3382n123 **RACI 豁免修上河源＋点火第七跑**：TC 顶 **8c803f0**（notes 具名理由断言落地·**61/61 全绿**·CTO 核过 9eba38e7f）——**河源 HEAD=8c803f05 实读已上**（COS 2120/2121）；**第七跑 12:09:59 起**→preflight/approval/qualify ok→**段 3 在跑（进程 5）**——RACI 豁免生效验候；DS 148.28；周拍 marker 0·sha bd6cebc9。
 
 - ㊿+3382n124 **段 3 突破（12:18:20 stage_ok）＋新红段 4 dce dry_run_not_executed**：①12:18:16 新跑（CTO 段三第 8 轮裁 **c＝CLI 兜底**·ec3ed1938；COS 2123 即刻）→ **4 秒内 preflight/plan_scope stage_ok**（**段 3 突破**·RACI/CLI 兜底生效）；②紧接 **段 4 dce：stage_ok 但 gate_fail detail=`verdict=dry_run_not_executed`**——dce 仍 dry_run（未带 `DCE_EXECUTE=1`·chain_runner argv 条件形）→ 段门拒止；③修法：SDE 起跑 env 加 **DCE_EXECUTE=1**（CEO 2026-11-24 已批「dce 开关和授权窗都开」）；④进程 0·隔离根；DS 147.73。
+
+- ㊿+3382n125 **cost-guard 根因修（CFO·d96264f·BOD 核）**：①根因＝spawn 面 `DEEPSEEK_API_KEY` **空（len=0）**→`_deepseek_balance_cny` None→**cost-guard fail-open**（非设计·读不到余额）；②修＝回退读 settings.json `ANTHROPIC_AUTH_TOKEN`（**仅 BASE_URL 含 deepseek 时取**·防位面切 GLM 误取 401 假阴性）＋PYTEST_CURRENT_TEST 测试隔离；③验证：修前 None→修后 **149.39 ✓**——**护栏真正生效**；④附：test_close_skill_spawn 3 失败（S4ContractSyncTest·前后 FF.F 同＝原有·非 CFO 引起·S4 合同面待查）；锁笔留照（rebase 受阻）。TC dev 顶＝d96264f（BOD 实读）。COS 2125。
