@@ -198,3 +198,9 @@
   - 0ac9b23c3 docs(cto): W48 卷勘注落卷（推 sg 裸仓措辞）
   - …另有 27 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @11:40 +08：自上次进度提交 bad841fa1 后新增 4 条 commit：
+  - 254a10aff docs(cos): 台账 2095——巡检（全 idle·无续派·段 3 候报）
+  - b471c9119 docs(bod): 台账 3382n112——sg 整退役核(TriRMC-GONE·备份 4350 条 gzip OK)+点火双修重跑(11:32:08·段3在跑·W49 77 trees) @bod
+  - d33cd730c docs(cos): 台账 2094——sg 退役毕+resume 段 3 跑中（双修成）
+  - 88ee6df49 docs(cos): 台账 2093——resume 终判双修（scp trees+短形）·SDE 即刻
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
