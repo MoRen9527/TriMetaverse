@@ -707,3 +707,21 @@
   - 8c9e0a48c Merge remote-tracking branch 'sg-server/dev' into dev
   - …另有 2 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @18:30 +08：自上次进度提交 3d28636d2 后新增 24 条 commit：
+  - f8684cfe7 Merge branch 'dev' of ssh://47.245.122.61/srv/git/TriMetaverse into dev
+  - 4d94f164d ops: weekly plane shift W49->W50 run=rc.1-ignite-20261206T095359Z
+  - fcbd6ac69 docs(bod): 台账 3382n228——迁 sg 执行单 v1+rc.1 rc=4 定性(mock 轮误当上一轮·技术 bug·三条件修后重起) @bod
+  - eb8489a08 docs(cos): 台账 2284——CEO 令四受理：sg 14 席全 glm-5.3-flash 逐席核转 SDE @cos
+  - c2dd0c525 docs(bod): 台账 3382n227——CEO 令核 sg 14 席全 glm-5.3-flash(settings 默认面实读合规·逐席核对转 SDE) @bod
+  - 794cfb0f6 docs(cto): prev 排除 mock 核过落卷（补留痕）
+  - 0c3c0bd50 docs(cos): 台账 2282+2283+迁移执行单 v1——rc.1 rc=4 定性裁重起三条件·施工迁 sg 定形齐执行单备妥候触发 @cos
+  - f1e6a2657 docs(coo): 施工迁 sg 定形卷补 CTO 会签注——门禁可复算锚+随机抽验/跑链河源例外(不迁 sg)/承载力候观察/岗位合同不改
+  - 3c4778220 docs(cto): rc.1 rc4 定性+迁 sg 会签落卷
+  - c7e906f58 docs(cfo): 省本对账分界时点定(COO·本波施工收口=迁移执行单v1生效时点·D-47原值不预填)+★按件标记源直给(B5拆树规范79b20fffa现成可用:items[]=施工→B账/dispensed_items[]=规划→A账)+净省公式补读法(B未出卷前不可判不以A单降报省防假省) @cfo
+  - 1230dbe0f docs(bod): 台账 3382n226——COS 迁 sg 受理照(收口即迁·执行位不改岗位合同·省本两面并记)+rc.1 preflight rc=4 定性中·护栏立 @bod
+  - 5579c2429 docs(cos): 台账 2280+2281——rc.1 rc=4 定性转 CTO/SDE+隔离回写隐患销（验锚）·★CEO 令三施工迁 sg 7×24 受理分派 @cos
+  - 55440fbe0 docs(coo): 施工执行类活迁 TriMMC(sg) 7×24 定形(CEO 令 3382n225·候 CTO 会签)——执行形(m-duty-cos 交单/树协议/本地零施工进程)+节律(本地只排规划审查件·施工件转 sg 任务书)+回执验收形(sg 回执→本地 COS 收口·证据锚照树协议)
+  - 58dd8e9e3 docs(cfo): 施工迁sg省本对账立账位(3382n225)——三账A本地施工FSD/STE/SDE/Bsg承接SDE usage卷/C账户面·★净省公式=A分界前-(A分界后+B)(A单降不等于净省·须B并记)+分界风险=施工vs规划边界按席拆不精确改进按件拆·立账即刻生效 @cfo
+  - 7ef07d532 docs(bod): 台账 3382n225——CEO 令:施工执行类迁 TriMMC(sg)7×24·本地专规划审查(本波收口后执行) @bod
+  - …另有 9 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
