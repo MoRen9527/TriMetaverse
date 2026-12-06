@@ -627,3 +627,4 @@
 - B5 机械校验件 11:14：CODING 入口闸（assert_stage4_coding 加 dispensed_items_present+dispensed_owners_all 两断·缺/空 fail-closed）+测试 CTX 补+新案三段 18-18 绿——TC d1981cf 推 sg（其门待 ff 生效）。
 - fe2-6 点火起法出 11:20：命令形（tsx scripts/fade001-ignite.ts·run-id fe2-ignite-TS·W49→W50·start 2026-12-07·checks A1-A4 四 true）+A1-A4 核（fe-3 证/全绿/护栏/等价零触）+首轮停点正形（release_ref 缺=first_round_pending stop）；机位断言=sg（header 产线注·三仓 /srv/fleet/）·仓面区分；SDE 起进程面候。
 - 机位更正 11:21：真跑面=**河源**（preflight hostname 断言 iZf8ziw=代码正身权威 > header 旧注 sg；D-24 活体禁推定——我 header 注读错自领）；裁=河源先 ff TriRMC bc99c398a→build→ignite（py3.11+week 短形+checks A1-A4 四 true+release_ref 缺=停点正形）；河源 TC=9fae60ec4 ✓。
+- 机位口径勘正 11:23：ignite header 勘正 6309859（sg→河源+旧注留痕·BOD 令）；我卷面零勘（bigloop v0.2 无机位表述）；其面（大循环卷 v0.5=COO/树注=COS）转；防再犯注=机位断言必活体 D-24·代码断言>注释。
