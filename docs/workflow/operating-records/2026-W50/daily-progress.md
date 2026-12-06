@@ -279,3 +279,24 @@
   - e245b26d6 docs(bod): 台账 3382n125——cost-guard 根因修(CFO d96264f·spawn env 空→回退 settings 读·None→149.39 护栏真生效) @bod
   - c15d3fef4 docs(cos): 台账 2125——cost-guard 根因修（d96264f）·锁笔/S4 转 CTO
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+## 2026-12-07（周一）
+
+**巡检兜底补写**（daily-progress-watcher 自动；粗粒度恢复锚，权威叙事见 ledger-mirror/董事会记事本——均机器本地不入仓）：
+- 巡检兜底补写 @00:00 +08：自上次进度提交 5b39d8fe0 后新增 500 条 commit：
+  - 5deeff6df docs(cos): 台账 2365——★★周拍 exit 2·preflight model_supply 红（河源供给探针 error·DS 轨）·迁移面无损（已前置）·裁决件已消费（设计面）·根因初判 8710 env 残留 8460·COS 自领上拍误判幂等 skip @cos
+  - 81f8a865e docs(cos): 台账 2364——巡检 tick（周拍后首拍）：全席 idle·周拍无新迁移 commit=幂等 skip 预期·COO 拍后回执候·CAO D-103 增补类收 @cos
+  - 10da21ed1 Merge remote-tracking branch 'sg-server/dev' into dev
+  - c1ec1326d docs(cos): 台账 2363——拍后并入（微勘三处回指闭环·CFO 两批分记）·BOD 备案五席窗缺非进程缺（无窗=SDE 新正形）·请 CAO 补 D-103 脚本形无窗一类·补窗/豁免候 CEO @cos
+  - 07d3e9e31 docs(plane): 巡检兜底补写 2026-12-06 23:50——3 条 commit 粗粒度增量（daily-progress-watcher 自动；FADE-012 维护项②/LG-011）
+  - ab81b879b docs(cto): 回指落卷
+  - 07af56537 merge: 远端并行笔
+  - de02535c9 docs(cto): 归并清单 C8/C2 行加回指（tier 档值表读法已被 a5fe2a86b 取代·以任务书 v1.4 为准）
+  - f924ae0fa docs(plane): 巡检兜底补写 2026-12-06 23:40——6 条 commit 粗粒度增量（daily-progress-watcher 自动；FADE-012 维护项②/LG-011）
+  - 1e8f1e846 docs(cpo): PRD 卷两处回指(BOD 微勘·C6 开工前)——P10 cap 字段名行加回指(已被任务书 v1.4 取代·定名 cap_cny·CTO 裁 CFO 认·施工与复评以正文 C6 为准·原文留痕)+§附 门槛分档节加回指(已被任务书 v1.3 取代·两轴分离·运行态 debug→test 双>70/test→prod 双>95·CTO 勘正 a5fe2a86b·以正文 C8 为准·原文留痕)
+  - 99f084203 docs(cos): 台账 2362——BOD 微勘：输入卷三处旧语言未回指（旧档值/tier 读法/max_cny）=断言源错风险·路由 CPO/CTO 各加回指·C6 开工前落 @cos
+  - 6f5b189dc docs(cos): 台账 2361——巡检 tick（周拍窗内守窗）：全席 idle·无需续派·TC 两笔收（D-103+clear runbook） @cos
+  - b88e2f6a8 docs(cos): 台账 2360——BOD 两件：九进程指纹补齐（宿主侧 WT 逐 tab 拉起·执行者候 CEO 确认）·DS 键位时序澄清（令五已执行·7cdb 持有位河源·口径下午已更正） @cos
+  - bcd75252e Merge remote-tracking branch 'sg-server/dev' into dev
+  - 9a1da1bf0 docs(cos): 台账 2359——★D-103 sg 面启动器纪律铸条落链（CAO·TC ff91e50·三款正文+五条实证补强）·CEO 令 3382n268 入册闭环 @cos
+  - …另有 485 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
