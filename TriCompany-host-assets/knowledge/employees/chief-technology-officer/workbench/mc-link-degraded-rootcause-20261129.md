@@ -703,3 +703,4 @@
 - 作废 skip 核过 16:25：ab853e9 INVALIDATED 判加 skip 加 journal 留痕，无标记仍拒，100 役；SDE 实测面照。
 - cap cny 对齐 16:26：CFO 件形 3f386717e 对表全对，字段 cap_cny 统一读，失效四态 missing expired cap exceeded run id mismatch；码面对齐件 FSD 数行，SDE 实测候件齐。
 - 对齐件核过 16:26：de586b4 TS 四态码面加 cap cny 补全，040a32f TC 同形候收口推 dev，101 役；SDE 实测候 cost preauth 件齐 plain 可重跑。
+- 联锁 mock 豁免定形 16:29：SDE 实测 plain 拒预期，mock 未达因联锁未识别 mock 面；定形 FADE MOCK 或 devmock 前缀或 manifest mock 则联锁 skip 加 journal 注，研发 mock 双免成本门加联锁；FSD 修后 SDE 实测 mock 面可起。
