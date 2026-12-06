@@ -713,3 +713,4 @@
 - mock run id 形裁 16:40：大进三免全成段一至五过，score B C 红因 mock run id 无 shift W 段；裁 a 形改 devmock shift W49 TS 保留前缀加嵌 shift 段，b 豁免不采；SDE 复测，码面需改则 FSD 件。
 - dce pull 第四免裁 16:45：新形复测 RID 新形三免加段一三过，dce pull 面 fail 属第四面；裁 mock dce pull skip 加 journal 注，语义 mock 不产真迁移；FSD 修后复测段六起；plain 照。
 - 第四免核过 16:46：7bce589 pull 步 mock skip rc0 note，冒烟 steps pull skip migrate execute，28 役；SDE 复测候 mock 段六起。
+- migrate 第五免裁 16:49：mock 复测四免成 pull 过，dce migrate 面 halt pending ruling 属第五面；裁 migrate skip 加 journal 注同形第五免，dry run 不采；FSD 修后复测段六起。
