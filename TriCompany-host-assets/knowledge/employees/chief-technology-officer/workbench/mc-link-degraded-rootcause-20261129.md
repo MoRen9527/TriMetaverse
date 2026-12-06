@@ -598,3 +598,5 @@
 - 仓号补正自领 10:23：河源 TriRMC 现顶=da4-deploy@4f77c492b（非 c795f59=TC 仓号）——跨仓 hash 混读家族照警；今晚序 23:20 核六件→23:50 拍→拍后 48c1de8 ff+build+restart+da-2 复验→fe2-5+STE assurance。
 - fe2-5 代码面门禁过 10:24：STE 卷 cca7487b7（182-182+43 OK+12-12·三面实证·stage machine 零触·假红归因·缺口如实 4 条 dp020-B 承载）+独立件 8519ab5；链 fe2-4✓→fe2-5 代码面✓→部署窗（今晚拍后 23:59 后 ff 48c1de8+build+restart+端到端探针 TC-fe2-A8B8-01）→fe2-6 点火（CEO 保留）。
 - 三件照落 10:25：叙事正形三处 b948b60f6（唯一任务书在 IPD 内·无第二份需求说明书·原无第二来源表述作废）；dsh 14 席方案 v1.1 5a93a9840（B 索引件形·daemon spawn 写扁平件+backfill+三验·SDE 实装 STE 验）；fe2-5 收照（部署候拍后）。
+- dsh v1.2 修正出 10:26：cc13627c1（生成件形替扫描形——session 目录无 .json〔zstd jsonl〕实锚；<seat>.json 三写点：launcher 主写/daemon 兜底/一次性补写；三验不变）→SDE 实装。
+- dsh backfill 13-14 + 三判 10:27：SDE 已落 13 席扁平件（daemon listAgents=13 全名齐）；pm 缺口裁=a 起一次 r-duty-pm 启动器（14-14 即时）+b 码面自愈；三验 c 改 launcher 形（spawn 无命名通道 da-4 面）；13 件保留（=v1.2 缺席补写同形）。
