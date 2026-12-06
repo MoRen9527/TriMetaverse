@@ -344,3 +344,7 @@
   - b599960d3 Merge remote-tracking branch 'sg-server/dev' into dev
   - 5038edc3f docs(cos): 台账 2377——巡检 tick：五席补窗已做（CEO 裁落地面）·trimodel 自愈 active 持 3333（NRestarts 195 停于新进程）·探针 done 读数未得已追问·CAO 供给红三条裁处收 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:50 +08：自上次进度提交 6bdc88ee7 后新增 2 条 commit：
+  - 323d49431 Merge remote-tracking branch 'sg-server/dev' into dev
+  - d2323615b docs(bod): §九十——双机 27 席切 DS-flash 实施(settings+正门重启)·Seat-Watchdog 正门发现(BOD wt 自造轮子自领)·注册面异常备案·02:52 回切 GLM 预备 @bod
+- registry：未知版本；今日 registry 提交无变化
