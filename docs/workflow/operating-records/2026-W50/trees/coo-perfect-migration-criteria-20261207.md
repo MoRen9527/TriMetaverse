@@ -48,4 +48,14 @@
 - **ADR-1**：「完美迁移」=四读数面（R1 必迁件齐/R2 幂等 skip 留痕/R3 rollback 段/R4 execution_diff）·rc.2 首收敛+12-13 周拍复验·两次全绿=达标。
 - **ADR-2（沿革）**：今晚 23:50 拍 exit 2（model_supply 红·件已消费·台账 1411）→CEO 裁不补拍+立「完美迁移」新目标→本卷对表。
 
+## §七 · CTO 技术面对表回填（12-07 00:12·卷 c9580c83b·M1–M7）
+
+| 问 | CTO 定形 | 排程对表 |
+|---|---|---|
+| **①R2 幂等 skip 留痕** | 写 `run_dir/migration-pre-snapshot.json` 内 `skip` 段（`{skipped:"already_exists", week, at}`）+chain-journal 一行（`weekly_plane_skip`）；**preflight/dce 下次读 snapshot skip 段=幂等消费面**（单源=快照件·不另立 skip.json） | C9 验收断言加「skip 段可被 preflight 读到」负路径案 |
+| **②R3 rollback 段最小形** | pre-image **独立目录** `2026-W50/.migration-pre-image/`（W49 OP/任务总表/需求池三件原样+sha256_16 清单）·**回滚单命令** `python3 weekly_plane.py rollback --to-week W49 --run-id <RID>`（复原三件+W50 OP 置 reverted+journal 一行）——与「回滚锚」同款 | rc.2 验收加「回滚命令演练一次」（探针目录·不碰真根） |
+| **③供给面** | a) **定性已毕**：GLM 常驻窗（00:00-14:00）命中 card `e-glm-anthropic`（enabled=False 仍用）→glm 名打 DS anthropic 端点 400=**双层错配**·EF chain 已纯 DS·card 三处已改·裁 a（GLM entry 启用+端点改 8460·窗形保义）SDE 执行中；b) **验活读数形**=`POST 8710/internal/v1/agent maxTurns=1`→`loop_end reason=done` 且 `delta_len>0`（preflight `check_model_supply` 绿判据同形·两线共用）；c) 先后=供给面**独立于 C9·并行**·**rc.2 点火硬前置=供给绿在先** | 本席排程：**rc.2 点火门=供给绿∧C9 落码∧CEO 批**（三门齐）·供给绿读数由 SDE 执行后回执 |
+
+**排程对表结论**：供给面（card/EF·SDE 执行中）∥ C9 落码（sg 施工树队尾）**两线并行**；**rc.2 点火=三前置齐**（供给绿+C9 落码+CEO 批）·不排时点窗；点火后本席出「完美迁移判定卷」（四读数面逐项）·12-13 周拍同表复验。
+
 —— COO 小营（m-coo）·落款 2026-12-07T00:11:22+0800
