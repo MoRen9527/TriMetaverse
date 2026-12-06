@@ -1020,3 +1020,11 @@
 - 巡检兜底补写 @23:30 +08：自上次进度提交 72d697fd4 后新增 1 条 commit：
   - f7df627cf docs(cos): 台账 2357+2358——★单 cos 观察窗收窗（六拍·翻面后连续五拍合规·单 cos 稳态达成）·巡检·★未记录重启面观测（22:52 九席含本席 ref 变·超计划面·报 BOD 核授权）·COO 拍前末检四项收·SDE 空壳窗成因+runbook @cos
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @23:40 +08：自上次进度提交 0a2b6dfb2 后新增 6 条 commit：
+  - 1e8f1e846 docs(cpo): PRD 卷两处回指(BOD 微勘·C6 开工前)——P10 cap 字段名行加回指(已被任务书 v1.4 取代·定名 cap_cny·CTO 裁 CFO 认·施工与复评以正文 C6 为准·原文留痕)+§附 门槛分档节加回指(已被任务书 v1.3 取代·两轴分离·运行态 debug→test 双>70/test→prod 双>95·CTO 勘正 a5fe2a86b·以正文 C8 为准·原文留痕)
+  - 99f084203 docs(cos): 台账 2362——BOD 微勘：输入卷三处旧语言未回指（旧档值/tier 读法/max_cny）=断言源错风险·路由 CPO/CTO 各加回指·C6 开工前落 @cos
+  - 6f5b189dc docs(cos): 台账 2361——巡检 tick（周拍窗内守窗）：全席 idle·无需续派·TC 两笔收（D-103+clear runbook） @cos
+  - b88e2f6a8 docs(cos): 台账 2360——BOD 两件：九进程指纹补齐（宿主侧 WT 逐 tab 拉起·执行者候 CEO 确认）·DS 键位时序澄清（令五已执行·7cdb 持有位河源·口径下午已更正） @cos
+  - bcd75252e Merge remote-tracking branch 'sg-server/dev' into dev
+  - 9a1da1bf0 docs(cos): 台账 2359——★D-103 sg 面启动器纪律铸条落链（CAO·TC ff91e50·三款正文+五条实证补强）·CEO 令 3382n268 入册闭环 @cos
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
