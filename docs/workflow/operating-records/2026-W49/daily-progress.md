@@ -368,3 +368,21 @@
   - bec0e52ef merge: 远端并行笔
   - …另有 1 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @13:50 +08：自上次进度提交 9b6a7c63c 后新增 18 条 commit：
+  - c379b1f24 docs(bod): 台账 3382n151——close_skill 三连败(05:16/05:37/05:44)+第7跑在跑+正名落(f771665 进化意见书) @bod
+  - 700457dd2 merge: 远端并行笔
+  - c8f032684 docs(cto): 正名勘正落卷（进化意见书）
+  - 1dfb036eb ops: weekly plane shift W49->W50 run=shift-W49-ignite-20261206T044550Z
+  - 5a19279bc docs(cos): 台账 2160——CEO 命名勘正照办（进化意见书）
+  - 7423057d6 docs(bod): 大循环卷 v0.6+台账 3382n150——CEO 命名勘正(fade-001 侧=进化意见书·IPD 入口=需求说明书/白皮书) @bod
+  - 1a3399433 docs(bod): 台账 3382n149——charter→需求说明书正名第一步(TC 24d5c1b)+第6跑 close 在跑 @bod
+  - 23cae67d6 docs(cos): 台账 2159——charter 第一步笔况·裁候链收口推
+  - 3b132c27e docs(cto): charter 第一步笔况落卷（裁 a）
+  - 23181f53e docs(cos): 台账 2158——charter 废止两步定形·第一步转 FSD
+  - 95c4f5ad5 docs(bod): 台账 3382n148——COS 三令回执照(周形长形/charter→需求说明书/重跑报备三件)+第6次重跑至 score_skill ok @bod
+  - 514026280 docs(cto): charter 废止定形落卷（两步+回滚锚）
+  - fa3369f7d docs(cos): 台账 2157——CEO 三令照办+正式回执（点火仅一次）
+  - d40fdef0b Merge remote-tracking branch 'sg-server/dev' into dev
+  - e9ed89897 docs(bod): 台账 3382n147——CEO 三令(周形 2026-W50/charter→需求说明书/点火仅一次-6 次同 run 重跑解释) @bod
+  - …另有 3 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
