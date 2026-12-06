@@ -289,3 +289,20 @@
   - 5668dae75 merge: 远端并行笔
   - b31d90ea1 docs(cto): 段四三红判落卷（pull merge 形）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @12:50 +08：自上次进度提交 423fa0655 后新增 15 条 commit：
+  - 5551a46ab docs(cos): 台账 2136——拍间异动核（两笔非主链迁移）+ff 令
+  - d29071e26 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 19cbe602f docs(bod): 台账 3382n134——异动核(两笔 shift-W49-ignite 跑·新根 fe2b·1 行迁移)+河源 TC 未含幂等件重申 @bod
+  - 5800af827 ops: weekly plane shift W49->W50 run=shift-W49-ignite-20261206T044550Z
+  - ae5eb99c0 docs(bod): 台账 3382n133——部署观察项(河源 TC 未含幂等件 4d2c63b)+点火段6候修 resume @bod
+  - 750436572 docs(bod): 台账 3382n132——今夜拍安全落(幂等件 4d2c63b 合 dev·16/16)+段6三裁转 SDE @bod
+  - 50f2a7018 docs(cos): 台账 2135——今夜拍安全落+段 6 三裁
+  - 2681c0cb4 docs(cto): 幂等核过加段六三裁落卷
+  - c0ba2b5a3 docs(cos): 台账 2134——幂等修件毕（4d2c63b）转核
+  - 4e0042308 docs(bod): 台账 3382n131——段1-5 首达+段6 score rc=2(50.0 fail)+迁移幂等综合裁呈 CEO 批(修 skip+note 后今夜照跑) @bod
+  - ca26f2324 docs(cos): 台账 2133——★段 1-5 全过+幂等修件裁+综合呈报
+  - 9ffff13ce docs(coo): W50 task-inventory 补建(迁移提前后即补)——W49 承接六行表(charter_ref 列直上·八列全)·滚动刷新位
+  - fbbf611fc docs(cto): 迁移幂等判落卷（already_exists 修）
+  - caa862421 docs(bod): 台账 3382n130——迁移提前执行风险面呈 CEO 决(COS 三选 a/b/c·技术 CTO 判/运营 COS 裁/CEO 决) @bod
+  - 67abd79be docs(cos): 台账 2132——★★dce 真迁移提前（5b39d8fe0）·风险呈报 CEO
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
