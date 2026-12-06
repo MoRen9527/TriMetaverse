@@ -677,3 +677,4 @@
 - charter hook 修核过合 dev 14:31：29c970c caoA 可选链守卫两处四行改，gate 语义零变，96 役，根因 TS 断言骗编译运行时炸；TriRMC 160dcda7 推 sg 同顶；SDE ff 加 resume，停点四验终读近。
 - charter ref 时序判 14:31：hook 修生效红推进，close skill 的 charter ref null 属时序面，close 段九在 charter hook loop 尾前，回填在 hook 后；裁软化 charter 未生成 skip pending 观察，FSD 数行后 resume 停点。
 - dsh 改生效验 14:39：session 双证 model glm 5.3 flash provider bigmodel 三处 patch 成；rc 1 判序先 stderr 细面确认真因，确认 key 拒则第四处 api key env 改 GLM RPLANE KEY；回滚 194MB 全备在。
+- 网络事件 14:41：本机外网 000 加 sg 与 R-HY ssh 全 timeout，本机网络面全断非仓库非笔面；FSD 软化件 1e71aa4 本地零丢失候复通，SDE 面自走，落卷推暂停本地 commit 在；处置等网络恢复。
