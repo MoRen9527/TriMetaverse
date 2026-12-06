@@ -636,3 +636,4 @@
 - 点火双修裁 11:29：tree-facts 在但 trees 空（source week W49，空文档实证），根因双面等于 week 形加隔离根无周树源；裁双修，短形 W49 加复制本机 W49 trees 进隔离根 tmv 检出于河源，resume 段三；FSD 三答收，SDE 执行面照。
 - 点火终判 11:29：双修并须，短形 W49 命中判据，主 TMV 实测无任何 W4x 周目录故复制必须，源本机 W49 trees 77 条目全量，scp 至河源主 TMV 检出后 resume 短形同 run-dir；FSD 源锚收，SDE 执行照。
 - 段三二败诊断终判 11:40：根因等于 plan_skill 缺省 LLM 形 prompt 无树名清单，item_id 漂移全 miss，tree-facts 空；裁 a 治本，prompt 嵌树名清单加逐字约束加与校验面单源，约 15 行，FSD 修；今晚 23 点 50 拍同面险，拍前必修，兜底 env 走 CLI 形；修后 resume 段三验证。
+- a 修核过合 dev 11:42：TC 8f74489c（树名清单嵌 prompt 加逐字约束加 tmv_root 透传，白盒 56 役）推 sg 同顶；SDE 河源 ff 加 resume 段三短形，验证 self_checks true 判据，续段四起。
