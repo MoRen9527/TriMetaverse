@@ -63,11 +63,14 @@
 ## P10 · cost 面（G10·2 条·**CFO 口径定稿 21:29**）
 
 - **缺陷**：cost 行不随 spawn 落·assert_cost_preauth 未接线·cap 字段错名·unit_econ 两通道 null·预授权账户 sha16≠计费账户（意见：cfo-1/cfo-2；rc.1 cfo-69/70/71）。
+> **⚠ 回指（BOD 微勘 2026-12-06·C6 开工前落）**：本条 P10「cap 字段名照码面判=`max_cny`」**已被任务书 v1.4 取代**——定名=**`cap_cny`**（CTO 裁·CFO 认·CFO 卷 2439e504f 已改）；**sg FSD 施工 C6 与 STE 复评以任务书正文 C6 行为准**（本行原文留痕不删·断言以 C6 为准）。
 - **修法（CFO 精化定稿）**：①spawn 处挂 cost 行（含 **stage/seat/sha16**·字段名统一即可）②`assert_cost_preauth` 接线入链·cap 字段名照码面判=**`max_cny`**（非 cap_cny·≤10 硬上限）·preauth 件 **`version_tier=prerelease` 必填**③unit_econ 双通道（delta∨token）——**delta 优先（有余额差分用差分）·token 兜底（无差分用 token 折算）**④按席分摊⑤**sha16 对账键各对各**：成本面（计费走哪个 DS 账户）=**`sha16_of_key_in_use`=423d918ce078fae6**（DS 面）／周窗余量（GLM 周窗余额·三面共用账户）=**tier_note 内 GLM 面 sha16=cdf631a8416e7a72**——非二选一·按对什么取什么。
 - **验收断言（CFO 精化·机械可判）**：①每 spawn 事件 cost-log 必有对应行（缺=`cost_row_missing`·行含 stage/seat/sha16）②`assert_cost_preauth` 被调用·cap 对齐 `max_cny`（≤10）·preauth 件 `version_tier=prerelease` 在（缺=`preauth_unwired`/`cap_field_mismatch`）③unit_econ **delta 优先/token 兜底**——全 null **且无 unavailable_reason 才 fail**（null+有原因=如实标注不 fail·`unit_econ_unavailable` 具名）④**sha16 取位统一=sha256_16**（sha256 十六进制前 16 字符·全仓统一·不用 sha1/不全长）；对账键按面取（成本面 423d…／周窗面 cdf6…）。
 - **复评维**：成本产出利用率 31／单位经济可算性 34／成本读数可分解性 35。
 
 ## §附 · 门槛分档（CTO 定·落码入任务书·本卷引用）
+
+> **⚠ 回指（BOD 微勘 2026-12-06·C6 开工前落）**：本节「研发双>50／预发布双>70→85／生产双>95」**已被任务书 v1.3 取代**——两轴分离（研发 50 与预发布 85 已撤·版本层四件不含分·运行态 debug→test 双>70／test→prod 双>95·CTO 勘正卷 a5fe2a86b）；**STE 复评与施工以任务书正文 C8（两轴分离）行为准**（本节原文留痕不删·断言以 C8 为准）。
 
 研发双>50／预发布双>70→85／生产双>95——**复评判据**：rc.2 联审逐维对照 1a 映射表「复评维」列；**同维不涨=改码未效或生成件漏改（可归因）**。
 
