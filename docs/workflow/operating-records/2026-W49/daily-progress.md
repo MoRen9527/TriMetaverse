@@ -279,3 +279,13 @@
   - e245b26d6 docs(bod): 台账 3382n125——cost-guard 根因修(CFO d96264f·spawn env 空→回退 settings 读·None→149.39 护栏真生效) @bod
   - c15d3fef4 docs(cos): 台账 2125——cost-guard 根因修（d96264f）·锁笔/S4 转 CTO
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @12:40 +08：自上次进度提交 977f0a6f9 后新增 8 条 commit：
+  - b08bf9168 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 9b6179a6f docs(bod): 台账 3382n129——【重大】段4/5过+dce 真跑 W49→W50 迁移(5b39d8fe0 推 sg)+段6 score 新红+今晚拍照跑候 CEO 决 @bod
+  - 5b39d8fe0 ops: weekly plane shift W49->W50 run=fe2-ignite-20261206T032355Z
+  - 7a0485efc docs(cos): 台账 2131——巡检（dce pull rc=128 diverged·reset 镜像形候）
+  - 86ac5b027 docs(bod): 台账 3382n128——dce pull rc=128 真因(diverged·河源 TMV 分叉)+CTO 终裁 reset 镜像形(6b2f4b72d)候 SDE @bod
+  - 6b2f4b72d docs(cto): 段四 pull 终裁落卷（reset 镜像形）
+  - 5668dae75 merge: 远端并行笔
+  - b31d90ea1 docs(cto): 段四三红判落卷（pull merge 形）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
