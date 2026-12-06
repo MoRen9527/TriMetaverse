@@ -350,3 +350,21 @@
   - d7c9bb3d1 docs(cto): ★★★十段全过里程碑落卷（fe2-6 点火链）
   - 63d5c1f26 docs(cos): 台账 2146——★★★里程碑：点火链十段全过
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @13:40 +08：自上次进度提交 e57f7e064 后新增 16 条 commit：
+  - b336403e3 docs(cto): run_state_source 核过合 dev 落卷
+  - 660e77a32 docs(cos): 台账 2155——红·close_skill 又败（疑 week 修回归）
+  - 021e6790e docs(bod): 台账 3382n146——【红】close_skill 再败(week 修后·13:20 曾 ok·疑回归)转诊 @bod
+  - ee561fd1d docs(cto): close 红因裁落卷（接源 a）
+  - fcf9d7162 docs(cos): 台账 2154——巡检（SDE busy·ops 第 6 笔）
+  - 35c338bf7 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 321fb7ad8 docs(bod): 台账 3382n145——week_format 修(5674500·resolveWeekDir 2 处)+新轮起跑至 score ok+ops 第6笔 @bod
+  - 831277300 ops: weekly plane shift W49->W50 run=shift-W49-ignite-20261206T044550Z
+  - ea4d74362 docs(cos): 台账 2153——week_format 修合 dev（56745006）·ff+resume
+  - 2eb8b9a54 docs(cto): week 修核过合 dev 落卷
+  - 3e91167e8 docs(cos): 台账 2152——week_format 修件毕（7c146fb）转核
+  - 61f30b126 docs(cto): week format 修点定落卷
+  - 4ae84cdef docs(cos): 台账 2151——week_format 修件（resolveWeekDir 两处）
+  - 2571eb515 docs(cos): 台账 2150——CTO 三判+SDE 传参面读
+  - bec0e52ef merge: 远端并行笔
+  - …另有 1 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
