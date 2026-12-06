@@ -673,3 +673,5 @@
 - ㊿+3382n183 **CEO 批：版本号并存＋整卷批＋落码**：①**版本号并存**（CPO R/P/prod 同号不换＋CTO 0.m.p-dev/rc/1.0.0 并存·两案同批）；②**整卷批**（版本三分层设计卷 v1 全卷批准·七节照）；③**落码**（按 ⑥：`version_tier_gate`／`cost_preauth` 等；CTO 定形→FSD 实施→CTO 核→STE 测→COS 验收；**mock 红线＋单次 ≤10 CNY 闸＋两账隔离随码生效**）；④门一（研发→预发布）与门二（预发布→生产）自此为正式门。已转 COS（排节律）→CTO/FSD 起码；CFO 记账口径随版本分级。
 
 - ㊿+3382n184 **落码起步（TC 1c32b8d·version_tier_gate+cost_preauth）＋两账物理隔离形备**：①**CTO 落码定形**（7008b0559：version_tier_gate/cost_preauth/两账隔离·正式门·a2d56a3c7 落卷）→**TC 顶 1c32b8d**（15:33:24：feat(version-tier) version_tier_gate+cost_preauth 落码·CTO 7008b0559 §一/§二）；②**CFO 两账物理隔离形备**（395c420b3）：`cfo-cost-dev.jsonl`（零成本面）／`cfo-cost-prod.jsonl`（真消耗）——**两文件不合并不互推**（不入真账定调的技术落地）；码生效后按版本层记账；③COS 2211/2212 照；④点火进程 0·DS 117.48·周拍 marker 0·sha bd6cebc9。
+
+- ㊿+3382n185 **版本分层落码核过·测面转 STE（COS 2213-2215）**：①COS 2213（落码毕 1c32b8d/173a424 转核）→**CTO 核过**（c9485d471·15:35:35）→COS 2214（测面转 STE）/2215（巡检·STE busy·测在干）；②TC 顶 1c32b8d 照；③点火进程 0·DS 116.31·周拍 marker 0·sha bd6cebc9。
