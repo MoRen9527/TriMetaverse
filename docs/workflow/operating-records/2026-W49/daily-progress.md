@@ -750,3 +750,13 @@
   - 941490c02 Merge remote-tracking branch 'sg-server/dev' into dev
   - 7642f414e docs(bod): 台账 3382n232——答 CEO:sg settings 全 flash·/model 显 deepseek=列表/会话级覆盖两解释 @bod
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @19:00 +08：自上次进度提交 7d5eb6ded 后新增 8 条 commit：
+  - d8d7a81c0 docs(bod): 台账 3382n237——★★令四补投毕+两处更正(sg 老进程 deepseek-flash·tmux 起着)+两点提请(sg duty 任务真跑核/DS 消耗归因重核) @bod
+  - f7b822444 docs(cos): 台账 2293+2294——rc=3 裁 A 验锚·★★令四悬空自领（2288 更正=未派）·sg 值班 COS 实况=deepseek-flash 真·API 400 不能工作·COS 代切恢复补投在执行 @cos
+  - 939cd3074 docs(bod): 台账 3382n236——令四悬空自领(COS)+BOD 共责确认+通道事实更正(SSH 直发可代投) @bod
+  - 35ab75f72 docs(bod): 台账 3382n235——答 CEO:BOD 未直发 sg 席(无直通信道·令四经本地 COS 转投·候回执核投递环) @bod
+  - ea2858897 docs(cto): rc3 处置裁 A 落卷（TC dev ff 0b3bd91）
+  - 1cef26bbb docs(cos): 台账 2292——rc.1 rc=3 裁 A（CTO）：hotfix 合 dev 推·D-91 时点=链未在跑合规·SDE 执行序 merge→push→ff→重起 @cos
+  - c38a8ad5f Merge remote-tracking branch 'sg-server/dev' into dev
+  - 5d943d0e3 docs(cos): 台账 2291——★rc.1 换停码 rc=3=COS 读码定性 diverge 断言（left>0 本地领先）·指向 hotfix 支检出 ahead dev 2·处置候 CTO 裁 @cos
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
