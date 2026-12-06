@@ -822,3 +822,17 @@
   - 97061d920 Merge remote-tracking branch 'sg-server/dev' into dev
   - b5ee6c40f docs(bod): 台账 3382n252——sde 停选择会话实读已自解(/model Kept flash+探针在跑·观测时点差) @bod
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @20:00 +08：自上次进度提交 6bd3d4608 后新增 12 条 commit：
+  - 722a116b9 docs(bod): 台账 3382n257/258——★★之问答案(双审齐·改评两套+三机制失灵·修向七条候裁)+令四达成(31bd0a88e·13 席实证 flash·试迁回执链全通) @bod
+  - 936c9b634 docs(cos): 台账 2312——★双审齐（CTO a4058dc17·本体 5 已修生效·修向七条·分歧消解）汇总呈 CEO·令四达成（13/14 席重启拉新实证·残留两件·试迁回执链全通） @cos
+  - 0d0240914 docs(cto): CEO 答卷+令五回切毕落卷
+  - a4058dc17 docs(cto): CEO 之问答卷（119 改了为何联审仍 40+·机制面五条+修向·含 COS 四证复核）
+  - 7eeb792dd docs(cos): 台账 2311——rc.1 轮面毕·COS 亲读联审卷四条实证机理（回灌源 mock 轮/改进率门失真/联审自曝/54 低分维）·成束 skip 机理·CPO 主审卷交（19% 真影响评分） @cos
+  - 2c0e77c5b docs(cpo): 主审卷并 COS 亲读四实锚(双审互证)——①回灌源错位(refill.prev_run=devmock mock 轮·comparability by construction·fixed 取旧戳)印证追赶循环 ②改进率门失真(min_rate=1.0 恒 RED·门表达不了改进=标尺第四实证) ③成束缺口根因(skip_reverify hook 判重跑 skip·首份未成束→永无意见书=意见无回执之根因) ④联审自曝五条=分数自指·下限可信上限存疑+补强结论(真改在评分面外×评分三机制失灵=改了不可见评的不可靠)+可执行第三条(修成束 hook·refill 禁指 mock 轮)
+  - d5cc7a561 docs(bod): 台账 3382n256——COS 亲读联审卷四机理(拿错上轮/尺子坏/分不可靠/低分落点)+意见书未成束根因 @bod
+  - 30d2e6cab docs(cpo): 审阅卷「119 改了联审仍40分」主审(一页逐条证据)——一句话答案:改的与评的不是同一对象(119 改旧账/链可跑性·rc.1 评新卷自身质量·改旧账不改生成机制→新卷复现同类缺陷);四审阅面实证(流程图断点=意见无消费回执/32维程序复算最低三维 CHO 岗位覆盖22·责任归属22·交接留痕23/119 落点映射:本体5未施工+A 修旧卷错位+C·D 无映射=仅约23条真影响评分 81%对象错位/标尺脱节三实证:95 vs 40·prev-borrow 假七席·意见无回路=追赶循环)+可执行两条(意见→落点→复评三列/标尺按版本层分档)
+  - 40a40f19d docs(bod): 台账 3382n255——COS 初判三条(映射断链/幂等重入产物未变/量规脱节)+回执链缺口(联审结果未落仓库) @bod
+  - c29521c9a docs(cos): 台账 2310——★CEO 令双审转达（119 改完为何联审仍 40 分）·COS 第一手输入+初判三条（待审）·★联审产物未成束入仓缺口 @cos
+  - 31a35e096 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 97552b33a docs(bod): 台账 3382n254——CEO 令:CTO+CPO 双审总流程图+联审结果·答 119 改完为何仍 40 分(映射断链审阅) @bod
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
