@@ -408,3 +408,21 @@
   - c456c08b2 merge: 远端并行笔
   - 2fcb4b8c6 docs(cto): 巡检 14:13 落卷
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @14:30 +08：自上次进度提交 602c932a7 后新增 27 条 commit：
+  - c5b793b7e docs(cto): dsh 配置改形裁落卷（a patch 条目）
+  - e3adf4a65 docs(cos): 台账 2174——.dsh 工程定形（CTO 框架）+SDE 勘令
+  - 6ec967471 docs(cto): dsh 面切轨定形落卷
+  - bdcb07e2e docs(bod): 台账 3382n165——重判落定:河源=dsh 面 DS 轨实锚(未切)+BOD 自勘(DS 消耗含河源 dsh 面) @bod
+  - 1d3c70243 docs(cos): 台账 2173——★重判河源未切（dsh DS 轨）·.dsh 工程候 CTO
+  - 39aae8b62 docs(bod): 台账 3382n164——COS 重判照(河源切轨态=待 dsh 重判·settings 证不成立) @bod
+  - 9ad031f56 docs(cto): 验证形勘正落卷（dsh 面）
+  - 2f0d491e9 docs(cos): 台账 2172——CEO 勘正·河源验证改 dsh 面（切轨闭=误判待重判）
+  - d64db6d30 docs(bod): 台账 3382n163——CEO 勘正验证口径(河源=dsh 非 claude -p·dsh 配置位实探+DEEPSEEK/GLM_RPLANE 双 ref)转办 @bod
+  - 021c77340 docs(bod): 台账 3382n162——河源配置勘毕(10-16 历史面·非本轮改·全切实为配置已在)+D-46 自领第2笔 @bod
+  - e3dc4380f docs(cos): 台账 2171——河源配置改源勘（10-16 历史面）
+  - 675e70764 docs(bod): 台账 3382n161——CFO 两勘修正照(基线分离/pt=百分点经验判据)+河源全切回执(席0纯运行机·bak 062610Z) @bod
+  - 232bf93aa docs(cos): 台账 2170——河源全切回执（席0）+CFO 两勘修正
+  - a41f906d7 docs(cfo): ★COS两勘·认两处判断错(①DS探针错:本机仍走DS须分离基线 ②pt单位误用:API只给percentage无绝对容量·实为百分点)+修正口径+张力问题诚实标不确定+根因=两处都是把假设当事实 @cfo
+  - 883b4d809 docs(cos): 台账 2169——BOD 两勘转 CFO
+  - …另有 12 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
