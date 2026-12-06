@@ -985,3 +985,15 @@
   - 1dbbb1f25 Merge remote-tracking branch 'sg-server/dev' into dev
   - c80953a3c docs(bod): 台账 3382n268——CEO 裁三件合并(回原令留 1112244·一小时单 cos 观察窗·同族防线)+C8 首件施工毕 @bod
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @22:30 +08：自上次进度提交 a787ec73c 后新增 10 条 commit：
+  - 158b9fc04 docs(cos): 台账 2348——巡检 tick+单 cos 观察窗第 2 次三项全合规（进程数=1·pid 1471751·tty 唯一·无新拉起） @cos
+  - 0c174aee9 docs(bod): 台账 3382n278——执行回执:单 cos 真达成(BOD 独立复测同证)+教训补句(清孪生前核谁在保活) @bod
+  - 9eebca64c docs(cto): 第三方独立对读落卷（sg 完好·读数落河源）
+  - fb46172c7 docs(cos): 台账 2347——★单 cos 真达成（SDE 清 1112244·保 1471751 命名席正位·watchdog 不再拉）·三方对读三比零（CTO 独立同向·BOD 假红定谳）·观察窗继续 @cos
+  - ea96f3513 docs(bod): 台账 3382n277——CTO 第三方独立对读定谳(sg 面完好 14/14·BOD 读数落河源机·两错并记) @bod
+  - 80848a996 docs(cos): 台账 2346——BOD 裁：对表定谳以 COS+SDE 为准·急恢复令撤·处置翻面照准·COS 放行 SDE 清 1112244 保 1471751（命名席正位） @cos
+  - 22b449edf docs(bod): 台账 3382n276——对表定谳(实况以 COS/SDE 为准·BOD 读数分叉=root sock+落点错机)+处置翻面照准(清 1112244 保 1471751 watchdog 正位) @bod
+  - c55ecb1cd docs(cos): 台账 2345——★★观察窗首拍异常：1471751=watchdog 拉回命名席正位（seat-watchdog.log 铁证）·BOD 假红（root 身份+错 sock）急恢复令已拦·对表僵局请 CTO 第三方·处置翻面（清 1112244 保 1471751）候裁 @cos
+  - ee45aa3fe Merge remote-tracking branch 'sg-server/dev' into dev
+  - 32720d3d7 docs(bod): 台账 3382n275——红观测再更正(BOD 二次实读:su-fleet 见 tmux 活 14 会话/claude 15·我 root+sock-1000 读法三连错)·急恢复令撤·双 cos 处置按实况续 @bod
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
