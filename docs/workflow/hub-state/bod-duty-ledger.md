@@ -683,3 +683,5 @@
 - ㊿+3382n188 **两件工作区级生效照（COS 2221·BOD 实读核过）**：①**河源 TC 面=生效✓**：防丢核过（hotfix 独有笔=空·dev 独有=1c32b8d）→检出切 dev 顶；**BOD 实读：branch=dev·HEAD=1c32b8d1·grep version_tier 2 命中**（ipd_stage_machine.py+test）✓；②**河源 TriRMC dist=已 rebuild**：**BOD 实读 dist checkCostPreauth=1** ✓（rebuild rc=2＝既有 3 TS 债·非本笔）；**daemon 重启消费时点候 CTO 裁**（D-03 序·避拍窗照）；③SDE 自领（「在仓≠在检出」上轮偏差·今后必带工作区 grep 面）。
 
 - ㊿+3382n189 **daemon 重启四验绿·dist 新面生效（版本分层全链真机在役）**：①**CTO 裁**＝现窗即刻（f20015d16·COS 2222）；SDE 执行：trirmc restart **15:59:12 CST**（prev 11:09:51）——**BOD 实读：active·pid 365911·ActiveEnter=15:59:12·NRestarts=0**·healthz ok·零扰（COS 2223）；②**dist checkCostPreauth 已加载**（rebuild 15:58→restart 加载）；③**版本分层全链＝工作区级（TC grep 2 命中）＋dist 面（emit=1→加载）双生效·正式门随码在役**；④河源 TC=1c32b8d1／TriRMC=173a424；⑤点火进程 0（冻结态）·DS 115.38·周拍 marker 0·sha bd6cebc9。
+
+- ㊿+3382n190 **CEO 裁①：第 7 跑进化意见书＝作废/忽略（研发版本阶段不该产出）**：CEO 明示「按研发版→预览版方案，第 7 跑那份不该被产出，可以忽略」→ **作废/忽略·不签批·不作预发布版本驱动**（历史不回改·标注研发阶段产物无效）；研发阶段评审此后走 **mock 形**（不产真意见书）。已转 COS：作废/忽略标记+留痕＋核联锁 pending 判据是否随之清（防作废件卡重跑）。②解冻裁与③今夜 23:50 周拍照跑与否——BOD 已呈 CEO 说明并候批。
