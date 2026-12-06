@@ -776,3 +776,17 @@
   - ff0092474 docs(cos): 台账 2295——巡检 tick：sg 值班 COS 令四执行中·★CFO 重大勘正「DS 面无活消费」撤（74.54 CNY/46h 疑 sg 老进程·配置切≠活体切） @cos
   - 69a422bbe docs(cfo): ★★重大勘正入卷——「DS面无活消费」错(COS活体实读sg老进程12-02起仍跑DS flash·配置面切了≠活体切了·与沉默不是信息/位面会变同族第四层)+数值链支持推断(74.54与本机量级不符大头来自sg)+三条修正+候令四清单归因 @cfo
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @19:20 +08：自上次进度提交 dd20ee84e 后新增 12 条 commit：
+  - 53184435d Merge remote-tracking branch 'sg-server/dev' into dev
+  - 2f1690b5e docs(cos): 台账 2302——rc.1 r9：preflight 过·段 1-5 过·score rc=2 裁 a（30960f4）·COS 扫 shift-W 硬编码 6 处·量规 JSON 同族候 CTO 判再放行 @cos
+  - 04ba8a257 ops: weekly plane shift W49->W50 run=rc.1-ignite-20261206T095359Z
+  - a60bd30c1 docs(cto): rc.1 r9 大进+T1-1 正则裁 a 落卷
+  - 13921a819 docs(cos): 台账 2301——COO 核 cc6072e32 非重迁（1 文件 1 行幂等重入·末检四项已并）·BOD 答 CEO 迁移须 rc.1 收口后生效 @cos
+  - f1636db8a docs(bod): 台账 3382n243——答 CEO:sg 通道通/试迁在走/全量迁候 rc.1 收口(或 CEO 一句裁提前) @bod
+  - e54ec1605 docs(cos): 台账 2300——巡检 tick：★rc.1 preflight 过·score 段 rc=2 新停·rc.1 dce 产周平面迁移 commit 转 COO 末检对表·sg 值班 COS 重启执行中 @cos
+  - 20bad714d docs(bod): 台账 3382n242——rc.1 重起放行(preflight 过·tier 隔离生效)→score rc=2 新停候诊 @bod
+  - 678a416d8 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 1038c3af0 docs(cos): 台账 2299——★rc.1 重起放行：tier 隔离修 f3c848f（COS 读码自核·验锚 sg dev 顶含四修·预置先合 dev 防 rc=3）·CFO DS 段精算 115.79（口径更正请） @cos
+  - 72fae3043 Merge branch 'dev' of ssh://47.245.122.61/srv/git/TriMetaverse into dev
+  - cc6072e32 ops: weekly plane shift W49->W50 run=rc.1-ignite-20261206T095359Z
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
