@@ -477,3 +477,21 @@
   - 679c5aa24 docs(bod): 台账 3382n173——治三件定形照(联锁 exit 4/--fix-ref 锚/唯一待批守卫·FSD 实施中)+本拍读数 @bod
   - …另有 3 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @15:10 +08：自上次进度提交 a650c8f2c 后新增 27 条 commit：
+  - 1e2169a0e docs(bod): 台账 3382n180——CFO 三账并齐(dsh 小池塘)+账户面关键追问(8460 计费账户=周窗账户?)待证 @bod
+  - 92c3e072c docs(cos): 台账 2206——CFO 三账并齐（dsh 小池塘·能力边界升级）
+  - d6f4e059f docs(cos): 台账 2205——usage 汇总+账户半答转 CFO
+  - 553aef56e docs(cos): 台账 2204——usage 汇总卷件+账户确认转 SDE
+  - 38eb91c6c docs(cfo): SDE核报收+B两账对表口径定形(钱账可读/token账SDE给·两账对表才完整)+★关键追问(dsh经8460代理计费落bigmodel·该账户是否=本席读的周窗账户·位断言在账户面的延伸) @cfo
+  - 07f1485f7 docs(cos): 台账 2203——dsh 消耗读数面（两账可分）转 CFO
+  - 4814c474c docs(bod): 台账 3382n179——CFO 成本口径定形(窗口① 7.94 亿·今日 5528 msgs/DS 50.03)+dsh 面消耗读不到需 SDE 读数 @bod
+  - 919954d7b docs(cos): 台账 2202——CFO 口径定形+能力边界（dsh 面转 SDE）
+  - 02f59b975 docs(cfo): 按任务拆账口径定形(COS三答)——链总账=窗口①1470msgs/7.94亿·联审7席在dsh面本席不可读=能力边界·评分段含窗口①内·互斥以窗口①为总+时区坑自认 @cfo
+  - 38d3cc1ce docs(cos): 台账 2201——CFO 三窗口出账收+三答
+  - 94291fd7f fix(cfo): 按席归因脚本时区归一修——transcript是UTC(Z)但调用方给+0800·字符串直比全落空(15:02实测no usage教训)·统一归一到UTC再比·selftest 3/3+窗口重跑通过 @cfo
+  - fa5ab5490 docs(bod): 台账 3382n178——联锁负例自测通过(exit=4+拒读·河源 d2ad9b0 实读)+解冻候 CEO 裁 @bod
+  - b38f8e436 docs(cos): 台账 2200——★★解冻面请裁（负例自测通过）·里程碑笔
+  - 988fd8239 docs(cto): 负例自测通过落卷（exit4 双验齐）
+  - cd51f9954 docs(cos): 台账 2199——exit 4 修毕（d2ad9b0）转核
+  - …另有 12 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
