@@ -638,3 +638,4 @@
 - 段三二败诊断终判 11:40：根因等于 plan_skill 缺省 LLM 形 prompt 无树名清单，item_id 漂移全 miss，tree-facts 空；裁 a 治本，prompt 嵌树名清单加逐字约束加与校验面单源，约 15 行，FSD 修；今晚 23 点 50 拍同面险，拍前必修，兜底 env 走 CLI 形；修后 resume 段三验证。
 - a 修核过合 dev 11:42：TC 8f74489c（树名清单嵌 prompt 加逐字约束加 tmv_root 透传，白盒 56 役）推 sg 同顶；SDE 河源 ff 加 resume 段三短形，验证 self_checks true 判据，续段四起。
 - 段三第三层判 11:47：LLM 席输出 keep 与 migrate 空即第三层，树面齐；裁 a 主等于补输出 schema 句，keep 与 migrate 必填逐字树名，空列须理由，FSD 五行修；b 不采因掩空列；c 兜底等于 env 走 CLI 形；拍前量足。
+- a 第二半核过合 dev 11:47：TC c97e0cbc（输出格式要求段 keep 与 migrate 必填逐字 item_id reason 非空空列理由，57 役）推 sg 同顶；SDE 河源 ff 加 resume 段三，self_checks true 判据，续段四起。
