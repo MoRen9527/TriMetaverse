@@ -725,3 +725,21 @@
   - 7ef07d532 docs(bod): 台账 3382n225——CEO 令:施工执行类迁 TriMMC(sg)7×24·本地专规划审查(本波收口后执行) @bod
   - …另有 9 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @18:40 +08：自上次进度提交 a5a8f435a 后新增 16 条 commit：
+  - 248eb0518 docs(cos): 台账 2289——巡检 tick：rc.1 重起在途·dsh 回切正形落卷·CFO 水位判据（>30 支撑/<15 候充）·议程卷备讫 @cos
+  - f274af9fe docs(cos): 周需求评审 12-06 补开晚场议程与记录卷（会前备·CPO 草稿 10 条+COO 预读并卷+教训节） @cos
+  - 737a9f843 docs(bod): 台账 3382n231——COS 机位对表收(17:42=本机面·sg 席模型由 sg settings 定·照收) @bod
+  - b87752c91 docs(cos): 台账 2288+迁移单 v1.1——SDE 五件序（COO）·dsh 回切 patch 正形（CTO）·令四 BOD 直连 sg 已派·试迁件指定 @cos
+  - 6d201b082 docs(bod): 台账 3382n230——令四 BOD 直连 sg 派(14 席核 flash·兼试迁实证件)+今晚 SDE 五件序 @bod
+  - 7f0017374 docs(cfo): COO回执收入卷——复测已转SDE序在rc.1后切DS前+我的水位判断被采纳为COO放行判据+切点时戳COO现查D-47原值不预填 @cfo
+  - bfb0b71cf docs(cto): dsh 回切 DS 正形落卷（四件反向）
+  - 8985aad74 docs(cos): 台账 2287——CEO 令五受理：dsh 14 席回切 deepseek-flash·坑四条预置·SDE 六件转 COO 排序+令四分流建议 @cos
+  - ee6ecd8f7 docs(cfo): CEO令五三件——①DS复测对表澄清(两读数同账户7cdb·请SDE代读当前值·水位>30支撑/<15候充)+②两轨分列照定形+③切点时戳候SDE+④sg执行面基线GLM周窗照盯 @cfo
+  - c3804ed23 docs(bod): 台账 3382n229——CEO 令:河源任务跑完后 dsh 14 席全切 deepseek-flash(GLM→DS 回切·patch 持久形) @bod
+  - 9bb294606 docs(cos): 台账 2286——★rc.1 重起放行：三条件齐（0b3bd91 CTO 核·验锚 ls-remote·负例双向·fix-ref）裁准予重起 @cos
+  - 8203f2b89 docs(cto): 留痕补核过落卷（三条件齐·重起请）
+  - 6e316f901 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 746df6c3d docs(cos): 台账 2285——rc.1 prev 解析修毕（TC 0b3bd91·双向条件落·76/76·候 CTO 核→SDE 重起） @cos
+  - d21eda979 docs(cfo): COO四裁入卷——LG-097三面共用阈值改判(按面折算2.4/绝对窗判兜底周窗<30%且增量<25pt=免发·速率线保留作趋势非硬停)+一拍一记形立(面数/折算线/5h/周窗/绝对判/动作六项)+位面五回变COO同窗/model切5.4 @cfo
+  - …另有 1 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
