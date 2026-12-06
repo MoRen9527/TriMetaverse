@@ -687,3 +687,4 @@
 - 联锁漏拦三核 14:55：第 9 跑 plain 无 re verify 无 fix ref 漏拦；判据位错，charter 成束在 TMV 面 charter staging 目录，原判 run dir 内恒空；裁第 9 跑即停，修判据位改 TMV 面 weekly charter staging扫，FSD 修后复验 plain 应拒。
 - 判据位修核过 14:56：aa6c65b 扫位改 TMV 面 operating records 加 resolveWeekDir 解析，runDir 早退删，四态白盒 97 役；SDE 河源 ff 加 plain 复验应拒 ignite refused。
 - 联锁复验成 14:57：第 9 跑进程 0 于 close skill rc2 自停无新件；TriRMC 顶 aa6c65b7c 判据位修在；plain 复验拒 ignite refused pending charter 待批件未签 1 件，TMV 面命中实证秒退；治三件加判据位修双实证齐；下形候 CEO 签批或 re verify fix ref。
+- 重跑审批形照录 15:00（CEO 令）：链等于 CTO 建议加 COS 裁加首次点火 CEO 批；重跑前必列三面建议件加锚面 fix ref 加前 fail 锚加窗次限窗限次；修件分类 IPD 本体常态，点火链基础设施限窗限次不带病重跑；我面今后建议件带此三面。
