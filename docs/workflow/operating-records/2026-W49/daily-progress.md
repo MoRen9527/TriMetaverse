@@ -545,3 +545,6 @@
   - 05f401ab5 docs(cos): 台账 2219——河源 ff 办毕（三面顶对表）
   - e7b709ac1 docs(cos): 台账 2218——巡检（河源 ff 观察项转 SDE）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @16:20 +08：自上次进度提交 21a8362b8 后新增 1 条 commit：
+  - 346a14a4e docs(cos): 台账 2224——巡检（全 idle·候批态）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
