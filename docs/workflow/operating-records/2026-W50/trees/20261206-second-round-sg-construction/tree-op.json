@@ -1,0 +1,112 @@
+{
+  "tree_id": "20261206-second-round-sg-construction",
+  "parent_charter": "第二轮 IPD 施工任务书 v1.4（CEO 批生效 3382n282·cos-second-round-construction-charter-20261206.md·703dd9990）——C1–C10 十件·断言源=PRD 卷 P1–P10+CTO 归并清单",
+  "week": "2026-W50",
+  "face": "sg",
+  "dispatch_channel": "本地 COS→sg 值班 COS（m-duty-cos/duty-cos）→sg 值席拾取（树协议六节点·tmux or notify+唤醒）",
+  "items": [
+    {
+      "id": "C8",
+      "title": "version_tier_gate+nextStateTransition/JGT 两轴分离落码（版本层晋级 vs 质量门·CTO 勘正卷 a5fe2a86b 为准·替 1b ec8686e0f 档值表）",
+      "target": "TriCompany runtime/cognition version_tier_gate+nextStateTransition",
+      "owner_seat": "r-duty-fsd（sg）",
+      "verify": "两轴分离断言（debug→test 双>70／test→prod 双>95·版本层四件不含分）机械判+负路径案必过（拒因具名）——断言原文以 PRD 卷 P8+CTO 归并清单为准",
+      "rollback": "git revert",
+      "depends": []
+    },
+    {
+      "id": "C2",
+      "title": "score_engine.py+score_rubric.py（score/score-skill 同源对表·ab_columns 每席 a/b 必填 null=fail·seven_seats 实到禁 prev-borrow·两轴分立·refresh_log 终值同源）",
+      "target": "TriCompany runtime/cognition score_engine+score_rubric",
+      "owner_seat": "r-duty-fsd（sg）",
+      "verify": "断言原文=PRD 卷 P2+归并清单·负路径案必过（a/b 缺=null fail·seven_seats 不足=拒）",
+      "rollback": "git revert",
+      "depends": ["C8"]
+    },
+    {
+      "id": "C1",
+      "title": "close_skill_spawn.py（close 自哈希终写后复算·recheck 全件含 close·three_pieces_ok/three_bindings 字段派生禁硬写·closure_rate 真消费·refill 真转·upgrade_ledger owner 必填）",
+      "target": "TriCompany runtime/cognition close_skill_spawn",
+      "owner_seat": "r-duty-fsd（sg）",
+      "verify": "断言原文=PRD 卷 P1+归并清单·负路径案必过（closure_rate 1.0 假闭合=拒·owner 缺=拒）",
+      "rollback": "git revert",
+      "depends": ["C2"]
+    },
+    {
+      "id": "C3",
+      "title": "loop_joint_review_spawn.py+joint_review_trigger.py（joint prev 排 mock 轮·refill 基线取真意见书·refill.prev_run 禁指 devmock·改进率门阈值改形）",
+      "target": "TriCompany runtime/cognition loop_joint_review_spawn+joint_review_trigger",
+      "owner_seat": "r-duty-fsd（sg）",
+      "verify": "断言原文=PRD 卷 P3+归并清单·负路径案必过（prev_run 指 devmock=拒·min_rate 恒红=拒）",
+      "rollback": "git revert",
+      "depends": ["C2"]
+    },
+    {
+      "id": "C4",
+      "title": "plan_enricher.py+dce_steps.py（agent_readings owner/batch_no/due_at 落·confidence/label 必填·超界件入 pending_review·窗口锚=点火前冻结值·snapshot hash+run_id+dest_sha·CHO A 规则表版本化入正身）",
+      "target": "TriCompany runtime/cognition plan_enricher+dce_steps",
+      "owner_seat": "r-duty-fsd（sg）",
+      "verify": "断言原文=PRD 卷 P4+归并清单·负路径案必过（窗口锚回填=拒·confidence 缺=拒）",
+      "rollback": "git revert",
+      "depends": ["C2"]
+    },
+    {
+      "id": "C7",
+      "title": "overlay 配置件（overlay 模型行随轨切换·切 GLM/DS 时 profile+overlay 同改防漏切）——配置件非码·运维手册+脚本",
+      "target": "overlay 配置+运维手册",
+      "owner_seat": "m-sde",
+      "verify": "修向⑧（无 P 号）·切轨演练一次过（profile+overlay 同改实证）+回滚形在册",
+      "rollback": "overlay 行回退",
+      "depends": []
+    },
+    {
+      "id": "C5",
+      "title": "TriRMC round_runner.ts（charter_hook 首份成束分判·run_state 单源 manifest/close/notify 三账同源·retry_seq/retry_of/failure_class）",
+      "target": "TriRMC/src/fade001 round_runner.ts",
+      "owner_seat": "r-duty-fsd（sg）",
+      "verify": "断言原文=PRD 卷 P5+归并清单·负路径案必过（第二份重产=拒·三账不同源=拒）",
+      "rollback": "git revert",
+      "depends": ["C1"]
+    },
+    {
+      "id": "C10",
+      "title": "fade001/chain_runner.ts（chain_end 信号补 retry/failure_class 与 C5 run_state 同源·ipd_bridge_signal 入 IPD 派发面接驳 v0.2）",
+      "target": "TriRMC/src/fade001 chain_runner.ts",
+      "owner_seat": "r-duty-fsd（sg）",
+      "verify": "断言原文=PRD 卷 P9（信号面）+归并清单·负路径案必过（与 C5 不同源=拒）",
+      "rollback": "git revert",
+      "depends": ["C5"]
+    },
+    {
+      "id": "C6",
+      "title": "src/os/+cost_preauth_schema.py+TriRMC round_runner.ts checkCostPreauth（每 spawn 事件 cost-log 必有行含 stage/seat/sha16·assert_cost_preauth 接线入链·preauth 记账轨与 spawn 实跑轨一致·字段名=cap_cny）",
+      "target": "TriCompany src/os/+cost_preauth_schema.py+TriRMC round_runner.ts",
+      "owner_seat": "r-duty-fsd（sg）",
+      "verify": "断言原文=PRD 卷 P6+归并清单·字段名 cap_cny（CTO 16:26 裁/CFO 21:38 认）·负路径案必过（spawn 无 cost-log 行=拒·两轨不一致=拒）",
+      "rollback": "git revert",
+      "depends": ["C5"]
+    },
+    {
+      "id": "C9",
+      "title": "weekly_plane.py+plan_scope.py（周迁移幂等补面：execution_diff 纳 .shift-ade·快照带 run_id/dest_sha256·OP 随迁移刷新/pre-image/rollback 段·W49 索引原地退休·幂等 skip 留痕）",
+      "target": "TriCompany runtime/cognition weekly_plane+plan_scope",
+      "owner_seat": "r-duty-fsd（sg）",
+      "verify": "断言原文=PRD 卷 P9（迁移面）+归并清单·负路径案必过（重入重迁=拒·skip 无留痕=拒）",
+      "rollback": "git revert",
+      "depends": ["C5", "C10"]
+    }
+  ],
+  "owner_seat": "sg r-duty-fsd（C1–C6/C9/C10 施工）/ m-sde（C7 运维件）/ cto（门禁）/ cos（交单与验收）",
+  "executor_domain": "sg 面（迁移执行单 v1.3 已触发·20:20 分界）·C7 本地 SDE",
+  "deps": "依赖序=C8→C2→C1/C3/C4（并行）→C5/C10→C6→C9·C7 即时；断言原文以 PRD 卷 P1–P10 与 CTO 归并清单为准（本表为索引不重抄·防转抄失真）；每件附负路径案必过；门槛值变更 CEO 已确认（两轴分离定形：debug→test 双>70／test→prod 双>95·版本层四件不含分）",
+  "sla": "顺序推进不排窗（依赖即门槛·收口即放行）·里程碑逐段回执",
+  "dispensed_items": [],
+  "created_by": "m-coo（D-27 拆树·sg 面任务书）",
+  "created_at": "2026-12-06T21:52+0800",
+  "authorization": {
+    "cos_by": "COS（放行 21:48·CEO 批任务书生效 3382n282）",
+    "coo_countersign": "COO·已签·本树即 sg 面派工令（D-27 v4·COS+COO 联署）",
+    "authorized_at": "2026-12-06T21:52+0800",
+    "order_ref": "任务书 v1.4（703dd9990·sg dev 顶一致）·CEO 批两件=门槛值变更确认+任务书生效（3382n282）"
+  }
+}
