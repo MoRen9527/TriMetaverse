@@ -632,3 +632,4 @@
 - sg 遗留清除回执 11:25（CEO 令/BOD n105）：拒跑闸 9dce7ec（hostname!=河源 exit4·验 bogus 拒 TABLET）；头注勘 6309859；误注扫零余（README/chain_marker=正确描述）；无删动作红线照；会同 COO 定界（其面 run 存档/卷注）。
 - W48 CTO 卷勘注 11:26：0b3a0f534（cto-dp058 L37 后加口径澄清：推 sg 裸仓等于版本检出备份面，非产线面，产线等于河源）；三线推 sg bare 词全库零命中，近形面等于 L37 正确向已勘。
 - 点火红诊断 11:27：run-dir 实读 tree-facts 真缺，非写序，BOD 报均落为误读；plan 自检 false 属正确 fail-closed；根因是段 3 前置 tree-act 生成步未跑；裁修复后 resume 段 3，段 1-2 过不整轮；FSD 查调用链，SDE 补跑；cost_channel 不可用属 env 去键设计面。
+- 点火合流裁 11:28：根因确认等于 week 形面，_find_week_dir 判 endswith 前导横杠加 week，长形 2026-W49 不命中，from_dir 空则 facts 空，rc2；裁 a 等于 resume 段三传短形 W49 与 W50，补跑 tree-act 无效照收；FSD 一行改善候窗；SDE resume 面照。
