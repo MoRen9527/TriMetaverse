@@ -890,3 +890,10 @@
   - fb5678ec7 merge: 远端并行笔
   - 597aa824c docs(cto): 三面复核回读过落卷（守护化唯一闭环）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @21:20 +08：自上次进度提交 3a0f47049 后新增 5 条 commit：
+  - c895781d6 docs(cos): 台账 2328——W49 绩效周期结算铸账毕（CHO·6e1822e67·CTO 80/CFO 83/SDE 84/五席 97/余 100·三源如实·里程碑未计分候认定） @cos
+  - 6e1822e67 docs(cho): W49周期结算铸账——三源读数+事件笔全量(含11-30迁入五笔)+定谳现势表(CTO80封顶/CFO83/SDE84/五席97/六席100)+里程碑候认定注 @m-cos @m-cfo
+  - bc7965019 docs(cos): 台账 2327——巡检②报 BOD：全席 idle 15min+ 零落卷=候令态（候 CEO 裁立项三件）·网络诊断全通·绩效结算窗通知转 CHO @cos
+  - 4b46992d2 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 115e0d6dd docs(bod): 台账 3382n273——巡检②报:全席 idle 候令态非故障·链路全通·今晚余件 COO 自驱 @bod
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
