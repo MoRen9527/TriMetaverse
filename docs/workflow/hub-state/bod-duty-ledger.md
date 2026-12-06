@@ -537,3 +537,5 @@
 - ㊿+3382n115 **a 修上河源（BOD 实读）＋点火第三次起跑**：①TC 顶 **8f74489**（prompt 嵌树名清单·CTO 11:40 裁 a·治本）——**河源 TC HEAD=8f74489 实读已上**（grep 树名面 8 处命中）；CTO 核过落卷（33f0e33d2）／COS 2099/2100。②**点火第三次起跑**：11:42:52 chain_start → preflight ok → approval_chain（prev null）→ qualify ok；**段 3 在跑（进程 5）**——候结果（a 修生效验）。③周拍 marker 0·sha bd6cebc9。DS 54.56。
 
 - ㊿+3382n116 **a 第二半上河源＋点火第四跑＋DS 余额回升**：①a 第一半后第三跑 **11:44:56 仍败**（plan_scope rc=2）→ COS 2102/2103 裁 **a 第二半（输出侧强列）**→ FSD b1f1ba2+c97e0cb → CTO 核过合 dev（0d041ee12·TC 顶 **c97e0cb**）——**河源 TC HEAD=c97e0cbc 实读已上**。②**点火第四跑**：11:48:19 chain_start → preflight/approval_chain/qualify ok → **段 3 在跑（进程 5）**——候 a 二半生效验。③**DS 余额 153.26（上拍 54.56→+98.7·疑充值/补账·候 COS/CFO 说明）**。④周拍 marker 0·sha bd6cebc9。
+
+- ㊿+3382n117 **CEO 令（充值对账＋sg 切 glm-5.3-flash·13:52 周额度重置前用掉）**：①CEO 确认**充值 100**——DS 余额跳变（54.56→153.26）**对账闭环**（前问销账）。②CEO 令：**sg 面切换 glm-5.3-flash**——理由＝GLM 周额度 **93% 未用完**·**今日 13:52 周额度重置**·不用 7% 即浪费——已转 COS：CFO 成本记账＋CTO/SDE 执行配切（sg 席模型配置位·照 GLM 三端配置图·**生效验证必做·13:52 前完成**）；BOD 盯回执。
