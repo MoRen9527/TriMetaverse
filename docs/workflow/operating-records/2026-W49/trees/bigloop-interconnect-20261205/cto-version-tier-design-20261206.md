@@ -35,5 +35,25 @@
 - **预发布→生产**：预发布合格 run（真跑出分+进化意见书产出+CEO 审阅）→验证通过 → 生产版 `1.0.0`。
 - **成本判据（CEO 定照）**：研发版 mock=**不入真账/不耗真席**（journal mock 字段面核·CFO 记账排除）；预发布真跑=入账；**任何研发设计带成本意识**（mock 优先·真跑唯一面=预发布）。
 
+## §四 · mock 沙盒隔离实现形（CPO 会同①·技术上落形）
+
+1. **合成材料注入面**：mock run 的输入材料由 `mock-materials/` 注入（脚本侧·非真件）——plan/dce 面读 mock 面须经 `FADE_MOCK=1` 门控（面不通则拒）。
+2. **真账物理隔离**：mock run 的 cost-log 写 `mock-cost.jsonl`（**非真 cost-log 面**）+journal `mock:true` 水印——CFO 记账面只见真 cost-log。
+3. **mock:true 水印传导链**：run-id 前缀 `devmock-`（CFO 建议照）→journal/plan/score/close 全链 `mock:true` 字段传导（每段产物面核）+**晋级面断言**：mock run 产物遇晋级门=拒（`mock_not_promotable`·CPO 红线「mock 分不得作晋级依据」落码）。
+4. **实读兜底（CFO 陷阱照）**：mock 判据**不靠名字靠有无真 provider 调用**——run 面 provider 请求记录（GLM/DS 端点）**任何真请求=入账**（即使标 mock·标记被骗以实读为准）。
+
+## §五 · 真跑准入清单技术件（CPO 会同②）
+
+1. **材料真件校验**：预发布 run 材料须真件（mock 水印零命中断言）。
+2. **席位真额断言**：7 席真面（seat 清单齐+非 mock 面）。
+3. **CFO 预授权接口**：预发布 run 须 CFO 预授权面（成本额度）·无授权=拒（`cost_preauth_missing`）。
+4. **单次上限（CFO 建议照）**：预发布每 run **≤10 CNY**·超即停等批（cost_gate 前移**版本层闸**）。
+
+## §六 · 两门判据落码（CPO 会同③）
+
+- **门一（研发→预发布）四件**：稳定（零回退计数）+成本验（mock 零真账）+CEO 批+版本号面（`-dev.<n>`→`-rc.1`）——落 **stage machine 独立 gate**（`version_tier_gate`·advance 前断言）。
+- **门二（预发布→生产）四件**：合格 run（真跑出分+进化意见书）+CEO 审阅+验证通过+版本号面（`-rc.<n>`→`1.0.0`）——同 gate 二段。
+- 两门皆 `mock_not_promotable` 断言在内（CPO 红线）。
+
 ---
 小狄（CTO·m-cto）·落款=本件 commit 时戳（%cI 代引）
