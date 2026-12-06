@@ -505,3 +505,5 @@
 - ㊿+3382n99 **B5 闸上真机（SDE 回执·BOD 核）**：河源 TC ff→**d1981cf0f**（9fae60e..d1981cf·BOD 实读 HEAD 与 `dispensed_items_present`/`dispensed_owners_all` 两断在）·**闸自测三段全符**（①缺表→REJECT 双 fail ②空 owner→REJECT owners_all ③全 owner→PASS）·**生效判据双齐**（HEAD 含 d1981cf＋自测三段）。→ 后续新树 CODING 入口自动跑闸（缺分流表/归属单=fail-closed）；**fe2 树回填 `dispensed_items[]` 仍候 COS/COO（归属口径候 CEO 批四席合卷）**。COS 2072：**回填件已转 COO 执行**（114 行·四要素＋四席合卷归属〔候 CEO 批微勘〕·COS 台账跟踪）。
 
 - ㊿+3382n100 **114 条逐条回填毕（b2dd11a85·BOD 实读核）**：fe2 树 op `dispensed_items[]` **114 行**（BOD 实读：**A 18/B 18/C 50/D 28 全**；owner＝cos+cao 18／各席自领+cao 18／cho 50／cao+各席前缀 28；行形 item_id=opinion_id/category/owner/handling/status=dispensed）；源=CTO fe2-2 §三 明细逐条。**114 条下游载体成立**（不再只在 PRD 分类层）——**流转线断点已接续**。收口核=各 owner 受理回执（CAO D 批在·CHO/COS/各席候回）→ 树收口核「分流项全有归属单」。B5 闸对后续新树自动生效。COS 台账 2074。
+
+- ㊿+3382n101 **CEO 批（四席合卷／fe2-6 点火／总流程图全程监督）**：CEO 令「四席合卷批，fe2-6 点火，让 cos 按『总流程图』全程监督实跑」→ ①**四席合卷＝批**（114 条归属口径照合卷·dispensed_items 114 行已在树）；②**fe2-6 点火＝批**（改造完成凭证齐：fe-3 总收口 PASS＋CEO 批）；③**COS 按总流程图全程监督**（基线=大循环卷 v0.5·T0–T12 段位逐段留痕·关键闸照卷：任务书收口→verify-integration／四门不并／点火凭证制／B5 分流；每段回执 BOD 转呈 CEO）。已转 COS 即刻执行；BOD 盯点火回执与段位报。
