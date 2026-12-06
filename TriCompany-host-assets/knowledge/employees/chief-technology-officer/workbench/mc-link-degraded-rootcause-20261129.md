@@ -602,3 +602,4 @@
 - dsh backfill 13-14 + 三判 10:27：SDE 已落 13 席扁平件（daemon listAgents=13 全名齐）；pm 缺口裁=a 起一次 r-duty-pm 启动器（14-14 即时）+b 码面自愈；三验 c 改 launcher 形（spawn 无命名通道 da-4 面）；13 件保留（=v1.2 缺席补写同形）。
 - dsh 14/14 达成 10:27：SDE a 裁执行（pm workspace 起一次真答→补件）→daemon agents count=14（原 1/14）——IPD 按席派工面打开；我复验=需 token 面照 D-46 采信 SDE+候 STE 独立验；v1.2 码面三写点排拍后部署窗连办。
 - dsh b 红修点定形 10:27：v1.2 增 §四（ae9b5d15d）——根因读/用两面不一致（sendMessage 席名当 session-id）；resolveSessionId(seat) 三阶纯函数（registrySnapshot.sessionId>扁平件 UUID>席名回退）；拍后部署窗连办；STE a/c 收照（14 席齐+spawn 直起健康）。
+- v1.2 码面核过合 dev 10:31：75ec28e（resolveSessionId 三阶 stage 审计+双 RE UUID 校验/三写点/send 502 明报+下划线键）推 sg 同顶；SDE 夜窗一次 ff（同顶含 fe2-4+v1.2）→STE b 复验；拍后窗连办。
