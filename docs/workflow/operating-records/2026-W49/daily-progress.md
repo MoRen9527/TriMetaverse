@@ -611,3 +611,8 @@
   - 3bcf78b45 merge: 远端并行笔
   - …另有 3 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @17:10 +08：自上次进度提交 6dc4d9c0d 后新增 3 条 commit：
+  - 9894020d5 docs(bod): 台账 3382n200——★★★mock 面十段全过(devmock-085954Z·chain_end ok·零真席零 token)·续 2 跑凑 3 run 判据 @bod
+  - 372282bcd docs(cto): mock 十段全过大胜落卷（里程碑）
+  - 60db89832 docs(cos): 台账 2251——★★★mock 面十段全过（六免齐·第 1 跑）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
