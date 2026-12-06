@@ -22,6 +22,7 @@
 1. **c（主·码面）**：`seatWorkspacePath` 候选改**三阶**：`runAsUser 显式→process.env.HOME→/home/fleet 硬锚`——**真位形不依赖运行用户 HOME**（兼容双形）。码面改=TriRMC 面（拍后/即刻窗照）。
 2. **a（辅·env 面）**：app.ts bridgeOptions 显式 `runAsUser: 'fleet'`（语义=bridge 席面运行用户=fleet·home 即 /home/fleet）——**零码变配置面可即刻**（SDE）。
 3. 双保险（a 语义显式+c 码面兜底）。
+4. **v1.4b 增（STE ⑥实锚）**：v1.4a 的 runuser 前缀在 daemon 以 fleet 跑时炸（`runuser: may not be used by non-root users`）——**buildArgs runuser 条件化**：仅当「当前进程非目标用户 **且** 当前=root」才加 runuser；daemon 已 fleet 且 runAsUser=fleet→**直接跑**。a（TRIRMC_RUNAS=fleet）保留（条件化后两形态皆稳）。码面=FSD 1 条件级修。
 
 ## §二 · 验
 
