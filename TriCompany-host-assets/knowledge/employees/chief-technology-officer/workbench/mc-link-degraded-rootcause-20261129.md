@@ -719,3 +719,4 @@
 - score 第六免核过 16:55：9bd1411 mock 参考分造数 families 各 50 seat means 50 total 50 零 token engine state mock reference 加 note 不晋级，16 役，六免齐；SDE 复测候段七起。
 - 里程碑 17:00：mock 面链十段全过六免齐，chain end ok true 四点五分，研发 mock 全链可跑实证；3 run 判据第 2 3 跑续，凑连续 3 全过达门一修复冻结面加宣布窗。
 - mock 产物隔离定形 17:14：BOD 实读 mock 跑产待批成束 32ffb1740 违红线；定形双面，落点 mock charter staging 面加联锁扫 mock true 水印 skip；本件标注 mock 加移出真待批面不删留痕；FSD 修件后复测。
+- mock 隔离双面核过 17:15：4f4fe24 mock 判落 mock charter staging 加联锁 doc mock skip，103 役；SDE 复测候 mock 产物落 mock 面联锁不触。
