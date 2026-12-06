@@ -80,8 +80,8 @@
     "authorized_at": "2026-12-06T10:14+0800",
     "order_ref": "CEO 12-06 流程归属勘正（BOD 转）·fe-1 卷 521ff29d0（CTO 签发 v1.0.0）"
   },
-  "updated_at": "2026-12-06T10:26+0800",
-  "update_note": "CEO 12-06 叙事口径勘正：唯一需求说明书（119 形）+唯一任务书在 IPD 内·「无第二来源」旧句作废·与 COS 38b153292 同向",
+  "updated_at": "2026-12-06T11:18+0800",
+  "update_note": "B5 回填 dispensed_items（批次形 4 行·114 全计）·逐条明细候源卷·不臆造",
   "amendments": [
     {
       "at": "2026-12-06T10:35:31+0800",
@@ -93,5 +93,40 @@
       "by": "m-cos",
       "note": "CEO B5 固化：分流分派内置于挂拆树步（dispensed_items 强制·fail-closed 闸·CAO D 铸条·COS 跟踪）"
     }
-  ]
+  ],
+  "dispensed_items": [
+    {
+      "item_id": "A-run-vol-batch(18)",
+      "category": "A 运行卷",
+      "owner": "cos+cao",
+      "handling": "运行卷收口（COS 主责·CAO 卷制度）·逐条明细候 119 落点表源卷补",
+      "count": 18,
+      "status": "batch_registered"
+    },
+    {
+      "item_id": "B-flow-batch(18)",
+      "category": "B 流程",
+      "owner": "各席自领+cao",
+      "handling": "各席 workspace 自领·CAO 核流程制度·逐条明细候源卷",
+      "count": 18,
+      "status": "batch_registered"
+    },
+    {
+      "item_id": "C-capability-batch(50)",
+      "category": "C 能力",
+      "owner": "cho",
+      "handling": "CHO 能力项清单→优先级→承接排期（非一次全改·其面能力项已挂）·逐条明细候源卷",
+      "count": 50,
+      "status": "batch_registered"
+    },
+    {
+      "item_id": "D-governance-batch(28)",
+      "category": "D 治理",
+      "owner": "cao+各席前缀",
+      "handling": "CAO 铸条（D 批 8bccdbb36 已对照·五席清单口径）·逐条明细候 CAO 卷 D 28 清单",
+      "count": 28,
+      "status": "batch_registered"
+    }
+  ],
+  "dispensed_note": "B5 强制字段回填（12-06）：**批次形回填 4 行（A18/B18/C50/D28=114 行全计）**——逐条明细（item_id 逐条号）候源卷（119 落点表卷/CTO fe2-2 §三 分类清单/CAO D28 卷）到手后补；**不臆造条目号**（能对上即填·对不上不造·同族纪律）。归属按四席合卷口径（候 CEO 批后微勘）。收口核：分流项全有归属单（批次归属单=各 owner 受理回执）。"
 }
