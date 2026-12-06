@@ -7463,3 +7463,4 @@ leet\TriMMC\docker\.env（fade-daily-sweep.mjs:42）。根因=本机 cron 指向
 - **2242（2026-12-06 16:46 窗）**dce pull 第四免毕（FSD 7bce589·28/28）·四免齐转 CTO 核**（date 现查原值 2026-12-06T16:46:34+0800）：mock 判据→pull skip（mode=mock_skip+note dce_mock_pull_skipped）+冒烟实证。四免齐（charter/cost/preflight/dce-pull）。候核→SDE 复测（mock 应至段 6+）。
 - **2243（2026-12-06 16:47 窗）**四免齐核过（7bce589）·mock 复测件转 SDE（应至段 6+）**（date 现查原值 2026-12-06T16:47:13+0800）：复测=ff 7bce589→FADE_MOCK+devmock 跑（四免全 skip）→mock 面链进读数报。
 - **2244（2026-12-06 16:53 窗）**migrate 第五免毕（FSD 9c90c99·29/29）·五免齐转 CTO 核**（date 现查原值 2026-12-06T16:53:03+0800）：pull+migrate 双步 mock skip（note 分码）+冒烟实证。五免齐（charter/cost/preflight/dce-pull/migrate）。候核→SDE 复测（mock 应至段 6+）。
+- **2245（2026-12-06 16:53 窗）**五免齐核过（9c90c99）·mock 复测件转 SDE**（date 现查原值 2026-12-06T16:53:24+0800）：复测=ff 9c90c99→FADE_MOCK+devmock 跑（五免全 skip）→段 6+读数。
