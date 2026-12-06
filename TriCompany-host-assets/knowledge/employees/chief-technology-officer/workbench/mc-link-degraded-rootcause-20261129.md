@@ -670,3 +670,4 @@
 - 正名勘正 13:47：CEO 令 fade 001 侧叫进化意见书，外包给 IPD 才叫需求说明书白皮书；第一步笔面改进化意见书，第二步候选 evolution opinion gen 加旧别名双读回滚锚，候窗照。
 - 巡检 14:13：8713 三面绿（ok/mc connected/ac 100），仓顶 d596e0a02 BOD 台账；周拍今晚 23:50 只读纪律照。
 - 河源切轨形 14:23：CEO 口径河源停后切 glm，前置已满足；五件，r-duty 值席全清单，settings 三键加河源 8460 代理前置核，modelUsage 回读验，DS 备份轨，bak 回滚锚；呈 CEO 确认后执行。
+- 验证形勘正 14:27：河源等于 dsh 消费面，settings 非 dsh 读源，claude -p 验撤；验证改 dsh headless 真跑取 model provider 字段，creds refs 指向勘，结论以 dsh 读数重判；SDE 同步。
