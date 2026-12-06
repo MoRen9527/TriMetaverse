@@ -601,3 +601,4 @@
 - dsh v1.2 修正出 10:26：cc13627c1（生成件形替扫描形——session 目录无 .json〔zstd jsonl〕实锚；<seat>.json 三写点：launcher 主写/daemon 兜底/一次性补写；三验不变）→SDE 实装。
 - dsh backfill 13-14 + 三判 10:27：SDE 已落 13 席扁平件（daemon listAgents=13 全名齐）；pm 缺口裁=a 起一次 r-duty-pm 启动器（14-14 即时）+b 码面自愈；三验 c 改 launcher 形（spawn 无命名通道 da-4 面）；13 件保留（=v1.2 缺席补写同形）。
 - dsh 14/14 达成 10:27：SDE a 裁执行（pm workspace 起一次真答→补件）→daemon agents count=14（原 1/14）——IPD 按席派工面打开；我复验=需 token 面照 D-46 采信 SDE+候 STE 独立验；v1.2 码面三写点排拍后部署窗连办。
+- dsh b 红修点定形 10:27：v1.2 增 §四（ae9b5d15d）——根因读/用两面不一致（sendMessage 席名当 session-id）；resolveSessionId(seat) 三阶纯函数（registrySnapshot.sessionId>扁平件 UUID>席名回退）；拍后部署窗连办；STE a/c 收照（14 席齐+spawn 直起健康）。
