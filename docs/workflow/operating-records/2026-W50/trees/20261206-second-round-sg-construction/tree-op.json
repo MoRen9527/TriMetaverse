@@ -68,6 +68,15 @@
       "depends": []
     },
     {
+      "id": "C7b",
+      "title": "TriModel router 3333 守护化（unit 化：StartLimit 120/5+EnvironmentFile+cwd 照原 /srv/fleet/TriModel+三面勘照）——SDE 运维件·与 C7 对象不同（dsh patch vs router unit）·独立可审计·源=周拍供给红案",
+      "target": "systemd unit（TriModel router 3333·河源）",
+      "owner_seat": "m-sde",
+      "verify": "unit 化后 router 3333 常驻（Restart+StartLimit 120/5 生效）·EnvironmentFile 载入·cwd=/srv/fleet/TriModel 照原·三面勘读数落卷+回滚形在册（unit 禁用回原起法）",
+      "rollback": "systemctl disable+回原起法",
+      "depends": []
+    },
+    {
       "id": "C5",
       "title": "TriRMC round_runner.ts（charter_hook 首份成束分判·run_state 单源 manifest/close/notify 三账同源·retry_seq/retry_of/failure_class）",
       "target": "TriRMC/src/fade001 round_runner.ts",
@@ -113,9 +122,9 @@
       ]
     }
   ],
-  "owner_seat": "sg r-duty-fsd（C1–C6/C9/C10 施工）/ m-sde（C7 运维件）/ cto（门禁）/ cos（交单与验收）",
+  "owner_seat": "sg r-duty-fsd（C1–C6/C9/C10 施工）/ m-sde（C7 overlay+C7b router 守护化两运维件）/ cto（门禁）/ cos（交单与验收）",
   "executor_domain": "sg 面（迁移执行单 v1.3 已触发·20:20 分界）·C7 本地 SDE",
-  "deps": "依赖序=C8→C2→C1/C3/C4（并行）→C5/C10→C6→C9·C7 即时；断言原文以 PRD 卷 P1–P10 与 CTO 归并清单为准（本表为索引不重抄·防转抄失真）；每件附负路径案必过；门槛值变更 CEO 已确认（两轴分离定形：debug→test 双>70／test→prod 双>95·版本层四件不含分）；**v1.6 扩面注（任务书 d2372aae2）**：C9 扩面=完美迁移四读数×CTO 七读数合表（现缺六面 M1/M3/M4/M5/M6/M7=施工范围）·工作量增·依赖序不变（队尾）；**rc.2 前置九项**（⑨=8710 供给面探针绿〔loop_end reason=done ∧ delta_len>0〕·周拍 exit 2 直接产出·供给面独立于 C9 可并行·**rc.2 点火门=供给绿∧C9 落码∧CEO 批**）；验收=rc.2 首收敛+12-13 周拍同表两次分两次全绿",
+  "deps": "依赖序=C8→C2→C1/C3/C4（并行）→C5/C10→C6→C9·C7 即时；断言原文以 PRD 卷 P1–P10 与 CTO 归并清单为准（本表为索引不重抄·防转抄失真）；每件附负路径案必过；门槛值变更 CEO 已确认（两轴分离定形：debug→test 双>70／test→prod 双>95·版本层四件不含分）；**v1.6 扩面注（任务书 d2372aae2）**：C9 扩面=完美迁移四读数×CTO 七读数合表（现缺六面 M1/M3/M4/M5/M6/M7=施工范围）·工作量增·依赖序不变（队尾）；**rc.2 前置九项**（⑨=8710 供给面探针绿〔loop_end reason=done ∧ delta_len>0〕·周拍 exit 2 直接产出·供给面独立于 C9 可并行·**rc.2 点火门=供给绿∧C9 落码∧CEO 批**）；验收=rc.2 首收敛+12-13 周拍同表两次分两次全绿；**v1.7 终稿注（任务书 5bc4e6261·CTO 核定）**：增 C7b=TriModel router 3333 守护化（SDE 运维件·对象=dsh patch〔C7〕vs router unit〔C7b〕不同·独立可审计·源=周拍供给红案·**与前置⑨供给绿同窗**·不入 sg FSD 队列）——条目表现 C1–C10+C7b 十一件",
   "sla": "顺序推进不排窗（依赖即门槛·收口即放行）·里程碑逐段回执",
   "dispensed_items": [],
   "created_by": "m-coo（D-27 拆树·sg 面任务书）",
@@ -131,5 +140,10 @@
     "at": "2026-12-07T00:15:28+0800",
     "by": "m-coo",
     "note": "C9 扩面注+rc.2 前置九项对表（任务书 v1.6 d2372aae2·COS 00:15 知会）"
+  },
+  "v1_7_update": {
+    "at": "2026-12-07T00:18:59+0800",
+    "by": "m-coo",
+    "note": "C7b 独立成件入树（任务书 v1.7 5bc4e6261·CTO 核定·COS 00:18 知会）"
   }
 }
