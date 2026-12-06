@@ -459,3 +459,21 @@
   - 0ae249157 docs(cto): 网络事件 14:41 落卷（本机全断候恢复）
   - …另有 2 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @15:00 +08：自上次进度提交 8d2900404 后新增 18 条 commit：
+  - 4847e829e docs(bod): 台账 3382n176——第9跑已终(close rc=2)+判据位修 aa6c65b 部署河源(观察:未合 dev) @bod
+  - 461a51db1 docs(cos): 台账 2193——判据位修毕（aa6c65b）转核
+  - 6ab2876e8 docs(cto): 判据位修核过落卷（aa6c65b）
+  - d76d508df docs(cos): 台账 2192——巡检（即停+修件在干）
+  - 587d55e8f docs(bod): 台账 3382n175——CTO 三核(pending 判据位错:run-dir vs TMV 面→恒判空)+第9跑即停令(事实核:未停·进程5) @bod
+  - a59b31423 docs(cos): 台账 2191——三核（判据位错）+第 9 跑即停+修件派
+  - 7c0f71437 docs(cto): 联锁漏拦三核落卷（判据位修）
+  - 9aee7d8bd docs(cos): 台账 2190——红·联锁未拦 plain re-run·CTO 三核
+  - 0f0385df7 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 00c0e0385 docs(bod): 台账 3382n174——【红】联锁未拦 plain re-run(第9跑无 --re-verify/0 refused/dce 再执行)+TC 三面 1e71aa4 同步照 @bod
+  - 9ee84b22c ops: weekly plane shift W49->W50 run=shift-W49-ignite-20261206T044550Z
+  - c803774ad docs(cos): 台账 2189——治三件核过+河源双支 ff 生效件
+  - 344d1fa0b docs(cto): 治三件加双仓支面落卷
+  - c255b74dd docs(cos): 台账 2187——TC 同步毕（三面 1e71aa4）
+  - 679c5aa24 docs(bod): 台账 3382n173——治三件定形照(联锁 exit 4/--fix-ref 锚/唯一待批守卫·FSD 实施中)+本拍读数 @bod
+  - …另有 3 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
