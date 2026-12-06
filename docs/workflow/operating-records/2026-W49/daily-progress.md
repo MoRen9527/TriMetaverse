@@ -897,3 +897,21 @@
   - 4b46992d2 Merge remote-tracking branch 'sg-server/dev' into dev
   - 115e0d6dd docs(bod): 台账 3382n273——巡检②报:全席 idle 候令态非故障·链路全通·今晚余件 COO 自驱 @bod
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @21:30 +08：自上次进度提交 dd864d649 后新增 18 条 commit：
+  - 60163c33a docs(cpo): P10 cost 条目定稿(CFO 口径对毕 21:29)——cap=max_cny(码面判·≤10·preauth version_tier=prerelease 必填)/sha16 对账键各对各(成本面 sha16_of_key_in_use=423d DS 面·周窗面 cdf6 GLM 面)/取位统一 sha256_16/断言三处精化(cost 行含 stage·seat·sha16·delta 优先 token 兜底·全 null 无 unavailable_reason 才 fail)
+  - 87b280ecd docs(cto): 归并后施工件总清单（IPD 37+七条×CHO 三维·按落点去重 10 件·sg 通道·rc.2 八项对表）
+  - e0023967b docs(cos): 台账 2331——第二轮 IPD 首节点毕：映射表（37 条→10 生成件·约 28 低分维）+门槛分档值（研发 50/预发布 70→85/生产 95·防放水）·CPO 接 PRD 归组+PM 协·CHO 三维立项（对表防两线重复落码·落码走 sg 通道） @cos
+  - 62e140ae9 docs(cpo): 第二轮 IPD 2 PRD 条目归组(10 生成件→10 条·缺陷→修法→验收断言·PM 协)——P1 close_skill 主件(六病并发·自哈希终写复算/三绑派生禁硬写/closure 真值/两段式禁发/链序锁)P2 score 链(同源对账/A-B 必填/两轴分立)P3 prev-borrow 禁(版本红线)P4 notify 回执(空收件拒)P5 哈希全卷 recheck P6 trace_ledger(fulfilled 派生/owner 正则)P7 三绑三处同源(TriRMC 本体)P8 plan_readings(confidence 必填/超界入 pending)P9 dce 迁移(diff 纳 shift-ade/retry 归因)P10 cost(候 CFO 口径)·验收断言全可机械判+拒因具名+门槛分档引用
+  - e5990db87 docs(bod): 台账 3382n276——★首节点回执:映射表毕(10 归组·覆盖 28 低分维)+门槛分档值毕(研发50/预发布70·生产95·呈知情可覆) @bod
+  - 12ee8fa17 docs(cto): 1b 分档+CEO 批三件落卷
+  - e32bc4102 docs(bod): 台账 3382n275——第二轮 IPD 启动照(节律排/四线分派/前置第八项运行器状态归零) @bod
+  - 15fb934cd docs(cpo): 第二轮 IPD 1a 映射表(37 条×rc.1 54 低分维·三键映射)——37 条→10 生成件归组(G1 close_skill 最大组 8 条/G2 score 链 6 条/G3 seven_seats prev-borrow 3 条/G4 notify/G5 哈希/G6 trace_ledger/G7 三绑审批链/G8 plan_readings/G9 dce_verify/G10 cost)·每行含 rc.1 复现证据(同族意见号)+复评维(均分)+落点判·覆盖约 28 维·修正前判(CHO 三维中 G6/G8 有落点·仅交接留痕须改码+CHO 并行)+复评预期(55-65 席均+8~12·95 门仍远如实)+复评判据(同维不涨=可归因)
+  - f32d521e0 docs(cho): 三维组织题立项卷——根因三段断链(规则已出机械未落制度未合)/解法ABC(owner机械面+覆盖矩阵+留痕minimum set)/范围分工节奏+四节点验收(三维22→70) @m-cos @m-cao @m-cto
+  - ec8686e0f docs(cto): 1b 门槛分档值（dev 50/rc 70→85/prod 95·三层递进·可达性对表）
+  - 817559109 docs(cos): 台账 2330——★★CEO 批立项评估三件全同意·第二轮 IPD 启动：节律卷出（四线并行）·五席分派·fuse_marker 语义定（r12 遗留继承·rc.2 前置第八项 runner-state 归零） @cos
+  - a7777d1fd docs(cos): rc.1 验收卷补 fuse_marker 语义（CTO 读码=r12 遗留 runner-state 被同 queue-root 继承·本跑未走 fuse 分支·rc.2 须复位=前置第八项） @cos
+  - 851593376 docs(cto): fuse_marker 语义定+rc.1 终态+补推毕落卷
+  - 07a22892c docs(cos): 第二轮 IPD 执行节律 v0.1——CEO 批三件照录·执行序四线并行（映射表/门槛分档/PRD 归组/方案/任务书/sg 树/sg 施工/验证/呈批/rc.2 点火前置七项）·今晚可动面·节点回执形 @cos
+  - a1e06ab66 docs(bod): 台账 3382n274——★CEO 批三项全同意·执行(114 条二轮+门槛分档+CHO 另立·执行序转 COS) @bod
+  - …另有 3 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
