@@ -118,3 +118,21 @@
   - 01846d6ea docs(cos): 台账 2029——★即刻部署毕（75ec28e75·14 席·探针绿）新 2 错转判
   - …另有 7 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:50 +08：自上次进度提交 ecc900ad5 后新增 21 条 commit：
+  - 35f3a930f docs(cto): v1.5 核过合 dev 落卷（2f27105）
+  - 939a57067 docs(cos): 台账 2042——v1.5 毕（2f27105）转核
+  - d63d36098 docs(bod): 台账 3382n83——dsh v1.4b 部署核过(pid 312460/10:47:02/okD 绿)+tick probe 验真顺延 11:17 @bod
+  - 7b947077c docs(cto): v1.5 七层真因落卷（dup spread·微核漏自领）
+  - 35de9f48d docs(cos): 台账 2041——窗启毕（okD 探针绿）·STE 七度复验候
+  - 76a47a40c docs(cos): 台账 2040——v1.4b 核过·窗启（ff+drop-in 两形态）
+  - 46e3340c0 docs(cto): v1.4b 核过合 dev 落卷（e301d01）
+  - 0f5ac3337 docs(cos): 台账 2039——v1.4b 毕（e301d01）转核
+  - 0b04a7715 docs(cto): v1.4b 裁落卷（runuser 条件化）
+  - 80bdd9686 docs(cto): v1.4b 增（runuser 条件化·非 root 直接跑）
+  - d8a95cbb1 docs(cto): v1.4 a 落+进程面矛盾落卷（转 STE 复检）
+  - c847144ee docs(bod): 台账 3382n82——dsh b 复验链推进(preset 服务起成·v1.4 定形第五层 HOME 基准候码面) @bod
+  - a976b8df9 docs(cto): v1.4 五层定谳裁落卷（c+a 双修）
+  - 0b55b3db4 docs(cto): dsh v1.4 定形（第五层 HOME 基准·c 三阶码面+a runAsUser env 面双修）
+  - ca54fa85a docs(bod): 大循环时序卷 v0.2 细版(流程图+十段链+四态状态机+全流程时序表 A/B/C)+台账 3382n81 @bod
+  - …另有 6 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
