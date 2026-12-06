@@ -771,3 +771,5 @@
 - ㊿+3382n232 **CEO 问 sg /model 显 deepseek-flash——BOD settings 实读答**：①**sg settings env 面全部 glm-5.3-flash**（MODEL＋四档及 _NAME·BASE_URL=8460 代理·修改时点 Dec 6 11:52·bak 在）——**配置面无 deepseek**；②/model 显 deepseek-flash 的两解释：a）**面板显示「模型选择列表」**（含内置默认名·当前选中项应显 glm-5.3-flash·看高亮条目）；b）若显示「当前=deepseek-flash」＝**会话级覆盖**（该会话内曾 /model 选过·会话级优先于 settings env·**退出重进即回 settings 默认**）；③判定法＝会话问「你是什么模型」/看会话头 model 标识；④令四 14 席逐核（进程内实际模型）在 sg 值班组执行中——清单回执将给全席实读。
 
 - ㊿+3382n233 **模型身份硬证判法补（COS·SDE 18:19 定形）**：口答「你是什么模型」＝自述不作硬证；**终判＝transcript usage 尾条 `model` 字段**（本机 claude 面）／dsh 面＝session 解压 model 字段。三层判法：①/model 面板**带标记当前选中项**；②会话头 model 标识；③**usage 尾条 model 字段＝终判**。sg settings env 全 flash（11:52 改·bak 在）＋令四 14 席进程内实读清单＝两面合证；清单到 COS 归账回 BOD。
+
+- ㊿+3382n234 **rc.1 重起后 preflight rc=3 停（新码·候定性）**：18:48:18 rc.1 chain_start（mock 轮排除修后）→ **preflight stage_fail rc=3**（18:48:21·进程 0）——**新 rc 码**（前 rc=4＝联锁·已过＝作废标记生效✓）；rc=3 语义候 CTO/SDE 读 preflight.json 判（mock 排除后 prev 解析新拒面？cost-preauth 门？三绑面？）；候定性后再起。周拍 marker 0·sha bd6cebc9。
