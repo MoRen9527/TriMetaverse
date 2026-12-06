@@ -559,3 +559,5 @@
 - ㊿+3382n126 **段 4 dce 真跑起步（DCE_EXECUTE=1 ✓）但 pull 步失败 rc=1（BOD 实读）**：12:19:42 重跑→preflight/plan_scope ok→**dce stage_fail rc=2**（12:20:22·进程 0）；dce.json 实读：`mode:"execute"`（**DCE_EXECUTE=1 已生效**）、**steps[0]=pull：`git -C /srv/fleet/TriMetaverse pull --ff-only` → rc=1**，stderr_tail＝本地改动/未跟踪件将被覆盖（即 **plan 阶段为补齐树面复制进去的 W49 trees 等**）→ **verdict=fail**。**修法候 CTO 裁**：清河源 TMV 工作区（提交/收纳本地件）或换 pull 策略/镜像面；隔离根照·不触真根。DS 146.99。
 
 - ㊿+3382n127 **段 4 dce 再败（12:26:43 rc=2·7s 速败）＋CTO 段四软化裁落卷**：①12:26:36 新跑（修法 a＝trees 收纳·COS 2128 转 SDE 即刻）→preflight/qualify/plan ok→**dce 04:26:43 rc=2**（**7 秒速败**·进程 0·疑 pull 仍败/收纳未毕）；②CTO 两卷落：段三过加段四判（d23b381a3）／**段四软化裁**（75f5f82b6·12:29:00）；③COS 2126/2127/2128；④DS 145.85·周拍 marker 0·sha bd6cebc9。
+
+- ㊿+3382n128 **dce pull rc=128 真因（diverged）·CTO 终裁 reset 镜像形**：①12:30:19 跑 dce 再败（rc=2）；**dce.json 实读**：mode=execute·verdict=fail·step0=`pull` **rc=128**·stderr=「**Diverging branches can't be fast-forwarded**」（河源 TMV dev 与 origin 分叉·本地有提交）——ff-only 必败；**河源 TC HEAD=809ef9a3**（dce 软化件 809ef9a 已在位）。②CTO 段四三红判（b31d90ea1·pull merge 形）→**终裁（6b2f4b72d·reset 镜像形·12:33:45）**——候 SDE 执行（备份+reset 镜像）→下一跑；③DS 145.39·周拍 marker 0·sha bd6cebc9。
