@@ -523,3 +523,5 @@
 - ㊿+3382n108 **观察项照办（sg checkout 更新·非移除）**：COS 2086：裁＝**checkout 更新**（拒跑闸留件形·河源自用不追照）——已转 **SDE sg 面 TriRMC ff 9dce7ec**（真拦截生效候 ff 回执）；FSD 旧注勘毕。点火段 3 跑照候停点。
 
 - ㊿+3382n109 **【红】点火链段 3 plan_scope rc=2（BOD 实读·未到首轮停点）**：journal=`stage_fail stage=plan_scope rc=2`（11:26:47）·**进程已退（0）**；现场：plan.json（28.6KB·verdict=pass）＋tree-facts.json 均落，但 **plan.json `self_checks.tree_facts_present=false`**（tree-facts 与 plan 同刻 03:26:47——疑**写序/契约面**：self-check 时刻 tree-facts 未被视为在场→CLI fail-closed rc=2）；cost-log：plan_skill cos 席 143.9s（cost_channel=unavailable·起跑命令带 `env -u DEEPSEEK_API_KEY`·参考）。**未到首轮停点·7 席联审未跑·分数未出**。已转 COS→CTO/SDE/FSD 诊断（plan↔tree-facts 顺序/契约）；resume 段 3 或整轮重跑由 CTO 裁；隔离根继续（不触真根）。
+
+- ㊿+3382n110 **CEO 更正令（sg 不部署 fade-001 功能）＋误读纠正照**：①CEO 明示「**sg 上没有必要部署跟 fade-001 有关的功能**」——**撤销「SDE sg 面 TriRMC ff 9dce7ec」安排**，改**移除/清理 sg 面 fade-001 相关件**（src/fade001、scripts/fade001-ignite.ts、相关文档/运行残留）；定界候 COS/CTO（先确认 sg TriRMC 检出其他用途不依赖·红线：备份/不裸删/不触真根）。②**BOD 误读纠正照收**：前报「tree-facts 均落」不准——实为**件在但 `trees:{}` 空（事实空）**＝CTO「完全缺」实读；根因疑 **week 形面**（`_find_week_dir` 长/短形不命中→from_dir=None→facts 空→rc=2·FSD 勘/CTO 裁中·COS 2089）。③隔离根照·不触真根。
