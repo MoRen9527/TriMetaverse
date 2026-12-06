@@ -551,3 +551,5 @@
 - ㊿+3382n122 **第六跑又败（段 3 rc=2）→ CTO 定真因 item6 RACI·裁 a（RACI 豁免注）**：①**第六跑 12:05:52 plan_scope rc=2**·进程 0；②COS 2118（段 3 真因＝**item6 RACI**·三修面催裁+CFO 知照）→ **CTO 段三真因判落卷**（401dd62fd·RACI 豁免注 a）→ COS 2119 转 FSD；③候修件（RACI 豁免注）合 dev 上河源→**第七跑**；④DS 149.26·周拍 marker 0·sha bd6cebc9。
 
 - ㊿+3382n123 **RACI 豁免修上河源＋点火第七跑**：TC 顶 **8c803f0**（notes 具名理由断言落地·**61/61 全绿**·CTO 核过 9eba38e7f）——**河源 HEAD=8c803f05 实读已上**（COS 2120/2121）；**第七跑 12:09:59 起**→preflight/approval/qualify ok→**段 3 在跑（进程 5）**——RACI 豁免生效验候；DS 148.28；周拍 marker 0·sha bd6cebc9。
+
+- ㊿+3382n124 **段 3 突破（12:18:20 stage_ok）＋新红段 4 dce dry_run_not_executed**：①12:18:16 新跑（CTO 段三第 8 轮裁 **c＝CLI 兜底**·ec3ed1938；COS 2123 即刻）→ **4 秒内 preflight/plan_scope stage_ok**（**段 3 突破**·RACI/CLI 兜底生效）；②紧接 **段 4 dce：stage_ok 但 gate_fail detail=`verdict=dry_run_not_executed`**——dce 仍 dry_run（未带 `DCE_EXECUTE=1`·chain_runner argv 条件形）→ 段门拒止；③修法：SDE 起跑 env 加 **DCE_EXECUTE=1**（CEO 2026-11-24 已批「dce 开关和授权窗都开」）；④进程 0·隔离根；DS 147.73。
