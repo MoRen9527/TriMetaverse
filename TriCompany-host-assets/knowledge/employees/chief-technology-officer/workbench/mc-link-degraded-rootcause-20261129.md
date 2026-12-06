@@ -679,3 +679,4 @@
 - dsh 改生效验 14:39：session 双证 model glm 5.3 flash provider bigmodel 三处 patch 成；rc 1 判序先 stderr 细面确认真因，确认 key 拒则第四处 api key env 改 GLM RPLANE KEY；回滚 194MB 全备在。
 - 网络事件 14:41：本机外网 000 加 sg 与 R-HY ssh 全 timeout，本机网络面全断非仓库非笔面；FSD 软化件 1e71aa4 本地零丢失候复通，SDE 面自走，落卷推暂停本地 commit 在；处置等网络恢复。
 - no adapter 判 14:42：rc1 真因 stderr 第一性等于 no adapter bigmodel 无注册，非 key 面；裁先查 provider adapter 清单，无 GLM adapter 则 b 形 provider 保持 deepseek official 加 model 覆写加 base patch 至 8460；D-91 判 dev only hotfix 例外照，1e71aa4 核过；网络恢复推成 00006b964。
+- base 面判 14:43：adapter 清单仅 deepseek 系无 GLM，b 形 base url 面 dump 不可见疑硬编码；裁查插件源码 base 定义面，可 env 注入则 b 形 env 指 8460，硬编码则代理面适配反推；网络恢复推成 16be2a831。
