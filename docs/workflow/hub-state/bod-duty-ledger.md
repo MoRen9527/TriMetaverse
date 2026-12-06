@@ -697,3 +697,5 @@
 - ㊿+3382n195 **研发→预发布判据+时点定形（CTO f4f6e8684）呈 CEO 知情**：①**门一四件**：修复冻结（签发后修件停落＋**mock 连续 3 run 全过三免齐**）／mock 达线（2/7 席数据面）／**CFO 预授权**（cost-preauth 件形齐＋首 rc 授权签）／**CTO 技术门**（版本分层落码全绿其核）；②**时点/宣布**：宣布权＝CTO（四件齐后宣布「预发布闸开」落 TMV 卷）——现势＝三免刚齐待 **mock 预跑验**·预计宣布窗＝**今晚 mock 验过后**；③**版本号+动作序**：`-dev.n→-rc.1`（manifest tier=prerelease）→研发冻结→转号→CFO 预授权签→**首 rc 真跑（出分+意见书）**→COS 验+报 CEO；④研发 mock 照（不产真意见书）。COS 2241。
 
 - ㊿+3382n196 **三免之三落码（TC 8126094）＋门一定形照**：①TC 顶 **8126094**（16:35:23：feat(preflight) **ceo_ruling mock 豁免**·CTO 16:34·**同形三免之三**）——研发 mock 复跑不需真 CEO ruling（mock 面闭环）；②CTO 门一定形落卷（920e9055d）＋判据定形（f4f6e8684）；COS 2240/2241；③点火进程 0·DS 110.93·周拍 marker 0·sha bd6cebc9（河源 TC 部署态候核）。
+
+- ㊿+3382n197 **第四免落码·四免齐（TC 7bce589）·mock 复测转 SDE**：①TC 顶 **7bce589**（16:46:19：`feat(dce): pull 步 mock 豁免`·CTO 16:45·同形**第四免** `dce_mock_pull_skipped`）——mock 面 dce 不再真 pull；②CTO 第四免核过（088034cf9）；COS 2242/2243（**四免齐**·mock 复测转 SDE）；③点火/mock 进程 0·DS 109.62·周拍 marker 0·sha bd6cebc9。链态：候 mock 预跑验（3 run 全过三免齐判据）→预发布闸开。
