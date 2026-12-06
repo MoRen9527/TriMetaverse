@@ -717,3 +717,5 @@
 - ㊿+3382n205 **★★预发布闸开（CTO 宣布卷 afacb9539·BOD 实读在卷）**：①CTO 序环解 a 落卷：`trees/bigloop-interconnect-20261205/cto-prerelease-gate-open-20261206.md`（2081B·17:30）；②**四件面**：①修复冻结＝**4 连过达** ②mock 达线达 ③CFO 预授权＝件形齐·**签候 rc.1 run 建后** ④技术门达；③**序**：宣布→**rc.1 run 建**（`rc.1-ignite-<TS>` 形＋转号 `-rc.1`）→**CFO 签**→**首 rc 真跑**→COS 验→报 CEO；④**fade-001 研发→预发布受控推进＝闸开**（呈 CEO 知情照·COS 2261）。
 
 - ㊿+3382n206 **【红观测】DS balance API 认证拒（key 尾 0cEs invalid）**：①BOD 实测：`{"error":{"message":"Authentication Fails, Your api key: ****0cEs is invalid","code":"authentication_error"}}`——**现役 settings.json `ANTHROPIC_AUTH_TOKEN`（尾 0cEs）被判 invalid**（服务面活·401 认证拒·非网络面）；②与 CFO 所记 7cdb 不一致＝**疑 key 已轮换/被改**——已转 CFO/SDE 核（轮换时点/新 key 位/受影响面）；③**影响面**：本机 dev 面席位若仍走 DS 则须换 key 恢复；sg/河源已切 GLM 不受影响（BOD 本席亦在影响面）；④rc.1 run 尚未建（闸开序候）·点火进程 0·周拍 marker 0·sha bd6cebc9。
+
+- ㊿+3382n207 **DS key 红复测（17:44）＝仍 invalid（状态未变·非瞬态）**：重测同读 `****0cEs is invalid`——**持续性认证拒**（非瞬时故障）；候 CFO/SDE 核（轮换时点/新 key 位/受影响面：本机 dev 席位 DS 面＋BOD 本席）。链态照：rc.1 run 候建·点火进程 0·周拍 marker 0·sha bd6cebc9·sg/河源 daemon Δ0。
