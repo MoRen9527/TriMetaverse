@@ -773,3 +773,5 @@
 - ㊿+3382n233 **模型身份硬证判法补（COS·SDE 18:19 定形）**：口答「你是什么模型」＝自述不作硬证；**终判＝transcript usage 尾条 `model` 字段**（本机 claude 面）／dsh 面＝session 解压 model 字段。三层判法：①/model 面板**带标记当前选中项**；②会话头 model 标识；③**usage 尾条 model 字段＝终判**。sg settings env 全 flash（11:52 改·bak 在）＋令四 14 席进程内实读清单＝两面合证；清单到 COS 归账回 BOD。
 
 - ㊿+3382n234 **rc.1 重起后 preflight rc=3 停（新码·候定性）**：18:48:18 rc.1 chain_start（mock 轮排除修后）→ **preflight stage_fail rc=3**（18:48:21·进程 0）——**新 rc 码**（前 rc=4＝联锁·已过＝作废标记生效✓）；rc=3 语义候 CTO/SDE 读 preflight.json 判（mock 排除后 prev 解析新拒面？cost-preauth 门？三绑面？）；候定性后再起。周拍 marker 0·sha bd6cebc9。
+
+- ㊿+3382n235 **CEO 问「sg m-duty-cos 没看到消息」——BOD 实探＋机制说明**：①**实探**：sg m-duty-cos 席在（pid 5810·pts/6·Dec02 起）·8712 notify 面活（jobCount 15·consecutiveFailures=0）；②**机制**：BOD（本机）**没有直发 sg 席**——「令四」派工走**本地 COS→sg 值班位**（M 面路由 COS 链）；**BOD→sg 席无直通信道**（跨机 SendMessage 不通·此前实测）；③sg m-duty-cos 没收到＝**预期**（指令应经本地 COS→sg 投递面→值席）；④**候核**：sg 值班 COS 是否已收令四并开执行——未收＝**本地 COS→sg 投递环断**（8712 notify 批延迟 3.5-8h 缺陷已立案·COS 2262 转 CTO/SDE 勘）；已收在办＝看屏时点差。
