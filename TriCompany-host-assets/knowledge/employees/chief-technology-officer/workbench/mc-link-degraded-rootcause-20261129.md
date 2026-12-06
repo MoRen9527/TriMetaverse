@@ -652,3 +652,4 @@
 - dce 软化核过 12:29：809ef9a extra only 面 observation extra only non blocking 加 27 役，河源 TC 已 merge；SDE resume 段四请启，判据阶段过，续段五起，首轮停点候。
 - 段四三红判 12:32：pull 分叉裁 merge 形，fetch origin 加 merge origin dev，非 ff only，冲突如实验；week dir structure 等于观察面，11 月 30 判据一照，散文件不判结构变，overflow 判 fail 则同软化形；fail_streak 12。
 - 段四 pull 终裁 12:33：merge 65 冲突 abort 零残留，origin W49 trees 76 与本地 scp 77 差 dp058，冲突根等于冗余双写自领；裁 reset hard origin dev 977f0a6f9 镜像唯一源，dp058 真缺则单树推 origin；scp 前核 origin 入部署清单。
+- 迁移幂等判 12:40：dce 真执行 W49 转 W50 迁移 5b39d8fe0 已推，W50 已建；weekly plane 的 already exists 报 error 非幂等，今夜拍再 shift 将撞 error 风险；裁拍前修幂等，already exists 改 skip 加 observation，FSD 五行，修前拍不安全；段六 score 五十待维度分。
