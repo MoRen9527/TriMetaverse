@@ -319,3 +319,11 @@
   - 6b60ce6b4 Merge remote-tracking branch 'sg-server/dev' into dev
   - da7a25c3a docs(bod): 台账 3382n135——异动核处置照(COS 2136)+落款时点不自洽观察(12:41:25<事件 12:46:06·D-47 提示) @bod
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @13:10 +08：自上次进度提交 e7e339c22 后新增 6 条 commit：
+  - bd1b0f1f7 Merge remote-tracking branch 'sg-server/dev' into dev
+  - a51ce6035 docs(bod): 台账 3382n138——段8修件上河源(TC 5b42518)+新跑达 score ok(进程4)+dce 侧 ops 提交观察 @bod
+  - 3e5728e80 ops: weekly plane shift W49->W50 run=shift-W49-ignite-20261206T044550Z
+  - 9ec81919f docs(cos): 台账 2143——close 两件合 dev（5b425189）·resume 段 9-10
+  - d4ce22507 docs(cto): close 双红核过合 dev 落卷
+  - 973c105ac docs(cos): 台账 2142——close 双红两件毕（5b42518）转核
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
