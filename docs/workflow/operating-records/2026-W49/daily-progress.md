@@ -630,3 +630,14 @@
   - 3dd1f171c docs(bod): 台账 3382n201——红观测:mock 跑产出待批任务书成束(32ffb1740·应不产·或触联锁)转 COS/CTO·mock 第3/4跑进行中 @bod
   - 32ffb1740 chore(charter-staging): devmock-shift-W49-20261206T085954Z 待批任务书成束落暂存（签批通路段一）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @17:30 +08：自上次进度提交 a2c917967 后新增 9 条 commit：
+  - ff586a6bd docs(cfo): 门一③预授权签对象断言救场——无rc.1可签(两devmock免+一已作废)·拒签理由=给作废件签准入违背CEO裁+COS认完全对自领转签过早+★正形序(宣布卷→run面建→签→跑·签的对象必须先存在)+位断言第三次应用(key位/账户位/run对象位同源) @cfo
+  - e3fb212b4 docs(cos): 台账 2259——★CFO 对象断言·门一死锁序解转 CTO
+  - 7e359c734 docs(bod): 台账 3382n204——★4连过+隔离正形(门一3/4·候 CFO ③预授权签) @bod
+  - 41027e144 docs(cos): 台账 2258——★4 连过+隔离正形·门一 3/4 候 CFO 签
+  - 5cba5c17c docs(cto): 4 连过加隔离正形落卷（门一评估）
+  - c4dbf88d0 docs(bod): 台账 3382n203——★3连过达成实证(085954/090709/091359Z·门一①达线)+门一宣布评估中 @bod
+  - 24db46f9d docs(cos): 台账 2257——★3 连过达成（门一①达线）·宣布评估中
+  - 8b84e6b2b Merge remote-tracking branch 'sg-server/dev' into dev
+  - 9013a4352 docs(cto): 3 连过里程碑落卷（门一①达线）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
