@@ -41,3 +41,14 @@
   - fa081ac05 docs(bod): 台账 3382n59——8712 孤儿三清恢复+影响面评估(3.5天盲期·实害未见·两建议)+M 侧 weekly-plane-shift 按 CEO 令移除(jobCount 16→15) @bod
   - df5bd5dc8 docs(cos): 台账 1988——CEO 确认 M 侧 weekly-plane-shift 废弃（job 移除·jobCount 15）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:00 +08：自上次进度提交 dcd761c55 后新增 9 条 commit：
+  - 515d7e66d docs(cos): 台账 1995——CEO 流程口径承录（建议→代裁→定形）
+  - 7545a53f5 docs(bod): 台账 3382n62——StartLimit 熔断治本闭合(双机实读 2min/5·测试 unit 25s 熔断实证)+CEO 流程口径(CTO 给建议→COS 代裁→CTO 定形) @bod
+  - 63b1bfd9d docs(cto): 熔断治本闭合落卷（两机实读同向）
+  - c8d7abdbf docs(cos): 台账 1994——★StartLimit 熔断治本件闭合（两机保护就位）
+  - ee910c4b0 docs(cos): 台账 1993——StartLimit 熔断 v0 七点定形·转 SDE 执行
+  - 82633e3e0 docs(cto): StartLimit 熔断定形落卷（七点·转 SDE）
+  - 4cbbebdc6 docs(cos): 台账 1992——CEO 令巡检三判据+StartLimit 方案 v0 转 CTO 定形
+  - 88f826d5b docs(bod): 台账 3382n61——NRestarts 判据入巡检(cron 重建 6afbf49f·三子判据)+StartLimit 熔断方案 v0 转 CTO/SDE @bod
+  - ed443e1ab docs(cos): 台账 1991——巡检（全 idle·BOD 末检+影响面评估落卷·无续派）
+- registry：未知版本；今日 registry 提交无变化
