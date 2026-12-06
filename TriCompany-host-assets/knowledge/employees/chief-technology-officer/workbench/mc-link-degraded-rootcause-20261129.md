@@ -604,3 +604,4 @@
 - dsh b 红修点定形 10:27：v1.2 增 §四（ae9b5d15d）——根因读/用两面不一致（sendMessage 席名当 session-id）；resolveSessionId(seat) 三阶纯函数（registrySnapshot.sessionId>扁平件 UUID>席名回退）；拍后部署窗连办；STE a/c 收照（14 席齐+spawn 直起健康）。
 - v1.2 码面核过合 dev 10:31：75ec28e（resolveSessionId 三阶 stage 审计+双 RE UUID 校验/三写点/send 502 明报+下划线键）推 sg 同顶；SDE 夜窗一次 ff（同顶含 fe2-4+v1.2）→STE b 复验；拍后窗连办。
 - 部署核过 10:36：ff 75ec28e75（fe2+v1.2 齐顶）ActiveEnter=10:36:27/healthz ok/扁平件 14 三探同向；新 2 判=chain_runner TS18046 小修（FSD 1 行级→拍后同窗）+cao_approval 记债；SDE 自领 .git root 污→fetch 静默败→旧码假部署面（部署清单加 .git 属主核）。
+- dsh b 第三层+v1.3 定形 10:37：05016077f（cwd 注入 options.cwd 切席 workspace+真位现探禁推定+参数深探并行）；三层递进=席名(v1.2 修✓)→UUID✓→cwd 归属(现行红)·非回归；拍后部署窗连办。
