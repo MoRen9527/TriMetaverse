@@ -733,3 +733,5 @@
 - ㊿+3382n213 **rc.1 cost-preauth 落 run-dir＋D-47 闸三层归档**：①**cost-preauth.json 已落 rc.1 run-dir**（BOD 实读：`cost-preauth.json version-manifest.json` 两件在）——件形定稿面齐；②**D-47 增补款归档**（TC 3d71e25·CAO 四次并锚）：**闸三层行为边界实测**——①Write 工具拦／②脚本 JSON 值面不拦／③信面拦＋正形句「**值留件内·信面不复述**」＋②层盲区定性；CTO 信面层定形候窗（ea31e4423）；③点火进程 0（候 SDE 起）·周拍 marker 0·sha bd6cebc9。
 
 - ㊿+3382n214 **CEO 令：台账收口后全席 clear 上下文（评估可行即执行）**：CEO 令「每个台账完成（或 COS 认为合适的单位），收口后让所有席 clear 上下文；评估可行就执行」→ 已转 COS 评估：①可行性/风险/收益（上下文膨胀→成本＋幻觉 vs clear 一次性重建成本·连续性由台账/树卷/记忆三载体兜）；②定形（清理单位/清法/保留锚/豁免席——BOD 值守长卷候排）；③执行单（席清单×清理单位×触发点）可行即照办·不可行出理由呈 CEO。BOD 本席候 COS 排（自身照制·三载体兜连续性）。
+
+- ㊿+3382n215 **CTO 两件核答（上下文清理技术面）**：①**/clear 代敲可行性**：BOD /compact 先例扩——**独立窗口起会席可**（BOD/m-cto 等 daemon 型）／**VS Code tab 内会不可**（tab 泛＋title 歧义·既有键存在性教训族）→不可者走备选＝**退会话＋keeper 拉新**（复活名址正形照）；②**cron survive**：**/clear 不 survive**（cron 挂会话上下文）→**当值 cron 席临时豁免**（23:50 拍链席位清延后至拍毕·或 cron 迁 schtasks 宿主面）——**不容有失面=拍链席清延后**。回执 COS+BOD 照。
