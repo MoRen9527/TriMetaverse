@@ -1,0 +1,73 @@
+{
+  "tree_id": "20261205-fe2-ipd-construction",
+  "parent_charter": "fe-2 重定义（CEO 12-06 流程归属勘正）：IPD 流程按 fe-1 需求说明书（119=标准/优化意见）施工改造 fade-001 本体",
+  "week": "2026-W49",
+  "items": [
+    {
+      "id": "fe2-1",
+      "title": "IPD 内 PRD（按 fe-1 需求说明书 v1.0.0 产出·改造对象=TriRMC/src/fade001/ round_runner/chain_runner 十段链+loop 编排面）",
+      "target": "PRD 卷（IPD 白皮书位）",
+      "owner_seat": "m-cpo",
+      "verify": "PRD 按 fe-1 §一/§二 逐条映射·119 项作标准/优化意见输入·验收判据机械可判",
+      "rollback": "卷改版",
+      "depends": []
+    },
+    {
+      "id": "fe2-2",
+      "title": "技术方案（fade-001 本体改造方案·按 PRD）",
+      "target": "技术方案卷",
+      "owner_seat": "m-cto",
+      "verify": "方案对 PRD 逐条·改造面清（round_runner/chain_runner/loop 面）·回滚形",
+      "rollback": "卷改版",
+      "depends": ["fe2-1"]
+    },
+    {
+      "id": "fe2-3",
+      "title": "IPD 施工任务书（按 PRD+方案·无第二来源）",
+      "target": "任务书 TC json",
+      "owner_seat": "m-cos",
+      "verify": "任务书链=7 席联审→合并任务书（119）→降级需求说明书→IPD 内 PRD/技术方案/施工任务书·无第二来源（fe-1 卷载链照）",
+      "rollback": "卷改版",
+      "depends": ["fe2-2"]
+    },
+    {
+      "id": "fe2-4",
+      "title": "施工（按任务书改 TriRMC/src/fade001/ 本体）",
+      "target": "TriRMC/src/fade001/",
+      "owner_seat": "m-fsd",
+      "verify": "改动逐条对任务书·单测·无 he域代劳争议（施工=IPD 流程面）",
+      "rollback": "git revert",
+      "depends": ["fe2-3"]
+    },
+    {
+      "id": "fe2-5",
+      "title": "部署+assurance（SDE 部署·STE assurance 独立位）",
+      "target": "部署面+assurance 卷",
+      "owner_seat": "m-sde",
+      "verify": "部署毕+assurance 卷（改造项全对上 119 标准·独立读数）",
+      "rollback": "回滚单命令",
+      "depends": ["fe2-4"]
+    },
+    {
+      "id": "fe2-6",
+      "title": "fade-001 点火验证（已进化 fade-001 起跑·点火=CEO 保留）",
+      "target": "点火验证记录",
+      "owner_seat": "m-fade001",
+      "verify": "已进化 fade-001 起跑·点火验证通过（CEO 批后点火）",
+      "rollback": "fade-001 自身回滚",
+      "depends": ["fe2-5"]
+    }
+  ],
+  "owner_seat": "fsd（IPD 流程施工）/ fade-001（指挥控制+点火验证端）/ cto（方案与门禁）/ cos（终验）",
+  "executor_domain": "IPD 流程形：需求说明书（fe-1 已在）→PRD→技术方案→施工任务书→施工→部署+assurance→点火验证；fade-001=统一指挥和控制+点火验证端（CEO 保留点火）",
+  "deps": "fe-1 卷已在（521ff29d0·v1.0.0 强化版·§二 119 标准条+废止注）→本树即时起；119=fe-2 输入/验收标准（「119 首跑」提法废止·已勘）；任务书链无第二来源（fe-1 卷载照）；约束=只避 12-06 23:00-23:59 拍窗·真根/周拍纸不碰·顺序即时推进。",
+  "sla": "IPD 十段形顺序推进（PRD→方案→任务书→施工→部署+assurance→点火验证）·点火=CEO 保留",
+  "created_by": "m-coo（D-27 拆树派工）",
+  "created_at": "2026-12-06T10:14+0800",
+  "authorization": {
+    "cos_by": "COS（代裁·CEO 流程归属勘正转）",
+    "coo_countersign": "COO·已签·本树即派工令（D-27 v4）",
+    "authorized_at": "2026-12-06T10:14+0800",
+    "order_ref": "CEO 12-06 流程归属勘正（BOD 转）·fe-1 卷 521ff29d0（CTO 签发 v1.0.0）"
+  }
+}
