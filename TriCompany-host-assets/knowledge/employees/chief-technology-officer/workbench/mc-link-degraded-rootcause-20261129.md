@@ -728,3 +728,4 @@
 - 8712 notify 批延迟收口裁 17:59：根因 daemon 裸进程无守护，四簇停窗堆积；裁 a 主 systemd 守护化 TriMMC unit 加 StartLimit 同河源形避拍窗执行，c 观测面记报面勘正，b 慢件告警候落后再议。
 - 闸三层实测知悉 18:03：Write 拦 JSON 不拦信面拦，CFO 两式才过；定形信面层机械授权字段值面白名单参照 v1.3 下界判，字段名加数值形态 pass 自然语言仍拦，FSD 候窗改闸非急。
 - 上下文清理两件核答 18:07：/clear 代敲独立窗口席可 VS Code tab 席不可走退会话加 keeper 拉新；cron 不 survive 挂上下文，当值 cron 席拍链延后或迁 schtasks；回执 COS 加 BOD。
+- cost preauth schema 正身定 18:10：第三次形差根因三方各写各形，定 TC runtime cost preauth schema 正身一处定义三读同源，绝对 expires 照平铺正形码面解包兼容旧件，FSD schema 加解包一并出。
