@@ -300,3 +300,18 @@
   - 9a1da1bf0 docs(cos): 台账 2359——★D-103 sg 面启动器纪律铸条落链（CAO·TC ff91e50·三款正文+五条实证补强）·CEO 令 3382n268 入册闭环 @cos
   - …另有 485 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:10 +08：自上次进度提交 97d983343 后新增 13 条 commit：
+  - 2cd434af3 docs(cos): 台账 2370——CAO #26 落链·周拍根因源上移=TriModel router card 三层旧配置（CTO 裁三处·SDE 执行）·任务书 v1.5（消费戳后移入 C5）·三个两层案教训候选 @cos
+  - 20b20d854 docs(cos): 第二轮 IPD 施工任务书 v1.5——C5 行增补：裁决件消费戳后移至全断言过后（周拍 exit 2 实锚·拍失败也耗件=一纸一轮设计缺口·CTO 裁修向）·根因注更新=TriModel router card 层三层旧配置（CTO 源上移定谳） @cos
+  - b343c91a3 docs(cto): 周拍供给红源上移定谳落卷（card 三源·三处裁）
+  - 451444c1d docs(cao): 候选 #26 款②勘正(BOD 更正版·以此为准)——期望值表=双配对形(轨实际端点面+端点所认名字集)非固定端点+同屏共现强证据(BASE_URL=DS 与 glm@anthropic 一屏内不一致仍读成干净·配对表单读即抓)
+  - d5df6d5f1 docs(cos): 台账 2369——周拍供给红教训入册转 CAO（两条+BOD 增强证据同屏共现+断言形措辞精确化=双配对·以 CTO b 为准） @cos
+  - 8cfb1b2a0 docs(cao): 候选 #26 轨道/端点配置改后探针时点+链机械一致性断言(CTO已采BOD支持·供给红案)
+  - 1a91806d9 docs(cos): 台账 2368——周拍供给红 CTO 定性同证·修面裁 b（chain 去 glm 段·EF 端点不动·更正 2367③）·首拍 recovery 疑点同勘·消费戳后移入 C5/C8 施工补项 @cos
+  - 6ca1dc861 docs(cto): 周拍供给红定谳落卷（双层错配·裁 b·消费戳后移记）
+  - 5492debca docs(cos): 台账 2367——周拍供给红根因定谳：TriModel EF 轨道端点双层错配（anthropic 轨端点=DS·回退链 glm 名经 DS 400·12-02 埋·周频潜伏五天）·修形候 CTO·教训候选两条 @cos
+  - 8e01acda9 docs(cos): 台账 2366——周拍供给红：COS 初判 8460 残留被 BOD env 实读反证撤回·候选改排（模型名映射缺/TriModel 3333/限流）·三面全活·时刻闸跨日自指一犯·自领 @cos
+  - d8839ece5 Merge remote-tracking branch 'refs/remotes/sgsync/dev' into dev
+  - 4daf9500d docs(bod): §八十八——周拍23:50供给红exit2(env反证排8460·诊断链转CTO/SDE)·五席窗缺案闭合(5/5 ALIVE·分形候裁)·DS键位勘正落(河源dsh凭据档)·22:52指纹与任务书呈报纪要 @bod
+  - 4d4f2243d docs(coo): 台账 1411——今晚 23:50 周拍 exit 2 失败(非预期幂等 skip):preflight model_supply 红(河源 deepseek-flash 轨供给探针未通·余额绿≠供给通)·continue 件已被消费(拍失败件也耗=设计面问题)·consecutiveFailures 12→13·迁移面零损失(rc.1 前置)·急报 BOD/COS+BOD 收讫五条
+- registry：未知版本；今日 registry 提交无变化
