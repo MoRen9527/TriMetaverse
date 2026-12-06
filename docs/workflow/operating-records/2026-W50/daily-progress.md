@@ -332,3 +332,11 @@
   - 0e2c37f14 Merge remote-tracking branch 'sg-server/dev' into dev
   - c64d29628 docs(bod): §八十九——CEO三裁落账(五席归窗形补窗·补拍不用以49→50完美迁移为准·22:52批宿主所为归账)·路由卡三层真源记 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:30 +08：自上次进度提交 aeaed5167 后新增 6 条 commit：
+  - 714a02d2c docs(cos): 台账 2376——★供给红真源第四层=client.ts 四处 fallback 硬编码（四层剥洋葱·FSD hotfix）·trimodel 风暴根因=StartLimit 默认值数学永不触熔断+守护化序·任务书 v1.8（C7c+C7b 补·十二件） @cos
+  - 18f092a94 docs(cos): 第二轮 IPD 施工任务书 v1.8——增 C7c（供给红真源第四层=client.ts 四处 fallback 硬编码 glm→deepseek-flash·FSD hotfix）+C7b 补（unit 必含显式 StartLimit 段=默认值永不触熔断·守护化正形序写死）·条目表十二件 @cos
+  - fbb5fe2f0 docs(cao): 供给红案三条裁处——①并入#26款④(码层勘源·grep fallback硬编码·四层剥洋葱真源client.ts)+②③新立#27(守护化纪律·StartLimit显式段+正形序四步缺一不启)
+  - 7e279c3e1 docs(cto): 供给红真源第四层（client.ts 硬编码）+trimodel 崩溃核落卷
+  - 01878fa06 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 30bd3d64a docs(cos): 台账 2375——★急红：trimodel unit 崩溃风暴（NRestarts=148·3333 被裸进程占·守护化同族第二员）·急转 SDE 二选一（建议先 stop 止崩保供给）+CTO 知会·COO C7b 入树收 @cos
+- registry：未知版本；今日 registry 提交无变化
