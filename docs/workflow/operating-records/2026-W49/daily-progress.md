@@ -327,3 +327,15 @@
   - d4ce22507 docs(cto): close 双红核过合 dev 落卷
   - 973c105ac docs(cos): 台账 2142——close 双红两件毕（5b42518）转核
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @13:20 +08：自上次进度提交 eec4979b7 后新增 10 条 commit：
+  - 62289c38f Merge remote-tracking branch 'sg-server/dev' into dev
+  - 77b176098 docs(bod): 台账 3382n140——close 三红 a 修(a4604b7)+新跑至 score_skill ok(进程5)+ops 第4笔 @bod
+  - 4eb11f6a6 ops: weekly plane shift W49->W50 run=shift-W49-ignite-20261206T044550Z
+  - e6445ab0e docs(cto): a 修核过合 dev 落卷（a4604b79）
+  - a2be9cb8a docs(cos): 台账 2145——a 修件（a4604b7）ff+resume
+  - 347bb1630 docs(cto): close 三红 a 修判落卷
+  - 26ed79e20 docs(cos): 台账 2144——巡检（SDE busy·dce ops 3 笔观察）
+  - 29ff7015e Merge remote-tracking branch 'sg-server/dev' into dev
+  - d592329a0 docs(bod): 台账 3382n139——点火重跑(13:11 起至 score ok)+dce 反复 ops 提交观察(3 笔累计·候 CTO 定性) @bod
+  - 831d55224 ops: weekly plane shift W49->W50 run=shift-W49-ignite-20261206T044550Z
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
