@@ -641,3 +641,5 @@
 - ㊿+3382n167 **charter-hook 红修（160dcda·_caoA 可选链）＋第 8 次重跑进行中**：①TriRMC 顶 **160dcda**（merge charter-hook 守卫 29c970c·_caoA 可选链·14:31:02）；CTO 核过（5540d000f）＋COS 2175/2176（ff+resume）；②**第 8 次重跑**（14:31 起）：verify/score ok（06:32:02）·**进程 4**——推进中（score_skill→close→…）；③ops 第 8 笔（409a5b67d·14:31:53·每跑必产照）；④DS 125.79·周拍 marker 0·sha bd6cebc9。
 
 - ㊿+3382n168 **【红】本地网络断（监控面失明）**：14:39-14:41 实探——ping 223.5.5.5 **100% 丢失**／baidu、DS API **http=000**／ssh sg 超时／git ls-remote sg-server 失败（网不通）；14:39 拍 sg 查询尚成功→断点约 14:40 前后。影响：**sg/河源/DS 均不可达·读数停**；河源点火链（第 8 跑）可能仍在跑但**无法核**（网络外运行）；本地台账 commit 可落但 **push sg 待网络恢复**。恢复后立即补全三线读数并报 CEO。（此笔本地 commit·推送候恢复）
+
+- ㊿+3382n169 **网络恢复（14:46 实测）＋第 8 跑 close_skill 又败＋cto-13 修出**：①**网络恢复**：baidu 200／DS API 可达／sg SSH OK；断窗 ≈14:40-14:46（约 6 分钟）；断窗内 CTO 落卷网络事件（0ae249157·14:41）；**补推完成**（n168 及并行笔·sg 顶 cc0b87227）。②**第 8 跑结果**：score_skill ok（06:34:42）→**close_skill stage_fail rc=2**（06:35:58）·进程 0——close 面第 6 败。③**CTO 新修**：TC 顶 **1e71aa4**（feat(close): cto-13 charter_ref 软化 pending 观察·CTO 14:31·结构时序）——候上河源后第 9 跑；④DS 124.10·周拍 marker 0·sha bd6cebc9。
