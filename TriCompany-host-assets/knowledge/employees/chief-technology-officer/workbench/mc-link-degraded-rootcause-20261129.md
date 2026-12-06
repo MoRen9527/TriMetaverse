@@ -608,3 +608,4 @@
 - v1.3 落值+合 dev 10:38：STE 真位探（形 1 .dsh-workspaces 13 席真位/形 2 .dsh/workspaces 仅 cos+pm store 面/无 cwd 参数 resume 语义）；pm 并位 a 执行毕（形 1 mkdir+重起+扁平件新 sid+14 席+形 2 清）；FSD 6e924ab 复核过合 dev 同顶；红观测三核回（a=probe PYTHONPATH 修/b 周拍不依赖/c degraded 假红 12 已废 job 累积）。
 - b 四层递进全清 10:39：v1.3 cwd 修生效实证（旧错消失）；第四层=agentPresets 服务未起（14 preset pending waiting for service=da-3 阶二吻合）；裁=并窗清两链（即刻窗先起 preset 服务→b 复验+da-3 阶二验一并）；四层=席名→UUID→cwd→服务面。
 - preset 服务起成 10:41：SDE b1（profile append agent-preset-registry insert→pending 14→0 真答 okA·零码变；根因=14 声明行零提供行+调用点未挂 --patch）；b2 裁=b（分项并入 profile 逐项验·overlay 保留参考）；b 四层全清候 STE 抽 2 投递 200。
+- v1.4 五层定谳裁 10:43：0b55b3db4——第五层=HOME 基准面错（daemon HOME=/root·runAsUser 未设→/root 候选无→回落 /srv/fleet）；裁 c+a 双修（c 三阶码面 runAsUser>HOME>/home/fleet 硬锚·a app.ts runAsUser fleet env 即刻）；SDE 修/STE 六度复验候。
