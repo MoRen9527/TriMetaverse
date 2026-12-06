@@ -571,3 +571,5 @@
 - ㊿+3382n132 **今夜拍安全落（幂等件合 dev）＋段 6 三裁**：①**幂等件**（TC dev 顶 **4d2c63b**·BOD 实读）：`already_exists`→pass+skipped 空转观察（errors[]）＋双证＋**16/16✓**——**今夜 23:50 拍照跑＝安全**（幂等＋continue 件未消费照·marker 0 实读佐证）；**注：河源 TC 须 ff 到 4d2c63b 后该形才真生效（拍前末检核）**；②**段 6 三裁**（CTO→SDE）：a=B/C run-id 换 T1-1 正则命中形／b=I 卷＝判卷席面候供卷／c=cross_check 前向引＝pending 观察不判死——三面修后 resume→段 6+；③COO 拍前末检照（23:20 量级·幂等确认后）。COS 2135。
 
 - ㊿+3382n133 **部署观察项：河源 TC 未含幂等件＋点火段 6 候修**：①TC dev 顶 **4d2c63b**（幂等件·16/16），但**河源 TC HEAD=809ef9a3（未含 4d2c63b）**——幂等件在河源真生效候 **SDE ff 部署**（今夜拍前必办·拍前末检核项）；②点火链：段 6 score 修后**尚未 resume**（进程 0·journal 止 12:37:08 score rc=2）——候 FSD 三裁修件→部署→resume；③CTO 幂等核过加段六三裁落卷（2681c0cb4）；COS 2134/2135；④DS 143.58·周拍 marker 0·sha bd6cebc9。
+
+- ㊿+3382n134 **拍间异动核（两笔 shift-W49-ignite 跑·新 run 根 fe2b）**：①**5800af827**「ops: weekly plane shift W49->W50 run=**shift-W49-ignite-20261206T044550Z**」（12:46:06·TriRMC-Scheduler·**仅改 OP-202611-W49-001.json 1 行**）；②河源新 run 根实读：`fade001-runs-fe2b/shift-W49-ignite-20261206T044550Z`＋`fade001-runs-fe2/shift-W49-ignite-20261206T044139Z`；③**已质问 COS**：两跑归属/目的（幂等测试？正式拍？谁起）、是否影响今夜照跑口径；④重申：**河源 TC HEAD=809ef9a3 未含幂等件 4d2c63b·今夜拍前必须 ff**；⑤主链段 6 候修（journal 未续）。DS 143.48。
