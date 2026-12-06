@@ -357,3 +357,11 @@
   - 6d7e25602 Merge remote-tracking branch 'sg-server/dev' into dev
   - 483f1f0dd docs(bod): §九十三——全席重置执行毕(14/14 独立窗·零残留·零误伤) @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:30 +08：自上次进度提交 8108ae725 后新增 6 条 commit：
+  - 4c7b95c11 docs(cto): 真链更正落卷（count>=2 必走 -n=核心改点）
+  - 614985ee6 docs(cos): 台账 2379——★自领对象断言第三犯（真源指认·未核调用链即断言）·复活即卡真链实读（watchdog→.fade/launch-seat L39 名形·真源=TriCompany/scripts/ops/launch）·SDE 修法落点已纠改指正门两件 @cos
+  - d4e945fea docs(cto): seat resume picker 修法裁落卷（a+b·名址三条件·负例加两断言）
+  - df1ec7aa8 docs(cos): 台账 2378——★急件：复活即卡（11/14 席卡 Resume picker）·COS 直读真源两处对象修正（真源=seat-launch.ps1·无 disambig·L32 裸 --resume 名形）·修形=唯一命中用 id/不唯一用 -n 两条路都不弹 picker @cos
+  - c2780e36d Merge remote-tracking branch 'sg-server/dev' into dev
+  - a9a809d53 docs(bod): §九十四——CEO 亲验戳破假绿:11/14 席卡 Resume picker·BOD UUID 重拉修复·修法转 SDE @bod
+- registry：未知版本；今日 registry 提交无变化
