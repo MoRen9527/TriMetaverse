@@ -609,3 +609,4 @@
 - b 四层递进全清 10:39：v1.3 cwd 修生效实证（旧错消失）；第四层=agentPresets 服务未起（14 preset pending waiting for service=da-3 阶二吻合）；裁=并窗清两链（即刻窗先起 preset 服务→b 复验+da-3 阶二验一并）；四层=席名→UUID→cwd→服务面。
 - preset 服务起成 10:41：SDE b1（profile append agent-preset-registry insert→pending 14→0 真答 okA·零码变；根因=14 声明行零提供行+调用点未挂 --patch）；b2 裁=b（分项并入 profile 逐项验·overlay 保留参考）；b 四层全清候 STE 抽 2 投递 200。
 - v1.4 五层定谳裁 10:43：0b55b3db4——第五层=HOME 基准面错（daemon HOME=/root·runAsUser 未设→/root 候选无→回落 /srv/fleet）；裁 c+a 双修（c 三阶码面 runAsUser>HOME>/home/fleet 硬锚·a app.ts runAsUser fleet env 即刻）；SDE 修/STE 六度复验候。
+- v1.4 a 落+进程面矛盾 10:44：SDE drop-in TRIRMC_RUNAS=fleet（零码变·runuser 降权+HOME/home/fleet）落成；注①=进程对象矛盾（SDE 实读 daemon=fleet/HOME/home/fleet vs STE 310991=/root——310991 疑非 daemon·转 STE 复检 D-24 族·第五层或读数乌龙）；注②=api_key 过滤缺口（D-46 扩词+日志掩码债候窗）；b 复验定。
