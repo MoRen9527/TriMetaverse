@@ -688,3 +688,4 @@
 - 判据位修核过 14:56：aa6c65b 扫位改 TMV 面 operating records 加 resolveWeekDir 解析，runDir 早退删，四态白盒 97 役；SDE 河源 ff 加 plain 复验应拒 ignite refused。
 - 联锁复验成 14:57：第 9 跑进程 0 于 close skill rc2 自停无新件；TriRMC 顶 aa6c65b7c 判据位修在；plain 复验拒 ignite refused pending charter 待批件未签 1 件，TMV 面命中实证秒退；治三件加判据位修双实证齐；下形候 CEO 签批或 re verify fix ref。
 - 重跑审批形照录 15:00（CEO 令）：链等于 CTO 建议加 COS 裁加首次点火 CEO 批；重跑前必列三面建议件加锚面 fix ref 加前 fail 锚加窗次限窗限次；修件分类 IPD 本体常态，点火链基础设施限窗限次不带病重跑；我面今后建议件带此三面。
+- 负例自测判 15:01：plain 拒读打印成但 exit 0 非 4，refused 分支未设 exit 4，负例不达标；FSD 修 exit 4 两处白盒，SDE 复测解冻；冻结照零重跑，SDE 自领未批重跑照。
