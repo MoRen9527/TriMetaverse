@@ -693,3 +693,4 @@
 - 负例自测通过 15:03：ff d2ad9b05b，plain 复测 exit code 4 加拒读打印双验齐秒退，CEO 判据达标；解冻候 CEO/COS，冻结照闭环，治三件加判据位加 exit4 三件全齐。
 - 版本分层技术面出形 15:16：994578818 三层号研发 dev 预发布 rc 生产 1.0.0，mock 评审形 FADE MOCK 加 journal mock 字段零 token，切换门加成本判据 mock 不入真账预发布入账；转 COS 汇 CPO 出正式。
 - 版本分层合体 15:17：be8cb6d10 增四至六，mock 沙盒隔离加真账物理隔离加 mock true 水印全链加晋级拒 mock not promotable 加实读兜底；真跑准入加 CFO 预授权加单次十元版本层闸；两门 version tier gate；CPO 三处加 CFO 三件并入，COS 汇出正式。
+- 落码定形 15:32：7008b0559 开卷，version tier gate 门一二四断加 mock not promotable，cost preauth 加十元版本层闸加两账隔离，实施序 FSD 核 STE 测 COS 验；转 FSD 起码双仓面。
