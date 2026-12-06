@@ -765,3 +765,5 @@
 - ㊿+3382n229 **CEO 令：河源当前任务跑完 → dsh 14 席全切 deepseek-flash（GLM→DS 回切）**：①触发＝**在途不强切**（mock 复测/rc.1 链跑完）；②配置位＝`.dsh` 面 profiles/headless patch（model→deepseek-flash／provider=deepseek-official／ref=DEEPSEEK_API_KEY〔7cdb 备援 200 活实证〕）；③持久化形照 glm 切换正形（patch 单源·免 env·session 解压 model 实证）；④逐席清单回执（14 席模型读数）＋bak/回滚面照；⑤dsh 14 席＝启动器型·切 profile 模型面拉新即效。已转 COS→SDE/CTO。
 
 - ㊿+3382n230 **令四改走 sg 值班组（BOD 直连 sg 派·COO 分流照 M 面路由）＋今晚 SDE 五件序**：①**令四（sg 14 席核 flash）＝BOD 直发 sg 值班位 COS/STE**（每席：席名/进程内模型读数/配置源·非 flash 即切＋回读·14 席清单回执→本地 COS）——兼作迁 sg 试迁实证件；BOD 预读：sg settings 默认面合规·tmux server 未起（席位 pts 直跑·14 个 `claude --resume m-duty-*` 进程在）·核进程内模型注意 17:42 宿主切换前继承（如实报）；②**令五**（dsh 回切 deepseek-flash）CTO patch 正形已齐（删 glm 条目/默认→deepseek-flash/maxTokens 393216/删 baseURL 回官方）·触发＝rc.1 链毕·护栏＝**周拍前验完**；③**今晚 SDE 五件序**（COO 排）：rc.1 重起（最优先）→dsh 切 DS（可并行 unit 守护窗）→周拍链配合→keeper 演练（rc.1 收口后）；rc.1 拖晚＝dsh 切换顺延明日·不抢周拍窗；④rc.1 已放行重起·候 SDE 起跑读数。COS 2287/2288。
+
+- ㊿+3382n231 **COS 机位对表收（BOD 预读一句勘正照）**：17:42:35＝**本机** settings 被 CLI /model 重写时点（m-cos/sde 本机实证）·**非 sg 面事件**——sg 席模型由 **sg 机 settings**（MODEL 族全 glm-5.3-flash·BASE_URL=8460·BOD 预读）定·与 17:42 无关；值席实读照「**进程内读数为准**」即可。对表照收。
