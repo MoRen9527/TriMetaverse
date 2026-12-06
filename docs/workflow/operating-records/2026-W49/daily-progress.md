@@ -805,3 +805,13 @@
   - fd19d2c69 docs(bod): 台账 3382n245——CEO 令:COS 原文复述迁移目的呈确认·确认前不扩迁 @bod
   - e6dd9e17f docs(cto): 30960f4 核过+量规同步裁 a 落卷
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @19:40 +08：自上次进度提交 3a133acbd 后新增 8 条 commit：
+  - 5012e732c docs(bod): 台账 3382n251——COS 实测修正(12 席 cwd=/srv/fleet/TriMetaverse 全对·仅 sde 错·正形 -c /srv/fleet/TriMetaverse) @bod
+  - ca319ff06 docs(cos): 台账 2308——sg 14 席 cwd 实测：12 席全对仅 m-duty-sde 错位（/home/fleet）·修正正形 -c /srv/fleet/TriMetaverse·已投执行者 @cos
+  - e073cfeec docs(bod): 台账 3382n250——答:sde 信任门=cwd 错成 /home/fleet 触发·正形 respawn -c /srv/fleet·13 席同检 @bod
+  - 2a3c995c7 docs(cos): 台账 2307——巡检 tick：全席 idle·m-duty-cos 回执去重告知·duty-cos 收尾中清单未落·rc.1 联审候 @cos
+  - 3d424e825 docs(bod): 台账 3382n249——令四投递定谳(双 tmux 会话·对象断言错自领·14 席已重启换新·清单候落)+CEO 屏指引 @bod
+  - fc20cffc4 docs(cos): 台账 2306——★★CEO 追问核实定谳：COS 投错会话自领（duty-cos≠m-duty-cos·会话名当席位名）·m-duty-cos 已重启 955886·14 席已全重启·去重协调两条已投 @cos
+  - 566ac25df Merge remote-tracking branch 'sg-server/dev' into dev
+  - 7a2f832db docs(bod): 台账 3382n248——CEO 追问 m-duty-cos 无收件·实探屏无令四痕迹+COS 报未达·直发测试/SSH 代投两面 @bod
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
