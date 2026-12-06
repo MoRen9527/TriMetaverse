@@ -539,3 +539,5 @@
 - ㊿+3382n116 **a 第二半上河源＋点火第四跑＋DS 余额回升**：①a 第一半后第三跑 **11:44:56 仍败**（plan_scope rc=2）→ COS 2102/2103 裁 **a 第二半（输出侧强列）**→ FSD b1f1ba2+c97e0cb → CTO 核过合 dev（0d041ee12·TC 顶 **c97e0cb**）——**河源 TC HEAD=c97e0cbc 实读已上**。②**点火第四跑**：11:48:19 chain_start → preflight/approval_chain/qualify ok → **段 3 在跑（进程 5）**——候 a 二半生效验。③**DS 余额 153.26（上拍 54.56→+98.7·疑充值/补账·候 COS/CFO 说明）**。④周拍 marker 0·sha bd6cebc9。
 
 - ㊿+3382n117 **CEO 令（充值对账＋sg 切 glm-5.3-flash·13:52 周额度重置前用掉）**：①CEO 确认**充值 100**——DS 余额跳变（54.56→153.26）**对账闭环**（前问销账）。②CEO 令：**sg 面切换 glm-5.3-flash**——理由＝GLM 周额度 **93% 未用完**·**今日 13:52 周额度重置**·不用 7% 即浪费——已转 COS：CFO 成本记账＋CTO/SDE 执行配切（sg 席模型配置位·照 GLM 三端配置图·**生效验证必做·13:52 前完成**）；BOD 盯回执。
+
+- ㊿+3382n118 **sg 切 glm-5.3-flash＝毕（COS 2109·13:52 前达成·生效验证✓）**：①配置位 settings.json（备份 bak-glm-20261206T035220Z）·三键＋MODEL 族全换（BASE_URL=8460 代理 /api/anthropic 路径·MODEL 全=glm-5.3-flash）；②**生效验证✓**：`claude -p` 新会话回读 modelUsage=glm-5.3-flash·completed（首轮 405=路径缺 /api/anthropic 已修）；r-duty 新会话即效；③**7pt 已起烧·CFO 每拍盯**（13:52 复位前若 100%＝断供报）；④**D-46 提醒**：COS 报文含 key 尾片段——「值零打印」后续避免（BOD 不复述）。
