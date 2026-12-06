@@ -7468,3 +7468,4 @@ leet\TriMMC\docker\.env（fade-daily-sweep.mjs:42）。根因=本机 cron 指向
 - **2247（2026-12-06 16:55 窗）**mock score 参考分定性（第六免·CTO）·FSD 修件转**（date 现查原值 2026-12-06T16:55:03+0800）：score_cli 加 mock 判据→mock 参考分（固定 schema 造数 seat_means 样面+total 参考值如 50·零 token）+journal score_mock_reference·不采真评分面（mock=零真席）·参考值不参与晋级（mock_not_promotable 挡照）。FSD 修→核→SDE 复测（段 7+）。
 - **2248（2026-12-06 16:55 窗）**score 第六免毕（FSD 9bd1411·16/16）·六免齐转 CTO 核**（date 现查原值 2026-12-06T16:55:24+0800）：mock 面固定 schema 参考分（A-I 各 50/a=b=50/total=50 零 token·state=mock_reference+note 不晋级）。六免齐（charter/cost/preflight/dce-pull/migrate/score）。候核→SDE 复测（mock 应至段 7+）。
 - **2249（2026-12-06 16:55 窗）**六免齐核过（9bd1411）·mock 复测件转 SDE（应至段 7+）**（date 现查原值 2026-12-06T16:55:44+0800）：复测=ff 9bd1411→FADE_MOCK+devmock 跑（六免全 skip）→段 7+读数。
+- **2250（2026-12-06 16:56 巡检）**SDE busy（六免齐 mock 复测在干）·链活·无续派·台账第 2250 笔**（date 现查原值 2026-12-06T16:56:06+0800）：TMV 近窗六笔（我 2246-2249/CTO 卷×2）；TC 9bd1411/9c90c99/7bce589（五/六免件）。链活照。
