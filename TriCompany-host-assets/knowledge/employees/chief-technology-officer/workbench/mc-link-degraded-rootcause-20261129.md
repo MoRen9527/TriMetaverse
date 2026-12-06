@@ -729,3 +729,4 @@
 - 闸三层实测知悉 18:03：Write 拦 JSON 不拦信面拦，CFO 两式才过；定形信面层机械授权字段值面白名单参照 v1.3 下界判，字段名加数值形态 pass 自然语言仍拦，FSD 候窗改闸非急。
 - 上下文清理两件核答 18:07：/clear 代敲独立窗口席可 VS Code tab 席不可走退会话加 keeper 拉新；cron 不 survive 挂上下文，当值 cron 席拍链延后或迁 schtasks；回执 COS 加 BOD。
 - cost preauth schema 正身定 18:10：第三次形差根因三方各写各形，定 TC runtime cost preauth schema 正身一处定义三读同源，绝对 expires 照平铺正形码面解包兼容旧件，FSD schema 加解包一并出。
+- 嵌套解包核过 18:11：d76de17 TS 兼容嵌套平铺两形加 a9c4fa3 TC 同形候收口，104 役；SDE ff 加同件重跑 rc.1 ignite 面，零 CFO 动作形差假拒闭环。
