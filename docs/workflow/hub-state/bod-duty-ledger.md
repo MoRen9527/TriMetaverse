@@ -691,3 +691,5 @@
 - ㊿+3382n192 **CEO 裁②b＋③a（解冻·今夜周拍照跑）**：①**②解冻＝b**——解除人工冻结；plain 重跑仍由**联锁机械拦**（待批件在即 exit 4）·仅 `--re-verify`（须 `--fix-ref` 锚）走审批形（CTO 建议→COS 裁）；②**③今夜 23:50 周拍＝a 照跑**——幂等安全态（already_exists→skip+note·continue 件在位 sha bd6cebc9）；COO 拍前末检 23:20 量级照；**拍后回执**（consecutiveFailures 翻转/幂等 skip 面/链码版本对表）。已转 COS 照办。
 
 - ㊿+3382n193 **cost-preauth 对齐件上河源＋CTO mock 复测（preflight 勘面）**：①**河源 TC=040a32f2 实读**（cost-preauth 四态+cap_cny 统一已在机·BOD 核）；②CTO：mock 复测大进落卷（d72833476）＋**preflight 勘裁**（ff65f85ff·全文+分支并行）——研发阶段 mock 形推进中；③COS 2237（CEO 裁解冻/周拍照跑照）；④点火进程 0·DS 112.01·周拍 marker 0·sha bd6cebc9。
+
+- ㊿+3382n194 **CEO 口径：解冻＝研发→预发布受控推进·到点让 CTO 定**：CEO 明示「解冻时候 fade-001 是不是就开始从研发版受控的向预览版走了，什么时候到预览版，让 CTO 定吧」→ **正形**：①解冻＝fade-001 **从研发版受控向预发布版推进**；②**到预发布版的判据＋时点由 CTO 定**（照门一四件：修复冻结／mock 达线参考／CFO 预授权／CTO 技术门；版本号落点/升级动作序一并）；③研发阶段其间 mock 形评审（不产真意见书）。已转 COS→CTO 出形呈报。
