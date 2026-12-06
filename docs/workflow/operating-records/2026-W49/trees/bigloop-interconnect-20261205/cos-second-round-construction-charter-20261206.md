@@ -1,0 +1,67 @@
+# 第二轮 IPD · 施工任务书 v0.1（COS 汇总·sg 面·候 CEO 确认生效）
+
+- sourceOfTruth: 本件（COS 汇总）；输入真源=映射表 `cpo-second-round-mapping-table-20261206.md`（15fb934cd）／PRD 条目 `cpo-second-round-prd-entries-20261206.md`（62e140ae9）+`pm-second-round-prd-grouping-20261206.md`（105adadbb·主裁 51d3187a3）／归并施工清单 `cto-merge-ipd-cho-codelist-20261206.md`（87b280ecd）／门槛分档值 `cto-1b-threshold-tier-values-20261206.md`（ec8686e0f）／CHO 三维立项 `cho-three-dim-org-project-20261206.md`（f32d521e0）
+- syncMode: write-time
+- lastSyncedAt: 2026-12-06T21:33:19+0800（写前现查·D-47 正形）
+- 令源: CEO 批立项评估三件（3382n274·BOD 21:24 转）——「37 条可落码走 IPD 任务书→sg 施工」+门槛按版本层分档+CHO 三维另立
+- 性质: **施工任务书（sg 面·D-27 任务书挂周平面→face 路由→自动拾取→拆树→节点收口）**——**生效＝候 CEO 确认**（真任务书生效=CEO 保留面·D-39 11-04 收窄款）；批前不交 sg
+- 授权: COS 签发+COO 联署（树协议 authorization 段值于 COO 拆树时入 tree-op.json·缺任一即不得执行）
+
+## 一 · 施工范围（落点）
+
+- **TriCompany**（`runtime/cognition/`）：`close_skill_spawn.py`／`score_engine.py`+`score_rubric.py`／`loop_joint_review_spawn.py`+`joint_review_trigger.py`／`plan_enricher.py`+`dce_steps.py`／`weekly_plane.py`+`plan_scope.py`／`version_tier_gate`（+`rubric-thresholds.json` 单源表）／`cost_preauth_schema.py`
+- **TriRMC**：`src/fade001/round_runner.ts`（loop 面）／`src/fade001/chain_runner.ts`（十段链信号）／`src/os/`（成本面）
+- **配置件**（运维·非码）：`/home/fleet/.dsh/patches/headless-agentpresets-overlay.yml`（spawn 模型层）
+
+## 二 · 条目表（C1–C10·按落点去重·CTO 归并清单为行·PRD 条目为验收源）
+
+> **验收断言原文以 PRD 卷（P1–P10）与 CTO 归并清单为准——本表为索引·不重抄**（防转抄失真）。每件须附**负路径案**（故意留缺陷→断言必 fail·拒因具名）=CPO 主裁 C-b 升任务书验收硬项。
+
+| # | 落点（文件:模块） | 内容要点 | PRD 条目（断言源） | 依赖 | 责任 |
+|---|---|---|---|---|---|
+| **C8** | `version_tier_gate`+`rubric-thresholds.json` | 门槛分档落码：研发双>50／预发布双>70→85／生产双>95·单源表·门一/二断言读 tier 档·门二前达线断言·防放水（升层分须在机制修好后的账上算） | CTO 1b 档值表（PRD 卷 §附） | 首 | sg FSD |
+| **C2** | `score_engine.py`+`score_rubric.py` | score/score-skill 同源对表·ab_columns 每席 a/b 必填（null=fail）·**seven_seats 实到**（本 run 真实 opinions 件计数派生·禁 prev-borrow 记 ok）·两轴分立·refresh_log 终值同源·spawn fail→partial 非 pass·**读 C8 档值**·CHO B 覆盖矩阵=score-skill 源头禁手填 | P2·P3（seven_seats 面） | C8 | sg FSD |
+| **C1** | `close_skill_spawn.py` | close 生成：自哈希终写后复算·recheck 全件含 close·three_pieces_ok/three_bindings 由字段派生禁硬写·closure_rate 真消费（禁 1.0 假闭合）·refill 真转·upgrade_ledger owner 必填·**notify 回执面**（to 非空才 sent·partial 禁发·handoff=receipt_ref）·**evidence_hashes 扩全卷+逐件 sha256_16/size**·三绑派生·**CHO C 留痕 minimum set 入 fail-closed** | P1·P4·P5·P6（ledger owner 面）·P7（三绑派生面） | C8（间接） | sg FSD |
+| **C3** | `loop_joint_review_spawn.py`+`joint_review_trigger.py` | joint prev 排 mock 轮（与 preflight 0b3bd91 同形）·refill 基线取真意见书·refill.prev_run 禁指 devmock·改进率门阈值改形（min_rate=1.0 恒红→可表达改进） | P3 | C8 | sg FSD |
+| **C4** | `plan_enricher.py`+`dce_steps.py` | agent_readings owner/batch_no/due_at 落·confidence/label 必填·超界件入 pending_review·窗口锚=点火前冻结值·snapshot hash+run_id+dest_sha·**CHO A 规则表版本化入正身（owner 指派机械面）** | P6（规则表面）·P8 | C8 | sg FSD |
+| **C5** | TriRMC `round_runner.ts` | charter_hook **首份成束分判**（首份照产·`--re-verify` 只 skip 第二份·判据=同 run_id 已有 charter 才 skip）·run_state 单源（manifest/close/notify 三账同源）·retry_seq/retry_of/failure_class 补·审批链事件落 chain-journal·D-91 marker 落证·**rc.2 前置⑧ runner-state 归零**（独立 queue-root 或重置·防 r12 遗留假熔断） | P7（审批链面）·P9（retry 字段面）+修向⑥⑧ | C1 | sg FSD |
+| **C10** | `fade001/chain_runner.ts` | chain_end 信号补 retry/failure_class（与 C5 run_state 同源）·ipd_bridge_signal 入 IPD 派发面（接驳 v0.2） | P9（信号面） | C5 | sg FSD |
+| **C6** | `src/os/`+`cost_preauth_schema.py` | 每 spawn 事件 cost-log 必有行（含 stage/seat/sha16）·`assert_cost_preauth` 接线入链·cap 字段=`max_cny`（≤10 硬上限）·preauth 记账轨与 spawn 实跑轨一致（**前置⑦ spawn model 实证**） | P10（CFO 口径定稿） | spawn 实证⑦ | sg FSD+CFO 口径 |
+| **C9** | `weekly_plane.py`+`plan_scope.py` | 周迁移幂等补面：execution_diff 纳 .shift-ade·快照带 run_id/dest_sha256·OP 随迁移刷新/pre-image/rollback 段·W49 索引原地退休·幂等 skip 留痕 | P9（迁移面） | C5/C10 | sg FSD |
+| **C7** | overlay 配置件 | **overlay 模型行随轨切换**（切 GLM/DS 时 profile+overlay 同改·防漏切）——配置件非码·运维手册+脚本 | 修向⑧（无 P 号） | 即时 | **SDE**（运维件） |
+
+**非码面（不入施工清单）**：C11=CHO 组织制度件（规则表制度面/覆盖矩阵治理面/留痕制度面·CHO 主笔+CAO 会签·**仅其机械面已入 C1/C2/C4**）；C12=CHO 能力建设（C 类 45 条·CHO 既有线）。
+
+**三维唯一落点（同维只算一次）**：岗位责任归属→C4／岗位覆盖→C2／交接留痕→C1。
+
+## 三 · 施工面与通道
+
+- **sg 任务书**（迁移执行单 v1.3·施工执行类→sg 7×24·本地零施工进程）：COO 拆 sg 施工树（树协议六节点·face 路由 sg·authorization=COS+COO 联署·B5 判据两问过）→交单通道=本地 COS→sg 值班 COS（m-duty-cos/duty-cos 两会话已知情）→sg 值席拾取。
+- **责任**=sg FSD（施工）；**本地不接施工**（hotfix 链面阻断修复例外照）。
+
+## 四 · 验收（门禁形）
+
+1. **STE assurance**：读 sg 卷核可复算锚（测试命令+读数原样+commit SHA）+**随机抽验一件（非指定件）**——不复跑全量。
+2. **每件验收断言机械判**（断言原文=PRD 卷 Px·拒因具名）+**负路径案必过**（CPO 主裁 C-b：故意留缺陷→断言 fail·机制化封 dp018 型）。
+3. **CTO 门+STE 门**（断言+负例双向）→**COS 验收**。
+4. **映射表复评列**：rc.2 联审逐维对照——同维不涨=改码未效或生成件漏改（可归因）。
+
+## 五 · 依赖序（CTO）
+
+C8（档值表）→C2（读档）→C1/C3/C4（账面·可并行）→C5/C10（loop 信号·依赖 C1 run_state）→C6（成本·依赖 spawn 实证⑦）→C9（幂等补面）；C7 随轨切换即时。
+
+## 六 · rc.2 点火前置八项对表（CTO）
+
+①B17 联审账面修=C1+C3 ②修向七条=C3/C5/C8 ③A15 产物修=C4+C9 ④rc.1 首份成束入仓=C5 ⑤STE 门禁+COS 验收 ⑥CFO 预授权 rc.2 件（cap≤10·记账面与 spawn 实跑轨一致）⑦spawn model 实证=C6/C7 ⑧runner-state 归零=C5。
+
+## 七 · 纯净性与生效
+
+- **任务书内无候裁件**：立项三件 CEO 已批·门槛档值 CEO 知情可覆·归并去重已定——形成任务书=已裁可执行。
+- **生效＝候 CEO 确认**（真任务书生效=CEO 保留面）——批后 COO 拆树·未批不交 sg。
+- **D-91**：rc.1 链已毕·施工期间链未在跑；施工件走 sg 分支·主分支合入照 D-91。
+
+## 八 · 变更记录
+
+- 2026-12-06 21:33 v0.1（COS）：输入五卷汇总·C1–C10 条目表（落点/内容/断言源/依赖/责任）·施工面·验收门禁·依赖序·八项对表·纯净性声明。候 CTO 细化方案（如有）→v1.1 增补。
+
+—— COS 小贾（m-cos）·写前现查 2026-12-06T21:33:19+0800（D-47 原值）
