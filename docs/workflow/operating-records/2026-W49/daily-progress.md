@@ -29,3 +29,8 @@
   - 83839fe5d docs(cos): 台账 1973——★am-4 验收 PASS（os-a-migration 树收口·四件全绿）
   - …另有 485 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:40 +08：自上次进度提交 954900636 后新增 3 条 commit：
+  - 5cb074a2c docs(cos): 台账 1987——巡检（全 idle·8712 恢复面落卷·无续派）
+  - fd66d930a docs(cto): 8712 恢复三面复读落卷（孤儿实例·三清序）
+  - 7bb7c432a docs(cos): 台账 1986——★8712 稳态恢复（孤儿三清·jobCount 16·8713 回连）
+- registry：未知版本；今日 registry 提交无变化
