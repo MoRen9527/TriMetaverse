@@ -1,9 +1,9 @@
-# 大循环全流程时序卷 v0.4（细版·BOD 集散·CEO 令汇编）
+# 大循环全流程时序卷 v0.5（细版·BOD 集散·CEO 令汇编）
 
 - sourceOfTruth: 本件（大循环全流程细版：流程图＋时序表＋参与人＋输入产出）
 - syncMode: write-time
 - lastSyncedAt: 卷面时戳锚=git commit 时戳（零手打·D-47 增补款正形）
-- 令源: CEO 2026-12-06 10:3x 三令（BOD 转·台账 3382n76）＋ 10:4x 细化令（「全流程时序表不够细…画出流程图，给出时序表，包括每个阶段参与人和输入产出」·台账 3382n81）＋ **10:5x 勘正令**（「段 7 score_skill_spawn=**2 席 spawn（cos+coo 主观题）**·客观分由 score_cli 评·两项总分决定 fade-001 本身（周迁移工作非 loop）是否 retry；**轮末 7 席联审才 7 席 spawn**，评 fade-001 是否进化；**debug→test 门槛改 A>95 且 B>95**（新改）——台账 3382n85）＋ **尾环勘正令**（「再点火→下一轮 loop→再产评分与需求说明书→**回到 loop 顶部**→需求说明外包给 IPD」·2026-12-06·台账 3382n89）
+- 令源: CEO 2026-12-06 10:3x 三令（BOD 转·台账 3382n76）＋ 10:4x 细化令（「全流程时序表不够细…画出流程图，给出时序表，包括每个阶段参与人和输入产出」·台账 3382n81）＋ **10:5x 勘正令**（「段 7 score_skill_spawn=**2 席 spawn（cos+coo 主观题）**·客观分由 score_cli 评·两项总分决定 fade-001 本身（周迁移工作非 loop）是否 retry；**轮末 7 席联审才 7 席 spawn**，评 fade-001 是否进化；**debug→test 门槛改 A>95 且 B>95**（新改）——台账 3382n85）＋ **尾环勘正令**（「再点火→下一轮 loop→再产评分与需求说明书→**回到 loop 顶部**→需求说明外包给 IPD」·2026-12-06·台账 3382n89）＋ **分流固化令**（「挂任务书时统一分活·作为一个流程·不该手动每次搞——把流水线缺口补上」·2026-12-06·台账 3382n96）
 - 基座: 大循环接驳联合设计 v0.2（72eae852a）／IPD 可执行形 v1（ec836abc5）／fade-001 loop 章（TC docs/training/fade-001/08-loop-evolution.md·v2.3.0）／round_runner.ts・chain_runner.ts・score_skill_spawn.py（TriRMC/TC·2026-12-06 实读）／CEO 12-06 系列勘正
 - 定性: BOD 集散/规范表述·不做判断；代码事实以 TriRMC/TC 现役件为准
 
@@ -112,7 +112,7 @@
 | B2 | INTELLIGENCE | **CPO** | **PM 产 PRD** | WP/需求说明书 | PRD＋原型/用户故事 | PRD 签发＋一致＋测试集引用位非空＋CPO 核签 |
 | B3 | DESIGNING | **CTO** | **FSD 产实施方案** | PRD | 技术方案/Spec/接口/DESIGN.md＋执行计划 | 与 PRD 一致机检＋CTO 核签/架构评审 |
 | B4 | 任务书 | **COS** | COS | PRD＋实施方案 | **任务书（唯一）** | 对表 PRD/实施方案 |
-| B5 | 挂拆树 | **COO** | COO | 任务书 | 树/items | 拆树规范（树文件落 operating-records 周目录） |
+| B5 | 挂拆树＋**分流分派（流水线标准步）** | **COO** | COO | 任务书 | 树/items ＋ **分流表 `dispensed_items[]`**（条目号/类别/归属 owner/处理形） | 拆树规范（树文件落 operating-records 周目录）；**判据：可落代码/测试/部署面→入树；否→按域分流派单**（A 运行卷/B Cognition/C 能力/D 治理 各归其主）；**树收口核「分流项全有归属单」**（防分流变丢弃·非每次手动召集） |
 | B6 | 自动拾取＋执行（CODING） | COO 调度 | **dsh 14 席（FSD/SDE/STE）** | 任务书·树 | 代码＋单测＋回执 | build_assertions 六族＋单测门＋分支签发；fail-closed |
 | B7 | **任务书收口（coding 收口）** | **COS** | COS 对账 | 执行结果 | 收口记录＋对账表 | 任务书逐项对上；**收口毕方可进 verify-integration**（CEO 12-06 勘正） |
 | B8 | VERIFY-INTEGRATION | STE | STE | 构建＋测试集 | 测试报告 | 用例全过＋缺陷清单闭环；STE 核签 |
@@ -163,6 +163,7 @@
 - dsh 14 席：注册 14/14 已达；按席名投递（b 面）**已收官 PASS**（STE 三验：a=14／b=双 200 精确真答／c=spawn 直起·COS 收口卷在）。
 - **状态门槛 CEO 12-06 新改**：**debug→test 双>95**（原码 >90·round_runner 现役仍 90 实读）——候 CTO/FSD 改码＋部署；**DP-021 charter-skip 门槛（90）是否随迁请 CTO 对表**（BOD 只记不动）。
 - **loop↔IPD 并行语义（尾环勘正·CEO 12-06）**：点火后 **loop 回顶继续多轮**；loop 产出的**需求说明书外包给 IPD（并行分支）**；IPD 收口+CEO 批后**再点火**进入下一轮 loop——两线接续/并行，非串成一条直线。
+- **分流分派＝流水线标准步（CEO 12-06 定）：**挂任务书→拆树时统一分活，规则机械化（可落代码面入树／否则分流表按域派单＋归属单＋收口核），**不得每次临时手动召集**——下一外包周期直接走该步。
 
 ---
 
