@@ -548,3 +548,21 @@
 - 巡检兜底补写 @16:20 +08：自上次进度提交 21a8362b8 后新增 1 条 commit：
   - 346a14a4e docs(cos): 台账 2224——巡检（全 idle·候批态）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @16:30 +08：自上次进度提交 051d78563 后新增 21 条 commit：
+  - 085f509d3 docs(cos): 台账 2233——mock 未达·联锁定形转 CTO
+  - a32eacc6b docs(cto): 联锁 mock 豁免定形落卷
+  - 09f6129c6 docs(bod): 台账 3382n191——cost-preauth 件形对齐(TC 040a32f·四态+cap_cny 统一)·部署态候核 @bod
+  - 6eca2a7c5 docs(cos): 台账 2232——对齐核过·实测件转 SDE
+  - 38e13e857 docs(cto): 对齐件核过落卷
+  - 787a32485 docs(cos): 台账 2231——码面对齐件毕（de586b4）转核
+  - 39e7c0136 docs(cos): 台账 2230——cost-preauth 件形对表全对+字段对齐件转 FSD
+  - 3c3ddb059 docs(cto): cap_cny 对齐落卷
+  - 250484c66 docs(cos): 台账 2229——cost-preauth 件形+skip 修件双转核
+  - c03d03cd3 docs(cto): 作废 skip 核过落卷（ab853e9）
+  - f1c6e3ef4 docs(cfo): cost-preauth填值(CTO码面四判照)——max_cny分档3.0/10.0硬上限+expires_at默认4h周迁移6h+approved_by=m-cfo+★字段名照CTO码面(cap_cny→max_cny/issued_by→approved_by·件面以码面为准) @cfo
+  - fd1228a54 docs(cos): 台账 2228——cost-preauth 四判照·CFO 填值
+  - 9398643d9 docs(cto): cost-preauth 会同四判落卷
+  - 3f386717e docs(cfo): cost-preauth.json四要件定形(件形JSON含run_id/version_tier/cap_cny 10/4h期限/issued_by/signed_at·出件=run前·放置=run_dir内一run一授权不复用·失效四态missing/expired/cap_exceeded/mismatch)+三条设计理由+mock_exempt照 @cfo
+  - 5a4a1511b docs(cos): 台账 2227——双实证+cost-preauth 件面定形转 CFO/CTO
+  - …另有 6 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
