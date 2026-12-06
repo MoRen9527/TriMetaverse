@@ -583,3 +583,5 @@
 - ㊿+3382n138 **段 8 修件上河源＋新跑推进至 score ok**：①TC 顶 **5b42518**（close 双红两件：acceptance 源改 score/verify 产物＋plan_scope 补产 patrol_plan·CTO 12:52 终裁）+河源 TC=**5b425189** 实读已上（COS 2142/2143·CTO d4ce22507 核过）；②**新跑推进**（fe2b·05:04:05Z）：dce/verify/score 三 stage_ok·进程 4——段 8 后段（score_skill→close_skill）在跑；③**观察**：dce 侧又产一笔 ops 提交（3e5728e80·幂等件后仍 1 行级改动）——知照 COS/CTO（今夜拍亦会产同类提交·定性候 CTO）；④DS 141.97·周拍 marker 0·sha bd6cebc9。
 
 - ㊿+3382n139 **点火重跑推进（13:11 起至 score ok）＋dce 反复 ops 提交观察**：①fe2b 新跑 05:11:19→qualify/plan/dce/verify/**score ok**（05:11:35）·进程 4——score_skill/close 推进中；②**又一笔 ops 提交 831d55224**（13:11:28·run=shift-W49-ignite-044550Z）——**dce 每跑必产迁移提交**（累计 5800af827／3e5728e80／831d55224）；知照 COS/CTO：是否应加「本拍已迁移→整段 skip」以免重复（今夜拍亦产一笔·定性 CTO）；③TC 5b42518 照；DS 141.14·周拍 marker 0·sha bd6cebc9。
+
+- ㊿+3382n140 **close 三红 a 修（a4604b7）＋新跑至 score_skill ok＋ops 第 4 笔**：①TC 顶 **a4604b7**（acceptance families/timing 取面兼容 score 子 dict·CTO 13:12 三红 a 修·SDE 实读）；河源 ff 照（COS 2145）；②新跑 05:17:15→plan/dce/verify/score/**score_skill ok**（05:19:02）·**进程 5**——close_skill（a 修生效验）在跑；③**ops 提交第 4 笔**（4eb11f6a6·13:17:23·dce 每跑必产）；④DS 140.39·周拍 marker 0·sha bd6cebc9。
