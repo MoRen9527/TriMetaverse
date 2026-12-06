@@ -34,3 +34,10 @@
   - fd66d930a docs(cto): 8712 恢复三面复读落卷（孤儿实例·三清序）
   - 7bb7c432a docs(cos): 台账 1986——★8712 稳态恢复（孤儿三清·jobCount 16·8713 回连）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:50 +08：自上次进度提交 5a318ff29 后新增 5 条 commit：
+  - f85eb3293 docs(bod): 台账 3382n60——周拍 continue 件拍前末检(副本复验四项全过·真根零触·sha16 bd6cebc9·拍前齐) @bod
+  - 32d660c9f docs(cos): 台账 1990——周拍拍前件齐（SDE 复验四项全绿·无风险面）
+  - 51e42b9e3 docs(cos): 台账 1989——COO 知悉照录·SDE 副本复验催（拍前须齐）
+  - fa081ac05 docs(bod): 台账 3382n59——8712 孤儿三清恢复+影响面评估(3.5天盲期·实害未见·两建议)+M 侧 weekly-plane-shift 按 CEO 令移除(jobCount 16→15) @bod
+  - df5bd5dc8 docs(cos): 台账 1988——CEO 确认 M 侧 weekly-plane-shift 废弃（job 移除·jobCount 15）
+- registry：未知版本；今日 registry 提交无变化
