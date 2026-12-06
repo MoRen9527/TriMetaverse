@@ -848,3 +848,16 @@
   - 0db107d38 docs(cos): 台账 2313——8712 守护化窗毕（CTO 核过·唯一守护·notify 批延迟根因消·双守护并存入册候选）·需求评审开场（CPO 主持 COS 记录） @cos
   - 3c51e1796 docs(cto): 8712 守护化窗毕核过落卷（双守护族入册）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @20:20 +08：自上次进度提交 f91f05a0b 后新增 11 条 commit：
+  - 5081ecc13 docs(bod): 台账 3382n263——★114 条重立项可行性 v1 呈批(可行须分流:37 可码改/50 自改/28 已铸·评分预期 44→52-56·候裁三件) @bod
+  - 74c784db6 docs(cos): 台账 2316——★CEO 令核心之问解法立项评估：114 条数据实读·结构判（可落码件被判不适用分派到无改码通道=分派即终点）·三席段齐（约 37 条可落码·评分预期如实不达点火门·两轨制）·v1 呈批三件 @cos
+  - 6c62dfaf7 docs(cos): 114 条改进件重立项可行性 v1——三席段齐（CTO 判据+约 37 条可落码+点火前置六项／CPO 映射+评分预期如实+判语更正／COO 两轨制+重分流）·答 CEO 一句=可行须分流·呈批三件 @cos
+  - 8785d64ec docs(cto): 核心之问答落卷
+  - 555af6d38 docs(cos): 114 条改进件重立项可行性评估 v0.1——数据实读（C50/D28/A18/B18·已动 28 未动 86）·核心发现=A+B 36 条实为跑链产物生成机制可落码件·分派到无改码通道=分派即终点·COS 自领 A 18 未动 @cos
+  - 5ce74b31e docs(coo): 第二轮 IPD 修 114 条执行形(CEO 核心之问 3382n262)——认 COS 结构判+自领·执行链(sg 施工)/两轨跟踪+B5 判据加第二问(通道+验收锚)/触发序(rc.2 拍后批后)/重分流(A18+B18 回归码面·C 拆两半)
+  - a0e8602ee docs(cto): 核心之问解法技术面（114 条分流≈37 可落码+七条修向+rc.2 前置清单）
+  - a73ecdf67 docs(bod): 台账 3382n262——CEO 令:评估再跑一轮总流程让 IPD 修 114 条→批→点火(转 COS 召集三席) @bod
+  - f78aa8c3f docs(bod): 台账 3382n261——周需求评审全裁毕(20 DEM·候裁仅 DEM-027 输入包)+令四全毕(14 席 flash 实证) @bod
+  - 4281e0b6a Merge remote-tracking branch 'sg-server/dev' into dev
+  - 3d9574703 docs(cos): 台账 2315——★周需求评审全裁毕（20 条·纪要 776b75015·池留痕 e09894302）·令四 14 席全毕·守护化补洞闭环（旧名 unit trimc disable·红观测澄清=读错 unit） @cos
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
