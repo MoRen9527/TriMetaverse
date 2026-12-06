@@ -378,3 +378,7 @@
   - b80993a48 docs(bod): §九十五——复活卡picker销案(COS独立重测6项PASS)·sg同形排查准排明日·02:52回切照 @bod
   - 80543009d docs(cos): 台账 2380——★复活卡 picker 修毕·COS 独立重测 PASS（commit 在链/分支==1/名形零残留/部署件一致仅生成头/白名单清）·销案·自纠 md5 假警报 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:50 +08：自上次进度提交 14d7051a8 后新增 2 条 commit：
+  - 3ba492859 Merge remote-tracking branch 'sg-server/dev' into dev
+  - e6fcc8959 docs(bod): §九十七——sg 13 席功能实测 13/13 ALIVE(含修 sde picker)·sg 复活链同形缺陷实证 @bod
+- registry：未知版本；今日 registry 提交无变化
