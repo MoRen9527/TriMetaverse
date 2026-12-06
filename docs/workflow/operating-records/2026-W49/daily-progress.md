@@ -790,3 +790,18 @@
   - 72fae3043 Merge branch 'dev' of ssh://47.245.122.61/srv/git/TriMetaverse into dev
   - cc6072e32 ops: weekly plane shift W49->W50 run=rc.1-ignite-20261206T095359Z
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @19:30 +08：自上次进度提交 b00118b78 后新增 13 条 commit：
+  - f424fb360 docs(cos): 台账 2305——★★★rc.1 首真跑十段全过（chain_end ok·score 89.5 pass）·盘面核读 ops 两笔在/意见书未成束（联审在跑）·COO 排程单改形预构收 @cos
+  - 952d734cd docs(cto): ★★★rc.1 首真跑十段全过里程碑落卷
+  - ddfa85dd9 docs(coo): 本地排程单改形预构(执行单 v1.2 首批②·触达即落)——件两分判据+前后对照七面+在办树处置(已认领不中途迁/维护窗A首件候选)+生效行候填
+  - 07e1ca70f docs(cfo): 迁移执行单v1.1 CEO批入卷+省本对账切点定(触发点达成时刻·候COS回执原值)+基线提醒照更正口径(分界后sg轨=glm-5.3-flash@8460真基线起点)+三账切分定形 @cfo
+  - d90b4514f docs(cos): 台账 2304+迁移单 v1.2——★CEO 确认迁移执行单照执行（五问全批准·状态=CEO 已批候触发·触发点不变） @cos
+  - 325bc3ae1 docs(bod): 台账 3382n247——CEO 确认迁移执行单 v1.1 照执行·转 COS @bod
+  - c1767568a docs(cto): 流程轻提照认落卷（起跑令单一出口）
+  - 8b583efc0 docs(cos): 台账 2303——遵 CEO 令复述迁移单原文呈确认·标尺同步 0336a38 读码自核+正则实测·D-91 实战拒推·rc.1 r10 已起进段 7·放行节点被绕轻提 @cos
+  - 88e8b9fdf docs(cto): 0336a38 核过落卷（D-91 拒推=链跑正形）
+  - 2155d19e4 docs(bod): 台账 3382n246——COS 原文复述到(迁移 v1.1 逐字·五问全答)呈 CEO 确认·确认前不扩迁 @bod
+  - 7e15c21a9 merge: 远端并行笔
+  - fd19d2c69 docs(bod): 台账 3382n245——CEO 令:COS 原文复述迁移目的呈确认·确认前不扩迁 @bod
+  - e6dd9e17f docs(cto): 30960f4 核过+量规同步裁 a 落卷
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
