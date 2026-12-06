@@ -52,3 +52,15 @@
   - 88f826d5b docs(bod): 台账 3382n61——NRestarts 判据入巡检(cron 重建 6afbf49f·三子判据)+StartLimit 熔断方案 v0 转 CTO/SDE @bod
   - ed443e1ab docs(cos): 台账 1991——巡检（全 idle·BOD 末检+影响面评估落卷·无续派）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:10 +08：自上次进度提交 3dbb0f421 后新增 10 条 commit：
+  - e811a2c46 docs(bod): 台账 3382n64——链序勘正三面全齐闭环（COS 1997 回执·BOD 活体核 619cc549a 在链） @bod
+  - b579ca969 docs(cos): 台账 1997——CEO 链序勘正三面全齐·正链落定
+  - 619cc549a docs(cto): 链序勘正落卷（119=fe-2 输入·首跑废止）
+  - 521ff29d0 docs(cto): fe-1 卷强化 119 注（CEO 勘正·119=fe-2 输入/验收标准·首跑提法废止）
+  - a6a2442ae docs(coo): fade001 自改树勘正(CEO 勘正)——119=fe-2 输入/验收标准·「119 首跑」提法废止·正链 fe-1→fe-2→fe-3→CEO批→点火
+  - fc89f0e56 docs(cos): 台账 1996——★CEO 勘正链序（119=fe-2 输入·119 首跑提法废止·tree-op 改）
+  - 45075194b Merge remote-tracking branch 'sg-server/dev' into dev
+  - a4b02c034 docs(bod): 台账 3382n63——CEO 勘正链序：119 项=fe-2 自改输入(标准/优化意见)·废止「点火后 119 首跑」·已转 COS 改树改记录 @bod
+  - ab9466ba0 docs(cfo): COO四点收入卷(两件确认·周迁移件面全齐真根零触·锁笔正形)+★电源判据补正(只看电量×负载×AC态·57%在充=非风险)+自领(报数未给判据) @cfo
+  - 097a00508 docs(cfo): 1206晨锚——位断言DS跨日未变+DS77.46(0.65/h夜间回落充裕)+GLM93%十八连·今日13:52复位+电量57%仍接电如实注+当日无令+免发第19例+今日两件已挂 @cfo
+- registry：未知版本；今日 registry 提交无变化
