@@ -737,3 +737,4 @@
 - 18:31 留痕补核过 0b3bd91（prev mock skipped 计数加名 skip detail 注加真轮面 reading 注可审计·真轮 awaiting 闸零削弱断言·76 役）；COS 三条件全落；SDE 重起请（TC ff 加 rc.1 带 re verify fix ref 0b3bd91 前锚 preflight rc4 18:23:24）。
 - 18:34 dsh 回切 DS 正形（CEO 令五）：四件反向，llm models 删 glm 条目，agent default model deepseek flash，maxTokens 393216，llm-deepseek 条目删 config baseURL 行；坑四核全对（baseURL 删防 401 余额先行 393216 API 插件条目）；前置 rc.1 链毕加 CFO 余额；验 session 解压；回滚 bak 全备。
 - 18:52 rc 3 处置裁 A 执行：rc 3 等于 diverge 红且 ruling 面已 ok（mock 排除生效）；根因河源 TC hotfix 顶 ahead 2；D-91 界定链停非跑期两件链面阻断修我核过合 dev 合规；TC dev ff 0b3bd91 推 sg 对表同顶；origin 443 拒候补推；SDE ff 加 rc.1 重起。
+- 19:02 rc.1 r8 定谳裁 b：mock 排除生效后 prev 上溯真链 shift W49，fe2b 根全 run 无 ceo ruling 属研发链设计态（裁决面 cron 拍链才产）；裁 prerelease prev 豁免（prev manifest tier prerelease 无 ruling 则 skip 注·拍链 prev 仍 awaiting 闸零削弱）；a 跨根上溯触真根不采·c 引用转录近造签不采；FSD 修后 SDE 重起带 re verify fix ref。
