@@ -68,3 +68,10 @@ tmux respawn-pane -k -c /srv/fleet/TriMetaverse -t <席名> \
 
 ---
 落款：2026-12-06 19:42:20 +0800（现查原样粘贴）·duty-cos 值守会话
+
+---
+## SDE 勘正注（2026-12-06 22:05·如实入卷）
+
+- **「重启配方」节 `<席名>` 占位对 duty-cos 窗有例外**：duty-cos tmux 窗=值守入口会话（原裸 `claude --dangerously-skip-permissions`·非 m-duty-cos 命名席）——**不得以 m-duty-cos 席名 resume**（同档双进程=同席双消耗 2h+ 实锚·CEO 核出 955886/1112244 双进程案·已派自清）。值守窗拉新=其专名或裸值守形。
+- 同族教训入册候选：**值守窗≠命名席**（tmux 会话窗名≠claude --resume 席名·拉新前先核该窗原进程 cmdline 面）。
+- 勘正执行席：SDE 小布（配方照抄执行者·勘正如实自领）
