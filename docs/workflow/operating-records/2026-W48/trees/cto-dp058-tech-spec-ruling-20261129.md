@@ -36,6 +36,8 @@
 
 零在役动作。A 的推分支若 COS 今晚授权=推 sg 裸仓分支·不触河源·不触钩子。（**已执行**：23:04:09Z–23:04:16Z·`refs/heads/dp009 = e65f60e9f51dd6af1b12ec2f100a25e0846c428e`·dev 未动·COS 台账 1248 销账。）
 
+> **口径澄清（2026-12-06·机位口径勘正·BOD 令）**：上句「推 sg 裸仓」=**版本检出/备份面**（推分支≠部署），**非 fade-001 产线跑面**——产线跑面=**河源**（preflight hostname 断言权威）。防「产线=sg」误读。
+
 ## 五、补勘正：CPO 确认点 + COS 交点（23:1x·须改任务书 r4）
 
 **读数基座**（e65f60e 现读）：施工步触发条件只有四道（flag≠test／批门不过／`build_rollback_pending`／streak≥2）·**没有**「上轮候选仍在则跳过」；built 时 L1219-1221 写 `last_build_base/branch/adopt`·**不分 adopt**（影子态也写）。
