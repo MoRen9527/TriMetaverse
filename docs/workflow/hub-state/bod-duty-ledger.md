@@ -577,3 +577,5 @@
 - ㊿+3382n135 **异动核处置照（COS 2136）＋落款时点不自洽观察**：①两笔非主链迁移（5800af827 等）**归属查证中**（COS 已问 SDE：是否其幂等测试/他面）——对今夜拍口径＝若幂等测试跑则无影响·若他面乱跑须收口（候 SDE 报）；②**河源 TC ff 4d2c63bd 已令**（今拍前必须·幂等上真机）→回执候；③主链段 6 候修照；④**观察项**：COS 2136 落款「12:41:25」早于其所议事件 5800af827（12:46:06）——**时点不自洽**（疑复用旧值/钟差·D-47 现查纪律提示·请 COS 自核）。
 
 - ㊿+3382n136 **★大进：新链段 1–7 全过（score 89.5 PASS＋score_skill 2 席 OK）·仅段 8 close_skill rc=2**：①**BOD 活体核**（fe2b·shift-W49-ignite-20261206T044550Z）：preflight/qualify/plan_scope/dce/verify/**score ok**（89.5 PASS·B/C 正则修成）/**score_skill ok**（04:47:59·2 席 spawn 成）→ **close_skill stage_fail rc=2**（04:49:31·acceptance 源空+patrol_plan 缺·CLI 形面差）候 CTO 裁；进程 0。②**河源 TC HEAD=4d2c63bd 实读**（幂等件已 ff 上真机✓）——**今夜拍安全前提齐**（幂等+continue 件照）。③两跑归属闭（SDE 起·5800af827=其新链 dce side effect·幂等兜照）。④链首达 7 段（仅余段 8-10→首轮停点）。COS 2138。
+
+- ㊿+3382n137 **段 8 close 双红两裁（CTO）＋修件转 FSD**：①**CTO close 双红两裁落卷**（feefc0f41·12:52:39）：a 查源＋b CLI 补产；COS 2139/2140 **终定转 FSD**（源改+CLI 补产）；②链态：fe2b 停 **close_skill rc=2**（04:49:31）·fe2 旧链 shift-W49-ignite-044139Z **preflight rc=4 早停**；进程 0；③河源 TC=4d2c63bd 照；DS 142.55·周拍 marker 0·sha bd6cebc9。
