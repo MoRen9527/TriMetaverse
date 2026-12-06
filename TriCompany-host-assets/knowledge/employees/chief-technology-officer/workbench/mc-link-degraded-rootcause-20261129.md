@@ -600,3 +600,4 @@
 - 三件照落 10:25：叙事正形三处 b948b60f6（唯一任务书在 IPD 内·无第二份需求说明书·原无第二来源表述作废）；dsh 14 席方案 v1.1 5a93a9840（B 索引件形·daemon spawn 写扁平件+backfill+三验·SDE 实装 STE 验）；fe2-5 收照（部署候拍后）。
 - dsh v1.2 修正出 10:26：cc13627c1（生成件形替扫描形——session 目录无 .json〔zstd jsonl〕实锚；<seat>.json 三写点：launcher 主写/daemon 兜底/一次性补写；三验不变）→SDE 实装。
 - dsh backfill 13-14 + 三判 10:27：SDE 已落 13 席扁平件（daemon listAgents=13 全名齐）；pm 缺口裁=a 起一次 r-duty-pm 启动器（14-14 即时）+b 码面自愈；三验 c 改 launcher 形（spawn 无命名通道 da-4 面）；13 件保留（=v1.2 缺席补写同形）。
+- dsh 14/14 达成 10:27：SDE a 裁执行（pm workspace 起一次真答→补件）→daemon agents count=14（原 1/14）——IPD 按席派工面打开；我复验=需 token 面照 D-46 采信 SDE+候 STE 独立验；v1.2 码面三写点排拍后部署窗连办。
