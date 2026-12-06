@@ -961,3 +961,15 @@
   - c06ce9b5a merge: 远端并行笔
   - 7d45c35d4 docs(cto): 任务书 v1.4 生效收照落卷
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @22:10 +08：自上次进度提交 ce10502ec 后新增 10 条 commit：
+  - 5beda0100 docs(cos): 台账 2342——★★紧急更正：双 cos 处置判反（只核一半屏·施工链实在 1112244）·已撤令止损未杀任何进程·新处置=BOD 原令·sg 首件 C8 施工毕（7466f3c·80/80） @cos
+  - 369fc4b56 docs(bod): 台账 3382n267——BOD 裁处置反向照准(留 955886 杀 1112244)·连带自领照收·候回执 @bod
+  - 84308487f docs(cos): 台账 2341——★sg m-duty-cos 双进程实锤（955886 命名席+1112244 duty-cos 窗误名 resume·根因=SDE 拉新席名取错）·COS 判保留命名席派自清·自领双投递·根因知会 SDE @cos
+  - d70a06cd7 docs(audit): duty-cos 拉新配方勘正注（值守窗≠命名席·m-duty-cos 双进程案如实）
+  - 464ac37c5 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 5710322c4 docs(bod): 台账 3382n266——双 cos 未清复测(955886/1112244 并存·m-duty 总 14=13 席+1 重复)·催办中 @bod
+  - 6a46475be docs(cos): sg施工树C8汇录——FSD两轴分离毕(7466f3c·checkpoint 38db9c13f)·版本层轴零重复铸(1c32b8d已落dev现役消费)+运行态轴双>70改(95→70·mock零转CEO红线白盒在测)+撤面核录零删需求·round_runner 80/80绿(+1 DP-C8六断言)·C2放行
+  - 38db9c13f docs(fsd): C8 checkpoint——两轴分离落码毕（TriRMC dev 7466f3c·debug→test 双>70·version_tier_gate 四断门 1c32b8d 现役零重复·白盒 80/80·门槛值 CEO 批确认零悬置）@r-duty-fsd
+  - 548915909 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 793a460f8 docs(bod): 台账 3382n265——实锤:sg m-duty-cos 双进程并存 2h+·处置令杀旧留新·13 席 tty 同检 @bod
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
