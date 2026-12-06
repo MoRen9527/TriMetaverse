@@ -14,7 +14,7 @@
 
 | # | 面 | 读数 |
 |---|---|---|
-| 1 | 注释头 | D1 卷 §三点火钥匙与 IO 面照铸声明·三层判据族零新增·checks 采集位（A1-A4 四布尔+release_ref 可选·零隐式缺省）·首轮毕知情停点·护栏三件（GLM 轨单跑/D-46 投影/D-47 现查）·用法示例（产线跑面 sg） |
+| 1 | 注释头 | D1 卷 §三点火钥匙与 IO 面照铸声明·三层判据族零新增·checks 采集位（A1-A4 四布尔+release_ref 可选·零隐式缺省）·首轮毕知情停点·护栏三件（GLM 轨单跑/D-46 投影/D-47 现查）·用法示例（产线跑面=河源〔勘 2026-12-06：原注「sg」=旧注误·sg=v7 历史面·fade-001 产线跑面=河源〕） |
 | 2 | 装配面 | `makeChainRunner({triCompanyRoot, pythonBin})` + `RoundRunnerIo{queueRoot, chainRunner, nowIso: ()=>new Date().toISOString().replace(/\.\d{3}Z$/,'Z'), activationProbe: probeActivationGate(...)}`——**四件全注入·零缺件** |
 | 3 | D-47 面 | nowIso=进程内现查原值（`new Date()` 去毫秒·零推算）✓ |
 | 4 | checks 显式采集 | `req('checks-json')` 必传·`JSON.parse` 直落——A1_d1_d5_done/A2_whitebox_zero_new_red/A3_guard_anchors_ok/A4_equivalence_and_zero_touch 四布尔+可选 release_ref（在=released·缺=首轮毕停点正形）——**零隐式缺省面 ✓** |
