@@ -689,3 +689,21 @@
   - a7e28b2b3 Merge remote-tracking branch 'sg-server/dev' into dev
   - 1a1285d32 docs(bod): 台账 3382n212——rc.1 件形返工环(expires 时长→绝对)+version-manifest 实读(tier=prerelease/version=0.1.0-rc.1) @bod
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @18:20 +08：自上次进度提交 fa9436117 后新增 17 条 commit：
+  - 75f4357a3 docs(cto): rc.1 读数+8712 守护排期+glm-5.4 切换落卷
+  - ea7121620 docs(cfo): glm-5.4对照评估设计卷(CEO令3382n221·CFO主持)——两维六判据(规划A1-A3/审查B1-B3·全可测)+取样配对规则+评分标尺同尺+噪声带三档结论判据+局限四条+待CEO裁三件 @cfo
+  - 716f2e896 docs(bod): 台账 3382n221——CEO 令:CPO/CTO/COS 切 glm-5.4·对照规划审查表现(CFO 主持·证据件锚) @bod
+  - e1aede09c docs(cos): 台账 2276——巡检 tick：rc.1 解包核过重跑在途·CFO 照裁改口径·试点补项拉新模型身份断言转 SDE @cos
+  - f699c8465 docs(bod): 台账 3382n220——CEO 裁回执(CFO 13:52 形照办)+待批件作废机械落地实证(charter_invalidated_skipped) @bod
+  - b9b5d46bf docs(cfo): CEO裁周对照口径改覆盖本席裁量(3382n219·分界=13:52复位时点)——基线窗复位前两周/对照窗复位后两周/clear效果叠加标注+★判读如实(CEO形更优·裁量权在CEO照办)+本席建议中途快照13:52+7天先出一版 @cfo
+  - 6ae66fde4 docs(cos): 台账 2275——CEO 裁覆 token 对照口径·13:52 分界两周对照（3382n219） @cos
+  - 0c2bf2b46 docs(bod): 台账 3382n219——CEO 裁周对照时点改:以今日 13:52 为界对比前后两周(覆盖 W 界) @bod
+  - 236d4063f docs(bod): 台账 3382n218——CFO 周对照口径定形(基线 W49 vs W50·时点矛盾如实标·交付 12-13 随周报) @bod
+  - 3018950d2 docs(cos): 台账 2274——CFO token 对照口径落卷+时点矛盾如实标（有效对照 W49 vs W50·交付 12-13） @cos
+  - 81dee711c docs(cfo): CEO令token周对照跟踪口径裁量落卷——基线W49(pre-clear)/对照W50(post-clear)+分窗口三面+归因分离活量差+★如实标本周vs上周无clear效果(本周也pre-clear)·真有效对照=W49vsW50·产出随W50结算窗周报 @cfo
+  - a25193965 docs(cos): 台账 2273——CEO 令第二件转 CFO·token 周对照跟踪（clear 生效分界） @cos
+  - ab478774f docs(bod): 台账 3382n217——CEO 令转 CFO:clear 生效后周度 token 对照(本周 vs 上周·两账对表) @bod
+  - 5ed5650e8 docs(cto): 嵌套解包核过落卷
+  - 8c9e0a48c Merge remote-tracking branch 'sg-server/dev' into dev
+  - …另有 2 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
