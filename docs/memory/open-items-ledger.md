@@ -7474,3 +7474,4 @@ leet\TriMMC\docker\.env（fade-daily-sweep.mjs:42）。根因=本机 cron 指向
 - **2253（2026-12-06 17:15 窗）**mock 产物隔离定形（CTO 双面）·修件转 FSD+本件处置转 SDE**（date 现查原值 2026-12-06T17:15:03+0800）：①b 联锁扫描 skip mock:true 水印件②a 落点改 mock-charter-staging/<RID>/（mock 命名空间）。FSD 修件→核。本件 32ffb1740=标注 mock+移至 mock 面（不删留痕）→SDE 处置。命名正形照（devmock- 面命名+水印）。第 3/4 跑照。
 - **2254（2026-12-06 17:15 窗）**mock 产物隔离双面毕（FSD 4f4fe24·1min·103/103）转 CTO 核**（date 现查原值 2026-12-06T17:15:35+0800）：①mock run 成束→mock-charter-staging/ 命名空间 ②联锁 mock:true 水印件 skip（双保险）+白盒 1。候核→SDE 复测（mock 产物落 mock 面+联锁不触）。
 - **2255（2026-12-06 17:15 窗）**mock 隔离核过（4f4fe24）·本件处置+复测转 SDE**（date 现查原值 2026-12-06T17:15:57+0800）：①32ffb1740 处置（标 mock:true+移至 mock-charter-staging/ 面·不删）②复测（mock 跑产物落 mock 面+联锁不触）③第 3/4 跑照。
+- **2256（2026-12-06 17:16 巡检）**SDE busy（处置+复测在干）·链活·无续派**（date 现查原值 2026-12-06T17:16:21+0800）：TMV 近窗六笔（我 2252-2255/CTO 隔离卷×2）。链活照。
