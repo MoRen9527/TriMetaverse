@@ -664,3 +664,4 @@
 - week format 修点定 13:31：normWeek 仅 long 窄面拒短形 W50，修复用件内 resolveWeekDir 两处，短形后缀推不猜年 ambiguous 照拒零放松；FSD 两处后 SDE ff 加 resume，停点四验终读近。
 - week 修核过合 dev 13:31：7c146fb 两处 resolveWeekDir 替换零放松，96 役，TriRMC dev 顶 56745006 推 sg 同顶；SDE 河源 ff 加 resume，停点四验终读近。
 - close 红因裁 13:39：week 修生效无新行；run state source null 属待接面非链错，红面真实防早落照；裁 a 接源，run state source 从 score json 的 run state 派生赋值，b skip 不采，接源后 close 过则 charter 后停点四验终读。
+- run state source 核过合 dev 13:39：bf9c1fb0 派生 score run state 双形匹配 manifest 缺异 pending，值域照 close cli，冒烟三证白盒两案；SDE ff 加 resume，close 后 charter 后停点四验终读近。
