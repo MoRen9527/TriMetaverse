@@ -731,3 +731,5 @@
 - ㊿+3382n212 **rc.1 件形返工环（expires_at 时长 vs 绝对）＋version-manifest 落（BOD 实读）**：①**返工环**：CFO 首签时长形（+4h）→ **CTO 核毕 duration 不认**（TriRMC `checkCostPreauth` 读绝对 expires_at）→ **CFO 改回绝对形**（eba328eb7·经 python 脚本落值绕 Write 工具闸·21:58:47 过期）→ CTO 核毕落卷（d9d14b6dc）→ COS 2267（**SDE 暂勿起·候签出形定稿**）；②**rc.1 version-manifest 已落**（BOD 实读）：`{"tier":"prerelease","version":"0.1.0-rc.1"}`——**版本号转号面实证**（-dev→-rc.1·预发布 tier 落卷）；③点火进程 0（候 CFO 件形定稿→SDE 起）·周拍 marker 0·sha bd6cebc9。
 
 - ㊿+3382n213 **rc.1 cost-preauth 落 run-dir＋D-47 闸三层归档**：①**cost-preauth.json 已落 rc.1 run-dir**（BOD 实读：`cost-preauth.json version-manifest.json` 两件在）——件形定稿面齐；②**D-47 增补款归档**（TC 3d71e25·CAO 四次并锚）：**闸三层行为边界实测**——①Write 工具拦／②脚本 JSON 值面不拦／③信面拦＋正形句「**值留件内·信面不复述**」＋②层盲区定性；CTO 信面层定形候窗（ea31e4423）；③点火进程 0（候 SDE 起）·周拍 marker 0·sha bd6cebc9。
+
+- ㊿+3382n214 **CEO 令：台账收口后全席 clear 上下文（评估可行即执行）**：CEO 令「每个台账完成（或 COS 认为合适的单位），收口后让所有席 clear 上下文；评估可行就执行」→ 已转 COS 评估：①可行性/风险/收益（上下文膨胀→成本＋幻觉 vs clear 一次性重建成本·连续性由台账/树卷/记忆三载体兜）；②定形（清理单位/清法/保留锚/豁免席——BOD 值守长卷候排）；③执行单（席清单×清理单位×触发点）可行即照办·不可行出理由呈 CEO。BOD 本席候 COS 排（自身照制·三载体兜连续性）。
