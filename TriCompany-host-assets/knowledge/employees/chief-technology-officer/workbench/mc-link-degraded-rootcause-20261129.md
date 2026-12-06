@@ -667,3 +667,4 @@
 - run state source 核过合 dev 13:39：bf9c1fb0 派生 score run state 双形匹配 manifest 缺异 pending，值域照 close cli，冒烟三证白盒两案；SDE ff 加 resume，close 后 charter 后停点四验终读近。
 - charter 废止定形 13:42：CEO 令再叫 charter 不合适，loop 产出正名需求说明书；两步，第一步即刻注释与提示词面正名零破引用，第二步候窗改名 charter generator 到 requirement spec gen 加旧名别名双读回滚锚；件名卷面报告新写正形历史不回改。
 - charter 第一步笔况 13:42：TS 面注释正名 d772495 已推；TC 面 24d5c1b docstring 笔被 D-91 闸拒，裁 a 候链收口后推，勿 hotfix 绕闸，笔本地零丢失。
+- 正名勘正 13:47：CEO 令 fade 001 侧叫进化意见书，外包给 IPD 才叫需求说明书白皮书；第一步笔面改进化意见书，第二步候选 evolution opinion gen 加旧别名双读回滚锚，候窗照。
