@@ -7363,3 +7363,4 @@ leet\TriMMC\docker\.env（fade-daily-sweep.mjs:42）。根因=本机 cron 指向
 - **2142（2026-12-06 13:03 窗）**close 双红两件毕（FSD 5b42518·11min·69/69）转 CTO 核**（date 现查原值 2026-12-06T13:03:25+0800）：a 源改 score/verify 派生（L864 空卷照拦不动）·b patrol_plan {who,cadence,window} 补产·S4 三案既有红（HEAD 同红非引入）。候核→合 dev→resume 段 9-10。
 - **2143（2026-12-06 13:03 窗）**close 双红两件合 dev 毕（5b425189）·resume 段 9-10 即刻**（date 现查原值 2026-12-06T13:03:43+0800）：核=acceptance 双源派生（score/verify·L864 照拦·两缺才 fail-closed）+patrol_plan CLI 齐+69/69✓。SDE=ff 5b425189→resume（close_skill 过→段 10→首轮停点）。
 - **2144（2026-12-06 13:16 巡检）**SDE busy（点火重跑 13:11 起至 score ok·进程 4）·dce 反复 ops 提交观察（3 笔累计候 CTO 定性）·无续派**（date 现查原值 2026-12-06T13:16:04+0800）：TMV 近窗六笔（BOD 3382n139/138·831d55224 ops/D merge 29ff7015e/bd1b0f1f7/plane 兜底）；TC 5b42518。链活照。
+- **2145（2026-12-06 13:16 窗）**a 修一行错毕（FSD a4604b7·4min）·ff+resume 转 SDE**（date 现查原值 2026-12-06T13:16:58+0800）：families 取面双形兼容（score 子 dict/平铺）+timing 同面·冒烟双形+V8 两案 OK。SDE=ff a4604b7→resume 段 9-10→首轮停点。
