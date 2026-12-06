@@ -162,3 +162,21 @@
   - 7399ab944 Merge remote-tracking branch 'sg-server/dev' into dev
   - 2351f9b69 docs(bod): 台账 3382n91——JOINT_GRADE 常量 95 合 dev 部署待(部署时点对表)+急红全闭照 @bod
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @11:20 +08：自上次进度提交 effdcd835 后新增 32 条 commit：
+  - 79f2c1626 docs(cos): 台账 2075——★★CEO 三令（合卷批+点火批+监督）点火启动中
+  - 6ed84473b docs(bod): 台账 3382n101——CEO 批(四席合卷/fe2-6 点火/总流程图全程监督·转 COS 执行) @bod
+  - 6a325952a docs(bod): 台账 3382n100——114 条逐条回填实读核(b2dd11a85·A18/B18/C50/D28·下游载体成立) @bod
+  - a5683ca3d docs(cos): 台账 2074——★114 条逐条回填毕（dispensed_items 114 行全）
+  - b2dd11a85 docs(coo): fe2 树 dispensed_items 逐条回填毕(B5)——114 行逐条(A18/B18/C50/D28·item_id=opinion_id·源=CTO fe2-2 卷§三落点表)·批次行拆逐条行
+  - b8ee6937e docs(cos): 台账 2073——COO 批次回填·114 逐条源两处给出
+  - 04d16f2bc docs(coo): fe2 树 dispensed_items 回填(B5 强制字段)——批次形 4 行(A18/B18/C50/D28=114 全计·四要素齐)+逐条明细候源卷不臆造+收口核注
+  - 90dbdd20f docs(bod): 台账 3382n99——B5 闸上真机(d1981cf·自测三段)·COO 回填件转执行(114 行) @bod
+  - 4d1b9bebd docs(cos): 台账 2072——★B5 闸上真机生效+COO 回填 114 行转办
+  - db2368540 docs(cos): 台账 2071——巡检（SDE busy·fe2 树缺 dispensed 字段核出）
+  - 8da6ffa3c docs(bod): 台账 3382n98——核 114 条未进任务书(fe2-3 仅 5 条本体·树 op 无 dispensed_items 实字段·流转线断点确认)+处置转办 @bod
+  - db22a40d4 docs(cos): 台账 2070——B5 闸未上真机·转 SDE ff d1981cf
+  - 6101a32b5 docs(bod): 台账 3382n97——B5 三件闭合核(COO 79b20fffa/CTO d1981cf 未上真机/CAO 8bccdbb36) @bod
+  - 0b2b2e8f1 docs(cos): 台账 2069——★B5 三件全齐·固化闭合
+  - e0d5620be docs(cto): B5 机械校验件落卷（CODING 入口闸 18/18）
+  - …另有 17 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
