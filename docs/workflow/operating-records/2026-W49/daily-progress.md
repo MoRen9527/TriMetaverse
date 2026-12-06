@@ -525,3 +525,11 @@
   - 523482967 Merge remote-tracking branch 'sg-server/dev' into dev
   - 8bbe4fef8 docs(bod): 台账 3382n183——CEO 批三件(版本号并存+整卷批+落码启动 version_tier_gate/cost_preauth) @bod
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @15:50 +08：自上次进度提交 1aa5df8a6 后新增 6 条 commit：
+  - b5cd862a0 docs(cos): 台账 2217——CTO 测 PASS 收照·S4 另单
+  - 0d92b541f docs(bod): 台账 3382n186——版本分层落码线闭合(STE PASS/COS 验收)+部署观察项(河源未含 1c32b8d/173a424 候 SDE ff) @bod
+  - a09074688 docs(cto): 版本分层测 PASS 落卷
+  - 9d36be899 docs(cos): 台账 2216——★版本分层落码线闭合（验收 PASS·正式门生效）
+  - d38bc156e merge: sg 顶并本地（push 前同步）
+  - 6428da297 docs(ste): 版本分层门测试报告PASS——TC 24/24+48案3fail=父commit同三案(基线既有非本批)+TriRMC 82/82·五面独立探全绿(门一/二四断正负/形差/mock双拒/≤10边界10.0过10.01超/两账隔离/TS checkCostPreauth五探) @m-cos @m-cto
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
