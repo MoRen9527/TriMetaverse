@@ -1,10 +1,10 @@
-# 大循环全流程时序卷 v0.2（细版·BOD 集散·CEO 令汇编）
+# 大循环全流程时序卷 v0.3（细版·BOD 集散·CEO 令汇编）
 
 - sourceOfTruth: 本件（大循环全流程细版：流程图＋时序表＋参与人＋输入产出）
 - syncMode: write-time
 - lastSyncedAt: 卷面时戳锚=git commit 时戳（零手打·D-47 增补款正形）
-- 令源: CEO 2026-12-06 10:3x 三令（BOD 转·台账 3382n76）＋ 10:4x 细化令（「全流程时序表不够细…画出流程图，给出时序表，包括每个阶段参与人和输入产出」·台账 3382n81）
-- 基座: 大循环接驳联合设计 v0.2（72eae852a）／IPD 可执行形 v1（ec836abc5）／fade-001 loop 章（TC docs/training/fade-001/08-loop-evolution.md·v2.3.0）／round_runner.ts・chain_runner.ts（TriRMC·2026-12-06 实读）／CEO 12-06 系列勘正（修复外包 IPD·叙事正形·任务书收口）
+- 令源: CEO 2026-12-06 10:3x 三令（BOD 转·台账 3382n76）＋ 10:4x 细化令（「全流程时序表不够细…画出流程图，给出时序表，包括每个阶段参与人和输入产出」·台账 3382n81）＋ **10:5x 勘正令**（「段 7 score_skill_spawn=**2 席 spawn（cos+coo 主观题）**·客观分由 score_cli 评·两项总分决定 fade-001 本身（周迁移工作非 loop）是否 retry；**轮末 7 席联审才 7 席 spawn**，评 fade-001 是否进化；**debug→test 门槛改 A>95 且 B>95**（新改）——台账 3382n85）
+- 基座: 大循环接驳联合设计 v0.2（72eae852a）／IPD 可执行形 v1（ec836abc5）／fade-001 loop 章（TC docs/training/fade-001/08-loop-evolution.md·v2.3.0）／round_runner.ts・chain_runner.ts・score_skill_spawn.py（TriRMC/TC·2026-12-06 实读）／CEO 12-06 系列勘正
 - 定性: BOD 集散/规范表述·不做判断；代码事实以 TriRMC/TC 现役件为准
 
 ## §一 · 总流程图（v0.2·细版）
@@ -18,7 +18,8 @@
 │  每轮 R_n：                                                                                                       │
 │  ┌── fade-001 十段链（chain_runner.ts·硬串行·禁跳段·段 N 前置=段 N-1 落卷真值）──────────────────────────────┐   │
 │  │ 1 preflight → 2 qualify → 3 plan_scope/plan_skill → 4 dce_steps → 5 verify                                │   │
-│  │ → 6 score_cli → 7 score_skill_spawn（7 席 spawn）→ 8 close_skill → 9 close_cli → 10 notify_done           │   │
+│  │ → 6 score_cli（客观分）→ 7 score_skill_spawn（2 席 spawn·cos+coo 主观题）→ 8 close_skill → 9 close_cli → 10 notify_done │  │
+│  │   段 6＋段 7 两项总分 → 决定 fade-001 本身（周迁移工作·非 loop）是否 retry                                  │   │
 │  └──────────────────────────────────────────────────────────────────────────────────────────────────────────┘   │
 │                                                                                                                   │
 │  轮末：7 席联审评分（loop_joint_review_spawn.py·席=cos/coo/cao/cpo/cto/cho/cfo                                   │
@@ -26,7 +27,8 @@
 │        → opinions.json / joint-review.json / cos-score.json                                                       │
 │                                                                                                                   │
 │  判级（A/B 分立·不加总）→ 状态机：                                                                                 │
-│    debug→test：A>90 且 B>90　｜　test→prod：A>95 且 B>95（唯一程序自动边）                                          │
+│    debug→test：A>95 且 B>95（**CEO 12-06 新改**）｜　test→prod：A>95 且 B>95（唯一程序自动边）                      │
+│    （进 test 至少跑一轮，持续双>95 才送 prod）                                                                      │
 │    prod→test：A<95 或 B<95（跌破）　｜　test→debug：连续 N 轮未双>95（N=上线后 8/前 2）或进化轮≥8                     │
 │    FUSE=8（仅 test）；debug 每轮停审批步（M4-v2·COS 出稿不代批）；prod 不入 loop（readFlag=prod 直接 throw）           │
 │    首轮停点 first_round_pending（候 CEO 知情放行）                                                                  │
@@ -64,21 +66,22 @@
 | 3 | plan_scope.py 或 plan_skill_spawn.py（现役默认 spawn cos 单席） | plan.json | 段预算 480s；env FADE_PLAN_SPAWN=0 回 CLI 形（回滚锚） |
 | 4 | dce_steps.py | dce.json | DCE_EXECUTE=1 才真跑（默认 dry_run 段门拒止链）·CEO 已批 "dce 开关和授权窗都开" |
 | 5 | verify.py | verify.json | 强制 `--strict` |
-| 6 | score_cli.py | score.json | 评分引擎（三态分立） |
-| 7 | score_skill_spawn.py | score-skill.json | 七席 spawn（dsh headless CLI·每席 900s·段总窗≈110min） |
+| 6 | score_cli.py | score.json | **客观分**（评分引擎·三态分立） |
+| 7 | score_skill_spawn.py | score-skill.json | **2 席 spawn（cos+coo·主观题得分）**·每席 900s·段总窗≈110min（env SCORE_SKILL_SEATS 可切·缺省 2 席）；段前置硬序=score.json 在且 verdict 面（客观先于主观·违=exit 2） |
 | 8 | close_skill_spawn.py（现役默认 spawn） | close.json | env FADE_CLOSE_SPAWN=0 回 CLI 形 |
 | 9 | close_cli.py | manifest.json | run 终态 |
 | 10 | notify_done.py | notify_done.json | 通知面 |
 
 - 段产物缺失=下一段不跑（fail-closed）；verdict 投影：cos-score.json `joint_review_avg_score`≥95→loop_exit，<95→continue；缺=manifest 投影（ok→continue / failed→fail）。
 - 段 7 spawn 通道=dsh 现役正形（D-27：零另铸替身）。
+- **两面评分分野（CEO 12-06 勘正）**：段 6 客观分＋段 7（cos/coo **2 席**）主观分＝**两项总分→决定 fade-001 本体（周迁移工作·非 loop）是否 retry**；轮末 **7 席联审（cos/coo/cao/cpo/cto/cho/cfo）才 7 席 spawn**——评 **fade-001 是否进化**（A/B 进化轴）。两者分属两面，禁混。
 
 ## §三 · 状态机（评分决定状态·prod/test/debug）
 
 | 态 | 进入条件 | 运行/停点 | 退出边 |
 |---|---|---|---|
 | **prod** | test 态 A>95 且 B>95（唯一程序自动边） | **不入 loop**（readFlag=prod→throw）；正式迁移拍=周日 23:50 cron 单轮直走 | prod→test：A<95 或 B<95（跌破回环） |
-| **test** | debug 态 A>90 且 B>90 | 直进多轮（不候批）·FUSE=8 轮（仅 test） | test→prod（双>95）；test→debug（连续 N 轮未双>95·N=上线后 8/前 2；或进化轮≥8） |
+| **test** | debug 态 **A>95 且 B>95**（CEO 12-06 新改·原 90） | 直进多轮（不候批）·FUSE=8 轮（仅 test）·**至少跑一轮**，持续双>95 才送 prod | test→prod（双>95）；test→debug（连续 N 轮未双>95·N=上线后 8/前 2；或进化轮≥8） |
 | **debug** | test 连续 N 轮未达/进化轮≥8（自动）；或人环 setFlag（CEO 令·authority_ref 必载） | **每轮停审批步**（M4-v2：COS 出稿不代批·候 CEO 批）·不适用 FUSE（审批步=天然节流） | debug→test（双>90） |
 | joint_review | debug 执行子态（联审产出面） | 联审→融合→回 test | 非第五态 |
 
@@ -157,7 +160,8 @@
 - **119=fe-2 输入**（唯一需求说明书形）；「119 首跑」提法废止。
 - 叙事正形：不存在第二份需求说明书；唯一任务书在 IPD 内（COS 汇总）。
 - 任务书收口（coding 收口）→ 方可进 verify-integration（CEO 12-06 勘正）。
-- dsh 14 席：注册 14/14；按席名投递（b 面）候 v1.3 实装后 STE 复验＋CTO 门。
+- dsh 14 席：注册 14/14 已达；按席名投递（b 面）**已收官 PASS**（STE 三验：a=14／b=双 200 精确真答／c=spawn 直起·COS 收口卷在）。
+- **状态门槛 CEO 12-06 新改**：**debug→test 双>95**（原码 >90·round_runner 现役仍 90 实读）——候 CTO/FSD 改码＋部署；**DP-021 charter-skip 门槛（90）是否随迁请 CTO 对表**（BOD 只记不动）。
 
 ---
 
