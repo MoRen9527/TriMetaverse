@@ -884,3 +884,9 @@
   - 5b98defe4 Merge remote-tracking branch 'sg-server/dev' into dev
   - 261f780cf docs(cos): 台账 2323——巡检 tick：全席 idle 候 CEO 裁·今日教训 15 条入册候选清单转 CAO 铸条 @cos
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @21:00 +08：自上次进度提交 bbd6e0162 后新增 4 条 commit：
+  - 28887bc24 docs(cos): 台账 2326——巡检 tick：全席 idle 候 CEO 裁·无需续派 @cos
+  - 0fe878bb7 docs(cos): 台账 2325——守护化唯一闭环：CTO 三面复核回读过（旧名 trimc disabled／新名 trimmc active 唯一守护／user disabled） @cos
+  - fb5678ec7 merge: 远端并行笔
+  - 597aa824c docs(cto): 三面复核回读过落卷（守护化唯一闭环）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
