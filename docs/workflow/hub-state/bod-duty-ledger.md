@@ -685,3 +685,5 @@
 - ㊿+3382n189 **daemon 重启四验绿·dist 新面生效（版本分层全链真机在役）**：①**CTO 裁**＝现窗即刻（f20015d16·COS 2222）；SDE 执行：trirmc restart **15:59:12 CST**（prev 11:09:51）——**BOD 实读：active·pid 365911·ActiveEnter=15:59:12·NRestarts=0**·healthz ok·零扰（COS 2223）；②**dist checkCostPreauth 已加载**（rebuild 15:58→restart 加载）；③**版本分层全链＝工作区级（TC grep 2 命中）＋dist 面（emit=1→加载）双生效·正式门随码在役**；④河源 TC=1c32b8d1／TriRMC=173a424；⑤点火进程 0（冻结态）·DS 115.38·周拍 marker 0·sha bd6cebc9。
 
 - ㊿+3382n190 **CEO 裁①：第 7 跑进化意见书＝作废/忽略（研发版本阶段不该产出）**：CEO 明示「按研发版→预览版方案，第 7 跑那份不该被产出，可以忽略」→ **作废/忽略·不签批·不作预发布版本驱动**（历史不回改·标注研发阶段产物无效）；研发阶段评审此后走 **mock 形**（不产真意见书）。已转 COS：作废/忽略标记+留痕＋核联锁 pending 判据是否随之清（防作废件卡重跑）。②解冻裁与③今夜 23:50 周拍照跑与否——BOD 已呈 CEO 说明并候批。
+
+- ㊿+3382n191 **cost-preauth 件形对齐（TC 040a32f）**：①CFO 件形 3f386717e 对表 → FSD 码面件（de586b4）→CTO 核过（38e13e857）→**TC 顶 040a32f**（16:26:26：`assert_cost_preauth` **四态+cap_cny 统一**·CTO 16:26）；COS 2230/2231/2232（件形对表全对·实测件转 SDE）；②河源 TC 部署态候核（前读=1c32b8d1·040a32f 是否上机待 SDE 回执）；③点火进程 0·DS 113.12·周拍 marker 0·sha bd6cebc9。（解冻裁②/周拍③仍候 CEO 批。）
