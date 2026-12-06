@@ -691,3 +691,4 @@
 - 负例自测判 15:01：plain 拒读打印成但 exit 0 非 4，refused 分支未设 exit 4，负例不达标；FSD 修 exit 4 两处白盒，SDE 复测解冻；冻结照零重跑，SDE 自领未批重跑照。
 - exit4 修核过 15:02：d2ad9b0 interlockExitCode 纯函数两码转 4 加 main 消费加 parseArgs 补 re verify fix ref，98 役；SDE 河源 ff 加 plain 复测应 exit 4 后解冻。
 - 负例自测通过 15:03：ff d2ad9b05b，plain 复测 exit code 4 加拒读打印双验齐秒退，CEO 判据达标；解冻候 CEO/COS，冻结照闭环，治三件加判据位加 exit4 三件全齐。
+- 版本分层技术面出形 15:16：994578818 三层号研发 dev 预发布 rc 生产 1.0.0，mock 评审形 FADE MOCK 加 journal mock 字段零 token，切换门加成本判据 mock 不入真账预发布入账；转 COS 汇 CPO 出正式。
