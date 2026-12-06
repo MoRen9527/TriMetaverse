@@ -547,3 +547,5 @@
 - ㊿+3382n120 **verdict 修上河源＋点火第五跑**：TC 顶 **fec2f10**（prompt 增 verdict 判定句·CTO 11:53 裁·三项全足即 pass·禁保守 fail）——**河源 HEAD=fec2f10c 实读已上**；CTO 核过落卷（79f3305f3）／COS 2112/2113；**第五跑 11:54:47 起**→preflight/approval/qualify ok→**段 3 在跑（进程 5）**——verdict 修生效验候；DS 150.71；周拍 marker 0·sha bd6cebc9。
 
 - ㊿+3382n121 **第五跑再见自评矛盾（self_checks 全 TRUE 但 verdict=fail）→ CTO 裁 c 面修上河源 → 第六跑**：①第五跑 **12:01:12 段 3 rc=2**；plan 现场（BOD 实读）：**verdict=fail·self_checks 三项全 TRUE·tree-facts 77 树**——**自评矛盾**（fail-closed 正确）；②CTO 11:56 裁 **c 面双件**（双向断言补＋禁豁免语义）→ TC 顶 **4668be5**（527dc36a9 核过合 dev）→ **河源 HEAD=4668be5b 实读已上**（COS 2115-2117）；③**第六跑 12:03:00 起**→preflight/approval/qualify ok→**段 3 在跑（进程 5）**；④DS 150.13·周拍 marker 0·sha bd6cebc9。
+
+- ㊿+3382n122 **第六跑又败（段 3 rc=2）→ CTO 定真因 item6 RACI·裁 a（RACI 豁免注）**：①**第六跑 12:05:52 plan_scope rc=2**·进程 0；②COS 2118（段 3 真因＝**item6 RACI**·三修面催裁+CFO 知照）→ **CTO 段三真因判落卷**（401dd62fd·RACI 豁免注 a）→ COS 2119 转 FSD；③候修件（RACI 豁免注）合 dev 上河源→**第七跑**；④DS 149.26·周拍 marker 0·sha bd6cebc9。
