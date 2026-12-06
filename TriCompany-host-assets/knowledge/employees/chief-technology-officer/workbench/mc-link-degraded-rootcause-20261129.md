@@ -657,3 +657,4 @@
 - 链一八段全过 12:51：新根 shift W49 ignite 抬 score 89.5 PASS，B C 正则修成；段九 close 双红，a 等于 close acceptance 源空查源补，b 等于 patrol plan CLI 形缺补产或软化，joint WARN 照；5800af827 迁移侧效自领照，今拍 already exists 幂等安全。
 - close 双红两裁 12:52：a 面源实读 alerts jsonl 告警日志非 score verify，设计悖论面，裁源改 score verify 产物，空卷禁判不动；b 面裁 CLI 补产 patrol plan 十行勿软化；两件 FSD 后 resume 段九至十，首轮停点候。
 - close 双红核过合 dev 13:03：TC 5b425189 源改 score verify 派生加 patrol plan 补产，69 役，S4 三案既有红非引入；SDE 河源 ff 加 resume 段九至十，首轮停点近终点。
+- close 三红 a 修判 13:12：score json 结构 families 在 score 子 dict，doc.get families 顶层错，一行修兼容双形，FSD 修后 SDE ff 加 resume 段九至十；b patrol plan 补成实读 who duty cadence 6m 15m window W49 W50。
