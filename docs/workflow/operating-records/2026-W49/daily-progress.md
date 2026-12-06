@@ -222,3 +222,21 @@
   - 141e6c635 docs(cos): 台账 2097——FSD 三答·修法三选催 CTO 快裁
   - …另有 3 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @12:00 +08：自上次进度提交 0219971a0 后新增 19 条 commit：
+  - ca5d045dd docs(bod): 台账 3382n120——verdict 修上河源(TC fec2f10)+点火第五跑(11:54:47·段3在跑) @bod
+  - 77f528177 docs(cos): 台账 2113——巡检（SDE busy·链活）
+  - def96cb84 docs(cos): 台账 2112——verdict 修合 dev（fec2f10c）·resume 即刻
+  - 79f3305f3 docs(cto): verdict 判据核过合 dev 落卷（fec2f10c）
+  - 8f0499639 docs(bod): 台账 3382n119——段3突破(a 生效·77 树齐·tree-facts 闭)+新红 gate_fail(verdict=fail 席自评·候 CTO 裁) @bod
+  - 7bc051816 docs(cos): 台账 2111——段 3 突破（77 树齐）+verdict fail 新红
+  - 5e48f8173 docs(cto): 段三 verdict 判落卷（a 判据句）
+  - e254a9db7 docs(cos): 台账 2110——自领 D-46 勘正（key 片段零打印）
+  - 6a7ba6d14 docs(bod): 台账 3382n118——sg 切 glm-5.3-flash 毕(生效 modelUsage 验证✓·7pt 起烧·CFO 盯)+D-46 提醒 @bod
+  - 8c290037e docs(cos): 台账 2109——★sg 切 flash 毕（生效验证✓）
+  - 97366c0d7 docs(cos): 台账 2108——sg 切 flash 执行（三键整栈）·CFO 回执
+  - d3bdf7c9e docs(cfo): 充值准数入账(100元·BOD n117令面原话·时点=54.56→153.26跳变窗·账实校验三段自洽)+★流程固化(今后CEO充值经BOD转准数防速率污染·本席建议COS已采纳) @cfo
+  - 27cbae20d docs(cfo): COO两件入卷——DS充100销账+sg切flash成本口径定形(消耗走GLM周窗pt/能看因key共享/今日93→100用7pt/★风险1.9h可能撑不到13:52+承诺每拍盯到100立即报) @cfo
+  - 36dc677d5 docs(cos): 台账 2107——CFO DS 核实+准数给（充值 100 入账）
+  - 3502fc401 docs(cto): GLM 切换定形落卷（三键整栈换）
+  - …另有 4 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
