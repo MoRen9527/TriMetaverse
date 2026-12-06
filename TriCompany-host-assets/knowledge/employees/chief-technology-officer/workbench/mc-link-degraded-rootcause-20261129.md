@@ -665,3 +665,4 @@
 - week 修核过合 dev 13:31：7c146fb 两处 resolveWeekDir 替换零放松，96 役，TriRMC dev 顶 56745006 推 sg 同顶；SDE 河源 ff 加 resume，停点四验终读近。
 - close 红因裁 13:39：week 修生效无新行；run state source null 属待接面非链错，红面真实防早落照；裁 a 接源，run state source 从 score json 的 run state 派生赋值，b skip 不采，接源后 close 过则 charter 后停点四验终读。
 - run state source 核过合 dev 13:39：bf9c1fb0 派生 score run state 双形匹配 manifest 缺异 pending，值域照 close cli，冒烟三证白盒两案；SDE ff 加 resume，close 后 charter 后停点四验终读近。
+- charter 废止定形 13:42：CEO 令再叫 charter 不合适，loop 产出正名需求说明书；两步，第一步即刻注释与提示词面正名零破引用，第二步候窗改名 charter generator 到 requirement spec gen 加旧名别名双读回滚锚；件名卷面报告新写正形历史不回改。
