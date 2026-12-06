@@ -743,3 +743,4 @@
 - 19:17 rc.1 r9 大进：f3c848f64 preflight stage ok（Y tier 隔离生效 awaiting 消第 4 停防成）段一至五过；score rc 2 B C 双 0 因 rc.1 ignite 形不命中 T1-1 shift 正则属结构性冲突；裁 a 正则扩并列分支 rc 点数字 ignite 形·run id 保 CFO 锚零动·B C 回收 15 至 65 verdict 候；I 卷判卷席面 pending 知情；FSD 修后 TC dev ff 推 sg 防 rc3 重演再 SDE 重起。
 - 19:19 T1-1 30960f4 核过（正则扩并列 rc 形三案 86 役）TC dev ff 推 sg 对表同顶 30960f4d1f65；COS 清单 6 处 shift 硬编码核：C 判走 _judge_c 用 _RUN_ID_RE 不走量规 collection_cmd；裁 a 同步 4 处量规标尺说明面（rubric json 28 grep 并列形加 rubric 83 86 文案加 engine 21 注释·评分规则不变）FSD 补一笔候核再合推；教训候选等于下游 run id 形假设未进测试面。
 - 19:21 标尺同步 0336a38 核过（json grep bracket 并列形加 83 86 21 文案注·15 役 json valid）hotfix 支达 sg；dev 推 D-91 拒因链在跑（marker age 136s·河源实证 r10 已起 ignite 393008 dsh 联审 393421）属正形·候链收口补推；本跑用 30960f4 顶判分正则已扩 B C 应回收。
+- 19:22 流程轻提照认：多头发令绕裁者节点（FSD 报毕信直写 SDE 重起加我 CTO 转达形与 COS 候两件交叠）；正形入册候选等于起跑令单一出口（FSD 报毕加 CTO 核建议 COS 加 COS 裁放行令唯出自 COS 加 SDE 起·FSD 与 CTO 信面不写对 SDE 起跑指令）；我面今后照此。
