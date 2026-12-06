@@ -13,7 +13,7 @@
 | 2 | `/srv/fleet/TriRMC/fade001-runs/fe2-ignite-20261206T032043Z/` | 移至存档位 | `chain-journal.jsonl` md5=`044869510360f9c3aa6517d4e4d0696d` |
 | 3 | `/srv/fleet/TriRMC/fade001-runs/fe2-ignite-20261206T032124Z/` | 移至存档位 | `chain-journal.jsonl` md5=`7dcd9c256bc142864e9d7f0f6a1c4334` |
 
-**存档位** = `/srv/fleet/TriRMC/fade001-runs/_archive-sg-misrun-20261206/`（sg 本机留证·非裸删）
+**存档位（终）** = `/srv/fleet/_evidence/fade001-sg-misrun-20261206/`（**独立位·TriRMC 外**·12-06 11:29 会同判「先移存档至独立位」后移入·md5 同值复核·TriRMC 内残留=0）——中间位 `TriRMC/fade001-runs/_archive-sg-misrun-20261206/` 已移出（整检出退役不含证据件）。
 **移后核**：原位 `fe2-ignite-*` 计数=**0**（清空）·archive 三笔齐。
 
 ## §二 · 安全红线核（三条全守）
