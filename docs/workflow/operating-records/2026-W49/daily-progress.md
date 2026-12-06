@@ -675,3 +675,17 @@
   - b9cee800b docs(cto): rc.1 run 建信号落卷（DS key 红观测）
   - …另有 2 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @18:10 +08：自上次进度提交 e5bc3660b 后新增 12 条 commit：
+  - 8d2826826 docs(bod): 台账 3382n216——COS 评估毕=可行+执行单(清理单位三/试点五席今晚·keeper 就绪再动)呈 CEO @bod
+  - af6955647 docs(cos): 台账 2271+评估卷§七——CTO 前置核验并入：/clear 代敲分型+cron 不 survive 豁免面·试点走备选候 SDE @cos
+  - 46479d921 docs(bod): 台账 3382n215——CTO 两件核答(/clear 代敲窗型分界+cron 不 survive 拍链席豁免) @bod
+  - fc3968f17 docs(cto): 上下文清理两件核答落卷
+  - 80d754aaa docs(cos): 台账 2270+评估卷——★CEO 令上下文清理制度：判可行·定形三单位+/clear 代敲·试点先行（五席）·前置核验派 CTO/SDE @cos
+  - e0e21efcf docs(bod): 台账 3382n214——CEO 令:台账收口后全席 clear 上下文·评估可行即执行(转 COS) @bod
+  - 36b3818c8 docs(bod): 台账 3382n213——rc.1 cost-preauth 落 run-dir+D-47 闸三层行为归档(TC 3d71e25) @bod
+  - ea31e4423 docs(cto): 闸信面层定形落卷（候窗）
+  - e195253b5 docs(cos): 台账 2269——闸三层双面收口：CAO D-47 增补款（3d71e25）·CTO 信面层定形候窗 @cos
+  - 786ccd8be docs(cos): 台账 2268——★rc.1 改签毕+闸三层行为探明（Write 拦/JSON 值面不拦/信面拦）转 CTO·CAO @cos
+  - a7e28b2b3 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 1a1285d32 docs(bod): 台账 3382n212——rc.1 件形返工环(expires 时长→绝对)+version-manifest 实读(tier=prerelease/version=0.1.0-rc.1) @bod
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
