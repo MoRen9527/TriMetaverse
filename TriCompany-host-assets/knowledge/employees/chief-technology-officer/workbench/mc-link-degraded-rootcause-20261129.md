@@ -694,3 +694,4 @@
 - 版本分层技术面出形 15:16：994578818 三层号研发 dev 预发布 rc 生产 1.0.0，mock 评审形 FADE MOCK 加 journal mock 字段零 token，切换门加成本判据 mock 不入真账预发布入账；转 COS 汇 CPO 出正式。
 - 版本分层合体 15:17：be8cb6d10 增四至六，mock 沙盒隔离加真账物理隔离加 mock true 水印全链加晋级拒 mock not promotable 加实读兜底；真跑准入加 CFO 预授权加单次十元版本层闸；两门 version tier gate；CPO 三处加 CFO 三件并入，COS 汇出正式。
 - 落码定形 15:32：7008b0559 开卷，version tier gate 门一二四断加 mock not promotable，cost preauth 加十元版本层闸加两账隔离，实施序 FSD 核 STE 测 COS 验；转 FSD 起码双仓面。
+- 版本分层落码核过 15:35：TC 1c32b8d 断言门一二四断加 mock not promotable 加 cost preauth 十元闸两账隔离，TS 173a424 checkCostPreauth ignite main，99 役；TC 候收口推 dev，STE 测面五面转。
