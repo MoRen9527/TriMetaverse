@@ -610,3 +610,4 @@
 - preset 服务起成 10:41：SDE b1（profile append agent-preset-registry insert→pending 14→0 真答 okA·零码变；根因=14 声明行零提供行+调用点未挂 --patch）；b2 裁=b（分项并入 profile 逐项验·overlay 保留参考）；b 四层全清候 STE 抽 2 投递 200。
 - v1.4 五层定谳裁 10:43：0b55b3db4——第五层=HOME 基准面错（daemon HOME=/root·runAsUser 未设→/root 候选无→回落 /srv/fleet）；裁 c+a 双修（c 三阶码面 runAsUser>HOME>/home/fleet 硬锚·a app.ts runAsUser fleet env 即刻）；SDE 修/STE 六度复验候。
 - v1.4 a 落+进程面矛盾 10:44：SDE drop-in TRIRMC_RUNAS=fleet（零码变·runuser 降权+HOME/home/fleet）落成；注①=进程对象矛盾（SDE 实读 daemon=fleet/HOME/home/fleet vs STE 310991=/root——310991 疑非 daemon·转 STE 复检 D-24 族·第五层或读数乌龙）；注②=api_key 过滤缺口（D-46 扩词+日志掩码债候窗）；b 复验定。
+- v1.4b 裁 10:45：STE ⑤自领（310991 非活·宽 pgrep 抓错对象·D-24 族宽模式当精确锚与 D-46 同族根）+⑥新层（runuser 非 root 不能用）；裁 buildArgs runuser 条件化（非目标且 root 才加·daemon fleet 直接跑）+a 保留；FSD 1 条件级修→STE 七度复验候。
