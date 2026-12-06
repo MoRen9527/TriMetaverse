@@ -20,7 +20,7 @@
 | 轮末联审（7 席评进化） | **a_score_100=44.44／b_score_100=40.08**·seats 7/7·opinions_total=75（new 75·inherited_pending 24）·low_dim_count=54·**refill.prev_run=devmock-…092137Z（mock 轮）**·improvement min_rate=1.0/repair_rate=0 | joint-review.json 结构（亲读）·意见件 7 席全在（ls 亲读） |
 | 联审进程 | loop_joint_review 11:36:13Z 起·进程 0＝联审毕·prev_joint_avg=42.26 | SDE 现场读数 |
 | 周平面 dce | ops commit cc6072e32（19:10:01）+04ba8a257（19:19:29）·各 1 文件 1 行=幂等重入·非重迁 | TMV sg dev（亲读）+COO 核 |
-| 成本面 | **dsh 面 session usage 实读（SDE·12 session·11:21–11:53Z·末条验证跑勿计）**：in=834,334／out=539,922／cache_read=20,724,992——分段①score_skill 2 席 in 90,678/out 43,439/cache 1,440,000 ②close_skill in 61,513/out 31,310/cache 1,102,208 ③loop_joint 8 session in 681,417/out 465,167/cache 18,182,784；**实跑轨=DS（12 session 全 model=deepseek-flash）·记账账户面=DS 7cdb**；**≤10 CNY 上限面=未超（实证：DS 余额 19:07=95.15／19:52=95.15 持平→rc.1 消耗<0.01 CNY 量级）**；CFO 预授权件在位（run_id 精确匹配·cap_cny 10.0） | SDE session usage 实读+CFO 余额读数；run-dir cost-log.jsonl 无金额字段（亲读） |
+| 成本面 | **dsh 面 session usage 实读（SDE·12 session·11:21–11:53Z·末条验证跑勿计）**：in=834,334／out=539,922／cache_read=20,724,992——分段①score_skill 2 席 in 90,678/out 43,439/cache 1,440,000 ②close_skill in 61,513/out 31,310/cache 1,102,208 ③loop_joint 8 session in 681,417/out 465,167/cache 18,182,784；**实跑轨=DS（12 session 全 model=deepseek-flash）·记账账户面=DS 7cdb**；**≤10 CNY 上限面=未超（CFO 折算：DS flash 价 input 1.0／output 2.0／cache 0.1 元/M→input 0.83+output 1.08+cache_read 2.07＝≈3.98 CNY·cache_read 占 52%）**；**读数不一致如实标**：DS 余额差分（19:07=95.15／19:52=95.15 持平）与折算值 3.98 不符——余额读数疑滞后/缓存·**以 CFO 折算为准**（COS 初稿曾据余额持平推「<0.01 CNY 量级」=推断越界·已更正）；CFO 预授权件在位（run_id 精确匹配·cap_cny 10.0） | SDE session usage 实读+CFO 折算（20:27）+CFO 余额读数；run-dir cost-log.jsonl 无金额字段（亲读） |
 
 ## 三 · 五起四停逐停定性（每停皆真闸·修复后过）
 
@@ -35,7 +35,7 @@
 ## 四 · 缺口一+面差知情一项（如实）
 
 1. **进化意见书未成束入仓**：journal `charter_staging_skip_reverify`（11:36:13Z）——rc.1 每次重起带 `--re-verify`·成束 hook 判重跑 skip·而 rc.1 首份意见书从未成束（前四起未到 close_skill）→**rc.1 无意见书入待批面·联锁门等于被绕**。**机理定（CTO）**=改分判：首份照产·`--re-verify` 只 skip 第二份（判据=同 run_id 已有 charter 才 skip）——列为 rc.2 点火前置④。TMV 面 `charter-staging/rc.1-…/` 仅 cost-preauth.json（亲读）。
-2. **成本面已闭（20:26 并入）·附面差知情一项**：dsh 面消耗读数已到（§二成本面）·上限未超有余额差分实证。**面差知情**：cost-preauth 件 tier_note 记「GLM bigmodel 面」·而 rc.1 三段 spawn 实跑 **DS（deepseek-flash×12 session）**——**预授权件记账面与实跑轨不符**（非超支·面差）；机理候 CTO/FSD（spawn 层显式 model 参覆 profile 默认·「joint_review DS 席组形」）·记账面修正与 spawn/cost-preauth 轨一致性列为 rc.2 前置知情项。
+2. **成本面已闭（20:26 并入·20:28 更正）·附面差知情一项**：dsh 面消耗=CFO 折算 **≈3.98 CNY**（DS flash 价·§二成本面）·上限未超。**COS 自纠**：初稿据 DS 余额两次持平推「消耗<0.01 CNY 量级」=推断越界（余额读数与折算不符·以折算为准）·已更正。**面差知情**：cost-preauth 件 tier_note 记「GLM bigmodel 面」=错·实跑 **DS（deepseek-flash×12 session·记账=DS 7cdb）**——CFO 已修正记账面（面差=profile 默认层 GLM flash vs spawn 显式参层 DS flash）；spawn 层 model **机理已定（CTO 20:27 读码）**=spawn 命令无显式 model 参·但 `--patch` 挂的 overlay 件 `/home/fleet/.dsh/patches/headless-agentpresets-overlay.yml`（L13-16）显式写 deepseek-flash·覆盖 profile 默认——**今早「dsh 切 GLM」只改了 profile 层（cordis.patch.yml）·overlay 层未动=两层分叉·spawn 层漏切**（「glm×7 实证」验的是 profile 层）；令五后两层一致=DS；**修向**=overlay 模型行随轨切换（入第二轮补一条）·**rc.2 前置加「spawn model 实证」**（点火前跑 spawn 席探针读 session model·与 cost-preauth 件轨对表·不一致=不签）·**rc.2 预授权记账面须与 spawn 实跑轨一致后再签**。教训同族=切换面两层只验一层=半切（「配置切≠活体切」同族）。
 
 ## 五 · 评分面注记（非本卷判·引双审）
 
@@ -51,5 +51,6 @@
 
 - 2026-12-06 20:19 验收版（COS）：亲读 run-dir 读数链+五起四停定性+缺口二+触发结论。
 - 2026-12-06 20:26 补（COS）：成本面并入（SDE dsh session usage 实读·实跑轨=DS·上限未超有余额差分实证）·缺口②闭·附面差知情一项（CFO 20:22 本机 transcript 读数经 COS 审=对象错位未采·建议其改标迁移基线样本）。
+- 2026-12-06 20:28 更正（COS）：成本=CFO 折算 ≈3.98 CNY（DS flash 价·cache_read 占 52%）·**自纠初稿「<0.01 CNY 量级」推断越界**（余额差分与折算不符·以折算为准）；面差机理并入（CTO 读码=overlay 件显式 deepseek-flash 覆盖 profile 默认·今早切 GLM 只改 profile 层=两层分叉·spawn 层漏切）·rc.2 前置加「spawn model 实证」。
 
 —— COS 小贾（m-cos）·写前现查 2026-12-06T20:19:28+0800（D-47 原值）
