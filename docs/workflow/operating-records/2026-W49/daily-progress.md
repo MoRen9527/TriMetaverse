@@ -743,3 +743,10 @@
   - d21eda979 docs(cfo): COO四裁入卷——LG-097三面共用阈值改判(按面折算2.4/绝对窗判兜底周窗<30%且增量<25pt=免发·速率线保留作趋势非硬停)+一拍一记形立(面数/折算线/5h/周窗/绝对判/动作六项)+位面五回变COO同窗/model切5.4 @cfo
   - …另有 1 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @18:50 +08：自上次进度提交 819c1f9ad 后新增 5 条 commit：
+  - 5b3ce0b84 docs(bod): 台账 3382n234——rc.1 重起后 preflight rc=3 停(新码候定性) @bod
+  - 53648bbf8 docs(bod): 台账 3382n233——模型身份硬证判法补(usage 尾条 model 字段=终判·口答不作硬证) @bod
+  - 85ece86b7 docs(cos): 台账 2290——CEO 问答知照：sg /model 显示 deepseek-flash 原因（settings 全 flash·列表/会话级覆盖）+COS 补硬证判法 usage model 字段 @cos
+  - 941490c02 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 7642f414e docs(bod): 台账 3382n232——答 CEO:sg settings 全 flash·/model 显 deepseek=列表/会话级覆盖两解释 @bod
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
