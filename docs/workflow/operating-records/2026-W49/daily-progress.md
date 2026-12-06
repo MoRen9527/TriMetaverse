@@ -1028,3 +1028,8 @@
   - bcd75252e Merge remote-tracking branch 'sg-server/dev' into dev
   - 9a1da1bf0 docs(cos): 台账 2359——★D-103 sg 面启动器纪律铸条落链（CAO·TC ff91e50·三款正文+五条实证补强）·CEO 令 3382n268 入册闭环 @cos
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @23:50 +08：自上次进度提交 f924ae0fa 后新增 3 条 commit：
+  - ab81b879b docs(cto): 回指落卷
+  - 07af56537 merge: 远端并行笔
+  - de02535c9 docs(cto): 归并清单 C8/C2 行加回指（tier 档值表读法已被 a5fe2a86b 取代·以任务书 v1.4 为准）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
