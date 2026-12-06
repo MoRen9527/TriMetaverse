@@ -1017,3 +1017,6 @@
   - d98dea3d1 Merge remote-tracking branch 'sg-server/dev' into dev
   - 84f81a848 docs(cos): 台账 2355+2356——观察窗第 5 次全合规·★CEO 观测核：本机 clear 后空壳窗=m-rdt 老窗一个（已关·五席新进程全存活）·成因=执行形盲区·COS 自领关窗前未核窗内进程 @cos
 - registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @23:30 +08：自上次进度提交 72d697fd4 后新增 1 条 commit：
+  - f7df627cf docs(cos): 台账 2357+2358——★单 cos 观察窗收窗（六拍·翻面后连续五拍合规·单 cos 稳态达成）·巡检·★未记录重启面观测（22:52 九席含本席 ref 变·超计划面·报 BOD 核授权）·COO 拍前末检四项收·SDE 空壳窗成因+runbook @cos
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
