@@ -633,3 +633,4 @@
 - W48 CTO 卷勘注 11:26：0b3a0f534（cto-dp058 L37 后加口径澄清：推 sg 裸仓等于版本检出备份面，非产线面，产线等于河源）；三线推 sg bare 词全库零命中，近形面等于 L37 正确向已勘。
 - 点火红诊断 11:27：run-dir 实读 tree-facts 真缺，非写序，BOD 报均落为误读；plan 自检 false 属正确 fail-closed；根因是段 3 前置 tree-act 生成步未跑；裁修复后 resume 段 3，段 1-2 过不整轮；FSD 查调用链，SDE 补跑；cost_channel 不可用属 env 去键设计面。
 - 点火合流裁 11:28：根因确认等于 week 形面，_find_week_dir 判 endswith 前导横杠加 week，长形 2026-W49 不命中，from_dir 空则 facts 空，rc2；裁 a 等于 resume 段三传短形 W49 与 W50，补跑 tree-act 无效照收；FSD 一行改善候窗；SDE resume 面照。
+- 点火双修裁 11:29：tree-facts 在但 trees 空（source week W49，空文档实证），根因双面等于 week 形加隔离根无周树源；裁双修，短形 W49 加复制本机 W49 trees 进隔离根 tmv 检出于河源，resume 段三；FSD 三答收，SDE 执行面照。
