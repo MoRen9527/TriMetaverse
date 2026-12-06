@@ -721,3 +721,4 @@
 - mock 产物隔离定形 17:14：BOD 实读 mock 跑产待批成束 32ffb1740 违红线；定形双面，落点 mock charter staging 面加联锁扫 mock true 水印 skip；本件标注 mock 加移出真待批面不删留痕；FSD 修件后复测。
 - mock 隔离双面核过 17:15：4f4fe24 mock 判落 mock charter staging 加联锁 doc mock skip，103 役；SDE 复测候 mock 产物落 mock 面联锁不触。
 - 里程碑 17:20：3 连过达成三跑全过四点五 四点四 三点一分 chain end ok 三次，门一修复冻结达线；32ffb 处置标注移留痕；staging 余件照留；门一宣布评估中四件面齐我落卷宣布。
+- 4 连过加隔离正形 17:25：第 4 跑全过 3.3 分，真面 devmock 件零隔离生效，mock 面零新件正形；门一四件评估 3 连过达 mock 达技术门核过，候 CFO 首 rc 授权签件面；宣布卷候件齐我落卷。
