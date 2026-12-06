@@ -671,3 +671,4 @@
 - 巡检 14:13：8713 三面绿（ok/mc connected/ac 100），仓顶 d596e0a02 BOD 台账；周拍今晚 23:50 只读纪律照。
 - 河源切轨形 14:23：CEO 口径河源停后切 glm，前置已满足；五件，r-duty 值席全清单，settings 三键加河源 8460 代理前置核，modelUsage 回读验，DS 备份轨，bak 回滚锚；呈 CEO 确认后执行。
 - 验证形勘正 14:27：河源等于 dsh 消费面，settings 非 dsh 读源，claude -p 验撤；验证改 dsh headless 真跑取 model provider 字段，creds refs 指向勘，结论以 dsh 读数重判；SDE 同步。
+- dsh 面切轨定形 14:28：重判未切，dsh 现役 DS 轨实证；真切三处 profile 选择面加 provider 块加 model 字段，值面 GLM RPLANE KEY 零回显，bak 回滚，验 session 解压读 model provider 字段；SDE 先勘配置面清单报后细定。
