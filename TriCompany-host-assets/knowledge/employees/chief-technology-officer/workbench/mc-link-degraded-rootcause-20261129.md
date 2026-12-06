@@ -590,3 +590,4 @@
 - StartLimit 熔断定形 09:57：drop-in startlimit.conf（[Unit] StartLimitIntervalSec=120/Burst=5）两机各落；测试 unit startlimit-probe（/bin/false+RestartSec=1·5 次熔断验·用后清）；验证=show 实读+实测熔断+is-failed 巡检补；回滚=rm+reload；拉起注=reset-failed+start。NRestarts 判据（activating/failed+MainPID=0 即报·Δ≥10 报·>100 提示）采入两机巡检面。
 - 熔断治本闭合 09:58：SDE 执行两机 drop-in（2min/5）我独立实读同向；测试 unit 25s 熔断 NRestarts=5 清场；运行中不断；COS 台账 1994；巡检 a/b/c+is-failed 判据两席承录。
 - 链序勘正 10:04：119 项=fe-2 本体自改的输入/验收标准（「点火后 119 首跑」提法废止）；正链 fe-1（119 为标准）→fe-2→fe-3→CEO 批→点火；fe-1 卷强化注 521ff29d0。
+- fe-2 重定义留痕照 10:13：IPD 流程按需求说明书施工改造 fade-001 本体（施工面=IPD·fade-001=指挥控制+点火验证端·旧 loop 自挂形作废·任务书无第二来源）；fe-1 卷五勘注 d28aa9b85（amendments 留痕·历史不回改）。
