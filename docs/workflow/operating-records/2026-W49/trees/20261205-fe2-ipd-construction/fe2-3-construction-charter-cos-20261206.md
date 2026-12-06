@@ -5,7 +5,7 @@
 - lastSyncedAt: 2026-12-06T10:16:07+0800（写前现查·D-47 正形）
 - 令源: CEO（流程归属勘正·fe-2=IPD 流程施工·BOD 转）＋COO 树 7e5e4115e（fe2-3 owner=COS）
 
-## 一 · 施工范围（照 fe2-2 §三 落点表·无第二来源）
+## 一 · 施工范围（照 fe2-2 §三 落点表·唯一任务书在 IPD 内〔COS 汇总成本卷·CEO 12-06 叙事正形〕）
 
 **施工面=TriRMC/src/fade001/**（round_runner/chain_runner/loop 编排面·fe2-2 §二 R1-R6 对位）。
 
