@@ -705,3 +705,4 @@
 - 对齐件核过 16:26：de586b4 TS 四态码面加 cap cny 补全，040a32f TC 同形候收口推 dev，101 役；SDE 实测候 cost preauth 件齐 plain 可重跑。
 - 联锁 mock 豁免定形 16:29：SDE 实测 plain 拒预期，mock 未达因联锁未识别 mock 面；定形 FADE MOCK 或 devmock 前缀或 manifest mock 则联锁 skip 加 journal 注，研发 mock 双免成本门加联锁；FSD 修后 SDE 实测 mock 面可起。
 - mock 双免核过 16:30：12103b5 三判 devmock 前缀 FADE MOCK manifest mock 转 skip 加 journal 注，两态 102 役；SDE 河源 ff 加 mock 复测应可起，plain 仍拒照。
+- mock 复测大进 16:33：12103b5ff 联锁豁免成 charter mock skipped 首行注，chain start 过；preflight rc4 新红 preflight json 未产 stdout 截面，SDE 详勘 mock preflight 脚本面；解冻 b 回执照，plain 机械拦照。
