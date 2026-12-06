@@ -725,3 +725,4 @@
 - 里程碑 17:30：预发布闸开宣布卷落 afacb9539，四件面 4 连过达 mock 达 CFO 候件形技术门达，序环解 a 宣布先行转号 rc1 建 run 签首 rc 真跑；推成 c84ed1514。
 - rc1 run 建信号 17:52：SDE 河源建 rc.1 ignite 新形转号 prerelease，CFO 照形签 f1c6e3ef4 run_id 精确匹配，DS balance 401 红观测知悉涉 DS 轨先核 key 面。
 - duration 核答 17:58：TriRMC expires 判面读绝对 expires_at 无 duration 分支，TC 同面；判不能认，回 CFO 改件形 expires_at 绝对自算 4h 落，免 SDE 假拒。
+- 8712 notify 批延迟收口裁 17:59：根因 daemon 裸进程无守护，四簇停窗堆积；裁 a 主 systemd 守护化 TriMMC unit 加 StartLimit 同河源形避拍窗执行，c 观测面记报面勘正，b 慢件告警候落后再议。
