@@ -962,3 +962,11 @@
   - 1162b2f5c docs(tree): DEM-030 N1c 收卷——TriRMC 只读快照对表三连同值+零写面双证 @fsd
   - 3da033d28 docs(tree): DEM-030 N1b 收卷——node-status 三件契约落位 @fsd
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:50 +08：自上次进度提交 62c9ad797 后新增 6 条 commit：
+  - 8680ecbb5 docs(bod): §一七六——030 N1收口里程碑+007复建启动(499cffe/f9ae87562) @bod
+  - 3ad937c0d docs(ledger): 台账 2514——007 复建启动令 relay 毕·N1 全链闭环实证
+  - 3bce02f20 docs(cos): ★N1 收口成立（N1d 三锚全过）·007 复建触发器执行·溯源补注（2493b=行号非 hash）
+  - 81ba33a8a docs(cto): workbench——N1d 复核 PASS 记录（三锚全过+N1 收口·触发器归 COS）
+  - 1a6213a2c Merge sg-server/dev (N1d 并线)
+  - f9ae87562 docs(cto): DEM-030 N1d 复核 PASS——四件亲读+sha 亲算/远端抽验三方同值+A-N1 三锚全过+双段序采信形终审采+GC-07 分仓判定复核过+N1 收口（触发器执行归 COS·2493b 锚引用待溯源注）
+- registry：未知版本；今日 registry 提交无变化
