@@ -1325,3 +1325,11 @@
 - 溯源补注：2493b=台账行号非 commit（对应 commit=fa2d5f9c8）——已入 N1 收口行注。
 - 知情照（无候决）；N2 fade-008 语义上收随节点序续派（R 域试点先行中）。
 
+
+### §一七七 · TriMMC 现势实探+007 唤醒腿补位（2026-12-08 01:2x @bod）
+
+- CEO 01:21 问「TriMMC 上在推进么」→BOD 活体实探（ssh+capture-pane 三席）：席组 14/14 活；**007 复建发现断点=挂账未开工**（COS 00:42 汇录毕候读数·施工执行面 m-duty-cpo 闲置·00:43 后 33min 零落卷=监控绿≠任务活再证）。
+- BOD 直发开工令补唤醒腿（tmux 直发 CPO·COS 汇录位不动）→CPO 已深施工：理清 stage1 INTELLIGENCE 门两断言（prd_version_signed+test_set_ref_nonempty）·正落 PRD 产品定义卷（DEM-028 形复用·test set 增补两件）·推进后 machine 停 stage2 候 CTO 面 DESIGNING。
+- 009/021/023 COS 段位档：009=义务面毕（793b1b64d+c99b03d8e 联署）候 12-08 正拍收口｜021=IPD 轨 stage1 走起（8203e5657 接纳卷）候 CTO 面｜023=PM 主办（21 支清点+合入链工具化）候报面。
+- 教训再证（不新增）：relay 毕≠开工（信到箱≠信到人第三现·正形=notify 后必跟唤醒）。
+
