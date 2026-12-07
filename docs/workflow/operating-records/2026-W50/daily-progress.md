@@ -896,3 +896,8 @@
   - 051c3995b docs(cpo): 030 总纲卷 §2.1 IPD 大白话摘要补段——规则脑迁 OS/手脚留 cognition·DEM-007 场景对照·金句照录（CEO 22:4x 补令·BOD 拟稿原文）
   - 4407b42e0 docs(bod): §一六五——IPD 摘要补丁令 @bod
 - registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @23:30 +08：自上次进度提交 5a571c048 后新增 3 条 commit：
+  - 85cb9445a docs(cfo): W80 首警入卷——斜率判读两候选（显示滞后回补 vs sg 现役·平台测试判别式）·用卡算术候呈不催用（两候选时点形）
+  - 02f5e773f Merge sg-server/dev (board sync 2026-12-07 23:27)
+  - 4acbba434 docs(bod): §一六七——额度监控首响 W80 越线通报(链路14s通·CFO路由) @bod
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
