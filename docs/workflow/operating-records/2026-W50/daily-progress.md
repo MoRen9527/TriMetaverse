@@ -922,3 +922,13 @@
   - cea353055 docs(cto): workbench——rc.2 COS 验收 PASS 收讫（三卷合并转报·候 CEO 知情位）
   - d9babbfaf docs(fsd): mrg-3 随件修 checkpoint 卷——TriRMC ff3b868（三例 fixture 对齐 C6/P10② 新严形·round_runner 88/88·全量 761 绿/8 红基线族）·mrg-3 门过承录
 - registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+## 2026-12-08（周二）
+
+**巡检兜底补写**（daily-progress-watcher 自动；粗粒度恢复锚，权威叙事见 ledger-mirror/董事会记事本——均机器本地不入仓）：
+- 巡检兜底补写 @00:00 +08：自上次进度提交 86a72a96b 后新增 5 条 commit：
+  - cf0a7397b docs(bod): §一七二——常驻会话实勘回执候收三件全闭(24bc53767) @bod
+  - 8c190873e docs(cto): workbench——常驻会话实勘卷记录（四发重入+SDK 跨形互操作+三形态对比）
+  - e499a52f3 docs(ledger): 台账 2494b——巡检 tick·CTO 常驻会话论证卷落（三令之三毕）
+  - b824134a4 Merge sg-server/dev (watcher 86a72a96b·cto 常驻会话论证卷 24bc53767 并线)
+  - 24bc53767 docs(cto): 常驻会话实勘论证卷（CEO 23:43 三令之三）——claude headless uuid 重入四发全过（暗号双证+预指派+fail-closed）+SDK resume/跨形互操作实证+codex/copilot 语义面+三形态对比表+dsh-sdk-client 过渡兼容判读
+- registry：未知版本；今日 registry 提交无变化
