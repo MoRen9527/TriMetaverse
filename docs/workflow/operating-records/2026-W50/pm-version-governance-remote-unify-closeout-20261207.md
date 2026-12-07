@@ -17,7 +17,7 @@
 
 ## §二 · 残留与观察（非本事件阻塞）
 
-- **TriModel 工作树未 checkout**（保旧 README/dist 不冲突）——对齐候另确认（SDE 注）。
+- **TriModel 对齐已闭环**（CTO 裁·SDE 执行）：`checkout -b dev --track sg-server/dev` → HEAD=`59bb96e0ee4bd7` 与 sg 顶一致（PM 复核：分支 dev·tracking `sg-server/dev`·`git log -1` 同 hash）；过程注=首 checkout 117 行 untracked 冲突→116 文件移仓外备份 `/d/Code/ai/TriModel-pre-align-20261207/`（可回取·PM 核 116 件在），余 4 件 untracked 留原地；**标注=只读参考位**（施工面归河源·本机禁直推）。
 - **河源/sg 面现状=不改**：河源 origin=sg IP 形现役正形；sg origin=本地 bare 路径=服务端本体——若 CTO 另令再动（SDE 快照 §河源/sg 面注）。
 - **教训候选**（SDE 提报·CAO 收录候晨间铸册窗裁处）：`git remote -v` 显示层≠config 真值面——多值 URL remote 删除面须先读 config 原始段定归属（本次 TriRMC 误痕自领实锚）。
 - SDE 快照头「真源无远端表段」注=时序早于 §八 入册；验真以 §八 现版为准（CAO 同判）。
