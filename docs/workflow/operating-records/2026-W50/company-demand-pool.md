@@ -393,7 +393,7 @@
 - **背景**: 四域 daemon 联通（DEM-029）与本规划同属一盘，规划先行。
 - **验证三问**: 谁会买=CEO（三机制不再各自为政）+各席（流程面统一·定时器自动化）；为什么现在买=IPD 首战（DEM-028 第一主线）与 fade-008 标准化/OS 联通并行推进中·无统一规划将各自演化；最小版本=统一规划文本（三机制关系图+实施序+关联裁决）。
 - **关联**: DEM-027（暂缓并关联本件·规划完再评估）／DEM-028（IPD 首战载体）／DEM-029（四域联通·同盘）／DEM-006（催办定时器化·待四域联通）。
-- **实探注（登记时只读）**: `demand-review-trigger.mjs` 于本机 TriMLC/TriRLC/TriRMC src grep 零命中；8713 daemon 活体 healthz 正常（cron enabled·jobCount=20·jobs 端点 token 门未入）——机制件存在面/部署位候规划时盘点，不影响登记。
+- **实探注（登记时只读·勘正版）**: 机制件**真实在役**=`TriMetaverse/scripts/ops-local/demand-review-trigger.mjs`（84 行·BOD commit `3d9ef16cd` 已推 sg 在链·本地 HEAD `11011a5ca` 含此笔）——首勘「三仓 src grep 零命中」系覆盖面不足（未含 scripts/ops-local）；8713 活体 healthz 正常（cron enabled·jobCount=20）与件在役互证。规划时以此位为准。
 - **承接**: CPO（规划牵头·产品判级）+CTO（技术方案）+COS（流程组织）；BOD 挂账跟踪。
 - **优先级**: 待审（候周日评审四态裁）·批前零动工。
 - **入池**: 2026-12-07T18:02:37+0800（PM 登记·BOD 转 CEO 令）
