@@ -81,9 +81,9 @@
       "verify": "修向⑧（无 P 号）·切轨演练一次过（profile+overlay 同改实证）+回滚形在册",
       "rollback": "overlay 行回退",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "SDE 运维线（overlay）",
-      "status_updated_at": "2026-12-07T10:17:01+0800"
+      "status": "done",
+      "status_evidence": "018bed721 checkpoint：双轨演练一次过（GLM 形 profile+overlay 双同 mtime 同秒+真跑 glm-5.3-flash／DS 形双同+终验 deepseek-flash ×7 新桶·终态 DS 复原）+三层新知识（轨切三层=profile+overlay+session 粘模型·runbook 坑六+验证三步绑新 session 17dab6c）+回滚形在册（双 bak tgz+污染 session 归档可逆）",
+      "status_updated_at": "2026-12-07T10:35:15+0800"
     },
     {
       "id": "C7b",
@@ -180,5 +180,5 @@
     "note": "C7b 独立成件入树（任务书 v1.7 5bc4e6261·CTO 核定·COS 00:18 知会）"
   },
   "node_status_note": "2026-12-07 值席更新：C2 done(3d48199 checkpoint 1e051539a)·C5 in_progress(kickoff 已发 FSD)·C7b done(05f379d5f·SDE 四项全过·COS 落账时戳见 updated_at)·余 pending（C7 overlay 候派确认/C10/C6/C9 候前置）",
-  "updated_at": "2026-12-07T10:25:03+0800"
+  "updated_at": "2026-12-07T10:35:15+0800"
 }

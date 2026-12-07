@@ -3,7 +3,7 @@
 {"id": "C1", "status": "done", "evidence": "sg dev r-duty-fsd", "updated_at": "2026-12-07T10:17:01+0800", "owner": "r-duty-fsd(sg)"}
 {"id": "C3", "status": "done", "evidence": "sg dev 同批", "updated_at": "2026-12-07T10:17:01+0800", "owner": "r-duty-fsd(sg)"}
 {"id": "C4", "status": "done", "evidence": "eca1e39ac 08:58", "updated_at": "2026-12-07T10:17:01+0800", "owner": "r-duty-fsd(sg)"}
-{"id": "C7", "status": "pending", "evidence": "SDE 运维线", "updated_at": "2026-12-07T10:17:01+0800", "owner": "m-sde"}
+{"id": "C7", "status": "done", "evidence": "018bed721 checkpoint·双轨演练一次过+三层新知识落件（17dab6c）+回滚形在册", "updated_at": "2026-12-07T10:35:15+0800", "owner": "m-sde"}
 {"id": "C7b", "status": "done", "evidence": "05f379d5f checkpoint·四项全过（StartLimit 显式/EF/cwd+LISTEN/常驻）+供给绿复验零伤·回滚形在册", "updated_at": "2026-12-07T10:24:12+0800", "owner": "m-sde"}
 {"id": "C5", "status": "pending", "evidence": "依赖 C1 已毕=可即派·本席即补派", "updated_at": "2026-12-07T10:17:01+0800", "owner": "r-duty-fsd(sg)"}
 {"id": "C10", "status": "pending", "evidence": "候 C5", "updated_at": "2026-12-07T10:17:01+0800", "owner": "r-duty-fsd(sg)"}
