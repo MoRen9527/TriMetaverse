@@ -1024,3 +1024,8 @@
 - 安全措施：修复前备份 .fade/seat-transcript-archive/6c40e264-m-cfo-pre-mcpfix-20261207T1450.jsonl（md5 对表 01ddca36）；脚本入库 scripts/ops-local/scrub-mcp-blocks.py。
 - **系统性警示（全席）**：DS 面现役期间**一切会话禁用 MCP 工具**（codegraph_*/playwright/web_reader 等）——用一次该会话下一请求即 422 砖化。含 BOD 自身：全局 CLAUDE.md 的 codegraph 纪律在 DS 面暂停执行。受染存量：BOD 两个旧会话文件（7184895f 8 块/e887ddf3 2 块·休眠中·resume 前须先 scrub）；现役 14 席+本 BOD 会话已验干净。
 - 候 CEO 可选项：CLI 升 2.1.337（未知是否修 wire 形）+或维持「DS 面禁 MCP」纪律待切回 GLM。
+
+### §一二二 n321 | 2026-12-07 15:06 | CEO 裁①：维持「DS 面禁 MCP」纪律·全席广播已发
+- CEO 15:0x 令「按①」：不升 CLI，维持 DS 面禁 MCP 工具纪律（切回 GLM 自动解除；升 CLI 2.1.337 选项搁置）。
+- BOD 15:05 全席广播（14 席·要求 ACK）：DS 面会话禁调 codegraph_*/playwright browser_*/web_reader 等 MCP 工具；结构检索改用 Grep/Read/Glob 原生。回执收集中（cos/cto/cfo/cpo/coo 已 ACK）。
+- 纪律载体：本账 §一二一/§一二二 + 记忆 ds-endpoint-mcp-block-incompat.md + scrub 工具 scripts/ops-local/scrub-mcp-blocks.py。BOD 自身同受约束（全局 CLAUDE.md codegraph 纪律 DS 面暂停）。
