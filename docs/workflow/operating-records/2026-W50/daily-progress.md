@@ -615,3 +615,11 @@
   - 29fafb481 docs(ledger): 台账 2445——C1 pre-write gate 正拦判读·修形投 FSD·候 attempt8
   - 74814f20f docs(ledger): 台账 2444——attempt6 段 8 close_skill rc=2·候 CTO 判读
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @14:00 +08：自上次进度提交 162e894b3 后新增 6 条 commit：
+  - 8458815ad docs(ledger): 台账 2455——巡检 tick·候 14:00 CFO 锚
+  - 7bc86b09e docs(ledger): 台账 2454——CEO 知情批照录·rc.3 候通知勿催·分数构成权威口径
+  - 368d1299a Merge sg-server/dev (board sync 2026-12-07 13:5x)
+  - b43451127 docs(bod): §一一八——知情照录批·rc.3 等通知·89.5 分构成直读定谳 @bod
+  - 9509500a2 docs(ledger): 台账 2453——巡检 tick·BOD busy 在途·候 14:00 锚
+  - e64a9db42 docs(ledger): 台账 2452——巡检 tick·全线候态明确·节拍确认发 BOD
+- registry：未知版本；今日 registry 提交无变化
