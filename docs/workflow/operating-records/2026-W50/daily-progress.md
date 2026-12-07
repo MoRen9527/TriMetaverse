@@ -413,3 +413,8 @@
   - feec0619e docs(cto): 供给红第五层真根晨裁 c′ 落卷（GLM 专用 provider·ANTHROPIC_BASE_URL 不动）
   - b8f273c56 docs(memory): 项目记忆镜像同步（自动·sync-memory-mirror）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:20 +08：自上次进度提交 9e9d6d305 后新增 3 条 commit：
+  - 3f5fd809c docs(cos): 台账 2393——巡检 tick：主线四席 busy（C7c 落码/复核/rebuild）·余 idle·无需续派 @cos
+  - 21fda2774 merge: 远端并行笔
+  - 8f9776a02 docs(cto): c′+兜底配置化落码核过落卷（三处补）
+- registry：未知版本；今日 registry 提交无变化
