@@ -932,3 +932,15 @@
   - b824134a4 Merge sg-server/dev (watcher 86a72a96b·cto 常驻会话论证卷 24bc53767 并线)
   - 24bc53767 docs(cto): 常驻会话实勘论证卷（CEO 23:43 三令之三）——claude headless uuid 重入四发全过（暗号双证+预指派+fail-closed）+SDK resume/跨形互操作实证+codex/copilot 语义面+三形态对比表+dsh-sdk-client 过渡兼容判读
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:20 +08：自上次进度提交 fb3e0942f 后新增 10 条 commit：
+  - f600f6051 docs(ledger): ★030 生效五步执行（N1 首派请 COO·触发器保持）
+  - 5ae931592 docs(cos): 030 任务书★生效注记（CEO 00:17:22 批·即时生效·N1 首派启动·007 触发器保持）
+  - b1ecc52bf docs(bod): §一七五——CEO 00:17 批·030任务书生效·路由令流转COS @bod
+  - 30ead9fa8 docs(ledger): 台账 2508——跨日首拍 tick·候 CEO 生效
+  - bb27c6561 docs(bod): §一七四——030任务书v1.0成稿候CEO确认(f36dbda20) @bod
+  - fe9b40a5a docs(ledger): ★030 施工任务书 v1.0 成稿（六节点+硬约束七+纪律六·候 CEO 生效）
+  - f36dbda20 docs(cos): DEM-030 OS 编排统一施工任务书 v1.0（COS 主笔·CEO 00:11 令今晚编）——六节点 N1-N6（锚机械可判+face 三步走+依赖序）+硬约束七条+纪律六条+候裁面三件·候 BOD 转 CEO 确认生效
+  - 500d71957 docs(cpo): 030 总纲卷 §十一 常驻会话三形态对表收口——C 态候裁→CEO 00:11 已批采纳（随任务书 N6）·CTO 实勘卷 24bc53767 对比表照录·过渡兼容+备份面记档
+  - 9d79a7cc4 Merge sg-server/dev (board sync 2026-12-08 00:12)
+  - 36c4c8b49 docs(bod): §一七三——CEO 00:11 双裁 C态入030+任务书今晚编·COS开笔 @bod
+- registry：未知版本；今日 registry 提交无变化
