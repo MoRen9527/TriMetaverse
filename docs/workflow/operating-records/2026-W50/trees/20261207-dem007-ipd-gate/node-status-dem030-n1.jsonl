@@ -1,0 +1,4 @@
+{"id": "N1a", "status": "pending", "evidence": "候投递拾取", "updated_at": "2026-12-08T00:19:12+0800", "owner": "m-fsd"}
+{"id": "N1b", "status": "pending", "evidence": "候 N1a 收卷（依赖即门槛）", "updated_at": "2026-12-08T00:19:12+0800", "owner": "m-fsd"}
+{"id": "N1c", "status": "pending", "evidence": "候 N1b 收卷（依赖即门槛）", "updated_at": "2026-12-08T00:19:12+0800", "owner": "m-fsd"}
+{"id": "N1d", "status": "pending", "evidence": "候 N1c 收卷（依赖即门槛）", "updated_at": "2026-12-08T00:19:12+0800", "owner": "m-cto"}

@@ -1,0 +1,70 @@
+{
+  "tree_id": "20261208-dem030-n1-contract-snapshot",
+  "parent_charter": "DEM-030 OS 编排统一施工任务书 v1.0（CEO 00:17:22 批生效·即时生效·cos-dem030-os-orchestration-charter-20261208.md §八★生效注记 5ae931592）——N1 首派·收口即触发 007 复建（触发器已挂 2493b）",
+  "week": "2026-W50",
+  "face": "R 域试点（TriRMC 同机·河源只读面）+本地面（FSD 施工/CTO 复核）",
+  "dispatch_channel": "本地 COS→m-fsd（SendMessage 直达）→N1d 投 m-cto",
+  "items": [
+    {
+      "id": "N1a",
+      "title": "契约源清单盘点：TriCompany runtime/cognition 174 件中界定「编排契约」源件集（段序契约=IPD 十段 stage 序与状态迁移序／门判据契约=各段门禁判据面／状态账契约=状态账面〔ipd-state.json/ipd-journal.jsonl 记账形〕）——逐件 path+sha256_16+契约面标注",
+      "target": "契约源清单卷（本树目录 n1a-contract-source-inventory.md）·只读盘点零改 cognition 源件",
+      "owner_seat": "m-fsd（本地）",
+      "verify": "清单卷落+逐件 sha256_16 可复算+三契约面标注齐（段序/门判据/状态账各含源件·缺面=缺项）",
+      "rollback": "删清单卷（零不可逆）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候投递拾取",
+      "status_updated_at": "2026-12-08T00:19:12+0800"
+    },
+    {
+      "id": "N1b",
+      "title": "三件契约抽取落 OS 侧（零码迁·IPD stage machine 契约抽取§三形）：段序契约件/门判据契约件/状态账契约件——落 TriCompany src/os/contracts/（默认落点·CTO 复核可改形）·契约件=声明面（从代码抽契约定义·不改码不迁码）",
+      "target": "TriCompany src/os/contracts/（segment-order/gate-criteria/state-ledger 三件契约）",
+      "owner_seat": "m-fsd（本地）",
+      "verify": "三件落位+契约内容与源件对表（抽自 n1a 清单源件·引用 path+sha 可溯）+零码迁断言（cognition 源件 sha 不变）",
+      "rollback": "删新增契约件（零不可逆）",
+      "depends": ["N1a"],
+      "status": "pending",
+      "status_evidence": "候 N1a 收卷（依赖即门槛）",
+      "status_updated_at": "2026-12-08T00:19:12+0800"
+    },
+    {
+      "id": "N1c",
+      "title": "TriRMC 侧只读快照对表（河源·TriRMC 同机试点面）：对三件契约做只读快照存证（TriRMC 侧落快照存证件）+hash 对表一致断言（OS 侧契约件 sha==TriRMC 侧快照 sha）——零码迁零写面（TriRMC 代码/配置零触碰·只读+存证件）",
+      "target": "TriRMC 侧快照存证件（河源·只读面）+对表读数卷",
+      "owner_seat": "m-fsd（本地跑河源只读 ssh）",
+      "verify": "A-N1②锚：只读快照 hash 对表一致（机械判 sha256_16 双侧同值）+零写面断言（TriRMC 工作区 git status 干净·daemon 零重启）",
+      "rollback": "删快照存证件（零不可逆）",
+      "depends": ["N1b"],
+      "status": "pending",
+      "status_evidence": "候 N1b 收卷（依赖即门槛）",
+      "status_updated_at": "2026-12-08T00:19:12+0800"
+    },
+    {
+      "id": "N1d",
+      "title": "CTO 复核+A-N1 三锚机械判终审+007 复建触发器在位核：①契约件落 OS 侧②TriRMC 只读快照 hash 对表一致③007 复建触发器挂（030 契约 v1=本节点产出·触发器 2493b 在位核验）——过=N1 收口=007 复建触发（COS 执触发器）",
+      "target": "CTO 复核卷+A-N1 判读卷",
+      "owner_seat": "m-cto",
+      "verify": "三锚逐一机械判（①落位在②sha 双侧同③触发器在位）·复核卷落·N1 收口宣",
+      "rollback": "退回 N1b/N1c 对应件",
+      "depends": ["N1c"],
+      "status": "pending",
+      "status_evidence": "候 N1c 收卷（依赖即门槛）",
+      "status_updated_at": "2026-12-08T00:19:12+0800"
+    }
+  ],
+  "owner_seat": "m-fsd（N1a-N1c 本地施工·河源只读面）/ m-cto（N1d 复核终审）",
+  "executor_domain": "本地面（FSD/CTO）+R 域试点只读面（河源 TriRMC 同机·零写面）",
+  "deps": "依赖序=N1a→N1b→N1c→N1d（依赖即门槛·收卷即开·零候门间隙）；无并行分支（三件契约抽取单线）；N1 收口=007 复建触发（COS 执触发器·030 任务书 §二 N1 行）",
+  "sla": "不排窗·顺序推进（量级 1-2 天·§三 原量级）·每件收卷 node-status 即更",
+  "dispensed_items": [],
+  "created_by": "m-coo（D-27 拆树·030 N1 首派·COS 交单）",
+  "created_at": "2026-12-08T00:19:12+0800（date 现查原值）",
+  "authorization": {
+    "cos_by": "COS（030 生效令转·N1 首派拆树请出·任务书★生效注记 5ae931592）",
+    "coo_countersign": "COO·已签·本树即 N1 派工令（D-27 v4·COS+COO 联署）",
+    "authorized_at": "2026-12-08T00:19:12+0800（date 现查原值·写前现查）",
+    "order_ref": "CEO 批 2026-12-08T00:17:22+0800（即时生效）·030 任务书 §二 N1 行+§三 硬约束+§六 分工+纪律 2 落同树"
+  }
+}
