@@ -480,3 +480,7 @@
   - 5e5ab2d54 Merge remote-tracking branch 'sg-server/dev' into dev
   - 18d30deb5 docs(ledger): 台账 2407——巡检 tick·C7c 落卷面实证·施工线下批复候 COO 拾取面
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:10 +08：自上次进度提交 7fef62f82 后新增 2 条 commit：
+  - 522ef9c32 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 087aca10b docs(cfo): 10:00 晨锚——weekly 65% 未触线（1.6pt/h 显著冷却）·meter --day 口径雷复现（66B=108× 虚·弃用换 model-burn 真值 609.9M）·夜拍缺 GLM quota 面候选护栏项
+- registry：未知版本；今日 registry 提交无变化
