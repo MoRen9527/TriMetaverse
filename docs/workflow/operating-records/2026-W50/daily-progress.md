@@ -884,3 +884,8 @@
   - b52006f49 docs(bod): §一六三——CEO 批 §九+OS 拆分硬约束令 @bod
   - f55594949 docs(ledger): 台账 2505——巡检 tick·总纲卷候 CEO 一次三裁
 - registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @22:50 +08：自上次进度提交 9d47e4a02 后新增 3 条 commit：
+  - 771509677 Merge sg-server/dev (board sync 2026-12-07 22:4x)
+  - 920dacc4a docs(bod): §一六四——总纲卷终形毕·030 线收束 @bod
+  - 13e800657 docs(cpo): 030 总纲卷 §9.6 CEO 批+硬约束落卷——OS 单独部署终态+dsh 手脚不绑死 TriRMC（配置化·解得开）+验收锚 A9-1/2/3 机械可判
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
