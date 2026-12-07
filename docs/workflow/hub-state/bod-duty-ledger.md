@@ -1066,3 +1066,7 @@
 - Job 实证：demand-review-trigger cron_mxd1cg6s_cbzt 周日14:00（next 12/13 06:00Z=14:00+08 ok）·demand-review-monitor cron_mxd1cg89_8aeh 每日17:00（next 今日17:00+08）——手动 run 一次 lastStatus=ok runs=1 errs=0（本周已有 demand-review-rulings 卷→monitor no-op 正形）。seat-wake 线探针 wired=True（假目标 wake_target_not_found·零打扰）。
 - DEM-030 范围注：评审定时器机制纳入统一规划（18:02 批次 PM 登记令已含此句）。
 - 注：monitor 完成判据=本周 operating-records 目录存在 demand-review* 落卷（v1 启发式·统一规划细化）。
+
+### §一三〇 n329 | 2026-12-07 17:5x | CEO 改令：18:02 批次重排——不召集四席讨论·改 COS 梳理四域差异+RDT 写教程
+- CEO 17:49 改令：18:00 时 **COS 先不召集其他三席**——①让 **RDT** 把 TriCompany OS、IPD、fade-008 三主题教程写入 TriCompany training 目录（更新 fade-001 教程一并）②**COS 自己**梳理四域 daemon 差异稿（供 DEM-030）③CEO 看完会提更多需求一起纳入 030。
+- 18:02 一次性任务已改版（72f349f9 前身 10035012 删重挂）：四件批件投 TriMMC 不变+PM 登记 DEM-030 不变+新增 RDT 教程派工+COS 四域差异梳理稿；原「召集 COS/COO/CTO/CPO 讨论」撤销。
