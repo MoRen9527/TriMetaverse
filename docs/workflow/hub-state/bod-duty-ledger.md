@@ -1055,3 +1055,7 @@
 - **新需求 2 条**：①DEM-029 四域 daemon↔TriCompany 联通（PM 已登记 4e055530b）②「IPD/FADE 协议与 TriCompany OS 统一规划」（CEO 令新立·DEM-027 关联它·规划实施完再评估 027·随 18:00 批请 PM 登记预计 DEM-030）。
 - 裁定正卷：W50/demand-review-rulings-20261207.md（逐条时点+附因）。
 - 18:00 批次预告（自动挂 cron 提醒）：交 TriMMC=007/009/021/023；PM 登记 DEM-030；COO 预备拆树（D-27）。
+
+### §一二八 n327 | 2026-12-07 17:0x | CEO 令：18:00 后本地域先讨论 DEM-029（四域 daemon 联通）
+- CEO 令：18:00 之后**在本地域先讨论 DEM-029**（四域 daemon 与 TriCompany OS 联通）——讨论给统一规划（DEM-030 IPD/FADE/OS）供输入。
+- BOD 已把 18:02 一次性任务改版：①四件批件经 COS 投 TriMMC 值席组 ②同一条令 COS 支起本地域讨论（COS/COO/CTO/CPO 各交现状+缺口+方案段）③PM 登记 DEM-030 ④BOD 收意见汇总讨论稿落树呈 CEO。
