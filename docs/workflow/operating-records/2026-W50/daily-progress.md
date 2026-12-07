@@ -407,3 +407,9 @@
   - 44a9130af Merge remote-tracking branch 'sg-server/dev' into dev
   - 6fdc45d2d docs(bod): §九十九——半切自纠(02:16只切settings未重启)·07:45 补完双机GLM生效·施工断点通传恢复 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:10 +08：自上次进度提交 00b6cb267 后新增 4 条 commit：
+  - 28609511e merge: 远端并行笔
+  - 3ce2351fe docs(cos): 台账 2392——★供给红第五层真根定谳（registry GLM 条目 provider 共用·a′/b′ 不采）·晨裁 c′=GLM 专用键+新 provider glm-anthropic·FSD 落码/SDE drop-in 8460·C7c 验收补 @cos
+  - feec0619e docs(cto): 供给红第五层真根晨裁 c′ 落卷（GLM 专用 provider·ANTHROPIC_BASE_URL 不动）
+  - b8f273c56 docs(memory): 项目记忆镜像同步（自动·sync-memory-mirror）
+- registry：未知版本；今日 registry 提交无变化
