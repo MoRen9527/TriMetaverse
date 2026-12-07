@@ -717,3 +717,8 @@
   - 6ae829930 docs(coo): DEM-007 18:00 闸派工形落卷——两件树（D1 需求说明书 PM 形→D2 IPD 入口·依赖门槛）+派工令（风险四族护栏）+node-status 初值
   - c5eb627aa docs(pm): 监督记录残留①终态——TriModel 对齐闭环（dev@59bb96e 与 sg 顶一致·备份 116 件在·只读参考位标注）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:50 +08：自上次进度提交 ba9d071b1 后新增 3 条 commit：
+  - 0ab624875 docs(bod): §一二八——CEO 令 18:00 后本地域先讨论 DEM-029 @bod
+  - 43cc393ba Merge sg-server/dev (board sync 2026-12-07 16:5x)
+  - d670aca3f docs(bod): §一二七——需求补审收官·批4暂缓9·18:00 交 TriMMC 批次 @bod
+- registry：未知版本；今日 registry 提交无变化
