@@ -1093,3 +1093,8 @@
 - CEO 19:5x 令：RDT 教程在 training 下建专属文件夹（如 tricompany-os/），内部**四个标准文档（由浅入深）**：beginner-guide / product-guide / code-map / deep-research。
 - **fade-001 同标准**：保持四文档形态·其他散篇合入四文档不丢内容。
 - BOD 已派 RDT（18:1x 追令）：tricompany-os 单文件拆四文档+fade-001 目录改造合篇；ipd 等其余主题候后续逐步归拢（README 注「迁移中」）；fade-008 拆否 RDT 裁量。毕毕回执带 commit+清单。DS 面零 MCP 照旧。
+
+### §一三五 n334 | 2026-12-07 20:02 | training 四标准文档结构落地核验毕（cb3e84e·sg 顶亲验）
+- RDT 毕报核验通过：TC cb3e84e（16 files +782/−639·sg-server/dev 顶=cb3e84e 亲验）。
+- **齐套性实探**：fade-001/ 四文档齐（beginner/product/code-map/deep-research+README·原 01-08 八篇 git mv 合入·内容零丢·旧引用全改锚）；tricompany-os/ 四文档齐（原单文件拆四·029/030 批前零动工注保持）。fade-registry v2.4.0 段留痕。fade-008 本期不拆（候 027 解封·裁量合理）·其余单文件候窗不强制·README「迁移中」注在。
+- training 结构标准（每主题一文件夹×四标准文档）自本批成为先例形态。
