@@ -576,3 +576,12 @@
   - e09f4529c Merge sg-server/dev (board sync 2026-12-07 11:4x b)
   - 8d5287a01 docs(bod): §一一一——CEO 裁 rc.2 点火批·时点今日 12:00 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:00 +08：自上次进度提交 c2c1a8617 后新增 7 条 commit：
+  - 788692370 docs(ledger): 台账 2433——巡检 tick·点火前末拍·SDE setFlag 执行中
+  - fc69b918c docs(bod): §一一四——重置卡锚移效应入档·候 CEO 卡存量数 @bod
+  - 27209a2fe docs(cfo): CEO 池模型升级入卷——重置卡披露（夜航限幅不采用）·报警线语义换形=用卡触发器·锚移效应+插报附用卡算术形立
+  - 996ebca6a docs(bod): §一一三——CEO 裁夜航限幅不采用·重置卡在库可恢复周额度 @bod
+  - 0b9e4ab83 docs(cfo): 70 观测线触线入卷——路由 observe_weekly→COO+BOD 走毕·转报附解读（30pt≈700M·夜航 1.7 晚余量）·插报线 80%/日速15/fiveh-watch70
+  - e8db2fc22 Merge sg-server/dev (board sync 2026-12-07 11:5x)
+  - 5f4e59d42 docs(bod): §一一二——70 观测线触线插报·rc.2 链 CFO 签发件在链候点火 @bod
+- registry：未知版本；今日 registry 提交无变化
