@@ -1277,3 +1277,9 @@
 - **新增第四令（同窗）**：常驻会话形态实勘论证——OS 驱动 dsh=无头·TriMMC 对应位常驻会话（tmux 14 席）怎么办；候选=claude code agent sdk 常驻 loop／dsh 无头同 uuid 重入=间接常驻（现形）／未来 dsh-sdk-client 过渡；并论证 copilot cli/codex cli 会话连续性可换性。真值禁凭记忆·DS 面 MCP 禁令下实勘。
 - **派工**：SendMessage 三路全进箱（m-cos=007 停令+sg relay｜m-cpo=§十 全文照录落卷｜m-cto=实勘令六项）。回执候收。
 
+
+### §一七〇 · 007=B 回执·天然 checkpoint（2026-12-07 23:46 @bod）
+
+- COS 四步回执：007 D1/D2 已双 done·IPD 轨 stage1 DISCOVERY 停驻·零在途半成品=**天然干净 checkpoint**（零返工险实证）；挂起注记卷+node-status HOLD（fa2d5f9c8）·树=20261207-dem007-ipd-gate/；sg relay 毕（capture 验证）·009/021/023 照常。复建触发器已挂 COS 面：候 030 契约 v1 落即派工（dem024 挂起≠销项先例照）。
+- BOD 侧 §一六九「回执候收」第一件闭合；候余：CPO §十 锚号·CTO 实勘摘要。
+
