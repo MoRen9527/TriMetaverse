@@ -40,6 +40,21 @@
 2. **守护化族三件套**：trimc/trimmc/trimodel 三案教训（StartLimit 段漏落/双 EF 同键后载覆盖/先停旧验 FREE 再起）——unit 化照 D 系正形一次做对。
 3. **rc.3 前「接通」=链外新变量**：TCOS 起服后进入 8714 常驻面——**不触 rc 判定链但进机面监控盘**（探活/端口矩阵扩展）——护栏=起服验收锚（healthz+端点正负例+audit journal 一行）+「影子观察期」（起服后不动 rc 面·rc.3 照原判据跑）。
 
+## §三.5 · 执行器→dsh CLI 调用链核验（CEO 追问补节·逐跳实读）
+
+**全链形（trilc-executor.ts 头注承录形）**：OS dispatch（8714）→ `POST /internal/v1/agents/{employeeId}/message`（8710）→ daemon session-bridge → `dsh --profile headless` 进程 → 供应商 CLI 层（DS 面）。
+
+| 跳 | 内容 | 现态（实读锚） |
+|---|---|---|
+| 跳 1 | OS executor 派发（`trilc-executor.ts` L55 `POST {daemonBaseUrl}/internal/v1/agents/{id}/message`·daemonBaseUrl 缺省 `http://127.0.0.1:8710`） | **已实现**（DEM-028 Q5 裁形·T2 已合入 dev·超时 300s+onAudit 对账钩子） |
+| 跳 2 | 8710 端点在役（`TriRMC/src/server/app.ts` L218 `POST /internal/v1/agents/{id}/message`·寻址 sessionId/agentId/name 三级+实时注册表兜底） | **已实现在役**（M1 Phase-2 SendMessage 桥·queued→running→completed/failed 状态机） |
+| 跳 3 | session-bridge spawn（`src/orchestration/session-bridge.ts`：`dsh --profile headless -n {id} "task"`·dshBin 四级解析：显式注入→env TRIRMC_DSH_BIN→实勘位 `/srv/fleet/dsh/node_modules/.bin/dsh`→PATH which） | **已实现**；**dsh bin 活体在**（实勘位 `DSH_BIN_OK`·令五回切后 DS 轨在役） |
+| 跳 4 | dsh→供应商 CLI（DS 面·profile headless·受限工具集） | **已实现**（dsh 通道=今晨全链修毕·供给绿实证） |
+
+**最小路径三步走完时此链=「已通」**——四跳现态全「已实现」且底座（8710 在役+dsh bin+DS 轨供给）今晨已活体验证；**OS 侧唯一缺口=executor adapter 一行接线（跳 1→跳 2 的 daemonBaseUrl+internalToken 配置面）**——此为最小增项（L4 注「只需 OS 侧 executor adapter 接线（一行）」承录）。
+
+**验收锚补（CEO ④）**：起服后**真跑一发供应商调用为锚**（非仅 healthz）——`OS dispatch → 选一个 headless profile employeeId → POST message（"Reply with just OK"）→ 断言 completed+回文本非空+audit journal dispatch 事件行（task_id+daemon_task_id 双域对账锚）`——此锚过=「OS 能调到 TriRMC 的 dsh CLI」实证·入接通验收三条之外第四条。
+
 ## §四 · 结论
 
 **影响不大→给接通最小路径（随卷呈批）**：
