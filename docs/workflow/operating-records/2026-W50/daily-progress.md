@@ -844,3 +844,11 @@
   - 4ff39674e Merge sg-server/dev (board sync 2026-12-07 21:4x)
   - 07f627c80 docs(bod): §一五二——bod-dsh-tunnel 直答+cron 统一评估派 CPO+CTO @bod
 - registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @22:00 +08：自上次进度提交 7be8b5d9f 后新增 6 条 commit：
+  - 8a7f160a6 docs(ledger): 台账 2498——巡检 tick·cron 联席评估毕（A→B→C 候裁转呈）
+  - 944e5c234 docs(bod): §一五四——cron 联席评估卷毕·A→B→C 候裁转呈 @bod
+  - 54832c940 merge: 远端并行笔
+  - f7819fd90 docs(cto): cron API 会签回落卷（事实面零勘误·签段文拟）
+  - 3a9958d64 docs(cpo): cron API 评估卷 CTO 会签落卷（§八 签段原文照录+§三 B 档前置对表会随勘）——联席卷完形
+  - ff1abdb3f docs(cpo): 统一 cron API 联席评估卷——CEO 四问直答+三选形推荐 A→B→(C 候 030 论证)·四域 cron 面亲勘账·M/R 两族分野勘出
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
