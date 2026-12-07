@@ -1059,3 +1059,10 @@
 ### §一二八 n327 | 2026-12-07 17:0x | CEO 令：18:00 后本地域先讨论 DEM-029（四域 daemon 联通）
 - CEO 令：18:00 之后**在本地域先讨论 DEM-029**（四域 daemon 与 TriCompany OS 联通）——讨论给统一规划（DEM-030 IPD/FADE/OS）供输入。
 - BOD 已把 18:02 一次性任务改版：①四件批件经 COS 投 TriMMC 值席组 ②同一条令 COS 支起本地域讨论（COS/COO/CTO/CPO 各交现状+缺口+方案段）③PM 登记 DEM-030 ④BOD 收意见汇总讨论稿落树呈 CEO。
+
+### §一二九 n328 | 2026-12-07 17:0x | 8713 daemon 需求评审定时器+监控已挂·纳入 DEM-030
+- CEO 令：8713 daemon 设定时器每周 14:00 让 PM 拉起需求评审发 COS 转 BOD，挂监控直到本周需求完成，先挂上，同时纳入 DEM-030。
+- 落地（全链实证）：①新脚本 scripts/ops-local/demand-review-trigger.mjs（trigger 周日起评/monitor 每日催办查落卷）②allowlist 追加 2 条（channel cmd 双 set 行字节级改·CRLF 52→52 守卫·ASCII-only）③按修窗 SOP：TriMLC-Watchdog Disable→/shutdown 带 token（401 首试无 header→补 X-Internal-Token 成功）→port FREE+wrapper 亡→改配置→schtasks /Run "TriMLC Daemon" 冷启→pid 24920→jobs 可见→Enable。
+- Job 实证：demand-review-trigger cron_mxd1cg6s_cbzt 周日14:00（next 12/13 06:00Z=14:00+08 ok）·demand-review-monitor cron_mxd1cg89_8aeh 每日17:00（next 今日17:00+08）——手动 run 一次 lastStatus=ok runs=1 errs=0（本周已有 demand-review-rulings 卷→monitor no-op 正形）。seat-wake 线探针 wired=True（假目标 wake_target_not_found·零打扰）。
+- DEM-030 范围注：评审定时器机制纳入统一规划（18:02 批次 PM 登记令已含此句）。
+- 注：monitor 完成判据=本周 operating-records 目录存在 demand-review* 落卷（v1 启发式·统一规划细化）。
