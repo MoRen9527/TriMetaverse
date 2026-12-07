@@ -945,3 +945,10 @@
 - 大户清单（WorkingSet）：Code 514+506+312MB｜chrome 385+332+315+300MB（合计 ~1.3GB）｜Weixin 436MB｜claude 406/289/287MB（14 席合计约 2.5-3.5GB）｜MsMpEng 368MB。
 - 定性：14 席在役+CEO 桌面应用（chrome/Weixin/Code）叠加=结构性低位带；0.2GB 谷值系瞬态（此前 1.2/1.3 两次贴线均自愈）。非席位项（chrome/Weixin/Code 关窗）可释放 ~2-3GB 不动席数——**CEO 个人应用面不擅动，菜单呈裁**。
 - 同拍：trimodel 二代重启（470056→474220·NR=0）候 SDE 定性；TM 402e82cf3（10:23 CTO GLM_API_KEY 空值判落卷）；额度 weekly 66%/fiveh 43%。
+
+### §一〇八 n307 | 2026-12-07 11:02 | 第二轮 IPD 施工线正式收口（COO 票 19b3f4c68）·rc.2 门余三候
+- COS 10:58 转呈：第二轮 IPD 施工树全毕——任务书 v2.1 十二件+C7b 十一件；sg r-duty-fsd 主刀 9 件+本地 SDE 运维 3 件（C7b/C7/GLM key 搬运）；COO 树收口票签出（19b3f4c68·抽验 C9 独立四读+本机独立 pytest 16 passed+hash 级锚）。
+- 修复面成果：评分链六件（顺手修出两处真缺陷=approval_chain 事件生产从未落过/cap_exceeded 永不触发）+成本预授权闸 C6（cap_cny 照签·拒点火 fail-closed）+周迁移完美性六面 C9（幂等+pre-image+单命令回滚）+运维三件（供给通/runner-state 归零/overlay 随轨切换/GLM key 池归位）。
+- **rc.2 点火门现势：九前置七绿✓**——余三候=①spawn model 实证（CTO 点火前探针）②CFO 预授权件（cap_cny）③CEO 批（点火保留权）。三候齐 COS 即呈点火批。COS 问 CEO 点火时点意向（今日内/候周拍后）纳入排程。
+- 留痕：台账 2376-2419·树卷 tree-closeout.md（19b3f4c68）·收口票+checkpoints 九卷。
+- 拍面旁证：TC 顶 7fa164f（C9）·TM e14152c64（COO rc.2 点火链 checklist 补）·C5 10:33/C6 10:47/C9 10:51 三连落。
