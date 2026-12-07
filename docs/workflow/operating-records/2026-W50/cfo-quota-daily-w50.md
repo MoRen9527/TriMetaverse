@@ -1555,3 +1555,12 @@
 - **另呈 COS（只报不擅改·operating-records 归 COS 域）**：本卷（cfo-quota-daily-w50.md）头部种子系 W48 卷误拷（卷头周窗期 2026-11-23~11-29 形·与文件名 W50 不符）+尾部 2026-12-06 部分条目疑与 W49 卷重复——迁移种子缺陷候 COS 定处置。
 
 〔落款 2026-12-07T08:21:23+0800 现查·闸代填〕
+
+## 2026-12-07（周一）08:37 CEO 裁决执行三件+quota 读数实活（★62% 实况警报）
+- **令源**：BOD 08:37 转 CEO 裁决落地令——「其余切 512 上下文等操作 CFO 来做」主责移交本席；护栏读数位交 BOD；标定择时；⑤夜间 dead 归因更正（08:26 十三席=CEO 手关窗）知悉。
+- **① 窗 512k——已执行**：`settings.json` `CLAUDE_CODE_AUTO_COMPACT_WINDOW` 1000000→**512000**（备份 `settings.json.bak-cfo-512k-20261207`·json 解析门过·最小 diff 单值替换·settings.local.json 无此键）。**CEO 全档切换同刻现读核实：OPUS/FABLE/MODEL 全=glm-5.3-flash**——5.4 烧头确认关死。生效面=会话启动时：13 席重拉自动携带；本席/BOD 现役会话候下次自然重启窗（不专为它拉重启·避内存贴地+施工高峰叠加·照 BOD 提示）。
+- **② 读数位交付 BOD（实跑验活）**：现役观测件 `scripts/ops-local/glm-quota-obs.mjs`（endpoint=`open.bigmodel.cn/api/monitor/usage/quota/limit`·W41 定谳在案·key 走 user 级 env GLM_CODING_KEY）——单命令出 weekly%/fiveh%/breach/reset 一行+自动落 jsonl+同锚日差+阈值判定（observe_weekly=70/warn 15pt/日/pause 30pt/日/watch_5h=70/slowdown=90·action 路由表在 thresholds 文件）。BOD 巡检拍嵌入此命令·周窗 ≥80% 即报（阈值线 70 观测线在位·breach 即报）。
+- **★实况警报（实跑附带捕获）**：**周窗 62%**（08:40 实读 obs-20261207-0840-01）——BOD 发令时读「接近 50%」→08:40 62% = **~12pt/34min ≈ 21pt/h**；线性外推（瞬时假设）余 38pt 约 2h→**~10:30 耗尽**；周窗耗尽=GLM coding plan 断供至 12-13 13:52 复位（FAQ 语义）。5h 窗 27%（09:52 复位可恢复·非致命）。本机 13 席已被 CEO 关——**当前烧头主嫌=sg 14 席 GLM flash 在役活**（sg 面 activity 本席不可读）→ 急件呈 BOD 三选（sg 面读活跃度/sg 非必要活暂绕 DS〔余额 ~153 CNY·12-06 11:50 读·陈旧标注〕/本席 09:30 cron+10:00 锚双读核速率趋势）。
+- **③ 标定形定稿（被动·零额外烧）**：两次 quota 脚本读数（带时点）+本席 token 侧（cfo-model-burn 同窗汇总）→ 解窗内积分系数；sg 共享账户=混淆项——选 sg 静默窗或 5h 复位后锚定·单次 30-60min 足够·候 BOD 定档期。
+
+〔落款 2026-12-07T08:42:06+0800 现查·闸代填〕
