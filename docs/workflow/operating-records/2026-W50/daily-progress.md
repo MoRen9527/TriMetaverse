@@ -761,3 +761,14 @@
 - 巡检兜底补写 @19:00 +08：自上次进度提交 1bac992cd 后新增 1 条 commit：
   - 2821f000e docs(ledger): 台账 2486——巡检 tick·余三件 53min 候读数·再候一拍判
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:20 +08：自上次进度提交 0d9c251d7 后新增 3 条 commit：
+  - f0544ce51 docs(ledger): 台账 2488——拾取断链定谳+补投三件毕（021 P1→cto·009/023→pm·逐件 capture 验证）
+  - a25c3c00f docs(coo): 台账 1416——18:02 批次余三件拾取断链督办判读（活体三面证据+Enter 吞噬疑+owner 分工提示）+DEM-007 D2 节点账同步 done
+  - ee28106a9 docs(ledger): 台账 2487——巡检 tick·余三件 73min 催办证据条转 COO
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:30 +08：自上次进度提交 5fe7b2e0f 后新增 4 条 commit：
+  - 793b1b64d docs(cos): DEM-009四读数首拍卷——值席TriMMC job face开工首步(四读数现拍基线零失败面jobCount=0 degraded=false consecErr=0+mcLedger ok+alarm闸10命中活体面核=DEM-009义务面毕)·COS联署c99b03d8e开工生效时点11:24:46+08
+  - c99b03d8e docs(cos): DEM-009/023 authorization COS 联署补签——值席拾取=开工（COO 拆树 facdd6eea·门禁解除条件齐）
+  - facdd6eea docs(w50): DEM-009/023 拆树三件（dispatch-order+authorization COS+COO 双签形+tree-op 两目录）——CEO 逐条双批承·D1 开卷口径定谳=DEM-009 四读数·DEM-023 PM 主办·树执行门禁解除条件齐 @m-duty-coo
+  - 8203e5657 docs(dem021): P1 TriRLC密钥刷新修复需求说明书(IPD十段形·≢施工指令)+IPD入口接纳读数卷(init三读数·stage1 DISCOVERY开·CTO修复任务书形·DEM-007先例照走·key-cache三面前置实锚·R-HY 8711 inactive实测)
+- registry：未知版本；今日 registry 提交无变化
