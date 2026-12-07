@@ -933,3 +933,9 @@
 - BOD 独立旁证：河源 trirmc/trimodel 09:3x 换代重启（MainPID 470218/470056·NR=0 active）与本拍在案吻合。
 - 里程碑：C7c 兜底配置化收口正式=**rc.2 点火门三前置之一（⑨供给探针绿）达成**；余二=C9 落码（sg 线在途）+点火批（CEO 保留面）。候 CEO：rc.2 点火时点（候 C9 毕+COS 前置九项核对呈批）。
 - 教训三件候窗入 D 系：模块缓存=进程内验证／构建跑错树 pwd 断言／双 EF 同键后载覆盖漂移。
+
+### §一〇六 n305 | 2026-12-07 10:22 | 断流实锤：C5/C10 派工步漏发（CEO 10:17 问·BOD tmux 直问 m-duty-cos）
+- CEO 问「问 m-duty-cos 进度·是不是有断流」→BOD 10:18 tmux 直发问询（10:17:58 令·capture 验证入窗）。m-duty-cos 答：**非值席空闲，但 C5/C10 派工步确漏发**=C4（08:58）后 TC 80 分钟零落卷根因；自领即修补发 C5/C10 kickoff（依赖已满足·不需候 CTO 签认·三技术债均验收面候项非施工阻塞）。
+- 同窗 COO 派工令三件已投 sg 面（dispatch-order-c2-c5-c7b-20261207·TMV 6af68b5af）：C2+C5→r-duty-fsd 即施工·C5 毕放行 C10/C6·C7b→本地 m-sde 运维线；C9 队尾候 C5/C10；rc.2 点火门=供给绿✓∧C9 落码（候）∧CEO 批（候）。
+- 树现值（m-coo 10:18 读）：C2/C7b/C5/C10/C6 均 pending。**账面分叉候 sg 线对账**：tree-op（02:15 更新）C2=done（3d48199）vs COO 读树 C2=pending——防重复施工或漏记账，已留意候 sg 线自行对平。
+- 通道留痕：tmux 直发+独立 Enter+capture 验证（ bracketed paste 坑防御照章）。
