@@ -1250,3 +1250,10 @@
 ### §一六五 n364 | 2026-12-07 22:52 | 总纲卷补丁令：IPD 归编排大白话摘要入 §二（CEO 阅后点名补）
 - CEO 22:4x 点名「没看到 IPD 怎么归进 OS 编排」——BOD 复盘=IPD 方案在卷 §二 影响账第一行（规则脑迁 OS 契约层/手脚留 cognition·契约抽取 1-2 天零码迁）但呈报摘要未展开，自领汇总漏笔。
 - BOD 拟大白话稿已发 CPO 补进总纲卷（IPD 拆两半表+DEM-007 对照场景+第一批主体定位+金句「考卷和评分标准进 OS·答题的笔留面域——判卷永远只有 OS 一个」）。补毕回执候。
+
+### §一六六 · git 收敛+§2.1 保全（2026-12-07 22:55 @bod）
+
+- **收敛**：local dev = remote sg-server/dev = **6dac11da7**（merge --no-ff 收 17708a20c 巡检补写；051c3995b §2.1 补段+4407b42e0 §一六五 同窗到齐远端）；PUSH_RC=0·ls-remote 对表顶 hash 一致。
+- **拆雷**：主检出 index 残留 §2.1 前**旧条目**（staged deletion 形=早前 checkout -- 只复位工作区未清 index 所致）——若不拆即被后续 merge 吞入=**静默回滚 CPO §2.1 补段**。正形=restore --staged 归 HEAD→diff --cached 空断言→方才 merge。教训：共享主检出 merge 前必查 diff --cached 残留（索引收编族变体）。
+- **现势**：030 总纲卷（含 §2.1 IPD 大白话补段·金句在）全量在 sg-server/dev；候 CEO：030 任务书编窗指令。
+
