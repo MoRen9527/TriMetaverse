@@ -1155,3 +1155,7 @@
 - OS 侧唯一缺口=**executor adapter 一行接线**（daemonBaseUrl+internalToken 配置面）=最小增项随批。
 - 验收锚补第四条（CEO 问死的那条）：起服后真跑一发供应商调用（OS dispatch→headless→"Reply with just OK"→断言 completed+回文非空+audit journal dispatch 行双域对账）——**此锚过=「OS 能调到 TriRMC 的 dsh」实证**。
 - 终态呈批形：最小路径三步+一行增项+真跑锚=随卷候 CEO 批。
+
+### §一四八 n347 | 2026-12-07 20:57 | CEO 批：TCOS 接通照执行（四锚全过为毕）
+- CEO 20:55 批「批，照执行」→已流转 CTO（FSD/SDE 交单形派工）：①最小路径三步（unit 化→起服验收→影子观察 8714 进监控盘·rc 链零动）②executor adapter 一行增项③真跑供应商调用锚（OS dispatch→headless→OK 回文断言+audit 双域对账）。
+- 完工判据=四锚全过；毕毕回执带 commit+四锚读数。本件为已批件不受 029 候批线限·接通后即 029 第一条实腿。
