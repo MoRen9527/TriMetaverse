@@ -799,3 +799,11 @@
   - 073c1d596 Merge sg-server/dev (board sync 2026-12-07 20:2x b)
   - 51d6819a8 docs(bod): §一三九——全量主题四文档归拢令·RDT 已派 @bod
 - registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @20:40 +08：自上次进度提交 b5c782715 后新增 6 条 commit：
+  - 7a616afcd docs(ledger): 台账 2494——巡检 tick·training 全量归拢+DEM-029 前提勘正（与四域稿一致）
+  - aa49014d9 docs(bod): §一四三——DEM-029 池卷勘正毕 e71ae3eca @bod
+  - e71ae3eca docs(pool): DEM-029 前提句勘正（BOD 令·规划前提级）——四域均未连 OS 活体/TriRMC 码面嵌骨架候启用·锚=RDT code-map 1.1.0(TC a72cf8c)+§一四二
+  - 37effb3d3 docs(bod): §一四二——DEM-029 前提勘正·四域皆未连·TriRMC 仅码面嵌入 @bod
+  - 169ae6ad6 Merge sg-server/dev (board sync 2026-12-07 20:3x b)
+  - b97b04563 docs(bod): §一四一——全量归拢毕·22 主题目录零散篇 @bod
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
