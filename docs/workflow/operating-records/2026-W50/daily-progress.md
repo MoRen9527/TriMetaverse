@@ -664,3 +664,12 @@
   - 4418d5570 Merge remote-tracking branch 'sg-server/dev' into dev
   - 27336252e docs(sde): rc.2 收口卷 §五补成本结算件指针（cost-settlement 另产件正形·原 log 零动·COS 挂账销）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:10 +08：自上次进度提交 b46b766aa 后新增 7 条 commit：
+  - c03a84f0c docs(scoring): W49 追加 PM −2——周评审发起位首周期漏(时限未达档·归因卷 81ed12029) @cho
+  - 82ac97f60 docs(bod): §一二三——DEM-025 实施任务书 v1.0 呈批候 CEO 四拍 @bod
+  - 56ae28654 docs(pool): 池头修正 W49/W50——标题/sourceOfTruth 由 W48 漂移改正+留痕注（CPO·PM 自查卷 O-1）
+  - 94d0d3799 docs(ledger): 台账 2464——PM 三裁+DEM-025 任务书汇总呈批（四件候 CEO 拍）
+  - 81ed12029 docs(pm): W50 发起位自查卷+DEM-025 实施任务书草案——周评审首发周期漏发起自领(COS 纪要 §四)+矫正链；DEM-025 七交付物/八验收锚/三待裁件候 COS 汇总
+  - 3c1377026 Merge sg-server/dev (board sync 2026-12-07 15:1x)
+  - 43d03601c docs(bod): §一二二——CEO 裁①维持 DS 面禁 MCP 纪律·全席广播 @bod
+- registry：未知版本；今日 registry 提交无变化
