@@ -839,3 +839,8 @@
 - 巡检兜底补写 @21:40 +08：自上次进度提交 ff3fb4515 后新增 1 条 commit：
   - 4139769d7 docs(ledger): 台账 2497——巡检 tick·三域接入评估毕（2.5-3.5 天·无不可克服缺口）
 - registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @21:50 +08：自上次进度提交 1d3afcfd1 后新增 3 条 commit：
+  - 963ca4f50 docs(bod): §一五三——cron 评估框架成形·推荐二期统一档 @bod
+  - 4ff39674e Merge sg-server/dev (board sync 2026-12-07 21:4x)
+  - 07f627c80 docs(bod): §一五二——bod-dsh-tunnel 直答+cron 统一评估派 CPO+CTO @bod
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
