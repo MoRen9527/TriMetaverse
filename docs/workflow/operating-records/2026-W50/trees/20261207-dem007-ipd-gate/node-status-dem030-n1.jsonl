@@ -1,5 +1,5 @@
 {"id": "N1a", "status": "done", "evidence": "n1a-contract-source-inventory.md 落卷：全域 241=顶层 174+子目录 67；契约源件集 49（S/G/L/T 三面标注+逐件 sha256_16）+排除 192 按族归档；sha 抽验三件双算法对表一致；零写面断言过（卷内 sha=现算 sha）", "updated_at": "2026-12-08T00:26:12+08:00", "owner": "m-fsd"}
-{"id": "N1b", "status": "pending", "evidence": "候 N1a 收卷（依赖即门槛）", "updated_at": "2026-12-08T00:19:12+0800", "owner": "m-fsd"}
+{"id": "N1b", "status": "done", "evidence": "三件契约 JSON 落 TriCompany/src/os/contracts/（stage-order 8 条/gate-criteria 9 条/state-ledger 6 条·§三 硬约束条目形+extracted_from path+sha256_16 溯源）·verify 三道过：JSON parse 3/3+sha 对表 28/28 一致+零码迁断言过（cognition 源件 sha 不变）", "updated_at": "2026-12-08T00:30:29+08:00", "owner": "m-fsd"}
 {"id": "N1c", "status": "pending", "evidence": "候 N1b 收卷（依赖即门槛）", "updated_at": "2026-12-08T00:19:12+0800", "owner": "m-fsd"}
 {"id": "N1d", "status": "pending", "evidence": "候 N1c 收卷（依赖即门槛）", "updated_at": "2026-12-08T00:19:12+0800", "owner": "m-cto"}
 {"id": "N1a", "status": "accepted", "evidence": "COS 验收 PASS：清单卷 3bcb6e546 亲读（三面 S/G/L 标注齐 49/49·逐件 path+sha256_16+面注实锚·禁凭名猜合规）+双段序实锚/状态账写面独占两实锚录卷·零写面断言过·双段序默认（两序各立契约件内两节）采信·N1d CTO 终审兜底", "updated_at": "2026-12-08T00:26:59+0800", "owner": "m-cos"}
