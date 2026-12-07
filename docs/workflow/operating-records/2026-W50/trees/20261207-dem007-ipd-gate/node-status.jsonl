@@ -1,2 +1,2 @@
 {"id": "D1", "status": "done", "evidence": "需求说明书卷落=naming-rules-requirement-spec-20261207.md（IPD 十段形·≢施工指令·元信息头齐 sourceOfTruth/cao_reviewed_by 待核位）·候 COS 验收", "updated_at": "2026-12-07T18:06:07+0800", "owner": "m-duty-pm(sg)"}
-{"id": "D2", "status": "pending", "evidence": "候 18:00 闸到投+D1 收卷（依赖即门槛）", "updated_at": "2026-12-07T16:31:03+0800", "owner": "m-duty-cto/fsd(sg)"}
+{"id": "D2", "status": "done", "evidence": "接纳读数卷 1bbfb8ba3（ipd-state.json stage=1 DISCOVERY+ipd-journal.jsonl ipd_stage_enter stage0→1·prd_branch=D1 卷路径·CTO/FSD 双 owner sg·COS 验收双 PASS a2c363d51·BOD §一三三 5ef781576）——sg 侧落卷·本席 19:1x 节点账同步", "updated_at": "2026-12-07T19:18:45+0800", "owner": "m-duty-cto/fsd(sg)"}
