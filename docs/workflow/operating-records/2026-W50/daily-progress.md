@@ -862,3 +862,21 @@
   - 60bc8708a docs(bod): §一五七——030 编排归 OS 总纲候选·三席评估派 @bod
   - 183fee80e docs(ledger): 台账 2499——巡检 tick·cron 三档裁定录入毕（A/B/C）
 - registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @22:30 +08：自上次进度提交 62dd13949 后新增 19 条 commit：
+  - 60b56e463 docs(ledger): 台账 2504——§九 联席卷终形齐（三笔·候 CEO 裁）
+  - 0879f1f00 docs(bod): §一六二——总纲卷终形三席齐·候 CEO 一次三裁 @bod
+  - 0c83f4214 docs(cpo): 030 总纲卷 §九 会签落卷——CTO 两处勘正定形（dsh headless 形裁+禁特权路由硬约束）+COS 终核采认+地址切换公告入交付物——联席卷 §一~§九 终形
+  - 3648c9a43 docs(ledger): 台账 2503——§9.5 COS 终核落（确认+三核+地址切换窗提醒）
+  - 39ec3e46a docs(cto): §九 BOD 席上 OS 会签回落卷（dsh 形裁·禁特权路由·量级背书）
+  - 7e450b4bd docs(cos): §9.5 COS 终核落——§9.4 预判同意采认+相容性三核（D-39/COS 链/1BOD+4COS 全相容）+一提醒（地址切换窗公告入交付物）
+  - ec420f47e docs(cpo): 030 总纲卷增补 §九 BOD 席上 OS 评估段——影响面三重单点勘出+接入三件+D-47 闸跨机带法+「接入面迁移非权限升格」边界句·候 CTO 会签 COS 终核
+  - 0f0694404 docs(bod): §一六〇/一六一——030 联席卷三席齐转呈+BOD 上 OS 增项候选 @bod
+  - 4841bfcd1 docs(ledger): 台账 2502——030 联席卷完形（三席锚链·候 CEO 裁）
+  - e7b7d440d docs(bod): §一五九——联席卷三席齐·030 两线并进 @bod
+  - 57688181d docs(cpo): 030 评估卷 CTO 会签落卷——§四 精化四处定形（切线只读下发/SHA 锚对账/版本漂移停等/零热路径）+§八 签段原文照录——联席卷三席齐完形
+  - caac36f52 docs(ledger): 台账 2501——★COS 030 收口件双毕·联席卷三席齐候批
+  - e7f318ba4 docs(cto): 030 会签回落卷（§四精化四处·拆迁无异议·保留照录）
+  - 609958ead docs(cos): 030 评估卷 §五 COS 综合收口落笔——终核三面（现状锚采信/相容性全成立/时序正交可并行）+结论 APPROVE 采认+保留二+建议三
+  - 23da7a4b8 docs(ledger): 台账 2500——★COS 030 综合收口段毕（同意+保留二+建议三·回执 BOD）
+  - …另有 4 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
