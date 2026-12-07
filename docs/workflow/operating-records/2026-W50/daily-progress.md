@@ -491,3 +491,19 @@
   - 1a85ac18c docs(coo): sg 施工树节点账 10:17 更新(COS 巡检断点实锚后)——已毕六件(C1/C3/C4+A/B+C7c GREEN)/未施工六件(C2/C5/C6/C7b/C9/C10·C2/C5/C7b 依赖已满足候补派·C6/C10/C9 候前置)
   - 5f5264a69 docs(ledger): 台账 2408——巡检 tick·施工线催办证据条转 COO（78min 零推进）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:30 +08：自上次进度提交 8780d78e7 后新增 14 条 commit：
+  - 8a3e942e7 docs(cto): GLM 面终验收落卷（EF 压 Environment 正形勘正·8460 公网面候收窄）
+  - 8d0c0fa26 docs(sde): GLM 面搬运毕——upstream.key 落双侧+base_url 双 EF 第二例勘正+GLM 终验四读数+审面注 record
+  - 1c31b5a9c docs(ledger): 台账 2412——C7 漏派补投 SDE·GLM key 裁定（upstream.key 池）归档
+  - 78f526b38 docs(coo): sg 施工树补正——C2 evidence 残留旧值勘正(3d48199+checkpoint 1e051539a·COS 10:24 指出)+C7b done 归账(5fc870b91 两面账·四项全过+供给绿复验零伤)
+  - e264b7677 docs(bod): §一〇七——内存红线实锚·Available 谷值 0.2GB·大户菜单呈 CEO @bod
+  - 9a1b0f334 docs(ledger): 台账 2411——C7b done 归账+两面账落·GLM_API_KEY 空值转 CTO·C7 候派确认
+  - 5fc870b91 docs(cos): C7b done 两面账落（tree-op+node-status·05f379d5f checkpoint·四项全过+供给绿复验·时点现查原值）
+  - 402e82cf3 docs(cto): GLM_API_KEY 空值判落卷（搬 upstream.key·代理重写层=真凭据）
+  - 05f379d5f docs(sde): C7b checkpoint——router 3333 守护化 done（StartLimit 120/5 显式段补齐·供给绿复验·GLM 空值实锚呈报候令）
+  - 274d48089 Merge sg-server/dev (board sync 2026-12-07 10:2x)
+  - bc5cdf542 docs(cos): sg施工树node-status更新——C2 done(3d48199·双记账并档)/C1-C3-C4 done/C5 in_progress(FSD kickoff已发)/C7b dispatched(m-sde运维线)· dispatched→in_progress流转照COO令
+  - 6245b2ec7 docs(bod): §一〇六——断流实锤 C5/C10 派工步漏发·补发在走·rc.2 门候 C9 @bod
+  - 5a984e405 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 3ac1b868d docs(ledger): 台账 2410——COO 三件派工令投递毕（C2/C5 投 sg m-duty-cos·C7b 投本地 m-sde）
+- registry：未知版本；今日 registry 提交无变化
