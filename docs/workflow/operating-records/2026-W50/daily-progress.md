@@ -691,3 +691,21 @@
   - ff6884167 docs(pm): 自查卷补 CPO/COS/COO 回执；DEM-025 草案并入 CTO 技术形粗判（落点/依赖/verify 调用形/nonce 原子性/私钥面+A9-A11+开放项 W-1 枚举补码候确认）
   - …另有 5 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:30 +08：自上次进度提交 5f83242c3 后新增 23 条 commit：
+  - 8c6686c70 docs(ledger): 台账 2475——CEO 令 DEM-007 批·18:00 执行闸挂账
+  - ca17ce9d7 docs(bod): §一二六——DEM-007 批(18:00交TriMMC)·IPD 同步核查通过 @bod
+  - f8962e48b docs(pm): 版本监督事件记录——四仓 remote 统一化闭环（CTO 裁示→CAO 表→SDE 执行→PM 复核→CAO 验真 PASS·终态读数入卷）
+  - bdf2c1402 docs(cao): 候选 #28 remote -v 显示层≠config 真值面(SDE 提报实锚)——多值 URL remote 操作先读原始段+单值化两命令+改后双向读数
+  - 998967fa7 docs(sde): remote 快照真源注更新——§八 表已入册（TC 0f666f6）·执行前态注标为入册前记录
+  - 9c3631b04 docs(sde): remote 统一化快照——三面四仓现读+dev 三仓改形+TriModel 建仓+验真读数（§八 表照行·自领多值 URL 删除面机理）
+  - c0d3ca080 docs(pm): 修订窗条目 §五 定谳闭环——甲案「提审要素包」·真源 TC 02b7a9f 复核·可空提法撤回·两席字样候五件套窗
+  - 4e055530b docs(pool): DEM-029 登记——四域 daemon 与 TriCompany OS 联通（CEO 2026-12-07 补审会令·BOD 转·关联 DEM-006 暂缓等它）
+  - f0478d571 docs(cto): 版本治理裁示落卷（sg IP 形+origin 单腿+四仓同族）
+  - 695ea660f docs(bod): §一二五——DEM-005/006 暂缓·PM 新增四域联通需求令 @bod
+  - 27f1405b5 docs(pm): 版本治理修订窗条目草案——提审要素包命名三案+真源补定义建议（DEM-024 §五2 转办·交 CAO 定形）
+  - 9b276ebd2 docs(cao): registry TMV 字节级副本同步——补三节(台账治理定谳/权限面治理记录/员工职责增量登记)·TC 源 365 行全文对齐 sha 43a25f05
+  - f53325a05 docs(ledger): 台账 2474——DEM-024 销项锚终态勘正（e10f41299·DEM-024 生效）
+  - 97d9bba90 docs(pool): DEM-024 池行 state refresh in-progress→done（五席归属补 CAO·闭环锚五件在卷）
+  - e10f41299 docs(pm): DEM-024 §七 终态勘正——A5 两笔在链(TMV f6e3e3240/TC 9201441)·DEM-024 生效
+  - …另有 8 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
