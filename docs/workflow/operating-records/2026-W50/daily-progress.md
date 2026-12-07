@@ -748,3 +748,8 @@
   - b271d75ee docs(pool): DEM-030 登记——IPD/FADE 协议与 TriCompany OS 统一规划（CEO 2026-12-07 需求补审会令·BOD 转·评审定时器机制纳入规划·关联 DEM-027/029）
   - 17c7316b1 docs(cos): 四域 daemon 差异稿（BOD 18:02 批次 C 件·供 DEM-030 统一规划输入）——四域现状表+能力差异五点+OS 联通缺口五点+教训族
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:20 +08：自上次进度提交 7774d6d14 后新增 3 条 commit：
+  - 5ef781576 docs(bod): §一三三——DEM-007 D1+D2 双毕·新流程首例走通 @bod
+  - a2c363d51 docs(ledger): ★DEM-007 D1+D2 双毕 COS 验收双 PASS·新流程首例全链走通
+  - 1bbfb8ba3 docs(dem007): D2 IPD入口接入接纳读数卷+入口件落位(ipd-state.json+ipd-journal.jsonl·ipd_stage_enter stage0→1·status readback stage1 DISCOVERY·prd_branch=D1卷路径·CTO/FSD双owner sg·FSD知会)
+- registry：未知版本；今日 registry 提交无变化
