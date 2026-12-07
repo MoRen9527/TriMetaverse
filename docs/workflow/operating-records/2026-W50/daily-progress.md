@@ -642,3 +642,7 @@
 - 巡检兜底补写 @15:00 +08：自上次进度提交 ac65c786b 后新增 1 条 commit：
   - 01ca3e3a6 docs(ledger): 台账 2458——重启后首拍·CTO 三件定性闭环（B_face 记债 C2/basis 同笔/dce run-dir 入 C9）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:10 +08：自上次进度提交 8469f8486 后新增 2 条 commit：
+  - 70cf4b41d Merge sg-server/dev (board sync 2026-12-07 15:0x)
+  - a4badce47 docs(bod)+ops: §一二一——CFO 422 定谳 DS 拒 mcp_tool_* 块·三轮修复成功·scrub 工具入库 @bod
+- registry：未知版本；今日 registry 提交无变化
