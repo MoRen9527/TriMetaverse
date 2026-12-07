@@ -447,3 +447,7 @@
   - aa24e444a docs(cto): COS 五读数判落卷（401 分诊不同源·drop-in 对象勘正）
   - eb0fecf8e docs(ledger): 台账 2396——CTO 五读数判（404 修面 FSD 两件立·401 分诊定谳不同源·COS unit 名对象错自领）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:20 +08：自上次进度提交 ddd11198f 后新增 2 条 commit：
+  - 453d97827 docs(dp-r51): STE 验收链读数卷 C1/C3/C4——独立复跑全对表（C1 88/0 含 24 例负路径拒因具名+C3 60/0 六案含 0.8 认形+C4 32/32 含 CHO A 九条活体·批 1 18 条候 CHO 补供零编造如实档承）+只增不减净改善（1006/15 vs 前笔 961/18·-3 净修）+技术债三件复评（P7 认形附 C5 咬合补读候办·P5 自洽候 CTO 签认·0.8 ACCEPT 附 env 唯一调参位条件）·操作插曲 stash pop 冲突即时复原零残留 @m-duty-ste
+  - 149ffb2eb docs(cto): DP第二轮IPD C1/C3/C4 CTO门判读卷(PASS·三件触面独立复跑88/14/32全绿·全仓1006 passed·15 failed=HEAD基线同族零外溢·FSD读数逐项吻合·三件如实档采认·候STE验收链)
+- registry：未知版本；今日 registry 提交无变化
