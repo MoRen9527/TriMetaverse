@@ -1029,3 +1029,8 @@
 - CEO 15:0x 令「按①」：不升 CLI，维持 DS 面禁 MCP 工具纪律（切回 GLM 自动解除；升 CLI 2.1.337 选项搁置）。
 - BOD 15:05 全席广播（14 席·要求 ACK）：DS 面会话禁调 codegraph_*/playwright browser_*/web_reader 等 MCP 工具；结构检索改用 Grep/Read/Glob 原生。回执收集中（cos/cto/cfo/cpo/coo 已 ACK）。
 - 纪律载体：本账 §一二一/§一二二 + 记忆 ds-endpoint-mcp-block-incompat.md + scrub 工具 scripts/ops-local/scrub-mcp-blocks.py。BOD 自身同受约束（全局 CLAUDE.md codegraph 纪律 DS 面暂停）。
+
+### §一二三 n322 | 2026-12-07 15:15 | DEM-025 实施任务书 v1.0 呈批（COS 汇总·候 CEO 拍四件）
+- COS 呈：PM 草案 81ed12029（v0.1）汇总→`DEM-025 身份验证一期实施任务书 v1.0`（W50/pm-dem025-auth-implementation-charter-draft-20261207.md 在卷已验）。一期最小闭环=CEO 私钥签名授权信封+全席公钥验签（legacy 显式标注不阻断）；七交付物 D1-D7+八验收锚 A1-A8（负路径硬项含私钥入库=红/五字段篡改 5/5 拒/重放拒/scope 拒）；二期链上只留字段。
+- 候 CEO 四拍：①任务书生效（批前零动工）②时间闸挂载=老路+legacy 标注（PM 建议）③公钥册位=TriCompany/docs/authority/（建议·定谳权 CAO）④一期主体=只 CEO 单钥（多主体二期）。
+- 分工：实现 FSD/技术形 CTO/制度 CAO/部署 SDE/验收 STE。附带：PM 周评审发起位漏（自领·矫正链已立）；三裁 D-39 径裁知照（主持位 BOD 原形复位/CPO 代主持特例照录/池头 PM 改头 CPO 核）。
