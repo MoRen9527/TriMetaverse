@@ -7759,3 +7759,4 @@ leet\TriMMC\docker\.env（fade-daily-sweep.mjs:42）。根因=本机 cron 指向
 2533 · 巡检 tick（06:55·UTC 2026-12-07T22:55:57Z）——TMV 顶 06:40 watcher＝零新落卷；sg TC 顶仍 499cffe；007 值席组深施工中（夜班）。判静默。
 2534 · 巡检 tick（07:15·UTC 2026-12-07T23:15:56Z）——TMV 顶 07:00 watcher＝零新落卷；sg TC 顶仍 499cffe；007 值席组深施工中（夜班·接近晨班交班窗）。判静默。
 2535 · 巡检 tick（07:35·UTC 2026-12-07T23:35:56Z）——TMV 顶 07:20 watcher＝零新落卷；sg TC 顶仍 499cffe；007 值席组深施工中（夜班）。判静默。
+2536 · 巡检 tick（07:55·UTC 2026-12-07T23:55:57Z 前后）——**活体探针（sg 直连·root@47.245.122.61 只读）**：sg TMV 检出顶 fd4decde7（与本地同顶）；007 复建活体实证＝ipd-journal 末三录 02:10:58+08（stage1 过门·§一七八 对表一致）＋**INTELLIGENCE PRD v1 草稿在 sg 工作区未提交**（dem007-intelligence-prd-v1-20261208.md·CPO 面在途）；TC 落卷静态＝施工面在 sg 检出未提交态非死链。判静默（正常施工节奏）。
