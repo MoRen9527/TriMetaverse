@@ -1102,3 +1102,8 @@
 ### §一三六 n335 | 2026-12-07 20:09 | CEO 令：IPD 归拢 ipd/ 四文档+fade-008 按 TriRMC 实现写教程归卷
 - CEO 20:0x 令已派 RDT 两件：①IPD 归拢 `docs/training/ipd/` ×四标准文档（素材对号：beginner-course→beginner/usage-guide 422 行→product/双轨合流→deep-research/code-map 新绘·CASE 术语收附录·旧散篇退役改锚）②fade-008 撤销不拆裁量——**按 TriRMC 既有实现**为锚写教程（非只照设计草案），归 `docs/training/fade-008/` ×四标准文档（单文件内容并入·双形态注+027 暂缓注保留）。
 - 两件毕回执带 commit+清单+素材去向表。至此 training 目标结构=五主题文件夹（fade-001/tricompany-os/ipd/fade-008 已达标或在建·其余候窗）。
+
+### §一三七 n336 | 2026-12-07 20:17 | 件① IPD 归拢补漏闭（285ec0b·sg 顶亲验零残留）
+- BOD 复核抓漏：三旧散篇未随 6b3d4fb 删除（pathspec 限提交×rename 组合坑——git mv 删除半边在路径单外被排除·staged 滞留）。RDT 补笔 285ec0b（3 files −1576）推 sg 顶亲验：training 根旧三篇+CASE 术语零残留·只剩 docs/training/ipd 目录。**件① IPD 归拢至此全闭**。
+- RDT 工序修正自采：rename 批次 post-check 加 ls-tree 内容断言（原仅 ls-remote hash 级抓不住漏删）——教训自录（pathspec 限提交×rename=删除半边出单）。
+- 件② fade-008 施工中（TriRMC 既有实现活体验真为锚）候毕报。
