@@ -15,7 +15,7 @@
       "depends": [],
       "status": "done",
       "status_evidence": "TriRMC 7466f3c·80/80",
-      "status_updated_at": "2026-12-07T02:15:30+0800"
+      "status_updated_at": "2026-12-07T10:17:01+0800"
     },
     {
       "id": "C2",
@@ -27,9 +27,9 @@
       "depends": [
         "C8"
       ],
-      "status": "done",
-      "status_evidence": "3d48199",
-      "status_updated_at": "2026-12-07T02:15:30+0800"
+      "status": "pending",
+      "status_evidence": "候拆树派工（依赖 C8 已毕·可派）",
+      "status_updated_at": "2026-12-07T10:17:01+0800"
     },
     {
       "id": "C1",
@@ -41,9 +41,9 @@
       "depends": [
         "C2"
       ],
-      "status": "dispatched",
-      "status_evidence": "00:5x 派工令投 sg 指挥席（COS 续派）",
-      "status_updated_at": "2026-12-07T02:15:30+0800"
+      "status": "done",
+      "status_evidence": "sg dev（r-duty-fsd 主刀）",
+      "status_updated_at": "2026-12-07T10:17:01+0800"
     },
     {
       "id": "C3",
@@ -55,9 +55,9 @@
       "depends": [
         "C2"
       ],
-      "status": "dispatched",
-      "status_evidence": "同上",
-      "status_updated_at": "2026-12-07T02:15:30+0800"
+      "status": "done",
+      "status_evidence": "sg dev（同批）",
+      "status_updated_at": "2026-12-07T10:17:01+0800"
     },
     {
       "id": "C4",
@@ -69,9 +69,9 @@
       "depends": [
         "C2"
       ],
-      "status": "dispatched",
-      "status_evidence": "同上",
-      "status_updated_at": "2026-12-07T02:15:30+0800"
+      "status": "done",
+      "status_evidence": "eca1e39ac 08:58（CHO A 规则表+agent_readings 三键）",
+      "status_updated_at": "2026-12-07T10:17:01+0800"
     },
     {
       "id": "C7",
@@ -82,8 +82,8 @@
       "rollback": "overlay 行回退",
       "depends": [],
       "status": "pending",
-      "status_evidence": "SDE 运维线",
-      "status_updated_at": "2026-12-07T02:15:30+0800"
+      "status_evidence": "SDE 运维线（overlay）",
+      "status_updated_at": "2026-12-07T10:17:01+0800"
     },
     {
       "id": "C7b",
@@ -94,8 +94,8 @@
       "rollback": "systemctl disable+回原起法",
       "depends": [],
       "status": "pending",
-      "status_evidence": "SDE 运维线·与前置⑨同窗",
-      "status_updated_at": "2026-12-07T02:15:30+0800"
+      "status_evidence": "SDE 运维线（router 3333 守护化·候施工）",
+      "status_updated_at": "2026-12-07T10:17:01+0800"
     },
     {
       "id": "C5",
@@ -108,8 +108,8 @@
         "C1"
       ],
       "status": "pending",
-      "status_evidence": "候 C1 收口",
-      "status_updated_at": "2026-12-07T02:15:30+0800"
+      "status_evidence": "候 C1 收口毕=可派（依赖已满足）",
+      "status_updated_at": "2026-12-07T10:17:01+0800"
     },
     {
       "id": "C10",
@@ -123,7 +123,7 @@
       ],
       "status": "pending",
       "status_evidence": "候 C5",
-      "status_updated_at": "2026-12-07T02:15:30+0800"
+      "status_updated_at": "2026-12-07T10:17:01+0800"
     },
     {
       "id": "C6",
@@ -136,8 +136,8 @@
         "C5"
       ],
       "status": "pending",
-      "status_evidence": "候 C5+供给绿",
-      "status_updated_at": "2026-12-07T02:15:30+0800"
+      "status_evidence": "候 C5+供给绿（C7c GREEN=前置⑨已 GREEN·候 C5）",
+      "status_updated_at": "2026-12-07T10:17:01+0800"
     },
     {
       "id": "C9",
@@ -151,8 +151,8 @@
         "C10"
       ],
       "status": "pending",
-      "status_evidence": "队尾",
-      "status_updated_at": "2026-12-07T02:15:30+0800"
+      "status_evidence": "队尾（候 C5/C10）",
+      "status_updated_at": "2026-12-07T10:17:01+0800"
     }
   ],
   "owner_seat": "sg r-duty-fsd（C1–C6/C9/C10 施工）/ m-sde（C7 overlay+C7b router 守护化两运维件）/ cto（门禁）/ cos（交单与验收）",
@@ -179,6 +179,6 @@
     "by": "m-coo",
     "note": "C7b 独立成件入树（任务书 v1.7 5bc4e6261·CTO 核定·COS 00:18 知会）"
   },
-  "node_status_note": "节点账补建（COS 00:5x 指出 tree-op 缺 status 面=「施工断没断」不能从树上一眼读出的根因·本席面自领补）：items[].status 五态=done/dispatched/in_progress/pending/blocked；同步镜像 node-status.jsonl（逐节点一行·树协议节点账面）。",
-  "updated_at": "2026-12-07T02:15:30+0800"
+  "node_status_note": "节点账补建（COS 00:5x 指出 tree-op 缺 status 面=「施工断没断」不能从树上一眼读出的根因·本席面自领补）：items[].status 五态=done/dispatched/in_progress/pending/blocked；同步镜像 node-status.jsonl（逐节点一行·树协议节点账面）。 10:16 更新（COS 巡检断点实锚后）：C1/C3/C4 毕+扩面件 A/B/C7c 毕（C7c=前置⑨供给 GREEN）；C2/C5 等六件未派工（C2 依赖已满足可即派·C5 依赖 C1 已毕可即派）——本席即刻补派工令（C2/C5/C7b 三件同批·C6 候 C5·C10 候 C5·C9 队尾）。",
+  "updated_at": "2026-12-07T10:17:01+0800"
 }
