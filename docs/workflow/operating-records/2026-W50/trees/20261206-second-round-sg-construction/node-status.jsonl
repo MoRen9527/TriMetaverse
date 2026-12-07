@@ -7,5 +7,5 @@
 {"id": "C7b", "status": "done", "evidence": "05f379d5f checkpoint·四项全过（StartLimit 显式/EF/cwd+LISTEN/常驻）+供给绿复验零伤·回滚形在册", "updated_at": "2026-12-07T10:24:12+0800", "owner": "m-sde"}
 {"id": "C5", "status": "done", "evidence": "fsd-c5-c10-checkpoint·1868dcc+ae4bc13 推 sg bare ✓·白盒 16/16+198 绿零外溢（C5 含前置⑧ runner-state 归零）", "updated_at": "2026-12-07T10:35:44+0800", "owner": "r-duty-fsd(sg)"}
 {"id": "C10", "status": "done", "evidence": "fsd-c5-c10-checkpoint·1868dcc+ae4bc13 推 sg bare ✓·白盒 16/16+198 绿零外溢（C5 含前置⑧ runner-state 归零）", "updated_at": "2026-12-07T10:35:44+0800", "owner": "r-duty-fsd(sg)"}
-{"id": "C6", "status": "pending", "evidence": "候 C5+供给绿（C7c GREEN=⑨已 GREEN）", "updated_at": "2026-12-07T10:17:01+0800", "owner": "r-duty-fsd(sg)"}
-{"id": "C9", "status": "pending", "evidence": "队尾候 C5/C10", "updated_at": "2026-12-07T10:17:01+0800", "owner": "r-duty-fsd(sg)"}
+{"id": "C6", "status": "done", "evidence": "fsd-c6-c9-checkpoint·1c6a732+72c109a·点火闸实装+真缺陷修+断言接线·白盒全绿", "updated_at": "2026-12-07T10:56:52+0800", "owner": "r-duty-fsd(sg)"}
+{"id": "C9", "status": "done", "evidence": "fsd-c6-c9-checkpoint·7fa164f·M2-M7 全过+M1 零触·验收真跑候排工", "updated_at": "2026-12-07T10:56:52+0800", "owner": "r-duty-fsd(sg)"}

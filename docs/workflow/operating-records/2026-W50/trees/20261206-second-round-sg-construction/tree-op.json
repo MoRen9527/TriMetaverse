@@ -136,8 +136,8 @@
         "C5"
       ],
       "status": "done",
-      "status_evidence": "候 C5+供给绿（C7c GREEN=前置⑨已 GREEN·候 C5）",
-      "status_updated_at": "2026-12-07T10:17:01+0800"
+      "status_evidence": "fsd-c6-c9-checkpoint（TriRMC 1c6a732+TC 72c109a 推 sg bare ✓）：点火闸实装（test 态才闸·红=拒点火 fail-closed·六拒因具名）+TC 真缺陷修（run 累计键序 delta_cny→cost_cny→cost·原 cap_exceeded 永不触发）+preflight 断言接线（链段 1·红=exit 2）+记账轨 sha16 三 spawn writer",
+      "status_updated_at": "2026-12-07T10:56:52+0800"
     },
     {
       "id": "C9",
@@ -151,8 +151,8 @@
         "C10"
       ],
       "status": "done",
-      "status_evidence": "队尾（候 C5/C10）",
-      "status_updated_at": "2026-12-07T10:17:01+0800"
+      "status_evidence": "fsd-c6-c9-checkpoint（TC 7fa164f 推 sg bare ✓）：M2 幂等 skip 留痕+M3 pre-image 单命令回滚（sha256_16 验+篡改拒）+M4 execution_diff 纳 .shift-ade+M5 快照 run_id/dest_sha256+M6 OP 刷新+M7 W49 索引退休——M1 现绿零触·白盒 7 例+close 80/80·验收=rc.2 首收敛+12-13 周拍两次全绿（真跑候排工）",
+      "status_updated_at": "2026-12-07T10:56:52+0800"
     }
   ],
   "owner_seat": "sg r-duty-fsd（C1–C6/C9/C10 施工）/ m-sde（C7 overlay+C7b router 守护化两运维件）/ cto（门禁）/ cos（交单与验收）",
@@ -179,6 +179,6 @@
     "by": "m-coo",
     "note": "C7b 独立成件入树（任务书 v1.7 5bc4e6261·CTO 核定·COS 00:18 知会）"
   },
-  "node_status_note": "2026-12-07 值席更新：C2 done(3d48199 checkpoint 1e051539a)·C5 in_progress(kickoff 已发 FSD)·C7b done(05f379d5f·SDE 四项全过·COS 落账时戳见 updated_at)·余 pending（C7 overlay 候派确认/C10/C6/C9 候前置）",
-  "updated_at": "2026-12-07T10:35:44+0800"
+  "node_status_note": "2026-12-07 树全清：十一件全 done（C1-C10+C7b·COS 落账时戳见 updated_at）——候 COO 树收口票+rc.2 点火门三前置对表",
+  "updated_at": "2026-12-07T10:56:52+0800"
 }
