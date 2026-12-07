@@ -1647,3 +1647,13 @@
 - **拍瘦身方案（候呈 CEO·随报附）**：①**拍读机械化**（结构性解）——quota 读+阈值判定脚本本不需 LLM：机械跑 obs+阈值→breach 才唤醒席位报面·零 token 巡视且频率可升（1 分钟级免费）②BOD 席重启/压缩缩 208k ctx（状态已外置 obs jsonl·重启成本低）③拍频 5→15 分钟降档（机械告警在位后可选）。
 
 〔落款 2026-12-07T14:04:01+0800 现查·闸代填〕
+
+## 2026-12-07（周一）15:36-16:0x rc.2 收口挂账·cost-log 真值锚办结（COS 催办件）
+- **令源**：COS 15:36 催办——rc.2 收口挂账唯一候读数件（cost-log usage 零值·真值候 transcript/dsh 面差分锚）+cap 守面。
+- **★真值锚（dsh 面·server-side 实扫）**：run-dir 真位=**河源** `/srv/fleet/TriRMC/fade001-runs-fe2b/rc.2-ignite-20261207T040000Z`（SDE 卷注位正确）；dsh 会话集=`/home/fleet/.dsh/sessions/--srv-fleet-TriRMC-fade001-runs-fe2b-rc.2-ignite-20261207T040000Z--/` 7 sessions（zstd·envelope 形·usage 位=type:assistant/message·data.usage.camelCase）——**合计 228 msgs / in 499,880 / out 200,692 / cacheR 13,302,394 / cacheW 0 = 14,002,966 ≈ 14.0M 混合 token**（七会分列：1e5e 0.35M·6139 0.56M·8632 0.38M·ae67 0.63M·bd79 0.25M·e8a5 0.51M·f61d 0.07M·cacheR 主导）。
+- **cost-log 面差实锚**：5 entries 全 `delta_cny=null`（spawn env 无 DS key 的历史缺口形·stage 分布 plan_skill×1/无标×1/close_skill×3·04:14-04:44Z）——**零值面差定谳=记账侧缺口非零消耗**，真值以上段 dsh 面为准。
+- **cap_cny=10 核验**：rc.2 消耗约 **¥4 量级估算**（cacheR 13.3M×~0.2 元/M + in 0.5M×~2 元/M + out 0.2M×~3 元/M·DS 官方单价假设·汇率 7.1）→ **cap 未破 ✓**（token 主记法不折现金·¥ 仅 cap 核验用）。DS 余额现势 **70.49 CNY**（avail=true·server-side 抽键·值面零出机）——较 08:39 的 78.66 = −8.17/7.5h（含全席 14:52 后 DS 面消耗·rc.2 占其中小块）。
+- **窗态说明**：授权窗 11:48:07→15:48:07 已过期——但**点火已于 12:00 窗内完成**，事后核账不受窗过期影响（窗管点火门·不管核账）。
+- **归账**：COS 台账 2459 挂账销项锚=本条目+dsh 面读数；cost-log 侧真值回填候 SDE 面（脚本同法可复用）。
+
+〔落款 2026-12-07T15:41:39+0800 现查·闸代填〕
