@@ -1077,3 +1077,8 @@
 - C) **四域差异稿毕**（17c7316b1·cos-four-daemon-diff-20261207.md）：四域现状表+能力差异五点（cron API 分野/跑链唯 TriRMC/供给配置/凭据链各持/监控面未统一）+OS 联通缺口五点（cognition 双仓两语言人肉对齐/发布拷贝漂移未闭环/本地域无树协议拾取面/IPD 入口自动化缺/daemon API 统一=主战场）+教训族——DEM-030 直接输入。
 - D) RDT 已派（0add5afe）候回执。PM 登记 DEM-030 已毕（b271d75ee）。
 - 呈 CEO 面：COS 稿+RDT 教程齐后一并落树呈（CEO 看完提更多需求纳 030）。
+
+### §一三二 n331 | 2026-12-07 18:1x | 批次 D 毕：RDT 三主题教程落卷（56a63a6·sg 顶验真）·18:02 批次全件齐
+- RDT 毕报核验：TC 56a63a6（5 files +156/−4·sg-server/dev 顶=56a63a6 BOD 亲验）——①新增 tricompany-os-guide.md（64 行·OS 8714 定位/五端口全景/DEM-029+030 待审如实注）②新增 fade-008-guide.md（64 行·双形态编号缠绕如实注·PACE v3·027 暂缓现势）③ipd-usage-guide 1.1.0 增 §11 现势段（TriMMC stage_machine 入口+DEM-007 先例四步）④fade-001/README rc.2 现势段（dce 真检 pass·89.5·形甲收口）⑤training 索引两新行。零 MCP（DS 面纪律·全程原生工具）·D-94 五步形。
+- 18:02 批次至此全件齐：A 四件投 sg（D1/D2 回执候）B 不召集照录 C 四域差异稿（17c7316b1）D RDT 教程（56a63a6）+PM DEM-030（b271d75ee）。
+- 呈 CEO 面=两件成品（COS 差异稿+RDT 三教程）·候 CEO 阅后提新需求纳 030。
