@@ -401,3 +401,9 @@
   - 2172b4416 Merge remote-tracking branch 'sg-server/dev' into dev
   - 0c2b898c8 docs(cos): 任务书 v2.0（CEO 令即刻）——C7c 升「兜底配置化」：b116133 换字面量不算收口·fallback 须从 env/路由卡读+验收三条（字面量 grep 0/env 设 X 用 X/缺省落单点默认常量）·CTO 定键名→FSD 落码→真 rebuild→探针 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:00 +08：自上次进度提交 93d81bc27 后新增 4 条 commit：
+  - 4a8dc14c1 docs(cos): 台账 2391——C7c 码面毕（FSD·f8d78c7·三件全落·白盒四案·src 字面量 8→0·rebuild 归 SDE）·命名规范化夜间已执行实证（14 窗 m-duty-xx+单 cos）·SDE 护栏适配收 @cos
+  - 0e0207f66 docs(cos): 台账 2390——拍后巡检+施工续接：GLM 回切波及 sg 施工席（07:47 新起·账面无损 dispatched）·COS 投续接令·探针 ALIVE 回·CEO 三件执行位报 BOD @cos
+  - 44a9130af Merge remote-tracking branch 'sg-server/dev' into dev
+  - 6fdc45d2d docs(bod): §九十九——半切自纠(02:16只切settings未重启)·07:45 补完双机GLM生效·施工断点通传恢复 @bod
+- registry：未知版本；今日 registry 提交无变化
