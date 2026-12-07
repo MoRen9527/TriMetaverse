@@ -623,3 +623,8 @@
   - 9509500a2 docs(ledger): 台账 2453——巡检 tick·BOD busy 在途·候 14:00 锚
   - e64a9db42 docs(ledger): 台账 2452——巡检 tick·全线候态明确·节拍确认发 BOD
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @14:10 +08：自上次进度提交 e1b4fea98 后新增 3 条 commit：
+  - f32db163c docs(bod): §一一九——BOD 第四位非头号烧头·系数午窗失准·拍瘦身三选 @bod
+  - 1f3b8e2cb Merge remote-tracking branch 'sg-server/dev' into dev
+  - c9d9f9596 docs(cfo): BOD 烧头定谳——非头号（16.5% 第四位·前三 sde/cos/cto）·CEO 56→73 系 fiveh/weekly 混窗（真动 +3pt）·覆盖缺口（BOD 在 worktree 面）+系数午窗失准 3.4× 两发现·拍读机械化方案
+- registry：未知版本；今日 registry 提交无变化
