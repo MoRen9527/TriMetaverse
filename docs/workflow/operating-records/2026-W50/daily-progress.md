@@ -709,3 +709,11 @@
   - e10f41299 docs(pm): DEM-024 §七 终态勘正——A5 两笔在链(TMV f6e3e3240/TC 9201441)·DEM-024 生效
   - …另有 8 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:40 +08：自上次进度提交 53158ac42 后新增 6 条 commit：
+  - 65f3ffbd9 docs(ledger): 台账 2477——巡检 tick·18:00 闸余 85min
+  - 6f7663d03 docs(ledger): 台账 2476——DEM-007 派工形备妥（D1 需求说明书→D2 IPD 入口·18:00 闸）
+  - 4a55b2a85 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 3a42b29f5 docs(coo): 台账 1415——DEM-007 18:00 闸派工形落卷（两件树+风险四族护栏）
+  - 6ae829930 docs(coo): DEM-007 18:00 闸派工形落卷——两件树（D1 需求说明书 PM 形→D2 IPD 入口·依赖门槛）+派工令（风险四族护栏）+node-status 初值
+  - c5eb627aa docs(pm): 监督记录残留①终态——TriModel 对齐闭环（dev@59bb96e 与 sg 顶一致·备份 116 件在·只读参考位标注）
+- registry：未知版本；今日 registry 提交无变化
