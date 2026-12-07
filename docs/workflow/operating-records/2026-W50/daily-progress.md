@@ -568,3 +568,11 @@
   - 1f55ad0b4 docs(cfo): 周窗积分系数标定卷——1pt≈23.3M±2M 混合 token（双窗互证差 2%）·池≈23.3 亿·晨窗 10pt 缺口如实标注（候选 sg 非席位面）·剩余 31pt=1.7 个昨夜级夜航·晨间初判作废
   - 1765eae33 docs(cto): mrg-3并线gate复核裁定卷(有条件PASS·判据①单实现③mock单点④⑤联测✓·判据②三例红=C6/P10新严形fixture代际滞后非实现缺陷·族2案G/DP-057b=基线预存族·修法=fixture补version_tier对齐新严形非改实现·回滚锚revert a9f644f)
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:50 +08：自上次进度提交 fb38c1edd 后新增 6 条 commit：
+  - 29436e941 docs(ledger): 台账 2432——CFO 签发件出·限内·链态候 setFlag→12:00 点火
+  - 1478d6561 docs(cfo): rc.2 预授权签发件——run_id rc.2-ignite-20261207T040000Z·cap_cny 10.0·DS deepseek-flash 现金面·授权窗至 15:48:07+0800（CEO 批·12:00 点火）
+  - 3d6428e9d docs(ledger): 台账 2431——CTO 收照·值守形明确·链态照
+  - b9e3d723d docs(ledger): 台账 2430——★CEO 批到·rc.2 点火链启动（run_id 定·CFO 签发中·12:00 点火）
+  - e09f4529c Merge sg-server/dev (board sync 2026-12-07 11:4x b)
+  - 8d5287a01 docs(bod): §一一一——CEO 裁 rc.2 点火批·时点今日 12:00 @bod
+- registry：未知版本；今日 registry 提交无变化
