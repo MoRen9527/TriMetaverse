@@ -1,7 +1,27 @@
 {
   "project": "DEM-007-naming-rules",
   "prd_branch": "TriMetaverse/docs/workflow/operating-records/2026-W50/trees/20261207-dem007-ipd-gate/naming-rules-requirement-spec-20261207.md",
-  "current_stage": 1,
-  "history": [],
+  "current_stage": 2,
+  "history": [
+    {
+      "at": "2026-12-07T18:10:58Z",
+      "from": 1,
+      "to": 2,
+      "signer": "m-cpo",
+      "assertions": [
+        {
+          "name": "prd_version_signed",
+          "ok": true
+        },
+        {
+          "name": "test_set_ref_nonempty",
+          "ok": true
+        }
+      ],
+      "artifacts_ref": [
+        "TriMetaverse/docs/workflow/operating-records/2026-W50/trees/20261207-dem007-ipd-gate/dem007-intelligence-prd-v1-20261208.md"
+      ]
+    }
+  ],
   "created_at": "2026-12-07T10:10:22Z"
 }
