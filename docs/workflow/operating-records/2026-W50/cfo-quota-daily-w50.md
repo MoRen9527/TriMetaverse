@@ -1613,3 +1613,11 @@
 - **④⑤**：标定卷落 `trees/cfo-quota-calibration-20261207.md`+commit+push sg 腿；结果呈 BOD 转 CEO（建议：夜航限幅/错峰候裁+sg 面读数补位候办）。
 
 〔落款 2026-12-07T11:34:42+0800 现查·闸代填〕
+
+## 2026-12-07（周一）11:48 rc.2 预授权签发（CEO 批到·COS 签发令·限 11:57 出件）
+- **令源**：COS 11:47 签发令（CEO 批·BOD 转·令文「rc.2 点火批+12:00」）——run_id=**rc.2-ignite-20261207T040000Z**（12:00+08 点火·preauth 匹配面+score_engine 正则均合）。
+- **签发件**：`charter-staging/rc.2-ignite-20261207T040000Z/cost-preauth.json`——cap_cny=10.0·sha16=423d918ce078fae6（DS 7cdb·已对表面）·tier_note=DS deepseek-flash 按量现金面（探针实证在注）·issued/signed=**2026-12-07T11:48:07+0800**（现查）·expires=**2026-12-07T15:48:07+0800**（+4h 机械派生·授权期至 15:48）。
+- **门态**：stop_condition=cap_exceeded OR expired OR run_id_mismatch（照 v1 正身）；点火 12:00 在授权窗内 ✓。
+- **通知面**：出件即回 COS+CTO/SDE（12:00 点火消费面）。
+
+〔落款 2026-12-07T11:48:22+0800 现查·闸代填〕
