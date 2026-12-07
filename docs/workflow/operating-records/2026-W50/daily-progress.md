@@ -507,3 +507,15 @@
   - 5a984e405 Merge remote-tracking branch 'sg-server/dev' into dev
   - 3ac1b868d docs(ledger): 台账 2410——COO 三件派工令投递毕（C2/C5 投 sg m-duty-cos·C7b 投本地 m-sde）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:40 +08：自上次进度提交 bbfcb43f6 后新增 10 条 commit：
+  - 86d38ebb1 docs(ledger): 台账 2415——C6/C9 收尾波令投递毕·m-duty-cos 处理中（树已 dispatched）
+  - d1dda95a1 docs(coo): 派工令 C6/C9 两件(收尾波·「每段毕即核下一段派工令」条款触发)——C6 cost_preauth 接线(cap_cny·依赖 C5/供给绿齐)/C9 完美迁移六面(v1.6 扩面全量·验收=rc.2 首收敛+12-13 周拍两次全绿)·C9 毕=树全清→rc.2 点火门对表
+  - f5832f033 docs(ledger): 台账 2414——巡检 tick·COO 处理 C6/C9 令中
+  - 3b81daaa1 docs(ledger): 台账 2413——C7/C5/C10 done 归账·树剩 C6/C9·rc.2 前置⑧⑨绿
+  - d32337cea docs(cos): C5/C10 done 两面账落（fsd-c5-c10-checkpoint·1868dcc+ae4bc13·前置⑧ runner-state 归零毕·树剩 C6/C9）
+  - c97a075ac docs(cos): C7 done 两面账落（tree-op+node-status·018bed721 checkpoint·双轨演练一次过+三层新知识）
+  - 7e71f000b Merge remote-tracking branch 'sg-server/dev' into dev
+  - 3537f6f09 docs(cos): DP第二轮IPD节点11汇录——C5/C10毕+**C7b done采录(SDE面router守护化)**+C6/C9派工(1868dcc六面全落·真缺陷修白盒捕获P7断言生产从未落·v1.5消费戳后移ae4bc13·白盒c5c10-gates16例+fade001全族198绿)·链现势八done二dispatched一pending·C6四条C9幂等面kickoff
+  - 018bed721 docs(sde): C7 checkpoint——overlay 随轨双轨演练 done（三层教训正形化·session 粘模型新实锚·坑六落件）
+  - d8f833ff6 docs(fsd): C5/C10 checkpoint 卷——TriRMC 1868dcc（round_runner 六面+chain_runner retry/tri-source/派发卷·含 C5④ approval_chain 恒缺真缺陷修）+TC ae4bc13（v1.5 消费戳后移·白盒 16+3 例负路径案具名）
+- registry：未知版本；今日 registry 提交无变化
