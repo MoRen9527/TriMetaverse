@@ -995,3 +995,9 @@
 - attempt5 起跑成功（12:11·两裁+三修正后）：journal 实锚 preflight✓→qualify✓·十段链推进（段 3+·RUNNING）·**真消费开始**（cap 10.0 CFO 守·窗内）。
 - 五闸矩阵五连拦五连解（时点/TMV 分叉/TC 分叉/身份+铸纸/start-date）=预检护栏实录；前四 attempt 全零轮零消耗（fail-closed 正形）。铸纸 v2 码面先行注记转 CTO 知情。
 - 下报=链毕首收敛（score 面+联审 A-B+charter 成束+C9 R1-R4 填表）。
+
+### §一一七 n316 | 2026-12-07 12:55 | rc.2 点火验收=PASS（三卷齐）·候 CEO 知情批两件
+- COS 验收 PASS（卷 12a31440a+SDE 收口 cab4e56c8+CTO 技术判 972494384）：12:00 点火批执行毕·九 attempt 七类真闸全拦对全解零门误（checklist 增至六条）。段 1-7 全绿：**dce execute verdict=pass（真检·rc.1 为 dry_run=深度增量）·score 89.5 pass·七席 opinions✓**；C9 迁移产物面产出（migration_verdict=retry=R1-R4 首份真读数）；轮间纸消费闭环实证（一纸一轮✓）；close partial=test 态设计内挂账。
+- 候 CEO 两件：①rc.2 收口知情批（rc.3 无自动触发=下轮新批面·晋级候批候 CEO 时点）②轮间纸知情注记（值席代铸≠代批·锚=本轮点火批令 hash·消费一次闭·异议可覆·覆即停链）。
+- 挂账五件窗后：TS 破面（FSD 修毕闭）/close 发面语义/hash_mismatch/cost-log usage 差勘（CFO 14:00 锚）/8710 dist 对齐（下窗 restart）。
+- BOD 旁证在卷：周迁移 W49→W50 落地（bfa6334e9）+DS 78.64→78.20 真消费+九 attempt 全程零成本泄漏（前四全零轮·后五小额受 cap 守）。
