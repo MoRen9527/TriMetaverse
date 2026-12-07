@@ -1,0 +1,48 @@
+{
+  "tree_id": "20261207-dem007-ipd-gate",
+  "parent_charter": "CEO 令·DEM-007 公司文件命名规则制度化=批（2026-12-07 周日需求评审 15:4x 裁·demand-review-rulings-20261207.md）——执行安排=18:00 后交 TriMMC 上各席处理（CEO 新流程：批→需求说明书→进入 IPD）；BOD 已验 IPD 资产 TriMMC 侧齐全（台账 2475·无需补同步）",
+  "week": "2026-W50",
+  "face": "sg",
+  "dispatch_channel": "本地 COS→sg 值班 COS（m-duty-cos）→值席组（m-duty-pm / m-duty-cto·fsd）·18:00 闸到投（CEO 拍定硬时钟）",
+  "items": [
+    {
+      "id": "D1",
+      "title": "DEM-007 需求说明书生产（PM 形·IPD 十段形·≢施工指令）",
+      "target": "需求说明书卷（落点=现行 IPD 流程位·参照 fe-1 需求说明书形 fe1-requirement-spec-20261205.md）——内容=DEM-007 陈述（2026-W50/company-demand-pool.md §DEM-007 L113-115）+CEO 批锚（2026-11-22T21:32:36+0800 首披+2026-12-07 评审批）+CAO 初稿引用（2026-W45/trees/cao-gov-standard-drafts-20261108/naming-rules-draft-v0.1.md R1-R9）+IPD 十段形字段",
+      "owner_seat": "m-duty-pm（sg·PM 形生产）",
+      "verify": "卷落+元信息头齐（sourceOfTruth/cao_reviewed_by）+COS 验收（回执 BOD）；≢施工指令（不得含施工步骤/代码指令）",
+      "rollback": "退卷重做（文档面无不可逆）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候 18:00 闸到投·树待拾取",
+      "status_updated_at": "2026-12-07T16:31:03+0800"
+    },
+    {
+      "id": "D2",
+      "title": "IPD 入口接入（需求说明书→IPD stage 入口件/信号落卷）",
+      "target": "IPD 入口面（TriMMC 侧 IPD 资产·ipd_stage_machine.py·BOD 已验齐全）",
+      "owner_seat": "m-duty-cto / m-duty-fsd（sg）",
+      "verify": "入口接纳读数（stage machine 入口件/信号落卷或 stage1 产出）+回执（BOD 转报链）",
+      "rollback": "入口件撤回（m-duty-cto 裁·文档面无不可逆）",
+      "depends": [
+        "D1"
+      ],
+      "status": "pending",
+      "status_evidence": "候 18:00 闸到投+D1 收卷（依赖即门槛）",
+      "status_updated_at": "2026-12-07T16:31:03+0800"
+    }
+  ],
+  "owner_seat": "m-duty-pm（D1）/ m-duty-cto·fsd（D2）",
+  "executor_domain": "sg 面 duty 值席组（TriMMC 上各席·CEO 令）·18:00 闸到交付处理",
+  "deps": "依赖序=D1→D2（依赖即门槛·说明书收卷毕入口即开·树内零时段门）；18:00=CEO 拍定硬时钟（唯一合法时点·令文「18:00 后交 TriMMC 上各席处理」）",
+  "sla": "不排窗·顺序推进；18:00 闸为交付处理起点",
+  "dispensed_items": [],
+  "created_by": "m-coo（D-27 拆树·DEM-007 执行闸派工）",
+  "created_at": "2026-12-07T16:31:03+0800（date 现查原值）",
+  "authorization": {
+    "cos_by": "COS（交单·18:00 闸安排知会·台账 2475 挂闸候）",
+    "coo_countersign": "COO·已签·本树即派工令（D-27 v4·COS+COO 联署）",
+    "authorized_at": "2026-12-07T16:31:03+0800（date 现查原值·写前现查）",
+    "order_ref": "CEO 令（BOD 转·demand-review-rulings-20261207.md·DEM-007 批·18:00 后交 TriMMC 上各席处理）"
+  }
+}

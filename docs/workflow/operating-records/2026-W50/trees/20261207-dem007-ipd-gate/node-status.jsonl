@@ -1,0 +1,2 @@
+{"id": "D1", "status": "pending", "evidence": "候 18:00 闸到投·树待拾取", "updated_at": "2026-12-07T16:31:03+0800", "owner": "m-duty-pm(sg)"}
+{"id": "D2", "status": "pending", "evidence": "候 18:00 闸到投+D1 收卷（依赖即门槛）", "updated_at": "2026-12-07T16:31:03+0800", "owner": "m-duty-cto/fsd(sg)"}
