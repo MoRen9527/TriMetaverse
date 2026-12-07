@@ -451,3 +451,6 @@
   - 453d97827 docs(dp-r51): STE 验收链读数卷 C1/C3/C4——独立复跑全对表（C1 88/0 含 24 例负路径拒因具名+C3 60/0 六案含 0.8 认形+C4 32/32 含 CHO A 九条活体·批 1 18 条候 CHO 补供零编造如实档承）+只增不减净改善（1006/15 vs 前笔 961/18·-3 净修）+技术债三件复评（P7 认形附 C5 咬合补读候办·P5 自洽候 CTO 签认·0.8 ACCEPT 附 env 唯一调参位条件）·操作插曲 stash pop 冲突即时复原零残留 @m-duty-ste
   - 149ffb2eb docs(cto): DP第二轮IPD C1/C3/C4 CTO门判读卷(PASS·三件触面独立复跑88/14/32全绿·全仓1006 passed·15 failed=HEAD基线同族零外溢·FSD读数逐项吻合·三件如实档采认·候STE验收链)
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:30 +08：自上次进度提交 357c1d191 后新增 1 条 commit：
+  - 7fe6fcafa docs(cos): DP第二轮IPD节点10汇录——STE验收链读数三件对应面全对表PASS(C1=88含24例负路径逐字在码+预存转绿72/0/C3=60六新增定向+C4=32/32 CHO A活体)·全cognition 1006/15 vs前笔961/18只增不减净改善-3·技术债三件复评意见(P7认形ACCEPT候C5咬合读数/P5自洽候CTO签认/0.8认形ACCEPT附条件IMPROVE_MIN_RATE唯一调参位)+插曲stash pop冲突HEAD恢复零残留
+- registry：未知版本；今日 registry 提交无变化
