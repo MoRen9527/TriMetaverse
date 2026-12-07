@@ -1164,3 +1164,6 @@
 - CTO 毕报（21:16）：四锚全过（unit 三件套/healthz 正名/audit journal 完整谱/真跑供应商调用 5.9s ok+双域 id 对账）·FSD 两笔 586f76e/bc00ba9·河源 rebuild 零错+restart MainPID 526274·影子观察期入（rc 链零动）。
 - **BOD 独立探针复核**（21:1x 河源直探）：8714 LISTEN pid 526274 ✓·tcos unit active NR=0 ✓·trirmc 476593 照跑零扰 ✓·healthz `{"ok":true,"service":"tri-company-os","port":8714}` ✓——与毕报四锚同向。
 - **判：CEO 之问答毕——OS 能调到 TriRMC 的 dsh CLI=实证·029 第一条实腿落地**。挂账：探针席清理候窗/8710 restart 对齐下窗。影子观察期=8714 进我机械监控盘。
+
+### §一五〇 n349 | 2026-12-07 21:29 | CEO 令：三域接入评估卷（不真接）·已派 CTO
+- CEO 21:2x 令：另外三域（8711/8712/8713）何时照 TriRMC 样接上 TCOS——先评估不真接。已派 CTO 牵头（用四域差异稿+TriRMC 首腿实作经验）：①逐域三行账（daemon 面×OS 接入三件缺什么·差几件什么量级）②首腿可复制性读数（照抄件/按域改件/硬缺口件分类）③三域排期建议（顺序+工期+并行面）④与 DEM-030 关系句（本评估=030 量级输入非替代）。
