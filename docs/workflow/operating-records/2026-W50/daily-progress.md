@@ -659,3 +659,8 @@
   - 82f026699 Merge remote-tracking branch 'sg-server/dev' into dev
   - 2d8dc0c60 docs(cfo): rc.2 cost-log 真值锚办结——dsh 面 7 sessions 14.0M 混合 token（cost-log 5 entries 全 null=记账侧缺口实锚）·cap_cny 10 未破（~¥4 量级估）·DS 余额 70.49
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:00 +08：自上次进度提交 056d2a637 后新增 3 条 commit：
+  - 0750bdfd3 docs(ledger): 台账 2463——巡检 tick·落卷连续·挂账四件候窗
+  - 4418d5570 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 27336252e docs(sde): rc.2 收口卷 §五补成本结算件指针（cost-settlement 另产件正形·原 log 零动·COS 挂账销）
+- registry：未知版本；今日 registry 提交无变化
