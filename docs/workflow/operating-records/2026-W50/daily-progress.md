@@ -533,3 +533,9 @@
   - 1a5ab608a docs(cos): DP第二轮IPD树收口票——C6/C9 done·11 items全done树全清·随机抽验C9 weekly_plane六面锚grep 8·rc.2点火门三前置对表(①C6毕✓②CFO件归档候面非阻③CEO批候面)·零擅签
   - 069982a17 docs(fsd): C6/C9 checkpoint 卷——TriRMC 1c6a732（checkCostPreauth 点火闸实装·test 态闸+回退锚）+TC 72c109a（C6 三面修+preflight 接线+writer sha16）+TC 7fa164f（C9 M2–M7 六面）·真缺陷修双实证（cap 累计键+approval 恒缺族随前卷）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:10 +08：自上次进度提交 46afe83d4 后新增 4 条 commit：
+  - 70fdf39e8 docs(ledger): 台账 2422——CFO 预授权备件毕·三态·探针毕转 CFO 对表增环
+  - 0547fe2a0 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 00bef2e76 docs(cfo): rc.2 预授权模板备妥（v1 正身对拷·cap_cny 照签·rc.1 面差教训嵌占位·签发前置=spawn 实证对表+点火时点）+ 日报条目
+  - db107977b docs(ledger): 台账 2421——BOD 收讫转呈毕·候件链盯催照
+- registry：未知版本；今日 registry 提交无变化
