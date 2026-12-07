@@ -44,7 +44,9 @@ joint_review=debug 执行子态（round_runner L35-36）——rc.2=test 态跑�
 
 ## 五、成本面
 
-cost-log=5 entries usage 字段零值（面差候勘）·真值消耗=CFO 14:00 差分锚面（段3×1+段7×1 spawn 已耗）·cap_cny=10.0（CFO 件 1478d6561·授权窗真值见原件 expires_at 字段）。
+cost-log=5 entries usage 字段零值（面差候勘）·真值消耗=CFO 差分锚面（段3×1+段7×1 spawn 已耗）·cap_cny=10.0（CFO 件 1478d6561·授权窗真值见原件 expires_at 字段）。
+
+**结算件（2026-12-07 补·COS 挂账移交·CFO 回填正形=另产件不动原 log）**：`run-dir/cost-settlement.json`（2850B）——真值 TOTAL msgs:228 in:499880 out:200692 cacheR:13302394 cacheW:0·7 会分列全在·来源链（dsh session 集路径+脚本 sha16 da5a4ee1+commit 56e87d4bf+扫描时点）+被勘对象（cost-log 5 行 null=缺口实锚·历史冻结原则）。**原 cost-log.jsonl 零动**（审计原始性保）。cost-log 零值面差候未来 spawn env 补 key 后根治（挂账在案）。token 四分列不折现金（CEO 11-23 口径）。
 
 ## 六、修正自领汇总
 
