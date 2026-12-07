@@ -1120,3 +1120,10 @@
 ### §一四〇 n339 | 2026-12-07 20:32 | CEO 令：TriRMC 接入现状勘补 tricompany-os 四卷·RDT 已派
 - 背景：BOD 20:2x 答 CEO「OS 教程未参考代码」——OS 现无实现卷（code-map 如实注指路形）·TriRMC 唯一连接案例被点名未展开。CEO 令：派 RDT 勘补，**不止代码·四卷同步**。
 - 追令要点：①先实勘 TriRMC 接入面真源读数（连接端点/注册/心跳/派发/鉴权形/键名值面零出/代码锚/运行佐证——「连上」实为何链路如实写清）②四卷同步（code-map 现势段撤候批注/product 表更新/deep-research 候补项改已毕/beginner 误区表勘正）③硬约束：实勘锚带路径端口键名·零方案预写·029 候批注保留·零 MCP·ls-tree 断言。
+
+### §一四一 n340 | 2026-12-07 20:36 | 全量归拢毕核验（a72cf8c·sg 顶=22 主题目录零散篇）·tri-check 抽验候窗
+- RDT 全量归拢毕报核验：TC a72cf8c（80 files +945/−506·sg 顶亲验）——**training 根=README+22 主题目录·旧散篇零残留·LearningToPractice 清零**。
+- 22 夹清单：fade/（总论新立·裁量=协议级通识不并 fade-001）/fade-001~008/011/012/ipd/tricompany-os/project-onboarding/ceo-demand-to-discovery/ceo-cos-rdt-collaboration/chief-hrms-enablement/employee-source-kit-cli（LearningToPractice 三件随迁含 html）/engineering-course-teaching-pattern/run-discovery-stage-automation/source-doc-sync-fade/training-source-allocation。
+- 要点：18 根散篇全迁移零丢失·薄卷 33 只如实注「候扩勿注水」·封存档三篇（002/003/006-deep-dive）归档迁移保冻结形（报备偏差）·相对链修复 14+ 处·README 22 条全刷。
+- 候窗项（如实）：RDT session-body 源侧指针两处（合同面非本批域）/fade-002/003/006 文件名 01-04 前缀未去（候令面）。
+- 候窗抽验：tri-check 类全卷齐套性抽验（22 夹×四文档逐夹点验）量大候窗·本拍以根级+抽样为准。
