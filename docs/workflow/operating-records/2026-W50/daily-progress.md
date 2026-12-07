@@ -814,3 +814,12 @@
   - 5c9b01eec Merge sg-server/dev (board sync 2026-12-07 20:4x)
   - 66dc5bf06 docs(bod): §一四四——接通评估令·rc.3 影响面定谳 @bod
 - registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @21:00 +08：自上次进度提交 c3d4270ed 后新增 7 条 commit：
+  - 917e1c988 docs(ledger): 台账 2495——TCOS 接通线启动（CEO 批·FSD/SDE 派工双发·四锚验收候）
+  - f9063f877 docs(bod): §一四八——CEO 批 TCOS 接通照执行 @bod
+  - 5e8b30d15 docs(cto): TCOS 补节落卷
+  - 9ed3c5a0d docs(bod): §一四七——补节毕·四跳全实现·真跑锚随卷候批 @bod
+  - c307e3310 docs(cto): TCOS 评估卷补节（执行器→dsh 调用链逐跳核验·最小增项一行+真跑锚）
+  - 46386e5d7 Merge sg-server/dev (board sync 2026-12-07 20:5x)
+  - 563dc2a48 docs(bod): §一四六——CEO 追问 dsh CLI 调用链转 CTO @bod
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
