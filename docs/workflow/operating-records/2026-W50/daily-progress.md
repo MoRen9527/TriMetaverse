@@ -425,3 +425,10 @@
   - fba75ce12 docs(cos): 台账 2394——供给红晨读收口：第六层=8710 进程内嵌 client 库 Node 模块缓存（六层码修未生效根因·restart trirmc 已令）·另两真因=首拍 404 路径形+3333 缺 GLM_API_KEY（drop-in 补） @cos
   - ad311c77f docs(cto): 供给红定位收口落卷（8710 模块缓存旧码+首拍 404+GLM key 缺）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:50 +08：自上次进度提交 440361d82 后新增 5 条 commit：
+  - ecf5cd999 docs(bod): §一〇一——烧头定谳本地在役任务流·周窗池反推 2.5-3.3 亿·看门狗关拉成本事实 @bod
+  - 99a3029ac docs(cfo): 烧头定谳卷——08:30 后=本地班组在役任务流（非闲置）·m-cto 5.4 残留至重拉·08:30 后 5.4 全灭·看门狗关拉成本事实供 CEO 裁决·周窗池初步反推 2.5-3.3 亿 token
+  - 1d72f027d docs(bod): §一〇〇——GLM 周窗急警 63% 双源一致·CFO 512k/读数件/标定收讫·sg 静默侦察·候裁三选 @bod
+  - 5eedc3426 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 4b1331a48 docs(cfo): CEO 裁决执行三件落卷——窗 512k 已切（备份+解析门）·quota 观测件交付 BOD（实跑验活）·★周窗 62% 实况警报（21pt/h·外推 ~10:30 耗尽）·标定形定稿
+- registry：未知版本；今日 registry 提交无变化
