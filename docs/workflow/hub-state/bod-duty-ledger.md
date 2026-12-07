@@ -1333,3 +1333,11 @@
 - 009/021/023 COS 段位档：009=义务面毕（793b1b64d+c99b03d8e 联署）候 12-08 正拍收口｜021=IPD 轨 stage1 走起（8203e5657 接纳卷）候 CTO 面｜023=PM 主办（21 支清点+合入链工具化）候报面。
 - 教训再证（不新增）：relay 毕≠开工（信到箱≠信到人第三现·正形=notify 后必跟唤醒）。
 
+
+### §一七八 · ★007 stage1 过门达成（2026-12-08 02:2x @bod·CEO 令盯到位即报）
+
+- **stage1→2 INTELLIGENCE 过门（02:10:58+08）**：两断言实读 ok（prd_version_signed+test_set_ref_nonempty）·signer=m-cpo·artifacts=PRD 卷 dem007-intelligence-prd-v1（命名规则制度包 v1·验收七件=test set·v1.0.0 签发）·守护栏四族恪守·FSD 零红面。锚=4f99439ca/33e6f3125（ipd-state.json+ipd-journal.jsonl）。
+- **BOD 两腿补链全录**：①01:44 直发 CPO 开工令（破「挂账未开工」）→CPO 产品面办结三件备齐；②02:0x 直发 FSD 段机推进令（D2 形执行腿）→advance 落地。
+- **双 commit 异常已验**：同题双 commit=分叉线**单次 advance 双录**（非双执行——state 现役 history 仅一条·journal 三事件=门/进/回执设计内）；叉线清理注记已递 sg m-duty-cos（收敛勿丢事件）。
+- 下段=2→3 DESIGNING 候 CTO 面段作业（design_doc+nine_faces+codegraph·021 同面可批处理）——候 COS 面续驱动。
+
