@@ -46,6 +46,18 @@
 | CFO 预授权件 | 候（CFO·cap_cny 预授权） |
 | CEO 批 | 候（点火=CEO 保留） |
 
+### §四之二 · rc.2 点火链 checklist 九项（原八项+CTO 令增步·CTO 三件判 2418）
+
+1. 供给绿（⑨·C7c/C7b 复验零伤）✓
+2. spawn model 实证（点火前探针·maxTurns=1 → loop_end=done ∧ delta_len>0）——候
+3. CFO 预授权件（cap_cny）——候
+4. **★setFlag test（CTO 令增步·防漏闸）：SDE/值席 setFlag test 明列 checklist 一步——点火闸 test 态才闸认（机制本意）·漏 setFlag→闸不活→preauth 不验=假跑**
+5. 树收口票 ✓（本卷 §二）
+6. 树全清 ✓（11/11）
+7. C9 验收双跑（rc.2 首收敛+12-13 周拍两次全绿）——rc.2 后续面
+8. 版本差并线（9 笔 diff 对表·CTO 对表单→COS 排窗〔域径裁〕→FSD 并线→CTO 复核）——候单挂账
+9. CEO 批（点火=CEO 保留）——候
+
 ## §五 · ADR
 
 - **ADR-1（状态=树收口）**：11/11 全 done·COO 收口票签出（抽验 C9 四读过）→余 rc.2 点火门三前置。
