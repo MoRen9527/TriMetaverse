@@ -1017,3 +1017,10 @@
 - 形件：schtask **BOD-Quota-Watch**（每分钟·VBS 无窗 D-29 正形）→ .fade/bod-quota-watch.ps1 → glm-quota-obs.mjs → watch.log+state.json。**仅新穿越报**（W80/W90/H70/H90 上行穿越·持续态 breach=true 不重报防骚扰）·当前基线 weekly 73/fiveh 7 已播种。
 - breach 唤醒接线：crossing→无头一键 claude（bod-quota-wake）→SendMessage bod+m-cfo 按路由表报——**通道已验**（bod-quota-wake-probe→m-cfo probe OK 14:15 CFO 回执）。
 - CEO 13:55 停 LLM 拍维持；本形=纯机械零 token 常巡（1 分钟级）+事件才耗（每 crossing 一次无头小会话）。监控恢复完成。
+
+### §一二一 n320 | 2026-12-07 15:05 | CFO 422 定谳：DS 端点拒收 mcp_tool_* 块·三轮修复成功（cfo 15:00:50 ALIVE）
+- **根因**：Claude Code 把 MCP 工具调用/结果存为内容块 `mcp_tool_use`/`mcp_tool_result` 并在历史重放时原样上线；DS anthropic 端点反序列化器只认 text/image/document/thinking/server_tool_use/tool_use/tool_result/web_search_tool_result/web_fetch_tool_result/tool_addition → 窗口含此类块即 422（messages[25]）。毒块来源=cfo 今晨 08:16（GLM 时代）用 webReader 读 bigmodel FAQ；GLM 宽容收，DS 严格拒。
+- **修复三轮实录**：①type 就地改写 mcp_tool_use→tool_use 不够（下一轮 422 换 mcp_tool_result）②mcp_tool_result→tool_result 仍不够（wire 端仍按 MCP 工具名重发 mcp 变体）③**正形=整块置换为 text 占位**（tool_use 块+配对 result 双清·5 块：37578/37579/38708/38818 内）→ 15:00:30 看门狗重拉→15:00:50 ALIVE·上下文保留。
+- 安全措施：修复前备份 .fade/seat-transcript-archive/6c40e264-m-cfo-pre-mcpfix-20261207T1450.jsonl（md5 对表 01ddca36）；脚本入库 scripts/ops-local/scrub-mcp-blocks.py。
+- **系统性警示（全席）**：DS 面现役期间**一切会话禁用 MCP 工具**（codegraph_*/playwright/web_reader 等）——用一次该会话下一请求即 422 砖化。含 BOD 自身：全局 CLAUDE.md 的 codegraph 纪律在 DS 面暂停执行。受染存量：BOD 两个旧会话文件（7184895f 8 块/e887ddf3 2 块·休眠中·resume 前须先 scrub）；现役 14 席+本 BOD 会话已验干净。
+- 候 CEO 可选项：CLI 升 2.1.337（未知是否修 wire 形）+或维持「DS 面禁 MCP」纪律待切回 GLM。
