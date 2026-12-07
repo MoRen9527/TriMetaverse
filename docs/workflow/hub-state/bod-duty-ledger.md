@@ -990,3 +990,8 @@
 - 勘时序：我 12:03 转呈「候 CTO 裁」已陈旧——CTO 12:01 已裁**形 a**（runner-state 重置：writeRunnerState 一次写+读回断言+journal 留痕·形 b 不采保 rc.1 同形 compare 面）·直发 SDE。12:04 二报：两裁毕（形 a✓+代推 B 件 3a10989f→origin/dev✓·SDE 窗内代推授权）——**attempt3 进行中**（fail_streak 重置起算·窗至 15:48·run_id/签发件复用）。
 - checklist 增三条护栏（±0s 严格时点/点火前工作副本随 origin/双仓检出 hash 须 origin/dev 祖先）——三拦皆预检正形护栏屡拦屡解。
 - BOD 拍面候首收敛读数；attempt3 若停 COS 即续报。
+
+### §一一六 n315 | 2026-12-07 12:15 | rc.2 attempt5 真跑（12:11）——真消费开始·五闸五拦五解实录
+- attempt5 起跑成功（12:11·两裁+三修正后）：journal 实锚 preflight✓→qualify✓·十段链推进（段 3+·RUNNING）·**真消费开始**（cap 10.0 CFO 守·窗内）。
+- 五闸矩阵五连拦五连解（时点/TMV 分叉/TC 分叉/身份+铸纸/start-date）=预检护栏实录；前四 attempt 全零轮零消耗（fail-closed 正形）。铸纸 v2 码面先行注记转 CTO 知情。
+- 下报=链毕首收敛（score 面+联审 A-B+charter 成束+C9 R1-R4 填表）。
