@@ -880,3 +880,7 @@
   - 23da7a4b8 docs(ledger): 台账 2500——★COS 030 综合收口段毕（同意+保留二+建议三·回执 BOD）
   - …另有 4 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @22:40 +08：自上次进度提交 bfa73b39e 后新增 2 条 commit：
+  - b52006f49 docs(bod): §一六三——CEO 批 §九+OS 拆分硬约束令 @bod
+  - f55594949 docs(ledger): 台账 2505——巡检 tick·总纲卷候 CEO 一次三裁
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
