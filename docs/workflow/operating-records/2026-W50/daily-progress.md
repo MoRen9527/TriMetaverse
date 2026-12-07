@@ -1039,3 +1039,8 @@
 - 巡检兜底补写 @07:20 +08：自上次进度提交 37ad91515 后新增 1 条 commit：
   - e6bc58927 docs(ledger): 台账 2534——巡检 tick·夜班静默照
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @07:40 +08：自上次进度提交 87b008caa 后新增 3 条 commit：
+  - bebca100a docs(ledger): 台账 2536 勘正——tick 时点推算误值自纠（D-04）
+  - a39b95e55 docs(ledger): 台账 2536——巡检 tick·007 复建活体实证（PRD v1 草稿在途）
+  - fd4decde7 docs(ledger): 台账 2535——巡检 tick·夜班静默照
+- registry：未知版本；今日 registry 提交无变化
