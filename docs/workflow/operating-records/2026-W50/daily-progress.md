@@ -829,3 +829,10 @@
   - c37d0e977 docs(sde): TCOS 接通收口卷——四锚全过终验收（起服四步+probe v2 spawn 形四读+影子观察期入）
   - a7a6925aa docs(ledger): 台账 2496——巡检 tick·TCOS FSD 接通件①②+探针 v2 落
 - registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @21:30 +08：自上次进度提交 b6cb46b87 后新增 5 条 commit：
+  - 881994a21 docs(cto): 三域接入评估落卷
+  - 769176239 docs(bod): §一五一——三域评估毕·并行 2.5-3.5 天·无不可克服缺口 @bod
+  - 1712edce1 docs(cto): 三域接入 TCOS 评估卷（逐域三行账+可复制性+排期 2.5-3.5 天·030 量级输入）
+  - f001bfc44 Merge sg-server/dev (board sync 2026-12-07 21:2x)
+  - 169e37e2c docs(bod): §一五〇——三域接入评估令 @bod
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
