@@ -43,7 +43,7 @@
 | DEM-025 | 需求 | 员工/CEO 身份验证机制（一期私钥公钥签名授权信封·二期区块链账户私钥·PM 设计 v0.1 d84944e1d·一期主体=CEO 单人·公钥入仓 docs/authority/） | BOD（CEO 01:17 令转） | 2026-12-02 | **入池待审·CEO 令直立项**（实施任务书候编·~200 行·序=schema+双工具→公钥入仓三席先接→legacy 标注→CAO 入册+Registry）；【12-06 周日评审·补开晚场·CPO 裁】in-progress·CEO 直立项已批·进实施任务书编制·纪要=W50/cos-demand-review-agenda-20261206.md §二 |
 | DEM-027 | 需求 | **fade-008 标准化实现**（治理闭环从纸面协议→程序化执行器：PACE 四段+树协议 §8 六节点全程序强制·node-status.jsonl 机器记·超时催办机器发·缺节点拒收口·fade-001 任务书直挂入口） | BOD（CEO 23:56 令转） | 2026-12-03 | **入池待审**（设计草案 v0.1 已落 trees/fade008-standardization-20261202/·12-03 内呈 BOD 转 CEO 审·CPO 牵头设计/CTO 技术方案候评审·不影响 119 条收尾与点火主线·批前零动工/只读勘已做）；【12-06 周日评审·补开晚场·CPO 裁】in-progress·设计进·实施候 CEO 批输入包（DEM-022 并入一期范围）·纪要=W50/cos-demand-review-agenda-20261206.md §二 |
 | DEM-028 | 需求 | **跨域常驻会话底座·多供应商**（重大项目·与 fade-008 分离：各域 daemon + dsh/claude code/codex cli 多供应商真常驻会话·跨域 harness+多供应商玩法·executor=域×供应商矩阵） | BOD（CEO 12-04 06:3x 定调转） | 2026-12-04 | **解冻·IPD 首个实战项目（CEO 10:4x 令）**：①第一主线=先把 IPD（含 fade-008 填肉）梳理成可执行项目流程（CPO 牵头·十阶段×产物×门×席位表）→DEM-028 为 IPD 首战（DISCOVERY 起全程·练手验证 IPD）②小型 DEM-028=TriRMC 单域版 OS（编排抽离+daemon 降本地域+驱动 dsh·CPO 产品面定义中/施工量候 CTO）③施工方=TriMMC 席组跨域施工（本地不参与）·评估稿候两席合呈 BOD 转 CEO 定施工令（冻结 10:3x 解除）；【12-06 周日评审·补开晚场·CPO 裁】deferred·维持冻结候 CEO 令·纪要=W50/cos-demand-review-agenda-20261206.md §二 |
-| DEM-029 | 需求 | **四域 daemon 与 TriCompany OS 联通**（TriRMC/TriRLC/TriMMC/TriMLC 全部联通后·统一规划催办/治理类机制；现只有 TriRMC 连上 OS） | BOD（CEO 2026-12-07 补审会令转） | 2026-12-07 | **入池待审**（候周日评审四态裁·批前零动工）；**关联 DEM-006**（暂缓等它——四域联通前催办/治理类机制统一规划不启动）；详情节见卷尾 |
+| DEM-029 | 需求 | **四域 daemon 与 TriCompany OS 联通**（TriRMC/TriRLC/TriMMC/TriMLC 全部联通后·统一规划催办/治理类机制；**四域现均未连 OS 活体**·TriRMC 码面已嵌骨架候启用——勘正注见详情节） | BOD（CEO 2026-12-07 补审会令转） | 2026-12-07 | **入池待审**（候周日评审四态裁·批前零动工）；**关联 DEM-006**（暂缓等它——四域联通前催办/治理类机制统一规划不启动）；详情节见卷尾 |
 | DEM-030 | 需求 | **IPD、FADE 协议与 TriCompany OS 的统一规划**（需求评审定时器机制〔8713 daemon 周日 14:00 触发器+每日 17:00 监控·demand-review-trigger.mjs〕纳入规划范围） | BOD（CEO 2026-12-07 需求补审会令转） | 2026-12-07 | **入池待审**（批前零动工）；**关联 DEM-027**（fade-008 标准化·已暂缓并关联本件——本规划实施完再评估 027）；背景=与 DEM-029 四域联通同属一盘·规划先行；详情节见卷尾 |
 
 ## 教训区（教训条目一览·CEO 扫描面）
@@ -376,7 +376,8 @@
 
 ### DEM-029 四域 daemon 与 TriCompany OS 联通
 
-- **来源**: CEO 2026-12-07 补审会令（BOD 转）：现只有 TriRMC 连上了 TriCompany OS；四域 daemon（TriRMC/TriRLC/TriMMC/TriMLC）全部联通后，再统一规划催办/治理类机制（DEM-006 暂缓即此因）。
+- **来源**: CEO 2026-12-07 补审会令（BOD 转）：四域 daemon（TriRMC/TriRLC/TriMMC/TriMLC）全部联通后，再统一规划催办/治理类机制（DEM-006 暂缓即此因）。
+- **勘正注（BOD 令·2026-12-07 晚·规划前提级）**: 令源背景原句「现只有 TriRMC 连上了 TriCompany OS」**不成立**——RDT 实勘（河源活体+码面双证·BOD 核）：**四域 daemon 均未与 OS 活体连接**（河源 8714 无监听／SINK=OFF／进程 env 零 OS 族键）；TriRMC **码面已嵌 OS 单域版骨架**（`src/os/` 11 件·8714 定义）候启用/改造。锚=RDT 勘补卷 tricompany-os code-map 1.1.0（TC `a72cf8c`·sg 顶在链）+§一四二。本项规划前提以勘正后口径为准。
 - **需求陈述**: ①四域 daemon 全部接入 TriCompany OS（OS 面=员工注册/调度/能力路由/派发/成本/审计·端口 8714）；②联通达成后统一规划催办/治理类机制（DEM-006 属之）；③接入口径（注册/健康检查/派发面/断链兜底）候技术方案定。
 - **验证三问**: 谁会买=CEO（四域统一治理面）+COS/COO（催办/治理机制的前提）；为什么现在买=仅 TriRMC 一域接入·跨域治理无法统一；最小版本=四域 daemon 注册+健康验收口径统一（候 CTO 方案）。
 - **关联**: DEM-006（催办定时器化·暂缓等本项）／DEM-028（跨域常驻底座——OS 相邻但非同一件）。
