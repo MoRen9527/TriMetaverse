@@ -761,3 +761,8 @@
 - 巡检兜底补写 @19:00 +08：自上次进度提交 1bac992cd 后新增 1 条 commit：
   - 2821f000e docs(ledger): 台账 2486——巡检 tick·余三件 53min 候读数·再候一拍判
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:20 +08：自上次进度提交 0d9c251d7 后新增 3 条 commit：
+  - f0544ce51 docs(ledger): 台账 2488——拾取断链定谳+补投三件毕（021 P1→cto·009/023→pm·逐件 capture 验证）
+  - a25c3c00f docs(coo): 台账 1416——18:02 批次余三件拾取断链督办判读（活体三面证据+Enter 吞噬疑+owner 分工提示）+DEM-007 D2 节点账同步 done
+  - ee28106a9 docs(ledger): 台账 2487——巡检 tick·余三件 73min 催办证据条转 COO
+- registry：未知版本；今日 registry 提交无变化
