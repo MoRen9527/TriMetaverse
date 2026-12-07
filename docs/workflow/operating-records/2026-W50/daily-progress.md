@@ -889,3 +889,10 @@
   - 920dacc4a docs(bod): §一六四——总纲卷终形毕·030 线收束 @bod
   - 13e800657 docs(cpo): 030 总纲卷 §9.6 CEO 批+硬约束落卷——OS 单独部署终态+dsh 手脚不绑死 TriRMC（配置化·解得开）+验收锚 A9-1/2/3 机械可判
 - registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @23:00 +08：自上次进度提交 17708a20c 后新增 5 条 commit：
+  - f554e0407 docs(ledger): 台账 2506——巡检 tick·总纲卷补段+git 收敛照录
+  - dd94a7f34 docs(bod): §一六六——git 收敛 6dac11da7+主检出 staged 残雷拆解(§2.1 保全) @bod
+  - 6dac11da7 Merge sg-server/dev (board sync 2026-12-07 22:55)
+  - 051c3995b docs(cpo): 030 总纲卷 §2.1 IPD 大白话摘要补段——规则脑迁 OS/手脚留 cognition·DEM-007 场景对照·金句照录（CEO 22:4x 补令·BOD 拟稿原文）
+  - 4407b42e0 docs(bod): §一六五——IPD 摘要补丁令 @bod
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
