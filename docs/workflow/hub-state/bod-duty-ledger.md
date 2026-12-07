@@ -1006,3 +1006,9 @@
 - CEO 13:49 令：「知情照录，rc.3 等我通知」——rc.2 收口知情批+轮间纸注记=照录✓（转 COS 13:5x）；rc.3 晋级候 CEO 通知无时点。
 - 89.5 分构成（BOD 直读 run-dir score.json+subjective-score.json·河源 13:5x）：total=**89.5**=machine **41.0**/41＋collection **24.0**/24＋subjective **24.5**/35（引擎 2.0.0·rubric 2.3.1 fda49704·verdict=pass·与 rc.1 同值）。**客观=65/65 满分；主观 24.5/35 为 auto-backfill**（judge_faces.subjective=auto-backfill·非七席现评）——七席联审本轮未真跑（close partial=debug 子态·test 态设计内拦·CTO 判），score_skill 采集面 opinions.json 在卷（七席 opinions✓），正式进化意见书成束候联审窗。
 - 问答 CEO 用此口径；「89.5=7 席联审分」说法不成立（是引擎总分）。
+
+### §一一九 n318 | 2026-12-07 14:07 | BOD 烧头定谳=第四位非头号（CFO 14:04 令查回卷）·两新发现·拍瘦身三选候 CEO
+- 定谳（11:30-13:30 本机 278M token 面）：m-sde 63.9M(23%)>m-cos 55.7M(20%)>m-cto 43.9M(16%)>**BOD 45.9M(16.5%) 第四**>fsd>cfo>coo。5 分拍机制成本实锚 ~1.9M/拍≈23M/h——真实非主导；头三=施工任务流（巨上下文×任务密度）。
+- 口径勘正：CEO「56→73」两窗混用——weekly 真动 69→73=+3pt（56% 疑 fiveh 读数或面板滞后）。
+- CFO 两新发现如实入档：①扫描覆盖缺口（BOD transcript 在 worktree 目录·标准扫描漏·本窗起补扫）②**午窗系数失准 3.4×**（本地 278M↔端点+3pt=78M/pt vs 晨标 23.3M/pt）——**23.3M/pt 暂停用于预测**·候重标定·pt 插报链不受影响。
+- 拍瘦身三选候 CEO：①拍读机械化（obs+阈值脚本跑·breach 才唤醒席·零 token·可 1 分钟级·推荐）②BOD 席重启缩 208k 上下文③拍频 5→15min。sg 面读数仍缺（二阶段候排）。
