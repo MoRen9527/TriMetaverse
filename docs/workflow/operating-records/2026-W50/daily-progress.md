@@ -777,3 +777,10 @@
   - 6c1a3d9b1 Merge remote-tracking branch 'sg-server/dev' into dev
   - 4e87196e5 docs(ledger): 台账 2489——巡检 tick·COO 收讫·候三件拾取读数下拍
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:00 +08：自上次进度提交 360f1edcb 后新增 5 条 commit：
+  - bb967f55c docs(bod): §一三五——training 四文档结构落地核验毕 cb3e84e @bod
+  - afeaf0c11 docs(ledger): 台账 2492——RDT 目录标准化毕（cb3e84e·四标准文档形双达标）
+  - d0dd3c137 docs(ledger): 台账 2491——巡检 tick·三件施工中·BOD training 新令照录
+  - 7893d7173 Merge sg-server/dev (board sync 2026-12-07 19:5x)
+  - a2fe0e433 docs(bod): §一三四——training 四标准文档结构令·RDT 已派 @bod
+- registry：未知版本；今日 registry 提交 1 条：cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
