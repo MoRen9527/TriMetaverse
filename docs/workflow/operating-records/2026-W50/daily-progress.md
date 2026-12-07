@@ -432,3 +432,8 @@
   - 5eedc3426 Merge remote-tracking branch 'sg-server/dev' into dev
   - 4b1331a48 docs(cfo): CEO 裁决执行三件落卷——窗 512k 已切（备份+解析门）·quota 观测件交付 BOD（实跑验活）·★周窗 62% 实况警报（21pt/h·外推 ~10:30 耗尽）·标定形定稿
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:00 +08：自上次进度提交 02f139a17 后新增 3 条 commit：
+  - 91d2a3791 docs(ledger): 台账 2395——供给红 restart 后首读数（新码实证·DS 404 路径形分支命中·401 族新信号·sg 施工零落卷异常）
+  - 475cbb6c0 Merge sg-server/dev (board sync 2026-12-07 08:5x)
+  - d4cc0030c docs(bod): §一〇二——CEO 裁按 a 观察·定谳窗 11:30 @bod
+- registry：未知版本；今日 registry 提交无变化
