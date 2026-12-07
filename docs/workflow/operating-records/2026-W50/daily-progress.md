@@ -737,3 +737,14 @@
   - 8619204d3 Merge sg-server/dev (board sync 2026-12-07 17:5x)
   - 804b96d5e docs(bod): §一三〇——18:02 批次重排·COS 梳理+RDT 教程·不召集四席 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:10 +08：自上次进度提交 21d4aa0ec 后新增 9 条 commit：
+  - a0dc7b8ad docs(pm): DEM-007 D1 需求说明书开卷——公司文件命名规则制度化（IPD 十段形·≢施工指令）·内容基座=CAO naming-rules-draft-v0.1 R1-R9+CEO 批锚（11-22 首披+12-07 评审批）+node-status D1 done·候 COS 验收
+  - f10753e7d docs(bod): §一三二——批次D 毕·RDT 三教程 56a63a6·18:02 全件齐 @bod
+  - d052518f7 docs(ledger): 台账 2483——批次 D RDT 毕（56a63a6·五卷教程+fade-001 更新）
+  - b94cf411d docs(bod): §一三一——18:02 批次毕·四域差异稿落卷 @bod
+  - 3adaf9fb3 docs(pool): DEM-030 实探注勘正——demand-review-trigger.mjs 在役位=TriMetaverse/scripts/ops-local(BOD 3d9ef16cd 在链·84 行)·首勘覆盖面不足自领
+  - 11011a5ca docs(ledger): 台账 2482——18:02 批次四件执行毕（A 投 sg/D 派 RDT/C 四域稿毕/B 不召集）
+  - 06dc5c2b4 Merge remote-tracking branch 'sg-server/dev' into dev
+  - b271d75ee docs(pool): DEM-030 登记——IPD/FADE 协议与 TriCompany OS 统一规划（CEO 2026-12-07 需求补审会令·BOD 转·评审定时器机制纳入规划·关联 DEM-027/029）
+  - 17c7316b1 docs(cos): 四域 daemon 差异稿（BOD 18:02 批次 C 件·供 DEM-030 统一规划输入）——四域现状表+能力差异五点+OS 联通缺口五点+教训族
+- registry：未知版本；今日 registry 提交无变化
