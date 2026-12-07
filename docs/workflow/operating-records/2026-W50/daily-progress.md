@@ -437,3 +437,13 @@
   - 475cbb6c0 Merge sg-server/dev (board sync 2026-12-07 08:5x)
   - d4cc0030c docs(bod): §一〇二——CEO 裁按 a 观察·定谳窗 11:30 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:10 +08：自上次进度提交 647387ce5 后新增 8 条 commit：
+  - 0b305eae7 docs(cos): 第二轮IPD节点9汇录——C1/C3/C4三件毕(C1 TC 985a1eb close门族fail-closed白盒24例/C3 b5d53f9 prev排mock+refill改形白盒10例/C4 eca1e39 CHO A版本化+P8三断言白盒7例/TriModel合并59bb96e CTO形一规程毕)·技术债三件如实档(P7跨源/P5破环口径/C3 0.8缺省候认形)·989绿/15红基线全等零外溢
+  - 9d41ceaba docs(fsd): 第二轮 IPD sg 施工 checkpoint 四卷——C1（close 门族 fail-closed·TC 985a1eb）/C3（joint prev 排 mock+改进率门改形·TC b5d53f9）/C4（CHO A 规则表正身+P8 门族·TC eca1e39）/TriModel 合并（295129d→240438f·TM 59bb96e·CTO 形一规程三自验）
+  - 094c871e9 docs(cto): 401 修收落卷（双 EF 同键后载覆盖=双源漂移新变体）
+  - 25b5329d3 docs(ledger): 台账 2397——BOD 查否 sg 施工零落卷（C1/C3/C4 已落 TC 仓）+COS 双仓混读自领
+  - 651b8cdc9 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 00dc45ce5 docs(bod): §一〇三——COS 晨巡·供给红路径形候 CTO 终核·C1/C3/C4 本地线落齐·⑤异常查否 @bod
+  - aa24e444a docs(cto): COS 五读数判落卷（401 分诊不同源·drop-in 对象勘正）
+  - eb0fecf8e docs(ledger): 台账 2396——CTO 五读数判（404 修面 FSD 两件立·401 分诊定谳不同源·COS unit 名对象错自领）
+- registry：未知版本；今日 registry 提交无变化
