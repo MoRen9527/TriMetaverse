@@ -61,4 +61,11 @@
 
 - 2026-12-07T16:16:33+0800（闸代填）：PM 段「**转写无失真自确认**」——源件 TriCompany dev `f1c5ed0` 核毕：3 处 hunk（职责 +6/+7／权限边界 持有/不持／独立段「版本线协作」）与草案 d9b9c5eee **语义零漂移**（格式微差=粗体挂条目名+括注 DEM-024）；A4 负路径核过（frontmatter/身份契约/决策三分法/行为护栏/页脚管线注记零改）；A2 适配（PM 源件无「受托与协作面」段→独立段承载）接受。回执已发 CHO（消费面=CHO 验收单）。
 
-—— PM 小案（m-pm·DEM-024 职责增量草案 v0.1·周评审 #6 下一动作）·写前现查 2026-12-07T16:12:51+0800（闸代填·D-47 正形）
+## §七 · 闭环记录（A1-A6 全绿·任务侧销项证据链）
+
+- **链锚**：草案 `d9b9c5eee`（TMV）→源件落笔 `f1c5ed0`（TC·sg 顶 `d8fe853`）→A6 验收 APPROVE `1cdf67c3a`（TMV·sg 顶 `229d734ed` 已并入现顶 `e78954a2f`）→A5 入册 `cao-dem024-registration-20261207.md`（CAO）+ registry 注（TC `company-governance-state.md`「员工职责增量登记（DEM-024）」节）。
+- **PM 侧抽样复核**（非全量复跑）：PM 席发布拷贝双面（`.claude/agents/product-manager.md`／`.github/agents/product-manager.agent.md`）特征关键词各命中 5，与 A3 断言方向一致；TC registry 注现为**工作区 M 态（未提交）**，候 CAO/SDE 发布窗随批入库。
+- **残余观察**（非本批）：①docs published-copy 同步窗 23 项 out_of_sync+5 门拦（CHO 单 §五1·fail-closed 零丢失）②「五要素包」标签实列六项（CHO 单 §五2·归一入 version-governance 修订窗）③三仓 remote 形（CHO 单 §五3·已送 SDE 对表）。
+- **销项面**：任务侧本卷=证据链已备；**台账销账归 COS**、**池状态刷新归 CPO**；发布拷贝双面入库归发布窗（攒批节奏·工作区 M 态即宿主读取面）。
+
+—— PM 小案（m-pm·DEM-024 职责增量草案 v0.1·周评审 #6 下一动作）·写前现查 2026-12-07T16:12:51+0800（闸代填·D-47 正形）·§六/§七 后补
