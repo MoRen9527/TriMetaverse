@@ -1173,3 +1173,7 @@
 - 可复制性：unit/注册形/healthz=照抄；spawn POST 按域移植（MMC 零改）；硬缺口三件=RLC/MLC 移植件+MMC 跨机通道+MMC 值席组语义（组面 vs 单席 employeeId 候裁）——**无不可克服缺口**。
 - 排期：MMC 先∥RLC 并行→MLC 末·串行 3.5-5 天/并行≈2.5-3.5 天·每域照 TriRMC 四锚形验收。与 030 关系=量级输入非替代。
 - 呈 CEO：四域联通全景账齐（1/4 实+3/4 有量级排期）·候 CEO 裁接入排期与否。
+
+### §一五二 n351 | 2026-12-07 21:47 | CEO 两件：①bod-dsh-tunnel 白话解释（BOD 直答）②cron 统一归 OS 评估派 CPO+CTO 联席
+- CEO 问 bod-dsh-tunnel 详情：BOD 直答（dsh 兑换业务背景+keeper 形·见回复文）。
+- CEO 令：为接 OS **统一 cron api 值不值得**——CPO+CTO 联席评估：未来统一用 OS 驱动四域、格式统一、下定时更方便？会不会影响各域个性化？已派 CPO 牵头（产品/机制面）+CTO 会签（技术/量级面·引三域评估卷 1712edce1 数据）。
