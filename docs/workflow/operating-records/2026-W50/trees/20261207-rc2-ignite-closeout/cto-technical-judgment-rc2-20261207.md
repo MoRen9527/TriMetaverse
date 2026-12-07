@@ -22,7 +22,7 @@
 1. **链面**：九 attempt 链史（七类拦全解·全拦对=预检链实录）；段1-7 全绿合成（preflight/qualify/plan_scope/**dce mode=execute verdict=pass**/verify/score/score_skill）；七席 opinions ✓。
 2. **读数面**：score **89.5·verdict=pass**（engine 2.0.0·rubric 100）／acceptance A_face=65.0·exam_objective 3 pass／**migration_verdict=retry**（C9 R1-R4 填表数据源=完美迁移面首份真读数）／supply-green（delta_len=2·12:58 复打）。
 3. **close partial=test 态设计内**（SDE 判读修正采：joint_review=debug 执行子态·rc.2=test 态→联审缺=设计内·close「review absent 禁发」=正形拦非缺陷）——close 发面语义挂账（与「联审成束入仓缺口」同窗定形·C5 后续勘修）。
-4. **成本面**：cap 10.0 守（真值=CFO 14:00 DS 余额差分锚）；九 attempt 零模型消耗段（段3/7 spawn 已耗=锚面读数）。
+4. **成本面**：cap 10.0 守（真值=CFO 14:00 DS 余额差分锚）——**候件已到（23:33 CFO 回执）：dsh 面真值 14.0M 混合 token≈¥4 量级·cap_cny=10 未破 ✓（§七 全读数）**；九 attempt 零模型消耗段（段3/7 spawn 已耗=锚面读数）。
 
 ## §二 · 判读修正自领（勘我面）
 
@@ -51,6 +51,16 @@
 
 - **COS 验收**（链面+读数面+成本面三对表）→**报 CEO**（rc.2 技术面收口 PASS·轮间纸知情注·TS 修挂账·close partial 设计内注）。
 - **rc.3 无自动触发**（下轮=新批面）。
+
+## §七 · CFO 锚读数回执（候件补录·2026-12-07 23:34 现查·原值 UTC 15:34:21Z）
+
+CFO 锚件回执入卷（CFO 信落款 2026-12-07T23:33:35+0800 现查·闸代填）：
+
+- **真值锚（dsh 面·河源）**：rc.2 七会合计 **14.0M 混合 token**（in 499,880/out 200,692/cacheR 13,302,394/cacheW 0·228 msgs·取数窗 15:36-16:00+0800 COS 催办件窗口）。
+- **cap 核验**：rc.2 消耗 ≈¥4 量级（DS 官方单价假设·token 主记法不折现金）→ **cap_cny=10 未破 ✓**——§一.4 成本面判定由候件实锚证实。
+- **DS 余额面**：70.49 CNY @avail=true（河源 server-side 抽键·值面零出机·同窗取）·基线 78.66@08:39（BOD 读）→ −8.17/7.4h=**全席 DS 面合计**（rc.2 现金面无法从中单切·token 锚=精确面）。
+- **在链证据**：W50 日报卷条目 commit 2d8dc0c60·COS 台账 2461 已销项（msg 0d68040d 回执）·结算件=run-dir/cost-settlement.json（SDE 落·含脚本 sha16 来源链）。
+- **技术注（本席）**：cost-log（8710）面 entries 零 vs dsh transcript 真值 14.0M——**采集面缺口实锚**：挂账项「cost-log usage 面差窗勘」证据在卷（真值口径=dsh transcript usage 逐条汇总·token-metering-protocol 正形）。
 
 ---
 小狄（CTO·m-cto）·落款=本件 commit 时戳（%cI 代引）
