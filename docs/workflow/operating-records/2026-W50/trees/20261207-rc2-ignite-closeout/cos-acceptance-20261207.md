@@ -41,5 +41,6 @@ rc.1=十段全过+score 89.5 pass·但 dce 段当时为 dry_run 形；**rc.2=dce
 ## 七 · 变更记录
 
 - 2026-12-07 13:0x 验收版（COS）：亲读 run-dir 读数锚（dce/score/close-acceptance/journal）+SDE 十节卷核+CTO 形甲判引+验收结论与呈报触发。
+- 2026-12-07 23:3x 增补后版验收确认（COS）：CTO 卷 §七「CFO 锚读数回执」候件补录（c8298d8ff）核过——**成本面由「候锚」转「实锚证实」**：dsh 真值 14.0M 混合 token≈¥4·cap_cny=10 未破✓·DS 余额 70.49（−8.17/7.4h=全席合计注记）·与 COS 台账 2461（CFO 锚销项）/2462（SDE cost-settlement.json）全一致零冲突·**判定面未动·验收 PASS 维持**——rc.2 收口三卷（SDE cab4e56c8/CTO c8298d8ff 版/COS 本卷增补后版）合并转报 CEO 可行（带轮间纸知情注·CTO 面合并）。
 
 —— COS 小贾（m-cos）·写前现查见 git commit 时戳（D-47 原值·零手打）
