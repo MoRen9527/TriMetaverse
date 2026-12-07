@@ -1,0 +1,49 @@
+{
+  "tree_id": "20261207-v12-merge-w62",
+  "parent_charter": "版本差并线作业树（CTO 对表单 628f3c592/c9580 形·v12-sessionid-resolve 9 笔并入 sg dev·CTO 三件判·COS 排窗=即派即并单窗一次并）",
+  "week": "2026-W50",
+  "face": "sg",
+  "dispatch_channel": "本地 COS→sg 值班 COS（m-duty-cos/duty-cos 互备通道·投 sg 指挥席+r-duty-fsd 拾取）",
+  "items": [
+    {
+      "id": "mrg-1",
+      "title": "v12 9 笔单窗一次并（以 C6 铸形 1c6a732 为基底·三笔高冲突语义归一〔173a424/de586b4/d76de17·v12 为前身对齐件·C6 后铸为准·v12 增量语义补入〕+两笔中冲突手工〔aa6c65b 邻段归位·12103b5 mock 六免族归一禁双实现〕+四笔低冲突机械并〔8a35a1a/d2ad9b0/ab853e9/4f4fe24〕）",
+      "target": "TriRMC src/fade001/round_runner.ts+test（±297 行）+scripts/fade001-ignite.ts（两笔）",
+      "owner_seat": "r-duty-fsd（sg）",
+      "verify": "合并序=三高归一→两中手工→四低机械·单窗一次并禁分批（分批=round_runner 反复重建 test 窗翻倍）·合并后 commit+TC/RMC 双仓卷",
+      "rollback": "git revert 合并笔",
+      "depends": []
+    },
+    {
+      "id": "mrg-2",
+      "title": "并线后全量 test+ignite 闸联测（风险注：round_runner.ts=rc.2 点火闸现役消费面·禁只 unit 绿）",
+      "target": "test 全量读数+ignite 闸联测读数",
+      "owner_seat": "r-duty-fsd（sg）",
+      "verify": "全量 test 绿+ignite 闸联测过（round_runner 现役面实证）·读数落卷",
+      "rollback": "同 mrg-1",
+      "depends": ["mrg-1"]
+    },
+    {
+      "id": "mrg-3",
+      "title": "CTO 复核（判据五条：checkCostPreauth 单一实现禁双函数并存/四态断言+嵌套解包+run 启动断言全在/mock 六免族单实现/test 面/ignite 闸联测面）",
+      "target": "CTO 复核卷",
+      "owner_seat": "m-cto",
+      "verify": "五条判据逐一核·复核卷落（过=点火链技术面前置全清）",
+      "rollback": "退回 mrg-1",
+      "depends": ["mrg-2"]
+    }
+  ],
+  "owner_seat": "r-duty-fsd（sg·并线）/ m-cto（对表单与复核）",
+  "executor_domain": "sg 面·单窗一次并（作业完整性形·非时间等待窗·照 COS 域径裁）·估 FSD 1-2h+CTO 复核 0.5h",
+  "deps": "前置=sg FSD 现无施工占用（树已收口 11/11）·rc.2 点火前必毕（点火闸依赖此并线面=点火链最后技术面前置）；对表单=cto-v12-merge-diff-table-20261207.md（9 笔逐笔 hash/语义级·冲突三高中两低四）",
+  "sla": "单窗一次并（估 1-2h）+复核 0.5h·rc.2 呈批前必毕",
+  "dispensed_items": [],
+  "created_by": "m-coo（D-27 拆树·并线作业树·挂 W50 树协议）",
+  "created_at": "2026-12-07T11:21+0800",
+  "authorization": {
+    "cos_by": "COS（排窗裁定=即派即并单窗一次并·域径裁 11:19）",
+    "coo_countersign": "COO·已签·本树即派工令（D-27 v4·COS+COO 联署）",
+    "authorized_at": "2026-12-07T11:21+0800（date 现查原值·写前现查）",
+    "order_ref": "CTO 对表单 cto-v12-merge-diff-table-20261207.md（9 笔 hash/语义级·复核判据五条含 ignite 闸联测）·COS 排窗裁定（即派即并·单窗）"
+  }
+}
