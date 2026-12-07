@@ -555,3 +555,16 @@
   - a825e1323 Merge remote-tracking branch 'refs/remotes/sgsync/dev' into dev
   - 3860467ef docs(coo): v12 并线作业树拆树——20261207-v12-merge-w62(3 items:单窗一次并 9 笔〔三高归一/两中手工/四低机械·C6 为基〕/全量 test+ignite 闸联测/CTO 复核五判据·face=sg·估 1-2h+0.5h·rc.2 点火链最后技术面前置)
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:40 +08：自上次进度提交 2ee103cb8 后新增 11 条 commit：
+  - 0b78feb2d docs(ledger): 台账 2429——BOD 收讫转呈毕·排程面候命
+  - 42185432b docs(ledger): 台账 2428——并线树收口票签出·候批值守态
+  - 4e2f50491 docs(bod): §一一〇——rc.2 点火批呈请九项全绿·候 CEO 批+时点 @bod
+  - 335341a66 docs(ledger): 台账 2427——★并线树全毕·点火链技术面前置全清·点火批呈 CEO
+  - d852c61bb Merge sg-server/dev (board sync 2026-12-07 11:3x)
+  - 51c27a0e8 docs(bod): §一〇九——额度标定定谳 1pt≈2330 万·池 23.3 亿·夜航配比候 CEO @bod
+  - ffeaa3791 docs(cos): v12并线树mrg3随件修毕汇录——CTO有条件PASS族1随件修(TriRMC ff3b868·三例六fixture行version_tier prerelease补·实现零动·期望校正双件套形)·复跑round_runner 88/88全绿+npm test 761绿/8红(11→8族1清)·负路径面保全·回滚双锚·**点火链技术面前置全清承录**
+  - 2527b6624 docs(fsd): mrg-3 随件修 checkpoint 卷——TriRMC ff3b868（三例 fixture 对齐 C6/P10② 新严形·round_runner 88/88·全量 761 绿/8 红基线族）·mrg-3 门过承录
+  - 34053ac9c Merge remote-tracking branch 'sg-server/dev' into dev
+  - 1f55ad0b4 docs(cfo): 周窗积分系数标定卷——1pt≈23.3M±2M 混合 token（双窗互证差 2%）·池≈23.3 亿·晨窗 10pt 缺口如实标注（候选 sg 非席位面）·剩余 31pt=1.7 个昨夜级夜航·晨间初判作废
+  - 1765eae33 docs(cto): mrg-3并线gate复核裁定卷(有条件PASS·判据①单实现③mock单点④⑤联测✓·判据②三例红=C6/P10新严形fixture代际滞后非实现缺陷·族2案G/DP-057b=基线预存族·修法=fixture补version_tier对齐新严形非改实现·回滚锚revert a9f644f)
+- registry：未知版本；今日 registry 提交无变化
