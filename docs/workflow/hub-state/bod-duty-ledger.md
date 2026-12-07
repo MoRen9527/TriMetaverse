@@ -1270,3 +1270,10 @@
 - COS 面（m-cos）流转 rc.2 收口三卷合并件经 BOD 转 CEO：SDE cab4e56c8＋CTO c8298d8ff（§七 CFO 锚补录版）＋COS 960ec136f（验收增补后版·判定面未动）。技术面 PASS 终判维持·成本实锚（dsh 14.0M token≈¥4·DS 余额 70.49）·无新增候决项·系 2454 CEO「知情照录✓」终版补齐。
 - rc.3 无自动触发（下轮新批面）——与 CEO 23:29 施工序意向（rc.3 候 030 链条批后再点火）自然合缝，BOD 已于 §一六六 后同窗向 CEO 呈施工序建议稿候裁。
 
+
+### §一六九 · CEO 23:43 三裁落形（2026-12-07 23:44 @bod）
+
+- **三裁**：①DEM-007 走 B——D2 停干净 checkpoint 候 030 契约 v1（1-2 天）再续；②施工序认可，令补总纲卷 §十「施工序案」（R 域试点→MMC→本地双子·一域一验）；③dsh 不绑死 TriRMC 终态澄清=OS+dsh（或其他 cli）单置一服务器·TriRMC+cli 另一台·两台分离终态+换机部署演练为试点收口锚。
+- **新增第四令（同窗）**：常驻会话形态实勘论证——OS 驱动 dsh=无头·TriMMC 对应位常驻会话（tmux 14 席）怎么办；候选=claude code agent sdk 常驻 loop／dsh 无头同 uuid 重入=间接常驻（现形）／未来 dsh-sdk-client 过渡；并论证 copilot cli/codex cli 会话连续性可换性。真值禁凭记忆·DS 面 MCP 禁令下实勘。
+- **派工**：SendMessage 三路全进箱（m-cos=007 停令+sg relay｜m-cpo=§十 全文照录落卷｜m-cto=实勘令六项）。回执候收。
+
