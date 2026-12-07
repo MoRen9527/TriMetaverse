@@ -484,3 +484,10 @@
   - 522ef9c32 Merge remote-tracking branch 'sg-server/dev' into dev
   - 087aca10b docs(cfo): 10:00 晨锚——weekly 65% 未触线（1.6pt/h 显著冷却）·meter --day 口径雷复现（66B=108× 虚·弃用换 model-burn 真值 609.9M）·夜拍缺 GLM quota 面候选护栏项
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:20 +08：自上次进度提交 e024240b9 后新增 5 条 commit：
+  - 6af68b5af docs(coo): 派工令 C2/C5/C7b 三件(补派第二波)——C2 依赖 C8 毕/C5 依赖 C1 毕(毕放行 C10/C6)/C7b 归 m-sde 与前置⑨同窗·令文落卷交 COS 投 sg 值班 COS·催办锚=三令落卷 commit
+  - 78ae5ce58 docs(ledger): 台账 2409——COO 三问全答·续派第二波缺失定谳·通道定形（COO 出令我投递 sg）
+  - 8884a4183 Merge remote-tracking branch 'refs/remotes/sgsync/dev' into dev
+  - 1a85ac18c docs(coo): sg 施工树节点账 10:17 更新(COS 巡检断点实锚后)——已毕六件(C1/C3/C4+A/B+C7c GREEN)/未施工六件(C2/C5/C6/C7b/C9/C10·C2/C5/C7b 依赖已满足候补派·C6/C10/C9 候前置)
+  - 5f5264a69 docs(ledger): 台账 2408——巡检 tick·施工线催办证据条转 COO（78min 零推进）
+- registry：未知版本；今日 registry 提交无变化
