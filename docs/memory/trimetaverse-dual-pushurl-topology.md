@@ -13,3 +13,24 @@
 **验真读数行归属错位变体（2026-10-13 BOD 丢笔案·21:15 定谳）**：多命令链验真（`push … | tail -3; echo RC=$?; ls-remote origin dev | head -1; rev-parse --short HEAD`）四行输出逐行对位——GitHub fatal+`2>/dev/null` 吞错致 ls-remote **零输出**，末行 `rev-parse HEAD`（本地顶）被误读为远端验真行→「验真 ✓」假象→他席笔被误判「被 merge 刷出」（实为从未到达，bare 流水零痕+mirror ff 时序三证互锁）。正形三禁一必：**ls-remote 必显式目标 URL**（禁裸 origin=只读 fetch url）·禁 tail/head 截断关键验证行·RC 系多 pushurl 整体码不证单腿达·多命令链输出必逐行归属对位（末行≠验真行）。bare 侧仲裁真值=`/srv/fleet/shadow-plane/fade-hook.log`（post-receive 每笔成功 update 必留 `dev updated oldrev -> newrev`·UTC——ref 争议流水级铁证位）。
 
 关联：发布重渲攒批节奏（push 断连切 HTTP/1.1+ls-remote 核真值）、sg-github-pat-push-channel、并行窗提交互踩族（本案系「merge 倒退丢笔向」的观察错位假阳性——管线侧全 ff 健康）。
+
+## ⚠️ 2026-12-04 更新：双 pushurl 已废止·改显式 push sg-server
+
+**CEO 令版本管理归 PM（v0.2 定谳 `f225fa7e6`·2026-12-04·PM/COS 知会）**：
+
+| 项 | 新纪律 |
+|---|---|
+| **push 形** | **一律显式 `git push sg-server dev`** |
+| **origin（GitHub）** | **降为只读镜像备面**·不参与主推 |
+| **理由** | **双 pushurl 首腿 GitHub 败即整链断 RC=128**=在役已知故障源 |
+| **四仓 URL 改 IP 形** | **SDE 候派**·席位勿自行改 git 配置 |
+| **GH 补推** | 候通道恢复（19:41 实测连接重置） |
+
+**每日 18:00 三顶拍判据**：
+- 本地==sg → **对齐**
+- sg 落后 GH → **镜像滞后（允许）**
+- **两向各自独有笔 → 真分叉 → 停+报·禁自动 merge**
+
+**本席实践核对**：今日全部 push 均为 `git push sg-server dev`（符合新纪律）✓
+
+**上文「双 pushurl 拓扑」段=历史形态**·引用时以本段为准。

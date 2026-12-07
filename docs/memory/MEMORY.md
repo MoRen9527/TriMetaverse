@@ -20,7 +20,7 @@
 - [设计文档落点惯例](design-doc-placement-convention.md) — TriMetaverse 设计/执行文档落 docs/execution/；engineering/ 专属 TriCompany 技术真源
 - [并行线文件纪律](parallel-design-file-discipline.md) — 写联合文档前先 git log 查该路径并行落盘，磁盘列表滞后于并行提交
 - [事实引用须可溯源](fact-citation-source-required.md) — 设计引用事实必须带 OP 条目/commit/代码来源，推断显式标注
-- [git index 提交纪律](git-index-commit-convention.md) — 共享 index：统一 git add + git commit，禁用 git commit -- <path>；分支被 reset 先查 reflog
+- [git index 提交纪律](git-index-commit-convention.md) — **D-94 五步形必填（2026-12-01 取代旧形）**：add 显式路径→diff --cached 核对→`git diff <路径>` 先验空→**`commit -- <路径>`（原子封竞态·旧「禁用」已废）**→post-check；分支被 reset 先查 reflog
 - [amend 前必验 HEAD 归属](amend-head-ownership-check.md) — 共享仓多席并行：amend 前三查（HEAD==自己上一提交/工作区并行在途/已推远端）；ts 勘正用动态生成禁手写预填
 - [TriLC daemon 重启纪律](trilc-daemon-restart-discipline.md) — 权威路径禁裸杀；stop 前验监听 pid==pidfile pid；优雅停=POST /shutdown+token 门；/end 不可靠（正形链=/shutdown→验 port FREE→/run）；完工三断言=uptime 重置+pid/CIM 对表+watchdog.log 旁证
 - [cron job state 卫生](cron-job-state-hygiene.md) — 手动改 job state 禁抹 nextRunAtMs（缺它永不调度）；只 patch 目标字段+改 cron 后重算
@@ -32,7 +32,7 @@
 - [FADE 管线架构](fade-pipeline-architecture.md) — FADE=框架（非字母缩写）；PACE=路径之一；hook 快通道+cron 慢通道；face 字段面路由；攒批窗周二/周五+周三兜底
 - [GLM 部署点位图](glm-model-deployment-map.md) — glm-5.3 三端配置位置+重启要求；node_modules/trimodel 是符号链接
 - [TriLC 双线分叉待合并](trilc-lineage-divergence.md) — 本地 28 提交 vs sg tc001-canonical；app.ts 必冲突需人工合并
-- [hook 内 GIT_DIR 陷阱](post-receive-gitdir-trap.md) — git hook 里操作其他仓库必须 unset GIT_DIR 系变量，git -C 也挡不住
+- [hook 内 GIT_DIR 陷阱](post-receive-gitdir-trap.md) — git hook 里操作其他仓库必须 unset GIT_DIR 系变量，git -C 也挡不住；**边界（11-30）：pre-receive 里不可 unset GIT_OBJECT_DIRECTORY/ALTERNATE（quarantine 隔离区·unset=钩子对本次推送对象全盲·D-91 硬闸自 11-23 从未生效实锚）→跨仓调用处局部 `env -u` 消毒**
 - [ps1 中文须 UTF-8 BOM](ps1-utf8-bom-requirement.md) — PS5.1 无 BOM 按 ANSI 读中文乱码破坏语法；写完补 BOM+冒烟
 - [任务中枢挂账台账](open-items-ledger.md) — 现役 12+已销账 15+元项 M-001..M-004；台账真源=hub-ledger-governance.md；写时镜像=.fade/hub-snapshots/ledger-mirror.md
 - [bigmodel H1.1 代理缓解位](bigmodel-h1-proxy-mitigation.md) — sg 13 席走本地 8460 代理（WAF 拦 Bun TLS 指纹）；分诊 1210=指纹族/1310=配额族；settings env 覆盖 shell env
@@ -61,6 +61,7 @@
 - [UI spec 必附实现态走查](ui-spec-needs-implementation-walkthrough.md) — 纸面合格≠实现合格；UI spec 必读实现源码对照+结构词汇禁入 UI+三遍走查+四族排查
 - [MVP 划线纪律](mvp-line-core-requirement-discipline.md) — 核心原始需求不得划出首版；划线须对 CEO 原始令逐条回对；被形态取代的 P2 项及时销项
 - [概念建模一等实体](concept-modeling-first-class-entity.md) — 设计前先问「领域一等实体是什么」；实体=命名+可管理+可被指向；「类 X」原型类比主动回查
+- [兜底三律·配置化+单调+可探](fallback-configurable-defense-monotonic.md) — **码内硬编码兜底=烂设计非欠账**（CEO 12-07 训话）；兜底值只来自 env/card＋代码默认不得覆盖显式配置＋兜底通性须探针；评审三问硬判据
 - [UI 交付渲染验证门](ui-delivery-render-gate.md) — code review+逻辑门禁对首启 UX 全盲；硬门=非作者手测+jsdom 首启链冒烟+新端点真链路案
 - [活体优先诊断法](liveness-first-diagnostics.md) — 环境状态类第一步直接测活体当前态，禁远程推演历史
 - [batch 偏移错位家族](batch-offset-misalignment-family.md) — 修改运行中 .cmd 启动器=wrapper 旧偏移错位续读 skip-set 拉起旧 env daemon+抢 port；正形=三清（shutdown daemon+杀 wrapper+port FREE）后才改配置·完工判据=新值面探针非 healthz（713 首案实锚）
@@ -121,9 +122,13 @@
 - [D-47 闸·信内机械未来时戳误判倒挂](d47-gate-mechanical-future-ts-in-body.md) — 闸扫信面全文：授权类信内嵌机械未来值（expiry=+72h 字串）被判倒挂拦信（fade001 签发首犯·指纹不稳定）；正形=信面指值面原件不嵌字串·落款照常现查粘贴；**无秒位落款 v1.2 全漏**（L77 有意跳过非正则不认·COS 1242 实锚）→v1.3 下界判零假阳性（候拍后施工）；修法让自测翻转先问「旧版过是设计还是偶然」
 - [sudoers 参数白名单三族特殊字符](sudoers-command-args-special-chars.md) — Cmnd_Alias 参数面 `,`/`+`/`%` 全语法保留（列表分隔/netgroup/组引用）visudo 必红；正形=零参数脚本路径白名单+逻辑封 root 落地 0755 脚本（防篡改闭环）+visudo -cf 粘贴毕必跑（WO-RW2 v1 实锚 2026-11-20）
 - [FleetView 僵尸任务清理正形](fleet-stale-job-cleanup-recipe.md) — 列表残留旧子agent=jobs/ 僵尸记录（活体看 daemon roster）；正形=备份后 claude rm 按 short id 禁按名；transcript 默认 30 天保留期无声清（.last-cleanup 标记）·长存须自备份（11-27 实锚）
+- [沉默不是信息](silence-is-not-information.md) — **无信号既可能「没事」也可能「层死了」·只有「无事也说一句」才能把沉默变成信息**（12-02 3.7h盲窗=层死 vs 12-03 BOD主动答=层活·同外观反实质）；与「挂了拍≠拍了」「监控绿≠任务活」「读数位错」三层递进同族；纪律=`f2bff32ba`
+- [DS 余额读取位·已迁河源 dsh 凭据档](ds-key-position-settings-json.md) — **2026-12-06 再实锚**：DS 7cdb 真身=河源 `/home/fleet/.dsh/.credentials.yaml` refs 键（全值不在本机·读法=ssh 河源 server-side 抽键·值面零出机）；本机 settings.json 已被 17:42 GLM 切换覆盖成 bigmodel 键（尾 0cEs）·presets/deepseek.txt=6863 旧吊销——位断言三问加**第四问「在哪台机」**·位面会变且会跨机迁移
 - [上游链路静默降级·跨机凭据漂移](upstream-link-silent-degradation.md) — healthz ok:true 不反映 mc_link（8713 对 sg 凭据漂移九天·断点 11-20 12:47·轮换漏启动器持有位）；三态分诊=隧道死/上游死/凭据拒（只读鉴权端点出状态码）；定侧=历史备份比 sha8；cron.degraded 计入设计内 exit 4=常驻假红；日志邻近时戳行不当「现在」（11-29 实锚）
 - [PowerShell 内置删除保护误拦斜杠记号](powershell-removeitem-builtin-guard-slash-token.md) — 宿主内置（claude.exe·非我方钩子）：脚本含 Remove-Item 且别处有 cmd /c、/d 等斜杠记号→整条命令被拒不执行；正形=拆成两条命令或不删·被拒不换道；自 09-30 即有（11-29 CTO 实锚·CAO 核）；连带=D-101 把 -ErrorAction 的值抽成伪目标级联误判
 - [删除目标抽取·带值选项的值不是目标](gate-target-extraction-valued-options.md) — D-101 闸 v1.6（11-29·TC 9050f38）：参数值/提供器路径/替换位成伪目标=一条被拒级联误判；正形=参数表解析（路径值才算目标·带值参数连值跳过·支持缩写）·非文件系统目标标解析不出；包装器带值选项（xargs -n 1/sudo -u/env -u）后的删除会漏判；**自测矩阵要取真实命令样本**（最常见的 `-ErrorAction SilentlyContinue` 五轮没测到）；活体验证=用自己会话的真实被拒记录重放看闸日志
 - [验收件不进生产位·并行席同位落件](acceptance-artifacts-not-in-production-staging.md) — 验收/探针产物一律走探针目录不进生产落点（「只是验收」不豁免定形纪律）；生产落点写前先 ls 现势防并行席撞号；中文命令行参数经 GBK 控制台传子进程=落盘乱码且形检查查不出·须回读比对；查重按内容标识扫不按文件名前缀（11-29 签批首件实锚）
 - [签发入库证据链三坑](sign-commit-evidence-chain-pitfalls.md) — 动作与复核分进程（复核段崩=第一手命令输出丢·11-29 首件重签实锚·日志分段落盘）；行尾归一 vs 记录哈希（入库前 `hash-object --no-filters` 对表·入库后拿库内 blob 复跑批门）；撞号命中逐条读件定性+精确形复扫·未清不签
 - [假 io/桩必须严格等于真实接口](fake-io-must-match-real-interface.md) — 接口没有的成员上验出的行为是假的（`io?.setFlag` 方法形·接口无此成员·切态永不发生·11-29 实锚）；施工方与复核方各自造桩共享同一盲区，复核方按接口造桩不按对方的桩；同族=函数级探针不够须追调用点门控×前置赋值点×拒绝形三点一线
+- [本机断电系CEO主动拔插头](power-unplug-intentional-ceo.md) — 电源告警只看电量水位×负载不看AC态·断电事件不告警
+- [fade-001自演化必须回TriRMC](ceo-fade001-self-evolution-on-trirmc.md) — CEO 21:39:loop内自挂任务书自改代码·禁他域代劳常态·dsh+OS沙箱=第一步
