@@ -858,3 +858,7 @@
   - b39fab0b1 Merge sg-server/dev (board sync 2026-12-07 22:0x)
   - 19f36bf8e docs(bod): §一五五——三档裁定·A 记入 B 入 C 登记 @bod
 - registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @22:20 +08：自上次进度提交 991582e03 后新增 2 条 commit：
+  - 60bc8708a docs(bod): §一五七——030 编排归 OS 总纲候选·三席评估派 @bod
+  - 183fee80e docs(ledger): 台账 2499——巡检 tick·cron 三档裁定录入毕（A/B/C）
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
