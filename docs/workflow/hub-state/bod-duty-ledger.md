@@ -1082,3 +1082,9 @@
 - RDT 毕报核验：TC 56a63a6（5 files +156/−4·sg-server/dev 顶=56a63a6 BOD 亲验）——①新增 tricompany-os-guide.md（64 行·OS 8714 定位/五端口全景/DEM-029+030 待审如实注）②新增 fade-008-guide.md（64 行·双形态编号缠绕如实注·PACE v3·027 暂缓现势）③ipd-usage-guide 1.1.0 增 §11 现势段（TriMMC stage_machine 入口+DEM-007 先例四步）④fade-001/README rc.2 现势段（dce 真检 pass·89.5·形甲收口）⑤training 索引两新行。零 MCP（DS 面纪律·全程原生工具）·D-94 五步形。
 - 18:02 批次至此全件齐：A 四件投 sg（D1/D2 回执候）B 不召集照录 C 四域差异稿（17c7316b1）D RDT 教程（56a63a6）+PM DEM-030（b271d75ee）。
 - 呈 CEO 面=两件成品（COS 差异稿+RDT 三教程）·候 CEO 阅后提新需求纳 030。
+
+### §一三三 n332 | 2026-12-07 18:16 | DEM-007 D1+D2 双毕 PASS——CEO 新流程首例全链走通
+- D1 需求说明书 PASS（18:10 PM 落 naming-rules-requirement-spec-20261207.md v1.0.0·CAO R1-R9 基座+双批锚·九面 V1 范围）。
+- D2 IPD 入口 PASS（18:11 CTO/FSD 双 owner·ipd-state.json+journal stage 0→1+readback stage1 DISCOVERY·stages_total 10·零 root/零 daemon 触）。
+- **里程碑：批→需求说明书→进入 IPD 首例全链走通**（IPD 轨 stage1·CPO INTELLIGENCE 接续·资料齐后 COS 汇总任务书）。
+- 18:02 批次终态：A 投毕（007 双毕 PASS·009/021/023 值席组在途）B 照录 C 毕 D 毕——唯 009/021/023 候推进读数（COS 续盯）。
