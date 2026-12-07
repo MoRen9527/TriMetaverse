@@ -1112,3 +1112,7 @@
 - fade-008 毕报核验：TC ce6825f（7 files +213/−65·单文件 −64 删除入账·285ec0b..ce6825f sg 顶亲验）。四文档齐套实探 ✓（beginner/product/code-map/deep-research）·晨间单文件零残留 ✓。
 - 质量要点：code-map=散件族活体逐一验真地图（P=charter_generator 等五组·A=tryCharterMount 有产无消缺口如实注·C=charter_pickup 未接自动拾取如实注·node-status.jsonl 全仓零命中=根本缺口如实注）——按现势半程序面写未照设计草案预写；027 暂缓/027↔030 关联如实注全程保持；registry 培训指针行随批。
 - **CEO 两件追令全闭**（IPD 6b3d4fb+285ec0b·fade-008 ce6825f）——training 达标主题=fade-001/tricompany-os/ipd/fade-008 四文件夹×四标准文档（README 迁移中注在·其余主题候窗）。
+
+### §一三九 n338 | 2026-12-07 20:24 | CEO 令：其余主题全量四文档归拢·RDT 已派
+- CEO 20:2x 令：training 其余主题全量按四标准文档归拢。BOD 已派 RDT（附 sg 顶实勘清单+处置细则）：六篇 fade-00N-deep-dive 各归卷（有夹并入 deep-research/纯单篇建四形·浅卷如实注勿注水）；FADE 总论三篇归并方向 RDT 裁量给结论；散篇逐主题建夹；fade-011/012 目录查内构补齐；LearningToPractice 目录同治。
+- 硬约束四条：零内容丢失（去向表）/旧散篇零残留（ls-tree 内容断言）/浅卷如实注/README 全刷+零 MCP。毕毕回执带全主题×四文档总清单。
