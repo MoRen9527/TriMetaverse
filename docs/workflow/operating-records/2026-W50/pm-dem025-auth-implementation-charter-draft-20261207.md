@@ -14,11 +14,11 @@
 | 编号 | 交付物 | 内容 |
 |---|---|---|
 | D1 | 信封 schema 定稿 | 设计 §三 字段照采：auth_id/subject/action/scope{target,exclusions}/issued_at/expiry/nonce/prev_auth_hash/sig；JSON Schema 文件+字段说明 |
-| D2 | 三工具 | keygen（私钥本地生成·600 权限·不出 CEO 机）/sign（CEO 侧）/verify（全席侧）——py 实现（语言/落点/依赖候 CTO 技术形）；canonical JSON（键序固定·UTF-8·除 sig 字段全含） |
-| D3 | 公钥入仓 | authority_pub.pem 入仓（册位候 CAO 定，建议 `TriCompany/docs/authority/`）；私钥零入库 |
-| D4 | nonce 登记表 | 消费即登记·重复消费拒（重放防护）·登记件落 journal |
+| D2 | 三工具 | keygen（私钥本地生成·600 权限·不出 CEO 机）/sign（CEO 侧）/verify（全席侧）——**Python 3.12·落 `TriCompany/scripts/ops/auth/`**（`keygen.py`/`sign.py`/`verify.py`+`_common.py`·CTO 粗判并入）；Ed25519=**`cryptography`**（pynacl 缺·openssl CLI 仅运维应急·禁入 verify 主链）；canonical JSON（键序固定·UTF-8·除 sig 字段全含）；verify **零重依赖 import**（gate 可直调） |
+| D3 | 公钥入仓 | 公钥册入仓（建议位 `TriCompany/docs/authority/`·册位定谳候 CAO）——verify 以 `--keyring <pub.json>` 读取；私钥零入库 |
+| D4 | nonce 登记表 | 消费即登记·重复消费拒（重放防护）——**一期=本地 JSONL journal（append）**·两机各一本自洽（CEO 机+河源·不跨机同步=一期边界明示）；消费行=`{nonce,doc_sha16,consumed_at,by}`；并发原子性=`O_APPEND` 单行原子写+**flock**（flock 内「读集合→append 消耗行→fsync」两段一步·禁 read-check only=TOCTOU）；量级上来再迁 daemon 存储（二期） |
 | D5 | legacy 标注机制 | 无签名件消费侧输出 legacy 标记+报知路径+journal 落证 |
-| D6 | 三席接入 | COS/PM/CTO 验签调用形（脚本入口+调用文档）+各跑通一例 |
+| D6 | 三席接入 | COS/PM/CTO 验签调用形——`python3 -m scripts.ops.auth.verify --file <path> --keyring <pub.json> --nonce-log <jsonl>`·**exit 0=pass／exit 2=deny**·stdout 单行 JSON（`ok/code/where/reading/expected` 五键）·日志仅 stderr；调用文档+各跑通一例 |
 | D7 | 入册件 | CAO：纪律册条款+CompanyGovernanceRegistry「授权信封契约」事实条（候 CAO 铸） |
 
 ## §三 · 验收锚 A1–A8（逐条机械判）
@@ -29,8 +29,11 @@
 - **A4 expiry 负路**：过期信封→拒（拒因=expiry）。
 - **A5 重放负路**：同 nonce 两次 verify→第二次拒（already_consumed）。
 - **A6 scope 负路**：scope.target 不覆盖所提动作→拒（拒因=scope）。
-- **A7 拒因三要素**：任一拒案输出「哪一查败+读数+期望」（可审计）。
+- **A7 拒因五键**：任一拒案 stdout 单行 JSON=`{ok,code,where,reading,expected}`；code 枚举稳定（`sig_invalid`/`key_unknown`/`nonce_reused`/`format_unknown`/`tool_fail`）；exit code 语义=0 pass／2 deny。
 - **A8 legacy 案**：无 sig 件消费→输出 legacy 标记+journal 条目（案：模拟件一条）。
+- **A9 verify 冒烟**：干净解释器（`-I`）下 import/执行 verify 成功、零项目内重依赖（gate 钩子可直调）。
+- **A10 nonce 并发负案**：并发双 verify 同一 nonce→仅一成功（flock 两段一步·TOCTOU 封锁）。
+- **A11 私钥零打印**：keygen/sign 全过程 stdout/stderr/异常栈零密钥材料（`--quiet` 缺省）；扫描断言。
 
 - 负路径案=**硬项**（任一红=任务书验收不通过）；正路案=通过基线。
 - 验收执行=STE assurance（读卷+复算）；实现态走查=PM（对照设计 §二-§五 源对照）；终签归上层。
@@ -43,7 +46,7 @@
 
 ## §五 · 执行序与分工
 
-1. schema+D2 三工具（FSD·设计估半天级）
+1. schema+D2 三工具（FSD·设计估半天级·落 `TriCompany/scripts/ops/auth/`·Python 3.12·Ed25519=`cryptography`）
 2. 公钥入仓+三席接入（D3/D6·部署面 SDE 协助）
 3. legacy 标注+journal（D5）
 4. CAO 入册+Registry 事实条（D7）
@@ -64,6 +67,7 @@
 ## §八 · 收件注记（COS 2026-12-07 裁回·台账 2464）
 
 - 汇总编号=`DEM-025 身份验证一期实施任务书 v1.0（草案汇总版）`；三待裁件（§四）随批呈 CEO 一并拍；册位定谳权=CAO。
-- 批前零动工照守；候批期间已向 CTO 请技术形粗判（语言/落点/依赖·不动工），回件并入本卷。
+- 批前零动工照守；候批期间已向 CTO 请技术形粗判——**回件已并入本卷 §二（D2/D3/D4/D6）与 §三（A7/A9-A11）**。
+- **开放项 W-1**：CTO 拒因枚举（`sig_invalid`/`key_unknown`/`nonce_reused`/`format_unknown`/`tool_fail`）缺 A4 expiry／A6 scope 两案对应码——建议增 `expired`／`scope_uncovered`，候 CTO 一名确认后冻结枚举（不阻塞呈批）。
 
 —— PM 小案（m-pm·DEM-025 实施任务书草案 v0.1·周评审 #7 下一动作）·写前现查 2026-12-07T16:08:19+0800（闸代填·D-47 正形）
