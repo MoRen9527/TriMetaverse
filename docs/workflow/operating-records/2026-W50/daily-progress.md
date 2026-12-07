@@ -953,3 +953,12 @@
   - 58d10e37b docs(coo): 台账 1417——DEM-030 N1 首派拆树落卷（四件依赖单线+007 触发器挂 N1 收口位）
   - 6b964e71a docs(coo): DEM-030 N1 首派拆树（契约先行只读快照·零码迁）——N1a 清单盘点→N1b 三件契约落 OS 侧→N1c TriRMC 只读快照对表→N1d CTO 三锚机械判+007 触发器核·风险四族护栏+硬约束七条全效
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:40 +08：自上次进度提交 049397be6 后新增 7 条 commit：
+  - 1c2c116db docs(ledger): 台账 2513——N1b/N1c 双 PASS·N1d 投 CTO（三锚核+007 触发器）
+  - 31faba11a docs(cos): N1b/N1c COS 验收双 PASS（accepted·三件契约 parse 复验+A-N1②锚机械判过）→N1d 投 CTO
+  - 8cec73851 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 9dfa74052 docs(tree): DEM-030 N1c 收卷——TriRMC 只读快照对表三连同值+零写面双证 @fsd
+  - 906171397 docs(tree): DEM-030 N1b 收卷——node-status 三件契约落位 @fsd
+  - 1162b2f5c docs(tree): DEM-030 N1c 收卷——TriRMC 只读快照对表三连同值+零写面双证 @fsd
+  - 3da033d28 docs(tree): DEM-030 N1b 收卷——node-status 三件契约落位 @fsd
+- registry：未知版本；今日 registry 提交无变化
