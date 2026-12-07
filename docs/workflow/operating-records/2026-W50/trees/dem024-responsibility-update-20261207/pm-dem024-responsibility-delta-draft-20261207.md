@@ -57,4 +57,8 @@
 - **W-c 发布管线执行人·已闭**（CHO 定）：重渲=SDE 面跑统一发布管线两段（support 面 `python -m runtime.cognition.employee_host_publish --employee <席|all>`；发布拷贝面 `python -m runtime.cognition.source_publish_check --check` 检出 out_of_sync 后 `--sync`·禁手改发布拷贝）；CHO 出 A3 diff 零漂移断言、CAO 只入册——三权分列；五席同批一次重渲（合攒批节奏）。
 - **W-d 已闭**（CHO 裁）：池治理条同批入体（两职能同源 CEO 12-01 两令·不拆批）。
 
+## §六 · 席面自确认（PM 段·落卷防暗签）
+
+- 2026-12-07T16:16:33+0800（闸代填）：PM 段「**转写无失真自确认**」——源件 TriCompany dev `f1c5ed0` 核毕：3 处 hunk（职责 +6/+7／权限边界 持有/不持／独立段「版本线协作」）与草案 d9b9c5eee **语义零漂移**（格式微差=粗体挂条目名+括注 DEM-024）；A4 负路径核过（frontmatter/身份契约/决策三分法/行为护栏/页脚管线注记零改）；A2 适配（PM 源件无「受托与协作面」段→独立段承载）接受。回执已发 CHO（消费面=CHO 验收单）。
+
 —— PM 小案（m-pm·DEM-024 职责增量草案 v0.1·周评审 #6 下一动作）·写前现查 2026-12-07T16:12:51+0800（闸代填·D-47 正形）
