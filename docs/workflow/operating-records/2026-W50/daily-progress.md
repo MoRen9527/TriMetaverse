@@ -732,3 +732,8 @@
 - 巡检兜底补写 @17:40 +08：自上次进度提交 13c18a22e 后新增 1 条 commit：
   - 27f1fecdd docs(ledger): 台账 2480——巡检 tick·18:00 闸余 25min
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:00 +08：自上次进度提交 17aae94eb 后新增 3 条 commit：
+  - f26a85fe5 docs(ledger): 台账 2481——CEO 17:49 改令收（18:02 批次重排·不召集四席·RDT 教程+COS 四域稿新增）
+  - 8619204d3 Merge sg-server/dev (board sync 2026-12-07 17:5x)
+  - 804b96d5e docs(bod): §一三〇——18:02 批次重排·COS 梳理+RDT 教程·不召集四席 @bod
+- registry：未知版本；今日 registry 提交无变化
