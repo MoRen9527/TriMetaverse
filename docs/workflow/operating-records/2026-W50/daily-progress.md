@@ -788,3 +788,9 @@
   - 93ecb7b8a Merge sg-server/dev (board sync 2026-12-07 20:1x)
   - 25f1f9253 docs(bod): §一三六——IPD 归拢+fade-008 按实现拆卷·RDT 已派 @bod
 - registry：未知版本；今日 registry 提交 1 条：cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @20:20 +08：自上次进度提交 86355be45 后新增 4 条 commit：
+  - 53953c2ea docs(bod): §一三八——fade-008 拆卷毕·两件追令全闭·training 四主题达标 @bod
+  - de96376ec docs(ledger): 台账 2493——巡检 tick·training 三批连落·三件候读数
+  - 8a7222ea0 Merge sg-server/dev (board sync 2026-12-07 20:1x b)
+  - ce519eaa7 docs(bod): §一三七——IPD 归拢补漏闭 285ec0b @bod
+- registry：未知版本；今日 registry 提交 2 条：ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
