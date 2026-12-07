@@ -7697,3 +7697,4 @@ leet\TriMMC\docker\.env（fade-daily-sweep.mjs:42）。根因=本机 cron 指向
 2476 · DEM-007 派工形备妥（COO 6ae829930·推 sg 顶 4a55b2a85）——两件树含 IPD 入口：**D1 需求说明书生产**（PM 形·IPD 十段形·≢施工指令·owner=m-duty-pm·即派）→**D2 IPD 入口接入**（owner=m-duty-cto/fsd·depends D1·依赖即门槛零候门）；face=sg·18:00=CEO 硬时钟闸（树内不设时段门）；三件落卷（tree-op+node-status 初值+派工令）·风险四族护栏必载（越权族触面限定〔命名规则本体定稿/入册权=CAO·不代定稿〕/不可逆族回滚锚/跨域族值守位/对外触面零）。**18:00 闸到即投 sg m-duty-cos→值席组**；回执链：D1 收卷→COS 报 BOD·D2 毕→回执 BOD。挂闸候照。
 2477 · 巡检 tick（16:35）——各席全 idle·TMV 落卷面 16:2x 后静（DEM-024 线闭环后候态）；**18:00 闸余 85min**（DEM-007 投递候）·挂账面：DEM-025 池中/DEM-007 候闸/C2 补件/C9 dce/8710/GitHub。判静默。
 2478 · 巡检 tick（16:55）——BOD busy（CEO 补审伺候中）·余席 idle；**18:00 闸余 65min**（DEM-007 投递候·派工件已备妥 6ae829930）；落卷面 16:32 后静=候闸正常态。判静默。
+2479 · 巡检 tick（17:15）——各席全 idle·BOD idle；TMV 顶 16:49-16:50（BOD §一二八+watcher）＝零新落卷；**18:00 闸余 45min**（DEM-007）·DEM-029 本地域讨论令候 18:00 后·我面候 BOD 具体投递信。判静默。
