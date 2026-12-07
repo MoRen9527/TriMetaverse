@@ -454,3 +454,11 @@
 - 巡检兜底补写 @09:30 +08：自上次进度提交 357c1d191 后新增 1 条 commit：
   - 7fe6fcafa docs(cos): DP第二轮IPD节点10汇录——STE验收链读数三件对应面全对表PASS(C1=88含24例负路径逐字在码+预存转绿72/0/C3=60六新增定向+C4=32/32 CHO A活体)·全cognition 1006/15 vs前笔961/18只增不减净改善-3·技术债三件复评意见(P7认形ACCEPT候C5咬合读数/P5自洽候CTO签认/0.8认形ACCEPT附条件IMPROVE_MIN_RATE唯一调参位)+插曲stash pop冲突HEAD恢复零残留
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:40 +08：自上次进度提交 539d309cb 后新增 6 条 commit：
+  - 73b345fe5 docs(ledger): 台账 2401——巡检 tick·SDE 终窗执行中
+  - 7cf0e9a3f docs(ledger): 台账 2400——CTO 核过两件齐·SDE 终窗放行（四条终验判据）
+  - 8b6da16ca docs(cto): A 件核过（sg bare 直读）+终窗放行落卷
+  - 58f3473fb docs(ledger): 台账 2399——A 件落形定谳（59bb96e 推 sg bare✓）·CTO 探读位差=河源副本未 pull
+  - f46641004 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 9876f4516 docs(ledger): 台账 2398——巡检 tick·CTO 候件探读知悉（B 件已落河源·A 件落码中）
+- registry：未知版本；今日 registry 提交无变化
