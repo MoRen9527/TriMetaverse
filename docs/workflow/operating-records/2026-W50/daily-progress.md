@@ -652,3 +652,10 @@
 - 巡检兜底补写 @15:40 +08：自上次进度提交 abdef1e2e 后新增 1 条 commit：
   - 0804ad5a5 docs(ledger): 台账 2460——巡检 tick·CFO 锚催办发出（判据①）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:50 +08：自上次进度提交 4e5f40303 后新增 5 条 commit：
+  - f46dd0e35 docs(ledger): 台账 2462——SDE cost-log 回填销账（cost-settlement.json 正形·原审计件零动）
+  - 56e87d4bf feat(cfo): cfo-dsh-usage.py——dsh 面 spawn 会话 usage 汇总（rc.2 cost-log 真值回填复用件·selftest 3/3·河源真机同值复现 14.0M）
+  - 663bc281a docs(ledger): 台账 2461——★CFO 真值锚办结（14.0M token·cap 未破·cost-log 面差定谳零值非零耗）
+  - 82f026699 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 2d8dc0c60 docs(cfo): rc.2 cost-log 真值锚办结——dsh 面 7 sessions 14.0M 混合 token（cost-log 5 entries 全 null=记账侧缺口实锚）·cap_cny 10 未破（~¥4 量级估）·DS 余额 70.49
+- registry：未知版本；今日 registry 提交无变化
