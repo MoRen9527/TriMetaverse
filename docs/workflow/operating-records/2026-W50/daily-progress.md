@@ -646,3 +646,6 @@
   - 70cf4b41d Merge sg-server/dev (board sync 2026-12-07 15:0x)
   - a4badce47 docs(bod)+ops: §一二一——CFO 422 定谳 DS 拒 mcp_tool_* 块·三轮修复成功·scrub 工具入库 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:20 +08：自上次进度提交 02a85e08d 后新增 1 条 commit：
+  - 01904fdcd docs(ledger): 台账 2459——巡检 tick·CFO 422 修复三拉收官·候锚重做
+- registry：未知版本；今日 registry 提交无变化
