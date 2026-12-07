@@ -997,3 +997,6 @@
 - 巡检兜底补写 @02:40 +08：自上次进度提交 f4f9fb100 后新增 1 条 commit：
   - e2d2b82b6 docs(ledger): 台账 2520——007 stage1 过门实证（030 契约驱动首例）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @03:00 +08：自上次进度提交 81835499b 后新增 1 条 commit：
+  - beb052787 docs(ledger): 台账 2521——巡检 tick·夜班静默照
+- registry：未知版本；今日 registry 提交无变化
