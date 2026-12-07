@@ -908,3 +908,17 @@
   - 2848e68ac Merge remote-tracking branch 'sg-server/dev' into dev
   - c8298d8ff docs(cto): rc.2 收口卷 §七 CFO 锚读数回执补录——cap_cny=10 未破✓（dsh 真值 14.0M token/228 msgs≈¥4 量级）+cost-log 采集缺口实锚注+workbench 记录
 - registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @23:50 +08：自上次进度提交 ca8edf166 后新增 12 条 commit：
+  - 82f832242 docs(bod): §一七一——030总纲卷§十落卷验真(6ee5a2526) @bod
+  - 32db2041b docs(bod): §一七〇——007=B 回执 天然checkpoint(fa2d5f9c8)复建触发器挂COS @bod
+  - 2f75302e2 docs(ledger): 台账 2493b——007=B 停令四步执行毕（对表/挂起注记/relay sg/回执）
+  - 06134824e Merge origin/dev (COS DEM-007 checkpoint 注记并入)
+  - fa2d5f9c8 docs(cos): DEM-007 checkpoint 挂起注记（CEO 23:43 裁 007=B 停·候 030 契约 v1 后续建·非废弃·stage1 干净停驻）+node-status HOLD 行
+  - 6ee5a2526 docs(cpo): 030 总纲卷 §十 施工序案落卷——R域试点→MMC→本地双子·rc.3=首个OS编排下验收版·三护栏（两台分离终态拓扑+换机演练收口硬件）·CEO 23:43 逐条认可照录
+  - 557a351b8 docs(bod): §一六九——CEO 23:43 三裁+常驻会话实勘令落形 @bod
+  - 9a8c3f36f Merge sg-server/dev (board sync 2026-12-07 23:40)
+  - 75190bd60 docs(bod): §一六八——rc.2 收口三卷终版转呈+rc.3 施工序合缝注记 @bod
+  - 894966cb6 docs(ledger): rc.2 三卷合并转报 CEO·COS 流转毕（终版补齐）
+  - cea353055 docs(cto): workbench——rc.2 COS 验收 PASS 收讫（三卷合并转报·候 CEO 知情位）
+  - d9babbfaf docs(fsd): mrg-3 随件修 checkpoint 卷——TriRMC ff3b868（三例 fixture 对齐 C6/P10② 新严形·round_runner 88/88·全量 761 绿/8 红基线族）·mrg-3 门过承录
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
