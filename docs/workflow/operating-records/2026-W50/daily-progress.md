@@ -944,3 +944,12 @@
   - 9d79a7cc4 Merge sg-server/dev (board sync 2026-12-08 00:12)
   - 36c4c8b49 docs(bod): §一七三——CEO 00:11 双裁 C态入030+任务书今晚编·COS开笔 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:30 +08：自上次进度提交 df79d1f4e 后新增 7 条 commit：
+  - 847af45ba docs(ledger): 台账 2511——N1a 验收 PASS·N1b 放行（双段序默认采信）
+  - d63c708ff docs(cos): N1a COS 验收 PASS（accepted·双段序默认采信 N1d 兜底）→N1b 依赖即门槛放行
+  - 3bcb6e546 docs(tree): DEM-030 N1a 契约源清单盘点卷——49 契约件三面标注+sha 全算 @fsd
+  - 880fa8e30 docs(ledger): 台账 2510——030 N1a 投 FSD·依赖单线 N1a-d
+  - 2c0d7689e Merge remote-tracking branch 'sg-server/dev' into dev
+  - 58d10e37b docs(coo): 台账 1417——DEM-030 N1 首派拆树落卷（四件依赖单线+007 触发器挂 N1 收口位）
+  - 6b964e71a docs(coo): DEM-030 N1 首派拆树（契约先行只读快照·零码迁）——N1a 清单盘点→N1b 三件契约落 OS 侧→N1c TriRMC 只读快照对表→N1d CTO 三锚机械判+007 触发器核·风险四族护栏+硬约束七条全效
+- registry：未知版本；今日 registry 提交无变化
