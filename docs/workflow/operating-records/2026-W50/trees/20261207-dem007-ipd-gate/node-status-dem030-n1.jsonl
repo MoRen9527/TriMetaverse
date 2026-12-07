@@ -2,3 +2,4 @@
 {"id": "N1b", "status": "pending", "evidence": "候 N1a 收卷（依赖即门槛）", "updated_at": "2026-12-08T00:19:12+0800", "owner": "m-fsd"}
 {"id": "N1c", "status": "pending", "evidence": "候 N1b 收卷（依赖即门槛）", "updated_at": "2026-12-08T00:19:12+0800", "owner": "m-fsd"}
 {"id": "N1d", "status": "pending", "evidence": "候 N1c 收卷（依赖即门槛）", "updated_at": "2026-12-08T00:19:12+0800", "owner": "m-cto"}
+{"id": "N1a", "status": "accepted", "evidence": "COS 验收 PASS：清单卷 3bcb6e546 亲读（三面 S/G/L 标注齐 49/49·逐件 path+sha256_16+面注实锚·禁凭名猜合规）+双段序实锚/状态账写面独占两实锚录卷·零写面断言过·双段序默认（两序各立契约件内两节）采信·N1d CTO 终审兜底", "updated_at": "2026-12-08T00:26:59+0800", "owner": "m-cos"}
