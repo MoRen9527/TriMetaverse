@@ -632,3 +632,10 @@
   - 8eae02299 docs(bod): §一二〇——机械监控上线+breach 唤醒接线·监控恢复 @bod
   - c87b13544 docs(ledger): 台账 2456——巡检 tick·CFO 14:00 锚作业中·烧头线活跃
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @14:50 +08：自上次进度提交 d1e32c875 后新增 5 条 commit：
+  - 6c2480be8 docs(coo): 判定卷 §八 CTO 三件裁收注补（B_face 真缺陷收记债 C2 补件·basis 同笔修·dce --run-dir 裁要求入 C9 挂账）+台账 1413
+  - 668afe258 docs(cto): COO 三件定性裁落卷（B_face 写序记债 C2·dce 传参入 C9 M2 留痕）
+  - a515b552e docs(ledger): 台账 2457——判定卷认件（retry 如实档·R1/R2/R4 绿）+两观察点+GitHub 腿红挂账
+  - f4868b9a5 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 224bf08d9 docs(coo): rc.2 完美迁移判定卷首跑填表（retry·R1/R2/R4 实跑绿·R3 码绿候 12-13 fresh 首触）+两观察点（score acceptance.B_face 写入序缺陷/migration_verdict_basis 中间态）+节点账 C2 补正+台账 1412
+- registry：未知版本；今日 registry 提交无变化
