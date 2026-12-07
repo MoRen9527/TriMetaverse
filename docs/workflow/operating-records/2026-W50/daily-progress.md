@@ -519,3 +519,17 @@
   - 018bed721 docs(sde): C7 checkpoint——overlay 随轨双轨演练 done（三层教训正形化·session 粘模型新实锚·坑六落件）
   - d8f833ff6 docs(fsd): C5/C10 checkpoint 卷——TriRMC 1868dcc（round_runner 六面+chain_runner retry/tri-source/派发卷·含 C5④ approval_chain 恒缺真缺陷修）+TC ae4bc13（v1.5 消费戳后移·白盒 16+3 例负路径案具名）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:00 +08：自上次进度提交 e74c4f9ff 后新增 12 条 commit：
+  - b6daa20ef docs(bod): §一〇八——第二轮 IPD 施工线正式收口·rc.2 门余三候 @bod
+  - 6e9fa2282 docs(ledger): 台账 2420——checklist 九项成形·CFO 催办发出·BOD 收口呈报
+  - e14152c64 docs(coo): 树收口票补 rc.2 点火链 checklist 九项(CTO 令增步④)——setFlag test 明列入链一步(漏 setFlag→闸不活→preauth 不验=假跑)+版本差并线候单挂账(9 笔 diff·CTO 单→COS 排窗→FSD 并线→CTO 复核)
+  - 71e263a46 docs(ledger): 台账 2419——★树收口票签出·第二轮 IPD 施工线正式收口·点火门三候
+  - b021c5899 docs(ledger): 台账 2418——CTO 三件判（点火闸认形+setFlag checklist 增步·版本差候对表单后 COS 排窗）
+  - 19b3f4c68 docs(coo): 第二轮 IPD sg 施工树收口票——11/11 全 done·随机抽验 C9 四读过(skip 留痕/pre-image+单命令回滚/cap_cny 在码/独立跑 16 passed)·可复算锚 TC 7fa164fce·rc.2 点火门三前置对表(供给绿✓/spawn 实证候/CFO 预授权候/CEO 批候)
+  - d5afeee60 docs(ledger): 台账 2417——★树全清·第二轮 IPD 十一件全 done·候收口票+点火门三前置对表
+  - 1c5f7117e docs(cos): ★树全清两面账落——C6/C9 done（fsd-c6-c9-checkpoint·1c6a732/72c109a/7fa164f）·十一件全 done·候树收口票+rc.2 点火门对表
+  - 48ce9aaa0 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 670900d3f docs(ledger): 台账 2416——巡检 tick·C6/C9 施工落卷实证（候 checkpoint/回执）
+  - 1a5ab608a docs(cos): DP第二轮IPD树收口票——C6/C9 done·11 items全done树全清·随机抽验C9 weekly_plane六面锚grep 8·rc.2点火门三前置对表(①C6毕✓②CFO件归档候面非阻③CEO批候面)·零擅签
+  - 069982a17 docs(fsd): C6/C9 checkpoint 卷——TriRMC 1c6a732（checkCostPreauth 点火闸实装·test 态闸+回退锚）+TC 72c109a（C6 三面修+preflight 接线+writer sha16）+TC 7fa164f（C9 M2–M7 六面）·真缺陷修双实证（cap 累计键+approval 恒缺族随前卷）
+- registry：未知版本；今日 registry 提交无变化
