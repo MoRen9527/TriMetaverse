@@ -1,5 +1,5 @@
 {"id": "C8", "status": "done", "evidence": "TriRMC 7466f3c·80/80", "updated_at": "2026-12-07T10:17:01+0800", "owner": "r-duty-fsd(sg)"}
-{"id": "C2", "status": "pending", "evidence": "候拆树派工·依赖已满足（C8 毕）·本席即补派", "updated_at": "2026-12-07T10:17:01+0800", "owner": "r-duty-fsd(sg)"}
+{"id": "C2", "status": "done", "evidence": "3d48199+checkpoint 1e051539a（与 tree-op 对齐·COS 10:24 指出旧值残留·本席 10:25 补正时本行漏更·2026-12-07T14:42:45+0800 节点账勘正复写）", "updated_at": "2026-12-07T10:25:03+0800", "owner": "r-duty-fsd(sg)"}
 {"id": "C1", "status": "done", "evidence": "sg dev r-duty-fsd", "updated_at": "2026-12-07T10:17:01+0800", "owner": "r-duty-fsd(sg)"}
 {"id": "C3", "status": "done", "evidence": "sg dev 同批", "updated_at": "2026-12-07T10:17:01+0800", "owner": "r-duty-fsd(sg)"}
 {"id": "C4", "status": "done", "evidence": "eca1e39ac 08:58", "updated_at": "2026-12-07T10:17:01+0800", "owner": "r-duty-fsd(sg)"}

@@ -59,3 +59,22 @@
 **排程对表结论**：供给面（card/EF·SDE 执行中）∥ C9 落码（sg 施工树队尾）**两线并行**；**rc.2 点火=三前置齐**（供给绿+C9 落码+CEO 批）·不排时点窗；点火后本席出「完美迁移判定卷」（四读数面逐项）·12-13 周拍同表复验。
 
 —— COO 小营（m-coo）·落款 2026-12-07T00:11:22+0800
+
+## §八 · rc.2 首跑填表（完美迁移判定·首分）
+
+- 填表依据：rc.2 收口三卷（SDE cab4e56c8／CTO 972494384／COS 12a31440a）＋本席独立读数三面——河源 run-dir 只读（`/srv/fleet/TriRMC/fade001-runs-fe2b/rc.2-ignite-20261207T040000Z/` score.json／dce.json／migration-pre-snapshot.json）＋sg 仓 C9 码面现读（weekly_plane.py `_pre_image_dir` L296／`rollback_weekly_plane` L341／skip 段 L440-452／CLI rollback L673·sg-server/dev blob）＋本仓 W49/W50 OP 实勘。
+
+| # | 读数面 | rc.2 实测 | 判 |
+|---|---|---|---|
+| **R1 必迁件齐** | W50 五件在位（OP json/unresolved-items/daily-progress/company-demand-pool/cfo-quota-daily-w50）；A 面迁移前快照 4 pattern 源件 sha256_16 全记（company-demand-pool 78b9b073a9a79853／daily-progress d97e161bddbf52f1／task-inventory f78b4c30e0fcb8d5／OP 1e7c773c85d94595·size 全记）；W50 OP `previousWeekRef`→W49 ✓ | **✓** |
+| **R2 幂等 skip 留痕** | `2026-W50/migration-pre-snapshot.json` skip 段 live（{skipped:already_exists·week:W49·at:2026-12-07T04:25:31.423834Z}·码 L440-452 溯源）；chain-journal `weekly_plane_skip` 行未落＝dce migrate 未传 `--run-dir`（码「零 run_dir=零写」设计内·**观察项**） | **✓**（主消费面绿·journal 行观察） |
+| **R3 rollback 段** | 码面在（pre-image 独立目录 L296／rollback L341／CLI L673·白盒 7 例含 sha256_16 验+篡改拒）；skip 面零迁移→pre-image 不建＝设计内·**实跑首触候 12-13 fresh 迁** | 码绿·实跑 N/A（skip 面） |
+| **R4 execution_diff** | dce.json execution_diff live：`shift_ade`={checked:true·shift_ade_present:true·prev_rotated:true·2152B·note:.shift-ade 实变更入 diff（C9/M4）}；planned/actual=80/80·extra/missing 空·wrong_order=78（notes-only 评分依据面·测试在册）；W49 OP status=closed+latestActiveWeek=false（原地退休✓） | **✓**（.shift-ade 面首实证·wrong_order 记录） |
+
+- **聚合判（score_cli `migration_verdict`）**：**retry**——basis 字段记 total_score=65.0（subjective 注入前中间态）·终值 total_score=**89.5** 同 ≤90→retry→**结论不变**；basis 取终值属小勘（候 CTO 记·非阻）。分数表述以 BOD 台账 2454 权威口径（89.5＝machine 41+collection 24+subjective 24.5）为准。
+- **辅助观察（本席读数发现·候 CTO 定性·非阻链）**：score.json `acceptance.B_face.migration_verdict=null` 且 `synchronized=false`——score_cli L222-233（acceptance 块）先于 L236-251（migration_verdict 赋值）执行→B_face 恒 null（coo-4 A/B 双面对表写入序缺陷·rc.2 实证）。
+- **首跑判定**：**rc.2 首分=retry＝未达「完美」标准（如实档·不粉饰）**——机械面 R1/R2/R4 实跑绿·R3 码绿候首触；**12-13 周拍复验**（fresh W50→W51 迁面·R3 pre-image 实跑首触＋R2/R4 复验）→两次分两次全绿=「完美迁移」达标。
+
+---
+
+—— COO 小营（m-coo）·§八 rc.2 首跑填表·落款=git commit 时戳（%cI 代引）
