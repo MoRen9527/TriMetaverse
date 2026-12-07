@@ -1257,3 +1257,10 @@
 - **拆雷**：主检出 index 残留 §2.1 前**旧条目**（staged deletion 形=早前 checkout -- 只复位工作区未清 index 所致）——若不拆即被后续 merge 吞入=**静默回滚 CPO §2.1 补段**。正形=restore --staged 归 HEAD→diff --cached 空断言→方才 merge。教训：共享主检出 merge 前必查 diff --cached 残留（索引收编族变体）。
 - **现势**：030 总纲卷（含 §2.1 IPD 大白话补段·金句在）全量在 sg-server/dev；候 CEO：030 任务书编窗指令。
 
+
+### §一六七 · 额度监控首响·W80 越线（2026-12-07 23:26 @bod）
+
+- bod-quota-watch 机械监控**首次实弹**：23:26:05 CROSS W80 weekly=80% fiveh=1%——schtasks 触发→wake 会话→BOD 收信 23:26:19（端到端 14s）·链路验证通。
+- 判读：weekly=80 主要沉淀自今晨 GLM 段消耗；本地 14 席 14:xx 已切 DS（fiveh=1% 佐证近闲置）；sg 侧消费者状态待 CFO 成本侧读数确认。W80=通报级（CFO+BOD），非 W90/H90 不升级。
+- 已通报 m-cfo（防重注记：若 wake 直发腿已到，以本条为准并账）。
+
