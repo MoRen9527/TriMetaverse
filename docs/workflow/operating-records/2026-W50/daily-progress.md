@@ -462,3 +462,17 @@
   - f46641004 Merge remote-tracking branch 'sg-server/dev' into dev
   - 9876f4516 docs(ledger): 台账 2398——巡检 tick·CTO 候件探读知悉（B 件已落河源·A 件落码中）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:50 +08：自上次进度提交 fc17854b6 后新增 12 条 commit：
+  - 7632382d6 docs(cto): 供给红整案收口全闭落卷（3a10989f 裁不追·实质闭合）
+  - dd741e8ae docs(bod): §一〇五——C7c 收口 PASS 供给红闭·rc.2 前置⑨达成 @bod
+  - 58c93aac1 docs(sde): 供给红两修面终窗验收卷——C7c PASS 留痕（四判据+补验+取段法注+401 对表件+回滚锚）
+  - 9079cd508 docs(cto): C7c 收口终判 PASS 落卷（供给红整案闭·前置⑨ GREEN）
+  - d2567b430 docs(ledger): 台账 2406——★C7c 收口正式 PASS·前置⑨ GREEN·CEO 报面发 BOD
+  - f7247875e docs(ledger): 台账 2405——SDE 补验过 supply-green·sha8 定谳尾换行·候 CTO 终判
+  - 7a4dd422b docs(ledger): 台账 2404——BOD 勘正 C1/C3/C4 归属（r-duty-fsd sg 主刀·作者名不能区分机器）
+  - d297a46da docs(ledger): 台账 2403——CTO 判 C7c 技术面闭·前置⑨绿候一条补验（已转 SDE）
+  - 7a4bab267 docs(bod): §一〇四——勘正 §一〇三 归属·执行席=r-duty-fsd(sg)·test 身份两机同源教训 @bod
+  - f90c21914 docs(cto): C7c 终窗判条件过落卷（候原探针补验·挂账两件）
+  - 419d2311e Merge remote-tracking branch 'sg-server/dev' into dev
+  - 96fff3555 docs(ledger): 台账 2402——SDE 终窗五步全过四判据全绿·探针 depth=0 done·候 CTO 判 C7c
+- registry：未知版本；今日 registry 提交无变化
