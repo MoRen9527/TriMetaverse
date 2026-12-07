@@ -7,7 +7,7 @@
 
 ## §一 · 范围与边界
 
-- 范围：四席源件（`TriCompany/source-agents/<席>/agent-body.agent.md`）的**职责段+流程段**增量；发布拷贝 `.claude/agents/<席>.md` 由统一发布管线重渲，不手改。
+- 范围：**五席**源件（PM/COS/FSD/CTO/CAO·`TriCompany/source-agents/<席>/agent-body.agent.md`）的**职责段+流程段**增量；发布拷贝 `.claude/agents/<席>.md` 由统一发布管线重渲，不手改。第五席=CAO（CPO 定·version-governance.md 三处依据：入册席载明／§六 CAO 检查／版本号批准权）。
 - 边界：**岗位合同/身份契约本体不改**（照 CEO 令·仅职责描述补注）；制度条款本体不变（version-governance.md 为真源·本卷只做席面承接）；验收归 CHO 五件套、入册归 CAO、合入链技术形归 CTO。
 
 ## §二 · 逐席增量条文（草案）
@@ -32,14 +32,18 @@
 
 - **核心职责新增第 16 条**：**审批合入（CEO 2026-12-01 22:10 令·版本层 owner 注）**——审五要素包+门禁读数后执行合入（ff/merge/hotfix 例外留痕）；dev 转正批准；版本真源配置变更（fetch/push 源／remote 名）裁示并交 SDE 执行；**岗位合同本体不改、本条仅为职责描述补注**。
 
-## §三 · 流程段统一增量（四席「受托与协作面」末条）
+### CAO（chief-administrative-officer·第五席）
 
-- **版本线协作**：制度真源=`TriCompany/docs/workflow/version-governance.md`；本席节点=【COS 收口／PM 监督／FSD 提审／CTO 审批合入 按席填】；分支/提交操作照 D-94 提交形；**无 COS 收口=不在治理面**。
+- **核心职责新增第 7 条**：**版本合规与版本号批准（version-governance.md §六）**——COS 收口过 CAO 检查（三段式合规／段位语义正确／批准字段在位且批准人=CAO；不合规=COS 拒收）；docs 版本号批准：patch 级 CAO 批（`version_approved_by=cao`+批注+时间）、major/minor 查 CEO 章；机械检查**分设核**（`version_approved_by`／`cao_reviewed_by` 各盖各的·互不为充分条件）。
+
+## §三 · 流程段统一增量（五席「受托与协作面」末条）
+
+- **版本线协作**：制度真源=`TriCompany/docs/workflow/version-governance.md`；本席节点=【COS 收口／PM 监督／FSD 提审／CTO 审批合入／CAO 版本合规+版本号批准 按席填】；分支/提交操作照 D-94 提交形；**无 COS 收口=不在治理面**。
 
 ## §四 · 验收锚（A1-A6）
 
-- **A1 四席源件新增条到位**：grep 断言关键词（版本管理／任务与树收口／版本提审／审批合入）各在对应源件职责段。
-- **A2 流程段指针齐**：四席「受托与协作面」含 version-governance.md 引用+本席节点。
+- **A1 五席源件新增条到位**：grep 断言关键词（版本管理+需求池管理／任务与树收口／版本提审／审批合入／版本合规检查+版本号批准）各在对应源件职责段。
+- **A2 流程段指针齐**：五席「受托与协作面」含 version-governance.md 引用+本席节点。
 - **A3 发布拷贝一致**：统一发布管线重渲后 `.claude/agents/<席>.md` 对应段与源侧**零漂移**（diff 断言）。
 - **A4 岗位合同本体零改**：diff 仅职责段/流程段（**负路径：合同/身份契约段变更=红**）。
 - **A5 CAO 入册**：员工职责变更记录+必要 Registry 注（入册件留痕）。
@@ -47,7 +51,7 @@
 
 ## §五 · 待确认（W-a…W-d）
 
-- **W-a 第五席归属**：12-06 评审记录写「五席职责段+流程段待更新」而括注列四职能——候选=CAO（入册席·制度已载）／CHO（五件套流程段）／COO（排期段）；**候 CPO/COS 一句定**。
+- **W-a 第五席归属·已闭**（CPO 定）：第五席=**CAO**（version-governance.md 三处依据：入册席载明／§六 CAO 检查／版本号批准权）；CHO/COO 不入五席（CHO=五件套验收流程操作者·COO 不涉）；本卷已补 CAO 增量条。
 - **W-b 源件实改执行面**：DEM-024 定「PM 起草+CHO 验收」——实改由 CHO 统一落，还是 PM 落+CHO 验？建议后者的前半（PM 落草案稿）+CHO 验收前不生效；候 CHO 定流程形。
 - **W-c 发布管线执行人**：重渲执行按现制（SDE/CAO 面）候一句。
 - **W-d 池治理条同批**：DEM-024 括注「PM 版本管理+需求池治理」两职能同卷——建议 PM 两条同批入体（本卷已备），如 CHO 认为池治理应另批，拆出不影响。
