@@ -606,3 +606,12 @@
 - 巡检兜底补写 @12:30 +08：自上次进度提交 cddf7fc13 后新增 1 条 commit：
   - bfa6334e9 ops: weekly plane shift W49->W50 run=rc.2-ignite-20261207T040000Z
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:50 +08：自上次进度提交 1bfe4adc7 后新增 7 条 commit：
+  - b0ff35d36 docs(ledger): 台账 2448——★rc.2 形甲技术面收口·score 89.5 pass·候 COS 验收
+  - 6944acaf1 docs(cto): rc.2 终态裁形甲收口落卷（test 态设计面·score 89.5 pass）
+  - 0dd16aa78 Merge remote-tracking branch 'sg-server/dev' into dev
+  - acb68e047 docs(ledger): 台账 2447——形 A 裁毕全清重跑·15:00 go/no-go COS 盯
+  - 99dd97049 docs(ledger): 台账 2446——attempt8/9 深水面候裁 A/B·无不可逆·窗尾兜底面
+  - 29fafb481 docs(ledger): 台账 2445——C1 pre-write gate 正拦判读·修形投 FSD·候 attempt8
+  - 74814f20f docs(ledger): 台账 2444——attempt6 段 8 close_skill rc=2·候 CTO 判读
+- registry：未知版本；今日 registry 提交无变化
