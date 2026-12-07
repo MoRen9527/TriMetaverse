@@ -1107,3 +1107,8 @@
 - BOD 复核抓漏：三旧散篇未随 6b3d4fb 删除（pathspec 限提交×rename 组合坑——git mv 删除半边在路径单外被排除·staged 滞留）。RDT 补笔 285ec0b（3 files −1576）推 sg 顶亲验：training 根旧三篇+CASE 术语零残留·只剩 docs/training/ipd 目录。**件① IPD 归拢至此全闭**。
 - RDT 工序修正自采：rename 批次 post-check 加 ls-tree 内容断言（原仅 ls-remote hash 级抓不住漏删）——教训自录（pathspec 限提交×rename=删除半边出单）。
 - 件② fade-008 施工中（TriRMC 既有实现活体验真为锚）候毕报。
+
+### §一三八 n337 | 2026-12-07 20:2x | 件② fade-008 拆卷毕（ce6825f·sg 顶亲验）——CEO 两件追令全闭·training 四主题达标
+- fade-008 毕报核验：TC ce6825f（7 files +213/−65·单文件 −64 删除入账·285ec0b..ce6825f sg 顶亲验）。四文档齐套实探 ✓（beginner/product/code-map/deep-research）·晨间单文件零残留 ✓。
+- 质量要点：code-map=散件族活体逐一验真地图（P=charter_generator 等五组·A=tryCharterMount 有产无消缺口如实注·C=charter_pickup 未接自动拾取如实注·node-status.jsonl 全仓零命中=根本缺口如实注）——按现势半程序面写未照设计草案预写；027 暂缓/027↔030 关联如实注全程保持；registry 培训指针行随批。
+- **CEO 两件追令全闭**（IPD 6b3d4fb+285ec0b·fade-008 ce6825f）——training 达标主题=fade-001/tricompany-os/ipd/fade-008 四文件夹×四标准文档（README 迁移中注在·其余主题候窗）。
