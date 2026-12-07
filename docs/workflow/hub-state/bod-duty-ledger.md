@@ -1149,3 +1149,9 @@
 - CEO 20:50 追问：OS 有执行器可调用四域 daemon 的供应商 CLI——接通最小路径起服后，OS 能调到 TriRMC 的 dsh CLI 吗？
 - 已派 CTO 补评估卷「执行器→dsh 调用链核验」节：①逐跳列（OS executor→8710 端点→TriRMC 内段→dsh CLI 层）+各跳现态②最小路径走完时此链已通/未通——不含则补最小增项或如实标「候批后第二段」③验收锚补 dsh 真跑一发供应商调用探针（非仅 healthz）。
 - 待 CTO 补卷回执呈 CEO。
+
+### §一四七 n346 | 2026-12-07 20:56 | 评估卷补节毕（c307e3310）：四跳全已实现·dsh 调用链最小路径即通
+- CTO 补节实读：跳1 OS executor POST /internal/v1/agents/{id}/message（T2 已合入 dev）→跳2 8710 端点在役（M1 Phase-2 SendMessage 桥·三级寻址+注册表兜底）→跳3 session-bridge spawn dsh --profile headless（实勘活体 /srv/fleet/dsh/node_modules/.bin/dsh 在·DS 轨今晨供给绿）→跳4 dsh→DS CLI（今晨全链修毕）——**四跳全「已实现」**。
+- OS 侧唯一缺口=**executor adapter 一行接线**（daemonBaseUrl+internalToken 配置面）=最小增项随批。
+- 验收锚补第四条（CEO 问死的那条）：起服后真跑一发供应商调用（OS dispatch→headless→"Reply with just OK"→断言 completed+回文非空+audit journal dispatch 行双域对账）——**此锚过=「OS 能调到 TriRMC 的 dsh」实证**。
+- 终态呈批形：最小路径三步+一行增项+真跑锚=随卷候 CEO 批。
