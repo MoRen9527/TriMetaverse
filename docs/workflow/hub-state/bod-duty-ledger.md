@@ -939,3 +939,9 @@
 - 同窗 COO 派工令三件已投 sg 面（dispatch-order-c2-c5-c7b-20261207·TMV 6af68b5af）：C2+C5→r-duty-fsd 即施工·C5 毕放行 C10/C6·C7b→本地 m-sde 运维线；C9 队尾候 C5/C10；rc.2 点火门=供给绿✓∧C9 落码（候）∧CEO 批（候）。
 - 树现值（m-coo 10:18 读）：C2/C7b/C5/C10/C6 均 pending。**账面分叉候 sg 线对账**：tree-op（02:15 更新）C2=done（3d48199）vs COO 读树 C2=pending——防重复施工或漏记账，已留意候 sg 线自行对平。
 - 通道留痕：tmux 直发+独立 Enter+capture 验证（ bracketed paste 坑防御照章）。
+
+### §一〇七 n306 | 2026-12-07 10:27 | 本机内存红线实锚：Available 最低 0.2GB（瞬态）·现值 618MB·菜单呈 CEO
+- 读数链（10:21-10:26）：FreeRAM 0.8→0.2GB（跌破 1GB 警戒·最低点）→实测 Available 618MB（FreePhysical 635MB 一致·0.2 为瞬时谷值）·Commit 34.3/45.8GB 健康。
+- 大户清单（WorkingSet）：Code 514+506+312MB｜chrome 385+332+315+300MB（合计 ~1.3GB）｜Weixin 436MB｜claude 406/289/287MB（14 席合计约 2.5-3.5GB）｜MsMpEng 368MB。
+- 定性：14 席在役+CEO 桌面应用（chrome/Weixin/Code）叠加=结构性低位带；0.2GB 谷值系瞬态（此前 1.2/1.3 两次贴线均自愈）。非席位项（chrome/Weixin/Code 关窗）可释放 ~2-3GB 不动席数——**CEO 个人应用面不擅动，菜单呈裁**。
+- 同拍：trimodel 二代重启（470056→474220·NR=0）候 SDE 定性；TM 402e82cf3（10:23 CTO GLM_API_KEY 空值判落卷）；额度 weekly 66%/fiveh 43%。
