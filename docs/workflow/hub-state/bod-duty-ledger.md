@@ -917,3 +917,8 @@
 ### §一〇二 n301 | 2026-12-07 08:57 | CEO 裁：按 a 观察·定谳窗 11:30
 - CEO 08:56 令：按 a（观察），**11:30 标定后再定**。CFO 09:30/10:00 双读转趋势采样点不废，系数解算并 11:30 出卷；70% 插报线+breach 链保留（烧速反弹逼近 100% BOD 提前叫停）。
 - 额度眼基线：62→63（08:40/08:44）后五读持平 63%——收敛维持中。
+
+### §一〇三 n302 | 2026-12-07 09:05 | COS 晨巡供给红 restart 后首读·⑤异常查否·C1/C3/C4 归属定谳
+- COS 09:00 巡回执：①SDE restart trirmc 毕（08:21 MainPID 461668）②**新码实证在跑**（fallback chain=2 nodes 新形态·glm 残留清·六层码修首真生效）③**供给仍红**：探针 depth=0 DS 全 404（known=true 非 400 名族）=CTO 预言「路径形」命中·修向=路径拼接对照 dsh 成功面·读数已送 CTO 终核（C7c 收口判定权=CTO）④新信号：08:51 TriModel card pull 401（api-token.env 面·候 CTO 判与 GLM_API_KEY 缺是否同源）。
+- ⑤COS 异常「sg dev 零施工落卷」**查否**：C1/C3/C4 已全落 TC sg-server/dev（985a1eb 08:49/b5d53f9 08:53/eca1e39 08:58·作者=test=本地席线）；sg TC 工作副本实探同步至 eca1e39；COS 误读 TM 仓 board sync merge 签名。裁：不催·sg 值席负载督办归 COO 面（COS 不 tmux 直催·已复）。
+- 本机 TC 主检出 dev 顶 340d616（未 pull·非停工信号·席线各自 worktree 落码）。
