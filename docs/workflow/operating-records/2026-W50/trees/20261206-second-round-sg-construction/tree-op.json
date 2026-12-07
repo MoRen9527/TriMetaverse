@@ -108,8 +108,8 @@
         "C1"
       ],
       "status": "done",
-      "status_evidence": "候 C1 收口毕=可派（依赖已满足）",
-      "status_updated_at": "2026-12-07T10:17:01+0800"
+      "status_evidence": "fsd-c5-c10-checkpoint（1868dcc TriRMC+ae4bc13 TC 推 sg bare ✓）：C5 六面（charter 分判/run_state 三源单化/retry 字段/审批链真缺陷修/ D-91 白盒/runner-state 归零=前置⑧）+C10 两面（chain_end 同源/ipd_bridge_signal v0.2）+v1.5 消费戳后移——白盒 16/16 绿+198 绿+1 基线红零外溢（stash 对照）",
+      "status_updated_at": "2026-12-07T10:35:44+0800"
     },
     {
       "id": "C10",
@@ -122,8 +122,8 @@
         "C5"
       ],
       "status": "done",
-      "status_evidence": "候 C5",
-      "status_updated_at": "2026-12-07T10:17:01+0800"
+      "status_evidence": "fsd-c5-c10-checkpoint（1868dcc TriRMC+ae4bc13 TC 推 sg bare ✓）：C5 六面（charter 分判/run_state 三源单化/retry 字段/审批链真缺陷修/ D-91 白盒/runner-state 归零=前置⑧）+C10 两面（chain_end 同源/ipd_bridge_signal v0.2）+v1.5 消费戳后移——白盒 16/16 绿+198 绿+1 基线红零外溢（stash 对照）",
+      "status_updated_at": "2026-12-07T10:35:44+0800"
     },
     {
       "id": "C6",
@@ -180,5 +180,5 @@
     "note": "C7b 独立成件入树（任务书 v1.7 5bc4e6261·CTO 核定·COS 00:18 知会）"
   },
   "node_status_note": "2026-12-07 值席更新：C2 done(3d48199 checkpoint 1e051539a)·C5 in_progress(kickoff 已发 FSD)·C7b done(05f379d5f·SDE 四项全过·COS 落账时戳见 updated_at)·余 pending（C7 overlay 候派确认/C10/C6/C9 候前置）",
-  "updated_at": "2026-12-07T10:35:15+0800"
+  "updated_at": "2026-12-07T10:35:44+0800"
 }
