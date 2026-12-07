@@ -772,3 +772,8 @@
   - facdd6eea docs(w50): DEM-009/023 拆树三件（dispatch-order+authorization COS+COO 双签形+tree-op 两目录）——CEO 逐条双批承·D1 开卷口径定谳=DEM-009 四读数·DEM-023 PM 主办·树执行门禁解除条件齐 @m-duty-coo
   - 8203e5657 docs(dem021): P1 TriRLC密钥刷新修复需求说明书(IPD十段形·≢施工指令)+IPD入口接纳读数卷(init三读数·stage1 DISCOVERY开·CTO修复任务书形·DEM-007先例照走·key-cache三面前置实锚·R-HY 8711 inactive实测)
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:40 +08：自上次进度提交 733729259 后新增 3 条 commit：
+  - 3f5f75e26 docs(ledger): 台账 2490——三件拾取链活（DEM-009 义务面毕·023 派工令落·021 候）
+  - 6c1a3d9b1 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 4e87196e5 docs(ledger): 台账 2489——巡检 tick·COO 收讫·候三件拾取读数下拍
+- registry：未知版本；今日 registry 提交无变化
