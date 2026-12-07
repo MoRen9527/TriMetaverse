@@ -29,9 +29,9 @@
 - **A4 expiry 负路**：过期信封→拒（拒因=expiry）。
 - **A5 重放负路**：同 nonce 两次 verify→第二次拒（already_consumed）。
 - **A6 scope 负路**：scope.target 不覆盖所提动作→拒（拒因=scope）。
-- **A7 拒因五键**：任一拒案 stdout 单行 JSON=`{ok,code,where,reading,expected}`；code 枚举稳定（`sig_invalid`/`key_unknown`/`nonce_reused`/`format_unknown`/`tool_fail`）；exit code 语义=0 pass／2 deny。
+- **A7 拒因五键**：任一拒案 stdout 单行 JSON=`{ok,code,where,reading,expected}`；code 枚举终形七码（`sig_invalid`/`key_unknown`/`nonce_reused`/`format_unknown`/`tool_fail`/`expired`/`scope_uncovered`·where 键域一一对应=`signature`/`keyring`/`nonce`/`format`/`tool`/`expiry`/`scope`）；`expired` 读数=`{expiry,now}`（判据 now>expiry）·`scope_uncovered` 读数=`{target,action}`（判据 target∉scope 或 action∉scope）；exit code 语义=0 pass／2 deny。
 - **A8 legacy 案**：无 sig 件消费→输出 legacy 标记+journal 条目（案：模拟件一条）。
-- **A9 verify 冒烟**：干净解释器（`-I`）下 import/执行 verify 成功、零项目内重依赖（gate 钩子可直调）。
+- **A9 verify 冒烟+禁项三**：干净解释器（`-I`·零 PYTHONPATH 假设）下 import/执行 verify 成功；依赖=标准库+`cryptography`、项目内模块 import=禁（`_common` 若同目录须 file-relative 自包含·或 verify 单文件自含）；a) 禁网络调用（全离线）b) 禁 subprocess（openssl CLI 不进链）c) stdout 仅最终 JSON 行（库调试输出→stderr）。
 - **A10 nonce 并发负案**：并发双 verify 同一 nonce→仅一成功（flock 两段一步·TOCTOU 封锁）。
 - **A11 私钥零打印**：keygen/sign 全过程 stdout/stderr/异常栈零密钥材料（`--quiet` 缺省）；扫描断言。
 
@@ -68,6 +68,6 @@
 
 - 汇总编号=`DEM-025 身份验证一期实施任务书 v1.0（草案汇总版）`；三待裁件（§四）随批呈 CEO 一并拍；册位定谳权=CAO。
 - 批前零动工照守；候批期间已向 CTO 请技术形粗判——**回件已并入本卷 §二（D2/D3/D4/D6）与 §三（A7/A9-A11）**。
-- **开放项 W-1**：CTO 拒因枚举（`sig_invalid`/`key_unknown`/`nonce_reused`/`format_unknown`/`tool_fail`）缺 A4 expiry／A6 scope 两案对应码——建议增 `expired`／`scope_uncovered`，候 CTO 一名确认后冻结枚举（不阻塞呈批）。
+- **W-1 已闭**（CTO 定）：拒因枚举不并·增 `expired`／`scope_uncovered` 两码为**七码终形**（where 键域一一对应·读数键见 A7）；归并=「签名对但权限不足」误诊面、审计拆不开，故语义独立。
 
 —— PM 小案（m-pm·DEM-025 实施任务书草案 v0.1·周评审 #7 下一动作）·写前现查 2026-12-07T16:08:19+0800（闸代填·D-47 正形）
