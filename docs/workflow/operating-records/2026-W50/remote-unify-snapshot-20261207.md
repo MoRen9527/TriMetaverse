@@ -3,7 +3,7 @@
 - sourceOfTruth: 本卷（operating-records/2026-W50/remote-unify-snapshot-20261207.md）
 - syncMode: write-time
 - 令源: CTO 版本治理裁示（PM 转述 2026-12-07）——①sg-server URL 统一 IP 形（fetch+push）②origin 改单腿=只留 GitHub·sg 推仅显式 push sg-server ②四仓统一（TC/TMV/TriRMC/TriModel）
-- 真源注: version-governance 卷现无远端表段（CAO 入册在途·grep 零命中）——本条按转述裁示形执行·候入册后对表
+- 真源注: version-governance 卷 §八 远端表=唯一真源（TC 0f666f6 入册·执行时已照表行）——本条早段「现无远端表段」注系执行前态记录（入册前勘明），入册后已对表执行
 - 落款: 2026-12-07T08:26:24Z（现查原值）
 
 ## 一、三面四仓改前现读全表（缺一假核过）
