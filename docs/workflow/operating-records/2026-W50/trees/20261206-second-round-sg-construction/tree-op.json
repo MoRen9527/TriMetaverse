@@ -27,7 +27,7 @@
       "depends": [
         "C8"
       ],
-      "status": "pending",
+      "status": "done",
       "status_evidence": "候拆树派工（依赖 C8 已毕·可派）",
       "status_updated_at": "2026-12-07T10:17:01+0800"
     },
@@ -93,7 +93,7 @@
       "verify": "unit 化后 router 3333 常驻（Restart+StartLimit 120/5 生效）·EnvironmentFile 载入·cwd=/srv/fleet/TriModel 照原·三面勘读数落卷+回滚形在册（unit 禁用回原起法）",
       "rollback": "systemctl disable+回原起法",
       "depends": [],
-      "status": "pending",
+      "status": "dispatched",
       "status_evidence": "SDE 运维线（router 3333 守护化·候施工）",
       "status_updated_at": "2026-12-07T10:17:01+0800"
     },
@@ -107,7 +107,7 @@
       "depends": [
         "C1"
       ],
-      "status": "pending",
+      "status": "in_progress",
       "status_evidence": "候 C1 收口毕=可派（依赖已满足）",
       "status_updated_at": "2026-12-07T10:17:01+0800"
     },
@@ -179,6 +179,6 @@
     "by": "m-coo",
     "note": "C7b 独立成件入树（任务书 v1.7 5bc4e6261·CTO 核定·COS 00:18 知会）"
   },
-  "node_status_note": "节点账补建（COS 00:5x 指出 tree-op 缺 status 面=「施工断没断」不能从树上一眼读出的根因·本席面自领补）：items[].status 五态=done/dispatched/in_progress/pending/blocked；同步镜像 node-status.jsonl（逐节点一行·树协议节点账面）。 10:16 更新（COS 巡检断点实锚后）：C1/C3/C4 毕+扩面件 A/B/C7c 毕（C7c=前置⑨供给 GREEN）；C2/C5 等六件未派工（C2 依赖已满足可即派·C5 依赖 C1 已毕可即派）——本席即刻补派工令（C2/C5/C7b 三件同批·C6 候 C5·C10 候 C5·C9 队尾）。",
+  "node_status_note": "2026-12-07T10:2x+08 值席更新：C2 done(3d48199 checkpoint 1e051539a)·C5 in_progress(kickoff 已发 FSD)·C7b dispatched(m-sde 运维线·COO 令三)·余 pending",
   "updated_at": "2026-12-07T10:17:01+0800"
 }
