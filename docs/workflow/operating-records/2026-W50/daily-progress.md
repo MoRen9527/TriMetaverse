@@ -784,3 +784,7 @@
   - 7893d7173 Merge sg-server/dev (board sync 2026-12-07 19:5x)
   - a2fe0e433 docs(bod): §一三四——training 四标准文档结构令·RDT 已派 @bod
 - registry：未知版本；今日 registry 提交 1 条：cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @20:10 +08：自上次进度提交 b15ac9b5b 后新增 2 条 commit：
+  - 93ecb7b8a Merge sg-server/dev (board sync 2026-12-07 20:1x)
+  - 25f1f9253 docs(bod): §一三六——IPD 归拢+fade-008 按实现拆卷·RDT 已派 @bod
+- registry：未知版本；今日 registry 提交 1 条：cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
