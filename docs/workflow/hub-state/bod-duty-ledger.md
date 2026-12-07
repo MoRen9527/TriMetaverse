@@ -1177,3 +1177,7 @@
 ### §一五二 n351 | 2026-12-07 21:47 | CEO 两件：①bod-dsh-tunnel 白话解释（BOD 直答）②cron 统一归 OS 评估派 CPO+CTO 联席
 - CEO 问 bod-dsh-tunnel 详情：BOD 直答（dsh 兑换业务背景+keeper 形·见回复文）。
 - CEO 令：为接 OS **统一 cron api 值不值得**——CPO+CTO 联席评估：未来统一用 OS 驱动四域、格式统一、下定时更方便？会不会影响各域个性化？已派 CPO 牵头（产品/机制面）+CTO 会签（技术/量级面·引三域评估卷 1712edce1 数据）。
+
+### §一五三 n352 | 2026-12-07 21:50 | cron 联席评估框架成形（CPO 21:48）·1-2h 交卷
+- CPO 评估框架+实勘锚：四家 cron 形亲勘=RLC/MLC 同构双胞胎（CronJob+ALLOWLIST 精确等值·「改要重启」真源=env 来自启动器进程）vs MMC/RMC 另一对同构（at 多形+payload{command,cwd,runAs,timeout}·MMC 无白名单门=安全形弱于 M 面——新发现）。
+- 产品四问初判：①值得（跨域统一治理=029 前提）②下定时方便=真收益非主收益③个性化可保（统一下单+本地策略层）④推荐「二期统一·一期不碰」档。落 W50 trees/unified-cron-api-assessment-20261207/·1-2h 交卷候 CTO 会签。
