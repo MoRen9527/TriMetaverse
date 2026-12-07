@@ -1012,3 +1012,8 @@
 - 口径勘正：CEO「56→73」两窗混用——weekly 真动 69→73=+3pt（56% 疑 fiveh 读数或面板滞后）。
 - CFO 两新发现如实入档：①扫描覆盖缺口（BOD transcript 在 worktree 目录·标准扫描漏·本窗起补扫）②**午窗系数失准 3.4×**（本地 278M↔端点+3pt=78M/pt vs 晨标 23.3M/pt）——**23.3M/pt 暂停用于预测**·候重标定·pt 插报链不受影响。
 - 拍瘦身三选候 CEO：①拍读机械化（obs+阈值脚本跑·breach 才唤醒席·零 token·可 1 分钟级·推荐）②BOD 席重启缩 208k 上下文③拍频 5→15min。sg 面读数仍缺（二阶段候排）。
+
+### §一二〇 n319 | 2026-12-07 14:18 | CEO 令①落形毕：机械监控上线+breach 唤醒接线·监控恢复
+- 形件：schtask **BOD-Quota-Watch**（每分钟·VBS 无窗 D-29 正形）→ .fade/bod-quota-watch.ps1 → glm-quota-obs.mjs → watch.log+state.json。**仅新穿越报**（W80/W90/H70/H90 上行穿越·持续态 breach=true 不重报防骚扰）·当前基线 weekly 73/fiveh 7 已播种。
+- breach 唤醒接线：crossing→无头一键 claude（bod-quota-wake）→SendMessage bod+m-cfo 按路由表报——**通道已验**（bod-quota-wake-probe→m-cfo probe OK 14:15 CFO 回执）。
+- CEO 13:55 停 LLM 拍维持；本形=纯机械零 token 常巡（1 分钟级）+事件才耗（每 crossing 一次无头小会话）。监控恢复完成。
