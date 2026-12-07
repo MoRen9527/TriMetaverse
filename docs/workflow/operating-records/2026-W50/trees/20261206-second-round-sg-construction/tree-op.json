@@ -28,8 +28,8 @@
         "C8"
       ],
       "status": "done",
-      "status_evidence": "候拆树派工（依赖 C8 已毕·可派）",
-      "status_updated_at": "2026-12-07T10:17:01+0800"
+      "status_evidence": "3d48199+checkpoint 1e051539a（sg 值席半更勘正·COS 10:24 指出旧值残留·本席补正）",
+      "status_updated_at": "2026-12-07T10:25:03+0800"
     },
     {
       "id": "C1",
@@ -94,8 +94,8 @@
       "rollback": "systemctl disable+回原起法",
       "depends": [],
       "status": "done",
-      "status_evidence": "05f379d5f checkpoint：StartLimit 120/5 显式段（drop-in c7b-startlimit.conf·show=2min/5 实锚）+双 EF 值在+cwd 照原 3333 LISTEN+常驻 active MainPID 474220 自启·供给绿复验零伤（supply-green delta_len=2）·回滚形在册",
-      "status_updated_at": "2026-12-07T10:25:00+0800"
+      "status_evidence": "5fc870b91 两面账（四项全过+供给绿复验零伤·FUZZY-TS 闸拦一笔后现查重落·闸有效实录台账 2411）",
+      "status_updated_at": "2026-12-07T10:25:03+0800"
     },
     {
       "id": "C5",
@@ -180,5 +180,5 @@
     "note": "C7b 独立成件入树（任务书 v1.7 5bc4e6261·CTO 核定·COS 00:18 知会）"
   },
   "node_status_note": "2026-12-07 值席更新：C2 done(3d48199 checkpoint 1e051539a)·C5 in_progress(kickoff 已发 FSD)·C7b done(05f379d5f·SDE 四项全过·COS 落账时戳见 updated_at)·余 pending（C7 overlay 候派确认/C10/C6/C9 候前置）",
-  "updated_at": "2026-12-07T10:24:12+0800"
+  "updated_at": "2026-12-07T10:25:03+0800"
 }
