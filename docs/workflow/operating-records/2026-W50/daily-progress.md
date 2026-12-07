@@ -548,3 +548,10 @@
   - 5199adebf docs(ledger): 台账 2424——spawn model 实证绿（DS deepseek-flash 零降档）·读数转 CFO 对表
   - 43ec792f6 docs(ledger): 台账 2423——巡检 tick·CTO 两件续派催办（spawn 探针+并线对表单）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:30 +08：自上次进度提交 d094a69ad 后新增 5 条 commit：
+  - abee9cc5c docs(cos): v12并线树汇录mrg12毕——mrg-1 a9f644f九笔单窗一次并(三高归一C6后铸/两中手工/四低机械·runLoop联锁+C6点火闸并存零冲突·TS1005即修)+mrg-2 tsc基线8零新增+npm test 758绿/11红dev预存+ignite闸联测四读数全过(B零preauth exit4/C 14>10 cap_exceeded exit4/D有效嵌套过闸/A mock双免过闸)
+  - 9673dfb6b docs(fsd): mrg-1/mrg-2 checkpoint 卷——v12 九笔单窗并线（TriRMC a9f644f·C6 后铸为准+v12 增量函数补入）+ignite 闸联测四读数（B/C 拒 exit4·D/A 过闸·活体实证）
+  - 1ebd7cbe8 docs(ledger): 台账 2426——并线作业树投递毕·mrg-1/2/3·r-duty-fsd 施工中
+  - a825e1323 Merge remote-tracking branch 'refs/remotes/sgsync/dev' into dev
+  - 3860467ef docs(coo): v12 并线作业树拆树——20261207-v12-merge-w62(3 items:单窗一次并 9 笔〔三高归一/两中手工/四低机械·C6 为基〕/全量 test+ignite 闸联测/CTO 复核五判据·face=sg·估 1-2h+0.5h·rc.2 点火链最后技术面前置)
+- registry：未知版本；今日 registry 提交无变化
