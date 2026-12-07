@@ -639,3 +639,6 @@
   - f4868b9a5 Merge remote-tracking branch 'sg-server/dev' into dev
   - 224bf08d9 docs(coo): rc.2 完美迁移判定卷首跑填表（retry·R1/R2/R4 实跑绿·R3 码绿候 12-13 fresh 首触）+两观察点（score acceptance.B_face 写入序缺陷/migration_verdict_basis 中间态）+节点账 C2 补正+台账 1412
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:00 +08：自上次进度提交 ac65c786b 后新增 1 条 commit：
+  - 01ca3e3a6 docs(ledger): 台账 2458——重启后首拍·CTO 三件定性闭环（B_face 记债 C2/basis 同笔/dce run-dir 入 C9）
+- registry：未知版本；今日 registry 提交无变化
