@@ -1159,3 +1159,8 @@
 ### §一四八 n347 | 2026-12-07 20:57 | CEO 批：TCOS 接通照执行（四锚全过为毕）
 - CEO 20:55 批「批，照执行」→已流转 CTO（FSD/SDE 交单形派工）：①最小路径三步（unit 化→起服验收→影子观察 8714 进监控盘·rc 链零动）②executor adapter 一行增项③真跑供应商调用锚（OS dispatch→headless→OK 回文断言+audit 双域对账）。
 - 完工判据=四锚全过；毕毕回执带 commit+四锚读数。本件为已批件不受 029 候批线限·接通后即 029 第一条实腿。
+
+### §一四九 n348 | 2026-12-07 21:20 | TCOS 接通毕·BOD 独立探针四锚复核 ✓——029 第一条实腿落地
+- CTO 毕报（21:16）：四锚全过（unit 三件套/healthz 正名/audit journal 完整谱/真跑供应商调用 5.9s ok+双域 id 对账）·FSD 两笔 586f76e/bc00ba9·河源 rebuild 零错+restart MainPID 526274·影子观察期入（rc 链零动）。
+- **BOD 独立探针复核**（21:1x 河源直探）：8714 LISTEN pid 526274 ✓·tcos unit active NR=0 ✓·trirmc 476593 照跑零扰 ✓·healthz `{"ok":true,"service":"tri-company-os","port":8714}` ✓——与毕报四锚同向。
+- **判：CEO 之问答毕——OS 能调到 TriRMC 的 dsh CLI=实证·029 第一条实腿落地**。挂账：探针席清理候窗/8710 restart 对齐下窗。影子观察期=8714 进我机械监控盘。
