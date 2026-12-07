@@ -96,6 +96,8 @@
 
 | 27 | 守护化纪律——unit 必含显式 StartLimit 段+正形序四步缺一不启（候编 D-10x） | **款①StartLimit 默认值陷阱**：systemd 默认 `StartLimitIntervalSec=10s`×`Burst=5` 配 `RestartSec=3s`＝10 秒内最多重启约 3 次·**数学上永不触熔断**（trimodel NRestarts 176 实锚）→守护化 unit **必含显式 StartLimit 段**（`StartLimitIntervalSec=120`+`StartLimitBurst=5`·trimmc 同形先例）·缺段=假守护；**款②守护化正形序（写死·缺一不启）**：`systemctl stop`（止崩）→停旧裸进程（kill·**验端口 FREE**）→`daemon-reload`+`start unit`→探针验活——trimmc 案「先起 unit 未先停旧」·翌日 TriModel 原样重演=**纪律未进操作序**·runbook 须写死序+StartLimit 段为必含件。 | 12-07 供给红案全链收口（COS 台账 2365-2376+CTO 00:20/00:21 两卷·崩溃风暴根因链）·CAO 裁处 | 12-07 | 候铸册窗·铸册前置=①与「TriRLC daemon 重启纪律」（stop 前验监听 pid==pidfile·/shutdown→port FREE→/run 三断言）对表——款②正形序=其 systemd 守护化扩形（互引不双写）②与「batch 偏移错位家族」三清正形对表③runbook 落位=SDE 面（候 SDE 修订 local-seat 同批） |
 
+| 28 | remote -v 显示层≠config 真值面——多值 URL remote 操作先读原始段（候编 D-10x） | **多值 URL remote 增删改前先读原始 config 段**（`sed -n '/\[remote/,/^\[/p' .git/config` 定 url/pushurl 归属——`git remote -v` 把多 url 的 push 语义以 (push) 标记合并显示·凭显示层推定归属=误判）；**单值化正形**=`git config --unset-all remote.X.pushurl`+`git config --replace-all remote.X.url <目标>`；**改后双向读数**（get-url --all 应=1 目标）+`git ls-remote` 验真。 | 12-07 SDE 提报实锚（remote 统一化执行：`set-url --delete --push origin <IP-URL>` 后 get-url --all 仍见双条+一仓 url 复制误痕·根因=IP 腿在 remote.origin.url 多值面非 pushurl 面）；落点引证=TMV W50 remote-unify-snapshot-20261207.md §六（9c3631b04·998967fa7 更新）；归属族=版本治理/remote 执行面（SDE）·与「键存在性抽验≠值面验证」同族（面差异→先验真值面） | 12-07 | CAO 裁：入候选（SDE 提报·按教训池流程收录·不越权定形照）·铸册前置=①与 `key-presence-vs-value-validation` 对表（同族·互引）②与 D-94 提交形无冲突（不同面）③改后双向读数形与「验后必断言」族互引——候铸册窗 |
+
 ## 族册合并件（候今日窗·COS 2026-12-01 晨间请托）
 
 **任务**：把八例并成一份族册（供纪律册引用·防散落）——六例旧（COO 卷走／CTO 边界当实值／CFO 段级门当全局线／CFO 越裁／CTO 裁语／CFO 速率外推）+ 今日两起（D-46 第 16 例／BOD settings merge）。
