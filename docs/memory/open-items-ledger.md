@@ -7757,3 +7757,4 @@ leet\TriMMC\docker\.env（fade-daily-sweep.mjs:42）。根因=本机 cron 指向
 2531 · 巡检 tick（06:15·UTC 2026-12-07T22:15:57Z）——TMV 顶 06:00 watcher＝零新落卷；sg TC 顶仍 499cffe；007 值席组深施工中（夜班）。判静默。
 2532 · 巡检 tick（06:35·UTC 2026-12-07T22:35:57Z）——TMV 顶 06:20 watcher＝零新落卷；sg TC 顶仍 499cffe；007 值席组深施工中（夜班）。判静默。
 2533 · 巡检 tick（06:55·UTC 2026-12-07T22:55:57Z）——TMV 顶 06:40 watcher＝零新落卷；sg TC 顶仍 499cffe；007 值席组深施工中（夜班）。判静默。
+2534 · 巡检 tick（07:15·UTC 2026-12-07T23:15:56Z）——TMV 顶 07:00 watcher＝零新落卷；sg TC 顶仍 499cffe；007 值席组深施工中（夜班·接近晨班交班窗）。判静默。
