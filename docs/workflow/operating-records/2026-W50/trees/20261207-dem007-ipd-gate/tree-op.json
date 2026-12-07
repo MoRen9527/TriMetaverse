@@ -13,9 +13,9 @@
       "verify": "卷落+元信息头齐（sourceOfTruth/cao_reviewed_by）+COS 验收（回执 BOD）；≢施工指令（不得含施工步骤/代码指令）",
       "rollback": "退卷重做（文档面无不可逆）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "候 18:00 闸到投·树待拾取",
-      "status_updated_at": "2026-12-07T16:31:03+0800"
+      "status": "done",
+      "status_evidence": "需求说明书卷落=naming-rules-requirement-spec-20261207.md（IPD 十段形·≢施工指令·元信息头齐）·候 COS 验收·D2 依赖即门槛开",
+      "status_updated_at": "2026-12-07T18:06:07+0800"
     },
     {
       "id": "D2",
@@ -28,8 +28,8 @@
         "D1"
       ],
       "status": "pending",
-      "status_evidence": "候 18:00 闸到投+D1 收卷（依赖即门槛）",
-      "status_updated_at": "2026-12-07T16:31:03+0800"
+      "status_evidence": "D1 收卷毕（18:06:07+0800）·依赖即门槛开·候派工拾取",
+      "status_updated_at": "2026-12-07T18:06:07+0800"
     }
   ],
   "owner_seat": "m-duty-pm（D1）/ m-duty-cto·fsd（D2）",
