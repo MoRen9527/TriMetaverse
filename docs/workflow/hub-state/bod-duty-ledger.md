@@ -927,3 +927,9 @@
 - 勘正：§一〇三「作者=test=本地席线落码」**推断作废**。实证：本地 TC 仓与 sg TC 仓 user.name 均=test/test@example.com（仓级统一设过）——作者名不能区分机器。真源=C1 checkpoint 落卷自述「执行: r-duty-fsd（sg·第二轮 IPD 主码席）」+COS 节点 9 汇录三件毕回执+C1C3C4 并行派工单（sg 值班 COS 派 sg 值席拾取）。
 - 教训入档：归属断言禁单凭 committer 名——先查两机 git 身份配置是否同源（本例同设 test），再取执行席 checkpoint 落卷第一人称自述为真源。已同步勘正 COS（其 2397 录了我的错归属）。
 - fade-001 进化意见书拆解任务书执行面答 CEO（09:45 问）：意见书→PRD P1-P10→第二轮 IPD 施工任务书 v1.4（703dd9990）→拆 C1-C10→树 20261206-second-round-sg-construction（face=sg）→**执行席=r-duty-fsd（sg）主刀码件·m-duty-cos（sg）派工汇录·STE 验收段（节点 10·09:20 汇录）·CTO 门候**。已毕：C8（TriRMC 7466f3c·80/80）/C2（3d48199）/C1（985a1eb）/C3（b5d53f9）/C4（eca1e39）+TriModel 合并（TM 59bb96e·CTO 形一裁定）。余：C5/C6/C7/C9/C10。并行供给修线：FSD 两件（404 路径形）落码中+SDE rebuild/restart/探针（河源 09:3x 双 daemon 换代已观察·NR=0 active）→CTO 终判 C7c。
+
+### §一〇五 n304 | 2026-12-07 09:47 | C7c 收口正式 PASS·供给红整案闭（CTO 终判 09:41:57）
+- COS 转 CTO 终判 PASS（台账 2402-2406 全链·顶 d2567b430）：四判据全绿——探针 done·depth=0·model=deepseek-flash·delta_len=2·glm 零出现；401 card pull 绝迹（restart 前 6→0）；GLM_API_KEY 补落；401 token 双源漂移（双 EF 同键后载覆盖·新变体）修毕。**供给线通。**
+- BOD 独立旁证：河源 trirmc/trimodel 09:3x 换代重启（MainPID 470218/470056·NR=0 active）与本拍在案吻合。
+- 里程碑：C7c 兜底配置化收口正式=**rc.2 点火门三前置之一（⑨供给探针绿）达成**；余二=C9 落码（sg 线在途）+点火批（CEO 保留面）。候 CEO：rc.2 点火时点（候 C9 毕+COS 前置九项核对呈批）。
+- 教训三件候窗入 D 系：模块缓存=进程内验证／构建跑错树 pwd 断言／双 EF 同键后载覆盖漂移。
