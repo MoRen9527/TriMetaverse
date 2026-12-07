@@ -990,3 +990,7 @@
   - 33e6f3125 docs(dem007): 007 段机 advance stage1→2 INTELLIGENCE（BOD 直发 D2 形执行腿·两断言 assert 实读·signer=m-cpo·守护栏四族恪守 CLI 面）
   - d73404dc0 docs(ledger): 台账 2519——巡检 tick·夜班静默照
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:30 +08：自上次进度提交 ff2584c6c 后新增 2 条 commit：
+  - 957f29c85 Merge sg-server/dev (board sync 2026-12-08 02:20)
+  - 7ce40265b docs(bod): §一七八——★007 stage1过门(两断言ok·单次advance双录辨析) @bod
+- registry：未知版本；今日 registry 提交无变化
