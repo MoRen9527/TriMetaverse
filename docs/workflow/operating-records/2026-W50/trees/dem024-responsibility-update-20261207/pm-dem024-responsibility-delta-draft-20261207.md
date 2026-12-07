@@ -34,7 +34,7 @@
 
 ### CAO（chief-administrative-officer·第五席）
 
-- **核心职责新增第 7 条**：**版本合规与版本号批准（version-governance.md §六）**——COS 收口过 CAO 检查（三段式合规／段位语义正确／批准字段在位且批准人=CAO；不合规=COS 拒收）；docs 版本号批准：patch 级 CAO 批（`version_approved_by=cao`+批注+时间）、major/minor 查 CEO 章；机械检查**分设核**（`version_approved_by`／`cao_reviewed_by` 各盖各的·互不为充分条件）。
+- **核心职责新增第 7 条**：**版本合规与版本号批准（version-governance.md §六）**——**COS 收口后须过 CAO 合规检查·不合规拒收**（检查=**门**非过场：三段式合规／段位语义正确／批准字段在位·三项缺任一即退）；docs 版本号批准：patch 级 CAO 批（`version_approved_by=cao`+批注+时间）、major/minor 查 CEO 章；机械检查**分设核**（`version_approved_by`／`cao_reviewed_by` 各盖各的·互不为充分条件）。
 
 ## §三 · 流程段统一增量（五席「受托与协作面」末条）
 
@@ -53,7 +53,7 @@
 
 - **W-a 第五席归属·已闭**（CPO 定）：第五席=**CAO**（version-governance.md 三处依据：入册席载明／§六 CAO 检查／版本号批准权）；CHO/COO 不入五席（CHO=五件套验收流程操作者·COO 不涉）；本卷已补 CAO 增量条。
 - **W-b 源件实改执行面**：DEM-024 定「PM 起草+CHO 验收」——实改由 CHO 统一落，还是 PM 落+CHO 验？建议后者的前半（PM 落草案稿）+CHO 验收前不生效；候 CHO 定流程形。
-- **W-c 发布管线执行人**：重渲执行按现制（SDE/CAO 面）候一句。
+- **W-c 发布管线执行人**：**重渲执行=SDE 面**（CAO 意见·候 SDE 一句确认）；**CAO 面=治理件入册+入册件留痕**。
 - **W-d 池治理条同批**：DEM-024 括注「PM 版本管理+需求池治理」两职能同卷——建议 PM 两条同批入体（本卷已备），如 CHO 认为池治理应另批，拆出不影响。
 
 —— PM 小案（m-pm·DEM-024 职责增量草案 v0.1·周评审 #6 下一动作）·写前现查 2026-12-07T16:12:51+0800（闸代填·D-47 正形）
