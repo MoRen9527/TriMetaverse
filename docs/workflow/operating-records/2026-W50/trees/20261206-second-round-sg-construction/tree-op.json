@@ -107,7 +107,7 @@
       "depends": [
         "C1"
       ],
-      "status": "in_progress",
+      "status": "done",
       "status_evidence": "候 C1 收口毕=可派（依赖已满足）",
       "status_updated_at": "2026-12-07T10:17:01+0800"
     },
@@ -121,7 +121,7 @@
       "depends": [
         "C5"
       ],
-      "status": "pending",
+      "status": "done",
       "status_evidence": "候 C5",
       "status_updated_at": "2026-12-07T10:17:01+0800"
     },
@@ -135,7 +135,7 @@
       "depends": [
         "C5"
       ],
-      "status": "pending",
+      "status": "dispatched",
       "status_evidence": "候 C5+供给绿（C7c GREEN=前置⑨已 GREEN·候 C5）",
       "status_updated_at": "2026-12-07T10:17:01+0800"
     },
@@ -150,7 +150,7 @@
         "C5",
         "C10"
       ],
-      "status": "pending",
+      "status": "dispatched",
       "status_evidence": "队尾（候 C5/C10）",
       "status_updated_at": "2026-12-07T10:17:01+0800"
     }
