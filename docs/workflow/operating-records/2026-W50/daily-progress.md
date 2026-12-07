@@ -418,3 +418,10 @@
   - 21fda2774 merge: 远端并行笔
   - 8f9776a02 docs(cto): c′+兜底配置化落码核过落卷（三处补）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:30 +08：自上次进度提交 cf452bc91 后新增 5 条 commit：
+  - 7991072cf docs(cto): 供给红终环两修面定形落卷（DS 新名族 primary→deepseek-anthropic+FALLBACK_MAP 补键）
+  - 79d248eb6 docs(cfo): glm-5.4 额度急烧归因卷——四席 846M cacheR（m-cos 55.7%+m-cto 32.6%）·opus 档映射未切实锚·窗 1M>官方 512k·候 CEO 裁四条 + cfo-model-burn.py（selftest 6/6）+ W50 日报条目
+  - a126824cd merge: 远端并行笔
+  - fba75ce12 docs(cos): 台账 2394——供给红晨读收口：第六层=8710 进程内嵌 client 库 Node 模块缓存（六层码修未生效根因·restart trirmc 已令）·另两真因=首拍 404 路径形+3333 缺 GLM_API_KEY（drop-in 补） @cos
+  - ad311c77f docs(cto): 供给红定位收口落卷（8710 模块缓存旧码+首拍 404+GLM key 缺）
+- registry：未知版本；今日 registry 提交无变化
