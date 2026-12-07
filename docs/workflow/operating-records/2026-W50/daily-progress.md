@@ -901,3 +901,10 @@
   - 02f5e773f Merge sg-server/dev (board sync 2026-12-07 23:27)
   - 4acbba434 docs(bod): §一六七——额度监控首响 W80 越线通报(链路14s通·CFO路由) @bod
 - registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @23:40 +08：自上次进度提交 2c47af143 后新增 5 条 commit：
+  - a4cf96da1 docs(ledger): rc.2 验收增补后版确认（PASS 维持·三卷合并转 CEO 可行）
+  - 960ec136f docs(cos): rc.2 验收卷增补后版确认——成本面实锚证实（CFO 锚 14.0M≈¥4 cap 未破）·判定面未动 PASS 维持·三卷合并转 CEO 可行
+  - 1859a0fc1 docs(ledger): 双拍 tick——cost-log 面差勘全闭（三段齐）·CFO W80 首警照录
+  - 2848e68ac Merge remote-tracking branch 'sg-server/dev' into dev
+  - c8298d8ff docs(cto): rc.2 收口卷 §七 CFO 锚读数回执补录——cap_cny=10 未破✓（dsh 真值 14.0M token/228 msgs≈¥4 量级）+cost-log 采集缺口实锚注+workbench 记录
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
