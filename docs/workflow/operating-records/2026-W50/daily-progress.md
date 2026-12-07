@@ -539,3 +539,12 @@
   - 00bef2e76 docs(cfo): rc.2 预授权模板备妥（v1 正身对拷·cap_cny 照签·rc.1 面差教训嵌占位·签发前置=spawn 实证对表+点火时点）+ 日报条目
   - db107977b docs(ledger): 台账 2421——BOD 收讫转呈毕·候件链盯催照
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:20 +08：自上次进度提交 472469261 后新增 7 条 commit：
+  - d59302270 docs(ledger): 台账 2425——CFO 对表落笔·CTO 对表单出·COS 排窗裁定发 COO·点火门余二
+  - 70eba7b46 docs(cto): 催办两件毕落卷（spawn model 实证+v12 对表单）
+  - bbfabfbe7 docs(cfo): rc.2 预授权对表落笔——探针实证 DS deepseek-flash 与记账轨一致·sha16 423d918ce078fae6 在案回填·tier_note 轨面定 DS 现金·rc.1 面差闭环（余点火时点一件）
+  - effddab22 merge: 远端并行笔
+  - 628f3c592 docs(cto): v12 并线对表单（9 笔×sg dev·高冲突 3 笔语义归一·单窗一次并）
+  - 5199adebf docs(ledger): 台账 2424——spawn model 实证绿（DS deepseek-flash 零降档）·读数转 CFO 对表
+  - 43ec792f6 docs(ledger): 台账 2423——巡检 tick·CTO 两件续派催办（spawn 探针+并线对表单）
+- registry：未知版本；今日 registry 提交无变化
