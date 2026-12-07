@@ -1098,3 +1098,7 @@
 - RDT 毕报核验通过：TC cb3e84e（16 files +782/−639·sg-server/dev 顶=cb3e84e 亲验）。
 - **齐套性实探**：fade-001/ 四文档齐（beginner/product/code-map/deep-research+README·原 01-08 八篇 git mv 合入·内容零丢·旧引用全改锚）；tricompany-os/ 四文档齐（原单文件拆四·029/030 批前零动工注保持）。fade-registry v2.4.0 段留痕。fade-008 本期不拆（候 027 解封·裁量合理）·其余单文件候窗不强制·README「迁移中」注在。
 - training 结构标准（每主题一文件夹×四标准文档）自本批成为先例形态。
+
+### §一三六 n335 | 2026-12-07 20:09 | CEO 令：IPD 归拢 ipd/ 四文档+fade-008 按 TriRMC 实现写教程归卷
+- CEO 20:0x 令已派 RDT 两件：①IPD 归拢 `docs/training/ipd/` ×四标准文档（素材对号：beginner-course→beginner/usage-guide 422 行→product/双轨合流→deep-research/code-map 新绘·CASE 术语收附录·旧散篇退役改锚）②fade-008 撤销不拆裁量——**按 TriRMC 既有实现**为锚写教程（非只照设计草案），归 `docs/training/fade-008/` ×四标准文档（单文件内容并入·双形态注+027 暂缓注保留）。
+- 两件毕回执带 commit+清单+素材去向表。至此 training 目标结构=五主题文件夹（fade-001/tricompany-os/ipd/fade-008 已达标或在建·其余候窗）。
