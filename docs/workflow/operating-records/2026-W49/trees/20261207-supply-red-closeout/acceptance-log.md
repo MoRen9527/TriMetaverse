@@ -55,6 +55,10 @@
 2. TC 仓工作区 staged 老件 dist.bak-pre-rebuild-1004-0927/（10-04 暂存垃圾）——本窗未动·挂账候清
 3. healthz cron degraded:true·consecutiveFailures:13=设计内常驻假红（已知形态·零动作）
 
-## 七、CTO 终判（留痕）
+## 七、GLM 面鉴权实锚注（CTO 审面注·2026-12-07 10:23 record）
+
+GLM 面（8460 bigmodel 代理轨）鉴权实锚=**upstream.key 池**（/opt/bigmodel-h1-proxy/upstream.key·proxy.mjs 每请求读+重写 x-api-key/authorization）——**非 TriModel provider key**：3333 侧经 8460 代理被 key 重写（TriModel 侧 GLM_API_KEY 不被消费·空/任值皆可通代理）；8710 侧 agent-core 直连 provider 消费 GLM_API_KEY（不经代理）。防后人误诊 401 族：GLM 面 401 时先勘 upstream.key 池值（sha8=cdf631a8@2026-12-07）与 bigmodel 控制台态，勿误诊 provider key。
+
+## 八、CTO 终判（留痕）
 
 「C7c 收口正式 PASS·三件全闭·供给红整案收口」——技术面五层全闭（8460 假说→EF chain→card 三源→client.ts fallback 硬编码→registry DS 名族 primary 面+模块缓存+双 EF 漂移）·教训三件（模块缓存=重启窗完工判据进程内验证/构建跑错树/双 EF 同键后载覆盖=双源漂移）随窗后沉淀学习腿·D 系候选。

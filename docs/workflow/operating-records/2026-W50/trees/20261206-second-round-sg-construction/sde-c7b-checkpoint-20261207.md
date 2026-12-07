@@ -40,6 +40,17 @@ drop-in 回滚: 删 `c7b-startlimit.conf`→daemon-reload（unit 主体+其余 d
 - **GLM key 持有位全景**: 3333=.env 空值行·8710=无·A 件=无——唯一已知真值位=`/home/fleet/.dsh/.credentials.yaml` refs **GLM_RPLANE_KEY**（dsh 轨面 key）
 - **候令面**: 值面搬运（GLM_RPLANE_KEY→GLM_API_KEY）涉凭据键对核（dsh 轨 key 与 TriModel GLM provider 是否同一凭据对·未核）——**呈报候 CTO 定·不先斩后奏**
 
+## 四'、GLM 面搬运毕（CTO 裁 10:23·键对判=成立）
+
+- **键对三对表**（CTO server-side 勘·printf 裸值 sha8）：GLM_RPLANE_KEY=9db51d3a≠**upstream.key=cdf631a8**=card ANTHROPIC_AUTH_TOKEN——**裁=搬 upstream.key**（8460 代理池真值·非 RPLANE）
+- **搬运毕**：.env GLM_API_KEY=upstream.key 现值（sha8=cdf631a8 复核）·A 件（8710 EF）同源补 GLM_API_KEY+GLM_ANTHROPIC_BASE_URL=8460 两行
+- **base_url 双 EF 漂移第二例（勘正）**：.env 11-16 旧值（bigmodel 直连）压 drop-in 8460——**systemd 语义实证=EnvironmentFile 载入压过 Environment= 设定（指令序无关·drop-in 重排无效已试）**——正修=.env 该行单源化 8460+drop-in 瘦身（只留 EF 引用+序注防三例）
+- **8710 侧补键**：GLM 名探针首打 error 根因=agent-core 直连 provider（不经 3333/8460）·A 件无 GLM 行——补两行+restart trirmc 修毕
+- **GLM 面终验（CTO 四读数全过）**：env=1 非零（双侧）·loop_end=done·delta_len=2·loop_model=glm-5.3-flash byModel 单条零降档·base_url=8460 双侧一致——proxy.log 10:27:56Z 200=8710→8460→bigmodel 逐跳实证·DS 面复验 supply 绿零伤
+- **审面注（CTO 令·record）**：GLM 面鉴权实锚=upstream.key 池（8460 代理重写层·proxy.mjs 每请求读 /opt/bigmodel-h1-proxy/upstream.key 重写 x-api-key/authorization）——**3333 侧经 8460 被 key 重写（TriModel 侧 key 不被消费）·8710 侧直连 provider 消费该 key**——两层语义并记·防后人误诊 401 族
+- **现役锚**: 3333=476329·8710=476593（GLM 面窗 restart 3333×3+8710×1）·8460=bigmodel-h1-proxy.service pid 913（**监听 \*:8460 广播面·候勘收窄**·安全注记）
+- 回滚形: .env 两键回删+A 件 GLM 两行回删+restart 双 unit（回滚锚=GLM 空值原态· supply 面 DS primary 不受影响）
+
 ## 五、同病报告（trirmc 对照）
 
 trirmc（8710·守护化第一员）StartLimit 显式段**在**（[Unit] 120/5·show=2min/5）——同病不存在·trimodel 单缺已补。
