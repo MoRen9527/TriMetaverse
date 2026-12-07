@@ -922,3 +922,8 @@
 - COS 09:00 巡回执：①SDE restart trirmc 毕（08:21 MainPID 461668）②**新码实证在跑**（fallback chain=2 nodes 新形态·glm 残留清·六层码修首真生效）③**供给仍红**：探针 depth=0 DS 全 404（known=true 非 400 名族）=CTO 预言「路径形」命中·修向=路径拼接对照 dsh 成功面·读数已送 CTO 终核（C7c 收口判定权=CTO）④新信号：08:51 TriModel card pull 401（api-token.env 面·候 CTO 判与 GLM_API_KEY 缺是否同源）。
 - ⑤COS 异常「sg dev 零施工落卷」**查否**：C1/C3/C4 已全落 TC sg-server/dev（985a1eb 08:49/b5d53f9 08:53/eca1e39 08:58·作者=test=本地席线）；sg TC 工作副本实探同步至 eca1e39；COS 误读 TM 仓 board sync merge 签名。裁：不催·sg 值席负载督办归 COO 面（COS 不 tmux 直催·已复）。
 - 本机 TC 主检出 dev 顶 340d616（未 pull·非停工信号·席线各自 worktree 落码）。
+
+### §一〇四 n303 | 2026-12-07 09:45 | 勘正 §一〇三 C1/C3/C4 归属——执行席=r-duty-fsd（sg）·「test」身份两机同源不可作归属判据
+- 勘正：§一〇三「作者=test=本地席线落码」**推断作废**。实证：本地 TC 仓与 sg TC 仓 user.name 均=test/test@example.com（仓级统一设过）——作者名不能区分机器。真源=C1 checkpoint 落卷自述「执行: r-duty-fsd（sg·第二轮 IPD 主码席）」+COS 节点 9 汇录三件毕回执+C1C3C4 并行派工单（sg 值班 COS 派 sg 值席拾取）。
+- 教训入档：归属断言禁单凭 committer 名——先查两机 git 身份配置是否同源（本例同设 test），再取执行席 checkpoint 落卷第一人称自述为真源。已同步勘正 COS（其 2397 录了我的错归属）。
+- fade-001 进化意见书拆解任务书执行面答 CEO（09:45 问）：意见书→PRD P1-P10→第二轮 IPD 施工任务书 v1.4（703dd9990）→拆 C1-C10→树 20261206-second-round-sg-construction（face=sg）→**执行席=r-duty-fsd（sg）主刀码件·m-duty-cos（sg）派工汇录·STE 验收段（节点 10·09:20 汇录）·CTO 门候**。已毕：C8（TriRMC 7466f3c·80/80）/C2（3d48199）/C1（985a1eb）/C3（b5d53f9）/C4（eca1e39）+TriModel 合并（TM 59bb96e·CTO 形一裁定）。余：C5/C6/C7/C9/C10。并行供给修线：FSD 两件（404 路径形）落码中+SDE rebuild/restart/探针（河源 09:3x 双 daemon 换代已观察·NR=0 active）→CTO 终判 C7c。
