@@ -1,0 +1,17 @@
+{
+  "cost_preauth": {
+    "version": "1.0",
+    "run_id": "rc.2-ignite-<UTCts@ignition·点火时定>",
+    "version_tier": "prerelease",
+    "issued_at": "<签发时现查·绝对形+0800·D-47>",
+    "expires_at": "<= issued_at +4h·绝对形照 rc.1 例>",
+    "issued_by": "m-cfo",
+    "approved_by": "m-cfo",
+    "signed_at": "<签发时现查·绝对形+0800>",
+    "basis": "CEO 版本分层批·预发布真跑准入（v1 整卷批）",
+    "stop_condition": "cap_exceeded OR expired OR run_id_mismatch",
+    "sha16_of_key_in_use": "<候 CTO maxTurns=1 探针实证后填·与记账轨对表一致方落笔>",
+    "tier_note": "<rc.1 面差教训（预授权面 GLM≠实跑 DS）不重演：spawn model/账户面实证与本席记账轨对表后填实·写明实跑轨与计费落点>",
+    "cap_cny": 10.0
+  }
+}
