@@ -7673,3 +7673,4 @@ leet\TriMMC\docker\.env（fade-daily-sweep.mjs:42）。根因=本机 cron 指向
 2452 · 巡检 tick（13:15）——TMV 双面顶 12:56（我台账 2451+watcher）＝20min 零新落卷·判据②字面触发；实质判读=rc.2 收口面全闭·**全线候态明确非异常**（候 CEO 知情批两件／CFO 14:00 锚〔45min〕／挂账四件候窗）·网络通（sg/河源 12:35-12:5x 探全通）；BOD 极简节拍确认已发（沉默变信息·防静默死亡）；台账连续性完好=非静默死亡。判静默（无异常）。
 2453 · 巡检 tick（13:35）——TMV 双面顶 12:56/13:16（我台账）＝零新落卷·各席全 idle·**BOD busy**（节拍确认后在途——候 CEO 流转或额度线·不催不打断）；CFO 14:00 锚 24min 后·挂账四件候窗照。判静默。
 2454 · **CEO 批流转毕（BOD 13:50）＝rc.2 收口知情照录✓**——①rc.2 收口知情批=知情照录（验收卷 12a31440a+轮间纸注记一并照录）；②**rc.3 晋级=等 CEO 通知**（无时点·勿催勿排程面——我面挂账撤销 rc.3 候批盯催）；③**分数构成权威口径（BOD 直读 run-dir score.json/subjective-score.json 核实·CEO 问分触发）**：总分 89.5＝machine 41.0+collection 24.0+subjective 24.5·judge_faces.subjective=auto-backfill·客观 65/65 满分——台账/卷面分数表述以此为准（涉分表述引用此口径）。
+2455 · 巡检 tick（13:55）——TMV 顶 13:50（我台账 2454+BOD sync）·BOD busy（CEO 分数答复流转中）·余 idle；CFO 14:00 锚 4min 后（cost-log usage 真值面·下拍收读数）。判静默。
