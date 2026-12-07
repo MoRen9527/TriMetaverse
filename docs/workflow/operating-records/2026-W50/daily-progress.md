@@ -794,3 +794,8 @@
   - 8a7222ea0 Merge sg-server/dev (board sync 2026-12-07 20:1x b)
   - ce519eaa7 docs(bod): §一三七——IPD 归拢补漏闭 285ec0b @bod
 - registry：未知版本；今日 registry 提交 2 条：ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @20:30 +08：自上次进度提交 13018b062 后新增 3 条 commit：
+  - 6bb321843 docs(bod): §一四〇——TriRMC 接入现状勘补四卷令 @bod
+  - 073c1d596 Merge sg-server/dev (board sync 2026-12-07 20:2x b)
+  - 51d6819a8 docs(bod): §一三九——全量主题四文档归拢令·RDT 已派 @bod
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
