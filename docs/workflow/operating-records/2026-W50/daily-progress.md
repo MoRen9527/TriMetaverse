@@ -823,3 +823,9 @@
   - 46386e5d7 Merge sg-server/dev (board sync 2026-12-07 20:5x)
   - 563dc2a48 docs(bod): §一四六——CEO 追问 dsh CLI 调用链转 CTO @bod
 - registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @21:20 +08：自上次进度提交 eab338615 后新增 4 条 commit：
+  - 53728964e docs(bod): §一四九——TCOS 接通毕·BOD 独立复核四锚✓·029 首腿落地 @bod
+  - 2e4b498ee docs(cto): TCOS 接通毕（四锚全过·OS 调 dsh 实证）落卷
+  - c37d0e977 docs(sde): TCOS 接通收口卷——四锚全过终验收（起服四步+probe v2 spawn 形四读+影子观察期入）
+  - a7a6925aa docs(ledger): 台账 2496——巡检 tick·TCOS FSD 接通件①②+探针 v2 落
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
