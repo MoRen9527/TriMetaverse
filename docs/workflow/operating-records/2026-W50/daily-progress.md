@@ -722,3 +722,7 @@
   - 43cc393ba Merge sg-server/dev (board sync 2026-12-07 16:5x)
   - d670aca3f docs(bod): §一二七——需求补审收官·批4暂缓9·18:00 交 TriMMC 批次 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @17:00 +08：自上次进度提交 64641f940 后新增 2 条 commit：
+  - 3d9ef16cd docs(bod)+ops: §一二九——8713 需求评审定时器+监控挂上·纳 DEM-030 @bod
+  - 5847dd375 docs(ledger): 台账 2478——巡检 tick·18:00 闸余 65min
+- registry：未知版本；今日 registry 提交无变化
