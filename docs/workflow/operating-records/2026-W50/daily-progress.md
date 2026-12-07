@@ -753,3 +753,8 @@
   - a2c363d51 docs(ledger): ★DEM-007 D1+D2 双毕 COS 验收双 PASS·新流程首例全链走通
   - 1bbfb8ba3 docs(dem007): D2 IPD入口接入接纳读数卷+入口件落位(ipd-state.json+ipd-journal.jsonl·ipd_stage_enter stage0→1·status readback stage1 DISCOVERY·prd_branch=D1卷路径·CTO/FSD双owner sg·FSD知会)
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:40 +08：自上次进度提交 84ccc1f57 后新增 3 条 commit：
+  - b0cd86c7c docs(ledger): 台账 2485——巡检 tick·A 线余三件候 sg 值席组读数
+  - 1f6f81fa3 Merge remote-tracking branch 'sg-server/dev' into dev
+  - e3cce6ec4 docs(cfo): 18:00 双职责锚——weekly 75%（70 线持续态·不重报）·fiveh 7%·午后 0.6pt/h 极缓·W80 距 5pt 机械 watch 在守·停工令对称面无令注明·免报
+- registry：未知版本；今日 registry 提交无变化
