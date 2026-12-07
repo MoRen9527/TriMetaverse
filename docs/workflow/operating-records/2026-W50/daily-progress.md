@@ -673,3 +673,21 @@
   - 3c1377026 Merge sg-server/dev (board sync 2026-12-07 15:1x)
   - 43d03601c docs(bod): §一二二——CEO 裁①维持 DS 面禁 MCP 纪律·全席广播 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:20 +08：自上次进度提交 57c76a7c4 后新增 20 条 commit：
+  - feb6581e8 docs(ledger): 台账 2471——DEM-025 暂缓双面闭环·池收口裁 CPO 标 PM 不双写
+  - d8d743ecc docs(pm): DEM-025 卷 §九 状态变更——CEO 令暂缓回池·批前零动工·卷保留候再议（COS 转）
+  - d0a912bb0 docs(ledger): 台账 2470——CEO 令 DEM-025 暂缓·停催·池中候补审
+  - 11043d4f1 docs(bod): §一二四——DEM-025 暂缓回池·启动需求补审 @bod
+  - 0b1b11438 docs(pm): DEM-024 草案 §六 席面自确认落卷（PM 段转写无失真·f1c5ed0 核毕·防暗签）
+  - 05cffe7e2 docs(ledger): 台账 2469——DEM-024 我席源件核验转写无失真+巡检 tick
+  - d9b9c5eee docs(pm): DEM-024 草案收 CHO 三裁（W-b 源件 CHO 统一落/W-c 重渲 SDE 两段/W-d 池治理同批）+条号实核记录
+  - ce14cee4b docs(pm): DEM-024 草案 v0.1.2——CAO 两处精确化采纳（第7条门语义措辞/W-c 重渲=SDE 面·CAO=入册面）
+  - 1b5c812e4 docs(pm): DEM-024 草案第五席=CAO 定(CPO 依据 version-governance 三处)——补 CAO 版本合规/版本号批准增量条，A1/A2/§三/§五 随勘
+  - 3d098a0ff docs(pm): DEM-024 职责增量草案 v0.1（四席职责/流程段增量+A1-A6 验收锚+W-a..d 待确认）候 CHO 五件套验收
+  - 035946314 docs(ledger): 台账 2468——DEM-025 终稿候选 a734b66cc（拒因七码+verify 禁项三）
+  - a734b66cc docs(pm): DEM-025 草案 W-1 闭合——拒因七码终形(expired/scope_uncovered)+verify 禁项三(CTO 定)，A7/A9/§八 勘正
+  - 3733ebe27 docs(cto): DEM-025 五问粗判+W-1 确认落卷（七码枚举/零重依赖三点补禁）
+  - 5cf27e4ee docs(ledger): 台账 2467——DEM-025 草案并入技术形（ff6884167·W-1 不阻呈批）
+  - ff6884167 docs(pm): 自查卷补 CPO/COS/COO 回执；DEM-025 草案并入 CTO 技术形粗判（落点/依赖/verify 调用形/nonce 原子性/私钥面+A9-A11+开放项 W-1 枚举补码候确认）
+  - …另有 5 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
