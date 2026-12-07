@@ -73,6 +73,7 @@
 
 - **聚合判（score_cli `migration_verdict`）**：**retry**——basis 字段记 total_score=65.0（subjective 注入前中间态）·终值 total_score=**89.5** 同 ≤90→retry→**结论不变**；basis 取终值属小勘（候 CTO 记·非阻）。分数表述以 BOD 台账 2454 权威口径（89.5＝machine 41+collection 24+subjective 24.5）为准。
 - **辅助观察（本席读数发现·候 CTO 定性·非阻链）**：score.json `acceptance.B_face.migration_verdict=null` 且 `synchronized=false`——score_cli L222-233（acceptance 块）先于 L236-251（migration_verdict 赋值）执行→B_face 恒 null（coo-4 A/B 双面对表写入序缺陷·rc.2 实证）。
+- **CTO 裁收（14:45:30·现查原值·回执在信）**：①B_face 写序缺陷=**真缺陷收**·记债入 C2 补件（非本窗修·rc.2 已收口·与②同笔一批一窗修：acceptance 块后移至赋值后或二段回填+basis 取终值 89.5）；②basis 中间态=同笔修（结论不变）；③dce `--run-dir`=裁「**要求**」（M2 留痕两件套=snapshot skip 段+journal 一行·现 journal 零写=半面）→入 C9 件挂账（chain_runner dce 步补参·与 C9 同窗）。三项均非阻链·本卷现状落收。
 - **首跑判定**：**rc.2 首分=retry＝未达「完美」标准（如实档·不粉饰）**——机械面 R1/R2/R4 实跑绿·R3 码绿候首触；**12-13 周拍复验**（fresh W50→W51 迁面·R3 pre-image 实跑首触＋R2/R4 复验）→两次分两次全绿=「完美迁移」达标。
 
 ---
