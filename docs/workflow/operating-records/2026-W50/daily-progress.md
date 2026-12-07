@@ -628,3 +628,7 @@
   - 1f3b8e2cb Merge remote-tracking branch 'sg-server/dev' into dev
   - c9d9f9596 docs(cfo): BOD 烧头定谳——非头号（16.5% 第四位·前三 sde/cos/cto）·CEO 56→73 系 fiveh/weekly 混窗（真动 +3pt）·覆盖缺口（BOD 在 worktree 面）+系数午窗失准 3.4× 两发现·拍读机械化方案
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @14:20 +08：自上次进度提交 47fa5f59f 后新增 2 条 commit：
+  - 8eae02299 docs(bod): §一二〇——机械监控上线+breach 唤醒接线·监控恢复 @bod
+  - c87b13544 docs(ledger): 台账 2456——巡检 tick·CFO 14:00 锚作业中·烧头线活跃
+- registry：未知版本；今日 registry 提交无变化
