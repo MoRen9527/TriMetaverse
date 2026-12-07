@@ -1001,3 +1001,8 @@
 - 候 CEO 两件：①rc.2 收口知情批（rc.3 无自动触发=下轮新批面·晋级候批候 CEO 时点）②轮间纸知情注记（值席代铸≠代批·锚=本轮点火批令 hash·消费一次闭·异议可覆·覆即停链）。
 - 挂账五件窗后：TS 破面（FSD 修毕闭）/close 发面语义/hash_mismatch/cost-log usage 差勘（CFO 14:00 锚）/8710 dist 对齐（下窗 restart）。
 - BOD 旁证在卷：周迁移 W49→W50 落地（bfa6334e9）+DS 78.64→78.20 真消费+九 attempt 全程零成本泄漏（前四全零轮·后五小额受 cap 守）。
+
+### §一一八 n317 | 2026-12-07 13:55 | CEO 知情照录+rc.3 等通知·89.5 分构成直读定谳
+- CEO 13:49 令：「知情照录，rc.3 等我通知」——rc.2 收口知情批+轮间纸注记=照录✓（转 COS 13:5x）；rc.3 晋级候 CEO 通知无时点。
+- 89.5 分构成（BOD 直读 run-dir score.json+subjective-score.json·河源 13:5x）：total=**89.5**=machine **41.0**/41＋collection **24.0**/24＋subjective **24.5**/35（引擎 2.0.0·rubric 2.3.1 fda49704·verdict=pass·与 rc.1 同值）。**客观=65/65 满分；主观 24.5/35 为 auto-backfill**（judge_faces.subjective=auto-backfill·非七席现评）——七席联审本轮未真跑（close partial=debug 子态·test 态设计内拦·CTO 判），score_skill 采集面 opinions.json 在卷（七席 opinions✓），正式进化意见书成束候联审窗。
+- 问答 CEO 用此口径；「89.5=7 席联审分」说法不成立（是引擎总分）。
