@@ -980,3 +980,6 @@
   - 8644e4045 Merge sg-server/dev (board sync 2026-12-08 01:27)
   - cecbed7e1 docs(bod): §一七七——TriMMC实探 007唤醒腿补位CPO深施工+009/021/023段位档 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:40 +08：自上次进度提交 33cd6d93e 后新增 1 条 commit：
+  - c62c0889d docs(ledger): 台账 2517——巡检 tick·BOD 实探 007 值席组在途实证
+- registry：未知版本；今日 registry 提交无变化
