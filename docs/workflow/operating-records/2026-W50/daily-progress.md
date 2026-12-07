@@ -595,3 +595,11 @@
   - f1cb2a01b docs(ledger): 台账 2435——CTO 裁形 a·runner-state 重置·checklist 两勘正·候重跑
   - a18758531 docs(ledger): 台账 2434——rc.2 首跑失败即停·候 CTO 裁归零形·零成本·已转 BOD/CTO
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:20 +08：自上次进度提交 5ce13b6d1 后新增 6 条 commit：
+  - c774e1a41 docs(ledger): 台账 2443——dce gate_fail 判读毕·授权缺非门误·attempt6 补 DCE_EXECUTE=1
+  - f3ae55cd0 docs(ledger): 台账 2442——rc.2 dce 段 gate_fail（dry_run_not_executed）·候 CTO/SDE 判读
+  - 9619255c9 Merge sg-server/dev (board sync 2026-12-07 12:1x)
+  - 6b2ccc94a docs(ledger): 台账 2441——CTO 收照·闸面>意向面·裁面盲区自领入候选
+  - 16e9700ae docs(bod): §一一六——attempt5 真跑·真消费开始·五闸实录 @bod
+  - a4723fcce docs(ledger): 台账 2440——★attempt5 起跑成功·十段推进中·五闸纪实全拦对
+- registry：未知版本；今日 registry 提交无变化
