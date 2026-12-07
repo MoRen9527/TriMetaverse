@@ -585,3 +585,13 @@
   - e8db2fc22 Merge sg-server/dev (board sync 2026-12-07 11:5x)
   - 5f4e59d42 docs(bod): §一一二——70 观测线触线插报·rc.2 链 CFO 签发件在链候点火 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:10 +08：自上次进度提交 f70ff4ff6 后新增 8 条 commit：
+  - 3f81c38fc docs(ledger): 台账 2439——attempt3 两拦判毕·轮间纸代铸形·COS 知情注不升级·attempt4 进行中
+  - a6c233c7c Merge sg-server/dev (board sync 2026-12-07 12:0x)
+  - 21b418cf0 docs(bod): §一一五——CTO 形 a 裁毕·attempt3 进行中 @bod
+  - 13c395880 docs(ledger): 台账 2438——attempt2 裁毕代推 B 件·checklist 增第三条·attempt3 进行中
+  - 07d0c7ba6 docs(ledger): 台账 2437——attempt2 第二址 TC 游离 commit 候裁·重置面已落
+  - 3a612b3ce docs(ledger): 台账 2436——BOD 补同步·CTO 已裁形 a·重跑中
+  - f1cb2a01b docs(ledger): 台账 2435——CTO 裁形 a·runner-state 重置·checklist 两勘正·候重跑
+  - a18758531 docs(ledger): 台账 2434——rc.2 首跑失败即停·候 CTO 裁归零形·零成本·已转 BOD/CTO
+- registry：未知版本；今日 registry 提交无变化
