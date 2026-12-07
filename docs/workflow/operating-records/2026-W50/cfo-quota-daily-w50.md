@@ -1594,3 +1594,12 @@
 - **回执态**：模板备妥·候 spawn 实证对表·候点火时点（三态并列如实报 COS）。
 
 〔落款 2026-12-07T11:00:26+0800 现查·闸代填〕
+
+## 2026-12-07（周一）11:17 探针对表落笔：rc.2 预授权轨面定 DS（sha16+tier_note 回填·余一件=点火时点）
+- **来件**：COS 转 CTO spawn 探针读数（11:17）——实跑模型=**deepseek-flash**·fallback 链 deepseek-flash→v4-pro（options 层非实跑触发·byModel 单条零降档）·GLM 名零出现·DS /anthropic 面。
+- **对表判定：一致 ✓ 落笔**——本席记账轨模型 face=deepseek·cap≤10 现金面，与探针实跑轨同面（rc.1 面差教训闭环验证：本模板 tier_note 写的轨=探针实证的轨）。
+- **模板回填**：sha16_of_key_in_use=**423d918ce078fae6**（DS 7cdb·河源 dsh credentials refs 键·SDE 2026-12-06 权威回填与本席对表一致——**在案复用·零新哈希·值面零出机**）；tier_note 写实跑轨+计费落点（DS 按量现金面·cap_cny 语义=现金硬上限）。
+- **卷面对照注（rc.1 件内证）**：rc.1 signed 件 sha16 字段本就=423d918ce078fae6（DS 键）而 tier_note 写 GLM——面差凝固在件内两字段互斥上；rc.2 模板两字段已同面（皆 DS）。
+- **余一件**：点火时点（CEO 批后）→ run_id+issued/expires/signed 时戳族（D-47 现查绝对形）→ 10 分钟出签发件。
+
+〔落款 2026-12-07T11:18:49+0800 现查·闸代填〕

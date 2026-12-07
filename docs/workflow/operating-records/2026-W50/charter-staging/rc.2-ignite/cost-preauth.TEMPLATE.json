@@ -10,8 +10,8 @@
     "signed_at": "<签发时现查·绝对形+0800>",
     "basis": "CEO 版本分层批·预发布真跑准入（v1 整卷批）",
     "stop_condition": "cap_exceeded OR expired OR run_id_mismatch",
-    "sha16_of_key_in_use": "<候 CTO maxTurns=1 探针实证后填·与记账轨对表一致方落笔>",
-    "tier_note": "<rc.1 面差教训（预授权面 GLM≠实跑 DS）不重演：spawn model/账户面实证与本席记账轨对表后填实·写明实跑轨与计费落点>",
+    "sha16_of_key_in_use": "423d918ce078fae6",
+    "tier_note": "实跑轨=DS deepseek-flash（CTO maxTurns=1 探针 2026-12-07 11:17 实证·byModel 单条零降档·GLM 名零出现·DS /anthropic 面）·计费落 DS 按量现金面（api.deepseek.com 账户·键=河源 dsh credentials refs 尾 7cdb·sha16 与 SDE 2026-12-06 权威回填对表一致）·cap_cny 语义=现金硬上限（rc.1 面差教训闭环：预授权面=实跑轨）",
     "cap_cny": 10.0
   }
 }
