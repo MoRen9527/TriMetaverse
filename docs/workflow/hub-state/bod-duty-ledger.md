@@ -1609,3 +1609,8 @@
 
 - CEO 令：beginner-guide 增 OS×四域协作流程图。RDT 已派——三线画法：①现役实线链（任务书挂周平面→TCOS 8714 五问→执行器→TriRMC 8710→dsh headless→段读数回 OS 验门·007 stage1→5 实录作注）②宿主级拍横线（独立哨兵层·不属任何 daemon）③图景虚线扇出（RMC→MMC→本地双子·标 N2-N6 候施工）+四域机位小表。图例=实线真跑/虚线计划/拍=独立哨兵。
 
+
+### §二一九 · 协作流程图交付（2026-12-08 14:3x @bod）
+
+- TriCompany 55b9aa2（1 file +36·推 sg 顶验）：beginner-guide §二 新设「协作流程一图流（as-built）」mermaid 三层分区=LIVE 实线链（周平面→TCOS 五问→执行器桥→TriRMC 8710→dsh headless→段读数验门循环·007 实录注）/PROBE 独立哨兵层（无任何 daemon 连线·CON-01 实证句）/PLAN 虚线扇出（N2-N6 候施工）+机位小表+大白话图例。本地 TriCompany 已同步。
+
