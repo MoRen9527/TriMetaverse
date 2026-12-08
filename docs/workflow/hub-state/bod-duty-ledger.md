@@ -1787,3 +1787,10 @@
 - 卷 afb174367（81 行·CTO draft+SDE 七步合一）：五条批令全落位｜**§五 node 冲突裁决位 fail-closed**（SDE 探针×CTO 活体双一手读数矛盾——接线窗活体复勘三发对表·未定谳步 2/7 不开工）｜一期七步修订形（2.5-4 天→007 stage6 新拓扑跑=验收+攻防双目的）+四锚重验（claude headless 双验收首跑）+回滚 0.5 天｜候裁五项单列（node 定谳/claude 版本探针/session-bridge 码改/provider env/phase-2 正式稿）。
 - 流转终环=**BOD 呈 CEO 确认生效**（批到即挂周平面·COO 拆树·COS 投递销账）。
 
+
+### §二三九 · ★TCOS 迁移任务书生效（2026-12-08 21:36 @bod）
+
+- **CEO 21:36:59 确认「批」——任务书 v1.0（afb174367）即时生效**。生效令流转 m-cos：挂周平面→COO 拆树（SDE 主执行）→node 裁决位 fail-closed（复勘三发对表·未定谳步 2/7 不开工）→变更记录补批时点。
+- 同刻 CEO /model 切 kimi-k3.1-pro[1M]（今晚第三轨·GLM→DS→GLM→kimi）——MCP 容忍性未验（纪律=不凭记忆）·BOD 自律继续零 MCP（链拍/值席通道全原生）。
+- 2.5-4 天倒计时起·候收=COO 拆树锚+SDE 补勘六项/node 复勘读数。
+
