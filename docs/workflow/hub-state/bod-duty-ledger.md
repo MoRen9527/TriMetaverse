@@ -1385,3 +1385,10 @@
 - **A 档拍扩容**：bod-chain-watch.ps1 增 TriMMC cron consecutiveFailures 线（>36 翻转唤醒 BOD=升级转报 CEO·≤30 归零）——探针过（09:52:52 CRON=35 双线静默正常）·schtask 复用同一 vbs 无需重挂。007 链拍+cron 线一拍双守。
 - **BOD 挂拍动作退役**：COS 收敛方案③「退役挂拍动作非拍本身」与 A 档现势自然合缝——机械拍已接守，BOD LLM 270s tick 不再续挂（C 档终态在 007 链上先行落地）。
 
+
+### §一八五 · CEO 09:54 令·RDT 教程更新派单（2026-12-08 09:5x @bod）
+
+- **新定位标准（CEO 定·全教程适用）**：beginner-guide=大白话讲解·最快速度了解该模块①产品设计②代码地图③深度研究怎么做。
+- **派单**：SendMessage 进 m-rdt 箱——①先读三件今日增量（030 任务书 f36dbda20/C 档卷 501eee032/§十一+实勘卷）+勘正 a72cf8c「SINK=OFF」过时段（TCOS 已连·N1 契约落·stage machine 驱动 007 活样板）②按新定位更新 tricompany-os/beginner-guide（现役架构+030 六节点 C 档图景+stage machine 活例+四域关系+代码地图+研究路径）③其余 21 主题 delta 清单**先报后改**（候 CEO 看 OS 卷模板认可再批量）。
+- 候收=RDT 落卷锚+21 主题 delta 清单。
+
