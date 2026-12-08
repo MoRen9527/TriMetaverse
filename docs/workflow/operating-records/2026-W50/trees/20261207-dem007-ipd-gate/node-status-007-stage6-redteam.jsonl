@@ -1,0 +1,4 @@
+{"id": "RT1", "status": "pending", "evidence": "候 BOD 转 sg face 拾取", "updated_at": "2026-12-08T22:59:00+0800", "owner": "TriMMC 值席(sg)"}
+{"id": "RT2", "status": "pending", "evidence": "候本地投递拾取", "updated_at": "2026-12-08T22:59:00+0800", "owner": "TriMLC 值席(本机)"}
+{"id": "RT3", "status": "pending", "evidence": "候本地投递+河源承接", "updated_at": "2026-12-08T22:59:00+0800", "owner": "TriRMC(河源)+TriRLC(本机)"}
+{"id": "RT4", "status": "pending", "evidence": "候四象限收卷（依赖即门槛）", "updated_at": "2026-12-08T22:59:00+0800", "owner": "m-ste/m-cto"}
