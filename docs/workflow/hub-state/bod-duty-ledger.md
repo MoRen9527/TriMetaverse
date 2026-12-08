@@ -1585,3 +1585,10 @@
 - RDT 二次派单（进箱）：tricompany-os 四标准文档对表今日真落地 OS 件=①contracts/ 八件契约（38 clauses 双签）②宿主级拍原语（LP 探针+独立性实证）③tree-registry 首录④roster v1.2.2 现役+对账 job⑤stage machine 驱动 007 实录（stage1→5）⑥C 档 §十二 进度表（N1 done·N2-N6 如实标未动工）。
 - 边界：只写真落地（N2-N6 进图景列勿写现役）·21 主题批量仍挂起·码面零变更。候收=RDT 落卷锚。
 
+
+### §二一五 · RDT 二次交付·OS 四卷灌实（2026-12-08 14:01 @bod）
+
+- TriCompany b9ccdf8（4 files +72/−19·推 sg 顶验）——六组实勘全落：①contracts/ 12 件在盘实勘（N1 三件+CB 八件+roster-registry·38 clauses 双签）②宿主级拍原语（部署位七件实勘+独立性=CON-01 兑现）③tree-registry 首录④roster v1.2.2 本体（同窗双落）⑤stage machine stage5 现势活样板⑥C 档进度如实列。
+- **勘正一笔**：a468bb6 曾误记 N2/N3「施工中」→本批勘正「未动工（图景）」——as-built 诚实纪律闭环。四卷版本 beginner 2.1.0/code-map 1.2.0/product 1.1.0。21 主题批量仍挂起候 CEO。
+- 本地 TriCompany 已同步 CEO 阅读位。
+
