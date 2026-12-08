@@ -1324,3 +1324,6 @@
   - 57fc2717e docs(ledger): 台账 2644——巡检 tick·TM 链 CTO 并窗在途照
   - 4ce891e48 docs(cto): 迁移稿 v0.9.1——§1.4 node 定谳勘正（SDE 素材修正本席初断留痕：/opt/node22=v22.23.4 在位·采 /opt/node22/bin/node 绝对路径·升级窗候裁项消·量级回 2-3 天）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:10 +08：自上次进度提交 654e0d4ac 后新增 1 条 commit：
+  - bf713b9c1 docs(dem030): TM1 随件源修卷——agent-core deps 登记+构建序三验全过 @fsd
+- registry：未知版本；今日 registry 提交无变化
