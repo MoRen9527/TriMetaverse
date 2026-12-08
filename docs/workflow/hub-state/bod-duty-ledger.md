@@ -2017,3 +2017,8 @@
 - 卷 8b9b75bcf（树 20261208-dem030-tcos-migrate/·SDE 探针三件合入）：**形 A 荐=cn-heyuan 同区 ECS 2C4G 级**（与河源 VPC 内网直连·MC_link 206.7ms→<1ms RTT 实锚）·形 B sg 平移不荐零收益·8714 白名单零联动核毕·价格带零编数如实注。迁移面基线全谱（EF 14 键 D-46 抽移/15 cron job 谱/tmux 14 席/config-cache=**daemon config API 导出形非文件拷贝**/MC_link 重指对端全席清点）。量级 1-2 天+0.5/0.5·候裁五项不混装（停机窗候 COO/MC_link 专件/树开候 CEO 批）。
 - **候 CEO 批**（夜间代裁不含此项=开新树需 CEO 批的候裁项原文）——批后 COS+COO 联署拆树+停机窗排工。
 
+
+### 二七六 · 02:45 拍响定性=候批静默（2026-12-09 02:45 @bod）
+
+- stall 593s=phase-2 转批后的候裁静默（2699 COS 自录）·DP2 verify 短窗照跑（~03:03 毕）。良性——候 CEO 批项+DP2 窗为当前唯二挂起·无断链。
+
