@@ -2,7 +2,7 @@
 
 ## 元信息头
 
-> 版本: `v0.9.0`（DP2 读数卷·verify 短窗终读数回填位——回填后升 v1.0.0）
+> 版本: `v1.0.0`（DP2 读数卷终版·verify 短窗终读数已回填 03:16:51+0800 现查）
 > version_approved_by: `STE 小柯（本件签发·本机面 DP2 主责）`
 > cao_reviewed_by: 待核（DP4 聚合·段门 8→9 CTO 复核面）
 > cao_review_at: 待核
@@ -34,7 +34,12 @@
 
 - **形**：verify-trilc-24h.ps1 官方短窗形 `-DurationHours 1 -SampleIntervalMinutes 5`（12 采样·healthz 只读轮询+Log/Report 落 $env:TEMP）——**只读监控零扰合规**（非 s0 形——s0 含卸载重装+杀 service 崩溃恢复测试=零扰红线破·不选）。
 - **启动读数**：独立进程 PID 35396（Start-Process pwsh·02:03:16+0800 启动锚）·log=`%TEMP%\ste-dp2-verify1h-20261209-020316.log`。
-- **终读数**：候 verify 进程毕（1h 窗）回填——采样数/ok 率/healthz 连续性/uptime 单调面（回填位）。
+- **终读数（03:03:21 verify 本体毕·report trilc-24h-20261209-020317.json）**：
+  - testId=`w32-2-20261209-020317`·窗=02:03:17→03:03:20+0800（1.0h 整）·**samples 12/12·errors 0·verdict=PASS**
+  - 采样面全绿：queue=0·tasks=0·cronFail=0·cronDegraded=false·trimc=connected·reaper=true·hb=true（12 采样零异常）
+  - uptime 单调连续：400294s→401496s+（+1202s 窗内·daemon 零重启零停机四连证：389746→397209→400303→401496）
+  - 注：pwsh 宿主 PID 35396 本体毕后未退（残留·verify 读数面不受影响——宿主进程面候清·零 daemon 干扰）
+- **verify verdict=PASS**（短窗快验先行段毕·24h 长跑形候段令窗续派）。
 
 ## §三 · AAT-2 隔离形探针位断言（基线落定·现役零扰）
 
@@ -55,8 +60,8 @@
 
 | 件 | verdict |
 |---|---|
-| install 真跑监督（隔离形） | **SUSPENDED 候件**（MSI 缺实锚·隔离形方案预铸·CI 窗批后即跑） |
-| verify 稳定性短窗快验 | 候回填（1h 窗真跑中·PID 35396） |
+| install 真跑监督（隔离形） | **SUSPENDED 候件**（MSI 缺实锚·隔离形方案预铸·CI 窗批后即跑·挂期再延=源面稳+CI 绿一发后产） |
+| verify 稳定性短窗快验 | **PASS**（12/12·0 errors·1h 整窗·trimc connected 全绿·uptime 单调零重启） |
 | AAT-2 隔离断言 | **基线落定 ✓**（三面基线+对表面备·断言=零漂待隔离跑） |
 
-—— 小柯（STE·m-ste）·DP2 本机面读数卷（预铸 v0.9.0·verify 终读数回填后升 v1.0.0）·D-47 落款原值 2026-12-09T02:04:15+0800
+—— 小柯（STE·m-ste）·DP2 本机面读数卷 v1.0.0 终版·D-47 落款原值 2026-12-09T03:16:51+0800
