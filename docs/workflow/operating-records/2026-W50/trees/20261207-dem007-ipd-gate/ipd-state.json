@@ -1,7 +1,7 @@
 {
   "project": "DEM-007-naming-rules",
   "prd_branch": "TriMetaverse/docs/workflow/operating-records/2026-W50/trees/20261207-dem007-ipd-gate/naming-rules-requirement-spec-20261207.md",
-  "current_stage": 2,
+  "current_stage": 3,
   "history": [
     {
       "at": "2026-12-07T18:10:58Z",
@@ -20,6 +20,26 @@
       ],
       "artifacts_ref": [
         "TriMetaverse/docs/workflow/operating-records/2026-W50/trees/20261207-dem007-ipd-gate/dem007-intelligence-prd-v1-20261208.md"
+      ]
+    },
+    {
+      "at": "2026-12-08T00:01:43Z",
+      "from": 2,
+      "to": 3,
+      "signer": "CPO 小乔（PRD 签）＋CTO 小狄（DESIGNING 门复核）",
+      "assertions": [
+        {
+          "name": "PRD_version_signed",
+          "ok": true
+        },
+        {
+          "name": "test_set_ref",
+          "ok": true
+        }
+      ],
+      "artifacts_ref": [
+        "cto-designing-design-doc-20261208.md",
+        "dem007-intelligence-prd-v1-20261208.md"
       ]
     }
   ],
