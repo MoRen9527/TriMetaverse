@@ -1,0 +1,6 @@
+{"id": "TM1", "status": "pending", "evidence": "候投递拾取", "updated_at": "2026-12-08T21:38:11+0800", "owner": "m-sde"}
+{"id": "TM2", "status": "pending", "evidence": "候 TM1 收卷（依赖即门槛）", "updated_at": "2026-12-08T21:38:11+0800", "owner": "m-sde/CTO"}
+{"id": "TM3", "status": "pending", "evidence": "候 TM2 定谳（依赖即门槛）", "updated_at": "2026-12-08T21:38:11+0800", "owner": "m-sde"}
+{"id": "TM4", "status": "pending", "evidence": "候投递拾取（与 TM1 并行）", "updated_at": "2026-12-08T21:38:11+0800", "owner": "m-fsd/m-sde"}
+{"id": "TM5", "status": "pending", "evidence": "候 TM3/TM4 全毕（依赖即门槛）", "updated_at": "2026-12-08T21:38:11+0800", "owner": "m-sde"}
+{"id": "TM6", "status": "pending", "evidence": "候 TM5 收卷（依赖即门槛）", "updated_at": "2026-12-08T21:38:11+0800", "owner": "m-cos/m-coo"}
