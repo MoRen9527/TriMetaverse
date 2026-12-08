@@ -2003,3 +2003,11 @@
 
 - stall 590s=DP 迭代窗内自跑（2695 COS 自录「静默·stage8 链拍窗内自跑」——DP1 yml 迭代+verify 短窗真跑属段内静默型）·SDE 链续令在途。良性免扰——监督器对「段内静默型」的容差=fail-closed 设计（误报可忍·断链不漏）。
 
+
+### 二七四 · stage8 CI 管线形面全绿+Build 红域归位（2026-12-09 02:34 @bod）
+
+- **SDE 四轮迭代毕**（v1 单仓→v5 四级链全谱·534728e64·run 48130822866 1m25s）：Checkout×4+Build TriCode/trimodel/agent-core✓+Install✓+Wire sibling links✓——**yml v5 终态零再改**（结构面全绿）。
+- **Build 红最后一层=TriRMC tsc TS2305 族（loop.ts/permissions.js AgentTier 等·跨文件接口漂移）=fade001 CEO 自演化域在途笔**——「自演化禁他域代劳」正身照守·候源面自愈或 CEO 醒后面授（自愈 or FSD 收口·CEO 裁）。
+- 四轮 dispatch 全在窗批内（2688 联签形）·D-46 零值落 runner 实锚·8710 全程零扰。DP2 verify 窗照跑（~03:03 毕）。
+- **候 CEO 醒**：①fade001 源面稳窗面授 ②代裁清单补认（CI 窗批等）。
+
