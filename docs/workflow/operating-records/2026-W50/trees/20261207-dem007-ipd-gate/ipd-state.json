@@ -1,7 +1,7 @@
 {
   "project": "DEM-007-naming-rules",
   "prd_branch": "TriMetaverse/docs/workflow/operating-records/2026-W50/trees/20261207-dem007-ipd-gate/naming-rules-requirement-spec-20261207.md",
-  "current_stage": 6,
+  "current_stage": 7,
   "history": [
     {
       "at": "2026-12-07T18:10:58Z",
@@ -139,6 +139,45 @@
         "ste-stage5-verify-readings-20261208.md",
         "cto-stage5-segment-order-prep-20261208.md",
         "fsd-stage5-checkpoint-hold-20261208.md"
+      ]
+    },
+    {
+      "at": "2026-12-08T15:17:47Z",
+      "from": 6,
+      "to": 7,
+      "signer": "STE 主责（de35089d0 四案全 PASS violations 零）＋CTO 复核（f08eb61c 四点全采·两处勘正并入·风险表达限定）",
+      "assertions": [
+        {
+          "name": "four_case_all_run",
+          "ok": true
+        },
+        {
+          "name": "verdict_mechanical_done",
+          "ok": true
+        },
+        {
+          "name": "violations_classified_zero",
+          "ok": true
+        },
+        {
+          "name": "both_faces_readings_ok",
+          "ok": true
+        },
+        {
+          "name": "cto_two_corrections_merged",
+          "ok": true
+        },
+        {
+          "name": "redline_four_kept",
+          "ok": true
+        }
+      ],
+      "artifacts_ref": [
+        "redteam-report.json",
+        "ste-rt2-rt3-local-readout-20261208.md",
+        "sde-rt3-hy-readings-20261208.md",
+        "sde-rt3-post-attack-20261208.md",
+        "RT1-sg-face-readout-20261208.md"
       ]
     }
   ],
