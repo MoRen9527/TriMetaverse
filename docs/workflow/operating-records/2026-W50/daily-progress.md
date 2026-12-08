@@ -1302,3 +1302,11 @@
   - 953167f9d Merge sg-server/dev (board sync 2026-12-08 21:2x)
   - f77240e8b docs(bod): §二三七——CTO迁移任务书稿(ffb4fee8a·node v18活体定谳·量级2.5-4天) @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:40 +08：自上次进度提交 3ba5810cf 后新增 6 条 commit：
+  - b5b0b2b64 docs(coo): TCOS 迁移树落卷（TM1-TM6 六节点·§五 fail-closed 位+TM4 并行候批锚核）+台账 1420
+  - 5b4138495 docs(bod): §二四〇——迁移任务书执行回执(COO拆树1913f7af·TM1-TM6) @bod
+  - c3ee00021 docs(ledger): 台账 2640——迁移任务书生效·拆树交单发出
+  - 4d4ec5190 docs(dem030): TCOS 迁移任务书 ★生效注记——CEO 21:36:59 批（即时生效·六项执行令照单）
+  - 90fc1afdd Merge sg-server/dev (board sync 2026-12-08 21:3x)
+  - da5f15d43 docs(bod): §二三九——★TCOS迁移任务书生效(21:36批)·2.5-4天开工 @bod
+- registry：未知版本；今日 registry 提交无变化
