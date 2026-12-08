@@ -1102,3 +1102,15 @@
   - da8671545 docs(dem007): stage4 日班冲刺卷——R8 manifest 正式补录（六路径全勘·sg face 工具真跑 r8_intact 2/2）+勘正三则 @fsd
   - 6aca175ff docs(dem007): stage4 日班冲刺卷——R8 manifest 正式补录（六路径全勘·sg face 工具真跑 r8_intact 2/2）+勘正三则 @fsd
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:20 +08：自上次进度提交 e14cafff3 后新增 10 条 commit：
+  - 17f6b56fb docs(ledger): 台账 2595——R6 勘形定谳·R1-R9 全卷定稿落链
+  - 797ed306c docs(cao): R1-R9 rules manifest 定稿——R6 勘形定谳双形兼容(前缀24/尾缀60实勘·FSD真跑错位承办)+收敛方向(新树推荐前缀形)+常驻树豁免+中文违例存量如实录·正身覆写候选
+  - 16fc8fb40 docs(ledger): 台账 2594——巡检 tick·过门后照
+  - e069b9feb docs(bod): §二〇九——★007 stage4→5过门(8分钟全链·判据3真跑26/26) @bod
+  - 1f4517a88 docs(ledger): 台账 2593——007 段门 4→5 过门·stage5 在段·里程碑报 BOD
+  - 58d5197bf docs(dem007): stage门 4→5 advance 毕——判据3 真跑零例外+五断言+双签过门 @fsd
+  - 392888c4c docs(ledger): 台账 2592——段门 4→5 双签齐·advance 令出
+  - 667fb1af6 docs(coo): 007 段门 4→5 COO 核对面签（三核点全过·四料亲读锚·消费形）——双签齐候 FSD advance
+  - 70fd6f99a Merge remote-tracking branch 'sg-server/dev' into dev
+  - 0fc945072 docs(ledger): 台账 2591——CPO 清单毕·段门 4→5 COO 核对面签排程
+- registry：未知版本；今日 registry 提交无变化
