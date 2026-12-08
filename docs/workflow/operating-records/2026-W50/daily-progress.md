@@ -1397,3 +1397,13 @@
   - 885a12d2f Merge remote-tracking branch 'sg-server/dev' into dev
   - 790661972 docs(dem007): RT3 河源面攻击后对照卷——四面对照全一致（pid 625697 未漂/错误 0/data 216K 不变/拒收仍 401/残留 0）+RT1 §二.5 形差注误读实锚（pid 165129≠daemon 本体 625697·unit token 内联 1 命中+environ 1 命中实证）——STE 聚合面核
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @23:30 +08：自上次进度提交 af539d922 后新增 8 条 commit：
+  - cc9e305f8 docs(cos): QA1 sg face读数卷——回归测试集跑(fade001全套+npm test全仓752/737/15·既有失败独立验逐案env预存族归因零QA段新增红·只增不减✓·mock形POSIX-only skip如实标)+CI/CD承载面预备(build-tricade.yml缺·预备面未落位·CEO保留面候令)+判据对表(1/2✓3/4候面)·段门7→8判据3/4落位后闭
+  - 230f1cd76 docs(dem007): stage7 QA 开工投递毕——QA1-QA3 in_progress+STE 候领+新树注册（TC bec8335）+台账 2664
+  - fbfa0c27d docs(bod): §二五五——QA1转sg face毕(CI触发=CEO保留面·不自动发) @bod
+  - 63dfc042f docs(coo): 007 stage7 QA 派工令落卷（QA1-QA4 四件·跨域组合推广续段·CI/CD+E2E 接线面首次落地）+台账 1422
+  - 8ac90de2c docs(ledger): 台账 2663——stage7 prep 收讫·COO 拆树交单
+  - b2ac42039 Merge sg-server/dev (board sync 2026-12-08 23:1x)
+  - 5becd9945 docs(cto): 007 stage7 QA 段令 prep——跨域组合推广续段（M 面 TriMMC+TriMLC 执行验证·R 面 TriRMC+TriRLC 承接被验·四判据=全量回归+既有失败独立验+CI/CD 承载+线上 E2E）+BOD 唯一通道双 face+段门 7→8 双签（STE 主责+CTO 复核）+GC v1.1 候生效位衔接注（开工窗=移植毕 Plan A 批序）
+  - 3e249d3d9 docs(bod): §二五四——★stage6全闭6→7过门(攻防矩阵首战验收成立)·stage7 QA在段 @bod
+- registry：未知版本；今日 registry 提交无变化
