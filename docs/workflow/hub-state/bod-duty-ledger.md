@@ -1392,3 +1392,11 @@
 - **派单**：SendMessage 进 m-rdt 箱——①先读三件今日增量（030 任务书 f36dbda20/C 档卷 501eee032/§十一+实勘卷）+勘正 a72cf8c「SINK=OFF」过时段（TCOS 已连·N1 契约落·stage machine 驱动 007 活样板）②按新定位更新 tricompany-os/beginner-guide（现役架构+030 六节点 C 档图景+stage machine 活例+四域关系+代码地图+研究路径）③其余 21 主题 delta 清单**先报后改**（候 CEO 看 OS 卷模板认可再批量）。
 - 候收=RDT 落卷锚+21 主题 delta 清单。
 
+
+### §一八六 · RDT 交付·OS beginner-guide 2.0.0 模板卷+21 主题 delta（2026-12-08 10:0x @bod）
+
+- **模板卷落卷**：TriCompany a468bb6（4 files +90/−30·已推 sg·本地主检出 CONVERGED 验毕=CEO 阅读位可达 D:/Code/ai/TriCompany/training/tricompany-os/）。三件事导航形（产品设计/代码地图/深度研究速览表+活体 curl 验证命令+新人三问）。
+- **活体勘正**：8714 监听在役（uptime≈12.7h·昨晚 21:07 起）+N1 契约 R-HY sha 3/3+stage machine 驱动 007——a72cf8c「未接线」读数过时已注勘正（历史保留·码面零变更）。
+- **21 主题 delta 只报未改**：符合=0·接近=fade-011/008·要改=21（小 15/小-中 2/中 4=fade-004/005/007+ipd）；批量改造候 CEO 模板认可，两波形（实例族 9 卷先行·工具协作族 12 卷随后）RDT 单席≈2-3 天。
+- 候 CEO：①OS 卷模板阅示②批量改造两波是否批。
+
