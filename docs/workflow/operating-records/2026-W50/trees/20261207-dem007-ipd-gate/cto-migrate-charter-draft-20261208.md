@@ -41,9 +41,11 @@
 - **备案：环回+隧道**（8714 绑 127.0.0.1·三机经 ssh 隧道——bod-dsh-tunnel keeper 同形扩展）——三隧道运维面重·备而不用。
 - **裁：主案 A 执行**（最小开放面+零隧道运维）——SDE 安全组操作+listen 形配置入部署步。
 
-### 1.4 node 基座死锁定谳（③·本席实勘毕）
-- **v18.20.8=唯一活体 node**——exec PATH（/usr/bin/node）与登录 shell 双形一致·无 nvm·全系统无 v22——**SDE 卷 v22.23.4 读数=非 sg 活体面（死锁定谳·不采）**。
-- 影响面：TCOS 依赖版本 vs v18 对表候 SDE（TCOS/R-HY 开发环境 node 版本取数——若用 >v18 特性=sg node 升级窗 +0.5 天；unit ExecStart 用绝对路径 node 版本锁定形）。
+### 1.4 node 基座定谳（③·v0.9.1 勘正——SDE 素材修正本席初断·留痕）
+
+- **初断勘正（留痕）**：v0.9.0 曾断「全系统无 v22·SDE v22.23.4 死锁不采」——**断言范围过宽自领**（实勘只覆盖 PATH 谱·/opt 未探——SDE 三发实锚：`/opt/node22=v22.23.4` 在位·which -a=/bin+/usr/bin 双位 v18=PATH 谱根因）。
+- **定谳（采 SDE 推荐形）**：unit ExecStart=**`/opt/node22/bin/node` 绝对路径**——三理由：①unit 试跑双发双绿（v18=200/v22=200·dist 双兼容纯 JS）②与 HY v22 同族（零版本差异面）③绝对路径防 PATH 漂（版本锁定·兜底三律）。
+- 影响面：原「node 升级窗 +0.5 天」候裁项**消**（v22 在位零升级）·一期量级回基线 **2-3 天**。
 
 ### 1.5 数据迁+四锚重验（真跑对象改 claude code）
 - 四锚（unit/healthz/audit/真跑一发）在新宿主重验——**真跑一发=claude code headless 形**（executor 改形后首跑=改形+迁移双验收·probe spawn 形照 TCOS 首腿）。
