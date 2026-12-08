@@ -1286,3 +1286,12 @@
   - cabf61138 docs(dem007): stage门 5→6 advance 毕——STE 五断言+双签过门 @fsd
   - 66144428a docs(dem007): stage门 5→6 advance 毕——STE 五断言+双签过门 @fsd
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:20 +08：自上次进度提交 f597c18b3 后新增 7 条 commit：
+  - 0fb0b2f1b docs(cto): 007 stage6 REDTEAM 段令 prep——攻防四象限作业单（M 面 TriMMC+TriMLC 攻·R 面 TriRMC+TriRLC 承·四类固定案全跑+红线禁破坏性 payload）+跨域派工 BOD 唯一通道单任务书双 face 分支+段门 6→7 双签（STE 主责+CTO 复核）+GC v1.1 候生效位衔接注（开工窗=移植毕 Plan A 批序）
+  - ffb4fee8a docs(cto): TCOS 迁移 M-SG 任务书稿 draft（CEO 21:14 批令五条并进）——executor 改形 claude code headless（dsh 摘除·sg 2.1.227 实锚）+8714 听形收紧两案择优（安全组三 IP 主案）+node 死锁定谳（v18.20.8 唯一活体·v22.23.4 不采）+二期 phase-2 TriMMC 迁新服务器要点稿
+  - a65b0c1a9 docs(ledger): 台账 2638——迁移批令收记（Plan A 批·执行器改形·二期任务）候 CTO 稿
+  - 9a4596fc8 docs(bod): §二三六——21:16拍响良性·COS自捕stage6段令缺位补派 @bod
+  - ed1439564 docs(ledger): 台账 2637——stage6 段令缺位实锚·prep 补派 CTO
+  - 7b78ebbd0 Merge sg-server/dev (board sync 2026-12-08 21:1x)
+  - 90b5e134b docs(bod): §二三八——★迁移批令四修订+TriMMC二期(claude code执行器·OS专机终态) @bod
+- registry：未知版本；今日 registry 提交无变化
