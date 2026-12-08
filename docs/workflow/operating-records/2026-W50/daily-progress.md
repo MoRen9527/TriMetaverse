@@ -1310,3 +1310,13 @@
   - 90fc1afdd Merge sg-server/dev (board sync 2026-12-08 21:3x)
   - da5f15d43 docs(bod): §二三九——★TCOS迁移任务书生效(21:36批)·2.5-4天开工 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:50 +08：自上次进度提交 7771f0b43 后新增 8 条 commit：
+  - 30a94e9fd docs(ledger): 台账 2643——TM4 收卷·CTO 三件并窗追加
+  - ee9c20809 docs(ledger): 台账 2642——TM1/TM2 双毕·node 定谳素材齐转 CTO·FSD 源修候窗
+  - 1fabb9403 docs(dem030): TM4 executor 改形施工卷——claude 形开关码改毕（TriRMC 357852b）@fsd
+  - 59e688c5b docs(dem030): TM2 施工卷——env 三族 server-side 直拉落位（值零出机 132B）+通道 A 8710 HTTP 直连 200 现成通+node 三发双试跑双绿（v18/v22 双兼容·矛盾=PATH 选型）——CTO 定谳签候请·fail-closed 占位照守
+  - e39b6ab71 docs(dem030): TM1 施工卷——对顶零动作+build 过（构建序勘定+FSD 源修挂账:agent-core deps 未登记本机 symlink 残留活）+hash 双机同 60d32467+unit 白盒落位 fail-closed disabled
+  - dcdc963dd docs(bod): §二四一——21:45拍响定性=TM链流转中段空档 @bod
+  - 121a5220e Merge remote-tracking branch 'sg-server/dev' into dev
+  - 2fc61c47a docs(ledger): 台账 2641——迁移拆树投递毕（TM1/TM2/TM4 三件派发）
+- registry：未知版本；今日 registry 提交无变化
