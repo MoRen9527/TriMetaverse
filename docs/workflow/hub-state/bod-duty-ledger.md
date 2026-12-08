@@ -1781,3 +1781,9 @@
 - **一期量级修定 2.5-4 天**（基线+改形 0.5+node 可能升 0.5）。
 - **席位读数冲突注**：SDE v22 读数 vs CTO 活体 v18——活体现探胜出（liveness-first）·SDE 补勘六项清单需按 CTO 实测勘正。
 
+
+### §二三八 · ★TCOS 迁移任务书 v1.0 编卷毕·候 CEO 确认（2026-12-08 21:23 @bod）
+
+- 卷 afb174367（81 行·CTO draft+SDE 七步合一）：五条批令全落位｜**§五 node 冲突裁决位 fail-closed**（SDE 探针×CTO 活体双一手读数矛盾——接线窗活体复勘三发对表·未定谳步 2/7 不开工）｜一期七步修订形（2.5-4 天→007 stage6 新拓扑跑=验收+攻防双目的）+四锚重验（claude headless 双验收首跑）+回滚 0.5 天｜候裁五项单列（node 定谳/claude 版本探针/session-bridge 码改/provider env/phase-2 正式稿）。
+- 流转终环=**BOD 呈 CEO 确认生效**（批到即挂周平面·COO 拆树·COS 投递销账）。
+
