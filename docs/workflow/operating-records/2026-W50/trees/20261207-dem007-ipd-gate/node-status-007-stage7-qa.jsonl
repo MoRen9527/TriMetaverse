@@ -1,4 +1,4 @@
-{"id": "QA1", "status": "pending", "evidence": "候 BOD 转 sg face 拾取", "updated_at": "2026-12-08T23:22:01+0800", "owner": "TriMMC 值席(sg)"}
-{"id": "QA2", "status": "pending", "evidence": "候本地投递拾取", "updated_at": "2026-12-08T23:22:01+0800", "owner": "TriMLC 值席(本机)"}
-{"id": "QA3", "status": "pending", "evidence": "候本地投递+河源承接", "updated_at": "2026-12-08T23:22:01+0800", "owner": "TriRMC(河源)+TriRLC(本机)"}
+{"id": "QA1", "status": "in_progress", "evidence": "经 BOD 转 sg（494821c0·回归+CI 预备·**push tag/Release=CEO 保留面候 SDE 窗·非自动触发**）", "updated_at": "2026-12-08T23:25:23+08:00", "owner": "TriMMC 值席(sg)"}
+{"id": "QA2", "status": "in_progress", "evidence": "投 m-ste（395f955a·本机回归+线上 E2E 第四型真 reload 案）", "updated_at": "2026-12-08T23:25:23+08:00", "owner": "TriMLC 值席(本机)"}
+{"id": "QA3", "status": "in_progress", "evidence": "本机 TriRLC 面投 m-ste（395f955a）＋河源 TriRMC 面投 m-sde（ebde2f52·只读零重启零停机）", "updated_at": "2026-12-08T23:25:23+08:00", "owner": "TriRMC(河源)+TriRLC(本机)"}
 {"id": "QA4", "status": "pending", "evidence": "候四象限收卷（依赖即门槛）", "updated_at": "2026-12-08T23:22:01+0800", "owner": "m-ste/m-cto"}
