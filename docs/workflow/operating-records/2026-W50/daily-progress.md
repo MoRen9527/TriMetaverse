@@ -1522,3 +1522,12 @@
   - d63244084 docs(bod): §二七四——CI管线形面全绿(yml v5终态)·Build红=fade001域归位候裁 @bod
   - 534728e64 docs(dem007): DP0 迭代件 v2-v5 四轮全谱卷——管线形面全绿实证（四级链 TriRMC->TriCompany/TriModel->TriCode CI 等价形铸毕·封闭底实锚）+Build 红=源面在途破面归位（loop.ts 接口漂移·CEO fade001 域在途）——CI 绿候源稳·yml v5 形终态
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:50 +08：自上次进度提交 ff64b6a37 后新增 7 条 commit：
+  - 7440b8b7c docs(bod): §二七六——02:45拍响良性(候批静默·DP2窗照跑) @bod
+  - f06c5bb8a docs(ledger): 2699——夜班拍tick·静默·phase-2转CEO批中 @cos
+  - 5e10aa910 docs(bod): §二七五——phase-2评估稿v1.0(形A河源同区·MC_link<1ms)候CEO批 @bod
+  - 59434c41f docs(ledger): 2698——phase-2评估稿v1.0成稿候CEO批 @cos
+  - 34ec955ca Merge remote-tracking branch 'sg-server/dev' into dev
+  - 8b9b75bcf docs(dem030): phase-2 评估稿 v1.0 成稿——合入 SDE 探针三件（形A荐cn-heyuan同区+迁移面六族+候裁五项）@cos
+  - 6c51315ec docs(dem030): phase-2 探针读数卷——三件毕（候选清单形 A 荐 cn-heyuan 同区内网·云区实锚 HY=cn-heyuan/SG=ap-southeast-1 跨区+sg 快照基线 15 job 全谱 API 面+tmux 14 席+EF 14 键谱值面抽移两键+加密 config-cache 形实锚+拓扑对表形 A 主链量级降 206ms→<1ms+8714 白名单零联动变更核毕）——价格带零编数候检索窗·纯勘察零写零迁
+- registry：未知版本；今日 registry 提交无变化
