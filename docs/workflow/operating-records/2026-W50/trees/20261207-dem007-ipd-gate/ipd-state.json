@@ -1,7 +1,7 @@
 {
   "project": "DEM-007-naming-rules",
   "prd_branch": "TriMetaverse/docs/workflow/operating-records/2026-W50/trees/20261207-dem007-ipd-gate/naming-rules-requirement-spec-20261207.md",
-  "current_stage": 5,
+  "current_stage": 6,
   "history": [
     {
       "at": "2026-12-07T18:10:58Z",
@@ -106,6 +106,39 @@
         "cpo-r8-compat-checklist-20261208.md",
         "coo-r8-gate-sign-20261208.md",
         "fsd-stage4-judge3-run-20261208.md"
+      ]
+    },
+    {
+      "at": "2026-12-08T12:59:48Z",
+      "from": 5,
+      "to": 6,
+      "signer": "STE 主责（5f4062b56 段门卷五件全 ok·PASS）＋CTO 复核（4716cde6 四点复核·两纪律形特别采信）",
+      "assertions": [
+        {
+          "name": "r8_six_path_check_run",
+          "ok": true
+        },
+        {
+          "name": "duty_runner_note_landed",
+          "ok": true
+        },
+        {
+          "name": "judge5_crossdomain_anchor_attached",
+          "ok": true
+        },
+        {
+          "name": "judge12_effective_week_aligned",
+          "ok": true
+        },
+        {
+          "name": "path6_suspended_claim",
+          "ok": true
+        }
+      ],
+      "artifacts_ref": [
+        "ste-stage5-verify-readings-20261208.md",
+        "cto-stage5-segment-order-prep-20261208.md",
+        "fsd-stage5-checkpoint-hold-20261208.md"
       ]
     }
   ],
