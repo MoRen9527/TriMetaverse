@@ -1,4 +1,4 @@
-{"id": "CC1", "status": "in_progress", "evidence": "落位 TC 452106b+RR-01 勘正 78aed4b（CHO 认签修注：必备八字段+aliases 扩展键）·CHO 认签 CONFIRM（76492295a·14↔14 差集空）·候 CAO 会签（99672357）", "updated_at": "2026-12-08T11:19:20+0800", "owner": "m-cos"}
+{"id": "CC1", "status": "done", "evidence": "双签全齐：契约件 TC 452106b+勘正 78aed4b（RR 八 clauses+活投影 seed 19 行）+CHO 认签 76492295a+CAO 会签 53f634d（四项 CONFIRM·RR-08=联合卷契约化双源一致）·COS 验收 parse 过", "updated_at": "2026-12-08T11:20:00+0800", "owner": "m-cos"}
 {"id": "CC2", "status": "in_progress", "evidence": "已派 m-sde（654ae936·宿主级拍原语+LP-01..05 挂拍·宪法随单）", "updated_at": "2026-12-08T11:16:06+0800", "owner": "m-sde"}
 {"id": "CC3", "status": "pending", "evidence": "候 CC2 收卷（依赖即门槛·原语在位后收敛）", "updated_at": "2026-12-08T11:15:13+0800", "owner": "m-sde"}
 {"id": "CC4", "status": "pending", "evidence": "候 CC2 收卷（依赖即门槛）", "updated_at": "2026-12-08T11:15:13+0800", "owner": "m-sde"}
