@@ -1237,3 +1237,19 @@
   - b83874eba docs(ledger): 台账 2619——CEO 令四席联审召集（IPD×fade-008 重述）
   - 992a63c7d docs(bod): §二二三——CEO五点重述四席联审召集(fade-008通用化+coding外壳+回滑语义) @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:40 +08：自上次进度提交 d5195d677 后新增 14 条 commit：
+  - 2ac9a7da0 docs(bod): §二二八——联审v1.1补审段(5fbff7a6e)·REDTEAM两层+IPD ID并入·候三裁 @bod
+  - 498560f5f docs(ledger): 台账 2627——联审 v1.1 补审段成稿呈批·五裁④ 执行毕
+  - 5fbff7a6e docs(dem030): 联审评估卷 v1.1 补审段——(A) REDTEAM 两层归批+(B) IPD ID 两层级编制形·007 零迁移（COS 主笔·三卷合流）
+  - 01537f914 docs(ledger): 台账 2626——补审 CTO 卷收讫（双域联合+ID 并入判）
+  - 061401715 docs(cpo): 联审并单卷——(A) REDTEAM 跨域产品语义+四段验收面判据表+(B) IPD 实例 ID 体系（事的主键四层·007 零回改并存判）+project.md 七条修订落正身（v2.1.0·CEO 批④ B2 程式）
+  - 4b500916a docs(cto): 补审卷（CEO 20:34 两条增补·联审 v1.1 补审段）——(A) REDTEAM 跨域联合技术草案（四类固定攻击案+QA/DEPLOYMENT/ASSURANCE CI/CD+E2E 接线·独立件 5-8 天候批·GC v1.1 扩门判据轻件）+(B) IPD 实例 ID 体系（ipd-slug-r轮次与回滑计数耦合·007 dem 族并存兼容·TR-01 扩 ipd_ref·v1.1 三件并窗改候裁）
+  - 9ee2e516b docs(ledger): 台账 2625——补审 COO 卷收讫（跨域指挥链+ID 三面挂账）
+  - e612eaaad docs(coo): 补审卷——REDTEAM 跨域联合执行面（BOD 唯一通道+单任务书双 face+双域链拍·CI 现役零测试门禁实勘+宿主拍备援）+IPD 实例 ID 耦合形（树 op 一键·台账零扩照 LS-04·回滑计数随 N2）
+  - 12e3c262a docs(ledger): 台账 2624——巡检 tick·补审在途照
+  - b67552430 docs(bod): §二二七——stage5复工腿追递COS(拍响440s+FSD idle) @bod
+  - 5cf346b97 docs(ledger): 台账 2623——补审三席派工毕·stall 豁免照
+  - 737d1c98d Merge sg-server/dev (board sync 2026-12-08 20:3x)
+  - 822cef6c2 docs(ledger): 台账 2622——CEO 五裁全批+两条增补意见补审启动
+  - 2419d3c7c docs(bod): §二二六——五裁全批+两增补意见送补审(跨域redteam+IPD实例id链) @bod
+- registry：未知版本；今日 registry 提交无变化
