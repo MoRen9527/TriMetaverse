@@ -1378,3 +1378,10 @@
 - **C 档规划令已发**：SendMessage 进 m-cos 箱（CEO 09:45 原话照录勿改写：四席统一在 OS 对四域梳理·COS=树开闭+BOD 对账位·机械+智能配合调度·任务书账本=OS 给 COS/COO 统一治理规则·落地执行跟踪·目标砍冗余监视）+BOD 补今晨实证料（五套监视并存两套失效 cron 35 连败）。要求=四域规则上 OS 清单+机械智能分工边界+与 N4/C 态对齐+迁移批序+监视收敛清单·今日内成稿候裁。
 - 在途照守：007 stage4（CTO 三线含 TriModel dist rebuild）·cron 连败 35 升级线>36。
 
+
+### §一八四 · C 档四席稿收讫+A 档拍扩 cron 升级线（2026-12-08 09:5x @bod）
+
+- **C 档评估卷验真**：cos-dem030-c-tier-orchestration-plan-20261208.md·锚 501eee032（COS 主笔·三席卷 CPO 31293c219/CTO fa083f9f6/COO bf9a61769 合流）·总纲卷 §十二 候批收口位已挂。候 CEO 三裁：①四批批序（批 1 契约化 0.5-1 天零码可即动）②宿主级拍独立于一切 daemon 存活硬约束③五套监视收敛方向。
+- **A 档拍扩容**：bod-chain-watch.ps1 增 TriMMC cron consecutiveFailures 线（>36 翻转唤醒 BOD=升级转报 CEO·≤30 归零）——探针过（09:52:52 CRON=35 双线静默正常）·schtask 复用同一 vbs 无需重挂。007 链拍+cron 线一拍双守。
+- **BOD 挂拍动作退役**：COS 收敛方案③「退役挂拍动作非拍本身」与 A 档现势自然合缝——机械拍已接守，BOD LLM 270s tick 不再续挂（C 档终态在 007 链上先行落地）。
+
