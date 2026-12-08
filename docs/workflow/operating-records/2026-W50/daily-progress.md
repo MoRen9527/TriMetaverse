@@ -1452,3 +1452,19 @@
 - 巡检兜底补写 @01:40 +08：自上次进度提交 fac7b3e67 后新增 1 条 commit：
   - 9fb0511ca docs(ledger): 2678——巡检tick·全idle候外部态·W99触线窗观察 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:50 +08：自上次进度提交 3933fcec7 后新增 14 条 commit：
+  - f5b43503b docs(dem007): STE stage7 段门 7→8 聚合骨架卷预铸（BOD 直派）——判据四件列好（C1 候 QA1 填/C2 实填 PASS/C3 SUSPENDED 候窗挂起如实标/C4 实填 PASS）+被验面 QA3 旁证+QA1 到卷 30min 填门序四步（绿=PASS 双签·红=定性先行回卷） @m-duty-ste
+  - bf0f7f496 docs(ledger): 2682——TCOS收口链毕·registry补注册·BOD验收呈报 @cos
+  - bfc3a9793 docs(bod): §二六七——逐席直派六令(跳中转·全席各干各的) @bod
+  - 2e2fde6f0 docs(ledger): 2681——★TCOS迁移树全闭·TM6收口核PASS·树销账（验证锚=19789e5ae） @cos
+  - 56ee2ee9c docs(bod): §二六六——监督器首弹FACE_IDLE(0/6全闲)·下拍逐席直派预案 @bod
+  - a58a174ba docs(bod): §二六五——提速解锁+监督器挂役+cron>3补落+代裁授权+卡实锚 @bod
+  - c4259dae0 docs(cho): roster-registry CHO 入册笔——编制面收口四件(CB10 系·同窗纪律·RR-01 修注销项 78aed4b 实锚) @cho
+  - 02cd0f154 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 59ce1e8a8 docs(ledger): 2680——CEO01:43夜间代裁授权收讫+TriRMC分叉收口毕 @cos
+  - 19789e5ae docs(dem030): TM6 收口配合读数包——四锚 4/4 绿引用+活体复验零漂（17:44Z·TCOS uptime 13327s 连续/TriRMC pid 不变）+五 TM 卷锚引表+迁移链证据行（8714 sg→8710 HY→claude spawn 7768ms·CC5 影子重计启动锚）——候 COS 收口核→registry 补注册→LG 销账→BOD 呈报
+  - f44881b01 docs(cos): ★CEO 01:43 夜间代裁授权汇录——夜间候CEO裁件=值席径裁不积压·护栏(重大不可逆类COS+CTO联签+留痕·CEO醒后补认)·代裁件台账标
+  - 96b4f81fd docs(ledger): 2679——CEO01:42令闭环·复工广播13席+TM6收口令出 @cos
+  - 0a0f7c689 Merge remote-tracking branch 'sg-server/dev' into dev
+  - bf47edfdd docs(cfo): 用卡实锚+重锚基线——98→0（reset_flag 实锚·01:42:02）→1 复燃·0/1 用讫销账·锚移 12-16 01:4x·W99 撤守转观察线
+- registry：未知版本；今日 registry 提交无变化
