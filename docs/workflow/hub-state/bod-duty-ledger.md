@@ -1534,3 +1534,10 @@
 - COS 径裁（D-39·技术升级线不入 CEO 三类）：①逐 job 隔离止损（F-3 三查清点→连败 job enabled=0 保 nextRunAtMs→清单可回滚→修后灰度回）②窗序=12:00-14:00 隔离·机制级改造入停工窗③CC2 拍监督接续。已照跨面通道转 m-duty-cto（根因锚 oprec-sync 非 FF 随单·与 BOD 11:46 SDE 修令并流）。
 - 候收=CTO 回执锚（经 BOD 回 COS 销账）·SDE 修形回执。
 
+
+### §二〇七 · CEO 调参四项落位毕（2026-12-08 11:48 @bod）
+
+- SDE 四项全毕验讫：(a) 007 停滞阈 300s 活体双态实证（648→160）✓ (b) cron 线 env TRICO_OS_LP06_THRESHOLD=3 落位 readback ✓——**CEO >3 线现役生效**（通道活体 threshold=3/failures=37 red）(c) 静默窗守卫嵌 LP-01（今日 +8 14:00-18:00=UTC 06:00-10:00·red→expected）✓ (d) 007 树挂 tree-registry（TC 7e21e0a·TR-01 形·COS 单写者）✓。
+- 附加：三 bug 勘修（init-order 族 v3.1）+wake 面防重翻旗（今晨 11:46 即首警案）+**007 覆盖未断档同级实弹证毕**（CC5 影子连续）。锚=TC 613f363+.fade/os-probes/+收口卷 TMV 54dd4bbe4。
+- 挂账照役：LP-04 候 CFO·LP-06 CTO 复核追签已毕（4d34862）·TC push 攒批。
+
