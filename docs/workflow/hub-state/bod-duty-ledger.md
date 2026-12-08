@@ -1812,3 +1812,12 @@
 - kimi-switch.txt 已改 BASE_URL=api.kimi.ai/coding+验通注记——**候 CEO 贴 settings**（原 GLM/DS BASE_URL+TOKEN 两行须删/覆盖·贴完新拉席上 kimi 轨）。
 - 探针脚本=jobs/ed4358ac/tmp/kimi-probe.py（key 不进命令行·脱敏输出）。
 
+
+### §二四三 · ★★TCOS 迁移一期毕·四锚 4/4 绿（2026-12-08 22:32 @bod·21:36 生效→22:32 收官）
+
+- **TM 链 TM1-TM6 全毕销账**（树 20261208-dem030-tcos-migrate·SDE 切换窗 7fca42c75）：①TCOS 现役 **sg 8714**（claude headless 执行器·dsh 摘除）+TriRMC 8710 HY（claude 形 drop-in 零漂）+拍面 fleet crontab CON-01+数据面 hash 对表（registry/roster/audit）②**跨机全链首跑通**（sg 8714→dispatchAsync→HY 8710→spawnSession claude -p --session-id·7768ms 真起真 boot·audit 双域对账 PASS）=**claude headless 双验收首跑 PASS**。
+- 如实录：TriRMC 无 /shutdown→systemctl restart SIGTERM 替代（MainPID 三断言绿）；build 三 TS 错带错 emit（FSD 候窗修）；CC5 影子期重计（22:30 首跑起）。
+- 排程挂账：sg claude 升级窗（227→337）/安全组窗/TriRMC 三 TS 错。
+- **候续=007 stage6 REDTEAM 新拓扑跑衔接令**（前置全齐：移植毕+改形毕+四锚重验过+§五定谳毕）。
+- 注：node 裁决位未显式回定谳读数——按前置纪律步 2/7 已开=推定窗内定谳·候 COS 下 receipts 补该读数一行。
+
