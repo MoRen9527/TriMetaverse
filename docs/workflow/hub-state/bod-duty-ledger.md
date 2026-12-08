@@ -1468,3 +1468,9 @@
 - **CEO 11:14 批**：①CB10 roster-registry 立项随批 2 同窗②落地三件批序（handoff-governance §8 伴生/instances 字段候 CAO D-73 铸窗/OS 数据面接口冻结）。生效令已流转 m-cos（批 2 交单并 CB10·红线随单·CHO/CAO 纪律带齐）。
 - **BOD-Chain-Watch 拍频档案**：schtasks 5 分钟一拍（09:46 挂役）；每拍双查=007 树停滞线（>30min 翻转唤醒）+TriMMC cron 线（>36 连败翻转唤醒·≤30 归零）；唤醒=headless chain-watch-wake 单发；其余全静默零 token。
 
+
+### §一九七 · 批 2+CB10 开工回执（2026-12-08 11:1x @bod）
+
+- COO 拆树出（8800e74d）：CB11 宿主级拍原语/CB12 五套收敛执行/CB13 roster 契约+活投影/CB14 三源对账一拍双用·红线四条随单（影子期照守/OS 零自动杀权/宿主级宪法/CHO 单写+CAO 同窗双落）。
+- 落地三件①②派 CHO 拟稿（52f8601b·handoff §8+v1.2.2 候 D-73 铸窗·呈批链随走）；③接口冻结候 CTO 批 2 树对表。候收=CB10 关键锚+批 2 节点锚。
+
