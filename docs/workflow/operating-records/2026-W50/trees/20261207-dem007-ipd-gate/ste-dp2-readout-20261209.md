@@ -27,6 +27,7 @@
   - 7 项 Gate 门禁改指探针位路径真跑（内容面同判）
   - 候 MSI 到位即跑（DP1 窗批后 Release 产物回收面）
 - **install 挂起性质**：段令设计内候窗项（真触发件候窗批同族·CI 产物缺=触发窗未开实锚）·非本段缺陷。
+- **挂期延长注（DP1 衔接·02:14+0800 COS 知会）**：DP1 CI 首跑毕=**Build 红**（sibling 仓 link 面结构性缺·如实录）→artifact upload=skipped→**MSI 候 yml 迭代绿后**（迭代件已派 SDE·sibling checkout 照足→CI 绿→dist/MSI 产物到位）——install 候件挂期延长（MSI 到位时点=yml 迭代绿后·本面挂账行注随候）。verify 1h 窗+AAT-2 基线照跑不受影响。
 
 ## §二 · verify 稳定性测试（短窗快验先行·真跑）
 
