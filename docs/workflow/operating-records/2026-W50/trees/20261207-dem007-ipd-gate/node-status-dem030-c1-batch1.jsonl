@@ -1,9 +1,9 @@
 {"id": "CB1", "status": "done", "evidence": "双签全齐：契约件 TC c210b6c（LP-01..05）+CTO 自复核（LP-05 抓错修正）+CAO 会签 7eb4b97（cao_review 尾注段·四项审查过）·COS 验收 parse 过锚对表一致", "updated_at": "2026-12-08T10:20:44+0800", "owner": "m-cto"}
 {"id": "CB2", "status": "done", "evidence": "双签全齐：契约件 TC c210b6c（TLP-01..03+CON-01 立宪段逐字承录）+CTO 自复核（四查含 sha 溯源）+CAO 会签 7eb4b97·COS 验收 parse 过", "updated_at": "2026-12-08T10:20:44+0800", "owner": "m-cto"}
-{"id": "CB3", "status": "in_progress", "evidence": "契约件落位 TC 7f4d0dd（mvp-lineback.contract.json·5 clauses·parse 过）·候双签", "updated_at": "2026-12-08T10:15:25+0800", "owner": "m-cpo"}
-{"id": "CB4", "status": "in_progress", "evidence": "契约件落位 TC 7f4d0dd（acceptance-anchor-template.contract.json·4 clauses+三类模板·parse 过）·候双签", "updated_at": "2026-12-08T10:15:25+0800", "owner": "m-cpo"}
-{"id": "CB5", "status": "in_progress", "evidence": "契约件落位 TC c42f6fb（treesplit-gate.contract.json·4 clauses·parse 过）·候 CTO 复核+CAO 会签", "updated_at": "2026-12-08T10:12:44+0800", "owner": "m-coo"}
-{"id": "CB6", "status": "in_progress", "evidence": "契约件落位 TC c42f6fb（closeout-check.contract.json·3 clauses·parse 过）·候 CTO 复核+CAO 会签", "updated_at": "2026-12-08T10:12:44+0800", "owner": "m-coo"}
-{"id": "CB7", "status": "in_progress", "evidence": "契约件落位 TC 2ac5363（tree-registry.contract.json·5 clauses·parse 过·裁留席条款自带）·候双签（CTO 复核+CAO 会签）", "updated_at": "2026-12-08T10:16:20+0800", "owner": "m-cos"}
-{"id": "CB8", "status": "in_progress", "evidence": "契约件落位 TC 2ac5363（ledger-schema.contract.json·5 clauses·parse 过·LS-04 OS 只读投影边界）·候双签（CTO 复核+CAO 会签）", "updated_at": "2026-12-08T10:16:20+0800", "owner": "m-cos"}
-{"id": "CB9", "status": "pending", "evidence": "候八件全毕（依赖即门槛）", "updated_at": "2026-12-08T10:11:33+0800", "owner": "m-cos/m-coo"}
+{"id": "CB3", "status": "done", "evidence": "双签全齐：d98b884（sha 填实·CPO 现算互证）+CTO 复核 PASS（4f3efd04c）+CAO 会签 e6a1851·COS 验收 parse 过", "updated_at": "2026-12-08T10:15:25+0800", "owner": "m-cpo"}
+{"id": "CB4", "status": "done", "evidence": "双签全齐：7f4d0dd+CTO 复核 PASS+CAO 会签 e6a1851·COS 验收 parse 过", "updated_at": "2026-12-08T10:15:25+0800", "owner": "m-cpo"}
+{"id": "CB5", "status": "done", "evidence": "双签全齐：2afdada（改文毕）+CTO 复核 PASS+CAO 会签 e6a1851·COS 验收 parse 过", "updated_at": "2026-12-08T10:12:44+0800", "owner": "m-coo"}
+{"id": "CB6", "status": "done", "evidence": "双签全齐：2afdada（改文毕）+CTO 复核 PASS+CAO 会签 e6a1851·COS 验收 parse 过", "updated_at": "2026-12-08T10:12:44+0800", "owner": "m-coo"}
+{"id": "CB7", "status": "done", "evidence": "双签全齐：2ac5363+CTO 复核 PASS+CAO 会签 e6a1851（TR-05 红线条 CONFIRM）·COS 验收 parse 过", "updated_at": "2026-12-08T10:16:20+0800", "owner": "m-cos"}
+{"id": "CB8", "status": "done", "evidence": "双签全齐：2ac5363+CTO 复核 PASS+CAO 会签 e6a1851（LS-04 只读投影边界 CONFIRM）·COS 验收 parse 过·活文件锚候批 3 统一形", "updated_at": "2026-12-08T10:16:20+0800", "owner": "m-cos"}
+{"id": "CB9", "status": "in_progress", "evidence": "影子观察期启动（2026-12-08 10:26·CB1-C8 全毕触发）：八契约影子跑·三读数对照 2488 手工基线（投递成功率/拾取时延/断链检出率）·零事故窗后切主候裁·owner=COS+COO", "updated_at": "2026-12-08T10:26:29+0800", "owner": "m-cos/m-coo"}
