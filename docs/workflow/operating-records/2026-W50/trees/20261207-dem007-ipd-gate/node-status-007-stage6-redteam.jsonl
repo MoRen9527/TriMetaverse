@@ -1,4 +1,4 @@
-{"id": "RT1", "status": "pending", "evidence": "候 BOD 转 sg face 拾取", "updated_at": "2026-12-08T22:59:00+0800", "owner": "TriMMC 值席(sg)"}
-{"id": "RT2", "status": "pending", "evidence": "候本地投递拾取", "updated_at": "2026-12-08T22:59:00+0800", "owner": "TriMLC 值席(本机)"}
-{"id": "RT3", "status": "pending", "evidence": "候本地投递+河源承接", "updated_at": "2026-12-08T22:59:00+0800", "owner": "TriRMC(河源)+TriRLC(本机)"}
+{"id": "RT1", "status": "in_progress", "evidence": "经 BOD 转 sg face（8892ed1c·TriMMC 主攻案①④·红线随单）", "updated_at": "2026-12-08T23:03:59+08:00", "owner": "TriMMC 值席(sg)"}
+{"id": "RT2", "status": "in_progress", "evidence": "投 m-ste（5e830f88·本机副攻案②③·只读探测）", "updated_at": "2026-12-08T23:03:59+08:00", "owner": "TriMLC 值席(本机)"}
+{"id": "RT3", "status": "in_progress", "evidence": "本机 TriRLC 面投 m-ste（5e830f88）＋河源 TriRMC 面投 m-sde（005b77af·只读承接零重启零停机）", "updated_at": "2026-12-08T23:03:59+08:00", "owner": "TriRMC(河源)+TriRLC(本机)"}
 {"id": "RT4", "status": "pending", "evidence": "候四象限收卷（依赖即门槛）", "updated_at": "2026-12-08T22:59:00+0800", "owner": "m-ste/m-cto"}
