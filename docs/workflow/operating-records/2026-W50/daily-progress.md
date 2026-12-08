@@ -1218,3 +1218,6 @@
   - f7eca9ccf Merge remote-tracking branch 'sg-server/dev' into dev
   - 1c3a4047d docs(cfo): CEO 三段令入卷——放开跑+99% 停工线+重置卡预授权·两回执形备妥·W99 机械触发候 BOD watch 加行
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:00 +08：自上次进度提交 2ae77ec4c 后新增 1 条 commit：
+  - 825afaf27 docs(ledger): 台账 2617——巡检 tick·RDT 嵌套形交付照
+- registry：未知版本；今日 registry 提交无变化
