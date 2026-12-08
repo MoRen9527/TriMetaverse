@@ -1514,3 +1514,11 @@
   - 96be5936e Merge sg-server/dev (board sync 2026-12-09 02:2x)
   - c3e416477 docs(bod): §二七三——02:25拍响良性(stage8链拍窗内自跑) @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:40 +08：自上次进度提交 0e811aa0a 后新增 6 条 commit：
+  - 3ebb4d21f docs(ledger): 2697——巡检tick+phase-2探针续派SDE @cos
+  - 1fdda79db Merge sg-server/dev (board sync 2026-12-09 02:3x)
+  - a1ebb33ca docs(dem007): DP2 卷挂期语义更新第二笔——CI 管线形全绿 v5+Build 最后一层红=CEO fade001 在途笔禁代劳·install 候件再延 @ste
+  - 45d4c2c3f docs(ledger): 2696——★DP0四轮毕CI管线形绿·Build红=fade001域候源面稳 @cos
+  - d63244084 docs(bod): §二七四——CI管线形面全绿(yml v5终态)·Build红=fade001域归位候裁 @bod
+  - 534728e64 docs(dem007): DP0 迭代件 v2-v5 四轮全谱卷——管线形面全绿实证（四级链 TriRMC->TriCompany/TriModel->TriCode CI 等价形铸毕·封闭底实锚）+Build 红=源面在途破面归位（loop.ts 接口漂移·CEO fade001 域在途）——CI 绿候源稳·yml v5 形终态
+- registry：未知版本；今日 registry 提交无变化
