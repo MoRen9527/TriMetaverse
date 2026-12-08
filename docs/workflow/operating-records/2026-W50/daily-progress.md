@@ -1224,3 +1224,16 @@
 - 巡检兜底补写 @20:20 +08：自上次进度提交 cc7d2c110 后新增 1 条 commit：
   - 69b166a0b docs(ledger): 台账 2618——巡检 tick·CFO 见底窗开照
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:30 +08：自上次进度提交 43b2809b7 后新增 11 条 commit：
+  - 01155ab76 docs(bod): §二二五——★四席联审卷成稿(1f996808d)·回滑设计合意·候CEO五裁 @bod
+  - 5d2bdc77f docs(ledger): 台账 2621——联审评估卷成稿呈批（候 CEO 裁五件）
+  - 1f996808d docs(dem030): IPD×fade-008 四席联审评估卷 v1.0 合流（COS 主笔·五点全认可+回滑新原语设计+候裁五条）
+  - 9ccf3a9cc docs(ledger): 台账 2620——联审 CTO 卷收讫（回滑两子形+候裁四条）
+  - 04ff849a4 docs(cpo): 四席联审产品面卷——五点逐条明签（①②③④认可·⑤删类比留节律）+回滑四型需求承接表+project.md 修订建议稿七条（R-a..R-g）+候裁两条
+  - 4e08c13c3 docs(coo): 四席联审 COO 面梳理卷——五点逐条明签（全认可·fade-008 拆树权界红线句+回滑督办三承接）+分叉承接真源确认（project.md L163·grep 对表·留指针改注动线）+030 N2/N3 批次归位（回滑归 N2·外壳归 N3·契约勘正候裁）
+  - e5a098a2b docs(cto): IPD×fade-008 重述 CTO 面梳理卷（CEO 20:22 令·四席联审）——五点逐条明签全认可+回滑语义形（两子形+门签随距离分级+拒收形扩第5·契约 v1.1 勘正候裁）+fade-008 通用化机械判据形+N2 四锚扩+大白话候裁项单列
+  - a2669184a docs(bod): §二二四——联审召集回执(三席派工·明晨10时候卷) @bod
+  - 178d7c619 Merge sg-server/dev (board sync 2026-12-08 20:2x)
+  - b83874eba docs(ledger): 台账 2619——CEO 令四席联审召集（IPD×fade-008 重述）
+  - 992a63c7d docs(bod): §二二三——CEO五点重述四席联审召集(fade-008通用化+coding外壳+回滑语义) @bod
+- registry：未知版本；今日 registry 提交无变化
