@@ -1895,3 +1895,8 @@
 - COO 派工令 63dfc042f（QA1=sg 验证主面：回归 stage1-6 全量+CI 承载面预备）经 BOD 通道转 m-duty-cos（处理态验证）。**边界照录**：GitHub CI 触发（push v* tag→MSI/ZIP+Release）=**CEO 保留面·SDE 裁窗·非本令自动触发**——先回归+预备·实际发布候 CEO 批+SDE 窗令。红线：只读/零值/零重启/D-39 不随迁。产出=qa-report.json+sg face 卷。
 - stage7 三面：QA2/QA3 本机=STE·河源 QA3=SDE。段门 7→8 双签形候。
 
+
+### §二五六 · CEO 23:4x 网络恢复令·各席自查广播（2026-12-08 23:4x @bod）
+
+- 网络恢复（GitHub 腿此前断·TriDev push 攒批可复推）——广播两路：sg=m-duty-cos 直发（007 QA 续推+断点续接+清单汇录）·本地=m-cos 广播 13 席自查（在途/候收/挂账/断点件逐件列）。候收=双域自查清单汇总。
+
