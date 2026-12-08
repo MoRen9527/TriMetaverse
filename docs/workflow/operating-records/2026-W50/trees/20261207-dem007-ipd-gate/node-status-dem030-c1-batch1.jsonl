@@ -1,0 +1,9 @@
+{"id": "CB1", "status": "pending", "evidence": "候投递拾取", "updated_at": "2026-12-08T10:11:33+0800", "owner": "m-cto"}
+{"id": "CB2", "status": "pending", "evidence": "候投递拾取", "updated_at": "2026-12-08T10:11:33+0800", "owner": "m-cto"}
+{"id": "CB3", "status": "pending", "evidence": "候投递拾取", "updated_at": "2026-12-08T10:11:33+0800", "owner": "m-cpo"}
+{"id": "CB4", "status": "pending", "evidence": "候投递拾取", "updated_at": "2026-12-08T10:11:33+0800", "owner": "m-cpo"}
+{"id": "CB5", "status": "in_progress", "evidence": "契约件落位 TC c42f6fb（treesplit-gate.contract.json·4 clauses·parse 过）·候 CTO 复核+CAO 会签", "updated_at": "2026-12-08T10:12:44+0800", "owner": "m-coo"}
+{"id": "CB6", "status": "in_progress", "evidence": "契约件落位 TC c42f6fb（closeout-check.contract.json·3 clauses·parse 过）·候 CTO 复核+CAO 会签", "updated_at": "2026-12-08T10:12:44+0800", "owner": "m-coo"}
+{"id": "CB7", "status": "pending", "evidence": "COS 自领·候启动", "updated_at": "2026-12-08T10:11:33+0800", "owner": "m-cos"}
+{"id": "CB8", "status": "pending", "evidence": "COS 自领·候启动", "updated_at": "2026-12-08T10:11:33+0800", "owner": "m-cos"}
+{"id": "CB9", "status": "pending", "evidence": "候八件全毕（依赖即门槛）", "updated_at": "2026-12-08T10:11:33+0800", "owner": "m-cos/m-coo"}
