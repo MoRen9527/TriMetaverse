@@ -1486,3 +1486,9 @@
 - CHO 双稿批令流转 m-cos→CHO：①§8 roster 对表锚转正身即日生效（候批标注撤）②v1.2.2 拟稿卷认可·本体仍候 D-73 铸窗。
 - 机械拍原理呈报留档：现役版=007 树专用（非通用）；原理=git log -1 树目录尾 commit epoch+journal mtime 取 max·stall>1800s 翻转叫；cron 线=healthz consecutiveFailures>36 翻转叫（≤30 归零）；链=schtasks 5min→vbs 隐藏窗→ps1 双查→触发即 spawn headless claude -p -n chain-watch-wake（**每次新 uuid·同名不同会话**·单发 SendMessage 进 bod 收件箱即退）·state.json 翻转旗防重燃。通用化=批 2 CB11 拍原语+CB14 多目标注册表（挂册即拍）。
 
+
+### §二百 · CHO 双稿落正身毕（2026-12-08 11:22 @bod）
+
+- ①§8 第 8 条 roster 对表锚转正身=TC b0ead0a（即日生效·候批标注撤·6dc11d4 沿革留痕）②v1.2.2 批注=TMV 4de84f607（候铸登记·本体候 D-73 铸窗·**铸窗候 CEO 令随时启**）。落地三件现势=①done②候铸窗③候 CTO 批 2 树对表。
+- T1/T2 交接验收单从今日起必含花名册对表行——多人少人纸面封堵第一道闸落地。
+
