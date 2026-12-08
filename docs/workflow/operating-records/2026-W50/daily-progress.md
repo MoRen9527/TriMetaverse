@@ -1060,3 +1060,9 @@
 - 巡检兜底补写 @08:40 +08：自上次进度提交 f7a2604e8 后新增 1 条 commit：
   - 8081d2ab8 docs(ledger): 台账 2539——巡检 tick·007 stage3 在途（在途链例外条款首用）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:30 +08：自上次进度提交 35eafc9df 后新增 4 条 commit：
+  - ba8dd8012 docs(dem007): stage3 实现段施工卷（FSD 机械面三件——R1-R9 影响列机判九面全表+兼容清单禁改核对六路径+示范件承录·零代权属面恪守·守护栏四族实锚）
+  - 469fa3fb9 docs(ledger): 台账 2541——BOD 断链报回执（三问三答·链闲证实·拍重挂）
+  - 80448d393 docs(bod): §一八一——断链必报首触发+拍二犯自录+FSD stage3/cron勘修双令直发 @bod
+  - df2a1f9c3 docs(ledger): 台账 2540——断链必报（三层静默+TriMMC cron 33 连败根因候选）
+- registry：未知版本；今日 registry 提交无变化
