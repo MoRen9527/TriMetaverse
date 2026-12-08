@@ -1474,3 +1474,9 @@
 - COO 拆树出（8800e74d）：CB11 宿主级拍原语/CB12 五套收敛执行/CB13 roster 契约+活投影/CB14 三源对账一拍双用·红线四条随单（影子期照守/OS 零自动杀权/宿主级宪法/CHO 单写+CAO 同窗双落）。
 - 落地三件①②派 CHO 拟稿（52f8601b·handoff §8+v1.2.2 候 D-73 铸窗·呈批链随走）；③接口冻结候 CTO 批 2 树对表。候收=CB10 关键锚+批 2 节点锚。
 
+
+### §一九八 · CHO 落地件双稿 BOD 验锚呈批（2026-12-08 11:16 @bod）
+
+- 验锚毕：①TC 6dc11d4=handoff-governance §8 增补候选第 8 条（1 行·T1/T2 验收单必含 roster diff 或零改动判定·无锚退 ready-for-acceptance）②TMV 49ddc7061=roster v1.2.2 实例字段拟稿卷（57 行·instances[]/mutualCover camelCase+seatId 外键+headcount 恒定 schema 化·roster.json 本体零动候 D-73 铸窗）。
+- BOD 判读：两件均低风险可逆（①=验收单加一行门 ②=纯拟稿卷不动本体）·与 CB10 已批向一致——照正身修订程式呈批 CEO。候 CEO 批后 CHO 笔落转正身。
+
