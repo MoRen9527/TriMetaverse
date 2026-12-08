@@ -1162,3 +1162,6 @@
   - 41eb9e7a8 Merge sg-server/dev (board sync 2026-12-08 14:2x)
   - 57de6a205 docs(bod): §二一八——beginner-guide协作流程图派单(实/虚分标) @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:40 +08：自上次进度提交 1cde74b29 后新增 1 条 commit：
+  - 6e6b3a45e docs(ledger): 台账 2605——巡检 tick·停工窗内 RDT 续交照
+- registry：未知版本；今日 registry 提交无变化
