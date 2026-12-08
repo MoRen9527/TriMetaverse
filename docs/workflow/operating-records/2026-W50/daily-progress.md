@@ -1263,3 +1263,13 @@
   - 0ce1a1169 Merge sg-server/dev (board sync 2026-12-08 20:4x)
   - 94101b917 docs(bod): §二二九——三裁批+攻防矩阵勘正(M攻R守)转修草案 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:00 +08：自上次进度提交 5011789cb 后新增 8 条 commit：
+  - 206144651 docs(ledger): 台账 2633——stage5 双签齐·advance 5→6 令出
+  - e71cbcf78 docs(ledger): 台账 2632——STE stage5 四件毕 PASS·CTO 复核签转办
+  - a55616b1f docs(bod): §二三四——TriDev废弃横幅落卷(4a78bc5·GitHub攒批)+STE候领复核注记 @bod
+  - fef4a9e74 docs(ledger): 台账 2631——巡检 tick·STE ①毕在链照
+  - 5f4062b56 docs(dem007): stage5 VERIFY 段 STE 主责读数卷——R8 六路径核对跑 sg/heyuan 双 face 真跑+§三 第6面注记落卷 @ste
+  - eda630601 docs(bod): §二三三——TriDEV查证卷(弃用三月·不归OS编排非漏补·残留候小裁) @bod
+  - ed75147cf Merge sg-server/dev (board sync 2026-12-08 20:5x)
+  - 253e76106 docs(bod): §二三二——TriDEV之问派CPO查证(活体现探禁推定) @bod
+- registry：未知版本；今日 registry 提交无变化
