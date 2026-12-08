@@ -1157,3 +1157,8 @@
 - 巡检兜底补写 @15:20 +08：自上次进度提交 d71f786de 后新增 1 条 commit：
   - d360d0bd2 docs(ledger): 台账 2604——巡检 tick·五问口径勘正+DS 切轨知记
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:30 +08：自上次进度提交 25227576a 后新增 3 条 commit：
+  - f49fc7f87 docs(bod): §二一九——协作流程图交付(55b9aa2·三层分区as-built) @bod
+  - 41eb9e7a8 Merge sg-server/dev (board sync 2026-12-08 14:2x)
+  - 57de6a205 docs(bod): §二一八——beginner-guide协作流程图派单(实/虚分标) @bod
+- registry：未知版本；今日 registry 提交无变化
