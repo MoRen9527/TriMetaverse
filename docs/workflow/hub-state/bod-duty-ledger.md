@@ -1693,3 +1693,8 @@
 - **两增补意见送四席补审**：(A) REDTEAM 跨域联合（TriRMC+TriRLC 服务域+PC 域联测）+后段 GitHub CI/CD+线上 E2E——跨域面系统合作提前设计（模拟真实攻击/测试/使用）；(B) IPD 实例 id+小 id（回滑次数）——身份链 IPD 实例↔任务书↔树全关联（tree-registry 联动·契约 v1.1 正改是并入时机·与 007 现役 id 兼容性评估）。
 - 候收=补审结论+归批建议。
 
+
+### §二二七 · 20:35 拍响+stage5 复工腿追（2026-12-08 20:3x @bod）
+
+- push 竞态收净（737d1c98d·§二二六在链·途中「stash failed」系并行席操作噪音·净结果无碍）。20:35 拍响 stall 440s+FSD idle（stale ghost）=**stage5 VERIFY 复工腿疑缺**（COO 19:41 称复工续推·现势不符）——已递 m-duty-cos：核 stage5 执行面归属+补唤醒腿·五裁批+补审随行并行。候 COS 回执。
+
