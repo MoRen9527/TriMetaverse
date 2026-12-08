@@ -1725,3 +1725,22 @@
 - **⑥⑦**：落卷+commit+push；**⑦免报**（持续态+W80/W90 均已报·距见底线走 BOD）。
 
 〔落款 2026-12-08T18:31:06+0800 现查·闸代填〕
+
+## 2026-12-08（周二）22:3x-22:5x CEO 切 kimi 知会·读数线挂接（moonshot 面首测+用量记账形立）
+- **令源**：BOD 22:3x 知会——settings 已贴 kimi 块（BASE_URL=api.kimi.ai/coding·key 实测通·§二四二）·CEO 会话已切·各席重拉渐切；照 DS 先例挂 moonshot 余额/用量读数线。
+- **位断言（现读）**：settings 全档=kimi-k3.1-pro[1M]·BASE_URL=api.kimi.ai/coding·key 尾 OCes（72 位·与 GLM 键不同族）·mtime=2026-12-08 22:39:58。
+- **★moonshot 余额/用量端点首测（安全形·key 进程内用零回显·候选 8 端点）**：
+  | 端点 | 结果 |
+  |---|---|
+  | api.kimi.ai/coding/user/balance | 403（Bearer/raw 双形） |
+  | api.kimi.ai/user/balance | 403 |
+  | api.moonshot.cn/v1/users/me/balance | 401（跨域 key 不适用） |
+  | api.moonshot.cn/v1/models | 401 |
+  | api.kimi.ai/coding/{models,usage} | 403 |
+  | api.kimi.ai/coding/api/monitor/usage/quota/limit | 403（bigmodel 同构端点不存在） |
+  → **结论：本 key 面无可读余额/用量 API**（403=端点不存在或 plan-scoped 限制·401=跨域不适用）——**照令改「用量记账形」勿编造读数**。
+- **用量记账形（照 token 实测协议·DS 先例）**：kimi 轨消耗=`cfo-model-burn.py` transcript usage 逐条汇总（本机全 face+worktree 面·model=kimi-k3.1-pro 族）——窗级/turn 级冷/热双口径+cacheR 分列+不折现金。**上限读数位=CEO dashboard 面人工读**（用量页·候 CEO/BOD 手读节奏给张数）；后续若 moonshot 开放余额 API 或 Kimi 套餐文档公开系数，标定一次后 token→% 可预测（同 GLM 标定链先例）。
+- **现势首读（切 kimi 后消费面）**：自席已 kimi-k3.1-pro（8 msgs·本锚段合成）·cos/sde/cto/fsd 仍 glm-5.3-flash（自然收尾中·重拉渐切）——GLM 烧速降→W99 见底窗推迟（余 8pt·91% 基线）。
+- **W99 触发器**：watch 在守（GLM 面 weekly 仍读·见底窗推迟不撤线）+kimi 面失败信号监视同法（首呼 200/403 形态在案）。
+
+〔落款 2026-12-08T22:50:45+0800 现查·闸代填〕
