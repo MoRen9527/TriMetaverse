@@ -1369,3 +1369,15 @@
   - 192269925 Merge remote-tracking branch 'sg-server/dev' into dev
   - ed6d74079 docs(cfo): 切 kimi 读数线挂接——moonshot 余额/用量 API 首测全拒（8 端点 403/401·无可读面）·用量记账形立（transcript usage·kimi-k3.1-pro 族）·上限读数=CEO dashboard 手读·GLM W99 见底窗推迟
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @23:10 +08：自上次进度提交 7754be817 后新增 10 条 commit：
+  - 4aa3091c1 docs(bod): §二五一——RT1主攻面收卷零破防(六探针零bypass)·RT2在跑 @bod
+  - 742feefef docs(dem007): RT1 sg 面收卷 done（零 bypass 零违规）+台账 2656·RT3 对照补读派
+  - 103ae0a7a Merge remote-tracking branch 'sg-server/dev' into dev
+  - 0489cc7a4 docs(dem007): RT3 河源稳态基线承录（SDE 0364b984b）+台账 2655·候攻击窗对照
+  - d66d48eeb docs(cos): RT1 sg face读数卷——案①接口注入六探针零bypass(未鉴权401/404·path逃逸三形全拒·XFF伪面拒·NoSQL 202队面接受非bypass·query 200接受面)+案④凭据面(token门401/200双证·env层token缺席形差注·真token脚本面直调贯通)·**RT1 sg face verdict=零bypass零violations防御面正形**
+  - 0364b984b docs(dem007): RT3 河源面读数卷——TriRMC 8710 防御面活体全绿（daemon 稳态 pid 625697/拒收双 401/healthz 公开 200 设计面/data 216K/probe 残留 0/错误 0）——攻击前稳态基线·候攻击窗对照·只读零写零重启·D-46 值面零出机
+  - 92a0edb25 docs(dem007): stage6 开工投递毕——RT1-RT3 in_progress+STE 候领确认+新树注册（TC e162069）+台账 2654
+  - 27a530357 docs(bod): §二五〇——RT1转sg face毕(四象限首战·红线全带) @bod
+  - 0b9199f5f Merge remote-tracking branch 'sg-server/dev' into dev
+  - 3916bb454 docs(coo): 007 stage6 REDTEAM 衔接派工令落卷（RT1-RT4 四件·单任务书双 face 分支·BOD 唯一通道）+台账 1421
+- registry：未知版本；今日 registry 提交无变化
