@@ -1183,3 +1183,6 @@
 - 巡检兜底补写 @18:00 +08：自上次进度提交 92b01375a 后新增 1 条 commit：
   - cbfa4741a docs(ledger): 台账 2611——巡检 tick·停工窗尾静默照
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:20 +08：自上次进度提交 2c948d605 后新增 1 条 commit：
+  - 90f71fa6c docs(ledger): 台账 2612——巡检 tick·停工窗闭·链警恢复 active 照
+- registry：未知版本；今日 registry 提交无变化
