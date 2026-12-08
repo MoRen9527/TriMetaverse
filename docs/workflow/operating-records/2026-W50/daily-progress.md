@@ -1084,3 +1084,11 @@
   - e5755376d docs(ledger): 台账 2578——LP-06 裁准·阈值对表注·v1.2.2 铸入第一半毕
   - …另有 94 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:00 +08：自上次进度提交 b610d8602 后新增 6 条 commit：
+  - adf2f1bed docs(ledger): 台账 2587——巡检 tick·补派+催办在途照
+  - 2942fc4ac docs(ledger): 台账 2586——COO 对表无异义·批 2 拍效果首例实证定性
+  - 68cc22199 docs(ledger): 台账 2585——007 stage4 缺派实锚·补派令出（§一八二 mandate）
+  - 14ea202ed Merge remote-tracking branch 'sg-server/dev' into dev
+  - 7f57b2c68 docs(bod): §二〇八——5分钟催拍首响判读在飞非闲置·CAO候料点标记 @bod
+  - f45fcfb2a docs(ledger): 台账 2584——007 stall 首警催办 m-fsd
+- registry：未知版本；今日 registry 提交无变化
