@@ -1363,3 +1363,10 @@
 - **拍二犯自录**：§一八〇 后未重挂拍（与 §一七九 同款失职 1h 内再犯）——拍挂起改为「报完即重挂」固定动作；本轮 270s 拍已复役。结构性改法候 CEO：007 链拍照 bod-quota-watch 先例机械化（journal mtime 停滞>30min 唤醒）·本段收口后提。
 - **活体判定**：stage3 非在途（FSD pane 停「候下段令」81min）——09:2x 直发 FSD stage3 实现令（design doc R1-R9+兼容清单+九面矩阵在链·0be630ca0/fc22b3169）；cron 勘修令转 m-duty-cto（15 job 清点·可转 SDE 执·007 不中断）。COS 三问已回执（SendMessage）。
 
+
+### §一八二 · ★007 stage3→4 过门（2026-12-08 09:3x @bod·守链拍第五拍收）
+
+- **stage3→4 过门（09:30-09:32）**：state stage=4·双签（CTO 小狄 DESIGNING 门复核＋FSD 实现面三件）·断言五件 ok；COS 汇录 743bbd565=机判表逐面映射+禁改核对+零代权属+示范件+heyuan 禁改四面值席窗候排+canary 面按设计红如实预注。锚=ba8dd8012。
+- **节奏**：09:24 BOD 三令（FSD stage3 实现/COS 3→4 编排/CTO cron 勘修）→09:27 FSD 落卷→09:30 过门=全程 6 分钟·BOD 直发腿+COS 编排腿首次全链同窗闭环。
+- **cron 连败 33→35 续爬**（每拍+1=调度尝试逐次失败）：勘修令 09:24 已到 CTO 面（三线在途：007 stage4/TriModel dist rebuild/oprec 修笔）·cron 项承接可见性未证——>36 或下拍仍无勘修动静即升级转报。BOD 拍照守。
+
