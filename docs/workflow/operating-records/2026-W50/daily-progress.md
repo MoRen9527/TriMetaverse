@@ -1339,3 +1339,9 @@
   - 61cb41011 docs(ledger): 台账 2645——CTO 三裁毕·TM 链续推三步连派
   - 8fccaeea4 docs(dem030): TM1 随件源修卷——agent-core deps 登记+构建序三验全过 @fsd
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:30 +08：自上次进度提交 803c1cdd1 后新增 4 条 commit：
+  - 4870498ed docs(ledger): 台账 2650——A 形毕·切换窗开启·TM5 收尾四件派
+  - 8da07a63d docs(dem030): TM4 落位窗 A 形执行卷——检出前移 a092e56 三零全过（CTO 三裁）@fsd
+  - bb87db33b Merge remote-tracking branch 'sg-server/dev' into dev
+  - 317cadd16 docs(ledger): 台账 2649——CTO 三裁转达 FSD·A 形执行·切换窗前三零
+- registry：未知版本；今日 registry 提交无变化
