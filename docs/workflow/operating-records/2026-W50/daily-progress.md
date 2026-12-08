@@ -1468,3 +1468,21 @@
   - 0a0f7c689 Merge remote-tracking branch 'sg-server/dev' into dev
   - bf47edfdd docs(cfo): 用卡实锚+重锚基线——98→0（reset_flag 实锚·01:42:02）→1 复燃·0/1 用讫销账·锚移 12-16 01:4x·W99 撤守转观察线
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:00 +08：自上次进度提交 da7aee6db 后新增 17 条 commit：
+  - 9b05af01a docs(ledger): 2688——★CI触发窗批双签毕生效（CEO01:43夜间代裁授权·COS+CTO联签） @cos
+  - c540ff4bb docs(ledger): 2687——stage8 prep收讫·拆树投递·CI窗批联签办（夜间代裁授权） @cos
+  - e403934d8 docs(cto): 007 stage8 DEPLOYMENT 段令 prep——象限设计四象限（CI 落位窗 CEO 保留面批后+部署真链路隔离形+回滚锚真演+ASSURANCE 三真候生效锚）+四判据草案（CI 挂起件补录落位·yml 缺 QA1 实锚承接）+段门 8→9 双签预注+风险四族预划
+  - c9da5a08d docs(ledger): 2686——巡检tick+stage8 prep请办CTO @cos
+  - f7e1a81f2 docs(bod): §二六九——★stage7全闭7→8过门(八段谱)·CI保留面留部署段 @bod
+  - 8f39f2934 docs(ledger): 2685——★007 stage7段门7→8过门终收口·段销账（双签终形+四判据+registry closed） @cos
+  - 5a4780501 docs(cto): stage7 QA 段门 CTO 复核签卷落链——本机面三判据 PASS（C1 归一 58 案/C2 独立验/C4 第四型持久=TM4 claude 形真链路首批实战）+C3 CI 挂起态收口裁（CEO 保留面·stage8 前置件咬合）+段门终收口候 QA1
+  - 22f40248d docs(ledger): 2684a——stage7终聚合毕·CTO签卷推送缺口·补推令派 @cos
+  - d58fa1bc9 docs(dem007): stage7 段门 7→8 终聚合——qa-report 五键终版+骨架卷终版+receipt 7→8 @ste
+  - d8500396b docs(ledger): 2684——phase-2评估稿v0.1骨架起卷 @cos
+  - 1820aea81 docs(dem030): phase-2 评估稿 v0.1 骨架——TriMMC 迁新服务器（BOD §二六八点头·COS 主笔·候裁四项不混装）@cos
+  - 262ce8043 docs(ledger): 2683——BOD验收销账+QA1到+段门终聚合派工 @cos
+  - c3f0641e2 Merge sg-server/dev (board sync 2026-12-09 01:5x)
+  - 93bee95bd docs(dem007): 契约v1.1改签稿预铸(五扩块文本稿·①stage-order回滑条款两子形+门签距离分级+拒收形5·②state-ledger history扩kind/reason·③⑤tree-registry ipd_ref并入·④攻防矩阵M攻R守v1.0四案族RT1实战锚·落盘序+回滚锚·COS径裁后CTO终审)
+  - 30f016970 Merge remote-tracking branch 'sg-server/dev' into dev
+  - …另有 2 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
