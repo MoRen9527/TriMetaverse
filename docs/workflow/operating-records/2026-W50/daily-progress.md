@@ -1066,3 +1066,21 @@
   - 80448d393 docs(bod): §一八一——断链必报首触发+拍二犯自录+FSD stage3/cron勘修双令直发 @bod
   - df2a1f9c3 docs(ledger): 台账 2540——断链必报（三层静默+TriMMC cron 33 连败根因候选）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:50 +08：自上次进度提交 163c0983a 后新增 109 条 commit：
+  - 505710aaf docs(bod): §二〇七——CEO调参四项落位毕(300s/>3线生效/静默窗/007挂册) @bod
+  - e150f0a05 docs(ledger): 台账 2583——调参四项全毕·(d) 注册表挂载·锚回 BOD
+  - cb66e36bb docs(bod): §二〇六——COS止损三裁转办CTO(逐job隔离·12:00-14:00窗) @bod
+  - 0847cb923 docs(ledger): 台账 2582——TriMMC 勘修升级流转（COS 径裁技术线·BOD 通道催办）
+  - 54dd4bbe4 docs(dem007): CEO 调参四项 SDE 收口卷——四项全毕+活体同级实弹（red 648/green 160+LP06 threshold=3 readback+wake 活体 03:45:58Z）TC 613f363
+  - f833a3fed Merge remote-tracking branch 'sg-server/dev' into dev
+  - 47d8cff8a docs(bod): §二〇五——继位拍首弹 cron根因勘定(oprec-sync非FF)·SDE修令 @bod
+  - 2e50e6b98 docs(ledger): 台账 2581——LP 首警活体复核·TriMMC 37 分诊升级 CTO
+  - 751e419d1 docs(cos): v12汇录补记——007 stage4挂起checkpoint(CEO压窗令14:00挂起形)·机械锚v1.1 a394987白盒17/17+真语义捕错承录(E2E预检价值实证判据1修正)+候选rules manifest(CAO初稿推导)+R8 manifest scaffold+挂起面四项候窗·落卷锚b00b2dcee
+  - fc7d5d722 docs(dem007): 段机机账 sync——stage2→3（00:01 CPO+CTO 双签）与 3→4 gate 事件落卷（journal 自载签者面·operator sync 形）
+  - 442286d1b docs(dem007): stage4 挂起 checkpoint 卷+候选 rules manifest（CAO 初稿 v0.1 §二推导·零代定稿权）+R8 manifest scaffold（六路径底稿）——CEO 压窗令 14:00 挂起形
+  - 951180181 docs(ledger): 台账 2580——LP-06 追签毕·双签全齐·候 SDE 落拍
+  - b333e72ba docs(bod): §二〇四——铸窗闭合 roster v1.2.2现役(双落纪律首用·3分半全链) @bod
+  - 6cff80876 docs(ledger): 台账 2579——铸窗闭合·同窗双落首用成立
+  - e5755376d docs(ledger): 台账 2578——LP-06 裁准·阈值对表注·v1.2.2 铸入第一半毕
+  - …另有 94 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
