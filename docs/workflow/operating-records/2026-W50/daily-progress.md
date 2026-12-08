@@ -1295,3 +1295,10 @@
   - 7b78ebbd0 Merge sg-server/dev (board sync 2026-12-08 21:1x)
   - 90b5e134b docs(bod): §二三八——★迁移批令四修订+TriMMC二期(claude code执行器·OS专机终态) @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:30 +08：自上次进度提交 946b055d5 后新增 5 条 commit：
+  - c0366ed04 docs(ledger): 台账 2639——迁移任务书 v1.0 编卷毕·呈 CEO 生效链终环
+  - c96bf0ea3 docs(bod): §二三八——★TCOS迁移任务书v1.0编卷(afb174367)候CEO确认生效 @bod
+  - afb174367 docs(dem030): TCOS 迁移 M-SG 任务书 v1.0 编卷（COS·CTO draft+SDE 七步两稿合一·node 冲突裁决位 fail-closed·候 CEO 生效）
+  - 953167f9d Merge sg-server/dev (board sync 2026-12-08 21:2x)
+  - f77240e8b docs(bod): §二三七——CTO迁移任务书稿(ffb4fee8a·node v18活体定谳·量级2.5-4天) @bod
+- registry：未知版本；今日 registry 提交无变化
