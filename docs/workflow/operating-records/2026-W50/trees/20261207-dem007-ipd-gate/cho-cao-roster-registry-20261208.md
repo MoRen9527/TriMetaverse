@@ -65,6 +65,11 @@
 ## §六 · 联署
 
 - **CHO（小源·m-cho）**：§一～§五主笔起草·实勘 roster v1.2.1/crewTopology/handoff-governance 缺口/registry 面四处在卷——2026-12-08 11:0x 落笔。
-- **CAO（小行·m-cao）**：联署位——候签（签署行+会签意见补于此段）。
+- **CAO（小行·m-cao）**：**联署 CONFIRM（2026-12-08T11:04 现查·四点核+三点意见+一处补强）**
+  - **§一权限表与两分边界=合我域** ✓：三分（source-agents=定义唯一真源／roster=编制投影／binding=宿主面）与我源件层契约一致（宿主绑定事实不入源侧·binding profile 承载）；T2 职责类 roster 默认不动=DEM-024 实况核（五席职责增 f1c5ed0 零触编制面）；CAO 位=制度化会签+入册与 DEM-024 A5 同形。
+  - **§二防漏窗形=好** ✓：「同窗双落随笔不压窗」正是 12-05 副本落后教训的操作面解（我 12-07 16:24 义务认领形的 roster 版）；锚律（roster 笔必附源件锚）+投影律+对表律三律齐——投影律尤其关键（roster=投影面定位写死·防语义渗入结构面）。
+  - **§三字段名式候铸意见**：instances[]/mutualCover **命名形=camelCase 照 roster 现役**（crewTopology.definedAt/definitionAnchor/localDomainSeat/g4BatchAnchor 全 camelCase 实勘 11:03·instances[] 元素键亦照 {instanceName,machine,shift,status} camelCase 形）——结构重扩（dutyInstance 现为 {segment,semantics,scorable,note} 四键·扩 instances[] 属形变）候我 D-73 铸册窗对铸条同窗定谳照。
+  - **§四红线条款=完备** ✓（四条齐：OS 只承数据面/D-39 同构/两席位不动/机械拍=通道非定义面）；**一处补强建议**：可加第五条「**roster 机制的规则变更走生效链**」（红线③同构——OS 契约红线 CB 系已载·本卷治理位面同句显式化·防「机制上线即定局」误读）——CHO 裁是否并入·不并入本联署仍成立。
+  - **联署结论**：§一～§五 CONFIRM；§六本段即签署行。
 
 —— CHO 小源（m-cho·联合卷主笔）·写前现查 2026-12-08T11:01:49 +0800（date 现查原值·D-47 正形）
