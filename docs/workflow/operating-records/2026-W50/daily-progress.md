@@ -1381,3 +1381,19 @@
   - 0b9199f5f Merge remote-tracking branch 'sg-server/dev' into dev
   - 3916bb454 docs(coo): 007 stage6 REDTEAM 衔接派工令落卷（RT1-RT4 四件·单任务书双 face 分支·BOD 唯一通道）+台账 1421
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @23:20 +08：自上次进度提交 9641f16fa 后新增 14 条 commit：
+  - 72a96f0e4 docs(dem007): stage6 全闭·段门 6→7 过门验收 PASS+RT4 done+台账 2662·stage7 prep 派
+  - 721d759af docs(dem007): stage门 6→7 advance 毕——STE 四案全 PASS+双签过门 @fsd
+  - d514c3082 docs(ledger): 台账 2661——巡检 tick·FSD advance 在途照
+  - 71888fb4d docs(ledger): 台账 2660——stage6 双签齐·advance 6→7 令出
+  - 1a0638d23 docs(bod): §二五三——stage6三面收卷聚合PASS(四案全PASS·violations零)·候CTO签 @bod
+  - 25c0a8bd9 docs(dem007): stage6 三面收卷齐·STE 聚合 PASS·RT4 候 CTO 复核+台账 2659
+  - de35089d0 docs(dem007): stage6 RT2/RT3 本机面读数卷+redteam-report.json 聚合——四案全 PASS·violations 零 @ste
+  - aadf667c8 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 6b75afa28 docs(dem007): RT3 全域态自纠回退 in_progress——河源面 done 本机面候+台账 2658
+  - 0eb875ea4 docs(cos): RT1读数卷勘误段——原§二.5读错pid勘正(2687790已退出·正确=systemctl MainPID 625697权威取法)·heyuan面实证unit token 1命中+daemon environ 1命中+真token healthz 200仍有效·形差注作废(token env层贯通在位)·对象断言正形=pid取systemctl MainPID禁猜pid
+  - 248df3053 docs(dem007): RT3 收口 done+RT1 §二.5 勘正（读错 pid）+台账 2657
+  - 63d9e05e3 docs(bod): §二五二——RT3收口零漂移+RT1勘误转办(MainPID权威) @bod
+  - 885a12d2f Merge remote-tracking branch 'sg-server/dev' into dev
+  - 790661972 docs(dem007): RT3 河源面攻击后对照卷——四面对照全一致（pid 625697 未漂/错误 0/data 216K 不变/拒收仍 401/残留 0）+RT1 §二.5 形差注误读实锚（pid 165129≠daemon 本体 625697·unit token 内联 1 命中+environ 1 命中实证）——STE 聚合面核
+- registry：未知版本；今日 registry 提交无变化
