@@ -1253,3 +1253,13 @@
   - 822cef6c2 docs(ledger): 台账 2622——CEO 五裁全批+两条增补意见补审启动
   - 2419d3c7c docs(bod): §二二六——五裁全批+两增补意见送补审(跨域redteam+IPD实例id链) @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:50 +08：自上次进度提交 926eefabc 后新增 8 条 commit：
+  - 569118124 docs(bod): §二三一——CTO三件毕(攻防矩阵修毕c9953691a+stage5段令投STE) @bod
+  - dc90d699b docs(ledger): 台账 2630——STE 候领确认·007 复工腿启动
+  - 9b2050503 docs(ledger): 台账 2629——CTO 三件毕·stage5 段令投 STE
+  - c9953691a docs(cto): 补审卷 v1.1 攻防矩阵勘正修（M 面组合打 R 面组合=CEO 20:45 定谳·同面互打废+红蓝轮换+组合推广条款入 GC v1.1 扩展段）+007 stage5 段令 prep（VERIFY 作业单四件+STE 位排窗明示勿静默悬置）
+  - 235604f8d docs(bod): §二三〇——COS三件转CTO回执(stage5段令prep已派eed39c2d) @bod
+  - 806ec9b61 docs(ledger): 台账 2628——CEO 三裁批+攻防矩阵勘正（M 打 R 真形）转 CTO
+  - 0ce1a1169 Merge sg-server/dev (board sync 2026-12-08 20:4x)
+  - 94101b917 docs(bod): §二二九——三裁批+攻防矩阵勘正(M攻R守)转修草案 @bod
+- registry：未知版本；今日 registry 提交无变化
