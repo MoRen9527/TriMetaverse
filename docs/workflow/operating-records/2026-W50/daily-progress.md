@@ -1132,3 +1132,9 @@
 - 巡检兜底补写 @13:40 +08：自上次进度提交 398959a45 后新增 1 条 commit：
   - e12f3af1c docs(ledger): 台账 2600——TriMMC 止损销账（冻结值双证·余件入停工窗）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @13:50 +08：自上次进度提交 8261ae56b 后新增 4 条 commit：
+  - 627398def docs(bod): §二一三——CFO距见底修正(中位12-09凌晨·上界今晚20时·失败信号监视在役) @bod
+  - e37abc056 docs(cfo): W90 触发入卷——距见底修正读数（中位 12-09 00:00-06:00·停工缓速计入·上界今晚 20:00）·用卡执行线=失败信号即用·slowdown 被 CEO 不设限裁 supersede
+  - 15531645b Merge sg-server/dev (board sync 2026-12-08 13:4x)
+  - 2f0b3c08a docs(bod): §二一二——W90越线照裁只报(斜率1.6pt/h·见底预测上修今晚) @bod
+- registry：未知版本；今日 registry 提交无变化
