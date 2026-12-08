@@ -1,6 +1,6 @@
 {"id": "TM1", "status": "pending", "evidence": "候投递拾取", "updated_at": "2026-12-08T21:38:11+0800", "owner": "m-sde"}
 {"id": "TM2", "status": "pending", "evidence": "候 TM1 收卷（依赖即门槛）", "updated_at": "2026-12-08T21:38:11+0800", "owner": "m-sde/CTO"}
 {"id": "TM3", "status": "pending", "evidence": "候 TM2 定谳（依赖即门槛）", "updated_at": "2026-12-08T21:38:11+0800", "owner": "m-sde"}
-{"id": "TM4", "status": "done", "evidence": "fsd-tm4-executor-reshape-20261208.md：TriRMC session-bridge claude 形开关（spawn 预指派 uuid+send 同 id 重入·缺省 dsh 零变）·TriRMC 顶 357852b 已推 sg-server；白盒 Windows 4pass+4skip+sg Linux 8/8 全绿+dsh 回归 6/10 零变；码改复核候 CTO", "updated_at": "2026-12-08T21:46:49+08:00", "owner": "m-fsd/m-sde"}
+{"id": "TM4", "status": "done", "evidence": "fsd-tm4-executor-reshape-20261208.md：TriRMC session-bridge claude 形开关（spawn 预指派 uuid+send 同 id 重入·缺省 dsh 零变）·TriRMC 顶 357852b 已推 sg-server；白盒 Windows 4pass+4skip+sg Linux 8/8 全绿+dsh 回归 6/10 零变；码改复核候 CTO；落位窗 A 形毕（CTO 三裁·版=dist+进程态）：HY 检出 v12 分支 merge origin/dev=a092e56（三零后验全过·零 rebuild/restart/dist 覆写·daemon pid 存活 healthz 连续）·存证支 v12-merge-a092e56 已推；重启候迁移切换窗与 SDE TM5④ 衔接排程", "updated_at": "2026-12-08T22:24:40+08:00", "owner": "m-fsd/m-sde"}
 {"id": "TM5", "status": "pending", "evidence": "候 TM3/TM4 全毕（依赖即门槛）", "updated_at": "2026-12-08T21:38:11+0800", "owner": "m-sde"}
 {"id": "TM6", "status": "pending", "evidence": "候 TM5 收卷（依赖即门槛）", "updated_at": "2026-12-08T21:38:11+0800", "owner": "m-cos/m-coo"}
