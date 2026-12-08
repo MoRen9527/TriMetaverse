@@ -1138,3 +1138,7 @@
   - 15531645b Merge sg-server/dev (board sync 2026-12-08 13:4x)
   - 2f0b3c08a docs(bod): §二一二——W90越线照裁只报(斜率1.6pt/h·见底预测上修今晚) @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @14:00 +08：自上次进度提交 c47bd29ec 后新增 2 条 commit：
+  - 1bdb390ff docs(bod): §二一四——CEO令 OS实件灌tricompany-os文档·RDT二次派单(真落地边界) @bod
+  - 7c053a35a docs(ledger): 台账 2601——巡检 tick·CFO W90 距见底读数照·停工窗将至
+- registry：未知版本；今日 registry 提交无变化
