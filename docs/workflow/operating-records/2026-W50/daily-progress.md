@@ -1358,3 +1358,14 @@
   - 6270eb2f1 Merge sg-server/dev (board sync 2026-12-08 22:4x)
   - d650e5727 docs(bod): §二四四——kimi切轨落地·CFO挂moonshot读数线 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @23:00 +08：自上次进度提交 ffcbde89e 后新增 9 条 commit：
+  - 1ab63b7e4 docs(bod): §二四九——COS巡检续派回执(stage6衔接令催COO) @bod
+  - 8e6900cef docs(bod): §二四八——kimi系数标定兑现(1pt≈14.25M token·双源读数线立) @bod
+  - 604303024 docs(ledger): 台账 2653——巡检驱动续派·催 COO 出 stage6 衔接令
+  - f09eb5dc5 docs(cfo): kimi 后台首锚+标定解算——Allegretto 订阅制三读数·系数 1pt≈14.25M token（4.13M↔0.29%）·池≈14.25 亿/7d·5h 窗观察注勿先断言·GLM W99 照守
+  - d75c904ea docs(ledger): 台账 2652——巡检 tick·Kimi 读数线收记·候 stage6 衔接
+  - 0c978025c docs(bod): §二四七——kimi后台首读(订阅制三窗·7天0.29%·标定首锚转CFO) @bod
+  - 4ede5d171 docs(bod): §二四六——kimi读数线挂接毕(余额API无→用量记账形·dashboard人工读) @bod
+  - 192269925 Merge remote-tracking branch 'sg-server/dev' into dev
+  - ed6d74079 docs(cfo): 切 kimi 读数线挂接——moonshot 余额/用量 API 首测全拒（8 端点 403/401·无可读面）·用量记账形立（transcript usage·kimi-k3.1-pro 族）·上限读数=CEO dashboard 手读·GLM W99 见底窗推迟
+- registry：未知版本；今日 registry 提交无变化
