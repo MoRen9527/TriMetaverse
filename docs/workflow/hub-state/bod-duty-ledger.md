@@ -1858,3 +1858,9 @@
 
 - ListAgents=13 席 idle+CFO busy·007 stage6 衔接令候 COO——COS 已按驱动形催 COO 出令（4c00cc03·段令 prep 0fb0b2f1b·单任务书双 face·BOD 唯一通道）。候 COO 令锚→COS 本地投递+BOD 转 sg face。
 
+
+### §二五〇 · RT1 转 sg face 毕（2026-12-08 22:5x @bod·BOD 唯一通道执行）
+
+- COO 派工令 3916bb454 正身亲读（四象限/红线/段门 6→7 双签形全）→RT1=TriMMC sg 值席主攻（案①接口注入+案④凭据面）经 BOD 通道转 m-duty-cos（tmux 直发·处理态验证）——红线全带（无害注入/值面零出机/零重启/全内网零对外/越界 STE 裁）。本机 RT2/RT3=STE·河源 RT3=SDE（COS 本地投）·回执=sg face 收卷 ACK 候。
+- 攻防首战开打·机械拍双域照守（断链判据双域独立·汇总 BOD）。
+
