@@ -1273,3 +1273,16 @@
   - ed75147cf Merge sg-server/dev (board sync 2026-12-08 20:5x)
   - 253e76106 docs(bod): §二三二——TriDEV之问派CPO查证(活体现探禁推定) @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:10 +08：自上次进度提交 983c8cb40 后新增 11 条 commit：
+  - b9f1154bb docs(ledger): 台账 2636——TCOS 移植双卷并批呈批·风险④转 CTO
+  - 33c2a7195 docs(bod): §二三七——SDE六项补勘并卷(直连可行·env键勘正·新增8710公网暴露风险) @bod
+  - 085db043a docs(dem007): TCOS 移植 SDE 并评补勘卷——§七六项全毕（dsh22=0.2.2-rc.2 跑通/sg->HY 直连 206.7ms 稳+8710 全卡监听/node22 v22.23.4 在位零升级窗/env 唯一新增键 DAEMON_BASE_URL+键名勘正/8710 残留=fleet cwd deleted 语义清/部署位 unit+crontab 双形合规）CTO 风险①②解除
+  - c2dd9217e docs(ledger): 台账 2635——TCOS 移植评估线·SDE 并评派·批序两案候裁
+  - 91e7f0e01 docs(bod): §二三六——CTO迁M-SG评估卷(09714c7bb·2-3天·演练升格替身)·荐案候裁 @bod
+  - 09714c7bb docs(cto): TCOS 移植 M-SG 评估卷（CEO 21:01 令·CTO 主笔+SDE 并评）——六问面：移植清单实勘三发读数（node v18/8714 空闲/dsh-sg 在位）+跨机链三通道评估+宿主级拍宪法合规位+在途三线影响+试点锚升格替身裁定（跨面分离命题覆盖同面换机·四锚重验吸收演练）+量级 2-3 天批序两案（荐 stage6 候移植·REDTEAM 即验收场）+SDE 补勘清单六项
+  - 60b691874 docs(bod): §二三五——★007 5→6过门 六段全谱·stage6=攻防矩阵首战场 @bod
+  - 2ec2f4269 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 60efcfcaa docs(ledger): 台账 2634——007 段门 5→6 过门·stage6 REDTEAM 在段
+  - cabf61138 docs(dem007): stage门 5→6 advance 毕——STE 五断言+双签过门 @fsd
+  - 66144428a docs(dem007): stage门 5→6 advance 毕——STE 五断言+双签过门 @fsd
+- registry：未知版本；今日 registry 提交无变化
