@@ -1412,3 +1412,10 @@
   - 775c2ce16 Merge sg-server/dev (board sync 2026-12-08 23:4x)
   - 6dac95982 docs(dem007): QA3 河源面读数卷——daemon 健康（active/pid 625697 未漂/healthz ok）+deploy 探活通（200/0.65ms·监听 pid 对表）+cron 降级已知改善中（37→13）——STE 聚合·只读零写零重启·D-46 值面零出机
 - registry：未知版本；今日 registry 提交无变化
+## 2026-12-09（周三）
+
+**巡检兜底补写**（daily-progress-watcher 自动；粗粒度恢复锚，权威叙事见 ledger-mirror/董事会记事本——均机器本地不入仓）：
+- 巡检兜底补写 @01:00 +08：自上次进度提交 f702ddc36 后新增 2 条 commit：
+  - 70b7ff32a Merge sg-server/dev (board sync 2026-12-09 00:5x)
+  - e572eb9a1 docs(bod): §二五七——kimi5h限实证+恢复令+卡死合并拆解(冗余叉线abort零丢失) @bod
+- registry：未知版本；今日 registry 提交无变化
