@@ -1528,3 +1528,9 @@
 - **SDE 修令已发**（m-duty-sde）：job 命令改 fetch+merge（冲突停报不硬推）或 rebase 推·失败降级重试勿连败——验=consecutiveFailures 归零+下三拍稳定。
 - CTO 面三候件未含 cron 项（09:24 令排队中）——根因既明径直 SDE 执行面·CTO 免重复。
 
+
+### §二〇六 · COS 止损三裁转办（2026-12-08 11:47 @bod）
+
+- COS 径裁（D-39·技术升级线不入 CEO 三类）：①逐 job 隔离止损（F-3 三查清点→连败 job enabled=0 保 nextRunAtMs→清单可回滚→修后灰度回）②窗序=12:00-14:00 隔离·机制级改造入停工窗③CC2 拍监督接续。已照跨面通道转 m-duty-cto（根因锚 oprec-sync 非 FF 随单·与 BOD 11:46 SDE 修令并流）。
+- 候收=CTO 回执锚（经 BOD 回 COS 销账）·SDE 修形回执。
+
