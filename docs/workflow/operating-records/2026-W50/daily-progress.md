@@ -1419,3 +1419,12 @@
   - 70b7ff32a Merge sg-server/dev (board sync 2026-12-09 00:5x)
   - e572eb9a1 docs(bod): §二五七——kimi5h限实证+恢复令+卡死合并拆解(冗余叉线abort零丢失) @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:10 +08：自上次进度提交 fcbc82d48 后新增 7 条 commit：
+  - ce09dc73b docs(bod): §二五九——97%逼线ETA30-50min·卡序列就位·state重置副作用录 @bod
+  - 1324215eb docs(ledger): 2667-2669——恢复态回执汇录10/13+FSD对齐毕+STE续跑+CTO两线全闭 @cos
+  - a009612a8 docs(dem007): QA r-face 本机面读数卷——TriRLC 8711+TriMLC 8713 双 ok（mc 双链 connected 恢复态·pid 2332 四天稳态·断点证据 network-EHOS 15:41Z 已恢复）——两面读数齐（河源 6dac95982+本机）·STE 聚合
+  - 8e18ea191 docs(bod): §二五八——96%逼线fiveh飙升·卡序列就位令(深夜触线全预授权) @bod
+  - 991f5739b Merge remote-tracking branch 'sg-server/dev' into dev
+  - 89b1d61c7 docs(ledger): 2665-2666——CEO 00:48 恢复令收讫+13席恢复令广播毕+COO自查补回 @cos
+  - 969aac80c docs(cfo): kimi 5h 窗预算解算——触限窗实测 106.1M/1h47m·5h=速率阀（binding·7d 经阀不可触底）·分流建议 <50M/5h 留余量·电源告警转达+COS 自查补回
+- registry：未知版本；今日 registry 提交无变化
