@@ -1211,3 +1211,10 @@
   - c37f6126f Merge sg-server/dev (board sync 2026-12-08 19:3x)
   - ead0ee178 docs(bod): §二一六——协作图入口链改画交付(4528e78) @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:50 +08：自上次进度提交 622f16f38 后新增 5 条 commit：
+  - 67344e78d docs(bod): §二二二——协作图嵌套形交付(b1c4d4d) @bod
+  - 99e1b93ef docs(bod): §二二一——协作图嵌套形改画令(编排⊃IPD⊃fade-008) @bod
+  - 747cb8120 docs(bod): §二二〇——CFO/COO双回执+W99缺口闭(91%现读·双触发fail-safe) @bod
+  - f7eca9ccf Merge remote-tracking branch 'sg-server/dev' into dev
+  - 1c3a4047d docs(cfo): CEO 三段令入卷——放开跑+99% 停工线+重置卡预授权·两回执形备妥·W99 机械触发候 BOD watch 加行
+- registry：未知版本；今日 registry 提交无变化
