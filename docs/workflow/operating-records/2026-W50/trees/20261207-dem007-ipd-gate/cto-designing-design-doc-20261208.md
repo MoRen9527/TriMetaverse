@@ -2,7 +2,7 @@
 
 - sourceOfTruth: 本件（2026-W50/trees/20261207-dem007-ipd-gate/cto-designing-design-doc-20261208.md·IPD 轨 stage DESIGNING 产物·CTO 主导）
 - syncMode: write-time
-- lastSyncedAt: 2026-12-08 08:01:17 +0800 +0800（现查原值·D-47）（现查原值·D-47）
+- lastSyncedAt: 2026-12-08 20:53:54 +0800（现查原值·D-47·stage5 注记落卷随更）
 - 输入: PRD-DEM007 v1.0.0（CPO 签·段门断言①②承载）＋R8 机器消费面盘点（本席现勘：heyuan 8710 在役 jobs.json+fade_runs schema+healthz 现读）
 - 令源: BOD 007 段机 2→3 推进令（DESIGNING 段作业=design_doc+nine_faces+codegraph·030 契约 v1 形）
 
@@ -40,6 +40,8 @@
 | 6 | settings 挂载 | duty-env/duty-runner（ANTHROPIC 三键+token 面·D-46 值域） | duty-runner.sh 源读 |
 
 R8 铁律核：以上六面=现役机器引用路径——命名规则生效面向新件·上述路径零改名零搬移（PRD §四铁律②④·验收 3/4 抽检对象清单即本表）。
+
+> 注记（stage5 VERIFY 段·CTO R8 复核裁③·STE 承办落注 2026-12-08T20:53:54+0800 现查）：**第 6 面 duty-env/duty-runner 实体未落（三机四层零命中）**——本地 D:/Code/ai·sg /srv/fleet·heyuan /srv/fleet 三面 maxdepth-4 find+grep 独立复勘全零命中（STE 现勘 20:5x）——**R8 零核对力**（零造值不编 sha·R8 manifest 第6条如实挂起）·候 duty-env 施工窗落实后补录。
 
 ## 使用依据
 
