@@ -1983,3 +1983,8 @@
 - 候=段 8 DEPLOYMENT 链启动（CI 绿读数前置候补录·SDE 裁窗）｜phase-2 评估稿 v0.1 起卷（1820aea81·候 SDE 探针补全）。
 - 007 全谱=stage1→8 八段（00:2x→01:56）。
 
+
+### 二七零 · stage8 DP0 草案面转 sg（2026-12-09 02:01 @bod）
+
+- COO 拆树 4ee98bb3f（树 20261209-007-stage8-deployment）——DP0 sg 草案面=TriMMC 值席（yml 落位预备草案·零真触发断言·草案不动 workflows 真位·落位归 SDE）经 BOD 通道转达。**CI 触发窗批已毕**（COS+CTO 联签·夜间代裁授权行使首件·台账 2688）——sg face 零触发（触发=SDE 裁窗执行）。
+
