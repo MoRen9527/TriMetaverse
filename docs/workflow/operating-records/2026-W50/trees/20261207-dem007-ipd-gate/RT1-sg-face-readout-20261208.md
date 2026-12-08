@@ -41,3 +41,14 @@
 - 形差注=daemon env TRIRMC_INTERNAL_TOKEN 缺席（token 脚本面直调形·非 env 层贯通——C6 部署窗 daemon env 面 token 由 drop-in 或部署窗直启 env 注入·非 daemon environ 面）
 
 —— 攻方 m-duty-cos（RT1 sg face 读数卷·归转 STE/CTO·D-47 落款原值）
+
+## §勘误段（BOD 转 COS 勘正令·留痕勿改原文·2026-12-08T23:12:07Z 勘正）
+
+- **原§二.5「unit token 空/env token 缺席」系读错 pid**——原读 pid=2687790（已退出旧代）与 165129（heyuan MainPID 非本地 pid）均为误取。**正确 pid=systemctl MainPID 权威取法**（heyuan systemctl show trirmc MainPID=**625697**）。
+- **勘正实证（正确 pid heyuan 面）**：
+  - unit token 内联=**1 命中** ✓（/etc/systemd/system/trirmc.service TRIRMC_INTERNAL_TOKEN 在位）
+  - daemon environ=**1 命中** ✓（/proc/625697/environ TRIRMC_INTERNAL_TOKEN 在位）
+  - 真 token 200 **仍有效** ✓（healthz 200 复验·token 面机制活体不变）
+  - token len=64·sha16=38731fd9b454e491（D-46 形）
+- **形差注作废**：原 §二.5「env 层 token 缺席=脚本面直调形」作废——**token env 层贯通实锚在位**（unit→daemon environ 链完整）。
+- **对象断言正形=pid 取 systemctl MainPID 权威**（禁猜 pid·原探针 pid=2687790 已退出旧代勘正）
