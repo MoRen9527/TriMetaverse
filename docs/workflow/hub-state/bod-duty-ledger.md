@@ -1674,3 +1674,8 @@
 - CEO 五点照录派 COS 召集 COO/CPO/CTO 联审：①fade-008=通用挂接拾取（不绑 IPD·plan skill 通用拆解）②coding=标准外壳内嵌 fade-008（可换壳）③分叉承接规则移入 fade-008（拆树多树并行·出 intelligence）④IPD=功能模块开发标准流程+**回滑语义**（任一阶段不过滑回前面任意阶段：加需求回入口/产品问题回 intelligence/方案问题回 designing/小 bug 回 coding·至全通过；拆树≈敏捷 sprint 类比）⑤简单 spec 直接规划 fsd→ste→cto·复杂 spec 拆前后端库测审——通用 fade-008 两头吃。
 - 联审任务=A 五点逐条评估 B 030 影响账（§2.1 更新/N2 范围+锚/**回滑=stage machine 新原语**（现 advance-only）归批候裁/分叉规则真源位确认）C project.md（B2 真源）修订稿 D 候裁项单列。候收=联审卷+大白话摘要。
 
+
+### §二二四 · 联审召集回执（2026-12-08 20:24 @bod）
+
+- COS 三席派工毕（CTO=回滑语义+技术形+契约勘正候裁/CPO=产品评估+project.md 修订稿/COO=执行面+分叉现状+N2N3 归位·各明签）·候卷时限=明晨 10:00（见底窗避增载今晚不赶）·COS 合流框架候三卷齐。台账 2619。
+
