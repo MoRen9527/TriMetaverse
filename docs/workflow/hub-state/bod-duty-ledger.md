@@ -1804,3 +1804,11 @@
 
 - stall 357s=TM 链流转中段空档（COO 拆树交单 1913f7af 已出·COS 投递候锚·SDE 面自有 Supply 修令线在途）——流转未断·下拍复核投递完成度·再无声则催 COS 完成投递腿。
 
+
+### §二四二 · kimi-switch key 实测通·接入点勘正（2026-12-08 22:3x @bod）
+
+- CEO 填 key（sk-kimi-2CPO...OCes 脱敏）入 kimi-switch.txt→BOD 探针实测：api.moonshot.cn/anthropic+api.moonshot.ai/anthropic 双 401 Invalid Authentication·api.kimi.com/anthropic 404——**正解=api.kimi.ai/coding**（官方 docs 勘定·Kimi For Coding 专键）。
+- 实测 200（model=kimi-k3.1-pro·usage 落账·8.0s）；403/1010=Cloudflare 盾拦裸机器签名（Claude Code 自带 UA 可过·无需处理）。
+- kimi-switch.txt 已改 BASE_URL=api.kimi.ai/coding+验通注记——**候 CEO 贴 settings**（原 GLM/DS BASE_URL+TOKEN 两行须删/覆盖·贴完新拉席上 kimi 轨）。
+- 探针脚本=jobs/ed4358ac/tmp/kimi-probe.py（key 不进命令行·脱敏输出）。
+
