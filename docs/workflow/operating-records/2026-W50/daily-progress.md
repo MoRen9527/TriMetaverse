@@ -1186,3 +1186,9 @@
 - 巡检兜底补写 @18:20 +08：自上次进度提交 2c948d605 后新增 1 条 commit：
   - 90f71fa6c docs(ledger): 台账 2612——巡检 tick·停工窗闭·链警恢复 active 照
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:40 +08：自上次进度提交 859195097 后新增 4 条 commit：
+  - 154307c73 docs(ledger): 台账 2613——巡检 tick·窗闭对表·cron 改造缺项候定性
+  - c88b354f5 docs(bod): §二一四——18:31锚+窗闭对表(cron机制改造缺项追问CTO) @bod
+  - a7ff19151 Merge remote-tracking branch 'sg-server/dev' into dev
+  - c8d1ad83f docs(cfo): 18:00 锚——weekly 90 平 3.5h（停工窗缓速兑现·fiveh 0→1 证非显示冻结）·距见底 10pt 时钟暂停中·跨日 +15pt 恰触规则（分段已在案并入免报）
+- registry：未知版本；今日 registry 提交无变化
