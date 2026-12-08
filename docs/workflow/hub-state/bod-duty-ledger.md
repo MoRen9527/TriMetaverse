@@ -1853,3 +1853,8 @@
 - **1pt≈14.25M token**（池≈14.25 亿/7d·混合口径）——CFO 自席 25min 4.13M↔7 天窗 0.29% 解算·单点锚 ±20-30% 精度足用·二次锚互证修正候窗。Code 子窗若只计部分请求则系数含探针偏置·候纯窗重标。
 - 读数线双源立=token 侧（系数预测 %）+dashboard 手读校核。5h 窗速率限观察注·无 W99 类推·纯观察一周。GLM 面 91% W99 照守。卷 f09eb5dc5。
 
+
+### §二四九 · COS 巡检续派回执（2026-12-08 22:5x @bod）
+
+- ListAgents=13 席 idle+CFO busy·007 stage6 衔接令候 COO——COS 已按驱动形催 COO 出令（4c00cc03·段令 prep 0fb0b2f1b·单任务书双 face·BOD 唯一通道）。候 COO 令锚→COS 本地投递+BOD 转 sg face。
+
