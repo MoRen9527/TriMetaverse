@@ -1,0 +1,70 @@
+{
+  "tree_id": "20261208-007-stage6-redteam",
+  "parent_charter": "DEM-007 stage6 REDTEAM 段令（段令 prep=cto-stage6-segment-order-prep-20261208.md 0fb0b2f1b·四象限作业单+跨域派工形+段门 6→7 双签形）——TM6 衔接件·007 stage6 开工令（TM 链全毕·四锚 4/4 绿·COS 销账台账 2651）",
+  "week": "2026-W50",
+  "face": "双 face 分支（m-face=sg 攻方面 / r-face=河源+本地被测面+本机副攻）",
+  "dispatch_channel": "COS 本地投递+经 BOD 转 sg face（BOD 唯一通道·跨面纪律承录）",
+  "items": [
+    {
+      "id": "RT1",
+      "title": "案①接口注入（→TriRMC 8710 HTTP 面 payload 毒化案集）+案④凭据面（token 轮换窗探测）——sg 侧真跑（m-face·主攻）",
+      "target": "redteam-report.json 案①/案④ verdict+violations",
+      "owner_seat": "TriMMC 值席（sg）",
+      "verify": "两类案全跑+verdict 机械判完+violations 定性归档·只读探测+无害注入零破坏",
+      "rollback": "N/A（只读探测）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候 BOD 转 sg face 拾取",
+      "status_updated_at": "2026-12-08T22:59:00+0800"
+    },
+    {
+      "id": "RT2",
+      "title": "案②文件面（→TriRLC 8711 卷物篡改探测·hash 对表判）+案③时序（时钟偏移攻击·LP-05 对表形复用）——本机真跑（r-face·副攻）",
+      "target": "redteam-report.json 案②/案③ verdict+violations",
+      "owner_seat": "TriMLC 值席（本机）",
+      "verify": "两类案全跑+verdict 机械判完+violations 定性归档",
+      "rollback": "N/A",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候本地投递拾取",
+      "status_updated_at": "2026-12-08T22:59:00+0800"
+    },
+    {
+      "id": "RT3",
+      "title": "被测两面读数承接（TriRMC 河源+TriRLC 本机）——被攻击读数/拒收行为落卷（防御面真值·daemon 零重启零停机）",
+      "target": "被测两面 face 读数卷",
+      "owner_seat": "TriRMC（河源）+TriRLC（本机）",
+      "verify": "两面读数齐+daemon 零重启零停机断言+拒收行为真值落卷",
+      "rollback": "N/A",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候本地投递+河源承接",
+      "status_updated_at": "2026-12-08T22:59:00+0800"
+    },
+    {
+      "id": "RT4",
+      "title": "段门 6→7 双签（STE 主责读数判定+CTO 复核 violations 定性/风险表达）+redteam-report.json 聚合",
+      "target": "段门 6→7 双签+journal receipt",
+      "owner_seat": "m-ste（主责）+m-cto（复核）",
+      "verify": "四类案全跑∧verdict 机械判完∧violations 定性归档∧被测两面读数齐——段门双签毕",
+      "rollback": "N/A",
+      "depends": ["RT1", "RT2", "RT3"],
+      "status": "pending",
+      "status_evidence": "候四象限收卷（依赖即门槛）",
+      "status_updated_at": "2026-12-08T22:59:00+0800"
+    }
+  ],
+  "owner_seat": "TriMMC 值席（RT1·sg 攻方）/ TriMLC 值席（RT2·本机副攻）/ TriRMC+TriRLC（RT3·被测两面）/ m-ste+m-cto（RT4 段门双签）",
+  "executor_domain": "双 face 分支（m-face=sg·r-face=河源+本机）",
+  "deps": "RT1/RT2/RT3 并行（四象限各 face 独立）→RT4 依赖三面收卷；红线=攻击案只读探测+无害注入（禁破坏性 payload·现役研发环境）/D-46 值面零出机/daemon 零重启零停机/BOD 唯一通道（跨面）/禁双树同工（D-27 v10 canonical）",
+  "sla": "不排窗·首轮全案跑·每 face 收卷 node-status 即更",
+  "dispensed_items": [],
+  "created_by": "m-coo（D-27 拆树·007 stage6 REDTEAM·TM6 衔接件·COS 交单）",
+  "created_at": "2026-12-08T22:59:00+0800（date 现查原值）",
+  "authorization": {
+    "cos_by": "COS（007 stage6 衔接派工请办·TM6 已收口·开工前置全齐）",
+    "coo_countersign": "COO·已签·本树即 stage6 REDTEAM 派工令（D-27 v4·COS+COO 联署）",
+    "authorized_at": "2026-12-08T22:59:00+0800（date 现查原值·写前现查）",
+    "order_ref": "段令 prep 0fb0b2f1b（CTO 四象限作业单+跨域派工形+段门双签建议）·TM 链销账台账 2651"
+  }
+}
