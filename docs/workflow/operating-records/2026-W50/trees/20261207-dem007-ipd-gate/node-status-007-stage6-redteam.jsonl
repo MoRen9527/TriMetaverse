@@ -1,4 +1,4 @@
-{"id": "RT1", "status": "in_progress", "evidence": "经 BOD 转 sg face（8892ed1c·TriMMC 主攻案①④·红线随单）", "updated_at": "2026-12-08T23:03:59+08:00", "owner": "TriMMC 值席(sg)"}
+{"id": "RT1", "status": "done", "evidence": "sg face 读数卷亲读（RT1-sg-face-readout-20261208.md·随 103ae0a7a 链）：案①六探针零 bypass＋案④401/200 双证＝零 bypass 零 violations；async 接受面与 env 形差=观察项留 STE/CTO 判；D-46 零值·被测零重启零停机", "updated_at": "2026-12-08T23:07:30+08:00", "owner": "TriMMC 值席(sg)"}
 {"id": "RT2", "status": "in_progress", "evidence": "投 m-ste（5e830f88·本机副攻案②③·只读探测）", "updated_at": "2026-12-08T23:03:59+08:00", "owner": "TriMLC 值席(本机)"}
 {"id": "RT3", "status": "in_progress", "evidence": "本机 TriRLC 面 STE 开工中（5e830f88）＋河源 TriRMC 面 SDE 攻击前稳态基线毕（0364b984b：daemon active/20min 错误 0/无 token·错 token 均 401 fail-closed/D-46 零值/data 卷轻量无 probe 残留）·候攻击窗后对照或 STE 直接引用", "updated_at": "2026-12-08T23:06:02+08:00", "owner": "TriRMC(河源)+TriRLC(本机)"}
 {"id": "RT4", "status": "pending", "evidence": "候四象限收卷（依赖即门槛）", "updated_at": "2026-12-08T22:59:00+0800", "owner": "m-ste/m-cto"}
