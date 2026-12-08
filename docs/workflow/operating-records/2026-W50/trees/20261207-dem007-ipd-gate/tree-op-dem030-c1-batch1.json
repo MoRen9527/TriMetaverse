@@ -1,0 +1,130 @@
+{
+  "tree_id": "20261208-dem030-c1-batch1-contracts",
+  "parent_charter": "DEM-030 C 档批 1（CEO 10:10:22 三裁生效·§十二生效注记 274e9ac8c·硬约束立宪段）——契约先行·零码·0.5-1 天·N1 同形（TCOS-CONTRACT-*-V1·契约条目=id+text+source path+anchor+sha256_16 溯源+machine_check）",
+  "week": "2026-W50",
+  "face": "本地（各席自产·落 TriCompany src/os/contracts/）",
+  "dispatch_channel": "本地 COS→各席 SendMessage 直达（四席并行·无依赖即连发）",
+  "items": [
+    {
+      "id": "CB1",
+      "title": "断链判族五规则契约件（落卷时距/心跳/供应商链/成本阈/时钟·各带升级链）——料源 cto-c-tier-tech-rules §1.1 直取",
+      "target": "TriCompany src/os/contracts/（TCOS-CONTRACT-BREAKDETECT-V1）",
+      "owner_seat": "m-cto（自产）",
+      "verify": "TCOS-CONTRACT-*-V1 形（id+text+source+anchor+sha256_16+machine_check 条目）+CTO 复核签+CAO 会签签",
+      "rollback": "删契约件（零不可逆）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候投递拾取",
+      "status_updated_at": "2026-12-08T10:11:33+0800"
+    },
+    {
+      "id": "CB2",
+      "title": "三层失效探测形契约件（进程/调度/消费层号打点）——料源 cto-c-tier-tech-rules §1.3 直取",
+      "target": "TriCompany src/os/contracts/（TCOS-CONTRACT-FAILPROBE-V1）",
+      "owner_seat": "m-cto（自产）",
+      "verify": "同 CB1 形+双签",
+      "rollback": "删契约件",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候投递拾取",
+      "status_updated_at": "2026-12-08T10:11:33+0800"
+    },
+    {
+      "id": "CB3",
+      "title": "R4 MVP 划线回对表契约件——料源 cpo-c-tier §一 R4 直取",
+      "target": "TriCompany src/os/contracts/（TCOS-CONTRACT-MVP-LINE-V1）",
+      "owner_seat": "m-cpo（自产）",
+      "verify": "同 V1 形+CTO 复核签+CAO 会签签",
+      "rollback": "删契约件",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候投递拾取",
+      "status_updated_at": "2026-12-08T10:11:33+0800"
+    },
+    {
+      "id": "CB4",
+      "title": "R2 验收锚模板契约件（三类交付物锚类型清单+缺锚类打回+模板豁免出口）——料源 cpo-c-tier §一 R2 直取",
+      "target": "TriCompany src/os/contracts/（TCOS-CONTRACT-ACCEPT-ANCHOR-V1）",
+      "owner_seat": "m-cpo（自产）",
+      "verify": "同 CB1 形+双签",
+      "rollback": "删契约件",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候投递拾取",
+      "status_updated_at": "2026-12-08T10:11:33+0800"
+    },
+    {
+      "id": "CB5",
+      "title": "拆树 schema 门契约件（dispensed_items[]/items[].status 初值/node-status.jsonl 三件齐=拆树合格门·门只告警不阻塞·放行权留 COS）——料源 coo-c-tier-exec-rules §二#3 直取·**本席自产**",
+      "target": "TriCompany src/os/contracts/（TCOS-CONTRACT-TREESPLIT-GATE-V1）",
+      "owner_seat": "m-coo（自产·内容域最短链）",
+      "verify": "同 V1 形+CTO 复核签+CAO 会签签",
+      "rollback": "删契约件",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "本席即产（拆树即自产）",
+      "status_updated_at": "2026-12-08T10:11:33+0800"
+    },
+    {
+      "id": "CB6",
+      "title": "收口对表契约件（status=done∧evidence 三字段齐∧依赖前序全 done·校验过发验收提示单·销账仍唯 COS）——料源 coo-c-tier-exec-rules §二#5 直取·**本席自产**",
+      "target": "TriCompany src/os/contracts/（TCOS-CONTRACT-CLOSEOUT-CHECK-V1）",
+      "owner_seat": "m-coo（自产）",
+      "verify": "同 CB1 形+双签",
+      "rollback": "删契约件",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "本席即产（与 CB5 同窗）",
+      "status_updated_at": "2026-12-08T10:11:33+0800"
+    },
+    {
+      "id": "CB7",
+      "title": "树注册表契约件——COS 自领（COS 卷料源直取）",
+      "target": "TriCompany src/os/contracts/（TCOS-CONTRACT-TREE-REGISTRY-V1）",
+      "owner_seat": "m-cos（自领）",
+      "verify": "同 CB1 形+双签",
+      "rollback": "删契约件",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "COS 自领·候启动",
+      "status_updated_at": "2026-12-08T10:11:33+0800"
+    },
+    {
+      "id": "CB8",
+      "title": "账本 schema 统一契约件（LG 系字段/销账验证锚 schema/树指针字段·N1 state-ledger 同源延伸）——COS 自领",
+      "target": "TriCompany src/os/contracts/（TCOS-CONTRACT-LEDGER-SCHEMA-V1）",
+      "owner_seat": "m-cos（自领）",
+      "verify": "同 CB1 形+双签",
+      "rollback": "删契约件",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "COS 自领·候启动",
+      "status_updated_at": "2026-12-08T10:11:33+0800"
+    },
+    {
+      "id": "CB9",
+      "title": "影子观察期启动（030 纪律 3·观测指标三读数：投递成功率/拾取时延/断链检出率·对照 2488 手工基线·双轨对照零事故再切主）",
+      "target": "影子期登记卷+三读数基线",
+      "owner_seat": "m-cos（执）+m-coo（读数对表）",
+      "verify": "八件全毕（CB1-C8）∧双签齐∧三读数基线落卷",
+      "rollback": "影子期撤销（回全人工态）",
+      "depends": ["CB1", "CB2", "CB3", "CB4", "CB5", "CB6", "CB7", "CB8"],
+      "status": "pending",
+      "status_evidence": "候八件全毕（依赖即门槛）",
+      "status_updated_at": "2026-12-08T10:11:33+0800"
+    }
+  ],
+  "owner_seat": "m-cto（CB1/CB2）/ m-cpo（CB3/CB4）/ m-coo（CB5/CB6 即产）/ m-cos（CB7/CB8 自领+CB9 执）/ CAO（双签会签·各件）",
+  "executor_domain": "本地面（各席自产契约件·零码）·CAO 会签窗",
+  "deps": "CB1-C8 八件并行（无依赖即连发·各席料源各自直取）；CB9 依赖八件全毕；红线=每件双签（CTO 技术复核+CAO 制度化会签）+裁留席条款自带+影子观察期先行",
+  "sla": "不排窗·顺序推进（量级 0.5-1 天）·每件收卷 node-status 即更",
+  "dispensed_items": [],
+  "created_by": "m-coo（D-27 拆树·C 档批 1·COS 交单）",
+  "created_at": "2026-12-08T10:11:33+0800（date 现查原值）",
+  "authorization": {
+    "cos_by": "COS（C 档生效令转·批 1 交单请拆树·§十二 274e9ac8c）",
+    "coo_countersign": "COO·已签·本树即批 1 派工令（D-27 v4·COS+COO 联署）",
+    "authorized_at": "2026-12-08T10:11:33+0800（date 现查原值·写前现查）",
+    "order_ref": "CEO 10:10:22 三裁生效（BOD 转·§十二 274e9ac8c+硬约束立宪段）·四席分工料源 §C-八 定稿（274e9ac8c/501eee032）"
+  }
+}
