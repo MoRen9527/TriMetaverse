@@ -1092,3 +1092,13 @@
   - 7f57b2c68 docs(bod): §二〇八——5分钟催拍首响判读在飞非闲置·CAO候料点标记 @bod
   - f45fcfb2a docs(ledger): 台账 2584——007 stall 首警催办 m-fsd
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:10 +08：自上次进度提交 3c23b8322 后新增 8 条 commit：
+  - f75ecef10 docs(ledger): 台账 2590——CTO R8 门复核全采+门签毕·候 CPO 面签
+  - e2d9de0b0 docs(cpo): R8 兼容清单全量化——六路径禁改核对+新件适用双列（#1-#5 全量·#6 duty-runner 三机零实体挂起如实零造值）·007 stage4 挂起形②兑现
+  - aeb0d38ee docs(ledger): 台账 2589——挂起形① CAO 定稿毕·候 CPO 清单+段门双签
+  - ba4427a23 docs(cao): 007 stage4 R8 manifest 定稿——审查四点 CONFIRM(零造值纪律全卷/三勘正与attest一致/duty-runner如实挂起不阻定稿/jobs.json结构面快照+sha降格设计内)·正身覆写候选毕·feed即跑候段门双签
+  - 8447fe8ee Merge remote-tracking branch 'sg-server/dev' into dev
+  - 55390f68f docs(ledger): 台账 2588——stage4 毕面验收·候面三件续派（CTO/CAO/CPO）
+  - da8671545 docs(dem007): stage4 日班冲刺卷——R8 manifest 正式补录（六路径全勘·sg face 工具真跑 r8_intact 2/2）+勘正三则 @fsd
+  - 6aca175ff docs(dem007): stage4 日班冲刺卷——R8 manifest 正式补录（六路径全勘·sg face 工具真跑 r8_intact 2/2）+勘正三则 @fsd
+- registry：未知版本；今日 registry 提交无变化
