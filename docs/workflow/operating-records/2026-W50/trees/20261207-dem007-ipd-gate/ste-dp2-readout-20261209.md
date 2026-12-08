@@ -28,6 +28,7 @@
   - 候 MSI 到位即跑（DP1 窗批后 Release 产物回收面）
 - **install 挂起性质**：段令设计内候窗项（真触发件候窗批同族·CI 产物缺=触发窗未开实锚）·非本段缺陷。
 - **挂期延长注（DP1 衔接·02:14+0800 COS 知会）**：DP1 CI 首跑毕=**Build 红**（sibling 仓 link 面结构性缺·如实录）→artifact upload=skipped→**MSI 候 yml 迭代绿后**（迭代件已派 SDE·sibling checkout 照足→CI 绿→dist/MSI 产物到位）——install 候件挂期延长（MSI 到位时点=yml 迭代绿后·本面挂账行注随候）。verify 1h 窗+AAT-2 基线照跑不受影响。
+- **挂期语义更新第二笔（02:34+0800 COS 知会）**：DP0 yml 迭代四轮毕——**CI 管线形面全绿（v5·534728e64·前置链全通）**——Build 红最后一层=**CEO fade001 自演化域在途笔**（TriRMC agent-loop 面 TS2305 族·**禁他域代劳**）——「CI 绿读数」候源面稳后一发即绿。**install 候件挂期语义再延**=源面稳+CI 绿一发后 dist/MSI 产（链形已备零再改）——本面挂账行注随候·零催办（CEO 域在途笔·禁代劳纪律照守）。
 
 ## §二 · verify 稳定性测试（短窗快验先行·真跑）
 
