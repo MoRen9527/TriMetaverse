@@ -18,5 +18,12 @@
   "check_plan": {
     "sg_face": "scp manifest→sg 机·python3 runtime/cognition/naming_rules_anchors.py r8_manifest_check（ TriCompany 检出 a394987 在位）·2 条全检",
     "heyuan_face": "scp manifest→heyuan·shell sha256sum 等价核对（旧版检出零工具·如实注）·可核 2 条（第3/4条）+投影值存证+第6条挂起"
+  },
+  "cao_finalized": {
+    "finalized_by": "m-cao",
+    "finalized_at": "2026-12-08T12:08:30+0800",
+    "review": "定稿审查（007 stage4 候件·凌晨班挂起形①承办）——①六路径全勘结构：sg-code 2 条（sha 现勘）+heyuan-runtime 4 条（jobs.json sha 勘时快照活写漂移如实降格+mc-store.ts 载体基线形勘正①+投影值存证零 sha+duty-runner 实体未勘得零造值候 CTO）——**零造值纪律全卷成立**（未勘得不编 sha·漂移如实降格·核对形差异如实注）②三勘正（correctionNotes）与 FSD attest 卷 §三一致·判据4 喂入面齐（paths+check_plan 两 face 核对形）③duty-runner 面=暂不具核对力如实标·候 CTO 设计面勘正后补录（不阻本稿定稿——R8 其余五路径核对力完整）④jobs.json 铁律对象=路径存在性+结构面（top 三键+job 九键形快照在）·sha 降格=活体运行时面设计内 ✓——**CONFIRM 定稿**",
+    "feed": "锚族 feed 即跑（段门 4→5 双签排程候 CPO/CTO 面）",
+    "gate": "007 stage4 CODING→定稿（CAO 面）"
   }
 }
