@@ -1202,3 +1202,12 @@
   - bf93acda1 Merge sg-server/dev (board sync 2026-12-08 19:2x)
   - 69364f1e1 docs(bod): §二一五——入口链勘正:规划只半条·CPO补条款+RDT改图两令 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:40 +08：自上次进度提交 08da8d280 后新增 7 条 commit：
+  - ca3caa2b9 docs(bod): §二一九——放开跑到99%停工+卡预授权·CFO/COO双派+W99线 @bod
+  - e00e2d297 docs(bod): §二一八——cron改造重排窗提案(明晨8-10时)候CEO确认 @bod
+  - 2e362e23a docs(ledger): 台账 2616——cron 重排窗提案（明晨窗）+晚间入口链勘正知记
+  - d1ab92f16 docs(bod): §二一七——§2.1入口链条款落卷(81fc54daf)·N2锚增补候裁 @bod
+  - 81fc54daf docs(cpo): 030 总纲卷 §2.1 IPD 入口链显式条款——唯一入口=需求说明书·任务书=中段产物经 fade-008 挂接件（CEO 19:27 勘正·大循环卷 3382n150 同义互证）+N2 入口链真跑验收锚增补建议候 CEO 裁
+  - c37f6126f Merge sg-server/dev (board sync 2026-12-08 19:3x)
+  - ead0ee178 docs(bod): §二一六——协作图入口链改画交付(4528e78) @bod
+- registry：未知版本；今日 registry 提交无变化
