@@ -1320,3 +1320,7 @@
   - 121a5220e Merge remote-tracking branch 'sg-server/dev' into dev
   - 2fc61c47a docs(ledger): 台账 2641——迁移拆树投递毕（TM1/TM2/TM4 三件派发）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:00 +08：自上次进度提交 76b5b3b32 后新增 2 条 commit：
+  - 57fc2717e docs(ledger): 台账 2644——巡检 tick·TM 链 CTO 并窗在途照
+  - 4ce891e48 docs(cto): 迁移稿 v0.9.1——§1.4 node 定谳勘正（SDE 素材修正本席初断留痕：/opt/node22=v22.23.4 在位·采 /opt/node22/bin/node 绝对路径·升级窗候裁项消·量级回 2-3 天）
+- registry：未知版本；今日 registry 提交无变化
