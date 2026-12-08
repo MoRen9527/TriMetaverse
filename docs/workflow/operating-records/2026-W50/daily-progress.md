@@ -1510,3 +1510,7 @@
   - 815c53b31 docs(ledger): 2694——★DP0落位+DP1触发毕·CI首跑failure如实录·yml迭代挂账 @cos
   - 8bc710ec0 docs(dem007): DP0 落位+DP1 触发窗卷——yml 落位断言三件过（1a5b939 零 push）+触发链四段排障实录（GitHub workflows 注册规则三发实锚·默认分支硬规则·contents API 直写 dev 零并线）+CI 首跑读数（管线形面全绿·Build failure 真因=sibling link 面结构性缺·yml 迭代挂账）+MSI 衔接知会 STE
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:30 +08：自上次进度提交 f8611528b 后新增 2 条 commit：
+  - 96be5936e Merge sg-server/dev (board sync 2026-12-09 02:2x)
+  - c3e416477 docs(bod): §二七三——02:25拍响良性(stage8链拍窗内自跑) @bod
+- registry：未知版本；今日 registry 提交无变化
