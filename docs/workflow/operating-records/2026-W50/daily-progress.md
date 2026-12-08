@@ -1327,3 +1327,15 @@
 - 巡检兜底补写 @22:10 +08：自上次进度提交 654e0d4ac 后新增 1 条 commit：
   - bf713b9c1 docs(dem030): TM1 随件源修卷——agent-core deps 登记+构建序三验全过 @fsd
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:20 +08：自上次进度提交 ff834b797 后新增 10 条 commit：
+  - b21ac2046 docs(ledger): 台账 2648——TM4 落位停回询转 CTO（护栏语义+三选项）
+  - 82fe66562 docs(ledger): 台账 2647——巡检 tick·候 TM4 落位窗照
+  - ab043b0b5 Merge remote-tracking branch 'sg-server/dev' into dev
+  - f3a11ef63 docs(ledger): 台账 2646——TM 三步毕·TM5④ BLOCKED 解锁派 FSD·安全组清点毕
+  - 886cb2378 docs(dem030): TM5 施工卷——四锚 3/4 绿+真跑④ BLOCKED on TM4 三证实锚（HY dsh 无/TriRMC spawn 行仍 dsh 形/audit 时间差对照）·跨机链活体已验（POST 通+401 鉴权活）+claude 2.1.227 探针答读（--resume 有 --session-id 未显形）
+  - 159388bcf docs(dem030): TM1 续段+TM3 施工卷——回填升现役形四读数全绿（enabled/active/healthz/EF token=set）+audit 迁移 hash 双侧同+拍面 crontab CON-01 位首拍全列报（LP-06 双拍交叉一致 37）
+  - 08e61e46a docs(ledger): 台账 2645——CTO 三裁毕·TM 链续推三步连派
+  - 3441fb2e4 Merge sg-server/dev (watcher 654e0d4ac·本地台账/TM1 并线)
+  - 61cb41011 docs(ledger): 台账 2645——CTO 三裁毕·TM 链续推三步连派
+  - 8fccaeea4 docs(dem030): TM1 随件源修卷——agent-core deps 登记+构建序三验全过 @fsd
+- registry：未知版本；今日 registry 提交无变化
