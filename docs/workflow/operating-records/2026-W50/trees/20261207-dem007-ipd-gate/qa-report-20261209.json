@@ -1,25 +1,51 @@
 {
-  "qa_report_version": "1.0",
-  "date": "2026-12-09T01:48:33Z",
-  "validator": "m-duty-cos",
-  "scope": "stage1-6 全量回归+CI/CD 承载面预备",
+  "sourceOfTruth": "DEM-007 stage7 QA·qa-report-20261209.json 终聚合五键版（回归+既有验+CI/CD+e2e+段门态·段门 7→8 双签终形·STE 主责段门）",
+  "tree": "20261207-dem007-ipd-gate",
+  "canonical_tree_id": "20261208-007-stage7-qa",
+  "dispatch_order": "63dfc042f",
+  "segment_prep": "5becd9945",
+  "aggregated_by": "STE 小柯（m-ste·段门 7→8 主责）",
+  "aggregated_at": "2026-12-09T01:53:21+0800（现查原值·D-47）",
+  "topology": "GC v1.1 组合推广条款第二批实证料源（M 面组合执行验证=sg QA1+本机 QA2·R 面组合承接被验=河源 QA3+本机 QA3）",
   "regression": {
-    "fade001_suite": {"tests": 213, "pass": 209, "fail": 4, "fail_names": ["负路径案 dce rc=3 halt_pending_ruling", "C5③ chain-journal 三字段+chain_end/C10", "DP-032 R 形 push marker", "stage_order_parity"]},
-    "npm_test_full": {"tests": 752, "pass": 737, "fail": 15, "fail_family": "env/预存族（ctx.cwd×2/config-sync/cron app/LG-017/registry v3/案G build_agent/DP-057b/stage_order_parity 等）"},
-    "zero_new_red": true,
-    "baseline_match": "与 cc9e305f8 读数卷逐案吻合"
+    "c1_face_qa1_sg": "fade001 全套 213 tests/209 pass/4 fail（4 fail=FSD/CTO 双定谳 env 档+施工段既有面·零 QA 段新增）+npm test 全仓 752 tests/737 pass/15 fail（逐案 env/预存族归因·与 cc9e305f8 读数卷逐案吻合·零 QA 段新增红零本席因果·只增不减）——卷=qa1-读数卷-GLM新窗-20261209.md（31212b431）",
+    "c1_face_qa2_local": "agent-core npm test 31/30/1+tsx 形 p0 28/28=归一 58 案零逻辑失败（fail 1=跑法债 ERR_MODULE_NOT_FOUND·tsx loader 下全绿实锚）——卷=ste-qa2-qa3-local-readout-20261209.md（b399f7a11）"
   },
-  "existing_failure_verify": {
-    "independent_verify": "done",
-    "attribution": "env/预存族·零 QA 段新增红·零本席因果·只增不减 ✓",
-    "mock_posix_only_skip": true
+  "existing_failures_audit": {
+    "qa1_sg": "15 fail 全谱=ctx.cwd×2/config-sync/cron app/LG-017/registry v3/案G build_agent/DP-057b/stage_order_parity 等 env 预存族——逐案归因零 QA 段新增",
+    "qa2_local": "dsh 6/10 与 TM4 卷完全同值（既有性成立）·4 fail=spawn mock-dsh ENOENT POSIX 形 Windows 态实锚·纯函数/纯逻辑案全绿佐证非逻辑回归·不假绿如实标",
+    "verdict": "PASS（只增不减✓·零本段新增红）"
   },
-  "ci_cd_face": {
-    "build_tricade_yml": "缺（预备面未落位·CEO 保留面候令）",
-    "tc_ci_yml": "缺（TriCompany 侧 CI yml 亦未见）",
-    "status": "预备面未落位·CEO 保留面候令"
+  "ci_cd": {
+    "status": "SUSPENDED_挂起态收口（CTO 裁·01:17:26+0800 复核签面）",
+    "qa1_prep_face": "build-tricade.yml=缺（TriRMC .github/workflows 零命中·TC 侧 CI yml 亦未见）——预备面未落位·CEO 保留面候令（QA1 §三·f8127277 引）",
+    "cto_ruling": "挂起态收口三理由：①CI 触发=push v* tag=版本发布动作=CEO 保留面（DEM-024 版本层 owner）·照段令设计内候窗项先例②段序咬合：CI 绿读数=stage8 DEPLOYMENT 部署链前置件——挂起态入 stage8 前置=段序自然承接非悬置③候生效位同形纪律（补录位=stage8 卷·QA 段零回改）",
+    "ruling_ref": "CTO 复核签=消息面 01:17:26+0800（STE 亲收）·落卷引 f8127277（COS 转述·本机 TriMetaverse/TriCompany fetch 后未现·候推送链核——如实注不造假引）"
   },
-  "e2e_face": {"status": "候 SDE 部署窗+CEO 批面"},
-  "gate_7_8": {"criteria_1": "✓", "criteria_2": "✓", "criteria_3": "候面", "criteria_4": "候面"},
-  "verdict": "PASS（判据 1/2 ✓·3/4 候面·零新增红零本席因果）"
+  "e2e": {
+    "c4_face_qa2": "负例双案拒收具名（假 uuid 形参数层拒+合法 UUID 不存在会话拒·零 LLM 成本）+spawn 首发 OK+第四型 resume 跨刷新持久（保存→reload→断言仍在完整周期·session .jsonl 载体在位）——TM4 executor 语义真链路四案全过·真发 2 次毫级",
+    "verdict": "PASS"
+  },
+  "segment_gate": {
+    "gate": "7→8",
+    "form": "双签终形（STE 主责+CTO 复核）",
+    "c1_full_regression": "PASS（QA1 sg 752/737/15+fade001 213/209/4 逐案归因零新增+QA2 本机 58 案归一全过）",
+    "c2_existing_failures": "PASS（只增不减·零本段新增·不假绿）",
+    "c3_ci_cd": "SUSPENDED_挂起态收口（CTO 裁·补录位 stage8·QA 段零回改）",
+    "c4_e2e": "PASS（第四型实锚·CTO 复核评「TM4 claude 形语义真链路首批实战验证」）",
+    "qa3_defend_faces": "本机 TriRLC 8711 PASS（uptime 389750→397209 连续单调·PID 2332 未漂·零重启零停机）+河源半边候 m-sde 卷回填佐证（不阻判定）",
+    "ste_verdict": "PASS",
+    "cto_review": "PASS（01:17:26+0800 复核签·三判据全采+C3 挂起态收口裁）",
+    "violations_total": 0,
+    "redlines_held": "四红线全守（readonly 零写/D-46 零外泄/D-39 未携/daemon 零重启）",
+    "next": "COS 收口核→registry stage7 树 closed→台账销账→advance 里程碑报 BOD→FSD advance 8（DEPLOYMENT 段）",
+    "journal_receipt": "ipd-journal.jsonl append stage_from=7 stage_to=8 receipt（本聚合随卷落树）"
+  },
+  "readout_refs": [
+    "qa1-读数卷-GLM新窗-20261209.md（31212b431·QA1 sg face）",
+    "ste-qa2-qa3-local-readout-20261209.md（b399f7a11·QA2/QA3 本机面）",
+    "ste-stage7-gate-aggregate-skeleton-20261209.md（聚合骨架卷·终版接续）",
+    "fsd-tm4-executor-reshape-20261208.md（dsh 6/10 基线）",
+    "qa-report.json（本席 01:14 预聚合·终版=本件）"
+  ]
 }
