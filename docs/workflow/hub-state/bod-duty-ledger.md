@@ -1604,3 +1604,8 @@
 - TriCompany ce1f678（2 files +2/−2·推 sg 顶验）：beginner §一 四问→五问（有谁（花名册）补首位）+product §一 六职能口径补五问大白话映射（含 roster v1.2.2+禁盲派死席实锚）；残留 grep 仅两处均带「有谁」·code-map state-ledger 句非定位口径未动（RDT 如实标注候裁可选）。
 - 本地 TriCompany 已同步。
 
+
+### §二一八 · 协作流程图派单（2026-12-08 14:2x @bod）
+
+- CEO 令：beginner-guide 增 OS×四域协作流程图。RDT 已派——三线画法：①现役实线链（任务书挂周平面→TCOS 8714 五问→执行器→TriRMC 8710→dsh headless→段读数回 OS 验门·007 stage1→5 实录作注）②宿主级拍横线（独立哨兵层·不属任何 daemon）③图景虚线扇出（RMC→MMC→本地双子·标 N2-N6 候施工）+四域机位小表。图例=实线真跑/虚线计划/拍=独立哨兵。
+
