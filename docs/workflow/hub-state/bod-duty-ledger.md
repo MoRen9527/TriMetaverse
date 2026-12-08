@@ -1889,3 +1889,9 @@
 - **stage7 QA 在段**（段令 prep 派 CTO cef76921·跨域组合续段·CI/CD+线上 E2E 承载面·BOD 通道·7→8 双签形）。
 - 今日 007=stage1 复建→7 七段过门（00:2x→23:17）。
 
+
+### §二五五 · QA1 转 sg face 毕（2026-12-08 23:2x @bod）
+
+- COO 派工令 63dfc042f（QA1=sg 验证主面：回归 stage1-6 全量+CI 承载面预备）经 BOD 通道转 m-duty-cos（处理态验证）。**边界照录**：GitHub CI 触发（push v* tag→MSI/ZIP+Release）=**CEO 保留面·SDE 裁窗·非本令自动触发**——先回归+预备·实际发布候 CEO 批+SDE 窗令。红线：只读/零值/零重启/D-39 不随迁。产出=qa-report.json+sg face 卷。
+- stage7 三面：QA2/QA3 本机=STE·河源 QA3=SDE。段门 7→8 双签形候。
+
