@@ -1592,3 +1592,9 @@
 - **勘正一笔**：a468bb6 曾误记 N2/N3「施工中」→本批勘正「未动工（图景）」——as-built 诚实纪律闭环。四卷版本 beginner 2.1.0/code-map 1.2.0/product 1.1.0。21 主题批量仍挂起候 CEO。
 - 本地 TriCompany 已同步 CEO 阅读位。
 
+
+### §二一六 · CEO 口径勘正令·OS 五问（2026-12-08 14:0x @bod）
+
+- CEO 指出 beginner-guide §一 OS 定位句缺「有谁」——CB13 roster 今晨已落地，口径扩为五问=**有谁（花名册）/活从哪来/派给谁/干到哪/有没有超时**。RDT 已派（beginner+product 同口径+全文残留扫）。
+- 同刻 CEO /model 切 deepseek-flash[1M]（本会话 DS 轨）——DS 面 MCP 禁令自律生效（scripts/ops-local/scrub-mcp-blocks.py 修复配方在案·本会话历史无 mcp 块自查）。
+
