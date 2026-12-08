@@ -1352,3 +1352,9 @@
   - 3823bc68c Merge sg-server/dev (board sync 2026-12-08 22:3x)
   - cad41bc40 docs(bod): §二四二——kimi key实测通·接入点勘正api.kimi.ai/coding·txt已修 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:50 +08：自上次进度提交 b0df0d2ed 后新增 4 条 commit：
+  - c29ee91ad docs(dem007): stage6 REDTEAM段令prep卷(六款锚位落卷·⑤dry-run探针读数=通道内网绑定PASS+8710活体/8711未绑定如实注+401门双证·⑥防护验证位两件PASS·契约四案样本清单B/C/D/A·禁面红停硬项·真起候令)
+  - 5cec25793 docs(bod): §二四五——stage6开工令+封禁防护约束(内网通道·禁公网exploit) @bod
+  - 6270eb2f1 Merge sg-server/dev (board sync 2026-12-08 22:4x)
+  - d650e5727 docs(bod): §二四四——kimi切轨落地·CFO挂moonshot读数线 @bod
+- registry：未知版本；今日 registry 提交无变化
