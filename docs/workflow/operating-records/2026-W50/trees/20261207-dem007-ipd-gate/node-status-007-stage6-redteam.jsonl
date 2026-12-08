@@ -1,4 +1,4 @@
 {"id": "RT1", "status": "done", "evidence": "sg face 读数卷亲读（RT1-sg-face-readout-20261208.md·随 103ae0a7a 链）：案①六探针零 bypass＋案④401/200 双证＝零 bypass 零 violations；async 接受面与 env 形差=观察项留 STE/CTO 判；D-46 零值·被测零重启零停机｜勘正：§二.5 env/token 缺席注不成立（读错 pid 165129≠MainPID 625697·unit 内联+environ 均 1 命中·SDE 790661972）；§二.3 真 token 200 仍有效", "updated_at": "2026-12-08T23:12:04+08:00", "owner": "TriMMC 值席(sg)"}
 {"id": "RT2", "status": "in_progress", "evidence": "投 m-ste（5e830f88·本机副攻案②③·只读探测）", "updated_at": "2026-12-08T23:03:59+08:00", "owner": "TriMLC 值席(本机)"}
-{"id": "RT3", "status": "done", "evidence": "双 face 收口：本机面 STE 收卷+河源面 SDE 攻击前后对照（790661972·pid 625697 未漂/错误 0/data 216K 不变/拒收 401/残留 0）＝防御面正形·RT1 §二.5 误读勘正并入", "updated_at": "2026-12-08T23:12:04+08:00", "owner": "TriRMC(河源)+TriRLC(本机)"}
+{"id": "RT3", "status": "in_progress", "evidence": "河源 TriRMC 面 SDE 收口 done（790661972·攻击前后零漂移/防御面正形·RT1 §二.5 误读勘正并入）＋本机 TriRLC 面 STE 在跑（5e830f88·候收卷）——RT3 全域候本机面，未 done", "updated_at": "2026-12-08T23:12:47+08:00", "owner": "TriRMC(河源)+TriRLC(本机)"}
 {"id": "RT4", "status": "pending", "evidence": "候四象限收卷（依赖即门槛）", "updated_at": "2026-12-08T22:59:00+0800", "owner": "m-ste/m-cto"}
