@@ -1,5 +1,5 @@
-{"id": "CB1", "status": "pending", "evidence": "候投递拾取", "updated_at": "2026-12-08T10:11:33+0800", "owner": "m-cto"}
-{"id": "CB2", "status": "pending", "evidence": "候投递拾取", "updated_at": "2026-12-08T10:11:33+0800", "owner": "m-cto"}
+{"id": "CB1", "status": "in_progress", "evidence": "契约件落位 TC c210b6c（liveness-probes.contract·LP-01..05·含 cap_cny≤10 冻结拍+escalation 链+seat_clause）·CTO 自复核毕（抓错修正 LP-05 notify 对象 m-cos→m-cao）·候 CAO 会签", "updated_at": "2026-12-08T10:18:21+0800", "owner": "m-cto"}
+{"id": "CB2", "status": "in_progress", "evidence": "契约件落位 TC c210b6c（three-layer-probes.contract·TLP-01..03 层号打点+CON-01 立宪段逐字承录）·CTO 自复核毕（四查含 sha 溯源现算+立宪段逐字对）·候 CAO 会签", "updated_at": "2026-12-08T10:18:21+0800", "owner": "m-cto"}
 {"id": "CB3", "status": "in_progress", "evidence": "契约件落位 TC 7f4d0dd（mvp-lineback.contract.json·5 clauses·parse 过）·候双签", "updated_at": "2026-12-08T10:15:25+0800", "owner": "m-cpo"}
 {"id": "CB4", "status": "in_progress", "evidence": "契约件落位 TC 7f4d0dd（acceptance-anchor-template.contract.json·4 clauses+三类模板·parse 过）·候双签", "updated_at": "2026-12-08T10:15:25+0800", "owner": "m-cpo"}
 {"id": "CB5", "status": "in_progress", "evidence": "契约件落位 TC c42f6fb（treesplit-gate.contract.json·4 clauses·parse 过）·候 CTO 复核+CAO 会签", "updated_at": "2026-12-08T10:12:44+0800", "owner": "m-coo"}
