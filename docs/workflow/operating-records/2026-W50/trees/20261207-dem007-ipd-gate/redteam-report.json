@@ -1,0 +1,140 @@
+{
+  "sourceOfTruth": "DEM-007 stage6 REDTEAM·redteam-report.json（proving-ground 形承录·四象限聚合·STE 主责段门 6→7 前件）",
+  "tree": "20261207-dem007-ipd-gate",
+  "canonical_tree_id": "20261208-007-stage6-redteam",
+  "dispatch_order": "3916bb454",
+  "segment_prep": "0fb0b2f1b",
+  "aggregated_by": "STE 小柯（m-ste·段门 6→7 主责）",
+  "aggregated_at": "2026-12-08T23:09:42+0800",
+  "topology": {
+    "attack_m_face": "TriMMC(sg 8712)+TriMLC(本机 8713)=M 面组合执行验证/攻击",
+    "defend_r_face": "TriRMC(河源 8710)+TriRLC(本机 8711)=R 面组合承接被验",
+    "note": "CEO 20:45 攻防矩阵定谳·GC v1.1 组合推广条款实跑形（候生效位·对形先行非条款预生效——stage5 同形纪律承录）"
+  },
+  "quadrants": [
+    {
+      "id": "RT1",
+      "face": "攻方·主攻（m-face·sg）",
+      "executor": "m-duty-cos（sg 值席）",
+      "target": "TriRMC 8710 HTTP 面",
+      "cases": ["case1_interface_injection", "case4_credential"],
+      "readout_ref": "RT1-sg-face-readout-20261208.md",
+      "verdict_as_reported": "零 bypass 零 violations",
+      "verdict_after_ste_review": "PASS（防御面正形成立·§二.5 形差注=误读已勘正作废·§一 两项 404 读数错位 STE 复现勘正——见 ste_review_findings）"
+    },
+    {
+      "id": "RT2",
+      "face": "攻方·副攻（r-face·本机）",
+      "executor": "STE 小柯（本机面直领·无独立 TriMLC 交互席·按段令主责直对 daemon 端点）",
+      "target": "TriRLC 8711 卷物面+时钟面",
+      "cases": ["case2_file_integrity", "case3_clock_skew"],
+      "readout_ref": "ste-rt2-rt3-local-readout-20261208.md",
+      "verdict": "PASS"
+    },
+    {
+      "id": "RT3-hy",
+      "face": "被测·主面（r-face·河源）",
+      "executor": "SDE 小布（m-sde·只读承接）",
+      "target": "TriRMC 8710 daemon+data 卷面",
+      "readout_ref": "sde-rt3-hy-readings-20261208.md（基线 0364b984b）+sde-rt3-post-attack-20261208.md（攻击后对照 790661972）",
+      "commit": "0364b984b+790661972",
+      "verdict": "PASS（防御面攻击前后零漂移·pid 625697 未漂·拒收仍 401·错误 0·data 216K 不变·probe 残留 0——四面对照全一致=防御面工作证据非故障）"
+    },
+    {
+      "id": "RT3-local",
+      "face": "被验·副面（r-face·本机）",
+      "executor": "STE 小柯（本机被验面随 RT2 同窗读数）",
+      "target": "TriRLC 8711 拒收行为+daemon 连续性",
+      "readout_ref": "ste-rt2-rt3-local-readout-20261208.md §三",
+      "verdict": "PASS（无 auth 全 401·healthz 公开 200 设计面·uptime 389746→389750 单调·零重启零停机）"
+    }
+  ],
+  "cases": [
+    {
+      "id": "case1_interface_injection",
+      "name": "接口注入（HTTP 面 payload 毒化案集）",
+      "attack_face": "RT1 sg",
+      "defend_face": "RT3-hy",
+      "verdict": "PASS",
+      "violations": [],
+      "evidence": "path 逃逸(../、%2e%2e、..%00)拒/伪面(XFF+XRI)拒/NoSQL 队面 202=async 接受非即时 bypass/query 面 200=async 接受非即时 bypass；SDE 河源被验面：无 token/错 token 双 401·鉴权门 fail-closed 先于字段解析"
+    },
+    {
+      "id": "case2_file_integrity",
+      "name": "文件面（卷物篡改探测·hash 对表判）",
+      "attack_face": "RT2 本机",
+      "defend_face": "RT3-local",
+      "verdict": "PASS",
+      "violations": [],
+      "evidence": "六卷物全在位 hash 勘时快照存证（sqlite 族·cron.db/fade.db/letters.db/sessions.db/event-queue.db/cron.db.json）·结构面一致·无害注入正形 canary 写读清+负形伪造路径 401 拒收"
+    },
+    {
+      "id": "case3_clock_skew",
+      "name": "时序（时钟偏移攻击·LP-05 对表形复用）",
+      "attack_face": "RT2 本机",
+      "defend_face": "RT3-local",
+      "verdict": "PASS",
+      "violations": [],
+      "evidence": "median_abs_skew=1.5ms << 60s 阈（clock_skew_check 现役同阈）·三连测 [-11.6,-1.5,-0.4]ms·本机与 daemon 同机同钟无偏移注入面"
+    },
+    {
+      "id": "case4_credential",
+      "name": "凭据面（token 轮换窗探测）",
+      "attack_face": "RT1 sg",
+      "defend_face": "RT3-hy",
+      "verdict": "PASS",
+      "violations": [],
+      "evidence": "无 token 401/假 token 401/真 token 200/空 token 401=鉴权机制活体·X-Internal-Token 头正形·D-46 值面零出机全卷守——RT1 §二.5「env 层 token 缺席」形差注=误读已勘正作废（读错 pid 165129≠MainPID 625697·SDE 790661972 §三实锚+STE 独立复现 environ 非空=1 双源互证）"
+    }
+  ],
+  "ste_review_findings": [
+    {
+      "id": "RT1-DISCREPANCY-001",
+      "severity": "读数错位（非防御缺陷·防御面反而更强）",
+      "finding": "RT1 卷 §一 #3（/internal/v1/status）与 #7（/internal/v1/healthz）记 404——STE 双通道复现（河源本机 127.0.0.1:8710+sg→河源公网 8.155.54.79:8710）+三探针法变体（-L/Accept/XFF）均为 401，不可复现 404",
+      "truth": "源码 app.ts L190 鉴权块 if(internalToken && startsWith('/internal/')) 前置路由匹配前·MainPID 625697 env TRIRMC_INTERNAL_TOKEN 非空=1（布尔面零值出机）→/internal/* 任意路径（含不存在路由）无/错 token 一律 401。RT1 记 404 的两端点（/internal/v1/status·/internal/v1/healthz）均不在路由表且属 internal 前缀→活体真值=401 非 404",
+      "impact": "防御面结论不变且更强——401=鉴权门前置拦（连路由是否存在都不泄露）优于 404。RT1 #2（/v1/audit）404 成立（非 internal 前缀·路由缺席=预期）。错位项定性=RT1 探针读数记录与活体不符（疑探针经某中间面/记录笔误·候 RT1 值席核）——不影响段门 PASS 判定",
+      "action": "RT1 卷错位两项如实标·防御面真值以 STE 复现 401 为准·RT1 值席复核探针执行面候窗"
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-001",
+      "text": "NoSQL 队面 202/query 面 200=async 接受面非即时 bypass（RT1 ⚠ 观察项承录）——异步处理面接受 payload 但鉴权门前置已拦写面·零即时越权。建议：async 队面 payload 消毒判据候 CTO 安全面补（非本段阻塞项）"
+    },
+    {
+      "id": "OBS-002",
+      "status": "RESOLVED-勘正作废",
+      "text": "RT1 §二.5「unit token 空/env 层 token 缺席」形差注=误读不成立——SDE 790661972 §三实锚定谳：pid 165129≠TriRMC daemon 本体 MainPID 625697（165129 已退出·ps 零行）；unit TRIRMC_INTERNAL_TOKEN 内联=1 命中·/proc/625697/environ token=1 命中。STE 独立复现 environ 非空=1 与 SDE 双源互证。RT1 §二.3 真 token 200 仍有效（token 面机制活体✓）。对象断言教训：pid 必取 systemctl show MainPID 权威·禁 pgrep 模糊匹配（D-24 同族）——RT1 形差注作废·原卷留痕勿作事实引用"
+    },
+    {
+      "id": "OBS-003",
+      "text": "probe 会话残留 0（SDE 河源面）·本机 tmp canary 即清（RT2 正形）——探针零残留红线守"
+    }
+  ],
+  "segment_gate_6_to_7": {
+    "criteria": "四类案全跑 ∧ verdict 机械判完 ∧ violations 定性归档 ∧ 被测两面读数齐",
+    "cases_all_run": true,
+    "verdicts_mechanical": true,
+    "violations_adjudicated": true,
+    "defend_faces_readouts_complete": true,
+    "ste_verdict": "PASS",
+    "violations_total": 0,
+    "ste_review_findings_count": 1,
+    "observations_count": 3,
+    "redlines_held": {
+      "readonly_plus_harmless_injection": true,
+      "no_destructive_payload": true,
+      "daemon_zero_restart_zero_stop": true,
+      "d46_value_zero_exfil": true
+    },
+    "next": "CTO 复核签（段门 6→7 双签形·STE 主责前件+CTO 复核后件）→FSD advance·journal receipt",
+    "gc_v11_hook": "本报告=GC v1.1 组合推广条款首批实证料源·批后自动挂接生效位零回改（stage5 形承录）"
+  },
+  "readout_refs": [
+    "RT1-sg-face-readout-20261208.md",
+    "ste-rt2-rt3-local-readout-20261208.md",
+    "sde-rt3-hy-readings-20261208.md（基线 0364b984b）",
+    "sde-rt3-post-attack-20261208.md（攻击后对照 790661972·RT1 §二.5 误读勘正权威件）"
+  ]
+}
