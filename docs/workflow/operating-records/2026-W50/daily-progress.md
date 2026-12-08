@@ -1048,3 +1048,9 @@
   - c027f9356 docs(bod): §一七九——夜断链勘定(DESIGNING零推进5.5h)+BOD盯守失职自录+CTO面直发拉起 @bod
   - f1c537038 docs(ledger): 台账 2537——巡检 tick·夜班静默照
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:10 +08：自上次进度提交 6c5e772ac 后新增 4 条 commit：
+  - 3c3c3e8e9 Merge sg-server/dev (board sync 2026-12-08 08:06)
+  - d9521f655 docs(bod): §一八〇——★007 stage2→3过门(双签双断言·5分钟走完DESIGNING) @bod
+  - 0be630ca0 docs(cos): v12汇录补记——007段机2→3推进毕DESIGNING(三件落卷R1-R9定稿/兼容清单/入册落位+九面矩阵+R8机器消费面六面实锚heyuan8710在役·DP-021 stage流转批处理承)
+  - fc22b3169 docs(dem007): DESIGNING段设计文档(CTO主导·九面矩阵+R8 codegraph清单六面实锚·030契约v1形)+段机2→3推进(门断言PRD签+test_set_ref双件·signer=CPO签+CTO DESIGNING门复核·ipd_receipt 2→3 journal)
+- registry：未知版本；今日 registry 提交无变化
