@@ -1,0 +1,22 @@
+{
+  "sourceOfTruth": "R8 manifest 正式补录版（DEM-007 stage4 CODING·m-fsd 日班冲刺 2026-12-08·六路径 sha 现勘补录——判据4 核对器喂入面）",
+  "derivedFrom": "r8-manifest-scaffold-20261208.json（凌晨班底稿）+cto-designing-design-doc-20261208.md §三（六路径清单）",
+  "attestationNote": "sha256_16 全部实体机现勘（重勘窗 T0=2026-12-08T12:05:25+0800→T1=12:05:32+0800·date 原值锚·只读 ssh·非推定）——核对形=sg face 段经 anchors 工具 r8_manifest_check 真跑（sg TriCompany 检出含 a394987）；heyuan face 段 shell sha256sum 等价核对（heyuan TriCompany 检出旧版零 anchors 工具·如实注核对形差异）",
+  "correctionNotes": [
+    "勘正①：设计文档 §三 第2面 fade_runs checkpoint 列——现势实体=mc-store.sqlite（data/mc-store.sqlite·env.ts mcDbPath L64 实锚）；sqlite3 缺失零活体 schema 抽取→R8 基线取 schema 载体源码 /srv/fleet/TriRMC/src/comm/mc-store.ts 整文件 hash（schema 变更必动载体·基线有效形）",
+    "勘正②：设计文档 §三 第6面 duty-env/duty-runner.sh——三机（本地/sg/heyuan）/srv/fleet 四层 find+grep 零实体命中·实体未勘得·零造值不编 sha·候 CTO 设计面勘正后再补录（本面暂不具核对力）",
+    "勘正③：jobs.json 活体面定性——E2E 复跑真捕短窗 sha 漂移（首勘值=acb35c1888152f86〔12:02 face 段件生成窗前·mtime 锚〕→12:05:32 重勘=a42604e604ed9cf3〔T1 原值〕·cron scheduler 活写设计内行为）——活体运行时面 R8 铁律对象=路径存在性+结构面（top 三键 $schema/jobs/version+job 九键形）·sha 值降格=勘时快照非对表基线"
+  ],
+  "paths": [
+    { "face": "sg-code", "name": "chain-journal-anchor形", "source_path": "/srv/fleet/TriRMC/src/fade001/chain_runner.ts", "sha256_16": "aa0890c3d8a9fc45", "attested_at": "2026-12-08T12:05:25+0800—T1 12:05:32+0800 重勘窗" },
+    { "face": "sg-code", "name": "sink-consumer-storePath形", "source_path": "/srv/fleet/TriRMC/src/config/sink-consumer.ts", "sha256_16": "30b54cad8873adb3", "attested_at": "2026-12-08T12:05:25+0800—T1 12:05:32+0800 重勘窗" },
+    { "face": "heyuan-runtime", "name": "jobs.json-payload形", "source_path": "/srv/fleet/TriRMC/data/cron/jobs.json", "sha256_16": "a42604e604ed9cf3", "attested_at": "2026-12-08T12:05:25+0800—T1 12:05:32+0800 重勘窗", "liveness": "volatile", "baseline_face": "path-exists + structure", "structure_snapshot": { "top_keys": ["$schema", "jobs", "version"], "jobs_container": "dict", "job_count": 7, "job_keys": ["createdAtMs", "enabled", "id", "name", "payload", "schedule", "staggerMs", "state", "updatedAtMs"] }, "snapshot_note": "sha=勘时快照（活写漂移实证：首勘值 acb35c1888152f86〔12:02 face 段件生成窗前〕→12:05:32 重勘 a42604e604ed9cf3〔T1 原值〕·本卷快照取重勘值）·抽检判=路径在位+结构面一致·payload 含 cron command/token 值面（D-46）值面零出机" },
+    { "face": "heyuan-runtime", "name": "fade_runs-checkpoint列（载体）", "source_path": "/srv/fleet/TriRMC/src/comm/mc-store.ts", "sha256_16": "c82091b89517db94", "attested_at": "2026-12-08T12:05:25+0800—T1 12:05:32+0800 重勘窗", "note": "勘正①载体基线形" },
+    { "face": "heyuan-runtime", "name": "jobs.json-storePath投影", "source_path": "heyuan:8710 /healthz 投影值", "sha256_16": null, "attested_at": "2026-12-08T12:05:25+0800—T1 12:05:32+0800 重勘窗", "projection_attested": "storePath=/srv/fleet/TriRMC/data/cron/jobs.json（现读·与第3条同实体路径·mcLedger=ok）", "note": "投影面=值形存证非文件 hash·零 sha 核对面" },
+    { "face": "heyuan-runtime", "name": "duty-runner挂载", "source_path": "heyuan:duty-env/duty-runner.sh", "sha256_16": null, "attested_at": "2026-12-08T12:05:25+0800—T1 12:05:32+0800 重勘窗", "note": "勘正②·实体未勘得·候 CTO 设计面勘正·本条零核对力" }
+  ],
+  "check_plan": {
+    "sg_face": "scp manifest→sg 机·python3 runtime/cognition/naming_rules_anchors.py r8_manifest_check（ TriCompany 检出 a394987 在位）·2 条全检",
+    "heyuan_face": "scp manifest→heyuan·shell sha256sum 等价核对（旧版检出零工具·如实注）·可核 2 条（第3/4条）+投影值存证+第6条挂起"
+  }
+}
