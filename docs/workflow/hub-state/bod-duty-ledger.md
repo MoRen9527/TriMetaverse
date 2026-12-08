@@ -1520,3 +1520,11 @@
 - 双落闭合：变更笔 CHO a0ae4d1（11:40:15）+入册笔 CAO 902d9a8（11:41:43）——**同窗双落纪律首用成立**。roster v1.2.2 现役（headcount 14 恒定·instances[] 候 CC4 对账活体探笔补）。落地三件全闭（③接口冻结候批 3）。
 - 全链时戳：CEO 11:38 开窗→11:41:43 闭合=3 分半钟走完拟稿→定谳→变更→入册。
 
+
+### §二〇五 · 继位拍首弹·cron 根因勘定+SDE 修令（2026-12-08 11:46 @bod）
+
+- **TCOS 继位拍首弹成立**（tcos-liveness-wake 11:46·consecutiveFailures=37 越旧线 36）——旧拍退役继位无缝（同族同形）。
+- **根因勘定**（trimc-run.log 活体）：连败元凶=job oprec-sync-fade011 的 git push 直推遇**非 FF 被拒**——每调度一次失败一次+1=37 连败即此累计；better-sqlite3 模块告警=boot recovery 另案不挡运行。**CEO 11:37 判读证实**：机制问题（push 无 fetch/merge 处理）须改 cron 本身。
+- **SDE 修令已发**（m-duty-sde）：job 命令改 fetch+merge（冲突停报不硬推）或 rebase 推·失败降级重试勿连败——验=consecutiveFailures 归零+下三拍稳定。
+- CTO 面三候件未含 cron 项（09:24 令排队中）——根因既明径直 SDE 执行面·CTO 免重复。
+
