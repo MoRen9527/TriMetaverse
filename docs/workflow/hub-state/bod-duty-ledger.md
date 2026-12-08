@@ -1480,3 +1480,9 @@
 - 验锚毕：①TC 6dc11d4=handoff-governance §8 增补候选第 8 条（1 行·T1/T2 验收单必含 roster diff 或零改动判定·无锚退 ready-for-acceptance）②TMV 49ddc7061=roster v1.2.2 实例字段拟稿卷（57 行·instances[]/mutualCover camelCase+seatId 外键+headcount 恒定 schema 化·roster.json 本体零动候 D-73 铸窗）。
 - BOD 判读：两件均低风险可逆（①=验收单加一行门 ②=纯拟稿卷不动本体）·与 CB10 已批向一致——照正身修订程式呈批 CEO。候 CEO 批后 CHO 笔落转正身。
 
+
+### §一九九 · CEO 11:21 批 CHO 双稿+机械拍原理答（2026-12-08 11:21 @bod）
+
+- CHO 双稿批令流转 m-cos→CHO：①§8 roster 对表锚转正身即日生效（候批标注撤）②v1.2.2 拟稿卷认可·本体仍候 D-73 铸窗。
+- 机械拍原理呈报留档：现役版=007 树专用（非通用）；原理=git log -1 树目录尾 commit epoch+journal mtime 取 max·stall>1800s 翻转叫；cron 线=healthz consecutiveFailures>36 翻转叫（≤30 归零）；链=schtasks 5min→vbs 隐藏窗→ps1 双查→触发即 spawn headless claude -p -n chain-watch-wake（**每次新 uuid·同名不同会话**·单发 SendMessage 进 bod 收件箱即退）·state.json 翻转旗防重燃。通用化=批 2 CB11 拍原语+CB14 多目标注册表（挂册即拍）。
+
