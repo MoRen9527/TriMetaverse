@@ -7836,3 +7836,4 @@ leet\TriMMC\docker\.env（fade-daily-sweep.mjs:42）。根因=本机 cron 指向
 2609 · 巡检 tick（16:55·UTC 2026-12-08T08:55:56Z）——停工窗内静默照：TMV 顶 16:40 watcher；sg TC 顶 55b9aa2 静；窗剩 1h5m。判静默。
 2610 · 巡检 tick（17:36·UTC 2026-12-08T09:36:12Z）——停工窗内静默照：TMV 顶 17:00 watcher；sg TC 顶 55b9aa2 静；窗剩 24min（18:00 闭）；闭窗待续清单照（007 stage5 VERIFY 段/TriMMC 改造收尾读数/CC5 影子续档）。判静默。
 2611 · 巡检 tick（17:55·UTC 2026-12-08T09:55:57Z）——停工窗尾静默照：TMV 顶 17:40 watcher；sg TC 顶 55b9aa2 静；窗剩 5min（18:00 闭·闭窗后 LP-01 静默窗守卫失效→链警恢复 active·007 stage5 checkpoint 挂起态候解除令续推）。判静默。
+2612 · 巡检 tick（18:15·UTC 2026-12-08T10:15:59Z）——**停工窗 14:00-18:00 闭窗**（TMV 顶 18:00 watcher）；LP-01 静默窗守卫失效→链警恢复 active（007 stall 假红照 2596 豁免形=checkpoint 挂起态·免催）；TriMMC 机制级改造收尾读数候 m-duty-cto（BOD 通道）；007 stage5 checkpoint 解除令候 BOD/CEO；CC5 影子观测照跑（窗内零事故·读数续档）。判静默。
