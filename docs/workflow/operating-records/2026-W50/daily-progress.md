@@ -1345,3 +1345,10 @@
   - bb87db33b Merge remote-tracking branch 'sg-server/dev' into dev
   - 317cadd16 docs(ledger): 台账 2649——CTO 三裁转达 FSD·A 形执行·切换窗前三零
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:40 +08：自上次进度提交 5a816ad12 后新增 5 条 commit：
+  - e27e0e550 docs(bod): §二四三——★★TCOS迁移一期毕四锚4/4绿(21:36生效22:32收官·跨机首跑PASS) @bod
+  - 738c877f4 docs(ledger): 台账 2651——TM 链全毕四锚 4/4 绿·TM6 收口·CC5 影子重计启动
+  - 7fca42c75 docs(dem030): TM5 切换窗执行卷——TriRMC claude 形切换毕（drop-in EXEC_MODE+restart 三断言全绿 pid 625697）+claude 2.1.337 落 HY+probe v2 跨机全链首跑 PASS（7768ms 真活 vs 502 时 458ms）——四锚 4/4 绿=TM6 收口位达
+  - 3823bc68c Merge sg-server/dev (board sync 2026-12-08 22:3x)
+  - cad41bc40 docs(bod): §二四二——kimi key实测通·接入点勘正api.kimi.ai/coding·txt已修 @bod
+- registry：未知版本；今日 registry 提交无变化
