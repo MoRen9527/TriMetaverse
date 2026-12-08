@@ -1598,3 +1598,9 @@
 - CEO 指出 beginner-guide §一 OS 定位句缺「有谁」——CB13 roster 今晨已落地，口径扩为五问=**有谁（花名册）/活从哪来/派给谁/干到哪/有没有超时**。RDT 已派（beginner+product 同口径+全文残留扫）。
 - 同刻 CEO /model 切 deepseek-flash[1M]（本会话 DS 轨）——DS 面 MCP 禁令自律生效（scripts/ops-local/scrub-mcp-blocks.py 修复配方在案·本会话历史无 mcp 块自查）。
 
+
+### §二一七 · 五问口径修正交付（2026-12-08 14:1x @bod）
+
+- TriCompany ce1f678（2 files +2/−2·推 sg 顶验）：beginner §一 四问→五问（有谁（花名册）补首位）+product §一 六职能口径补五问大白话映射（含 roster v1.2.2+禁盲派死席实锚）；残留 grep 仅两处均带「有谁」·code-map state-ledger 句非定位口径未动（RDT 如实标注候裁可选）。
+- 本地 TriCompany 已同步。
+
