@@ -1,0 +1,94 @@
+{
+  "tree_id": "20261209-007-stage8-deployment",
+  "parent_charter": "DEM-007 stage8 DEPLOYMENT 段令（段令 prep=cto-stage8-segment-order-prep-20261209.md e403934d8·CI 落位窗+部署真链路+回滚锚真演+ASSURANCE 三真）——stage7 段门已终收口（销账毕·BOD §二六九 f7e1a81f2）·开工窗双前置（①TCOS 移植毕✓②CI 触发窗 CEO 保留面批在办）·拆树先行真触发件候窗批",
+  "week": "2026-W50",
+  "face": "双 face 分支（m-face=sg 部署主面 / r-face=河源+本地承接面+本机副面）",
+  "dispatch_channel": "COS 本地投递+经 BOD 转 sg face（BOD 唯一通道·跨面纪律承录）",
+  "items": [
+    {
+      "id": "DP0",
+      "title": "yml 落位预备件（QA1 实锚承接·build-tricade.yml 现缺）：yml 草案在档+触发窗预检清单+落位仓定位（TriCade 面候 SDE 定位）——前置就绪态·不预触发",
+      "target": "yml 草案+预检清单+落位仓定位卷",
+      "owner_seat": "m-sde（落位仓定位）+TriMMC 值席（草案在档）",
+      "verify": "yml 草案在档+预检清单齐（tag 窗批后真触发步骤形）+落位仓定位锚——零真触发断言",
+      "rollback": "撤草案（零不可逆）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候投递拾取（先行件·不依赖窗批）",
+      "status_updated_at": "2026-12-09T01:59:04+0800"
+    },
+    {
+      "id": "DP1",
+      "title": "CI 触发执行窗（CEO 保留面批后·tag push→build 流水线监督→Release 产物回收→绿读数回收）——**候双前置毕（①移植毕✓②触发窗批）·不预触发**",
+      "target": "CI 真触发读数（MSI/ZIP+Release 产物+绿读数回收）",
+      "owner_seat": "TriMMC 值席（sg）",
+      "verify": "真触发=CEO 批锚在+流水线监督读数+Release 产物在位+install 脚本可执行——批锚缺=零触发（fail-closed）",
+      "rollback": "Release 撤回（批后可回）",
+      "depends": ["DP0"],
+      "status": "pending",
+      "status_evidence": "候 DP0+触发窗批（CEO 保留面·COS+CTO 联签在办）",
+      "status_updated_at": "2026-12-09T01:59:04+0800"
+    },
+    {
+      "id": "DP2",
+      "title": "install 真跑监督+verify 稳定性启动（install-tricade.ps1 统一脚本形·TriRLC 面·verify-trilc 24h 形短窗快验先行）+部署真链路隔离形探针位（AAT-2 验收件不进生产位·现役零扰断言并行）——本机（r-face·副面）",
+      "target": "install 真跑读数+verify 启动+隔离形探针位读数",
+      "owner_seat": "TriMLC 值席（本机）",
+      "verify": "install→部署→探活→verify 真链路读数（真 reload boot 链第四型案形承录）+隔离形断言（探针位·生产位零触碰）",
+      "rollback": "探针位回退（隔离形零扰）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候投递拾取（先行件）",
+      "status_updated_at": "2026-12-09T01:59:04+0800"
+    },
+    {
+      "id": "DP3",
+      "title": "部署后探活+回滚锚存证（TriRMC 河源+TriRLC 本机·8710/8711 健康面+data 完整性+回滚锚前镜像存证〔revert commit+前镜像目录·部署前快照形〕）",
+      "target": "两面探活读数+回滚锚前镜像存证",
+      "owner_seat": "TriRMC（河源）+TriRLC（本机）",
+      "verify": "两面健康读数齐+data 完整性+前镜像存证在（回滚锚完整性=真演前提）+daemon 零重启零停机断言",
+      "rollback": "N/A（存证件）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候投递拾取（先行件）",
+      "status_updated_at": "2026-12-09T01:59:04+0800"
+    },
+    {
+      "id": "DP4",
+      "title": "真回滚演练（前镜像→回滚→探活复元全周期·隔离形探针位）+ASSURANCE 三真聚合（CI+部署+回滚三读数评分·v1.1 候生效正身锚对形先行）——依赖 DP0-DP3 收卷",
+      "target": "真回滚演练读数+ASSURANCE 聚合卷+deploy-report.json",
+      "owner_seat": "m-ste（演练判定）+m-cto（聚合复核）",
+      "verify": "回滚全周期 PASS（探针位隔离形）+ASSURANCE 聚合在案（v1.1 铸时对表·候裁未批对形先行）",
+      "rollback": "演练位复元（隔离形）",
+      "depends": ["DP0", "DP2", "DP3"],
+      "status": "pending",
+      "status_evidence": "候 DP0/DP2/DP3 收卷（依赖即门槛）",
+      "status_updated_at": "2026-12-09T01:59:04+0800"
+    },
+    {
+      "id": "DP5",
+      "title": "段门 8→9 双签（STE 主责部署验证面+回滚演练判定+CTO 复核部署质量+回滚锚完整性+ASSURANCE 聚合）+journal receipt",
+      "target": "段门 8→9 双签+journal receipt",
+      "owner_seat": "m-ste（主责）+m-cto（复核）",
+      "verify": "四判据读数齐（CI 前置就绪态+真链路 PASS+回滚真演 PASS+ASSURANCE 聚合在案）——段门双签毕",
+      "rollback": "N/A",
+      "depends": ["DP1", "DP4"],
+      "status": "pending",
+      "status_evidence": "候 DP1+DP4 全毕（依赖即门槛）",
+      "status_updated_at": "2026-12-09T01:59:04+0800"
+    }
+  ],
+  "owner_seat": "TriMMC 值席（DP0 草案/DP1 触发·sg）/ TriMLC 值席（DP2·本机）/ TriRMC+TriRLC（DP3·承接两面）/ m-sde（DP0 落位仓）/ m-ste+m-cto（DP4/DP5 段门）",
+  "executor_domain": "双 face 分支（m-face=sg·r-face=河源+本机）",
+  "deps": "先行件 DP0/DP2/DP3 并行即派（不依赖窗批）→DP1 依赖 DP0+触发窗批（CEO 保留面·fail-closed 不预触发）→DP4 依赖 DP0/DP2/DP3→DP5 依赖 DP1+DP4；红线=不预触发（CEO 保留面批后 tag 窗）/隔离形（探针位·AAT-2 不进生产位·现役零扰）/D-46 值面零出机/BOD 唯一通道（跨面）/D-39 不随迁（段门双签=STE+CTO）/禁双树同工（D-27 v10 canonical）",
+  "sla": "不排窗·先行件即派真触发候窗批·每 face 收卷 node-status 即更",
+  "dispensed_items": [],
+  "created_by": "m-coo（D-27 拆树·007 stage8 DEPLOYMENT·COS 交单·拆树先行形）",
+  "created_at": "2026-12-09T01:59:04+0800（date 现查原值）",
+  "authorization": {
+    "cos_by": "COS（007 stage8 拆树请办·CTO prep 齐·拆树不依赖窗批先行）",
+    "coo_countersign": "COO·已签·本树即 stage8 DEPLOYMENT 派工令（D-27 v4·COS+COO 联署）",
+    "authorized_at": "2026-12-09T01:59:04+0800（date 现查原值·写前现查）",
+    "order_ref": "段令 prep e403934d8（CTO 四象限+四判据草案+段门双签+风险四族预划）·stage7 终收口 f7e1a81f2"
+  }
+}
