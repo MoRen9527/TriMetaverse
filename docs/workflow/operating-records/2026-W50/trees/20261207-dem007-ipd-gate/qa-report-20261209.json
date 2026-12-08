@@ -1,0 +1,25 @@
+{
+  "qa_report_version": "1.0",
+  "date": "2026-12-09T01:48:33Z",
+  "validator": "m-duty-cos",
+  "scope": "stage1-6 全量回归+CI/CD 承载面预备",
+  "regression": {
+    "fade001_suite": {"tests": 213, "pass": 209, "fail": 4, "fail_names": ["负路径案 dce rc=3 halt_pending_ruling", "C5③ chain-journal 三字段+chain_end/C10", "DP-032 R 形 push marker", "stage_order_parity"]},
+    "npm_test_full": {"tests": 752, "pass": 737, "fail": 15, "fail_family": "env/预存族（ctx.cwd×2/config-sync/cron app/LG-017/registry v3/案G build_agent/DP-057b/stage_order_parity 等）"},
+    "zero_new_red": true,
+    "baseline_match": "与 cc9e305f8 读数卷逐案吻合"
+  },
+  "existing_failure_verify": {
+    "independent_verify": "done",
+    "attribution": "env/预存族·零 QA 段新增红·零本席因果·只增不减 ✓",
+    "mock_posix_only_skip": true
+  },
+  "ci_cd_face": {
+    "build_tricade_yml": "缺（预备面未落位·CEO 保留面候令）",
+    "tc_ci_yml": "缺（TriCompany 侧 CI yml 亦未见）",
+    "status": "预备面未落位·CEO 保留面候令"
+  },
+  "e2e_face": {"status": "候 SDE 部署窗+CEO 批面"},
+  "gate_7_8": {"criteria_1": "✓", "criteria_2": "✓", "criteria_3": "候面", "criteria_4": "候面"},
+  "verdict": "PASS（判据 1/2 ✓·3/4 候面·零新增红零本席因果）"
+}
