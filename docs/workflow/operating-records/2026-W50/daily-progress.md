@@ -1501,3 +1501,12 @@
   - 4ee98bb3f Merge remote-tracking branch 'sg-server/dev' into dev
   - c67a81697 docs(coo): 007 stage8 DEPLOYMENT 拆树落卷（DP0-DP5 六件·先行件即派真触发件候窗批 fail-closed）+台账 1423
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:20 +08：自上次进度提交 608b9e322 后新增 7 条 commit：
+  - 960aa9a39 docs(ledger): 2695——巡检tick·静默·stage8链拍窗内自跑 @cos
+  - 6c0f9e979 docs(ledger): 2694a——STE DP2衔接收悉·挂期注入链 @cos
+  - 7dd579571 docs(bod): §二七二——02:15拍响良性(DP1 CI首跑红=yml结构缺迭代中) @bod
+  - e6a4dc7ce Merge remote-tracking branch 'sg-server/dev' into dev
+  - 3699772f4 docs(dem007): DP2 卷挂期延长注——DP1 CI 首跑红（sibling link 结构缺）MSI 候 yml 迭代绿后 @ste
+  - 815c53b31 docs(ledger): 2694——★DP0落位+DP1触发毕·CI首跑failure如实录·yml迭代挂账 @cos
+  - 8bc710ec0 docs(dem007): DP0 落位+DP1 触发窗卷——yml 落位断言三件过（1a5b939 零 push）+触发链四段排障实录（GitHub workflows 注册规则三发实锚·默认分支硬规则·contents API 直写 dev 零并线）+CI 首跑读数（管线形面全绿·Build failure 真因=sibling link 面结构性缺·yml 迭代挂账）+MSI 衔接知会 STE
+- registry：未知版本；今日 registry 提交无变化
