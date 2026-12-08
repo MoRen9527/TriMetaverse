@@ -1428,3 +1428,19 @@
   - 89b1d61c7 docs(ledger): 2665-2666——CEO 00:48 恢复令收讫+13席恢复令广播毕+COO自查补回 @cos
   - 969aac80c docs(cfo): kimi 5h 窗预算解算——触限窗实测 106.1M/1h47m·5h=速率阀（binding·7d 经阀不可触底）·分流建议 <50M/5h 留余量·电源告警转达+COS 自查补回
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:20 +08：自上次进度提交 70a30f020 后新增 14 条 commit：
+  - c0137f452 docs(ledger): 2676——stage7 CTO复核签PASS·CI挂起态收口裁·候QA1 @cos
+  - fc5f5c2bf docs(bod): §二六三——QA1催办2h无卷·转DS/sg轨指示 @bod
+  - 57a0bd3fe docs(ledger): 2675——巡检tick+stage7本机面毕派CTO复核+TriRMC分叉留痕+CPO入册毕 @cos
+  - b399f7a11 docs(dem007): stage7 QA2/QA3 本机面读数卷+qa-report.json 聚合——三判据 PASS+CI 承载候窗挂起 @ste
+  - a57cfdbde docs(bod): §二六二——01:15拍响良性(换轨窗roster入册赶毕) @bod
+  - fe5765d9f docs(cpo): roster-registry CPO 入册笔——产品面三件随册（四型判据/三账形/八字段采纳率 100%）·与 CHO 同窗纪律·GLM 断前轻量窗完成
+  - 01cea6183 docs(ledger): 2674——W99 ACK续收8/12 @cos
+  - a700bef09 docs(bod): §二六一——W99加急·预警广播+kimi 5h预算106M速率阀 @bod
+  - 609ac3867 docs(ledger): 2673——W99预警广播毕+呈BOD+ACK汇录6席 @cos
+  - d4a50f8c3 docs(ledger): 2672——CFO恢复态+kimi5h预算解算+GLM W99加急97% @cos
+  - f26bc4242 docs(bod): §二六零——恢复汇总13/13零断链·cron重排窗再呈候一字 @bod
+  - f8d2b8899 docs(ledger): 2671——00:48恢复令闭环毕·汇总呈BOD @cos
+  - 0b5af18f0 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 7edb3cd2c docs(ledger): 2670——恢复态回执12/13·CAO roster澄清+SDE r-face读数齐 @cos
+- registry：未知版本；今日 registry 提交无变化
