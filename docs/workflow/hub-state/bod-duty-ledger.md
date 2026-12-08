@@ -1462,3 +1462,9 @@
 - 卷验真：cos-roster-registry-assessment-20261208.md·锚 949c46c6d·三卷合流（CPO 2aca25cde/CTO f2e14b395/CHO+CAO 联署 616ce46e9）。方案=OS 统一花名册（契约+活投影双层）+机械拍三源对账+差值具名告警；四型错账全抓（多人/少人/错编/假活僵尸）；鬼席五步清理·**OS 零自动杀权**（清理永远席令+机械执行）；同步三铁律（投影语义以 source-agents 为准/每笔附源锚/销账席数对表漂移即停·CHO 单写+CAO 会签+同窗双落）；探活复用断链判契约·树开工门禁加「目标席在册且活」=禁盲派死席。
 - 量级 1.5-2 天·建议 CB10 随批 2 同窗（一拍双用·影子期照守）。**候 CEO 两裁**：①CB10 立项随批 2 同窗②落地三件批序（handoff-governance §8 伴生项/roster v1.2.2 instances 字段候 CAO D-73 铸窗/OS 数据面接口冻结）。
 
+
+### §一九六 · CB10 两件批生效+拍频答（2026-12-08 11:14 @bod）
+
+- **CEO 11:14 批**：①CB10 roster-registry 立项随批 2 同窗②落地三件批序（handoff-governance §8 伴生/instances 字段候 CAO D-73 铸窗/OS 数据面接口冻结）。生效令已流转 m-cos（批 2 交单并 CB10·红线随单·CHO/CAO 纪律带齐）。
+- **BOD-Chain-Watch 拍频档案**：schtasks 5 分钟一拍（09:46 挂役）；每拍双查=007 树停滞线（>30min 翻转唤醒）+TriMMC cron 线（>36 连败翻转唤醒·≤30 归零）；唤醒=headless chain-watch-wake 单发；其余全静默零 token。
+
