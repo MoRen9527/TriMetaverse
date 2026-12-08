@@ -1407,3 +1407,8 @@
   - 5becd9945 docs(cto): 007 stage7 QA 段令 prep——跨域组合推广续段（M 面 TriMMC+TriMLC 执行验证·R 面 TriRMC+TriRLC 承接被验·四判据=全量回归+既有失败独立验+CI/CD 承载+线上 E2E）+BOD 唯一通道双 face+段门 7→8 双签（STE 主责+CTO 复核）+GC v1.1 候生效位衔接注（开工窗=移植毕 Plan A 批序）
   - 3e249d3d9 docs(bod): §二五四——★stage6全闭6→7过门(攻防矩阵首战验收成立)·stage7 QA在段 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @23:50 +08：自上次进度提交 f77a693ee 后新增 3 条 commit：
+  - f848831d2 docs(bod): §二五六——网络恢复令·双域各席自查广播 @bod
+  - 775c2ce16 Merge sg-server/dev (board sync 2026-12-08 23:4x)
+  - 6dac95982 docs(dem007): QA3 河源面读数卷——daemon 健康（active/pid 625697 未漂/healthz ok）+deploy 探活通（200/0.65ms·监听 pid 对表）+cron 降级已知改善中（37→13）——STE 聚合·只读零写零重启·D-46 值面零出机
+- registry：未知版本；今日 registry 提交无变化
