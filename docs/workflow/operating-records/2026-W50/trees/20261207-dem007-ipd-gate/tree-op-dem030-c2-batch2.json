@@ -1,0 +1,82 @@
+{
+  "tree_id": "20261208-dem030-c2-batch2-tickunify",
+  "parent_charter": "DEM-030 C 档批 2（CEO 11:14 批①CB10 随批 2 同窗②落地三件批序·BOD 转·评估卷 949c46c6d）——拍面统一（§C-八 批 2·CTO 量级 1-2 天）+CB10 roster-registry 伴生（一拍双用形）",
+  "week": "2026-W50",
+  "face": "本地（本机宿主级 schtask+TC 契约件·SDE 施工面）",
+  "dispatch_channel": "本地 COS→m-sde/m-cos（SendMessage 直达·四件并行）",
+  "items": [
+    {
+      "id": "CC1",
+      "title": "CB10/CB13 roster 契约件+活投影落位（roster-registry.contract.json·N1 同形·CHO/CAO 联合卷 §R-一 schema 照录）+活投影 src/os/state/roster.jsonl 落位形（数据写=CHO 单写·OS 零写·投影位初始由 CHO 首写）",
+      "target": "TriCompany src/os/contracts/roster-registry.contract.json+src/os/state/roster.jsonl 落位形",
+      "owner_seat": "m-cos（契约件照录自领·CHO 认）",
+      "verify": "TCOS-CONTRACT-*-V1 形+§R-一 schema 逐条照录可溯+CHO 认签+CAO 会签签+红线条款（CHO roster 单写权）入件",
+      "rollback": "删契约件与投影位（零不可逆）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候投递拾取",
+      "status_updated_at": "2026-12-08T11:15:13+0800"
+    },
+    {
+      "id": "CC2",
+      "title": "宿主级 schtask 原语复制+OS 拍面挂五判据（宪法照守：宿主级独立于一切 daemon 存活·daemon 死拍不死）——料源 cto-c-tier §1.3/§四 阶段二（CTO 料源核）",
+      "target": "本机宿主级 schtask（拍原语）+五判据挂接（落卷时距/心跳/供应商链/成本阈/时钟）",
+      "owner_seat": "m-sde（施工）·CTO 料源核",
+      "verify": "schtask 挂役+daemon 独立性断言（daemon 停拍仍走）+五判据逐条值面读数+回滚形在册（撤拍命令）",
+      "rollback": "撤拍（schtask delete·回人工态）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候投递拾取",
+      "status_updated_at": "2026-12-08T11:15:13+0800"
+    },
+    {
+      "id": "CC3",
+      "title": "五套监视收敛执行：BOD 链拍撤拍留读数（BOD 已退役挂拍动作）+静默照改造「看静默→测落卷时距」（COS 自办面）+COS 断链必报升格（判定归 OS·COS 收分诊）+quota-watch 判据入原语处置留 CFO（CFO 自办面）——SDE 主执·三席自办面随单",
+      "target": "监视面收敛落地（链拍=主监督·watcher=落卷增量·quota=CFO 域·三套分工）",
+      "owner_seat": "m-sde（主执）·BOD/COS/CFO 自办面随单",
+      "verify": "五套→三套分工落定+各改造点值面读数（静默照新形=落卷时距测量实证）+撤拍留读数档",
+      "rollback": "撤拍恢复原挂（各监视面独立可回）",
+      "depends": ["CC2"],
+      "status": "pending",
+      "status_evidence": "候 CC2 收卷（依赖即门槛·原语在位后收敛）",
+      "status_updated_at": "2026-12-08T11:15:13+0800"
+    },
+    {
+      "id": "CC4",
+      "title": "三源对账 job（sg tmux/本地 sessions/TCOS executor GET→diff 三态列报·宿主级拍承载=一拍双用）+派工前只读校验点（名在+alive 才派·与 CB7 树开工门禁伴生·消费形=COO 派工面核）",
+      "target": "三源对账 job（宿主级拍内）+只读校验点规则件",
+      "owner_seat": "m-sde（施工）·COO 消费形核",
+      "verify": "三源 diff 列报实证（三态各一例）+一拍双用断言（对账与五判据同拍零双拍）+只读校验点负路径案（名不在/alive 假=不派提示）",
+      "rollback": "job 摘除（拍原语留·对账面独立可撤）",
+      "depends": ["CC2"],
+      "status": "pending",
+      "status_evidence": "候 CC2 收卷（依赖即门槛）",
+      "status_updated_at": "2026-12-08T11:15:13+0800"
+    },
+    {
+      "id": "CC5",
+      "title": "影子期并窗核（CB9 影子期窗口内批 2 新件一并影子·三读数续对照 2488 基线+双轨对照零事故再切主）",
+      "target": "影子期登记卷增量+三读数续档",
+      "owner_seat": "m-cos（执）+m-coo（读数对表）",
+      "verify": "批 2 四件入影子窗登记+三读数续（投递成功率/拾取时延/断链检出率）+零事故观测持续",
+      "rollback": "影子期撤销（回全人工态）",
+      "depends": ["CC1", "CC2", "CC3", "CC4"],
+      "status": "pending",
+      "status_evidence": "候四件全毕（依赖即门槛）",
+      "status_updated_at": "2026-12-08T11:15:13+0800"
+    }
+  ],
+  "owner_seat": "m-cos（CC1 契约件+CC5 执）/ m-sde（CC2/CC3/CC4 施工）·CTO 料源核（CC2）·CHO 认签（CC1）·CAO 会签（CC1）·COO 消费形核（CC4）",
+  "executor_domain": "本地面（宿主级 schtask+TC 契约件·零 daemon 依赖·SDE 施工）",
+  "deps": "CC1∥CC2 并行（无依赖即连发）→CC3/CC4 依赖 CC2（原语在位）→CC5 依赖四件全毕；红线四条随单：①影子期照守（CB9 窗口内新件一并影子）②OS 零自动杀权（鬼席五步=席令+机械执行·拍面禁自带杀动作）③CHO roster 单写权+CAO 会签同窗双落④D-39 不随迁（机械拍禁出建议结论字段·只出读数）",
+  "sla": "不排窗·顺序推进（量级 1-2 天·CTO 估）·每件收卷 node-status 即更",
+  "dispensed_items": [],
+  "created_by": "m-coo（D-27 拆树·C 档批 2·COS 交单·四件形照 COS 建议核立）",
+  "created_at": "2026-12-08T11:15:13+0800（date 现查原值）",
+  "authorization": {
+    "cos_by": "COS（批 2 交单请拆树·CEO 11:14 批 CB10 生效令并入·评估卷 949c46c6d）",
+    "coo_countersign": "COO·已签·本树即批 2 派工令（D-27 v4·COS+COO 联署）",
+    "authorized_at": "2026-12-08T11:15:13+0800（date 现查原值·写前现查）",
+    "order_ref": "CEO 11:14 批（BOD 转·落地三件批序）·C 档 §C-八 批 2+roster 评估卷 §R-五 一拍双用形"
+  }
+}

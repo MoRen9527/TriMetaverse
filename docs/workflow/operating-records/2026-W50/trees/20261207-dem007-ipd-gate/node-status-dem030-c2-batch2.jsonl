@@ -1,0 +1,5 @@
+{"id": "CC1", "status": "pending", "evidence": "候投递拾取", "updated_at": "2026-12-08T11:15:13+0800", "owner": "m-cos"}
+{"id": "CC2", "status": "pending", "evidence": "候投递拾取", "updated_at": "2026-12-08T11:15:13+0800", "owner": "m-sde"}
+{"id": "CC3", "status": "pending", "evidence": "候 CC2 收卷（依赖即门槛·原语在位后收敛）", "updated_at": "2026-12-08T11:15:13+0800", "owner": "m-sde"}
+{"id": "CC4", "status": "pending", "evidence": "候 CC2 收卷（依赖即门槛）", "updated_at": "2026-12-08T11:15:13+0800", "owner": "m-sde"}
+{"id": "CC5", "status": "pending", "evidence": "候四件全毕（依赖即门槛）", "updated_at": "2026-12-08T11:15:13+0800", "owner": "m-cos/m-coo"}
