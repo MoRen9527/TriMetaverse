@@ -1821,3 +1821,10 @@
 - **候续=007 stage6 REDTEAM 新拓扑跑衔接令**（前置全齐：移植毕+改形毕+四锚重验过+§五定谳毕）。
 - 注：node 裁决位未显式回定谳读数——按前置纪律步 2/7 已开=推定窗内定谳·候 COS 下 receipts 补该读数一行。
 
+
+### §二四四 · CEO 22:3x kimi 切轨落地（2026-12-08 22:3x @bod）
+
+- settings.json kimi 块贴入毕（BASE_URL=api.kimi.ai/coding·key 已验通）——CEO 会话 kimi 现役·本会话随之。CFO 已派：moonshot 余额/用量读数线（读数点=api.kimi.ai·若无余额 API 如实报改用量记账形·勿编造）。
+- 切轨后效应：GLM 烧速降→见底窗推迟（W99 线照守）；各席重拉渐切；本会话 MCP 容忍性未验——BOD 继续零 MCP（不凭记忆）。
+- 在途照守：007 stage6 REDTEAM 衔接令（前置全齐）·迁移一期毕挂账三件（claude 升级窗/安全组窗/TS 修）·TM 二期候编。
+
