@@ -1356,3 +1356,10 @@
 - 段纪律：零合入零部署（设计段边界恪守）；叉线异常本段未复现（单线推进）。
 - 下段=FSD 实现面（030 契约 v1 形·日班 COS 驱动）——BOD 转 15-20min 宽拍继续守，日班席组现役不再有夜盲区。
 
+
+### §一八一 · COS 断链必报首触发+拍二犯自录+双令直发（2026-12-08 09:2x @bod）
+
+- **COS 例外条款首触发（09:22）**：三层静默咬住=007 journal 81min 零录+BOD 拍 76min 断+watcher 42min 停；根因候选=TriMMC 8712 cron degraded consecutiveFailures=33（BOD 活体复确认·jobCount=15·网络面全通已排除）。
+- **拍二犯自录**：§一八〇 后未重挂拍（与 §一七九 同款失职 1h 内再犯）——拍挂起改为「报完即重挂」固定动作；本轮 270s 拍已复役。结构性改法候 CEO：007 链拍照 bod-quota-watch 先例机械化（journal mtime 停滞>30min 唤醒）·本段收口后提。
+- **活体判定**：stage3 非在途（FSD pane 停「候下段令」81min）——09:2x 直发 FSD stage3 实现令（design doc R1-R9+兼容清单+九面矩阵在链·0be630ca0/fc22b3169）；cron 勘修令转 m-duty-cto（15 job 清点·可转 SDE 执·007 不中断）。COS 三问已回执（SendMessage）。
+
