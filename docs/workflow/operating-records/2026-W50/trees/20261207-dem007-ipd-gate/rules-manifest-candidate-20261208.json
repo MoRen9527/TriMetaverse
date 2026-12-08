@@ -1,0 +1,15 @@
+{
+  "sourceOfTruth": "候选 rules manifest（DEM-007 stage4 CODING·FSD 由 CAO 初稿 v0.1 §二 推导·候定稿确认面——零代定稿权·CAO 定稿卷落位后以正身覆写）",
+  "derivedFrom": "2026-W45/trees/cao-gov-standard-drafts-20261108/naming-rules-draft-v0.1.md §二（R1-R9 初稿形·评审前可改）",
+  "candidateNote": "regex=初稿文字形的机械投影（候 CAO 定稿确认/勘形）——本 manifest 仅供锚工具 feed 演练与命中率预检·非定稿形",
+  "R1": {"regex": "^[a-z0-9][a-z0-9-]*(\\.[a-z0-9]+)?$", "note": "小写 kebab-case·禁空格禁中文（名面只英数连字符·扩展名点形容忍）"},
+  "R2": {"regex": "-2026\\d{4}", "note": "日期尾缀紧凑正形 YYYYMMDD（YYYY-MM-DD 日缀=legacy 容忍不回改）"},
+  "R3": {"regex": "-w\\d{2}", "note": "周缀小写 -w<WW> 短缀正形（-2026-W45 全长形=legacy 容忍）"},
+  "R4": {"regex": "-latest", "note": "滚动指针尾缀（latest=指针非真源·禁手工直改）"},
+  "R5": {"regex": "-\\d{8}-\\d{6}|-[0-9a-f]{12}", "note": "run/实例目录两形分野：时点戳到秒形（YYYYMMDD-HHMMSS）/hash12 锚形"},
+  "R6": {"regex": "trees/[a-z0-9-]+-2026\\d{4}/", "note": "树目录 trees/<slug>-<YYYYMMDD>/（slug=kebab·立树日尾缀）"},
+  "R7": {"regex": "^(?!.*/(?:D|LG|DEM|OP)-?\\d+)", "note": "编号（D/LG/DEM/OP）系引用锚不入文件名主体（负向断言形·编号入正文/索引行）"},
+  "R8": {"regex": "禁改面", "note": "机器消费面引用路径禁单侧改名/搬移（铁律·路径集=R8 manifest 六路径清单）"},
+  "R9": {"regex": "batch", "note": "批量产物落标准位置+模板形·禁散落根目录（产出②③联动裁）"},
+  "legacy_double_suffix": {"regex": "-2026-\\d{2}-\\d{2}|-2026-W\\d{2}", "note": "legacy 容忍形计数面（日缀/全长周缀·收敛单调降判对象）"}
+}

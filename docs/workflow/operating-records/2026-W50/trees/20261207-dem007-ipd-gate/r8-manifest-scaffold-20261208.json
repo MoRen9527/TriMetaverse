@@ -1,0 +1,13 @@
+{
+  "sourceOfTruth": "R8 manifest scaffold（DEM-007 stage4 CODING·判据4 抽检核对器喂入面·CPO 兼容清单卷全量化前底稿）",
+  "derivedFrom": "cto-designing-design-doc-20261208.md §三（codegraph 六路径清单·heyuan 8710 在役实勘）+fsd-stage3-implementation-20261208.md §二（sg 侧禁改核对面）",
+  "scaffoldNote": "sg 侧码面 2 条=sha256_16 全检形（本席实勘可核）；heyuan 在役 4 条=remote 面（零触注记·sha 候 heyuan 侧值席窗补录·CPO 兼容清单卷全量化承接）",
+  "paths": [
+    {"name": "chain-journal-anchor形", "source_path": "/srv/fleet/TriRMC/src/fade001/chain_runner.ts", "face": "sg-code", "sha256_16": "SG侧动态核"},
+    {"name": "sink-consumer-storePath形", "source_path": "/srv/fleet/TriRMC/src/config/sink-consumer.ts", "face": "sg-code", "sha256_16": "SG侧动态核"},
+    {"name": "jobs.json-payload形", "source_path": "heyuan:/srv/fleet/TriRMC/data/cron/jobs.json", "face": "heyuan-runtime", "sha256_16": null},
+    {"name": "fade_runs-checkpoint列", "source_path": "heyuan:fade.db CREATE_RUNS_SQL schema", "face": "heyuan-runtime", "sha256_16": null},
+    {"name": "jobs.json-storePath投影", "source_path": "heyuan:healthz 投影面", "face": "heyuan-runtime", "sha256_16": null},
+    {"name": "duty-runner挂载", "source_path": "heyuan:duty-env/duty-runner.sh", "face": "heyuan-runtime", "sha256_16": null}
+  ]
+}
