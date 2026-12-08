@@ -1,0 +1,6 @@
+{"id": "DP0", "status": "pending", "evidence": "候投递拾取（先行件·不依赖窗批）", "updated_at": "2026-12-09T01:59:04+0800", "owner": "m-sde/TriMMC 值席(sg)"}
+{"id": "DP1", "status": "pending", "evidence": "候 DP0+触发窗批（CEO 保留面·COS+CTO 联签在办）", "updated_at": "2026-12-09T01:59:04+0800", "owner": "TriMMC 值席(sg)"}
+{"id": "DP2", "status": "pending", "evidence": "候投递拾取（先行件）", "updated_at": "2026-12-09T01:59:04+0800", "owner": "TriMLC 值席(本机)"}
+{"id": "DP3", "status": "pending", "evidence": "候投递拾取（先行件）", "updated_at": "2026-12-09T01:59:04+0800", "owner": "TriRMC(河源)+TriRLC(本机)"}
+{"id": "DP4", "status": "pending", "evidence": "候 DP0/DP2/DP3 收卷（依赖即门槛）", "updated_at": "2026-12-09T01:59:04+0800", "owner": "m-ste/m-cto"}
+{"id": "DP5", "status": "pending", "evidence": "候 DP1+DP4 全毕（依赖即门槛）", "updated_at": "2026-12-09T01:59:04+0800", "owner": "m-ste/m-cto"}
