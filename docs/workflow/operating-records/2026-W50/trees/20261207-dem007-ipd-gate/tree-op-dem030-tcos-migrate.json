@@ -1,0 +1,94 @@
+{
+  "tree_id": "20261208-dem030-tcos-migrate",
+  "parent_charter": "TCOS 迁移任务书（CEO 21:36:59 批生效·即时生效·afb174367+生效注记 4d4ec5190）——§二 七步施工单（SDE 主执行）+§三 executor 改形（FSD）+§五 node 冲突裁决位 fail-closed 前置+§六 回滚形 R-HY 旧态保留 0.5 天",
+  "week": "2026-W50",
+  "face": "R 域（河源·TCOS 落地位）+本地 FSD（TM4 码改）",
+  "dispatch_channel": "本地 COS→m-sde（TM1-TM3/TM5）/m-fsd（TM4）SendMessage 直达",
+  "items": [
+    {
+      "id": "TM1",
+      "title": "step1-2（检出 build+unit：/srv/fleet/TriCompany 检出+build+unit 全过 ExecStart 路径候定谳）——ExecStart node 路径=绝对路径版本锁定形·**候 TM2 定谳后回填**（§五 fail-closed·步 2 不开工）——本件范围=step1（检出+build+unit 白盒）",
+      "target": "河源 /srv/fleet/TriCompany 检出+build/unit",
+      "owner_seat": "m-sde",
+      "verify": "build 绿+unit 全过+unit 文件四锚①形在（ExecStart 占位候 TM2 定谳回填）",
+      "rollback": "检出回退（git reset 旧顶）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候投递拾取",
+      "status_updated_at": "2026-12-08T21:38:11+0800"
+    },
+    {
+      "id": "TM2",
+      "title": "step3-4（env 三族+通道接线〔安全组 8710 对 sg IP 放行·听形主案 A〕+**node 活体复勘三发定谳**〔§五 fail-closed 位·双读分歧开工前置〕）",
+      "target": "河源 env 配置+8710 安全组+node 路径定谳",
+      "owner_seat": "m-sde（活体复勘三发+CTO 对表定谳）",
+      "verify": "三发活体复勘读数卷（node -v 三发同值+路径实体三发一致）+CTO 对表定谳签+TM1 ExecStart 回填+8710 放行连通探针",
+      "rollback": "安全组回撤（旧态）",
+      "depends": ["TM1"],
+      "status": "pending",
+      "status_evidence": "候 TM1 收卷（依赖即门槛）",
+      "status_updated_at": "2026-12-08T21:38:11+0800"
+    },
+    {
+      "id": "TM3",
+      "title": "step5-6（数据面 hash 对表+拍面登记）",
+      "target": "数据面迁移 hash 对表+TCOS 拍面登记（CC2 宿主拍同族）",
+      "owner_seat": "m-sde",
+      "verify": "hash 对表全绿+拍面登记在役（CON-01 照守）",
+      "rollback": "数据面回滚（旧态保留）",
+      "depends": ["TM2"],
+      "status": "pending",
+      "status_evidence": "候 TM2 定谳（依赖即门槛）",
+      "status_updated_at": "2026-12-08T21:38:11+0800"
+    },
+    {
+      "id": "TM4",
+      "title": "executor 改形码改（session-bridge.ts spawn 行 dsh→claude 化·--session-id 预指派 uuid·§三 形）——**候批窗照守（§九.3 候裁不混装）**·功能探针一发候 SDE（--session-id/--resume 语义在位核）并行",
+      "target": "TriRMC session-bridge.ts spawn 行（FSD 码改 0.5 天级）",
+      "owner_seat": "m-fsd（码改）+m-sde（功能探针一发）",
+      "verify": "码改白盒+探针读数（--session-id/--resume 语义在位）+**候批窗开工锚**（CEO 批令④已在任务书生效令内·候裁形 §九.3 若有须先销）",
+      "rollback": "git revert 码改笔",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候投递拾取（与 TM1 并行）",
+      "status_updated_at": "2026-12-08T21:38:11+0800"
+    },
+    {
+      "id": "TM5",
+      "title": "step7 四锚重验+claude headless 双验收首跑+影子期归零重计",
+      "target": "四锚重验+双验收首跑+影子期重计",
+      "owner_seat": "m-sde",
+      "verify": "四锚全绿+claude headless 双验收首跑读数+影子期归零重计登记（CC5 窗口续·新拓扑影子重起）",
+      "rollback": "回滚形=§六 R-HY 旧态保留 0.5 天",
+      "depends": ["TM3", "TM4"],
+      "status": "pending",
+      "status_evidence": "候 TM3/TM4 全毕（依赖即门槛）",
+      "status_updated_at": "2026-12-08T21:38:11+0800"
+    },
+    {
+      "id": "TM6",
+      "title": "收口（四锚全绿终验+007 stage6 REDTEAM 新拓扑跑开工令衔接·开工前置=改形毕+四锚重验过+§五 定谳）",
+      "target": "迁移收口票+007 stage6 衔接令",
+      "owner_seat": "m-cos（验收销账）+m-coo（衔接令派工）",
+      "verify": "四锚全绿+COS 验收销账（各步锚经 BOD 转 CEO）+007 stage6 新拓扑跑开工令落",
+      "rollback": "N/A（收口票前四锚可回滚）",
+      "depends": ["TM5"],
+      "status": "pending",
+      "status_evidence": "候 TM5 收卷（依赖即门槛）",
+      "status_updated_at": "2026-12-08T21:38:11+0800"
+    }
+  ],
+  "owner_seat": "m-sde（TM1-TM3/TM5 主执行）/ m-fsd（TM4 码改）/ m-cos（TM6 验收销账）/ CTO（TM2 定谳核）",
+  "executor_domain": "R 域河源（TCOS 落地位·SDE 面）+本地 FSD（TM4）",
+  "deps": "依赖序=TM1→TM2（fail-closed 定谳位）→TM3→TM5→TM6；TM4 与 TM1 并行（无依赖即连发）·TM5 依赖 TM3+TM4 双收；红线四条随单：CON-01 宿主级拍照守/D-46 值面零出机/回滚形 R-HY 旧态保留 0.5 天/D-39 不随迁；§九 候裁五项不混装（TM4 开工锚核在先）",
+  "sla": "不排窗·顺序推进（§七 一期批序 2.5-4 天）·每件收卷 node-status 即更·各步锚经 BOD 转 CEO",
+  "dispensed_items": [],
+  "created_by": "m-coo（D-27 拆树·TCOS 迁移·COS 交单·六节点形照 COS 建议核立）",
+  "created_at": "2026-12-08T21:38:11+0800（date 现查原值）",
+  "authorization": {
+    "cos_by": "COS（TCOS 迁移任务书拆树交单·CEO 21:36:59 生效）",
+    "coo_countersign": "COO·已签·本树即迁移派工令（D-27 v4·COS+COO 联署）",
+    "authorized_at": "2026-12-08T21:38:11+0800（date 现查原值·写前现查）",
+    "order_ref": "CEO 21:36:59 批（即时生效·4d4ec5190）·任务书 afb174367·§五 fail-closed 前置+§七 一期批序"
+  }
+}
