@@ -1698,3 +1698,11 @@
 
 - push 竞态收净（737d1c98d·§二二六在链·途中「stash failed」系并行席操作噪音·净结果无碍）。20:35 拍响 stall 440s+FSD idle（stale ghost）=**stage5 VERIFY 复工腿疑缺**（COO 19:41 称复工续推·现势不符）——已递 m-duty-cos：核 stage5 执行面归属+补唤醒腿·五裁批+补审随行并行。候 COS 回执。
 
+
+### §二二八 · ★联审 v1.1 补审段成稿（2026-12-08 20:38 @bod）
+
+- 卷验真：5fbff7a6e 三卷合流。**(A) REDTEAM 两层拆**＝跨的是执行面不跨的是判据（CPO 句）——TriRMC 被测+TriRLC 攻击代理（最小权限）+四类固定攻击案机械可判+指挥链 BOD 单通道双 face；轻判据进 GC v1.1（N2 并窗）·真打靶编排独立立项 5-8 天（候独立批）；CI 实勘=测试门禁 CI 零承载→GitHub Actions 正形+宿主拍备援。
+- **(B) IPD 实例 ID 并入 v1.1 三席合意**：编制形 ipd-<project>-<run:02d>-r<round>（实例 id+回滑小 id 正对 CEO 意见）+身份链四点一线（tree_id→charter_ref→ipd_ref→state.project）+台账 schema 不扩（LS-04 只读·树侧三字段承载）+007 两族零迁移（CTO+CPO 双证）。
+- **五裁④执行毕**：project.md 七条修订落正身 v2.1.0（删类比彻底·patch 版号候 CAO 批章走完 B2 尾）。
+- **候 CEO 三裁**（§J-7.3 核心）：①契约 v1.1 扩三件（stage-order/state-ledger/tree-registry·N2 同窗一次改签）②REDTEAM 两层归批（轻判据 N2 并窗+编排独立 5-8 天批）③IPD ID 并入 v1.1。
+
