@@ -1198,3 +1198,7 @@
 - 巡检兜底补写 @19:20 +08：自上次进度提交 2764f184d 后新增 1 条 commit：
   - d1c218550 docs(ledger): 台账 2615——巡检 tick·cron 定性候 45min·重排窗预案预注
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:30 +08：自上次进度提交 88f9002ed 后新增 2 条 commit：
+  - bf93acda1 Merge sg-server/dev (board sync 2026-12-08 19:2x)
+  - 69364f1e1 docs(bod): §二一五——入口链勘正:规划只半条·CPO补条款+RDT改图两令 @bod
+- registry：未知版本；今日 registry 提交无变化
