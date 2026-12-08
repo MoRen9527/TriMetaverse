@@ -1,0 +1,92 @@
+{
+  "sourceOfTruth": "DEM-007 stage7 QA·qa-report.json（四件判据读数+violations 清单+段门判定·STE 主责段门 7→8 前件）",
+  "tree": "20261207-dem007-ipd-gate",
+  "canonical_tree_id": "20261208-007-stage7-qa",
+  "dispatch_order": "63dfc042f",
+  "segment_prep": "5becd9945",
+  "aggregated_by": "STE 小柯（m-ste·段门 7→8 主责）",
+  "aggregated_at": "2026-12-09T01:14:49+0800",
+  "topology": {
+    "verify_m_face": "TriMMC(sg)+TriMLC(本机)=M 面组合执行验证",
+    "defend_r_face": "TriRMC(河源)+TriRLC(本机)=R 面组合承接被验",
+    "note": "GC v1.1 组合推广条款第二批实证料源（候生效位·对形先行非条款预生效——stage5/6 同形承录）"
+  },
+  "criteria": [
+    {
+      "id": "C1_full_regression",
+      "name": "全量读数回收",
+      "verdict": "PASS",
+      "readings": {
+        "stage1_6_chain": "IPD 前 6 段全过门在案（stage5 5f4062b56 双签+stage6 de35089d0 双签·redteam-report 四案 PASS）",
+        "agent_core_local": "npm test 31 tests pass 30 fail 1——fail=p0-boundary-content 文件级 ERR_MODULE_NOT_FOUND（import '../src/loop.js' 跑法债·fdd1cc6 引入面）；tsx CLI 形补跑 p0 件 28/28 全过——归一读数 58 案全过零逻辑失败（跑法债如实注·候 test script 修形非本段任务）",
+        "trirmc_session_bridge_family": "session-bridge-dsh 6/10+session-bridge-claude 本机形态（TM4 §二 pass 4 skip 4 对照）——见 C2 独立验"
+      }
+    },
+    {
+      "id": "C2_existing_failures_independent",
+      "name": "既有失败独立验",
+      "verdict": "PASS",
+      "readings": {
+        "dsh_regression": "session-bridge-dsh.test.ts 本机独立复验=10 tests pass 6 fail 4——与 TM4 卷读数 6/10 完全同值（既有性成立·非本笔引入）",
+        "fail_root_cause": "spawn mock-dsh ENOENT（POSIX 形无扩展名 mock 脚本 Windows execFile 不达实锚）——mock 形 POSIX-only Windows 态·非逻辑回归（案 3 状态机迁移全谱 ok+案 5 buildArgs 纯函数 ok=纯逻辑案全绿佐证）",
+        "skip_vs_fail_note": "claude 件同根因 4 案挂 skip；dsh 件未挂 skip 落 fail——形态差异非逻辑差异·4 fail 如实标 fail 不假绿",
+        "p0_file_err": "agent-core p0 件文件级 fail=跑法债（tsx 形 28/28 全过实锚）——同如实标非假绿"
+      }
+    },
+    {
+      "id": "C3_ci_cd",
+      "name": "GitHub CI/CD 承载面",
+      "verdict": "SUSPENDED_候窗（CEO 保留面）",
+      "readings": {
+        "scope": "push v* tag→MSI/ZIP+Release（build-tricade.yml 先例形）——CI 触发=CEO 保留面候窗·SDE 裁窗",
+        "local_face_note": "本机面不承载 CI 触发（令五红线·对外触面=CEO 保留）——CI 绿读数回收候 sg 验证主面（QA1）执行窗·本判据挂起如实标不阻段门（段令设计内候窗项同 stage5/6 形）"
+      }
+    },
+    {
+      "id": "C4_e2e",
+      "name": "线上端到端案（真 reload boot 链·第四型跨刷新持久案含）",
+      "verdict": "PASS",
+      "readings": {
+        "negative_case_1": "--resume 假值形→参数层拒「not a UUID and does not match any session title」具名（零 LLM 成本）",
+        "negative_case_2": "--resume 合法 UUID 不存在会话→「No conversation found with session ID」具名（零 LLM 成本）",
+        "positive_spawn": "--session-id <uuid> 首发→「OK」真返（TM4 改形 argv 语义真链路·现役 settings 默认模型）",
+        "fourth_type_persistence": "--resume 同 uuid 复发「上一条让你回什么」→「OK」——首发指令跨进程消亡持久实证（保存→reload→断言仍在完整周期）",
+        "persistence_artifact": "~/.claude/projects/D--Code-ai-TriMetaverse/419bb122-eaf1-42fb-b28d-95bf53326e28.jsonl 在位（持久化载体面）",
+        "cost": "真发 2 次毫级（轻量·GLM 供给轨预警窗内合规）+负例 2 次零成本"
+      }
+    }
+  ],
+  "qa3_local_defend_face": {
+    "target": "TriRLC 8711（本机被验面）",
+    "readings": {
+      "healthz": "ok=true·version=0.9.1·activeTasks=0·cron degraded=false·mc_link=connected",
+      "uptime_continuity": "stage6 窗 389750s→stage7 窗 397209s（+7459s 连续单调·零重启零停机）",
+      "daemon_pid": "2332 node dist/index.js（stage6 同值未漂）"
+    },
+    "verdict": "PASS（防御面稳态·回归承接窗零重启零停机红线守）"
+  },
+  "violations": [],
+  "segment_gate_7_to_8": {
+    "criteria": "四件判据全过（全量回归回收+既有失败独立验+CI/CD 承载+线上 E2E）",
+    "c1_full_regression": "PASS",
+    "c2_existing_failures": "PASS",
+    "c3_ci_cd": "SUSPENDED_候窗（CEO 保留面·段令设计内挂起项非缺陷——本机面不承载）",
+    "c4_e2e": "PASS",
+    "ste_verdict": "PASS（三判据全过+CI 承载=段令设计内候窗挂起如实标——候 CTO 复核确认）",
+    "violations_total": 0,
+    "redlines_held": {
+      "readonly_zero_write": true,
+      "d46_value_zero_exfil": true,
+      "d39_not_carried": true,
+      "daemon_zero_restart": true
+    },
+    "next": "CTO 复核签（段门 7→8 双签形）→FSD advance·journal receipt；CI 承载判据=CEO 保留面候窗（触发窗开·sg QA1 面 CI 绿读数回收后段门补录或 CTO 裁挂起形态收口）",
+    "gc_v11_hook": "本报告=GC v1.1 组合推广条款第二批实证料源（批后自动挂接零回改——stage5/6 形承录）"
+  },
+  "readout_refs": [
+    "ste-qa2-qa3-local-readout-20261209.md",
+    "fsd-tm4-executor-reshape-20261208.md（dsh 6/10 基线卷）",
+    "redteam-report.json（stage6 前段链）",
+    "ste-stage5-verify-readings-20261208.md（stage5 前段链）"
+  ]
+}
