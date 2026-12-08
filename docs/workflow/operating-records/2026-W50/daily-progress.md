@@ -1142,3 +1142,7 @@
   - 1bdb390ff docs(bod): §二一四——CEO令 OS实件灌tricompany-os文档·RDT二次派单(真落地边界) @bod
   - 7c053a35a docs(ledger): 台账 2601——巡检 tick·CFO W90 距见底读数照·停工窗将至
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @14:10 +08：自上次进度提交 6ba3407fd 后新增 2 条 commit：
+  - 8cc83cc70 Merge sg-server/dev (board sync 2026-12-08 14:0x)
+  - 14d63da23 docs(bod): §二一五——RDT二次交付 OS四卷灌实(b9ccdf8·N2/N3勘正未动工) @bod
+- registry：未知版本；今日 registry 提交无变化
