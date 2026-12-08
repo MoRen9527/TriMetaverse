@@ -1486,3 +1486,18 @@
   - 30f016970 Merge remote-tracking branch 'sg-server/dev' into dev
   - …另有 2 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:10 +08：自上次进度提交 ef7629275 后新增 13 条 commit：
+  - e31f13134 docs(bod): §二七一——02:05拍响良性(stage8 DP链在走·DP2预铸v0.9) @bod
+  - b90242e49 docs(ledger): 2693——DP2预铸毕·verify 1h窗真跑中 @cos
+  - 61d5c637d docs(dem007): stage8 DP2 本机面读数卷预铸 v0.9——install 挂起候件+verify 1h 短窗真跑+AAT-2 基线落定 @ste
+  - 4a43d0787 docs(ledger): 2692——sg草案收卷+DP0落位令+DP2勘察MSI缺注 @cos
+  - c57baa626 Merge remote-tracking branch 'sg-server/dev' into dev
+  - fb2635605 docs(ledger): 2691——DP0预备件毕·候sg草案收卷 @cos
+  - 06cfd34f1 docs(dem007): DP0 预备卷——TMV 先例形实锚+TriRMC workflows 现缺实锚+sg 草案面未收卷实锚+预检清单十项+零触发断言（落位≠触发·push 候 DP1 窗）——落位动作候 sg 草案收卷令
+  - 66b350f62 docs(cos): stage8 DP0草案面——build-tricade.yml草案+预检清单8项+落位仓定位(零真触发·草案不动workflows真位·落位归SDE本地面·触发条件push v* tag CEO保留面SDE裁窗)
+  - b3b9e9365 docs(bod): §二七零——stage8 DP0草案面转sg·CI触发窗批毕(联签首件) @bod
+  - 248e0e0d1 docs(ledger): 2690——★stage8开工投递毕·三面DP0/2/3先行件 @cos
+  - 963014acd docs(ledger): 2689——GitHub腿恢复双证+TC补推毕+CI触发形预备 @cos
+  - 4ee98bb3f Merge remote-tracking branch 'sg-server/dev' into dev
+  - c67a81697 docs(coo): 007 stage8 DEPLOYMENT 拆树落卷（DP0-DP5 六件·先行件即派真触发件候窗批 fail-closed）+台账 1423
+- registry：未知版本；今日 registry 提交无变化
