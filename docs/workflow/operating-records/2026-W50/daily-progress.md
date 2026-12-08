@@ -1531,3 +1531,7 @@
   - 8b9b75bcf docs(dem030): phase-2 评估稿 v1.0 成稿——合入 SDE 探针三件（形A荐cn-heyuan同区+迁移面六族+候裁五项）@cos
   - 6c51315ec docs(dem030): phase-2 探针读数卷——三件毕（候选清单形 A 荐 cn-heyuan 同区内网·云区实锚 HY=cn-heyuan/SG=ap-southeast-1 跨区+sg 快照基线 15 job 全谱 API 面+tmux 14 席+EF 14 键谱值面抽移两键+加密 config-cache 形实锚+拓扑对表形 A 主链量级降 206ms→<1ms+8714 白名单零联动变更核毕）——价格带零编数候检索窗·纯勘察零写零迁
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @03:00 +08：自上次进度提交 80636a71d 后新增 2 条 commit：
+  - 76e4527f0 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 9e0b28935 docs(ledger): 2700——巡检tick·静默·全idle候外部态 @cos
+- registry：未知版本；今日 registry 提交无变化
