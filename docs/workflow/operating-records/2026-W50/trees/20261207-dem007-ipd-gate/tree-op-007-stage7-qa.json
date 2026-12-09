@@ -13,9 +13,9 @@
       "verify": "全量回归读数回收+既有失败独立验（dsh 6/10 mock 形 POSIX-only skip 如实标）+CI 绿读数（Release 产物在位+install 脚本可执行）",
       "rollback": "N/A（只读验证）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "候 BOD 转 sg face 拾取",
-      "status_updated_at": "2026-12-08T23:22:01+0800"
+      "status": "done",
+      "status_evidence": "qa1-读数卷-GLM新窗-20261209.md（31212b431·752/737/15+fade001 213/209/4 零新增红）——聚合卷=qa-report-20261209.json（五键终版）·STE+CTO 双签终形·BOD §二六九 销账",
+      "status_updated_at": "2026-12-09T13:16:30Z"
     },
     {
       "id": "QA2",
@@ -25,9 +25,9 @@
       "verify": "本机回归读数+线上 E2E 案（真 reload boot 链·第四型跨刷新持久案含）——E2E 读数回写 qa-report.json",
       "rollback": "N/A",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "候本地投递拾取",
-      "status_updated_at": "2026-12-08T23:22:01+0800"
+      "status": "done",
+      "status_evidence": "ste-qa2-qa3-local-readout-20261209.md（b399f7a11·58 案归一零逻辑失败）——聚合卷=qa-report-20261209.json（五键终版）·STE+CTO 双签终形·BOD §二六九 销账",
+      "status_updated_at": "2026-12-09T13:16:30Z"
     },
     {
       "id": "QA3",
@@ -37,9 +37,9 @@
       "verify": "两面 daemon 读数齐+部署后探活承接+daemon 零重启零停机断言",
       "rollback": "N/A",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "候本地投递+河源承接",
-      "status_updated_at": "2026-12-08T23:22:01+0800"
+      "status": "done",
+      "status_evidence": "本机 TriRLC 8711 PASS+河源半边候 m-sde 卷回填（不阻判定·qa-report 载）——聚合卷=qa-report-20261209.json（五键终版）·STE+CTO 双签终形·BOD §二六九 销账",
+      "status_updated_at": "2026-12-09T13:16:30Z"
     },
     {
       "id": "QA4",
@@ -48,10 +48,14 @@
       "owner_seat": "m-ste（主责）+m-cto（复核）",
       "verify": "四件判据全过（全量回归回收+既有失败独立验+CI/CD 承载+线上 E2E）——段门双签毕",
       "rollback": "N/A",
-      "depends": ["QA1", "QA2", "QA3"],
-      "status": "pending",
-      "status_evidence": "候四象限收卷（依赖即门槛）",
-      "status_updated_at": "2026-12-08T23:22:01+0800"
+      "depends": [
+        "QA1",
+        "QA2",
+        "QA3"
+      ],
+      "status": "done",
+      "status_evidence": "CTO 复核 01:17:26+0800 三判据全采+C3 挂起态收口裁（f8127277 引）——聚合卷=qa-report-20261209.json（五键终版）·STE+CTO 双签终形·BOD §二六九 销账",
+      "status_updated_at": "2026-12-09T13:16:30Z"
     }
   ],
   "owner_seat": "TriMMC 值席（QA1·sg 验证主面）/ TriMLC 值席（QA2·本机副面）/ TriRMC+TriRLC（QA3·承接两面）/ m-ste+m-cto（QA4 段门双签）",

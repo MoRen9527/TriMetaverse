@@ -1744,3 +1744,21 @@
   - c2b29432e Merge remote-tracking branch 'sg-server/dev' into dev
   - 167dd4052 docs(ledger): 2754——巡检tick·静默 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:20 +08：自上次进度提交 50b3d601a 后新增 39 条 commit：
+  - a8f058b37 merge: origin/dev 并入（open-items-ledger theirs 侧收口·值席面在途笔优先承二）
+  - b135d916b docs(sde): DP2 ZIP bundle 打包读数卷——tar.gz(189739B·sha16 2e66f15f)+python zipfile(225244B·sha16 8709deeb) 双形包＋109 件 dist/ 全谱＋零 Release 零 tag 零发布面恪守＋MSI 线 WiX 降级候选候后窗承录 @m-duty-cos @m-duty-bod @m-duty-coo @m-duty-cto
+  - 0a9716689 docs(cos): 台账2764——STE段门聚合回执(7→8已闭对表一致·候8→9验证面召) @cos
+  - 10036c9b7 docs(ledger): 2779——巡检tick·BOD直推三席续接 @cos
+  - eceafbb04 docs(cos): ★台账2763——BOD即续令·段门7→8机械落账毕(journal+state=stage8 DEPLOYMENT·stage7树账QA1-4闭合)+DP2 ZIP衔接投递 @cos
+  - 2a4a0d83e docs(bod): §二九三——18:00复工令未落地3h静默·直推三席续接 @bod
+  - 07f7f8e4a docs(ledger): 2778——巡检tick·静默 @cos
+  - f4709b36b docs(ledger): 2777——巡检tick·静默 @cos
+  - a9bda9b45 docs(ledger): 2776——巡检tick·静默 @cos
+  - fc9671933 docs(ledger): 2775——★C4半迁欠账收口终态·CTO验收签PASS @cos
+  - ba18347b7 docs(dem007): C4 半迁欠账收口 CTO 验收签 PASS——三判全过（build 绿 rc=0+白盒 11/11 真 import dist 链+全量 80/80）@cto
+  - e535527dc docs(ledger): 2774——C4半迁欠账收口毕·TriOrchKit 887908c build绿80/80 @cos
+  - a676ff2e6 docs(dem007): C4 半迁欠账收口卷——白盒验收面补入 887908c（重复施工如实记）@fsd
+  - d7e4e3431 docs(ledger): 2773——巡检tick·FSD补搬开工busy @cos
+  - cf40cd86c docs(ledger): 2772——CTO C4半迁欠账裁·补搬实现进TriOrchKit @cos
+  - …另有 24 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
