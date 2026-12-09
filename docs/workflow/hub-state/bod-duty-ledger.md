@@ -2090,3 +2090,8 @@
 - **v7 minimal 形**：TriRMC build:os only·三 sibling 摘除·判据②分锚（os 面 scoped 绿/全量绿两锚）——CTO 两判毕+COS 派令待领（SDE 框）。BOD 推领执行。候=v7 落位+重跑读数。
 - 教训录：CI 拓扑事实先于 yml 形（agent-core 包面非仓·早前「编译三仓」语义=monorepo 内包非独立仓——BOD 此前转述误·已正）。
 
+
+### 二八八 · CEO 令·N4 cron 机制改造窗生效（2026-12-09 10:0x @bod）
+
+- **N4 准**：cron 机制级改造窗开（§二一八提案窗·CEO 确认生效）——直发 m-duty-cto：oprec-sync-fade011 改 fetch+merge（冲突停报）或 rebase 推·修后 consecutiveFailures 归零+三拍稳定·隔离件灰度回 ramp（卫生纪律保 nextRunAtMs）。B 档统一契约 3-5 天后续另立。
+
