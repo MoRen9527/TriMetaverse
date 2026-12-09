@@ -1657,3 +1657,9 @@
   - 109a5e760 docs(bod): §二八二——09:51拍响良性(CTO验收门PASS·收敛合并=起跑前必需件) @bod
   - 86fc987e8 docs(cto): fade001 FSD收口回执验收门判读卷(判①PASS=+49/-2类型面合规30a98aa零回退·判②=两线并行非阻断收敛合并为开跑前必需件·merge-base 357852bf双no祖先实测·判③CI默认分支写先报确认随验收一并·判据卷91be38d勘正一处如实)
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:10 +08：自上次进度提交 3d5ed0396 后新增 4 条 commit：
+  - 989bd611c docs(cos): 台账 2732——收敛合并毕8b02215(tsc 7→0确认形)+链位续行令发(推回sg bare+dev合并)·SDE CI一发候 @cos
+  - 1f3282c10 Merge sg-server/dev (board sync 2026-12-09 10:0x)
+  - 4332c419f docs(bod): §二八三——N2催办对象勘正(本地m-cos非sg值席) @bod
+  - c6e4270ce docs(cto): 判②收敛合并清单卷(heyuan线91be38d×sg线4dd2d90零冲突合一8b02215·tsc复探0错7→0确认形达成·8710在役零扰·白盒在途候补·链位=部署基线候选+推回sg bare候裁·残面如实注)
+- registry：未知版本；今日 registry 提交无变化
