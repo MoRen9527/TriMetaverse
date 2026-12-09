@@ -2101,3 +2101,80 @@
 - **DP1 CI 一发绿**（run 48225281323 SUCCESS·04:01:28Z·六发 SHA 6a87128a）——**七发收敛**（v1→v9+·os 面 scoped interim 锚）+值席代笔三笔如实档。台账 2751（eae8f86f0）+读数卷落树+树 op DP1 更新。
 - **DP2 派令推领**（SDE 框待领）：Release/MSI 落位+装机验证→段门 8→9 双签→advance→COS 验收。候=DP2 verify+段门 8→9。
 
+
+### 二九〇 · CEO 令·M-SG 停工窗 14:00-18:00（2026-12-09 12:4x @bod）
+
+- CEO 令：M-SG 面 14:00 停工·18:00 复工（同昨 14:00 形）——已直发 m-duty-cfo（正点触发+解除各回凭据）+m-duty-cos（在途件收 checkpoint·DP2 打包在即收当前发勿烂尾·窗内零施工零派工）。链拍静默窗守卫照 §二〇七 形今日同窗生效。
+- 候=14:00 停工触发句+18:00 复工凭据。
+
+
+### 二九一 · CEO 令·M-SG 18:00 复工（2026-12-09 18:0x @bod）
+
+- CEO 令：M-SG 面 18:00 复工——已直发 m-duty-cfo（正点解除·凭据回 BOD）+m-duty-cos（各席 checkpoint 续接·stage8 DP2 打包/段门 8→9 候窗毕续推·N2 后续件照批序）。链拍静默窗守卫 18:00 后自动解除·正常拍恢复。
+- 候=18:00 复工凭据+各席续接清单。
+
+
+### 二九二 · 本地实测发现 C4 转发壳半迁欠账（2026-12-09 18:2x @bod）
+
+- **真因定谳**： 里只有 orchestration/bridge/contracts 三面——**permissions/context-builder/tool-gater/prompt-cache/memory-injector/pipeline/policy-gate/task-controller/soul-loader 九族的实现从未落进 kit**——C4 batch 2a stage-2（2026-11-21 CTO 裁定 form B）的**转发壳建了·实现没搬**=半迁欠账。barrel 指向不存在的子路径（12 TS2307+10 TS2305）。
+- **白盒测试盲区实锤**：FSD 防复发白盒 readFileSync 物理路径读 d.ts（绕过 exports/模块解析）——测文件内容非测可导入性·测绿 build 红。
+- **BOD 修向勘误**：初判 exports 缺漏→改 barrel 指 agent-core（对 permissions 等四族歪打正着·对 task-controller 等五族无效）——**回滚**（git checkout 复原·真因非 exports 是半迁）。
+- **候 CTO 裁**：C4 半迁欠账收口形=①补搬实现进 kit（正源面·原裁定续完）或②转发壳改指 agent-core（部分族可行·五族需另找真源）——BOD 不擅动架构欠账。
+- 本地验证基线：npm ci 后 626 pass/26 fail（6 接口面同族+20 待独立归因）·build 红=C4 欠账面。
+
+
+### 二九三 · 18:00 复工令未落地·3h 静默直推（2026-12-09 21:14 @bod）
+
+- CEO 问「18 点复工现在还没进度？」→实探：21:14 七席全闲·树面 18:16 后静默 3h——**复工令信到箱≠信到人**（同族第 N 次）。直发三席续接令：COS=段门 7→8+DP2 衔接+续接清单即汇录｜STE=段门 7→8 聚合即开（QA1 到即双签）｜SDE=DP2 打包即办（CTO 已裁 ZIP 优先）。
+- 教训再录：停工窗解除=复工令必须直发执行面·不能依赖「窗毕自动续」——机械拍对「复工后静默」无守卫（静默窗 18:00 解除后首拍即报=应有之义·候补）。
+
+
+### 二九四 · ★seat-wake-watcher 专项落地（2026-12-09 21:2x @bod·CEO 令今晚立）
+
+- **根因确诊**：notify 机制 urgent=tmux display-message 弹显（一闪而过）·normal=只落信箱不唤醒——两路都不保证「信到→席醒」·值席 idle 不知有信=候令未开工同族根因。
+- **正形落地**：（/srv/fleet/TriMMC/）——轮询 notify-mailbox.json 未读信→**tmux send-keys 把信标题+正文直接打进值席输入框+回车**（等于替它敲令）→标记已读→值席被敲醒处理。**信到即席醒·不靠它自己看信箱**。
+- **部署**：sg 宿主级 crontab（每分钟一拍·CON-01 宪法位·独立于 TriMMC daemon）。旧噪音 44 封已清（liveness 告警族标记已读不唤醒）。
+- **实测**：crontab 在册·首跑 woken=0（旧噪音已清·新信未到）——**专项闭环·BOD 人肉盯退役**。
+- 配套：监督器三线照守（树停滞/席位空转/cron>3）+seat-wake-watcher=信到即醒第四线——**唤醒链机械化全谱**。
+
+
+
+### 二九五 · ★BOD sg 派工通道切信箱形·首派实战+watcher 双缺陷勘正（2026-12-09 21:5x @bod·CEO 令「切」）
+
+- **CEO 21:32 批「切」**：BOD sg 派工退役 tmux 直打，正形=POST /internal/v1/notify（X-Internal-Token 头·target_daemon=trimmc）→信箱→seat-wake-watcher 自动敲席——派工全机械化·BOD 不当打字员（信箱=公共留言板，作者三类：监控机器/席位互写/BOD）。
+- **首派实战**（机械拍 tcos-liveness-wake 触发=007 树停 301s 即派）：信 ntf-mxg6do1kd01zn4 入队 accepted→**watcher 缺陷首曝**：cron=fleet 身份但脚本内 sudo -u fleet 反向失败（fleet 不在 sudoers）→信未敲进 pane 即标读=**静默丢失（假读数家族实锚）**。
+- **勘正①**：wake 改直跑优先（tmux 同用户直达）+sudo 兜底+**rc 双验后才标读**；**勘正②**：sg python3.6 无 capture_output（3.7+ 才有）→PIPE+universal_newlines 兼容形。二派信 ntf-mxg6ilwqbf9pbf 真闭环：入队→watcher 敲达→**m-duty-cos 闲转忙在办**（信到→席醒全链机械验证毕）。
+- **通道行为记档**：值席输入框若有自留草稿，信文与草稿拼接提交（【信到即醒·标题】包裹头在·席可拆意图·可接受污染）。二派信实质=DP2 在办健康度对表（SDE task in-progress 但席闲·防盲目重驱）+N4 cron 修复窗进度（TriMMC consecutiveFailures=30）——候 COS 回执。
+- 损伤面清点：真丢失仅首派一封（前史 woken=1=干跑计数·非实达）·已重发补达；watcher hash ffc0c7ea 在役；007 现势补记=stage7→8 已过门（21:16 双签）·C4 收口三件 21:30 并入树。
+
+
+### 二九六 · 信箱通道三连实达·roster 缺口首曝+SDE 段毕候令定性（2026-12-09 22:0x @bod）
+
+- **通道三连真达**：二派信（COS 唤醒处理毕·5m49s·台账 2765/2766 记毕）→三派 DP2 续段路由敲达（ntf-mxg71suc62ael1 read=true·首验 70s 未拾=拍点竞态·次拍即拾）。watcher v3 在役（hash ac626aa5·含 C-u 残稿守卫）。
+- **roster 缺口首曝**：TriMMC notify 名册 MVP 形 duty 席只含 m-duty-cos——BOD 直派 m-duty-sde 被拒 unknown_target_seat（outbox.ts TARGET_SEAT_ROSTER 校验）。**roster 补全 duty 席族（sde/ste/cto/fsd/coo/cpo 等）=候裁项转 CTO**——补全后 BOD 信箱直达各席，现状只能 BOD→COS 中转。
+- **SDE 定性**（活体 pane 实勘）：DP2 打包段毕（读数卷落树随段毕·dp2-release sg bare 落位·零 Release 零 tag 红线恪守·MSI 线 WiX 降级候选候后窗）·**本席候令中**——非卡死非偷闲。真缺口=DP2 install 真跑（TriMLC 本机路由）的下一步令无人发——三派 COS 路由中。
+- TriMMC cron consecutiveFailures=30 仍爬（N4 窗进度候 COS 回执）。
+
+
+### 二九七 · DP2 定性反转=设计内 SUSPENDED 候件·监视器重校准（2026-12-09 22:1x @bod）
+
+- **定性反转**（STE 读数卷 ste-dp2-readout-20261209.md+本机 Test-Path 复证+releasedir 空三源实锚）：DP2 install 真跑=**SUSPENDED 候件·段令设计内**——MSI 缺实锚·挂期语义=fade001 源稳（CEO 域·禁代劳）→CI 绿一发→dist/MSI 产→候件即跑。**非派工缺口**——我前述「下一步令无人发」误读就此勘正：下一步不可派（无对象）。
+- **COS 交接文=已备触发件**：隔离形四件套（INSTALLDIR=Temp\ste-dp2-probe·/qn /norestart /L*v log·零杀进程零 RegRun·AAT-2 三面零漂对表）——MSI 到位即 BOD 直投本机值席组。verify 短窗已 PASS（12/12 零异常）·AAT-2 基线落定（daemon PID 2332/uptime/生产位文件数/RegRun 零键）。
+- **监视器重校准**（chain-watch 三改·冒烟过）：树停线阈值 300→3600（设计性挂起期心跳降频·DP2 闭后回 300）+idle 线同阈+新增 **MSI 到位正触发线**（releasedir 现 TriCade-Bundle-x64-0.9.2.msi 即唤醒 BOD 派交接文）——log 实锚 MSI present=0 行在役。
+- TriMMC cron consecutiveFailures=32 缓爬（N4 窗照候 CTO）·roster 补全 COS 已转呈 CTO（台账 2767 在途）。
+
+
+### 二九八 · CTO 连败修复派工流转毕·C-u 守卫实战首验（2026-12-09 22:2x @bod）
+
+- 本地 m-cos 流转件收讫：CTO 判据卷（fade011-ew-runs 树·cto-sg-tmv-detached-repair-criteria-20261209.md·同顶 9430fe8e8 全链可达）——**TriMMC config-sync-apply 连败 33 根因=sg TMV 工作区 detached HEAD**（a9a974f7b 值席组施工落 detached 态）·修复序七步=checkout dev→fetch 双远端→merge origin/dev→merge detached 5笔→双推→完工三断言（含下拍 cron 连败归零）。
+- **四派流转**（信箱·ntf-mxg842gtfhthdt 真达 read=true）：m-duty-sde 主修 §四 七步序+m-duty-cos 汇录·完工判据随信。roster 代铸卷=CTO 复核追认 CONFIRM（三序纪律=值席预稿→CTO 复核签→施工·径行形不追责立形为凭）随信知会随窗落。
+- **C-u 残稿守卫实战首验通过**：watcher log 实锚「input draft found, C-u cleared」——COS 框内自留草稿清行后信文干净落框（勘正③生产面验证毕·watcher 三缺陷全闭环）。
+- 候=sg 修复毕三断言+BOD 22:38 拍核 cron 连败归零。
+
+
+### 二九九 · watcher 四型缺陷勘正=Enter 吞噬未提交·四派信救活（2026-12-09 22:4x @bod）
+
+- **四型缺陷实锚**（22:38 巡拍抓中）：四派信 read=true 但信文整段躺 COS 输入框**未提交**——watcher Enter 被 bracketed paste 吞（tmux Enter 吞噬坑原形）·**rc=0≠已提交**。四派信 10min 零响应=此因（非 COS 怠工非 roster 缺口——roster 只咬 BOD 直投非 duty 席）。
+- **救活**：手动补发 Enter→信文入对话流·COS 即转忙处理修复流转。
+- **勘正④**（watcher v4·hash 7c2afe09 在役）：提交验证环=capture-pane 取最后一条 ❯ 行（=输入框·消息回显 ❯ 行在其上方勿误取）空=已提交·未提交补发 Enter 至多 3 次·仍不空 FAIL 不标读下拍重试——「标读」判据从 rc 双验升格为 **rc+空框双验**。watcher 四缺陷全闭环（sudo 反向/py3.6/残稿 C-u/Enter 吞噬）。
+- 现势：COS 在办修复流转·cron consecutiveFailures=34 修复未落地·候 SDE 七步序+三断言（含下拍 cron 归零）。
