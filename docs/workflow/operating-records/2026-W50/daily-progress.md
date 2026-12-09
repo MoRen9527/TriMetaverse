@@ -1837,3 +1837,7 @@
   - 67d7ac7f2 docs(bod): §三〇六——树协议勘误=N5 落错树位+node-status 缺·十派令 @bod
   - ce366d9de docs(cos): 台账2801——BOD十派树协议勘误执行(N5读数卷git mv归位+node-status补建四行·REQ-014b家族承录) @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:30 +08：自上次进度提交 6290cbc8b 后新增 2 条 commit：
+  - e2ca4f7d6 merge: sg-server/dev 并入（值席面在途笔优先承·本席终审追认卷 568735b7e 在途并链）
+  - 568735b7e docs(cto): N4a 契约两件 v1.0 终审追认签卷——cron-unified 7 clauses+cron-allowlist 5 clauses 全文本面亲读·六项定稿并入 CU-02 忠实零漂移·id 唯一+machine_check 全过·at 存量读数独立复核一致·追认 CONFIRM(roster 先例形·四序第四序代行追认)·候 CAO 会签回填→红线②全齐→adapter 施工窗 @cao @cos @m-cto @m-duty-coo
+- registry：未知版本；今日 registry 提交无变化
