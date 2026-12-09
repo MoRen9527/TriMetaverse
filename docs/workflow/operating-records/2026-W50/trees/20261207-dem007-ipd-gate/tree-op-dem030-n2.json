@@ -20,9 +20,9 @@
       "verify": "四件落盘文件在位+终审签卷（含 20:45 勘正并入断言）+回滚锚=v1.0 文本（稿 §六.3 承）+git 谱系零删改只前向",
       "rollback": "四件 v1.0 文本反向还原（稿 §六.3）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "COO 联署成立（D-27 v4·护栏注两条承录）→值席 COS 开工投递毕",
-      "status_updated_at": "2026-12-09T02:15:00Z"
+      "status": "done",
+      "status_evidence": "毕：TC dev 8391f29 四件落盘（CTO 终审·稿基零改照落·20:45 勘正双锚互证零差）+CAO 会签拦 SL-01/TR-01 id 重复→CTO 修 23cad82（v11_extension 内嵌主条形）→CAO 重签 6b5d1b6 CONFIRM——会签卷 cao-n2a-cosign-review-20261209.md+终审卷 cto-n2a-final-review-20261209.md（origin 线 union 并入·跨线协作如实档）",
+      "status_updated_at": "2026-12-09T02:30:45Z"
     },
     {
       "id": "N2b",
@@ -58,9 +58,9 @@
       "depends": [
         "N2a"
       ],
-      "status": "pending",
-      "status_evidence": "候 N2a 落盘毕转呈",
-      "status_updated_at": "2026-12-09T02:13:31Z"
+      "status": "done",
+      "status_evidence": "毕：CAO 四件制度化会签卷（a59d2f44f·SO-06a/攻防矩阵 CONFIRM·SL-01/TR-01 违例拦→修后重签四项 CONFIRM 6b5d1b6）——LP-06 先例形齐",
+      "status_updated_at": "2026-12-09T02:30:45Z"
     }
   ],
   "authorization": {
