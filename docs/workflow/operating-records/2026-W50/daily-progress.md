@@ -1641,3 +1641,13 @@
   - 9af71e475 Merge remote-tracking branch 'sg-server/dev' into dev
   - 4df25a746 docs(ledger): 2727——巡检tick·静默·FSD修码期idle形 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:40 +08：自上次进度提交 7ce189c4c 后新增 3 条 commit：
+  - 212837577 docs(bod): §二八一——★fade001收口毕build绿(109回归零外溢)·stage8解锁DP链续 @bod
+  - fb68a8dcf Merge remote-tracking branch 'sg-server/dev' into dev
+  - ad6cc8ca8 docs(ledger): 2728——巡检tick·静默 @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:50 +08：自上次进度提交 6ae2b09d1 后新增 3 条 commit：
+  - 8fb87cbb8 docs(cos): 台账 2730——FSD收口回执毕(dc9908151·v12检出面零触候面)→CTO验收门三判件转呈毕 @cos
+  - d1df27637 docs(fade001): 收口回执卷——五项路由（双域读数原值/SHA 全谱/diff 摘要合规断言/v12 检出面零触候面标/loop 引擎停转 ps 实锚·重启 CEO 通道零代办）
+  - 37f22e624 docs(cos): 台账 2729——DP链续跑令接收·QA1 CI链复跑毕(build rc=0·213/210/3零新增红)·FSD正式收口回执令发(双域读数+SHA全谱+v12检出面范围澄清)·残留行清场录 @cos
+- registry：未知版本；今日 registry 提交无变化
