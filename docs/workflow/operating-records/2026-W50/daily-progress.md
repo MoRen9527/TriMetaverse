@@ -1787,3 +1787,7 @@
   - 709a09540 docs(ledger): 2788——巡检tick·N4修复完工判据③兑现sg谱对齐 @cos
   - 7fc52027f docs(cos): 台账2797——★N4修复完工判据③兑现(config-sync归零实证·exit0·state直读0错)+防线v2收口 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @23:50 +08：自上次进度提交 2fea63d7c 后新增 2 条 commit：
+  - bca201bb7 merge: sg-server/dev 并入（值席面在途笔优先承·本席 N4a 预裁卷在途并链）
+  - 0f1ebb66f docs(cto): N4a 对表会 CTO 复核预裁卷——六项逐裁会前意见(at拒收 fail-closed/payload单向+映射表显式铸/CA-02补门同意/store层不上下压同意/timeoutMs修正=映射R executor+runAs拒收防静默降级/stagger+degraded分面同意)·值席预稿复核形三序首用·会窗候COO召集正式逐裁 @m-cos @m-coo @bod
+- registry：未知版本；今日 registry 提交无变化
