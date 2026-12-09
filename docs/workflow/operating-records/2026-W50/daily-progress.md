@@ -1637,3 +1637,7 @@
   - aa8627fbe Merge remote-tracking branch 'sg-server/dev' into dev
   - 5e6fa240c docs(stage8): fade001 FSD 收口 CTO 验收判据预铸——两族范围+勿删笔红线+两绿齐判（CEO 08:17 三裁①承）@cto
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:20 +08：自上次进度提交 980196fce 后新增 2 条 commit：
+  - 9af71e475 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 4df25a746 docs(ledger): 2727——巡检tick·静默·FSD修码期idle形 @cos
+- registry：未知版本；今日 registry 提交无变化
