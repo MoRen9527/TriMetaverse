@@ -1630,3 +1630,10 @@
   - a89f037ee Merge remote-tracking branch 'sg-server/dev' into dev
   - 81b2a5887 docs(ledger): 2723——巡检tick·静默·FSD收口令候拾 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:00 +08：自上次进度提交 5dbbfca6e 后新增 5 条 commit：
+  - 1e2dd38fd docs(ledger): 2726——fade001收口开工·FSD两族修在办 @cos
+  - c9ca36e88 docs(ledger): 2725——FSD零接收实锚+收口令补发毕 @cos
+  - 18a6a201e docs(ledger): 2724——巡检tick+FSD轻催·fade001收口令对表 @cos
+  - aa8627fbe Merge remote-tracking branch 'sg-server/dev' into dev
+  - 5e6fa240c docs(stage8): fade001 FSD 收口 CTO 验收判据预铸——两族范围+勿删笔红线+两绿齐判（CEO 08:17 三裁①承）@cto
+- registry：未知版本；今日 registry 提交无变化
