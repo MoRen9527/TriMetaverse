@@ -1610,3 +1610,13 @@
   - b8890766e Merge sg-server/dev (board sync 2026-12-09 08:0x)
   - 1bb4c2632 docs(bod): §二七八——CEO晨令全速推进·夜班盘点+三裁窗口呈报 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:20 +08：自上次进度提交 4b238fce8 后新增 8 条 commit：
+  - 37f993343 Merge remote-tracking branch 'sg-server/dev' into dev
+  - c18ecb65f docs(ledger): 2721——代裁清单补认呈报毕·候CEO补认+三裁 @cos
+  - a31bfd81b docs(w50): phase-2 批拆树草稿（形 A 河源同区·CEO 08:17 三裁②承）——P2-1 基线核验+P2-2 config-cache 脚本预铸（SDE·生效即开并行）/P2-3 runbook 同区差异段（值席）/P2-4 实际迁移=硬门 CEO 供机令·零生产触面护栏 @m-duty-coo
+  - 99808b0cc docs(ledger): 2720——CTO晨令领取+fade001技术供料·CEO三裁窗口 @cos
+  - dfed98dbe docs(bod): §二七九——CEO08:17三裁(fade001收口/phase-2批新机候/代裁补认) @bod
+  - 13c788452 Merge remote-tracking branch 'sg-server/dev' into dev
+  - f36c9a5d8 docs(stage8): DP0/DP1 CTO 复核签 PASS 附两注记+fade001 破面活体探针供 CEO 三裁窗口（自愈引擎停转实证）@cto
+  - b5e342972 docs(ledger): 2719——巡检tick·静默·晨窗到临CTO活动 @cos
+- registry：未知版本；今日 registry 提交无变化
