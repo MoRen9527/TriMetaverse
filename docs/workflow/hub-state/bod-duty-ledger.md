@@ -2201,3 +2201,10 @@
 
 - CEO 23:05 令七派流转（ntf-mxg9gayqc3y14m 真达·COS 在办·watcher v4 三连验）：①030 活全在 COS 手里否——在即自驱+代裁勿候（普通裁决自裁·三类照 D-39 升级）②自拉全清单（N3/N4 余量/N5/N6/§七附遗留/候裁面/phase-2）完成一个划掉一个③清单+进度随拍回执 BOD 转呈。
 - 候=COS 清单回执（23:25 拍收）。
+
+
+### 三〇三 · BOD 暂离通告流转+watcher FAIL 响亮形态首验（2026-12-09 23:1x @bod·CEO 令本机睡眠）
+
+- CEO 23:09 令「本机睡眠·BOD 暂离·告 m-duty-cos」——八派通告信 ntf-mxg9l7ff1kpqme 入队（自驱代裁照七派/升级三类 D-39/DP2 本机面睡眠期挂起/本机监视拍随停·sg 侧照常/GLM 触线序列预授权自走/回执攒批复位后收）。
+- **watcher FAIL 响亮形态首验**：`[wake-FAIL] m-duty-cos text_rc=True submitted=False`——COS 忙于七派令中·Enter 提交被挡·watcher 不标读信留箱下拍重试（C-u 防叠字）·席转闲自愈送达——「失败要响不要静默」设计闭环实锚。
+- 本机睡眠影响面如实挂账：quota/chain/MSI 三监视拍停·DP2 install 本机面挂起候复位·BOD 会话随睡眠挂起复位自动回位。
