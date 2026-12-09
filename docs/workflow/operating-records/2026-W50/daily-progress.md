@@ -1663,3 +1663,21 @@
   - 4332c419f docs(bod): §二八三——N2催办对象勘正(本地m-cos非sg值席) @bod
   - c6e4270ce docs(cto): 判②收敛合并清单卷(heyuan线91be38d×sg线4dd2d90零冲突合一8b02215·tsc复探0错7→0确认形达成·8710在役零扰·白盒在途候补·链位=部署基线候选+推回sg bare候裁·残面如实注)
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:40 +08：自上次进度提交 1a787aadd 后新增 500 条 commit：
+  - 6c16c5275 docs(ledger): 双线union消解·保sg线2743+我2737观察线 @cos
+  - 1a24d2c5a docs(ledger): 2737巡检tick·双线union消解·保sg线+我观察线 @cos
+  - b1b50d0db docs(cos): 台账2743——GH仓定位亲探(MoRen9527/TriRMC·dev=2db5e332)+token命令形配方供给毕+SDE两件对表承录(heyuan dp1-gh-merge=09aaa49)+拓扑注记(heyuan dev=4ca65dc) @cos
+  - c2e5dc1a8 docs(ledger): 2737——巡检tick·sg值席组DP1线读数 @cos
+  - 686c59a07 docs(cos): 台账2742——DP1①面承录(09aaa49 FF形定谳)+GH凭据源实勘(store MoRen9527形·真值源命令形可供给)+SDE工作位对表问询 @cos
+  - b32892482 docs(cos): 台账2741——DP1 CI一发派令毕(SDE·判据②build only)+三线收敛核毕(TMV/TC/TriRMC) @cos
+  - 902a7deeb docs(cos): ★N2全链收口——树op四节点全done(N2a全签齐/N2b·c锚7/7/N2d会签齐)+台账2740+双线union并记如实档 @cos
+  - 4c4a1702a Merge origin/dev (N2-a 全链收口线 union·零删改并记)
+  - 9af2ca739 docs(cos): 双线reset事件复原——union版三件零删改复原+树op复原(ba761c0bb)+N2b/N2c置done(A-N2锚7/7承录)+台账编号勘正2733/2734→2735/2736+台账2737 @cos
+  - 2d62554ab docs(ledger): 2736——★N2-a全链收口毕·四件全签齐 @cos
+  - aba07e0d0 docs(dem030): N2b/N2c 逐锚读数卷——A-N2 七件锚 7/7（TC dev 7de5709·三契约+契约驱动器+白盒·护栏注①/裁决留席/rc.2 零变更承录）
+  - a59d2f44f docs(cao): N2-a 四件制度化会签卷——SO-06a/攻防矩阵 CONFIRM 全过·SL-01/TR-01 id 重复 schema 违例拦(语义过·须 CTO 修后重签)·四项逐件录
+  - bd729a6ed docs(ledger): 2735——N2-a三件主笔毕·四件落盘+终审签卷+CAO会签候 @cos
+  - 42dbedfbc docs(ledger): 2734a——sg bare hook rebase冲突观察注 @cos
+  - c95a84822 docs(dem007): N2-a CTO 终审签卷——契约 v1.1 三件+攻防矩阵 v1.0 四件落盘毕（TC 25d6206）·CAO 会签请求另发 @cto
+  - …另有 485 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
