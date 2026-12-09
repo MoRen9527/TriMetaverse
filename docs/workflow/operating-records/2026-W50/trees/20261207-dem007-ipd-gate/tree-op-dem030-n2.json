@@ -1,0 +1,71 @@
+{
+  "tree_id": "20261209-dem030-n2-fade008-os-uplift",
+  "parent_charter": "DEM-030 OS 编排统一施工任务书 v1.0（CEO 批生效·cos-dem030-os-orchestration-charter-20261208.md §二 N2 行）＋BOD 直令 N2 开工（2026-12-09·施工面=sg 值席组·CEO 20:34 三裁已批+20:45 攻防矩阵勘正已批·直接生效非夜间代裁）",
+  "week": "2026-W50",
+  "face": "sg 值席组（m-duty-fsd 施工／m-duty-cto 终审复核＋落盘／m-duty-cao 追签）",
+  "dispatch_channel": "值席 COS（m-duty-cos）tmux 面投 sg 值席组",
+  "owner_seat": "m-duty-cto（N2a 契约终审+四件落盘）／m-duty-fsd（N2b+N2c 施工）／m-duty-cao（N2d 追签）",
+  "executor_domain": "sg 值席组（TriCompany src/os/contracts/ 契约面+OS 侧编排语义施工面）",
+  "deps": "N2a 与 N2b/N2c 并行启动（BOD 三件并启令形）：施工期以 cto-contract-v11-draft（93bee95bd）为稿基·N2a 落盘毕后 N2b/N2c 终版对表落盘文本；N2d 候 N2a 落盘毕（LP-06 先例追签形）",
+  "sla": "不排窗·顺序推进·每件收卷 node-status 即更",
+  "dispensed_items": [],
+  "created_by": "m-duty-cos（BOD 直令三件拆形起草·COO 联署窗）",
+  "acceptance_anchor": "n2-acceptance-anchor-final-20261209.md（A-N2 七件·机械可判·锚随批生效）",
+  "items": [
+    {
+      "id": "N2a",
+      "title": "契约 v1.1 改签终审+四件落盘：cto-contract-v11-draft（93bee95bd·五扩块）终审——含 CEO 20:45 攻防矩阵勘正批并入核；落盘序照稿 §六：tree-registry v1.1（ipd_ref 可选先落）→stage-order v1.1（SO-06 回滑条款）→state-ledger v1.1（SL-01 kind/reason 扩）→attack-defense.matrix.json v1.0（新面·M 攻 R 守）——四件落 TriCompany/src/os/contracts/（矩阵同面）",
+      "target": "四件 v1.1/v1.0 契约文件+CTO 终审签卷",
+      "owner_seat": "m-duty-cto",
+      "verify": "四件落盘文件在位+终审签卷（含 20:45 勘正并入断言）+回滚锚=v1.0 文本（稿 §六.3 承）+git 谱系零删改只前向",
+      "rollback": "四件 v1.0 文本反向还原（稿 §六.3）",
+      "depends": [],
+      "status": "done",
+      "status_evidence": "毕：TC dev 8391f29 四件落盘（CTO 终审·稿基零改照落·20:45 勘正双锚互证零差）+CAO 会签拦 SL-01/TR-01 id 重复→CTO 修 23cad82（v11_extension 内嵌主条形）→CAO 重签 6b5d1b6 CONFIRM——会签卷 cao-n2a-cosign-review-20261209.md+终审卷 cto-n2a-final-review-20261209.md（origin 线 union 并入·跨线协作如实档）",
+      "status_updated_at": "2026-12-09T02:30:45Z"
+    },
+    {
+      "id": "N2b",
+      "title": "fade-008 拾取/收口语义上收 OS 契约层施工：拾取状态机+入口三锚门+收口检查迁 OS 契约层（生成器留 cognition·拆线判定照 charter §三）——施工对表 A-N2 锚 1-5（拾取真跑+幂等/入口链三门真跑+负路径/收口检查真跑/无契约调用即拒/fade-008 通用化 grep 零实例硬编码）",
+      "target": "OS 契约层编排语义施工件+A-N2 锚 1-5 逐锚读数卷",
+      "owner_seat": "m-duty-fsd",
+      "verify": "A-N2 锚 1-5 机械判全过（grep/exit 码/文件存在性·负路径必过）+cognition 侧生成器零迁改（锚 6 前半 git status 断言并行守）",
+      "rollback": "施工件 revert（单笔可回形）",
+      "depends": [],
+      "status": "done",
+      "status_evidence": "FSD 毕报承录：A-N2 锚 7/7·交付锚=TC dev 7de5709（sg bare 对表 ✓）·白盒 7/7·读数卷 aba07e0d0（fsd-n2b-n2c-readings-20261209.md）·护栏注①恪守·v1 schema 形（v1.1 落盘后对表随窗）",
+      "status_updated_at": "2026-12-09T02:28:17Z"
+    },
+    {
+      "id": "N2c",
+      "title": "CODING 外壳形施工：OS 侧=编排语义外壳（输入 designing·输出 verify-integration·内嵌 fade-008 可换壳）——外壳→cognition 生成器调用链真跑（A-N2 锚 6）+rc.2 在役零变更（锚 7）",
+      "target": "CODING 外壳施工件+A-N2 锚 6/7 读数卷",
+      "owner_seat": "m-duty-fsd",
+      "verify": "拆线断言=cognition 生成器文件零 diff（git status 断言）+外壳调用链真跑一例+rc.2 在役零变更断言",
+      "rollback": "施工件 revert（单笔可回形）",
+      "depends": [],
+      "status": "done",
+      "status_evidence": "FSD 毕报承录：A-N2 锚 7/7·交付锚=TC dev 7de5709（sg bare 对表 ✓）·白盒 7/7·读数卷 aba07e0d0（fsd-n2b-n2c-readings-20261209.md）·护栏注①恪守·v1 schema 形（v1.1 落盘后对表随窗）",
+      "status_updated_at": "2026-12-09T02:28:17Z"
+    },
+    {
+      "id": "N2d",
+      "title": "CAO 追签（LP-06 先例形）：四件落盘契约 v1.1/v1.0 追签——制度化面复核（CompanyGovernanceRegistry 并查形）",
+      "target": "CAO 追签卷",
+      "owner_seat": "m-duty-cao",
+      "verify": "追签卷落树（签面+复核断言）",
+      "rollback": "追签卷撤（签面零生效形可撤）",
+      "depends": [
+        "N2a"
+      ],
+      "status": "done",
+      "status_evidence": "毕：CAO 四件制度化会签卷（a59d2f44f·SO-06a/攻防矩阵 CONFIRM·SL-01/TR-01 违例拦→修后重签四项 CONFIRM 6b5d1b6）——LP-06 先例形齐",
+      "status_updated_at": "2026-12-09T02:30:45Z"
+    }
+  ],
+  "authorization": {
+    "source_order": "BOD 直令 N2 开工（2026-12-09 10:0x+08·施工面=sg 值席组·三件并启·回执=开工锚）——法源=CEO 20:34 三裁已批+20:45 攻防矩阵勘正已批（直接生效·非夜间代裁）",
+    "cos_dispatch": "COS·值席（m-duty-cos·树 op 起草+投递+台账）",
+    "coo_countersign": "COO·已签·联署成立 ✓（D-27 v4 联署位·2026-12-09 02:1x+08）——节点形四节对表无调整；联署附护栏注两条：①fade-008 上收面与 P1 kit 消费/S2 窗面同域邻接——施工触面限 N2b/c 声明范围·零触 S 链 runner 面（隔离照族）；②N2a 契约终审若改五扩块文本=稿基 93bee95bd 差异段随终审卷留痕（终版对表照令）"
+  }
+}
