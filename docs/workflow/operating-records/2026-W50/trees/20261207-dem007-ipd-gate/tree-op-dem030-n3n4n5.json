@@ -33,9 +33,9 @@
       "depends": [
         "N3a"
       ],
-      "status": "pending",
-      "status_evidence": "候 N3a 毕+loop 在役/CEO restart 裁（挂候不空转）",
-      "status_updated_at": "2026-12-09T15:10:00Z"
+      "status": "done",
+      "status_evidence": "FSD 毕报承录+COS 亲核（TC f7994bb+读数卷 7bf313dc6 ✓）：双跑真链对照真跑（stub cognition 根双脚本并写·真实 python 子进程十段零 mock spawn）→compareArtifacts **dual_run_hash_equal**（八件全等·redirect stdout 分叉如实注）=A-N3 后半锚面达+白盒 1/1+**rc.2 零变更断言真跑实证**（sha256_16 前后零变·violations=[]·§十.c）；loop restart 路由勘定=heyuan 值席窗（CEO 通道·零凭据零越权实锚）——残面如实标：生产环境真跑对照+restart 实执行=heyuan 窗候（CEO 通道·BOD 复位转呈面）",
+      "status_updated_at": "2026-12-09T18:05:00Z"
     },
     {
       "id": "N4a",
