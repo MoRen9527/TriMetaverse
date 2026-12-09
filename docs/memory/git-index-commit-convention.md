@@ -1,11 +1,11 @@
 ---
 name: git-index-commit-convention
-description: 本工作区共享 index——D-94 五步形必填（2026-12-01 起）：add显式路径→diff --cached核对→git diff <路径>先验空→commit -- <路径>→post-check；旧「禁用 commit -- <路径>」已被取代
+description: 本工作区共享 index——D-94 五步形必填（2026-12-01 起）：add显式路径→diff --cached核对→git diff <路径>先验空→commit -- <路径>→post-check；旧「禁用 commit -- <路径>」已被取代；rename 批次路径单须含新旧两侧（2026-12-07 增）
 metadata: 
   node_type: memory
   type: feedback
   originSessionId: 09468c16-026b-403b-9070-654973b0f8de
-  modified: 2026-12-01T14:48:48.691Z
+  modified: 2026-12-07T12:16:52.914Z
 ---
 
 > **⚠️ 2026-12-01 D-94 新令取代旧形（CEO 令·CAO 定形·TC `d6f9654`）**：旧形「统一 git add + git commit·禁用 git commit -- <path>」**已废止**——今晚实证：共享 index 高并发下批量 add 会卷走并行席改动（本席账本 2 行被卷=互踩第四例）。
@@ -18,6 +18,13 @@ metadata:
 > ⑤ post-check（`git log --oneline -1` + `git show --stat` 确认只含自己文件）
 >
 > `git restore --staged` 降为辅助手段（仍可用但非主形）。lock 冲突（`cannot lock ref 'HEAD'`）时：sleep 后重试·**不改用旧形**。
+
+> **⚠️ 2026-12-07 增补：pathspec 限提交×rename=删除半边出单（RDT 6b3d4fb/285ec0b 实锚·BOD sg 树探抓漏）**
+> `git commit -- <路径单>` 只提交与路径单匹配的路径——git mv 产生的 rename=「add 新路径+delete 旧路径」两半，**旧路径不在路径单内时其删除被静默排除**（删除滞留 index staged 不入 commit；本地 status RM 看着正常·push 后远端树旧文件仍在）。
+> **正形两条**：
+> ① rename 批次的路径单必须**新旧两侧全含**——目录树内 rename（如 fade-001 01→beginner-guide 同目录）父目录路径单自然覆盖✓；**跨目录 rename**（training 根→ipd/ 子目录）旧路径必须显式列入路径单；
+> ② rename 批次 post-check **必须加树内容断言**：`git fetch <remote> && git ls-tree --name-only <remote>/dev -- <目录>` 验旧路径零残留——ls-remote hash 级只证提交到达·抓不住漏删（BOD 20:1x 复核实锚）。
+> 补救：滞留删除仍在 index staged，`git commit -- <旧路径>` 补笔即可（285ec0b 形）。
 
 
 > **📌 以下为历史沿革（2026-12-01 前口径·已被顶部 D-94 五步形取代·仅供考古·不得按此执行）**

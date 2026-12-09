@@ -2137,3 +2137,12 @@
 - **实测**：crontab 在册·首跑 woken=0（旧噪音已清·新信未到）——**专项闭环·BOD 人肉盯退役**。
 - 配套：监督器三线照守（树停滞/席位空转/cron>3）+seat-wake-watcher=信到即醒第四线——**唤醒链机械化全谱**。
 
+
+
+### 二九五 · ★BOD sg 派工通道切信箱形·首派实战+watcher 双缺陷勘正（2026-12-09 21:5x @bod·CEO 令「切」）
+
+- **CEO 21:32 批「切」**：BOD sg 派工退役 tmux 直打，正形=POST /internal/v1/notify（X-Internal-Token 头·target_daemon=trimmc）→信箱→seat-wake-watcher 自动敲席——派工全机械化·BOD 不当打字员（信箱=公共留言板，作者三类：监控机器/席位互写/BOD）。
+- **首派实战**（机械拍 tcos-liveness-wake 触发=007 树停 301s 即派）：信 ntf-mxg6do1kd01zn4 入队 accepted→**watcher 缺陷首曝**：cron=fleet 身份但脚本内 sudo -u fleet 反向失败（fleet 不在 sudoers）→信未敲进 pane 即标读=**静默丢失（假读数家族实锚）**。
+- **勘正①**：wake 改直跑优先（tmux 同用户直达）+sudo 兜底+**rc 双验后才标读**；**勘正②**：sg python3.6 无 capture_output（3.7+ 才有）→PIPE+universal_newlines 兼容形。二派信 ntf-mxg6ilwqbf9pbf 真闭环：入队→watcher 敲达→**m-duty-cos 闲转忙在办**（信到→席醒全链机械验证毕）。
+- **通道行为记档**：值席输入框若有自留草稿，信文与草稿拼接提交（【信到即醒·标题】包裹头在·席可拆意图·可接受污染）。二派信实质=DP2 在办健康度对表（SDE task in-progress 但席闲·防盲目重驱）+N4 cron 修复窗进度（TriMMC consecutiveFailures=30）——候 COS 回执。
+- 损伤面清点：真丢失仅首派一封（前史 woken=1=干跑计数·非实达）·已重发补达；watcher hash ffc0c7ea 在役；007 现势补记=stage7→8 已过门（21:16 双签）·C4 收口三件 21:30 并入树。
