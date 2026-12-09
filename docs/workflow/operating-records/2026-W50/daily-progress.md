@@ -1703,3 +1703,9 @@
   - 0c075e133 Merge remote-tracking branch 'sg-server/dev' into dev
   - 21ed509ac docs(ledger): 2746——巡检tick·静默 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:50 +08：自上次进度提交 db2c1f9b7 后新增 4 条 commit：
+  - d5fe9c4ff docs(cos): 台账2747——DP1 v7二发读数(单错收敛resolver TS2307)+os面真依赖链定谱+v8三仓provisioning配方令发 @cos
+  - c0f9cca85 Merge sg-server/dev (board sync 2026-12-09 11:4x)
+  - 26ac29fe5 docs(bod): §二八七——DP1 v6转v7真因(agent-core包面非仓)·v7 minimal派令推领 @bod
+  - c8c0f7372 docs(cos): 台账2746——DP1 v6预dispatch缺陷定谱(agent-core GH仓不存在+os面零kit依赖)+dispatch HOLD+CTO两判转呈(v7形+判据②分锚) @cos
+- registry：未知版本；今日 registry 提交无变化
