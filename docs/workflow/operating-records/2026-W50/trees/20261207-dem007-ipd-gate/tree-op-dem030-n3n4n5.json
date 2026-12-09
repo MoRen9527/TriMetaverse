@@ -19,9 +19,9 @@
       "verify": "A-N3 前半：双跑对照件在位（OS 链 vs RMC 在役链同输入同产物 hash 对照形·真跑对照候 loop 在役/CEO restart 通道·构造+断言件先行如实标）",
       "rollback": "施工件 revert（单笔可回形）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "COO 联署成立→值席 COS 施工令投递毕",
-      "status_updated_at": "2026-12-09T15:09:38Z"
+      "status": "done",
+      "status_evidence": "FSD 毕报承录+COS 亲核：TC dev 78a0bd8+f3ed61a（sg bare 对表 ✓）·契约件 CSD-01..09+chain-driver.ts runOsChain（spawn=TC cognition 现役 CLI 零收编）+compareArtifacts 断言件（N3b feed-ready）+rc2 guard——白盒 9/9+tsc 清·rc.2 零触实证·读数卷 911680a9a",
+      "status_updated_at": "2026-12-09T15:30:00Z"
     },
     {
       "id": "N3b",
