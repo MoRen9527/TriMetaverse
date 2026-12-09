@@ -1,0 +1,18 @@
+{
+  "project": "DEM-023-branch-lifecycle-spec",
+  "prd_branch": "docs/workflow/operating-records/2026-W50/trees/dem023-需求说明书-ipd-20261207/branch-lifecycle-requirement-spec-20261209.md",
+  "current_stage": 1,
+  "history": [
+    {
+      "at": "2026-12-09T10:02:25Z",
+      "from": 0,
+      "to": 1,
+      "signer": "m-duty-cos（DEM-023 IPD 入池确认·COS 流转协办·dispatch-order facdd6eea 承）",
+      "kind": "advance",
+      "reason": "验收锚②IPD 入池确认：需求说明书卷落树（b80ae2dc9·PM 主办·21 支清点+合入链工具化两节齐·IPD 十段形·cao_reviewed_by 待核位承）→IPD stage 1 DISCOVERY 入池",
+      "assertions": ["spec 卷在树", "21 支清点节在", "合入链工具化节在", "IPD 十段形在"],
+      "artifacts_ref": ["docs/workflow/operating-records/2026-W50/trees/dem023-需求说明书-ipd-20261207/branch-lifecycle-requirement-spec-20261209.md"]
+    }
+  ],
+  "created_at": "2026-12-09T10:02:25Z"
+}
