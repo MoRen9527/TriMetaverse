@@ -1722,3 +1722,9 @@
   - 6d98c3c49 docs(cos): 台账2749——DP1 v9四发读数(checkout短SHA不识别实锚)+v10全SHA ref修形令发 @cos
   - d8c0868de docs(cos): 台账2748——DP1 v8三发读数(checkout硬拒workspace外path实锚)+v9 sibling+symlink配方令发(相对布局算术全核) @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:40 +08：自上次进度提交 6c3c13738 后新增 4 条 commit：
+  - 83cd5be7c docs(ledger): 2750——巡检tick·静默 @cos
+  - fd8a86d59 docs(ledger): 2749——CTO MSI产线选形裁·ZIP优先WiX降级候选 @cos
+  - a62d9169a Merge remote-tracking branch 'sg-server/dev' into dev
+  - 6b3d43792 docs(stage8): CTO MSI 产线选形裁——简易 bundle 打包 ZIP 优先·WiX 降级候选（DP2 衔接前置·零新增 Windows 依赖）@cto
+- registry：未知版本；今日 registry 提交无变化
