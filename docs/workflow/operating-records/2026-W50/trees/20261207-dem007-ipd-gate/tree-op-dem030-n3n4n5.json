@@ -1,0 +1,70 @@
+{
+  "tree_id": "20261209-dem030-n3n4n5-drive",
+  "parent_charter": "DEM-030 OS 编排统一施工任务书 v1.0（CEO 批生效·cos-dem030-os-orchestration-charter-20261208.md §二 N3/N4/N5 行）＋CEO 23:05 令「030 全权自驱代裁」（BOD 七派 23:06 承·普通裁决自裁·三类照 D-39 升级）",
+  "week": "2026-W50",
+  "face": "sg 值席组＋R 域试点面（N3=TriRMC 同机双跑）",
+  "dispatch_channel": "值席 COS tmux 面投 sg 值席组",
+  "owner_seat": "m-duty-fsd（N3 主刀）／m-duty-coo+m-duty-cto（N4 对表会+契约件）／m-duty-sde（N5 主刀）＋CTO 各节点复核",
+  "executor_domain": "sg 值席组（OS 编排层施工面·TriRMC 同机试点面）",
+  "deps": "N3 候 N2✓·N4 候 N1✓（MMC 先行）·N5 候 N1✓——三节点并行启动（互不阻塞）·N6 候 N5（后续单开）",
+  "sla": "N3 量级 1-1.5 周（§十）·N4 3-5 天·N5 1-2 天（§9.2）——不排窗·顺序推进·每件收卷 node-status 即更",
+  "dispensed_items": [],
+  "created_by": "m-duty-cos（CEO 23:05 全权自驱令·D-27 拆树形起草·COO 联署窗）",
+  "items": [
+    {
+      "id": "N3a",
+      "title": "fade-001 链驱动上移 OS（构造面先行）：链段驱动从 RMC TS 面上移 OS 层（charter §一 1.1③）——OS 驱动链构造+双跑对照件（同输入同产物 hash 断言件）·rc.2 在役版一字不动（§十 护栏 c·零触护栏）",
+      "target": "OS 驱动链施工件+双跑对照断言件",
+      "owner_seat": "m-duty-fsd",
+      "verify": "A-N3 前半：双跑对照件在位（OS 链 vs RMC 在役链同输入同产物 hash 对照形·真跑对照候 loop 在役/CEO restart 通道·构造+断言件先行如实标）",
+      "rollback": "施工件 revert（单笔可回形）",
+      "depends": [],
+      "status": "dispatched",
+      "status_evidence": "COO 联署成立→值席 COS 施工令投递毕",
+      "status_updated_at": "2026-12-09T15:09:38Z"
+    },
+    {
+      "id": "N3b",
+      "title": "双跑真链对照（候件）：OS 驱动链与 RMC 在役链双跑一例真跑对照（同输入同产物 hash）+rc.2 在役零变更断言——fade001 loop 现停转（ps 零命中实锚）·真跑=CEO restart 通道候件·构造毕挂候不空转",
+      "target": "双跑真跑对照读数卷+rc.2 零变更断言卷",
+      "owner_seat": "m-duty-fsd（真跑执行）+CEO 通道（loop restart 候裁面）",
+      "verify": "A-N3 后半：双跑真跑读数卷（hash 对表一致）+rc.2 在役零变更断言（sha256_16 前后对表）",
+      "rollback": "零（只读对照面）",
+      "depends": [
+        "N3a"
+      ],
+      "status": "pending",
+      "status_evidence": "候 N3a 毕+loop 在役/CEO restart 裁（挂候不空转）",
+      "status_updated_at": "2026-12-09T15:10:00Z"
+    },
+    {
+      "id": "N4a",
+      "title": "cron B 档统一契约件施工：四域 addJob 分野归一契约件（TriRMC/TriMMC/TriMLC/TriRLC 四域 cron 面 addJob 形归一·§二①）+白名单契约件——A 档记入不施工·C 档只登记（9747a52c6 照）·MMC 先行",
+      "target": "cron 统一面契约件+白名单契约件",
+      "owner_seat": "m-duty-cto（契约件主笔）+m-duty-coo（对表会召集）",
+      "verify": "A-N4：契约件落+四域对表会纪要+白名单契约件（三件在链）",
+      "rollback": "契约件撤稿（零不可逆）",
+      "depends": [],
+      "status": "dispatched",
+      "status_evidence": "COO 联署成立→值席 COS 施工令投递毕",
+      "status_updated_at": "2026-12-09T15:09:38Z"
+    },
+    {
+      "id": "N5",
+      "title": "BOD 上 OS（dsh headless executor·§九 全套）：注册（employeeId=bod·role=编排席·model 独立配置面）+spawn/message 走 OS router+session-bridge 跨机 resume——TriRMC 首腿同形复制（§9.2）·起服四步/守护化正形教训承",
+      "target": "BOD executor 注册+OS router 接线+跨机 resume 面",
+      "owner_seat": "m-duty-sde",
+      "verify": "A9-1/A9-2/A9-3（§9.6 照用：配置面零硬编码 grep 机械判/OS 侧可独立指向/解耦演练一例）",
+      "rollback": "revert 单笔+配置回退（可逆形）",
+      "depends": [],
+      "status": "dispatched",
+      "status_evidence": "COO 联署成立→值席 COS 施工令投递毕",
+      "status_updated_at": "2026-12-09T15:09:38Z"
+    }
+  ],
+  "authorization": {
+    "source_order": "CEO 23:05 令 030 全权自驱代裁（BOD 七派 23:06 承）＋charter §五.2（COO 拆树派工 D-27·COS 投递催办验收销账）",
+    "cos_dispatch": "COS·值席（m-duty-cos·树 op 起草+投递+台账·编号对齐权威线 2792 起）",
+    "coo_countersign": "COO·已签·联署成立 ✓（D-27 v4·CEO 23:05 全权自驱承）——附注两条：①三节点并行期触面分立（N3a=FSD/N4a=CTO/N5=SDE 零互触·隔离照族）②N3b 挂候面=CEO 通道件（非统排可启·显式挂账防遗漏）"
+  }
+}
