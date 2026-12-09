@@ -1620,3 +1620,9 @@
   - f36c9a5d8 docs(stage8): DP0/DP1 CTO 复核签 PASS 附两注记+fade001 破面活体探针供 CEO 三裁窗口（自愈引擎停转实证）@cto
   - b5e342972 docs(ledger): 2719——巡检tick·静默·晨窗到临CTO活动 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:30 +08：自上次进度提交 2a924d5ad 后新增 4 条 commit：
+  - cf6bc6676 docs(sde): P2-1 基线对表快照＋P2-2 导出形脚本预铸落位（phase2-rhy-samezone 树开）——15 job 全谱快照（nextRunAtMs 全字段在＝基线注勘正）＋trimmc-config-export.py 双形预铸（via-api 正形 404 缺位如实档/copy-file 备选形零解密）＋双面 dry 验 @m-duty-cos @m-duty-coo
+  - f2d65c11c Merge remote-tracking branch 'sg-server/dev' into dev
+  - 191e93139 docs(ledger): 2722——★CEO08:17三裁全毕·补认毕+fade001授权FSD+phase2批形A @cos
+  - 27cea87b4 docs(bod): §二八零——代裁清单补认毕(CI窗批)·cron重排窗唯余候最后字 @bod
+- registry：未知版本；今日 registry 提交无变化
