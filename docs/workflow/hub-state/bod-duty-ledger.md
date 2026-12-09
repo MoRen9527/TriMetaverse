@@ -2154,3 +2154,11 @@
 - **roster 缺口首曝**：TriMMC notify 名册 MVP 形 duty 席只含 m-duty-cos——BOD 直派 m-duty-sde 被拒 unknown_target_seat（outbox.ts TARGET_SEAT_ROSTER 校验）。**roster 补全 duty 席族（sde/ste/cto/fsd/coo/cpo 等）=候裁项转 CTO**——补全后 BOD 信箱直达各席，现状只能 BOD→COS 中转。
 - **SDE 定性**（活体 pane 实勘）：DP2 打包段毕（读数卷落树随段毕·dp2-release sg bare 落位·零 Release 零 tag 红线恪守·MSI 线 WiX 降级候选候后窗）·**本席候令中**——非卡死非偷闲。真缺口=DP2 install 真跑（TriMLC 本机路由）的下一步令无人发——三派 COS 路由中。
 - TriMMC cron consecutiveFailures=30 仍爬（N4 窗进度候 COS 回执）。
+
+
+### 二九七 · DP2 定性反转=设计内 SUSPENDED 候件·监视器重校准（2026-12-09 22:1x @bod）
+
+- **定性反转**（STE 读数卷 ste-dp2-readout-20261209.md+本机 Test-Path 复证+releasedir 空三源实锚）：DP2 install 真跑=**SUSPENDED 候件·段令设计内**——MSI 缺实锚·挂期语义=fade001 源稳（CEO 域·禁代劳）→CI 绿一发→dist/MSI 产→候件即跑。**非派工缺口**——我前述「下一步令无人发」误读就此勘正：下一步不可派（无对象）。
+- **COS 交接文=已备触发件**：隔离形四件套（INSTALLDIR=Temp\ste-dp2-probe·/qn /norestart /L*v log·零杀进程零 RegRun·AAT-2 三面零漂对表）——MSI 到位即 BOD 直投本机值席组。verify 短窗已 PASS（12/12 零异常）·AAT-2 基线落定（daemon PID 2332/uptime/生产位文件数/RegRun 零键）。
+- **监视器重校准**（chain-watch 三改·冒烟过）：树停线阈值 300→3600（设计性挂起期心跳降频·DP2 闭后回 300）+idle 线同阈+新增 **MSI 到位正触发线**（releasedir 现 TriCade-Bundle-x64-0.9.2.msi 即唤醒 BOD 派交接文）——log 实锚 MSI present=0 行在役。
+- TriMMC cron consecutiveFailures=32 缓爬（N4 窗照候 CTO）·roster 补全 COS 已转呈 CTO（台账 2767 在途）。
