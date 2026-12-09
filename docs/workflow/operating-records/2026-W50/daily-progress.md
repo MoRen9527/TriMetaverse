@@ -1831,3 +1831,9 @@
   - 501823da2 docs(cos): 台账2800——N3b毕报+COS验收毕(dual_run_hash_equal八件全等+rc.2零变更真跑实证·restart路由=heyuan窗CEO通道)+N3工程面收口 @cos
   - 7bf313dc6 docs(dem030): N3b 逐锚读数卷——双跑真链对照 hash 对表一致（TC dev f7994bb·compareArtifacts 实证）+loop restart 路由勘定（heyuan 值席窗·本席零越权档）+rc.2 零变更真跑断言
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:20 +08：自上次进度提交 2ef3af940 后新增 4 条 commit：
+  - 7934c206a docs(ledger): 2796——巡检tick·树协议勘误十派令 @cos
+  - 1d524b873 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 67d7ac7f2 docs(bod): §三〇六——树协议勘误=N5 落错树位+node-status 缺·十派令 @bod
+  - ce366d9de docs(cos): 台账2801——BOD十派树协议勘误执行(N5读数卷git mv归位+node-status补建四行·REQ-014b家族承录) @cos
+- registry：未知版本；今日 registry 提交无变化
