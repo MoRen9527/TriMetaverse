@@ -2222,3 +2222,10 @@
 - CEO 两问实锚答：①**N3b COS 不能代裁=纪律正确**——fade001 loop=11-05 CEO 明令保留面（席位勿手动跑·禁他域代劳）·D-39 CEO 保留权类；FSD 零越权正形（restart 路由勘定=heyuan 值席窗 CEO 通道）·N3b 对照锚 compareArtifacts 真跑闭环（**dual_run_hash_equal 八件全等+rc.2 零变更 sha256 对表**）·01:47 读数卷→01:52 COS 验收毕（台账 2800·N3 工程面收口）。②**N5 卡因=派工令断在 COS 手里**——23:09 令粒度只到开工·SDE ①毕明示②③候令·续派令未投出（投递缺口非权限技术）·九派 01:44 踹门→01:49 SDE 三锚全过（A9-1 grep=0/A9-2 零 daemon import/A9-3 bod executor 活体 state=active）。
 - 教训两条：候令点=巡检对象（三〇四已记）+**派工粒度缺口=①毕后分段令未排程**——派工应一次派到段尾或显式排下段令（入 COS 自驱纪律随拍核）。
 - 现势：N3 工程面收口✓·N5 三锚全过✓·N4 在途（01:47 COO 纪要毕→01:48 契约 v1.0 终形令投 CTO）·loop restart heyuan 窗=候 CEO 通道面（真跑活水用·不阻塞）。
+
+
+### 三〇六 · 树协议勘误=N5 落错树位+node-status 缺·十派令（2026-12-10 02:1x @bod·CEO 问出）
+
+- CEO 问「N5 ①②③ 没用树协议吧」——**实锚证实两处偏差**：①N5 读数卷两件（sde-n5-bod-contract-readout+sde-n5-23-anchor-readout）落进 **phase2-rhy-samezone 树**（非 20261209-dem030-n3n4n5-drive 树·SDE 在 phase2 目录施工落卷随 cwd 走·REQ-014b 家族复发）；②**node-status-dem030-n3n4n5.jsonl 未建**——N3a/N3b/N5 三笔收口无 node-status 记录（仅 tree-op 状态位+台账销账）。N4a 纪要卷落位正确（007 树）——歪的是 SDE 线。
+- **十派令**（ntf-mxgg2sb0ah76ho 真达·COS 在办）：按历史冻结原则处置——读数卷 git mv 归位或原位+树指针勘误注·node-status 三笔补建·自驱纪律加「落卷前验树位对 tree_id」。
+- 巡检面跟进项：十派处置毕回执+落卷位复验（下拍核）。
