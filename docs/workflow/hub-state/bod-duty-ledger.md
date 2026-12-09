@@ -2146,3 +2146,11 @@
 - **勘正①**：wake 改直跑优先（tmux 同用户直达）+sudo 兜底+**rc 双验后才标读**；**勘正②**：sg python3.6 无 capture_output（3.7+ 才有）→PIPE+universal_newlines 兼容形。二派信 ntf-mxg6ilwqbf9pbf 真闭环：入队→watcher 敲达→**m-duty-cos 闲转忙在办**（信到→席醒全链机械验证毕）。
 - **通道行为记档**：值席输入框若有自留草稿，信文与草稿拼接提交（【信到即醒·标题】包裹头在·席可拆意图·可接受污染）。二派信实质=DP2 在办健康度对表（SDE task in-progress 但席闲·防盲目重驱）+N4 cron 修复窗进度（TriMMC consecutiveFailures=30）——候 COS 回执。
 - 损伤面清点：真丢失仅首派一封（前史 woken=1=干跑计数·非实达）·已重发补达；watcher hash ffc0c7ea 在役；007 现势补记=stage7→8 已过门（21:16 双签）·C4 收口三件 21:30 并入树。
+
+
+### 二九六 · 信箱通道三连实达·roster 缺口首曝+SDE 段毕候令定性（2026-12-09 22:0x @bod）
+
+- **通道三连真达**：二派信（COS 唤醒处理毕·5m49s·台账 2765/2766 记毕）→三派 DP2 续段路由敲达（ntf-mxg71suc62ael1 read=true·首验 70s 未拾=拍点竞态·次拍即拾）。watcher v3 在役（hash ac626aa5·含 C-u 残稿守卫）。
+- **roster 缺口首曝**：TriMMC notify 名册 MVP 形 duty 席只含 m-duty-cos——BOD 直派 m-duty-sde 被拒 unknown_target_seat（outbox.ts TARGET_SEAT_ROSTER 校验）。**roster 补全 duty 席族（sde/ste/cto/fsd/coo/cpo 等）=候裁项转 CTO**——补全后 BOD 信箱直达各席，现状只能 BOD→COS 中转。
+- **SDE 定性**（活体 pane 实勘）：DP2 打包段毕（读数卷落树随段毕·dp2-release sg bare 落位·零 Release 零 tag 红线恪守·MSI 线 WiX 降级候选候后窗）·**本席候令中**——非卡死非偷闲。真缺口=DP2 install 真跑（TriMLC 本机路由）的下一步令无人发——三派 COS 路由中。
+- TriMMC cron consecutiveFailures=30 仍爬（N4 窗进度候 COS 回执）。
