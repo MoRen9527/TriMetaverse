@@ -2170,3 +2170,11 @@
 - **四派流转**（信箱·ntf-mxg842gtfhthdt 真达 read=true）：m-duty-sde 主修 §四 七步序+m-duty-cos 汇录·完工判据随信。roster 代铸卷=CTO 复核追认 CONFIRM（三序纪律=值席预稿→CTO 复核签→施工·径行形不追责立形为凭）随信知会随窗落。
 - **C-u 残稿守卫实战首验通过**：watcher log 实锚「input draft found, C-u cleared」——COS 框内自留草稿清行后信文干净落框（勘正③生产面验证毕·watcher 三缺陷全闭环）。
 - 候=sg 修复毕三断言+BOD 22:38 拍核 cron 连败归零。
+
+
+### 二九九 · watcher 四型缺陷勘正=Enter 吞噬未提交·四派信救活（2026-12-09 22:4x @bod）
+
+- **四型缺陷实锚**（22:38 巡拍抓中）：四派信 read=true 但信文整段躺 COS 输入框**未提交**——watcher Enter 被 bracketed paste 吞（tmux Enter 吞噬坑原形）·**rc=0≠已提交**。四派信 10min 零响应=此因（非 COS 怠工非 roster 缺口——roster 只咬 BOD 直投非 duty 席）。
+- **救活**：手动补发 Enter→信文入对话流·COS 即转忙处理修复流转。
+- **勘正④**（watcher v4·hash 7c2afe09 在役）：提交验证环=capture-pane 取最后一条 ❯ 行（=输入框·消息回显 ❯ 行在其上方勿误取）空=已提交·未提交补发 Enter 至多 3 次·仍不空 FAIL 不标读下拍重试——「标读」判据从 rc 双验升格为 **rc+空框双验**。watcher 四缺陷全闭环（sudo 反向/py3.6/残稿 C-u/Enter 吞噬）。
+- 现势：COS 在办修复流转·cron consecutiveFailures=34 修复未落地·候 SDE 七步序+三断言（含下拍 cron 归零）。
