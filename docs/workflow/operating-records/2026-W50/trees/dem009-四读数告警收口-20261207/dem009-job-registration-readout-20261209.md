@@ -32,7 +32,7 @@
 ## §四 · 残面如实档（候件三件）
 
 1. **GLM limits 直读器勘定**（值席挂账·历席/控制台通道）——落位后回填 CFO 记账面 §一+job ①②读数换真源
-2. **DS key 现役槽位形**（CFO 问询已发 18:06+08）——回形即改脚本槽位行·DS 读数即活
+2. **DS key 现役槽位形**——**CFO 已裁**（18:0x+08 回执）：③b 正槽=TriModel/.env `TRIMODEL_API_TOKEN`·指纹判形 gate=len35（尾4 史锚=7cdb）才取·非 len35 即不取不报——脚本已改指纹 gate 形（现槽实勘=len64/尾4 74cb→slot_form_not_ds_skip 如实跳过·零噪音）·槽值回 DS 形时读数自活；settings.json shim 化面（ANTHROPIC_BASE_URL=8460 shim·token len49）非取数槽如实注（CFO 位断言两条承）
 3. TriMMC daemon cron 面 **degraded:true/consecutiveFailures=53**（既有态·healthz 实锚）——非本件引入·知会 CTO 面候勘
 
 ## §五 · 验收锚对表（dispatch-order）

@@ -102,9 +102,12 @@ def parse_latest_weekly_volume():
 
 def ds_balance():
     """DS 轨余额（GET /user/balance·零 token 成本·槽位断言先核形）。返回 (ok, data)。"""
-    key = (read_env_key(MODEL_ENV, 'DEEPSEEK_API_KEY')
-           or read_env_key(MODEL_ENV, 'TRIMODEL_API_TOKEN')  # 槽位候选·CFO 认形前试探形（401=槽疑如实档·11-20 先例）
-           or os.environ.get('DEEPSEEK_API_KEY'))
+    # CFO 槽位裁（2026-12-09 回执）：③b 正槽=TriModel/.env TRIMODEL_API_TOKEN·
+    # 指纹判形 gate=len35 才取（尾4 史锚=7cdb）·非 len35 即不取不报（slot_form_not_ds_skip）
+    key = read_env_key(MODEL_ENV, 'TRIMODEL_API_TOKEN') or os.environ.get('DEEPSEEK_API_KEY')
+    if key and len(key) != 35:
+        return False, {'status': 'slot_form_not_ds_skip',
+                       'slot_fingerprint': 'len%d 尾4=%s' % (len(key), key[-4:])}
     if not key:
         try:
             with open(os.path.join(TMV, '.env')) as f:
