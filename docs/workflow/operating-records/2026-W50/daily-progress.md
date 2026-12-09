@@ -1824,3 +1824,10 @@
   - 76516916a Merge remote-tracking branch 'sg-server/dev' into dev
   - faff4fa1d docs(bod): §三〇四——CEO 准重启 N3b 续+三门槛齐开令(九派) @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:00 +08：自上次进度提交 ed9cc90ee 后新增 5 条 commit：
+  - 32635b0fb docs(ledger): 2795——巡检tick·N3工程面收口+N5三锚全过 @cos
+  - 9eeccdfe4 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 5452bb7fe docs(bod): §三〇五——N3 工程面收口+N5 三锚全过·两问勘正答 @bod
+  - 501823da2 docs(cos): 台账2800——N3b毕报+COS验收毕(dual_run_hash_equal八件全等+rc.2零变更真跑实证·restart路由=heyuan窗CEO通道)+N3工程面收口 @cos
+  - 7bf313dc6 docs(dem030): N3b 逐锚读数卷——双跑真链对照 hash 对表一致（TC dev f7994bb·compareArtifacts 实证）+loop restart 路由勘定（heyuan 值席窗·本席零越权档）+rc.2 零变更真跑断言
+- registry：未知版本；今日 registry 提交无变化
