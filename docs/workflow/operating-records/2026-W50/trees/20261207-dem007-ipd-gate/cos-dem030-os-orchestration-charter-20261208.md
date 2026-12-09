@@ -66,9 +66,14 @@
 - 实现随 027 解冻窗件（fade-008 生成器族·§三 拆线随件）——候 027。
 - OS 独立部署服务器选型/采购（两台分离终态执行件）——候试点毕演练前裁。
 
+## §七附 · 遗留清单（收编/候窗项·非候裁·不混装同规·CEO 2026-12-09 22:52 令立）
+
+- **seat-wake-watcher 收编项**（BOD 立·CEO 22:52 令）：宿主级 cron 兜底（sg fleet crontab 每分钟·/srv/fleet/TriMMC/seat-wake-watcher.py·在役 hash 7c2afe09）现补 TriMMC notify「信到箱≠信到人」真空——**终态=「信到即醒」职能并入 TriCompany OS bridge 投递腿**，N6（SDK 常驻升级）落地、bridge 常驻席投递+唤醒腿验收过、影子观察期对照毕三条件后 sidecar 退役。收编时四实勘判据随项入 wake 腿 spec：①执行身份与目标资源同侧（sudo 反向教训）②目标解释器版本兼容（py3.6 无 capture_output 教训）③敲入前残稿 C-u 清行（10-23 纪律）④**rc=0≠已提交——必 capture-pane 验空框**（Enter 吞噬教训·判据=最后一条 ❯ 行）。
+
 ## §八 · 变更记录
 
 - 2026-12-08 00:1x v1.0（COS 主笔编译·CEO 00:11 令）：六节点表+硬约束七条+纪律六条+候裁面三件——候 BOD 转 CEO 确认生效。
 - 2026-12-08 00:17 **★生效**：CEO 确认「批」（2026-12-08 00:17:22·即时生效·BOD 转）——任务书生效·N1 首派启动·007 复建触发器保持挂 N1 收口位·各节点开工回执+验收锚经 BOD 转 CEO（§五 生效与路由照行）。
+- 2026-12-09 22:52：CEO 令「记，收编项进 030 遗留清单」——§七附 立·首项 seat-wake-watcher 收编（BOD 立·四实勘判据随项）；CON-01 口径随录：宿主调度器=OS 层（sg=Linux cron／dev=schtasks）非 Claude Code 非 daemon。
 
 —— COS 小贾（m-cos·主笔编译）·卷面时戳锚=git commit 时戳（零手打·D-47 正形）

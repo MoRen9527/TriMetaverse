@@ -2178,3 +2178,20 @@
 - **救活**：手动补发 Enter→信文入对话流·COS 即转忙处理修复流转。
 - **勘正④**（watcher v4·hash 7c2afe09 在役）：提交验证环=capture-pane 取最后一条 ❯ 行（=输入框·消息回显 ❯ 行在其上方勿误取）空=已提交·未提交补发 Enter 至多 3 次·仍不空 FAIL 不标读下拍重试——「标读」判据从 rc 双验升格为 **rc+空框双验**。watcher 四缺陷全闭环（sudo 反向/py3.6/残稿 C-u/Enter 吞噬）。
 - 现势：COS 在办修复流转·cron consecutiveFailures=34 修复未落地·候 SDE 七步序+三断言（含下拍 cron 归零）。
+
+
+### 三零零 · watcher 收编项入 030 遗留清单（2026-12-09 22:5x @bod·CEO 令）
+
+- CEO 22:52 令「记，收编项进 030 遗留清单」——030 任务书（cos-dem030-os-orchestration-charter-20261208.md）立 **§七附·遗留清单**·首项=seat-wake-watcher 收编：信到即醒职能并入 TriCompany OS bridge 投递腿·N6 SDK 常驻形落地+bridge 常驻席投递+唤醒腿验收过+影子对照毕三条件后 sidecar 退役。
+- 四实勘判据随项入 bridge wake 腿 spec：①执行身份与目标资源同侧②目标解释器版本兼容③残稿 C-u 清行④rc=0≠已提交必空框验证（判据=最后一条 ❯ 行）——今晚 watcher 实战四坑=现成 spec 判据。
+- §八 变更记录随记（含 CON-01 口径：宿主调度器=OS 层非 Claude Code 非 daemon）。
+- 另候办随录：GitHub 腿断连中（33e4bb577/本卷候推）·cron 连败 34 修复在途（四派信救活后 COS 在办）。
+
+
+### 三〇一 · root 通道重启毕·roster 生效门过·CTO 续令流转（2026-12-09 23:0x @bod）
+
+- **TriMMC 重启执行**（BOD admin 终端·照 COS 交接形·前置 dist-bak ✓+95168f8 ✓）：MainPID 1106738→339091·ActiveEnter 22:59:33·RESTART_RC_OK·healthz ok:true——计数器 35=持久化旧态缓存（COS 预注「复位如实注」语义·下拍归零实证）。
+- **roster 生效门过**：重启加载新名册——13 duty 席寻址复测=COS 三读数之一在办；BOD 直投 duty 席族自此可达（§二九六 缺口收口）。
+- **CTO 续令流转毕**（六派 ntf-mxg9asfhrzpl0h 真达·COS 在办）：工作区**复 detached@720f30b46**（值席组新施工 2 笔复落 detached=复发族）——续完三步 checkout dev→merge 720f30b46→双推+完工三断言（branch=dev/双远端顶对表/下拍 config-sync exit0 连败归零）；防复发=commit 前置 branch --show-current 断言+防线脚本（判据卷 §五）同窗落。
+- **watcher v4 生产连验 2/2**（五派/六派·C-u 咬中 2 次·空框提交验证过）·dem009 断言提前自愈绿（三断言族 1/3）。
+- GitHub 腿仍断连（本地顶 1d133c530+候推）·sudoers NOPASSWD 维护窗项实证场景已留痕候裁。
