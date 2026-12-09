@@ -1681,3 +1681,9 @@
   - c95a84822 docs(dem007): N2-a CTO 终审签卷——契约 v1.1 三件+攻防矩阵 v1.0 四件落盘毕（TC 25d6206）·CAO 会签请求另发 @cto
   - …另有 485 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:50 +08：自上次进度提交 6164f26e5 后新增 4 条 commit：
+  - 9c8bb1a43 Merge sg-server/dev (board sync 2026-12-09 10:4x)
+  - c2e7643b9 docs(bod): §二八五——N2全链收口毕+CI真弹红(兄弟仓拓扑缺位)·候全绿 @bod
+  - b54d2c452 docs(cos): 台账2745——C3a·R2下沉判定语义裁定承录(五态分级+FSD修正案采纳)+DP-021链序销账(锚=c34e8ff+da2b9de候推如实标+白盒5/5) @cos
+  - 268f3457f docs(cos): 台账2744——DP1一发真弹RED如实档(run 48214797734)+根因定谱(CI独立构建拓扑·file:兄弟仓缺位)+CTO三判转呈+读数卷落树 @cos
+- registry：未知版本；今日 registry 提交无变化
