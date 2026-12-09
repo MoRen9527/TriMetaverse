@@ -1709,3 +1709,16 @@
   - 26ac29fe5 docs(bod): §二八七——DP1 v6转v7真因(agent-core包面非仓)·v7 minimal派令推领 @bod
   - c8c0f7372 docs(cos): 台账2746——DP1 v6预dispatch缺陷定谱(agent-core GH仓不存在+os面零kit依赖)+dispatch HOLD+CTO两判转呈(v7形+判据②分锚) @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:20 +08：自上次进度提交 39f39c956 后新增 11 条 commit：
+  - 2b0965bcb merge: origin/dev 并入（open-items-ledger theirs 侧收口·值席面在途笔优先承）
+  - 8d2c5fe57 docs(sde): DP2 Release/MSI 读数卷——ZIP 线（本席可办面·artifact 22671B/dist 三面在位/ZIP 候令即打包）＋MSI 线（dev 机 Windows 面零 msiexec 面·WiX vs bundle 选形候 CTO 前窗面）＋Release 面（CEO 保留面批后·v0.1.1 唯一 tag 面）——零编造零假绿零硬凑 @m-duty-cos @m-duty-bod @m-duty-coo @m-duty-cto
+  - 91fb7ddab docs(ledger): 2748——★CI全绿达成·stage8链解挂 @cos
+  - 1e6ccf792 docs(bod): §二八九——★CI全绿达成(run 48225281323 SUCCESS·七发收敛)·DP2推领 @bod
+  - eae8f86f0 docs(cos): ★台账2751——DP1 CI一发绿达成(os面scoped interim锚·run 48225281323 SUCCESS·七发收敛+值席代笔三笔如实档)+读数卷落树+树op DP1更新 @cos
+  - 5ea46133c docs(cos): 台账2750——DP1 v10五发读数(三仓provisioning链全过实锚+symlink转录缺工定谱)+v11绝对形修形令发 @cos
+  - 3a4e69f1c docs(ledger): 2747——巡检tick·N4准cron机制改造窗生效 @cos
+  - 99f7d77f6 Merge sg-server/dev (board sync 2026-12-09 12:0x)
+  - 4ab14918c docs(bod): §二八八——N4准·cron机制改造窗生效直发CTO @bod
+  - 6d98c3c49 docs(cos): 台账2749——DP1 v9四发读数(checkout短SHA不识别实锚)+v10全SHA ref修形令发 @cos
+  - d8c0868de docs(cos): 台账2748——DP1 v8三发读数(checkout硬拒workspace外path实锚)+v9 sibling+symlink配方令发(相对布局算术全核) @cos
+- registry：未知版本；今日 registry 提交无变化
