@@ -24,10 +24,12 @@
       "owner_seat": "TriMMC 值席（sg）",
       "verify": "真触发=CEO 批锚在+流水线监督读数+Release 产物在位+install 脚本可执行——批锚缺=零触发（fail-closed）",
       "rollback": "Release 撤回（批后可回）",
-      "depends": ["DP0"],
-      "status": "pending",
-      "status_evidence": "候 DP0+触发窗批（CEO 保留面·COS+CTO 联签在办）",
-      "status_updated_at": "2026-12-09T01:59:04+0800"
+      "depends": [
+        "DP0"
+      ],
+      "status": "in_progress",
+      "status_evidence": "CI 绿读数回收毕（os 面 scoped interim 锚·run 48225281323 SUCCESS·七发收敛·artifact trirmc-dist 22671B 在库·读数卷 sde-dp1-ci-green-readout-20261209.md）——Release 产物回收面=候全量绿窗（kit 拓扑 TriOrchKit GH 化授权+A 窗 7 销账 gated·零 tag 零发布红线恪守）",
+      "status_updated_at": "2026-12-09T04:03:15Z"
     },
     {
       "id": "DP2",
@@ -60,7 +62,11 @@
       "owner_seat": "m-ste（演练判定）+m-cto（聚合复核）",
       "verify": "回滚全周期 PASS（探针位隔离形）+ASSURANCE 聚合在案（v1.1 铸时对表·候裁未批对形先行）",
       "rollback": "演练位复元（隔离形）",
-      "depends": ["DP0", "DP2", "DP3"],
+      "depends": [
+        "DP0",
+        "DP2",
+        "DP3"
+      ],
       "status": "pending",
       "status_evidence": "候 DP0/DP2/DP3 收卷（依赖即门槛）",
       "status_updated_at": "2026-12-09T01:59:04+0800"
@@ -72,7 +78,10 @@
       "owner_seat": "m-ste（主责）+m-cto（复核）",
       "verify": "四判据读数齐（CI 前置就绪态+真链路 PASS+回滚真演 PASS+ASSURANCE 聚合在案）——段门双签毕",
       "rollback": "N/A",
-      "depends": ["DP1", "DP4"],
+      "depends": [
+        "DP1",
+        "DP4"
+      ],
       "status": "pending",
       "status_evidence": "候 DP1+DP4 全毕（依赖即门槛）",
       "status_updated_at": "2026-12-09T01:59:04+0800"
