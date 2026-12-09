@@ -2083,3 +2083,10 @@
 - SDE 直问实答：**修形未开**（值席止于九件 pass+spawn 缺席报后未接新令——候令未开工同族再犯）——BOD 催开即应承：yml v6=build 步补四仓 build（兄弟仓 checkout+各自 build·仓库/路径/构建三面对表 CTO 裁）·落位 GH dev→触发重跑→CI 读数回（run URL/Build 步/artifact/耗读）。
 - 候=v6 落位+重跑绿读数。
 
+
+### 二八七 · DP1 v6 转 v7 真因（2026-12-09 11:4x @bod）
+
+- SDE 实际在干（v6 预检两缺陷实证）：**agent-core=TriCode packages/agent-core 包面非独立 GH 仓**（GH not found=确定性红）+**os 面 tsconfig 零 kit 依赖**（三 sibling 对 os 构建零贡献）——v6 四仓补齐形不成立。
+- **v7 minimal 形**：TriRMC build:os only·三 sibling 摘除·判据②分锚（os 面 scoped 绿/全量绿两锚）——CTO 两判毕+COS 派令待领（SDE 框）。BOD 推领执行。候=v7 落位+重跑读数。
+- 教训录：CI 拓扑事实先于 yml 形（agent-core 包面非仓·早前「编译三仓」语义=monorepo 内包非独立仓——BOD 此前转述误·已正）。
+
