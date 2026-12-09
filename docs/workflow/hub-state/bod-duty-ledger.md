@@ -2077,3 +2077,9 @@
 - **DP1 CI 真弹 RED**（run 48214797734·09aaa49）：根因=**CI 独立构建拓扑 file:兄弟仓缺位**（GH runner 拉 TriRMC 单仓·TriCode/trimodel/agent-core sibling 依赖不在·yml v5 的四仓 wire 只编 TriRMC 本体？——判据② build only 形：checkout×4 有但 build 步骤只跑 TriRMC·兄弟仓 build 漏）——SDE 在迭代（v6 修形候）·GH 最新 run 仍 failure。CTO 三判转呈在案。
 - 候=CI 全绿（N2 毕已报·CEO 双条件剩 CI 一项）。
 
+
+### 二八六 · DP1 CI 迭代催开（2026-12-09 11:2x @bod）
+
+- SDE 直问实答：**修形未开**（值席止于九件 pass+spawn 缺席报后未接新令——候令未开工同族再犯）——BOD 催开即应承：yml v6=build 步补四仓 build（兄弟仓 checkout+各自 build·仓库/路径/构建三面对表 CTO 裁）·落位 GH dev→触发重跑→CI 读数回（run URL/Build 步/artifact/耗读）。
+- 候=v6 落位+重跑绿读数。
+
