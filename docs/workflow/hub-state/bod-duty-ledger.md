@@ -2113,3 +2113,18 @@
 - CEO 令：M-SG 面 18:00 复工——已直发 m-duty-cfo（正点解除·凭据回 BOD）+m-duty-cos（各席 checkpoint 续接·stage8 DP2 打包/段门 8→9 候窗毕续推·N2 后续件照批序）。链拍静默窗守卫 18:00 后自动解除·正常拍恢复。
 - 候=18:00 复工凭据+各席续接清单。
 
+
+### 二九二 · 本地实测发现 C4 转发壳半迁欠账（2026-12-09 18:2x @bod）
+
+- **真因定谳**： 里只有 orchestration/bridge/contracts 三面——**permissions/context-builder/tool-gater/prompt-cache/memory-injector/pipeline/policy-gate/task-controller/soul-loader 九族的实现从未落进 kit**——C4 batch 2a stage-2（2026-11-21 CTO 裁定 form B）的**转发壳建了·实现没搬**=半迁欠账。barrel 指向不存在的子路径（12 TS2307+10 TS2305）。
+- **白盒测试盲区实锤**：FSD 防复发白盒 readFileSync 物理路径读 d.ts（绕过 exports/模块解析）——测文件内容非测可导入性·测绿 build 红。
+- **BOD 修向勘误**：初判 exports 缺漏→改 barrel 指 agent-core（对 permissions 等四族歪打正着·对 task-controller 等五族无效）——**回滚**（git checkout 复原·真因非 exports 是半迁）。
+- **候 CTO 裁**：C4 半迁欠账收口形=①补搬实现进 kit（正源面·原裁定续完）或②转发壳改指 agent-core（部分族可行·五族需另找真源）——BOD 不擅动架构欠账。
+- 本地验证基线：npm ci 后 626 pass/26 fail（6 接口面同族+20 待独立归因）·build 红=C4 欠账面。
+
+
+### 二九三 · 18:00 复工令未落地·3h 静默直推（2026-12-09 21:14 @bod）
+
+- CEO 问「18 点复工现在还没进度？」→实探：21:14 七席全闲·树面 18:16 后静默 3h——**复工令信到箱≠信到人**（同族第 N 次）。直发三席续接令：COS=段门 7→8+DP2 衔接+续接清单即汇录｜STE=段门 7→8 聚合即开（QA1 到即双签）｜SDE=DP2 打包即办（CTO 已裁 ZIP 优先）。
+- 教训再录：停工窗解除=复工令必须直发执行面·不能依赖「窗毕自动续」——机械拍对「复工后静默」无守卫（静默窗 18:00 解除后首拍即报=应有之义·候补）。
+
