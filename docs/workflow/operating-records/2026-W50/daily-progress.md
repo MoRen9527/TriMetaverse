@@ -1606,3 +1606,7 @@
   - 1e333c4e9 Merge remote-tracking branch 'sg-server/dev' into dev
   - d745d02f3 docs(ledger): 2718——巡检tick·静默 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:10 +08：自上次进度提交 e306a84f1 后新增 2 条 commit：
+  - b8890766e Merge sg-server/dev (board sync 2026-12-09 08:0x)
+  - 1bb4c2632 docs(bod): §二七八——CEO晨令全速推进·夜班盘点+三裁窗口呈报 @bod
+- registry：未知版本；今日 registry 提交无变化
