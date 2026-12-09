@@ -2070,3 +2070,10 @@
 - **N2 开工令直发 m-duty-cos**（BOD 通道）：契约 v1.1 改签（三件扩+IPD ID+攻防矩阵·CTO 终审+CAO 追签）+fade-008 拾取/三锚门/收口检查上收 OS+CODING 外壳形——CEO 20:34/20:45 已批直接生效（非夜间代裁依赖）。
 - 分工澄清：N2 施工=sg 值席组；N2 裁决/销账=本地 m-cos（对表回执仍候）。
 
+
+### 二八五 · N2 全链收口毕+CI 真弹红迭代中（2026-12-09 10:44 @bod）
+
+- **N2 全链收口**（监视窗实证）：N2a 四件全签齐（2d62554ab）·N2b/c 锚 7/7（aba07e0d0·TC 7de5709 三契约+驱动器+白盒）·N2d 会签齐·树 op 四节点全 done（902a7deeb·双线 reset union 复原如实档）——fade-008 通用化+CODING 外壳+契约 v1.1（回滑/攻防/IPD ID）全落地。
+- **DP1 CI 真弹 RED**（run 48214797734·09aaa49）：根因=**CI 独立构建拓扑 file:兄弟仓缺位**（GH runner 拉 TriRMC 单仓·TriCode/trimodel/agent-core sibling 依赖不在·yml v5 的四仓 wire 只编 TriRMC 本体？——判据② build only 形：checkout×4 有但 build 步骤只跑 TriRMC·兄弟仓 build 漏）——SDE 在迭代（v6 修形候）·GH 最新 run 仍 failure。CTO 三判转呈在案。
+- 候=CI 全绿（N2 毕已报·CEO 双条件剩 CI 一项）。
+
