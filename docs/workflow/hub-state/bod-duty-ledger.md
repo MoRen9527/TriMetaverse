@@ -2162,3 +2162,11 @@
 - **COS 交接文=已备触发件**：隔离形四件套（INSTALLDIR=Temp\ste-dp2-probe·/qn /norestart /L*v log·零杀进程零 RegRun·AAT-2 三面零漂对表）——MSI 到位即 BOD 直投本机值席组。verify 短窗已 PASS（12/12 零异常）·AAT-2 基线落定（daemon PID 2332/uptime/生产位文件数/RegRun 零键）。
 - **监视器重校准**（chain-watch 三改·冒烟过）：树停线阈值 300→3600（设计性挂起期心跳降频·DP2 闭后回 300）+idle 线同阈+新增 **MSI 到位正触发线**（releasedir 现 TriCade-Bundle-x64-0.9.2.msi 即唤醒 BOD 派交接文）——log 实锚 MSI present=0 行在役。
 - TriMMC cron consecutiveFailures=32 缓爬（N4 窗照候 CTO）·roster 补全 COS 已转呈 CTO（台账 2767 在途）。
+
+
+### 二九八 · CTO 连败修复派工流转毕·C-u 守卫实战首验（2026-12-09 22:2x @bod）
+
+- 本地 m-cos 流转件收讫：CTO 判据卷（fade011-ew-runs 树·cto-sg-tmv-detached-repair-criteria-20261209.md·同顶 9430fe8e8 全链可达）——**TriMMC config-sync-apply 连败 33 根因=sg TMV 工作区 detached HEAD**（a9a974f7b 值席组施工落 detached 态）·修复序七步=checkout dev→fetch 双远端→merge origin/dev→merge detached 5笔→双推→完工三断言（含下拍 cron 连败归零）。
+- **四派流转**（信箱·ntf-mxg842gtfhthdt 真达 read=true）：m-duty-sde 主修 §四 七步序+m-duty-cos 汇录·完工判据随信。roster 代铸卷=CTO 复核追认 CONFIRM（三序纪律=值席预稿→CTO 复核签→施工·径行形不追责立形为凭）随信知会随窗落。
+- **C-u 残稿守卫实战首验通过**：watcher log 实锚「input draft found, C-u cleared」——COS 框内自留草稿清行后信文干净落框（勘正③生产面验证毕·watcher 三缺陷全闭环）。
+- 候=sg 修复毕三断言+BOD 22:38 拍核 cron 连败归零。
