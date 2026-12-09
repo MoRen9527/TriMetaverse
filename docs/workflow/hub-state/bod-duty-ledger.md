@@ -2095,3 +2095,9 @@
 
 - **N4 准**：cron 机制级改造窗开（§二一八提案窗·CEO 确认生效）——直发 m-duty-cto：oprec-sync-fade011 改 fetch+merge（冲突停报）或 rebase 推·修后 consecutiveFailures 归零+三拍稳定·隔离件灰度回 ramp（卫生纪律保 nextRunAtMs）。B 档统一契约 3-5 天后续另立。
 
+
+### 二八九 · ★CI 全绿达成（2026-12-09 12:03 @bod·CEO 令盯到即报）
+
+- **DP1 CI 一发绿**（run 48225281323 SUCCESS·04:01:28Z·六发 SHA 6a87128a）——**七发收敛**（v1→v9+·os 面 scoped interim 锚）+值席代笔三笔如实档。台账 2751（eae8f86f0）+读数卷落树+树 op DP1 更新。
+- **DP2 派令推领**（SDE 框待领）：Release/MSI 落位+装机验证→段门 8→9 双签→advance→COS 验收。候=DP2 verify+段门 8→9。
+
