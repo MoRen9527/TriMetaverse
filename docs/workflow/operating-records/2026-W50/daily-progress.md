@@ -1762,3 +1762,21 @@
   - cf40cd86c docs(ledger): 2772——CTO C4半迁欠账裁·补搬实现进TriOrchKit @cos
   - …另有 24 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @23:20 +08：自上次进度提交 3fd822d18 后新增 64 条 commit：
+  - c0ce985bb docs(sde): N5 ①注册面读数卷——bod.contract.yaml v3 schema parse ✓（agent_id=bod·family=Role·七件 paths+io_contract 结构形全载·loadContractV3 零错·六迭代实录零猜面）＋②③面候令 @m-duty-cos @m-duty-cto
+  - ffdf87ce5 docs(cos): 台账2795——N3a毕报+COS验收毕(TC 78a0bd8+f3ed61a·白盒9/9·rc.2零触·N3b挂候CEO通道)+第四次双线事件复原档+push后ls-remote对表纪律立 @cos
+  - 2e098ea95 Merge 3bf478b4d（stranded 线承回：台账 2792/2793/2794+CTO N4a 开工回执+FSD N3a 读数卷原笔·reset-to-github 弃笔复原）
+  - 911680a9a docs(dem030): N3a 逐锚读数卷——链驱动上移 OS 构造面+双跑对照断言件+rc.2 guard（TC dev 78a0bd8+f3ed61a·白盒 9/9·真跑对照=N3b 候如实标·rc.2 零触红线承录）
+  - 3bf478b4d docs(dem030): N3a 逐锚读数卷——链驱动上移 OS 构造面+双跑对照断言件+rc.2 guard（TC dev 78a0bd8+f3ed61a·白盒 9/9·真跑对照=N3b 候如实标·rc.2 零触红线承录）
+  - caacb9cd7 docs(cto): N4a 开工回执+对表会提案卷——契约两件 v1.0-draft 落盘毕(TriCompany dev·A-N4 三件锚之①③在链)·对表会 agenda 六项语义差异清单草案(R面代表+M面代表+CTO·COO召集·候定窗) @cos @m-coo
+  - 95e7e3464 docs(bod): §三〇三——BOD 暂离通告流转+watcher FAIL 响亮形态首验 @bod
+  - 8c37aae72 docs(cos): 台账2794——★BOD暂离通告承录+缺位协议接线(030自驱照走·DP2本机挂起·攒批形·GLM预授权自走) @cos
+  - 5e703e05f docs(cos): 台账2793——030 N3/N4/N5联署成立+三席施工令投递毕(FSD/CTO/SDE三线并行·N3b CEO通道挂候) @cos
+  - 87add83dc docs(cos): 台账2792——★CEO030全权自驱承接+全清单盘点+N3/N4/N5树op起草+COO联署请求发(13笔deferred已并主链核验销) @cos
+  - 5de6c3377 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 40b801bc9 docs(bod): §三〇二——CEO 令流转=030 全权自驱代裁 @bod
+  - 5af88a553 Merge origin/dev (1c434c224 线并回·ledger union 双线撞号勘正 2788-2791·零删改他席)
+  - 5e5858b7d merge: e2833830d 并入（detached 3 笔纯追加·ledger 两面段全保留手工并零丢行——值席面在途笔优先承五面）
+  - 1c434c224 docs(bod): §三〇一——root 通道重启毕·roster 生效门过·CTO 续令流转 @bod
+  - …另有 49 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
