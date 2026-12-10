@@ -2364,3 +2364,11 @@
 - **自报**：清 redis 密码脚本全局正则误伤 DATABASE 密码（§值面+幂等纪律——节定位必须先行·已定点修复+双节状态断言入验）；流式 dump 被间歇网掐断（1.4MB 假完成）→改落盘+hash 形；rsync -e 参数误含 host；CentOS7 curl 老参数代差。
 - **通道**：临时桥接钥（sg→39 直拉）用毕即拆（39 侧 0 残留实锚）；39 /tmp dump 清理。
 - **候办**：DNS 切换（owner 面·切前 39 仍服务公网 DNS=对照位不动·切后业务 cron 移植 sg）·窗 2（39 wipe→Anolis+OS/dsh·候 CEO 控制台配合）——**SaaS 验证可用门已过（本条全绿即验证形）·39 重装窗解锁候 CEO**。
+
+### 三二三 · 功能对等三层实测+登录流真差异一例修复（2026-12-10 23:4x @bod·CEO 问「测试了么」触发）
+
+- **三层对等记分卡（39 原机 vs sg 迁机双打）**：①文件层 17782/17782 全在·17765 同哈希·17 diff 全部=白名单适配件（2 凭据+15 redis 补丁件）零意外②DB 层 dump md5 对表+251 表真 COUNT(*) 全等（estimate 层 16 差异全为 InnoDB 统计假读数·新导入表未 ANALYZE 形）③路由层 9 URL 双打矩阵 9/9 同形（含错误页形态）。
+- **登录流实测抓到真迁移差异一例**：gw 后台入口（OliegEBdXh.php=改名 admin 入口·案卷验过的框架件）39=温馨提示页活·sg=500——根因=**EL8 session 目录 /var/lib/php/session 属 root:apache 770·pool 用户 www 无权**→session_start 拒→入口断。修复=chown root:www+770（EL8 标准形）→双侧同形（温馨提示+表单标记 2）。
+- **入口勘正（我先前给的路径错了·自报）**：gw=/admin.php 不存在（两侧皆然·部署非默认形）**正形入口=OliegEBdXh.php**；q=store/login 控制器不存在（两侧皆然）**正形入口=public/admin/ SPA**（yoshop_admin_user·user_name=admin id10001）；早前「200 探针」只看状态码未读 body=假读数又一型（JSON 错误体配 200 状态）。
+- **方法论沉淀**：迁移对等验证正形=①双打矩阵（状态+body 读数）②文件哈希全量 diff+白名单③DB md5+真 COUNT（禁 information_schema.table_rows 估计值）④登录类流必须真跑（session/权限类差异只有真用户态才现形）。
+- 候办不变：DNS 切换（owner 面）+窗 2（39 wipe 候 CEO）。
