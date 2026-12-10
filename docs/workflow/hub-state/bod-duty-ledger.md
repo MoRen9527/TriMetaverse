@@ -2390,3 +2390,11 @@
 - **拓扑表**：hosts=sg（系统解析应用）｜公网 DNS=39（DoH 浏览器）｜DNS 切换窗后=公网→sg（届时所有浏览器自动跟随·hosts 行可删）。
 - **浏览器打 sg 法**：chrome://settings/security 关「使用安全 DNS」→重启浏览器（或换无 DoH 浏览器）。
 - **测试密码终版**（差分形·两机四把全验证绿）：sg=SgQa2026/SgGw2026·39=A39Qa2026/A39Gw2026（账号均 admin·whitelist 测试增量·重装窗后随库重建）。
+
+### 三二六 · sg 公网面开通=firewalld 80/443 三层诊断收口（2026-12-11 02:5x @bod·CEO 浏览器实测连环触发）
+
+- **CEO「解析不出来」三层解剖**（每层都是真伤·非玄学）：①梯子开=远程 DNS 解析打 39（hosts 被绕）②梯子关=Windows/浏览器缓存残骸（flushdns+重启自愈）③**缓存清完仍超时=sg firewalld 只开 22/8710——80/443 从未放行**（dnf 装栈不动防火墙·Anolis8 默认形）。
+- **盲区实锚（假读数家族新变体）**：我的 sg 全部冒烟=127.0.0.1 本机内——**公网边界层（firewalld/安全组）是 localhost 冒烟永远测不到的消费面**；dev→sg:443 超时/dev→39:443=200 双对照一发定位。教训并入「冒烟须到消费面」族：**装栈后必测公网面（外部机器直打）·firewalld/安全组=装栈 checklist 固定项**。
+- **修复**：firewalld permanent add http+https+reload——**3306 未开**（MySQL 保持内网封闭·姿态正确）；8710/22 原有不动。
+- **终态验证**：dev 外部直打 sg q=200/gw=200（ip=47.245.122.61 实锚）；两机四端点登录差分密码全绿；CEO 浏览器（hosts+DoH 关）现应直达 sg——DoH 浏览器走公网=39 也健康（两路皆通）。
+- **拓扑终版**：hosts=sg｜公网 DNS=39（DNS 切换窗后统一→sg）｜sg firewalld=http/https/ssh/8710｜sg mysql=内网封闭。
