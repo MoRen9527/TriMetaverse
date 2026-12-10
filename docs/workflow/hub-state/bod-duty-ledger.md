@@ -2372,3 +2372,13 @@
 - **入口勘正（我先前给的路径错了·自报）**：gw=/admin.php 不存在（两侧皆然·部署非默认形）**正形入口=OliegEBdXh.php**；q=store/login 控制器不存在（两侧皆然）**正形入口=public/admin/ SPA**（yoshop_admin_user·user_name=admin id10001）；早前「200 探针」只看状态码未读 body=假读数又一型（JSON 错误体配 200 状态）。
 - **方法论沉淀**：迁移对等验证正形=①双打矩阵（状态+body 读数）②文件哈希全量 diff+白名单③DB md5+真 COUNT（禁 information_schema.table_rows 估计值）④登录类流必须真跑（session/权限类差异只有真用户态才现形）。
 - 候办不变：DNS 切换（owner 面）+窗 2（39 wipe 候 CEO）。
+
+### 三二四 · 登录终验全案闭=39 A 路线遗留伤修复+路由真相+两机登录全绿（2026-12-11 01:5x @bod·CEO 实测触发）
+
+- **路由真相**：CEO 的 gw/q 登录实测实际打到 **39**（39 运行日志录得 CEO IP 109.176.19.134）——浏览器 hosts 未生效或 Chrome 安全 DNS(DoH) 绕过 hosts；sg 侧同窗访问日志仅我 curl 条目（UA 实锚）。**浏览器验证 sg 前置=关 Chrome「使用安全 DNS」或换无 DoH 浏览器**（hosts 对 DoH 无效）。
+- **39 登录 500=A 路线遗留伤（我换装的连带·冒烟矩阵盲区自报）**：7.4 换装后 TP5.1 核心 `think/db/Query.php:400` 花括号语法 `$value{0}` 在 7.4=E_DEPRECATED——39 自编 vanilla php.ini 的 error_reporting=E_ALL 形把弃管升格 ErrorException→登录 POST 500；**我的换装冒烟全用 ?s=/GET 形=登录路径漏测**（矩阵盲区实锚）。
+- **修复**：①Query.php:400 花括号→括号语法（`$value[0]`）——**39+sg 两机同补**（sg 同码靠发行版 ini 默认排除 E_DEPRECATED 而幸运不炸=report 形；两机同补=形一致防后续）②39 php74 ini error_reporting 对齐 sg 形③39 fpm 74 手拉进程重启（systemctl reload 打到 73 服务=LB 名坑复用）。
+- **终验态**：39 登录 POST=优雅「验证码不能为空」（健康形）·q39 200·gw39 200——**39 对照位完整恢复**；sg 侧三重绿（伪造验证码全流=密码不正确优雅/成功路径=登录成功+redirect/q 登录接口=登录成功+token 双次）。
+- **入口与凭据终版**：gw=OliegEBdXh.php（admin 原密码=原运营态·39 侧 df5453/c5800e 原哈希已还原——CEO 123456 尝试为错密码非缺陷）；q=/admin/ SPA·admin/**Qa2026SgLogin**（sg 侧白名单测试增量·无特殊字符版）。
+- **自报两件**：①fa_admin 备份文件窗内失踪（成因未定谳）致一度误写空密码——**transcript 会话记录存档恢复**原哈希（值面纪律：关键哈希双留痕=文件+会话）；②「200 探针不看 body」假读数在 store 入口误判再犯（§三二三 已记·此处为同一教训的二次提醒）。
+- **方法论入账**：换装/迁移后必测清单=登录流（session/权限/deprecation 类差异只在真登录态现形）+真实路由形（非 ?s= 便利形）+浏览器直验（DoH 变量入 checklist）。
