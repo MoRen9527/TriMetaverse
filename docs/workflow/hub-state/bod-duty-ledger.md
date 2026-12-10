@@ -2252,3 +2252,10 @@
 - 晨拍实锚：CTO N6 statemap 复核签 PASS（08:06·设计件转正·开工门齐），N4a/N5 done；但 FSD 席仍候令、无 N6 施工派工回执——COS 派工链候令点。
 - **十二派**（ntf-mxgvxniq4ak4oa 真达·COS 在办）：按 D-27 立即路由 N6 SDK 宿主改造施工令给 m-duty-fsd；完工锚=会话 id 不变+暗号重入+可回退演练·锁版/升级窗 CTO 管理。若已派回令锚。
 - cron consecutiveFailures=1 稳态·degraded=false·信箱零积压·DP2/MSI 未落（照设计挂起）。
+
+
+### 三一〇 · 新服务器 39.108.232.105 fleet SSH 公钥初始化（2026-12-10 @bod·CEO 授权）
+
+- CEO 提供 root 密码并授权创建 fleet——已用 root 密码首次连接，创建 `fleet`（home=/home/fleet·shell=/bin/bash·加入 wheel），追加本机专用 ed25519 公钥；**未改 sshd、未禁 root 密码登录、未配置 root 公钥**。
+- 本机密钥=`C:/Users/jedih/.ssh/new-server-39-108-232-105`（私钥不出机）；新增别名 `star-city-fleet` / `new-server-39.108.232.105`（User=fleet·IdentitiesOnly）。BatchMode 实测 `id -un=fleet`、HOME=/home/fleet 通过；临时密码文件已删除。
+- 实测 OS=CentOS 7；fleet 密码锁定，wheel sudo 需密码，**当前不能免密 sudo**，未擅自开 NOPASSWD。机器尚未分配 M/R 面，禁止仅按 phase-2 语境推定。
