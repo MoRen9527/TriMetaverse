@@ -20,9 +20,9 @@
       "verify": "卷落树（分步形+预检+回滚三节齐·本机=dsh 目标机/M-SG=Claude Code 双面拓扑断言）",
       "rollback": "卷撤（零不可逆）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "复工拍开工判定：四件队列投递在案（2808）+停工窗安全点核毕（2812）——复工续办·第一笔=SDE A/D 队列卷+FSD C 卷已毕（1cf97e30e）+BOD 侧 DB schema 导出（39 机只读 mysqldump·即执行）候并卷入 D 件",
-      "status_updated_at": "2026-12-10T10:05:00Z"
+      "status": "in_progress",
+      "status_evidence": "PM 勘误承（30306ab7c·18:11+08）：SDE 壳卷两件（deploy-inventory 16 行题面复述零实质）——主刀实质面欠（A 部署步骤卷/D 实例盘点卷实质待填·PM D 对表笔已毕·BOD schema 导出候并卷 D）——chown/写面恢复后 SDE 续填",
+      "status_updated_at": "2026-12-10T10:15:00Z"
     },
     {
       "id": "B",
@@ -32,9 +32,9 @@
       "verify": "卷落树（两通道流程齐+资质清单齐+时限表齐）",
       "rollback": "卷撤（零不可逆）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "复工拍开工判定：四件队列投递在案（2808）+停工窗安全点核毕（2812）——复工续办·第一笔=SDE A/D 队列卷+FSD C 卷已毕（1cf97e30e）+BOD 侧 DB schema 导出（39 机只读 mysqldump·即执行）候并卷入 D 件",
-      "status_updated_at": "2026-12-10T10:05:00Z"
+      "status": "done",
+      "status_evidence": "CFO 卷毕（star_city-materials 树三节齐·台账 2809 验收）",
+      "status_updated_at": "2026-12-10T10:15:00Z"
     },
     {
       "id": "C",
@@ -44,9 +44,9 @@
       "verify": "卷落树（锁形勘定节+可行性判定节+部署可用结论节·三节齐·判定有据）",
       "rollback": "卷撤（零不可逆·零生产触面）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "复工拍开工判定：四件队列投递在案（2808）+停工窗安全点核毕（2812）——复工续办·第一笔=SDE A/D 队列卷+FSD C 卷已毕（1cf97e30e）+BOD 侧 DB schema 导出（39 机只读 mysqldump·即执行）候并卷入 D 件",
-      "status_updated_at": "2026-12-10T10:05:00Z"
+      "status": "done",
+      "status_evidence": "FSD 卷毕（1cf97e30e 三节齐·台账 2810 验收）——CTO 复核腿候签（双席形余半）",
+      "status_updated_at": "2026-12-10T10:15:00Z"
     },
     {
       "id": "D",
@@ -56,9 +56,9 @@
       "verify": "卷落树（清单表齐+健康面齐+清杀后现势注含 39.108.232.105）",
       "rollback": "卷撤（零不可逆·只读盘点）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "复工拍开工判定：四件队列投递在案（2808）+停工窗安全点核毕（2812）——复工续办·第一笔=SDE A/D 队列卷+FSD C 卷已毕（1cf97e30e）+BOD 侧 DB schema 导出（39 机只读 mysqldump·即执行）候并卷入 D 件",
-      "status_updated_at": "2026-12-10T10:05:00Z"
+      "status": "in_progress",
+      "status_evidence": "PM 勘误承（30306ab7c·18:11+08）：SDE 壳卷两件（deploy-inventory 16 行题面复述零实质）——主刀实质面欠（A 部署步骤卷/D 实例盘点卷实质待填·PM D 对表笔已毕·BOD schema 导出候并卷 D）——chown/写面恢复后 SDE 续填",
+      "status_updated_at": "2026-12-10T10:15:00Z"
     }
   ],
   "authorization": {
