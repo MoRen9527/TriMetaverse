@@ -2266,3 +2266,12 @@
 - CEO 令「开 NOPASSWD sudo」并重新提供 root 密码——仅对新服务器 `39.108.232.105` 的 `fleet` 安装 `/etc/sudoers.d/fleet`：`fleet ALL=(ALL) NOPASSWD:ALL`（root:root·0440）。
 - 施工序=临时文件 `visudo -cf` 校验→install→全量 `/etc/sudoers` 校验；实测 `su - fleet -c 'sudo -n id -u'`=0，且原生 `ssh star-city-fleet 'sudo -n id -u'`=0。
 - 未改其他 sudo 规则/SSH 配置，root 密码回退照留；临时密码文件已删除。
+
+
+### 三一二 · 新服务器 Web 入侵初轮处置=8 文件隔离（2026-12-10 @bod·CEO 授权查杀）
+
+- CEO 报告新服务器被挂木马/成人内容并要求查杀，随后收窄范围=Web Server/SaaS·禁攻击。只读巡检确认 `gw.star-city.top/public` 多枚 WebShell、远程 SEO 代理、成人 SEO 页面及同族副本；未做漏洞利用/端口攻击/业务停服。
+- **8 个文件已复制取证（8/8 SHA-256 对表）→移至 `/root/incident-quarantine-20261210/`（root-only·可回退·非删除）**：`1.php`、`date.php`、`index.php`、`logo.php`、`refund.php`、`nginx.log`、vendor 内 refund 副本、q `.idea` 内 refund 副本。`date.php` OneAV 明确检出 PHP 冰蝎；`nginx.log` 为伪装日志的远程代理。
+- 隔离后 gw 首页 403、6 个恶意 URL 全 404，公开 Web 根同族特征零命中；gw/public OneAV 小范围扫描无威胁输出；q SaaS 的 Nginx/PHP/MySQL/Redis/supervisord 仍 active。
+- **不作全机清零结论**：全站 OneAV 扫描 10 分钟超时仅约 39%·6 条 vendor 回调提示未当木马删；q/public 两个 UEditor 上传器为引擎提示，人工初看正常上传逻辑、保留复核。全机 rootkit/数据库/云凭据/应用代码未审。
+- 证据持久位=`D:/Code/ai/security-evidence/39.108.232.105-20261210/`（含 incident-report.md、8 样本、扫描输出·不入仓）；服务器隔离目录 root-only。建议新平台部署前优先干净镜像重装并轮换 root/宝塔/数据库/云/API 凭据。
