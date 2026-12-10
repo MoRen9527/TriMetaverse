@@ -2325,3 +2325,11 @@
 - **值面违规（承 §三一七 自报归档）**：q 站 .env 单行文件 grep 整行输出致 PASSWORD 进 transcript——单行混排文件禁按行 grep（先插行再取值）·DB 凭据轮换升级强制。
 - **sde/cfo 两信 accepted-未落箱**（ntf-mxhe7142u689y5/ntf-mxhe71a0z6vo9f 信箱查无）：TriMMC notify API 异常·先者生效线（duty-cos 复工拍直派）下零实质损失·候 TriMMC owner 查（cos 路由）。
 - **错形 rebase 教训**：pull --rebase 前必先 rev-list 双向计数——本地独 1 笔/远端独 3 笔=小分歧 rebase 单笔正形；divergence 千级（dev vs wt/board 19053）=全树重放危形禁 pull --rebase·merge 或 abort。
+
+### 三一九 · DB 凭据轮换毕=三组全换+险情四段自报（2026-12-10 20:1x @bod·CEO 令「现在就做掉」）
+
+- **轮换完成**：newdigital（transcript 暴露强制项）/fastadmin/mysql root 三组凭据全部换新（MySQL 5.6.50·my.cnf init-file+systemctl restart 两跳法·UPDATE mysql.user+FLUSH PRIVILEGES）——TCP 验证三新值全 OK+旧 newdigital 值拒认 ✓；q `.env`/gw `database.php`/面板 sqlite mysql_root 三处配置同步毕；**新值唯一落点=服务器 /root/.mysql-credentials-20261210（600 root·值零出机零 transcript）**；gw DB 连接顺带修复（原 fastadmin 凭据失联→新值+配置同步=通）；q SaaS 200/gw 200。
+- **服务中断如实报**：20:00-20:11 累计 MySQL 停机约 3-4 分钟（四段碎片：skip-grant 竞态窗/init-file 手拉自毙窗/错 unit 名未拉起窗/两跳重启）——q 首页全程 200（缓存面）·动态页有闪断窗。
+- **险情四段自报**：①**探针函数恒真返回**（函数体 `unset` 收尾吞掉 mysql 退出码→probe 恒成功=假绿——假读数家族新变体：断言函数返回值≠断言目标·正形=显式 return mysql 真值）；②**SQL 语法错误回显把新密码打进 transcript**（5.6 无 ALTER USER→1064 回显整语句——值面泄露形态·值已死无实害·教训=密码进 SQL 先验语法/错误路径不带值）；③版本解析抓错列（`mysql -V` 第 3 列=客户端库版本 14.14 非 server 5.6）；④**LSB unit 名陷阱**（systemctl mysql=sysv-generator 别名·ExecStop 异步完成→ping 探到垂死 daemon=假 ready；真身=mysqld.service·stop 后必须 ps+ping 双确认死透）。
+- **方法沉淀**：BT/LSB 机器改密正形=**my.cnf `init-file`（放 mysql 用户可读路径如 /tmp·datadir=/www/server/data 非 /var/lib/mysql）+`systemctl restart mysqld` 两跳**——init-file 在接受连接前执行=零裸奔窗；skip-grant 手拉形弃用（socket 竞态+authless 1045 反常埋坑·未解不再追）。
+- 未轮换面（出 DB 范围·候owner）：宝塔 admin 密码/Redis/云与支付 API 凭据——轮换清单仍在事件后续项内。
