@@ -2032,3 +2032,7 @@
   - ca1d92ced Merge remote-tracking branch 'sg-server/dev' into dev
   - 2ee3c15ab docs(ledger): 2834——巡检tick·三仓读数齐·A/B/D候窗 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:40 +08：自上次进度提交 983313da3 后新增 2 条 commit：
+  - 2d6c1886d Merge remote-tracking branch 'sg-server/dev' into dev
+  - 240ad3244 docs(ledger): 2835——巡检tick·②边缘触发备报BOD·网络全通 @cos
+- registry：未知版本；今日 registry 提交无变化
