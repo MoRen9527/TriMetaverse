@@ -1910,3 +1910,9 @@
   - 34951b029 docs(bod): §三〇七——晨窗踹门 4 分钟见效·N5 翻 done·N4 双签落笔 @bod
   - cffee3a30 docs(cos): 台账2802——★十一派踹门(CAO会签令投+N5验收翻done三锚全过+晨节奏清单开动形) @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:20 +08：自上次进度提交 980a4cc6b 后新增 4 条 commit：
+  - 39f40a63f docs(ledger): 双线union消解·保sg线2804+我2814观察线 @cos
+  - ba75c86fb docs(ledger): 2814——巡检tick·N4全链收口+N6开工门齐 @cos
+  - 2b09cf90f docs(cos): 台账2804——N4a adapter施工面毕承录(四commit亲核·CA-02门升格双仓·at存量零·N4全链收口·030余N6) @cos
+  - 8d695c393 docs(dem030): N4a 逐锚读数卷——三仓锚（MMC f99826b/RMC c49a90f/TC f45ef14）+at 存量盘点（atq=0·CU-03 不提升照记）+DEM-004 预入核对表行（CAO 采认件）
+- registry：未知版本；今日 registry 提交无变化
