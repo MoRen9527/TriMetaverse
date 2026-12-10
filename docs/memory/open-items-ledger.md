@@ -1397,3 +1397,4 @@ metadata:
 2882 · 巡检 tick（UTC 2026-12-10T18:56:14Z date 现查）——TMV 顶=我 02:36 2881 笔（窗内零新·BOD §三二五 后连拍间隙）；TriRMC fetch 通（顶 09:41）；TC 顶 8da7cef；席态 13 idle+bod busy（序④段）；判静默。
 2883 · 巡检 tick（UTC 2026-12-10T19:16:40Z date 现查）——TMV sg 新两笔 BOD（1378c5f84 02:57 §三二六 sg 公网面开通 firewalld 80/443·三层诊断链·3306 保持内网 + ec6896246 03:04 **§三二七 窗1 终验锚闭 CEO 双实证**+预重装证据收编 9 壳/面板备份/补丁档案 md5 双端对表·wipe 零损失）——007 序④39 重装前置全毕候重装窗；TriRMC GitHub 本拍断（间歇窗）；TC 顶 8da7cef；席态全 14 idle（BOD 夜班序④施工中）；判静默。
 2884 · 巡检 tick（UTC 2026-12-10T19:36:14Z date 现查）——TMV 顶=我 03:16 2883 笔（窗内零新·BOD 03:04 后转 idle=序④重装窗准备段夜歇）；TriRMC fetch 通（顶 09:41）；TC 顶 8da7cef；席态全 14 idle；判静默。
+2885 · 巡检 tick（UTC 2026-12-10T19:57:12Z date 现查）——TMV 顶=我 03:36 2884 笔（窗内零新·凌晨全歇形）；TriRMC GitHub 本拍协议级错（expected flush after ref listing=间歇窗变体·顶 09:41）；TC 顶 8da7cef；席态全 14 idle；判静默。
