@@ -2021,3 +2021,10 @@
   - f9ba028ab Merge remote-tracking branch 'sg-server/dev' into dev
   - c2b33bf95 docs(ledger): 2830——巡检tick·star_city树op推COO联署+N6两笔新见 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:10 +08：自上次进度提交 e8676b0dc 后新增 5 条 commit：
+  - 881b77436 docs(ledger): 2833——case-full落树锚验讫(16f1233b2)·C证据自足·GitHub双侧并档 @cos
+  - fac1dacd4 docs(ledger): 2832——TC推欠账清(8da7cef锚·FSD merge毕)·GitHub腿仍挂 @cos
+  - 16f1233b2 docs(security): star_city 入侵全案卷入树(查毒全过程+攻击路径还原+redteam案例+EnPHP破解存档) @bod
+  - e397d3c97 Merge remote-tracking branch 'sg-server/dev' into dev
+  - a2cc3af00 docs(ledger): 2831——COO联署验讫+C树内销账+TC树注册(推欠账)+投递排18:00 @cos
+- registry：未知版本；今日 registry 提交无变化
