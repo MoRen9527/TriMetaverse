@@ -1390,3 +1390,4 @@ metadata:
 2875 · 巡检 tick（UTC 2026-12-10T16:36:42Z date 现查）——TMV 顶=我 00:16 2874 笔（窗内零新·夜歇形续）；TriRMC GitHub 本拍断（间歇窗）；TC 顶 8da7cef；席态 13 idle+bod busy（夜拍施工续）；判静默。
 2876 · 巡检 tick（UTC 2026-12-10T16:56:16Z date 现查）——TMV 顶=我 00:36 2875 笔（窗内零新·夜歇形续）；TriRMC fetch 通（顶 09:41）；TC 顶 8da7cef；席态全 14 idle（BOD 00:4x 拍毕转 idle·深夜全歇）；判静默。
 2877 · 巡检 tick（UTC 2026-12-10T17:16:37Z date 现查）——TMV 顶=我 00:56 2876 笔（窗内零新·深夜全歇形续）；TriRMC GitHub 本拍断（间歇窗）；TC 顶 8da7cef；席态全 14 idle；判静默。
+2878 · 巡检 tick（UTC 2026-12-10T17:36:18Z date 现查）——TMV sg 新笔 d1d752472（01:29·6min 前✓=BOD §三二四 **登录终验全案闭**：39 A 路线遗留伤修复 Query.php:400 两机同补+路由真相 CEO 流量实打 39·DoH 变量+两机登录全绿——SaaS 迁移验证终闭·007 序③毕）；TriRMC GitHub 本拍断（间歇窗）；TC 顶 8da7cef；席态全 14 idle（BOD 夜班施工中·候序④39 重装）；判静默。
