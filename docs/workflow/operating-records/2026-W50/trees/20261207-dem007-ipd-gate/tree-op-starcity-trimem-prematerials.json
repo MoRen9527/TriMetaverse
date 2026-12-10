@@ -21,8 +21,8 @@
       "rollback": "卷撤（零不可逆）",
       "depends": [],
       "status": "dispatched",
-      "status_evidence": "POST notify 入队（ntf-mxhe7142u689y5·A+D 同信·2026-12-10T10:06:34Z）·watcher kick 腿 FAIL 中·席面读取候节律",
-      "status_updated_at": "2026-12-10T10:10:01Z"
+      "status_evidence": "复工拍开工判定：四件队列投递在案（sg 队列线·先者生效）+停工窗安全点核毕——复工续办·SDE A/D 队列卷+FSD C 卷已毕（1cf97e30e）+BOD 侧 DB schema 导出（39 机只读 mysqldump·即执行）候并卷入 D 件＋m-cos POST 并案补充通知（ntf-mxhe7142u689y5 A+D/ntf-mxhe71a0z6vo9f B·10:06:34Z·非独立派工）",
+      "status_updated_at": "$Z"
     },
     {
       "id": "B",
@@ -33,8 +33,8 @@
       "rollback": "卷撤（零不可逆）",
       "depends": [],
       "status": "dispatched",
-      "status_evidence": "POST notify 入队（ntf-mxhe71a0z6vo9f·2026-12-10T10:06:34Z）·watcher kick 腿 FAIL 中·席面读取候节律",
-      "status_updated_at": "2026-12-10T10:10:01Z"
+      "status_evidence": "复工拍开工判定：四件队列投递在案（sg 队列线·先者生效）+停工窗安全点核毕——复工续办·SDE A/D 队列卷+FSD C 卷已毕（1cf97e30e）+BOD 侧 DB schema 导出（39 机只读 mysqldump·即执行）候并卷入 D 件＋m-cos POST 并案补充通知（ntf-mxhe71a0z6vo9f·10:06:34Z·非独立派工）",
+      "status_updated_at": "$Z"
     },
     {
       "id": "C",
@@ -45,9 +45,9 @@
       "rollback": "卷撤（零不可逆·零生产触面）",
       "depends": [],
       "status": "done",
-      "status_evidence": "BOD 已毕·树内验收销账（BOD 澄清回执 2026-12-10T14:58Z±）：锁正身=cores/middleware/AllowCrossDomain.php（EnPHP v2 混淆·活实例/参照同 hash d60c5a15）→破解正形=TriOPC 明文重写 Cors.php（authCheck 白名单可配置默认 *·Phase E4 审计 PASS·混淆原件已移除）。锚=TriOPC docs/registry/code-state.md §Critical Findings（🟢 RESOLVED·COS 本面已验锚存在）+BOD 台账 §三一四+全案卷 security-evidence/39.108.232.105-20261210/case-full-20261210.md（BOD 本地·候落树）。补充发现：第二件 EnPHP 文件 app/api/controller/Controller.php 候后续重写工程件·不阻本销账。",
-      "status_updated_at": "2026-12-10T07:01:03Z",
-      "note": "销账路径=BOD 直做直毕·非树内派工拾取（BOD 澄清回执定谳·COS 树内验收销账）"
+      "status_evidence": "BOD 已毕·树内验收销账（BOD 澄清回执 2026-12-10T14:58Z±）：锁正身=cores/middleware/AllowCrossDomain.php（EnPHP v2 混淆·活实例/参照同 hash d60c5a15）→破解正形=TriOPC 明文重写 Cors.php（authCheck 白名单可配置默认 *·Phase E4 审计 PASS·混淆原件已移除）。锚=TriOPC docs/registry/code-state.md §Critical Findings（🟢 RESOLVED·COS 本面已验锚存在）+BOD 台账 §三一四+全案卷 security-evidence/39.108.232.105-20261210/case-full-20261210.md（BOD 本地·候落树）。补充发现：第二件 EnPHP 文件 app/api/controller/Controller.php 候后续重写工程件·不阻本销账。＋FSD C 卷补强锚=1cf97e30e（零锁面勘定+可用成立·与 BOD EnPHP 破解面互补·两证据面并存）",
+      "status_updated_at": "$Z",
+      "note": "销账路径=BOD 直做直毕·非树内派工拾取（BOD 澄清回执定谳·COS 树内验收销账）；sg 队列线 C=dispatched 已被 done 终态覆盖（done 先于 sg 18:05 更新·终态优先）"
     },
     {
       "id": "D",
@@ -58,8 +58,8 @@
       "rollback": "卷撤（零不可逆·只读盘点）",
       "depends": [],
       "status": "dispatched",
-      "status_evidence": "POST notify 入队（ntf-mxhe7142u689y5·A+D 同信·2026-12-10T10:06:34Z）·watcher kick 腿 FAIL 中·席面读取候节律",
-      "status_updated_at": "2026-12-10T10:10:01Z"
+      "status_evidence": "复工拍开工判定：四件队列投递在案（sg 队列线·先者生效）+停工窗安全点核毕——复工续办·SDE A/D 队列卷+FSD C 卷已毕（1cf97e30e）+BOD 侧 DB schema 导出（39 机只读 mysqldump·即执行）候并卷入 D 件＋m-cos POST 并案补充通知（ntf-mxhe7142u689y5 A+D 同信·10:06:34Z·非独立派工）",
+      "status_updated_at": "$Z"
     }
   ],
   "authorization": {
