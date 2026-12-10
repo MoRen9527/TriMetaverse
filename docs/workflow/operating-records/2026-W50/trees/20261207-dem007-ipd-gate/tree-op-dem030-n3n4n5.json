@@ -57,9 +57,9 @@
       "verify": "A9-1/A9-2/A9-3（§9.6 照用：配置面零硬编码 grep 机械判/OS 侧可独立指向/解耦演练一例）",
       "rollback": "revert 单笔+配置回退（可逆形）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "COO 联署成立→值席 COS 施工令投递毕",
-      "status_updated_at": "2026-12-09T15:09:38Z"
+      "status": "done",
+      "status_evidence": "COS 验收毕（BOD 十一派②翻 done·三锚全过卷亲读）：sde-n5-23-anchor-readout 三锚实锚——A9-1 零硬编码（bod.contract.yaml grep 零命中）✓／A9-2 capability-router 零 daemon import 独立指向（grep 零命中）✓／A9-3 loadEmployeeRegistry 活体 employeeId=bod state=active ✓——①②③三面全毕·读数卷两件已归位（2801 mv）",
+      "status_updated_at": "2026-12-10T08:04:00Z"
     }
   ],
   "authorization": {
