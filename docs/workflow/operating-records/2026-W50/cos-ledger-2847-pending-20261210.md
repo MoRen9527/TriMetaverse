@@ -9,3 +9,5 @@
 〔增补·STE 复工回执承录（第 9 席）：三面全零归属/全已闭（030 段毕/007 段门 7→8 闭+stage8 验证面候召/star_city 四件零 STE 件·资料树 94cc5e91f 逐件读实锚）——候 stage8 验证面召/star_city 测试面另派。〕
 
 〔2850-增补 · 十五派补发③承录（UTC 2026-12-10T10:3xZ date 现查 18:3x+08）——BOD 两笔核收：16f1233b2（case-full 入侵全案卷·RedTeam 五形态蓝本+EnPHP 破解存档·BOD 主笔在树亲核✓）+6f14baa43（db-schema-export·newdigital 227 表全量·dem007 树✓）；**流转两发**：CTO=EnPHP 字节级对策研判（star_city IPD redteam 段防御设计输入·与 case-full 互引）+C 复核腿候签并注｜SDE=D 件并卷指引（schema 附件位=evidence/db-schema/·清杀后现势+redteam 素材段·PM 语义分装判读并读·chown 竞态写阻如实档候值席）；watcher 现势=BOD 侧确认窗内积压零+kick 腿 FAIL 已由 BOD 侧处置（④截断承录）；补发⑤项=原信再截（候 BOD 侧续发·已收③④照办）。
+
+〔2850-增补2 · SDE schema 收讫承录（UTC 2026-12-10T10:4xZ date 现查 18:4x+08）——q 站 newdigital **227 表/306,766B 全量 schema**（err 仅 PROCESS-privilege 警告·schema 完整）·**支付族现形（wechat 13+zfb 10+ali 9+alipay 3+wxapp 3+wxa 1）=直接喂 B 件②面**（CFO 开通流程卷得实证表级支撑——两卷互引面）；gw 站三层凭据路径全败=面板存值≠实际值疑人工改密如实记不阻主线；TriOPC「DB Schema 缺失」解除；**D-46 邻面自报**：q 站 .env 单行 grep PASSWORD 值进 transcript=**DB 凭据轮换强制项**（事件轮换清单内承·BOD 入侵事象处置面既有项·如实转呈）；D 件实质填卷续面（schema 附件位=evidence/db-schema/）+A 件并行照令——四件记分板：B✓C✓(复核腿候)A/D 实质在办（schema feed 到位）。
