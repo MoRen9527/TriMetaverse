@@ -2259,3 +2259,10 @@
 - CEO 提供 root 密码并授权创建 fleet——已用 root 密码首次连接，创建 `fleet`（home=/home/fleet·shell=/bin/bash·加入 wheel），追加本机专用 ed25519 公钥；**未改 sshd、未禁 root 密码登录、未配置 root 公钥**。
 - 本机密钥=`C:/Users/jedih/.ssh/new-server-39-108-232-105`（私钥不出机）；新增别名 `star-city-fleet` / `new-server-39.108.232.105`（User=fleet·IdentitiesOnly）。BatchMode 实测 `id -un=fleet`、HOME=/home/fleet 通过；临时密码文件已删除。
 - 实测 OS=CentOS 7；fleet 密码锁定，wheel sudo 需密码，**当前不能免密 sudo**，未擅自开 NOPASSWD。机器尚未分配 M/R 面，禁止仅按 phase-2 语境推定。
+
+
+### 三一一 · 新服务器 fleet NOPASSWD sudo 开通（2026-12-10 @bod·CEO 明示授权）
+
+- CEO 令「开 NOPASSWD sudo」并重新提供 root 密码——仅对新服务器 `39.108.232.105` 的 `fleet` 安装 `/etc/sudoers.d/fleet`：`fleet ALL=(ALL) NOPASSWD:ALL`（root:root·0440）。
+- 施工序=临时文件 `visudo -cf` 校验→install→全量 `/etc/sudoers` 校验；实测 `su - fleet -c 'sudo -n id -u'`=0，且原生 `ssh star-city-fleet 'sudo -n id -u'`=0。
+- 未改其他 sudo 规则/SSH 配置，root 密码回退照留；临时密码文件已删除。
