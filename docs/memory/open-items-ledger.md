@@ -1385,3 +1385,4 @@ metadata:
 2870 · 巡检 tick（UTC 2026-12-10T14:56:48Z date 现查）——TMV sg 新笔 9a6ca4706（22:39·超窗 1.5min 边缘=BOD §三二二 **窗1 毕 SaaS→sg 迁建全绿**：发行版 PHP 回迁零编译·DB 227+24 md5 证·业务三路由真通·redis 应用形态适配三件·自报 env 误伤——007 执行序②推进）；TriRMC GitHub 本拍断（间歇窗）；TC 顶 8da7cef；席态全 14 idle；判静默。
 2871 · 巡检 tick（UTC 2026-12-10T15:26:26Z date 现查）——TMV 顶=我 22:56 2870 笔（29min 零新·拍距拉宽 30min·深夜施工深水段形）；TriRMC fetch 通（顶 09:41）；TC 顶 8da7cef；席态 13 idle+CTO busy；E1-5 前置档再现（本机 49% 未接电·知情值守照守·CEO 主动拔插头族）；判静默——注：若下拍仍零落卷（35min+）先活体探针（outbox/bare mtime/seat-wake）再判报·禁盲报（liveness-first）。
 2872 · 巡检 tick（UTC 2026-12-10T15:36:35Z date 现查）——TMV 顶=我 23:26 2871 笔（10min 前✓探针线复位）；TriRMC fetch 通（顶 09:41）；TC 顶 8da7cef；席态 13 idle+bod busy（007 窗2/验证门施工中）；判静默。
+2873 · 巡检 tick（UTC 2026-12-10T15:57:57Z date 现查）——TMV sg 新笔 061b7afc6（23:37·超窗 4min=BOD §三二三 **功能对等三层实测全绿**：文件 17765 同哈希+DB 真 COUNT 全等+路由 9/9+登录流真差异修复 session 目录权属+入口勘正——007 序③验证门实质推进）；TriRMC GitHub 本拍断（间歇窗变体）；TC 顶 8da7cef；席态 13 idle+bod busy（验证门连拍中）；判静默。
