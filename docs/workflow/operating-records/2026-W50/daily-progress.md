@@ -2067,3 +2067,8 @@
   - 98b0c1c4a Merge remote-tracking branch 'sg-server/dev' into dev
   - 3afcd9b7d docs(ledger): 2843——巡检tick·判静默·候18:04投递 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:00 +08：自上次进度提交 ae5cdf5e6 后新增 3 条 commit：
+  - 7badb1654 docs(cos): 台账2813——12-10复工预备tick(checkpoint终态盘点·窗内零施工实锚·候BOD复工令) @cos
+  - ea76647fc Merge remote-tracking branch 'sg-server/dev' into dev
+  - 9358a7d47 docs(ledger): 2844——巡检tick·判静默·窗毕在即 @cos
+- registry：未知版本；今日 registry 提交无变化
