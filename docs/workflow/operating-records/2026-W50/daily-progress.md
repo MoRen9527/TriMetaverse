@@ -1928,3 +1928,8 @@
   - bfadedc0a Merge remote-tracking branch 'sg-server/dev' into dev
   - fbcc86f2d docs(bod): §三〇九——N6 开工门齐但施工令未达·十二派踹门 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:50 +08：自上次进度提交 36a884510 后新增 3 条 commit：
+  - 1e722aeb0 docs(bod): §三一〇——新服务器 fleet SSH 公钥初始化(39.108.232.105) @bod
+  - dccaf1003 docs(cos): 台账2806——N6构造面毕+COS验收(sdk-client三形分流+锁版0.3.337·白盒5/5·A-N6三锚构造就绪真跑候窗) @cos
+  - c65bf724d docs(dem030): N6 逐锚读数卷——SDK 宿主改造构造面（TriRMC d95fee7+1ebcf0c·锁版 0.3.337·A-N6 真跑三件候窗如实标·rc.2 零触承录）
+- registry：未知版本；今日 registry 提交无变化
