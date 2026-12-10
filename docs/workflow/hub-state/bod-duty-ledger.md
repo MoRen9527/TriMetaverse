@@ -2343,3 +2343,12 @@
 - **root 密码登录退役毕**：root ed25519 专钥装讫（本机私钥不出机·star-city-root 别名 BatchMode 登录实锚）+sshd 硬化=PermitRootLogin prohibit-password+PasswordAuthentication no+ChallengeResponse no——reload 后密码法被服务器整体拒（offer 仅 publickey 族实锚）·root/fleet 双钥登录正常·sshd_config 备份在案·Aliyun 控制台 VNC=密钥丢失兜底不动。
 - **证书现状如实报**：q 证书 2025-06-24 过期·gw 2025-09-22 过期——**早于本案已过期·LE 续签链原本就断**（panel acme 死路非我刀伤）；certbot/acme.sh 迁移候决（账号材料在备份）。
 - 残留暴露面（候安全组/复检）：3306 公网（已记）·21 pure-ftpd·111 rpcbind。
+
+### 三二一 · A 路线执行毕=PHP 7.4 官方回迁版编译换装·PHP2Shell 真修（2026-12-10 21:0x @bod·CEO 裁 A）
+
+- **结论**：q/gw 双站已切换至 **PHP 7.4.33+官方 minimal 回迁补丁** 编译版（/www/server/php/74·fpm socket /tmp/php-cgi-74.sock）——php2shell-check v1.3.0 二进制级判定 **[OK: PATCHED]**（分配器修复指纹实锚+upload_progress disabled）·CVE-2026-109618/109619/115560 主向量闭合；11 月波四洞（126714/129496/128064/129289）补丁源码级已打（0 rej·checkerv1.3 未覆盖其二进制判定=候上游）。q 200/gw 200/fpm 日志 clean/池级+webroot 级 upload_progress 覆盖双检=零。
+- **供应链三重门**：patch=官方 minimal 路线（PHP 组亲批 7.4/8.0/8.1 分支·README 对表）·内容审读（touchset=rfc1867/session/zend_alloc/SAPI 族·与 CVE 面吻合）·hash 记录（php-7.4-minimal 5fe57ca6ee96d59b·四 cve 件+tarball 5a2337996f07c8a0 全录·/root/php74-build/patch-hashes.txt）；验证器=CI-backed php2shell-check（基线对照：7.3 旧二进制=ACTION REQUIRED·74=PATCHED）。
+- **回迁不在公开分支实锚**：GitHub php-src PHP-7.4 公开分支顶冻结 2022-10（sg clone 实锚）——官方回迁以 patch 形发布·经社区仓 Anton-Barinov/php2shell-patches 取得（官方件镜像·三源证：Sansec/Datadog/RHEL8-Snyk 发行版同 CVE 实锚）。
+- **通道沉淀**：①CEO 指路「借 M-SG 拉再转」生效——sg GitHub 连通性优（git clone 通）·39 raw.githubusercontent/museum.php.net 直连亦通（jsdelivr CDN=raw 间歇 TCP reset 的备用道）②CentOS7 curl 7.29 无 --retry-all-errors（参数代差坑）③PHP 7.3→7.4 编译参数代际翻译（--with-gd→--enable-gd·freetype/jpeg/webp 新式·mbregex 强制系统 libonig·libxml-dir 弃用仅警告）④BT 共享扩展分建面：zip/mcrypt 候建（ini 注释态·运行日志裁决）·redis pecl 补建毕（redis-5.3.7·phpize 形）。
+- **回滚位**：fpm 73 全程未停（socket /tmp/php-cgi-73.sock·本地不外暴）——回滚=两行 sed（enable-php-74→73）+nginx 两段式 restart；zip/mcrypt 若 SaaS 需要则 pecl 补建后恢复 ini 行。
+- **换装前值守**：nginx 两段式 restart（stop 验死→start·§三二〇 正形复用）·vhost/ini 全备份（/root/php74-build/*.bak）。
