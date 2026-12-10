@@ -1,0 +1,69 @@
+{
+  "tree_id": "20261210-starcity-trimem-prematerials",
+  "parent_charter": "CEO 11:12 大令（BOD 十三派承）——①39.108.232.105 源码对照清杀毕（9 壳隔离·服务恢复·SaaS 200 正常）②本机定位=TriCompany OS 目标机（装 dsh·M-SG 保持 Claude Code）③star_city→TriMem 走 IPD 全流程（discovery→intelligence→designing→coding→verify→redteam→QA→deployment→assurance→delivery·本次入侵作 redteam 案例）——升级前四件资料任务编树派工令",
+  "week": "2026-W50",
+  "face": "sg 值席组（A/C/D）＋本机/CFO 面（B）",
+  "dispatch_channel": "值席 COS tmux 面投 sg 值席组·B 项 CFO 跨面知会（SendMessage/攒批）",
+  "owner_seat": "m-duty-sde（A 部署步骤整理+D 线上实例）／m-duty-cfo（B 微信/支付宝开通流程·跨面）／m-duty-fsd（C TriMem 单台锁确认·CTO 复核）",
+  "executor_domain": "sg 值席组+跨面（资料任务·只读盘点面为主·零生产触面）",
+  "deps": "四件并行·互不阻塞（资料任务·升级前置件）·IPD 全流程=主链（本案 redteam 段素材=star_city 入侵实录·随件归档）",
+  "sla": "不排窗·顺序推进·每件收卷即更",
+  "dispensed_items": [],
+  "created_by": "m-duty-cos（CEO 大令四件拆形起草·COO 联署窗）",
+  "ipd_ref_note": "star_city→TriMem IPD 主链=discovery 起段（本四件=升级前置资料面·随 IPD 卷族归档）",
+  "items": [
+    {
+      "id": "A",
+      "title": "部署步骤整理：TriMem 目标机（本机·TriCompany OS 目标机定位）部署步骤全谱整理（装 dsh 形·M-SG 保持 Claude Code 双面拓扑照录·照 charter §三 两台分离终态/换机部署演练形）——交付=部署步骤卷（分步可执行形+预检清单+回滚锚）",
+      "target": "部署步骤卷（含预检清单+回滚锚）",
+      "owner_seat": "m-duty-sde",
+      "verify": "卷落树（分步形+预检+回滚三节齐·本机=dsh 目标机/M-SG=Claude Code 双面拓扑断言）",
+      "rollback": "卷撤（零不可逆）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候 COO 联署毕投递拾取",
+      "status_updated_at": "2026-12-10T03:20:00Z"
+    },
+    {
+      "id": "B",
+      "title": "微信/支付宝开通流程整理：TriMem 商业化收款通道开通流程全谱（微信支付/支付宝商户开通·资质面/流程面/时限面/费率面·单位经济口径照 CFO 面）——交付=开通流程卷（step-by-step+资质清单+时限表）",
+      "target": "开通流程卷（step-by-step+资质清单+时限表）",
+      "owner_seat": "m-duty-cfo（跨面·COS 知会转达·攒批形）",
+      "verify": "卷落树（两通道流程齐+资质清单齐+时限表齐）",
+      "rollback": "卷撤（零不可逆）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候 COO 联署毕跨面知会",
+      "status_updated_at": "2026-12-10T03:20:00Z"
+    },
+    {
+      "id": "C",
+      "title": "TriMem 单台锁确认：单台锁（license 锁面）破解确认可部署可使用——TriMem 自有产品锁面工程确认（锁形勘定/解锁可行性/部署可用性判定·本司自有产品自有确认权）——交付=锁面确认卷（锁形勘定+可行性判定+部署可用结论）",
+      "target": "锁面确认卷（锁形+可行性+可用结论三节）",
+      "owner_seat": "m-duty-fsd（主刀）+m-duty-cto（复核）",
+      "verify": "卷落树（锁形勘定节+可行性判定节+部署可用结论节·三节齐·判定有据）",
+      "rollback": "卷撤（零不可逆·零生产触面）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候 COO 联署毕投递拾取",
+      "status_updated_at": "2026-12-10T03:20:00Z"
+    },
+    {
+      "id": "D",
+      "title": "线上实例盘点：TriMem 线上实例全谱盘点（实例清单/分布/版本/健康面/归属面——39.108.232.105 清杀后现势含内·SaaS 200 面照录）——交付=线上实例盘点卷（清单表+健康面+现势注）",
+      "target": "线上实例盘点卷（清单表+健康面+现势注）",
+      "owner_seat": "m-duty-sde（主刀）+m-duty-pm（产品事实面对表）",
+      "verify": "卷落树（清单表齐+健康面齐+清杀后现势注含 39.108.232.105）",
+      "rollback": "卷撤（零不可逆·只读盘点）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候 COO 联署毕投递拾取",
+      "status_updated_at": "2026-12-10T03:20:00Z"
+    }
+  ],
+  "authorization": {
+    "source_order": "CEO 11:12 大令（BOD 十三派承·升级前四件资料任务编树派工令）＋D-27（COO 联署窗）＋D-39（COS 编排权·普通裁决自裁）",
+    "cos_dispatch": "COS·值席（m-duty-cos·树 op 起草+投递+台账）",
+    "coo_countersign": "候签（D-27 v4 联署窗）"
+  }
+}
