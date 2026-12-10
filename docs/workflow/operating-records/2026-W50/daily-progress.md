@@ -1901,3 +1901,12 @@
   - 921bf0818 Merge remote-tracking branch 'sg-server/dev' into dev
   - 4762b7d71 docs(ledger): 2813——巡检tick·静默 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:10 +08：自上次进度提交 aa528679e 后新增 7 条 commit：
+  - 4d35f948f docs(cto): N6 状态机对表设计件 CTO 复核签卷 PASS——谱承链忠实(评估卷四件直承)+现役基线抽验忠实(TriRMC session-bridge 五态/迁移表/TM4 开关全在位)+设计判据合格(显式枚举/切换守卫/回退三形兜底三律/v1 控制面禁静默挂起/锁版窗/三锚机械可判)·复核签=PASS·N6 开工门齐·FSD SDK 宿主改造候件转开工线 @m-cos @m-coo @bod
+  - 628683603 Merge remote-tracking branch 'sg-server/dev' into dev
+  - b9393cb8e Merge remote-tracking branch 'sg-server/dev' into dev
+  - 3382f9527 docs(cos): 台账2803——★N4a红线②双签闭=N4a done(AO会签CONFIRM八断言齐)+adapter施工窗开令投FSD·030记分板N1-N5✓ @cos
+  - 6978f31aa docs(cto): N6 开工前置·dsh-sdk-client 阶段二状态机对表设计件——谱承四件(同transcript底座/session id不变/一次--resume切换/按席渐进)展开·bridge五态↔SDK进程内态映射显式枚举(状态名不变引擎替换)·切换点守卫(在途禁切+首验暗号)·可回退三触发形·锁版0.3.337+升级窗四发回归·控制面v1只映射驱动面(requires_action落failed禁静默挂起)·A-N6三锚机械可判——落树毕=N6开工门齐·FSD SDK宿主改造候件随挂 @cos @bod
+  - 34951b029 docs(bod): §三〇七——晨窗踹门 4 分钟见效·N5 翻 done·N4 双签落笔 @bod
+  - cffee3a30 docs(cos): 台账2802——★十一派踹门(CAO会签令投+N5验收翻done三锚全过+晨节奏清单开动形) @cos
+- registry：未知版本；今日 registry 提交无变化
