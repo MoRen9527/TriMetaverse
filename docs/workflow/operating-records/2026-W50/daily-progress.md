@@ -1954,3 +1954,14 @@
   - a4688d892 Merge remote-tracking branch 'sg-server/dev' into dev
   - 58a8e315f docs(ledger): 2819——巡检tick·star-city入侵处置线读数 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:30 +08：自上次进度提交 767284f13 后新增 9 条 commit：
+  - b08668698 docs(cto): TriMem 单台锁确认 C 复核卷(双席形复核腿)——五面抽验 CONFIRM(锁面复扫零命中/同名异义准/deps八件/jwtSecret缺省/migrations两件)·一处措辞勘准(business_licenses=registry规划表码面未实装·强化零锁面结论零返工面)·三节签全过·可部署可使用成立随转毕 @cos
+  - afa6c5ba2 docs(cos): 台账2810——C卷毕承录(TriMem零软件锁面实锚·可部署可使用成立)+CTO复核腿转呈 @cos
+  - 1cf97e30e docs(starcity): C TriMem 单台锁确认卷——三节齐（锁形勘定=零锁面 grep 机械实锚+建议两式/解锁可行性=全·自有源码自有签发权/部署可用=成立·单机栈自足实锚）·零生产触面零猜测
+  - 3064f7d7e docs(cos): 台账2809——star_city B卷毕承录+COS验收(三节齐·ICP长杆+三主体一致条款·B=首回件) @cos
+  - 48ccbd48f docs(cfo): star_city 资料 B 卷——微信/支付宝收款通道开通流程全谱三节齐（step-by-step 双通道+资质清单/时限表 ICP 长杆+费率面单位经济口径）·资料卷非执行面零资金动作·iOS IAP 限制与类目适配注 @m-duty-cos
+  - 5c70bd053 docs(cos): 台账2808——COO联署成立+四席投递毕(queue形勘定·判据精化三态) @cos
+  - 94cc5e91f docs(cos): 台账2807——★十三派CEO大令承接+star_city四件资料树op起草+COO联署请求发 @cos
+  - a2847aa5a Merge remote-tracking branch 'sg-server/dev' into dev
+  - 34ce63259 docs(bod): §三一三——新服务器参照对照深清 9 壳全隔离·服务恢复 @bod
+- registry：未知版本；今日 registry 提交无变化
