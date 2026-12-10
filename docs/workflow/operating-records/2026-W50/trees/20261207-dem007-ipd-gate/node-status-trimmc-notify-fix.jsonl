@@ -1,0 +1,4 @@
+{"id": "MN1", "status": "pending", "evidence": "候投递拾取", "updated_at": "2026-12-10T18:27:08+0800", "owner": "m-duty-sde"}
+{"id": "MN2", "status": "pending", "evidence": "候 MN1 收卷（死信先归档防轰炸）", "updated_at": "2026-12-10T18:27:08+0800", "owner": "m-duty-sde"}
+{"id": "MN3", "status": "pending", "evidence": "候 MN2 收卷（依赖即门槛）", "updated_at": "2026-12-10T18:27:08+0800", "owner": "m-duty-sde/m-cto"}
+{"id": "MN4", "status": "pending", "evidence": "候窗顺手（MN2 窗内·非阻塞）", "updated_at": "2026-12-10T18:27:08+0800", "owner": "m-duty-sde"}
