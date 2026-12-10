@@ -2307,3 +2307,12 @@
 - **EnPHP 族第二件现形**：`app/api/controller/Controller.php`（「时代创享技术支持」头注·API 基类·参照/活实例同 hash 在役）——候 TriOPC 后续重写工程件（控制器逻辑厚于中间件）。
 - **扫描盲区勘正（假读数家族新实锚）**：grep `-I` 跳二进制把混编码文件整类跳过（AllowCrossDomain 本尊都假阴性）——**加密/混编码文件扫描禁用 -I·必须字节级**；红队对策新增 EnPHP 族检测特征（头注释+Unicode 标识符+混编码）。
 - 静音窗 14:00-18:00 生效中·复工链 14:42 起。
+
+### 三一七 · 十八点复工拍执行=十五派令达+DB schema 导出收口（2026-12-10 18:0x @bod·CEO 令）
+
+- **十五派复工令** ntf-mxhe27s680nbrj 真达入箱 18:02——COS 已执行（台账2815：十二席广播+四件开工判定 dispatched+BOD schema 导出承录）并续出活（bare dev 顶 3dd78d5f0 CFO 双轨结算）。
+- **DB schema 导出**（CEO 令「18点复工后接着把DB schema导出做了」）：newdigital（q SaaS 库）**227 表 / 306,766B 全量 schema**（mysqldump --no-data --routines --triggers --single-transaction·服务端凭据变量内解析+MYSQL_PWD 注入零打印）——**TriOPC 🟡「DB Schema 缺失」解除**（参照 15 行测试 SQL → 真实全量·TriOPC code-state 更新候 TriOPC 席位）。附卷=007 树 db-schema-export-20261210.md（6f14baa43·bare dev 已含）；本机 evidence/db-schema/ 两端双对表验（306766B/227 表一致）。支付族表现形直接喂四件资料任务②（yoshop_wechat 13/zfb 10/ali 9/alipay 3/wxapp 3/wxa 1）。
+- **gw 站未导**：fastadmin 凭据三层全败（database.php 默认值/面板 config.mysql_root/面板 databases 表——面板存值≠实际值疑人工改密）→如实记「gw 真实 DB 凭据面板外」·gw 系受入侵破坏面不阻主线·候部署文档任务①面板现场重取。
+- **自报违规（值面禁打印路径）**：q 站 .env 为单行文件，备料轮 grep 按行输出把 PASSWORD 值打进 transcript——教训=单行混排文件禁按行 grep（须先插行再取值·脚本已修）；该凭据本在事件轮换清单·**升级为强制轮换**。
+- **险情自报（并行窗提交互踩家族）**：bare 推送初误用 `pull --rebase origin wt/board` 错形（dev 17417 笔全量重放·56 笔处挂半程）——立即 `--abort` 复位零损（wt/board 两拒推零推送·他人件零扰动）；正形=dev→bare/dev 纯快进（"Everything up-to-date" 即 6f14baa43 已在 bare）。
+- **复工执行单全闭**：监视双静音自然到期（chain-watch 停工窗守+watcher quiet-window 过 18:00 自失效）·常规监控节奏恢复·停工窗全程遵守态四拍核对全绿（12 席 idle/树静/cron 正常/零施工笔）。
