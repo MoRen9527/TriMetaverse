@@ -2284,3 +2284,11 @@
 - **参照源码验净**：ref `gw/public/index.php`=标准 ThinkPHP 引导（≠攻击者成人页）→已按参照恢复干净入口（hash 09850fe3 对表）；`OliegEBdXh.php`=框架文件（与参照同 hash·良性）。OneAV runtime 扫描=4 个 gw 编译模板被关键字启发标记但 mtime 2023/2024 早于入侵窗=良性缓存；q runtime 72 文件零告警。
 - **恢复验证**：全服务 active；q SaaS 200/200、gw 干净入口 200、恶意路径 404。升级前四件资料任务+TriCompany OS 目标机定位+star_city→TriMem IPD 全流程令=十三派流转 sg COS（ntf-mxgzmz48py6v17 真达·COS 在办）。
 - 残留：全机 rootkit/DB/云凭据未审（照 §三一二 边界）·CE O 已裁保留环境作参照（重装建议由 CEO 决策窗再议）。
+
+
+### 三一四 · 单台部署锁破解确认成立+迁移时机建议（2026-12-10 13:4x @bod·CEO 两问）
+
+- **锁正身确认**：`cores/middleware/AllowCrossDomain.php`（EnPHP v2 混淆加密·9532B·源码不可审计·内含 authCheck 域名白名单）——服务器活实例与参照源码 hash 一致（d60c5a15）；此前特征扫描漏检因 EnPHP 用 Unicode 标识符混淆（非 $O0O0O0 形）。
+- **破解正形在 TriOPC**（CEO 口称 TriMem——TriMem 本体=TS 用户中枢；吸收模块=TriOPC）：明文重写 `Cors.php`（authCheck 保留·白名单可配置默认 '*'=绑定解除）·混淆原件已移除·Phase E4 审计 PASS——**破解成立（代码级确认）**。
+- 全系统可部署缺口=真实 DB schema（参照仅 15 行测试 SQL·code-state 🟡）——可从 39 活实例只读导出补齐。
+- **迁移时机建议=等 M-SG 全施工部署测试完再迁**（030 charter §三.2 换机演练=试点收口硬件·自定护栏）：迁冻结版一次演练优于迁在途版两次；新机未净机认证+四件资料任务需活实例。时序=新机先 DB schema 导出/配置快照/凭据轮换/3306 收口→M-SG N6+shadow 收尾→换机演练落 39 机→IPD 全流程 star_city→TriMem。
