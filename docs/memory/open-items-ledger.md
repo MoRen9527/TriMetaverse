@@ -1356,3 +1356,4 @@ metadata:
 2841 · 自排链轻巡检（UTC 2026-12-10T09:04:10Z date 现查·17:03+08）——TMV watcher 57c4b307f（17:00✓ cadence 持续）；**GitHub 网络窗结束·三仓欠账全清**：TMV github=local=sg 三面对表 57c4b307f✓（2838-2840 各笔已在链·并行腿同步落·merge fast-forward 零新笔）+TC github 顶 8da7cef✓（我 registry 在链）+TriRMC fetch 通（顶 09:41）；席态全 14 idle（停工窗余 57min 预期态）；零异常；A/B/D 投递末跳 18:03 在挂。
 2842 · 巡检 tick（UTC 2026-12-10T09:16:31Z date 现查）——TMV watcher 9eb0fc4a9（17:10·6min 前✓）；TriRMC GitHub 本拍断（17:03 通/17:15 断=间歇窗持续·2841「窗毕」判读对 TriRMC 修正为间歇·我侧零 TriRMC 欠账零影响）；TC 顶 8da7cef；席态全 14 idle（停工窗余 45min 预期态）；零异常判静默；末跳 18:04 投递在挂。
 2843 · 巡检 tick（UTC 2026-12-10T09:36:09Z date 现查）——TMV watcher baac6b639（17:20·超窗 55s 边缘同族）；TriRMC fetch 通本拍（间歇窗续·顶 09:41）；TC 顶 8da7cef；席态全 14 idle（停工窗余 25min 预期态）；判静默；末跳 18:04 投递在挂（余 29min）。
+2844 · 巡检 tick（UTC 2026-12-10T09:56:11Z date 现查）——TMV watcher ae5cdf5e6（17:40·稳态边缘同族）；TriRMC fetch 通（顶 09:41）；TC 顶 8da7cef；席态全 14 idle（停工窗余 5min·18:00 毕）；判静默；末跳 18:04 A/B/D 投递在挂。
