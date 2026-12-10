@@ -2237,3 +2237,11 @@
 - **十一派**（ntf-mxgsjx524a34ts 真达·COS 在办）：三件=N4 双签之 CAO 会签腿/N5 COS 验收/晨节奏全清单。
 - **4 分钟见效**（08:04）：CAO 会签卷落树（cao-n4a-cosign-20261210.md）·**N5 翻 done**（node-status 08:04）·CTO busy 双签对表·N4a=in_progress 收口中——毕→adapter 施工窗（3-5 天）开。
 - 030 现势：N3 ✓·N5 ✓·N4 落笔中——**离 N6（最后节点·SDK 常驻升级）只差 N4 收口**。
+
+
+### 三〇八 · ★030 N1-N5 全收口·N6 设计面开动（2026-12-10 09:0x @bod）
+
+- **N4a 翻 done**（08:1x）：双签闭=CAO 会签（08:04 cao-n4a-cosign）+CTO 终审（02:22 v1.0-final-review）+FSD 读数卷（08:11）——node-status-dem030-n3n4n5 四节点全 done（N3a/N3b/N4a/N5）。
+- **N6 预备双卷**：cto-n6-dsh-sdk-client-statemap-design（08:04）+CTO 自复审卷（08:06）——候裁面「N6 开工前出状态机对表件」提前备好。
+- **030 全景**：N1 契约先行→N2 拾取/收口上收→N3 链驱动上移（双跑 hash 八件全等·rc.2 零触）→N4 cron 统一契约+双签→N5 BOD 上 OS（A9 三锚·bod executor 活体）全收口——**剩 N6（SDK 常驻升级）施工**。
+- 踹门纪律复验：十一派 4 分钟见效（三〇七）——候令点主动巡出已成常态。
