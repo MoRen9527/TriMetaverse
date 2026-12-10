@@ -2352,3 +2352,15 @@
 - **通道沉淀**：①CEO 指路「借 M-SG 拉再转」生效——sg GitHub 连通性优（git clone 通）·39 raw.githubusercontent/museum.php.net 直连亦通（jsdelivr CDN=raw 间歇 TCP reset 的备用道）②CentOS7 curl 7.29 无 --retry-all-errors（参数代差坑）③PHP 7.3→7.4 编译参数代际翻译（--with-gd→--enable-gd·freetype/jpeg/webp 新式·mbregex 强制系统 libonig·libxml-dir 弃用仅警告）④BT 共享扩展分建面：zip/mcrypt 候建（ini 注释态·运行日志裁决）·redis pecl 补建毕（redis-5.3.7·phpize 形）。
 - **回滚位**：fpm 73 全程未停（socket /tmp/php-cgi-73.sock·本地不外暴）——回滚=两行 sed（enable-php-74→73）+nginx 两段式 restart；zip/mcrypt 若 SaaS 需要则 pecl 补建后恢复 ini 行。
 - **换装前值守**：nginx 两段式 restart（stop 验死→start·§三二〇 正形复用）·vhost/ini 全备份（/root/php74-build/*.bak）。
+
+### 三二二 · 窗 1 执行毕=SaaS→sg 迁建全绿·候 DNS 与窗 2（2026-12-10 22:4x @bod·CEO 序 N6 毕后即启）
+
+- **N6 终门绿前置确认**（m-cos 22:03 转呈：三锚全过·SDK 0.3.337 锁版·判读卷 b7bcd996e）→ 十六派序触发窗 1。
+- **栈**：Anolis8 dnf 全家（nginx 1.24/mysql 8.0.46/redis 6.2/**发行版 php 7.4.33-9.0.1.al8=内置官方回迁·php2shell-check 判 [OK: PATCHED]·零编译线成立**）+phpredis 5.3.7 pecl 补建+opcache。
+- **数据**：代码 rsync 342M（q 256M+gw 86M）·DB 落盘压缩 dump 263KB gz（md5 f397afe3 双端对表·"Dump completed" 标记+251 表+75 INSERT 完整性验）→ **ROW_FORMAT=COMPACT→DYNAMIC 全量改写**（MySQL8 默认行格式坑）→ 导入 **newdigital 227 表/9.1MB+fastadmin 24 表/0.7MB**（与 39 侧 information_schema 逐项对表）。
+- **配置**：vhost 双件适配（cert→/etc/nginx/ssl·snippet→/etc/nginx/snippets/·well-known/rewrite/logs 路径族逐一补齐）·php-fpm www pool·q .env 凭据重写（DATABASE 新值+REDIS 节）·gw database.php hex 改写。
+- **冒烟**：q 200+gw 200+三条业务任务路由全绿（MessageNotification 取号+活动双段全周期/ad_revenue/qrcodetask）——**DB+redis+PHP 全链在 sg 真通**。
+- **迁移适配三件（39 对照侧未动）**：①redis 免密+127.0.0.1 绑定（应用形态适配）②**phpredis 构造器 'password' 键≠合法键（正形='auth'）——13 文件 auth 键正修**（39 侧该路径 2023 年起静默失败实锚=runtime 日志死线）③queue/cache/WechatRequest 族硬编码旧密码清点改写。
+- **自报**：清 redis 密码脚本全局正则误伤 DATABASE 密码（§值面+幂等纪律——节定位必须先行·已定点修复+双节状态断言入验）；流式 dump 被间歇网掐断（1.4MB 假完成）→改落盘+hash 形；rsync -e 参数误含 host；CentOS7 curl 老参数代差。
+- **通道**：临时桥接钥（sg→39 直拉）用毕即拆（39 侧 0 残留实锚）；39 /tmp dump 清理。
+- **候办**：DNS 切换（owner 面·切前 39 仍服务公网 DNS=对照位不动·切后业务 cron 移植 sg）·窗 2（39 wipe→Anolis+OS/dsh·候 CEO 控制台配合）——**SaaS 验证可用门已过（本条全绿即验证形）·39 重装窗解锁候 CEO**。
