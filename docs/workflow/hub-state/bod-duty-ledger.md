@@ -2333,3 +2333,13 @@
 - **险情四段自报**：①**探针函数恒真返回**（函数体 `unset` 收尾吞掉 mysql 退出码→probe 恒成功=假绿——假读数家族新变体：断言函数返回值≠断言目标·正形=显式 return mysql 真值）；②**SQL 语法错误回显把新密码打进 transcript**（5.6 无 ALTER USER→1064 回显整语句——值面泄露形态·值已死无实害·教训=密码进 SQL 先验语法/错误路径不带值）；③版本解析抓错列（`mysql -V` 第 3 列=客户端库版本 14.14 非 server 5.6）；④**LSB unit 名陷阱**（systemctl mysql=sysv-generator 别名·ExecStop 异步完成→ping 探到垂死 daemon=假 ready；真身=mysqld.service·stop 后必须 ps+ping 双确认死透）。
 - **方法沉淀**：BT/LSB 机器改密正形=**my.cnf `init-file`（放 mysql 用户可读路径如 /tmp·datadir=/www/server/data 非 /var/lib/mysql）+`systemctl restart mysqld` 两跳**——init-file 在接受连接前执行=零裸奔窗；skip-grant 手拉形弃用（socket 竞态+authless 1045 反常埋坑·未解不再追）。
 - 未轮换面（出 DB 范围·候owner）：宝塔 admin 密码/Redis/云与支付 API 凭据——轮换清单仍在事件后续项内。
+
+### 三二〇 · 39 机三单执行=宝塔卸载+PHP2Shell 缓解层+root 密码登录退役（2026-12-10 20:5x @bod·CEO 三单）
+
+- **宝塔卸载毕**：panel 代码树+init/systemd 项+Bt-Panel 进程全除（20900 关闭；888 phpmyadmin 改 127.0.0.1 监听·外网不可达实锚）·环境保留（nginx/php/mysql/wwwroot）；panel 数据备份=/root/bt-backup-20261210（sqlite+vhost+cert+LE 账号材料·700）。
+- **险情自报两件**：①8 条 BT cron 一刀切误伤——**6 条=q SaaS 业务定时任务**（timingtask 四族）已从 sqlite 备份恢复重建（*/1 三条+聚合码2 7 秒循环 shell+9:00 两条·备份正形显威）；②panel vhost/cert=nginx include 活路径，整删后幸未真 reload——已还原 vhost 子树（配置+证书+LE 账号）再 restart。
+- **nginx restart 竞口×2**（graceful worker 占口→start 失败·q/gw 黑窗累计约 1 分钟）——**两段式正形=stop 验死（ps+ports 双确认）→start；此机单发 systemctl restart 不可靠**。
+- **PHP2Shell（CVE-2026-109618/109619·PHP 官方 10-21 紧急披露·现查实锚禁凭记忆）**：PHP 5.4 起全受累（我方 7.3.31 在面）·在野利用（CISA KEV）·官方修复版仅 8.2.35/8.3.36/8.4.27/8.5.12·≤8.1 无发布修复（PHP 团队仅源码回迁 7.4/8.0/8.1·7.3 无）·**官方明说无配置级完全缓解**。已落缓解层=nginx client_body/header_timeout 10s+per-IP 30r/s limit_req（php2shield 独立区·避 BT 原生 perip 区撞名）——削减触发面非根治；原有 disable_functions 强配+expose_php Off+terminate 100s 面良好。**根治三路线候 CEO 裁**：A=源码编译 7.4 回迁版换 fpm（兼容面近·真修）｜B=升级 8.2.35+（全修·TP5 老码兼容风险高）｜C=按案卷 §三.5 重装窗到点处置（对照价值已由四件资料+DB schema+配置快照承载·重装后以修复版 PHP 部署或彻底去 PHP）。
+- **root 密码登录退役毕**：root ed25519 专钥装讫（本机私钥不出机·star-city-root 别名 BatchMode 登录实锚）+sshd 硬化=PermitRootLogin prohibit-password+PasswordAuthentication no+ChallengeResponse no——reload 后密码法被服务器整体拒（offer 仅 publickey 族实锚）·root/fleet 双钥登录正常·sshd_config 备份在案·Aliyun 控制台 VNC=密钥丢失兜底不动。
+- **证书现状如实报**：q 证书 2025-06-24 过期·gw 2025-09-22 过期——**早于本案已过期·LE 续签链原本就断**（panel acme 死路非我刀伤）；certbot/acme.sh 迁移候决（账号材料在备份）。
+- 残留暴露面（候安全组/复检）：3306 公网（已记）·21 pure-ftpd·111 rpcbind。
