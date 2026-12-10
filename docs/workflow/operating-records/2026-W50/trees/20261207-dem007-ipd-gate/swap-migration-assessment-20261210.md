@@ -51,4 +51,12 @@ lastSyncedAt: 2026-12-10 21:16:59 +0800
 - /root/incident-quarantine-20261210（9 壳隔离·**证据件——迁移前收编入本机 evidence 或 39 新盘归档**）
 - 业务 cron/证书/LE 账号材料（随 vhost 备份走）
 
-—— BOD 评估·2026-12-10·两机底牌活体现探·非凭记忆
+## §六 · 修订（CEO 21:20 令·范围收敛）
+
+- **收敛后范围**：M-SG 只迁 TriCompany OS；**TriMMC 不迁·14 席 Claude Code 留 sg**（席位面不动=原最重件出清）。39=Anolis Linux 重装+dsh+TriCompany OS 搭配（脑位）。
+- **足迹实锚（21:2x 探）**：TriCompany OS=TriCompany 仓 `src/os`+`data/os`+`/srv/fleet/tcos-env`；dsh 已有副本=`/srv/fleet/dsh-sg/dsh22`（源老家=河源 `/srv/fleet/dsh`·TriRMC 面）；TriMMC 8712=**127.0.0.1 绑定**→39 访问形=ssh 隧道（零公网暴露变更）。
+- **修订工作量**：窗 1（SaaS→sg·前提不变）≈1 天；窗 2（39 wipe→Anolis+hardening+runtime+dsh/tcos 迁建+闭环测试 OS→dsh→TriMMC(隧道)→席位+治理回写）≈0.5-1 天。**合计 ≈1.5-2 个工作日**。
+- **owner 面依赖（wipe 形）**：阿里云 OS 重装=控制台操作（我无 API 凭据）——owner 控制台点重装（Anolis3 镜像）+临时 root 密码回填（首启引导形同本机首配）→我接管装齐（密钥/加固/runtime/dsh/tcos）。**wipe 前置硬门=窗 1 SaaS 迁出毕+证据件收编**（9 壳隔离/凭据档/构建树归档位落定）。
+- **闭环形（窗 2 验收锚）**：39 OS→dsh→ssh 隧道→sg TriMMC 8712 healthz+mailbox 写探针→席位投递回执；四 daemon 全谱可达（TriRMC 河源 8710/TriRLC 本机 8711/TriMMC sg 8712/TriMLC 本机 8713）；机位矩阵治理回写（OS 脑位=39 新位）。
+
+—— BOD 评估 v2·2026-12-10 21:16:59 +0800·两机底牌活体现探·非凭记忆
