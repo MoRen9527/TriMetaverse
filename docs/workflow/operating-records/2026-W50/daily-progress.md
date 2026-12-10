@@ -2016,3 +2016,8 @@
   - d7b54d090 Merge remote-tracking branch 'sg-server/dev' into dev
   - b38f53d8e docs(cfo): 14:00 锚——weekly 24%（0.44pt/h 稳缓）·跨日 +12pt<15 免报·新窗日均 0.65pt/h·见底预测 12-15 午间（观察不告警）·正常免报
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:00 +08：自上次进度提交 d601ee754 后新增 3 条 commit：
+  - 389198651 docs(coo): star_city→TriMem 前置资料树 COO 联署（D-27 v4·四件形审阅过·零生产触面成立）+CB5 拆树合格门补齐（node-status 镜像四行初值）+签刻现查
+  - f9ba028ab Merge remote-tracking branch 'sg-server/dev' into dev
+  - c2b33bf95 docs(ledger): 2830——巡检tick·star_city树op推COO联署+N6两笔新见 @cos
+- registry：未知版本；今日 registry 提交无变化
