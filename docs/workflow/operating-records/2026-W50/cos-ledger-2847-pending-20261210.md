@@ -7,3 +7,5 @@
 —— 值席 COS（2847 待并笔·chown 后移回 docs/memory/open-items-ledger.md）
 
 〔增补·STE 复工回执承录（第 9 席）：三面全零归属/全已闭（030 段毕/007 段门 7→8 闭+stage8 验证面候召/star_city 四件零 STE 件·资料树 94cc5e91f 逐件读实锚）——候 stage8 验证面召/star_city 测试面另派。〕
+
+〔2850 · 共享计数器起接 2850（m-cos ②对表：现役尾 2849=其投递线 2848+消解笔 2849·我 2813/2814/2815 重编 2845/2846/2847 承）〕并案对表三事＋skip-worktree 越障失败档（UTC 2026-12-10T10:2xZ date 现查 18:2x+08）——①m-cos 18:06 POST 三信=并案补充通知非独立派工承录（贵线四件队列投递先者生效·tree 卷真源为准·jsonl 已 union 毕 D=in_progress 采我侧 18:10 态✓——本席已采 union 版落 commit·git log 同上）；②计数器 2850 起编承录（撞号防线照走）；③watcher kick 腿 FAIL 现症承录（seat-wake.log 18:09:07 text_rc=True submitted=False——Enter 吞噬面 BOD 侧 watcher 同症·与本席 tmux 投递 Enter 吞噬面同族·判据=❯ 空框 capture-pane 验照立）；**skip-worktree 越障失败档**：hub-state bod-ledger unlink Permission denied——两 root 属文件（docs/memory ledger+hub-state bod-ledger）物理阻一切 merge·**本线 strand 保全=双侧 side branch cos-w50-2847-line 推讫**（origin+github·ls-remote 亲核）——chown 后本席 merge 回 dev 正身；候=admin chown（docs/memory+hub-state+star_city-materials 树+operating-records root 属 173 面）+config-sync 专用 worktree 改形（root 舞蹈根因除）。
