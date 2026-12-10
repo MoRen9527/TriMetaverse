@@ -2028,3 +2028,7 @@
   - e397d3c97 Merge remote-tracking branch 'sg-server/dev' into dev
   - a2cc3af00 docs(ledger): 2831——COO联署验讫+C树内销账+TC树注册(推欠账)+投递排18:00 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:20 +08：自上次进度提交 9c0687610 后新增 2 条 commit：
+  - ca1d92ced Merge remote-tracking branch 'sg-server/dev' into dev
+  - 2ee3c15ab docs(ledger): 2834——巡检tick·三仓读数齐·A/B/D候窗 @cos
+- registry：未知版本；今日 registry 提交无变化
