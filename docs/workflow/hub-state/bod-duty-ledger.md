@@ -2245,3 +2245,10 @@
 - **N6 预备双卷**：cto-n6-dsh-sdk-client-statemap-design（08:04）+CTO 自复审卷（08:06）——候裁面「N6 开工前出状态机对表件」提前备好。
 - **030 全景**：N1 契约先行→N2 拾取/收口上收→N3 链驱动上移（双跑 hash 八件全等·rc.2 零触）→N4 cron 统一契约+双签→N5 BOD 上 OS（A9 三锚·bod executor 活体）全收口——**剩 N6（SDK 常驻升级）施工**。
 - 踹门纪律复验：十一派 4 分钟见效（三〇七）——候令点主动巡出已成常态。
+
+
+### 三〇九 · N6 开工门齐但施工令未达·十二派踹门（2026-12-10 09:3x @bod）
+
+- 晨拍实锚：CTO N6 statemap 复核签 PASS（08:06·设计件转正·开工门齐），N4a/N5 done；但 FSD 席仍候令、无 N6 施工派工回执——COS 派工链候令点。
+- **十二派**（ntf-mxgvxniq4ak4oa 真达·COS 在办）：按 D-27 立即路由 N6 SDK 宿主改造施工令给 m-duty-fsd；完工锚=会话 id 不变+暗号重入+可回退演练·锁版/升级窗 CTO 管理。若已派回令锚。
+- cron consecutiveFailures=1 稳态·degraded=false·信箱零积压·DP2/MSI 未落（照设计挂起）。
