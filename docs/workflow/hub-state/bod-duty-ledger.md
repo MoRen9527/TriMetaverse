@@ -2275,3 +2275,12 @@
 - 隔离后 gw 首页 403、6 个恶意 URL 全 404，公开 Web 根同族特征零命中；gw/public OneAV 小范围扫描无威胁输出；q SaaS 的 Nginx/PHP/MySQL/Redis/supervisord 仍 active。
 - **不作全机清零结论**：全站 OneAV 扫描 10 分钟超时仅约 39%·6 条 vendor 回调提示未当木马删；q/public 两个 UEditor 上传器为引擎提示，人工初看正常上传逻辑、保留复核。全机 rootkit/数据库/云凭据/应用代码未审。
 - 证据持久位=`D:/Code/ai/security-evidence/39.108.232.105-20261210/`（含 incident-report.md、8 样本、扫描输出·不入仓）；服务器隔离目录 root-only。建议新平台部署前优先干净镜像重装并轮换 root/宝塔/数据库/云/API 凭据。
+
+
+### 三一三 · 新服务器深清毕=参照源码对照 9 壳全隔离·服务恢复（2026-12-10 11:2x @bod·CEO 令关服清杀）
+
+- **关服清杀**（CEO 令·先关服务）：停 nginx/php-fpm-73/supervisord/pure-ftpd（MySQL/Redis/宝塔保留·3306 公网暴露面已记候安全组收口）。
+- **权威对照**：服务器 19409 文件清单哈希 vs 本地 reference/star_city（gw 4518+q 14069）——**新增非运行时仅 5**=新 WebShell `gw/public/12.php`（hex 混淆 create_function·密码 888·228KB·第 9 壳）+2 ACME+2 运营文件；哈希变更仅 3 且全良性（runtime 缓存 2+workerman.log）。**9 壳全隔离**（12.php 取证 hash d25e7949 对表→入 /root/incident-quarantine-20261210）。
+- **参照源码验净**：ref `gw/public/index.php`=标准 ThinkPHP 引导（≠攻击者成人页）→已按参照恢复干净入口（hash 09850fe3 对表）；`OliegEBdXh.php`=框架文件（与参照同 hash·良性）。OneAV runtime 扫描=4 个 gw 编译模板被关键字启发标记但 mtime 2023/2024 早于入侵窗=良性缓存；q runtime 72 文件零告警。
+- **恢复验证**：全服务 active；q SaaS 200/200、gw 干净入口 200、恶意路径 404。升级前四件资料任务+TriCompany OS 目标机定位+star_city→TriMem IPD 全流程令=十三派流转 sg COS（ntf-mxgzmz48py6v17 真达·COS 在办）。
+- 残留：全机 rootkit/DB/云凭据未审（照 §三一二 边界）·CE O 已裁保留环境作参照（重装建议由 CEO 决策窗再议）。
