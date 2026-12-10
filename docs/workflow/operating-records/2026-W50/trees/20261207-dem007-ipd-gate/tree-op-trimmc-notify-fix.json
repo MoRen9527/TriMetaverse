@@ -7,27 +7,27 @@
   "items": [
     {
       "id": "MN1",
-      "title": "死信层归档（B1）：outbox pending 51 条先归档（防 env 扩后旧信轰炸值席组）——**全程解析形禁文本行插**（共享 JSON 账本写法纪律照：load→改→dump 全程解析+commit 前 json.load 断言）",
-      "target": "TriMMC outbox pending 层归档（sg）",
+      "title": "死信层归档（B1）·**补丁形 A 重做**：原形（daemon 运行中归档）已回滚验收不通过（死信复活实锚=51 复活+archive 产物不存在+outbox mtime 持续写回 9.2MB 全量形·daemon 运行中持全量内存态任一写回即覆盖归档〔共享 JSON 账本同窗双写竞态〕·CTO 验收卷 e80dfc28b）——**与 MN2 并窗四步连锁**：①POST /shutdown（写停窗开）②归档死信层（load→filter→dump·停写窗内零竞态·活信层留 sde/cfo+近期信·**归档后冷启前断言 pending=活信层数**防再竞态）",
+      "target": "TriMMC outbox pending 层归档（sg·停写窗内）",
       "owner_seat": "m-duty-sde",
-      "verify": "归档读数（51 条→归档位·pending 层清）+解析形断言（json.load roundtrip 过）+归档件可溯（message_id 清单在）",
+      "verify": "停写窗内归档读数+归档后冷启前断言 pending=活信层数（防再竞态硬项）+解析形断言（json.load roundtrip 过）+归档件可溯（message_id 清单在）",
       "rollback": "归档件回灌（旧态还原）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "候投递拾取",
-      "status_updated_at": "2026-12-10T18:27:08+0800"
+      "status": "in_progress",
+      "status_evidence": "原形执行已回滚验收不通过（CTO 验收卷 e80dfc28b·51 复活实锚）·补丁形 A 与 MN2 并窗重做（一窗五动作·今夜窗照旧候选）",
+      "status_updated_at": "2026-12-10T19:30:57+0800"
     },
     {
       "id": "MN2",
-      "title": "env 扩 14 席全谱+8712 daemon 重启——**与既有 8712 restart 窗并轨**（roster/CA-02 补门/投递腿三合一窗·照 TriMLC 勘修窗重启链纪律：watchdog Disable→/shutdown→port FREE→schtasks 冷启→pid/CIM 对表→Enable）",
+      "title": "env 扩 14 席全谱+8712 daemon 冷启——**补丁形 A 与 MN1 并窗（一窗五动作·四合一窗）**：③env 扩 14 席（TRIMC_NOTIFY_DUTY_SEATS 全谱）④冷启→探针三断言——四合一窗=roster/CA-02 补门/投递腿/死信归档（原三合一扩容）·照 TriMLC 勘修窗重启链纪律（watchdog Disable→/shutdown→port FREE→schtasks 冷启→pid/CIM 对表→Enable）·DELETE 端点不在役已实锚（不新增）",
       "target": "TriMMC 8712 daemon env 装配面（TRIMC_NOTIFY_DUTY_SEATS 14 席）",
       "owner_seat": "m-duty-sde",
       "verify": "env 现读=14 席全谱（daemon 活体 environ 断言·非配置文件面）+重启链纪律全形（pid/CIM 对表+watchdog Enable）+完工判据=进程内生效验证（env 活体现读非 healthz）",
       "rollback": "env 回单席+daemon 复原（回滚形在册）",
       "depends": ["MN1"],
-      "status": "pending",
-      "status_evidence": "候 MN1 收卷（死信先归档防轰炸）",
-      "status_updated_at": "2026-12-10T18:27:08+0800"
+      "status": "in_progress",
+      "status_evidence": "补丁形 A 与 MN1 并窗重做（一窗五动作·今夜窗照旧候选·四合一窗原三合一扩容）",
+      "status_updated_at": "2026-12-10T19:30:57+0800"
     },
     {
       "id": "MN3",
