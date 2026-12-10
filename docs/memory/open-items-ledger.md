@@ -1387,3 +1387,4 @@ metadata:
 2872 · 巡检 tick（UTC 2026-12-10T15:36:35Z date 现查）——TMV 顶=我 23:26 2871 笔（10min 前✓探针线复位）；TriRMC fetch 通（顶 09:41）；TC 顶 8da7cef；席态 13 idle+bod busy（007 窗2/验证门施工中）；判静默。
 2873 · 巡检 tick（UTC 2026-12-10T15:57:57Z date 现查）——TMV sg 新笔 061b7afc6（23:37·超窗 4min=BOD §三二三 **功能对等三层实测全绿**：文件 17765 同哈希+DB 真 COUNT 全等+路由 9/9+登录流真差异修复 session 目录权属+入口勘正——007 序③验证门实质推进）；TriRMC GitHub 本拍断（间歇窗变体）；TC 顶 8da7cef；席态 13 idle+bod busy（验证门连拍中）；判静默。
 2874 · 巡检 tick（UTC 2026-12-10T16:16:30Z date 现查·00:16+08 午夜）——TMV 窗内零新（顶=我 23:57 2873 笔·BOD 23:37 验证门连拍毕转 idle=夜歇自然起点）；TriRMC fetch 通（顶 09:41）；TC 顶 8da7cef；席态全 14 idle（午夜全歇形·007 序③验证门 §三二三 全绿后自然停拍）；夜值注：巡检 prompt 若停拍则 ScheduleWakeup 自排兜底链接续（12-09 夜班先例）；判静默。
+2875 · 巡检 tick（UTC 2026-12-10T16:36:42Z date 现查）——TMV 顶=我 00:16 2874 笔（窗内零新·夜歇形续）；TriRMC GitHub 本拍断（间歇窗）；TC 顶 8da7cef；席态 13 idle+bod busy（夜拍施工续）；判静默。
