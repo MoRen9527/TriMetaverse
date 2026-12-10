@@ -2398,3 +2398,9 @@
 - **修复**：firewalld permanent add http+https+reload——**3306 未开**（MySQL 保持内网封闭·姿态正确）；8710/22 原有不动。
 - **终态验证**：dev 外部直打 sg q=200/gw=200（ip=47.245.122.61 实锚）；两机四端点登录差分密码全绿；CEO 浏览器（hosts+DoH 关）现应直达 sg——DoH 浏览器走公网=39 也健康（两路皆通）。
 - **拓扑终版**：hosts=sg｜公网 DNS=39（DNS 切换窗后统一→sg）｜sg firewalld=http/https/ssh/8710｜sg mysql=内网封闭。
+
+### 三二七 · 窗 1 终验锚闭+预重装证据收编（2026-12-11 03:0x @bod）
+
+- **窗 1 终验全闭**：CEO 侧双实证——curl connect-ip=47.245.122.61（hosts 生效打 sg）+**浏览器登录成功**；SaaS→sg 迁移可用性=机器层（文件/DB/路由三层对等）+人层（登录流真跑）双闭。
+- **预重装证据收编毕**：39 侧打包含 9 壳隔离（incident-quarantine）+面板备份（bt-backup: sqlite/vhost/cert/LE 账号）+php74 补丁档案（minimal+cve 四件+hash 清单）+业务 cron 脚本 → tar 214,784B md5 a92c5acbd41fa9b0867a8094492c5eb6 双端对表 → 本机 `security-evidence/39.108.232.105-20261210/pre-wipe-archive.tar.gz`；39 侧 /tmp 临时件已清——**重装（wipe）随时可执行·证据零损失**。
+- **候 CEO**：阿里云控制台重装 39=Alibaba Cloud Linux 3+临时 root 密码 → 密码放 txt 报我 → 我接管（fleet/密钥/加固/runtime/dsh+tcos 闭环=窗 2）。
