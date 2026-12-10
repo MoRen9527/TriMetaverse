@@ -1994,3 +1994,12 @@
   - a4a0c494d Merge remote-tracking branch 'sg-server/dev' into dev
   - c9e0fa7eb docs(bod): §三一四——单台锁破解确认成立+迁移时机建议 @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @13:50 +08：自上次进度提交 120e1a433 后新增 7 条 commit：
+  - a6b9b7533 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 8dc7f7b68 docs(bod): §三一六——入侵全案卷+EnPHP 第二件+扫描盲区勘正 @bod
+  - 6940122c8 docs(cos): 台账2812——停工窗回执批九席(全安全点零烂尾)+push对表捕获分叉并线毕 @cos
+  - 5276d9365 docs(cto): 停工checkpoint卷(12-10 14:00-18:00)——在办六线安全点全录(N4判据①②全达成=近六连绿实锚/N4a三锚齐候CAO会签/N6开工门齐/C复核闭环/roster码面毕候重启窗/stage8收敛毕候令面)·零新开施工·cron照跑·复工续接清单五件 @cos @bod
+  - 3670a0e96 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 71b5fa86f docs(bod): §三一五——停工令流转+监视静音双部署 @bod
+  - b390c9ae0 docs(cos): 台账2811——★十四派停工令承接+十二席广播毕+复工tick设+首两回执批(CSO/RDT)+零烂尾面盘点 @cos
+- registry：未知版本；今日 registry 提交无变化
