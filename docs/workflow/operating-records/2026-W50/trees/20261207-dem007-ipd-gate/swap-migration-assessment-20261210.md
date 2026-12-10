@@ -59,4 +59,11 @@ lastSyncedAt: 2026-12-10 21:16:59 +0800
 - **owner 面依赖（wipe 形）**：阿里云 OS 重装=控制台操作（我无 API 凭据）——owner 控制台点重装（Anolis3 镜像）+临时 root 密码回填（首启引导形同本机首配）→我接管装齐（密钥/加固/runtime/dsh/tcos）。**wipe 前置硬门=窗 1 SaaS 迁出毕+证据件收编**（9 壳隔离/凭据档/构建树归档位落定）。
 - **闭环形（窗 2 验收锚）**：39 OS→dsh→ssh 隧道→sg TriMMC 8712 healthz+mailbox 写探针→席位投递回执；四 daemon 全谱可达（TriRMC 河源 8710/TriRLC 本机 8711/TriMMC sg 8712/TriMLC 本机 8713）；机位矩阵治理回写（OS 脑位=39 新位）。
 
+## §七 · 执行序定谳（CEO 21:29 令·三段串行）
+
+- **N6 前置**：M-SG 现役第一优先=N6 收口毕（三实锚）——毕前 BOD 不启 SaaS 迁移（十六派 ntf-mxhlfy5ql9pzon 已流转 COS·毕报带三实锚证据）。
+- **串行链**：N6 毕 → 窗 1 SaaS→sg 迁建 → **SaaS 验证可用**（门）→ CEO 配合 39 控制台重装 Anolis → 窗 2 dsh+TriCompany OS 迁建+闭环。
+- **对照保位**：SaaS 未验证可用前 39 不抹不重装（fallback=对照位）——验证门硬性，非软节奏。
+- DNS 切换与证书迁移=SaaS 在 sg 验证可用的组成部分（hosts 预验→owner 侧切）。
+
 —— BOD 评估 v2·2026-12-10 21:16:59 +0800·两机底牌活体现探·非凭记忆
