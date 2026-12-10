@@ -2044,3 +2044,7 @@
   - 7d763bda9 Merge remote-tracking branch 'sg-server/dev' into dev
   - 4f909a85c docs(ledger): 2837——自排链轻巡检·链活判据解除·候18:00窗 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:20 +08：自上次进度提交 17f11eb6f 后新增 2 条 commit：
+  - 0e01588b9 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 655753e07 docs(ledger): 2838——巡检tick·watcher活·TriRMC间歇窗·判静默 @cos
+- registry：未知版本；今日 registry 提交无变化
