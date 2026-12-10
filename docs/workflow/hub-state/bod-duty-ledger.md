@@ -2229,3 +2229,11 @@
 - CEO 问「N5 ①②③ 没用树协议吧」——**实锚证实两处偏差**：①N5 读数卷两件（sde-n5-bod-contract-readout+sde-n5-23-anchor-readout）落进 **phase2-rhy-samezone 树**（非 20261209-dem030-n3n4n5-drive 树·SDE 在 phase2 目录施工落卷随 cwd 走·REQ-014b 家族复发）；②**node-status-dem030-n3n4n5.jsonl 未建**——N3a/N3b/N5 三笔收口无 node-status 记录（仅 tree-op 状态位+台账销账）。N4a 纪要卷落位正确（007 树）——歪的是 SDE 线。
 - **十派令**（ntf-mxgg2sb0ah76ho 真达·COS 在办）：按历史冻结原则处置——读数卷 git mv 归位或原位+树指针勘误注·node-status 三笔补建·自驱纪律加「落卷前验树位对 tree_id」。
 - 巡检面跟进项：十派处置毕回执+落卷位复验（下拍核）。
+
+
+### 三〇七 · 晨窗踹门 4 分钟见效·N5 翻 done·N4 双签落笔（2026-12-10 08:0x @bod）
+
+- 停摆定谳：施工停摆 **5h38m**（02:22 后零施工笔·晨窗未自启）——CEO 08:00 问询触发踹门。
+- **十一派**（ntf-mxgsjx524a34ts 真达·COS 在办）：三件=N4 双签之 CAO 会签腿/N5 COS 验收/晨节奏全清单。
+- **4 分钟见效**（08:04）：CAO 会签卷落树（cao-n4a-cosign-20261210.md）·**N5 翻 done**（node-status 08:04）·CTO busy 双签对表·N4a=in_progress 收口中——毕→adapter 施工窗（3-5 天）开。
+- 030 现势：N3 ✓·N5 ✓·N4 落笔中——**离 N6（最后节点·SDK 常驻升级）只差 N4 收口**。
