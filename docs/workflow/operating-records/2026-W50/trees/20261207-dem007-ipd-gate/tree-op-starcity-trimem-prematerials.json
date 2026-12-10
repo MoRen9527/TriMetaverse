@@ -20,9 +20,9 @@
       "verify": "卷落树（分步形+预检+回滚三节齐·本机=dsh 目标机/M-SG=Claude Code 双面拓扑断言）",
       "rollback": "卷撤（零不可逆）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "候 COO 联署毕投递拾取",
-      "status_updated_at": "2026-12-10T03:20:00Z"
+      "status": "dispatched",
+      "status_evidence": "POST notify 入队（ntf-mxhe7142u689y5·A+D 同信·2026-12-10T10:06:34Z）·watcher kick 腿 FAIL 中·席面读取候节律",
+      "status_updated_at": "2026-12-10T10:10:01Z"
     },
     {
       "id": "B",
@@ -32,9 +32,9 @@
       "verify": "卷落树（两通道流程齐+资质清单齐+时限表齐）",
       "rollback": "卷撤（零不可逆）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "候 COO 联署毕跨面知会",
-      "status_updated_at": "2026-12-10T03:20:00Z"
+      "status": "dispatched",
+      "status_evidence": "POST notify 入队（ntf-mxhe71a0z6vo9f·2026-12-10T10:06:34Z）·watcher kick 腿 FAIL 中·席面读取候节律",
+      "status_updated_at": "2026-12-10T10:10:01Z"
     },
     {
       "id": "C",
@@ -44,9 +44,10 @@
       "verify": "卷落树（锁形勘定节+可行性判定节+部署可用结论节·三节齐·判定有据）",
       "rollback": "卷撤（零不可逆·零生产触面）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "候 COO 联署毕投递拾取",
-      "status_updated_at": "2026-12-10T03:20:00Z"
+      "status": "done",
+      "status_evidence": "BOD 已毕·树内验收销账（BOD 澄清回执 2026-12-10T14:58Z±）：锁正身=cores/middleware/AllowCrossDomain.php（EnPHP v2 混淆·活实例/参照同 hash d60c5a15）→破解正形=TriOPC 明文重写 Cors.php（authCheck 白名单可配置默认 *·Phase E4 审计 PASS·混淆原件已移除）。锚=TriOPC docs/registry/code-state.md §Critical Findings（🟢 RESOLVED·COS 本面已验锚存在）+BOD 台账 §三一四+全案卷 security-evidence/39.108.232.105-20261210/case-full-20261210.md（BOD 本地·候落树）。补充发现：第二件 EnPHP 文件 app/api/controller/Controller.php 候后续重写工程件·不阻本销账。",
+      "status_updated_at": "2026-12-10T07:01:03Z",
+      "note": "销账路径=BOD 直做直毕·非树内派工拾取（BOD 澄清回执定谳·COS 树内验收销账）"
     },
     {
       "id": "D",
@@ -56,9 +57,9 @@
       "verify": "卷落树（清单表齐+健康面齐+清杀后现势注含 39.108.232.105）",
       "rollback": "卷撤（零不可逆·只读盘点）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "候 COO 联署毕投递拾取",
-      "status_updated_at": "2026-12-10T03:20:00Z"
+      "status": "dispatched",
+      "status_evidence": "POST notify 入队（ntf-mxhe7142u689y5·A+D 同信·2026-12-10T10:06:34Z）·watcher kick 腿 FAIL 中·席面读取候节律",
+      "status_updated_at": "2026-12-10T10:10:01Z"
     }
   ],
   "authorization": {

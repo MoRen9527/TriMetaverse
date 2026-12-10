@@ -1,4 +1,4 @@
-{"id": "A", "status": "pending", "evidence": "候 COO 联署毕投递拾取", "updated_at": "2026-12-10T14:58:28+0800", "owner": "m-duty-sde"}
-{"id": "B", "status": "pending", "evidence": "候 COO 联署毕跨面知会", "updated_at": "2026-12-10T14:58:28+0800", "owner": "m-duty-cfo"}
-{"id": "C", "status": "pending", "evidence": "候 COO 联署毕投递拾取", "updated_at": "2026-12-10T14:58:28+0800", "owner": "m-duty-fsd/m-duty-cto"}
-{"id": "D", "status": "pending", "evidence": "候 COO 联署毕投递拾取", "updated_at": "2026-12-10T14:58:28+0800", "owner": "m-duty-sde/m-duty-pm"}
+{"id": "A", "status": "dispatched", "evidence": "POST notify 入队 10:06:34Z·ntf 三信·kick 腿 FAIL 候席节律", "updated_at": "2026-12-10T10:10:01Z", "owner": "m-duty-sde"}
+{"id": "B", "status": "dispatched", "evidence": "POST notify 入队 10:06:34Z·ntf 三信·kick 腿 FAIL 候席节律", "updated_at": "2026-12-10T10:10:01Z", "owner": "m-duty-cfo"}
+{"id": "C", "status": "done", "evidence": "BOD 直做毕·锚=TriOPC code-state §Critical Findings+台账 §三一四+case-full 候落树", "updated_at": "2026-12-10T07:01:03Z", "owner": "m-duty-fsd/m-duty-cto"}
+{"id": "D", "status": "dispatched", "evidence": "POST notify 入队 10:06:34Z·ntf 三信·kick 腿 FAIL 候席节律", "updated_at": "2026-12-10T10:10:01Z", "owner": "m-duty-sde/m-duty-pm"}
