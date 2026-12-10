@@ -1,4 +1,4 @@
-{"id": "A", "status": "pending", "evidence": "候 COO 联署毕投递拾取", "updated_at": "2026-12-10T14:58:28+0800", "owner": "m-duty-sde"}
-{"id": "B", "status": "pending", "evidence": "候 COO 联署毕跨面知会", "updated_at": "2026-12-10T14:58:28+0800", "owner": "m-duty-cfo"}
-{"id": "C", "status": "pending", "evidence": "候 COO 联署毕投递拾取", "updated_at": "2026-12-10T14:58:28+0800", "owner": "m-duty-fsd/m-duty-cto"}
+{"id": "A", "status": "dispatched", "evidence": "sg 队列线先者+POST 并案（ntf-mxhe7142u689y5 A+D 同信·10:06:34Z）·watcher kick 腿 FAIL 候席节律", "updated_at": "2026-12-10T10:12:14Z", "owner": "m-duty-sde"}
+{"id": "B", "status": "dispatched", "evidence": "sg 队列线先者+POST 并案（ntf-mxhe71a0z6vo9f·10:06:34Z）", "updated_at": "2026-12-10T10:12:14Z", "owner": "m-duty-cfo"}
+{"id": "C", "status": "done", "evidence": "BOD 直做毕·锚=TriOPC code-state §Critical Findings+台账 §三一四+case-full 在树＋FSD C 卷补强锚 1cf97e30e（零锁面勘定·与 BOD EnPHP 面互补）", "updated_at": "2026-12-10T10:12:14Z", "owner": "m-duty-fsd/m-duty-cto"}
 {"id": "D", "status": "in_progress", "evidence": "PM 对表笔 done=pm-d-trimem-product-facts-20261210.md（产品身份事实+实例语义分装判读·落 phase2 树·materials 树 18:07 属主 root 化零写权异常已留痕）·主刀 D 卷=壳卷欠实质（sde-starcity-deploy-inventory 两节题面复述零清单）候 SDE 实质化回对", "updated_at": "2026-12-10T18:10:00+08:00", "owner": "m-duty-sde/m-duty-pm"}
