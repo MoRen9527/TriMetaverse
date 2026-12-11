@@ -54,7 +54,8 @@
 - [组织流向·1BOD+4COS](org-flow-one-bod-four-cos.md) — CEO 2026-10-14 定谳：四 COS 互备·转发即域定·域内整班组独立闭环（目标态）·R←M 经 BOD 各 COS 流转；制度域对照盘点候窗
 - [会话取证三要点](session-forensics-basics.md) — transcript 时戳是 UTC（本地-8h）；PS 工具每调用留引擎事件；stdout/stderr 分文件=Start-Process 指纹
 - [「已发/已转」主张先查发信记录](forward-claims-verify-send-log.md) — 写「已转 N 件」前逐件回查回执；收口并发会遮蔽漏转（LG-034 实证）；漏发更正声明「非丢信家族」
-- [服务器正名 M-SG-ip / R-HY-ip](m-sg-r-hy-server-naming.md) — sg=M面新加坡机、河源=R面机，两台独立机器；部署副本≠权威位
+- [服务器正名 M-SG-ip / R-HY-ip / TOS](m-sg-r-hy-server-naming.md) — sg=M面新加坡机、河源=R面机、**TOS=39.108.232.105=TriCompany OS 机（12-11 CEO 正名·TCOS 8708 统一调度位端口）**；部署副本≠权威位
+- [新服务器 star-city 初始化](new-server-star-city-bootstrap.md) — 39.108.232.105 fleet+SSH+sudo 已配；**12-10 参照对照清杀 9 WebShell·SaaS 恢复·CEO 定位=TriCompany OS 目标机·全机未审净**
 - [双控制器端口定性](dual-controller-ports-m-mlc-r-rlc.md) — 8713=TriMLC=M面本地域/8711=TriRLC=R面本地域——并行机制位不同面，非新旧退役（CEO 面授勘正）；统称/语源两层面并注（11-04 术语入册·registry〈四控制器统称术语〉节 6a1dc4e）
 - [TriRMC 独立仓拓扑](trirmc-independent-repo-topology.md) — TriRMC=独立仓≠TriRLC 仓，查 R 面代码先分仓；拓扑禁推定先活体现探；dubious ownership 用 -c safe.directory 单次豁免
 - [任务书树协议恢复](task-charter-tree-protocol-restore.md) — 执行层标准=任务书挂周平面→face 路由→自动拾取→拆树→节点收口；台账销账必附树指针；可自含打包的活禁走便道
@@ -92,12 +93,12 @@
 - [闸脚本改动＝在役行为变更](gate-script-change-reporting.md) — 闸脚本是现役消费面·改即全席生效：「CTO 裁＋显式呈报 BOD 转 CEO」·不因没动 settings 免呈（COS 口径·D-47 v1.1 实锚）；信尾识别=末行优先·末行勿放未来时刻数字形
 - [TriMMC 与 TriMLC cron addJob 行为分野](trimc-mlc-addjob-divergence.md) — 四 daemon cron 行为分野勿互套（F-3 家族性三查=201+next_run 值面+enabled=1）；造件 payload 形/ALLOWLIST/河源通道=ssh -J sg R-HY·repo git 操作必 sudo -u fleet…→主题文件
 - [TriMLC 勘修窗 2026-10-11](trimlc-repair-window-20261011.md) — 三件独立 commit+重启链实操序（watchdog Disable→/shutdown→port FREE→schtasks 冷启→pid/CIM 对表→Enable）+Git Bash schtasks 路径转换坑
-- [值面字段禁进打印路径](value-face-never-print-path.md) — 含密值面禁进打印路径·正形=脱敏前置取段层+token 变量读入+先 split 后掩码值不进管道文本+掩码兜底「值段全替」宁过掩不放过；摸底/注释行/宽匹配不豁免…→主题文件
+- [值面字段禁进打印路径](value-face-never-print-path.md) — 含密值面禁进打印路径·正形=脱敏前置取段层+token 变量读入+先 split 后掩码值不进管道文本+掩码兜底「值段全替」宁过掩不放过；摸底/注释行/宽匹配不豁免；**单行混排文件按行 grep=整行出值（12-10 q .env 实锚·先插行再取值）**…→主题文件
 - [PS5.1 Remove-Item 穿 junction](ps-removeitem-junction-penetration.md) — Remove-Item -Recurse 穿链接面递归删真实目标；正形=git worktree remove+rmdir 断链；删前断言 REPARSE_POINT 即改道；围栏先于施工+活体保活优先
 - [cmd 批文件程序化写入必保 CRLF+实跑探针](cmd-batch-crlf-preservation.md) — LF-only set 区静默失效最毒（端口不生效→绑默认崩）；写前测行尾写后断 CR 数；验证含安全形态实跑探针；反常形态必追源
 - [append 脚本 open-w 二犯](append-script-openw-double-blow.md) — io.open("w") 先清空、write 参数 join 后炸=0字节；安全版唯一正形=拼好 new_lines 再单次 open-w（模板在条目内禁手写变形）；炸后 git checkout 秒回…→主题文件
 - [落卷段文禁 markdown 反引号](seg-backtick-shell-substitution.md) — python -c 双引号段内反引号被 bash 命令替换吞成空串静默丢文（275 实锚·赋值形静默/路径形报错）——行内代码用「」；stderr bash 报错=必有吞段 commit 前核段文
-- [trimc cron 日志 token 嵌 header](trimc-cron-log-token-in-header.md) — cron logs header 嵌明文 token，tail 前必 grep -vE "^command:|^runAs" 滤；root git 操作后必清点归还属主；bare 仓 root 残留雷=unable to migrate objects；「归零」断言必全仓扫禁单仓自查
+- [trimc cron 日志 token 嵌 header](trimc-cron-log-token-in-header.md) — cron logs header 嵌明文 token，tail 前必 grep -vE "^command:|^runAs" 滤；root git 操作后必清点归还属主（**12-10 再犯实锚：rebase/reset 检出全域重写=清点必 find 全域禁子集·sg git 操作一律 sudo -u fleet 禁裸 sudo**）；bare 仓 root 残留雷=unable to migrate objects；「归零」断言必全仓扫禁单仓自查
 - [拓扑断言禁由恢复源推定](topology-assertion-from-recovery-source-trap.md) — 机位断言必活体现探禁推定；候 P1 钉死前拓扑断言一律标注
 - [resume-by-title 跨项目目录同名歧义](resume-title-cross-project-ambiguity.md) — title 匹配面=全部项目目录含 worktree，残留同名 customTitle=弹选择器根因；判活用 mtime 勿单信 tail 时戳；修复=备份+归档改名禁删文件
 - [截断伪影=假读数家族](truncation-artifact-false-reading.md) — 假读数家族十三向并档（正谱权威=主题文件）；共同根式=中间层隐式变形+静默失败；识别信号=单点伤/双宿主分叉/读数与旁证矛盾…→主题文件
@@ -117,7 +118,8 @@
 - [监控绿≠任务活·在途链健康度独立判据](monitoring-green-not-task-alive.md) — 同族第三向（候修链断 4h 判读恒零异常实锚）；正形=有在途链每拍必查链最后落卷时距·>30min 无落卷且无监督报文=断链必报…→主题文件
 - [D-46 嵌套 payload 递归滤盲区](d46-nested-payload-recursive-mask.md) — 掩码正形对嵌套结构失效；正形增补=递归掩码或禁 dump 原始 payload 只投影白名单字段；8712 token 轮换裁=不立即·触发器+顺手窗两护栏
 - [token 轮换三折](token-rotation-consumer-object-and-candidates.md) — 轮换前必勘键消费对象（同名键≠同对端）+候选载入位清点+全键清点禁只改锁定行；CR 断言唯一正形=tr -cd 字节计数…→主题文件
-- [外网派工路由 M-SG 席组](m-sg-external-web-dispatch-routing.md) — 外网检索类派工扔 sg 席组；正形通道=tmux 直发或 notify 后必跟唤醒（normal notify 只落箱不唤醒 idle 值席·信到箱≠信到人）；mailbox 直 append=死信；服务日志=/tmp/trimc-run.log
+- [外网派工路由 M-SG 席组](m-sg-external-web-dispatch-routing.md) — 外网检索类派工扔 sg 席组；正形通道=POST notify→**唤醒腿已机械化=seat-wake-watcher（12-09·人工直发段退役）**；mailbox 直 append=死信；服务日志=/tmp/trimc-run.log
+- [BOD sg 派工信箱通道](bod-sg-dispatch-mailbox-channel.md) — 正形=POST notify→watcher 自动敲席（12-09 CEO 批「切」）；五缺陷勘正（sudo 反向/py3.6 capture_output/残稿 C-u/**Enter 吞噬=rc≠提交**/**busy 席敲信必败=v6 busy-guard 忙席 DEFER 留箱·12-10**）；标读判据=rc+空框双验；**POST accepted≠落箱（发后必回查 message_id 在箱）**
 - [工具子进程存活+schtasks keeper 正形](bg-process-persistence-schtasks-keeper.md) — 本机工具后台子进程（含 ssh -f）跨调用即死；持久监听=schtasks 宿主 keeper（bod-dsh-tunnel 在役）；R-HY ssh 高频连触阿里云限 IP·绕行=-J sg…→主题文件
 - [pwsh 零宽窗崩溃+席启动通道正形](pwsh-zero-width-window-crash-seat-launch.md) — Minimized 零宽窗起 pwsh=更新通知 PadRight(-17) FailFast 宿主死；正形=真宽窗+父环境 POWERSHELL_UPDATECHECK=Off（启动器内设太晚）…→主题文件
 - [fade011 手动运行=CEO 通道](fade011-manual-run-ceo-channel-only.md) — CEO 11-05 13:19 裁：8713 fade011 保自动（job 现役修复态不动）·**手动运行=CEO/人工通道·席位勿代办**（除 CEO 明示外席位不手动跑 fade011…→主题文件

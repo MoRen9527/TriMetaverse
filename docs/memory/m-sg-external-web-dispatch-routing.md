@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 50732373-9235-4fa8-a720-15be03e6c2a0
-  modified: 2026-10-22T19:51:26.650Z
+  modified: 2026-12-09T13:50:30.076Z
 ---
 
 2026-10-18 10:16/10:18 CEO 两令：查 GitHub 等外网的内容分给 M-SG（新加坡机外网访问不卡顿）；**「一些涉及外网的派工都可以扔给 M-SG 席组」**（常设路由规则，非一次性）。
@@ -20,6 +20,8 @@ metadata:
 5. **本地箱（D:/Code/ai/TriMLC/notify-mailbox.json）schema=LG-085 旧形**（与 sg 箱异构）：无数字 id·用 `message_id` 字符串（`ntf-<tag>--<用途>` 需全箱唯一·append 前断言无碰撞）；Windows 落盘**必须 `os.replace`**（`os.rename` 对已存在目标抛 WinError 183·炸在提交步=箱零实害但 tmp 残件）；本机真身解释器=`python`（3.12·`python3` 是 WindowsApps Store 存根假命令）。
 
 首用实锚：LG-085 行业对标三题检索派 m-duty-cto（lg085-industry-scan-1792290086·288→289 回读绿）。
+
+**【12-09 唤醒腿机械化·正形更新】**：seat-wake-watcher 落地（fleet crontab 每分钟·/srv/fleet/TriMMC/）——notify 落箱后唤醒腿自动执行（未读信 tmux 敲入+独立 Enter+rc 双验标读），**「notify 后必跟 tmux 直发唤醒」人工段退役**；C-u 残稿清行纪律已回收进 watcher（勘正③）。sg 派工正形从此=单腿 POST notify（详见 [[bod-sg-dispatch-mailbox-channel]]）；本地箱（TriMLC）无 watcher，仍走旧两段形。
 
 关联 [[m-plane-duty-workspace-design]] [[daemon-plane-locality-matrix]] [[bigmodel-h1-proxy-mitigation]]。
 

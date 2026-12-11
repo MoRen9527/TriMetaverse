@@ -17,6 +17,8 @@ tail -N logfile | grep -vE "^command:|^runAs"
 
 **验证锚**：2026-10-02 22:26:02 chown 修复后 fleet fetch 双 ref 更新零错；22:40 轮 config-sync 绿跑候验。
 
+**二次违犯+判据补全（2026-12-10 复工拍 BOD 实锚）**：BOD sudo bash 跑 git commit+**错形 rebase**（`pull --rebase` 在 dev vs wt/board 19053 笔分歧下=17417 笔全树重放·--abort 复位）→污染不止 .git（401 件）——**rebase/reset 的检出把工作树全域重写为 root（全域 5080+232 件）**；BOD 只清点 .git+树目录子集=漏 5080（COS 复验逮住并补清全域）。判据升级两道：①**清点必 `find <repo> -user root` 全域禁目录子集**（reset/rebase 重写面是全域的）②**sg git 操作一律 `sudo -u fleet` 身份跑·禁裸 sudo bash 直跑 git**（污染不发生>污染后打扫）；另 `pull --rebase` 前必 `rev-list --count` 双向测分歧，千级分歧=全树重放危形禁 rebase。
+
 ## 索引行全量快照（2026-10-13 16:0x CAO 压缩施工·MEMORY.md 裁短前存档·细节权威位=本文件历史段+本快照）
 
 - [trimc cron 日志 token 嵌 header](trimc-cron-log-token-in-header.md) — /var/lib/trimc/cron/logs/ header 嵌 command 全文明文 token——tail 前必 `grep -vE "^command:|^runAs"` 滤（2026-10-02 BOD tail 未滤实证，sg 活体 token 进会话链）；同族=sg 仓 root 身份 git 操作留 root 属主文件致 fleet job 连败——root 操作后必 find -user root 清点+chown 归还；bare 仓变体=fleet push 报 remote rejected unable to migrate objects（读通写拒不对称）且污染静默潜伏（撞前缀才爆·上次 push 成功≠仓净）；初扫 24 件单仓被扩勘推翻=实 154 件五仓，**根因勘正（CEO 15:44 定谳）=扫描范围窄（单仓自查）非 fleet 身份缺陷（同仓 fleet=root 零漏）——教训两道分立：范围面「归零」断言必全仓扫禁单仓自查+身份面 root 污染必 root 面清（谁污染谁打扫）**，BOD 11:40 已清零全 /srv/git
