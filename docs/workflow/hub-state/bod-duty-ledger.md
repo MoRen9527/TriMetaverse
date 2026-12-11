@@ -2427,3 +2427,12 @@
 - **四域桥协议级证明**（tcos-dispatch.mjs 驱动器·OS executor 直驱）：r-*/m-* 探针=daemon 真语 404 target-not-found（河源 roster 15 r-duty-*·sg roster 0）·rlc-*/mlc-*=403（**dev 双 daemon 无 /internal/v1/agents/{id}/message 桥端点=家族分野·TriRMC 独有 M1 Phase-2 桥**）——路由+隧道+auth+daemon API 四层全绿。
 - **末段派发缺口清单**（候排·非本窗阻断）：①河端席 farm 全下线（fleet tmux server 死·roster 元数据残影·桥 502=席注册件两阶无 UUID 明报形·既有异常归 R 面）②dev 双 daemon 无 message 桥（候移植或 spawn 形接线）③sg 13 席=CC 会话非 daemon agent（派发走 notify 信箱通道·候 OS 接 notify 形）④TriModel/dist 候 rsync 补类型件解 build。
 - **收口**：sg 影子 stop+disable（8714 freed·M-SG 回归纯 TriMMC 宿主）·桥钥双侧清除（隧道键保留=永久通道）·OS 审计面 audit-journal 原生（data/os/audit.jsonl）。
+
+### 三三〇 · M4 统一 BOD 成员面+四域 COS 接入全闭（2026-12-12 02:2x @bod·「开始M4」令执行窗）
+
+- **M4 GO 达成**：四域 COS 各一真实任务经 TOS 统一派发链闭环，四件全 closed/accepted（verifier=bod·evidence=dispatch-journal reply）——r-hy 6.8s/m-sg 59s/m-local 44.6s/r-local 25.4s。r-local 为本窗新通：TriRLC Claude 桥（TriMLC 同形移植·TRILC env）+ 隧道链（dev keeper 加 -R 18711→sg 监听→TOS tcos-tunnel-dev 加 -L 8711）+ r-local 路由解禁（COS_HANDLE+rlc-→8711·TCOS_TOKEN_RLC）+ 单测 5/5 绿。
+- **BoardStore 落地**：members/motions/votes/decisions+board_event_log replay 恢复；五成员引导（ceo+四域 COS·token 值面仅入 600 env）；活体动议 70101d72 四成员 approve→resolve approved（implementation_ref=m3-live-closure-20261212-01 防伪联动）。board 路由 /v1/board/*（头鉴权·consult 只读·approval 需 full approve 票）。
+- **系统性修复·fork 标题污染家族**：claude -p --resume --fork-session 派生件继承席位 customTitle→今日 M2/M3 验收 16+ 派生件使 01:33 席位重启去歧义判多候选→m-cos/m-cfo 走纯 -n 形→全新会话零盘档→桥 resume 全数 No conversation found（agents 活体册与盘档册是两本=判读关键）。修复三件套：①桥 sendMessage 加 sessionTitle（-n 钉 <seat>-fork-<taskId>·TriRLC/TriMLC 双修双重启·端到端实证派生标题已钉）②存量污染归档（改件内 title=<seat>-archived-1212·.bak 备份不删件·dev 17 件+sg 15 件·每席唯一候选 live 件优先）③m-cos/m-cfo 带档复活（resume 正身 1c4840bc/6c40e264）。sg 侧清理误伤三席（cos/cpo/cto keep≠live）当窗纠正（归档可逆）。
+- **token/探针口径补强**：TriRLC 持有 token=HKCU 用户级 env（env 文件值=死配置）·停机 token 门正形=psutil 进程内读值过门（值面零出进程）；TCOS_TOKEN_RLC 值经临时文件管道落地（不进命令行）；哈希对表须同口径（cut 管道带换行 vs python 无换行=假分歧实锚）。/shutdown 401≠无门=token 门（首探 env 文件值败·进程值成）。
+- **三仓收口**：TriCompany@TOS 2496b8e（M4 全件+docs/engineering/tcos-unified-bod-m4.md·fleet 钥 push sg-server bare 6208a2e..2496b8e）·TriMLC 254d200·TriRLC ac902f4（均推 sg bare dev）。root git push 无钥=GIT_SSH_COMMAND 挂 fleet tcos-tunnel-key 解（TOS 仓 root 属主清点候治理窗）。
+- **待办**：①TriMMC（sg）桥同款标题钉修复候 sg 窗（现三 daemon 唯 sg 未修）②rlc-cos 临时薄席→名册正式化候发布管线（现 launcher=%LOCALAPPDATA%\seat-rlc-cos·resume 16a930fd）③sg m-duty-sde/m-duty-pm 无档在役（12-11 复工即无档·下轮重启 resume-by-title 自然治愈）④M5 统一发布写面候三签。
