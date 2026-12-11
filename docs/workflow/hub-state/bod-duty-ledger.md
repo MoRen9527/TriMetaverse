@@ -2441,3 +2441,10 @@
 
 - **呈请**：m-cos 经 session 通道呈 M4 实质三问答复（-01 escalated 件旁证入卷）+ escalated 五件全景核（全系 BOD 昨夜 M2-M4 smoke 工件）候统一 disposition——并实证 close 门护栏（verifying-only）对 escalated 不收=监督器三门或新 dispatch 循环消解二路。
 - **BOD 裁（全域授权面·事后呈报）**：五件（m2-live-native-01/m3-live-watch-01·02/m4-accept-m-local-01/m4-accept-r-local-01）定性 **superseded/obsolete**——目的均由闭环件达成（M2/M3 实弹+文档·M4 由 -02 重派件 closed/accepted 取代）。处置=**不重派不破门**：escalated 态留 journal 作「native 腿未达 session inbox」机制盲区实证（fork 标题断链实锚），disposition 回执已达 m-cos（msg 1bde232d）。
+
+### 三三二 · M4.5 trirlc chat 常驻席位接线全闭（2026-12-12 03:4x @bod·CEO 02:33 双点令当晚落地）
+
+- **令面**：①R 本地域接线弃 claude code 临时席，改自研 trirlc chat CLI 常驻会话接 TOS（无头先行·claude agent sdk 方式自研形·参考 claude code 2.1.88 源码）②agent-core 补 session 会话历史管理·14 席可上线。**双点全达**：验收件 m45-accept-r-local-20261212-02 closed/accepted（21.8s 真回复）+r-cto 第二席 1.8s 抽验通；名册 14 席注册（懒拉起·首派工即 spawn）；claude 版 rlc-cos 薄席退役（窗口撤+launcher .retired+16a930fd 归档）。
+- **交付**：agent-core session-history 模块（1403fad·claude 同族 JSONL 链+loop 四缝 recorder·种子不记防重放膨胀）+trirlc chat --headless 常驻 stream-json CLI（3d796c7·stdin user 信封→in-process agentLoop→init/assistant/result·--session-id/--resume/--fork-session/-n 同族语义）+seat-sessions 管理器（懒拉起+崩溃 --resume 重连+child stderr 落 seat-*.log）+TOS r- 前缀路由（1e547d4·r-duty- 河源最长前缀胜出保全）。
+- **途中排障谱（真根因=TriModel dist 陈旧）**：同 env 异果三连（403→known=false→401）——①TriModel dist 旧形 glm 走 'anthropic' provider+ANTHROPIC_BASE_URL 门，src 新形 glm-anthropic+GLM_API_KEY 已在库未构建：**凡「同 env 异果」先查 dist vs src 构建时差**；②GLM_API_KEY HKCU 权威源旧键 401·活键=宿主 ANTHROPIC_API_KEY（哈希对表三源定位·HKCU 已更新）；③403/401/known=false 三态速查表入 M4.5 卷 §3。教训：manual 复现通≠child 必通——manual env=我会话 env 覆盖层，恰带宿主 GLM 配置（伪基线）。
+- **收口**：TriRLC 3d796c7（sg-server 显式推·双 pushurl 教训复用）·TriCompany 1403fad+1e547d4+8171a71（TOS rebase 同步）·M4.5 卷 docs/engineering/tcos-chat-headless-m45.md（**heredoc 反引号吞段二犯实锚**——外层双引号先于远端 quoted-heredoc 展开·行 11「trirlc chat」被命令替换吞·python 修复 8171a71）。
