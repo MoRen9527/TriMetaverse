@@ -2436,3 +2436,8 @@
 - **token/探针口径补强**：TriRLC 持有 token=HKCU 用户级 env（env 文件值=死配置）·停机 token 门正形=psutil 进程内读值过门（值面零出进程）；TCOS_TOKEN_RLC 值经临时文件管道落地（不进命令行）；哈希对表须同口径（cut 管道带换行 vs python 无换行=假分歧实锚）。/shutdown 401≠无门=token 门（首探 env 文件值败·进程值成）。
 - **三仓收口**：TriCompany@TOS 2496b8e（M4 全件+docs/engineering/tcos-unified-bod-m4.md·fleet 钥 push sg-server bare 6208a2e..2496b8e）·TriMLC 254d200·TriRLC ac902f4（均推 sg bare dev）。root git push 无钥=GIT_SSH_COMMAND 挂 fleet tcos-tunnel-key 解（TOS 仓 root 属主清点候治理窗）。
 - **待办**：①TriMMC（sg）桥同款标题钉修复候 sg 窗（现三 daemon 唯 sg 未修）②rlc-cos 临时薄席→名册正式化候发布管线（现 launcher=%LOCALAPPDATA%\seat-rlc-cos·resume 16a930fd）③sg m-duty-sde/m-duty-pm 无档在役（12-11 复工即无档·下轮重启 resume-by-title 自然治愈）④M5 统一发布写面候三签。
+
+### 三三一 · escalated 五件 disposition（2026-12-12 02:3x @bod·m-cos 会话通道呈请触发）
+
+- **呈请**：m-cos 经 session 通道呈 M4 实质三问答复（-01 escalated 件旁证入卷）+ escalated 五件全景核（全系 BOD 昨夜 M2-M4 smoke 工件）候统一 disposition——并实证 close 门护栏（verifying-only）对 escalated 不收=监督器三门或新 dispatch 循环消解二路。
+- **BOD 裁（全域授权面·事后呈报）**：五件（m2-live-native-01/m3-live-watch-01·02/m4-accept-m-local-01/m4-accept-r-local-01）定性 **superseded/obsolete**——目的均由闭环件达成（M2/M3 实弹+文档·M4 由 -02 重派件 closed/accepted 取代）。处置=**不重派不破门**：escalated 态留 journal 作「native 腿未达 session inbox」机制盲区实证（fork 标题断链实锚），disposition 回执已达 m-cos（msg 1bde232d）。
