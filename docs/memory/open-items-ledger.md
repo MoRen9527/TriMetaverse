@@ -1447,3 +1447,4 @@ metadata:
 2932 · 巡检 tick（UTC 2026-12-11T16:37:03Z date 现查）——TMV 顶=我 00:17 2931 笔（窗内零新·跨日后平段续）；TriRMC fetch 通（顶 09:41）；**TC sg 新笔 3aadf89（00:23·feat(tcos) M2 原生优先路由与持久化投递日志——TCOS M2 里程碑）**；席态 13 idle+bod busy；判静默。
 2933 · 巡检 tick（UTC 2026-12-11T16:57:28Z date 现查）——TMV 顶=我 00:37 2932 笔（窗内零新·跨日后平段续）；TriRMC GitHub 本拍断（间歇窗）；TC 顶 3aadf89（00:23·M2）；席态 13 idle+bod busy+m-cfo waiting（候外部读数面）；判静默。
 2934 · 巡检 tick（UTC 2026-12-11T17:17:01Z date 现查）——TMV 顶=我 00:57 2933 笔（窗内零新·跨日后平段续）；TriRMC fetch 通（顶 09:41）；**TC sg 新笔 6208a2e（01:06·feat(tcos) M3 任务监督、断点续督与关单三门——TCOS M3 里程碑）**；席态 13 idle+bod busy；判静默。
+2935 · 巡检 tick（UTC 2026-12-11T18:16:20Z date 现查·02:15+08 周六）——TMV 顶=我 01:17 2934 笔（窗内零新·跨日平段续）；TriRMC fetch 通（顶 09:41）；TC 顶 6208a2e（M3·01:06）；席态=14 席 idle+bod busy+**新席 rlc-cos [273106] 首现本地在列（R 面 COS·10min 前启动——1BOD+4COS 拓扑 R 侧席位上线形态）**+m 席第三波重生（38-42min 前·m-cfo 12min 新启）；判静默（拓扑新形态承录一笔）。
