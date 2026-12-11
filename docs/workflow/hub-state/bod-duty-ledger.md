@@ -2413,3 +2413,17 @@
 - **续期自动化**：certbot-renew.timer 启用（EL8 包自带单元·13:32 首跑）+ deploy hook（reload nginx）手动实测 OK + real-renew 未到期跳过路径验证（conf+hook 接线全通）。
 - **观察项**：certbot renew --dry-run 在 staging 端点流程内挂死（120s timeout·非网络——staging curl 200/0.6s；certbot 1.22/py3.6 老流程问题）。非阻塞：生产链全通，首次真实续期约 2027-02-09，观察跑道 60 天；巡拍月度断言 cert notAfter 即可兜底。
 - **窗 2 范围收缩**：DNS 依赖清零——39 重装零尾巴（pre-wipe 证据已归档），重装后即纯 OS 脑机施工（fleet/密钥/加固/node/dsh+tcos 闭环）。
+
+### 三二九 · 窗2 TOS 交接转正全记录（2026-12-11 12:07 @bod·CEO 三裁+COS 代裁窗）
+
+- **CEO 三裁（11:44 令）**：①影子跑取消·直接切 TOS 转正（河源原 OS 亦未成熟·有问题再修）②操作面按 BOD 建议形=四 COS 分域持派工/BOD 只读+转呈/CEO 持停面③TOS 绿后 sg 影子退役。**COS 代裁授权（11:45）**：14 点前非三类操作 COS 代裁·入账留痕事后呈报。
+- **TOS 正名+端口**（CEO 11:19/11:22 令）：39 机=TOS（TriCompany OS 机·ssh 别名落地·命名族 M-SG/R-HY/TOS）；TCOS 端口=8708=**统一调度位端口**（CEO 勘正定名·原「领导位」表述废）·排在四 daemon 8710/8711/8712/8713 前·代码 env 口 TCOS_PORT 覆写·矩阵修订候治理面写回。
+- **重装+基座**（Phase A/B）：AL4 重装毕（CEO 控制台·内核 6.6.102/40G/7.4G）→临时 root 密码文件消费毕**当场删除**（ls 断言）→ed25519 双钥（root/fleet）装钉+纯密钥验证→fleet+NOPASSWD sudo→sshd 加固（prohibit-password+PasswordAuth no·drop-in 00 生效）→firewalld 仅 ssh→git/rsync 补齐。**坑锚**：heredoc 内裸 cat>> 吞 stdin（authorized_keys 吞脚本残行·独立 stdin 通道重装）。
+- **载荷迁移**：rsync sg→TOS 桥钥直拉 1.25G（dsh-sg 1.1G+TriCompany 143M+tcos-env）·/srv/fleet 需预建（fleet 无 /srv 写权首拉失败实锚）→**21 仓 git clone 自 M-SG bare**（拓扑合规·clone 链自动接力 11:51 全毕·TriMetaverse 526M）·node22 v22.23.4 对齐 sg（npmmirror）·git 署名族 TriCompany OS <tcos@tri.company>（候 CAO 核）。
+- **OS 上线**：tcos.service 同形复制（enable）→tcos.env 增 TCOS_PORT=8708→起服务 healthz 绿 {service:tri-company-os, port:8708}·dsh22 v0.2.2-rc.2 探针过。
+- **四域路由补丁**（COS 代裁·统一调度位核心）：executor 加 opts.routes（TCOS_DAEMON_ROUTES env JSON·employeeId 精确键→前缀键→回退 daemonBaseUrl）+per-route tokenEnv（token 按键名取 env）→src TS+dist JS 双补（**npm build 被 TriModel clone 无 dist 类型件阻塞·TS2307×5 全 trimodel·后续 rsync TriModel/dist 候修**）→journal 实锚 routes=4。路由表：r-*→河源 8710 直连/TRIRMC token·m-*→sg 18712 隧道/TCOS_TOKEN_MMC·rlc-*→18711/TCOS_TOKEN_DEV·mlc-*→18713/TCOS_TOKEN_DEV。
+- **token 对表**（活体）：TriRMC=tcos.env 同值（c97d…）·TriMMC=trimmc.env TRIMC_INTERNAL_TOKEN（edb5…·**首探 401=token 穿双跳 ssh 管道变形——token 挑战一律 daemon 本机自打形**）·dev 双 daemon=同值 TRILC_INTERNAL_TOKEN（b6f7…·TriMLC 门键同名·psutil 进程 env 直读·提权进程拒读靠同值挑战破）。四 daemon token 门全严（形态一致）。
+- **隧道织物**：TOS→sg=systemd tcos-tunnel-sg.service（Restart=always·18712）正式化；dev→TOS=用户 Startup VBS keeper（D-29 隐窗形·单 ssh 三向 -L 18708→8708/-R 18711/-R 18713·**首版漏写转发旗空挂实锚**）；Windows OpenSSH 密钥 ACL 门（CodexSandboxUsers 可读=拒用）→icacls 收紧过。BOD→TOS 腿=18708 healthz 绿（**探针跑错机器实锚：18708 是 dev 侧·TOS 块内 curl 必败**）。
+- **四域桥协议级证明**（tcos-dispatch.mjs 驱动器·OS executor 直驱）：r-*/m-* 探针=daemon 真语 404 target-not-found（河源 roster 15 r-duty-*·sg roster 0）·rlc-*/mlc-*=403（**dev 双 daemon 无 /internal/v1/agents/{id}/message 桥端点=家族分野·TriRMC 独有 M1 Phase-2 桥**）——路由+隧道+auth+daemon API 四层全绿。
+- **末段派发缺口清单**（候排·非本窗阻断）：①河端席 farm 全下线（fleet tmux server 死·roster 元数据残影·桥 502=席注册件两阶无 UUID 明报形·既有异常归 R 面）②dev 双 daemon 无 message 桥（候移植或 spawn 形接线）③sg 13 席=CC 会话非 daemon agent（派发走 notify 信箱通道·候 OS 接 notify 形）④TriModel/dist 候 rsync 补类型件解 build。
+- **收口**：sg 影子 stop+disable（8714 freed·M-SG 回归纯 TriMMC 宿主）·桥钥双侧清除（隧道键保留=永久通道）·OS 审计面 audit-journal 原生（data/os/audit.jsonl）。
