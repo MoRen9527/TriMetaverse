@@ -1,4 +1,4 @@
-# Memory Index
+﻿# Memory Index
 
 > **随仓镜像（2026-10-06 20:27 CEO 令；20:42 令改触发形态）**：本目录全量自动镜像至 `TriMetaverse/docs/memory/`（触发=每小时 schtasks + 记忆新增时 PostToolUse hook 即时同步；只增改不删，删除面人工）——随仓记录不丢失，换机/迁移环境后纪律指向 `TriMetaverse/docs/memory/<name>.md` 仍可达；TriCompany 纪律引用项目记忆一律指向该镜像位。常驻长会话 hook 随下个重启窗生效，期间由每小时兜底（滞后≤1h）。
 > 记忆治理分工（2026-08-27 CEO 规则）：项目/公司维度事实真源在仓库治理文档，本目录只留行为反馈与导航指针；映射真源=TriCompany/docs/engineering/governance-memory-index.md（LG-016）——见 [记忆治理分工](org-memory-governance-split.md)。台账真源=TriCompany/docs/workflow/hub-ledger-governance.md；心跳双跑真源=TriCompany/docs/engineering/heartbeat-dualrun-contract.md（LG-014）——本表 open-items-ledger 为其指针。
@@ -136,3 +136,4 @@
 - [假 io/桩必须严格等于真实接口](fake-io-must-match-real-interface.md) — 接口没有的成员上验出的行为是假的（`io?.setFlag` 方法形·接口无此成员·切态永不发生·11-29 实锚）…→主题文件
 - [本机断电系CEO主动拔插头](power-unplug-intentional-ceo.md) — 电源告警只看电量水位×负载不看AC态·断电事件不告警
 - [fade-001自演化必须回TriRMC](ceo-fade001-self-evolution-on-trirmc.md) — CEO 21:39:loop内自挂任务书自改代码·禁他域代劳常态·dsh+OS沙箱=第一步
+> - [fork 派生标题污染→席位重启断链](fork-title-pollution-seat-resume.md) — fork 继承 customTitle 累积同名候选→重启去歧义走 -n 零档→桥 resume 全败；正形=派生钉 -n <seat>-fork-<taskId>+存量归档+带档复活（活体册≠盘档册）…→主题文件
