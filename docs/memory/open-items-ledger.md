@@ -1444,3 +1444,4 @@ metadata:
 2929 · 巡检 tick（UTC 2026-12-11T15:16:29Z date 现查）——TMV 顶=我 22:57 2928 笔（窗内零新·晚间平段续）；TriRMC fetch 通（顶 09:41）；TC 顶 d038f23（21:44）；席态 13 idle+bod busy；判静默。
 2930 · 巡检 tick（UTC 2026-12-11T16:01:48Z date 现查·00:00+08 跨日）——TMV 顶=我 23:16 2929 笔（窗内零新·跨日平段）；TriRMC GitHub 本拍断（间歇窗·顶 09:41）；**TC sg 新笔 1c21c5b（23:16·feat(tcos) M1 统一席位 desired/live 名册与三域对账——TCOS 施工续）**；席态全 14 idle（午夜全歇形）；判静默。
 2931 · 巡检 tick（UTC 2026-12-11T16:17:14Z date 现查）——TMV 顶=我 00:01 2930 笔（窗内零新·跨日后平段续）；TriRMC fetch 通（顶 09:41）；TC 顶 1c21c5b（23:16）；席态 13 idle+bod busy；判静默。
+2932 · 巡检 tick（UTC 2026-12-11T16:37:03Z date 现查）——TMV 顶=我 00:17 2931 笔（窗内零新·跨日后平段续）；TriRMC fetch 通（顶 09:41）；**TC sg 新笔 3aadf89（00:23·feat(tcos) M2 原生优先路由与持久化投递日志——TCOS M2 里程碑）**；席态 13 idle+bod busy；判静默。
