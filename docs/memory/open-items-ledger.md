@@ -1437,3 +1437,4 @@ metadata:
 2922 · 巡检 tick（UTC 2026-12-11T12:56:21Z date 现查）——TMV 顶=我 20:36 2921 笔（窗内零新·晚间平段续）；TriRMC fetch 通（顶 09:41）；TC 顶 9f7f743；席态 13 idle+bod busy；判静默。
 2923 · 巡检 tick（UTC 2026-12-11T13:16:17Z date 现查）——TMV 顶=我 20:56 2922 笔（窗内零新·晚间平段续）；TriRMC fetch 通（顶 09:41）；TC 顶 9f7f743；席态全 14 idle（BOD 转歇）；判静默。
 2924 · 巡检 tick（UTC 2026-12-11T13:36:20Z date 现查）——TMV 顶=我 21:16 2923 笔（窗内零新·晚间平段续）；TriRMC fetch 通（顶 09:41）；TC 顶 9f7f743；席态 13 idle+bod busy；判静默。
+2925 · 巡检 tick（UTC 2026-12-11T14:03:52Z date 现查）——TMV 顶=我 21:36 2924 笔（窗内零新·晚间平段续）；TriRMC GitHub 本拍断+TC fetch 首段超时（网络窗变体·独立重试通）→**TC sg 新笔 d038f23（21:44·fix(tcos) 向 daemon 传递任务超时上限——TCOS 施工续）**；席态全 14 idle（BOD 转歇）；判静默（网络超时变体注记）。
