@@ -21,9 +21,9 @@
       "verify": "代码落仓 commit 锚+四件白盒断言（T-01 崩溃重启 sessionId 不变/T-02 并发 seat_busy/T-03 waiter 绑本轮/T-04 超时 interrupt→kill）",
       "rollback": "代码 revert（零不可逆）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-13T00:58:00Z"
+      "status": "dispatched",
+      "status_evidence": "COO 联署毕（68004c208·00:58:25+0800）即派工令·COS 派工一信两件（msg 8dbef258）·落箱回查 fsd busy 在链证",
+      "status_updated_at": "2026-12-12T16:59:40Z"
     },
     {
       "id": "BN2",
@@ -33,9 +33,9 @@
       "verify": "代码落仓 commit 锚+超时梯白盒（递减序列+内层完成外层不中止）",
       "rollback": "代码 revert（零不可逆）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-13T00:58:00Z"
+      "status": "dispatched",
+      "status_evidence": "COO 联署毕（68004c208·00:58:25+0800）即派工令·COS 派工一信两件（msg 8dbef258）·落箱回查 fsd busy 在链证",
+      "status_updated_at": "2026-12-12T16:59:40Z"
     },
     {
       "id": "BN3",
