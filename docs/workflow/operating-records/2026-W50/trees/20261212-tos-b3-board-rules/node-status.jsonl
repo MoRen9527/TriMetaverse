@@ -10,3 +10,4 @@
 {"item":"deploy","seat":"m-sde","status":"dispatched","ts":"2026-12-12T13:25:37Z","note":"B3-3 门禁 PASS 解锁·COS 派工（msg 652899f2）——纯码 J8 九步复用·board 新面哈希入 RELEASE"}
 {"item":"b3-deploy-executed","seat":"m-sde","status":"done","ts":"2026-12-12T13:35:00Z","note":"纯码部署毕——release 20261212T132607Z-56fb030 在役（PID 28747·值面探针 auth 双 true+uptime=3）+PREVIOUS=B2 release 自联+deploy.log 3 档+构建迭代三形（实体化定案·B2/B3 两例并档）——执行段卷 sde-b3-deploy-exec-20261212.md·主测候 BOD 窗（T-G2）"}
 {"item":"boardfix","seat":"m-sde","status":"done","ts":"2026-12-12T13:36:04Z","note":"修复四步毕自落卷（d9e5e6450·sde-b3-boardfix-20261212.md 59 行）：迁移+TCOS_BOARD_DATA_DIR env 指+restart+join 200/403 复测+五成员 token 哈希对表全 True（重铸不需要·持有面通）——候 BOD 复测 T-G2 全谱终判"}
+{"item":"tree","seat":"m-cos","status":"closed","ts":"2026-12-12T13:37:30Z","note":"BOD 主测终判 PASS（§三四七·T-G2 全谱）——B3-1/2/3+部署+boardfix 全毕销项·五件挂账随卷转 COO 排期（bod 成员引导/T-14 接线/ghost A 修/staging prune/tri-deploy 定稿）·树收口（DEM-024）"}
