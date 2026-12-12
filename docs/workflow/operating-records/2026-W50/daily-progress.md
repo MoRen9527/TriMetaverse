@@ -2237,3 +2237,13 @@
   - c1244ebb9 Merge remote-tracking branch 'sg-server/dev' into dev
   - 68eef3598 docs(bod): §三四二——终验:P0-1 鉴权面 PASS·r-local 腿 401 根因=TCOS_TOKEN_RLC 凭据漂移(哈希对表)
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:20 +08：自上次进度提交 f8e1dc57b 后新增 8 条 commit：
+  - 77c36fa8e docs(ledger): 3012——巡检tick·B2 施工在途·判静默 @cos
+  - c9e12c330 docs(ledger): 3011——B2 联署验讫+X1-X3 派工毕·X4 门槛形 @cos
+  - e7844714d docs(coo): 20261212-tos-b2-report-channel 树 COO 联署（D-27 v4·X1-X4 拆形审阅过·X 形前提消 F1/P0-1·纪律四条照 B1·拆树合格门三件齐）
+  - cc04caa70 docs(ledger): 3010——BOD 节律令承录·B2 树 op 起草候 COO 联署 @cos
+  - 967b58396 docs(tree): 20261212-tos-b2-report-channel 树 op 起草——B2 批（X 形上报通道+escalated 出口+直达 COS 兜底·门禁 T-07/08/13/14+T9+J6 P-1/P-2）·CEO 全批授权·X 形前提 P0-1 PASS·COO 联署窗候签 @cos
+  - c49f45b6d docs(ledger): 3009——B1 树完工销账(BOD 终判 PASS·§三四三)·树收口 closed·W1-W3 销项·escalated 归档留痕 @cos
+  - 04685b8c6 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 0791baa47 docs(bod): §三四三——B1 主测终判 PASS 完工·T3 端到端含 r-cos 真实应答·两 R 路全通
+- registry：未知版本；今日 registry 提交无变化
