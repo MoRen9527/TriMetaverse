@@ -21,9 +21,9 @@
       "verify": "代码落仓 commit 锚+隧道通实锚（sg 域 daemon 经隧道 POST TOS heartbeat/submit 真链路读数）+Y 形评估卷落树",
       "rollback": "隧道撤+代码 revert（零不可逆）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "COO 联署毕（e7844714d·20:14:01+0800）即派工令·COS 派工 SendMessage 一信三件（msg 7f094162）",
-      "status_updated_at": "2026-12-12T12:14:44Z"
+      "status": "done",
+      "status_evidence": "码面勘定=TOS 侧 B1 已备（0f7dbff）码面零新增·剩部署隧道（J8 段 SDE 面）·Y 形缓建评估卷落树（cc2b1187a·触发条件=隧道受阻超 1 部署窗否则不建·COS 代裁认可 12:46——符合 BOD「可能仅兜底保留」预期·触发条件制）",
+      "status_updated_at": "2026-12-12T12:46:54Z"
     },
     {
       "id": "X2",
@@ -33,9 +33,9 @@
       "verify": "端点代码落仓+鉴权留痕读数（非 COS/board 调用拒+journal 留痕）",
       "rollback": "代码 revert（零不可逆）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "COO 联署毕（e7844714d·20:14:01+0800）即派工令·COS 派工 SendMessage 一信三件（msg 7f094162）",
-      "status_updated_at": "2026-12-12T12:14:44Z"
+      "status": "done",
+      "status_evidence": "码面 TC a2675ef（白盒 6/6+B1 回归 12/12 零退化+build RC=0）·TMV ec7c5ea63 brief+node-status 回写·COS 验锚 ✓",
+      "status_updated_at": "2026-12-12T12:46:54Z"
     },
     {
       "id": "X3",
@@ -45,9 +45,9 @@
       "verify": "代码落仓+J6 P-1/P-2 判据逐条对表卷",
       "rollback": "代码 revert（零不可逆）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "COO 联署毕（e7844714d·20:14:01+0800）即派工令·COS 派工 SendMessage 一信三件（msg 7f094162）",
-      "status_updated_at": "2026-12-12T12:14:44Z"
+      "status": "done",
+      "status_evidence": "码面 TC a2675ef（白盒 6/6+B1 回归 12/12 零退化+build RC=0）·TMV ec7c5ea63 brief+node-status 回写·COS 验锚 ✓",
+      "status_updated_at": "2026-12-12T12:46:54Z"
     },
     {
       "id": "X4",
@@ -61,9 +61,9 @@
         "X2",
         "X3"
       ],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-12T12:13:30Z"
+      "status": "dispatched",
+      "status_evidence": "X1-X3 毕解锁·COS 派工 m-ste（msg b1afe6ed）",
+      "status_updated_at": "2026-12-12T12:46:54Z"
     }
   ],
   "deploy_note": "部署段=X1-X3 毕+X4 绿后照 J8 九步管线复用（m-sde·照 B1 形含 env 值面管道纪律+复测四态·主测候 BOD 窗）",

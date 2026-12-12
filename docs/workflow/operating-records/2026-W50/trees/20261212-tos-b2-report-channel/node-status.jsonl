@@ -8,3 +8,4 @@
 {"item":"X2","seat":"m-fsd","status":"done","ts":"2026-12-12T12:44:12Z","note":"码面 TC a2675ef（/v1/tasks/:id/resume|park 双路鉴权+disposition 链+T-08 拒形）·白盒 6/6（闭环案根因=TCOS_BOARD_DATA_DIR 设定时序后于 createOsServer 构造·已修序）·B1 回归 12/12 零退化"}
 {"item":"X3","seat":"m-fsd","status":"done","ts":"2026-12-12T12:44:12Z","note":"同笔 a2675ef（直达 COS 失败改一次兜底 DIRECT_COS_FAILED 非直接 escalated·dedup 闸复用 N-7）·白盒两案（首败兜底一次+正路径零兜底）"}
 {"item":"X1","seat":"m-fsd","status":"done","ts":"2026-12-12T12:44:12Z","note":"码面勘定=TOS 侧 B1 已备（0f7dbff·W1 闭环）剩部署隧道（J8 段 SDE 面）码面零新增·Y 形过渡件缓建评估卷落树（briefs/x1-yform-eval.md·TMV cc2b1187a·触发条件=隧道受阻超 1 部署窗）"}
+{"item":"X4","seat":"m-ste","status":"dispatched","ts":"2026-12-12T12:46:54Z","note":"X1-X3 毕门禁解锁·COS 派工（msg b1afe6ed·独立重测照 B1 W2 形）"}
