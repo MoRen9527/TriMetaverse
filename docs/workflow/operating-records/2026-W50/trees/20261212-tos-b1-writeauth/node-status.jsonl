@@ -1,6 +1,7 @@
-{"item":"W1","seat":"m-fsd","status":"pending","ts":"2026-12-12T09:48:15Z"}
-{"item":"W2","seat":"m-ste","status":"pending","ts":"2026-12-12T09:48:15Z"}
-{"item":"W3","seat":"m-sde","status":"pending","ts":"2026-12-12T09:48:15Z"}
-{"item":"W1","seat":"m-fsd","status":"dispatched","ts":"2026-12-12T09:51:03Z","note":"COO 联署毕即派工令（1444420c1）·COS 派工 SendMessage 直达"}
-{"item":"W3","seat":"m-sde","status":"dispatched","ts":"2026-12-12T09:51:03Z","note":"并行读·J8 已批候态解除（BOD §三三五）·部署执行段照 J8 案·出入走 COS 代裁微修"}
-{"item":"W3","seat":"m-sde","status":"done","ts":"2026-12-12T09:53:30Z","note":"对表卷落树（sde-w3-deploy-alignment-20261212.md·四节齐：J8 映射表/改动面清单预表值面候 W1 锚/部署顺序预表九步对表+TOS 通道零实锚新前置/回滚锚三层+纪律守护核六断言）——部署执行段候 W1+W2 门禁+通道置备"}
+{"item": "W1", "seat": "m-fsd", "status": "pending", "ts": "2026-12-12T09:48:15Z"}
+{"item": "W2", "seat": "m-ste", "status": "pending", "ts": "2026-12-12T09:48:15Z"}
+{"item": "W3", "seat": "m-sde", "status": "pending", "ts": "2026-12-12T09:48:15Z"}
+{"item": "W1", "seat": "m-fsd", "status": "dispatched", "ts": "2026-12-12T09:51:03Z", "note": "COO 联署毕即派工令（1444420c1）·COS 派工 SendMessage 直达"}
+{"item": "W3", "seat": "m-sde", "status": "dispatched", "ts": "2026-12-12T09:51:03Z", "note": "并行读·J8 已批候态解除（BOD §三三五）·部署执行段照 J8 案·出入走 COS 代裁微修"}
+{"item": "W3", "seat": "m-sde", "status": "done", "ts": "2026-12-12T09:53:30Z", "note": "对表卷落树（sde-w3-deploy-alignment-20261212.md·四节齐：J8 映射表/改动面清单预表值面候 W1 锚/部署顺序预表九步对表+TOS 通道零实锚新前置/回滚锚三层+纪律守护核六断言）——部署执行段候 W1+W2 门禁+通道置备"}
+{"item": "W1", "seat": "m-fsd", "status": "done", "ts": "2026-12-12T10:15:39Z", "note": "B1 六件毕（本地 TC 0f7dbff）：鉴权中间件四路（caller/daemon/board+verifier 取鉴权身份）+P1-1 COS_HANDLE 单源含 r-local+P1-2 禁回落 NO_ROUTE/TOKEN_ENV_MISSING+P1-3 marker msg_id 校验+T-06 拒启+healthz routes_loaded；白盒 12/12+快照三件 14/14 零退化（seat-registry 环境形 fail 基线对照实证）；简报 briefs/w1-closeout-brief-20261212.md——W2 STE 门禁解锁"}
