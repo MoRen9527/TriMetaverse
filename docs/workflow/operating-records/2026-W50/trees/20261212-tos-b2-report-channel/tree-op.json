@@ -73,5 +73,8 @@
     "coo_countersign": "COO·已签·本树即派工令（D-27 v4·COS+COO 联署）",
     "coo_signed_at": "2026-12-12T20:14:01+0800（date 现查原值·写前现查）",
     "coo_review_note": "联署审阅（COO 亲读 tree-op 正身）：①令源链合规（BOD 节律确认·CEO「按批次开始施工」全批授权·J10 代裁卷 Y 形过渡批准+P0-1 PASS §三四三锚）②拆形依赖合规（X1/X2/X3 并行→X4 门禁 deps 三件→部署段 J8 管线复用照 B1 形·主测候 BOD 窗）③X1 前提核可（X 形原拒因=F1 未修·现 F1 已修+P0-1 PASS=前提消·反向隧道开通+上报路径切换+Y 形最短窗评估卷〔按卷内判据裁量·可能仅兜底保留——评估记录入卷要求好〕）④X2 鉴权面核可（/resume+/park 须 COS/board 鉴权留痕·escalated 五件 disposition 链现役形照）⑤纪律四条照 B1 全载+拆树合格门三件齐（dispensed=[]/status 初值/node-status 镜像在·CB5 TSG-01 照）⑥席位侧契约 X/Y 同形零改动（design1 L52·域侧只读对表面为初=施工面收敛）"
-  }
+  },
+  "status": "closed",
+  "closed_at": "2026-12-12T13:07:30Z",
+  "closeout_evidence": "BOD 主测终判 PASS（§三四四·7ef3bee65·独立实测五面）：①T-13 三证链全指纹（错 daemon token=401 拦+trimmc 正 token=200+heartbeat_seq 1→2）②escalated 出口（无头 park=401·park 200 留痕·resume 400 invalid_lifecycle_for_resume=显式报错禁回落形 ✓·escalated 活件零=健康侧证）③healthz 值面双 true（B2 release）④Y 形不启照裁 ⑤直达 COS 兜底承 B1 T3 实证；T-14 分段 PASS 如实注（TriRLC 侧 handler 接线=挂账候窗）；随卷两件：ghost target 观察项（r-ghost-probe delivered_native=校验盲区候选·P1 候选定级转派 STE·探针件 parked 留 journal 用毕即弃）+staging prune/tri-deploy.sh 挂账承前；BOD 向 CEO 增量呈报（B1 已呈·B2 并入结清面）；COS 树收口（DEM-024·本笔即收口锚）"
 }
