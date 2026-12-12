@@ -21,9 +21,9 @@
       "verify": "代码落仓 commit 锚+五件白盒（T-05/T-09 断言面）",
       "rollback": "代码 revert（零不可逆）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-13T01:56:00Z"
+      "status": "dispatched",
+      "status_evidence": "COO 联署毕（95ea944ab·05:57+0800）即派工令·COS 派工一信两件（msg 5add903b）·落箱回查候",
+      "status_updated_at": "2026-12-12T21:57:40Z"
     },
     {
       "id": "B5-2",
@@ -33,9 +33,9 @@
       "verify": "代码落仓 commit 锚+四件白盒（T-11/T-12 断言面·超时重驱 msg_id 一次性）",
       "rollback": "代码 revert（零不可逆）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-13T01:56:00Z"
+      "status": "dispatched",
+      "status_evidence": "COO 联署毕（95ea944ab·05:57+0800）即派工令·COS 派工一信两件（msg 5add903b）·落箱回查候",
+      "status_updated_at": "2026-12-12T21:57:40Z"
     },
     {
       "id": "B5-3",
@@ -44,7 +44,10 @@
       "owner_seat": "m-ste",
       "verify": "门禁读数卷落树（逐项+全过+快照不退化）",
       "rollback": "读数卷撤（只读面）",
-      "depends": ["B5-1", "B5-2"],
+      "depends": [
+        "B5-1",
+        "B5-2"
+      ],
       "status": "pending",
       "status_evidence": "",
       "status_updated_at": "2026-12-13T01:56:00Z"
