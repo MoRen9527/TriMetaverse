@@ -110,11 +110,23 @@
       "depends": [],
       "status_updated_at": "2026-12-12T17:35:28+0800",
       "order_ref": "BOD ntf-mxk7qdikar58hj（CEO 直令）"
+    },
+    {
+      "id": "J10",
+      "title": "CEO 终裁全包承录＋J9 统一 TUI COS 代裁定案＋施工方案正式移交 TriMLC（批次表含 B6a 8710 影子退役/催办改道、B10 统一 TUI）",
+      "owner_seat": "m-duty-cos",
+      "target": "cos-ruling-j9-and-handoff-to-trimlc-20261212.md",
+      "status": "done",
+      "depends": [],
+      "status_updated_at": "2026-12-12T17:49:04+0800",
+      "order_ref": "BOD ntf-mxk8c3ac6h4gzf"
     }
   ],
   "authorization": {
     "file": "authorization-tos-arch-joint-review-20261212.md",
     "cos_sign": "m-duty-cos 2026-12-12T15:47:40+0800",
     "coo_countersign": "m-duty-coo 2026-12-12T15:49:17+08:00"
-  }
+  },
+  "tree_state": "handed_off",
+  "tree_state_note": "设计审核面收口·施工方案已正式移交 TriMLC（CEO 终裁全包）·sg 职能止于设计/简单验证/审核"
 }

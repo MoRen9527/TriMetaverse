@@ -2152,3 +2152,11 @@
   - b8cc43d4f docs(tos-review): J9 CPO 副笔段收卷(③收益 UX1-UX7·②bod-chat 退役主入口随 J7 S4·J7 对齐硬门=前台直连不复制不 fork) @m-duty-cpo @cos
   - acf87372f docs(tos-review): J9 立项——BOD TUI 统一为 trilc chat TUI 评估(CTO 主+CPO 副·候CEO批)+TriRLC 只读快照 9de5169 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @17:50 +08：自上次进度提交 1d573f3d8 后新增 6 条 commit：
+  - 3387f3c44 Merge branch 'dev' of https://github.com/MoRen9527/TriMetaverse into dev
+  - 214b40fdc docs(tos-review): J10——CEO 终裁全包承录+J9 统一TUI COS代裁定案+施工方案正式移交TriMLC(批次表增 B6a 8710影子退役/催办改道8712·B10 统一TUI)·防成环拓扑承录·树 handed_off @cos
+  - a2ea7bb57 docs(ledger): 2986——BOD 施工准备令承录·TC 对齐 8171a71·B1 施工树 op 起草候 COO 联署 @cos
+  - 0d1727761 docs(tree): 20261212-tos-b1-writeauth 树 op 起草——BOD 施工准备令（CEO 终裁·TriMLC 本地施工·B1 批=TOS 写入面统一鉴权+P1-1/P1-2/P1-3）·W1 fsd 主刀/W2 ste 门禁/W3 sde 部署对表·COO 联署窗候签 @cos
+  - ff222dedf Merge remote-tracking branch 'sg-server/dev' into dev
+  - e395ce814 docs(bod): §三三四——CEO 终裁施工令转派·双发全绿(sg notify+session)·开工前置对表
+- registry：未知版本；今日 registry 提交无变化
