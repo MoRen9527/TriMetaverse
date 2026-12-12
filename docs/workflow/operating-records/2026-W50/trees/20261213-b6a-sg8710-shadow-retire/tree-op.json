@@ -85,8 +85,15 @@
   "source_order": "BOD 批次推进令 B6a（CEO 直令·裁定④）＋D-39（COS 径裁）＋树执行门禁（COS+COO 联署）",
   "cos_dispatch": "m-duty-cos·已签",
   "cos_signed_at": "2026-12-13T01:01:01+0800",
-  "coo_countersign": "候签（m-duty-coo）",
-  "expires_at": "2026-12-16T01:01:01+0800"
+  "coo_countersign": "m-duty-coo·已签（D-27 v4 拆树审阅：S1-S5 本席直办+S6 blocked 外移 TriMLC/SDE 经 BOD·R1-R3 采纳·顺序=先改指测送达再停 pid 合 B6a 补注）",
+  "expires_at": "2026-12-16T01:01:01+0800",
+  "coo_signed_at": "2026-12-13T01:02:44+0800",
+  "coo_notes": [
+   "S2 前置令牌口径已核（只比哈希）：/srv/fleet/TriMMC/docker/.env 与 /etc/trimmc/trimmc.env 的 TRIMC_INTERNAL_TOKEN sha16 一致——改指 8712 不会 401",
+   "S2 morning() 改指后报告行文案同步改 8712（避免读数标签仍写 8710 误导）",
+   "S3 停前留档 cmdline/environ 键名（勘验卷 §一 已覆盖即可）；停后 sg 8710 无监听=终态非事件",
+   "S4 补发限一封当前有效的关键催办，禁回放 urge 积压旧行（候批面首条为 10-19 旧行）与 master 旧表"
+  ]
  },
  "status": "open"
 }
