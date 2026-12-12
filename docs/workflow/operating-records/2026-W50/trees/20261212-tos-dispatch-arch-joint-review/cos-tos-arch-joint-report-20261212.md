@@ -1,7 +1,7 @@
 # J4 · 4 席联署审核报告 · BOD→TOS→四域调度架构（已实施质量）＋优化方案＋测试计划
 
 - 统筹/汇总：m-duty-cos；联署：m-duty-cto（J1）/ m-duty-coo（J2）/ m-duty-cpo（J3）/ m-duty-cos（J4 治理合规面）
-- date 现查：2026-12-12T16:1x+0800（D-47）
+- date 现查：初稿 2026-12-12T16:0x 落卷（e052f5f70）；联署回填修订 2026-12-12T16:04:44+0800（D-47 原值）
 - 令源：BOD 派工 ntf-mxk3wl5znmga57＋补充令 ntf-mxk42hvoxjlywd（边界）＋增补 ntf-mxk4h1aatahxb4（设计题×2）
 - 树：`2026-W50/trees/20261212-tos-dispatch-arch-joint-review/`（tree-auth/v1·COS+COO 双签）
 - 分卷（证据正身·本报告只做合并定级，逐条实证见分卷）：
@@ -57,7 +57,7 @@
 | P1-13 | sg 本机 8710 有影子 TriRMC（pid 1110066·运行 8.2 天·cwd=`/srv/fleet/TriRMC (deleted)`·jobCount=0·healthz 假绿）且 `/internal/*` 无门（未设 token 即全放）——与「sg 8710 永久退役」记录不符 | F9＝O6 | TriRMC（门形）＋**BOD 定性**现役/退役 |
 | P1-14 | admin 门缺省开放（未配 TCOS_ADMIN_TOKEN 即 publish 放行） | G4＝F11 | TOS（TOS 侧现值=候件） |
 | P1-15 | 模型档位不是契约字段：sg settings=opus 与 shell `ANTHROPIC_MODEL=sonnet` 并存，从带该 env 的 shell 重启席位会静默降档；路由不感知任务类别→档位 | B1＋B2 | TOS＋TriMLC/TriRLC/TriRMC |
-| P1-16 | fork 桥让活干在一次性 fork 里，常驻席没有这段上下文，违背 M-004（且每单重载整条会话） | B4 | **架构级·ESCALATE**；TriMLC＋TriMMC＋TriRLC |
+| P1-16 | fork 桥让活干在一次性 fork 里，常驻席没有这段上下文，违背 M-004（且每单重载整条会话） | B4 | **架构级·ESCALATE**；TriMLC＋TriMMC＋TriRLC——**条件性阻断：J7 S3 写主切换前置·题1 native 过渡同依赖**（CPO 注记 1·排期不得按普通 P1 后置） |
 | P1-17 | `/v1/dispatch` 同步等整个 LLM 回合（最坏约 600s），「派出去了」的确认被绑在「对方回完话」上 | B5＝P-3 | TOS |
 | P1-18 | native-first 真实弹证只有 1/4 域（M4 GO 门四件全走 direct_cos 桥）；决议 implementation_ref 不校验 closed/accepted | A10＋A8 | TOS＋四域 |
 
@@ -77,14 +77,14 @@ F4 同 msg_id 异内容不报冲突｜F5 mlc- 文档/代码不一致（路由面
 
 | 批 | 内容 | 依赖 | 施工域 | 门禁 |
 |---|---|---|---|---|
-| **B1（P0 核心）** | TOS 写入面统一鉴权中间件：dispatch/register 走调用方身份；heartbeat/submit 走执行席所属域 daemon 身份；close 走 board 成员头，**verifier 取鉴权身份**；同批修 P1-1（COS_HANDLE 单源）、P1-2（无路由/缺 token 显式报错·禁回落）、P1-3（marker 校验 msg_id） | 无 | TOS（经 BOD 指派施工位） | TC-F1a/b/c、TC-F6、TC-F7a/b、TC-F2、T1/T2 全过；快照 `test/os/*` 不退化 |
-| **B2（P0 可达+出口）** | ①执行席上报通道：**CTO 已裁（J6 §三·16:01）**——投递回执走同步 HTTP 原路返回（现拓扑够用）；任务进展回执过渡期用 **Y 形**：席位落本域 daemon outbox，TOS 经自己发起的隧道拉取（周期 ≤60s）；**不开 sg→TOS 反向隧道**（F1 未修前会扩大 P0 暴露面）——架构面仍候 CEO 批；②escalated 出口：`/resume`（回 in_progress）、`/park`，须 COS/board 鉴权并留痕；③直达 COS 任务增加一次兜底 | B1（鉴权就位才能开出口） | TOS＋TriMLC/TriRLC/TriRMC（各域 daemon outbox）| T-07/T-08/T-13/T-14、T9 |
+| **B1（P0 核心）** | TOS 写入面统一鉴权中间件：dispatch/register 走调用方身份；heartbeat/submit 走执行席所属域 daemon 身份；close 走 board 成员头，**verifier 取鉴权身份**；同批修 P1-1（COS_HANDLE 单源）、P1-2（无路由/缺 token 显式报错·禁回落）、P1-3（marker 校验 msg_id） | 无 | TOS（经 BOD 指派施工位） | TC-F1a/b/c、TC-F6、TC-F7a/b、TC-F2、TC-F5、T-06（路由 JSON 解析失败拒启或 healthz routes_loaded=false）、T1/T2 全过；快照 `test/os/*` 不退化 |
+| **B2（P0 可达+出口）** | ①执行席上报通道：**CTO 已裁（J6 §二 2.1·16:01:53）**——投递回执走同步 HTTP 原路返回（现拓扑够用）；任务进展回执过渡期用 **Y 形**：席位落本域 daemon outbox，TOS 经自己发起的隧道拉取（周期 ≤60s）；**不开 sg→TOS 反向隧道**（F1 未修前会扩大 P0 暴露面）——架构面仍候 CEO 批；②escalated 出口：`/resume`（回 in_progress）、`/park`，须 COS/board 鉴权并留痕；③直达 COS 任务增加一次兜底 | B1（鉴权就位才能开出口） | TOS＋TriMLC/TriRLC/TriRMC（各域 daemon outbox）| T-07/T-08/T-13/T-14、T9、J6 P-1/P-2 |
 | **B3（P0-3 治理）** | board 规则显式化：reject 计入、禁自提自决（或须第二名 full）、动议 `d39_class` 必填、三类须 CEO approve；新增 `bod` 成员（consult+relay） | **CEO 裁规则形态**（ESCALATE） | TOS | TC-F3a/b、T3/T4、T-G2 |
 | **B4（P1 可靠性）** | TriRLC：sessionId 落盘续档、单飞闸 `seat_busy`、waiter 绑定本轮、超时 interrupt→kill；超时梯递减（240/270/285/300s 示例） | 无（可与 B1 并行） | TriRLC（＋TOS 超时梯） | T-01..T-04、T-10 |
 | **B5（P1 监督/运维）** | 扫描全量非终态；未送达重驱；催办带正文、有界并发、重启抖动；board 加载降级、绝对路径强制；healthz 扩字段＋构建身份；onAudit 接线 | B1 | TOS＋四域 daemon | T-05、T-09、T-11、T-12、T-15..T-17 |
 | **B6（P1 织物/安全收尾）** | keeper/tunnel unit 入库＋告警门；sg 8710 影子进程定性后处置、TriRMC 门形 fail-closed；admin 门 fail-closed | BOD 定性 8710 | TriMLC/TriRLC＋TriRMC＋TOS | T-18、TC-F9、TC-F10/F11 |
 | **B7（P1 产品契约）** | 名册/成员面对齐 M4.5（P1-4）；model_tier 契约化（P1-15）；dispatch 改异步 202（P1-17）；native-first 四域弹证（P1-18） | B1 | TOS＋TriRLC＋四域 | T5、T6、T8、T11、T12、TC-F8 |
-| **B8（架构级）** | fork 桥→投递落常驻会话（fork 降为兜底·journal 记 delivery_form） | **CEO 裁**（ESCALATE） | TriMLC＋TriMMC＋TriRLC | T13 |
+| **B8（架构级）** | fork 桥→投递落常驻会话（fork 降为兜底·journal 记 delivery_form） | **CEO 裁**（ESCALATE）；**J7 S3 写主切换前置·题1 native 过渡同依赖** | TriMLC＋TriMMC＋TriRLC | T13、J7④ E3（令落常驻 ≤60s） |
 | **B9（P2 收尾）** | §一 P2 清单 | 视排期 | 各域 | 对应 TC |
 
 ### 治理面立即可行项（零施工·COS 径裁面）
@@ -113,7 +113,7 @@ F4 同 msg_id 异内容不报冲突｜F5 mlc- 文档/代码不一致（路由面
 | 织物 | T-18 | TC-F9 | 断隧道自动重建且告警一次；8710 无 token 401 |
 | 产品契约 | T6、T8、T11、T12、T13 | T7、T10 | 四域 native 各≥1；派发确认 ≤5s；档位=契约 |
 | 双 BOD（J7） | T-L3、T-L6 | T-L1、T-L2、T-L4、T-L5 | 交接后旧持笔方 LEASE_STALE；回退 ≤15 分钟零丢失 |
-| 原生过渡（J6） | 候 J6 落卷 | 候 J6 落卷 | — |
+| 原生过渡（J6） | A-1/A-2/A-3、P-1 | N-1..N-7、P-2 | delivered_native 时 route_history 恰为三段且带 native_ref；离线/扣留/超时各兜底恰好一次；同 msg_id 不双投；Y 形进展在 ≤60s+拉取周期内生效 |
 
 **回归底线**：每批施工后快照 `test/os/*.test.mjs` 全绿不退化（M3 卷 12 项单测基线）；回滚锚=该批施工笔单独 revert。
 
@@ -154,7 +154,7 @@ F4 同 msg_id 异内容不报冲突｜F5 mlc- 文档/代码不一致（路由面
 4. keeper 与 tunnel unit 实际配置文件
 5. dev/R-HY 侧是否存在把 8708 中继给执行席的路径（决定 P0-1 覆盖面）
 6. dev TriRLC 常驻子进程 RSS
-7. 四域时延 SLO 目标值（CPO/COO 给）
+7. 四域时延 SLO 目标值——**部分已供（产品侧·CPO）**：派发确认 ≤5s（J3 T12）、BOD 规范表述回复 ≤30s（J7④ E2）、令落常驻 ≤60s（J7④ E3）；运维侧阈值候 COO
 8. r-hy dsh 实际模型档位
 9. OS 最终方案确认稿 v1.0 原稿正身（A2 状态集逐字对表）
 10. 每单 token 消耗读数
@@ -165,9 +165,9 @@ F4 同 msg_id 异内容不报冲突｜F5 mlc- 文档/代码不一致（路由面
 
 | 席 | 分卷 | 联署 |
 |---|---|---|
-| CTO 小狄（m-duty-cto） | J1 | 分卷签（2104cd201·落卷 15:59:05）；本汇总候确认 |
+| CTO 小狄（m-duty-cto） | J1 | 分卷签（2104cd201·落卷 15:59:05）；**本汇总联署确认**（核读 e052f5f70 全文·勘误两处+门禁补案已采） |
 | COO 小营（m-duty-coo） | J2 | 分卷签（6a39f618f·落卷 15:55）；本汇总候确认 |
-| CPO 小乔（m-duty-cpo） | J3 | 分卷签（落卷 15:56:23·随 0161974e0 入库）；本汇总候确认 |
+| CPO 小乔（m-duty-cpo） | J3 | 分卷签（落卷 15:56:23·随 0161974e0 入库）；**本汇总联署确认**（16:04:12·条目映射逐条核对到位·注记三条已采） |
 | COS（m-duty-cos） | J4 | 汇总签 |
 
 > 联署确认方式：三席核读本汇总，回原生 SendMessage「联署确认/异议+条目」，COS 回填本表。
