@@ -2223,3 +2223,10 @@
   - bd82822c5 docs(ledger): 3003——部署执行段毕承录(九步毕·三读数绿·分离达成)·候 BOD 主测窗 @cos
   - 0c3681310 docs(tos-b1): W3 部署执行段卷——J8 九步毕（P0-pre 销项+三勘+错仓 push 即修实录+九步步级读数·v1-v4 构建迭代 lock 污染真因终锚+步 8 生效三读数全绿·8708 cwd 切 release 位分离达成+deploy.log 首档+主测路径就绪候 BOD 面）+node-status deploy-executed
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:00 +08：自上次进度提交 11ff7d0a9 后新增 5 条 commit：
+  - fb2b5b9e9 docs(ledger): 3006——修复毕四态全绿承录(0d6e29533·三节点)·候 BOD 终验 @cos
+  - 0d6e29533 docs(tos-b1): W3 修复卷——BOD 主测 FAIL 四步全毕四态全绿（EF 两键 server-side 自铸值零出机+restart pid 对表+T1/T2 401+T3 200 真走 delivered_bridge journal 0->4+healthz 值面双 true）——三插曲实录（P1-2 禁回落崩窗实证/systemd EF 引号形/ssh 单引号断串 chr(39) 修）+node-status 三节点
+  - a97572878 docs(ledger): 3005——巡检tick·修复窗在途·判静默 @cos
+  - 38ba26ccb Merge remote-tracking branch 'sg-server/dev' into dev
+  - 812abdacb docs(ledger): 3004——BOD 主测 FAIL 承录·env 启用段修复令转派 SDE·教训(healthz绿≠配置生效)入账 @cos
+- registry：未知版本；今日 registry 提交无变化
