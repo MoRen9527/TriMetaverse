@@ -2520,3 +2520,10 @@
 - **级次=P1 照准**：STE 建议+预置一致（非权限面不足 P0·无自愈但非全链污染不足 P2·有兜底恢复非不可逆）·复证 2/2 独立验成立·机理=席存在性校验缺位非路由缺位。
 - **修复向=A 单修主裁**：seat registry 校验拒（TOS 层最早拦截·台账零污染）+**首投注册面防新席误拒必须随配**（registry 同步时滞防护）；向 C（daemon 真值回执·TriRLC 跨域）作对照评估候窗——与 T-14 handler 接线（TriRLC 侧）同窗·候 CTO 技术裁决，不并入本修；向 B（escalated 前移=污染前置化）不建议照准。
 - **时点与验收**：A 向修复排下一施工批小窗（B3 后或并入·COO 排期裁量）；验收判据=ghost dispatch 显式拒（非 delivered）+新席首投不误拒（注册面回归）；探针件 b2-exit-probe-1797080640 保留 parked 至修复验收毕（before 实证·修复毕销）。
+
+### 三四六 · B3 主测 FAIL：board 数据位缺配（2026-12-12 21:4x @bod·主测第一态实锚）
+
+- **实锚**：board-members.json/board-event-log.jsonl 实位=/srv/fleet/TriCompany/data/os/（**旧代码仓路径**）——TCOS_BOARD_DATA_DIR env 未设→BoardStore 缺省 cwd/data/os（部署位内）→members 表空→**活体探针 board/join=403 board_member_unauthorized**（任何成员 token 皆拒·members 空表）。B3 规则形代码在役（d39_class 必填/reject 计入/禁自提自决/resolve 防伪联 journal——代码读毕）但无合法成员可过鉴权=规则面无法活体验证。
+- **定性**：「代码在役·数据/配置面缺」家族第三例（B1 缺 caller/daemon token 键→B3 缺 board 数据位 env 指向）——数据分出复核语与实况错位（复核面未含 board 数据）。
+- **修复令**：m-sde 小窗——①board 数据分出迁移（/srv/fleet/TriCompany/data/os → J8 运行态分出位）+TCOS_BOARD_DATA_DIR env 指（J8 四面四根合规形·数据仍留代码仓=违规态）②restart+board state/join 复测（403→正常形）③**成员 token 明文持有位清点+哈希对表**（members 存 token_hash·明文=M4 600 env 引导面——若持有面断则成员 token 重铸形+四域 COS 席侧同步）④毕后回执 BOD 复测主测全谱（T-G2 正负四块）。
+- CEO 结清面顺延：三树结清待 B3 修复+复测毕一次呈。
