@@ -1,0 +1,60 @@
+{
+  "tree_id": "20261212-tos-b1-writeauth",
+  "parent_charter": "BOD 施工准备令（CEO 终裁·2026-12-12 17:4x BOD 转）——TriMLC 本地施工： TriCompany 从 sg TOS 现役 HEAD 8171a71 对齐后挂任务书本地跑；施工方案正身=sg 联审树 20261212-tos-dispatch-arch-joint-review（本地镜像 16 件齐）；B1 批=TOS 写入面统一鉴权+P1-1 COS_HANDLE 单源+P1-2 显式报错禁回落+P1-3 TCOS_RESULT msg_id 校验（总判卷 L80 批表正身）；完工判据=主测路径 BOD→TOS→TriRMC/TriRLC 真链路打通·完工 BOD 呈报 CEO 一次性结清",
+  "week": "2026-W50",
+  "face": "本地域（TriMLC 施工·本地 TriCompany 仓 src/os/ TOS 面）",
+  "dispatch_channel": "SendMessage 直达常驻席（M-004·m-fsd/m-sde/m-ste 本机席）",
+  "owner_seat": "m-fsd（主刀·W1）／m-ste（测试门禁·W2）／m-sde（部署对表·W3）",
+  "executor_domain": "本地 TriCompany 仓（施工面·基线=8171a71 对齐毕·工作区净）——施工纪律四条：①sg /srv/fleet/TriCompany=代码仓+运行位混合·J8 部署位置规划案定代码仓↔部署位分离·施工段禁直接改 sg 运行位②test/os 快照回归不退化（总判 test plan 为基线）③不动 M 面接线（m-duty-cos 侧安排）·本树只做 TriMLC/TriRLC/TOS 本地段④候裁件不候 CEO（COS+COO 代裁面）",
+  "deps": "W1 主刀先行→W2 测试门禁（deps W1）→W3 部署对表可并行读（对表面不阻施工段·部署执行段候 J8 CEO 批后另令）",
+  "sla": "不排窗·顺序推进·每件收卷即更",
+  "dispensed_items": [],
+  "created_by": "m-cos（BOD 施工准备令 intake·树 op 起草·COO 联署窗候签）",
+  "routed_input": "施工方案正身=docs/workflow/operating-records/2026-W50/trees/20261212-tos-dispatch-arch-joint-review/（16 件·总判 cos-tos-arch-joint-report-20261212.md L80 B1 批定义+B1 验收锚）；J8 部署位置规划案=coo-sde-deploy-location-plan-20261212.md（候 CEO 批）；D-100 闸派修根因卷=cos-d100-gate-hook-failure-rootcause-20261212.md（P1-3 关联背景）",
+  "ipd_ref_note": "TOS dispatch 架构联审→施工转化件（联审毕·B1 批=P0 核心先行）",
+  "items": [
+    {
+      "id": "W1",
+      "title": "TOS 写入面统一鉴权中间件（主刀）：dispatch/register 走调用方身份；heartbeat/submit 走执行席所属域 daemon 身份；close 走 board 成员头·verifier 取鉴权身份；同批修 P1-1（COS_HANDLE 单源）+P1-2（无路由/缺 token 显式报错·禁回落）+P1-3（TCOS_RESULT marker 校验 msg_id）——施工面=本地 TC 仓 src/os/（基线 8171a71）",
+      "target": "src/os/ 鉴权中间件四路实现+P1-1/P1-2/P1-3 同批修（代码+commit 锚）",
+      "owner_seat": "m-fsd",
+      "verify": "代码落仓（本地 TC src/os/·commit 锚可溯）+四路鉴权语义照总判卷 B1 定义+P1-1 单源/P1-2 显式报错禁回落/P1-3 msg_id 校验三件齐",
+      "rollback": "代码回退（git revert·本地仓零生产触面）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-12T09:48:15Z"
+    },
+    {
+      "id": "W2",
+      "title": "测试门禁（B1 验收锚全量）：TC-F1a/b/c、TC-F6、TC-F7a/b、TC-F2、TC-F5、T-06（路由 JSON 解析失败拒启或 healthz routes_loaded=false）、T1/T2 全过；快照 test/os/* 不退化（总判 test plan 为基线）",
+      "target": "门禁读数卷（TC-F 族+T-06+T1/T2 逐项读数+快照回归对照表）",
+      "owner_seat": "m-ste",
+      "verify": "门禁读数卷落树（逐项读数+全过断言+快照不退化对照）",
+      "rollback": "读数卷撤（只读门禁面）",
+      "depends": ["W1"],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-12T09:48:15Z"
+    },
+    {
+      "id": "W3",
+      "title": "部署对表面：J8 部署位置规划案（代码仓↔部署位分离形）与 W1 施工产物的衔接对表——部署步骤预表（改动面清单+部署顺序+回滚锚）+施工纪律守护核（sg 运行位零直改断言）；部署执行段候 J8 CEO 批后另令（本件只出对表卷·不执行部署）",
+      "target": "部署对表卷（改动面清单+部署顺序预表+回滚锚+纪律守护核读数）",
+      "owner_seat": "m-sde",
+      "verify": "对表卷落树（三节齐·部署执行段显式标注候批面）",
+      "rollback": "卷撤（纸面对表面·零生产触面）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-12T09:48:15Z"
+    }
+  ],
+  "authorization": {
+    "source_order": "BOD 施工准备令（CEO 终裁·TriMLC 本地施工·B1 批）＋D-27（COO 联署窗）＋D-39（COS 编排权·普通裁决自裁）＋树执行门禁（COS+COO 联署拆树）",
+    "cos_dispatch": "m-cos（本席·树 op 起草+投递+台账·全程代裁）",
+    "coo_countersign": "候签（D-27 联署窗·联署毕本树即派工令）",
+    "coo_signed_at": "",
+    "coo_review_note": ""
+  }
+}
