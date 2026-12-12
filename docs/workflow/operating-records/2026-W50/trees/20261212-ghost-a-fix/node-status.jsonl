@@ -2,3 +2,4 @@
 {"item":"G2","seat":"m-ste","status":"pending","ts":"2026-12-12T13:38:30Z"}
 {"item":"G1","seat":"m-fsd","status":"dispatched","ts":"2026-12-12T13:38:56Z","note":"COO 联署毕即派工令（2ed3917e9）·COS 派工（msg 2f6f0c12）"}
 {"item":"window1-lite","seat":"m-sde","status":"dispatched","ts":"2026-12-12T13:38:56Z","note":"窗一两轻窗（bod 成员引导+staging prune）·COO commit 2ed3917e9 派工确认·COS 派工（msg e90c2596）"}
+{"item":"G1","seat":"m-fsd","status":"done","ts":"2026-12-12T13:44:59Z","note":"TC 276592c（routeDispatch seatDirectory 缝+SEAT_NOT_FOUND 前置拒零落痕+refresh-then-recheck 单次时滞防护+createSeatDirectory 生产工厂 desired∪COS 联络面+main-guard 注入闭环）·白盒 6/6·快照 58/59 余 1=M1 环境形既有·兼容形零变=复证 e7311d7 旧案照绿·ls-remote 验真 ✓"}
