@@ -48,9 +48,9 @@
         "BN1",
         "BN2"
       ],
-      "status": "dispatched",
-      "status_evidence": "BN1/2 毕解锁·COS 派工 m-ste（msg 6150cc57）",
-      "status_updated_at": "2026-12-12T17:33:37Z"
+      "status": "done",
+      "status_evidence": "STE 门禁 PASS 独立验（40d8a8c4e·零 violations）：对象断言红灯照实（TriRLC 主检出 HEAD 漂移+在途笔脏→worktree@01a38ad 独立位复测·junction 断链先于 remove·主检出零触碰）+T-01..T-04 白盒 7/7+T-10 4/4+TriRLC 全量 738 pass 2 fail（既有真因面实锚·基底同值复现·数差 fsd 4 vs ste 2 环境链时变如实注）+TC 快照 65/66+补案判零缺口（判据谱全覆盖·独立驱动件免铸如实注）·COS 验锚 ✓",
+      "status_updated_at": "2026-12-12T17:45:23Z"
     }
   ],
   "deploy_note": "部署段=BN3 绿后照 J8 管线形复用（TOS 侧随批）+TriRLC daemon 8711 重启形（keeper 正形化在役照·重启窗纪律：优雅停/pid 对表/值面探针）——主测候 BOD 窗（T-01..T-04+T-10 真跑面）",
