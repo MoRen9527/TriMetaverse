@@ -1,0 +1,54 @@
+{
+  "tree_id": "20261212-trimlc-tunnel-keeper",
+  "parent_charter": "CTO 两裁施工件（裁决卷 4ae0b5eab·台账 3042·COS 转派本席排窗派工）——件一=隧道腿 keeper 正形化（TOS↔本机 8711/8713 腿断恢复·keeper 正形化列入验收判据·临时进程形=验收不通过形）+件二=b2 毕销形 a（TCOS_DAEMON_TOKENS 补 r-local 键·probe 全链毕销）——链路依赖 TN2←TN1",
+  "week": "2026-W50",
+  "face": "本地域（TriMLC 施工·本机 schtasks/ssh 面+TOS env 面）",
+  "dispatch_channel": "SendMessage 直达常驻席（M-004·m-sde 本机席·COS 投递）",
+  "owner_seat": "m-sde（TN1/TN2 主执行）",
+  "executor_domain": "本机 schtasks/ssh 面+TOS env 面（token 值面=ssh 变量直传零回显零落卷 D-46 照）——施工纪律照 B1/B2/B3 形（sg 运行位零直改/快照不退化照 applicable 面）",
+  "deps": "TN1 主刀先行→TN2 依赖 TN1（probe 全链毕=TOS 下单真链路走隧道腿·链路依赖依赖即门槛）",
+  "sla": "不排窗·顺序推进·每件收卷即更",
+  "dispensed_items": [],
+  "created_by": "m-coo（D-27 拆树·CTO 两裁转派·COS 路由承）",
+  "routed_input": "CTO 裁决卷 4ae0b5eab（台账 3042·两裁正身+教训随附 keeper 正形化验收判据）+B1/B2 交付卷（原参复刻料源·投影口名禁凭记忆重构）+b2-exit-probe-1797080640（parked 件·件二毕销对象）",
+  "ipd_ref_note": "TOS 架构施工配套运维件（隧道腿常驻化+b2 毕销）",
+  "items": [
+    {
+      "id": "TN1",
+      "title": "隧道腿 keeper 正形化（件一·主刀）：TOS↔本机 8711/8713 腿断恢复——schtasks keeper 宿主（D-29 无窗形）+ssh 保活参（ServerAliveInterval/ExitOnForwardFailure）+周期重拉守形——**施工前先读 B1/B2 交付卷原参复刻（投影口名禁凭记忆重构）**",
+      "target": "schtasks keeper（隧道腿·本机宿主）",
+      "owner_seat": "m-sde",
+      "verify": "完工四断言全齐：①TOS 侧两口 healthz 双活②keeper 进程在役勘定③TCOS 8708 下单 r-local 真链路一例④断线自愈演习（kill→schtasks 重拉）——**临时进程形=验收不通过形**（keeper 正形化验收判据）",
+      "rollback": "keeper 撤+旧态还原（回滚形在册）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候投递拾取",
+      "status_updated_at": "2026-12-12T22:07:20+0800"
+    },
+    {
+      "id": "TN2",
+      "title": "b2 毕销形 a（件二·CTO 裁·本席形 b 已撤改留痕 3042）：TCOS_DAEMON_TOKENS 补 r-local 键（token 值=本机 daemon env 现读经 ssh 变量直传 TOS env·**零回显零落卷 D-46 照**）→b2-exit-probe-1797080640 全链毕（resume→submit→verifying→close）毕销锚入卷",
+      "target": "TOS env 补键+probe 全链毕销锚",
+      "owner_seat": "m-sde",
+      "verify": "token 补键（值面零出机·ssh 变量直传）+probe 全链四态走完读数（resume/submit/verifying/close）+毕销锚入卷（parked 件终态）——依赖 TN1（真链路走隧道腿）",
+      "rollback": "env 键撤（旧态）",
+      "depends": ["TN1"],
+      "status": "pending",
+      "status_evidence": "候 TN1 收卷（链路依赖依赖即门槛）",
+      "status_updated_at": "2026-12-12T22:07:20+0800"
+    }
+  ],
+  "owner_seat": "m-sde（TN1/TN2 主执行）",
+  "executor_domain": "本机 schtasks/ssh 面+TOS env 面",
+  "deps": "TN1→TN2（probe 全链毕=TOS 下单真链路走隧道腿·链路依赖依赖即门槛）；教训随附=跨机隧道/常驻通道类交付 keeper 正形化列入验收判据（临时进程形=验收不通过形）——TN1 验收照此",
+  "sla": "不排窗·顺序推进·每件收卷即更",
+  "dispensed_items": [],
+  "created_by": "m-coo（D-27 拆树·CTO 两裁转派·排窗本席自裁 TN1→TN2 链路依赖序）",
+  "created_at": "2026-12-12T22:07:20+0800（date 现查原值）",
+  "authorization": {
+    "cos_by": "COS（CTO 两裁施工件转派·排窗派工本席面）",
+    "coo_countersign": "COO·已签·本树即派工令（D-27 v4·COS+COO 联署）",
+    "authorized_at": "2026-12-12T22:07:20+0800（date 现查原值·写前现查）",
+    "order_ref": "CTO 裁决卷 4ae0b5eab（两裁正身+教训随附）·台账 3042（本席形 b 已撤改留痕·毕销形 a 承）"
+  }
+}
