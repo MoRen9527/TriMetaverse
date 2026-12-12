@@ -2502,3 +2502,9 @@
 - **T3 深读数·r-local 腿 escalated**（msg_id bod-terverify-1797076696）：state=escalated「daemon dispatch returned 401」·target_domain=r-local 推断 ✓·鉴权层过·**下半程 TOS→TriRLC 8711 被拒**（对照 SDE r-hy 腿 delivered_bridge 通）。escalated 态处置（BOD 裁·全域授权面）=superseded 留 journal 作 r-local 腿 401 缺陷实证·验证职能由修复后复测 T3 承接。
 - **根因定谳（哈希对表·值零出机）**：TOS env TCOS_TOKEN_RLC sha8=76f3e3533a38 ≠ dev TriRLC daemon 门值 TRILC_INTERNAL_TOKEN（HKCU·sha8=b6f72424d7a7=恰与 TCOS_TOKEN_DEV 同值）——**凭据漂移家族**（M4.5 时 RLC 值与 dev 对齐·TOS 机迁移/部署段复制时漂移；链形 TOS→sg:18711→dev 8711 三段隧道全通·401=token 不匹配非链断）。TOS 发送头形=trilc-executor x-internal-token ✓·dev daemon 活（healthz ok）✓。
 - **修复令已发**：荐形 a=TOS env TCOS_TOKEN_RLC 对齐 dev TRILC_INTERNAL_TOKEN 现值（管道形零打印）→restart tcos→healthz+T3 r- 路复测（期待 200 delivered_bridge）；备选 b（动 dev daemon）不荐。修复毕 BOD 复测终判→B1 完工。
+
+### 三四三 · B1 主测终判 PASS·完工（2026-12-12 20:1x @bod·独立终复测）
+
+- **终复测读数（BOD 独立实测·msg_id bod-finalverify-1797077347）**：healthz auth 双 true+uptime 194（PID 27719）✓·TCOS_TOKEN_RLC sha8=b6f72424d7a7 对齐确认 ✓·T3 r- 路 **200 delivered_bridge·lifecycle=accepted**·route_history=[dispatch_created→delivered_bridge direct_cos]·**r-cos 真实应答到手**（小贾一句话状态自检回报·端到端全链路含席位响应）·journal 3→4 增 ✓。
+- **主测路径终判**：TriRLC 路（r-）BOD 终复测通 ✓+TriRMC 路（r-duty-）SDE 证（b1-t3-1797076520 delivered_bridge）✓——CEO 终裁主测路径两 R 路全通。M 面 m-duty-/mlc- 两腿防成环不启用不测（照令）。
+- **B1 完工**：修复轮次二（①鉴权开关 env 缺→②TCOS_TOKEN_RLC 凭据漂移）均席面闭环·终验两轮独立实测·回滚锚三层在（EF 单键秒回+release current/previous+代码 revert）。树收口+台账销账归 COS（附树指针·完工面）·BOD 呈报 CEO 一次性结清。
