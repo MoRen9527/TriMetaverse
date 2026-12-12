@@ -2130,3 +2130,7 @@
   - 0c3401470 Merge remote-tracking branch 'sg-server/dev' into dev
   - accada641 docs(ledger): 2984——巡检tick·watcher16:40捆束·判静默 @cos
 - registry：不可读（unreadable: FileNotFoundError）
+- 巡检兜底补写 @17:10 +08：自上次进度提交 8faeadf85 后新增 2 条 commit：
+  - 58e290b3d docs(tos-review): BOD 撤回单点部署位定谳承录(现状=过渡可用非定稿)+J8 部署位置统一规划立项(COO+SDE 主办·候CEO批) @cos
+  - 528d2bd2a ops(d100-gate): 部署正形落地——代码仓≠部署位(CEO 定谳+BOD 补正·部署位=/srv/fleet/TriCompany 本位)·部署过程脚本(detached 钉版+哈希核+记录+回滚)·hook 经 TRI_COMPANY_ROOT 指部署位·仓变动隔离两层实验+14/14 终验·根因卷补 §七 纪律节+谁清目录调查 @cos
+- registry：未知版本；今日 registry 提交无变化
