@@ -1,0 +1,49 @@
+{
+  "tree_id": "20261212-ghost-a-fix",
+  "parent_charter": "COO 窗一裁量（2026-12-12 21:38·BOD §三四五/三四七 承）：ghost A 向修复 P1（BOD 裁·seat registry 校验拒+首投注册面防新席误拒必随配）——验收判据两条：ghost dispatch 显式拒（非 delivered）+新席首投不误拒（注册面回归）；探针件 b2-exit-probe-1797080640 保留 parked 至验收毕（before 实证·修复毕销）；定级卷=20261212-tos-b2-report-channel/briefs/ghost-target-grade-20261212.md（3ab8da7d0·向 A 主修向 C 对照候 CTO·向 B 不建议照准）",
+  "week": "2026-W50",
+  "face": "本地域（TriMLC 施工·TOS 面 src/os/ 码面·与 B3 已收口零竞态）",
+  "dispatch_channel": "SendMessage 直达常驻席（M-004·m-fsd/m-ste 本机席）",
+  "owner_seat": "m-fsd（G1 主刀）／m-ste（G2 门禁验）",
+  "executor_domain": "本地 TriCompany 仓 src/os/（基线=现 HEAD 含 B3 56fb030+boardfix）——施工纪律四条照 B1/B2/B3",
+  "deps": "G1 主刀先行→G2 门禁验（deps G1）→部署窗（随批·真跑验收=部署后·探针件验收毕销）",
+  "sla": "不排窗·顺序推进·0.5 天量级（COO 裁）",
+  "dispensed_items": [],
+  "created_by": "m-cos（COO 窗一裁·小树起草·COO 联署窗候签）",
+  "routed_input": "BOD 裁（§三四五·b5f0234ba：P1 照准+A 单修主裁+两验收判据）+STE 定级卷（3ab8da7d0·机理=席存在性校验缺位·routeDispatch 源码面实锚）+复证驱动件（TC e7311d7·r-ghost-probe 复现+合法席对照）+COO 窗一裁（三批序·异面并行）",
+  "ipd_ref_note": "TOS 架构观察项修复窗（P1·ghost target 校验盲区）",
+  "items": [
+    {
+      "id": "G1",
+      "title": "ghost A 向修复（主刀）：dispatch 面 seat registry 校验拒（席不存在=显式拒·非 delivered）+**首投注册面随配**（新席首投不误拒——registry 同步时滞防护·BOD 裁必随配件）",
+      "target": "seat registry 校验拒+首投注册面（src/os/ dispatch 面·TC-F 家族断言面）",
+      "owner_seat": "m-fsd",
+      "verify": "代码落仓 commit 锚+两验收判据白盒断言（ghost 显式拒+新席首投不误拒）",
+      "rollback": "代码 revert（零不可逆）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-12T13:38:30Z"
+    },
+    {
+      "id": "G2",
+      "title": "门禁验（BOD 验收判据全量）：ghost dispatch 显式拒（非 delivered）+新席首投不误拒（注册面回归）+复证驱动件对照（e7311d7 复现案修后应拒+合法席对照不退化）+快照不退化（独立重测照 W2/X4/B3-3 形）",
+      "target": "门禁读数卷（判据逐项+对照+快照）",
+      "owner_seat": "m-ste",
+      "verify": "门禁读数卷落树（逐项+对照+快照不退化）",
+      "rollback": "读数卷撤（只读面）",
+      "depends": ["G1"],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-12T13:38:30Z"
+    }
+  ],
+  "deploy_note": "G2 绿后部署窗随批（纯码小修·J8 九步复用照形·值面探针照）——真跑验收=部署后 ghost dispatch 实弹显式拒+新席首投实投不误拒·探针件 b2-exit-probe-1797080640 验收毕销（parked→终态）",
+  "authorization": {
+    "source_order": "COO 窗一裁（三批序·即开）＋BOD 裁（§三四五·P1·A 单修·两验收判据）＋D-27（COO 联署窗）＋D-39（COS 编排权）＋树执行门禁（COS+COO 联署拆树）",
+    "cos_dispatch": "m-cos（本席·树 op 起草+投递+台账·全程代裁）",
+    "coo_countersign": "候签（D-27 联署窗·联署毕本树即派工令）",
+    "coo_signed_at": "",
+    "coo_review_note": ""
+  }
+}
