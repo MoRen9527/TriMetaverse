@@ -63,7 +63,7 @@
 
 ### P2（优化级）
 
-F4 同 msg_id 异内容不报冲突｜F5 mlc- 文档/代码不一致（路由面）｜F10 读面无鉴权｜S-P3 TriRLC token 双真源｜d101 sg 全席纪律闸实际停用（sg TriCompany 非 git 检出）｜R10 懒拉起无空闲回收｜O7 崩溃证据被抹/日志不轮转/名册坏文件被覆盖｜O8 journal 无压缩轮转、坏行静默｜O9 阈值非法输入不安全失败、无优雅关闭｜A2 状态集有死状态（submitted/failed/parked 无写入点）｜A4 fork 派生会话被兜底分为 registry｜A11 notify 词条未分装（现役已四义）｜B3/B6 成本账面断线、native 中继税｜B7 冷热时延混报。
+F4 同 msg_id 异内容不报冲突｜F5 mlc- 文档/代码不一致（路由面）｜F10 读面无鉴权｜S-P3 TriRLC token 双真源｜~~d101 sg 全席纪律闸实际停用~~（**已归位销项**·闸件 16:05 从 bare dev 归位·14/14 席复验零 hook 报错·根因卷 cos-d100-gate-hook-failure-rootcause-20261212.md；复发防线=sg TriCompany 只读检出或 TRI_COMPANY_ROOT 候 BOD 派定）｜R10 懒拉起无空闲回收｜O7 崩溃证据被抹/日志不轮转/名册坏文件被覆盖｜O8 journal 无压缩轮转、坏行静默｜O9 阈值非法输入不安全失败、无优雅关闭｜A2 状态集有死状态（submitted/failed/parked 无写入点）｜A4 fork 派生会话被兜底分为 registry｜A11 notify 词条未分装（现役已四义）｜B3/B6 成本账面断线、native 中继税｜B7 冷热时延混报。
 
 ### 通过（三席核实）
 
