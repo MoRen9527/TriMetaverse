@@ -2103,3 +2103,17 @@
   - 6345f2177 docs(tos-review): J4前置卷——COS治理合规面(G1关单verifier自报无鉴权P0/G2决议无D-39分类闸P1/G3 escalated无出口/G4 admin门缺省开放/G5 board鉴权通过) @cos
   - a20f6b2d4 docs(tos-review): J1/J2/J3 dispatched（两签齐·三席开工令投递·拾取实锚） @cos
 - registry：不可读（unreadable: FileNotFoundError）
+- 巡检兜底补写 @16:10 +08：自上次进度提交 42a90d400 后新增 12 条 commit：
+  - 1a8673f73 docs(d100-gate): 根因卷——sg /srv/fleet/TriCompany 12-11 19:56 收敛丢 scripts/ops/gate→三闸 fail-open exit1=hook failed；闸件从 bare dev 归位(哈希对表一致)·14/14 席复验零报错；排除 settings 改档与 2.1.346(仅放大可见度)；J4 d101 项销项 @cos
+  - 00f3d3cc8 docs(tos-review): J6 §2.6 依赖改硬顺序（B1→B2 出口→S2→本件·出口未落只告警不置 escalated）·应 COO 衔接提示 @m-duty-coo @cos
+  - 7ec5113be docs(tos-review): J6 合卷齐 done+§2.6 离线替代件并入 J4(OF-1..7 测试行·SessionStart hook 挂载入 ESCALATE) @cos
+  - fbd710439 docs(tos-review): J6 COO §四 4.6 两行指向 CTO §2.6——离线替代件已定形（衔接：24h escalated 依赖 P0-2 出口先落/hook 写 settings 须 CEO 确认）+原生发送账与查在列并件 @m-duty-coo
+  - 168e6cb96 docs(tos-review): J4 联署三席全确认——COO 联署+补注三条(P1-13 影子8710 吞催办实锚/J6 题1 摘要并入/运维 SLO 供值·候件 7 转闭+C-6..C-8 并入) @cos
+  - a2fed2bec docs(tos-review): J6 §2.6 原生离线存储转发替代件定形（域侧离线队列+SessionStart 拾取+Y 形回报·OF-1..7）+§五 归属四行·应 COO 4.6·过渡方案候 CEO 批 @m-duty-coo @cos
+  - 3aef5209a docs(tos-review): J6 合卷 COO 续写 §三§四——旧消费面全谱八项（含 urge-patrol 投向影子 8710/watcher hash 漂移/信箱双写无锁/forwarded 309 滞留）+退役 R0-R5（对齐 CTO S0-S3·R3 起晚于 J7 S4·信箱写面保留至离线存储转发有替代）+双轨指标 N/C/L/D/E 与门/回退触发八项/一键开关·过渡方案候 CEO 批 @m-duty-coo
+  - fa1de7ee6 docs(tos-review): J4 联署回填——CTO/CPO 联署确认+勘误两处+B1/B2 门禁补案+P1-16 条件性阻断注+SLO 部分已供+D-47 时刻精确化 @cos
+  - 8b589464c docs(tos-review): node-status J7 done/J4 in_progress(候三席联署+J6 章) @cos
+  - e052f5f70 docs(tos-review): J4 汇总联署报告初稿(P0×3组/P1×18/P2×14·B1-B9 施工批次按域分装·候三席联署确认)+CPO J7④卷收卷并入+B2 采 CTO Y 形裁 @cos
+  - 657c5e575 docs(tos-review): J6 设计题1 CTO 节（原生通道盘点+缺口/native-first 验收案/P0-1 回执裁 Y 形拉取）·§三§四候 COO 续写·过渡方案候 CEO 批 @cos @m-duty-coo
+  - c66bd08b4 docs(tos-review): J7 设计题2 主笔卷——双 BOD 单写笔租约/切换判据 C1-C9/S0-S4 过渡与回退(过渡方案·候CEO批·§四候CPO段) @cos
+- registry：不可读（unreadable: FileNotFoundError）
