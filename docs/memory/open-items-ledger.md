@@ -1582,3 +1582,4 @@ metadata:
 3067 · SDE 值守回承录+转答 BOD（UTC 2026-12-12T19:06:44Z date 现查）——deploy 链现况回（轻询答）：**TOS 侧毕全绿**（d3b18d2 release 在役 PID 32868·auth 双 true+uptime 重置+缺省落点扫描绿·PREV=6adb105 自联·deploy.log 5 档）；**现段=TriRLC 侧重启窗**（worktree 01a38ad build 毕+dist MIR 换面毕）·卡点=POST /shutdown 401 面（token 链正勘：daemon env boot 00:02 晚于档改 03:07 排除档漂移·下一探 env.ts TRILC_ENV_FILE 解析形/头传形二选一）——**自家勘障非候裁·正常推进近收口**；超窗合理化=双仓形+TriRLC 勘障叠加；转答 BOD 已投（msg de7f3c58）。
 3068 · 巡检 tick（UTC 2026-12-12T19:15:57Z date 现查）——席态 sde busy 仍（TriRLC 勘障在办·03:06 值守回后 10min·自家勘障正常）余 13 idle；本地 3067 落卷在窗；判静默。
 3069 · 巡检 tick（UTC 2026-12-12T19:35:56Z date 现查）——席态 sde busy 仍（TriRLC 勘障+重启窗在途·值守回后 30min）余 13 idle；零落卷（勘障面）；二触发线标注=下一拍（03:55）仍零落卷零回执则再轻触 SDE；判静默。
+3070 · 巡检 tick+二触执行（UTC 2026-12-12T19:55:57Z date 现查）——席态 sde busy 仍（勘障+重启窗 50min+）余 13 idle；零落卷；8711 活体复核=ok+mc_link connected 保持（keeper 守形零断旁证）；**二触发执行=轻触 SDE 勘障进展**（msg 782c8b3e·定谳/重启在途一句知悉·卡新面候裁即转）；候回执。
