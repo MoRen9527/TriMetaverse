@@ -2420,3 +2420,9 @@
 - 巡检兜底补写 @05:40 +08：自上次进度提交 2d8dadcb8 后新增 1 条 commit：
   - 35b82cbc8 docs(ledger): 3088——巡检tick两拍合录·台账卫生事件自纠(撞号笔作废+reset误链修复序+教训自领) @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @06:00 +08：自上次进度提交 316fec87d 后新增 4 条 commit：
+  - 67dab7861 docs(ledger): 3090——B5 联署验讫+B5-1/2 派工毕 @cos
+  - 95ea944ab docs(coo): 20261213-tos-b5-supervision-ops 树 COO 联署（D-27 v4·B5-1/2/3 拆形审阅过·同仓竞态防窗三错峰承·tri-deploy.sh 随部署窗·拆树合格门三件齐）
+  - a52badc1c docs(ledger): 3089——巡检tick·B5 树 op 起草候 COO 联署 @cos
+  - bba64a167 docs(tree): 20261213-tos-b5-supervision-ops 树 op 起草——B5 批（监督器五件+board/server 四件·门禁 T-05/09/11/12/15-17）·§三五〇 续批·夜航产能裁量·窗三错峰注·COO 联署窗候签 @cos
+- registry：未知版本；今日 registry 提交无变化
