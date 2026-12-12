@@ -2303,3 +2303,13 @@
   - f434381e5 Merge remote-tracking branch 'sg-server/dev' into dev
   - 26fdaee4c docs(bod): §三四六——B3 主测 FAIL 实锚:board 数据位缺配(403 全拒·家族第三例)·修复令
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:50 +08：自上次进度提交 172afbcca 后新增 8 条 commit：
+  - de88b3155 docs(ghost-a-fix): G2 门禁读数卷——BOD 两验收判据全过+对照全绿+快照不退化+兼容零变（零 violations）@ste
+  - 49553a558 docs(ledger): 3037——G1 收口验锚(276592c 成对交付)+G2 派 STE·GitHub 欠账清零 @cos
+  - 53e1a5a46 docs(tree): ghost-a-fix G1 收口——closeout brief+node-status done @fsd
+  - 5dbf92a0d docs(ledger): 3036——BOD bod 引导终验 PASS·挂账①闭环·收工态 @cos
+  - 7c21b0e32 docs(bod): §三四八——bod 成员引导终验·BOD relay 实弹 200+vote consultation_only 亲证·挂账①闭环
+  - 48db74173 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 02a5ffcb8 docs(ledger): 3035——窗一两轻窗毕承录(bod 引导六发探针+prune 452M)·BOD 交付面转呈 @cos
+  - 0e79abf80 docs(tree): 窗一两轻窗毕——bod 成员引导(六成员·consult 不持 approve·六发探针进程内生效)+staging prune(具名清单 452M+17 件清·现役零扰动)·node-status 回写
+- registry：未知版本；今日 registry 提交无变化
