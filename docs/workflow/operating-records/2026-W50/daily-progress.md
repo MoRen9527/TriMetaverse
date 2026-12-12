@@ -2373,3 +2373,8 @@
   - b8d4fe0d6 docs(tree): B4 两件收口——BN1/BN2 done+closeout brief+node-status @fsd
   - 5af0fd378 docs(ledger): 3058——巡检tick·B4/B6a 双线并行·S6 blocked 候派知情 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:50 +08：自上次进度提交 4f14bdb98 后新增 3 条 commit：
+  - 692c687ae docs(ledger): 3061——BN3 门禁 PASS 承录(worktree 形·零 violations)·B4 双仓部署段派 SDE @cos
+  - 9cc6e3893 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 40d8a8c4e docs(tos-b4): BN3 门禁读数卷——B4 验收锚全量 PASS（独立重测+第二方法照族形）@ste
+- registry：未知版本；今日 registry 提交无变化
