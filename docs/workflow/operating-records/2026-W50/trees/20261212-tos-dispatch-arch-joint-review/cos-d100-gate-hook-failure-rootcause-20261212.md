@@ -63,3 +63,74 @@ CEO 观察：M-SG 14 席大量出现「PreToolUse:Bash hook failed」「[d100-ga
 - 残面 1/2：设计建议，施工候 BOD 派定（TRI_COMPANY_ROOT 涉 settings=CEO 直接确认）。
 
 —— m-duty-cos（D-100 闸派修牵头·根因卷）
+
+---
+
+## §七 · 二期：部署正形落地（BOD 裁 ntf-mxk6mygoy3refa＋BOD 补正·CEO 定谳·取代 §五 两案）
+
+### 7.1 架构纪律：代码仓 ≠ 部署位
+
+- **代码仓（开发真源）**＝dev 机 `D:\Code\ai\TriCompany`；改动推送汇合到 bare `/srv/git/TriCompany.git`。四域干活改的是代码仓。
+- **部署位**＝sg `/srv/fleet/TriCompany`（**现名即部署位，不另起 -deploy 后缀**·BOD 补正）。部署位的内容**只由部署过程按版本更新**；sg 不在部署位上开发改码。
+- **部署过程**＝显式、定版本、有记录、可回滚。hook 只消费部署位，不消费任何代码仓。
+- **纪律推论**：
+  1. 任何运行面消费的材料（hook 闸件、daemon 构建产物、契约件）都要回答「它从哪个版本、经哪个部署动作来」；答不出来＝把代码仓当部署位用了。
+  2. 部署位不得被手工清理/改写；需要瘦身或变更，走部署过程（换版本），并入部署记录。
+  3. 代码仓的任何改动（含提交、分支切换、误删）在执行部署动作之前，不得影响部署位。
+
+### 7.2 部署过程（文档）
+
+- 脚本：`TriMetaverse/scripts/ops-sg/tricompany-gate-deploy.sh`
+  - `deploy [<ref>]`：从 bare fetch→**detached 钉到该 commit**（不跟分支漂移）→闸件逐件与 bare 对象哈希比对（不符即失败）→闸件目录只读（`chmod a-w`）→记录。
+  - `rollback`：切回上一次部署的 commit（按记录取）→同样哈希核＋记录。
+  - `status`：当前部署版本、本地修改数、最近记录。
+  - 保护：部署位里未提交的本地修改不被覆盖——若新版本与之冲突，git 拒绝切换，脚本中止报告。
+- 记录：`/srv/fleet/TriCompany/.deploy/deploy.log`（JSONL·append-only·不入版控·已加 `.git/info/exclude`）。
+- hook 指向：sg 用户级 `~/.claude/settings.json` 的 `env.TRI_COMPANY_ROOT=/srv/fleet/TriCompany`（hook 首选此 env·`d100-gate-hook.mjs:21-23`）；改前备份 `settings.json.bak-20261212-gate-deploy-root`；只加一键，其余键零改动（键名级 diff 实证）。该文件不在 git 内，不影响 dev 机。
+- 现役版本：**8171a71**（bare dev 顶）。
+
+### 7.3 执行与演练读数
+
+| 步 | 读数 |
+|---|---|
+| 部署位恢复为 git 工作树 | `git init`→fetch bare→`reset --mixed origin/dev`（工作树零覆盖）→只补回 771 个缺失件；**本地已存在且与 dev 不同的 2 个文件保留不动**：`packages/agent-core/src/index.ts`、`packages/agent-core/src/loop.ts`（本地版比 dev 少 45 行·疑为 TriRMC file: 依赖所用旧版·不擅改·挂账候 BOD/CTO 定性） |
+| 部署 | `deploy origin/dev` → HEAD 8171a71（detached） |
+| 定版本切换演练 | `deploy 745b999` → HEAD 745b999 |
+| 回滚演练 | `rollback` → HEAD 回 8171a71 |
+| 闸件只读 | `scripts/ops/gate/` 目录 `dr-xr-xr-x`、闸件 `-r--r--r--` |
+| 过程试建撤除 | 按补正前先试建的 `/srv/fleet/TriCompany-deploy`（2 次部署+1 次回滚演练）已撤，记录 note 入新 deploy.log |
+
+### 7.4 验证
+
+**① 仓变动不影响 hook（两层实验）**
+- 实验 A（补正前·hook 指独立部署位时）：把 `/srv/fleet/TriCompany/scripts/ops/gate` 临时移开——有 env 时 d100/d101 hook rc=0；去掉 env 的对照组报「闸正身不可达」rc=1。**14 席在移开期间全量复验零报错**（ROOT=部署位）——证明全部 14 席的 hook 都按 `TRI_COMPANY_ROOT` 取闸、且 settings env 热加载生效（无需重启）。实验后闸件已归位。
+- 实验 B（补正后·部署位=本位）：克隆 bare 作「代码仓模拟」，在其中把 d100 闸件改坏并提交（4e0e0ad）——部署位 d100 sha16 仍为 `5be47e74a9b2a7ef`、部署 HEAD 仍为 8171a71、hook rc=0。**代码仓的改动在部署动作之前到不了部署位。**
+
+**② 抽 3 席＋14 席全量复验（终验·ROOT=/srv/fleet/TriCompany）**：见 §七.5。
+
+### 7.5 终验表
+
+| 席 | 结果 | ROOT | 席 | 结果 | ROOT |
+|---|---|---|---|---|---|
+| m-duty-cos（本席） | 无 | /srv/fleet/TriCompany | m-duty-cso | 无 | 同 |
+| m-duty-sde（抽） | 无 | 同 | m-duty-pm | 无 | 同 |
+| m-duty-fsd（抽） | 无 | 同 | m-duty-cfo | 无 | 同 |
+| m-duty-ste（抽） | 无 | 同 | m-duty-cmo | 无 | 同 |
+| m-duty-coo | 无 | 同 | m-duty-rdt | 无 | 同 |
+| m-duty-cto | 无 | 同 | m-duty-cho | 无 | 同 |
+| m-duty-cpo | 无 | 同 | m-duty-cao | 无 | 同 |
+
+**终验结论：14/14 席零 hook 报错，ROOT 全部=/srv/fleet/TriCompany（收齐 2026-12-12T17:05:14+0800）。**
+
+### 7.6 「谁清了目录」调查结论（能查到多少算多少）
+
+- **时刻**：`/srv/fleet/TriCompany` 目录 mtime=2026-12-11 19:56:03（+08）。
+- **操作面**：当时段 sg 上有一个 **root 管理终端会话**在做运维排障——journal 显示 19:42–19:58 期间 root 经 sudo 连续执行 trimmc cron 排障（`journalctl -u trimmc`、healthz、cron 配置 grep）、star-city 站点探活（q/gw.star-city.top）等命令。
+- **关键旁证**：目录改变两分钟后，**19:58:52 同一 root 会话执行 `test -d /srv/fleet/TriCompany/runtime/cognition && echo runtime-ok`**，19:59:04 又以 fleet 身份在该目录验证 `runtime.cognition.orchestrate_tick` 等模块可导入——与「有意清理目录、刻意保留 runtime」的操作形完全吻合。
+- **查不到的部分**：删除命令本身没有记录——root shell 直接执行的命令不经 sudo，journal 不留命令行；fleet 侧各 Claude 会话 12-11 19:4x–19:5x 时段零相关工具调用（全量 transcript 扫描 hits=0）。
+- **结论**：清理动作出自 12-11 19:5x 的 **root 管理终端会话**（BOD/管理员运维窗），意图疑为瘦身目录、保留 runtime 供 cron（orchestrate_tick 等）使用；没有意识到 hook 闸正身也在该目录下。属「把部署位当可随手清理的目录」——正是 §七.1 纪律所要杜绝的形态。
+
+### 7.7 残面
+
+1. `packages/agent-core/src/{index,loop}.ts` 本地版与 dev 不一致（保留未动）——候 BOD/CTO 定性：是否为 TriRMC 所依赖的固定旧版；若是，应纳入部署过程管理（钉版本），而不是作为部署位里的手工差异存在。
+2. dev 机与 R 面若也有「hook 读代码仓」的同类形态，宜同步按本纪律改为部署位——候 BOD 派本地域/R 面评估（sg 不越域）。
