@@ -3,3 +3,5 @@
 {"item":"B5-3","seat":"m-ste","status":"pending","ts":"2026-12-13T01:56:30Z"}
 {"item":"B5-1","seat":"m-fsd","status":"dispatched","ts":"2026-12-12T21:57:40Z","note":"COO 联署毕即派工令（95ea944ab）·COS 派工一信两件（msg 5add903b）·落箱回查候"}
 {"item":"B5-2","seat":"m-fsd","status":"dispatched","ts":"2026-12-12T21:57:40Z","note":"同信并行派工"}
+{"item":"B5-1","seat":"m-fsd","status":"done","ts":"2026-12-12T22:09:55Z","note":"TC d8d9b9f（sg 腿对表 ✓）——监督器五件：①list 硬顶 100000 全量扫描（T-09）②redrive_used 一次性闸重驱（T-11）③催办带正文（T-11）④worker 池有界并发 maxConcurrency=4（T-12）⑤lastSweepAt+启动首轮缓扫重启抖动·白盒 9/9·快照 74/75"}
+{"item":"B5-2","seat":"m-fsd","status":"done","ts":"2026-12-12T22:09:55Z","note":"同笔 d8d9b9f——board/server 四件：①loadMembers 坏 JSON 降级 degraded 标志（T-15）②无 env 绝对路径告警（T-16）③healthz 扩 supervisor/board/build 身份段（T-15/17）④onAudit 接线+dispatchExecutor 注入缝（T-17·mock daemon 真执行形 task_dispatched 落痕）"}
