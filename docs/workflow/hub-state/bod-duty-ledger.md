@@ -2495,3 +2495,10 @@
 - **主测 FAIL 实锚三件**：①healthz=`{"auth":{"caller":false,"daemon":false}}`——TCOS_CALLER_TOKENS/TCOS_DAEMON_TOKENS 两键不在 env·鉴权代码在役但配置未启用②T1 无头 dispatch=http=400 target_seat_required（**穿鉴权层**落业务校验·非 401）③T2 错 token=同 400（token 头未消费）·journal count=0（零增但因 body 非法非鉴权拦）。
 - **判定**：P0-1「写入面统一鉴权」未达生效态——代码形 ✓（禁回落 401 路径+authCaller 对表逻辑在）·**配置启用缺位**。m-cos 报「auth 中间件在役」引 healthz auth:{...} 省略值——healthz 绿≠配置生效家族（完工锚缺 auth 值面探针）。
 - **修复令**：env 补两键（值面产发零打印·caller 名单按树卷设计·建议复用既有 TCOS_TOKEN_* 对齐减迁移）→restart→**复测四态**（T1 无头=401·T2 错 token=401·T3 正 caller=200 dispatch 真走 TriRMC/TriRLC 路·journal 有增有迹）→healthz auth caller:true/daemon:true 必过→回执 BOD 复测。生产重启照重启窗纪律。
+
+### 三四二 · 终验分层判读：P0-1 鉴权面 PASS·r-local 腿 401 根因=凭据漂移（2026-12-12 20:0x @bod·独立终验）
+
+- **终验 PASS 面（P0-1 写入面鉴权·独立实测）**：healthz 值面 auth caller:true+daemon:true ✓·T1 无头=401 unauthorized_caller ✓·T2 错 token=401（token 头消费）✓·T3 token 过层=200 dispatch 创建+journal 1→2 增 ✓——上轮 FAIL 四态正面闭环，**P0-1 达生效态**。
+- **T3 深读数·r-local 腿 escalated**（msg_id bod-terverify-1797076696）：state=escalated「daemon dispatch returned 401」·target_domain=r-local 推断 ✓·鉴权层过·**下半程 TOS→TriRLC 8711 被拒**（对照 SDE r-hy 腿 delivered_bridge 通）。escalated 态处置（BOD 裁·全域授权面）=superseded 留 journal 作 r-local 腿 401 缺陷实证·验证职能由修复后复测 T3 承接。
+- **根因定谳（哈希对表·值零出机）**：TOS env TCOS_TOKEN_RLC sha8=76f3e3533a38 ≠ dev TriRLC daemon 门值 TRILC_INTERNAL_TOKEN（HKCU·sha8=b6f72424d7a7=恰与 TCOS_TOKEN_DEV 同值）——**凭据漂移家族**（M4.5 时 RLC 值与 dev 对齐·TOS 机迁移/部署段复制时漂移；链形 TOS→sg:18711→dev 8711 三段隧道全通·401=token 不匹配非链断）。TOS 发送头形=trilc-executor x-internal-token ✓·dev daemon 活（healthz ok）✓。
+- **修复令已发**：荐形 a=TOS env TCOS_TOKEN_RLC 对齐 dev TRILC_INTERNAL_TOKEN 现值（管道形零打印）→restart tcos→healthz+T3 r- 路复测（期待 200 delivered_bridge）；备选 b（动 dev daemon）不荐。修复毕 BOD 复测终判→B1 完工。
