@@ -2280,3 +2280,12 @@
   - b5f0234ba Merge remote-tracking branch 'sg-server/dev' into dev
   - 49c27ce7c docs(bod): §三四五——ghost target 裁:P1 照准·修复向 A 单修主裁(C 对照候窗·B 照准不建议)
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:30 +08：自上次进度提交 e12b3ccde 后新增 7 条 commit：
+  - facb2d3ad docs(ledger): 3027——B3 部署段毕承录(release 在役·link 实体化 runbook 定案)·候 BOD 主测窗 @cos
+  - c4607f0e6 docs(tos-b3): B3 部署段卷——纯码部署毕（release 20261212T132607Z-56fb030 在役·PID 28747·值面探针全过·PREVIOUS=B2 自联·deploy.log 3 档）+构建迭代三形实录（reify 清 link 实证·实体化定案 B2/B3 并档）+语面歧义勘正（board_event_log=board-store 内段）+主测候 BOD 窗
+  - d30e9fc1a docs(ledger): 3026——B3-3 门禁 PASS 承录(双锚·三类全谱补案)·部署段派 SDE @cos
+  - da175a354 docs(tos-b3): B3-3 门禁读数卷——B3 验收锚全量 PASS（独立重测+第二方法照 W2/X4 形）@ste
+  - a2e97a497 docs(ledger): 3025——B3 两件收口验锚(ae7b1dc·码差注记转录)+B3-3 派 STE @cos
+  - 7bddfa977 merge: sg-server/dev watcher 补写笔并入（b3 closeout 推送前对齐）
+  - b17bcc774 docs(tree): B3 两件收口——B3-1/B3-2 done+closeout brief+node-status @fsd
+- registry：未知版本；今日 registry 提交无变化
