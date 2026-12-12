@@ -61,12 +61,12 @@
         "X2",
         "X3"
       ],
-      "status": "dispatched",
-      "status_evidence": "X1-X3 毕解锁·COS 派工 m-ste（msg b1afe6ed）",
-      "status_updated_at": "2026-12-12T12:46:54Z"
+      "status": "done",
+      "status_evidence": "STE 门禁全量 PASS 独立验（dadfa7964 读数卷+TC 67e43f3 驱动件+node-status 12:57Z）：B2 白盒 6/6+B1 回归 12/12+快照 14/14+T-07/08/T9 复验+T-13/T-14 补案 PASS+J6 P-1/P-2 复验（真跑面候部署窗如实注）·COS 验锚 ✓",
+      "status_updated_at": "2026-12-12T12:55:14Z"
     }
   ],
-  "deploy_note": "部署段=X1-X3 毕+X4 绿后照 J8 九步管线复用（m-sde·照 B1 形含 env 值面管道纪律+复测四态·主测候 BOD 窗）",
+  "deploy_note": "部署段=X1-X3 毕+X4 绿后照 J8 九步管线复用（m-sde·照 B1 形含 env 值面管道纪律+复测四态·主测候 BOD 窗）——部署段已派（msg fbea4855·X4 PASS 解锁·X1 隧道段+B2 代码九步复用）",
   "authorization": {
     "source_order": "BOD 节律确认（B2 续开·CEO「按批次开始施工」全批授权）＋J10 代裁卷（Y 形过渡批准·P0-1 修好切 X 形）＋D-27（COO 联署窗）＋D-39（COS 编排权）＋树执行门禁（COS+COO 联署拆树）",
     "cos_dispatch": "m-cos（本席·树 op 起草+投递+台账·全程代裁）",
