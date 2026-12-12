@@ -1,3 +1,5 @@
 {"item":"W1","seat":"m-fsd","status":"pending","ts":"2026-12-12T09:48:15Z"}
 {"item":"W2","seat":"m-ste","status":"pending","ts":"2026-12-12T09:48:15Z"}
 {"item":"W3","seat":"m-sde","status":"pending","ts":"2026-12-12T09:48:15Z"}
+{"item":"W1","seat":"m-fsd","status":"dispatched","ts":"2026-12-12T09:51:03Z","note":"COO 联署毕即派工令（1444420c1）·COS 派工 SendMessage 直达"}
+{"item":"W3","seat":"m-sde","status":"dispatched","ts":"2026-12-12T09:51:03Z","note":"并行读·J8 已批候态解除（BOD §三三五）·部署执行段照 J8 案·出入走 COS 代裁微修"}

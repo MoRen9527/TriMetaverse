@@ -21,9 +21,9 @@
       "verify": "代码落仓（本地 TC src/os/·commit 锚可溯）+四路鉴权语义照总判卷 B1 定义+P1-1 单源/P1-2 显式报错禁回落/P1-3 msg_id 校验三件齐",
       "rollback": "代码回退（git revert·本地仓零生产触面）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-12T09:48:15Z"
+      "status": "dispatched",
+      "status_evidence": "COO 联署毕（1444420c1·coo_signed_at=2026-12-12T17:50:02+0800·六点审阅录内）→本树即派工令·COS 派工 SendMessage 直达 m-fsd（本件开工令）",
+      "status_updated_at": "2026-12-12T09:51:03Z"
     },
     {
       "id": "W2",
@@ -45,9 +45,9 @@
       "verify": "对表卷落树（三节齐·部署执行段显式标注候批面）",
       "rollback": "卷撤（纸面对表面·零生产触面）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-12T09:48:15Z"
+      "status": "dispatched",
+      "status_evidence": "COS 派工 SendMessage 直达 m-sde（对表卷并行读）；BOD §三三五候态解除：J8 已 CEO 终裁⑥批（17:3x）·部署执行段无需另候另令照 J8 规划案执行·出入回写树卷走 COS 代裁微修不候 BOD",
+      "status_updated_at": "2026-12-12T09:51:03Z"
     }
   ],
   "authorization": {
