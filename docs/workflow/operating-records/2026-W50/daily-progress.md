@@ -2182,3 +2182,10 @@
   - 1cf84d41c docs(ledger): 2992——PM 周评审 agenda 双证收讫·周日14:00 记录者位确认 @cos
   - d604554c1 docs(pm): 周评审 agenda 12-13 期——新件四态裁 029/030+补裁 026(索引行缺失·010/011 族)+状态对表 025/027/024+进度复核四项；四态候选建议列附·池基线 9747a52c6
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:20 +08：自上次进度提交 2e5de9ade 后新增 5 条 commit：
+  - ebf4e2a91 docs(ledger): 2994——W1 完工回信承录·e0e703d+环境形归因转录 STE @cos
+  - a231a9bbd docs(bod): §三三八——B1 树势 W1 done·W2 STE 独立重测在途·部署触发链候通道窗
+  - 67a07035c Merge remote-tracking branch 'sg-server/dev' into dev
+  - 3fe06eee5 docs(ledger): 2993——W1 验锚三证齐(0f7dbff)·W2 门禁解锁派 STE·巡检 tick @cos
+  - f4ec065fb docs(tree): TOS-B1 W1 收口简报+node-status done——0f7dbff 锚（W2 门禁解锁）@fsd
+- registry：未知版本；今日 registry 提交无变化
