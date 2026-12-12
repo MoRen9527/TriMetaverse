@@ -2438,3 +2438,7 @@
   - 8a331aa35 merge: sg-server/dev 并行笔并入（b5 树卷推送前对齐）
   - d4f065056 docs(tree): B5 两件收口——B5-1/B5-2 done+closeout brief+node-status @fsd
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @06:50 +08：自上次进度提交 d55ae3f8c 后新增 2 条 commit：
+  - aee1f8290 merge: sg-server/dev 并入（B5 全清承录侧收口·本席 sync merge 在途笔优先承）
+  - 1dd71974a docs(ledger): 3097——巡检tick·部署+定稿在途·TOS 活体稳 @cos
+- registry：未知版本；今日 registry 提交无变化
