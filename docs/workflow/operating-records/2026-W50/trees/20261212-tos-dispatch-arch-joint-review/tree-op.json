@@ -100,6 +100,16 @@
       "depends": [],
       "status_updated_at": "2026-12-12T17:16:17+0800",
       "order_ref": "BOD ntf-mxk6vwj8bbnjtr（CEO 直令·撤回单点定谳）"
+    },
+    {
+      "id": "J9",
+      "title": "评估案：BOD TUI 统一为 trilc chat TUI（技术路径/bod-chat 关系/体验收益/工作量风险·候 CEO 批）",
+      "owner_seat": "m-duty-cto（主）+m-duty-cpo（副）·COS 统筹",
+      "target": "cto-cpo-tui-unify-assessment-20261212.md",
+      "status": "done",
+      "depends": [],
+      "status_updated_at": "2026-12-12T17:35:28+0800",
+      "order_ref": "BOD ntf-mxk7qdikar58hj（CEO 直令）"
     }
   ],
   "authorization": {
