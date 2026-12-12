@@ -1,2 +1,4 @@
 {"id": "TN1", "status": "pending", "evidence": "候投递拾取", "updated_at": "2026-12-12T22:07:20+0800", "owner": "m-sde"}
 {"id": "TN2", "status": "pending", "evidence": "候 TN1 收卷（链路依赖依赖即门槛）", "updated_at": "2026-12-12T22:07:20+0800", "owner": "m-sde"}
+{"id": "TN1", "status": "done", "evidence": "卷=20261212-dem007-ipd-gate/sde-tunnel-keeper-tn1-20261212.md——keeper 正形化毕（幂等守+minute/5+onlogon 双触发+电池豁免真因定谳 poweronline=False DisallowStartIfOnBatteries 拦）·四断言全绿（①TOS 双口双活②任务+keeper-proc 4376+ssh-proc 38872 勘定③r-local dispatch 200 真投④kill→68s respawn 自愈演习）", "updated_at": "2026-12-12T22:50:24+0800", "owner": "m-sde"}
+{"id": "TN2", "status": "done", "evidence": "同卷 §四——token 链通（trirlc-daemon.env 抽→管道→EF 补 r-local+trirlc 双键·码面 authDaemon 表键直查勘正·值漂移注 e8e7d5cf≠B1 b6f72424 现读照走）·submit 401→400 翻转=token 链通·毕销面=parked 终态全谱三拒证（resume/submit/close 全 invalid_lifecycle:parked 族·码面 parked 即终态·CTO 形 a 链 parked 件不适用·候 CTO 裁 b/c 形）", "updated_at": "2026-12-12T22:50:24+0800", "owner": "m-sde"}
