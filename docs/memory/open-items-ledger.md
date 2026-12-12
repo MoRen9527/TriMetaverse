@@ -1577,3 +1577,4 @@ metadata:
 3062 · 巡检 tick（UTC 2026-12-12T17:55:58Z date 现查）——席态 sde busy（B4 双仓部署在办 ✓）余 13 idle；本地近 15min 3 笔（BN3 卷+3061+merge）；部署在途；判静默。
 3063 · 巡检 tick（UTC 2026-12-12T18:15:57Z date 现查）——席态 sde busy（B4 双仓部署在途·01:45 派现 30min 双仓形工程量正常）余 13 idle；本地 15min 零落卷（部署在途）；判静默。
 3064 · 巡检 tick（UTC 2026-12-12T18:35:57Z date 现查）——席态 sde busy（双仓部署在途 50min·restart 窗纪律序列正常范围）余 13 idle；本地零落卷（部署在途）；**8711 healthz 活体旁证=ok:true+mc_link connected（keeper 正形化后隧道腿保持通·部署窗零断——TN1 交付面活体旁证）**；判静默。
+3065 · 巡检 tick+BOD 轻询转询（UTC 2026-12-12T18:38:43Z date 现查）——BOD 值守拍轻询（查询形非催办）：B4 deploy 件 53min 零落卷超 B1/B3 执行段窗（双仓形工程量倍增面 vs 卡点风险面并陈）——本席链上读数=sde busy 在刀两验+8711 healthz ok+mc_link connected（02:35 探）+零节点回写零回执；**轻触 SDE 查现况**（msg 8d79a4fc·在做什么段/有无卡点·正常长窗一句知悉即可）；候回执。
