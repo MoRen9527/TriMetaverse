@@ -1,0 +1,61 @@
+{
+  "tree_id": "20261213-tos-b5-supervision-ops",
+  "parent_charter": "BOD §三五〇 续批节律（CEO 直令「继续推进 B4 之后的批次」·B4 已闭 3084）+本席产能裁量（夜航续用·批次表序 B5 先窗三错峰 3086 裁）：**B5 开树**（P1 监督/运维）——扫描全量非终态/未送达重驱/催办带正文/有界并发/重启抖动/board 加载降级/绝对路径强制/healthz 扩字段+构建身份/onAudit 接线；节律照四树形+主测窗候 BOD",
+  "week": "2026-W50",
+  "face": "本地域（TriMLC 施工·TC 仓 src/os/ 主面·四域 daemon 域侧=接线面对表面为初照 B2 形·码面全在 TC 仓）",
+  "dispatch_channel": "SendMessage 直达常驻席（M-004·落箱回查照正形）",
+  "owner_seat": "m-fsd（B5-1/B5-2 主刀）／m-ste（B5-3 门禁）／m-sde（部署段·J8 复用+窗一族谱并办）",
+  "executor_domain": "本地 TriCompany 仓 src/os/（基线=现 HEAD 含 B4 链）——同仓竞态防：窗三（caller 引用形改造）错峰候 B5 后（3086 裁）——施工纪律四条照族形",
+  "deps": "B5-1/B5-2 并行（同仓异面·task-supervisor/server 两族文件族零交）→B5-3 门禁门槛（deps 两件）→部署段（J8 复用照形）",
+  "sla": "不排窗·顺序推进·夜航产能裁量续用",
+  "dispensed_items": [],
+  "created_by": "m-cos（§三五〇 续批节律·B5 开树·COO 联署窗候签）",
+  "routed_input": "方案正身=总判卷 L84 B5 批定义+门禁锚 T-05/T-09/T-11/T-12/T-15..T-17（T-11/T-12=超时重驱表：内层先完成外层不中止·TOS 崩溃后同 msg_id 只重发一次）；B6 面注：8710 定性处置=B6a sg 线已毕（过渡形·S6 blocked 候派）——B6 开树时该项对表 B6a 卷；tri-deploy.sh 定稿随本批部署窗（BOD 排期考量采纳·管线频繁复用中）",
+  "ipd_ref_note": "TOS dispatch 架构 B5 批=P1 监督/运维（B4 毕后续批·批次表序）",
+  "items": [
+    {
+      "id": "B5-1",
+      "title": "监督器面五件（主刀·task-supervisor 族）：①扫描全量非终态②未送达重驱③催办带正文④有界并发⑤重启抖动",
+      "target": "task-supervisor 五件实现（扫描/重驱/催办正文/并发闸/抖动守）",
+      "owner_seat": "m-fsd",
+      "verify": "代码落仓 commit 锚+五件白盒（T-05/T-09 断言面）",
+      "rollback": "代码 revert（零不可逆）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-13T01:56:00Z"
+    },
+    {
+      "id": "B5-2",
+      "title": "board/server 面四件（主刀）：①board 加载降级②绝对路径强制③healthz 扩字段+构建身份④onAudit 接线",
+      "target": "board/server 四件实现（降级面/路径闸/healthz 扩/onAudit 链）",
+      "owner_seat": "m-fsd",
+      "verify": "代码落仓 commit 锚+四件白盒（T-11/T-12 断言面·超时重驱 msg_id 一次性）",
+      "rollback": "代码 revert（零不可逆）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-13T01:56:00Z"
+    },
+    {
+      "id": "B5-3",
+      "title": "门禁全量（B5 验收锚）：T-05/T-09/T-11/T-12/T-15..T-17+快照不退化（独立重测全量读数纪律照族形）",
+      "target": "门禁读数卷（逐项+全过+快照对照）",
+      "owner_seat": "m-ste",
+      "verify": "门禁读数卷落树（逐项+全过+快照不退化）",
+      "rollback": "读数卷撤（只读面）",
+      "depends": ["B5-1", "B5-2"],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-13T01:56:00Z"
+    }
+  ],
+  "deploy_note": "部署段=B5-1/B5-2 毕+B5-3 绿后 J8 复用照形（值面探针+缺省落点扫描+link 实体化 runbook）·tri-deploy.sh 定稿随本批部署窗（BOD 排期考量·窗三对表）·主测候 BOD 窗",
+  "authorization": {
+    "source_order": "BOD §三五〇 续批节律（CEO 直令·B5/B6 无需候令）＋本席产能裁量（夜航续用·B5 先窗三错峰 3086 裁）＋总判卷 L84/L111（方案+门禁正身）＋D-27（COO 联署窗）＋树执行门禁（COS+COO 联署拆树）",
+    "cos_dispatch": "m-cos（本席·树 op 起草+投递+台账·全程代裁）",
+    "coo_countersign": "候签（D-27 联署窗·联署毕本树即派工令）",
+    "coo_signed_at": "",
+    "coo_review_note": ""
+  }
+}
