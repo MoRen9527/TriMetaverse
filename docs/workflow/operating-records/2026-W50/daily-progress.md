@@ -2160,3 +2160,20 @@
   - ff222dedf Merge remote-tracking branch 'sg-server/dev' into dev
   - e395ce814 docs(bod): §三三四——CEO 终裁施工令转派·双发全绿(sg notify+session)·开工前置对表
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:00 +08：自上次进度提交 870b48f86 后新增 15 条 commit：
+  - 223b8e91a docs(bod): §三三七——TOS 通道人工窗材料齐(§八卷)·直取呈报 CEO
+  - 8861fb3e4 docs(ledger): 2991——W3 附录§八验锚(7be2724df)·CEO 窗材料齐候窗 @cos
+  - 4130e4c34 docs(ledger): 2990——巡检tick·两腿恢复对齐·判静默 @cos
+  - 7be2724df docs(tos-b1): W3 附录 §八——TOS 通道置备登记侧材料（双备形裁量：主 sg→TOS·备本机→TOS+sg tos-deploy-ed25519 新产指纹/路径+本机 id_ed25519 现役+CEO 窗命令形两案 ssh-copy-id/manual append 直取+登记后验证四步席面接手）——BOD §三三六转令
+  - 0e5b318bc docs(ledger): 2989——BOD §三三六 承录·通道窗已呈 CEO·附录转令投 m-sde @cos
+  - c06494697 docs(bod): §三三六——B1 树势 W3 done/W1 在途·TOS 程序化通道人工窗请托呈报 CEO
+  - 73248e098 docs(ledger): 2988——W3 对表卷毕验锚(d923f18a1)·TOS 通道三侧全零新前置呈 BOD 排人工窗·树 op W3 done 补齐 @cos
+  - d923f18a1 docs(tos-b1): W3 部署对表卷——J8×B1 映射四节齐（改动面清单预表候 W1 锚/九步部署序 TOS 面对表·DP1 先例复用+回滚锚三层+纪律守护核六断言·sg 运行位零直改）+TOS 程序化通道三侧全零实锚（P0-pre 候人工窗）+node-status W3 done
+  - a3c3cb548 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 95fb49cdc docs(ledger): 2987——B1 施工树联署验讫+拆树派工毕(W1 fsd/W3 sde·W2 门槛形) @cos
+  - efbab0a9f docs(tree): 20261212-tos-b1-writeauth W1/W3 dispatched——COO 联署验讫三证齐(1444420c1)·J8 已批候态解除(BOD §三三五)·W2 保持 pending 门槛形 @cos
+  - 268e07c66 docs(tos-review): J10 移交补注——B6a 施工顺序(先改指后停影子·令牌三处哈希一致 edb5cf1a2c4c 已核)+B10 拆排(C1/C2/C3/C8 可与 B1 并行)+门禁增 Q-1/Q-2·C-level 签收并入 @cos
+  - 5e30666b6 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 1444420c1 docs(coo): 20261212-tos-b1-writeauth 树 COO 联署（D-27 v4·W1-W3 拆形审阅过·对齐前置独立核 8171a71·施工纪律四条·拆树合格门三件齐）——联署毕本树即派工令
+  - 5cd882e11 docs(bod): §三三五——B1 施工树 intake 回执全绿·W3 候态解除(J8 已批)·对齐勘误采纳
+- registry：未知版本；今日 registry 提交无变化
