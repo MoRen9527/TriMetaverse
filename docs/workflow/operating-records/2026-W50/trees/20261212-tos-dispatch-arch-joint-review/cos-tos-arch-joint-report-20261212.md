@@ -1,7 +1,7 @@
 # J4 · 4 席联署审核报告 · BOD→TOS→四域调度架构（已实施质量）＋优化方案＋测试计划
 
 - 统筹/汇总：m-duty-cos；联署：m-duty-cto（J1）/ m-duty-coo（J2）/ m-duty-cpo（J3）/ m-duty-cos（J4 治理合规面）
-- date 现查：初稿 2026-12-12T16:0x 落卷（e052f5f70）；联署回填修订 2026-12-12T16:04:44+0800（D-47 原值）
+- date 现查：初稿落卷 e052f5f70；COO 联署回填 2026-12-12T16:07:07+0800；联署回填修订 2026-12-12T16:04:44+0800（D-47 原值）
 - 令源：BOD 派工 ntf-mxk3wl5znmga57＋补充令 ntf-mxk42hvoxjlywd（边界）＋增补 ntf-mxk4h1aatahxb4（设计题×2）
 - 树：`2026-W50/trees/20261212-tos-dispatch-arch-joint-review/`（tree-auth/v1·COS+COO 双签）
 - 分卷（证据正身·本报告只做合并定级，逐条实证见分卷）：
@@ -54,7 +54,7 @@
 | P1-10 | board-members.json 损坏→TOS 整体起不来；journal/board 路径相对 cwd，漂移即空账启动、去重失效 | O1 | TOS |
 | P1-11 | 可诊断性：healthz 只报存活（无监督器/journal/路由/构建身份）；派发审计虚接（真执行器无 onAudit） | O2＋O3 | TOS＋四域 daemon |
 | P1-12 | 隧道 keeper 与 tunnel unit 三仓零入库；18711 mc 链路 8 次超时无告警 | O5 | TriMLC/TriRLC＋TOS |
-| P1-13 | sg 本机 8710 有影子 TriRMC（pid 1110066·运行 8.2 天·cwd=`/srv/fleet/TriRMC (deleted)`·jobCount=0·healthz 假绿）且 `/internal/*` 无门（未设 token 即全放）——与「sg 8710 永久退役」记录不符 | F9＝O6 | TriRMC（门形）＋**BOD 定性**现役/退役 |
+| P1-13 | sg 本机 8710 有影子 TriRMC（pid 1110066·运行 8.2 天·cwd=`/srv/fleet/TriRMC (deleted)`·jobCount=0·healthz 假绿）且 `/internal/*` 无门（未设 token 即全放）——与「sg 8710 永久退役」记录不符；**实锚（COO 补注 a）：sg crontab duty-urge-patrol.py（urge/morning/master 三档）把催办信 POST 到 localhost:8710/internal/v1/notify——现役催办流量正落进影子进程，能否到达 BOD 不可证·定性紧迫度上调** | F9＝O6 | TriRMC（门形）＋**BOD 定性**现役/退役 |
 | P1-14 | admin 门缺省开放（未配 TCOS_ADMIN_TOKEN 即 publish 放行） | G4＝F11 | TOS（TOS 侧现值=候件） |
 | P1-15 | 模型档位不是契约字段：sg settings=opus 与 shell `ANTHROPIC_MODEL=sonnet` 并存，从带该 env 的 shell 重启席位会静默降档；路由不感知任务类别→档位 | B1＋B2 | TOS＋TriMLC/TriRLC/TriRMC |
 | P1-16 | fork 桥让活干在一次性 fork 里，常驻席没有这段上下文，违背 M-004（且每单重载整条会话） | B4 | **架构级·ESCALATE**；TriMLC＋TriMMC＋TriRLC——**条件性阻断：J7 S3 写主切换前置·题1 native 过渡同依赖**（CPO 注记 1·排期不得按普通 P1 后置） |
@@ -113,7 +113,7 @@ F4 同 msg_id 异内容不报冲突｜F5 mlc- 文档/代码不一致（路由面
 | 织物 | T-18 | TC-F9 | 断隧道自动重建且告警一次；8710 无 token 401 |
 | 产品契约 | T6、T8、T11、T12、T13 | T7、T10 | 四域 native 各≥1；派发确认 ≤5s；档位=契约 |
 | 双 BOD（J7） | T-L3、T-L6 | T-L1、T-L2、T-L4、T-L5 | 交接后旧持笔方 LEASE_STALE；回退 ≤15 分钟零丢失 |
-| 原生过渡（J6） | A-1/A-2/A-3、P-1 | N-1..N-7、P-2 | delivered_native 时 route_history 恰为三段且带 native_ref；离线/扣留/超时各兜底恰好一次；同 msg_id 不双投；Y 形进展在 ≤60s+拉取周期内生效 |
+| 原生过渡（J6） | A-1/A-2/A-3、P-1、双轨指标 N/C/L/D/E 达标 | N-1..N-7、P-2、回退触发八项演练 | delivered_native 时 route_history 恰为三段且带 native_ref；离线/扣留/超时各兜底恰好一次；同 msg_id 不双投；Y 形进展在 ≤60s+拉取周期内生效 |
 
 **回归底线**：每批施工后快照 `test/os/*.test.mjs` 全绿不退化（M3 卷 12 项单测基线）；回滚锚=该批施工笔单独 revert。
 
@@ -121,7 +121,7 @@ F4 同 msg_id 异内容不报冲突｜F5 mlc- 文档/代码不一致（路由面
 
 ## §四 · 设计章（过渡方案·候 CEO 批）
 
-- **题1·sg 14 席 notify→bridge→TOS→BOD 平滑过渡**：J6 卷（CTO 主·COO 副）——**候落卷后并入摘要**。
+- **题1·sg 14 席 notify→bridge→TOS→BOD 平滑过渡**：J6 卷 `cto-coo-design1-native-transition-20261212.md`（3aef5209a·CTO §一§二§五 657c5e575＋COO §三§四）——要点：①原生通道 sg 14 席全可寻址，投递语义可直接承接 M2 delivered_native（入 inbox≠已读≠已验收·busy 排队）；差结构化回执/reason_code/权限模式不一致时扣留（异步=静默失败）/派生副本同名冲突四项，都在「m-duty-cos 派生副本代投并翻译回执」层补，不改原生通道；硬去重仍靠 TOS journal②TOS→m-duty-cos 实弹验收案 A-1..3/N-1..7/P-1/P-2（信封 msg_id+nonce·六 reason_code 各兜底一次），前置四项：TriMMC 标题钉修复/14 席权限模式统一/F2 回执校验/派生副本不重名③回执回程（CTO 裁）：投递回执同步 HTTP 原路；进展回执 Y 形拉取 ≤60s；不开 sg→TOS 反向隧道④退役 R0–R5 对齐 CTO S0–S3：R1/R2 只拆重复面与唤醒腿、可早于 J7 S4；**R3–R5 拆旧通道本身一律晚于 J7 S4**；信箱写面保留到「原生离线存储转发」有替代为止（CTO N-1 硬约束）⑤双轨指标 N/C/L/D/E、回退触发八项、一键开关 `.notify-primary`。
 - **题2·两个 BOD 的使用与过渡**：J7 卷（COS 主·CPO 副 ④）——要点：同一机构两个终端，问题是「谁持写笔」；设计「单写笔租约」（存储只在 TOS 一份、持笔方带 epoch 写、交接显式、失联冻结不自动转移）；切换判据 C1–C9（含 P0 修复、native 四域实证、7 天影子对表零双写、回退演练 ≤15 分钟、CEO 使用面验收）；阶段 S0 纪律形→S1 影子→S2 租约演练→S3 切主冷备 14 天→S4 退役；任一阶段可回。**notify 旧通道的退役必须晚于 S4**（TOS 全失效时的最后兜底），与题1 协调。
 
 ---
@@ -154,10 +154,13 @@ F4 同 msg_id 异内容不报冲突｜F5 mlc- 文档/代码不一致（路由面
 4. keeper 与 tunnel unit 实际配置文件
 5. dev/R-HY 侧是否存在把 8708 中继给执行席的路径（决定 P0-1 覆盖面）
 6. dev TriRLC 常驻子进程 RSS
-7. 四域时延 SLO 目标值——**部分已供（产品侧·CPO）**：派发确认 ≤5s（J3 T12）、BOD 规范表述回复 ≤30s（J7④ E2）、令落常驻 ≤60s（J7④ E3）；运维侧阈值候 COO
+7. 四域时延 SLO 目标值——**已供（产品侧 CPO＋运维侧 COO·J6 §四 4.1–4.3）**：派发确认 ≤5s（J3 T12）、BOD 规范表述回复 ≤30s（J7④ E2）、令落常驻 ≤60s（J7④ E3）；原生投递成功率 N ≥99%（回退线 <97%）、回执闭环率 C ≥98%/10 分钟（回退线 <95%）、丢信 L=0（≥1 即回退）、回执 P95 ≤5 分钟、Y 形进展到达率 E ≥99%（拉取周期+60s 内）、回退完成 ≤1 个 cron 拍——**本项转为已闭·移出候件**
 8. r-hy dsh 实际模型档位
 9. OS 最终方案确认稿 v1.0 原稿正身（A2 状态集逐字对表）
 10. 每单 token 消耗读数
+11. （J6 C-6）dev 侧信箱读者调度现状
+12. （J6 C-7）sg 影子 8710 是否把 urge 信转发出去（决定现役催办是否丢失）
+13. （J6 C-8）notify forwarded 309 / pending 51 存量的处置口径
 
 ---
 
@@ -166,7 +169,7 @@ F4 同 msg_id 异内容不报冲突｜F5 mlc- 文档/代码不一致（路由面
 | 席 | 分卷 | 联署 |
 |---|---|---|
 | CTO 小狄（m-duty-cto） | J1 | 分卷签（2104cd201·落卷 15:59:05）；**本汇总联署确认**（核读 e052f5f70 全文·勘误两处+门禁补案已采） |
-| COO 小营（m-duty-coo） | J2 | 分卷签（6a39f618f·落卷 15:55）；本汇总候确认 |
+| COO 小营（m-duty-coo） | J2 | 分卷签（6a39f618f·落卷 15:55）；**本汇总联署确认**（条目映射逐条到位·补注 a/b/c 已采） |
 | CPO 小乔（m-duty-cpo） | J3 | 分卷签（落卷 15:56:23·随 0161974e0 入库）；**本汇总联署确认**（16:04:12·条目映射逐条核对到位·注记三条已采） |
 | COS（m-duty-cos） | J4 | 汇总签 |
 
