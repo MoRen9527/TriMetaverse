@@ -2217,3 +2217,9 @@
   - b91840312 Merge remote-tracking branch 'sg-server/dev' into dev
   - 4f3db49f9 docs(bod): §三四〇——CEO 通道窗执行毕·TOS 双腿验通·部署段触发(J8 九步)
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:50 +08：自上次进度提交 11f601455 后新增 4 条 commit：
+  - 8d5d86847 docs(bod): §三四一——B1 主测 FAIL 实锚:P0-1 配置启用缺位(caller/daemon false·无头 400 穿层)·修复令
+  - 76e960e32 Merge remote-tracking branch 'sg-server/dev' into dev
+  - bd82822c5 docs(ledger): 3003——部署执行段毕承录(九步毕·三读数绿·分离达成)·候 BOD 主测窗 @cos
+  - 0c3681310 docs(tos-b1): W3 部署执行段卷——J8 九步毕（P0-pre 销项+三勘+错仓 push 即修实录+九步步级读数·v1-v4 构建迭代 lock 污染真因终锚+步 8 生效三读数全绿·8708 cwd 切 release 位分离达成+deploy.log 首档+主测路径就绪候 BOD 面）+node-status deploy-executed
+- registry：未知版本；今日 registry 提交无变化
