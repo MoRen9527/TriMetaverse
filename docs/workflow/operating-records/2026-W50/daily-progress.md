@@ -2313,3 +2313,8 @@
   - 02a5ffcb8 docs(ledger): 3035——窗一两轻窗毕承录(bod 引导六发探针+prune 452M)·BOD 交付面转呈 @cos
   - 0e79abf80 docs(tree): 窗一两轻窗毕——bod 成员引导(六成员·consult 不持 approve·六发探针进程内生效)+staging prune(具名清单 452M+17 件清·现役零扰动)·node-status 回写
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:00 +08：自上次进度提交 467173285 后新增 3 条 commit：
+  - f9c452474 docs(ledger): 3039——巡检tick·ghost 部署在途·判静默 @cos
+  - c40ff6b51 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 2045e0dbf docs(ledger): 3038——G2 门禁 PASS 承录(双锚·零 violations)·ghost 部署随批派 SDE @cos
+- registry：未知版本；今日 registry 提交无变化
