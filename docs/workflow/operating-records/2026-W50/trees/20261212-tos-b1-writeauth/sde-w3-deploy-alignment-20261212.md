@@ -75,4 +75,56 @@
 - **一条新发现前置**：TOS 程序化通道零实锚（§三 P0-pre）——部署执行段开工前置项·候人工窗置备
 - **部署执行段**=候 W1 毕+W2 门禁绿+P0 通道置备毕·照 J8 九步执行（§三三五候态已解除·无需另候令）
 
+## §八 · 附录·TOS 通道置备登记侧材料（BOD §三三六转令·CEO 人工窗直取形·2026-12-12）
+
+### 登记侧结论（SDE 裁量）
+
+**双备形**（CEO 窗一次登记两侧零返工）：
+
+- **主通道=sg→TOS**（M 面运维统一入口——sg 7×24 duty 值班面先例+TriMMC phase-2 迁移评估/施工窗同通道复用+TOS 面经 BOD 派 sg 面执行先例形）
+- **备通道=本机→TOS**（B1 部署执行直达——dev 面 TriMLC 域施工位·零 sg 中转）
+
+### 公钥材料（两把·已产/现役）
+
+**主·sg fleet tos-deploy-ed25519**（12-12 新产·专用 key 面语义照 r-sync 先例）：
+
+- 路径：`/home/fleet/.ssh/tos-deploy-ed25519.pub`（私钥同目录同名无 .pub·0600）
+- 公钥全文：`ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBvfYFd12AIlCv3+tE4+GrRQvYOMNlKV7/kIdRDMJuys sg-fleet-tos-deploy-20261212`
+- 指纹：`SHA256:qSxC60vgaTrbaouz0Pqia158z/pUXE+v0RCx1t6JwZY sg-fleet-tos-deploy-20261212 (ED25519)`
+
+**备·本机 jedih id_ed25519**（现役在档零新产）：
+
+- 路径：`C:\Users\jedih\.ssh\id_ed25519.pub`
+- 公钥全文：`ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILCZzAxhZOqxtCismihw3p9OyUc04LPJEvSTGVva6GWI`
+- 指纹：`SHA256:rruZQZ/gv/zCMnFeun5tks65KRUijA2JK2RDvYwfK7U (ED25519)`
+
+### CEO 人工窗命令形（两案直取）
+
+**案 1·ssh-copy-id 形**（CEO 持 TOS fleet 密码·交互一次）：
+
+```
+# 主（登录 sg 后执行）：
+sudo -u fleet ssh-copy-id -i /home/fleet/.ssh/tos-deploy-ed25519.pub fleet@39.108.232.105
+# 备（本机 PowerShell 执行）：
+ssh-copy-id -i $env:USERPROFILE\.ssh\id_ed25519.pub fleet@39.108.232.105
+```
+
+**案 2·manual append 形**（荐·TOS console/已有通道零密码交互·一次两把全登记）：
+
+```
+# TOS 侧以 root 或 fleet 执行：
+install -d -m 700 -o fleet -g fleet /home/fleet/.ssh
+printf '%s\n' 'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBvfYFd12AIlCv3+tE4+GrRQvYOMNlKV7/kIdRDMJuys sg-fleet-tos-deploy-20261212' 'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILCZzAxhZOqxtCismihw3p9OyUc04LPJEvSTGVva6GWI' >> /home/fleet/.ssh/authorized_keys
+chmod 600 /home/fleet/.ssh/authorized_keys
+```
+
+### 登记后验证（席面接手·非 CEO 面）
+
+1. sg→TOS：`sudo -u fleet ssh -o BatchMode=yes fleet@39.108.232.105 hostname`（应答 TOS hostname=通）
+2. 本机→TOS：`ssh -o BatchMode=yes fleet@39.108.232.105 hostname`（同）
+3. ssh config 登记（席面续）：本机+sg 两侧 `Host tos`（HostName 39.108.232.105·User fleet·IdentityFile 各自 key）
+4. 验证毕=部署顺序预表 §三 P0-pre 销项→P0-1/P0-2/P0-3 三勘续（§三 表）
+
+——附录落款：SDE（m-sde）·材料现查 2026-12-12 17:56:40 +0800（key 产发+指纹现取原值）
+
 —— 小布（SDE·m-sde·W3）·现时刻锚 2026-12-12T09:51:52Z（粘贴原值）·卷面时戳=commit 时戳
