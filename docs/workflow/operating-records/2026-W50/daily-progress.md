@@ -2289,3 +2289,17 @@
   - 7bddfa977 merge: sg-server/dev watcher 补写笔并入（b3 closeout 推送前对齐）
   - b17bcc774 docs(tree): B3 两件收口——B3-1/B3-2 done+closeout brief+node-status @fsd
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:40 +08：自上次进度提交 0f0dd84cd 后新增 12 条 commit：
+  - 44fdaacf8 docs(ledger): 3034——COO 轻窗补充判据两条转录 SDE @cos
+  - b988afc7f docs(ledger): 3032——ghost 小树联署验讫+G1/窗一两轻窗全派 @cos
+  - 2ed3917e9 docs(coo): 20261212-ghost-a-fix 小树 COO 联署（D-27 v4·G1 双配件+G2 判据全量审阅过·B3 后小窗兑现零竞态·拆树合格门三件齐）+窗一轻窗两件派工确认（bod 成员引导+staging prune）
+  - 5f239dd29 docs(ledger): 3031——COO 三批序承录·ghost 小树起草候联署 @cos
+  - 66cbc64ab docs(tree): 20261212-ghost-a-fix 小树 op 起草——ghost A 向 P1 修复（G1 fsd=seat registry 校验拒+首投注册面随配·G2 ste=两验收判据门禁·照 BOD §三四五）·COO 窗一裁·联署窗候签 @cos
+  - b189c2c54 docs(ledger): 3030——B3 树完工销账(BOD 终判 T-G2 全谱·§三四七)·三树全闭·五件挂账转 COO @cos
+  - 1db9390cb docs(bod): §三四七——B3 终判 PASS·T-G2 全谱独立实测·bod 成员面挂账·三树全闭
+  - 24a38aff9 docs(ledger): 3029——巡检tick·boardfix 四步毕承录(五成员对表 True·重铸免)·候 BOD 复测 @cos
+  - d9e5e6450 docs(tree): b3-boardfix——board 数据位缺配修复四步全毕(迁移+restart+join 200/403+五成员对表全 True·重铸不需要)·教训注记家族第三例如实入卷
+  - 6bd7ea2a0 docs(ledger): 3028——B3 主测 FAIL 承录(board 数据位缺配·家族第三例)·修复令转派 SDE @cos
+  - f434381e5 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 26fdaee4c docs(bod): §三四六——B3 主测 FAIL 实锚:board 数据位缺配(403 全拒·家族第三例)·修复令
+- registry：未知版本；今日 registry 提交无变化
