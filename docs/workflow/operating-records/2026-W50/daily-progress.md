@@ -2396,3 +2396,10 @@
   - c4a4ab2f8 docs(ledger): 3068——巡检tick·勘障在办判静默 @cos
   - …另有 6 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @05:10 +08：自上次进度提交 31be38a44 后新增 5 条 commit：
+  - 004eeda50 docs(ledger): 3080——BOD b 形接力授权承录·B4-deploy-takeover 调度三发 @cos
+  - 0a950d4ed docs(ledger): 3079——三询勘验承录(真在干非死·打转嫌疑)·a/b 候裁 @cos
+  - 1b182691f merge: sg-server/dev 并入（值席面在途笔优先承·巡检补写在途并链）
+  - 553268823 docs(ledger): 3078——巡检tick·长 turn 2h+·接管判读注候裁 @cos
+  - 226f37fb6 docs(ledger): 3077——CTO 401 终裁承录(轮换协调一窗四步·撤 A 形·TOS EF 零改 401 自解) @cos
+- registry：未知版本；今日 registry 提交无变化
