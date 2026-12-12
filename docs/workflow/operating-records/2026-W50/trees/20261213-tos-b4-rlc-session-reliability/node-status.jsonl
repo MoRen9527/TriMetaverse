@@ -5,3 +5,4 @@
 {"item":"BN2","seat":"m-fsd","status":"dispatched","ts":"2026-12-12T16:59:40Z","note":"同信并行派工"}
 {"item":"BN1","seat":"m-fsd","status":"done","ts":"2026-12-12T17:30:04Z","note":"TriRLC 01a38ad（sg 腿对表 ✓·worktree 施工主检출他席在途笔零触碰）——①sessionId 落盘续档 T-01 ②单飞闸 seat_busy T-02 双层形 ③waiter 绑定本轮 T-03 广播退役 ④超时 interrupt→5s 宽限→kill T-04·白盒 7/7 三连稳·全量 740 案零新增 fail（4 既有 dedup 族 HEAD 独立归因）"}
 {"item":"BN2","seat":"m-fsd","status":"done","ts":"2026-12-12T17:30:04Z","note":"TC d3b18d2（sg 腿对表 ✓·GitHub 腿候网窗）——TIMEOUT_LADDER 单源 cli240<daemon270<executor285<tos300 示例形候 CTO 定形+env 覆盖口·executor 接线 285/270（原 300/300 竞态边退役）·白盒 4/4·os 快照 65/66 余 1=M1 环境形既有·TriRLC 侧两层值部署段随批候办在 brief"}
+{"item":"BN3","seat":"m-ste","status":"dispatched","ts":"2026-12-12T17:33:37Z","note":"BN1/2 毕解锁·COS 派工（msg 6150cc57·双仓 T-01..T-04+T-10+快照照族形·落箱回查照正形）"}

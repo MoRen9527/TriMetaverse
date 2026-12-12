@@ -21,9 +21,9 @@
       "verify": "代码落仓 commit 锚+四件白盒断言（T-01 崩溃重启 sessionId 不变/T-02 并发 seat_busy/T-03 waiter 绑本轮/T-04 超时 interrupt→kill）",
       "rollback": "代码 revert（零不可逆）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "COO 联署毕（68004c208·00:58:25+0800）即派工令·COS 派工一信两件（msg 8dbef258）·落箱回查 fsd busy 在链证",
-      "status_updated_at": "2026-12-12T16:59:40Z"
+      "status": "done",
+      "status_evidence": "fsd 四件毕三锚（TriRLC 01a38ad+TMV b93a2742a brief+node-status）：seat-sessions.ts 落盘续档+seat_busy 双层形+busyTurn 单 waiter 串轮结构性消除+interrupt→kill 梯（CLI abort→5s 宽限→kill）·白盒 7/7 三连稳+TriRLC 全量 740 案零新增 fail（4 既有 dedup 族独立归因）·worktree 施工主检出在途笔零触碰·COS 验锚 ✓",
+      "status_updated_at": "2026-12-12T17:33:37Z"
     },
     {
       "id": "BN2",
@@ -33,9 +33,9 @@
       "verify": "代码落仓 commit 锚+超时梯白盒（递减序列+内层完成外层不中止）",
       "rollback": "代码 revert（零不可逆）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "COO 联署毕（68004c208·00:58:25+0800）即派工令·COS 派工一信两件（msg 8dbef258）·落箱回查 fsd busy 在链证",
-      "status_updated_at": "2026-12-12T16:59:40Z"
+      "status": "done",
+      "status_evidence": "fsd 毕（TC d3b18d2）：TIMEOUT_LADDER 单源 cli240<daemon270<executor285<tos300（示例形·值面候 CTO 定形）+env 覆盖四键+原 300/300 同值竞态边（T-10 违形）退役·白盒 4/4+TC 快照 65/66 余 1 环境形·COS 验锚 ✓",
+      "status_updated_at": "2026-12-12T17:33:37Z"
     },
     {
       "id": "BN3",
@@ -48,9 +48,9 @@
         "BN1",
         "BN2"
       ],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-13T00:58:00Z"
+      "status": "dispatched",
+      "status_evidence": "BN1/2 毕解锁·COS 派工 m-ste（msg 6150cc57）",
+      "status_updated_at": "2026-12-12T17:33:37Z"
     }
   ],
   "deploy_note": "部署段=BN3 绿后照 J8 管线形复用（TOS 侧随批）+TriRLC daemon 8711 重启形（keeper 正形化在役照·重启窗纪律：优雅停/pid 对表/值面探针）——主测候 BOD 窗（T-01..T-04+T-10 真跑面）",
