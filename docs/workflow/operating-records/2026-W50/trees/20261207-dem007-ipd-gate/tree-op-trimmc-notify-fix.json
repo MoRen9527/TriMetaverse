@@ -1,0 +1,70 @@
+{
+  "tree_id": "20261210-trimmc-notify-fix",
+  "parent_charter": "TriMMC notify「accepted≠落箱」修复（CTO 技术裁决 f4dd9bed2·根因=TRIMC_NOTIFY_DUTY_SEATS env 单席未随 roster 扩·投递装配面丢信·pending 51 条）——修腿三序（CTO 定·今夜窗）+修 C 顺手窗",
+  "week": "2026-W50",
+  "face": "sg（TriMMC 8712 daemon 面·SDE 面）",
+  "dispatch_channel": "本地 COS→m-duty-sde（sg 值席组·tmux/notify+唤醒照新例）",
+  "items": [
+    {
+      "id": "MN1",
+      "title": "死信层归档（B1）·**补丁形 A 重做**：原形（daemon 运行中归档）已回滚验收不通过（死信复活实锚=51 复活+archive 产物不存在+outbox mtime 持续写回 9.2MB 全量形·daemon 运行中持全量内存态任一写回即覆盖归档〔共享 JSON 账本同窗双写竞态〕·CTO 验收卷 e80dfc28b）——**与 MN2 并窗四步连锁**：①POST /shutdown（写停窗开）②归档死信层（load→filter→dump·停写窗内零竞态·活信层留 sde/cfo+近期信·**归档后冷启前断言 pending=活信层数**防再竞态）",
+      "target": "TriMMC outbox pending 层归档（sg·停写窗内）",
+      "owner_seat": "m-duty-sde",
+      "verify": "停写窗内归档读数+归档后冷启前断言 pending=活信层数（防再竞态硬项）+解析形断言（json.load roundtrip 过）+归档件可溯（message_id 清单在）",
+      "rollback": "归档件回灌（旧态还原）",
+      "depends": [],
+      "status": "in_progress",
+      "status_evidence": "原形执行已回滚验收不通过（CTO 验收卷 e80dfc28b·51 复活实锚）·补丁形 A 与 MN2 并窗重做（一窗五动作·今夜窗照旧候选）",
+      "status_updated_at": "2026-12-10T19:30:57+0800"
+    },
+    {
+      "id": "MN2",
+      "title": "env 扩 14 席全谱+8712 daemon 冷启——**补丁形 A 与 MN1 并窗（一窗五动作·四合一窗）**：③env 扩 14 席（TRIMC_NOTIFY_DUTY_SEATS 全谱）④冷启→探针三断言——四合一窗=roster/CA-02 补门/投递腿/死信归档（原三合一扩容）·照 TriMLC 勘修窗重启链纪律（watchdog Disable→/shutdown→port FREE→schtasks 冷启→pid/CIM 对表→Enable）·DELETE 端点不在役已实锚（不新增）",
+      "target": "TriMMC 8712 daemon env 装配面（TRIMC_NOTIFY_DUTY_SEATS 14 席）",
+      "owner_seat": "m-duty-sde",
+      "verify": "env 现读=14 席全谱（daemon 活体 environ 断言·非配置文件面）+重启链纪律全形（pid/CIM 对表+watchdog Enable）+完工判据=进程内生效验证（env 活体现读非 healthz）",
+      "rollback": "env 回单席+daemon 复原（回滚形在册）",
+      "depends": ["MN1"],
+      "status": "in_progress",
+      "status_evidence": "补丁形 A 与 MN1 并窗重做（一窗五动作·今夜窗照旧候选·四合一窗原三合一扩容）",
+      "status_updated_at": "2026-12-10T19:30:57+0800"
+    },
+    {
+      "id": "MN3",
+      "title": "探针三断言验收（CTO 新判据·三齐方闭）：①status 三态走完 delivered ②mailbox 落箱 read=False ③watcher 唤醒实证——端到端三断言替代单点寻址断言（裁决卷勘误承）",
+      "target": "端到端探针读数卷（CTO 验收位）",
+      "owner_seat": "m-duty-sde（执行）+m-cto（验收位）",
+      "verify": "三断言全齐（三态走完∧落箱 read=False∧watcher 唤醒实证）——三齐方闭·CTO 验收签",
+      "rollback": "N/A（验收面）",
+      "depends": ["MN2"],
+      "status": "pending",
+      "status_evidence": "候 MN2 收卷（依赖即门槛）",
+      "status_updated_at": "2026-12-10T18:27:08+0800"
+    },
+    {
+      "id": "MN4",
+      "title": "修 C（bod forwarded 307 urgent 弹显单会话错位）=顺手窗非阻塞（MN2 重启窗内顺手·零阻塞面）",
+      "target": "bod forwarded urgent 弹显路由（顺手修）",
+      "owner_seat": "m-duty-sde（顺手窗）",
+      "verify": "修 C 读数（错位消）+非阻塞注记（候窗顺手·不阻 MN1-MN3 链）",
+      "rollback": "注记回退",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "候窗顺手（MN2 窗内·非阻塞）",
+      "status_updated_at": "2026-12-10T18:27:08+0800"
+    }
+  ],
+  "owner_seat": "m-duty-sde（MN1-MN3 主执行+MN4 顺手）/ m-cto（MN3 验收位）",
+  "executor_domain": "sg 面（TriMMC 8712 daemon 面·SDE 面）·今夜窗（CTO 定）",
+  "deps": "MN1→MN2（死信先归档防 env 扩轰炸）→MN3（端到端三断言验收）；MN4 独立顺手（MN2 窗内·非阻塞）；边界=影响面仅 outbox pending 51 条（TriMLC 8713 E1 系不受影响）·施工读数候 CTO 验收位",
+  "sla": "不排窗（今夜窗 CTO 定·依赖即门槛）·每件收卷 node-status 即更",
+  "dispensed_items": [],
+  "created_by": "m-coo（D-27 拆树·TriMMC notify 修复·COS 路由承接）",
+  "created_at": "2026-12-10T18:27:08+0800（date 现查原值）",
+  "authorization": {
+    "cos_by": "COS（修复派工路由·CTO 裁毕 f4dd9bed2）",
+    "coo_countersign": "COO·已签·本树即修复派工令（D-27 v4·COS+COO 联署）",
+    "authorized_at": "2026-12-10T18:27:08+0800（date 现查原值·写前现查）",
+    "order_ref": "CTO 技术裁决卷 f4dd9bed2（根因定谳三层链+修腿三序+探针三断言新判据）·台账 2851"
+  }
+}

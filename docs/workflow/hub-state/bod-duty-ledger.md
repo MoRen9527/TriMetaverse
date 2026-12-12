@@ -2307,3 +2307,149 @@
 - **EnPHP 族第二件现形**：`app/api/controller/Controller.php`（「时代创享技术支持」头注·API 基类·参照/活实例同 hash 在役）——候 TriOPC 后续重写工程件（控制器逻辑厚于中间件）。
 - **扫描盲区勘正（假读数家族新实锚）**：grep `-I` 跳二进制把混编码文件整类跳过（AllowCrossDomain 本尊都假阴性）——**加密/混编码文件扫描禁用 -I·必须字节级**；红队对策新增 EnPHP 族检测特征（头注释+Unicode 标识符+混编码）。
 - 静音窗 14:00-18:00 生效中·复工链 14:42 起。
+
+### 三一七 · 十八点复工拍执行=十五派令达+DB schema 导出收口（2026-12-10 18:0x @bod·CEO 令）
+
+- **十五派复工令** ntf-mxhe27s680nbrj 真达入箱 18:02——COS 已执行（台账2815：十二席广播+四件开工判定 dispatched+BOD schema 导出承录）并续出活（bare dev 顶 3dd78d5f0 CFO 双轨结算）。
+- **DB schema 导出**（CEO 令「18点复工后接着把DB schema导出做了」）：newdigital（q SaaS 库）**227 表 / 306,766B 全量 schema**（mysqldump --no-data --routines --triggers --single-transaction·服务端凭据变量内解析+MYSQL_PWD 注入零打印）——**TriOPC 🟡「DB Schema 缺失」解除**（参照 15 行测试 SQL → 真实全量·TriOPC code-state 更新候 TriOPC 席位）。附卷=007 树 db-schema-export-20261210.md（6f14baa43·bare dev 已含）；本机 evidence/db-schema/ 两端双对表验（306766B/227 表一致）。支付族表现形直接喂四件资料任务②（yoshop_wechat 13/zfb 10/ali 9/alipay 3/wxapp 3/wxa 1）。
+- **gw 站未导**：fastadmin 凭据三层全败（database.php 默认值/面板 config.mysql_root/面板 databases 表——面板存值≠实际值疑人工改密）→如实记「gw 真实 DB 凭据面板外」·gw 系受入侵破坏面不阻主线·候部署文档任务①面板现场重取。
+- **自报违规（值面禁打印路径）**：q 站 .env 为单行文件，备料轮 grep 按行输出把 PASSWORD 值打进 transcript——教训=单行混排文件禁按行 grep（须先插行再取值·脚本已修）；该凭据本在事件轮换清单·**升级为强制轮换**。
+- **险情自报（并行窗提交互踩家族）**：bare 推送初误用 `pull --rebase origin wt/board` 错形（dev 17417 笔全量重放·56 笔处挂半程）——立即 `--abort` 复位零损（wt/board 两拒推零推送·他人件零扰动）；正形=dev→bare/dev 纯快进（"Everything up-to-date" 即 6f14baa43 已在 bare）。
+- **复工执行单全闭**：监视双静音自然到期（chain-watch 停工窗守+watcher quiet-window 过 18:00 自失效）·常规监控节奏恢复·停工窗全程遵守态四拍核对全绿（12 席 idle/树静/cron 正常/零施工笔）。
+
+### 三一八 · 复工拍全闭=watcher v6 busy-guard 修+root 属主污染事件自报+十五派补发（2026-12-10 18:2x @bod）
+
+- **复工拍链全通**：十五派 ntf-mxhe27s680nbrj 真达（COS 承录·原信 ③0 后截断）→ 补发信 ntf-mxhem6th6hvh86（③④⑤+三项附告）**落箱且送达**（read=True·woken=1 实锚）；§三一七（94ed0a14c）随 cos 链（4668a181 顶）dev 推进。
+- **watcher v6 busy-guard 修毕**（BOD 值班位亲修·cos 候裁项裁定）：Enter 吞噬复发根因=busy 席（esc to interrupt 在挂）typed 文本被吞/排队→提交验证恒败→每分钟 FAIL 打转；v6=wake 前探 busy，忙席 DEFER 留箱下拍重试（信不过期）·idle 才敲+验（md5 e95900f5·v5 备份留 .bak-*）·实拍零 FAIL。在役行为变更已呈报（通道=BOD 机制·CEO 授权面内）。
+- **root 属主污染事件（自报）**：BOD 18:07 在 sg workspace 用 sudo bash 跑 git commit+错形 rebase（dev 17417 笔全量重放·56 笔处 --abort 复位零损）→ .git 401 件+树目录 232 件 root 属主→fleet 写面被堵（cos 两连拒+materials 树 root 化同源）；已全部 chown 归还 fleet（post 0/0 实锚）·bare 本就干净。**纪律违犯一轮：root git 操作后必清点归还属主——正形=sg git 操作一律 sudo -u fleet 身份跑，禁裸 sudo**。〔勘正 18:2x COS 复验：我面 0/0=子集清点（.git+树目录）——rebase --abort 全域重写另有 5080 件 root 残留在余（agents/scripts/W39-W50 树卷等），COS 机械延伸补清→全域双零+写面终验过；**判据补全=清点必 `find . -user root` 全域而非目录子集（reset/rebase 重写面是全域的·子集清点必漏）**·COS 台账 2851〕
+- **值面违规（承 §三一七 自报归档）**：q 站 .env 单行文件 grep 整行输出致 PASSWORD 进 transcript——单行混排文件禁按行 grep（先插行再取值）·DB 凭据轮换升级强制。
+- **sde/cfo 两信 accepted-未落箱**（ntf-mxhe7142u689y5/ntf-mxhe71a0z6vo9f 信箱查无）：TriMMC notify API 异常·先者生效线（duty-cos 复工拍直派）下零实质损失·候 TriMMC owner 查（cos 路由）。
+- **错形 rebase 教训**：pull --rebase 前必先 rev-list 双向计数——本地独 1 笔/远端独 3 笔=小分歧 rebase 单笔正形；divergence 千级（dev vs wt/board 19053）=全树重放危形禁 pull --rebase·merge 或 abort。
+
+### 三一九 · DB 凭据轮换毕=三组全换+险情四段自报（2026-12-10 20:1x @bod·CEO 令「现在就做掉」）
+
+- **轮换完成**：newdigital（transcript 暴露强制项）/fastadmin/mysql root 三组凭据全部换新（MySQL 5.6.50·my.cnf init-file+systemctl restart 两跳法·UPDATE mysql.user+FLUSH PRIVILEGES）——TCP 验证三新值全 OK+旧 newdigital 值拒认 ✓；q `.env`/gw `database.php`/面板 sqlite mysql_root 三处配置同步毕；**新值唯一落点=服务器 /root/.mysql-credentials-20261210（600 root·值零出机零 transcript）**；gw DB 连接顺带修复（原 fastadmin 凭据失联→新值+配置同步=通）；q SaaS 200/gw 200。
+- **服务中断如实报**：20:00-20:11 累计 MySQL 停机约 3-4 分钟（四段碎片：skip-grant 竞态窗/init-file 手拉自毙窗/错 unit 名未拉起窗/两跳重启）——q 首页全程 200（缓存面）·动态页有闪断窗。
+- **险情四段自报**：①**探针函数恒真返回**（函数体 `unset` 收尾吞掉 mysql 退出码→probe 恒成功=假绿——假读数家族新变体：断言函数返回值≠断言目标·正形=显式 return mysql 真值）；②**SQL 语法错误回显把新密码打进 transcript**（5.6 无 ALTER USER→1064 回显整语句——值面泄露形态·值已死无实害·教训=密码进 SQL 先验语法/错误路径不带值）；③版本解析抓错列（`mysql -V` 第 3 列=客户端库版本 14.14 非 server 5.6）；④**LSB unit 名陷阱**（systemctl mysql=sysv-generator 别名·ExecStop 异步完成→ping 探到垂死 daemon=假 ready；真身=mysqld.service·stop 后必须 ps+ping 双确认死透）。
+- **方法沉淀**：BT/LSB 机器改密正形=**my.cnf `init-file`（放 mysql 用户可读路径如 /tmp·datadir=/www/server/data 非 /var/lib/mysql）+`systemctl restart mysqld` 两跳**——init-file 在接受连接前执行=零裸奔窗；skip-grant 手拉形弃用（socket 竞态+authless 1045 反常埋坑·未解不再追）。
+- 未轮换面（出 DB 范围·候owner）：宝塔 admin 密码/Redis/云与支付 API 凭据——轮换清单仍在事件后续项内。
+
+### 三二〇 · 39 机三单执行=宝塔卸载+PHP2Shell 缓解层+root 密码登录退役（2026-12-10 20:5x @bod·CEO 三单）
+
+- **宝塔卸载毕**：panel 代码树+init/systemd 项+Bt-Panel 进程全除（20900 关闭；888 phpmyadmin 改 127.0.0.1 监听·外网不可达实锚）·环境保留（nginx/php/mysql/wwwroot）；panel 数据备份=/root/bt-backup-20261210（sqlite+vhost+cert+LE 账号材料·700）。
+- **险情自报两件**：①8 条 BT cron 一刀切误伤——**6 条=q SaaS 业务定时任务**（timingtask 四族）已从 sqlite 备份恢复重建（*/1 三条+聚合码2 7 秒循环 shell+9:00 两条·备份正形显威）；②panel vhost/cert=nginx include 活路径，整删后幸未真 reload——已还原 vhost 子树（配置+证书+LE 账号）再 restart。
+- **nginx restart 竞口×2**（graceful worker 占口→start 失败·q/gw 黑窗累计约 1 分钟）——**两段式正形=stop 验死（ps+ports 双确认）→start；此机单发 systemctl restart 不可靠**。
+- **PHP2Shell（CVE-2026-109618/109619·PHP 官方 10-21 紧急披露·现查实锚禁凭记忆）**：PHP 5.4 起全受累（我方 7.3.31 在面）·在野利用（CISA KEV）·官方修复版仅 8.2.35/8.3.36/8.4.27/8.5.12·≤8.1 无发布修复（PHP 团队仅源码回迁 7.4/8.0/8.1·7.3 无）·**官方明说无配置级完全缓解**。已落缓解层=nginx client_body/header_timeout 10s+per-IP 30r/s limit_req（php2shield 独立区·避 BT 原生 perip 区撞名）——削减触发面非根治；原有 disable_functions 强配+expose_php Off+terminate 100s 面良好。**根治三路线候 CEO 裁**：A=源码编译 7.4 回迁版换 fpm（兼容面近·真修）｜B=升级 8.2.35+（全修·TP5 老码兼容风险高）｜C=按案卷 §三.5 重装窗到点处置（对照价值已由四件资料+DB schema+配置快照承载·重装后以修复版 PHP 部署或彻底去 PHP）。
+- **root 密码登录退役毕**：root ed25519 专钥装讫（本机私钥不出机·star-city-root 别名 BatchMode 登录实锚）+sshd 硬化=PermitRootLogin prohibit-password+PasswordAuthentication no+ChallengeResponse no——reload 后密码法被服务器整体拒（offer 仅 publickey 族实锚）·root/fleet 双钥登录正常·sshd_config 备份在案·Aliyun 控制台 VNC=密钥丢失兜底不动。
+- **证书现状如实报**：q 证书 2025-06-24 过期·gw 2025-09-22 过期——**早于本案已过期·LE 续签链原本就断**（panel acme 死路非我刀伤）；certbot/acme.sh 迁移候决（账号材料在备份）。
+- 残留暴露面（候安全组/复检）：3306 公网（已记）·21 pure-ftpd·111 rpcbind。
+
+### 三二一 · A 路线执行毕=PHP 7.4 官方回迁版编译换装·PHP2Shell 真修（2026-12-10 21:0x @bod·CEO 裁 A）
+
+- **结论**：q/gw 双站已切换至 **PHP 7.4.33+官方 minimal 回迁补丁** 编译版（/www/server/php/74·fpm socket /tmp/php-cgi-74.sock）——php2shell-check v1.3.0 二进制级判定 **[OK: PATCHED]**（分配器修复指纹实锚+upload_progress disabled）·CVE-2026-109618/109619/115560 主向量闭合；11 月波四洞（126714/129496/128064/129289）补丁源码级已打（0 rej·checkerv1.3 未覆盖其二进制判定=候上游）。q 200/gw 200/fpm 日志 clean/池级+webroot 级 upload_progress 覆盖双检=零。
+- **供应链三重门**：patch=官方 minimal 路线（PHP 组亲批 7.4/8.0/8.1 分支·README 对表）·内容审读（touchset=rfc1867/session/zend_alloc/SAPI 族·与 CVE 面吻合）·hash 记录（php-7.4-minimal 5fe57ca6ee96d59b·四 cve 件+tarball 5a2337996f07c8a0 全录·/root/php74-build/patch-hashes.txt）；验证器=CI-backed php2shell-check（基线对照：7.3 旧二进制=ACTION REQUIRED·74=PATCHED）。
+- **回迁不在公开分支实锚**：GitHub php-src PHP-7.4 公开分支顶冻结 2022-10（sg clone 实锚）——官方回迁以 patch 形发布·经社区仓 Anton-Barinov/php2shell-patches 取得（官方件镜像·三源证：Sansec/Datadog/RHEL8-Snyk 发行版同 CVE 实锚）。
+- **通道沉淀**：①CEO 指路「借 M-SG 拉再转」生效——sg GitHub 连通性优（git clone 通）·39 raw.githubusercontent/museum.php.net 直连亦通（jsdelivr CDN=raw 间歇 TCP reset 的备用道）②CentOS7 curl 7.29 无 --retry-all-errors（参数代差坑）③PHP 7.3→7.4 编译参数代际翻译（--with-gd→--enable-gd·freetype/jpeg/webp 新式·mbregex 强制系统 libonig·libxml-dir 弃用仅警告）④BT 共享扩展分建面：zip/mcrypt 候建（ini 注释态·运行日志裁决）·redis pecl 补建毕（redis-5.3.7·phpize 形）。
+- **回滚位**：fpm 73 全程未停（socket /tmp/php-cgi-73.sock·本地不外暴）——回滚=两行 sed（enable-php-74→73）+nginx 两段式 restart；zip/mcrypt 若 SaaS 需要则 pecl 补建后恢复 ini 行。
+- **换装前值守**：nginx 两段式 restart（stop 验死→start·§三二〇 正形复用）·vhost/ini 全备份（/root/php74-build/*.bak）。
+
+### 三二二 · 窗 1 执行毕=SaaS→sg 迁建全绿·候 DNS 与窗 2（2026-12-10 22:4x @bod·CEO 序 N6 毕后即启）
+
+- **N6 终门绿前置确认**（m-cos 22:03 转呈：三锚全过·SDK 0.3.337 锁版·判读卷 b7bcd996e）→ 十六派序触发窗 1。
+- **栈**：Anolis8 dnf 全家（nginx 1.24/mysql 8.0.46/redis 6.2/**发行版 php 7.4.33-9.0.1.al8=内置官方回迁·php2shell-check 判 [OK: PATCHED]·零编译线成立**）+phpredis 5.3.7 pecl 补建+opcache。
+- **数据**：代码 rsync 342M（q 256M+gw 86M）·DB 落盘压缩 dump 263KB gz（md5 f397afe3 双端对表·"Dump completed" 标记+251 表+75 INSERT 完整性验）→ **ROW_FORMAT=COMPACT→DYNAMIC 全量改写**（MySQL8 默认行格式坑）→ 导入 **newdigital 227 表/9.1MB+fastadmin 24 表/0.7MB**（与 39 侧 information_schema 逐项对表）。
+- **配置**：vhost 双件适配（cert→/etc/nginx/ssl·snippet→/etc/nginx/snippets/·well-known/rewrite/logs 路径族逐一补齐）·php-fpm www pool·q .env 凭据重写（DATABASE 新值+REDIS 节）·gw database.php hex 改写。
+- **冒烟**：q 200+gw 200+三条业务任务路由全绿（MessageNotification 取号+活动双段全周期/ad_revenue/qrcodetask）——**DB+redis+PHP 全链在 sg 真通**。
+- **迁移适配三件（39 对照侧未动）**：①redis 免密+127.0.0.1 绑定（应用形态适配）②**phpredis 构造器 'password' 键≠合法键（正形='auth'）——13 文件 auth 键正修**（39 侧该路径 2023 年起静默失败实锚=runtime 日志死线）③queue/cache/WechatRequest 族硬编码旧密码清点改写。
+- **自报**：清 redis 密码脚本全局正则误伤 DATABASE 密码（§值面+幂等纪律——节定位必须先行·已定点修复+双节状态断言入验）；流式 dump 被间歇网掐断（1.4MB 假完成）→改落盘+hash 形；rsync -e 参数误含 host；CentOS7 curl 老参数代差。
+- **通道**：临时桥接钥（sg→39 直拉）用毕即拆（39 侧 0 残留实锚）；39 /tmp dump 清理。
+- **候办**：DNS 切换（owner 面·切前 39 仍服务公网 DNS=对照位不动·切后业务 cron 移植 sg）·窗 2（39 wipe→Anolis+OS/dsh·候 CEO 控制台配合）——**SaaS 验证可用门已过（本条全绿即验证形）·39 重装窗解锁候 CEO**。
+
+### 三二三 · 功能对等三层实测+登录流真差异一例修复（2026-12-10 23:4x @bod·CEO 问「测试了么」触发）
+
+- **三层对等记分卡（39 原机 vs sg 迁机双打）**：①文件层 17782/17782 全在·17765 同哈希·17 diff 全部=白名单适配件（2 凭据+15 redis 补丁件）零意外②DB 层 dump md5 对表+251 表真 COUNT(*) 全等（estimate 层 16 差异全为 InnoDB 统计假读数·新导入表未 ANALYZE 形）③路由层 9 URL 双打矩阵 9/9 同形（含错误页形态）。
+- **登录流实测抓到真迁移差异一例**：gw 后台入口（OliegEBdXh.php=改名 admin 入口·案卷验过的框架件）39=温馨提示页活·sg=500——根因=**EL8 session 目录 /var/lib/php/session 属 root:apache 770·pool 用户 www 无权**→session_start 拒→入口断。修复=chown root:www+770（EL8 标准形）→双侧同形（温馨提示+表单标记 2）。
+- **入口勘正（我先前给的路径错了·自报）**：gw=/admin.php 不存在（两侧皆然·部署非默认形）**正形入口=OliegEBdXh.php**；q=store/login 控制器不存在（两侧皆然）**正形入口=public/admin/ SPA**（yoshop_admin_user·user_name=admin id10001）；早前「200 探针」只看状态码未读 body=假读数又一型（JSON 错误体配 200 状态）。
+- **方法论沉淀**：迁移对等验证正形=①双打矩阵（状态+body 读数）②文件哈希全量 diff+白名单③DB md5+真 COUNT（禁 information_schema.table_rows 估计值）④登录类流必须真跑（session/权限类差异只有真用户态才现形）。
+- 候办不变：DNS 切换（owner 面）+窗 2（39 wipe 候 CEO）。
+
+### 三二四 · 登录终验全案闭=39 A 路线遗留伤修复+路由真相+两机登录全绿（2026-12-11 01:5x @bod·CEO 实测触发）
+
+- **路由真相**：CEO 的 gw/q 登录实测实际打到 **39**（39 运行日志录得 CEO IP 109.176.19.134）——浏览器 hosts 未生效或 Chrome 安全 DNS(DoH) 绕过 hosts；sg 侧同窗访问日志仅我 curl 条目（UA 实锚）。**浏览器验证 sg 前置=关 Chrome「使用安全 DNS」或换无 DoH 浏览器**（hosts 对 DoH 无效）。
+- **39 登录 500=A 路线遗留伤（我换装的连带·冒烟矩阵盲区自报）**：7.4 换装后 TP5.1 核心 `think/db/Query.php:400` 花括号语法 `$value{0}` 在 7.4=E_DEPRECATED——39 自编 vanilla php.ini 的 error_reporting=E_ALL 形把弃管升格 ErrorException→登录 POST 500；**我的换装冒烟全用 ?s=/GET 形=登录路径漏测**（矩阵盲区实锚）。
+- **修复**：①Query.php:400 花括号→括号语法（`$value[0]`）——**39+sg 两机同补**（sg 同码靠发行版 ini 默认排除 E_DEPRECATED 而幸运不炸=report 形；两机同补=形一致防后续）②39 php74 ini error_reporting 对齐 sg 形③39 fpm 74 手拉进程重启（systemctl reload 打到 73 服务=LB 名坑复用）。
+- **终验态**：39 登录 POST=优雅「验证码不能为空」（健康形）·q39 200·gw39 200——**39 对照位完整恢复**；sg 侧三重绿（伪造验证码全流=密码不正确优雅/成功路径=登录成功+redirect/q 登录接口=登录成功+token 双次）。
+- **入口与凭据终版**：gw=OliegEBdXh.php（admin 原密码=原运营态·39 侧 df5453/c5800e 原哈希已还原——CEO 123456 尝试为错密码非缺陷）；q=/admin/ SPA·admin/**Qa2026SgLogin**（sg 侧白名单测试增量·无特殊字符版）。
+- **自报两件**：①fa_admin 备份文件窗内失踪（成因未定谳）致一度误写空密码——**transcript 会话记录存档恢复**原哈希（值面纪律：关键哈希双留痕=文件+会话）；②「200 探针不看 body」假读数在 store 入口误判再犯（§三二三 已记·此处为同一教训的二次提醒）。
+- **方法论入账**：换装/迁移后必测清单=登录流（session/权限/deprecation 类差异只在真登录态现形）+真实路由形（非 ?s= 便利形）+浏览器直验（DoH 变量入 checklist）。
+
+### 三二五 · DNS 双通道拓扑定谳+差分密码指认路由（2026-12-11 02:1x @bod·CEO 终验实测）
+
+- **差分密码指认毕**：CEO 浏览器用 A39* 密码登录成功=**浏览器实际打 39**；终端 ping=sg。悖论解=**双解析通道**：hosts 文件（我加的 47.245.122.61 行）只约束走系统解析器的应用（ping/curl→sg）；**Chrome「使用安全 DNS」(DoH) 自带加密解析完全无视 hosts**→走公网 DNS。
+- **公网 DNS 实锚**（AliDNS+Google 双源）：q/gw.star-city.top 均=**39.108.232.105**——公网流量仍由 39 服务（对照位在线服众=换防计划本意）。
+- **拓扑表**：hosts=sg（系统解析应用）｜公网 DNS=39（DoH 浏览器）｜DNS 切换窗后=公网→sg（届时所有浏览器自动跟随·hosts 行可删）。
+- **浏览器打 sg 法**：chrome://settings/security 关「使用安全 DNS」→重启浏览器（或换无 DoH 浏览器）。
+- **测试密码终版**（差分形·两机四把全验证绿）：sg=SgQa2026/SgGw2026·39=A39Qa2026/A39Gw2026（账号均 admin·whitelist 测试增量·重装窗后随库重建）。
+
+### 三二六 · sg 公网面开通=firewalld 80/443 三层诊断收口（2026-12-11 02:5x @bod·CEO 浏览器实测连环触发）
+
+- **CEO「解析不出来」三层解剖**（每层都是真伤·非玄学）：①梯子开=远程 DNS 解析打 39（hosts 被绕）②梯子关=Windows/浏览器缓存残骸（flushdns+重启自愈）③**缓存清完仍超时=sg firewalld 只开 22/8710——80/443 从未放行**（dnf 装栈不动防火墙·Anolis8 默认形）。
+- **盲区实锚（假读数家族新变体）**：我的 sg 全部冒烟=127.0.0.1 本机内——**公网边界层（firewalld/安全组）是 localhost 冒烟永远测不到的消费面**；dev→sg:443 超时/dev→39:443=200 双对照一发定位。教训并入「冒烟须到消费面」族：**装栈后必测公网面（外部机器直打）·firewalld/安全组=装栈 checklist 固定项**。
+- **修复**：firewalld permanent add http+https+reload——**3306 未开**（MySQL 保持内网封闭·姿态正确）；8710/22 原有不动。
+- **终态验证**：dev 外部直打 sg q=200/gw=200（ip=47.245.122.61 实锚）；两机四端点登录差分密码全绿；CEO 浏览器（hosts+DoH 关）现应直达 sg——DoH 浏览器走公网=39 也健康（两路皆通）。
+- **拓扑终版**：hosts=sg｜公网 DNS=39（DNS 切换窗后统一→sg）｜sg firewalld=http/https/ssh/8710｜sg mysql=内网封闭。
+
+### 三二七 · 窗 1 终验锚闭+预重装证据收编（2026-12-11 03:0x @bod）
+
+- **窗 1 终验全闭**：CEO 侧双实证——curl connect-ip=47.245.122.61（hosts 生效打 sg）+**浏览器登录成功**；SaaS→sg 迁移可用性=机器层（文件/DB/路由三层对等）+人层（登录流真跑）双闭。
+- **预重装证据收编毕**：39 侧打包含 9 壳隔离（incident-quarantine）+面板备份（bt-backup: sqlite/vhost/cert/LE 账号）+php74 补丁档案（minimal+cve 四件+hash 清单）+业务 cron 脚本 → tar 214,784B md5 a92c5acbd41fa9b0867a8094492c5eb6 双端对表 → 本机 `security-evidence/39.108.232.105-20261210/pre-wipe-archive.tar.gz`；39 侧 /tmp 临时件已清——**重装（wipe）随时可执行·证据零损失**。
+- **候 CEO**：阿里云控制台重装 39=Alibaba Cloud Linux 3+临时 root 密码 → 密码放 txt 报我 → 我接管（fleet/密钥/加固/runtime/dsh+tcos 闭环=窗 2）。
+
+### 三二八 · DNS 切换窗落位+sg LE 证书重签全闭（2026-12-11 10:43 @bod·CEO 改 A 记录触发）
+
+- **DNS 切换毕**：CEO 改 q/gw.star-city.top A 记录 → 活体验证双域公网解析均=47.245.122.61（AliDNS 实锚）——公网流量全面落 sg，DNS 迁移项提前销账。
+- **_dnsauth 定性（CEO 问）**：不随 A 记录改/不删——阿里云申证时域名所有权验证 TXT，只在申证瞬间有效不参与流量指向；旧值（2023-05 申证遗留）无害留存。将来阿里云申新证会下发新值按新填；sg 走 certbot HTTP-01 连 _acme-challenge 都不用加。
+- **LE 重签毕**：certbot 1.22.0（dnf 装）→ certonly --nginx 两域一证 → /etc/letsencrypt/live/q.star-city.top/（SAN 含 gw）·notAfter=2027-03-11 → 双 vhost ssl 行切换（.bak-20261211-certswap 备份）→ nginx 两相重启 → **外部终验（dev 公网面）：双域 ssl_verify=0（真链信任·浏览器级）+https=200**。
+- **续期自动化**：certbot-renew.timer 启用（EL8 包自带单元·13:32 首跑）+ deploy hook（reload nginx）手动实测 OK + real-renew 未到期跳过路径验证（conf+hook 接线全通）。
+- **观察项**：certbot renew --dry-run 在 staging 端点流程内挂死（120s timeout·非网络——staging curl 200/0.6s；certbot 1.22/py3.6 老流程问题）。非阻塞：生产链全通，首次真实续期约 2027-02-09，观察跑道 60 天；巡拍月度断言 cert notAfter 即可兜底。
+- **窗 2 范围收缩**：DNS 依赖清零——39 重装零尾巴（pre-wipe 证据已归档），重装后即纯 OS 脑机施工（fleet/密钥/加固/node/dsh+tcos 闭环）。
+
+### 三二九 · 窗2 TOS 交接转正全记录（2026-12-11 12:07 @bod·CEO 三裁+COS 代裁窗）
+
+- **CEO 三裁（11:44 令）**：①影子跑取消·直接切 TOS 转正（河源原 OS 亦未成熟·有问题再修）②操作面按 BOD 建议形=四 COS 分域持派工/BOD 只读+转呈/CEO 持停面③TOS 绿后 sg 影子退役。**COS 代裁授权（11:45）**：14 点前非三类操作 COS 代裁·入账留痕事后呈报。
+- **TOS 正名+端口**（CEO 11:19/11:22 令）：39 机=TOS（TriCompany OS 机·ssh 别名落地·命名族 M-SG/R-HY/TOS）；TCOS 端口=8708=**统一调度位端口**（CEO 勘正定名·原「领导位」表述废）·排在四 daemon 8710/8711/8712/8713 前·代码 env 口 TCOS_PORT 覆写·矩阵修订候治理面写回。
+- **重装+基座**（Phase A/B）：AL4 重装毕（CEO 控制台·内核 6.6.102/40G/7.4G）→临时 root 密码文件消费毕**当场删除**（ls 断言）→ed25519 双钥（root/fleet）装钉+纯密钥验证→fleet+NOPASSWD sudo→sshd 加固（prohibit-password+PasswordAuth no·drop-in 00 生效）→firewalld 仅 ssh→git/rsync 补齐。**坑锚**：heredoc 内裸 cat>> 吞 stdin（authorized_keys 吞脚本残行·独立 stdin 通道重装）。
+- **载荷迁移**：rsync sg→TOS 桥钥直拉 1.25G（dsh-sg 1.1G+TriCompany 143M+tcos-env）·/srv/fleet 需预建（fleet 无 /srv 写权首拉失败实锚）→**21 仓 git clone 自 M-SG bare**（拓扑合规·clone 链自动接力 11:51 全毕·TriMetaverse 526M）·node22 v22.23.4 对齐 sg（npmmirror）·git 署名族 TriCompany OS <tcos@tri.company>（候 CAO 核）。
+- **OS 上线**：tcos.service 同形复制（enable）→tcos.env 增 TCOS_PORT=8708→起服务 healthz 绿 {service:tri-company-os, port:8708}·dsh22 v0.2.2-rc.2 探针过。
+- **四域路由补丁**（COS 代裁·统一调度位核心）：executor 加 opts.routes（TCOS_DAEMON_ROUTES env JSON·employeeId 精确键→前缀键→回退 daemonBaseUrl）+per-route tokenEnv（token 按键名取 env）→src TS+dist JS 双补（**npm build 被 TriModel clone 无 dist 类型件阻塞·TS2307×5 全 trimodel·后续 rsync TriModel/dist 候修**）→journal 实锚 routes=4。路由表：r-*→河源 8710 直连/TRIRMC token·m-*→sg 18712 隧道/TCOS_TOKEN_MMC·rlc-*→18711/TCOS_TOKEN_DEV·mlc-*→18713/TCOS_TOKEN_DEV。
+- **token 对表**（活体）：TriRMC=tcos.env 同值（c97d…）·TriMMC=trimmc.env TRIMC_INTERNAL_TOKEN（edb5…·**首探 401=token 穿双跳 ssh 管道变形——token 挑战一律 daemon 本机自打形**）·dev 双 daemon=同值 TRILC_INTERNAL_TOKEN（b6f7…·TriMLC 门键同名·psutil 进程 env 直读·提权进程拒读靠同值挑战破）。四 daemon token 门全严（形态一致）。
+- **隧道织物**：TOS→sg=systemd tcos-tunnel-sg.service（Restart=always·18712）正式化；dev→TOS=用户 Startup VBS keeper（D-29 隐窗形·单 ssh 三向 -L 18708→8708/-R 18711/-R 18713·**首版漏写转发旗空挂实锚**）；Windows OpenSSH 密钥 ACL 门（CodexSandboxUsers 可读=拒用）→icacls 收紧过。BOD→TOS 腿=18708 healthz 绿（**探针跑错机器实锚：18708 是 dev 侧·TOS 块内 curl 必败**）。
+- **四域桥协议级证明**（tcos-dispatch.mjs 驱动器·OS executor 直驱）：r-*/m-* 探针=daemon 真语 404 target-not-found（河源 roster 15 r-duty-*·sg roster 0）·rlc-*/mlc-*=403（**dev 双 daemon 无 /internal/v1/agents/{id}/message 桥端点=家族分野·TriRMC 独有 M1 Phase-2 桥**）——路由+隧道+auth+daemon API 四层全绿。
+- **末段派发缺口清单**（候排·非本窗阻断）：①河端席 farm 全下线（fleet tmux server 死·roster 元数据残影·桥 502=席注册件两阶无 UUID 明报形·既有异常归 R 面）②dev 双 daemon 无 message 桥（候移植或 spawn 形接线）③sg 13 席=CC 会话非 daemon agent（派发走 notify 信箱通道·候 OS 接 notify 形）④TriModel/dist 候 rsync 补类型件解 build。
+- **收口**：sg 影子 stop+disable（8714 freed·M-SG 回归纯 TriMMC 宿主）·桥钥双侧清除（隧道键保留=永久通道）·OS 审计面 audit-journal 原生（data/os/audit.jsonl）。
+
+### 三三〇 · M4 统一 BOD 成员面+四域 COS 接入全闭（2026-12-12 02:2x @bod·「开始M4」令执行窗）
+
+- **M4 GO 达成**：四域 COS 各一真实任务经 TOS 统一派发链闭环，四件全 closed/accepted（verifier=bod·evidence=dispatch-journal reply）——r-hy 6.8s/m-sg 59s/m-local 44.6s/r-local 25.4s。r-local 为本窗新通：TriRLC Claude 桥（TriMLC 同形移植·TRILC env）+ 隧道链（dev keeper 加 -R 18711→sg 监听→TOS tcos-tunnel-dev 加 -L 8711）+ r-local 路由解禁（COS_HANDLE+rlc-→8711·TCOS_TOKEN_RLC）+ 单测 5/5 绿。
+- **BoardStore 落地**：members/motions/votes/decisions+board_event_log replay 恢复；五成员引导（ceo+四域 COS·token 值面仅入 600 env）；活体动议 70101d72 四成员 approve→resolve approved（implementation_ref=m3-live-closure-20261212-01 防伪联动）。board 路由 /v1/board/*（头鉴权·consult 只读·approval 需 full approve 票）。
+- **系统性修复·fork 标题污染家族**：claude -p --resume --fork-session 派生件继承席位 customTitle→今日 M2/M3 验收 16+ 派生件使 01:33 席位重启去歧义判多候选→m-cos/m-cfo 走纯 -n 形→全新会话零盘档→桥 resume 全数 No conversation found（agents 活体册与盘档册是两本=判读关键）。修复三件套：①桥 sendMessage 加 sessionTitle（-n 钉 <seat>-fork-<taskId>·TriRLC/TriMLC 双修双重启·端到端实证派生标题已钉）②存量污染归档（改件内 title=<seat>-archived-1212·.bak 备份不删件·dev 17 件+sg 15 件·每席唯一候选 live 件优先）③m-cos/m-cfo 带档复活（resume 正身 1c4840bc/6c40e264）。sg 侧清理误伤三席（cos/cpo/cto keep≠live）当窗纠正（归档可逆）。
+- **token/探针口径补强**：TriRLC 持有 token=HKCU 用户级 env（env 文件值=死配置）·停机 token 门正形=psutil 进程内读值过门（值面零出进程）；TCOS_TOKEN_RLC 值经临时文件管道落地（不进命令行）；哈希对表须同口径（cut 管道带换行 vs python 无换行=假分歧实锚）。/shutdown 401≠无门=token 门（首探 env 文件值败·进程值成）。
+- **三仓收口**：TriCompany@TOS 2496b8e（M4 全件+docs/engineering/tcos-unified-bod-m4.md·fleet 钥 push sg-server bare 6208a2e..2496b8e）·TriMLC 254d200·TriRLC ac902f4（均推 sg bare dev）。root git push 无钥=GIT_SSH_COMMAND 挂 fleet tcos-tunnel-key 解（TOS 仓 root 属主清点候治理窗）。
+- **待办**：①TriMMC（sg）桥同款标题钉修复候 sg 窗（现三 daemon 唯 sg 未修）②rlc-cos 临时薄席→名册正式化候发布管线（现 launcher=%LOCALAPPDATA%\seat-rlc-cos·resume 16a930fd）③sg m-duty-sde/m-duty-pm 无档在役（12-11 复工即无档·下轮重启 resume-by-title 自然治愈）④M5 统一发布写面候三签。
+
+### 三三一 · escalated 五件 disposition（2026-12-12 02:3x @bod·m-cos 会话通道呈请触发）
+
+- **呈请**：m-cos 经 session 通道呈 M4 实质三问答复（-01 escalated 件旁证入卷）+ escalated 五件全景核（全系 BOD 昨夜 M2-M4 smoke 工件）候统一 disposition——并实证 close 门护栏（verifying-only）对 escalated 不收=监督器三门或新 dispatch 循环消解二路。
+- **BOD 裁（全域授权面·事后呈报）**：五件（m2-live-native-01/m3-live-watch-01·02/m4-accept-m-local-01/m4-accept-r-local-01）定性 **superseded/obsolete**——目的均由闭环件达成（M2/M3 实弹+文档·M4 由 -02 重派件 closed/accepted 取代）。处置=**不重派不破门**：escalated 态留 journal 作「native 腿未达 session inbox」机制盲区实证（fork 标题断链实锚），disposition 回执已达 m-cos（msg 1bde232d）。
+
+### 三三二 · M4.5 trirlc chat 常驻席位接线全闭（2026-12-12 03:4x @bod·CEO 02:33 双点令当晚落地）
+
+- **令面**：①R 本地域接线弃 claude code 临时席，改自研 trirlc chat CLI 常驻会话接 TOS（无头先行·claude agent sdk 方式自研形·参考 claude code 2.1.88 源码）②agent-core 补 session 会话历史管理·14 席可上线。**双点全达**：验收件 m45-accept-r-local-20261212-02 closed/accepted（21.8s 真回复）+r-cto 第二席 1.8s 抽验通；名册 14 席注册（懒拉起·首派工即 spawn）；claude 版 rlc-cos 薄席退役（窗口撤+launcher .retired+16a930fd 归档）。
+- **交付**：agent-core session-history 模块（1403fad·claude 同族 JSONL 链+loop 四缝 recorder·种子不记防重放膨胀）+trirlc chat --headless 常驻 stream-json CLI（3d796c7·stdin user 信封→in-process agentLoop→init/assistant/result·--session-id/--resume/--fork-session/-n 同族语义）+seat-sessions 管理器（懒拉起+崩溃 --resume 重连+child stderr 落 seat-*.log）+TOS r- 前缀路由（1e547d4·r-duty- 河源最长前缀胜出保全）。
+- **途中排障谱（真根因=TriModel dist 陈旧）**：同 env 异果三连（403→known=false→401）——①TriModel dist 旧形 glm 走 'anthropic' provider+ANTHROPIC_BASE_URL 门，src 新形 glm-anthropic+GLM_API_KEY 已在库未构建：**凡「同 env 异果」先查 dist vs src 构建时差**；②GLM_API_KEY HKCU 权威源旧键 401·活键=宿主 ANTHROPIC_API_KEY（哈希对表三源定位·HKCU 已更新）；③403/401/known=false 三态速查表入 M4.5 卷 §3。教训：manual 复现通≠child 必通——manual env=我会话 env 覆盖层，恰带宿主 GLM 配置（伪基线）。
+- **收口**：TriRLC 3d796c7（sg-server 显式推·双 pushurl 教训复用）·TriCompany 1403fad+1e547d4+8171a71（TOS rebase 同步）·M4.5 卷 docs/engineering/tcos-chat-headless-m45.md（**heredoc 反引号吞段二犯实锚**——外层双引号先于远端 quoted-heredoc 展开·行 11「trirlc chat」被命令替换吞·python 修复 8171a71）。
+
+### 三三三 · fixup 探针催办处置（2026-12-12 03:5x @bod·M3 监督 verify_overdue 首触发实锚）
+
+- **m-cos fork 转呈**（m-cos-fork-mlc-task-* 名=派生钉标题产物形·fork 发信后即退一次性转呈）催两件：①m4-fixup-probe-m-local-01 verify_overdue=target 侧无欠进度（heartbeat+submit 02:46·双 evidence）·verifier 侧逾期=候 BOD close——**BOD 补账 closed/accepted**（evidence=reply+submission 双锚）。②m4-fixup-probe-r-local-01 escalated_failed=目标 rlc-cos 已退役（M4.5 改名 r-cos）——定性 superseded 留 escalated 痕·验证职能由 m45-accept-r-local-20261212-02 承接。
+- **回执**：fork 名不可达（已退）→回执经 m-cos 本席代达（msg 73f3e242）。M3 监督器首实锚：verify_overdue nudge 链+fork 分诊转呈+verifier close 闭环全通；监督器对 escalated 件的 nudge 行为（escalated_failed 事件）候 M3 owner 知悉（旁路态不重复催办面）。

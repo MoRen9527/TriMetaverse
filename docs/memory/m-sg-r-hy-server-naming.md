@@ -1,17 +1,18 @@
 ---
 name: m-sg-r-hy-server-naming
-description: CEO 立规（2026-09-13）——服务器正名 M-SG-ip / R-HY-ip：sg=M面新加坡机 47.245.122.61，河源=R面 cn-heyuan 机 8.155.54.79，两台独立机器
+description: CEO 立规（2026-09-13）——服务器正名 M-SG-ip / R-HY-ip；2026-12-11 增补 TOS（39.108.232.105=TriCompany OS 机）：sg=M面 47.245.122.61，河源=R面 8.155.54.79，TOS=TriCompany OS 机 39.108.232.105，三台独立机器
 metadata: 
   node_type: memory
   type: project
   originSessionId: a5ed9f38-bd2c-4cfe-abb3-38fd5a72abdd
-  modified: 2026-09-13T16:50:45.804Z
+  modified: 2026-12-11T03:22:35.620Z
 ---
 
-CEO 2026-09-13 定谳（推翻 BOD「同机双域名」误判）：**sg 与河源是两台独立机器**。
+CEO 2026-09-13 定谳（推翻 BOD「同机双域名」误判）：**sg 与河源是两台独立机器**。**2026-12-11 CEO 正名增补：39 机=TOS**（TriCompany OS 机，原 star-city 39.108.232.105·阿里云 cn-beijing·Alibaba Cloud Linux 4·12-11 重装）。
 
-- **M-SG-47.245.122.61**（别名 sg-ecs-server）：M 面，TriMMC(8710)，阿里云 ap-southeast-1 新加坡。13 席值班 CC 宿主实测 2.1.266。
+- **M-SG-47.245.122.61**（别名 sg-ecs-server）：M 面，TriMMC(8712·现行端口矩阵；本行旧稿 8710 已勘)，阿里云 ap-southeast-1 新加坡。13 席值班 CC 宿主实测 2.1.266。
 - **R-HY-8.155.54.79**：R 面，TriRMC（/srv/fleet/ 部署，fleet 属主，SSH 私钥名「河源-key.pem」），阿里云 **cn-heyuan** 地区（河源=阿里云正经地域，广东）。实测监听 8710/8711/8712（用途清点候 CTO）。周平面迁移执行点 cron 在此机。
+- **TOS-39.108.232.105**（2026-12-11 正名）：TriCompany OS 目标机（TCOS 8708=**统一调度位端口**（CEO 11-22 勘正定名·原「领导位」表述废）·排在四 daemon 8710-8713 前·env TCOS_PORT 覆写），原 SaaS 宿主 12-10 深清+12-11 重装换 AL4 后转型；dsh+tcos 驻 /srv/fleet/ 同构布局；本机 ssh 别名=TOS（fleet 形）/star-city-root（root 形）。SaaS（q/gw.star-city.top）已迁 M-SG，TOS 不再服公网 SaaS。
 - 定名规则：**M-SG-ip / R-HY-ip**（面+地域+IP 三重防混），已写入 ~/.ssh/config 正名别名；接入命令 trimmc chat=sg-M、trirmc chat=河源-R（trirmc chat 系新建候排）。
 
 **Why:** M/R 分机部署是架构终态；面和机器名混写曾致 BOD 两连错（「同机双域名」误判、「TriRMC=sg R 面」措辞错）。
