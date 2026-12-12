@@ -1494,3 +1494,4 @@ metadata:
 2978 · 巡检 tick（UTC 2026-12-12T06:58:13Z date 现查）——TMV 顶=我 14:37 2977 笔（窗内零新·午后平段续）；TriRMC fetch 通（顶 09:41）；TC 顶 8171a71；席态全 14 idle；判静默。
 2979 · 巡检 tick（UTC 2026-12-12T07:16:52Z date 现查）——TMV 顶=我 14:58 2978 笔（窗内零新·午后平段续）；TriRMC fetch 通（顶 09:41）；TC 顶 8171a71；席态全 14 idle；判静默。
 2980 · 巡检 tick（UTC 2026-12-12T07:36:46Z date 现查）——TMV 顶=我 15:16 2979 笔（窗内零新·午后平段续）；TriRMC fetch 通（顶 09:41）；TC 顶 8171a71；席态全 14 idle；判静默。
+2981 · 巡检 tick（UTC 2026-12-12T07:57:04Z date 现查）——TMV sg 新两笔（a20f6b2d4 15:50 **J1/J2/J3 dispatched** 三席开工令投递·两签齐·拾取实锚 + 6345f2177 15:52 **J4 前置卷·COS 治理合规面**：G1 关单 verifier 自报无鉴权 P0/G2 决议无 D-39 分类闸 P1/**G3 escalated 无出口**〔我 2936 判读已入案卷〕/G4 admin 门缺省开放/G5 board 鉴权通过——TCOS 安全审查族推进）；TriRMC fetch 通（顶 09:41）；TC 顶 8171a71；席态 13 idle+bod busy；007 机械拍 405s=挂起态预期零动作；判静默。
