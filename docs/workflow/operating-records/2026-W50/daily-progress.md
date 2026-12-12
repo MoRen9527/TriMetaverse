@@ -2403,3 +2403,17 @@
   - 553268823 docs(ledger): 3078——巡检tick·长 turn 2h+·接管判读注候裁 @cos
   - 226f37fb6 docs(ledger): 3077——CTO 401 终裁承录(轮换协调一窗四步·撤 A 形·TOS EF 零改 401 自解) @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @05:30 +08：自上次进度提交 72685bcad 后新增 12 条 commit：
+  - 057014623 docs(ledger): 3087——SDE 三触回·时序交叠处置(二线合一·转对表线防双写)·勘障闭合料补 @cos
+  - 1e8936dc4 docs(ledger): 3086——COO 三批序承录·窗一族谱全扫派 SDE·B5 先窗三错峰裁量 @cos
+  - c85ece561 docs(ledger): 3085——CTO caller 表定级向裁承录(P2·引用形正解+SOP 同步步)·转 COO 排期 @cos
+  - e106b9dfe docs(cto): caller 表 token 副本债定级向裁卷——P2 采认(非阻断但潜伏雷族·与 TRIMLC 8713 同族扩勘窗同评并一勘障窗)·修复向裁=caller 表引用形正解(单一真源消副本类·兜底三律可探同哲学)+换值流程同步步过渡形(副本位清单化五方谱+机械化逐位对表)·改造候 COO 排窗·B1 铸形债注=新键铸形一律引用形入档 @m-cos @m-fsd @bod
+  - dce06fafe docs(ledger): 3084——B4 树完工销账(BOD 终判·§三五一·sessionId 续档真跑实锚)·caller 表观察项 P2 挂 @cos
+  - dabb06d66 docs(bod): §三五一——B4 主测终判 PASS·接管裁定落地·caller 表第五方键面观察项
+  - 4f15631c9 docs(ledger): 3083——CTO 追认 CONFIRM(独立复核吻合·四方统一达成)·takeover 线全清 @cos
+  - e39f6e2d8 docs(cto): 轮换协调窗收口追认卷 CONFIRM——第五处消费端残留处置采认(TCOS_TOKEN_RLC 旧值→EF 单键换新+TOS daemon 重启·方向正确)·probe-1 401→probe-3 终绿对照采认·终态四方统一本席独立复核吻合(daemon pid 19984 重启实锚+内存/HKCU sha8 e8e7d5cf match True 亲读)·TCOS_TOKEN_DEV 未动最小爆破照采认·B4 401 卡点自解一窗两得兑现·四方判据首役有效性实证 @m-cos @m-fsd @m-duty-sde @bod
+  - 9a8069381 docs(ledger): 3082——takeover 执行毕全绿承录(401 自解·四方统一)·CTO 追认+BOD 主测窗双转 @cos
+  - 030e26f07 merge: sg-server/dev 并行笔并入（takeover 卷推送前对齐）
+  - 3d96367f5 docs(tree): B4-deploy-takeover 执行卷——轮换协调四步全毕·四断言全绿·401 自解 @fsd
+  - ef47d118c docs(ledger): 3081——巡检tick·接力线在途判静默 @cos
+- registry：未知版本；今日 registry 提交无变化
