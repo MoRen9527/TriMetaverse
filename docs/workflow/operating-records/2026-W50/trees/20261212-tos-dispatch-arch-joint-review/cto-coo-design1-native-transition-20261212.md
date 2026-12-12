@@ -112,6 +112,36 @@ TOS 解析时必须校验 msg_id 与 nonce 都等于本任务（J1-F2 修复项�
 | S2 | M3 进展回执 Y 形上线（P-1/P-2） | 拉取器停掉即回「verifier 在 TOS 代关」现状 |
 | S3 | notify/watcher 退役（§三 COO） | 见 §四 |
 
+### 2.6 原生离线存储转发替代件（R4 前置·应 COO §四 4.6 定形）
+
+**要替代的是什么**：B（duty-consumer 落信箱）+ C（watcher 敲醒）在「目标离线」这一种情形下的作用——信先存住，席位回来后能拾取。目标在线时原生通道已经覆盖，不在本件范围。
+
+**定形：域侧离线队列 + 席位启动拾取 + Y 形回报**
+
+| 部件 | 形态 | 理由 |
+|---|---|---|
+| 存储 | 本域 daemon（sg=TriMMC）一份 append-only 离线队列：`enqueue / list?seat= / ack` 三个 internal 端点，走现有 token 门；按 msg_id 去重 | sg 席连不到 TOS（P0-1），存储必须在本域；复用已设防的 internal 面，不新增攻击面 |
+| 入队 | ①TOS 发起的：m-duty-cos 派生副本发现 `NATIVE_TARGET_NOT_LISTED` 时入队，TCOS_RESULT 报 `native_failed` + `queued_offline=true` + `queue_ref`（记作那一次兜底，不再另走信箱）；②sg 域内 COS 自发的：发信脚手架同样先查 ListAgents，不在列就入队 | 两类来源共用一个存储，统一 msg_id |
+| 拾取触发 | 席位**启动/续会话时**的 SessionStart hook 拉取本席未 ack 的件，注入上下文，再 ack（送达以拾取为准·D-81 d） | 离线席只能靠重启回来，启动正是唯一确定的时机；不需要 tmux send-keys，也不需要另起会话代发 |
+| 回报 | ack 事件写入本域 outbox，经 §2.1 的 Y 形拉取回到 TOS，journal 记 `delivered_offline_pickup` | 与进展回执共用同一条 TOS 发起的拉取通道，不另开通道 |
+| 超时 | 入队超过 24h 仍未拾取：原生通知 m-duty-cos 并在 TOS 置 escalated（依赖 J2 R5 的出口） | 防止信长期沉底 |
+
+**依赖**：§2.1 Y 形拉取（S2）；J2 R5 escalated 出口；J1-F1 已修。挂 SessionStart hook 要写 `.claude/settings.json`，属于权限/配置面，**须 CEO 直接确认**（与 D-101 hook 挂载同例）。
+
+**验收案（R4 前置门）**
+
+| 案 | 步骤 | 通过判据 |
+|---|---|---|
+| OF-1 | 目标离线时 TOS 派工 | `native_failed` + `queued_offline=true`；队列多 1 件；信箱零写入 |
+| OF-2 | 该席重启 | 启动后首轮上下文里有该件（msg_id 一致）；ack 后队列未拾取数=0；TOS 在一个拉取周期+60s 内记 `delivered_offline_pickup` |
+| OF-3 | 同 msg_id 再入队 | 去重，队列仍只有 1 件；席位只拾取一次 |
+| OF-4 | daemon 重启时有未拾取件 | 重启后件仍在，拾取一次 |
+| OF-5 | 不带 token 调 enqueue/list/ack | 401/403，队列不变 |
+| OF-6 | 入队超 24h 未拾取（时限压短复现） | COS 收到原生告警；TOS 置 escalated 且可经出口恢复 |
+| OF-7 | sg 域内 COS 自发、目标离线 | 走入队路径（不走信箱）；拾取同 OF-2 |
+
+**与 R4 的关系**：OF-1..7 全过，且双轨期 L=0 连续 7 天，即满足 COO §三 3.2-1 硬约束，R4 才可执行。
+
 ---
 
 ## §三 notify/watcher 退役步骤与保留面（COO 续写）
@@ -235,6 +265,10 @@ TOS 解析时必须校验 msg_id 与 nonce 都等于本任务（J1-F2 修复项�
 | §2.1 Y 形：TOS 拉取器 + ack 游标 | TOS | 拉取周期 ≤60s；与 J2 R5 escalated 出口同批 |
 | PC-2 启动配方模式统一 | 候 BOD 派定（sg 宿主配置面） | — |
 | A/N/P 验收执行 | TOS 侧发起（BOD 派工）；sg 席位被动收方 | CEO 批准后执行 |
+| §2.6 离线队列三端点 + outbox ack 事件 | TriMMC 码面（施工位候 BOD 派定）；TriMLC/TriRLC 同形对齐 | R4 前置；依赖 S2 Y 形 |
+| §2.6 SessionStart 拾取 hook | sg 宿主资产（hook 脚本）；挂载写 settings.json **须 CEO 直接确认** | 经 BOD 派 |
+| §2.6 TOS 侧 `queued_offline` / `delivered_offline_pickup` 状态 | TOS | 与 Y 形拉取器同批 |
+| §2.6 COS 发信脚手架查在列再入队 | sg 宿主资产（COS 发信脚手架），经 BOD 派 | 与 COO 4.6「原生发送账」同件 |
 | §三/§四 | 见 COO 节 | — |
 
 ——CTO 小狄（m-duty-cto·J6 主）·§一§二§五 落卷 2026-12-12T16:01:53+0800；§三§四 候 COO 续写后合卷
