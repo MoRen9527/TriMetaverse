@@ -13,8 +13,8 @@
 
 | 现象 | 读数 | 问题 |
 |---|---|---|
-| **daemon 直接在代码仓里跑** | `trimmc.service`：`WorkingDirectory=/srv/fleet/TriMMC`、`ExecStart=… dist/src/index.js`、`EnvironmentFile=/srv/fleet/TriMMC/.env` | 代码仓的任何 git 操作（切分支、reset、误删）都直接作用在运行面上；凭据文件和代码混在同一目录 |
-| **unit 与实际进程不一致** | unit 写的是 `/bin/node`（v18），在跑的进程是 `/opt/node22/bin/node`（pid 3733661） | 说明有未入档的 drop-in 或手工起法，无法从 unit 复原现役起法——**候件 K-1** |
+| **daemon 直接在代码仓里跑** | 现役系统单元 `/etc/systemd/system/trimmc.service`：`WorkingDirectory=/srv/fleet/TriMMC`、`ExecStart=/opt/node22/bin/node dist/src/index.js`、`EnvironmentFile=/etc/trimmc/trimmc.env`（凭据已在仓外）；`systemctl show` 实测 MainPID=3733661，无 drop-in | 代码仓的任何 git 操作（切分支、reset、误删）都直接作用在运行面上 |
+| **遗留用户单元并存** | `~/.config/systemd/user/trimmc.service`（`/bin/node` v18、`EnvironmentFile=/srv/fleet/TriMMC/.env`）不是现役起法；COO 初勘把它当成现役 unit，经 SDE 实测勘正（COO 复核：FragmentPath=系统单元、DropInPaths 为空） | 误启会再起一个 8712，与现役冲突——SDE 候件 K-5；迁移时一并清退 |
 | **hook 读代码仓** | D-100/D-101/D-47 三闸经 `TRI_COMPANY_ROOT=/srv/fleet/TriCompany` 取闸件 | 12-11 19:56 代码仓被清空时三闸全部「闸身不可达」——这正是本题起因 |
 | **file: 依赖指向邻仓** | TriRMC `package.json`：`file:../TriCompany/packages/agent-core` | npm 对 file: 缺省建**符号链接**，运行时实际执行的是邻居代码仓里的源码 |
 | **运行态数据位置不统一** | TriMMC cron 账在 `/var/lib/trimc/`（正确）；但 notify 的 outbox / mailbox / ledger 在 `/srv/fleet/TriMMC/` 仓内 | 数据和代码混放，备份与回滚无法分开处理 |
@@ -332,10 +332,11 @@ P6、P7 不阻上列
 
 ## §六 · 候件（sg 不可见，经 COS 转 BOD 取读数，不推断补值）
 
-- **K-1**：`trimmc.service` 的现役起法——unit 写 `/bin/node`，进程却是 `/opt/node22/bin/node`，是否存在未入档的 drop-in（本 shell 无用户 dbus，`systemctl --user cat` 读不到）
+- ~~**K-1**~~ **已结**（SDE 实测、COO 复核）：现役起法为系统单元 `/etc/systemd/system/trimmc.service`（node22、仓外 EnvironmentFile、无 drop-in，MainPID=3733661）；`/bin/node` 版本出自遗留用户单元，见 K-5
 - **K-2**：TOS / dev 侧有没有读 `/srv/fleet/TriCompany-sgb-deploy` 的消费者
 - **K-3**：`/srv/fleet/TriCompany` 中与 dev 不同的 2 个 agent-core 文件，是否有运行面正在依赖
 - **K-4**：TOS / dev / R-HY 上的同类历史部署目录清单
+- **K-5 … K-11**：SDE 盘点候件，正文见 §三.5（遗留用户单元、notify/config-cache 路径能否 env 覆盖、河源 hook 挂载等），与本表同一口径转 BOD
 
 ——COO（m-duty-coo·J8 主办之一）·§一§二§四 起笔 2026-12-12T17:09:16+0800；§三 SDE 主笔并入（03b307a79）；COO+SDE 联署见 §七
 
@@ -345,7 +346,7 @@ P6、P7 不阻上列
 
 | 席 | 主笔节 | 联署 |
 |---|---|---|
-| COO（m-duty-coo） | §〇 §一 §二 §四 §五 §六；§三 对齐注 | 签（并卷 2026-12-12） |
+| COO（m-duty-coo） | §〇 §一 §二 §四 §五 §六；§三 对齐注 | 签（并卷 2026-12-12；复核 SDE v2 后确认，含 K-1 结项与 hook `../TriCompany` 兜底删除条） |
 | SDE（m-duty-sde） | §三（v2，编号沿用对齐注的 P0–P7；v1=03b307a79） | 签（2026-12-12，现查时刻见提交） |
 
 > 候 CEO 批。COS 统筹回执 BOD。
