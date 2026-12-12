@@ -21,9 +21,9 @@
       "verify": "代码落仓 commit 锚+五件白盒（T-05/T-09 断言面）",
       "rollback": "代码 revert（零不可逆）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "COO 联署毕（95ea944ab·05:57+0800）即派工令·COS 派工一信两件（msg 5add903b）·落箱回查候",
-      "status_updated_at": "2026-12-12T21:57:40Z"
+      "status": "done",
+      "status_evidence": "fsd 五件毕（TC d8d9b9f·task-supervisor 族）：扫描全量（list 硬顶 1000→100000+count 截漏告警）+未送达重驱（redrive_used 一次性闸持久）+催办带正文+有界并发（worker 池 maxConcurrency=4·TCOS_WATCH_MAX_CONCURRENCY）+重启抖动（boot 缓扫）·白盒 9/9·COS 验锚 ✓",
+      "status_updated_at": "2026-12-12T22:11:04Z"
     },
     {
       "id": "B5-2",
@@ -33,9 +33,9 @@
       "verify": "代码落仓 commit 锚+四件白盒（T-11/T-12 断言面·超时重驱 msg_id 一次性）",
       "rollback": "代码 revert（零不可逆）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "COO 联署毕（95ea944ab·05:57+0800）即派工令·COS 派工一信两件（msg 5add903b）·落箱回查候",
-      "status_updated_at": "2026-12-12T21:57:40Z"
+      "status": "done",
+      "status_evidence": "fsd 四件毕（同笔 d8d9b9f）：board 加载降级（坏 JSON degraded 不拖垮启动）+绝对路径强制（告警形·候 CTO 裁注）+healthz 扩字段+构建身份（supervisor/board/build 三段）+onAudit 接线（缺省构造+注入缝零变）·TC 快照 74/75 余 1 环境形·COS 验锚 ✓",
+      "status_updated_at": "2026-12-12T22:11:04Z"
     },
     {
       "id": "B5-3",
@@ -48,9 +48,9 @@
         "B5-1",
         "B5-2"
       ],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-13T01:56:00Z"
+      "status": "dispatched",
+      "status_evidence": "B5-1/2 毕解锁·COS 派工 m-ste（msg b1b55c32）",
+      "status_updated_at": "2026-12-12T22:11:04Z"
     }
   ],
   "deploy_note": "部署段=B5-1/B5-2 毕+B5-3 绿后 J8 复用照形（值面探针+缺省落点扫描+link 实体化 runbook）·tri-deploy.sh 定稿随本批部署窗（BOD 排期考量·窗三对表）·主测候 BOD 窗",
