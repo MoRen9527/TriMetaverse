@@ -71,7 +71,7 @@
       "title": "COS 治理合规面+汇总联署（报告/优化方案 P0-P2/测试计划·实施归属节分装施工域）",
       "owner_seat": "m-duty-cos",
       "target": "cos-tos-arch-joint-report-20261212.md",
-      "status": "in_progress",
+      "status": "done",
       "depends": [
         "J1",
         "J2",
@@ -79,17 +79,17 @@
         "J6",
         "J7"
       ],
-      "status_updated_at": "2026-12-12T16:04:14+0800"
+      "status_updated_at": "2026-12-12T16:10:36+0800"
     },
     {
       "id": "J5",
       "title": "回执 BOD（落地派工清单按施工域分装）",
       "owner_seat": "m-duty-cos",
-      "status": "pending",
+      "status": "done",
       "depends": [
         "J4"
       ],
-      "status_updated_at": "2026-12-12T15:47:40+0800"
+      "status_updated_at": "2026-12-12T16:10:36+0800"
     }
   ],
   "authorization": {
