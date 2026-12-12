@@ -1,1 +1,6 @@
 {"node": "S1", "status": "done", "by": "m-duty-cos", "at": "2026-12-13T01:01:01+0800", "evidence": "survey-sg8710-shadow-preretire-20261213.md"}
+{"node": "S2", "status": "done", "by": "m-duty-cos", "at": "2026-12-13T01:04:31+0800", "evidence": "exec 卷 §S2：脚本改指 8712＋master 停；测试信 ntf-mxknyi0uob8fe2 delivered"}
+{"node": "S3", "status": "done", "by": "m-duty-cos", "at": "2026-12-13T01:04:31+0800", "evidence": "kill -TERM 1110066 @2026-12-13T01:03:38+0800；5s 内退出；duty-cos.service active"}
+{"node": "S4", "status": "done", "by": "m-duty-cos", "at": "2026-12-13T01:04:31+0800", "evidence": "ss :8710 计数 0；补发 ntf-mxknzlfblhmf06 delivered"}
+{"node": "S5", "status": "done", "by": "m-duty-cos", "at": "2026-12-13T01:04:31+0800", "evidence": "exec-b6a-sg8710-retire-20261213.md 落树＋台账＋BOD 呈报"}
+{"node": "S6", "status": "blocked", "by": "m-duty-cos", "at": "2026-12-13T01:04:31+0800", "evidence": "G-a/G-b/M 面接线三前置"}

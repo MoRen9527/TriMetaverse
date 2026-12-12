@@ -30,7 +30,9 @@
    "depends": [
     "S1"
    ],
-   "status": "pending"
+   "status": "done",
+   "status_evidence": "exec 卷 §S2：脚本改指 8712＋master 停；测试信 ntf-mxknyi0uob8fe2 delivered",
+   "status_updated_at": "2026-12-13T01:04:31+0800"
   },
   {
    "id": "S3",
@@ -41,7 +43,9 @@
    "depends": [
     "S2"
    ],
-   "status": "pending"
+   "status": "done",
+   "status_evidence": "kill -TERM 1110066 @2026-12-13T01:03:38+0800；5s 内退出；duty-cos.service active",
+   "status_updated_at": "2026-12-13T01:04:31+0800"
   },
   {
    "id": "S4",
@@ -52,7 +56,9 @@
    "depends": [
     "S3"
    ],
-   "status": "pending"
+   "status": "done",
+   "status_evidence": "ss :8710 计数 0；补发 ntf-mxknzlfblhmf06 delivered",
+   "status_updated_at": "2026-12-13T01:04:31+0800"
   },
   {
    "id": "S5",
@@ -63,7 +69,9 @@
    "depends": [
     "S4"
    ],
-   "status": "pending"
+   "status": "done",
+   "status_evidence": "exec-b6a-sg8710-retire-20261213.md 落树＋台账＋BOD 呈报",
+   "status_updated_at": "2026-12-13T01:04:31+0800"
   },
   {
    "id": "S6",
@@ -95,5 +103,7 @@
    "S4 补发限一封当前有效的关键催办，禁回放 urge 积压旧行（候批面首条为 10-19 旧行）与 master 旧表"
   ]
  },
- "status": "open"
+ "status": "closed_partial",
+ "closed_at": "2026-12-13T01:04:31+0800",
+ "closeout_evidence": "S1–S5 done（影子清零＋无残留监听＋催办过渡桥送达双证）；S6 切 TOS 统一链 blocked（G-a TriMLC／G-b SDE／M 面接线），挂账候 BOD 派——BOD 完工判据第②条未达，按过渡形收口"
 }
