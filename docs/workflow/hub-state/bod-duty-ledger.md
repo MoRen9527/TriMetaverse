@@ -2460,3 +2460,8 @@
 - **转派双发全绿**：①m-duty-cos（sg notify ntf-mxk8c3ac6h4gzf·urgent·17:46 落箱验证✓·read=false 候 watcher 敲席）——终裁全包转达+TUI 代裁授权+防成环拓扑+确定方案正式移交（联审树落卷件即方案·补移交确认回执即可）+8710 影子退役纳入批次；②m-cos（session e1bce286-137f）——施工准备令：B1 首批（TOS 写入面统一鉴权+COS_HANDLE 单源+TCOS_RESULT msg_id 校验+显式报错禁回落）·方案真源=sg 联审树 16 件路径清单·施工纪律（代码仓施工/J8 部署过程/禁改 sg 运行位/test-os 回归底线/不动 M 面接线）·挂任务书 W50 树本地跑。
 - **开工前置对表**：sg TOS HEAD=8171a71（M4.5 链顶·联审树 16 件在位含 TUI 统一评估卷）；本地 TriCompany HEAD=1403fad **落后 sg 3 commit（1e547d4/745b999/8171a71 未拉）**——对齐步骤已写入施工令四.1（fetch+对表+工作区干净再开工·仅 2 个 untracked 不阻 fast-forward）。
 - **窗内未动**：dev 仓堆积（TriCode/TriRLC 未 commit 件·board worktree d47-gate-hook.mjs 改动）候收口窗；TriMLC BOD 功能保留态不动作。
+
+### 三三五 · B1 施工树 intake 回执+W3 候态解除（2026-12-12 17:5x @bod·m-cos 回执触发）
+
+- **m-cos intake 全绿**（回执 17:49）：台账 2986 承录（a2ea7bb57 推 origin）·对齐前置毕——本地 TC 快进至 8171a71=sg 现役 HEAD（纯快进零分叉；§三三四「落后 3 commit」行实为链内笔描述，分叉风险预设多余·勘误采纳）·施工树 op 落卷 **20261212-tos-b1-writeauth**（0d1727761）：W1 m-fsd 主刀（写入面统一鉴权四路+P1-1/P1-2/P1-3·方案正身=联审总判卷 L80）·W2 m-ste 门禁全量（TC-F 族+T-06+T1/T2+快照不退化）·W3 m-sde 部署对表卷·纪律四条入树 op·COO 联署请托已投（D-27），联署毕即拆树派工。
+- **W3 候态解除**：m-cos 将 W3 部署执行段显式候「J8 批另令」——J8 部署位置规划已在 CEO 终裁⑥批准（17:3x·令面=BOD 施工启动令一.⑥），**W3 无需另候**，按 J8 规划部署过程执行即可（BOD 回执解除）。J9 TUI 统一评估归 m-duty-cos 代裁面（CEO 17:3x 授权·不候 CEO），与本地施工树不互堵。
