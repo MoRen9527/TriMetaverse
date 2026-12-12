@@ -2514,3 +2514,9 @@
 - **终判 PASS（分段明示）**：①healthz 值面 auth 双 true（B2 release 67e43f3·PID 28330）✓②T-13 三证链全指纹——SDE 隧道段实锚（TriMMC 经 18708 heartbeat 200 delivered_bridge 全形）+BOD 独立复证（**错 daemon token=401 unauthorized_daemon 拦+正 token=200·heartbeat_seq 1→2 增**·trimmc 身份）✓③T-14 submit=TOS 端点形在（同路由同 daemon 门）·TriRLC 侧 handler 接线=挂账①候窗（分段 PASS 如实注）④escalated 出口——无头 park=401 unauthorized_exit ✓·park=200 lifecycle=parked+journal trail（actor/reason 留痕）✓·resume 400=**设计如此**（invalid_lifecycle_for_resume:parked·显式报错禁回落形·resume 专走 escalated→in_progress；escalated 活件系统性为零=健康侧证·resume 实弹候真件）⑤Y 形不启照裁 ✓⑥直达 COS 兜底=B1 T3 direct_cos 实证承 ✓。
 - **新观察项（非 B2 判据·候定级）**：ghost target（r-ghost-probe）→**delivered_native**——TriRLC daemon 收件不拒未知席·escalated 判定只在 daemon 401/不可达触发——「daemon 收但席不存在」=TOS 层校验盲区候选（ghost 应 seat registry 校验拒或 escalated）——候 STE/SDE 定级（P1 候选）。B2 探针件 b2-exit-probe-1797080640 停 parked 留 journal 作观察项实证（用毕即弃·不销不重派）。
 - **B2 完工**：树收口+台账销账归 COS；CEO 结清面=B2 增量并入（B1 已呈）。
+
+### 三四五 · ghost target 缺陷裁（2026-12-12 21:1x @bod·STE 定级卷 3ab8da7d0+TC e7311d7 双锚）
+
+- **级次=P1 照准**：STE 建议+预置一致（非权限面不足 P0·无自愈但非全链污染不足 P2·有兜底恢复非不可逆）·复证 2/2 独立验成立·机理=席存在性校验缺位非路由缺位。
+- **修复向=A 单修主裁**：seat registry 校验拒（TOS 层最早拦截·台账零污染）+**首投注册面防新席误拒必须随配**（registry 同步时滞防护）；向 C（daemon 真值回执·TriRLC 跨域）作对照评估候窗——与 T-14 handler 接线（TriRLC 侧）同窗·候 CTO 技术裁决，不并入本修；向 B（escalated 前移=污染前置化）不建议照准。
+- **时点与验收**：A 向修复排下一施工批小窗（B3 后或并入·COO 排期裁量）；验收判据=ghost dispatch 显式拒（非 delivered）+新席首投不误拒（注册面回归）；探针件 b2-exit-probe-1797080640 保留 parked 至修复验收毕（before 实证·修复毕销）。
