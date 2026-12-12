@@ -11,3 +11,4 @@
 {"item":"fix-restart-probe","seat":"m-sde","status":"done","ts":"2026-12-12T12:00:30Z","note":"restart PID 27096->27489 对表+healthz 值面探针 auth caller:true daemon:true 过（healthz 绿≠配置生效教训正面闭环）"}
 {"item":"fix-retest-fourstate","seat":"m-sde","status":"done","ts":"2026-12-12T12:01:00Z","note":"四态全绿：T1 无头 401 unauthorized_caller/T2 错 token 401/T3 正 token 200 真走（delivered_bridge+journal 0->4 增·msg_id=b1-t3-1797076520 锚）/healthz 值面双 true——修复卷 sde-w3-bod-fail-fix-20261212.md·候 BOD 终验"}
 {"item":"finalfix-rlc-align","seat":"m-sde","status":"done","ts":"2026-12-12T12:07:30Z","note":"四步全毕——RLC 值对齐管道零打印（bash 继承 env SHA8=b6f72424 对表）+restart PID 换新四读数全过+T3 r-cos r-local 腿 200 delivered_bridge（escalated 消·journal 6->8 增）——候 BOD 终复测主测终判·卷 sde-w3-bod-finalfix-20261212.md"}
+{"item":"tree","seat":"m-cos","status":"closed","ts":"2026-12-12T12:11:00Z","note":"BOD 主测终判 PASS（§三四三·04685b8c6）——两 R 路全通+r-cos 真实应答+escalated 证件 superseded 留 journal 随树归档·W1-W3 全节点销项·完工判据达成·树收口（DEM-024）"}

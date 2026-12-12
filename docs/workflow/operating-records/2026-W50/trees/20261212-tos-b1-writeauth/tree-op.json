@@ -58,5 +58,8 @@
     "coo_countersign": "COO·已签·本树即派工令（D-27 v4·COS+COO 联署）",
     "coo_signed_at": "2026-12-12T17:50:02+0800（date 现查原值·写前现查）",
     "coo_review_note": "联署审阅（COO 亲读 tree-op 正身+活体核）：①令源链合规（BOD 施工准备令 CEO 终裁·树执行门禁 COS+COO 联署照）②拆形依赖合规（W1 主刀→W2 门禁 deps W1→W3 对表面并行读·部署执行段候 J8 CEO 批另令显式标注=零越窗）③施工纪律四条全载（sg 运行位零直改/快照不退化/不动 M 面接线/候裁不候 CEO）④**对齐前置独立核**：本地 TC HEAD=8171a71 现读与 sg 现役 HEAD 一致（快进对齐实锚·工作区两 untracked 历史残档非施工面 src/os/ 照录零阻）⑤拆树合格门三件齐（dispensed_items=[]/status 初值齐/node-status.jsonl 镜像在·CB5 TSG-01 照）⑥W1 依赖面注=P1-3 与 D-100 闸派修根因卷关联背景已挂 routed_input·W2 验收锚全量门禁清单齐（TC-F 族+T-06+T1/T2）"
-  }
+  },
+  "status": "closed",
+  "closed_at": "2026-12-12T12:11:00Z",
+  "closeout_evidence": "BOD 主测终判 PASS（§三四三·04685b8c6）：终复测独立实测全绿——healthz auth 双 true（PID 27719）+TCOS_TOKEN_RLC sha8=b6f72424d7a7 对齐确认+T3 r- 路 200 delivered_bridge lifecycle=accepted+r-cos 真实应答到手（端到端含席位响应）+journal 3→4——主测路径两 R 路全通（TriRLC BOD 测+TriRMC SDE 侧证）·B1 完工判据（主测路径 BOD→TOS→TriRMC/TriRLC 真链路打通）达成；W1/W2/W3+部署段+两轮修复全节点 done 销项；escalated 实证件（bod-terverify-1797076696）superseded 留 journal 随树归档留痕；CEO 一次性呈报结清=BOD 面（已毕）；COS 树收口（DEM-024·本笔即收口锚）"
 }
