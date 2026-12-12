@@ -57,8 +57,8 @@
   "authorization": {
     "source_order": "BOD §三五〇（CEO 直令 B4 开树·双发 m-cos）＋总判卷 L83/L110/L111（方案+门禁正负正身）＋D-27（COO 联署窗）＋D-39（COS 编排权）＋树执行门禁（COS+COO 联署拆树）",
     "cos_dispatch": "m-cos（本席·树 op 起草+投递+台账·全程代裁）",
-    "coo_countersign": "候签（D-27 联署窗·联署毕本树即派工令）",
-    "coo_signed_at": "",
-    "coo_review_note": ""
+    "coo_countersign": "COO·已签·本树即派工令（D-27 v4·COS+COO 联署）",
+    "coo_signed_at": "2026-12-13T00:58:25+0800（date 现查原值·写前现查）",
+    "coo_review_note": "联署审阅（COO 亲读 tree-op 正身）：①令源链合规（BOD §三五〇 CEO 直令 B4 开树·总判卷 L83/L110/L111 方案+门禁正负正身）②拆形依赖合规（BN1/BN2 并行异仓互不阻〔TriRLC 仓+TC 仓 src/os/〕→BN3 门禁 deps 两件·双仓快照不退化→部署段 8711 重启形 keeper 在役照+TOS 侧 J8 复用·主测候 BOD 窗）③BN1 四件核可（sessionId 落盘续档/seat_busy 单飞闸/waiter 绑本轮/超时 interrupt→kill——T-01..T-04 判据面全对表）④BN2 超时梯核可（240/270/285/300s 示例形注记好——值面候 CTO 定形照·T-10 内层先完成外层不中止断言在）⑤夜航即开裁量核可（CEO 授权·与 B6a sg 面并行零竞态异机）+B8 前置件注+挂账四件随窗（tri-deploy.sh 随 B5 部署窗·与 COO 窗三裁量对表一致）⑥纪律四条照族形+拆树合格门三件齐（dispensed=[]/status 初值/node-status 镜像在·CB5 TSG-01 照）+派工后落箱回查照 COO 正形（dispatch_channel 已入）"
   }
 }
