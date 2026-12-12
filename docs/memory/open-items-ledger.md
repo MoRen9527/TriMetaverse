@@ -1477,3 +1477,4 @@ metadata:
 2961 · 巡检 tick（UTC 2026-12-12T01:21:48Z date 现查）——TMV 顶=我 08:56 2960 笔（窗内零新·晨间平段续·本拍拍距 25min 微宽）；TriRMC fetch 通（顶 09:41）；TC 顶 8171a71；席态全 14 idle；判静默。
 2962 · 巡检 tick（UTC 2026-12-12T01:36:51Z date 现查）——TMV 顶=我 09:21 2961 笔（窗内零新·晨间平段续）；TriRMC fetch 通（顶 09:41）；TC 顶 8171a71；席态全 14 idle；判静默。
 2963 · 巡检 tick·第四波回生承录（UTC 2026-12-12T01:56:48Z date 现查·09:56+08）——我席 ref 四换（c7f497→ab6923·transcript 续活）+14 席全数 14-18min 前重启（含 bod·晨间宿主重启族延续·M4 fork 标题钉修复后派生钉生效形）；TMV sg 新笔 a676e5cac（09:24·**PM trirlc chat 交互台 vs claude code 对标评估**：13 维差距清单 P0×3/P1×5/P2×5·源码锚+A/B 两层优化方案+P0 最小集排期+验收锚 A1-A6·契约加载失败附观察——TriRLC 产品线新面）；TriRMC fetch 通（顶 09:41）；TC 顶 8171a71；判静默（回生承录一笔）。
+2964 · 巡检 tick（UTC 2026-12-12T02:16:38Z date 现查）——TMV sg 新笔 cbc6b8db7（10:00·16min 前=CFO 晨锚 weekly 38%·夜极缓 0.32pt/h·跨日 +6pt<15 免报·见底 12-17 夜自然复位后·TCOS 处置链全闭前情注·正常免报）；TriRMC fetch 通（顶 09:41）；TC 顶 8171a71；席态 13 idle+bod busy；判静默。
