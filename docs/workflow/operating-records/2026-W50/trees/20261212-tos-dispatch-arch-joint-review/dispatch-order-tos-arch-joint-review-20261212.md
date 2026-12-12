@@ -75,3 +75,10 @@
 撤回「/srv/fleet/TriCompany 即部署位」定谳（/srv/fleet/<模块>=代码仓工作区）；D-100 闸件部署位选址暂停单点施工（现状保持可用·非定稿）。
 **J8=COO+SDE 主办·COS 统筹**：①部署位与代码仓目录分离方案（命名/层级规范·四域+TOS 一致可推广）②部署过程规范（bare→部署位同步链路·定版本/记录/回滚锚）③现役消费面迁移清单（D-100 hook 等直接指代码仓的点位盘点）与迁移步骤④与历史部署位（TriCompany-deploy/TriCompany-sgb-deploy）关系处理。
 产出 coo-sde-deploy-location-plan-20261212.md·COO+SDE 联署·**标注候 CEO 批**·CEO 批后按域施工（TriMLC/TriRLC/TriRMC）·sg 不施工。
+
+## §八 · BOD 新评估题：BOD TUI 统一为 trilc chat TUI（ntf-mxk7qdikar58hj·CEO 直令·2026-12-12T17:30:01+0800 并入）
+
+评估是否把 BOD 的 TUI 统一成 trilc chat 的 TUI（一份自研 TUI 保体验）：BOD（TOS 常驻董事会控制面）=trilc chat TUI＋dsh cli；TriRLC（14 席）=trilc chat TUI＋自研 cli（trirlc chat headless 常驻形）。
+维度：①技术路径（trilc chat 的 Ink TUI 与 dsh 会话面如何对接·渲染/会话管理复用可行性与改造点）②与 bod-chat（TOS 现役 Python Rich TUI）的关系（退役或保留为接入面之一）③体验一致性收益（交互习惯/渲染规范/会话管理跨 BOD 与 14 席）④工作量与风险分级。
+**J9=CTO 主（①②④）＋CPO 副（③·②的用户面）·COS 统筹**。产出 cto-cpo-tui-unify-assessment-20261212.md·标注候 CEO 批·sg 只设计不施工。
+材料：TriRLC 只读快照 /srv/fleet/_audit/tos-20261212/TriRLC（bare dev 9de5169·src/cli/chat-headless.ts、vendor/cc-tui、src/cli.ts 'chat' 分支；sg 工作树 /srv/fleet/TriRLC 停在 10-23 旧版勿用）；M4.5 卷 tcos-chat-headless-m45.md；dsh=/srv/fleet/dsh-sg（@deepseek-ai/dsh ^0.2.2-rc.2）；bod-chat 源码 sg 不可见=候件经 BOD 取。
