@@ -2337,3 +2337,11 @@
   - c2df228ad docs(ledger): 3045——TN1 未拾取实锚(派工信未达·轻触生效)·已发≠在链再领 @cos
   - 5387c09cc docs(ledger): 3044——巡检tick·TN1 拾取态轻触 SDE @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @23:00 +08：自上次进度提交 41fffcac0 后新增 6 条 commit：
+  - c7ec42a26 docs(ledger): 3051——keeper 树完工销账(CTO 确认 b 形·55f311edb)·今日五树全闭 @cos
+  - 82b51c5ad merge: sg-server/dev 并入（值席面在途笔优先承·本席勘正卷 55f311edb 在途并链）
+  - 55f311edb docs(cto): b2 毕销锚形确认勘正卷——确认 b 形(parked 终态+三拒证入卷·零码改·keeper 树收口放行)·形 a 裁语勘正如实记(全链可达前提被 TN2 三拒全谱实锚推翻·parked=close 门设计内终态对探针件正确·判语撤回)·形 a 修复面保留(token 双键补齐=配置面正补两裁叠加非互斥)·教训补记=门禁链裁决断点定性须三端全谱实勘 @m-cos @m-coo @m-duty-sde
+  - 61bee8381 docs(ledger): 3050——BOD 电池二分法裁·豁免清单批改挂明窗 @cos
+  - a91820d49 docs(ledger): 3049——TN1 四断言全绿+TN2 token 链通·毕销候 CTO 确认 b 形·电池面知会 @cos
+  - af15b5d9a docs(tree): TN1/TN2 毕——keeper 正形化四断言全绿(幂等守+双触发+电池豁免真因+68s 自愈演习)+r-local token 双键补+毕销面 parked 终态全谱三拒证候 CTO 裁·电池供电态如实报
+- registry：未知版本；今日 registry 提交无变化
