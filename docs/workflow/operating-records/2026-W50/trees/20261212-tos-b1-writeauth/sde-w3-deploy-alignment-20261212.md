@@ -18,17 +18,20 @@
 | §三 M-2 | 依赖链面 | **B1 部署构建直接吃 M-2 形**（--install-links+暂存区兄弟布局+依赖 sha 入 RELEASE.json）——DP1 CI 先例=现成可复用形 |
 | §三.2 G0 | B1 零触 | G0 管 /srv/fleet/TriCompany detached 过渡态——B1 施工面=本地仓·G0 面=sg 侧·零交集 ✓ |
 
-## §二 · 改动面清单（预表·值面候 W1 commit 锚补全）
+## §二 · 改动面清单（值面补全版·W1 锚 0f7dbff/e0e703d 勘定 2026-12-12）
 
-| # | 改动面 | J8 映射 | W1 锚 |
-|---|---|---|---|
-| 1 | src/os/ 鉴权中间件四路（dispatch/register·heartbeat/submit·close） | 部署面=tricompany release 内 dist/src/os/ | **候 W1**（FSD 主刀在途） |
-| 2 | P1-1 COS_HANDLE 单源 | 同上（同 release） | 候 W1 |
-| 3 | P1-2 无路由/缺 token 显式报错禁回落 | 同上 | 候 W1 |
-| 4 | P1-3 TCOS_RESULT msg_id 校验 | 同上 | 候 W1 |
-| 5 | test/os/* 快照基线 | 非部署面（W2 门禁读数面） | 候 W1/W2 |
+**W1 锚双笔形态如实注**：TC 仓同主题双 commit——`0f7dbff`（先笔）+`e0e703d`（终笔·merge 线 aaef4d2 内·后接 STE f0e45e0 门禁件）——主锚=**e0e703d 候 FSD/COS 签认定谳**（保守形：改动面以文件面为准·两笔同文件族）
 
-- 清单值面（逐文件+commit sha+dist 产物哈希）=**候 W1 commit 锚出后补全**（本卷预表形·补全即部署顺序表定稿前置）
+| # | 改动面 | 文件（行变） | J8 映射 | W1 锚 |
+|---|---|---|---|---|
+| 1 | 鉴权中间件四路（dispatch/register·heartbeat/submit·close） | server.ts（+113 主面）·trilc-executor.ts（21±）·task-supervisor.ts（7±）·native-first-router.ts（22±） | 部署面=tricompany release 内 dist/src/os/ | e0e703d（终笔候签）·0f7dbff（先笔并存） |
+| 2 | P1-1 COS_HANDLE 单源 | **cos-handles.ts（新文件 +15）** | 同上 | 同 |
+| 3 | P1-2 显式报错禁回落 | server.ts+native-first-router.ts | 同上 | 同 |
+| 4 | P1-3 TCOS_RESULT msg_id 校验 | server.ts | 同上 | 同 |
+| 5 | test/os 快照基线 | test/os/b1-writeauth.test.mjs（新 +240） | 非部署面（W2 门禁读数面·b0aad8000 卷 PASS） | W2 面 |
+
+- 合计：src/os 五文件（383+/35-）+test 一文件（+240）——**dist 产物哈希=部署时 build 后产**（RELEASE.json 面·§三 步 4——非本清单值面）
+- **清单定稿=部署顺序表定稿前置 ✓**（§三 表触发链「候 W1 锚」销项——余项=P0-pre 通道窗单挂）
 
 ## §三 · 部署顺序预表（TOS 面·J8 九步对表）
 
