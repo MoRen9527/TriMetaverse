@@ -124,9 +124,9 @@ TOS 解析时必须校验 msg_id 与 nonce 都等于本任务（J1-F2 修复项�
 | 入队 | ①TOS 发起的：m-duty-cos 派生副本发现 `NATIVE_TARGET_NOT_LISTED` 时入队，TCOS_RESULT 报 `native_failed` + `queued_offline=true` + `queue_ref`（记作那一次兜底，不再另走信箱）；②sg 域内 COS 自发的：发信脚手架同样先查 ListAgents，不在列就入队 | 两类来源共用一个存储，统一 msg_id |
 | 拾取触发 | 席位**启动/续会话时**的 SessionStart hook 拉取本席未 ack 的件，注入上下文，再 ack（送达以拾取为准·D-81 d） | 离线席只能靠重启回来，启动正是唯一确定的时机；不需要 tmux send-keys，也不需要另起会话代发 |
 | 回报 | ack 事件写入本域 outbox，经 §2.1 的 Y 形拉取回到 TOS，journal 记 `delivered_offline_pickup` | 与进展回执共用同一条 TOS 发起的拉取通道，不另开通道 |
-| 超时 | 入队超过 24h 仍未拾取：原生通知 m-duty-cos 并在 TOS 置 escalated（依赖 J2 R5 的出口） | 防止信长期沉底 |
+| 超时 | 入队超过 24h 仍未拾取：原生通知 m-duty-cos 并在 TOS 置 escalated。**J4 B2 的 escalated 出口落地前，只告警、不置 escalated**（否则 escalated 仍是吸收态，会再造一批关不了单的件·J4 P0-2） | 防止信长期沉底 |
 
-**依赖**：§2.1 Y 形拉取（S2）；J2 R5 escalated 出口；J1-F1 已修。挂 SessionStart hook 要写 `.claude/settings.json`，属于权限/配置面，**须 CEO 直接确认**（与 D-101 hook 挂载同例）。
+**依赖（硬顺序）**：J1-F1 已修（J4 B1）→ escalated 出口已落（J4 B2·J2 R5）→ §2.1 Y 形拉取（S2）→ 本件；B2 出口未落时 OF-6 不开。挂 SessionStart hook 要写 `.claude/settings.json`，属于权限/配置面，**须 CEO 直接确认**（与 D-101 hook 挂载同例）。
 
 **验收案（R4 前置门）**
 
