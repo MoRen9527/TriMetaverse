@@ -35,9 +35,9 @@
       "depends": [
         "G1"
       ],
-      "status": "dispatched",
-      "status_evidence": "G1 毕解锁·COS 派工 m-ste（msg 3fceece3·两判据+复证件对照两面形照 fsd 建议）",
-      "status_updated_at": "2026-12-12T13:46:13Z"
+      "status": "done",
+      "status_evidence": "STE 门禁 PASS 独立验（de88b3155+TC 6adb105 双锚）：判据一 ghost 注入形显式拒（SEAT_NOT_FOUND 具名+journal 零落痕双面验+refresh 恰一次不循环）+判据二新席首投不误拒+复证件对照 2/2 照绿+快照 58/59 余 1=M1 环境形（blob 法本批不可直用如实注·G1 触 seat-registry.ts 纯新增不触 M1 读路径）+兼容形零变双证·COS 验锚 ✓",
+      "status_updated_at": "2026-12-12T13:50:12Z"
     }
   ],
   "deploy_note": "G2 绿后部署窗随批（纯码小修·J8 九步复用照形·值面探针照）——真跑验收=部署后 ghost dispatch 实弹显式拒+新席首投实投不误拒·探针件 b2-exit-probe-1797080640 验收毕销（parked→终态）",
