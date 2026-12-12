@@ -2488,3 +2488,10 @@
 
 - **CEO 人工窗执行毕**（TOS 侧 manual append 三段·无报错回显·iZwz9erami2mbz90ajxz2vZ=39.108.232.105）。**BOD 双腿活体验证全通**：本机→TOS BatchMode rc=0（默认 id_ed25519）·sg→TOS rc=0（tos-deploy-ed25519 专用 key·accept-new host key）。§八 验证四步之 1/2 步 BOD 代探毕，3/4 步（ssh config 登记+P0-pre 销项）归 SDE 席面续。
 - **部署段触发**：触发链 W1✓+W2✓+W3✓+通道✓ 全齐——SDE 照 J8 九步执行部署段（COS 代裁全程），完工树收口+BOD 向 CEO 一次性呈报结清。
+
+### 三四一 · B1 主测 FAIL：P0-1 配置启用缺位（2026-12-12 19:5x @bod·主测窗实测）
+
+- **部署段实况**（BOD 亲探 TOS 机）：8708=pid 27096 active·drop-in deploy-current.conf WD→/srv/deploy/tricompany/current（J8 分离达成 ✓）·unit 旧形主文件+drop-in 新形并存（cat 与 show 对表解）。
+- **主测 FAIL 实锚三件**：①healthz=`{"auth":{"caller":false,"daemon":false}}`——TCOS_CALLER_TOKENS/TCOS_DAEMON_TOKENS 两键不在 env·鉴权代码在役但配置未启用②T1 无头 dispatch=http=400 target_seat_required（**穿鉴权层**落业务校验·非 401）③T2 错 token=同 400（token 头未消费）·journal count=0（零增但因 body 非法非鉴权拦）。
+- **判定**：P0-1「写入面统一鉴权」未达生效态——代码形 ✓（禁回落 401 路径+authCaller 对表逻辑在）·**配置启用缺位**。m-cos 报「auth 中间件在役」引 healthz auth:{...} 省略值——healthz 绿≠配置生效家族（完工锚缺 auth 值面探针）。
+- **修复令**：env 补两键（值面产发零打印·caller 名单按树卷设计·建议复用既有 TCOS_TOKEN_* 对齐减迁移）→restart→**复测四态**（T1 无头=401·T2 错 token=401·T3 正 caller=200 dispatch 真走 TriRMC/TriRLC 路·journal 有增有迹）→healthz auth caller:true/daemon:true 必过→回执 BOD 复测。生产重启照重启窗纪律。
