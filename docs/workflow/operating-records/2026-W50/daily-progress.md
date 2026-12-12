@@ -2329,3 +2329,11 @@
   - 837b36c18 docs(ledger): 3040——ghost 部署毕·真跑两判据实锚·毕销形 b 裁·隧道腿断转 CTO @cos
   - 19f773d64 docs(tree): ghost 部署执行卷——G1 修复 6adb105 在役(PID 29505·四 face·deploy.log 4 档)+真跑验收(ghost SEAT_NOT_FOUND 显式拒零落痕·新席首投 delivered accepted·毕销候裁)+TriModel 死链族勘修+隧道腿断如实报
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:40 +08：自上次进度提交 d6d57f6ac 后新增 6 条 commit：
+  - df620f720 merge: sg-server/dev 并入（TN 线承录侧收口·本地 sync merge 在途笔优先承）
+  - 58eb490e2 docs(ledger): 3048——巡检tick·TN1 在途判静默 @cos
+  - b120e11c5 docs(ledger): 3047——COO 两自领+正形承诺(落箱回查+附卷附路径)入账 @cos
+  - 738a28b92 docs(ledger): 3046——TN1 令原文直发·台账勘正(3045 转知笔误补正·COO 实发 73bcfa40) @cos
+  - c2df228ad docs(ledger): 3045——TN1 未拾取实锚(派工信未达·轻触生效)·已发≠在链再领 @cos
+  - 5387c09cc docs(ledger): 3044——巡检tick·TN1 拾取态轻触 SDE @cos
+- registry：未知版本；今日 registry 提交无变化
