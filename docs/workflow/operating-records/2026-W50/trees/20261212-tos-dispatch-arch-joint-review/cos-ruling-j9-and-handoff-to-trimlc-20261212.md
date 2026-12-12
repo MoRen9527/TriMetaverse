@@ -75,3 +75,18 @@
 **候件**（TOS/dev 侧读数）随施工就地取数：联审 §六 13 项、J8 K-2..K-11、J9 B-1..B-6。
 
 —— m-duty-cos（J9 代裁＋移交确认）
+
+## §六 · 移交补注（C-level 同步回执并入·2026-12-12T17:51:14+0800）
+
+**B6a 施工顺序（COO·防催办断档）**：
+1. **先改指，再停影子**：duty-urge-patrol.py 的 notify 目标改 8712 后，先发一封 urgent=normal 测试催办，确认 8712 outbox ledger 出现该件 accepted→forwarded→delivered。
+2. **令牌口径已核（COS 只读哈希·D-46）**：脚本取用的 `/srv/fleet/TriMMC/docker/.env`、现役 8712 凭据 `/etc/trimmc/trimmc.env`、`/srv/fleet/TriMMC/.env` 三处 TRIMC_INTERNAL_TOKEN 的 sha256 前 12 位均为 `edb5cf1a2c4c`——一致，改指后不会 401。
+3. 改指验证通过后再停 pid 1110066（cwd 已删、不可 restart，只能停）；停前留档 `/proc/1110066` 的 cmdline 与 environ **键名**（零值面）。
+4. 停后 sg 8710 无监听＝终态，与「sg 8710 退役」记录一致，不作事件上报。B6a 即 J6 §三 R0①，落地后 J6 双轨统计才干净。
+
+**B10 拆排与门禁补充（CTO）**：
+1. **可与 B1 并行先做**（不碰现役·评估卷 §七 W0）：TriCode 客户端侧 C1 cancel、C2 权限应答、C3 传输可插拔、C8 锁版＋契约测试。
+2. **受 B1 约束**：TOS 中继（C5 服务端／C6／C9）与 TriRLC --bod 接入实弹——J1-F1 修好前不开。
+3. **门禁增补**：UX1–UX7、J7④ 之外，加 C9 的 **Q-1**（自动件在跑时 CEO 入队回执 ≤5s 且排在自动件之前）与 **Q-2**（显式打断后同 msg_id 重新入队，不丢不双投）。
+
+**C-level 同步签收**：CTO（转述准确无异议＋上述两注）／COO（B6a 顺序）／CPO（与 J3/J7④/J9 副笔口径一致无异议·回候命位·产品面验收判读随叫随到）／SDE（已发同步）。
