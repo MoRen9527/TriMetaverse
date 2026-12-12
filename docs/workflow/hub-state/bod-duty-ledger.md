@@ -2453,3 +2453,10 @@
 
 - **m-cos fork 转呈**（m-cos-fork-mlc-task-* 名=派生钉标题产物形·fork 发信后即退一次性转呈）催两件：①m4-fixup-probe-m-local-01 verify_overdue=target 侧无欠进度（heartbeat+submit 02:46·双 evidence）·verifier 侧逾期=候 BOD close——**BOD 补账 closed/accepted**（evidence=reply+submission 双锚）。②m4-fixup-probe-r-local-01 escalated_failed=目标 rlc-cos 已退役（M4.5 改名 r-cos）——定性 superseded 留 escalated 痕·验证职能由 m45-accept-r-local-20261212-02 承接。
 - **回执**：fork 名不可达（已退）→回执经 m-cos 本席代达（msg 73f3e242）。M3 监督器首实锚：verify_overdue nudge 链+fork 分诊转呈+verifier close 闭环全通；监督器对 escalated 件的 nudge 行为（escalated_failed 事件）候 M3 owner 知悉（旁路态不重复催办面）。
+
+### 三三四 · CEO 终裁施工令转派·按批次施工启动（2026-12-12 17:4x @bod·CEO 直令重发确认）
+
+- **CEO 终裁全包**：批准按批次开始施工（B1-B9 批次序）；统一 TUI 评估直接 m-duty-cos 代裁不呈 CEO；防成环拓扑=M 面 MC↔LC 接通但**不启用**（保 TriMMC 审核方案职能）·本地 TriMLC 承担施工·主测 BOD→TOS→TriRMC/TriRLC·测通后启 M 面接线·TriMLC BOD 启用前保留 bod 功能；TriMLC 拿确定方案即挂任务书本地跑·全 COS 代裁·不打扰 CEO。
+- **转派双发全绿**：①m-duty-cos（sg notify ntf-mxk8c3ac6h4gzf·urgent·17:46 落箱验证✓·read=false 候 watcher 敲席）——终裁全包转达+TUI 代裁授权+防成环拓扑+确定方案正式移交（联审树落卷件即方案·补移交确认回执即可）+8710 影子退役纳入批次；②m-cos（session e1bce286-137f）——施工准备令：B1 首批（TOS 写入面统一鉴权+COS_HANDLE 单源+TCOS_RESULT msg_id 校验+显式报错禁回落）·方案真源=sg 联审树 16 件路径清单·施工纪律（代码仓施工/J8 部署过程/禁改 sg 运行位/test-os 回归底线/不动 M 面接线）·挂任务书 W50 树本地跑。
+- **开工前置对表**：sg TOS HEAD=8171a71（M4.5 链顶·联审树 16 件在位含 TUI 统一评估卷）；本地 TriCompany HEAD=1403fad **落后 sg 3 commit（1e547d4/745b999/8171a71 未拉）**——对齐步骤已写入施工令四.1（fetch+对表+工作区干净再开工·仅 2 个 untracked 不阻 fast-forward）。
+- **窗内未动**：dev 仓堆积（TriCode/TriRLC 未 commit 件·board worktree d47-gate-hook.mjs 改动）候收口窗；TriMLC BOD 功能保留态不动作。
