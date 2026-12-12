@@ -45,9 +45,9 @@
       "verify": "对表卷落树（三节齐·部署执行段显式标注候批面）",
       "rollback": "卷撤（纸面对表面·零生产触面）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "COS 派工 SendMessage 直达 m-sde（对表卷并行读）；BOD §三三五候态解除：J8 已 CEO 终裁⑥批（17:3x）·部署执行段无需另候另令照 J8 规划案执行·出入回写树卷走 COS 代裁微修不候 BOD",
-      "status_updated_at": "2026-12-12T09:51:03Z"
+      "status": "done",
+      "status_evidence": "SDE 对表卷落树（d923f18a1·sde-w3-deploy-alignment-20261212.md 五节齐：J8×B1 映射/改动面清单预表值面候 W1 锚/九步部署序对表+TOS 程序化通道三侧全零实锚新前置/回滚锚三层/纪律守护核六断言全过）·COS 验锚 ✓；新前置=P0-pre 通道置备候人工窗（key 产发登记·凭据在人工侧）·已呈 BOD 排程",
+      "status_updated_at": "2026-12-12T09:56:30Z"
     }
   ],
   "authorization": {
