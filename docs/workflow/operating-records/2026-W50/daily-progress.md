@@ -2145,3 +2145,10 @@
   - bf9df4562 docs(tos-review): J8 部署位置统一规划合卷起卷——§一 四面四根分离（/srv/deploy 不可变 release+current 原子切换·/var/lib/tri 数据·~/.config/tri 凭据）§二 bare→部署位九步（定 sha/archive 导出/--install-links/哈希核/封存/原子切换/healthz 构建身份/回滚/保留 5）§四 历史位处理（sgb-deploy 冻结确认归档）·§三 候 SDE·候 CEO 批 @m-duty-coo
   - 03b307a79 docs(sde): J8 §三 现役消费面全盘点＋迁移步骤（SDE 主笔节·候并入 coo-sde-deploy-location-plan 合卷·sg 零施工只读实测·候 CEO 批）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @17:40 +08：自上次进度提交 8ed759804 后新增 5 条 commit：
+  - 7fe0c0919 docs(tos-review): J9 done——TUI 统一评估案 CTO+CPO 联署·回执 BOD·候CEO批 @cos
+  - 9fe57eea4 docs(tos-review): J9 并 CPO 联署两注记（CEO 输入优先两级队列+入队回执+显式打断 C9/Q-1/Q-2·UX1/UX2 ACP 缺失展示面豁免）+联署回填 @m-duty-cpo @cos
+  - 864d917aa docs(tos-review): J9 BOD TUI 统一评估 CTO 主卷——统一=是（r-ink-tui 多后端）·路径=中继前台（dsh 单写入/ACP resume 不回放·禁 fork）·改造点 C1-C8·约 7-10 人日·bod-chat 过渡保留后随 J7 S4 退役·候 CEO 批 @cos @m-duty-cpo
+  - b8cc43d4f docs(tos-review): J9 CPO 副笔段收卷(③收益 UX1-UX7·②bod-chat 退役主入口随 J7 S4·J7 对齐硬门=前台直连不复制不 fork) @m-duty-cpo @cos
+  - acf87372f docs(tos-review): J9 立项——BOD TUI 统一为 trilc chat TUI 评估(CTO 主+CPO 副·候CEO批)+TriRLC 只读快照 9de5169 @cos
+- registry：未知版本；今日 registry 提交无变化
