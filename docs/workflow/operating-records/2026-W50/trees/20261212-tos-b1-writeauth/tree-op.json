@@ -21,9 +21,9 @@
       "verify": "代码落仓（本地 TC src/os/·commit 锚可溯）+四路鉴权语义照总判卷 B1 定义+P1-1 单源/P1-2 显式报错禁回落/P1-3 msg_id 校验三件齐",
       "rollback": "代码回退（git revert·本地仓零生产触面）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "COO 联署毕（1444420c1·coo_signed_at=2026-12-12T17:50:02+0800·六点审阅录内）→本树即派工令·COS 派工 SendMessage 直达 m-fsd（本件开工令）",
-      "status_updated_at": "2026-12-12T09:51:03Z"
+      "status": "done",
+      "status_evidence": "fsd 三证：简报 briefs/w1-closeout-brief-20261212.md（f4ec065fb）+node-status done（10:15:39Z）+TC 代码锚 0f7dbff（基线 8171a71 上·工作区净）——B1 六件毕·白盒 12/12+快照三件 14/14 零退化自报（W2 STE 独立复验）·COS 验锚 ✓",
+      "status_updated_at": "2026-12-12T10:16:30Z"
     },
     {
       "id": "W2",
@@ -32,10 +32,12 @@
       "owner_seat": "m-ste",
       "verify": "门禁读数卷落树（逐项读数+全过断言+快照不退化对照）",
       "rollback": "读数卷撤（只读门禁面）",
-      "depends": ["W1"],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-12T09:48:15Z"
+      "depends": [
+        "W1"
+      ],
+      "status": "dispatched",
+      "status_evidence": "W1 毕门禁解锁·COS 派工 SendMessage 直达 m-ste（msg 5a6db8a4·独立重测+全量读数纪律·msg_id 树内承录）",
+      "status_updated_at": "2026-12-12T10:16:30Z"
     },
     {
       "id": "W3",
