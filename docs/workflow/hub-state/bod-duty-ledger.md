@@ -2539,3 +2539,10 @@
 - SDE 引导毕（0e79abf80·台账 3035）：members 六成员（bod kind=bod·auth_level=consult 不持 approve）+六发探针活体证+对表 True×6。
 - **BOD 亲测两发**（bod token=TOS board tokens env TCOS_BOARD_BOD_TOKEN·值零出机）：relay=**200 ok 留痕**（relay_type=bod_relay_live_closeout·ref=B3-G1——board_event_log 落痕·B3 主测挂账①闭环）+vote=**400 consultation_only**（bod 席位权限形亲证：BOD 只 consult+relay 不投票——与 CEO 终裁①「CEO 裁定+COS 代裁为准·BOD 不代裁」口径机械一致）。挂账清单余四件：②T-14 handler 接线③ghost A 向修复（窗一 G1 fsd 在刀→G2 门禁→随批部署）④staging prune⑤tri-deploy.sh 定稿。
 - 探痕注记：m-cos 清场后 BOD 新落 relay 痕一发（bod_relay_live_closeout）——终验实证形保留，勿清。
+
+### 三四九 · ghost 树完工判·今日四树全闭（2026-12-12 22:0x @bod·亲测终验）
+
+- **终验 PASS（亲测·msg 脚本 bod-ghost-closeout-*）**：G1 ghost dispatch=**400 SEAT_NOT_FOUND:r-ghost-probe 显式拒**+journal 零落痕（probe 后 7 不变·G1 判据 ✓）；G2 新席首投 r-duty-cos=**200 delivered_bridge·lifecycle=accepted**（席侧真收讫·r-hy 腿·不经断的 8711 腿）（G2 判据 ✓）。STE G2 门禁+SDE 真跑双面读数承——四读数源一致。
+- **毕销形 b 确认**：探针件 b2-exit-probe-1797080640 parked 释义终态零操作（a/c 否理由成立）·销账锚=验收读数+部署卷+树收口卷。
+- **今日四树全闭**：B1 2986-3009·B2 3010-3018·B3 3019-3030·ghost 3031-3040（约 4.5h）——四树结清呈 CEO 一次。
+- **附报知悉两件**：①隧道腿断 8711/8713（13:56 起）已转 CTO 候裁（技术面·BOD 不越域裁·候 CTO 判后按面流转）②TriModel 死链族入 tri-deploy.sh 修订输入（窗三对表面增项）。
