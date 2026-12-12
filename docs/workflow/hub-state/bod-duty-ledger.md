@@ -2533,3 +2533,9 @@
 - **终判 PASS**（SDE 修复后·token 值零出机全谱）：S1 cos_domain 单 full 票 resolve approved 200 ✓+自提自决 400 self_resolution_forbidden ✓；S2a ceo reject 票后 resolve approved=400 reject_vote_blocks_approval ✓（reject 计入）；S2b verdict=rejected 200 ✓；S3 三类全谱（ceo_reserved/irreversible/hard_constraint）no-ceo=400 ceo_vote_required ✓×3·ceo 补票+resolve=200 approved ✓×3；S5 d39 缺=400 motion_d39_class_required ✓；S6 非 bod relay=403 relay_forbidden_for_kind（kind 闸精确命中·403=server 层形合理）✓。显式报错禁回落形全谱验证。
 - **bod 成员面缺项挂账**（分段如实注·不阻完工）：members/tokens env 五成员（ceo+四域 COS）无 bod 项——B3-2 relay 代码形全在役（kind 闸 403 实证）·缺 bod 成员数据项（引导窗：members 项+token 铸）。挂账清单累计：①bod 成员引导②T-14 handler 接线（TriRLC 侧）③ghost A 向修复（P1 裁定）④staging prune⑤tri-deploy.sh 定稿入库。
 - **三树全闭**：B1（写入面鉴权）✓2986-3009·B2（上报通道）✓3010-3018·B3（board 规则 CEO 终裁①口径）✓本判——三树结清呈 CEO 一次。
+
+### 三四八 · bod 成员引导终验·BOD relay 实弹闭环（2026-12-12 21:5x @bod·m-cos 知会窗一轻窗①触发）
+
+- SDE 引导毕（0e79abf80·台账 3035）：members 六成员（bod kind=bod·auth_level=consult 不持 approve）+六发探针活体证+对表 True×6。
+- **BOD 亲测两发**（bod token=TOS board tokens env TCOS_BOARD_BOD_TOKEN·值零出机）：relay=**200 ok 留痕**（relay_type=bod_relay_live_closeout·ref=B3-G1——board_event_log 落痕·B3 主测挂账①闭环）+vote=**400 consultation_only**（bod 席位权限形亲证：BOD 只 consult+relay 不投票——与 CEO 终裁①「CEO 裁定+COS 代裁为准·BOD 不代裁」口径机械一致）。挂账清单余四件：②T-14 handler 接线③ghost A 向修复（窗一 G1 fsd 在刀→G2 门禁→随批部署）④staging prune⑤tri-deploy.sh 定稿。
+- 探痕注记：m-cos 清场后 BOD 新落 relay 痕一发（bod_relay_live_closeout）——终验实证形保留，勿清。
