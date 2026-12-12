@@ -21,9 +21,9 @@
       "verify": "代码落仓 commit 锚+四条规则逐条断言（reject 计入读数/自提自决拒/d39_class 缺拒/三类无 CEO 票拒）",
       "rollback": "代码 revert（零不可逆）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-12T13:08:00Z"
+      "status": "dispatched",
+      "status_evidence": "COO 联署毕（dac8e56de·21:08:37+0800）即派工令·COS 派工一信两件（msg e97a017e）",
+      "status_updated_at": "2026-12-12T13:09:08Z"
     },
     {
       "id": "B3-2",
@@ -33,9 +33,9 @@
       "verify": "成员面代码落仓+bod consult/relay 断言",
       "rollback": "代码 revert（零不可逆）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-12T13:08:00Z"
+      "status": "dispatched",
+      "status_evidence": "COO 联署毕（dac8e56de·21:08:37+0800）即派工令·COS 派工一信两件（msg e97a017e）",
+      "status_updated_at": "2026-12-12T13:09:08Z"
     },
     {
       "id": "B3-3",
@@ -44,7 +44,10 @@
       "owner_seat": "m-ste",
       "verify": "门禁读数卷落树（正负逐项+全过+快照不退化）",
       "rollback": "读数卷撤（只读面）",
-      "depends": ["B3-1", "B3-2"],
+      "depends": [
+        "B3-1",
+        "B3-2"
+      ],
       "status": "pending",
       "status_evidence": "",
       "status_updated_at": "2026-12-12T13:08:00Z"

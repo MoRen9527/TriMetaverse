@@ -1,3 +1,5 @@
 {"item":"B3-1","seat":"m-fsd","status":"pending","ts":"2026-12-12T13:08:00Z"}
 {"item":"B3-2","seat":"m-fsd","status":"pending","ts":"2026-12-12T13:08:00Z"}
 {"item":"B3-3","seat":"m-ste","status":"pending","ts":"2026-12-12T13:08:00Z"}
+{"item":"B3-1","seat":"m-fsd","status":"dispatched","ts":"2026-12-12T13:09:08Z","note":"COO 联署毕即派工令（dac8e56de）·COS 派工一信两件（msg e97a017e）"}
+{"item":"B3-2","seat":"m-fsd","status":"dispatched","ts":"2026-12-12T13:09:08Z","note":"同信并行派工"}
