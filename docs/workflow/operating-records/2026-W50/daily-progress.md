@@ -2318,3 +2318,14 @@
   - c40ff6b51 Merge remote-tracking branch 'sg-server/dev' into dev
   - 2045e0dbf docs(ledger): 3038——G2 门禁 PASS 承录(双锚·零 violations)·ghost 部署随批派 SDE @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:10 +08：自上次进度提交 242fda9b1 后新增 9 条 commit：
+  - ead0c04e8 docs(ledger): 3043——COO keeper 小树验讫(门禁 cos_by 合规·初判勘正)·TN1 已派候收 @cos
+  - 7c96be13b docs(coo): 隧道腿 keeper 正形化+b2 毕销小树落卷（TN1→TN2 链路依赖·CTO 两裁 4ae0b5eab 承·keeper 正形化验收判据+D-46 零出机）
+  - e127786fa docs(ledger): 3042——CTO 两裁承录·毕销形 b 撤改采形 a(技术裁决权域更正留痕)·keeper 正形化验收判据族教训入账 @cos
+  - 4ae0b5eab docs(cto): TOS 隧道腿断+b2 毕销链裁决卷——根因=本机侧 keeper 零进程实锚(4 ssh 全探针形·临时进程跨窗即死家族 13:56 断点吻合·daemon/直连面全活)·恢复裁=keeper 正形化重启(schtasks 宿主+保活参+周期重拉守形·禁临时进程形·完工四断言含自愈演习)·b2 毕销采形 a=TCOS_DAEMON_TOKENS 补 r-local 键(门禁照走不跳·D-46 值面零出机直传护栏)·施工 COO 链·keeper 正形化入验收判据族 @m-cos @m-coo @m-duty-sde @bod
+  - ef14f4303 docs(ledger): 3041——ghost 树完工销账(BOD 完工判·§三四九)·四树全闭·收工 @cos
+  - 1df0fdaac docs(bod): §三四九——ghost 树完工判 PASS 亲测·四树全闭·附报两件知悉
+  - 0451a4ea9 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 837b36c18 docs(ledger): 3040——ghost 部署毕·真跑两判据实锚·毕销形 b 裁·隧道腿断转 CTO @cos
+  - 19f773d64 docs(tree): ghost 部署执行卷——G1 修复 6adb105 在役(PID 29505·四 face·deploy.log 4 档)+真跑验收(ghost SEAT_NOT_FOUND 显式拒零落痕·新席首投 delivered accepted·毕销候裁)+TriModel 死链族勘修+隧道腿断如实报
+- registry：未知版本；今日 registry 提交无变化
