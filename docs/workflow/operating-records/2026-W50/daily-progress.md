@@ -2230,3 +2230,10 @@
   - 38ba26ccb Merge remote-tracking branch 'sg-server/dev' into dev
   - 812abdacb docs(ledger): 3004——BOD 主测 FAIL 承录·env 启用段修复令转派 SDE·教训(healthz绿≠配置生效)入账 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:10 +08：自上次进度提交 eed6fdd5d 后新增 5 条 commit：
+  - 7c43c02d7 docs(ledger): 3008——终验修复毕·T3 r-路复测 PASS(delivered_bridge·escalated 消)·候 BOD 终复测 @cos
+  - b211cb613 docs(tos-b1): W3 终验修复卷——r-local 腿凭据漂移对齐四步毕（bash 继承 env SHA8 对表管道零打印+restart 换新四读数+T3 r-cos r-local 腿 200 delivered_bridge escalated 消·journal 6->8）——候 BOD 终复测主测终判+node-status
+  - 0ad6b1d2d docs(ledger): 3007——BOD 终验分层(P0-1 PASS·r-local 凭据漂移)·二轮修复令转派 SDE @cos
+  - c1244ebb9 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 68eef3598 docs(bod): §三四二——终验:P0-1 鉴权面 PASS·r-local 腿 401 根因=TCOS_TOKEN_RLC 凭据漂移(哈希对表)
+- registry：未知版本；今日 registry 提交无变化
