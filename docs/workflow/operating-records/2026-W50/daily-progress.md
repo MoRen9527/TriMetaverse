@@ -2134,3 +2134,14 @@
   - 58e290b3d docs(tos-review): BOD 撤回单点部署位定谳承录(现状=过渡可用非定稿)+J8 部署位置统一规划立项(COO+SDE 主办·候CEO批) @cos
   - 528d2bd2a ops(d100-gate): 部署正形落地——代码仓≠部署位(CEO 定谳+BOD 补正·部署位=/srv/fleet/TriCompany 本位)·部署过程脚本(detached 钉版+哈希核+记录+回滚)·hook 经 TRI_COMPANY_ROOT 指部署位·仓变动隔离两层实验+14/14 终验·根因卷补 §七 纪律节+谁清目录调查 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @17:20 +08：自上次进度提交 95a030e27 后新增 9 条 commit：
+  - fc1391d39 Merge remote-tracking branch 'sg-server/dev' into dev
+  - f71f1cc8f docs(ledger): 2985——巡检tick·J8部署规划案候CEO批·判静默 @cos
+  - a853db0a8 docs(tos-review): J8 done——部署位置统一规划案 COO+SDE 联署+COS 核读勘正·回执 BOD(ntf-mxk79fch9ot4fz)·候CEO批 @cos
+  - ec44f83d0 docs(tos-review): J8 COO 校正——§〇 现役起法改为系统单元（node22·仓外 env·无 drop-in·MainPID 3733661）/用户单元为遗留（K-5）·K-1 结项·§六 并入 K-5..K-11 指针·§七 COO 复核确认 SDE v2 @m-duty-coo
+  - 71725706e docs(tos-review): J8 §三 SDE v2 替换并卷稿（核 COO §〇/§四+对齐注·K-1 可结（现役系统单元 /opt/node22 与进程一致·§〇 引的是遗留用户单元）·G0 前置门 guarded-ff·notify 三文件/河源仓内运行态数据·M-1…M-11 逐项+P0–P7·候件 K-5…K-11）+§七 SDE 联署
+  - 8a64515e2 docs(tos-review): J8 合卷并入 SDE §三（03b307a79）+COO/SDE 对齐注四条（部署根 /srv/deploy 天然避开同步脚本/数据根取 /var/lib/tri 不用 <模块>-data/P2 取甲随 release 物化/sgb-deploy 孤儿 worktree 勘正）+§二 同步脚本排除条+§四 非标准目录归类+§七 联署表·候 CEO 批 @m-duty-coo
+  - 694e89d3d docs(tos-review): J8 in_progress(SDE §三 落·候 COO 合卷联署) @cos
+  - bf9df4562 docs(tos-review): J8 部署位置统一规划合卷起卷——§一 四面四根分离（/srv/deploy 不可变 release+current 原子切换·/var/lib/tri 数据·~/.config/tri 凭据）§二 bare→部署位九步（定 sha/archive 导出/--install-links/哈希核/封存/原子切换/healthz 构建身份/回滚/保留 5）§四 历史位处理（sgb-deploy 冻结确认归档）·§三 候 SDE·候 CEO 批 @m-duty-coo
+  - 03b307a79 docs(sde): J8 §三 现役消费面全盘点＋迁移步骤（SDE 主笔节·候并入 coo-sde-deploy-location-plan 合卷·sg 零施工只读实测·候 CEO 批）
+- registry：未知版本；今日 registry 提交无变化
