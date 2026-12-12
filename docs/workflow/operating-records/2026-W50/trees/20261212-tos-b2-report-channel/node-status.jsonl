@@ -9,3 +9,4 @@
 {"item":"X3","seat":"m-fsd","status":"done","ts":"2026-12-12T12:44:12Z","note":"同笔 a2675ef（直达 COS 失败改一次兜底 DIRECT_COS_FAILED 非直接 escalated·dedup 闸复用 N-7）·白盒两案（首败兜底一次+正路径零兜底）"}
 {"item":"X1","seat":"m-fsd","status":"done","ts":"2026-12-12T12:44:12Z","note":"码面勘定=TOS 侧 B1 已备（0f7dbff·W1 闭环）剩部署隧道（J8 段 SDE 面）码面零新增·Y 形过渡件缓建评估卷落树（briefs/x1-yform-eval.md·TMV cc2b1187a·触发条件=隧道受阻超 1 部署窗）"}
 {"item":"X4","seat":"m-ste","status":"dispatched","ts":"2026-12-12T12:46:54Z","note":"X1-X3 毕门禁解锁·COS 派工（msg b1afe6ed·独立重测照 B1 W2 形）"}
+{"item": "X4", "seat": "m-ste", "status": "done", "ts": "2026-12-12T12:57:00Z", "note": "门禁全量 PASS（独立重测+第二方法照 W2 形）：B2 白盒 6/6+B1 回归 12/12 零退化+快照 14/14（seat-registry 环境形既有沿用 W2 blob 实锚·a2675ef diff 面复核不含）+T-07/T-08/T9 白盒复验+T-13/T-14 STE 补案 PASS（驱动件 2/2·正路径全断言+stalled 转换器 supervisor L87 实锚+park 鉴权出口恢复）+J6 P-1/P-2 绑定形 X3 两案复验（Y 形真跑候部署窗如实注）；卷=briefs/x4-gate-readout-20261212.md+STE 驱动件 TC test/os/ste-x4-t13-t14-independent.test.mjs"}
