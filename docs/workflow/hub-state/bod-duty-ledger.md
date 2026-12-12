@@ -2527,3 +2527,9 @@
 - **定性**：「代码在役·数据/配置面缺」家族第三例（B1 缺 caller/daemon token 键→B3 缺 board 数据位 env 指向）——数据分出复核语与实况错位（复核面未含 board 数据）。
 - **修复令**：m-sde 小窗——①board 数据分出迁移（/srv/fleet/TriCompany/data/os → J8 运行态分出位）+TCOS_BOARD_DATA_DIR env 指（J8 四面四根合规形·数据仍留代码仓=违规态）②restart+board state/join 复测（403→正常形）③**成员 token 明文持有位清点+哈希对表**（members 存 token_hash·明文=M4 600 env 引导面——若持有面断则成员 token 重铸形+四域 COS 席侧同步）④毕后回执 BOD 复测主测全谱（T-G2 正负四块）。
 - CEO 结清面顺延：三树结清待 B3 修复+复测毕一次呈。
+
+### 三四七 · B3 主测终判 PASS·三树全闭（2026-12-12 21:5x @bod·T-G2 全谱独立实测）
+
+- **终判 PASS**（SDE 修复后·token 值零出机全谱）：S1 cos_domain 单 full 票 resolve approved 200 ✓+自提自决 400 self_resolution_forbidden ✓；S2a ceo reject 票后 resolve approved=400 reject_vote_blocks_approval ✓（reject 计入）；S2b verdict=rejected 200 ✓；S3 三类全谱（ceo_reserved/irreversible/hard_constraint）no-ceo=400 ceo_vote_required ✓×3·ceo 补票+resolve=200 approved ✓×3；S5 d39 缺=400 motion_d39_class_required ✓；S6 非 bod relay=403 relay_forbidden_for_kind（kind 闸精确命中·403=server 层形合理）✓。显式报错禁回落形全谱验证。
+- **bod 成员面缺项挂账**（分段如实注·不阻完工）：members/tokens env 五成员（ceo+四域 COS）无 bod 项——B3-2 relay 代码形全在役（kind 闸 403 实证）·缺 bod 成员数据项（引导窗：members 项+token 铸）。挂账清单累计：①bod 成员引导②T-14 handler 接线（TriRLC 侧）③ghost A 向修复（P1 裁定）④staging prune⑤tri-deploy.sh 定稿入库。
+- **三树全闭**：B1（写入面鉴权）✓2986-3009·B2（上报通道）✓3010-3018·B3（board 规则 CEO 终裁①口径）✓本判——三树结清呈 CEO 一次。
