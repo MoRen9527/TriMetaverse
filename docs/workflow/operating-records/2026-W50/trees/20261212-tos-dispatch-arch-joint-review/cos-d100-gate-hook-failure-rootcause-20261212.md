@@ -68,6 +68,8 @@ CEO 观察：M-SG 14 席大量出现「PreToolUse:Bash hook failed」「[d100-ga
 
 ## §七 · 二期：部署正形落地（BOD 裁 ntf-mxk6mygoy3refa＋BOD 补正·CEO 定谳·取代 §五 两案）
 
+> **⚠ 定位更正（BOD 撤回 ntf-mxk6vwj8bbnjtr·2026-12-12T17:05:50+0800 承）**：「/srv/fleet/TriCompany 即部署位」的定谳已撤回——/srv/fleet/<模块> 是代码仓工作区，部署位不能与代码仓混用。本节所述现状=**过渡可用形·非定稿**：hook 仍经 TRI_COMPANY_ROOT 指 /srv/fleet/TriCompany（14/14 零报错保持可用），不再在此基础上施工；部署位置统一规划由 COO+SDE 主办（树节点 J8），候 CEO 批后按域施工。§七.1「部署位＝/srv/fleet/TriCompany」一句按此作废，其余纪律条款（代码仓≠部署位/部署过程定版本有记录可回滚/部署位不得手工清理）保留作规划输入。
+
 ### 7.1 架构纪律：代码仓 ≠ 部署位
 
 - **代码仓（开发真源）**＝dev 机 `D:\Code\ai\TriCompany`；改动推送汇合到 bare `/srv/git/TriCompany.git`。四域干活改的是代码仓。

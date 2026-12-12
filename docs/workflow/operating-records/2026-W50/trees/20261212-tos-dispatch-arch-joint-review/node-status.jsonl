@@ -17,3 +17,4 @@
 {"id":"J6","status":"done","evidence":"cto-coo-design1-native-transition-20261212.md（CTO 657c5e575+COO 3aef5209a+CTO §2.6 a2fed2bec）·过渡方案候 CEO 批","updated_at":"2026-12-12T16:07:43+0800"}
 {"id":"J4","status":"done","evidence":"cos-tos-arch-joint-report-20261212.md 四席联署全确认（CTO/CPO/COO 回填）·J6/J7 设计章并入","updated_at":"2026-12-12T16:10:36+0800"}
 {"id":"J5","status":"done","evidence":"回执 BOD notify ntf-mxk4wtig7sljqq（联审毕+D-100 派修毕·施工候 BOD 按 §五 派工）","updated_at":"2026-12-12T16:10:36+0800"}
+{"id":"J8","status":"dispatched","evidence":"BOD ntf-mxk6vwj8bbnjtr·COO+SDE 主办·原生 SendMessage 投递","updated_at":"2026-12-12T17:05:50+0800"}

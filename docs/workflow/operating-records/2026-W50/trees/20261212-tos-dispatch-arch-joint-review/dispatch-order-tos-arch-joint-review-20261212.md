@@ -69,3 +69,9 @@
 
 **题2·两个 BOD 的使用与过渡**（CEO 已定谳 BOD=TOS os-central 单例·dev 本地会话正式切换前保留）：①双 BOD 期写面唯一性（dispatch/裁决/台账销账/board_event_log 不双写·写主 vs 只读转呈）②正式切换判据（TOS BOD 达哪些验收项后 dev 本地退役）③过渡步骤与回退预案④CEO 使用面迁移（直连习惯/接入点）。
 - 分工：**J7=COS 主**（①②③）+**CPO 副**（④CEO 使用面迁移）
+
+## §七 · BOD 新任务：部署位置统一规划（ntf-mxk6vwj8bbnjtr·CEO 直令·2026-12-12T17:05:50+0800 并入）
+
+撤回「/srv/fleet/TriCompany 即部署位」定谳（/srv/fleet/<模块>=代码仓工作区）；D-100 闸件部署位选址暂停单点施工（现状保持可用·非定稿）。
+**J8=COO+SDE 主办·COS 统筹**：①部署位与代码仓目录分离方案（命名/层级规范·四域+TOS 一致可推广）②部署过程规范（bare→部署位同步链路·定版本/记录/回滚锚）③现役消费面迁移清单（D-100 hook 等直接指代码仓的点位盘点）与迁移步骤④与历史部署位（TriCompany-deploy/TriCompany-sgb-deploy）关系处理。
+产出 coo-sde-deploy-location-plan-20261212.md·COO+SDE 联署·**标注候 CEO 批**·CEO 批后按域施工（TriMLC/TriRLC/TriRMC）·sg 不施工。
