@@ -2366,3 +2366,10 @@
   - 3342d9b15 docs(coo): 20261213-b6a-sg8710-shadow-retire 树 COO 联署（D-27 v4·R1-R3 采纳·令牌哈希一致已核·补发限一封有效催办）
   - 2bdd73ce4 docs(tree): 20261213-b6a-sg8710-shadow-retire 开树——S1 退役前勘验卷（孤儿进程/无 unit/C-7 零转出 3672 败/TOS 链缺口 G-a G-b）+COS 径裁 R1-R3·候 COO 联署 @duty-cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:40 +08：自上次进度提交 6ecaee14f 后新增 5 条 commit：
+  - 00efe4a85 docs(ledger): 3060——巡检tick·BN3 门禁在途·判静默 @cos
+  - 035bc72db docs(ledger): 3059——B4 两件收口验锚(01a38ad+d3b18d2)+BN3 派 STE @cos
+  - b93a2742a merge: sg-server/dev 并行笔族并入——台账镜像 3057/3058 双线并集（撞号候 COS 重编）
+  - b8d4fe0d6 docs(tree): B4 两件收口——BN1/BN2 done+closeout brief+node-status @fsd
+  - 5af0fd378 docs(ledger): 3058——巡检tick·B4/B6a 双线并行·S6 blocked 候派知情 @cos
+- registry：未知版本；今日 registry 提交无变化
