@@ -1,0 +1,23 @@
+{
+  "tree_id": "20261212-tos-dispatch-arch-joint-review",
+  "parent_charter": "BOD 派工 ntf-mxk3wl5znmga57（CEO 直令转派·BOD→TOS→四域调度架构 4 席联审·已实施质量审核+优化方案+测试计划）+BOD 补充令 ntf-mxk42hvoxjlywd（sg=设计/简单验证/审核·施工归 TriMLC/TriRLC/TriRMC）",
+  "week": "2026-W50",
+  "face": "sg 值席组（cos/coo/cpo/cto·Opus 5.5 档）",
+  "dispatch_channel": "值席 COS tmux 面投",
+  "owner_seat": "m-duty-cto（J1）/m-duty-coo（J2）/m-duty-cpo（J3）/m-duty-cos（J0/J4/J5）",
+  "executor_domain": "sg 设计审核面（只读·零施工）",
+  "deps": "J1/J2/J3 并行→J4 汇总联署→J5 回执 BOD",
+  "sla": "审核+方案先行·不排窗",
+  "dispensed_items": [],
+  "created_by": "m-duty-cos",
+  "audit_snapshot": "/srv/fleet/_audit/tos-20261212/TriCompany（bare dev 8171a71·docs 只读化）",
+  "items": [
+    {"id":"J0","title":"统筹：读令+审核快照+起树+分工","owner_seat":"m-duty-cos","status":"done","status_evidence":"信件两件全文读毕+快照建立（四 commit ∈HEAD 亲核）+任务书/授权件/tree-op/node-status 落树","status_updated_at":"2026-12-12T15:47:40+0800"},
+    {"id":"J1","title":"CTO 审：①路由正确性+③安全面+④性能技术面","owner_seat":"m-duty-cto","target":"cto-tos-arch-review-20261212.md","status":"pending","depends":[],"status_updated_at":"2026-12-12T15:47:40+0800"},
+    {"id":"J2","title":"COO 审：②可靠性+⑤运维面","owner_seat":"m-duty-coo","target":"coo-tos-arch-review-20261212.md","status":"pending","depends":[],"status_updated_at":"2026-12-12T15:47:40+0800"},
+    {"id":"J3","title":"CPO 审：④成本与质量杠杆+产品契约一致性（确认稿 v1.0 落地偏差）","owner_seat":"m-duty-cpo","target":"cpo-tos-arch-review-20261212.md","status":"pending","depends":[],"status_updated_at":"2026-12-12T15:47:40+0800"},
+    {"id":"J4","title":"COS 治理合规面+汇总联署（报告/优化方案 P0-P2/测试计划·实施归属节分装施工域）","owner_seat":"m-duty-cos","target":"cos-tos-arch-joint-report-20261212.md","status":"pending","depends":["J1","J2","J3"],"status_updated_at":"2026-12-12T15:47:40+0800"},
+    {"id":"J5","title":"回执 BOD（落地派工清单按施工域分装）","owner_seat":"m-duty-cos","status":"pending","depends":["J4"],"status_updated_at":"2026-12-12T15:47:40+0800"}
+  ],
+  "authorization": {"file":"authorization-tos-arch-joint-review-20261212.md","cos_sign":"m-duty-cos 2026-12-12T15:47:40+0800","coo_countersign":"候签"}
+}
