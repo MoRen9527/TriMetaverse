@@ -2426,3 +2426,15 @@
   - a52badc1c docs(ledger): 3089——巡检tick·B5 树 op 起草候 COO 联署 @cos
   - bba64a167 docs(tree): 20261213-tos-b5-supervision-ops 树 op 起草——B5 批（监督器五件+board/server 四件·门禁 T-05/09/11/12/15-17）·§三五〇 续批·夜航产能裁量·窗三错峰注·COO 联署窗候签 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @06:20 +08：自上次进度提交 5ab667b61 后新增 10 条 commit：
+  - 3adc044a9 docs(ledger): 3096——STE T-16 补验毕(五驱动件 11 案全绿·双证闭)·B5 线全清 @cos
+  - 93d646445 docs(tos-b5): B5-3 卷补验注记——T-16 定形拒启硬门时序对表（STE 六驱动件案机械补+11 案全绿·主判据保持）@ste
+  - 40601a16b docs(ledger): 3095——FSD T-16 改毕承录(e5868c4·STE 6 案时序差补验候)·转 STE @cos
+  - 095bf3731 docs(ledger): 3094——巡检tick·B5 双线在途判静默 @cos
+  - d4fe39fb4 docs(ledger): 3093——B5-3 门禁 PASS 承录·部署段派 SDE(tri-deploy 定稿随窗) @cos
+  - 566ac7c31 docs(tos-b5): B5-3 门禁读数卷——B5 验收锚全量 PASS（独立重测+第二方法照族形）@ste
+  - bfff1deab docs(ledger): 3092——CTO T-16 拒启形裁定承录·改形令转 FSD @cos
+  - 49942c2dd docs(ledger): 3091——B5 两件收口验锚(d8d9b9f·九件)+B5-3 派 STE·T-16 裁注转 CTO @cos
+  - 8a331aa35 merge: sg-server/dev 并行笔并入（b5 树卷推送前对齐）
+  - d4f065056 docs(tree): B5 两件收口——B5-1/B5-2 done+closeout brief+node-status @fsd
+- registry：未知版本；今日 registry 提交无变化
