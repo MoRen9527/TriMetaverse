@@ -48,9 +48,9 @@
         "B5-1",
         "B5-2"
       ],
-      "status": "dispatched",
-      "status_evidence": "B5-1/2 毕解锁·COS 派工 m-ste（msg b1b55c32）",
-      "status_updated_at": "2026-12-12T22:11:04Z"
+      "status": "done",
+      "status_evidence": "STE 门禁 PASS 独立验（566ac7c31·零 violations）：B5 白盒 9/9（判据谱全覆盖·一次过零同形遇）+os 全族 15 件 74/75（blob 法照形续立·B5 diff 面四文件 seat-registry 不在）+复证件链 11 案全绿续证（前批五驱动件兼容链零退化）+STE 驱动件免铸判如实注（新增功能件无修前对照面·照 BN3 形非偷懒判）——**T-16 项时序如实**：读数卷=告警形（改形前案）·CTO 裁拒启形 FSD 改形在途·拒启实证案候补验入卷·COS 验锚 ✓",
+      "status_updated_at": "2026-12-12T22:13:33Z"
     }
   ],
   "deploy_note": "部署段=B5-1/B5-2 毕+B5-3 绿后 J8 复用照形（值面探针+缺省落点扫描+link 实体化 runbook）·tri-deploy.sh 定稿随本批部署窗（BOD 排期考量·窗三对表）·主测候 BOD 窗",
