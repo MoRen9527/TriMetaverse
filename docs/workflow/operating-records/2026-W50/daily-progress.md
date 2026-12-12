@@ -2361,3 +2361,8 @@
   - 5c2725de8 docs(bod): §三五〇——CEO 直令 B4 后批次推进·双发 m-cos(B4 开树)+m-duty-cos(B6a)
   - 97575124f docs(ledger): 3054——LG-069 核毕·电源真态 Online 60% 健康·读法面疑候自愈 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:10 +08：自上次进度提交 060bb77c0 后新增 3 条 commit：
+  - bf2aae100 docs(tree): B6a 执行收口（过渡形）——S2 催办改指 8712 过渡桥+master 停/S3 停影子 pid 1110066/S4 无残留监听+补发一封 delivered；S6 切 TOS 链 blocked（G-a/G-b）；台账 3057 @duty-cos
+  - 3342d9b15 docs(coo): 20261213-b6a-sg8710-shadow-retire 树 COO 联署（D-27 v4·R1-R3 采纳·令牌哈希一致已核·补发限一封有效催办）
+  - 2bdd73ce4 docs(tree): 20261213-b6a-sg8710-shadow-retire 开树——S1 退役前勘验卷（孤儿进程/无 unit/C-7 零转出 3672 败/TOS 链缺口 G-a G-b）+COS 径裁 R1-R3·候 COO 联署 @duty-cos
+- registry：未知版本；今日 registry 提交无变化
