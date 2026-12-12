@@ -2177,3 +2177,8 @@
   - 1444420c1 docs(coo): 20261212-tos-b1-writeauth 树 COO 联署（D-27 v4·W1-W3 拆形审阅过·对齐前置独立核 8171a71·施工纪律四条·拆树合格门三件齐）——联署毕本树即派工令
   - 5cd882e11 docs(bod): §三三五——B1 施工树 intake 回执全绿·W3 候态解除(J8 已批)·对齐勘误采纳
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:10 +08：自上次进度提交 3b529269f 后新增 3 条 commit：
+  - 5567636bd Merge remote-tracking branch 'origin/dev' into dev
+  - 1cf84d41c docs(ledger): 2992——PM 周评审 agenda 双证收讫·周日14:00 记录者位确认 @cos
+  - d604554c1 docs(pm): 周评审 agenda 12-13 期——新件四态裁 029/030+补裁 026(索引行缺失·010/011 族)+状态对表 025/027/024+进度复核四项；四态候选建议列附·池基线 9747a52c6
+- registry：未知版本；今日 registry 提交无变化
