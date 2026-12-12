@@ -2198,3 +2198,8 @@
   - aaad7f4af Merge remote-tracking branch 'sg-server/dev' into dev
   - b0aad8000 docs(tos-b1): W2 门禁读数卷——B1 验收锚全量 PASS（独立重测+第二方法）@ste
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:40 +08：自上次进度提交 52cbea616 后新增 3 条 commit：
+  - 9ec2ab433 docs(ledger): 2998——巡检tick·两腿恢复全绿·树候窗态判静默 @cos
+  - 3c8f8924e merge: sg-server dev 并行合流（cfo 18:00 锚推前对齐）
+  - 45b4ade6d docs(cfo-quota): W50 18:00 双职责锚——weekly=39 五h=8·跨日+6<15 免报·日均 0.44pt/h 缓降·见底 12-18 午间在自然复位后 @cfo
+- registry：未知版本；今日 registry 提交无变化
