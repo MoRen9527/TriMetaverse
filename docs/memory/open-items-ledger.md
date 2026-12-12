@@ -1583,3 +1583,4 @@ metadata:
 3068 · 巡检 tick（UTC 2026-12-12T19:15:57Z date 现查）——席态 sde busy 仍（TriRLC 勘障在办·03:06 值守回后 10min·自家勘障正常）余 13 idle；本地 3067 落卷在窗；判静默。
 3069 · 巡检 tick（UTC 2026-12-12T19:35:56Z date 现查）——席态 sde busy 仍（TriRLC 勘障+重启窗在途·值守回后 30min）余 13 idle；零落卷（勘障面）；二触发线标注=下一拍（03:55）仍零落卷零回执则再轻触 SDE；判静默。
 3070 · 巡检 tick+二触执行（UTC 2026-12-12T19:55:57Z date 现查）——席态 sde busy 仍（勘障+重启窗 50min+）余 13 idle；零落卷；8711 活体复核=ok+mc_link connected 保持（keeper 守形零断旁证）；**二触发执行=轻触 SDE 勘障进展**（msg 782c8b3e·定谳/重启在途一句知悉·卡新面候裁即转）；候回执。
+3071 · 巡检 tick（UTC 2026-12-12T20:15:57Z date 现查）——席态 sde busy 仍（勘障+重启窗 80min+·二触后 20min 未回=SDE 长 turn 在刀未轮询 inbox·队列信含二触候其 turn 毕一并处理·三触不加防信面堆积）余 13 idle；8711 活体健康保持（ok+mc_link connected）；零落卷；判静默（busy 在刀+活体健康=非卡死·候长 turn 毕完工回执）。
