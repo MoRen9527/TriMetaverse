@@ -2471,3 +2471,7 @@
 - **树势**：W3 对表卷 done（五节齐+纪律守护六断言全过·d923f18a1）·W1 m-fsd 主刀在途·W2 门槛形（deps W1）·台账 2987/2988 已落（sg 顶 73248e098·GitHub 腿断连候补推）。
 - **实锚（W3 对表）**：TOS（39.108.232.105）程序化通道三侧全零——本机 root/fleet 双拒、sg fleet→TOS 拒、sg fleet ~/.ssh 无 TOS key（12-10 初始化走 CEO 人工通道·key 未落程序化持有位）。影响=B1 部署执行段（J8 九步）首前置缺；W1/W2 不受阻。
 - **呈报 CEO（人工窗）**：候 CEO 人工窗一条 ssh-copy-id 把 sg fleet／本机 fleet 公钥登记进 TOS fleet@39.108.232.105（登记侧以 m-sde 对表卷结论为准·公钥路径席面备好报树卷）+席面续 config 登记与活体勘验。key 值面不经打印路径（值面纪律）。m-sde 三候件（P0 骨架置备+bare 形勘+TCOS 8708 现役形勘）均不阻 W1/W2。
+
+### 三三七 · TOS 通道人工窗材料齐（2026-12-12 18:0x @bod·m-cos 续报）
+
+- SDE 附录 §八 落卷（7be2724df·验锚✓·台账 2991）：双备形（主=sg→TOS tos-deploy-ed25519 12-12 新产·备=本机 jedih id_ed25519 现役）·两把公钥全文+指纹+路径在卷·命令形两案（案 1 ssh-copy-id 密码交互一次／案 2 manual append 荐·零密码交互一次两把全登记）·登记毕席面接手验证四步→P0-pre 销项。卷=20261212-tos-b1-writeauth/sde-w3-deploy-alignment-20261212.md §八。BOD 核读过门后直取呈报 CEO（命令串全文随呈报贴付）。W1 fsd 在途照令不等。
