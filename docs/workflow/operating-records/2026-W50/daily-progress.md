@@ -2260,3 +2260,16 @@
   - 62a2ffbbe Merge remote-tracking branch 'sg-server/dev' into dev
   - dadfa7964 docs(tos-b2): X4 门禁读数卷——B2 验收锚全量 PASS（独立重测+第二方法照 W2 形）@ste
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:10 +08：自上次进度提交 a5cee8607 后新增 11 条 commit：
+  - 7343dc235 docs(ledger): 3021——ghost 定级卷承录(P1 确认·向 A 主修)·转呈 BOD @cos
+  - 3ab8da7d0 docs(tos-b2): ghost target 观察项定级卷——P1 确认（复证 2/2+影响面三路径+修复向 A 主修/C 对照/B 不建议）@ste
+  - 8cae73bf9 docs(ledger): 3020——B3 联署验讫+B3-1/2 派工毕 @cos
+  - dac8e56de docs(coo): 20261212-tos-b3-board-rules 树 COO 联署（D-27 v4·B3-1/2/3 拆形审阅过·CEO 终裁①口径·四条规则与 D-39 机械闸同构·拆树合格门三件齐）
+  - a7d05156b docs(ledger): 3019——BOD 节律令承录·B3 树 op 起草候 COO 联署 @cos
+  - 765dba47a docs(tree): 20261212-tos-b3-board-rules 树 op 起草——B3 批（board 规则显式化四条按 CEO 终裁①口径+bod 成员 consult/relay+门禁 TC-F3/T3/T4/T-G2 正负）·COO 联署窗候签 @cos
+  - 4a51d467c docs(ledger): 3018——B2 树完工销账(BOD 终判 PASS·§三四四)·树收口 closed·ghost 观察项转派 STE @cos
+  - 7ef3bee65 docs(bod): §三四四——B2 主测终判 PASS 完工·T-13 三证独立复证·escalated 出口验·ghost target 观察项
+  - 8875f4060 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 0c12323b7 docs(ledger): 3017——B2 部署段毕承录(隧道真链路 200+生效全绿)·候 BOD 主测窗 @cos
+  - 060476411 docs(tos-b2): B2 部署段卷——X1 反向隧道真链路 PASS（sg 18708 TriMMC trimmc 身份 heartbeat 200 三证）+B2 release 67e43f3 在役（九步复用·enoent 同族第二例错位 link 修·值面探针必过·PREVIOUS=B1 首启三层锚全备）+Y 形不启照裁+node-status
+- registry：未知版本；今日 registry 提交无变化
