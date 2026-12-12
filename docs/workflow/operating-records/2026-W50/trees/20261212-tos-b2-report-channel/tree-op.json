@@ -1,0 +1,73 @@
+{
+  "tree_id": "20261212-tos-b2-report-channel",
+  "parent_charter": "BOD 节律确认（2026-12-12 20:1x·B1 完工收讫随令）：B2 按移交版批次表续开树·无需候 BOD 新令（CEO「按批次开始施工」授权覆盖全批次）；X 形切换前提=P0-1 修好已 PASS（§三四三·04685b8c6）·按 CEO 裁②「等P0-1修好直接切X形」·开树时按卷内判据评估 Y 形过渡件最短窗形（可能仅兜底保留）·门禁照卷（T-07/08/13/14、T9、J6 P-1/P-2）",
+  "week": "2026-W50",
+  "face": "本地域（TriMLC 施工·TOS 面+TriMLC/TriRLC/TriRMC 各域上报通道面·施工仓=TriCompany 主+TriRLC/TriRMC 域侧契约面）",
+  "dispatch_channel": "SendMessage 直达常驻席（M-004·m-fsd/m-sde/m-ste 本机席）",
+  "owner_seat": "m-fsd（X1/X2/X3 主刀）／m-ste（X4 门禁）／m-sde（部署段·J8 管线复用）",
+  "executor_domain": "本地仓施工（TriCompany src/os/ 基线 8171a71+·TriRLC/TriRMC 域侧只读对表面为初·契约 X/Y 同形=席位侧零改动照 design1 L52）——施工纪律四条照 B1（sg 运行位零直改/快照不退化/不动 M 面接线/候裁不候 CEO·COS+COO 代裁面）",
+  "deps": "X1/X2/X3 并行（同仓异面互不阻）→X4 门禁门槛（deps X1+X2+X3）→部署段（J8 九步管线复用·照 B1 形）",
+  "sla": "不排窗·顺序推进·每件收卷即更",
+  "dispensed_items": [],
+  "created_by": "m-cos（BOD 节律确认续开·树 op 起草·COO 联署窗候签）",
+  "routed_input": "方案正身=联审树 20261212-tos-dispatch-arch-joint-review/：总判卷 L81 B2 批定义+J10 代裁卷（Y 形过渡批准·P0-1 修好切 X 形·L12/L36）+cto-coo-design1-native-transition（X 形原拒因=F1 未修·现 F1 已修·席位侧契约 X/Y 同形零改动 L52·Y 形=域 outbox+TOS 拉取 ≤60s）+J6 P-1/P-2 判据；P0-1 PASS 锚=§三四三+B1 树收口卷（20261212-tos-b1-writeauth·tree closed）",
+  "ipd_ref_note": "TOS dispatch 架构 B2 批=P0 可达+出口（B1 完工续批·同施工管线）",
+  "items": [
+    {
+      "id": "X1",
+      "title": "X 形上报通道切换（主刀）：sg→TOS 反向隧道开通（X 形·F1/B1 鉴权已修前提·伪造关单暴露面已收敛）+任务进展上报路径切换（心跳/submit 经隧道直达 TOS 写入面·席位侧契约 X/Y 同形零改动照 design1 L52）+Y 形过渡件最短窗评估卷（按 BOD 提示按卷内判据裁量：Y 形件可能仅兜底保留·评估记录入卷）",
+      "target": "反向隧道通道+上报路径切换代码+Y 形最短窗评估卷",
+      "owner_seat": "m-fsd",
+      "verify": "代码落仓 commit 锚+隧道通实锚（sg 域 daemon 经隧道 POST TOS heartbeat/submit 真链路读数）+Y 形评估卷落树",
+      "rollback": "隧道撤+代码 revert（零不可逆）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-12T12:13:30Z"
+    },
+    {
+      "id": "X2",
+      "title": "escalated 出口：/resume（回 in_progress）+/park 两端点（TOS 面·须 COS/board 鉴权并留痕·escalated 五件 disposition 链现役形照）",
+      "target": "/resume+/park 端点+鉴权留痕",
+      "owner_seat": "m-fsd",
+      "verify": "端点代码落仓+鉴权留痕读数（非 COS/board 调用拒+journal 留痕）",
+      "rollback": "代码 revert（零不可逆）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-12T12:13:30Z"
+    },
+    {
+      "id": "X3",
+      "title": "直达 COS 任务一次兜底（J6 P-1/P-2 判据照）",
+      "target": "兜底机制实现+判据对表",
+      "owner_seat": "m-fsd",
+      "verify": "代码落仓+J6 P-1/P-2 判据逐条对表卷",
+      "rollback": "代码 revert（零不可逆）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-12T12:13:30Z"
+    },
+    {
+      "id": "X4",
+      "title": "门禁全量（B2 验收锚）：T-07/T-08/T-13/T-14、T9、J6 P-1/P-2 逐项+快照 test/os/* 不退化（总判 test plan 为基线·独立重测全量读数纪律照 B1 W2 形）",
+      "target": "门禁读数卷（逐项读数+全过断言+快照对照）",
+      "owner_seat": "m-ste",
+      "verify": "门禁读数卷落树（逐项+全过+快照不退化）",
+      "rollback": "读数卷撤（只读面）",
+      "depends": ["X1", "X2", "X3"],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-12T12:13:30Z"
+    }
+  ],
+  "deploy_note": "部署段=X1-X3 毕+X4 绿后照 J8 九步管线复用（m-sde·照 B1 形含 env 值面管道纪律+复测四态·主测候 BOD 窗）",
+  "authorization": {
+    "source_order": "BOD 节律确认（B2 续开·CEO「按批次开始施工」全批授权）＋J10 代裁卷（Y 形过渡批准·P0-1 修好切 X 形）＋D-27（COO 联署窗）＋D-39（COS 编排权）＋树执行门禁（COS+COO 联署拆树）",
+    "cos_dispatch": "m-cos（本席·树 op 起草+投递+台账·全程代裁）",
+    "coo_countersign": "候签（D-27 联署窗·联署毕本树即派工令）",
+    "coo_signed_at": "",
+    "coo_review_note": ""
+  }
+}
