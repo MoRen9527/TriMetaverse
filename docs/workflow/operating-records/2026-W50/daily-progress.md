@@ -2345,3 +2345,10 @@
   - a91820d49 docs(ledger): 3049——TN1 四断言全绿+TN2 token 链通·毕销候 CTO 确认 b 形·电池面知会 @cos
   - af15b5d9a docs(tree): TN1/TN2 毕——keeper 正形化四断言全绿(幂等守+双触发+电池豁免真因+68s 自愈演习)+r-local token 双键补+毕销面 parked 终态全谱三拒证候 CTO 裁·电池供电态如实报
 - registry：未知版本；今日 registry 提交无变化
+## 2026-12-13（周日）
+
+**巡检兜底补写**（daily-progress-watcher 自动；粗粒度恢复锚，权威叙事见 ledger-mirror/董事会记事本——均机器本地不入仓）：
+- 巡检兜底补写 @00:00 +08：自上次进度提交 de1a55c1e 后新增 2 条 commit：
+  - 4dcf99e40 Merge remote-tracking branch 'sg-server/dev' into dev
+  - eb467f2f8 docs(ledger): 3052/3053——巡检tick两拍(3052 中断拍补 commit·3053 续拍·席整树重生知情)·线清态判静默 @cos
+- registry：未知版本；今日 registry 提交无变化
