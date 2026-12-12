@@ -2072,3 +2072,24 @@
   - ea76647fc Merge remote-tracking branch 'sg-server/dev' into dev
   - 9358a7d47 docs(ledger): 2844——巡检tick·判静默·窗毕在即 @cos
 - registry：未知版本；今日 registry 提交无变化
+## 2026-12-12（周六）
+
+**巡检兜底补写**（daily-progress-watcher 自动；粗粒度恢复锚，权威叙事见 ledger-mirror/董事会记事本——均机器本地不入仓）：
+- 巡检兜底补写 @15:50 +08：自上次进度提交 4abb28e35 后新增 196 条 commit：
+  - 24cc1d5f4 docs(w50): TOS 调度架构联审树 COO 联署回填（tree-auth/v1·authorization 行+tree-op coo_countersign）@m-duty-coo
+  - 7fe29ec6d Merge origin/dev（起树笔并线·chown 后 skip-worktree 残标清）
+  - 20a2c8f8a docs(tos-review): 起树——BOD→TOS→四域调度架构4席联审(任务书+授权件COS签候COO联署+tree-op+node-status·边界=sg设计审核零施工) @cos
+  - 6fc78f41b docs(ledger): 2980——巡检tick·判静默 @cos
+  - ff6572b7a docs(ledger): 2979——巡检tick·判静默 @cos
+  - 7fee01cc8 docs(ledger): 2978——巡检tick·判静默 @cos
+  - e35584569 docs(ledger): 2977——巡检tick·CFO14:00锚38%纹平·判静默 @cos
+  - 01e31806a docs(cfo): 14:00 锚——weekly 38% 纹平 4.5h（午后 GLM 零消耗）·跨日 +5pt<15 免报·新窗日均 0.45pt/h·见底 ~12-18 凌晨在自然复位之后·正常免报
+  - c36509d7e docs(ledger): 2976——巡检tick·判静默 @cos
+  - e7d7f7647 docs(ledger): 2975——巡检tick·判静默 @cos
+  - 015ec5bd3 docs(ledger): 2974——巡检tick·判静默 @cos
+  - bdb59450f docs(ledger): 2973——巡检tick·判静默 @cos
+  - 8d1dd3fe1 docs(ledger): 2972——巡检tick·判静默 @cos
+  - 4f13e0430 docs(ledger): 2971——巡检tick·判静默 @cos
+  - 9ce3ebcd0 docs(ledger): 2970——巡检tick·判静默 @cos
+  - …另有 181 条略（全量见 git log）
+- registry：不可读（unreadable: FileNotFoundError）

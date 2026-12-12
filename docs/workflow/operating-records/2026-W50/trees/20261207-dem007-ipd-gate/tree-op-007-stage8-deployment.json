@@ -13,9 +13,9 @@
       "verify": "yml 草案在档+预检清单齐（tag 窗批后真触发步骤形）+落位仓定位锚——零真触发断言",
       "rollback": "撤草案（零不可逆）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "候投递拾取（先行件·不依赖窗批）",
-      "status_updated_at": "2026-12-09T01:59:04+0800"
+      "status": "done",
+      "status_evidence": "yml 落位+迭代至 v14 绿（6a87128）·CTO DP0/DP1 复核签 PASS（cto-dp0-dp1-review-20261209.md）——状态位陈旧 pending 随本次休眠标档勘正",
+      "status_updated_at": "2026-12-12T15:56:44+0800"
     },
     {
       "id": "DP1",
@@ -99,5 +99,8 @@
     "coo_countersign": "COO·已签·本树即 stage8 DEPLOYMENT 派工令（D-27 v4·COS+COO 联署）",
     "authorized_at": "2026-12-09T01:59:04+0800（date 现查原值·写前现查）",
     "order_ref": "段令 prep e403934d8（CTO 四象限+四判据草案+段门双签+风险四族预划）·stage7 终收口 f7e1a81f2"
-  }
+  },
+  "tree_state": "parked",
+  "tree_state_note": "休眠档（非 completed）：DP1 os 面 interim 绿锚已收（run 48225281323）·DP2 install=本机 TriMLC 位候 BOD 派工+MSI 产线选形候 CTO 窗·DP3-5 随 DP2——候外部前置非在途断链；liveness 监控按 task_liveness 口径排除 parked 树（BOD 活性核查 2026-12-12 知会承）·复工条件=DP2 派工到位即回 active",
+  "tree_state_updated_at": "2026-12-12T15:56:44+0800"
 }

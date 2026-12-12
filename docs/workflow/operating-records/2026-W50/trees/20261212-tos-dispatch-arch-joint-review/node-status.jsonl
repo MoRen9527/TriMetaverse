@@ -1,0 +1,10 @@
+{"id": "J0", "status": "done", "updated_at": "2026-12-12T15:47:40+0800"}
+{"id": "J1", "status": "pending", "updated_at": "2026-12-12T15:47:40+0800"}
+{"id": "J2", "status": "done", "updated_at": "2026-12-12T15:57:04+0800", "evidence": "coo-tos-arch-review-20261212.md"}
+{"id": "J3", "status": "pending", "updated_at": "2026-12-12T15:47:40+0800"}
+{"id": "J4", "status": "pending", "updated_at": "2026-12-12T15:47:40+0800"}
+{"id": "J5", "status": "pending", "updated_at": "2026-12-12T15:47:40+0800"}
+{"id": "J1", "status": "in_progress", "updated_at": "2026-12-12T15:50:27+0800", "by": "m-duty-cto"}
+{"id": "J1", "status": "dispatched", "evidence": "树门禁两签齐（COO 联署 24cc1d5f4）→COS 开工令投递·拾取活体实锚", "updated_at": "2026-12-12T15:50:45+0800"}
+{"id": "J2", "status": "done", "evidence": "coo-tos-arch-review-20261212.md", "updated_at": "2026-12-12T15:57:04+0800"}
+{"id": "J3", "status": "dispatched", "evidence": "树门禁两签齐（COO 联署 24cc1d5f4）→COS 开工令投递·拾取活体实锚", "updated_at": "2026-12-12T15:50:45+0800"}
