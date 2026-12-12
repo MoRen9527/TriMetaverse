@@ -53,9 +53,9 @@
       "title": "增补设计题1：sg notify→bridge→TOS→BOD 平滑过渡（过渡方案·候 CEO 批）",
       "owner_seat": "m-duty-cto（主）+m-duty-coo（副）",
       "target": "cto-coo-design1-native-transition-20261212.md",
-      "status": "dispatched",
+      "status": "done",
       "depends": [],
-      "status_updated_at": "2026-12-12T15:58:25+0800"
+      "status_updated_at": "2026-12-12T16:07:43+0800"
     },
     {
       "id": "J7",

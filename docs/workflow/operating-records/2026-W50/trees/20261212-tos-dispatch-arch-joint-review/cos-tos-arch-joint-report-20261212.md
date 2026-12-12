@@ -113,7 +113,7 @@ F4 同 msg_id 异内容不报冲突｜F5 mlc- 文档/代码不一致（路由面
 | 织物 | T-18 | TC-F9 | 断隧道自动重建且告警一次；8710 无 token 401 |
 | 产品契约 | T6、T8、T11、T12、T13 | T7、T10 | 四域 native 各≥1；派发确认 ≤5s；档位=契约 |
 | 双 BOD（J7） | T-L3、T-L6 | T-L1、T-L2、T-L4、T-L5 | 交接后旧持笔方 LEASE_STALE；回退 ≤15 分钟零丢失 |
-| 原生过渡（J6） | A-1/A-2/A-3、P-1、双轨指标 N/C/L/D/E 达标 | N-1..N-7、P-2、回退触发八项演练 | delivered_native 时 route_history 恰为三段且带 native_ref；离线/扣留/超时各兜底恰好一次；同 msg_id 不双投；Y 形进展在 ≤60s+拉取周期内生效 |
+| 原生过渡（J6） | A-1/A-2/A-3、P-1、S0–S2 门（N≥99%·C≥98%·L=0·E≥99%） | N-1..N-7、P-2、OF-1..OF-7（离线替代件）、回退触发八项演练 | delivered_native 时 route_history 恰为三段且带 native_ref；离线/扣留/超时各兜底恰好一次；同 msg_id 不双投；Y 形进展在 ≤60s+拉取周期内生效 |
 
 **回归底线**：每批施工后快照 `test/os/*.test.mjs` 全绿不退化（M3 卷 12 项单测基线）；回滚锚=该批施工笔单独 revert。
 
@@ -121,7 +121,7 @@ F4 同 msg_id 异内容不报冲突｜F5 mlc- 文档/代码不一致（路由面
 
 ## §四 · 设计章（过渡方案·候 CEO 批）
 
-- **题1·sg 14 席 notify→bridge→TOS→BOD 平滑过渡**：J6 卷 `cto-coo-design1-native-transition-20261212.md`（3aef5209a·CTO §一§二§五 657c5e575＋COO §三§四）——要点：①原生通道 sg 14 席全可寻址，投递语义可直接承接 M2 delivered_native（入 inbox≠已读≠已验收·busy 排队）；差结构化回执/reason_code/权限模式不一致时扣留（异步=静默失败）/派生副本同名冲突四项，都在「m-duty-cos 派生副本代投并翻译回执」层补，不改原生通道；硬去重仍靠 TOS journal②TOS→m-duty-cos 实弹验收案 A-1..3/N-1..7/P-1/P-2（信封 msg_id+nonce·六 reason_code 各兜底一次），前置四项：TriMMC 标题钉修复/14 席权限模式统一/F2 回执校验/派生副本不重名③回执回程（CTO 裁）：投递回执同步 HTTP 原路；进展回执 Y 形拉取 ≤60s；不开 sg→TOS 反向隧道④退役 R0–R5 对齐 CTO S0–S3：R1/R2 只拆重复面与唤醒腿、可早于 J7 S4；**R3–R5 拆旧通道本身一律晚于 J7 S4**；信箱写面保留到「原生离线存储转发」有替代为止（CTO N-1 硬约束）⑤双轨指标 N/C/L/D/E、回退触发八项、一键开关 `.notify-primary`。
+- **题1·sg 14 席 notify→bridge→TOS→BOD 平滑过渡**：J6 卷 `cto-coo-design1-native-transition-20261212.md`（3aef5209a·CTO §一§二§五 657c5e575＋COO §三§四）——要点：①原生通道 sg 14 席全可寻址，投递语义可直接承接 M2 delivered_native（入 inbox≠已读≠已验收·busy 排队）；差结构化回执/reason_code/权限模式不一致时扣留（异步=静默失败）/派生副本同名冲突四项，都在「m-duty-cos 派生副本代投并翻译回执」层补，不改原生通道；硬去重仍靠 TOS journal②TOS→m-duty-cos 实弹验收案 A-1..3/N-1..7/P-1/P-2（信封 msg_id+nonce·六 reason_code 各兜底一次），前置四项：TriMMC 标题钉修复/14 席权限模式统一/F2 回执校验/派生副本不重名③回执回程（CTO 裁）：投递回执同步 HTTP 原路；进展回执 Y 形拉取 ≤60s；不开 sg→TOS 反向隧道④退役 R0–R5 对齐 CTO S0–S3：R1/R2 只拆重复面与唤醒腿、可早于 J7 S4；**R3–R5 拆旧通道本身一律晚于 J7 S4**；信箱写面保留到「原生离线存储转发」有替代为止（CTO N-1 硬约束）⑤**§2.6 离线存储转发替代件**（CTO a2fed2bec）=本域 daemon 离线队列＋席位启动 SessionStart hook 拾取＋经 Y 形拉取回报·验收 OF-1..7·**R4 的前置门**⑥双轨指标 N/C/L/D/E、回退触发八项、一键开关 `.notify-primary`。
 - **题2·两个 BOD 的使用与过渡**：J7 卷（COS 主·CPO 副 ④）——要点：同一机构两个终端，问题是「谁持写笔」；设计「单写笔租约」（存储只在 TOS 一份、持笔方带 epoch 写、交接显式、失联冻结不自动转移）；切换判据 C1–C9（含 P0 修复、native 四域实证、7 天影子对表零双写、回退演练 ≤15 分钟、CEO 使用面验收）；阶段 S0 纪律形→S1 影子→S2 租约演练→S3 切主冷备 14 天→S4 退役；任一阶段可回。**notify 旧通道的退役必须晚于 S4**（TOS 全失效时的最后兜底），与题1 协调。
 
 ---
@@ -140,7 +140,7 @@ F4 同 msg_id 异内容不报冲突｜F5 mlc- 文档/代码不一致（路由面
 | **TriMMC**（sg） | B8 session-bridge 同款改形、O2 healthz 构建身份——**sg 不自施工，经 BOD 派** |
 | **BOD 定性/派定** | sg 8710 影子进程现役/退役；d101 sg TriCompany 检出恢复或 `TRI_COMPANY_ROOT` |
 
-- **ESCALATE（先呈 BOD 转 CEO）**：P0-3 board 规则形态｜B2 上报通道（CTO 已裁 Y 形拉取·CEO 批架构）｜B8 fork→常驻｜J6/J7 两份过渡方案｜（切换本身=CEO 保留面）。
+- **ESCALATE（先呈 BOD 转 CEO）**：P0-3 board 规则形态｜B2 上报通道（CTO 已裁 Y 形拉取·CEO 批架构）｜B8 fork→常驻｜J6/J7 两份过渡方案｜**J6 §2.6 SessionStart hook 挂载（写 settings.json·须 CEO 直接确认）**｜（切换本身=CEO 保留面）。
 
 ---
 

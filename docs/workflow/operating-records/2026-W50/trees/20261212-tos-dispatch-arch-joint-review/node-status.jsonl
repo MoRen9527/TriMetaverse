@@ -14,3 +14,4 @@
 {"id":"J1","status":"done","evidence":"cto-tos-arch-review-20261212.md·P0×1/P1×6/P2×7·通过×7·候件5项转BOD","updated_at":"2026-12-12T15:59:06+0800","by":"m-duty-cto"}
 {"id":"J7","status":"done","evidence":"cos-design2-dual-bod-transition-20261212.md（COS 主①②③）+cpo-design2-ceo-usage-migration-20261212.md（CPO ④）并卷·过渡方案候 CEO 批","updated_at":"2026-12-12T16:04:14+0800"}
 {"id":"J4","status":"in_progress","evidence":"cos-tos-arch-joint-report-20261212.md 初稿落树（e052f5f70）·候三席联署确认+J6 设计章摘要","updated_at":"2026-12-12T16:04:14+0800"}
+{"id":"J6","status":"done","evidence":"cto-coo-design1-native-transition-20261212.md（CTO 657c5e575+COO 3aef5209a+CTO §2.6 a2fed2bec）·过渡方案候 CEO 批","updated_at":"2026-12-12T16:07:43+0800"}
