@@ -122,7 +122,7 @@ dev 代码仓 ──push──▶ bare /srv/git/<Module>.git ──(部署脚本
 
 ## §三 · 现役消费面迁移清单与迁移步骤（SDE 主笔）
 
-> 本节正文由 SDE 主笔（独立稿 `coo-sde-deploy-location-plan-20261212-sec3-sde.md`·03b307a79，原样并入，标题降一级）。盘点时点 2026-12-12T09:08:57Z；sg 机位断言 hostname=iZt4n2ppusbxaxtj2qse7dZ（D-24）；河源经 ssh 只读探测。
+> 本节正文由 SDE 主笔（v1 独立稿 `coo-sde-deploy-location-plan-20261212-sec3-sde.md`·03b307a79 保留；本处为 SDE v2，核对 COO §〇/§四 与对齐注后重编）。盘点时点 2026-12-12T09:08:57Z；sg 机位断言 hostname=iZt4n2ppusbxaxtj2qse7dZ（D-24）；河源经 ssh 只读探测。
 
 **COO/SDE 对齐注（并卷时裁定，正文中的 `$DEPLOY` 等占位按此读）：**
 
@@ -131,165 +131,171 @@ dev 代码仓 ──push──▶ bare /srv/git/<Module>.git ──(部署脚本
 3. **P2 取方案甲**（依赖快照随消费方自己的 release 物化，即 §一.3 的 `npm ci --install-links`）。理由：方案乙让消费方的 `node_modules` 软链到另一个模块的 `current`，一旦被依赖方切版本，消费方会在**没有经过自己部署**的情况下改变行为，破坏「每个 release 可审计、可单独回滚」（§一.2 第 4 点）。代价（依赖变更须重部署各消费方）是显式的，可以接受。技术面候 CTO 确认。
 4. **P7 勘正**：`TriCompany-sgb-deploy` 的 `.git` 文件指向 `/srv/fleet/TriCompany/.git/worktrees/TriCompany-sgb-deploy`，但该元数据**已不存在**（父仓 12-12 重新 init），`git -C` 报 not a git repository——它是孤儿 worktree，`git worktree remove` 无从执行。处置按 §四：冻结 → 确认 → 打包归档 → 删除目录；父仓若残留 worktrees 登记，补一次 `git worktree prune`。
 
-### §三.1 · 总判
+### §三.1 · 总判与对账
 
-**现役消费面几乎全部直接消费代码仓工作区**（`/srv/fleet/<模块>`）：daemon 的 WorkingDirectory、node_modules 的 file: 依赖（实测全是指向工作区的 symlink）、hook 闸件、cron job 的 cwd、席会话 cwd。代码仓任何 checkout/reset/误删，都会在下一次启动/调用时直接影响运行面——D-100 事件只是其中最先暴露的一条。
+**总判**：现役消费面几乎全部直接消费代码仓工作区。daemon 的 `WorkingDirectory`、`node_modules` 里的 file: 依赖（实测全是指向 `/srv/fleet/<仓>` 的符号链接）、hook 闸件、cron job 的 cwd、14 席 tmux 的 cwd，指向的都是同一批工作区。代码仓任何 checkout/reset/误删，在下一次启动或调用时直接打到运行面，D-100 事件只是最先暴露的一条。
 
-### §三.2 · 现役消费面清单（实测）
+**与 §〇 的对账（实测更正，供 COO 校 §〇）**：
 
-图例：风险 H=仓变动会直接打到运行面 / M=启动时才受影响 / L=仅读文档类
+1. **K-1 可结（unit 与进程不一致）**：现役 `trimmc.service` 是**系统单元** `/etc/systemd/system/trimmc.service`：`ExecStart=/opt/node22/bin/node dist/src/index.js`、`EnvironmentFile=/etc/trimmc/trimmc.env`（仓外）。现役 pid 3733661 即该单元的 MainPID（`systemctl show` 实测，起于 12-11 21:37），解释器与 unit 一致，不存在「unit 写 v18、进程跑 v22」的不一致。§〇 引用的 `/bin/node` 与 `EnvironmentFile=/srv/fleet/TriMMC/.env` 来自**用户单元** `~/.config/systemd/user/trimmc.service`（另有 `.bak-pre-pull-191744`），那是遗留件，不是现役起法。该遗留单元仍应处置（见 K-5）。
+2. **sgb-deploy**：§四 写「非 git」基本成立，补一个事实：目录里有一个 `.git` 指针文件（67 字节，`gitdir: /srv/fleet/TriCompany/.git/worktrees/TriCompany-sgb-deploy`），指向的登记目录**已不存在**（`/srv/fleet/TriCompany/.git/worktrees/` 不存在），是悬空指针。因此无需 `git worktree remove`，归档时直接按普通目录处理即可。
+3. **影子 8710**：与 §〇 一致（pid 1110066，12-04 11:23 起，监听 127.0.0.1:8710，`cwd=/srv/fleet/TriRMC (deleted)`；现 `/srv/fleet/TriRMC` 目录 mtime 12-09 21:17，即 inode 已被替换）。归属未定，列 K-7。
 
-#### C1 · hook 闸件（席会话入口）
+### §三.2 · 前置门 G0：自动同步脚本与部署位的关系（COS 要求列为迁移前置门）
 
-| 消费者 | 消费的材料 | 当前路径形 | 风险 |
-|---|---|---|---|
-| `TriMetaverse/.claude/hooks/d47-gate-hook.mjs` | `TriCompany/scripts/ops/gate/d47-timestamp-gate.mjs` | 候选序：`$TRI_COMPANY_ROOT`→repo 根起推 `../TriCompany`→`$CLAUDE_PROJECT_DIR/../TriCompany`→worktree 深度形 | H→已缓解（见下） |
-| `d100-gate-hook.mjs` / `d101-gate-hook.mjs` | `…/gate/d100-tool-entry-gate.mjs` / `d101-denied-retry-gate.mjs` | 同上（GATE_REL=`['..','TriCompany','scripts','ops','gate',…]`） | 同上 |
-| `time-gate-hook.mjs` | 无外部依赖（仅 node:fs） | — | 无 |
-| sg 用户级 `~/.claude/settings.json` | `env.TRI_COMPANY_ROOT=/srv/fleet/TriCompany`（今日 12-12 加） | 过渡形，指向代码仓同名目录 | M（本身是过渡） |
+fleet 用户 crontab 第 4 条 `40 * * * * /home/fleet/worktree-guarded-ff.sh`：每小时遍历 **硬编码的 20 个 `/srv/fleet/<仓>`**（含 TriCompany、TriMetaverse、TriMMC、TriRMC 等），对工作树自动 `merge --ff-only origin/<当前分支>`。语义是「检出=施工面基底，只认 bare」，与「部署位只由部署过程写入」相互排斥。
 
-- 事实：三闸的**回落候选序已含 repo 相对形**（`../TriCompany`），即「代码仓相对路径」是设计内的兜底——这正是把部署位问题藏起来的那一层；迁移时必须把兜底也改掉，否则 env 缺失时会静默回落到代码仓。
-- **河源面**：`~/.claude/settings.json` 无 `TRI_COMPANY_ROOT`（grep 计数 0）；`/srv/fleet/TriCompany/scripts/ops/gate` **不存在**。若河源有席会话挂载同形 hook，则会走 fail-open/闸正身不可达——**候核：河源是否有挂 TMV hooks 的会话（本节未实测 hook 挂载面）**。
-- 被代码仓依赖的另一半：`TriMetaverse/.claude/hooks` 自身在 TMV 工作区，TMV 工作区同时是 14 席 tmux 的 cwd（见 C6）。
+- 现状：`/srv/fleet/TriCompany` 现为 detached 钉版本（`rev-parse --abbrev-ref HEAD` 得 `HEAD`），且该仓无 `origin/HEAD`（`rev-parse --verify origin/HEAD` 失败）→ 脚本里 `rev-list HEAD..origin/HEAD` 报错 → `behind=0` → **对它恒不动作**。这是**偶然安全，不是设计保证**：只要有人把它改回分支态，下一个 :40 就会把部署版本悄悄 ff 推进。
+- **G0 门条件（迁移任何一项开工前必须成立）**：
+  1. 迁移过渡期内 `/srv/fleet/TriCompany` **保持 detached，不得改回分支态**（作为过渡部署位，其保护只靠这一点）；
+  2. 终态下部署位是 `/srv/deploy/<module>/`，**不在该脚本的硬编码遍历清单内，天然不被碰**，无需改脚本；但 §二 规范须加一条禁止项：「部署位路径不得落入 `worktree-guarded-ff.sh` / `worktree-reverse-push.sh` 遍历清单所覆盖的路径」；
+  3. `/srv/fleet/TriCompany` 在 hook 改指（M-1）完成、恢复为普通代码仓后，自动 ff 重新对它生效——**这是期望行为**，须在恢复动作的步骤里写明，避免有人误以为是故障；
+  4. `worktree-reverse-push.sh`（:10，方向相反，工作树→bare）以 `ROOT_DIR=/srv/fleet` 为根遍历树（`$TREES` 的具体清单未读），`/srv/deploy` 结构上不在其根下；它对 detached 过渡部署位的行为未实测，见 K-9。
 
-#### C2 · 包依赖链（file: 依赖，全部是活 symlink）
+### §三.3 · 现役消费面清单与逐项迁移（现状实测 → 终态 → 步骤 → 回退 → 施工域）
+
+终态引用 §一.3：hook→`/srv/deploy/tricompany/current`；unit `WorkingDirectory`→`current`；数据→`/var/lib/tri/<module>`；凭据→`~/.config/tri/<module>.env`；file: 依赖构建用 `--install-links`。
+
+**M-1 · hook 三闸（D-47 / D-100 / D-101）与 settings env**
+
+| 项 | 内容 |
+|---|---|
+| 现状 | `TriMetaverse/.claude/hooks/{d47,d100,d101}-gate-hook.mjs` 各自的 `GATE_REL=['..','TriCompany','scripts','ops','gate',…]`；候选序：`$TRI_COMPANY_ROOT` → repo 根相对 `../TriCompany` → `$CLAUDE_PROJECT_DIR/../TriCompany` → worktree 深度形。sg 用户级 `~/.claude/settings.json` 今日加 `env.TRI_COMPANY_ROOT=/srv/fleet/TriCompany`（过渡形）。`time-gate-hook.mjs` 无外部依赖。 |
+| 风险点 | **repo 相对兜底**：env 缺失时静默回落到代码仓，会把「指向部署位」这件事悄悄失效。 |
+| 终态 | `TRI_COMPANY_ROOT=/srv/deploy/tricompany/current`；三闸候选序**删去全部 repo 相对形**，env 缺失/闸件缺失 → 明确失败（不静默回落）。 |
+| 步骤 | ①部署 tricompany release（含 `scripts/ops/gate`，`tri-deploy.sh` 产出，RELEASE.json 逐件哈希）；②sg `settings.json` 改 `TRI_COMPANY_ROOT` 一个键（先备份，热加载今日已实证）；③14 席探针复验（沿用今日 echo 探针）；④对照实验：临时移开 `/srv/fleet/TriCompany/scripts/ops/gate`，hook 仍 rc=0；⑤删除 repo 相对候选的 hook 代码改动走 TMV 代码变更；⑥恢复 `/srv/fleet/TriCompany` 为普通代码仓（见 §四，受 G0 约束）；⑦河源/dev/TOS 同形补齐（K-8、K-10、K-11）。 |
+| 回退 | `settings.json` 备份改回（今日已有 `.bak-20261212-gate-deploy-root` 先例）；hook 代码改动 `git revert`。 |
+| 施工域 | hook 改动 = **CTO 设计、BOD 派施工**（与 J1/J2 结论一致）；sg 的 env 改动经 BOD 派；dev 侧同形 TriMLC/TriRLC。 |
+
+**M-2 · 包依赖链（file: 依赖，最重的一项，必须先于 daemon 迁移）**
 
 | 消费方 | file: 依赖 | node_modules 实测解析 |
 |---|---|---|
-| TriMMC | agent-core=`../TriCompany/packages/agent-core`；orchestration-kit=`../TriOrchKit`；tricode=`../TriCode`；trimodel=`../TriModel` | 4 条全是 symlink→`/srv/fleet/<仓>`（工作区） |
-| TriRMC（sg） | 同上四条 | 同上 |
-| TriRMC（河源） | 同上四条 | 同上（`/srv/fleet/TriCompany/packages/agent-core` 等，河源工作区） |
-| TriRLC / TriMLC | agent-core + tricode + trimodel | 3 条 symlink→工作区 |
+| TriMMC、TriRMC（sg 与河源） | agent-core=`../TriCompany/packages/agent-core`；orchestration-kit=`../TriOrchKit`；tricode=`../TriCode`；trimodel=`../TriModel` | 四条全是符号链接 → `/srv/fleet/<仓>` 工作区 |
+| TriRLC、TriMLC | agent-core + tricode + trimodel | 三条符号链接 → 工作区 |
 | TriOrchKit | trimodel=`../TriModel`；agent-core=`../TriCompany/packages/agent-core` | 工作区 |
-| TriModel | tricode=`../TriCode` | 工作区 |
-| TriPilot | tricode=`../TriCode` | 工作区 |
-| TriCompany/packages/agent-core | trimodel=`../../../TriModel` | 工作区（相对 3 层） |
+| TriModel、TriPilot | tricode=`../TriCode` | 工作区 |
+| `TriCompany/packages/agent-core` 自身 | trimodel=`file:../../../TriModel`（相对三层） | 工作区 |
 
-- 风险 H：daemon 运行时 `import` 的就是工作区里的 `dist`/源码。工作区切分支/reset/构建中途，运行面依赖直接变。**这是迁移里最重的一类**（C2 不解开，C3 的 daemon 迁了也没用）。
-- 事实佐证：§七.3 已发现 `TriCompany/packages/agent-core/src/{index,loop}.ts` 本地版与 dev 不同（少 45 行），疑为 TriRMC file: 依赖所用旧版——即「运行面消费的版本」与「仓里的版本」已经分叉过。
+- 风险：daemon 运行时 `import` 的就是邻居工作区里的源码/dist；邻仓切分支/reset/构建到一半，运行面依赖即变。§七.3 已发现 `agent-core/src/{index,loop}.ts` 本地版与 dev 不同（少 45 行），即「运行面消费的版本」与「仓里的版本」已分叉过一次。
+- 终态：构建时 `npm ci --install-links`，依赖以**拷贝**进入 release，运行时不再沿符号链接回邻居工作区。
+- 步骤与约束：
+  1. **构建需要兄弟布局**：`--install-links` 解析 `file:../X` 时需要 `../X` 存在。构建在**暂存区**按兄弟布局准备（`git archive` 各依赖仓的 bare 同一时刻 sha → `staging/{TriCode,TriModel,TriCompany,TriOrchKit,<目标模块>}`），再 `npm ci --install-links`，产物落 release。DP1 的 CI 已有现成先例（sibling 三仓 checkout + 全 40 位 SHA + 依赖序 TriCode→TriModel→agent-core→目标模块），构建序可直接复用。
+  2. **依赖版本入清单**：`RELEASE.json` 记录本次构建用到的每个依赖仓 sha（这样「这个 release 里的 agent-core 是哪个版本」可答）。
+  3. **在非现役实例上先演练**（河源构建链/试验副本），再动现役；演练通过前不得进 M-3/M-4/M-7。
+  4. 被依赖的仓（TriCode/TriModel/TriOrchKit/agent-core）**不需要各自的运行部署位**，只作构建输入；这与 §一 模块键清单一致（键表里没有 tricode/triorchkit）。
+- 回退：切换前保留旧 `node_modules` 依赖项目录与 symlink 指向记录（本节表即基线）；`current` 指回 `previous` 即回到旧 release（旧 release 自带依赖副本）。
+- 施工域：各消费模块的施工域（TriMMC/TriRMC/TriMLC/TriRLC），构建脚本入库由 TriMLC 施工席定稿（§五）。
 
-#### C3 · daemon / systemd 单元
+**M-3 · TriMMC daemon（sg 8712）**
 
-| 单元（sg） | WorkingDirectory / ExecStart | EnvironmentFile / 数据 | 风险 |
+| 项 | 内容 |
+|---|---|
+| 现状 | 系统单元：`User=fleet`、`WorkingDirectory=/srv/fleet/TriMMC`、`EnvironmentFile=/etc/trimmc/trimmc.env`（**仓外 ✓**）、`ExecStart=/opt/node22/bin/node dist/src/index.js`、`Restart=on-failure`。运行态数据：`TRIMC_CONFIG_DIR=/var/lib/trimc`（**仓外 ✓**，cron 账在此）；但 `config-cache.json*`、notify 三文件在仓内（见 M-5）。 |
+| 终态 | `WorkingDirectory=/srv/deploy/trimmc/current`；`EnvironmentFile` 指 `~/.config/tri/trimmc.env`（或保持 `/etc/trimmc/trimmc.env`，K 项由 COO 定）；`ExecStart` 保持绝对解释器路径。 |
+| 步骤 | 前置：M-2 演练过、M-5 数据已分出。①`tri-deploy.sh trimmc deploy` 产出 release；②新增 systemd drop-in 改 `WorkingDirectory`（不改主 unit 文件）；③root 通道 `daemon-reload` + `restart`（fleet 无 sudo，DEM-028 先例）；④窗内三读数：healthz（含构建身份 sha）、cron 计数器、`/internal/v1` 门；⑤处置遗留用户单元（K-5）。 |
+| 回退 | 删 drop-in + `daemon-reload` + `restart`（回到仓内直跑）；`current` 回切 `previous`；旧 `dist` 备份（`dist.bak-*` 惯例）保留至窗后验证完。 |
+| 施工域 | TriMMC（sg 宿主）经 BOD 派；restart 走 root 链。 |
+
+**M-4 · TriModel 两服务（sg 3333 config / 3334 proxy）**
+
+| 项 | 内容 |
+|---|---|
+| 现状 | `WorkingDirectory=/srv/fleet/TriModel`；proxy 的 `EnvironmentFile=/srv/fleet/TriModel/.env`（**凭据在仓内**）；config 服务 `TRIMODEL_CARDS_DIR`、`TRIMODEL_DATA_DIR` 都指 `/srv/fleet/TriModel`（**数据与代码同目录**）。 |
+| 终态 | WD→`/srv/deploy/trimodel/current`；凭据→`~/.config/tri/trimodel.env`；`CARDS_DIR/DATA_DIR`→`/var/lib/tri/trimodel/`。河源已有 `/srv/fleet/trimodel-data/api-token.env` 先例（仓外），可参照。 |
+| 步骤 | ①设计数据切分清单（哪些是卡片/数据、哪些是代码附带文件）；②停服窗内 `rsync -a` 数据到 `/var/lib/tri/trimodel/` 并校验件数/字节；③凭据文件复制到 `~/.config/tri/trimodel.env`（0600，**值零回显**，D-46）；④drop-in 切 WD 与 env；⑤root restart，读 3333/3334 健康与一次真实转发。 |
+| 回退 | 旧目录原样保留（只读观察期内不删）；drop-in 删除即回到旧位。 |
+| 施工域 | TriModel/sg 宿主经 BOD 派。 |
+
+**M-5 · 运行态数据在代码仓内（TriMMC 与 TriRMC）**
+
+| 项 | 内容 |
+|---|---|
+| TriMMC（sg） | `/srv/fleet/TriMMC/notify-mailbox.json`（约 96 KB）、`notify-outbox.json`（约 9.4 MB）、`notify-outbox-ledger.jsonl`（约 4 MB）——**mtime 即当前，daemon 在持续写**；另有 `data/config-cache.json*`（加密缓存及 `.s3-backup-*` 族）。crontab 每分钟的 `notify-poller.sh` **直接读** `/srv/fleet/TriMMC/notify-outbox.json`。 |
+| TriRMC（河源） | 仓内有 `data/cron/jobs.json`（cron 存储）、`fade001-runs*`、`round-queue*`、`runs/`、`chain-journal.jsonl`、多份 `dist.bak-*`、以及DP2 打包产物 `trirmc-dist-*.tar.gz/.zip`——运行态数据、备份、产物都混居在工作区（git status 的 untracked 项）。 |
+| 终态 | `/var/lib/tri/<module>/`（§一.1）；TriMMC 的 `/var/lib/trimc` 先建软链 `/var/lib/tri/trimmc → /var/lib/trimc`（§一.1 已定）。 |
+| 步骤 | ①**先看代码是否支持数据路径可配**（TriMMC 的 notify 路径是否有 env 可覆盖，K-6）；不支持则先有一次 TriMMC/TriRMC 的代码改动（走各模块施工，非 sg 值席）；②停机窗内搬迁：停写（daemon 停）→`rsync -a`→校验件数与字节→改 env/配置→起；③`notify-poller.sh` 与其它读该路径的脚本在同一窗内同步改路径；④旧文件改名保留（`*.moved-<UTC>`），观察期后经 BOD 授权清理，**不直接删**。 |
+| 回退 | 旧文件保留，env 改回即回到旧位；搬迁期间 daemon 停机时长最小化（先预同步一轮，窗内只补增量）。 |
+| 施工域 | TriMMC / TriRMC 各自宿主，经 BOD 派。 |
+
+**M-6 · cron job 的 cwd 与引用（sg 8712 共 16 个，河源 8710 共 7 个）**
+
+| 类 | job | 处置 |
+|---|---|---|
+| cwd=`/srv/fleet/TriCompany` | sg：`daily-progress-watcher`、`cos-decision-audit-0001`（`clock-skew-check`、`orchestrate-tick` 的 payload 内也引用 TriCompany 路径）；河源：`dem009-monday-migration-check`，`weekly-plane-shift`/`rmc-orchestrate-tick`/`tricompany-pull(disabled)` 引用 TriCompany | 凡调用「运行材料」的 → 改指 `/srv/deploy/tricompany/current`；`tricompany-pull` 本身是「对仓拉取」，disabled，建议退役（K 项由 COO/COS 定） |
+| cwd=`/srv/fleet/TriMetaverse` | sg：`sg-watchlist-patrol`、`sg-8460-probe`、`oprec-sync-fade011`（git push）、`dem009-four-readouts`；河源：`e1b2-window-reminder-patrol` | **对仓做事的保留指代码仓**（`oprec-sync-fade011` 的 git push、`dem009-four-readouts` 写读数落库）；单纯跑脚本的改指部署位 |
+| cwd=`/srv/fleet` 调 `/srv/fleet/bin/*` | sg：`bod-progress-report`、`hub-watch-snapshot`、`e15-window-reminder-scan`、`e14…ARCHIVE(disabled)` | 见 M-8（`/srv/fleet/bin` 无来源记录） |
+| 调 `TriMMC/dist/src/cli.js`、`TriMMC/docker/.env` | sg：`config-sync-apply` | 改指部署位的 cli.js；`docker/.env` 凭据迁 `~/.config/tri/` |
+| 河源另有 | `lg099-pre/post-gate` 引 `/srv/fleet/trirmc-gate`；`rmc-orchestrate-tick` 引 `/srv/fleet/dsh` | 这两处是仓外目录，是否纳入部署位见 K-8 |
+
+- 步骤：先读键面（D-54）→备份 `jobs.json`→**全 payload** PATCH（cron 存储有缓存，直接改文件不生效，且 payload 缺字段会丢 cwd——WP4 先例）→PATCH 后读回键面对表→观察一拍确认 `lastRunStatus=ok`。
+- 回退：`jobs.json` 备份回写 + PATCH 旧 payload。
+- 施工域：各 daemon 所属域（sg 经 BOD 派，河源 TriRMC 施工席）。
+
+**M-7 · TriRMC daemon（河源 8710）与 sg 影子 8710**
+
+- 河源现役：`trirmc.service`：`WorkingDirectory=/srv/fleet/TriRMC`、`ExecStart=/usr/bin/node dist/src/index.js`、`EnvironmentFile=/srv/fleet/trimodel-data/api-token.env`（**仓外，是现成的好样板**）。终态与 M-3 同形：WD→`/srv/deploy/trirmc/current`，数据→`/var/lib/tri/trirmc/`（`data/cron/jobs.json` 等）。步骤、回退照 M-3，先过 M-2 演练与 M-5 数据分出。
+- sg 影子 8710：**事实已列（§三.1 对账 3）**，**不由本节处置**。先定性（K-7：谁起的、是否应存在、是否被谁依赖），定性后再决定是迁到新位还是经授权停止。迁移序里它排在所有 sg daemon 之外，不阻其它项。
+
+**M-8 · `/srv/fleet/bin/*` 与 `/home/fleet/*` 运维脚本**
+
+- 现状：`/srv/fleet/bin/*`（`hub-watch-snapshot.sh`、`bod-progress-snapshot.sh`、`window-reminder-scan-8712.py`、`heartbeat-timeout-observer.py` 等）被 cron job 直接调用；`/home/fleet/*.sh|*.py`（watchdog、bare-fetch-all、worktree-guarded-ff、worktree-reverse-push、notify-poller、duty-urge-patrol、duty-night-patrol、`.fade/os-probes/liveness-tick.sh`）被系统 crontab 调用。**都没有版本/来源记录**，部署规范无法回答「这个脚本来自哪个版本」。
+- 终态：能找到入库源的（如 TMV `scripts/` 下对应件）→ 纳入 `tri-deploy.sh` 部署，部署位里留脚本，cron 指向 `current`；没有入库源的 → 先入库（来源登记）再部署；`worktree-*`、`bare-fetch-all` 属「对仓做事」，**保留在 `/home/fleet`**，但按 G0 要求登记其遍历路径。
+- 步骤：①逐件确认入库源与版本（K-8）；②建 `scripts` 类 release；③cron 逐条切换；④旧文件保留。回退同 M-6。
+- 施工域：TriMLC 施工席（脚本入库）+ 各宿主经 BOD 派。
+
+**M-9 · 14 席会话位（tmux）与 TriMetaverse 工作区**
+
+- 现状：14 席 `m-duty-*` 的 pane cwd 全部 `/srv/fleet/TriMetaverse`；`~/.trimmc/duty-runner.sh` 也 cd 到此；席读取的 `.claude/agents`、`.claude/hooks`、`CLAUDE.md`、`compass/*.session.md` 及 prompt 内的 `TriCompany/docs/...` 路径都经此。**TMV 工作区同时是开发区、14 席运行位、cron job 的 cwd（sg 4 个、河源 1 个）。**
+- 判定：这是「仓=部署位」的最大复合体，但改动面牵涉 `.claude` 发布链与席会话重建，**不阻 M-1…M-8**，单列后期议题，终态方案候 CTO/COO（是否存在「TMV 席运行位」的部署位，以及发布拷贝如何进入）。
+- 施工域：CTO 设计，BOD 派。
+
+**M-10 · 脚本族与文档里的硬编码路径**
+
+- `scripts/sync_validator.py`、`scripts/fade/hub-watch-snapshot.sh`（及 `/srv/fleet/bin/` 同名副本，第 58 行起遍历 `/srv/fleet/TriMetaverse`、`/srv/fleet/TriCompany`）、`scripts/ops-sg/tricompany-gate-deploy.sh`（COS 原型，把 `/srv/fleet/TriCompany` 当目标）；`.claude/agents/*.md`、`.claude/compass/*.session.md` 里的路径引用（文档类）。
+- 处置：遍历类脚本区分「仓路径」与「部署位路径」两类；`tricompany-gate-deploy.sh` 由通用 `tri-deploy.sh` 取代并归档；文档类引用在 §一 定稿后随 `.claude` 发布链一并修正（低风险，不单独施工）。
+
+**M-11 · 历史部署位**
+
+对接 §四。补充读数：`TriCompany-sgb-deploy` 零消费者（systemd/crontab/`/srv/fleet/bin`/脚本/源码 grep 全无引用，仅出现在历史 transcript）；其 `.git` 为悬空指针（见 §三.1 对账 2）。同一目录族里还有非标准目录：`TriOrchKit-build`、`TriLC.quarantine-20260921T163934Z`、`TriModel.quarantine-20260827T184004Z`、`fade001-evolve-wt-*`、`fade001-loop-runner`、`backup*`，归类候 §四 的通用规则（K-4 一并盘）。
+
+### §三.4 · 迁移顺序（P0–P7 阶段与 M 项对应）
+
+阶段编号沿用合卷对齐注与 §五 的引用（P0.3、P2、P5、P7），M 项是 §三.3 的逐项清单。
+
+| 阶段 | 内容 | 对应 M 项 | 说明 |
 |---|---|---|---|
-| `trimmc.service`（8712） | `/srv/fleet/TriMMC` · `node dist/src/index.js` | `/etc/trimmc/trimmc.env`（仓外 ✓） | H |
-| `trimodel-config.service`（3333）/ `trimodel-proxy.service`（3334） | `/srv/fleet/TriModel` · `dist/src/server.js` / `proxy-server.js` | `EnvironmentFile=/srv/fleet/TriModel/.env`；`TRIMODEL_CARDS_DIR`/`TRIMODEL_DATA_DIR`=`/srv/fleet/TriModel`（**数据与代码同目录**） | H（数据+代码混） |
-| `trimc.service`（旧）/ `/usr/local/sbin/trimc-start.sh` | WD `/srv/fleet/TriMMC`·读 `/srv/fleet/TriModel/.env` | 现 inactive | 候核是否应退役 |
-| `duty-cos.service` | tmux 起 `/home/fleet/.trimmc/duty-runner.sh`（cwd→`/srv/fleet/TriMetaverse`） | — | M |
-| 用户单元 `~/.config/systemd/user/trimmc.service`（+`.bak-pre-pull-191744`） | 遗留 | — | 候核（疑遗留，勿误启） |
+| **P0** 前置（只增不改，现役零触） | 0.1 冻结盘点基线（本节清单 + 各 daemon 的 `/proc/<pid>/cwd`、`node_modules` 解析目标快照）；0.2 建 `/srv/deploy`、`/var/lib/tri` 骨架（§一.4，root 链）与 `tri-deploy.sh` 雏形；0.3 数据切分设计，数据根取 `/var/lib/tri/<module>`（见对齐注 2）；0.4 **G0 门条件确认**（§三.2） | G0 | 不改任何现役 |
+| **P1** hook 闸 | 独立、风险最低，先行 | M-1 | hook 代码改动 = CTO 设计、BOD 派施工 |
+| **P2** 包依赖链 | 取方案甲（对齐注 3）：暂存区兄弟布局 + `npm ci --install-links`，在非现役实例演练 | M-2 | 演练通过前不得进 P3 |
+| **P3** daemon 切换 | 每个 daemon 先做数据分出（M-5、M-4 的数据步骤），再切 WD；**一次一个**，root 通道，窗内三读数 | M-3、M-4、M-5、M-7 | 影子 8710（K-7）不在序内，定性后另议 |
+| **P4** cron job | 全 payload PATCH，先读键面（D-54） | M-6 | 对仓做事的 job 保留指代码仓 |
+| **P5** 系统 crontab 与运维脚本 | 同步类脚本的遍历清单登记；`/srv/fleet/bin` 与 `/home/fleet` 脚本入库纳管；历史部署位（归档前）显式排除出自动同步 | M-8、M-10 | 与 G0 呼应 |
+| **P6** 席会话位 | 后期议题，不阻 P1–P5 | M-9 | CTO 设计，BOD 派 |
+| **P7** 历史部署位 | 冻结 → 确认 → 归档 → 删目录（对齐注 4），K-2/K-4 读数到位后 | M-11 | 对接 §四 |
 
-| 单元（河源） | WD / ExecStart | EnvironmentFile |
-|---|---|---|
-| `trirmc.service`（8710） | `/srv/fleet/TriRMC` · `node dist/src/index.js` | `/srv/fleet/trimodel-data/api-token.env`（**仓外，是现成的好样板**） |
+依赖链：
 
-- **异常事实（须 COO/CTO 知）**：sg 上存在 `pid 1110066`（`/opt/node22/bin/node dist/src/index.js`，12-04 11:23 起，监听 127.0.0.1:8710）的 `cwd=/srv/fleet/TriRMC (deleted)`——工作目录 inode 已被替换（现 `/srv/fleet/TriRMC` mtime 12-09 21:17）。这是「代码仓目录被重建、运行进程还拿着旧 inode」的活例子：该进程下次重启会换到新目录内容。**本节只记事实，不判定其归属（sg 上为何有 8710 的 TriRMC 候 CTO/COO 定性）。**
+```
+G0 ─ P1 (M-1 hook，独立先行)
+G0 ─ P2 (M-2 构建规范，非现役演练) ─ P3 (数据分出 → daemon 逐个切) ─ P4 (cron) ─ P5 (脚本)
+P6、P7 不阻上列
+```
 
-#### C4 · cron job（daemon 内调度）
+- 一次只动一个 daemon；每个切换窗必须有「一个窗内可回退」的证据（`previous` 指针 + 旧目录保留）。
+- 数据先于 daemon：先把数据分出去，切换时才不会把状态留在旧目录或被覆盖。
 
-sg TriMMC 8712（16 job）按 cwd/引用：
+### §三.5 · 本节候件（接 §六 的 K-1…K-4，自 K-5 编）
 
-| cwd / 引用 | job | 风险 |
-|---|---|---|
-| cwd=`/srv/fleet/TriCompany` | daily-progress-watcher、cos-decision-audit-0001（payload 另引用 TriCompany 路径：clock-skew-check、orchestrate-tick） | H（部署位若只读/换版本，这些 job 会受影响） |
-| cwd=`/srv/fleet/TriMetaverse` | e7a37e66 sg-watchlist-patrol、d684f621 sg-8460-probe、oprec-sync-fade011（git push 面）、dem009-four-readouts | H（TMV 同时是运行位） |
-| cwd=`/srv/fleet` + 调脚本 `/srv/fleet/bin/*.sh/.py` | bod-progress-report、hub-watch-snapshot、e15-window-reminder-scan、e14-ARC… | M（`/srv/fleet/bin` 非版本化目录，无来源记录） |
-| 调 `TriMMC/dist/src/cli.js`、`TriMMC/docker/.env` | config-sync-apply | H |
-| 调 `TriMetaverse/scripts/ops-local/e1-b2-heartbeat-watch.mjs` | e1-b2-8713-heartbeat-watch | M |
+- **K-5**：遗留用户单元 `~/.config/systemd/user/trimmc.service`（及 `.bak-pre-pull-191744`）是否仍可被启动、是否应移除（实测其 `/bin/node` 与仓内 `.env` 与现役系统单元不同，误启动会产生第二个 8712 实例）；另旧 `trimc.service` / `/usr/local/sbin/trimc-start.sh` 现为 inactive，是否退役。
+- **K-6**：TriMMC 的 notify 三文件与 `config-cache` 路径是否有 env 可覆盖（决定 M-5 是否需先改代码）。
+- **K-7**：sg 上 pid 1110066（TriRMC，监听 8710，cwd 已删除）的归属与是否应存在（CTO/COO 定性）。
+- **K-8**：河源是否有会话挂载 TMV hooks（河源 `~/.claude/settings.json` 无 `TRI_COMPANY_ROOT`，`/srv/fleet/TriCompany/scripts/ops/gate` 不存在）；`/srv/fleet/bin/*`、`/srv/fleet/trirmc-gate`、`/srv/fleet/dsh` 的版本来源与是否纳入部署位。
+- **K-9**：`worktree-reverse-push.sh` 对过渡部署位（detached）的行为（它以 `ROOT_DIR=/srv/fleet` 为根遍历树并 `push HEAD:refs/heads/<br>`，`$TREES` 清单未读，对 detached 的行为未实测）。
+- **K-10**：dev 机本机 TriRLC 8711 / TriMLC 8713 的启动入口、WorkingDirectory、Windows 计划任务（D-29 无窗直启）、hook `../TriCompany` 兜底在 dev 机的实际命中面、TriCade 打包链。
+- **K-11**：TOS / M-SG（TCOS 8714 等）对应 M-1…M-10 的各项。
 
-河源 TriRMC 8710（7 job）：`weekly-plane-shift`/`rmc-orchestrate-tick`/`tricompany-pull(disabled)`/`dem009-monday-migration-check` 引用 `/srv/fleet/TriCompany`；`e1b2-window-reminder-patrol` cwd=TriMetaverse；`lg099-pre/post-gate` 引用 `/srv/fleet/trirmc-gate`；`rmc-orchestrate-tick` 另引用 `/srv/fleet/dsh`。
-
-#### C5 · 系统 crontab（fleet 用户，sg）
-
-9 条：duty-night-patrol / sg-seat-watchdog / bare-fetch-all / worktree-guarded-ff / worktree-reverse-push / notify-poller / duty-urge-patrol×3 / liveness-tick。
-
-- **与部署位直接冲突的一条**：`/home/fleet/worktree-guarded-ff.sh`（每小时 :40）遍历 `/srv/fleet/{TriMetaverse,TriCompany,TriCode,TriModel,TriMLC,TriRLC,TriMMC,TriRMC,…}` 20 个仓，对**工作树自动 `merge --ff-only origin/<当前分支>`**。设计语义=「sg 检出=施工面基底，只认 bare」，**与「部署位只由部署过程按版本更新」相互排斥**。
-- 现状实测：TriCompany 现已 detached 钉版本（§七.2），`origin/HEAD` 不存在→脚本里 `rev-list HEAD..origin/HEAD` 报错→`behind=0`→**对 detached 的部署位恰好恒不动作**（偶然安全，非设计保证；若部署位改回分支形则会被自动 ff，部署版本被悄悄推进）。迁移时须显式把部署位排除出该脚本。
-- `worktree-reverse-push.sh`（:10）方向相反（工作树→bare），同样要核是否会碰部署位。
-- `/home/fleet/bare-fetch-all.sh`（:30）只动 bare，OK。
-
-#### C6 · 席会话（tmux）
-
-- 14 席 `m-duty-*` 的 pane cwd 全部=`/srv/fleet/TriMetaverse`；`duty-runner.sh` 也 cd 到该目录。席读取的 `.claude/agents`、`.claude/hooks`、`CLAUDE.md`、各席 prompt 里引用的 `TriCompany/docs/...` 路径都经此。
-- 即 **TMV 工作区既是开发工作区、也是 14 席的运行位、又是 3 个 cron job 的 cwd**——最大的「仓=部署位」复合体。
-
-#### C7 · 脚本族对 TriCompany 路径的硬编码
-
-`scripts/sync_validator.py`、`scripts/fade/hub-watch-snapshot.sh`（及 `/srv/fleet/bin/hub-watch-snapshot.sh`，第 58 行起遍历 `/srv/fleet/TriMetaverse`、`/srv/fleet/TriCompany`）、`scripts/ops-sg/tricompany-gate-deploy.sh`（部署脚本自身把 `/srv/fleet/TriCompany` 当目标）；`.claude/agents/*.md`、`.claude/compass/*.session.md` 内有路径引用（文档类 L）。
-
-#### C8 · 历史部署位
-
-- `/srv/fleet/TriCompany-sgb-deploy`：10-09 22:49 建，是 `TriCompany` 的 **git worktree**（`.git` 文件→`/srv/fleet/TriCompany/.git/worktrees/TriCompany-sgb-deploy`），不含 `scripts/`，**零现役消费者**（systemd/cron/bin/脚本/源码全 grep 无引用，仅出现在历史 transcript）。
-- `/srv/fleet/TriCompany-deploy`：12-12 试建已撤。
-- 其余并存的非标准目录：`TriOrchKit-build`、`TriLC.quarantine-*`、`TriModel.quarantine-*`、`fade001-evolve-wt-*`、`fade001-loop-runner`、`backup*`——归类候 COO §一 命名规范统一处置。
-
-### §三.3 · 风险聚类（迁移顺序依据）
-
-1. **链式依赖**：C2 symlink 链把 C3 daemon 与 C1 闸件都挂在同一批工作区上；迁移必须按「被依赖在前」排序。
-2. **自动同步冲突**：C5 `worktree-guarded-ff` 与部署位语义冲突（现仅偶然安全）。
-3. **数据与代码混居**：TriModel（`CARDS_DIR/DATA_DIR`=代码仓）、TriRMC `data/cron/jobs.json`（在仓内）、TriMMC `data/config-cache*`——部署位若换版本/只读，这些**运行态数据必须先分出去**，否则切版本=丢状态或被覆盖。
-4. **运行位=开发位**：C6 的 TMV 同时承担开发与 14 席运行。
-5. **无来源的运行材料**：`/srv/fleet/bin` 脚本无版本/来源记录，部署位规范无法回答「它从哪个版本来」。
-
-### §三.4 · 迁移步骤（设计稿·候 CEO 批·sg 不施工）
-
-约定：`$DEPLOY` 为 COO §一 将定的部署根（命名/层级以 COO §一 为准，本节只引用占位）；每个模块部署位按「版本目录 + `current` 指针」形态假设（回滚=指针回切）；**每步均「先增后切、可逆、不删旧」**。
-
-**P0 · 前置（只增不改，现役零触）**
-- 0.1 冻结盘点基线：本节清单 + 各 daemon 当前 `/proc/<pid>/cwd`、`node_modules` 解析目标做快照入卷。
-- 0.2 为每个模块在 `$DEPLOY` 下建空骨架与记录文件；用现有 `tricompany-gate-deploy.sh` 的「定版本·哈希核·只读·记录」模型作为统一部署器雏形（向 COO §二 部署过程规范对齐）。
-- 0.3 **先分运行态数据**：把 TriModel `CARDS_DIR/DATA_DIR`、TriRMC `data/`、TriMMC `data/` 的目标位设计到 `/srv/fleet/<模块>-data`（河源已有 `trimodel-data` 先例）；此步先设计、不搬。
-- 回滚锚：无（零改动）。
-
-**P1 · hook 闸（风险最低，机制已具备）**
-- 1.1 部署位物化（含 `scripts/ops/gate`）；`settings.json` 的 `TRI_COMPANY_ROOT` 改指部署位；14 席热加载验证（今日已证 env 热加载生效、无需重启）。
-- 1.2 **删除三 hook 的 repo 相对兜底候选**（`../TriCompany`），env 缺失时改为明确失败而非静默回落到代码仓（须走 TMV 代码改动 + CAO/CTO 评审，不在 sg 改）。
-- 1.3 河源：补部署位闸件与 env（先核 §三.2-C1 候核项）。
-- 验证：14 席探针（沿用今日 echo 探针）+ 故意移开代码仓闸件的对照实验（今日实验 A/B 形）。
-- 回滚锚：`settings.json` 备份（今日已有 `.bak-20261212-gate-deploy-root` 先例）。
-
-**P2 · 包依赖链（最重）**——二选一，候 COO/CTO 定：
-- 方案甲 **「按版本 pin 的依赖快照」**：每个消费方在**自己的部署位**内 `node_modules` 物化 file: 依赖（构建期 `npm pack`/`cp -a` 出只读副本，版本号写入记录），不再 symlink 到工作区。优点：与仓彻底解耦；代价：每次依赖变更需重新部署所有消费方。
-- 方案乙 **「依赖也走部署位」**：agent-core/trimodel/tricode/orchestration-kit 各自先部署到 `$DEPLOY/<模块>/current`，消费方 `node_modules` symlink 指这些 current。优点：改依赖只部署一处；代价：依赖链的部署顺序/兼容性成为部署规范必答项。
-- 无论甲乙：先在**非现役实例**（河源 `dsh` 构建链/试验副本）演练，再动现役；P2 完成前不得进 P3。
-- 回滚锚：旧 symlink 指向记录入卷（本节 §三.2-C2 表即基线）；切换前备份各消费方 `node_modules/@tricompany` 等目录项。
-
-**P3 · daemon**
-- 3.1 对每个 daemon（trimmc 8712、trimodel-config 3333、trimodel-proxy 3334、河源 trirmc 8710）：新增 drop-in 把 `WorkingDirectory`/`ExecStart` 指向 `$DEPLOY/<模块>/current`，数据/EnvironmentFile 指仓外；**需 root 通道执行 restart**（fleet 无 sudo，见 DEM-028 先例）。
-- 3.2 重启窗口择机，一次一个 daemon，窗内三读数（healthz / 关键路由 / cron 计数器）；对 sg 上 `cwd (deleted)` 的 8710 进程先定性再动。
-- 回滚锚：旧 unit/drop-in 备份 + 旧 `dist` 备份（`dist.bak-*` 惯例）+ 指针回切。
-
-**P4 · cron job**
-- 4.1 job 的 `cwd`：凡调用「运行材料」的改指 `$DEPLOY/<模块>/current`；凡属「对仓做事」的（oprec-sync-fade011 的 git push、dem009-four-readouts 读 TMV）保留指代码仓（这类**本来就该在仓里**）。
-- 4.2 `/srv/fleet/bin/*` 纳入部署（有版本、有记录）。
-- 注意：PATCH 须全 payload（cron 存储缓存特性，见 D-54），改前读键面。
-- 回滚锚：`jobs.json` 备份链（前序已有 `.bak-*` 惯例）。
-
-**P5 · 系统 crontab 与同步脚本**
-- 5.1 `worktree-guarded-ff.sh` 与 `worktree-reverse-push.sh` 显式排除 `$DEPLOY` 与历史部署位；仅对「代码仓」生效。
-- 5.2 `hub-watch-snapshot` 等遍历脚本区分「仓」与「部署位」两类路径。
-
-**P6 · 席会话位**
-- 6.1 评估把 14 席运行位（TMV）从开发工作区拆出：运行位只读部署位，开发仍在工作区。此步牵涉 `.claude` 发布链，**单列为后期议题**，不阻前 5 步。
-
-**P7 · 历史部署位处置（对接 COO §四）**
-- `TriCompany-sgb-deploy`：零消费者，可按 COO §四 规则归档/移除（git worktree 需先 `git worktree remove`，勿直接删目录以免残留 `.git/worktrees` 登记）；`quarantine-*`、`fade001-evolve-wt-*` 等并入同规则。
-
-### §三.5 · 不可见面（候件，不在 sg 实测范围）
-
-| 面 | 要盘什么 | 候谁 |
-|---|---|---|
-| dev 机（`D:\Code\ai` 布局） | 本机 TriRLC 8711/TriMLC 8713 的启动入口与 WorkingDirectory、Windows 计划任务（D-29 无窗直启）、hooks 的 `../TriCompany` 兜底在 dev 机的实际命中面、TriCade 打包链 | 本机席/BOD 直投（跨机路由） |
-| TOS / M-SG 部署面（TCOS 8714、TriMMC 迁移后的新位置） | 同 C1–C5 在 TOS 的对应项 | 候 TOS 设计卷 |
-| 河源 hook 挂载面 | 河源是否有席会话挂 TMV hooks（C1 候核项） | SDE 可补（需河源席会话清单） |
-| `$DEPLOY` 命名/层级 | 本节引用占位，以 COO §一 为准 | COO |
-
-### §三.6 · 本节读数方法与可复核性
-
-- 全部为只读命令：systemd `cat`、`readlink -f`、`ps/ss`、cron API GET、`grep`、`ls`；零写、零重启、零改现役。
-- 复核入口：本节每个「实测」断言均可由 `systemctl cat <unit>`、`readlink -f <repo>/node_modules/<pkg>`、`crontab -l`、`curl …/internal/v1/cron/jobs`（token 经 server-side 取、零回显）重现。
-- 候核/未实测项已在文中显式标注（河源 hook 挂载面、sg 8710 进程归属、`trimc.service`/用户单元遗留判定）。
-
-—— 小布（SDE·m-duty-sde）· 候 COO 并入合卷 §三 位并联署 · 候 CEO 批
+（§三 修订说明：本节为 SDE v2，核对 §〇 后更正 unit 起法的归属、补 G0 前置门、notify 与河源仓内运行态数据、逐项迁移与回退；编号沿用对齐注引用的 P0–P7。独立稿 `…-sec3-sde.md`（03b307a79）保留为 v1。）
 
 ---
 
@@ -340,6 +346,6 @@ sg TriMMC 8712（16 job）按 cwd/引用：
 | 席 | 主笔节 | 联署 |
 |---|---|---|
 | COO（m-duty-coo） | §〇 §一 §二 §四 §五 §六；§三 对齐注 | 签（并卷 2026-12-12） |
-| SDE（m-duty-sde） | §三（03b307a79） | 候确认 |
+| SDE（m-duty-sde） | §三（v2，编号沿用对齐注的 P0–P7；v1=03b307a79） | 签（2026-12-12，现查时刻见提交） |
 
 > 候 CEO 批。COS 统筹回执 BOD。
