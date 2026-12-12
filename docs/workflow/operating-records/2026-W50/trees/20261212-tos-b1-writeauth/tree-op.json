@@ -35,9 +35,9 @@
       "depends": [
         "W1"
       ],
-      "status": "dispatched",
-      "status_evidence": "W1 毕门禁解锁·COS 派工 SendMessage 直达 m-ste（msg 5a6db8a4·独立重测+全量读数纪律·msg_id 树内承录）",
-      "status_updated_at": "2026-12-12T10:16:30Z"
+      "status": "done",
+      "status_evidence": "STE 门禁全量 PASS 独立验（b0aad8000 读数卷+TC f0e45e0 驱动件+node-status 10:24:34Z）：白盒 12/12+快照 14/14+TC-F 族逐项+T-06 双方法互证+T1 补案 PASS+T2 经 F1b；seat-registry 1 fail=环境形既有独立验实锚（blob 级对照+ENOENT POSIX 真因·sg Linux 窗真验候非阻塞）·COS 验锚 ✓",
+      "status_updated_at": "2026-12-12T10:26:30Z"
     },
     {
       "id": "W3",
