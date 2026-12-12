@@ -2552,3 +2552,10 @@
 - **CEO 直令承录**：「继续推进 B4 之后的批次」——四树全闭后批次序续跑。
 - **双发**：①m-cos（session）——B4 开树令（TriRLC 会话可靠性+TOS 超时梯·判据 T-01..T-04/T-10·方案真源=联审总判卷）+节律照四树形（挂任务书→拆树派工→全 COS 代裁→BOD 主测终验→收口→一次呈报）+夜航/明窗产能你面裁量+B8 前置件性质排期考量+M 面接线启用时机你面与 m-duty-cos 协调（X1 段已证）②m-duty-cos（sg notify）——B6a 执行令（sg 8710 影子退役+催办改正确通道·裁定④执行批·你面节律裁量）。
 - 现役基线：TOS B3 release 56fb030 在役·8711/8713 隧道腿现值已复通（22:02 报断·00:53 探双腿监听+双 daemon 活·细节候 CTO 面结清）。
+
+### 三五一 · B4 主测终判 PASS·收口（2026-12-13 05:2x @bod·CEO 直令节律·含接管裁定）
+
+- **B4-deploy-takeover 全程**（155-200min 超窗裁定线）：SDE turn 打转嫌疑（活性真在干但零产出 200min）→三询升级→**裁 b 接力执行照发**（明标接管形）——FSD 线主刀四步毕（执行卷 3d96367f5）：HKCU←档值 e8e7d5cf 收敛+daemon 重启（原 401 卡点自解·终态 pid 19984）+四断言全绿（probe-3 delivered_bridge 对照翻转）+§三增量=消费端 TCOS_TOKEN_RLC 旧值残留单键换（候 CTO 追认已转）——**终态四方统一全 e8e7d5cf**。
+- **主测终判 PASS**（CEO 直令「部署完直接主测绿了直接收口呈报」节律·独立实测）：S0 值面 auth 双 true ✓·T-main=caller dev+TCOS_TOKEN_DEV 值→**200 delivered_bridge lifecycle=accepted+reply 到手（小贾真实应答·重启后席位 resume 真跑=sessionId 落盘续档实锚）**·journal 12→13 ✓·T-10 超时梯=BN2/BN3 门禁白盒承（单源形在役）。
+- **新观察项（候 CTO 追认件并入）**：caller 表第五方键面——TCOS_CALLER_TOKENS.dev 值=b6f7（铸形时 RLC 复制）·FSD 换 RLC 键值未随动 caller 表→新 RLC 值调用=401（我首探实锚）·DEV 值耦合可用=非阻断——**token 换值家族「同键多副本未同步」缺陷**（B1 三把复用铸形债）·建议 caller 表引用形或换值流程加同步步·P2 候定级。
+- 收口：B4 树收口+台账销账归 COS；接管形裁定（§三五一）一并入卷。
