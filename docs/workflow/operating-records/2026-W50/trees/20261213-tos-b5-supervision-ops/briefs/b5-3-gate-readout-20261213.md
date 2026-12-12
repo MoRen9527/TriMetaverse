@@ -54,3 +54,11 @@
 - node-status 回写=B5-3 done
 
 —— 小柯（STE·m-ste）·B5-3 门禁读数卷·D-47 落款原值=commit 时戳锚
+
+## §五 · 补验注记（T-16 定形拒启硬门时序对表·2026-12-13 06:2x 补）
+
+- **时序**：本卷 T-16 项=告警形（改形前案·fsd 自报如实录 ✓）——FSD 改毕拒启形（e5868c4 sg 腿在链·CTO 裁 2026-12-13·双拒启门=DISPATCH_JOURNAL+BOARD_DATA_DIR·错误体载 env 键名指引）——**STE 六驱动件案现红**（无 env 驱动环境触发新门——实探 6 fail：ste-w2 1+x4 2+g2 3）。
+- **机械补形**（照 fsd 判一行族·server 注释正形=「测试面走 opts 注入缝豁免」）：三驱动件 makeSrv 加 **boardStore 注入缝**（tmp 空表 members.json·照 B3 白盒构造形）+ste-w2 T-06 spawn 案 **env 两键豁免**（spawn 形无法 opts 注入→TCOS_DISPATCH_JOURNAL/TCOS_BOARD_DATA_DIR env 设）。
+- **补验读数**：五驱动件 **11 案全绿**（w2 2/2+x4 2/2+g2 3/3+b3 2/2+ghost 2/2——零改判据·仅环境豁免面补）——T-16 新案实证=fsd 六文件 48/48（e5868c4 链转录）+STE 11 案适配绿。
+- **主判据卷保持**：§四 B5-3 PASS 判定不变（T-16 项判据升级=告警形→拒启形·CTO 定形随 e5868c4——本段=补验件候补注形照令）。
+- 施工注：ste-w2 makeSrv 条件展开形 patch 一次未中（无字面 dispatchJournal 行）——补插 ...opts 前显式行——fake-io 同族照实。
