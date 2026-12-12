@@ -21,9 +21,9 @@
       "verify": "代码落仓 commit 锚+两验收判据白盒断言（ghost 显式拒+新席首投不误拒）",
       "rollback": "代码 revert（零不可逆）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-12T13:38:30Z"
+      "status": "dispatched",
+      "status_evidence": "COO 联署毕（2ed3917e9·21:38:39+0800）即派工令·COS 派工（msg 2f6f0c12）",
+      "status_updated_at": "2026-12-12T13:38:56Z"
     },
     {
       "id": "G2",
@@ -32,7 +32,9 @@
       "owner_seat": "m-ste",
       "verify": "门禁读数卷落树（逐项+对照+快照不退化）",
       "rollback": "读数卷撤（只读面）",
-      "depends": ["G1"],
+      "depends": [
+        "G1"
+      ],
       "status": "pending",
       "status_evidence": "",
       "status_updated_at": "2026-12-12T13:38:30Z"

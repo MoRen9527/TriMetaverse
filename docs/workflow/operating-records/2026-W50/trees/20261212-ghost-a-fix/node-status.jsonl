@@ -1,2 +1,4 @@
 {"item":"G1","seat":"m-fsd","status":"pending","ts":"2026-12-12T13:38:30Z"}
 {"item":"G2","seat":"m-ste","status":"pending","ts":"2026-12-12T13:38:30Z"}
+{"item":"G1","seat":"m-fsd","status":"dispatched","ts":"2026-12-12T13:38:56Z","note":"COO 联署毕即派工令（2ed3917e9）·COS 派工（msg 2f6f0c12）"}
+{"item":"window1-lite","seat":"m-sde","status":"dispatched","ts":"2026-12-12T13:38:56Z","note":"窗一两轻窗（bod 成员引导+staging prune）·COO commit 2ed3917e9 派工确认·COS 派工（msg e90c2596）"}
