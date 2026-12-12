@@ -2189,3 +2189,12 @@
   - 3fe06eee5 docs(ledger): 2993——W1 验锚三证齐(0f7dbff)·W2 门禁解锁派 STE·巡检 tick @cos
   - f4ec065fb docs(tree): TOS-B1 W1 收口简报+node-status done——0f7dbff 锚（W2 门禁解锁）@fsd
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:30 +08：自上次进度提交 d222e7b83 后新增 7 条 commit：
+  - 3dee17adc docs(ledger): 2997——SDE 值面补全承录·W1 主锚定谳=e0e703d(COS 径裁) @cos
+  - 7b662f8b7 docs(ledger): 2996——BOD §三三九 承录·催办链到顶停催候窗 @cos
+  - e834d70bd docs(tos-b1): W3 §二 值面补全——W1 锚双笔形态如实注（0f7dbff 先笔+e0e703d 终笔候签认·保守形文件面为准）+五面清单文件级定稿（src/os 五文件 383+/35-+cos-handles 新件+test 240）——清单定稿=部署序定稿前置·触发链余 P0-pre 通道窗单挂
+  - ff271133f docs(bod): §三三九——W2 门禁 PASS(STE 独立验)·触发链仅剩 CEO 通道窗·催窗呈报
+  - 43f6ea95f docs(ledger): 2995——W2 门禁 PASS 承录(三证)·触发链仅剩通道窗 @cos
+  - aaad7f4af Merge remote-tracking branch 'sg-server/dev' into dev
+  - b0aad8000 docs(tos-b1): W2 门禁读数卷——B1 验收锚全量 PASS（独立重测+第二方法）@ste
+- registry：未知版本；今日 registry 提交无变化
