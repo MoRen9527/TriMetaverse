@@ -58,3 +58,14 @@
 
 - 审核+方案先行（J1/J2/J3 并行→J4 汇总→J5 回执）
 - 优化实施与测试随方案经 BOD 批后由 BOD 派工本地域/R 面展开（sg 不施工）
+
+## §六 · BOD 增补设计题×2（ntf-mxk4h1aatahxb4·CEO 直令·2026-12-12T15:58:25+0800 并入）
+
+产出并入联审报告设计章·**标注「过渡方案·候 CEO 批」**·不动现役·sg 不施工。
+
+**题1·M-SG 14 席 notify→bridge→TOS→BOD 平滑过渡**：①sg 域内派工/回执原生 SendMessage 化（m-duty-* 间 claude 原生通道现状盘点+缺口）②TOS→m-duty-cos native-first 实弹验收案（delivered_native/native_failed+reason_code 回执协议在 sg 落地）③notify/watcher 退役步骤与保留面（哪些旧消费面仍读 notify-outbox-ledger）④过渡期双轨判据与回退——分阶段可切可回·不破坏现役派工链。
+- 分工：**J6=CTO 主**（①盘点+②验收案协议）+**COO 副**（③退役步骤+④双轨判据回退）
+- 值席实锚（COS 开题时现查）：ListAgents 列 sg 13 席同机 peer 全可寻址（uds 原生通道·m-duty-cos [a14560]）；入向已实证（本联审 COO 毕报即经原生通道达 COS）；出向=本题开题起 COS 派工改走原生 SendMessage（试点）——现役 notify/watcher 链照旧不动
+
+**题2·两个 BOD 的使用与过渡**（CEO 已定谳 BOD=TOS os-central 单例·dev 本地会话正式切换前保留）：①双 BOD 期写面唯一性（dispatch/裁决/台账销账/board_event_log 不双写·写主 vs 只读转呈）②正式切换判据（TOS BOD 达哪些验收项后 dev 本地退役）③过渡步骤与回退预案④CEO 使用面迁移（直连习惯/接入点）。
+- 分工：**J7=COS 主**（①②③）+**CPO 副**（④CEO 使用面迁移）
