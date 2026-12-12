@@ -116,11 +116,111 @@ TOS 解析时必须校验 msg_id 与 nonce 都等于本任务（J1-F2 修复项�
 
 ## §三 notify/watcher 退役步骤与保留面（COO 续写）
 
-〔候 COO 填写：哪些旧消费面仍读 notify-outbox-ledger / notify-mailbox.json；退役步骤；保留面〕
+> COO 节起笔 2026-12-12T16:01+0800；sg 实勘读数时刻 2026-12-12T07:59–08:00Z。只读，不动现役。
+
+### 3.1 旧消费面全谱（sg 实勘）
+
+| # | 消费面 | 读 / 写 | 驱动与节律 | 作用 | 现场读数 / 问题 |
+|---|---|---|---|---|---|
+| A | **TriMMC outbox**（daemon 内） | **写** `notify-outbox.json` + `notify-outbox-ledger.jsonl` | 收到 `POST /internal/v1/notify` 即写 | 跨面来信落箱（dev BOD→sg 席，以及 sg→BOD） | outbox 9.4MB、8580 件：delivered 8220 / **forwarded 309 滞留** / **pending 51**；ledger 25370 行、3.98MB，无轮转 |
+| B | **TriMMC duty-consumer**（daemon 内，env 门 `TRIMC_NOTIFY_DUTY_SEATS`） | 读 outbox → **写** `notify-mailbox.json` | daemon 内定向拉取 | normal 件落入信箱即算送达；urgent 件靠 tmux display-message 弹显 | 信箱 79 封，未读 1；urgent 弹显失败的件滞留在 forwarded |
+| C | **seat-wake-watcher.py** | 读信箱未读件 → tmux send-keys 敲入 14 席 → **写** `read=true` 与 `.seat-wake-state.json` | sg fleet crontab **每分钟** | 「信到即醒」 | ①正文**截断到 300 字**（L60）；②与 B **双写信箱**，都是非原子写、没有锁，可能丢更新（L108）；③停工窗硬编码为 12-10 当天，已是死码（L10-14）；④**在役 hash 已从 030 §七附记录的 7c2afe09 漂到 3f666678**（12-10 加了 v6 忙席延后，没有回填 030） |
+| D | **notify-poller.sh** | 读 `notify-outbox.json` → tmux 提示 **m-duty-cos** | crontab 每分钟 | COS 新信提示 | 对 COS 而言与 C **重复唤醒**；每分钟全量解析一次 9.4MB 的 JSON |
+| E | **duty-urge-patrol.py**（urge / morning / master） | **写**：`POST localhost:8710/internal/v1/notify`（target_seat=bod，target_daemon=trimlc） | crontab：每 2 小时、每天 08:05、每 30 分钟 | 催办、晨检、主控巡检 | ⚠ **sg 本机 8710 是影子 TriRMC**（pid 1110066，cwd 已删，见 J2 卷 O6）——催办信实际落进影子进程，能否到达 BOD 不可证。**退役前必须先勘定** |
+| F | **hub-watch-snapshot.sh** | 只读信箱 | TriMMC cron job `hub-watch-snapshot`，每 10 分钟 | 值守快照里的信箱观测 | 纯观测面 |
+| G | bod-tick-runner.mjs / lib/duty-anchor.mjs / hub-silent-detect.mjs | 读信箱（board / bod 件） | **sg 的 crontab 与 TriMMC jobs 里都没有它们的调度**，应在 dev 或 TOS 侧 | BOD 节拍副本、锚面、静默检测 | hub-silent-detect 缺省读 `D:/Code/ai/TriMLC/notify-mailbox.json`，属 dev 侧——候件 C-6 |
+| H | `notify-outbox-ledger.jsonl` 的读者 | — | — | — | 在 sg 可见的脚本和仓里**零直接读者**（只有 A 在写），属于纯审计沉积 |
+
+### 3.2 保留面（硬约束）
+
+1. **信箱写面（B）至少保留到「原生离线存储转发」有替代为止**（承接 CTO §一：原生通道只投存活会话，目标离线时由 N-1 走桥兜底、在 notify 信箱留信待复工）。在替代件落地并验收之前，B 不得退役，信箱文件不得冻结。
+2. **跨机信道（A）保留到 S1 达标为止。** 原生 SendMessage 只覆盖 sg 本机 14 席之间；dev BOD↔sg 席的跨机信件在 TOS native-first（S1）达标之前，A 是唯一现役入口。
+3. **ledger（H）永久保留为审计档。** 切主后冻结为只读，按月轮转归档，不删除。
+4. **观测面（F）保留。** S2 之后增加读取 TOS journal 的通道（与 Y 形拉取共用 TOS 发起的连接方向）。
+
+### 3.3 退役顺序（对齐 CTO §2.5 的 S0–S3；每一步可切可回）
+
+| 步 | 所在阶段 | 退役对象 | 前置判据 | 动作 | 回退 |
+|---|---|---|---|---|---|
+| **R0 前置勘定**（零退役） | S0 | — | — | ①勘定 E 的投递目标（改指 8712 或改走 TOS），**先确认影子 8710 归属再动**；②给 B 与 C 的信箱双写加文件锁或原子换名；③C 的正文截断改为「标题 + msg_id 指针 + 全文路径」；④030 §七附判据从四条补到五条：加 ⑤**忙席延后**（pane 出现 `esc to interrupt` 时不敲、留箱下拍重试），并回填在役 hash；⑤清账 forwarded 309 / pending 51（候件 C-8） | 各项独立：脚本 `.bak` 一换即回 |
+| **R1** | S0 末 | **D notify-poller** | COS 入向原生已实证（§〇）；S0 双轨判据达标（§四 4.2） | 删 crontab 一行，脚本改名 `.retired` | 恢复那一行 crontab |
+| **R2** | S1 达标后 | **B 的 urgent tmux 弹显腿** | S1 A/N 案通过；S1 双轨判据达标 | urgent 件改由 m-duty-cos 原生分发；B 只保留落箱 | env 回设，重新开启弹显 |
+| **R3** | S3，且晚于 J7 S4 | **C seat-wake-watcher** | **J7 双 BOD 已到 S4**（notify/tmux 直派是 TOS 全失效时的最后兜底，J7 §81）；030 §七附三条件：①N6 SDK 常驻落地；②bridge 常驻席投递 + 唤醒腿验收过；③影子观察期对照完成。另加 S3 冷备 7 天无回退 | crontab 那一行先改为「读开关后跳过」（冷备），满 7 天再移除并归档脚本；五条判据随项进入 wake 腿 spec | 开关改回 notify，下一拍（≤1 分钟）恢复敲醒 |
+| **R4** | S3，且晚于 J7 S4 | **B duty-consumer 整体** | R3 完成；J7 已到 S4；**原生离线存储转发已有替代并验收**（3.2-1 硬约束） | 取消 `TRIMC_NOTIFY_DUTY_SEATS`（env 门：未设即零行为），信箱冻结只读 | 回设 env 后 restart（遵守 restart discipline） |
+| **R5** | S3，且晚于 J7 S4 | **A 面中 sg 席作为收件目标的部分** | J7 已到 S4；TOS 跨机入口稳定 ≥14 天；**S2 Y 形达标**（执行席进展能回到 TOS，闭合 J2 P0-1）；E 已改指 | outbox 拒收 target 为 m-duty-* 的信，回 410 并指引改走 TOS；ledger 冻结归档 | 撤销拒收规则 |
+
+**与 J7 的衔接：** R1、R2 只拆重复面和唤醒腿，旧通道兜底仍在，可以早于 J7 S4；R3–R5 拆的是旧通道本身，一律晚于 J7 S4。
+
+**顺序依据：** 先退重复面（D），再退唤醒腿（B urgent），再退兜底器（C），最后退落箱（B）与收件入口（A）。每一步退的都是「已经有替代、并且能一键回退」的那一层。
 
 ## §四 过渡期双轨判据与回退（COO 续写）
 
-〔候 COO 填写：双轨运行判据、切换门、回退触发与步骤〕
+### 4.1 指标定义（全部机械可计）
+
+| 指标 | 定义 | 数据源 |
+|---|---|---|
+| **N 原生投递成功率** | delivered_native ÷ (delivered_native + native_failed)，滚动 24 小时 | S1 起：TOS dispatch_journal；S0：sg 原生发送账（见 4.5） |
+| **C 回执闭环率** | T=10 分钟内收到**带同一 msg_id 回执**的件数 ÷ 已发件数 | 收方回执（原生回发，首行带 `TCOS msg_id`，与 CTO §一软去重同形） |
+| **L 丢信数** | 原生已发，但 T 内没有回执、notify 轨也没有送达的件数 | 两轨按 msg_id 对账 |
+| **D 双轨一致率** | 两轨都可见的件数 ÷ 已发件数 | 两轨按 msg_id 对账 |
+| **P95 时延** | 发出到回执的时延 95 分位 | 同上 |
+| **E 进展回执到达率**（S2 起） | Y 形 heartbeat/submit 在「拉取周期 + 60s」内体现在 TOS journal 的比例 | TOS journal 对比域侧 outbox 游标 |
+
+**统一 msg_id 是双轨的前提。** 同一封信在两轨共用一个 msg_id；收方以及 R0 改造后的 watcher 按 msg_id 去重——已经回执过的，不再敲醒。
+
+### 4.2 各阶段门（对齐 CTO §2.5）
+
+| 阶段 | 权威轨 | 影子轨 | 前进条件（全部满足） | 回退到 |
+|---|---|---|---|---|
+| **S0 试点** | notify（照旧权威） | 原生（COS→值席同封双发，收方去重） | R0 完成；连续 ≥3 个工作日且 ≥300 件：**N ≥ 99%，C ≥ 98%，L = 0**，P95 ≤ 5 分钟 | 关闭原生双发 |
+| **S1 TOS native-first** | 原生（TOS→m-duty-cos 代投）+ 桥兜底 | notify（落箱，不敲醒，只对账） | CTO PC-1..4 满足、A/N 案全过；连续 ≥7 天 N ≥ 99%、C ≥ 98%、L = 0；**CTO J1-F1（TOS 写面鉴权）已修**（跨机入口经过 TOS） | 关 native-first 开关回纯桥；信箱轨恢复敲醒 |
+| **S2 Y 形进展回执** | 同 S1 | 同 S1 | P-1/P-2 案全过；连续 ≥7 天 **E ≥ 99%**，stall 假红为 0（J2 T-13/T-14） | 停拉取器，回到「verifier 在 TOS 代关」 |
+| **S3 notify/watcher 退役** | 原生 + TOS | 无 | 按 §三 R3–R5 各自前置逐步执行；**R3 起须 J7 双 BOD 已到 S4** | 见 4.4（R3 冷备期内一键回退） |
+
+**切主时不依赖 M3 heartbeat 指标（S2 之前）。** 原生回执证明的是信到了通道，不是任务有了进展；Y 形上线前，heartbeat 类指标在三个域必然是假红，不能作为切主或回退判据。S2 起才用 E 指标。
+
+### 4.3 回退触发（任一满足即回退一档）
+
+1. **L ≥ 1**：确认一封信丢失（两轨都没有送达）
+2. **N < 97%**：滚动 24 小时
+3. **C < 95%**：滚动 24 小时
+4. 原生通道不可用超过 10 分钟：ListAgents 缺席，或 uds 通道报错
+5. 收方权限模式扣留信件 ≥1 次（CTO N-2：静默失败面）
+6. TOS 桥连续 escalated ≥3 件（S1 及以后）
+7. S2 起：E < 97%，或 stall 假红 ≥1 件
+8. BOD 或 CEO 下令
+
+### 4.4 回退步骤（≤1 个 cron 拍完成）
+
+1. **一键开关**：`/srv/fleet/TriMMC/.notify-primary` 写 `notify` 或 `native`；派工方与 watcher 都读它（新增，施工域见 4.6）
+2. **回退时**，watcher 只补敲「信箱未读，且没有原生回执」的件，避免重复唤醒。S0–S3 冷备期内 B 一直在写信箱（§三 3.2-1），所以回退时有数据可补
+3. **回退后**：在当周运营记录里记一笔（触发项与读数），从回退到的那一档重新计时
+4. **回退不撤的部分**：ledger 一直追加；统一 msg_id 保持；J7 的租约归属按 J7 自己的回退流程处理，两题互不越权
+
+### 4.5 双轨期须先补的缺口
+
+- **sg 本机原生通道没有账。** SendMessage 的 success 只表示进了收件方 inbox，不表示收方 Claude 已读（D-81 d 款：送达以拾取为准）。S0 对账需要发送方落一份原生发送账（msg_id、时刻、目标），收方回执须带 msg_id
+- **E（duty-urge-patrol）的投递目标未定。** 不改指的话，催办会继续落进影子 8710，污染 L 和 C 的统计——R0 ① 必须先于 S0 计时
+
+### 4.6 COO 节实施归属（补充 §五；sg 不施工）
+
+| 条目 | 目标施工域 |
+|---|---|
+| R0 ①（E 改指）、影子 8710 勘定 | **TriRMC** 运维面（影子归属）+ **TriMMC** sg 宿主脚本，经 BOD 派 |
+| R0 ②③④（信箱锁、正文指针化、wake 腿五条判据） | **TriMMC** sg 宿主资产，经 BOD 派；收编终态由 **TOS 面** bridge 唤醒腿承接 |
+| R1–R4（crontab 下线、env 门、`.notify-primary` 开关） | **TriMMC** sg 宿主面，经 BOD 派 |
+| R5（outbox 拒收 m-duty-*）、统一 msg_id | **TriMMC** + **TOS 面** |
+| 原生发送账 | 派工方（COS 发信脚手架，sg 宿主资产），经 BOD 派 |
+| 4.1 指标采集与对账 | **TOS 面**（journal 侧）+ **TriMMC**（outbox/信箱侧） |
+| 原生离线存储转发替代件（R4 前置） | 候 CTO 定形后由 BOD 派 |
+
+### 4.7 候件（sg 不可见）
+
+- **C-6**：bod-tick-runner / duty-anchor / hub-silent-detect 的实际调度方与读的信箱路径
+- **C-7**：影子 8710 收到的 urge 信是否被转发出去（只能在 TriRMC 侧或 BOD 侧核实，sg 不写探针）
+- **C-8**：forwarded 309 件 / pending 51 件的处置口径（补投、作废还是归档）——R3 之前必须清账
+
+——COO（m-duty-coo·J6 副）·§三§四 续写 2026-12-12；与 CTO §2.5 四阶段、J7 S4 门对齐
 
 ---
 
