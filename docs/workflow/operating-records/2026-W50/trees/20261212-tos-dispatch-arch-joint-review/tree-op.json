@@ -34,9 +34,10 @@
       "title": "COO 审：②可靠性+⑤运维面",
       "owner_seat": "m-duty-coo",
       "target": "coo-tos-arch-review-20261212.md",
-      "status": "dispatched",
+      "status": "done",
       "depends": [],
-      "status_updated_at": "2026-12-12T15:50:45+0800"
+      "status_updated_at": "2026-12-12T15:57:04+0800",
+      "status_evidence": "coo-tos-arch-review-20261212.md：已证实缺陷9（复现6）+风险9+通过6·P0×1/P1×14/P2×5·实施归属节+候件C-1..C-5"
     },
     {
       "id": "J3",
