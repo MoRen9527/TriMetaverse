@@ -2117,3 +2117,8 @@
   - 657c5e575 docs(tos-review): J6 设计题1 CTO 节（原生通道盘点+缺口/native-first 验收案/P0-1 回执裁 Y 形拉取）·§三§四候 COO 续写·过渡方案候 CEO 批 @cos @m-duty-coo
   - c66bd08b4 docs(tos-review): J7 设计题2 主笔卷——双 BOD 单写笔租约/切换判据 C1-C9/S0-S4 过渡与回退(过渡方案·候CEO批·§四候CPO段) @cos
 - registry：不可读（unreadable: FileNotFoundError）
+- 巡检兜底补写 @16:20 +08：自上次进度提交 947a57f67 后新增 3 条 commit：
+  - 471c42188 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 7c3db5b6b docs(ledger): 2982——巡检tick·J4/J5全闭·判静默 @cos
+  - 1694cb641 docs(tos-review): J4/J5 done——四席联署全确认+回执 BOD(ntf-mxk4wtig7sljqq)·树全节点收口 @cos
+- registry：不可读（unreadable: FileNotFoundError）
