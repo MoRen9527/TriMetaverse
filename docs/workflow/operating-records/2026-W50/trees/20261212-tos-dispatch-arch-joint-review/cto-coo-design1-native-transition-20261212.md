@@ -240,9 +240,9 @@ TOS 解析时必须校验 msg_id 与 nonce 都等于本任务（J1-F2 修复项�
 | R0 ②③④（信箱锁、正文指针化、wake 腿五条判据） | **TriMMC** sg 宿主资产，经 BOD 派；收编终态由 **TOS 面** bridge 唤醒腿承接 |
 | R1–R4（crontab 下线、env 门、`.notify-primary` 开关） | **TriMMC** sg 宿主面，经 BOD 派 |
 | R5（outbox 拒收 m-duty-*）、统一 msg_id | **TriMMC** + **TOS 面** |
-| 原生发送账 | 派工方（COS 发信脚手架，sg 宿主资产），经 BOD 派 |
+| 原生发送账 | 与 §2.6「COS 发信脚手架先查在列、不在即入队」**并为同一件**：派工方（COS 发信脚手架，sg 宿主资产），经 BOD 派 |
 | 4.1 指标采集与对账 | **TOS 面**（journal 侧）+ **TriMMC**（outbox/信箱侧） |
-| 原生离线存储转发替代件（R4 前置） | 候 CTO 定形后由 BOD 派 |
+| 原生离线存储转发替代件（R4 前置） | **已由 CTO 定形为 §2.6**（a2fed2bec：本域 daemon 离线队列 + SessionStart hook 拾取）；施工域照 §五 CTO 行；OF-1..7 全过且 L=0 连续 7 天=满足 3.2-1。**两点衔接**：①§2.6 的「入队超 24h 置 escalated」依赖 P0-2 的 escalated 出口（J4 批次 B2）先落，否则会再造一批关不了单的件；②挂 hook 写 settings.json 须 CEO 直接确认 |
 
 ### 4.7 候件（sg 不可见）
 
