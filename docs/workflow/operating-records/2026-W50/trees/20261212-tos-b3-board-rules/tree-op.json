@@ -21,9 +21,9 @@
       "verify": "代码落仓 commit 锚+四条规则逐条断言（reject 计入读数/自提自决拒/d39_class 缺拒/三类无 CEO 票拒）",
       "rollback": "代码 revert（零不可逆）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "COO 联署毕（dac8e56de·21:08:37+0800）即派工令·COS 派工一信两件（msg e97a017e）",
-      "status_updated_at": "2026-12-12T13:09:08Z"
+      "status": "done",
+      "status_evidence": "fsd 双件毕三锚（TC ae7b1dc+TMV b17bcc774 brief+node-status 13:20:50Z）：四条规则（reject 计入/禁自提自决/d39 四枚举/三类 ceo_vote_required J4 正身码）+bod 成员（consult 三拒+relay 留痕+端点）·白盒 11/11+快照 50/51 余 1 环境形既有·COS 验锚 ✓",
+      "status_updated_at": "2026-12-12T13:22:51Z"
     },
     {
       "id": "B3-2",
@@ -33,9 +33,9 @@
       "verify": "成员面代码落仓+bod consult/relay 断言",
       "rollback": "代码 revert（零不可逆）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "COO 联署毕（dac8e56de·21:08:37+0800）即派工令·COS 派工一信两件（msg e97a017e）",
-      "status_updated_at": "2026-12-12T13:09:08Z"
+      "status": "done",
+      "status_evidence": "fsd 双件毕三锚（TC ae7b1dc+TMV b17bcc774 brief+node-status 13:20:50Z）：四条规则（reject 计入/禁自提自决/d39 四枚举/三类 ceo_vote_required J4 正身码）+bod 成员（consult 三拒+relay 留痕+端点）·白盒 11/11+快照 50/51 余 1 环境形既有·COS 验锚 ✓",
+      "status_updated_at": "2026-12-12T13:22:51Z"
     },
     {
       "id": "B3-3",
@@ -48,9 +48,9 @@
         "B3-1",
         "B3-2"
       ],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-12T13:08:00Z"
+      "status": "dispatched",
+      "status_evidence": "B3-1/2 毕解锁·COS 派工 m-ste（msg cacdd61d）",
+      "status_updated_at": "2026-12-12T13:22:51Z"
     }
   ],
   "deploy_note": "部署段=B3-1/B3-2 毕+B3-3 绿后照 J8 九步管线复用（m-sde·B2 形照含值面探针+复测）·主测候 BOD 窗",
