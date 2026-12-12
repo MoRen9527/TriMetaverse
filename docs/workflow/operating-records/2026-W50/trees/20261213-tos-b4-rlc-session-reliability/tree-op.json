@@ -1,0 +1,64 @@
+{
+  "tree_id": "20261213-tos-b4-rlc-session-reliability",
+  "parent_charter": "BOD §三五〇（2026-12-13 00:5x·CEO 00:55 直令「继续推进 B4 之后的批次」双发 m-cos）：**B4 开树令**（TriRLC 会话可靠性+TOS 超时梯·判据 T-01..T-04/T-10·方案真源=联审总判卷）+节律照四树形（挂任务书→拆树派工→全 COS 代裁→BOD 主测终验→收口→一次呈报）+夜航/明窗产能本席裁量+M 面接线启用时机与 m-duty-cos 协调（X1 段已证·keeper 在役）；现役基线=TOS B3 release 56fb030 在役·8711/8713 隧道腿已复通（00:53 探双腿监听+双 daemon 活·细节候 CTO 面结清）；BOD 批次推进令细化（00:57·与 §三五〇 同源）：树名照建议=20261213-tos-b4-rlc-session-reliability；**B4 完工后 B5（监督运维）/B6（织物安全收尾）按批次表续开·产能并行度本席裁量**；两点排期考量：①B8（fork→常驻·裁定③前置件·J7 S3 前置）按前置件性质考量优先度②挂账四件（T-14 接线/staging prune/tri-deploy.sh 定稿+TriModel 死链）随窗并入·tri-deploy.sh 定稿建议随 B5 部署窗一并（管线频繁复用中）；M 面接线启用时机=与 m-duty-cos 协调裁量（CEO 终裁「测通后再启用」条件已满足）·启用即知会 BOD；B4 起主测窗照旧候 BOD（四态/真跑面照卷门禁）",
+  "week": "2026-W50",
+  "face": "本地域（TriMLC 施工·TriRLC 仓 src 面+TOS 超时梯 TC 仓 src/os/ 面·双仓）",
+  "dispatch_channel": "SendMessage 直达常驻席（M-004·m-fsd/m-sde/m-ste 本机席·**派工后落箱回查一步照 COO 正形**）",
+  "owner_seat": "m-fsd（BN1/BN2 主刀）／m-ste（BN3 门禁）／m-sde（部署段·TriRLC daemon 8711 重启形 keeper 在役+TOS 侧随批）",
+  "executor_domain": "TriRLC 仓（本机 D:/Code/ai/TriRLC·开工前 HEAD 勘基线）+TriCompany 仓 src/os/（超时梯·基线 56fb030+）——施工纪律四条照 B1/B2/B3（sg 运行位零直改/快照不退化/不动 M 面接线/候裁不候 CEO·COS+COO 代裁面）",
+  "deps": "BN1/BN2 并行（异仓互不阻）→BN3 门禁门槛（deps BN1+BN2）→部署段（TriRLC daemon 8711 重启形 keeper 在役照+TOS 侧随批）",
+  "sla": "不排窗·顺序推进·夜航产能裁量=即开（CEO 授权·与 B6a sg 面并行零竞态异机）",
+  "dispensed_items": [],
+  "created_by": "m-cos（BOD §三五〇 B4 开树令·树 op 起草·COO 联署窗候签）",
+  "routed_input": "方案正身=联审总判卷 L83 B4 批定义+L110 门禁正负表（TriRLC 会话正=T-01/T-02 负=T-03/T-04·崩溃重启 sessionId 不变+并发 seat_busy）+L111（T-10 正·TOS 崩溃重驱面 B5 的 T-11/T-12 不在本批）；B8 前置件排期考量注（CEO 批准排期·J7 S3 前置·本树不涉候后续窗）；M 面接线启用时机=与 m-duty-cos 协调面（X1 已证 keeper 在役）",
+  "ipd_ref_note": "TOS dispatch 架构 B4 批=P1 可靠性（TriRLC 会话面·可与 B1 并行判·现 B1 毕后续批）",
+  "items": [
+    {
+      "id": "BN1",
+      "title": "TriRLC 会话可靠性四件（主刀·TriRLC 仓）：①sessionId 落盘续档（崩溃/重启后 sessionId 不变=T-01）②单飞闸 seat_busy（并发第二请求拒=T-02）③waiter 绑定本轮（ waiter 面防串轮=T-03 系）④超时 interrupt→kill（卡死会话硬清=T-04 系）",
+      "target": "TriRLC src 会话面四件实现（sessionId 盘档+seat_busy 闸+waiter 绑定+interrupt/kill 链）",
+      "owner_seat": "m-fsd",
+      "verify": "代码落仓 commit 锚+四件白盒断言（T-01 崩溃重启 sessionId 不变/T-02 并发 seat_busy/T-03 waiter 绑本轮/T-04 超时 interrupt→kill）",
+      "rollback": "代码 revert（零不可逆）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-13T00:58:00Z"
+    },
+    {
+      "id": "BN2",
+      "title": "TOS 超时梯（TriCompany 仓 src/os/）：超时梯递减（240/270/285/300s 示例形）——dispatch 面超时参数梯化实现+T-10 断言面（内层先完成外层不中止）",
+      "target": "TOS 超时梯实现（超时参数递减形+T-10 断言）",
+      "owner_seat": "m-fsd",
+      "verify": "代码落仓 commit 锚+超时梯白盒（递减序列+内层完成外层不中止）",
+      "rollback": "代码 revert（零不可逆）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-13T00:58:00Z"
+    },
+    {
+      "id": "BN3",
+      "title": "门禁全量（B4 验收锚）：T-01..T-04 正负全量+T-10+快照不退化（TriRLC 仓测试面+TC 仓 test/os 快照·独立重测全量读数纪律照族形）",
+      "target": "门禁读数卷（正负逐项+双仓快照对照）",
+      "owner_seat": "m-ste",
+      "verify": "门禁读数卷落树（正负逐项+全过+双仓快照不退化）",
+      "rollback": "读数卷撤（只读面）",
+      "depends": [
+        "BN1",
+        "BN2"
+      ],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-13T00:58:00Z"
+    }
+  ],
+  "deploy_note": "部署段=BN3 绿后照 J8 管线形复用（TOS 侧随批）+TriRLC daemon 8711 重启形（keeper 正形化在役照·重启窗纪律：优雅停/pid 对表/值面探针）——主测候 BOD 窗（T-01..T-04+T-10 真跑面）",
+  "authorization": {
+    "source_order": "BOD §三五〇（CEO 直令 B4 开树·双发 m-cos）＋总判卷 L83/L110/L111（方案+门禁正负正身）＋D-27（COO 联署窗）＋D-39（COS 编排权）＋树执行门禁（COS+COO 联署拆树）",
+    "cos_dispatch": "m-cos（本席·树 op 起草+投递+台账·全程代裁）",
+    "coo_countersign": "候签（D-27 联署窗·联署毕本树即派工令）",
+    "coo_signed_at": "",
+    "coo_review_note": ""
+  }
+}
