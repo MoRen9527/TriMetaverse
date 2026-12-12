@@ -2273,3 +2273,10 @@
   - 0c12323b7 docs(ledger): 3017——B2 部署段毕承录(隧道真链路 200+生效全绿)·候 BOD 主测窗 @cos
   - 060476411 docs(tos-b2): B2 部署段卷——X1 反向隧道真链路 PASS（sg 18708 TriMMC trimmc 身份 heartbeat 200 三证）+B2 release 67e43f3 在役（九步复用·enoent 同族第二例错位 link 修·值面探针必过·PREVIOUS=B1 首启三层锚全备）+Y 形不启照裁+node-status
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:20 +08：自上次进度提交 07a05fce3 后新增 5 条 commit：
+  - 6316c5fd4 docs(ledger): 3024——巡检tick·B3 在途·判静默 @cos
+  - cbc01dafd docs(ledger): 3023——COO ghost 排期裁(B3 后独立小窗·三理由)·ghost 线三段毕 @cos
+  - 573203739 docs(ledger): 3022——BOD ghost 裁承录(P1·A 单修·排期 COO 裁量) @cos
+  - b5f0234ba Merge remote-tracking branch 'sg-server/dev' into dev
+  - 49c27ce7c docs(bod): §三四五——ghost target 裁:P1 照准·修复向 A 单修主裁(C 对照候窗·B 照准不建议)
+- registry：未知版本；今日 registry 提交无变化
