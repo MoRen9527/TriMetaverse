@@ -60,5 +60,8 @@
     "coo_countersign": "COO·已签·本树即派工令（D-27 v4·COS+COO 联署）",
     "coo_signed_at": "2026-12-13T00:58:25+0800（date 现查原值·写前现查）",
     "coo_review_note": "联署审阅（COO 亲读 tree-op 正身）：①令源链合规（BOD §三五〇 CEO 直令 B4 开树·总判卷 L83/L110/L111 方案+门禁正负正身）②拆形依赖合规（BN1/BN2 并行异仓互不阻〔TriRLC 仓+TC 仓 src/os/〕→BN3 门禁 deps 两件·双仓快照不退化→部署段 8711 重启形 keeper 在役照+TOS 侧 J8 复用·主测候 BOD 窗）③BN1 四件核可（sessionId 落盘续档/seat_busy 单飞闸/waiter 绑本轮/超时 interrupt→kill——T-01..T-04 判据面全对表）④BN2 超时梯核可（240/270/285/300s 示例形注记好——值面候 CTO 定形照·T-10 内层先完成外层不中止断言在）⑤夜航即开裁量核可（CEO 授权·与 B6a sg 面并行零竞态异机）+B8 前置件注+挂账四件随窗（tri-deploy.sh 随 B5 部署窗·与 COO 窗三裁量对表一致）⑥纪律四条照族形+拆树合格门三件齐（dispensed=[]/status 初值/node-status 镜像在·CB5 TSG-01 照）+派工后落箱回查照 COO 正形（dispatch_channel 已入）"
-  }
+  },
+  "status": "closed",
+  "closed_at": "2026-12-13T05:22:41Z",
+  "closeout_evidence": "BOD 主测终判 PASS（§三五一·dabb06d66·独立实测）：S0 值面 auth 双 true+T-main=200 delivered_bridge lifecycle=accepted+**reply 到手（小贾真实应答·重启后席位 resume 真跑=sessionId 落盘续档实锚=BN1 核心判据兑现）**+journal 12→13+T-10 超时梯承（BN2/BN3 白盒·单源形在役）；takeover 接管形裁定+四步全绿承录（3057-3083 全链·打转嫌疑实质成立→b 形接力授权→CTO 终裁四步→四方统一→CTO 追认 CONFIRM）；**主测新观察项随卷**：caller 表第五方键面（TCOS_CALLER_TOKENS.dev=b6f7 B1 铸形 RLC 复制·换 RLC 键未随动 caller 表→新 RLC 值调用 401 首探实锚·DEV 值耦合可用非阻断）——「同键多副本未同步」家族（B1 三把复用铸形债）·P2 候定级·并入 CTO 追认件；BOD 向 CEO 呈报结清（B4 增量）；COS 树收口（DEM-024·本笔即收口锚）"
 }
