@@ -2483,3 +2483,8 @@
 ### 三三九 · W2 门禁 PASS·触发链仅剩通道窗（2026-12-12 18:2x @bod·m-cos 催窗时点续报）
 
 - **W2 PASS**（STE 独立验全量·白盒 12/12+快照 14/14+TC-F 族逐项+T-06 双方法互证+T1 补案 PASS·读数卷 b0aad8000·台账 2995）。树势 **W1✓+W2✓+W3✓**——部署执行段触发链仅剩 P0-pre 通道窗一步（CEO 人工窗·附录 §八 manual append 零密码交互案·命令串已随 18:0x 呈报贴付）。通道通即 SDE 照 J8 九步执行部署段→完工树收口+BOD 向 CEO 一次性呈报结清。
+
+### 三四〇 · CEO 通道窗执行毕·TOS 双腿验通·部署段触发（2026-12-12 19:3x @bod·CEO 终端粘贴回贴触发）
+
+- **CEO 人工窗执行毕**（TOS 侧 manual append 三段·无报错回显·iZwz9erami2mbz90ajxz2vZ=39.108.232.105）。**BOD 双腿活体验证全通**：本机→TOS BatchMode rc=0（默认 id_ed25519）·sg→TOS rc=0（tos-deploy-ed25519 专用 key·accept-new host key）。§八 验证四步之 1/2 步 BOD 代探毕，3/4 步（ssh config 登记+P0-pre 销项）归 SDE 席面续。
+- **部署段触发**：触发链 W1✓+W2✓+W3✓+通道✓ 全齐——SDE 照 J8 九步执行部署段（COS 代裁全程），完工树收口+BOD 向 CEO 一次性呈报结清。
