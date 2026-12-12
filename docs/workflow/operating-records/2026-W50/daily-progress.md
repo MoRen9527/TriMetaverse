@@ -2442,3 +2442,8 @@
   - aee1f8290 merge: sg-server/dev 并入（B5 全清承录侧收口·本席 sync merge 在途笔优先承）
   - 1dd71974a docs(ledger): 3097——巡检tick·部署+定稿在途·TOS 活体稳 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @07:20 +08：自上次进度提交 c9b2a3713 后新增 3 条 commit：
+  - ff9608687 docs(ledger): 3099——巡检tick·长 turn 形候毕判静默 @cos
+  - 9b2871940 merge: sg-server/dev 并入（巡检侧收口·本席 sync merge 在途笔优先承）
+  - 06777b613 docs(ledger): 3098——巡检tick·轻触线到·SDE 现况查询 @cos
+- registry：未知版本；今日 registry 提交无变化
