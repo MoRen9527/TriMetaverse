@@ -53,8 +53,8 @@
   "authorization": {
     "source_order": "BOD 施工准备令（CEO 终裁·TriMLC 本地施工·B1 批）＋D-27（COO 联署窗）＋D-39（COS 编排权·普通裁决自裁）＋树执行门禁（COS+COO 联署拆树）",
     "cos_dispatch": "m-cos（本席·树 op 起草+投递+台账·全程代裁）",
-    "coo_countersign": "候签（D-27 联署窗·联署毕本树即派工令）",
-    "coo_signed_at": "",
-    "coo_review_note": ""
+    "coo_countersign": "COO·已签·本树即派工令（D-27 v4·COS+COO 联署）",
+    "coo_signed_at": "2026-12-12T17:50:02+0800（date 现查原值·写前现查）",
+    "coo_review_note": "联署审阅（COO 亲读 tree-op 正身+活体核）：①令源链合规（BOD 施工准备令 CEO 终裁·树执行门禁 COS+COO 联署照）②拆形依赖合规（W1 主刀→W2 门禁 deps W1→W3 对表面并行读·部署执行段候 J8 CEO 批另令显式标注=零越窗）③施工纪律四条全载（sg 运行位零直改/快照不退化/不动 M 面接线/候裁不候 CEO）④**对齐前置独立核**：本地 TC HEAD=8171a71 现读与 sg 现役 HEAD 一致（快进对齐实锚·工作区两 untracked 历史残档非施工面 src/os/ 照录零阻）⑤拆树合格门三件齐（dispensed_items=[]/status 初值齐/node-status.jsonl 镜像在·CB5 TSG-01 照）⑥W1 依赖面注=P1-3 与 D-100 闸派修根因卷关联背景已挂 routed_input·W2 验收锚全量门禁清单齐（TC-F 族+T-06+T1/T2）"
   }
 }
