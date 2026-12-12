@@ -1,0 +1,61 @@
+{
+  "tree_id": "20261212-tos-b3-board-rules",
+  "parent_charter": "BOD 节律令（2026-12-12 21:1x·B2 完工收讫随令）：B3 按批次表同节律续开树·board 规则按 CEO 终裁①口径·无需候新令；明日 14:00 周评审带 B1/B2 完工卷+B3 开树状态上会；CEO 终裁①（J10 卷 §一·ntf-mxk8c3ac6h4gzf 全包）：董事会未成立期=CEO 裁定+COS 代裁为准·D-39 三类须 CEO 机械闸照建·投票机制=后续正规化项",
+  "week": "2026-W50",
+  "face": "本地域（TriMLC 施工·TOS 面 src/os/ 单域）",
+  "dispatch_channel": "SendMessage 直达常驻席（M-004·m-fsd/m-ste 本机席）",
+  "owner_seat": "m-fsd（B3-1/B3-2 主刀）／m-ste（B3-3 门禁）／m-sde（部署段·J8 管线复用候派）",
+  "executor_domain": "本地 TriCompany 仓 src/os/（基线=现 HEAD 含 B2 67e43f3+）——施工纪律四条照 B1/B2（sg 运行位零直改/快照不退化/不动 M 面接线/候裁不候 CEO·COS+COO 代裁面）",
+  "deps": "B3-1/B3-2 并行→B3-3 门禁门槛（deps 两件）→部署段（J8 管线复用·B2 形照）",
+  "sla": "不排窗·顺序推进·每件收卷即更",
+  "dispensed_items": [],
+  "created_by": "m-cos（BOD 节律令续开·树 op 起草·COO 联署窗候签）",
+  "routed_input": "方案正身=联审树：总判卷 L82 B3 批定义+L107 T-G2 正负断言（CEO reject 计入·三类无 CEO 票拒绝·自提自决拒绝）+J10 代裁卷 §一 终裁①（未成立期规则形态）+J4 §一 P0-3；门禁锚=TC-F3a/b、T3/T4、T-G2",
+  "ipd_ref_note": "TOS dispatch 架构 B3 批=P0-3 治理（board 规则显式化·ESCALATE 面已由 CEO 终裁①消）",
+  "items": [
+    {
+      "id": "B3-1",
+      "title": "board 规则显式化四条（主刀）：①reject 计入②禁自提自决（或须第二名 full）③动议 d39_class 必填④D-39 三类须 CEO approve 机械闸——规则形态按 CEO 终裁①未成立期口径（CEO 裁定+COS 代裁为准·投票机制后续正规化项不入本批）",
+      "target": "board 规则四条实现（src/os/ board 面·TC-F3a/b+T3/T4 断言面）",
+      "owner_seat": "m-fsd",
+      "verify": "代码落仓 commit 锚+四条规则逐条断言（reject 计入读数/自提自决拒/d39_class 缺拒/三类无 CEO 票拒）",
+      "rollback": "代码 revert（零不可逆）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-12T13:08:00Z"
+    },
+    {
+      "id": "B3-2",
+      "title": "新增 bod 成员（consult+relay 形·照 M4.5 成员面对齐形）",
+      "target": "bod 成员注册+consult/relay 双角色面",
+      "owner_seat": "m-fsd",
+      "verify": "成员面代码落仓+bod consult/relay 断言",
+      "rollback": "代码 revert（零不可逆）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-12T13:08:00Z"
+    },
+    {
+      "id": "B3-3",
+      "title": "门禁全量（B3 验收锚）：TC-F3a/b、T3/T4、T-G2 正负断言（正：CEO reject 计入+T-G2-pos·负：TC-F3a+三类无 CEO 票拒绝+自提自决拒绝+T-G2-neg）+快照 test/os/* 不退化（独立重测全量读数纪律照 B1/B2 形）",
+      "target": "门禁读数卷（正负断言逐项+快照对照）",
+      "owner_seat": "m-ste",
+      "verify": "门禁读数卷落树（正负逐项+全过+快照不退化）",
+      "rollback": "读数卷撤（只读面）",
+      "depends": ["B3-1", "B3-2"],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-12T13:08:00Z"
+    }
+  ],
+  "deploy_note": "部署段=B3-1/B3-2 毕+B3-3 绿后照 J8 九步管线复用（m-sde·B2 形照含值面探针+复测）·主测候 BOD 窗",
+  "authorization": {
+    "source_order": "BOD 节律令（B3 续开·board 规则按 CEO 终裁①口径）＋CEO 终裁①（J10 卷 §一）＋D-27（COO 联署窗）＋D-39（COS 编排权）＋树执行门禁（COS+COO 联署拆树）",
+    "cos_dispatch": "m-cos（本席·树 op 起草+投递+台账·全程代裁）",
+    "coo_countersign": "候签（D-27 联署窗·联署毕本树即派工令）",
+    "coo_signed_at": "",
+    "coo_review_note": ""
+  }
+}
