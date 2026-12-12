@@ -2508,3 +2508,9 @@
 - **终复测读数（BOD 独立实测·msg_id bod-finalverify-1797077347）**：healthz auth 双 true+uptime 194（PID 27719）✓·TCOS_TOKEN_RLC sha8=b6f72424d7a7 对齐确认 ✓·T3 r- 路 **200 delivered_bridge·lifecycle=accepted**·route_history=[dispatch_created→delivered_bridge direct_cos]·**r-cos 真实应答到手**（小贾一句话状态自检回报·端到端全链路含席位响应）·journal 3→4 增 ✓。
 - **主测路径终判**：TriRLC 路（r-）BOD 终复测通 ✓+TriRMC 路（r-duty-）SDE 证（b1-t3-1797076520 delivered_bridge）✓——CEO 终裁主测路径两 R 路全通。M 面 m-duty-/mlc- 两腿防成环不启用不测（照令）。
 - **B1 完工**：修复轮次二（①鉴权开关 env 缺→②TCOS_TOKEN_RLC 凭据漂移）均席面闭环·终验两轮独立实测·回滚锚三层在（EF 单键秒回+release current/previous+代码 revert）。树收口+台账销账归 COS（附树指针·完工面）·BOD 呈报 CEO 一次性结清。
+
+### 三四四 · B2 主测终判 PASS·完工（2026-12-12 21:1x @bod·独立实测）
+
+- **终判 PASS（分段明示）**：①healthz 值面 auth 双 true（B2 release 67e43f3·PID 28330）✓②T-13 三证链全指纹——SDE 隧道段实锚（TriMMC 经 18708 heartbeat 200 delivered_bridge 全形）+BOD 独立复证（**错 daemon token=401 unauthorized_daemon 拦+正 token=200·heartbeat_seq 1→2 增**·trimmc 身份）✓③T-14 submit=TOS 端点形在（同路由同 daemon 门）·TriRLC 侧 handler 接线=挂账①候窗（分段 PASS 如实注）④escalated 出口——无头 park=401 unauthorized_exit ✓·park=200 lifecycle=parked+journal trail（actor/reason 留痕）✓·resume 400=**设计如此**（invalid_lifecycle_for_resume:parked·显式报错禁回落形·resume 专走 escalated→in_progress；escalated 活件系统性为零=健康侧证·resume 实弹候真件）⑤Y 形不启照裁 ✓⑥直达 COS 兜底=B1 T3 direct_cos 实证承 ✓。
+- **新观察项（非 B2 判据·候定级）**：ghost target（r-ghost-probe）→**delivered_native**——TriRLC daemon 收件不拒未知席·escalated 判定只在 daemon 401/不可达触发——「daemon 收但席不存在」=TOS 层校验盲区候选（ghost 应 seat registry 校验拒或 escalated）——候 STE/SDE 定级（P1 候选）。B2 探针件 b2-exit-probe-1797080640 停 parked 留 journal 作观察项实证（用毕即弃·不销不重派）。
+- **B2 完工**：树收口+台账销账归 COS；CEO 结清面=B2 增量并入（B1 已呈）。
