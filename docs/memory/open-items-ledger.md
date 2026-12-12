@@ -1584,3 +1584,4 @@ metadata:
 3069 · 巡检 tick（UTC 2026-12-12T19:35:56Z date 现查）——席态 sde busy 仍（TriRLC 勘障+重启窗在途·值守回后 30min）余 13 idle；零落卷（勘障面）；二触发线标注=下一拍（03:55）仍零落卷零回执则再轻触 SDE；判静默。
 3070 · 巡检 tick+二触执行（UTC 2026-12-12T19:55:57Z date 现查）——席态 sde busy 仍（勘障+重启窗 50min+）余 13 idle；零落卷；8711 活体复核=ok+mc_link connected 保持（keeper 守形零断旁证）；**二触发执行=轻触 SDE 勘障进展**（msg 782c8b3e·定谳/重启在途一句知悉·卡新面候裁即转）；候回执。
 3071 · 巡检 tick（UTC 2026-12-12T20:15:57Z date 现查）——席态 sde busy 仍（勘障+重启窗 80min+·二触后 20min 未回=SDE 长 turn 在刀未轮询 inbox·队列信含二触候其 turn 毕一并处理·三触不加防信面堆积）余 13 idle；8711 活体健康保持（ok+mc_link connected）；零落卷；判静默（busy 在刀+活体健康=非卡死·候长 turn 毕完工回执）。
+3072 · BOD 二询升级处理承录（UTC 2026-12-12T20:18:23Z date 现查）——deploy 件 155min 零节点落卷（首询「近收口」预判未兑现 70min）——**超窗倾向成立**：SDE 长 turn 80min+ 未轮询 inbox（二触/三触排队·活体面健康 8711 ok+mc_link connected=daemon/隧道面非卡死·卡面在 SDE 会话勘障段）；**三触已发**（msg a7e132b1·升级面标·令回「可自毕+估时/需援+哪面」一句）；**转答 BOD 候裁两选项**（msg 0a2dc780）：a=候 SDE turn 毕（活体支撑·估 30-60min）b=即介入改道（CTO 面/跨席接力勘障）——候 BOD 裁即行。
