@@ -2,3 +2,6 @@
 {"item":"X2","seat":"m-fsd","status":"pending","ts":"2026-12-12T12:13:30Z"}
 {"item":"X3","seat":"m-fsd","status":"pending","ts":"2026-12-12T12:13:30Z"}
 {"item":"X4","seat":"m-ste","status":"pending","ts":"2026-12-12T12:13:30Z"}
+{"item":"X1","seat":"m-fsd","status":"dispatched","ts":"2026-12-12T12:14:44Z","note":"COO 联署毕即派工令（e7844714d）·COS 派工一信三件（X1/X2/X3 并行·msg 7f094162）"}
+{"item":"X2","seat":"m-fsd","status":"dispatched","ts":"2026-12-12T12:14:44Z","note":"同信并行派工"}
+{"item":"X3","seat":"m-fsd","status":"dispatched","ts":"2026-12-12T12:14:44Z","note":"同信并行派工"}

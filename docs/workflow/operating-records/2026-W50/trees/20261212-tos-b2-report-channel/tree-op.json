@@ -21,9 +21,9 @@
       "verify": "代码落仓 commit 锚+隧道通实锚（sg 域 daemon 经隧道 POST TOS heartbeat/submit 真链路读数）+Y 形评估卷落树",
       "rollback": "隧道撤+代码 revert（零不可逆）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-12T12:13:30Z"
+      "status": "dispatched",
+      "status_evidence": "COO 联署毕（e7844714d·20:14:01+0800）即派工令·COS 派工 SendMessage 一信三件（msg 7f094162）",
+      "status_updated_at": "2026-12-12T12:14:44Z"
     },
     {
       "id": "X2",
@@ -33,9 +33,9 @@
       "verify": "端点代码落仓+鉴权留痕读数（非 COS/board 调用拒+journal 留痕）",
       "rollback": "代码 revert（零不可逆）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-12T12:13:30Z"
+      "status": "dispatched",
+      "status_evidence": "COO 联署毕（e7844714d·20:14:01+0800）即派工令·COS 派工 SendMessage 一信三件（msg 7f094162）",
+      "status_updated_at": "2026-12-12T12:14:44Z"
     },
     {
       "id": "X3",
@@ -45,9 +45,9 @@
       "verify": "代码落仓+J6 P-1/P-2 判据逐条对表卷",
       "rollback": "代码 revert（零不可逆）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-12T12:13:30Z"
+      "status": "dispatched",
+      "status_evidence": "COO 联署毕（e7844714d·20:14:01+0800）即派工令·COS 派工 SendMessage 一信三件（msg 7f094162）",
+      "status_updated_at": "2026-12-12T12:14:44Z"
     },
     {
       "id": "X4",
@@ -56,7 +56,11 @@
       "owner_seat": "m-ste",
       "verify": "门禁读数卷落树（逐项+全过+快照不退化）",
       "rollback": "读数卷撤（只读面）",
-      "depends": ["X1", "X2", "X3"],
+      "depends": [
+        "X1",
+        "X2",
+        "X3"
+      ],
       "status": "pending",
       "status_evidence": "",
       "status_updated_at": "2026-12-12T12:13:30Z"
