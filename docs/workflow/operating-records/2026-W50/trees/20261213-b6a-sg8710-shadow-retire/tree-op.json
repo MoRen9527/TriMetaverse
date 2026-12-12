@@ -1,0 +1,109 @@
+{
+ "tree_id": "20261213-b6a-sg8710-shadow-retire",
+ "parent_charter": "BOD 批次推进令·B6a 执行批（2026-12-13 00:5x +08·CEO 直令·裁定④执行·§三五〇 双发 m-duty-cos）；批次表正身=20261212-tos-dispatch-arch-joint-review/cos-ruling-j9-and-handoff-to-trimlc-20261212.md §三 B6a 行+§六 顺序补注",
+ "week": "2026-W50",
+ "face": "sg 宿主面（/home/fleet 运维脚本+孤儿进程）——BOD 令点名 m-duty-cos 执行",
+ "dispatch_channel": "本席直办；COO 联署走原生 SendMessage",
+ "owner_seat": "m-duty-cos",
+ "sla": "夜航即办（BOD 令：执行形本席裁量·有活就干完成即报）",
+ "cos_rulings": [
+  "R1（D-39 COS 径裁）：TOS 统一链现阶段不可达（勘验卷 §五：G-a TOS 无 BOD 投递入口／G-b sg 无 TOS caller 凭据／M 面接线未启用）——催办先改指 TriMMC 8712 notify 作**过渡桥**（sg 现役 BOD 回执通道·outbox ledger 可追），不让催办继续丢；G-a/G-b 闭合且 M 面启用后切 TOS 链（S6）",
+  "R2（D-39 COS 径裁）：master 模式停（crontab 该行注释·可回）——读 W39 旧总表且 L167 NameError，接通即每 30 分推两月前旧表给 BOD",
+  "R3：退役=只停 pid 1110066（fleet 属主·无需 root）；无专属 unit；严禁动 duty-cos.service（14 席宿主）。勘正移交卷 B6a 行「停进程=root 通道」口径"
+ ],
+ "items": [
+  {
+   "id": "S1",
+   "title": "退役前现役形勘验（P0-3 形）+C-7 勘定",
+   "owner_seat": "m-duty-cos",
+   "verify": "survey-sg8710-shadow-preretire-20261213.md 落树",
+   "rollback": "只读",
+   "depends": [],
+   "status": "done"
+  },
+  {
+   "id": "S2",
+   "title": "催办改指过渡桥：duty-urge-patrol.py notify→127.0.0.1:8712/internal/v1/notify；morning healthz→8712；master 停（crontab 注释）",
+   "owner_seat": "m-duty-cos",
+   "verify": "测试催办一封 outbox ledger accepted→forwarded→delivered",
+   "rollback": "脚本 .bak 换回+crontab 备份恢复",
+   "depends": [
+    "S1"
+   ],
+   "status": "done",
+   "status_evidence": "exec 卷 §S2：脚本改指 8712＋master 停；测试信 ntf-mxknyi0uob8fe2 delivered",
+   "status_updated_at": "2026-12-13T01:04:31+0800"
+  },
+  {
+   "id": "S3",
+   "title": "停影子 pid 1110066（SIGTERM→确认退出）",
+   "owner_seat": "m-duty-cos",
+   "verify": "ps 无该 pid；ss -ltnp 无 :8710",
+   "rollback": "可照勘验卷 §一 父命令重起（不建议）",
+   "depends": [
+    "S2"
+   ],
+   "status": "done",
+   "status_evidence": "kill -TERM 1110066 @2026-12-13T01:03:38+0800；5s 内退出；duty-cos.service active",
+   "status_updated_at": "2026-12-13T01:04:31+0800"
+  },
+  {
+   "id": "S4",
+   "title": "sg 面无残留监听+补发一次关键催办（C-7 全丢处置）",
+   "owner_seat": "m-duty-cos",
+   "verify": "ss 全表无 8710；补发信 delivered",
+   "rollback": "—",
+   "depends": [
+    "S3"
+   ],
+   "status": "done",
+   "status_evidence": "ss :8710 计数 0；补发 ntf-mxknzlfblhmf06 delivered",
+   "status_updated_at": "2026-12-13T01:04:31+0800"
+  },
+  {
+   "id": "S5",
+   "title": "执行卷+树收口+台账+BOD 呈报",
+   "owner_seat": "m-duty-cos",
+   "verify": "exec 卷落树+BOD 回执 delivered",
+   "rollback": "—",
+   "depends": [
+    "S4"
+   ],
+   "status": "done",
+   "status_evidence": "exec-b6a-sg8710-retire-20261213.md 落树＋台账＋BOD 呈报",
+   "status_updated_at": "2026-12-13T01:04:31+0800"
+  },
+  {
+   "id": "S6",
+   "title": "催办切 TOS 统一链（三证形照 B2 X1：隧道+门+token）",
+   "owner_seat": "TriMLC（G-a TOS 码面）+SDE（G-b sg caller 凭据配发）经 BOD 派",
+   "verify": "sg 发催办经 18708 到 TOS 200+journal 落痕+BOD 侧收到",
+   "rollback": "切回过渡桥",
+   "depends": [
+    "S5",
+    "G-a",
+    "G-b",
+    "M 面接线启用"
+   ],
+   "status": "blocked"
+  }
+ ],
+ "authorization": {
+  "schema": "tree-auth/v1",
+  "source_order": "BOD 批次推进令 B6a（CEO 直令·裁定④）＋D-39（COS 径裁）＋树执行门禁（COS+COO 联署）",
+  "cos_dispatch": "m-duty-cos·已签",
+  "cos_signed_at": "2026-12-13T01:01:01+0800",
+  "coo_countersign": "m-duty-coo·已签（D-27 v4 拆树审阅：S1-S5 本席直办+S6 blocked 外移 TriMLC/SDE 经 BOD·R1-R3 采纳·顺序=先改指测送达再停 pid 合 B6a 补注）",
+  "expires_at": "2026-12-16T01:01:01+0800",
+  "coo_signed_at": "2026-12-13T01:02:44+0800",
+  "coo_notes": [
+   "S2 前置令牌口径已核（只比哈希）：/srv/fleet/TriMMC/docker/.env 与 /etc/trimmc/trimmc.env 的 TRIMC_INTERNAL_TOKEN sha16 一致——改指 8712 不会 401",
+   "S2 morning() 改指后报告行文案同步改 8712（避免读数标签仍写 8710 误导）",
+   "S3 停前留档 cmdline/environ 键名（勘验卷 §一 已覆盖即可）；停后 sg 8710 无监听=终态非事件",
+   "S4 补发限一封当前有效的关键催办，禁回放 urge 积压旧行（候批面首条为 10-19 旧行）与 master 旧表"
+  ]
+ },
+ "status": "closed_partial",
+ "closed_at": "2026-12-13T01:04:31+0800",
+ "closeout_evidence": "S1–S5 done（影子清零＋无残留监听＋催办过渡桥送达双证）；S6 切 TOS 统一链 blocked（G-a TriMLC／G-b SDE／M 面接线），挂账候 BOD 派——BOD 完工判据第②条未达，按过渡形收口"
+}

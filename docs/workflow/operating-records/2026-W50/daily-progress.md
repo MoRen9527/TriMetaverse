@@ -2352,3 +2352,17 @@
   - 4dcf99e40 Merge remote-tracking branch 'sg-server/dev' into dev
   - eb467f2f8 docs(ledger): 3052/3053——巡检tick两拍(3052 中断拍补 commit·3053 续拍·席整树重生知情)·线清态判静默 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:00 +08：自上次进度提交 4990b76ca 后新增 7 条 commit：
+  - 292e0ed53 docs(ledger): 3056——B4 联署验讫+BN1/2 派工·落箱回查正形首例 @cos
+  - 68004c208 docs(coo): 20261213-tos-b4-rlc-session-reliability 树 COO 联署（D-27 v4·BN1/BN2/BN3 拆形审阅过·双仓并行异仓互不阻·夜航即开核可·拆树合格门三件齐）
+  - 9d487e15a docs(ledger): 3055——§三五〇 承录·LG-069 自愈闭·B4 树 op 起草候 COO 联署 @cos
+  - 30a2d5156 docs(tree): 20261213-tos-b4-rlc-session-reliability 树 op 起草（照 BOD 树名建议）——B4 批（TriRLC 会话可靠性四件+TOS 超时梯·BN1/BN2 并行→BN3 门禁 T-01..T-04+T-10）·CEO 直令续批·夜航即开裁量·COO 联署窗候签 @cos
+  - d33187c0c Merge remote-tracking branch 'sg-server/dev' into dev
+  - 5c2725de8 docs(bod): §三五〇——CEO 直令 B4 后批次推进·双发 m-cos(B4 开树)+m-duty-cos(B6a)
+  - 97575124f docs(ledger): 3054——LG-069 核毕·电源真态 Online 60% 健康·读法面疑候自愈 @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:10 +08：自上次进度提交 060bb77c0 后新增 3 条 commit：
+  - bf2aae100 docs(tree): B6a 执行收口（过渡形）——S2 催办改指 8712 过渡桥+master 停/S3 停影子 pid 1110066/S4 无残留监听+补发一封 delivered；S6 切 TOS 链 blocked（G-a/G-b）；台账 3057 @duty-cos
+  - 3342d9b15 docs(coo): 20261213-b6a-sg8710-shadow-retire 树 COO 联署（D-27 v4·R1-R3 采纳·令牌哈希一致已核·补发限一封有效催办）
+  - 2bdd73ce4 docs(tree): 20261213-b6a-sg8710-shadow-retire 开树——S1 退役前勘验卷（孤儿进程/无 unit/C-7 零转出 3672 败/TOS 链缺口 G-a G-b）+COS 径裁 R1-R3·候 COO 联署 @duty-cos
+- registry：未知版本；今日 registry 提交无变化
