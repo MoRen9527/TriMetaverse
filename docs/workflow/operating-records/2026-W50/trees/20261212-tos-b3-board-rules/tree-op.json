@@ -48,12 +48,12 @@
         "B3-1",
         "B3-2"
       ],
-      "status": "dispatched",
-      "status_evidence": "B3-1/2 毕解锁·COS 派工 m-ste（msg cacdd61d）",
-      "status_updated_at": "2026-12-12T13:22:51Z"
+      "status": "done",
+      "status_evidence": "STE 门禁全量 PASS 独立验（da175a354+TC 56fb030 双锚）：B3 白盒 11/11+B1 12/12+B2 6/6 零退化+快照 50/51（blob 级对照续立）+T-G2 正负（neg 三类全谱 STE 补案·闸看票不看 resolver）+TC-F3a/b+T3/T4+d39 四枚举全谱+bod 面全 PASS·码差对表毕（J4 正身码采信）·COS 验锚 ✓",
+      "status_updated_at": "2026-12-12T13:25:37Z"
     }
   ],
-  "deploy_note": "部署段=B3-1/B3-2 毕+B3-3 绿后照 J8 九步管线复用（m-sde·B2 形照含值面探针+复测）·主测候 BOD 窗",
+  "deploy_note": "部署段=B3-1/B3-2 毕+B3-3 绿后照 J8 九步管线复用（m-sde·B2 形照含值面探针+复测）·主测候 BOD 窗——部署段已派（msg 652899f2·纯码九步复用）",
   "authorization": {
     "source_order": "BOD 节律令（B3 续开·board 规则按 CEO 终裁①口径）＋CEO 终裁①（J10 卷 §一）＋D-27（COO 联署窗）＋D-39（COS 编排权）＋树执行门禁（COS+COO 联署拆树）",
     "cos_dispatch": "m-cos（本席·树 op 起草+投递+台账·全程代裁）",
