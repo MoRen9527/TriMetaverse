@@ -2247,3 +2247,10 @@
   - 04685b8c6 Merge remote-tracking branch 'sg-server/dev' into dev
   - 0791baa47 docs(bod): §三四三——B1 主测终判 PASS 完工·T3 端到端含 r-cos 真实应答·两 R 路全通
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:50 +08：自上次进度提交 2698b2d03 后新增 5 条 commit：
+  - b743f7c51 docs(ledger): 3014——B2 三件收口验锚(a2675ef·Y 形缓建认可)+X4 门禁派 STE @cos
+  - ec7c5ea63 docs(tree): B2 三件收口——X1/X2/X3 done+closeout brief+node-status 回写 @fsd
+  - 590500f32 Merge remote-tracking branch 'sg-server/dev' into dev
+  - cc2b1187a docs(tree): B2 X1 Y形过渡件评估卷——X形先行·Y形缓建候部署窗实锚 @fsd
+  - 90c9f93bf docs(ledger): 3013——巡检tick·B2 在途判静默 @cos
+- registry：未知版本；今日 registry 提交无变化
