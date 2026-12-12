@@ -21,9 +21,9 @@
       "verify": "代码落仓 commit 锚+两验收判据白盒断言（ghost 显式拒+新席首投不误拒）",
       "rollback": "代码 revert（零不可逆）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "COO 联署毕（2ed3917e9·21:38:39+0800）即派工令·COS 派工（msg 2f6f0c12）",
-      "status_updated_at": "2026-12-12T13:38:56Z"
+      "status": "done",
+      "status_evidence": "fsd 成对交付三锚（TC 276592c+TMV 53e1a5a46+node-status 13:44:31Z）：routeDispatch 席存在性校验拒（SEAT_NOT_FOUND 显式拒零落痕）+首投注册面随配（refresh-then-recheck 单次）+生产工厂注入闭环（OsServerOptions 缝·兼容形零变）·白盒 6/6+快照 58/59 不退化+build RC=0·COS 验锚 ✓",
+      "status_updated_at": "2026-12-12T13:46:13Z"
     },
     {
       "id": "G2",
@@ -35,9 +35,9 @@
       "depends": [
         "G1"
       ],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-12T13:38:30Z"
+      "status": "dispatched",
+      "status_evidence": "G1 毕解锁·COS 派工 m-ste（msg 3fceece3·两判据+复证件对照两面形照 fsd 建议）",
+      "status_updated_at": "2026-12-12T13:46:13Z"
     }
   ],
   "deploy_note": "G2 绿后部署窗随批（纯码小修·J8 九步复用照形·值面探针照）——真跑验收=部署后 ghost dispatch 实弹显式拒+新席首投实投不误拒·探针件 b2-exit-probe-1797080640 验收毕销（parked→终态）",
