@@ -47,5 +47,8 @@
     "coo_countersign": "COO·已签·本树即派工令（D-27 v4·COS+COO 联署）",
     "coo_signed_at": "2026-12-12T21:38:39+0800（date 现查原值·写前现查）",
     "coo_review_note": "联署审阅（COO 亲读 tree-op 正身）：①令源链合规（COO 窗一裁+BOD 裁 §三四五 P1·A 单修·两验收判据两条）②拆形依赖合规（G1 主刀→G2 deps G1→部署窗随批真跑验收·探针件 parked 至验收毕销〔before 实证→修复毕终态〕）③G1 双配件核可（seat registry 校验拒+首投注册面随配·BOD 裁必随配——时滞防护与校验拒成对）④G2 门禁核可（两判据+复证驱动件对照〔e7311d7 复现案修后应拒+合法席不退化〕+快照不退化·独立重测照形）⑤纪律四条照 B1/B2/B3+拆树合格门三件齐（CB5 TSG-01 照）⑥基线核可（现 HEAD 含 B3 56fb030+boardfix·与 B3 收口零竞态——COO 窗一裁 B3 后小窗兑现）"
-  }
+  },
+  "status": "closed",
+  "closed_at": "2026-12-12T14:03:30Z",
+  "closeout_evidence": "BOD 完工判成立（§三四九·1df0fdaac·亲测终验两判据全绿·STE+SDE+BOD 三方读数源一致）：G1 ghost=400 SEAT_NOT_FOUND 显式拒+journal 零落痕+G2 新席首投=200 delivered_bridge lifecycle=accepted；毕销形 b 确认（探针件 b2-exit-probe-1797080640 parked 释义终态零操作·销账锚=真跑验收读数+部署卷+本收口卷）；G1/G2+部署+真跑验收全毕销项；随卷转窗三：TriModel 死链增项入 tri-deploy.sh 定稿对表；8711/8713 隧道腿候 CTO 裁（不阻本树）；BOD 已向 CEO 四树结清呈报；COS 树收口（DEM-024·本笔即收口锚）"
 }
