@@ -49,6 +49,24 @@
       "status_updated_at": "2026-12-12T15:50:45+0800"
     },
     {
+      "id": "J6",
+      "title": "增补设计题1：sg notify→bridge→TOS→BOD 平滑过渡（过渡方案·候 CEO 批）",
+      "owner_seat": "m-duty-cto（主）+m-duty-coo（副）",
+      "target": "cto-coo-design1-native-transition-20261212.md",
+      "status": "dispatched",
+      "depends": [],
+      "status_updated_at": "2026-12-12T15:58:25+0800"
+    },
+    {
+      "id": "J7",
+      "title": "增补设计题2：双 BOD 写面唯一性/切换判据/过渡回退/CEO 使用面（过渡方案·候 CEO 批）",
+      "owner_seat": "m-duty-cos（主）+m-duty-cpo（副·④）",
+      "target": "cos-design2-dual-bod-transition-20261212.md",
+      "status": "in_progress",
+      "depends": [],
+      "status_updated_at": "2026-12-12T15:58:25+0800"
+    },
+    {
       "id": "J4",
       "title": "COS 治理合规面+汇总联署（报告/优化方案 P0-P2/测试计划·实施归属节分装施工域）",
       "owner_seat": "m-duty-cos",
@@ -57,7 +75,9 @@
       "depends": [
         "J1",
         "J2",
-        "J3"
+        "J3",
+        "J6",
+        "J7"
       ],
       "status_updated_at": "2026-12-12T15:47:40+0800"
     },
