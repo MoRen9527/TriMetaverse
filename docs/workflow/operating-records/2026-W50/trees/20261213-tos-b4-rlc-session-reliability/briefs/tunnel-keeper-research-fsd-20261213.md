@@ -49,3 +49,21 @@
 - 未发任何 POST /shutdown 探针（空 token 探有 gate 空串巧合 theoretical 面——零赌纪律）
 
 —— 小全（接力线撤·增量报备毕）
+
+## §六 · 档改意图勘定（CTO B 分支前置·补卷 2026-12-12T20:27:15Z 现查）
+
+**结论：档值 e8e7d5cf=轮换/换值意图产物（非误写）——CTO「禁即回写」判定成立·正解=完成轮换协调形。**
+
+| 面 | 读数 | 锚 |
+|---|---|---|
+| 写入者线 | TOS 接线窗（TM5 部署段）daemon 重建装配线（SDE）——TN1 卷 shim 注释面「Secrets live in trirlc-daemon.env」=装配形设计·档=密钥权威位设计面 | sde-tunnel-keeper-tn1-20261212.md L32 |
+| TN2 灌值形 | SDE TN2（12-12T14:17→14:48Z）按 CTO 裁「值=本机 daemon env 现读照走」——**实操作=档抽形**（trirlc-daemon.env 抽→管道→ssh tos EF TCOS_DAEMON_TOKENS 补 **r-local+trirlc 双键=e8e7d5cf**） | 同卷 §四 L32-34 |
+| 意图注原文 | 「现值 sha8=e8e7d5cf≠B1 卷勘值 b6f72424（TM5 窗 daemon 13:35 重建后 env 档值变）」——**有意换值面如实注在案** | 同卷 L33 |
+| 链通证 vs 现 401 矛盾解 | TN2 时点 submit 401→400 翻转=当时 daemon 内存=e8e7d5cf（TM5 代 shim 起链吃档值）；**B4 段 daemon 重启（12-12T16:02Z boot）启动链源换=HKCU 遗传 b6f72424**（L93 挡档值）→**两代 daemon 间 token 翻转**·TOS 侧 EF 停留 e8e7d5cf→B4 段 TOS→daemon 401 | 本卷 §三+TN1 §四 |
+
+**病根定性**：换值不完整=**双权威源并存**——档（e8e7d5cf·TM5 线写）vs HKCU/启动链（b6f72424·B4 代遗传源）——daemon 内存随启动链源漂（TM5 代=e8e7d5cf·B4 代=b6f72424）——我卷 §三4「潜伏雷」正形=此。
+
+**A 形执行面澄清候 CTO**：A「调用方对表 b6f72424」的调用方=**TOS 侧 TCOS_DAEMON_TOKENS（TN2 灌 e8e7d5cf）**——对表动作=TOS EF 改值=写面（SDE 域·且把 TN2 灌的轮换值退回=变相回写 B）——**A 与轮换协调形的张力候 CTO 裁序**（A 临时解卡 vs 直接走轮换协调一窗形）。
+
+**时点糊点如实注**：TN1 卷 L33「TM5 窗 daemon 13:35 重建后档值变」与档 mtime 19:07Z（=03:07+0800）先后序不闭合（档早于重建 8h）——TM5 窗时点基（13:35Z=21:35+0800 或其他）候 SDE 对表——不影响意图定性主链。
+
