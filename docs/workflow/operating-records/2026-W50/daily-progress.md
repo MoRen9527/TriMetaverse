@@ -2093,3 +2093,13 @@
   - 9ce3ebcd0 docs(ledger): 2970——巡检tick·判静默 @cos
   - …另有 181 条略（全量见 git log）
 - registry：不可读（unreadable: FileNotFoundError）
+- 巡检兜底补写 @16:00 +08：自上次进度提交 4263bb697 后新增 8 条 commit：
+  - 2104cd201 docs(tos-review): J1 CTO卷——路由/安全/性能（F1 TOS写面零鉴权P0·F2-F9 P1×6·P2×7·候件5项转BOD）@cos @bod
+  - 0161974e0 docs(tos-review): 增补设计题×2 并入(任务书§六+tree-op J6/J7·过渡方案候CEO批·原生 SendMessage 派工试点) @cos
+  - 49040d1b0 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 048ff4318 docs(ledger): 2981——巡检tick·J1-J4安全审查族推进·判静默 @cos
+  - 6a39f618f docs(w50): J2 COO 审核卷·TOS 调度架构②可靠性+⑤运维面——已证实缺陷9（快照复现6）·P0-1 执行席三域够不到 M3 进展端点+escalated 吸收态·P1×14（崩溃 resume 失效/并发串号/监督 r-local 漏表误路由/扫描窗截断/超时梯等长/审计虚接/隧道 unit 未入库等）·实施归属分装+候件五 @m-duty-coo
+  - 748b2b685 docs(stage8): 树标 parked 休眠档(非 completed·DP2 候外部前置)+DP0 陈旧 pending 勘正 done——BOD 活性核查承(liveness 按 task_liveness 排除 parked) @cos
+  - 6345f2177 docs(tos-review): J4前置卷——COS治理合规面(G1关单verifier自报无鉴权P0/G2决议无D-39分类闸P1/G3 escalated无出口/G4 admin门缺省开放/G5 board鉴权通过) @cos
+  - a20f6b2d4 docs(tos-review): J1/J2/J3 dispatched（两签齐·三席开工令投递·拾取实锚） @cos
+- registry：不可读（unreadable: FileNotFoundError）
