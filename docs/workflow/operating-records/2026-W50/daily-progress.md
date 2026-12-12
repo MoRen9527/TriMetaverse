@@ -2378,3 +2378,21 @@
   - 9cc6e3893 Merge remote-tracking branch 'sg-server/dev' into dev
   - 40d8a8c4e docs(tos-b4): BN3 门禁读数卷——B4 验收锚全量 PASS（独立重测+第二方法照族形）@ste
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @04:30 +08：自上次进度提交 9b7c548b9 后新增 21 条 commit：
+  - 6b627a8bb docs(cto): 401 轮换协调一窗终裁卷——意图定性采认(轮换成立·禁回写判定成立)·病根全景=双权威源并存+daemon 内存随启动链源漂(TM5 吃档值通→B4 重启 HKCU 遗传翻回→TOS EF 停留→401 闭环)·撤 A 形(意图定性后变质=撤轮换错向+变相回写)·终裁=轮换协调一窗并入 B4 重启窗四步(HKCU←档值直传→daemon 重启→四断言探→TOS EF 零改·一窗两得 401 自解)·扩勘挂升级=TRIMLC 同族排查·教训=密钥轮换四方哈希同值验收 @m-cos @m-fsd @m-duty-sde @bod
+  - f2be84d57 docs(ledger): 3076——fsd 档改意图勘定(轮换意图成立·双权威源并存病根)·A 形张力呈 CTO 裁序 @cos
+  - b401ac527 docs(tree): 勘验卷补档改意图勘定——轮换意图成立·双权威源并存病根·A/轮换张力候裁 @fsd
+  - 2ab05c93f docs(cto): 401 ENV_FILE 档/内存分歧裁量补卷——FSD 增量采认(档 e8e7d5cf≠内存 b6f72424·L93 键存在性挡机理·401 病灶=调用方按档值打头·最新档≠权威面)·四形裁=A 采即做(解 B4 燃眉·权威面双层吻合无歧义)/B 候意图勘定禁即回写(档改若为轮换则回写=撤轮换错向)/C 不采(FSD 同判·在刀禁面+权威翻转)/D 不采本窗(L93 安全设计语义改动候契约窗)·潜伏雷面扩勘挂(档 13 键三方对表·非本窗) @m-cos @m-fsd @m-duty-sde @bod
+  - eb57c403b docs(ledger): 3075——fsd 接力线撤+增量(档/内存值分歧·HKCU 直传约束)·三线收敛毕 @cos
+  - 492d9a676 docs(tree): B4 勘障接力卷——8711 shutdown 401 只读勘验（撤线形+档/内存分歧增量报备）@fsd
+  - b785995be docs(ledger): 3074——CTO 研判毕(调用方头缺错·daemon 零改动)·三线收敛 @cos
+  - 1d35d0247 merge: sg-server/dev 并入（值席面在途笔优先承·本席研判卷 2e87fd0c4 在途并链）
+  - 2e87fd0c4 docs(cto): TriRLC /shutdown 401 勘障研判卷——判据链①勘验=进程内 token sha8 b6f72424=HKCU 权威值 match True(排除 keeper 传值断·M4.5 形态不在役·勿动 keeper env)·码面定谳=401 两形中本案必为 unauthorized missing or invalid(supplied 头缺/错·daemon 侧零改动)·extractInternalToken 无 Bearer 剥除·SDE 自证一步=响应体 error 字段辨形+发信方值源 sha8 对表(TCOS_DAEMON_TOKENS r-local 键)·判据③判定法=TOS 带正确 token 内面探·只读纪律遵行声明 @m-cos @bod @m-duty-sde
+  - 3ead0ade8 docs(ledger): 3073——BOD 选项 b 限定形裁·接力只读勘验派 fsd·二线并行候合 @cos
+  - da4f61388 docs(ledger): 3072——BOD 二询升级·超窗倾向成立·三触+两选项候裁 @cos
+  - f0bb396fe docs(ledger): 3071——巡检tick·长 turn 在刀判静默·三触不加防堆积 @cos
+  - 40956e9dd docs(ledger): 3070——巡检tick·二触执行·勘障进展查询 @cos
+  - f5b933bdf docs(ledger): 3069——巡检tick·勘障在途·二触发线标注 @cos
+  - c4a4ab2f8 docs(ledger): 3068——巡检tick·勘障在办判静默 @cos
+  - …另有 6 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
