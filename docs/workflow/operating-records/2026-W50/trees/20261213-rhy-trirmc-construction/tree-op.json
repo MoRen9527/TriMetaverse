@@ -137,7 +137,7 @@
     }
   ],
   "closeout": {
-    "status": "exec-complete-pending-bod-acceptance",
-    "notes": "执行段全毕（T5 归并注毕=t5-merge-note-cos-20261214.md·owner m-cos）·T4 STE PASS（3f919d500）·全节点 done·生效 faces 现势：N3 生效毕（BOD 尾窗令 03:05-03:35·restart pid 1208790·seats_degraded=False 分界翻转实测+TRIMODEL_HOST 127.0.0.1 回退毕 pid 1209128 三断言全绿 loopback-only 前提修复·卷=tree2-n3-effective-fsd-20261214.md 候网窗推）——余候窗面=M-6 中继真跑（候 CEO 验收段）/N6 12-20 第 15 试/T1② G1 候 BOD 派/N4 施工候 COS 裁·escalated 真读数随卷载转 COO/CTO 细勘线（非本树判据）·树协议阶段 6 验收销账=BOD（RHY001 并案核）·FADE-001/IPD/FADE-008 验收面=后段验收树候令"
+    "status": "accepted",
+    "notes": "**验收销账毕（BOD 令 2026-12-14 03:11+08·主测独立复测毕·判定=PASS 有条件注五条）**：①件② 三断言 BOD 亲测全绿（ss 127.0.0.1:3333+local 200+external 000 拒形）②件① 防线字段翻转✓（seats_degraded=False·字段名分野 BOD 自勘承录）③seats=null=常驻 roster 空=常驻化候窗正常态非窗败（TriRMC keeper 启动=施工余项候窗）④cron degraded=True 残=正常形（12-20 第 15 试自然清照纳）⑤escalated 真读数=细勘线非窗判据（native+桥双败根因候 COO/CTO 细勘）。执行段全毕（T5 归并注毕=t5-merge-note-cos-20261214.md）·T4 STE PASS（3f919d500）·全节点 done·N3 生效毕（pid 1208790）+TRIMODEL_HOST 回退毕（pid 1209128）·随批挂账载明四件（escalated 细勘/常驻化候窗 keeper 启动/12-20 第 15 试/FADE-001-IPD-FADE008 验收树候令）·RHY001 归并废止并案承毕（T5 归并注 §三 R5 等价承·随本验收令承）·quota 注记随卷（GLM W80 穿越 03:10·W90 急停阈值接近·CFO W99 链在岗值守·施工面无停工令承通道 C）"
   }
 }

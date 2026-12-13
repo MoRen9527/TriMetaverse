@@ -69,7 +69,7 @@
     }
   ],
   "closeout": {
-    "status": "open",
-    "notes": "R1 第一优先即派·R2-R5 依序·B10-4 门禁面/验收段/O 系返修并行走零阻"
+    "status": "superseded-accepted",
+    "notes": "归并废止承毕（COO 联署裁 2026-12-13 23:37 形·归并入 RHY002 对表承）——R1 token 对表+心跳 200=并入树二 T1 前置勘毕承·R3 隔离纪律=hardRules 七条等价毕承·R5 真实施工闭环=树二 T5 归并注 §三 等价承面（t5-merge-note-cos-20261214.md）·**随树二验收令并案承毕（BOD 2026-12-14 03:11+08 树二 accepted）**·转挂账候窗族两件=R2 席组排程（r-duty- 命名域·零进 roster 红线照）+R4 bare push 链（河源 git 面窗）——树二正身=20261213-rhy-trirmc-construction（accepted 锚在其 closeout）"
   }
 }
