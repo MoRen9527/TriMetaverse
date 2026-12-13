@@ -1,0 +1,50 @@
+{
+ "tree_id": "20261213-b9-completion-review",
+ "parent_charter": "BOD 节律令转投 ntf-mxlfn447uligfx（B9 完工联审）",
+ "week": "2026-W50",
+ "face": "M 面审核（sg 四席·只读）",
+ "owner_seat": "m-duty-cos",
+ "items": [
+  {
+   "id": "D1",
+   "owner_seat": "m-duty-cto",
+   "title": "码面审",
+   "status": "dispatched",
+   "depends": []
+  },
+  {
+   "id": "D2",
+   "owner_seat": "m-duty-coo",
+   "title": "运维与节奏审",
+   "status": "dispatched",
+   "depends": []
+  },
+  {
+   "id": "D3",
+   "owner_seat": "m-duty-cpo",
+   "title": "产品审",
+   "status": "dispatched",
+   "depends": []
+  },
+  {
+   "id": "D4",
+   "owner_seat": "m-duty-cos",
+   "title": "治理＋合卷＋收签＋呈 BOD",
+   "status": "pending",
+   "depends": [
+    "D1",
+    "D2",
+    "D3"
+   ]
+  }
+ ],
+ "authorization": {
+  "schema": "tree-auth/v1",
+  "source_order": "BOD 节律令＋CEO 联审常态化令＋D-27＋树执行门禁",
+  "cos_dispatch": "m-duty-cos·已签",
+  "cos_signed_at": "2026-12-13T13:59:59+0800",
+  "coo_countersign": "候签（m-duty-coo）",
+  "expires_at": "2026-12-16T14:05:00+0800"
+ },
+ "status": "open"
+}
