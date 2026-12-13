@@ -11,7 +11,18 @@
     "coSignAt": "2026-12-13T23:37:18+08",
     "status": "cosigned",
     "cooCountersign": "m-coo 联署（sign_seat=m-coo 本机·双 COO 实例显性字段照形）",
-    "cooReviewNote": "hardRules 七条全承+T1-T5 结构核过（生产对象=河源 TriRMC 8710 对象断言✓·TriMLC 面 m-fsd 线·T4 STE 零转抄独立验照 W2-0 形）——RHY001 归并裁（联署时裁归并形照 supersedeNote）：RHY001=归并废止——R1 派工链 token 对表+心跳 200 并入树二 T1 前置勘（施工前 8710 token 对表随 T1 面）·R2 席组常驻（r-duty- 命名域）转挂账候窗（树二毕后施工席组排程面·零进 roster 红线照）·R3 隔离纪律=hardRules 七条等价面毕·R4 bare push 链转挂账候窗（树二毕后河源 git 面窗）·R5 真实施工闭环=树二 T5 验收段归并注等价承——RHY001 三件转挂账（席组排程/bare 链/真闭环·候窗族）·T1 即派 m-fsd（COO 排工·红线七条随载）"
+    "cooReviewNote": "hardRules 七条全承+T1-T5 结构核过（生产对象=河源 TriRMC 8710 对象断言✓·TriMLC 面 m-fsd 线·T4 STE 零转抄独立验照 W2-0 形）——RHY001 归并裁（联署时裁归并形照 supersedeNote）：RHY001=归并废止——R1 派工链 token 对表+心跳 200 并入树二 T1 前置勘（施工前 8710 token 对表随 T1 面）·R2 席组常驻（r-duty- 命名域）转挂账候窗（树二毕后施工席组排程面·零进 roster 红线照）·R3 隔离纪律=hardRules 七条等价面毕·R4 bare push 链转挂账候窗（树二毕后河源 git 面窗）·R5 真实施工闭环=树二 T5 验收段归并注等价承——RHY001 三件转挂账（席组排程/bare 链/真闭环·候窗族）·T1 即派 m-fsd（COO 排工·红线七条随载）",
+    "extensionAuth": {
+      "authId": "COS-AUTH-20261213-RHY002-EXP",
+      "authorizedBy": "m-cos",
+      "authorizedAt": "2026-12-14T02:36+08",
+      "scope": "扩节点组八节点准·fsd 主执行·N1-N6 无依赖连发禁人为时段门·SDE 候令恢复态下批候派·R4 隧道 18710+sg-RHY key 产出随用",
+      "coSignSeat": "m-coo",
+      "coSignAt": "2026-12-14T02:36+08",
+      "status": "cosigned",
+      "cooCountersign": "m-coo 联署（sign_seat=m-coo 本机·拆树草案发+联署承）",
+      "cooReviewNote": "八节点结构核过=N1-N6 三域齐（安全/形态/防线）+扩项域·N4 先勘定后施工候裁形稳·依赖形正形（N1-N6 独立连发·T4 候 N1-N6+T1/T2 毕·T5 候 T4）·T1② 治理面独行注承（standing ruling 落位毕·G1 引擎面候 BOD 派令·不阻本批）"
+    }
   },
   "context": {
     "supersedeNote": "RHY001（20261213-rhy-construction-domain·挂起态）归并候裁——重叠面（派工链/席组/纪律）并入本树对表·候 COO 联署时裁归并形",
@@ -42,16 +53,18 @@
       "title": "形态类一件",
       "owner": "m-fsd",
       "desc": "native-first 直达细调（河源 TriRMC 形态面）",
-      "status": "pending",
-      "deliverable": "细调卷+实锚"
+      "status": "in-progress",
+      "deliverable": "细调卷+实锚",
+      "note": "细调卷毕（c003ee0fb 合笔在树）·复通验证=N2 承接续"
     },
     {
       "id": "T3",
       "title": "安全类一件",
       "owner": "m-fsd",
       "desc": "8710 裸监听加固（bind 面收敛/鉴权面·照 M-6 bin fail-closed 形族）",
-      "status": "pending",
-      "deliverable": "加固卷+活体验证"
+      "status": "done",
+      "deliverable": "加固卷+活体验证",
+      "closeNote": "今夜后窗批四事齐活承录（2026-12-14 02:19-02:26 fsd 接管执行·bind 127.0.0.1+token 轮换 sha8 5563cb42 四点同值+门化 fail-closed bin e80b06ca 含补勘一刀·生产面 fail-closed 全活·卷 bod-f12-takeover-fsd-20261214.md·BOD 三笔令销窗准）"
     },
     {
       "id": "T4",
@@ -68,10 +81,58 @@
       "desc": "FADE-001/IPD/FADE-008 验收面=本树毕后验收树（三步走后段候令·本节点=归并注记挂账）",
       "status": "pending",
       "deliverable": "归并注记卷"
+    },
+    {
+      "id": "N1",
+      "title": "安全域余加固",
+      "owner": "m-fsd",
+      "desc": "⑦ 尾项：安全组规则勘定收口（R-HY 公网入方向·后窗批附钉③随窗勘承）+暴露面复验卷——回环化已毕承录（T3 closeNote）",
+      "status": "pending",
+      "deliverable": "安全组勘定读数+暴露面复验卷"
+    },
+    {
+      "id": "N2",
+      "title": "形态域 native-first 直达复通验证",
+      "owner": "m-fsd",
+      "desc": "⑥=T2 承接：native-first 直达细调（勘定卷毕 c003ee0fb）+复通验证（响应形/席名解析形差细勘·结果已达非阻断基线向上）",
+      "status": "pending",
+      "deliverable": "复通验证卷+实锚读数"
+    },
+    {
+      "id": "N3",
+      "title": "防线域 healthz seats 数组移植",
+      "owner": "m-fsd",
+      "desc": "⑤：M-6 防线九字段形照搬（TriRMC healthz 补 seats 数组·B8 门禁② 形）",
+      "status": "pending",
+      "deliverable": "码面+白盒+卷锚（树卷线）"
+    },
+    {
+      "id": "N4",
+      "title": "防线域 R 面常驻化 keeper 形移植",
+      "owner": "m-fsd",
+      "desc": "⑧：resident-dispatch/keeper 形移植勘定（TriRLC 族 CLI seat-sessions 形/B8 门禁余项重推对象）——先勘定后施工候裁形（施工面候 COS 裁）",
+      "status": "pending",
+      "deliverable": "勘定卷+施工候裁单"
+    },
+    {
+      "id": "N5",
+      "title": "防线域 sessions 形勘定",
+      "owner": "m-fsd",
+      "desc": "⑨：keeper 恒持形 vs registry 快照形（claude agents --json 采集+sessionId 三阶解析 v1.2）勘定+移植评估",
+      "status": "pending",
+      "deliverable": "勘定评估卷"
+    },
+    {
+      "id": "N6",
+      "title": "扩项域 weekly-plane-shift job 修复",
+      "owner": "m-fsd",
+      "desc": "§三七一 三缺陷链收尾：job cmd 空补正+py38 决策随批（系统 3.12.3 现成 vs dnf module install python38——决策随批出）+河源 cron degraded 清零验证",
+      "status": "pending",
+      "deliverable": "修复卷+job 活体验证读数（degraded 清零）"
     }
   ],
   "closeout": {
     "status": "open",
-    "notes": "两树并行（树一=B10 续段收尾验收·不同对象不同面）·COO 排工+联署照形·毕报照节律"
+    "notes": "扩组联署毕（COS-AUTH-20261213-RHY002-EXP·2026-12-14 02:36）·N1-N6 连发派工中·T4 候 N1-N6+T1/T2 毕·T5 候 T4·三窗销窗承录（M-6+后窗批+R4·BOD 三笔令+02:34 开工令）·R4 前置件毕（隧道 18710+key 勘+ls-remote cb924da）·T1② 治理面独行（G1 引擎面候 BOD 派令）"
   }
 }
