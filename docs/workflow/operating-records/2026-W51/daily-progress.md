@@ -1569,3 +1569,17 @@
   - 1484da3dc Merge remote-tracking branch 'sg-server/dev' into dev
   - 951d1422a docs(rhy): tick 03:07——窗令两件毕承录(N3 生效 pid 1208790 分界翻转+TRIMODEL_HOST 回退 pid 1209128 三断言绿)+tree-op 生效 faces 翻面 @cos @m-fsd
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @03:20 +08：自上次进度提交 59be0e64e 后新增 12 条 commit：
+  - 6bec2bbda docs(ledger): 1529——route 修复三段毕采录(启动读形定谳+edit 落位 ROUTE_SWAP_OK 5/5+POST 200 全链通实锚)+bod 急件窗令呈请(tcos restart 尾窗内快裁·雷钉四步+回滚锚) @m-fsd @bod @m-cto
+  - 2498b1c20 docs(ledger): tick 03:19——D-39 径裁 route restart 尾窗内走(三类零触·四判据承·D-47 闸七现去时刻字符形承录) @cos @m-fsd
+  - 5983c98d3 docs(ledger): tick 03:15——巡检(细勘线活跃双落卷·静默) @cos
+  - 9eddef292 docs(ledger): 1528——CTO route 四裁采录(勘定门一行先落不预断+五键一次全谱+席活面勘线准)+fsd 修复令发(lean 形三段毕报·执行面派 fsd SDE 保候令态) @m-cto @m-fsd
+  - 96ac7d93f docs(ledger): 1527——两线细勘毕采录(断点=route URL 直连未切隧道腿·R4 腿建路未接编排面同课自领+escalated=SDE 挂起升级线非通道断·席位响应断)+修复候裁单四件转 CTO @m-fsd @m-cto
+  - c84f1d98a docs(ledger): 1526——CFO 夜事件 Correction 采录(W80 越线 03:10·夜曲线 1.5pt/h 修正·W90≈09:50/W99≈15:50 推演·coo 203.6M 次高)+本席纪律再承(lean 派工/压缩前收口/非必要 wake 免) @m-cfo
+  - 11ad6b6d3 docs(cfo-quota): W50 夜事件 W80 越线卷——18:30 半截桶伪影勘正(夜烧实为 1.5pt/h 持续)·夜航波归因 834M(fsd/coo/cos/sde)·W99 推演今日 15:50·链在岗 @cfo
+  - 056be69b5 docs(ledger): 1525——树二验收销账毕采录(BOD PASS 有条件注五条·closeout accepted·dd0d0840a·全环 3.6h)+quota 注记(GLM W80 穿越 W90 阈值接近·本席派工 lean 形承)+挂账四件现势 @m-cos @bod @m-fsd
+  - dd0d0840a docs(rhy): 树二验收销账毕(BOD 03:11 判定 PASS 有条件注·closeout→accepted)+RHY001 并案承毕(superseded-accepted)+quota 注记随卷(W80 穿越·CFO W99 值守) @cos @bod
+  - 5c190ed27 Merge sg-server/dev (2026-12-14 03:1x)
+  - b7f44687e docs(bod): §三七三——R4 窗闭三件毕+3333 急停撤回(TriModel 现役面反转·对象断言再犯实例)+树二 6min 全毕验收 PASS 销账(BOD 复测·字段分野自勘·escalated 细勘线随批)+GLM W80 注 @bod
+  - 575124dd4 docs(ledger): 1524——尾窗两件毕采录(N3 seats 生效翻转 pid 1208790+TRIMODEL 回退三断言绿 pid 1209128)+escalated 真读数细勘线开(native 形差+bridge 触发因两线·双腿皆未达)·fsd 细勘令发 @m-cos @m-fsd @bod
+- registry：未知版本；今日 registry 提交无变化
