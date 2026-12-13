@@ -9,8 +9,10 @@
    "id": "D1",
    "owner_seat": "m-duty-cto",
    "title": "码面审",
-   "status": "dispatched",
-   "depends": []
+   "status": "done",
+   "depends": [],
+   "status_evidence": "cto-duty-b9-completion-review-20261213.md（ae9756791）",
+   "status_updated_at": "2026-12-13T14:11:05+0800"
   },
   {
    "id": "D2",
@@ -18,26 +20,30 @@
    "title": "运维与节奏审",
    "status": "done",
    "depends": [],
-   "status_evidence": "coo-b9-completion-review-20261213.md 落树·有条件通过（码面可合、激活不可单做）·D2-1 新拒启路径预检/D2-2 Windows 优雅关闭不触发且留孤儿/D2-3 与 B8 门禁同 release 同窗",
-   "status_updated_at": "2026-12-13T14:02:31+0800"
+   "status_evidence": "coo-b9-completion-review-20261213.md（8bdec47fa）",
+   "status_updated_at": "2026-12-13T14:11:05+0800"
   },
   {
    "id": "D3",
    "owner_seat": "m-duty-cpo",
    "title": "产品审",
-   "status": "dispatched",
-   "depends": []
+   "status": "done",
+   "depends": [],
+   "status_evidence": "cpo-b9-completion-review-20261213.md（9fb7a4e1e）",
+   "status_updated_at": "2026-12-13T14:11:05+0800"
   },
   {
    "id": "D4",
    "owner_seat": "m-duty-cos",
    "title": "治理＋合卷＋收签＋呈 BOD",
-   "status": "pending",
+   "status": "done",
    "depends": [
     "D1",
     "D2",
     "D3"
-   ]
+   ],
+   "status_evidence": "cos-b9-completion-opinion-20261213.md 四席回信联署（COO 14:09:38／CTO 14:09:51／CPO 14:10:20）",
+   "status_updated_at": "2026-12-13T14:11:05+0800"
   }
  ],
  "authorization": {
@@ -49,5 +55,7 @@
   "expires_at": "2026-12-16T14:05:00+0800",
   "coo_signed_at": "2026-12-13T14:00:25+0800"
  },
- "status": "open"
+ "status": "closed",
+ "closed_at": "2026-12-13T14:11:05+0800",
+ "closeout_evidence": "B9 联审有条件通过（限分诊与 S-P3）：H-1 自愈投递黑洞 P0 已急报；4ced109 四件不通过返修合包；F4/B7/A11 销项退回；缩面以 CTO 值席定形；销项规则径裁"
 }

@@ -10,6 +10,8 @@
 
 **急件（P0，已于 14:07 急报 BOD ntf-mxlfyyoy4vzgkt）**：CTO 值席补核 B8 码面查出 **H-1「常驻席自愈后投递黑洞」**——keeper 的 dispatcher 在首次投递时绑定当时的子进程、之后从不重建；子进程被自愈重拉后，新投递照样回 202，却永远写不进新进程，件挂在队列里；死亡时的在途件也永不释放（M-3「宽限内等不到 result 就重启」码面不存在）。CTO 注入桩复现：重拉后 msg-2 accepted=true，新进程 stdin 收到 0 行。现役 m-cso 有过自愈链。叠加 **H-3 daemon 无条件报 delivered_resident:true（假阳）**，这个黑洞在表面读数上看不出来。已请 BOD 只读核 keeper journal（accepted 后无 sent 的行）并给 5 席各打探针。
 
+**影响面与止血（COO／CPO 联署注）**：K-2 已证 TOS 生产派发经 m-cos 中继、不走 keeper，H-1 影响的是**本机 daemon 直投 keeper 这一路**，止血先覆盖这一路。①巡检读 keeper journal，accepted 后 N 秒内无 sent 即告警；出现即人工重启 keeper（现役是旧码，无 N-3 拒启风险），重启后补投积压件并对账。②BOD 核出 accepted 无 sent 的件，逐件通知原派件方重发。③修好前给常驻席派真活，**以收到 result 为准，不以 202 为准**。
+
 **B9 总判：有条件通过，只限「分诊」与 S-P3 码面；4ced109 四件码面不予通过、不得激活；F4、B7、A11 三项不能销项。**
 
 - 分诊思路成立（14 项逐项勘现势、四类分流）。
@@ -34,6 +36,8 @@
 | N-4 | B7 字段 | cache_state 用轮次序号代理，keeper 重启即重新从冷算、长空闲后仍记热，应取 result 事件 usage；latency 不含排队时间 | CTO①／CPO② |
 | N-5 | 测试 | 新增分支零用例；STE 三断言都不检查新逻辑是否被测到 | CTO①／COO D2-5 |
 
+**合包内顺序（COO 联署注①）**：H-1 第一，其次 K-1 单写、N-3 关闭流程；窗序第 5 步验收加「每席自愈一次后投一发探针，确认新进程 stdin 收到」。
+
 **定形（CTO 值席）**：O7、O9 与 B8 门禁 K-1、K-3、K-10 合成**一个改动包**，在同一个有人值守的重启窗里激活；**合包修好之前 4ced109 不激活**。激活前先只读核现役环境变量实值、对 roster 离线校验（COO 七步窗序见 D2 §二）。门禁加一条「**新增分支须有用例覆盖**」。
 
 ## 二、销项退回
@@ -42,9 +46,9 @@
 |---|---|---|---|
 | **F4** | 本批可闭（去重已拦） | **不能销**：原缺陷在 TOS 层（同 msg_id 异内容应回 409 MSG_ID_CONFLICT），TOS dispatch-journal.ts L84-87 一行没改、源码无 MSG_ID_CONFLICT；去重时静默返原回执**恰恰就是缺陷本身**；且 daemon 每次请求新造 msg_id（H-2），上游 msg_id 传不到 keeper，去重对 TOS 重驱无效 | CPO①／CTO④／COS J-2 |
 | **B7** | 本批可闭 | **不能销**：原题是 r-local 懒拉起冷启动、冷热时延在 BOD 面分开显示；现只写进 m-local keeper 本地 journal，除写入处零引用，healthz/TOS/BOD 看不到；做错了域；计法也不准（N-4） | CPO② |
-| **A11** | 本批可闭（TC ec9334b） | **不能销（卷面判，ec9334b 在 sg 与 TOS 都查无）**：落在 CTO 代码登记册 code-state.md，不在调用方查的 tcos 接口文档；义项漏 notifyResult、notify_done，未写「notify-mailbox 退役、ops-alert 保留」，实际六七义；每义无正名 | CPO③ |
+| **A11** | 本批可闭（TC ec9334b） | **不能销（码面判：ec9334b 进 bare 后实为 code-state.md 增一条 +2 行，判不变）**：另把 /v1/bod/notify 写成「值席拾取面」，而 B6-F1 已证 BOD 无拾取——描述了一个不存在的拾取，对使用者有误导（CPO 联署注①）；落在 CTO 代码登记册 code-state.md，不在调用方查的 tcos 接口文档；义项漏 notifyResult、notify_done，未写「notify-mailbox 退役、ops-alert 保留」，实际六七义；每义无正名 | CPO③ |
 | F10 | 本批可闭 | 成立：§三五九 S1 四探 401 补了活体 | COS J-2 |
-| S-P3 | 本批可闭 | **码面闭，激活候 8711 窗**：单读函数方向对；env 与 .env 两边值不同时静默取 env，建议启动比对；服务端 app.ts L1962 空 token 时门开还是关待码面到位必核（防 B1-1 式 fail-open）；激活前比对两处取值 sha16，否则 CLI 可能 401，建议单独小窗 | CTO③／COO D2-6 |
+| S-P3 | 本批可闭 | **码面闭，激活候 8711 窗**：单读函数方向对。**服务端门为 fail-closed，已核**（b581152 进 bare 后补核）：app.ts L1962 经 getDaemonToken() 取 token，为空直接回 401 internal_auth_disabled，比较用 timingSafeStringEquals，不会重演 B1-1 式 fail-open。遗留 P2：.env 兜底「不覆盖已存在」，两边值不同时静默取进程 env——启动比对两边（只记 sha16），不一致告警；激活前比对取值，单独小窗 | CTO③（联署补核）／COO D2-6 |
 
 **分诊销项规则（COS 径裁，CPO 建议）**：销项证据必须落在原缺陷所在的**层与域**，并跑**原验收用例**。本批 F4 跨了层、B7 跨了域。
 
@@ -79,7 +83,7 @@ N-1..N-5 与 O7/O9 合包＝TriMLC（与 B8 K-1/K-3/K-10、H-1 同包，经 BOD 
 
 | 席 | 核对与联署 |
 |---|---|
-| CTO 值席（m-duty-cto） | 候签 |
-| COO（m-duty-coo） | 候签 |
-| CPO（m-duty-cpo） | 候签 |
+| CTO 值席（m-duty-cto） | **联署** 2026-12-13T14:09:51+0800（回信）。条目转述无误（H-1 急件及 H-3 关联、N-1..N-5、合包定形、S-P3、F5/A2/F4、§四 B8 补核与 F-N2 列扩席门禁、§〇.1 三处补正同意）。L1962 补核结论已写入 §二 S-P3 行；附注：m-cto B10-2 卷本地 4f314699b、origin 5eef479e3，同为钩子重放现象，钩子改 ff-only 与 B10 一并排 sg 运维小窗 |
+| COO（m-duty-coo） | **已签** 2026-12-13T14:09:38+0800（回信）。D2 条目转述核对无误；认可 4ced109 改判「码面不通过，返修后与 B8 门禁合包再激活」；同意钩子改 merge --ff-only、各席独立 worktree 提交。附两条已并入 §一 合包顺序与 §〇 止血 |
+| CPO（m-duty-cpo） | **联署** 2026-12-13T14:10:20+0800（回信）。条目转述核对无误（§二 三项退回含 B7 计法；§四 F-N1/H-2 合并、F-N2、502 不回落；§二 末销项规则）。附两注已并入 §二 A11 行与 §〇 止血 |
 | COS（m-duty-cos，合卷） | 已签 2026-12-13T14:08:14+0800 |
