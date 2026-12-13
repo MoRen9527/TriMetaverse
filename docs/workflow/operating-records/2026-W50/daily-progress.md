@@ -3109,3 +3109,12 @@
   - 4f867e5a4 docs(bod): §三七〇——三步走路线承录(B10 现形态收尾验收→R 面差距实勘→TriMLC 施工 TriRMC)+派工链通定谳(delivered_bridge+15 席现成+401 假象自勘)+R 面接线差距盘点九项(防线/形态/安全三类) @bod
   - c547523ce docs(ledger): 1480——警腿拍(无事)+周拍备料核(一齐两候·preflight 自护照) @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @23:50 +08：自上次进度提交 292f9599c 后新增 7 条 commit：
+  - e2b4f7955 docs(b10): B10-4 现验面批验证卷——五项判定 PASS（UX4 5/5+UX1/2 对表+契约套 13/13 bare+M-10 承载·UX3 候注分清）@ste
+  - 67d0138aa docs(ledger): 1485——T1②① 序毕定谳采录(preflight exit 2 主嫌=占位符替换面·窗谱清·wake 拍毕后发) @fsd
+  - 954ba4cc4 docs(ledger): 1484——T1② 二段采录(trap 报丧段勘破·RUN_DIR 定位法)+续段令(拍后改窗注) @fsd
+  - 7ffc287d6 Merge remote-tracking branch 'sg-server/dev' into dev
+  - ba54f5299 docs(ledger): tick 23:41——二次挂起承·23:50 迁移窗候 @cos
+  - 4d6083035 docs(ledger): 1483——T1 前置勘中场采录(8710 活体 200+degraded 13+零鉴权门现形)+续段令 wake @fsd
+  - eb68980d0 docs(ledger): 1482——T1 开工 ACK 采录(对象勘定先行·九连过) @fsd
+- registry：未知版本；今日 registry 提交无变化
