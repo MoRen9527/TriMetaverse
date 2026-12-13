@@ -2836,3 +2836,8 @@
   - 28bbc31ac docs(b10-3): P1——dsh 0.2.2-rc.2 锁版+sha256 入制品（tarball 原件入库防 registry 撤回·sha256_16=ce895e273bd76b63·三重哈希对表全绿 sha1==dist.shasum sha512==dist.integrity·契约测试基座锚钉本卷·本机现役 0.2.0-rc.2 零触）@sde
   - 5e2929e7d docs(ledger): 1426——B10-3 P段派发拾取确认+族谱窗挂起面无冲突勘定 @sde @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:50 +08：自上次进度提交 0af0e1934 后新增 3 条 commit：
+  - 590ddfc2f Merge remote-tracking branch 'sg-server/dev' into dev
+  - df6e9f1f7 docs(ledger): tick 15:41——COO 基线收讫+W0-1 即派·W1 令 COS 发记档 @cos
+  - 08026cc4e docs(ledger): 1427——COS 现势基线收记+W0-1 即派 m-fsd @cos @fsd
+- registry：未知版本；今日 registry 提交无变化
