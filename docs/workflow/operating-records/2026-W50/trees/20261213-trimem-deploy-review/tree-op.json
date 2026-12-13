@@ -16,8 +16,10 @@
    "id": "D2",
    "owner_seat": "m-duty-coo",
    "title": "运维审",
-   "status": "in_progress",
-   "depends": []
+   "status": "done",
+   "depends": [],
+   "status_evidence": "coo-trimem-deploy-review-20261213.md 落树·有条件通过·D2-1..D2-12（回滚锚无效未演练/审计漏记/prune 不保护在役/无巡检纳管）·TOS 只读探针对表一致",
+   "status_updated_at": "2026-12-13T12:33:26+0800"
   },
   {
    "id": "D3",
