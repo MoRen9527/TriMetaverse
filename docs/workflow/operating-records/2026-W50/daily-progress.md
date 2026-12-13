@@ -2497,3 +2497,8 @@
   - 6225912ab docs(cpo): trimlc chat 清除评估产品面——现役勘（TUI 两职能合体·桥解耦·W48+ 零使用实锚）+影响判定+可删三面/不可删三面+双段施工步骤（TUI 删+entry 改名兼容读窗）
   - 2ecb4fd30 docs(ledger): 3117——BOD 双段施工令承录(trilc chat 清除与改名·评估前置 CPO+CTO 联署请托) @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:00 +08：自上次进度提交 05a3300f5 后新增 3 条 commit：
+  - 3c4831945 docs(tree): CR-1 收口——chat TUI 清除第一段毕+closeout brief+node-status @fsd
+  - 8acd0c97e Merge remote-tracking branch 'sg-server/dev' into dev
+  - 76e74aa0f docs(ledger): tick 巡检 09:55——busy 三席·TriRLC f7e603a B6-1 卷落·零派工 @cos
+- registry：未知版本；今日 registry 提交无变化
