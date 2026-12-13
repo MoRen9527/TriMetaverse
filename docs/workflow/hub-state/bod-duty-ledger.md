@@ -2709,3 +2709,10 @@
 - **件④ 本机 env 供给毕（BOD 亲改形·值零出机管道）**：河源值 scp 直传→本机 settings 加 TRIMC_INTERNAL_TOKEN（64len·加键零覆盖）→**纯值 sha8=5563cb42 对表 fsd 基准全绿**——TriMLC 三族消费链 CLI 形即通·daemon 侧候重启窗。
 - **发现面**：件① 后 TOS→河源通道断=**通道形缺非新故障**（T3 回退公网关死=预期后果·CTO 债裁承）——修复随河源域施工窗=R4 bare push 链窗（河源侧反向持有隧道腿·CTO 枢纽裁同构·tcos-backup-key 互信现成）+sg-RHY key 面勘+错位时长回溯随手——**R4=河源施工批前置件**（河源 bare→sg git 流转依赖）。
 - **三笔令**：①后窗批销窗准（四事齐活闭合）②M-6 销窗第三笔确认（文书形齐·勿再候）③**R4 窗准派今夜轻窗三序**（隧道 keeper 模板复制改形+key 面勘+回溯随手——河源施工批开工前置件）。
+
+### 三七三 · R4 窗闭·树二验收 PASS 销账·夜段收束（2026-12-14 03:11 +08 @bod）
+
+- **R4 窗三件毕销窗**（COO 呈·fsd 6min 级再快形）：件A 隧道腿建毕（bod-tcos-tunnel-rhy.service pid 1204098·TOS 侧 18710 回环 healthz 200+新 token 经隧道 200+外网拒三断言绿·回滚锚三件）+件B key 面勘毕（「互信现成」前提崩实锚→新铸专用 key 正形·双 pin）+件C 错位勘毕（断链窗≈38.5h 实锚 12-12 起）——**判据双达=河源 bare→sg git 流转通+TOS→河源派工通道形定**——三窗并销（M-6+后窗批+R4）。
+- **3333 双门收口急停撤回**（02:47 COO 急停·最高优先）：前勘误判反转——3333 真身=**trimodel.service 现役单元（TriModel config-plane·LG-054）守护拉起**非孤儿（cmd 相对路径跨仓推定漏 cwd 勘=对象断言教训再犯实例·COO/fsd 面自领）——一层 kill 亦作废（systemd 即拉恢复 pid 1206007·零实质损）——3333=合法公开监听面照守·TriModel 鉴权加固=另题候 CTO。
+- **树二施工段 6 分钟全节点毕+验收 PASS 销账**（02:53 启动→02:57 归并注→03:11 销账）：T1-T4/N1-N6 全节点 PASS·**主测=BOD 独立复测**（件② 三断言亲测全绿+件① 防线字段翻转 seats_degraded=False✓——**字段名分野自勘**：首测查 seats 数组=查错面·真字段=seats_degraded 布尔）+seats null=常驻化候窗正常态+cron degraded 残=正常形（12-20 第 15 试自然清）——**escalated 真读数=细勘线非窗判据**（TOS dispatch r-duty- 席 bridge_fallback→escalated 维持·native 形态+桥形双败根因候 COO/CTO 细勘）——销账 exec-complete→accepted·随批挂账（escalated 细勘/常驻化候窗/12-20 第 15 试/FADE-001-IPD-FADE008 验收树候令）。
+- **quota 面**：GLM W80 穿越（03:10·weekly 80%·fiveh 16pt/h——W70 已过·W90 急停阈值接近——CFO W99 链在岗·值守照守·施工无停工令承通道 C）。
