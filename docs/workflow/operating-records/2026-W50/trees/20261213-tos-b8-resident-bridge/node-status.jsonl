@@ -2,3 +2,4 @@
 {"ts":"2026-12-13T03:56:50Z+08=11:56:50","event":"dispatched","node":"B8-1","owner":"m-fsd","by":"COS(m-cos)","note":"设计卷主刀·接力形(TriMEM 件①②毕)·五步+联审随行注"}
 {"ts":"2026-12-13T03:56:50Z+08=11:56:50","event":"done","node":"B8-0-trimem-件①②","owner":"m-fsd","commit":"TriMEM 6052eb1+TMV 804cb3c30","note":"码面即止·后三环候令(TOS 前置/P0 放行/首部署)"}
 {"ts":"2026-12-13T04:18:50Z+08=12:18:50","event":"done","node":"B8-1","owner":"m-fsd","commit":"ef683d18e","brief":"fsd-b8-1-design.md(160 行·对象库捞回落卷)","note":"五步全毕+F-1~F-5 缺陷谱+案 B 倾向+请裁 7 条·提前联审已转投落箱 ntf-mxlc339n920vp7"}
+{"ts":"2026-12-13T04:21:30Z+08=12:21:30","event":"done","node":"B8-2","owner":"m-cto","commit":"cto-b8-2-arch-verdict-20261213.md","note":"七裁全毕：案 B 采(官方 stream-json)+盘档册主源+roster+env 双层+waiter 600s N=3+TriMMC 二波后开窗+fork 退役候 BOD+容量实测灰度首席后回填·13 席零中断硬门禁照卷"}
