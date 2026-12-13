@@ -58,3 +58,18 @@
 3. capabilities:['chat'] 标签面候产品/CTO 另勘（本窗知会注）
 
 —— 小全（FSD·m-fsd·CR-3 毕·CR-4 SDE 部署冒烟接力候派）
+
+## 退回补齐段（BOD 主测 FAIL 实锚·补卷时点现查=2026-12-13T03:01:09Z）
+
+**读数矛盾自勘（必答·如实）**：原卷「--help 新名✓」验面=grep trirlc chat 计数=1（chat 行双词面）——**未验 trilc 单字样全谱**（Usage 行/全部命令示例行/日志前缀 [trilc:init] 族/错误消息）——grep 词面窄=假阴性（BOD 实测「Usage: trilc」残真）——**假读数家族教训实锚录卷：验输出须到消费面全量**（--help 全谱 grep 非词面窄计数）。
+
+**补齐 commit=53fdcac**（34 files 408/408·sg 腿 201666c..53fdcac 对表 ✓）：
+
+| 项 | 读数 |
+|---|---|
+| ①全谱分类清单 | src/cli.ts 132+全域 34 文件 **415 处**小写 trilc——应改类=用户可见面全谱（帮助/Usage/示例/日志前缀/错误消息·CEO 令义照） |
+| ②应改类替换 | `\btrilc(?![-.\w])`→trirlc——排除形守恒：trilc-chat（entry 字面 BOD 裁①）/trilc.pid（legacy 档名）/TRILC_（env 真名）/TriRLC（真名）**零伤**——替换后 entry 计数实锚（init-chain 1/init-assemble 3 完好） |
+| ③重建 dist | tsc 零错 |
+| ④复测四项 | --help 全谱 **trilc=0/trirlc=18（Usage: trirlc 实锚）**+bin 双键回归（b 形 12-21 撤现役零变）+M4.5 冒烟复跑 **PASS（init 974a9356 len=36）** |
+
+**候定类归位（CTO 补裁 7a596e8d7 照）**：服务名 TriLC 大写=**保留**（退役候批窗 P2·排除形零伤自动分立）·alias bin 双键=**保留**（12-21 撤窗随键撤·零额外动作）——替换正则排除形与裁归位天然一致（零返工）。
