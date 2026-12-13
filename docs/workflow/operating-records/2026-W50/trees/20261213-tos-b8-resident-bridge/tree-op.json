@@ -20,7 +20,9 @@
     "cosAuthorization": "COS-AUTH-20261213-B801",
     "cosAuthorizedBy": "COS(m-cos)",
     "authorizationBasis": "BOD 续批放行（CEO 直令）+批次推进令 3112+B8 原方案恢复 3115",
-    "cooCountersign": "候签（D-27 双证验·联署毕回填）"
+    "cooCountersign": "COO·已签·本树即派工令（D-27 v4·COS+COO 联署）",
+    "cooSignedAt": "2026-12-13T11:49:31+08=03:49:31Z（date 现查原值·写前现查）",
+    "cooReviewNote": "联署审阅（COO 亲读 tree-op 正身）：①令源链合规（BOD 续批放行 CEO 直令「尽快让 B8 等续批执行」+批次推进令 3112+B8 原方案恢复 3115〔§三五三 CEO 大原则：M 面=claude code 官方内核·headless 移植已撤〕）②**设计先行·不预拆施工形核可**（B8-1 设计卷→B8-2 CTO 架构裁→B8-3 施工段候裁毕补增——候裁不预拆=D-39 候裁不混装正形）③两案对比核可（进程池 vs 单常驻多路复用——生命周期/隔离面/资源面/title 面三缺陷根治度四维对比·容量账+升级姿态双必载〔riskNotes 一二〕）④fork 三缺陷根治验证门核可（title 污染/resume 歧义/-n 零档各设断言·fork-title-pollution 实锚谱承）⑤硬门禁四条核可（13 席值班链零中断灰度形/官方内核约束/根治验证门/临时进程形不通过形）⑥FSD 产能注知悉（TriMEM 件①·B8-1 候件①毕接力派·COS 裁量承）——派工序确认：联署毕候 FSD 空即派 B8-1·B8-2 依赖门槛·B8-3 候裁补增·B8-4 BOD 主测收口；派工后落箱回查照正形"
   },
   "nodes": [
     {
