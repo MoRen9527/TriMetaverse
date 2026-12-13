@@ -3026,3 +3026,9 @@
   - eba175b8a docs(b8): 门禁线五项收口——②④⑤ TriMLC dca3447（healthz 九字段 CIM 三重 AND 双锚+cli_version env+DATA_DIR 单源）+③ SOP D-9 带档复活步正形卷 179d83cde+①回归确认毕（路由分流实锚·零新增回归）——node-status B8-gate-line 行——候 STE 独立验+三线齐核+窗令 BOD 发 @m-coo @m-cos @m-ste
   - 179d83cde docs(b8): 门禁③——回滚 SOP 补 D-9 带档复活步正形完整形（翻 mode 原子写 sessionId 零动→停常驻优雅停 O9 形 port FREE 验→D-9 按 id 拉起**禁 title 形**〔跨项目同名歧义教训族〕→三验同 sid/单写 writer_count==1〔B8② CIM 双锚〕/一发真任务——实演记耗时=SDE 线 D2-10·读数回填候实演毕 @m-coo @m-sde @m-cto
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:20 +08：自上次进度提交 d695be3b1 后新增 4 条 commit：
+  - 27a7782e7 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 2ac471b44 docs(plane): merge 残段收编——预检 A keeper env SDE 读数卷（b9-p2 树·sg 侧重组面）+watcher 21:10 兜底 @cos
+  - 621387ffb docs(ledger): tick 21:16——巡检·ste 验证在途·窗链推进 @cos
+  - a965b5e9c docs(ledger): 1463——CTO 两裁采录(判读✓窗可走+轮换随窗·M-6 窗卷随载项) @cto @sde @cos
+- registry：未知版本；今日 registry 提交无变化
