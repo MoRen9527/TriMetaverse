@@ -11,8 +11,10 @@
    "title": "CTO 架构与代码质量审",
    "owner_seat": "m-duty-cto",
    "depends": [],
-   "status": "dispatched",
-   "verify": "cto-b1b6-review-20261213.md 落树"
+   "status": "done",
+   "verify": "cto-b1b6-review-20261213.md 落树",
+   "status_evidence": "cto-b1b6-review-20261213.md（2aa0c99c2）·node-status R1 done",
+   "status_updated_at": "2026-12-13T12:16:42+0800"
   },
   {
    "id": "R2",
@@ -29,8 +31,10 @@
    "title": "CPO 产品与验收面审",
    "owner_seat": "m-duty-cpo",
    "depends": [],
-   "status": "dispatched",
-   "verify": "cpo-b1b6-review-20261213.md 落树"
+   "status": "done",
+   "verify": "cpo-b1b6-review-20261213.md 落树",
+   "status_evidence": "cpo-b1b6-review-20261213.md（fc4e17e9d）·node-status R3 done",
+   "status_updated_at": "2026-12-13T12:16:42+0800"
   },
   {
    "id": "R4",
