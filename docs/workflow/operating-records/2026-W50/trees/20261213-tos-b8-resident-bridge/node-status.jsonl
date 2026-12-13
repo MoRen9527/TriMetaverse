@@ -17,3 +17,4 @@
 {"ts":"2026-12-13T05:27:30Z+08=13:27:30","event":"done","node":"B8-3-wave2","owner":"m-fsd","commit":"648386f2a+TriMLC 6adaa1b/a1941da","note":"四席形甲全绿同 sid 恒持+投递真链路 202×4 result LINK-OK×4+8713 重启激活 13s+回滚第二演 32.8s+缺口勘(mode→fork 后 fork 旁路 agent_not_found·回滚 SOP 补 D-9 带档复活步候)·常驻 5/13 新链全通"}
 {"ts":"2026-12-13T05:39:30Z+08=13:39:30","event":"done","node":"B8-4","owner":"BOD","note":"PASS §三五八 364b316c1·跨机腿断→修复翻案全链入卷·B8 树完工"}
 {"ts":"2026-12-13T05:39:30Z+08=13:39:30","event":"tree_closed","tree":"20261213-tos-b8-resident-bridge","verdict":"BOD §三五八 PASS"}
+{"ts":"2026-12-13T06:13:30Z+08=14:13:30","event":"done","node":"H-1-readonly-audit","owner":"m-fsd","commit":"c40e42a1b","note":"机理 CONFIRMED·悬置席=m-cso 一席(绑死流 23996·两轮 revive 后)·挂件零·death-in-flight 零实例·修形三候选(甲/乙/丙)候 CTO 裁"}
