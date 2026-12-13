@@ -99,5 +99,18 @@
     "cli.ts 衔接边清漏项→构建红（CR-1 自测+CR-2 独立验双拦）",
     "M4.5 接线若实质引用 chat 命令名（非 L129 注记形）→冒烟 FAIL 即停回 CTO 复勘",
     "旧名兼容窗未定形→照 CTO 卷定形执行·卷未载则停回问"
-  ]
+  ],
+  "closeout": {
+    "status": "closed",
+    "closedAt": "2026-12-13T03:04:00Z+08=11:04",
+    "verdict": "BOD 终判 PASS 有条件（§三五四·TMV 4df098115·复测翻案=首轮 FAIL 系本地主检出滞后假 FAIL·真源面全绿）",
+    "evidenceAnchors": [
+      "CR-1 TriMLC 006ffa7（src/tui 209 文件清+cli.ts 四处+code-state.md 冻结形加注）",
+      "CR-2 STE 门禁 PASS c210013c4（三断言独立验+豁免语义闭合）",
+      "CR-3 TriRLC 201666c+53fdcac 补齐（415 处全谱替换+排除形守恒）+TriMLC db3dd26",
+      "CR-4 部署冒烟 8b0c792ee（8713 pid 26764+token b6f72424 实锚+M4.5 L129 真跑 PASS）",
+      "CR-5 BOD §三五四（PASS 有条件·复测翻案全链在卷）"
+    ],
+    "carryover": "TriCade 安装位 dist/cli.js 仍旧名=消费面盲区（用户实际跑 chat 的实体）——挂账候 CEO admin 人工窗（照 B4 先例管理员部署脚本形）"
+  }
 }

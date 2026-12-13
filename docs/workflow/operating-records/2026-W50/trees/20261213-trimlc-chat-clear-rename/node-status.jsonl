@@ -14,3 +14,5 @@
 {"ts":"2026-12-13T02:57:00Z+08=10:57:00","event":"dispatched","node":"CR-5","owner":"BOD","by":"COS(m-cos)","note":"主测窗请令已投·树卷五件齐"}
 {"ts":"2026-12-13T02:58:40Z+08=10:58:40","event":"reopened","node":"CR-3","owner":"m-fsd","by":"BOD 主测 FAIL(10:5x·独立实测)","note":"A 段改名不完整=src/cli.ts 128 处 trilc 残留(帮助/日志前缀/错误消息)·--help 实跑仍 Usage: trilc·FSD 卷读数矛盾候自勘·B 段 PASS 不动·候定类(服务名 TriLC+alias 内部引用)候 CTO"}
 {"ts":"2026-12-13T03:01:49Z+08=11:01:49","event":"done","node":"CR-3","owner":"m-fsd","commit":"TriRLC 53fdcac","brief":"briefs/fsd-cr3-closeout.md(补齐段 append·TMV c21521c37)","verified":"COS 验毕(TMV 顶+TriRLC sg 顶)","note":"退回补齐毕：415 处小写 trilc 全谱替换+排除形守恒(trilc-chat entry/trilc.pid/TRILC_env/TriRLC 零伤)+复测四项全绿(--help trilc=0/trirlc=18·Usage: trirlc 实锚+bin 双键+M4.5 复跑 974a9356+build 零错)+候定类归位零返工"}
+{"ts":"2026-12-13T03:04:00Z+08=11:04:00","event":"done","node":"CR-5","owner":"BOD","by":"BOD 终判","note":"PASS 有条件(§三五四·4df098115·复测翻案=首轮 FAIL 假 FAIL 本地主检出滞后)·树 closed·carryover=TriCade dist admin 窗"}
+{"ts":"2026-12-13T03:04:00Z+08=11:04:00","event":"tree_closed","tree":"20261213-trimlc-chat-clear-rename","verdict":"BOD §三五四 PASS 有条件"}
