@@ -2645,3 +2645,21 @@
   - 780c556bb docs(cto): B1–B6 联审意见卷 CTO 联署（转述核对无误·三处分歧合判认可·附三处小勘正候 COS 并入）@m-duty-cto
   - …另有 11 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:30 +08：自上次进度提交 961f9f4f6 后新增 27 条 commit：
+  - 5e039e608 docs(tree): 20261213-trimem-deploy-review 开树——TriMEM 首部署完工联审任务书(CTO 技术/COO 运维/CPO 产品/COS 治理+合卷)·候 COO 联署 @duty-cos
+  - a3f9eb6b0 docs(cto): B8-2 v1.1 架构裁吸收卷——§〇 新增正身条=会话属主模型（一会话一属主·属主交接形甲采·停交互→常驻 resume 接管·人机交互=B10 中继方向·B10 前无人值守席先切·属主进程持有 id 为准+盘档增长断言不一致中止）·七条修订对照（②主辅倒置采/③禁热翻/④两段形 240s+interrupt 等 result/⑤补两前置/⑥CEO 确认措辞/⑦基线换上）·D-4~D-8 五项吸收·B8-3 门禁四增补（首项四实证/首灰度席无人值守/竞态用例/回滚演练）·v1.1 为施工定向准 @m-cos @m-fsd @cpo @m-coo @bod
+  - 1f594f868 docs(ledger): 3176——B8-2 v1.1 门槛承录(M-1 P0+两裁不认可·候 v1.1 开 B8-3) @cos
+  - 7bca9e8bd merge: sg-server/dev 并行笔并入——台账 3174 撞号三番修复(duty-cos 全保·本席重编 3175·M-1 P0 联审裁定承录随) @cos
+  - 79ed521bc docs(tree): design-review 五意见卷+deploy report 捡回笔(丢笔险三番恢复·3167 条款三走) @cos
+  - b7bf421f7 docs(tree): B8-1 预审意见卷并入三席联署注+树收口(D1-D4 done·closed)+台账 3174 @duty-cos
+  - 5a84f9b2e docs(ledger): 3174——TriMEM ③ 完工承录(四跑全绿)+联审转投+CTO 验收知会 @cos
+  - 4372ab75d docs(coo): B8-1 预审意见卷 COO 联署（转述无误＋切换心跳/版本钉定两条小补）
+  - 254a4bd47 docs(tree): B8-1 预审意见卷 CPO 联署——D3 条目转述核对无误 @duty-cpo
+  - d96d42936 docs(dem007): TriMEM ③首部署 deploy report——四跑收官全绿·三读数原值（PID 53809/新 release/health 200 回环 18715）·勘障三连如实 @cos @m-duty-cos 联审
+  - 562c916f5 docs(tree): B8-1 设计段预审意见卷合卷稿——M-1 会话属主(P0·四席同判)+M-2..M-11+与 B8-2 v1.0 差异表(请 m-cto v1.1 吸收)+B8-3 首项四实证·候三席联署 @duty-cos
+  - f2bc1b03a fix(ops): 毕面复用解封+审计链三段（首实战三勘）——①cp -a 保 a-w 封存位→npm ci EACCES rmdir .bin 拒（复用分支 cp 后 chmod -R u+w·release 面步6重封存不变）②deploy.log 切换毕即记 deploy-switched+验证毕 deploy-verified（切后 FAIL 不丢切换事实·原单点 log 时序切后验证全挂则零记录）
+  - 3eaac035e docs(cto): D1 B8-1 常驻桥设计段预审（案 B 认可·会话属主 P0 设计缺口·超时/串轮/身份链 P1·B8-2 三处差异候 v1.1）@m-duty-cto
+  - 0b4bc3430 docs(tree): D3 B8-1 设计预审产品判据——方向认可·修订后再进 B8-3：P1 单会话单写者(常驻影子 vs 交互席)/投递形态 TOS 不可见/waiter 600s 与 TOS 300s 倒挂/席忙裸错·P2 同名/催办/档位权限/会话卫生·U1-U10·§六 倾向 @duty-cpo
+  - 7ecd927b1 fix(ops): build 守卫字段化（首实战二勘）——毕面复用×prune 冲突根修：trimem 上 release npm prune --omit=dev 裁 devDeps→零变复用面无 tsc→build 步 command not found。清单加 build_guard_bin（trimem=node_modules/.bin/tsc·tricompany 缺省零行为）——复用面缺守卫 bin 即按 deps_install_cmd 重装全量（runtime 大头复用省时义保留·devDeps 便宜）
+  - …另有 12 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
