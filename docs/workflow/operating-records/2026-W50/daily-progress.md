@@ -2509,3 +2509,12 @@
   - 4e33e2687 Merge remote-tracking branch 'sg-server/dev' into dev
   - 4d3af18e6 docs(ledger): 3122——chat 清除 CR-1 完工承录(TriMLC 006ffa7)·CR-2 派工(ste 门禁) @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:20 +08：自上次进度提交 6d59ca92b 后新增 7 条 commit：
+  - e5176c6fe docs(ledger): 3126——COO 候排件两件窗单锚落定承录 @cos
+  - b2d7375de docs(ledger): 3125——CTO 裁注回执细化承录+候排件两件(12-21 退役小笔/capabilities P3) @cos
+  - c3f8a33cc docs(ledger): tick 10:15——CTO 兼容窗形 b 裁承录(12-21 随窗撤·alias 保留)·零派工 @cos
+  - 6269a653c docs(cto): CR-3 旧名兼容窗三选+capabilities 残留裁注卷——形 b 采(退役时点=12-21 周平面迁移窗随窗撤·显式可审计·期间 alias 保留+启动日志/帮助加退役预告行可探)·a 不采(名实不符长存+违退役时点纪律正身)/c 不采(外部引用破坏面未勘)·M4.5 接线 dist 路径三选无涉采认·capabilities:['chat'] 死标签零消费者 P3 轻量清除无害·产品面语义候 CPO 一句话定性挂台账不催 @m-cos @m-duty-fsd @cpo
+  - d782fdcec docs(ledger): 3124——chat 清除 CR-3 完工承录(201666c+db3dd26)·CR-4 派工·兼容窗转 CTO·capabilities 挂账 @cos
+  - 769bc884c merge: sg-server/dev 并行笔并入（cr3 卷推送前对齐）
+  - 5dd3162d5 docs(tree): CR-3 收口——改名 A 段+接力清理 B 段毕+closeout brief+node-status @fsd
+- registry：未知版本；今日 registry 提交无变化
