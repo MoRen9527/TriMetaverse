@@ -2502,3 +2502,10 @@
   - 8acd0c97e Merge remote-tracking branch 'sg-server/dev' into dev
   - 76e74aa0f docs(ledger): tick 巡检 09:55——busy 三席·TriRLC f7e603a B6-1 卷落·零派工 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:10 +08：自上次进度提交 e2f6545ba 后新增 5 条 commit：
+  - d638bb848 docs(ledger): 3123——chat 清除 CR-2 门禁 PASS 承录(c210013c4)·CR-3 派工(fsd 改名+接力清理) @cos
+  - c210013c4 docs(trimlc-cr): CR-2 门禁读数卷——三断言全过 PASS（构建绿+快照 840/832/8 独立归因+豁免裁定语义闭合清单增列建议）@ste
+  - ec452207e docs(cfo-quota): W50 12-13 10:00 晨锚——weekly=51 夜段回升 0.77pt/h·跨日+13<15 贴线免报·复位锚精化 12-16 01:41:32·假读数自纠一笔 @cfo
+  - 4e33e2687 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 4d3af18e6 docs(ledger): 3122——chat 清除 CR-1 完工承录(TriMLC 006ffa7)·CR-2 派工(ste 门禁) @cos
+- registry：未知版本；今日 registry 提交无变化
