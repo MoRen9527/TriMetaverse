@@ -5,3 +5,5 @@
 {"ts":"2026-12-13T04:21:30Z+08=12:21:30","event":"done","node":"B8-2","owner":"m-cto","commit":"cto-b8-2-arch-verdict-20261213.md","note":"七裁全毕：案 B 采(官方 stream-json)+盘档册主源+roster+env 双层+waiter 600s N=3+TriMMC 二波后开窗+fork 退役候 BOD+容量实测灰度首席后回填·13 席零中断硬门禁照卷"}
 {"ts":"2026-12-13T04:26:40Z+08=12:26:40","event":"done","node":"trimem-③-deploy","owner":"m-fsd","commit":"d96d42936","note":"四跑收官全绿：对象 9ca29db(b8ac094 零接触)+MainPID 53809/cwd 对表/health 200 TriMem/ss 127.0.0.1:18715·npm ci 144 包 K-T3 实锚+migrate 2 batch+技术债 5 项——TriMEM 全链毕(件①②+前置+首部署)"}
 {"ts":"2026-12-13T04:30:40Z+08=12:30:40","event":"dispatched","node":"B8-3","owner":"m-fsd","by":"COS(m-cos)·v1.1 开门条件达成","note":"首项四实证测试会话·不碰现役硬门禁·灰度首席候定向(D-10 无人值守低频席)"}
+{"ts":"2026-12-13T04:36:40Z+08=12:36:40","event":"done","node":"B8-3-first-four-proofs","owner":"m-fsd","commit":"014836aa3","brief":"fsd-b8-3-first-four-proofs.md","note":"四实证全 PASS·案 B 铺开绿灯·D-1 行为学必需实锚·v1.1 aborted 真值勘正(subtype error_during_execution)·测试零触现役(b8-probe-* 4 id)"}
+{"ts":"2026-12-13T04:36:50Z+08=12:36:50","event":"dispatched","node":"B8-3-gray-first","owner":"m-fsd","note":"灰度首席 m-rdt(COS 径裁·无人值守低频·D-10)·属主交接形甲+回滚演练记耗时"}
