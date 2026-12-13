@@ -2559,3 +2559,9 @@
 - **主测终判 PASS**（CEO 直令「部署完直接主测绿了直接收口呈报」节律·独立实测）：S0 值面 auth 双 true ✓·T-main=caller dev+TCOS_TOKEN_DEV 值→**200 delivered_bridge lifecycle=accepted+reply 到手（小贾真实应答·重启后席位 resume 真跑=sessionId 落盘续档实锚）**·journal 12→13 ✓·T-10 超时梯=BN2/BN3 门禁白盒承（单源形在役）。
 - **新观察项（候 CTO 追认件并入）**：caller 表第五方键面——TCOS_CALLER_TOKENS.dev 值=b6f7（铸形时 RLC 复制）·FSD 换 RLC 键值未随动 caller 表→新 RLC 值调用=401（我首探实锚）·DEV 值耦合可用=非阻断——**token 换值家族「同键多副本未同步」缺陷**（B1 三把复用铸形债）·建议 caller 表引用形或换值流程加同步步·P2 候定级。
 - 收口：B4 树收口+台账销账归 COS；接管形裁定（§三五一）一并入卷。
+
+### 三五二 · B5 主测终判 PASS·收口（2026-12-13 08:1x @bod·CEO 直令节律）
+
+- **主测终判 PASS**（独立实测·TOS b72b833 release）：healthz **新三段面活体全绿**——supervisor（last_sweep=现刷 1min 内·interval 30000ms·startup_grace false）+board ok+build 段（git_commit/began/node v22.23.4）✓·auth 双 true ✓·T-16 拒启形承 3096（五驱动件 11 案双证闭）✓·tri-deploy.sh 定稿卷毕（挂账⑤闭环·64 行六批实录谱）✓。T-05/09/11/12/15 真跑面=supervisor 活体+门禁白盒承（T-05..T-17 全量 STE 门禁 PASS 3096 前）。
+- **如实注（B6 范围非 B5 漏项）**：config/snapshot 与 /v1/audit 读面现开放形（noauth 200）——admin 门 fail-closed=B6 批次施工项（快照 config 当前空无值面泄漏实害·候 B6 闭合）。
+- 收口：B5 树收口+销账归 COS（含挂账⑤闭环注）·B6 续批候 m-cos 裁量（8710 项对表 B6a 卷）。
