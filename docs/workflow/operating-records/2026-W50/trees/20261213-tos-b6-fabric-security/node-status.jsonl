@@ -5,3 +5,5 @@
 {"item":"B6-1","seat":"m-sde","status":"dispatched","ts":"2026-12-13T00:12:17Z","note":"COO 联署毕即派工令（5574093c7）·COS 派工（msg de9460be）·落箱回查=sde busy 在链证"}
 {"item":"B6-2","seat":"m-fsd","status":"dispatched","ts":"2026-12-13T00:12:17Z","note":"同令源·COS 派工（msg 9cb6476b）·落箱回查=fsd busy 在链证"}
 {"item":"B6-3","seat":"m-fsd","status":"dispatched","ts":"2026-12-13T00:12:17Z","note":"同信并行派工"}
+{"item":"B6-2","seat":"m-fsd","status":"done","ts":"2026-12-13T00:15:53Z","note":"TC 43fef7c（sg 腿对表 ✓）——admin 门 fail-closed（未设=永拒·F11）+snapshot/audit 闭合 token 门 401（闭合清单①②）+journal 读面 caller 门对称（F10）·白盒 5/5·快照 79/80"}
+{"item":"B6-3","seat":"m-fsd","status":"done","ts":"2026-12-13T00:15:53Z","note":"同笔 43fef7c——POST /v1/bod/notify 投给 BOD 入口（S6 G-a 前半）：authCaller 门（三证②负例 401）+journal bod_notify 落痕（三证③前半）+200 routed_to=bod（三证①）·BOD 侧收到=值席拾取面候 BOD 窗·G-b sg 侧跨机面候令不入本件"}
