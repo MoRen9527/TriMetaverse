@@ -50,3 +50,39 @@ node 'C:\Program Files\TriCade\trilc\dist\cli.js' --help | Select-String '\btril
 - **8711/8713 daemon 零涉**：本卷=TriCade 安装位 CLI dist 面——两 daemon（8711/8713）在役进程零触（8713=CR-4 已部 5727671+CR-1 merge 版·8711=免重启勘定 CLI-only）
 - **dist 残 1 注**：legacy trilc.pid 档名注释（排除形有意保留·非用户可见面）
 - **主检出 merge 面**：f7e603a 线与 53fdcac 线 merge=候其在途笔收口后（部署无阻——TriCade 面独立）
+
+## §四 · 快修附录（BOD 请托·CEO 步 3 ERR_MODULE_NOT_FOUND 依赖漏项·补录时点现查=2026-12-13T03:20:00Z 窗）
+
+**根因**：步 2 只拷 dist\* 顶层——**新 cli.js 依赖闭包未随**（TriCade 位 trilc\node_modules=旧依赖集：@trimetaverse/tricode/@anthropic-ai/claude-agent-sdk/@anthropic-ai/sdk **三缺**——ERR 直因；agent-core/croner/yaml/trimodel 四有但版本=旧）。
+
+**修正命令串**（admin PowerShell 续跑·robocopy 七包统一到主检构建版·robocopy 退出码 0-7=成功 ≥8=败）：
+
+```powershell
+# ═══ 依赖闭包补拷（主检 node_modules=构建所据真源·robocopy 跟 junction 内容 ✓）═══
+$nm  = 'D:\Code\ai\TriRLC\node_modules'
+$dst = 'C:\Program Files\TriCade\trilc\node_modules'
+robocopy "$nm\@trimetaverse\tricode"        "$dst\@trimetaverse\tricode"        /E /NFL /NDL /NJH /NJS
+robocopy "$nm\@tricompany\agent-core"       "$dst\@tricompany\agent-core"       /E /NFL /NDL /NJH /NJS
+robocopy "$nm\@anthropic-ai\claude-agent-sdk" "$dst\@anthropic-ai\claude-agent-sdk" /E /NFL /NDL /NJH /NJS
+robocopy "$nm\@anthropic-ai\sdk"            "$dst\@anthropic-ai\sdk"            /E /NFL /NDL /NJH /NJS
+robocopy "$nm\croner"                       "$dst\croner"                       /E /NFL /NDL /NJH /NJS
+robocopy "$nm\yaml"                         "$dst\yaml"                         /E /NFL /NDL /NJH /NJS
+robocopy "$nm\trimodel"                     "$dst\trimodel"                     /E /NFL /NDL /NJH /NJS
+
+# 验证点 A：三缺包到位（期望 True×3）
+Test-Path "$dst\@trimetaverse\tricode\package.json"
+Test-Path "$dst\@anthropic-ai\claude-agent-sdk\package.json"
+Test-Path "$dst\@anthropic-ai\sdk\package.json"
+
+# 验证点 B：TriCade 位 cli 真跑新名（期望 Usage: trirlc）
+node 'C:\Program Files\TriCade\trilc\dist\cli.js' --help | Select-String 'Usage: trirlc'
+```
+
+**interim 回滚**（CEO 若需 CLI 立即可用·先回滚再修）：
+
+```powershell
+Copy-Item 'C:\Program Files\TriCade\trilc\dist.bak.20261213-111256\*' 'C:\Program Files\TriCade\trilc\dist\' -Recurse -Force
+# （备份时戳=CEO 步 1 实锚 dist.bak.20261213-111256）
+```
+
+**教训入定稿卷注**：部署脚本=**完整运行形**（dist+依赖闭包非单 dist 面）——TriCade 打包结构=trilc\dist+trilc\node_modules 分层（依赖闭包随部署面·CR-4 部署段定稿卷承接）。
