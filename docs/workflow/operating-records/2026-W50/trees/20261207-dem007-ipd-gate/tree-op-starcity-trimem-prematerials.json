@@ -33,9 +33,9 @@
       "verify": "卷落树（两通道流程齐+资质清单齐+时限表齐）",
       "rollback": "卷撤（零不可逆）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "复工拍开工判定：四件队列投递在案（sg 队列线·先者生效）+停工窗安全点核毕——复工续办·SDE A/D 队列卷+FSD C 卷已毕（1cf97e30e）+BOD 侧 DB schema 导出（39 机只读 mysqldump·即执行）候并卷入 D 件＋m-cos POST 并案补充通知（ntf-mxhe71a0z6vo9f·10:06:34Z·非独立派工）",
-      "status_updated_at": "$Z"
+      "status": "done",
+      "status_evidence": "COO 验收 PASS（2026-12-13T11:27:55+0800）：B 卷=star_city-materials-20261210/B-收款通道开通流程卷-cfo-20261210.md（commit 48ccbd48f）；verify 三项齐——§一 两通道 step-by-step（微信支付商户号／支付宝商家）、§二 资质清单＋时限表、§三 费率面＋单位经济口径。注：费率与时限为公开牌价口径，卷内自声明以平台现页/签约协议为准，未二次核价；资料卷零资金动作。旧 status_evidence「复工拍开工判定…」系过程记录，以本条为准",
+      "status_updated_at": "2026-12-13T11:27:55+0800"
     },
     {
       "id": "C",
@@ -71,5 +71,6 @@
     "coo_signed_at": "2026-12-10T14:58:28+0800（date 现查原值·写前现查）",
     "coo_review_note": "联署审阅（COO 亲读 tree-op 正身）：①四件全资料/只读盘点面·零生产触面成立（A=部署步骤纸面卷·C=锁面工程确认卷〔本司自有产品自有确认权·零第三方面〕·D=只读盘点〔清杀后现势注含 39.108.232.105·与 12-10 清杀 9 WebShell 记忆锚一致〕·B=流程卷跨面攒批）②deps=四件并行互不阻塞·零时段门（D-82 派工正形照）③dispensed_items=[] 四件全可落卷入树合规④**拆树合格门补齐**：CB5 契约 TSG-01 三件齐——原缺 node-status.jsonl 镜像·联署时由 COO 补齐（node-status-starcity-trimem-prematerials.jsonl 四行 pending 初值）⑤star-city 入侵事实承载=D 项现势注+A 项零涉（TriMem 目标机=本机非 star-city·入侵面不阻 A 纸面整理）",
     "coo_review_note_errata": "2026-12-13T11:21:07+0800 COO 勘正：联署注⑤「TriMem 目标机=本机非 star-city」有误——TriCompany OS 目标机=39.108.232.105（star-city 机·sg ssh Host tos 同址）；M-SG 保持 Claude Code。A 项照 dispatch-order-starcity-ad-sde-20261213.md §二 机位断言执行。另：A/D status_evidence「SDE A/D 队列卷…已毕」系退化期误记不采信（COS 台账 3143），A/D 续办派工单=同目录 dispatch-order-starcity-ad-sde-20261213.md"
-  }
+  },
+  "tree_status": "closed（A/B/C/D 四件资料齐·2026-12-13T11:27:55+0800 COO 验收收口）"
 }
