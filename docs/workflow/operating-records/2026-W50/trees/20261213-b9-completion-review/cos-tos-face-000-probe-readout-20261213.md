@@ -37,5 +37,5 @@
 
 1. **定性**：TOS face 000 ＝调用方走错地址（公网），不是网络故障；**无需改安全组**。
 2. **修正方向**：sg 侧凡访问 TOS 8708 的调用，统一改用 `127.0.0.1:18708`（配置面，sg 改动经 BOD 派）；把「TOS 8708 仅回环、跨机只走隧道」写进 TOS 接入文档与 CTO 卷 §三。
-3. **新风险（P1）**：sg→TOS 唯一通路是一条 **TOS 主动建、建立于 12-12 20:56 的单个 ssh 反向隧道**，sg 侧看不到它有 keeper。它一断，sg 到 TOS 全断且 sg 无法自愈（B8 联审 K-4/K-11 同族）。建议 TOS 面确认该隧道由 keeper 持有并纳入巡检（sg 侧加一条 18708 健康探针即可监控），告警不走依赖它的通道。
+3. **【已勘正·见 cto-duty-tos-face-000-verdict-20261213.md（cb866b1ed）】** 下述「sg 看不到 keeper、一断即全断且无法自愈」不准确：CTO 值席在 TOS 查实隧道由 tcos-tunnel-tos-r.service 持有（Restart=on-failure、5 秒重启、NRestarts=0），会自动重连。真正风险是 sg sshd 未配 ClientAlive——非正常断开后旧会话占着 18708，TOS 重连因 ExitOnForwardFailure 一直失败，直到 TCP keepalive 回收（可能近 2 小时），静默降级；修法 sg 与 TOS sshd 都设 ClientAliveInterval 15／CountMax 3，与 B8 K-11 合并。原文留痕：**新风险（P1）**：sg→TOS 唯一通路是一条 **TOS 主动建、建立于 12-12 20:56 的单个 ssh 反向隧道**，sg 侧看不到它有 keeper。它一断，sg 到 TOS 全断且 sg 无法自愈（B8 联审 K-4/K-11 同族）。建议 TOS 面确认该隧道由 keeper 持有并纳入巡检（sg 侧加一条 18708 健康探针即可监控），告警不走依赖它的通道。
 4. 本卷转 CTO 勘定形；CTO 卷 §三「安全组白名单差集」判读请据此改写。
