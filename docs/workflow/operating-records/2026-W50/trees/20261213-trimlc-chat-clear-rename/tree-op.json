@@ -1,0 +1,101 @@
+{
+  "treeId": "20261213-trimlc-chat-clear-rename",
+  "week": "2026-W50",
+  "createdAt": "2026-12-13T01:45:32Z+08=09:45:32",
+  "author": "COS(m-cos)",
+  "taskCharter": {
+    "title": "trilc chat 清除与改名（双段施工）",
+    "orderSource": "BOD 双段施工令（CEO 2026-12-13 09:39 直令·清之前请示 CPO/CTO 评估可删再清除）+BOD 三项处置定谳令（2026-12-13 09:4x·全域授权面事后呈报）",
+    "assessmentAnchors": {
+      "cpo": "树卷 cpo-trimlc-chat-product-assessment-20261213.md（TC 6225912ab：初始化链不可整链清·entry 改名非删除·W48+ 零 chat 使用实锚·13 席值班链零影响）",
+      "cto": "树卷 cto-chat-clear-rename-assessment-20261213.md（TC b8d7b90a0：chat TUI=本地 src/tui/ 独立实现树 35 文件·共享包零 import 无涉·cli.ts 四处接线·TriRLC 改名波及六项·M4.5 常驻接线 L129 现役实锚改名不触语义·施工步骤两段+门禁形）"
+    },
+    "bodRuling": "评估可删判定照准。三项不可删面处置定谳：① company-state.json entry=trilc-chat → 数据面零触·entry 原样保留（若重建遇 entry 报错再修流程不修数据）；② code-state.md → 冻结形只加注一行「trilc chat 已清除 2026-12-13·历史记载保留」；③ r-ink-tui 共享包 → 照令不动（零 import 实锚确认无涉）。",
+    "scope": "第一段=TriMLC chat TUI 清除（src/tui/ 全目录+cli.ts 四处+衔接边清）；第二段=TriRLC chat 改名 trirlc chat+M4.5 接线冒烟",
+    "nonGoals": [
+      "company-state.json 数据面零触（entry 原样保留·BOD 裁①）",
+      "r-ink-tui 共享包零触（BOD 裁③·零 import 已实锚）",
+      "M4.5 常驻接线语义零触（L129 承·改名不触）",
+      "TriPilot 零影响（CPO 卷实锚）"
+    ]
+  },
+  "authorization": {
+    "cosAuthorization": "COS-AUTH-20261213-CR01",
+    "cosAuthorizedBy": "COS(m-cos)",
+    "authorizationBasis": "BOD 2026-12-13 09:4x 裁（三项处置定谳·第二段施工即派·事后呈报形）+CEO 双段施工令 09:39；执行细节照 CTO 评估卷 b8d7b90a0 施工步骤",
+    "cooCountersign": "候签（D-27 双证验·联署毕回填）"
+  },
+  "nodes": [
+    {
+      "id": "CR-1",
+      "owner": "m-fsd",
+      "title": "TriMLC chat TUI 清除（第一段主刀）",
+      "steps": [
+        "删 TriMLC src/tui/ 全目录（35 文件·CTO 卷清单为准）",
+        "cli.ts 四处 chat 接线删除+衔接边清（imports/注册表/类型引用·照 CTO 卷）",
+        "code-state.md 冻结形加注一行（BOD 裁②：trilc chat 已清除 2026-12-13·历史记载保留）",
+        "三项处置①③零触确认：company-state.json 与 r-ink-tui 共享包不进任何操作面",
+        "构建绿自测（tsc/build）+deps 候勘项（CTO 卷·如 src/tui 独占依赖一并清）"
+      ],
+      "deliverable": "树卷 brief fsd-cr1-closeout.md+commit 锚"
+    },
+    {
+      "id": "CR-2",
+      "owner": "m-ste",
+      "title": "第一段门禁（deps CR-1）",
+      "steps": [
+        "构建绿独立验（非作者复跑）",
+        "快照回归（现役测试面全绿·既有失败逐族归因）",
+        "chat 零残留 grep 断言：TriMLC 仓 chat 命令注册面零命中（白名单=数据面 company-state.json+code-state.md 历史注+本树卷记载面）"
+      ],
+      "deliverable": "树卷 gate-readout ste-cr2.md+三断言读数"
+    },
+    {
+      "id": "CR-3",
+      "owner": "m-fsd",
+      "title": "TriRLC chat 改名 trirlc chat（第二段主刀·deps CR-2）",
+      "steps": [
+        "TriRLC chat 命令改名 trirlc chat（命令注册+参数面+help 文案·照 CTO 卷波及六项清单）",
+        "M4.5 常驻接线 L129 断言零触（引用语义保持·只改命令名面）",
+        "参数回归自测（trirlc chat 新名可达+旧名行为按 CTO 卷兼容窗定形）"
+      ],
+      "deliverable": "树卷 brief fsd-cr3-closeout.md+commit 锚（TriRLC 仓）"
+    },
+    {
+      "id": "CR-4",
+      "owner": "m-sde",
+      "title": "部署与冒烟（deps CR-3）",
+      "steps": [
+        "TriMLC 8713 重启链部署（watchdog Disable→/shutdown→port FREE→schtasks 冷启→pid/CIM 对表→Enable·照勘修窗正形）",
+        "值面探针：trilc chat 命令消失断言+健康探针+8713 职能面回归读数",
+        "TriRLC 8711 重启必要性按 CTO 卷勘定形执行（CLI-only 改名则免重启·冒烟验命令名即可）+M4.5 接线冒烟（L129 链路真跑）",
+        "参数回归案全绿读数"
+      ],
+      "deliverable": "树卷 deploy report sde-cr4.md+值面探针读数"
+    },
+    {
+      "id": "CR-5",
+      "owner": "COS(m-cos)+BOD",
+      "title": "主测与收口",
+      "steps": [
+        "BOD 主测窗终验（照节律）",
+        "终判毕树收口+台账销账（附树指针）+一次呈报"
+      ],
+      "deliverable": "台账销账笔+呈报"
+    }
+  ],
+  "gates": {
+    "gateShape": "构建绿+快照回归+chat 零残留 grep 断言（第一段）→ trirlc chat 新名可达+M4.5 接线冒烟+参数回归案全绿（第二段）",
+    "hardRules": [
+      "数据面 company-state.json 零触（diff 断言不含该文件·违=门禁 FAIL）",
+      "r-ink-tui 共享包零触（diff 断言不含·违=门禁 FAIL）",
+      "TriMLC 8713 重启照勘修窗正形（pid/CIM 对表+值面探针双验·healthz 绿≠配置生效家族）",
+      "临时进程形=验收不通过形（keeper 教训族·运维面一律正形化）"
+    ]
+  },
+  "riskNotes": [
+    "cli.ts 衔接边清漏项→构建红（CR-1 自测+CR-2 独立验双拦）",
+    "M4.5 接线若实质引用 chat 命令名（非 L129 注记形）→冒烟 FAIL 即停回 CTO 复勘",
+    "旧名兼容窗未定形→照 CTO 卷定形执行·卷未载则停回问"
+  ]
+}
