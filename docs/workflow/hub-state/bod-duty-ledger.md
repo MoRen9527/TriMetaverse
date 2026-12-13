@@ -2658,3 +2658,9 @@
 - **配置面毕（本席执行·merge 非 replace 照 12-01 教训）**：GLM 正形定位=bak-20261212-glm-official-switch（BASE_URL=127.0.0.1:8460/api/anthropic 代理形+ANTHROPIC_MODEL=glm-5.3-flash·**8460=bigmodel H1.1 代理缓解位·WAF 拦直连的既有解**）——merge 写回：GLM env 族换入+三键（skipTrue/theme dark/crossSession accept）+行为 env 五键全保+顶层 model 键删（GLM env 形生效）+fleet 属主 600+备份 bak-pre-glm-20261213T163x。**链路探针**：8460 代理 LISTEN 活+真请求 POST 200 ✓（12-01 的 HTTP 000 已不复存在）。
 - **重启窗毕（m-cos/值席·16:32 即窗·雷钉四步照守）**：13 席 respawn（tmux respawn-pane 同 sid resume 保卷）+13 pid 每席 1 单写断言 ✓+**K-1 双写窗自愈实锚**（cso/cto 二波双拉=resume 单飞闸败者自动退出零人工杀=B4 BN1 防线正向实证）+链路三锚（hello 探 4×200+真请求 POST 200+GLM-PROBE-OK 回执实锚·余 2 席 probe 值席节拍候）+healthz ok:true。**判据形演化注照纳**：8460 代理形下 transcript model=客户端内部名（claude-sonnet-5-5）·真值面=BASE_URL 8460 生效铁证——12-01 直连形「transcript model=glm」判据随代理形演化作废。
 - **裁量两笔**：m-duty-sde 席未切（env 剥四键特形独立通道·在途部署候令勿打断·**候 dsh 锁版部署毕补窗切齐**）+CEO 键 2/1/0 零涉（CALLER_TOKENS=TOS server 面非 claude settings 面）。
+
+### 三六六 · dsh 机位勘正+sg 残留清退毕（2026-12-13 16:5x +08 @bod·CEO 三连问实证+清退直令）
+
+- **CEO 三连问实证（8708/8709 机位·迁移完成度）**：活体双机现探——**8708+8709 均在 TOS 机**（127.0.0.1 双 LISTEN·tcos-bod.service=TOS BOD dsh conversation gateway）·sg 零监听（仅 TriMMC 8712+TriModel 3333/3334）·tcos.service 自述 migrated from sg 2026-12-11——**TriCompany OS 迁移完成度=CEO 认知全对**。
+- **我二传错位勘正（教训）**：m-cos 转呈卷「sg 的 dsh」「dsh-sg」表述→我未核活体二传「dsh 装在 sg」——**错**（实=TOS 机 dsh·锁版位 /srv/fleet/dsh-locked-0.2.2-rc.2/ 为 TOS 路径）——拓扑断言必活体现探禁信面推定（本席自犯·与既有教训同族再证）。「dsh-sg」=「服务 sg 客户端的 TOS 侧 dsh」混名（sg 席位=8708/8709 远程消费方）。
+- **sg 残留清退毕（CEO 直令「那就把sg上残留的dsh清了吧」）**：/srv/fleet/dsh-sg（旧安装位·99887 条目）+/home/fleet/.dsh（12-04 会话数据·**零凭据**——凭据真身在河源 R-HY 非 sg）——清前双零断言（现役配置/scripts/crontab/systemd 零引用+零进程）→**归档形清退**（tar 177MB→/srv/archive/dsh-sg-retire-20261213.tar.gz 可逆锚）→原位 rm→复探双 gone+零进程 ✓——混淆源除·TOS 旧位退役仍候窗照 CTO ⑤。
