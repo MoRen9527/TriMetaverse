@@ -81,11 +81,13 @@
    "rollback": "切回过渡桥",
    "depends": [
     "S5",
-    "G-a",
     "G-b",
-    "M 面接线启用"
+    "M 面接线启用",
+    "BOD 侧拾取"
    ],
-   "status": "blocked"
+   "status": "blocked",
+   "status_evidence": "G-a 已由 B6 树 B6-3 闭合（TC 43fef7c·POST /v1/bod/notify：authCaller 门＋journal bod_notify 落痕＋200 routed_to=bod·BOD §三五六 PASS）；余 G-b（sg 侧 TOS caller 凭据配发·SDE 经 BOD）＋M 面接线启用＋BOD 侧拾取主测；sg 切换形＝notify() 改发 127.0.0.1:18708/v1/bod/notify 带 caller 头",
+   "status_updated_at": "2026-12-13T12:05:00+0800"
   }
  ],
  "authorization": {
