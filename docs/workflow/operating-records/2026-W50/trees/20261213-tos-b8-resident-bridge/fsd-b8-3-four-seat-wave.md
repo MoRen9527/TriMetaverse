@@ -1,6 +1,6 @@
 # B8-3 四席一波切+8713 激活全谱卷（灰度 5/13·回滚第二演带缺口勘）
 
-- **tree**: 20261213-tos-b8-resident-bridge（BOD 照准·施工段 2026-12-13T13:12-13:26+08·落卷时点见尾戳（现查回填形））
+- **tree**: 20261213-tos-b8-resident-bridge（BOD 照准·施工段 2026-12-13T13:12-13:26+08·落卷时点 2026-12-13T13:26:10+0800）
 - **operator**: FSD（小全·m-fsd）
 - **码锚**: TriMLC **6adaa1b**（daemon resident 路由）+**a1941da**（接线勘障终批·build 真零错）
 
@@ -36,4 +36,4 @@
 - 新链活体：daemon 16272（终态 dist 零错 build）→keeper 18719→stdin→result——四席 result 全达（LINK-OK×4·m-cmo 人格面自然语）。
 - 挂账：m-rdt 迁 v3 roster 候窗统一（双 keeper 并存）·回滚 SOP D-9 步补面·全席回退演候主测窗。
 
-—— 小全（FSD·m-fsd）·落卷时点=2026-12-13T13:26:3x+0800（date 纪律·commit 时戳为准）
+—— 小全（FSD·m-fsd）·落卷时点=2026-12-13T13:26:10+0800（date 现查原值）
