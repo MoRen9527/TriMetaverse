@@ -2865,8 +2865,3 @@
   - 319dbd8e7 docs(b10-3): node-status——P 段四件 done（四 commit 锚齐·W0 前置清零·候 W0-1/W0-2 派 m-fsd）@sde
   - 3b507d68e docs(b10-3): P3——dsh 0.2.2-rc.2 续接能力勘定探针读数卷（M-1 定形门判定料齐·headless --session-id adopt 形续接=有：机制双证+上下文保持 LLM 实证 turn2 回 pineapple-42 跨进程·ACP 面 session/load 静态初判无 zero-option 壳·两层读数呈 CTO 定形·key 勘障本机 6863 失效 401 河源权威档活=副本权威源分歧族归勘障窗池·隔离 DSH_HOME 零触现役）@sde
 - registry：未知版本；今日 registry 提交无变化
-- 巡检兜底补写 @16:20 +08：自上次进度提交 483598c29 后新增 3 条 commit：
-  - c742b2006 Merge remote-tracking branch 'sg-server/dev' into dev
-  - 674ad8455 docs(ledger): tick 16:15——巡检·W0-2 在途·交互面缩形零异常 @cos
-  - 10fce1555 docs(ledger): 1434——W0-2 开工 ACK 采认(执行口径三面核过·M-1 终形转录吸收) @fsd @cos @cto
-- registry：未知版本；今日 registry 提交无变化
