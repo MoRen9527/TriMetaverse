@@ -9,8 +9,10 @@
    "id": "D1",
    "owner_seat": "m-duty-cto",
    "title": "架构与实现审",
-   "status": "dispatched",
-   "depends": []
+   "status": "done",
+   "depends": [],
+   "status_evidence": "cto-duty-b8-completion-review-20261213.md（84652c0b1）",
+   "status_updated_at": "2026-12-13T13:50:16+0800"
   },
   {
    "id": "D2",
@@ -18,26 +20,30 @@
    "title": "灰度与运维审",
    "status": "done",
    "depends": [],
-   "status_evidence": "coo-b8-completion-review-20261213.md 落树·有条件通过·D2-1 M-1 单写红线灰度中被破 40 分钟（根因候批）/D2-2 零中断不成立（反向腿约 20 分钟不可达）/D2-4 回滚不可用全席未演/D2-6 healthz 无每席字段",
-   "status_updated_at": "2026-12-13T13:43:47+0800"
+   "status_evidence": "coo-b8-completion-review-20261213.md（6048750b8）",
+   "status_updated_at": "2026-12-13T13:50:16+0800"
   },
   {
    "id": "D3",
    "owner_seat": "m-duty-cpo",
    "title": "产品审",
-   "status": "dispatched",
-   "depends": []
+   "status": "done",
+   "depends": [],
+   "status_evidence": "cpo-b8-completion-review-20261213.md（de6c66fea）",
+   "status_updated_at": "2026-12-13T13:50:16+0800"
   },
   {
    "id": "D4",
    "owner_seat": "m-duty-cos",
    "title": "治理＋合卷＋收签＋呈 BOD",
-   "status": "pending",
+   "status": "done",
    "depends": [
     "D1",
     "D2",
     "D3"
-   ]
+   ],
+   "status_evidence": "cos-b8-completion-opinion-20261213.md 四席回信联署（CTO 13:49:29／COO 13:49:30／CPO 13:49:35）；另 m-cto D5 976a18235",
+   "status_updated_at": "2026-12-13T13:50:16+0800"
   }
  ],
  "authorization": {
@@ -49,5 +55,7 @@
   "expires_at": "2026-12-16T13:45:00+0800",
   "coo_signed_at": "2026-12-13T13:41:16+0800"
  },
- "status": "open"
+ "status": "closed",
+ "closed_at": "2026-12-13T13:50:16+0800",
+ "closeout_evidence": "B8 完工联审四席有条件通过限 5/13·扩席冻结至门禁全绿：K-1 单写实破(P0)/K-2 TOS 路径未接常驻/K-3 回滚不可用；收口口径改「本机常驻底座 5/13 就位，TOS 路径接入、扩席与回滚为后续门禁」"
 }
