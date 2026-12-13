@@ -2771,3 +2771,21 @@
   - 2bd72cc74 docs(tree): B10-1 预审 D4 本席面——J9 八条对照+L-1 14 席人工接入未设计(P1)/L-2 --acp 禁令落弱/L-3 F1 前置与 UX6 漏/L-4 msg_id 链继承 B9 缺陷 @duty-cos
   - …另有 20 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @14:20 +08：自上次进度提交 25e875130 后新增 17 条 commit：
+  - 4097676ab docs(ledger): tick 14:18——FSD ACK 开工+CTO 双件毕承录(W0 前置新钉) @cos
+  - f7ea7b765 docs(cto): B10-2 v1.1 吸收卷——预审四席联署 M-1..M-11 全吸收·§〇 两层拆分升维（holder 部署冻结级+relay 滚动升级零会话扰·dsh 续接能力 W0 勘定探针定形·有=同会话续接/无=快照退形）+四裁定（M-3 CEO_TOKEN 反查+B1-1/C-2 清零入 W0/M-5 两层租约+CEO 抢笔/M-6 仲裁库并 B8-B9-B10 三线队列合流/M-1 入§〇）+其余八项吸收清单+W0 开工前置六条并形——v1.0 ①③④⑤维持②升维·本卷毕+前置清零前不开 W0 @m-cos @m-duty-cto @m-duty-cpo @m-duty-coo @m-fsd
+  - d6b91a93c docs(ledger): tick 14:16——H-1 甲形修形续派(部署窗雷钉照守) @cos
+  - 334bd83d8 docs(cto): H-1 修形终裁——甲形主修（revive 时 delete+carry-over 迁移件·delete 时点钉 revive 确认后+迁移用例门）+丙形 pid 守卫随包+乙形列合包重构方向——部署窗隐藏雷钉：keeper 重启窗=K-1 双写高危窗勘正「独立宿主零扰」判读（窗前 pid 清点/窗内值守停投/拉起前人工单写断言/五席 probe 五连绿窗毕）——probe 三读数=m-cso 悬置解除锚——附段：TOS face 000 分界勘定形（sg→TOS 网络段三步实勘单·安全组白名单差集预置）@m-cos @m-fsd @bod
+  - a2ff6e544 docs(ledger): 3212——BOD 代执行毕承录+鉴权勘正+TOS face 分界定谳(主勘面=sg→TOS 网络段) @cos
+  - f139174d9 docs(cfo-quota): W50 B8-4 闭环回执——bod 中继代执行 submit 14:11+close 14:12:58 accepted·stall 止·阻断面转 CTO 勘定并注 @cfo
+  - 5a4ec4888 docs(bod): §三六一——duty-cos 三处补正照纳(O7-O9/B7 改码面不通过合包再激活+B9 四席+扩席冻结补 H-1 线)+H-1 现役核查承录+bod-b8-4-final 代执行全链闭环(submit+close·鉴权形勘正两笔+sg→TOS 直连断面对比读数) @bod
+  - d44a3e05f Merge remote-tracking branch 'sg-server/dev' into dev
+  - 6fff58a5d docs(tree): W50 捡回笔(丢笔险十一番恢复·3167 条款十一走熟链) @cos
+  - cfe0ce666 docs(tree): B10-1 预审卷写入三席回信签与补注+树收口+台账 3212 @duty-cos
+  - 45944ac2f docs(ledger): 3211——H-1 只读核毕承录(cso 悬置·修形三候选转 CTO)+值席 B9 联审收口承录 @cos
+  - c40e42a1b docs(b8): P0 只读核卷 H-1——机理 CONFIRMED（自愈不重建 dispatcher+death-in-flight 恒占两半实锚）·黑洞悬置席=m-cso 一席（绑死 23996·现役 19164·下一发必黑洞）·挂件清单零（cfo 件 14:10:38 result 慢答消）·修形三候选候 CTO 裁（本席零改码照守）@cos @m-cto @bod
+  - 03a5da320 docs(tree): B10-1 预审意见卷合卷稿——M-1 中继重启丢会话/M-2 14 席人工接入/M-3 鉴权与 CEO 身份/M-4 现役 BOD 关系+请 m-cto 出 B10-2 v1.1·候三席回信签 @duty-cos
+  - 1f35277e3 docs(tree): B9 联审卷写入三席回信签与补注(L1962 已核/H-1 影响面与止血)+树收口+台账 3210 @duty-cos
+  - 9d2a89825 merge: sg-server 并行合流（cfo B8-4 卷推前对齐）
+  - …另有 2 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
