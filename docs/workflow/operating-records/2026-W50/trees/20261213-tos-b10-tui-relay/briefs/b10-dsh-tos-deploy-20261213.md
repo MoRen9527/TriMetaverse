@@ -20,7 +20,8 @@
 
 1. **TOS 现役 dsh 形**：无全局 dsh（PATH/npm -g 皆无）——现役=/srv/fleet/dsh-sg/（12-04 sg 侧装·dsh22 wrapper+node_modules）——tcos-bod gateway.mjs L12 `DSH='/srv/fleet/dsh-sg/dsh22'`（每 turn execFile spawn 从盘读）。
 2. **现役版本**：`dsh-sg/dsh22 --version`=**0.2.2-rc.2**（同锁版版本）——版本面无差。
-3. **现役缺陷发现（本件新实锚·候修形裁）**：现役 dsh-sg 装形**缺 `@modelcontextprotocol/client`**（dsh-mcp-client 依赖）——spawn `--profile acp` 实锚 `startup failed: acp (required) failed to import: ERR_MODULE_NOT_FOUND …/@modelcontextprotocol/client/dist/index.mjs`——**gateway 同 spawn 路径推定同破**（8709 /v1/bod/stream turn 面·healthz `dshVersion: '0.2.2-rc.2'`=L131 硬编码标称非实测）——**修复形（补装/切锁版位）候 COS/CTO 裁·本件不自决**（零触现役红线照守）。
+3. **现役缺陷发现（本件新实锚·候修形裁）**：现役 dsh-sg 装形**缺 `@modelcontextprotocol/client`**（dsh-mcp-client 依赖）——spawn `--profile acp` 实锚 `startup failed: acp (required) failed to import: ERR_MODULE_NOT_FOUND …/@modelcontextprotocol/client/dist/index.mjs`——gateway 同 spawn 路径推定同破（8709 /v1/bod/stream turn 面·healthz `dshVersion: '0.2.2-rc.2'`=L131 硬编码标称非实测）——**修复形（补装/切锁版位）候 COS/CTO 裁·本件不自决**（零触现役红线照守）。
+   **【勘正注·切换窗实证翻案·实证窗=08:36:21Z—08:42:06Z（现查双锚夹窗）】**：gateway 实用形=`--profile headless`（dshArgs L58 钉·非 acp）——旧位 headless spawn 实测**通**（key-len=35·回复 OK·import 链未炸）——**8709 turn 面未破（推定翻案·如实勘正）**；破面收窄=**仅 acp profile 链**（acp required plugin=dsh-mcp-client import ERR）。journal 零错误实录与 headless 活互证。切换窗（CTO 裁 ac8c9c693 采 b 形）治理由头（残缺位=治理雷·锁版位单一真源+W2 holder acp 形候）独立于 turn 破面成立·窗照动·本注为翻案材料全录。详见 briefs/b10-dsh-switch-window-20261213.md。
 4. 决策：并行锁版位完整装形（健康面交付+现役零触）——不替换现役 dsh-sg（版本同哈希面但装形缺依赖——替换=现役行为变更面超本件边界）。
 
 ## §部署执行（J8 适配形）
