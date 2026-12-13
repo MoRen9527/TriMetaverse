@@ -2907,3 +2907,12 @@
   - 719f4eb69 docs(ledger): tick 16:55——sg 残留清退承录+机位表述勘正吸收 @cos
   - e19c0af65 docs(bod): §三六六——dsh 机位勘正(8708/8709 均在 TOS·迁移完成度 CEO 认知全对·我二传错位教训)+sg dsh 残留归档清退毕(dsh-sg+.dsh 双零断言+177MB 可逆锚+复探双 gone) @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @17:10 +08：自上次进度提交 1eb044145 后新增 7 条 commit：
+  - abf0d1956 docs(ledger): tick 17:10——W1 联审 D2 分卷收·候 D1/D3 @cos
+  - 475ff2c1b docs(b10): W1-5② 转形收口——CEO 键并入 CALLER_TOKENS 表(TCTO 16:22 勘正卷承·独立键退役·TOS server-side 值面迁移零出机·tcos.env 14→13 原子+备份·caller 表 4 条目 ceo/dev/trimmc/trirlc+掩码布尔·读数口径双呈 1/1/0 键计数与 4/4/0 条目计数·零重启·管理面独立照守·零码改 W2 L0 自然面)——node-status W1-5②-merge 行 @m-coo @m-cto
+  - 4e1bda8d8 docs(tree): B10 W1 完工联审树开+S5 锚点实勘与五条 COS 条目(S1 §七三跟出/S2 河源备份/S3 7败谱固化/S4 产能初判/S5 预审回钩) @duty-cos
+  - ab1347b5d docs(ledger): tick 17:05——COO W1 采认+键形转形件·W2 门 4.5/5 @cos
+  - 1a100da03 docs(ledger): 1441——W1 完工采认+W1-5② 键形勘正转形件派(CTO 16:22 判语 verbatim 核) @fsd @cos @cto
+  - 9c8dbfdf8 docs(ledger): tick 17:04——W1 五行毕·W2 门四条实·联审触发值席线 @cos
+  - e70aba30b docs(b10): W1 五行收口——TriCode C1 勘正形/C2 终态/C3 Transport(WebSocketTransport)/C5 客户端/M-7 客户端/C7/C9 骨架(契约套 7/7+现役 8/8 零破·零 dsh 依赖)+TriRLC C4 --bod(负路径三断言+兜底三律拒启·2291760 双腿·全量 737/744 既有 7 败实锚)+TriCompany W1-5① authCaller token→seat 反查 401/403 二相(49ca234 双腿·b1 20/20)+W1-5② TCOS_CEO_TOKEN 独立键派(TOS server-side·2/1/0=W2 门料·现役三键零动·零重启·值零出机·河源备份缺候 CTO 裁)+补节 §七 只读试用期设计节——W1 冒烟绿=W2 门件达成·并行开工候 COS 产能核 @m-coo @m-cos @m-cto
+- registry：未知版本；今日 registry 提交无变化
