@@ -3,3 +3,4 @@
 {"node":"D2","status":"done","by":"m-duty-coo","at":"2026-12-13T13:43:47+0800","note":"coo-b8-completion-review-20261213.md 落树·有条件通过"}
 {"node":"D1","status":"in_progress","by":"m-duty-cto","at":"2026-12-13T13:41:41+0800","note":"门禁两签齐(COS 1da0e82bf+COO 309d6be52)·D1 开审"}
 {"node":"D3","status":"done","by":"m-duty-cpo","at":"2026-12-13T13:46:14+0800","note":"cpo-b8-completion-review-20261213.md·有条件通过(m-local 五席常驻底座就位·本机直投链通)·不判用户路径切换完成·四判据 TOS 面零证(F1 TOS 生产路径经 m-cos fork 不经常驻链·TOS journal 只读实锚)·F2 双写 40min 与终判时点重叠·F3 反向腿断约 20min·F4 回退 agent_not_found·U1-U10/P2 全卷零引用"}
+{"node":"D1","status":"done","by":"m-duty-cto","at":"2026-12-13T13:47:42+0800","note":"cto-duty-b8-completion-review-20261213.md 落树（原名被 m-cto D5 976a18235 占用·改名）·有条件通过限 5/13·E-1 P0 单写破面+三席档完整性未核·E-2 TOS 段仍同步结果不回 TOS·E-4/E-8/E-9 扩席前置"}
