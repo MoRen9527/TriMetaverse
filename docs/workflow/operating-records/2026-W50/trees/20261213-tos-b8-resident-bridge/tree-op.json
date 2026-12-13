@@ -14,7 +14,11 @@
       "fork 家族根治目标：title 污染/resume 歧义/-n 零档三缺陷谱闭环"
     ],
     "scope": "第一裁决项=claude 常驻改形设计卷（设计先行·裁毕拆施工）",
-    "nonGoals": ["不自研 headless 内核", "不改 claude code 官方内核", "R 面 triRLC chat 零触"]
+    "nonGoals": [
+      "不自研 headless 内核",
+      "不改 claude code 官方内核",
+      "R 面 triRLC chat 零触"
+    ]
   },
   "authorization": {
     "cosAuthorization": "COS-AUTH-20261213-B801",
@@ -44,7 +48,8 @@
       "title": "架构裁决（deps B8-1）",
       "steps": [
         "两案对比裁（定形一案）+灰度窗裁+回滚姿态裁",
-        "裁毕施工拆分定向（B8-3 节点谱）"
+        "裁毕施工拆分定向（B8-3 节点谱）",
+        "随行线（CEO 11:54 联审节律令·BOD 11:5x 承录令）：B8-1 设计卷产出后提前送 m-duty-cos 联审（CPO/CTO/COO·设计阶段吸收意见·CEO 融合令义）——联审意见与架构裁双线融合进 B8-3 施工定向·不构成完工送审豁免（每批完工照走联审循环环节）"
       ],
       "deliverable": "树卷 cto-b8-2-architecture-ruling.md"
     },
@@ -52,14 +57,18 @@
       "id": "B8-3",
       "owner": "候裁（B8-2 毕定向）",
       "title": "施工段（候 B8-2 裁毕拆树派）",
-      "steps": ["照 B8-2 裁定向拆分——本树 op 候补增补节点（设计先行形·不预拆）"],
+      "steps": [
+        "照 B8-2 裁定向拆分——本树 op 候补增补节点（设计先行形·不预拆）"
+      ],
       "deliverable": "候补"
     },
     {
       "id": "B8-4",
       "owner": "BOD",
       "title": "主测窗与收口",
-      "steps": ["BOD 主测窗终验（灰度窗活体读数）→树收口+销账+呈报"],
+      "steps": [
+        "BOD 主测窗终验（灰度窗活体读数）→树收口+销账+呈报"
+      ],
       "deliverable": "台账销账笔"
     }
   ],
