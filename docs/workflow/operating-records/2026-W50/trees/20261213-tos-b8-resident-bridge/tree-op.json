@@ -1,0 +1,78 @@
+{
+  "treeId": "20261213-tos-b8-resident-bridge",
+  "week": "2026-W50",
+  "createdAt": "2026-12-13T03:50:00Z+08=11:50",
+  "author": "COS(m-cos)",
+  "taskCharter": {
+    "title": "B8 claude 桥常驻改形（fork→常驻·fork 家族根治）",
+    "orderSource": "BOD 续批放行（CEO 直令「尽快让 B8 等续批执行」·周评审毕即开·批次推进令 3112 在）+B8 撤令恢复原方案（3115·§三五三 CEO 大原则：M 面=利用吸收厂商优势经验·M 面席位继续 claude code 官方版本内核）",
+    "problemStatement": "现役 claude 桥 fork 形：每任务 fork 派生 claude 进程——fork 家族缺陷谱实锚（fork-title-pollution：fork 继承 customTitle 累积同名候选→重启去歧义走 -n 零档→桥 resume 全败·resume-by-title 跨项目目录同名歧义·活体册≠盘档册）——原方案=桥深化：fork 派生件改常驻 claude 进程（进程常驻·任务派入非派生）",
+    "constraints": [
+      "CEO 大原则（治理级）：M 面席位继续 claude code 官方版本内核·不自研替代内核（headless 移植形已撤 3115）",
+      "R 面自研形（trirlc chat headless）=R 面定位自用·不移植 M 面",
+      "现役 13 席值班链零中断（改形施工不扰在役桥·灰度形设计）",
+      "fork 家族根治目标：title 污染/resume 歧义/-n 零档三缺陷谱闭环"
+    ],
+    "scope": "第一裁决项=claude 常驻改形设计卷（设计先行·裁毕拆施工）",
+    "nonGoals": ["不自研 headless 内核", "不改 claude code 官方内核", "R 面 triRLC chat 零触"]
+  },
+  "authorization": {
+    "cosAuthorization": "COS-AUTH-20261213-B801",
+    "cosAuthorizedBy": "COS(m-cos)",
+    "authorizationBasis": "BOD 续批放行（CEO 直令）+批次推进令 3112+B8 原方案恢复 3115",
+    "cooCountersign": "候签（D-27 双证验·联署毕回填）"
+  },
+  "nodes": [
+    {
+      "id": "B8-1",
+      "owner": "m-fsd",
+      "title": "claude 常驻改形设计卷（设计先行）",
+      "steps": [
+        "现役 fork 链全谱勘验（TriMLC 桥线 seat-sessions.ts BN1 四件基+fork 派生路径+title 面全扫）",
+        "常驻改形设计：进程池形（常驻 claude 进程×N·任务派入/回收）vs 单常驻多路复用形——两案对比卷（生命周期/隔离面/资源面/title 面三缺陷根治度）",
+        "fork 家族三缺陷根治映射（title 污染/resume 歧义/-n 零档——各案如何消解）",
+        "灰度形设计（现役桥零中断·新旧并存切换窗）",
+        "风险清单+回滚姿态"
+      ],
+      "deliverable": "树卷 brief fsd-b8-1-design.md+CTO 架构裁请附卷"
+    },
+    {
+      "id": "B8-2",
+      "owner": "m-cto",
+      "title": "架构裁决（deps B8-1）",
+      "steps": [
+        "两案对比裁（定形一案）+灰度窗裁+回滚姿态裁",
+        "裁毕施工拆分定向（B8-3 节点谱）"
+      ],
+      "deliverable": "树卷 cto-b8-2-architecture-ruling.md"
+    },
+    {
+      "id": "B8-3",
+      "owner": "候裁（B8-2 毕定向）",
+      "title": "施工段（候 B8-2 裁毕拆树派）",
+      "steps": ["照 B8-2 裁定向拆分——本树 op 候补增补节点（设计先行形·不预拆）"],
+      "deliverable": "候补"
+    },
+    {
+      "id": "B8-4",
+      "owner": "BOD",
+      "title": "主测窗与收口",
+      "steps": ["BOD 主测窗终验（灰度窗活体读数）→树收口+销账+呈报"],
+      "deliverable": "台账销账笔"
+    }
+  ],
+  "gates": {
+    "gateShape": "设计卷评审门（CTO 架构裁）→施工门禁照族形（构建绿+快照回归+桥冒烟）→灰度窗活体读数（13 席值班链零中断断言+fork 缺陷谱根治验证）",
+    "hardRules": [
+      "现役 13 席值班链零中断（灰度施工不扰在役桥）",
+      "M 面继续 claude code 官方内核（不自研替代·CEO 大原则）",
+      "fork 家族三缺陷根治验证门（title 污染/resume 歧义/-n 零档——各设断言）",
+      "临时进程形=验收不通过形（keeper 教训族）"
+    ]
+  },
+  "riskNotes": [
+    "常驻进程资源面（N 进程内存/句柄）——设计卷必载容量账",
+    "claude code 版本升级窗与常驻进程兼容——设计卷必载升级姿态",
+    "FSD 在 TriMEM 件①——B8-1 候件①毕接力派（产能并行度 COS 裁量）"
+  ]
+}
