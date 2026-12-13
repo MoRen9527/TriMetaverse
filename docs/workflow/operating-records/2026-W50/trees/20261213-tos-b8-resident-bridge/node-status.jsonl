@@ -7,3 +7,4 @@
 {"ts":"2026-12-13T04:30:40Z+08=12:30:40","event":"dispatched","node":"B8-3","owner":"m-fsd","by":"COS(m-cos)·v1.1 开门条件达成","note":"首项四实证测试会话·不碰现役硬门禁·灰度首席候定向(D-10 无人值守低频席)"}
 {"ts":"2026-12-13T04:36:40Z+08=12:36:40","event":"done","node":"B8-3-first-four-proofs","owner":"m-fsd","commit":"014836aa3","brief":"fsd-b8-3-first-four-proofs.md","note":"四实证全 PASS·案 B 铺开绿灯·D-1 行为学必需实锚·v1.1 aborted 真值勘正(subtype error_during_execution)·测试零触现役(b8-probe-* 4 id)"}
 {"ts":"2026-12-13T04:36:50Z+08=12:36:50","event":"dispatched","node":"B8-3-gray-first","owner":"m-fsd","note":"灰度首席 m-rdt(COS 径裁·无人值守低频·D-10)·属主交接形甲+回滚演练记耗时"}
+{"ts":"2026-12-13T04:42:20Z+08=12:42:20","event":"done","node":"B8-3-gray-first","owner":"m-fsd","commit":"4b53b018a","note":"m-rdt 切常驻全绿·属主交接形甲同 id 恒持链·回滚全环 ~48s·零中断 12 席零触·灰度席 1/13·keeper schtasks pythonw D-29 形"}
