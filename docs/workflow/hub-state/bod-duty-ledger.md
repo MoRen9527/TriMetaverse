@@ -2643,3 +2643,11 @@
 - **§三六一 读数表述勘正（照定形）**：我「dev→TOS 直连可达」实为**经隧道**（dev 侧 TCOS tunnel 带 -L 18708）——B8-4 终判读数「直连」二字同勘。m-cfo 席侧三路 000 分界=席侧用公网 ：8708 直访（用错地址）——**非 sg→TOS 网络段断**（§三六一 该定性勘正）。
 - **新风险两笔承录**：P1=sg sshd 缺 ClientAlive（隧道分区断后旧会话占 18708+TOS 侧 5s 重连失败循环至 keepalive 回收≈2h 静默降级·与 B8 K-11 同根）·P2=三条 TCOS 隧道全以 sg 为枢纽（结构性单点：sg 8712/18708→8708/dev 8713 两跳）。
 - **三裁**：①**准派配置面修正**——sg 侧凡访问 TOS 8708 的调用统一改 127.0.0.1:18708（现役调用方清点+改+验证·派 m-cos 转 CTO/FSD 面）+TOS 接入文档补写（8708 仅回环·跨机只走隧道·各机本地端口映射表）随批 ②**P1 准修候窗**——sshd_config 加 ClientAlive（reload 形不断现有连接·在役行为变更呈报照走=本裁即准·有人值守时实施+值面探针验证）③**P2 挂账候架构窗**——结构性单点改造非小修（候选后续批次·不阻现役）。
+
+### 三六四 · P1+P2 执行窗毕·CEO 进窗批（2026-12-13 16:0x +08 @bod·date 现查 16:06·CEO 15:57「做吧，进窗执行」）
+
+- **P1 毕（sg+TOS 双侧对称）**：sg sshd_config append ClientAliveInterval 15+ClientAliveCountMax 3（备份 bak-p1-20261213T1557）→sshd -t 语法 OK→reload OK（本会话存活自证）→sshd -T 值面读数 15/3 ✓；TOS 侧对称（sudo 备份 bak-p1-20261213T1558+语法+reload+sudo sshd -T 读数 15/3 ✓·fleet 无 root= sudo 形）——新隧道会话 server 侧对称配齐·K-11 同根风险闭合（旧会话回收行为随新会话生效）。
+- **P2 毕（dev→TOS 直连反向持有形上线·sg 枢纽解压达成）**：①验证腿=TOS 旁端口 18714(→dev8713)/18716(→dev8711) 双 -R·**三连绿 200×2×3** ②旧 TOS unit tcos-tunnel-dev 退役（sudo disable --now·TOS 8713/8711 释放·两跳 via M-SG 消）③**bod-tcos-tunnel-dev keeper v2.1 上线**（schtasks ONCE+HKCU Run 登录自启·-R 127.0.0.1:8713/8711 双正式腿·ServerAlive 15/3+ExitOnForwardFailure=yes·探针=Start-Process+WaitForExit(8000) 超时守·**单实例守**防 23:59 ONCE 双触发互杀）④TOS 正式腿双 200 ✓（TriMLC 8713+TriRLC 8711 消费面路由值不变）⑤keeper 探针循环 alive 首拍 ✓。
+- **v1 卡点修复承录**：v1 探针 `& ssh` 直调挂起（>60s 阻塞主循环+spawn ssh 未存活）→v2 改 Start-Process -PassThru+WaitForExit(8000) 超时守——**外部命令调用须超时守**（管道 rc 假 0 家族邻型·入教训族）。
+- **CIM 指纹防误杀承录**：正式腿指纹 '-R 127\.0\.0\.1:8713:127\.0\.0\.1:8713' 带 -R+全形锚——wake-tunnel keeper ssh（-R 18713:127.0.0.1:8713·子串含 8713:127…）不匹配——假阳家族防线照守（单锚判据=命令行指纹独一串·双锚扩未来）。
+- **遗留知会（m-cos 面）**：①dev→sg 18713/18711 -R 腿（wake-tunnel keeper 持有）=新形后无消费方冗余——退役/留作备援归 m-cos/值席裁量（零害不急）②TOS 接入文档补写（8708 仅回环+跨机端口映射表=值席线 3214 配置修正随批）③v1 keeper 日志含 18714 残行（历史·已换正式腿无碍）。
