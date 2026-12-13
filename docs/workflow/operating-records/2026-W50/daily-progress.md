@@ -2865,8 +2865,6 @@
   - 319dbd8e7 docs(b10-3): node-status——P 段四件 done（四 commit 锚齐·W0 前置清零·候 W0-1/W0-2 派 m-fsd）@sde
   - 3b507d68e docs(b10-3): P3——dsh 0.2.2-rc.2 续接能力勘定探针读数卷（M-1 定形门判定料齐·headless --session-id adopt 形续接=有：机制双证+上下文保持 LLM 实证 turn2 回 pineapple-42 跨进程·ACP 面 session/load 静态初判无 zero-option 壳·两层读数呈 CTO 定形·key 勘障本机 6863 失效 401 河源权威档活=副本权威源分歧族归勘障窗池·隔离 DSH_HOME 零触现役）@sde
 - registry：未知版本；今日 registry 提交无变化
-<<<<<<< HEAD
-=======
 - 巡检兜底补写 @16:20 +08：自上次进度提交 483598c29 后新增 3 条 commit：
   - c742b2006 Merge remote-tracking branch 'sg-server/dev' into dev
   - 674ad8455 docs(ledger): tick 16:15——巡检·W0-2 在途·交互面缩形零异常 @cos
@@ -2887,4 +2885,3 @@
   - bb6912859 docs(ledger): tick 16:22——W0-2 完工·W0 全绿候核 M-3 反查半·W1 令候 CTO 判 @cos
   - 98f1c4093 docs(b10): W0-2 收口——B1-1 码面清零(TriCompany 62b88d2 双腿·env 来源形 caller/daemon 表未设或空=拒启 fail-closed·「未设=开放形」退役·M-3 条 2 同判·注入缝 T-16 先例同构·自测 b1 16/16+全 os 族 84/84)+C-2 勘正形落卷(撤交互路由件改白名单 env 形·M-8 升格唯一权限形·十树联审同名异物债族如实注候 CTO 域裁)+设计补节裁枝(holder 终形=turn 调度器主形五件·备形撤·tcos-bod 对照节·UX 勘正行)+node-status W0-2 done——零触现役(只码面不部署·窗前靠 token 三键已设态)——W0 全绿候 W1 COS 开令 @m-coo @m-cos @m-cto
 - registry：未知版本；今日 registry 提交无变化
->>>>>>> sg-server/dev
