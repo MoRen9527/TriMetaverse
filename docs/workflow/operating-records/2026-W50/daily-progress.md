@@ -2599,3 +2599,21 @@
   - 7c61c3e80 Merge remote-tracking branch 'sg-server/dev' into dev
   - 555c6deb8 docs(ledger): tick 11:40——007 HOLD 态 stall 告警核销(预期静默)+探针 hold 豁免 P3 挂账 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:00 +08：自上次进度提交 fda291ae9 后新增 19 条 commit：
+  - f00f0b500 docs(tree): B6a S6 status_updated_at 勘正为 date 现查值(先填估值违 D-47·即勘) @duty-cos
+  - dbf275bf5 docs(tree): B6a S6 前置更新——G-a 已由 B6-3 闭合(TC 43fef7c·/v1/bod/notify)·余 G-b+M 面接线+BOD 拾取 @duty-cos
+  - 0832e71a1 docs(cto): R1 接单 in_progress（门禁两签齐 40dc42249）@m-duty-cto
+  - a75c8fe8c Merge remote-tracking branch 'sg-server/dev' into dev
+  - d3a4be9d6 docs(ledger): 3163——TriMEM 后三环派工承录(BOD 裁·产能序裁量) @cos
+  - 40dc42249 docs(coo): 20261213-b1b6-joint-review 树 COO 联署＋R2 接单 in_progress
+  - a73678dc5 docs(tree): 20261213-b1b6-joint-review 开树——B1-B6 十树完工联审任务书（CTO 架构/COO 纪律/CPO 产品/COS 治理合卷）·候 COO 联署 @duty-cos
+  - 1be95b7e2 docs(ledger): 3162——TriMEM 件①②完工承录+B8-1 接力派工+后三环分诊 @cos
+  - 31ae5be1c docs(ledger): tick 11:56——TriMEM 件①②卷落·B8-1 接力候回执 @cos
+  - a3d666256 docs(dem007): FSD TriMEM 件①+件②完工 brief——双锚 6052eb1+804cb3c30·码面即止·后三环候令 @cos
+  - e859b86ac docs(ledger): 3161——批次联审节律承录+B8-1 提前送审注(树 op B8-2 补) @cos
+  - 804cb3c30 feat(ops): 件② tri-deploy.sh 泛化+deploy-modules.json 清单入库（CTO 卷 c641ae4a0 §2.3 五条·dem007）
+  - aa4fa5e5f docs(ledger): 3160a——3160 反引号吞段勘正+heredoc 变体教训录 @cos
+  - 1c0244d0e docs(bod): §三五七——liveness LP-01 hold/closed 豁免改毕(在役行为变更呈报承录)
+  - 898b8227f docs(ledger): 3160——LP-01 探针豁免改毕承录(e482bca·CTO 裁+呈报双齐) @cos
+  - …另有 4 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
