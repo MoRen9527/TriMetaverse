@@ -2628,3 +2628,11 @@
 - **bod-b8-4-final-1797140210 代执行全链闭环（d92bb52e 先例形·m-cos 中继请托承）**：席侧 TOS face 三路 000（/、/healthz、/tasks 各 8s 超时=连接层）提交阻断→BOD 代执行——**submit 14:11**（daemon 路形 x-daemon-id: trirlc 对表 TCOS_DAEMON_TOKENS·sha8 e8e7d5cf 命中·lifecycle delivered_native→verifying·evidence 2 条+summary=m-cfo H-1 核查自检精炼）→**close 14:12:58**（board 形·verifier=bod·verdict accepted）——任务终态 closed·stall nudge 空转止。
 - **鉴权形勘正两笔（实锚）**：①submit/heartbeat=daemon 路形（x-daemon-id/x-daemon-token 对表 TCOS_DAEMON_TOKENS·禁回落）——m-cos 请托信「board 成员头」描述与 server.ts 实形不符（承 403 前勘）；②board 形头=**x-board-member-id/x-board-member-token**（非 x-tos-caller——本席首试 403 board_member_unauthorized 实锚后改对）——B3 对表形与 v1 认知差笔，self_verify_forbidden 拒自验（closeTask 内建）顺手实证。
 - **sg→TOS 直连断面对比读数（CTO 勘定形材料）**：TOS 机内 localhost:8708 三端点全程可达（GET/submit/close 全通）+dev→TOS 直连可达（B8-4 终判先证）——**分界=sg 席侧→TOS 8708 网络段**（三路 000 8s 超时=连接层非服务层·防火墙/路由/出网策略为主勘面·TOS 服务与鉴权排除）——已转 CTO 勘定形（与 H-1/跨机腿族交叉面）。
+
+### 三六二 · H-1 修形完工·黑洞消实锚·扩席门禁推进（2026-12-13 14:5x +08 @bod·date 现查 14:56）
+
+- **H-1 甲形主修毕**（FSD 施工卷 699c75e79 14:54·码锚 TriMLC 27ee48e·CTO 甲形终裁 334bd83d8 照裁）：revive 确认后 delete+carry-over 迁移件 current 标 interrupted 同 msg_id 重入队+journal migrate 逐条+丙形 pid 守卫双层+迁移用例门三案 13/13 绿（G-1 照守）·回归两仓非增（TriMLC 既有六族 7→6 收敛·TriRLC QA stub 零涉）·语义修两笔如实录（interrupted 零 map.set+drain clearTimeout 240s 挂修）。
+- **cso 悬置解除锚三读数全绿·黑洞消实锚**：202 accepted ✓+journal sent 06:53:01Z ✓+新进程 stdin 流面 WAVE2-OK 06:53:15Z（session_id=2f4106f4=新 proc 28476 域对表）✓——m-cso 值班席悬置解除·probe 绿前零投递禁令解。m-cmo「WAVE2-OK」信=窗内 probe 读数之一并读。
+- **部署窗雷钉四步照守毕**：pid 清点→窗内停投→杀净断言（keeper 杀带 claude 子随动·四席谱 0=PASS）→同 sid resume 四席（cso 28476/cmo 19552/cho 16740/cfo 27652·每席 1 pid 单写断言 PASS·m-rdt 零触对照）→probe 五连绿窗毕。**扩席门禁进度**：①主修毕 ✓（H-1 线）·现役核查双席全绿（m-cfo 14:09+cso 14:54）——余②healthz 单写断言入码/③回滚 SOP D-9 实演/④permission-mode 钉读/⑤码面补核/⑥节奏项候窗。
+- **COS 收口补勘两笔承录**：TriMLC sg 顶欠推已补（bare 顶对齐）·TriRLC seat-sessions.ts +15 行（spawn/proto 日志面·14:06 mtime）归属候 FSD 回——我面视角并录：推 bare 时（14:08）判在途施工绕开（detached worktree 合流 ebe27d9 未触主检出该文件）——与 m-cos 勘问同判。
+- **两裁流转 m-cos**：①face 000 三步实勘准派（sg→TOS 网络段+安全组白名单差集预置·执行面 m-cos 裁量·读数转 CTO 勘定形）②B10-3 施工段推进确认（联审融合毕·H-1 依赖解·W0 串行照 CTO 裁④·W0 开工前置=v1.1 清单清零）。
