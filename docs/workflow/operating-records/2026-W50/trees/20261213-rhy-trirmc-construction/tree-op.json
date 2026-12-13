@@ -108,7 +108,8 @@
       "owner": "m-fsd",
       "desc": "⑤：M-6 防线九字段形照搬（TriRMC healthz 补 seats 数组·B8 门禁② 形）",
       "status": "done",
-      "deliverable": "码面+白盒+卷锚（树卷线）"
+      "deliverable": "码面+白盒+卷锚（树卷线）",
+      "closeNote": "生效毕（BOD 尾窗令 03:05-03:35·restart pid 1208790 03:06:28 active·seats_degraded=False 显形=落位≠生效分界翻转实测毕·cron degraded 残候 12-20 第 15 试自然清·native registry 200 活——卷=tree2-n3-effective-fsd-20261214.md 候网窗推）"
     },
     {
       "id": "N4",
@@ -137,6 +138,6 @@
   ],
   "closeout": {
     "status": "exec-complete-pending-bod-acceptance",
-    "notes": "执行段全毕（2026-12-14 02:5x T5 归并注毕=t5-merge-note-cos-20261214.md·owner m-cos·启动条件两条件毕承 tick 02:53 裁量）·T4 STE PASS（3f919d500 三线复验全绿）·全节点 done（T1①③/T2/T3/N1-N6/T4/T5）·生效 faces 候窗载明五条（N3 restart 窗令 COO 编排/M-6 中继真跑候 CEO 验收段/N6 12-20 第 15 试/T1② G1 候 BOD 派/N4 施工候 COS 裁）·树协议阶段 6 验收销账=BOD（本卷+RHY001 归并承并案核）·FADE-001/IPD/FADE-008 验收面=后段验收树候令"
+    "notes": "执行段全毕（T5 归并注毕=t5-merge-note-cos-20261214.md·owner m-cos）·T4 STE PASS（3f919d500）·全节点 done·生效 faces 现势：N3 生效毕（BOD 尾窗令 03:05-03:35·restart pid 1208790·seats_degraded=False 分界翻转实测+TRIMODEL_HOST 127.0.0.1 回退毕 pid 1209128 三断言全绿 loopback-only 前提修复·卷=tree2-n3-effective-fsd-20261214.md 候网窗推）——余候窗面=M-6 中继真跑（候 CEO 验收段）/N6 12-20 第 15 试/T1② G1 候 BOD 派/N4 施工候 COS 裁·escalated 真读数随卷载转 COO/CTO 细勘线（非本树判据）·树协议阶段 6 验收销账=BOD（RHY001 并案核）·FADE-001/IPD/FADE-008 验收面=后段验收树候令"
   }
 }
