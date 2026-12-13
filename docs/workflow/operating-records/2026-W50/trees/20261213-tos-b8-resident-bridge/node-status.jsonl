@@ -10,3 +10,4 @@
 {"ts":"2026-12-13T04:42:20Z+08=12:42:20","event":"done","node":"B8-3-gray-first","owner":"m-fsd","commit":"4b53b018a","note":"m-rdt 切常驻全绿·属主交接形甲同 id 恒持链·回滚全环 ~48s·零中断 12 席零触·灰度席 1/13·keeper schtasks pythonw D-29 形"}
 {"ts":"2026-12-13T04:42:50Z+08=12:42:50","event":"dispatched","node":"B8-3-impl","owner":"m-fsd","note":"实现段三件(D-7 竞态+九项门禁+管理器固化)·BOD 裁③扩席前置"}
 {"ts":"2026-12-13T04:57:50Z+08=12:57:50","event":"done","node":"B8-3-impl","owner":"m-fsd","commit":"386f611bb+TriMLC 9f170d8","note":"三件全毕：D-7 竞态 5/5+九项门禁对照表+管理器 402 行(活体自愈环 11.2s kill→revive 同 id 实锚·四项手工形转正)·勘障两笔(claude.exe native 正形+esbuild 补装)·零触 m-rdt 7288"}
+{"ts":"2026-12-13T04:58:40Z+08=12:58:40","event":"dispatched","node":"B8-3-wiring","owner":"m-fsd","note":"M-2/3/4/5 桥投递接线·BOD 三裁①前置(先接线后扩席·断链风险防)·四席照准候此毕"}
