@@ -41,8 +41,10 @@
     "R2",
     "R3"
    ],
-   "status": "in_progress",
-   "verify": "cos-b1b6-joint-opinion-20261213.md 三席联署＋BOD 回执 delivered"
+   "status": "done",
+   "verify": "cos-b1b6-joint-opinion-20261213.md 三席联署＋BOD 回执 delivered",
+   "status_evidence": "cos-b1b6-joint-opinion-20261213.md 四席联署齐（CTO 780c556bb／COO dfc70dfe9／CPO a30586403／合注 45228c08e）",
+   "status_updated_at": "2026-12-13T12:16:27+0800"
   }
  ],
  "authorization": {
@@ -54,5 +56,7 @@
   "expires_at": "2026-12-16T12:00:00+0800",
   "coo_signed_at": "2026-12-13T11:57:50+0800"
  },
- "status": "open"
+ "status": "closed",
+ "closed_at": "2026-12-13T12:16:27+0800",
+ "closeout_evidence": "联审意见卷四席联署齐（45228c08e）：十树合判 通过1/有条件7/不通过1/不予判定1·共性 C-1..C-12·B6b 修补批＋B7 两件前移（第二施工席未到位则串行）·B8 起门禁十项·挂账 19 件；呈 BOD 回执见台账"
 }
