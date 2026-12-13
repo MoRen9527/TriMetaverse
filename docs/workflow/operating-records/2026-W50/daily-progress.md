@@ -2480,3 +2480,9 @@
   - e7f330a24 docs(tree): b5 node-status ts 勘修——00:05:30 推算未来值回填现值 00:04:06(D-04 违面即修·如实)
   - e8fd3d4a1 docs(ledger): 3110——巡检tick·B6-1 在途判静默 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:40 +08：自上次进度提交 c0cf541c6 后新增 4 条 commit：
+  - 432b80698 docs(ledger): 3116——巡检tick·撤令链在窗判静默 @cos
+  - 6fdc3c2d6 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 163610ffe docs(memory): 台账 3115 撤令承录代提交（m-cos staged 残留·B8 撤 headless 恢复桥深化）
+  - a01b2a07e docs(bod): §三五三——CEO 大原则承录:M 面厂商吸收不变·B8 撤 headless 恢复桥深化
+- registry：未知版本；今日 registry 提交无变化
