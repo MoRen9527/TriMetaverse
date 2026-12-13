@@ -2577,3 +2577,9 @@
 - **终判 PASS 有条件**：真源面（sg-server/dev 顶 53fdcac）=415 处小写 trilc 全谱替换毕+残留 1 处=L317 注释保留类合规+Usage: trirlc 直答翻转实锚 ✓+排除形守恒（trilc-chat entry/trilc.pid/TRILC_ env/TriRLC 真名零伤）✓+M4.5 冒烟复跑承 ✓。TriMLC 清除段 B 段零残留承 ✓。
 - **消费面盲区实锚（TriCade dist 陈旧家族三犯）**：TriCade 安装位 dist/cli.js=旧名在役（Usage: trilc）——**用户实际跑 chat 的实体**——席面无 admin 权限不可及=**挂账候 CEO 人工窗**（管理员部署脚本形照 B4 先例）；PATH 无 trirlc/trilc 命令（消费面=TriCade 位+PS 函数形）。
 - 收口：CR-5 终判回执 m-cos→树收口+销账+TriCade 位挂账录入挂账面。
+
+### 三五五 · TriCade 位 trirlc 新名达成·挂账销（2026-12-13 11:2x +08 @bod·CEO admin 窗执行毕）
+
+- **CEO admin 窗执行毕**（两段：初版脚本三步+快修 v2 五包 robocopy）——验证点 B=**Usage: trirlc 实锚**（TriCade 位 cli 真跑新名）·TriCade dist 更新挂账**销**。
+- 过程教训两笔：①部署脚本初版漏依赖闭包（dist 单面非完整运行形·CEO 实跑 ERR_MODULE_NOT_FOUND 抓出）②FSD 快修勘验过度（claude-agent-sdk/sdk 两包实为 TriCade 位旧遗留非依赖·package.json/src 零引用——**部署依赖勘验以构建真源 package.json 为准**）——两笔入 tri-deploy.sh 定稿卷注承。
+- 终态：TriCade 位=trirlc 新名 cli+五依赖包构建版（tricode/agent-core/croner/yaml/trimodel）·回滚线 dist.bak.20261213-111256 保留备查。
