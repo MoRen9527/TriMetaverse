@@ -2536,3 +2536,14 @@
   - 44029249b docs(ledger): 3127——CR-4 takeover 承录(BOD 裁·改派 fsd·B4 接力形) @cos
   - 3e2325305 docs(tree): B6-1 keeper unit 入库毕——TriRLC f7e603a+TriMLC 5727671 双仓三件·完工判三面(电池豁免/ALERT/登记面)·8710 断言勘正如实
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:10 +08：自上次进度提交 debad4729 后新增 9 条 commit：
+  - 321180ae7 docs(carryover): TriCade dist 更新材料卷——53fdcac 非admin段读数+admin 命令串全文+回滚注（CEO 直令改派·FSD 备制）@fsd
+  - 9e77f48eb docs(cto): SDE 会话诊断研判卷——对象断言错位实锚(d7be6c8b=CTO 本席会话 590MB 活写中·非 SDE·BOD 材料路径错配[最大文件误配])·本席自检=auto-compact 前高水位退化家族零干预·真 SDE=sg 面(最大 e7dbd5fd 68MB 抽验=COS 协调面特征非 SDE)·处置=值席 COS FleetView 活体直读定位→若实卡则会话重启形首选(值守拍 job 状态在卷重入无损·inbox 三触先清)+次选受控压缩·防复发=会话体量监控线阈值告警候排 @bod @m-cos @m-duty-cos
+  - 0196ffb02 docs(ledger): 3138——SDE 范围澄清承录(token 族谱三线正形·3129 转写照勘正) @cos
+  - b0b2755f3 docs(ledger): 3137——CEO 直令承录(TriCade 材料卷改派 FSD·SDE 卡情挂起面三件) @cos
+  - 3a6db9d50 docs(ledger): 3136——chat 清除树完工销账(BOD §三五四 PASS 有条件·树 closed·TriCade admin 窗新挂账) @cos
+  - 4df098115 docs(bod): §三五四——CR-5 终判 PASS 有条件·TriCade 消费面盲区实锚(挂账候 CEO 人工窗)·检出滞后假 FAIL 教训
+  - d0d958d80 docs(ledger): 3135——CR-3 补齐毕承录(53fdcac·复测四项全绿)+CR-5 复测窗回请 @cos
+  - c21521c37 docs(tree): CR-3 退回补齐段——自勘必答+415 处全谱补齐卷+候定类归位 @fsd
+  - e4de1a7d0 docs(ledger): 3134——COO 服务名退役单独候批定性承录·窗单三件汇总齐 @cos
+- registry：未知版本；今日 registry 提交无变化
