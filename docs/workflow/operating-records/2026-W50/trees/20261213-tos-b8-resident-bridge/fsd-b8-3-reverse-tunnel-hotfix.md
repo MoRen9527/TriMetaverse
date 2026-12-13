@@ -34,3 +34,11 @@
 - keeper 假阳正则=闸脚本/keeper 改动面（在役消费面）——**CTO 裁+显式呈报形**（gate-script-change 教训·本卷承录呈报）。
 
 —— 小全（FSD·m-fsd）·落卷时点=2026-12-13T13:35:49+0800（date 现查原值）
+
+## ④ · 巡检补项·四席双 ref 勘定与单写断言（M-1 红线面·随卷 13:37）
+
+- **双 ref 真面**：m-cmo/m-cho/m-cfo 各两 ref（ListAgents CC 册面）——活体勘=**同 sid 双进程双写者实锚**（交互形进程〔daemon 16272 时段拉·cmd 无 -p〕+keeper headless 形〔-p〕同 sid 并写 40 分钟）——**M-1 红线破面实锤**。
+- 机理：8713 重启窗 16272 时段 daemon 席自动拉起拉交互形（四席会话死态零行→拉）+keeper headless 形并活——后续 daemon 重启（10116）活检跳过未再拉（=跳过面实锚）。
+- **清理**：孤儿交互形三件 kill（23332/22232/7252·零触 keeper headless 持有席）——**单写进程断言 5/5 PASS**（m-rdt/cso/cmo/cho/cfo 各 1 进程·M-1 恢复）。
+- **cso 单 ref 差异源勘定**：第二演杀净+daemon 10116 活检跳过=交互形未复活（与三席差异=时序窗）。
+- **防线补项②（入清单）**：daemon 席自动拉起面加 roster mode=resident 跳过（现值=活检跳过窗面低险·码面候批——防线三：keeper 单拉 roster 驱动+幂等守已实装 ✓·防线四：本断言面随巡检清单）。
