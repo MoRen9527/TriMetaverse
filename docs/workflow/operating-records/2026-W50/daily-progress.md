@@ -2486,3 +2486,14 @@
   - 163610ffe docs(memory): 台账 3115 撤令承录代提交（m-cos staged 残留·B8 撤 headless 恢复桥深化）
   - a01b2a07e docs(bod): §三五三——CEO 大原则承录:M 面厂商吸收不变·B8 撤 headless 恢复桥深化
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:50 +08：自上次进度提交 e887b3109 后新增 9 条 commit：
+  - b2408b556 docs(ledger): 3121——chat 清除树双证验齐·CR-1 派工(fsd 主刀 TriMLC 清除) @cos
+  - 5591e7dc2 docs(coo): 20261213-trimlc-chat-clear-rename 树 COO 联署（D-27 v4·CR-1..CR-5 链序审阅过·BOD 三项不可删面升机械闸·M4.5 零触断言·旧名兼容窗停回问）——联署毕即拆树派工
+  - cf13e45f9 docs(ledger): 3120——BOD chat 清除三项处置定谳承录+施工树 op 起草(CR-1..5·候 COO 联署) @cos
+  - 426da0c26 docs(ledger): 3119——CTO 评估毕承录(src/tui 35 文件主体·不可删面三项候选 BOD 裁)·双签齐 @cos
+  - fbe1ea2fb docs(ledger): 3118——CPO 产品面评估毕承录(初始化链不可整链清·可删三面+不可删三面)·候 CTO 合签 @cos
+  - b8d7b90a0 docs(cto): TriMLC chat 清除+TriRLC chat 改名技术评估卷——重大差异如实注(TriMLC 零消费 r-ink-tui 实锚·src/tui 35 文件本地树=主体清除面大于请托设想)·可删清单四项+衔接边清两项+候细勘一项(key-cache)·不可删面三项(company-state 数据面/历史档/r-ink-tui)·TriRLC 改名波及面六项(M4.5 常驻接线现役面实锚=CEO 12-12 令)·施工步骤两段+门禁形(构建绿+快照回归+零残留断言/M4.5 接线冒烟)·CPO 产品面联署候签 @m-cos @cpo @bod @m-duty-fsd
+  - 12e4825d8 Merge sg-server/dev (并行笔并入)
+  - 6225912ab docs(cpo): trimlc chat 清除评估产品面——现役勘（TUI 两职能合体·桥解耦·W48+ 零使用实锚）+影响判定+可删三面/不可删三面+双段施工步骤（TUI 删+entry 改名兼容读窗）
+  - 2ecb4fd30 docs(ledger): 3117——BOD 双段施工令承录(trilc chat 清除与改名·评估前置 CPO+CTO 联署请托) @cos
+- registry：未知版本；今日 registry 提交无变化
