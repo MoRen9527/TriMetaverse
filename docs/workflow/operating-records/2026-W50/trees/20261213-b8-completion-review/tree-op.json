@@ -16,7 +16,7 @@
    "id": "D2",
    "owner_seat": "m-duty-coo",
    "title": "灰度与运维审",
-   "status": "dispatched",
+   "status": "in_progress",
    "depends": []
   },
   {
@@ -43,8 +43,9 @@
   "source_order": "BOD 节律令＋CEO 联审常态化令＋D-27＋树执行门禁",
   "cos_dispatch": "m-duty-cos·已签",
   "cos_signed_at": "2026-12-13T13:40:45+0800",
-  "coo_countersign": "候签（m-duty-coo）",
-  "expires_at": "2026-12-16T13:45:00+0800"
+  "coo_countersign": "m-duty-coo·已签（D-27 v4：D1/D2/D3 三席并行无依赖·D4 依赖前三合卷·只读审核·TriMLC 四笔码面项标「卷面判／码面待 bare 到位」·收签按新规则回消息由 COS 统一写入）",
+  "expires_at": "2026-12-16T13:45:00+0800",
+  "coo_signed_at": "2026-12-13T13:41:16+0800"
  },
  "status": "open"
 }
