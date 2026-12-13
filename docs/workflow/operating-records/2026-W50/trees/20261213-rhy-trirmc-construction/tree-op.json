@@ -1,0 +1,75 @@
+{
+  "treeId": "20261213-rhy-trirmc-construction",
+  "title": "河源 TriRMC 施工批（三步③·§三七〇 九项三类）",
+  "createdAt": "2026-12-13T23:36+08",
+  "orderedBy": "BOD 23:35 恢复令+双开树令（CEO「恢复施工，按三步走开树」·三步③）",
+  "cosAuth": {
+    "authId": "COS-AUTH-20261213-RHY002",
+    "authorizedBy": "m-cos",
+    "authorizedAt": "2026-12-13T23:36+08",
+    "coSignSeat": "m-coo",
+    "coSignAt": null,
+    "status": "draft-pending-cosign"
+  },
+  "context": {
+    "supersedeNote": "RHY001（20261213-rhy-construction-domain·挂起态）归并候裁——重叠面（派工链/席组/纪律）并入本树对表·候 COO 联署时裁归并形",
+    "constructionSide": "TriMLC 面（m-fsd 线）",
+    "productionTarget": "河源 TriRMC 8710",
+    "accessForm": "经 sg 跳板或 TOS 中继·R-HY IP 限=高频连用 -J sg"
+  },
+  "hardRules": [
+    "施工零触生产现役段（本机 8713/8711/sg 8712 全零触·M-6 keeper revive 面零扰）",
+    "河源 daemon 重启段照雷钉四步形（pid 清点→停投→杀净断言→同 sid resume→probe）+回退锚",
+    "施工零进生产 roster（本机/sg roster 零涉）",
+    "两机操作值零出机（D-46 照）",
+    "R-HY IP 限=高频连用 ssh -J sg",
+    "河源 git 操作=sudo -u fleet（root 残留雷防）",
+    "GLM 不切注载（河源 DS 形·CEO 裁承）"
+  ],
+  "nodes": [
+    {
+      "id": "T1",
+      "title": "防线类三件",
+      "owner": "m-fsd",
+      "desc": "seats 数组移植（B8 门禁② healthz 九字段形→TriRMC 面）+cron degraded 勘修+常驻化/keeper 移植（M-6 keeper revive 形照·雷钉四步纪律随载）",
+      "status": "pending",
+      "deliverable": "三件码面+白盒+卷锚（树卷线）"
+    },
+    {
+      "id": "T2",
+      "title": "形态类一件",
+      "owner": "m-fsd",
+      "desc": "native-first 直达细调（河源 TriRMC 形态面）",
+      "status": "pending",
+      "deliverable": "细调卷+实锚"
+    },
+    {
+      "id": "T3",
+      "title": "安全类一件",
+      "owner": "m-fsd",
+      "desc": "8710 裸监听加固（bind 面收敛/鉴权面·照 M-6 bin fail-closed 形族）",
+      "status": "pending",
+      "deliverable": "加固卷+活体验证"
+    },
+    {
+      "id": "T4",
+      "title": "STE 独立验+门禁",
+      "owner": "m-ste",
+      "desc": "T1-T3 码面独立验（零转抄·7 败谱对表防误判照 W2-0 形）",
+      "status": "pending",
+      "deliverable": "验证卷+门禁读数"
+    },
+    {
+      "id": "T5",
+      "title": "验收段归并注",
+      "owner": "m-cos",
+      "desc": "FADE-001/IPD/FADE-008 验收面=本树毕后验收树（三步走后段候令·本节点=归并注记挂账）",
+      "status": "pending",
+      "deliverable": "归并注记卷"
+    }
+  ],
+  "closeout": {
+    "status": "open",
+    "notes": "两树并行（树一=B10 续段收尾验收·不同对象不同面）·COO 排工+联署照形·毕报照节律"
+  }
+}
