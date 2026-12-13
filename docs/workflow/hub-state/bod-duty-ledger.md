@@ -2681,3 +2681,10 @@
 - **CTO 裁 A 长级达成注**：「河源档扩 CEO 位 server-side 补录」=灾备档含 tokens env 达成（原河源零 CEO 位→灾备覆盖面含 CEO 位·server-side=两机直传不经人）——**短级单点定性解除条件达成**（灾备冗余到位·同机 bak 仍现役·河源=长级灾备位）。位面差（值席「主备份=sg」vs CTO「TOS 同机 bak」）注卷留值席随窗勘——周期自动化备份（timer 形）候窗另派不扩本窗范围。
 - **跳板误判勘正（CEO 指示触发复验·19:53）**：「R-HY 限 IP 需走 sg 跳板」=**错套记忆**（dev 机高频连触限 IP 场景≠TOS 新链路·拓扑断言禁推定再犯）——直连复验（fleet 档补正后）=**TOS→R-HY DIRECT-OK**（当时 Permission denied 根因=key root/fleet 错位非 IP 限——本地防火墙空+连接层本通）——**备份通道定形=直连**（跳板形作废撤·CEO「不用老走 sg 中介」达成）——白名单零需改。
 - **周期自动备份在役（CEO 19:55「周期自动备份也做了吧」进窗·systemd timer 形照 TOS 现役风格）**：tcos-backup.sh（tar board 档→scp 直连 tcos-backup-key→R-HY→清临时→keep 7 轮换+日志 backup.log）→base64 传装（heredoc stdin 透传失败改道·sudo 重定向坑一犯自纠 `>` 由本地 shell 执行改 tee 形）→**tcos-backup.service+timer**（OnCalendar 04:00 daily·Persistent=true·fleet User）→**enabled+next run 明 04:00 CST** ✓·脚本手跑实证（R-HY 侧 1950+1955 双档）——灾备闭环=同机 bak（短级）+R-HY 直连日备（长级）双面到位。
+
+### 三六九 · M-6 合包激活窗闭合·32min 全环·三裁（2026-12-13 22:01 +08 @bod·窗令 21:27→闭合 21:59）
+
+- **窗闭合九项全谱收卷（COO 转呈·窗卷 2c5590dc9+4b980bf18）**：①死锁勘障救回优雅停（.cmd=boot 源实锚·三折③定谳）→port FREE→冷起 pid 27644→probe 五连+bin 68dfc996 落位+enabled+fail-closed 拒启活体证 ②四 C 席终态=fork 窗各 1 单写全绿（roster 全 fork·B8-3 波次一致零新增风险）③**窗动机主验达成=keeper revive 15s 自愈复活**（13:42 停→42:29 spawn·6.5h 停疑定谳复活=B9-2 生效实锚）④token 清点三折③+A 值写+双位+sg 零持有·值面零出机全程 ⑤⑥⑦三注载形+耗时回填+K4-8 ⑦✅ ⑤面变发现 ⑧发现面三件（keeper 判主 .ts bug=O 系返修候/launch-seat 跨面窗谱零擅触/双门同键 8711 小窗候）。
+- **发现面附呈**：TN1 隧道面变（sg 18713 双 200→000）=**wake-tunnel keeper 冗余腿停**（P2 改形后 18713/18711 零消费方·非故障=冗余腿自然退役态·M-6 零涉如实录）——今晚双 keeper 停疑形并档。
+- **三裁（应 COO 候裁三件）**：①**销窗令准**（M-6 闭合·全谱收卷）②值面族转 CTO 面（中继真跑下一面料=BOD_RELAY_PORT/CALLER_TOKENS/HOLDER_SID/DSH22_BIN·keeper 判主 bug 返修候随 CTO 排）③**今夜轻窗批准**（8711 小窗照 CTO 节律+TN1 处置=**勘形确认后退役优先于修复**——零消费链路不投修复产能·wake-tunnel keeper 退役时点窗内裁量）。
+- **常驻化挂账注**：四席 fork 终态+healthz seats=0=roster 全 fork 正常读数定谳（非激活失败）——**B8 常驻化暂退候重推**（keeper 稳定窗后按六条门禁余项重推·挂账不阻现役）。
