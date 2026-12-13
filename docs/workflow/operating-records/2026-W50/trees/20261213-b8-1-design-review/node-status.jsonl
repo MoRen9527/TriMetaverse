@@ -2,3 +2,4 @@
 {"node":"D2","status":"in_progress","by":"m-duty-coo","at":"2026-12-13T12:21:02+0800","note":"COO 联署毕·D2 开审"}
 {"node": "D1", "status": "in_progress", "by": "m-duty-cto", "at": "2026-12-13T12:21:40+0800", "note": "门禁两签齐（0e907e982/e511b6335）开审"}
 {"node":"D2","status":"done","by":"m-duty-coo","at":"2026-12-13T12:23:09+0800","note":"coo-b8-1-design-review-20261213.md 落树·修订后再进 B8-2（D2-1 单写者前提必定）"}
+{"node": "D3", "status": "done", "by": "m-duty-cpo", "at": "2026-12-13T12:24:00+0800", "note": "cpo-b8-1-design-review-20261213.md 落树·总体=方向对修订后再进 B8-3·P1 四件（单会话单写者/delivery_form 不可见/超时梯倒挂 600>300/席忙报错）+P2 四件+U1-U10 回归读数+§六 七项倾向"}
