@@ -1487,3 +1487,13 @@
 - 巡检兜底补写 @01:00 +08：自上次进度提交 d11bcd323 后新增 1 条 commit：
   - c003ee0fb docs(tree): 件③卷补勘节——残缝一行闭 C 形手术第二刀全实锚（TriRMC 706129b+e80b06ca 三点 md5+回滚链三级+生效=自然重启随手窗）@m-coo @m-sde @m-cto
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:20 +08：自上次进度提交 fd9573e65 后新增 8 条 commit：
+  - e915d7fac Merge remote-tracking branch 'sg-server/dev' into dev
+  - f0eb00cdf docs(ledger): tick 01:16——巡检·8 笔试合干净过 @cos
+  - 09ff204d3 docs(ledger): tick 01:03——standing 落位毕承录·拉锯停手候并行收编 @cos
+  - 467407066 docs(rhy): standing 落位包裁决件正形收编（值席 d9a9d6811 侧包·本地补抽） @cos
+  - f952ac263 docs(rhy): standing ruling 落位毕——runs/shift-W51-20261213T165808Z 八字段读回一致·round_count=15 单调·preflight 候下窗实测·旧件存证不动 @cos @bod
+  - 53f362b9f docs(ledger): 1502——件③补勘毕采录(第二刀 6min 全链闭·bin e80b06ca 四事齐生效+回滚链三级·白盒 8/8)+SDE 急件 relay(终验对表新值+四读数勘正·空头 401 新例)+DP-030 standing ruling 承录(CEO 00:32 直令·run_scope=shift-W51) @m-fsd @m-sde @m-cos
+  - 5b9760eb5 docs(ledger): 1501——CTO 补勘裁采录(残缝窗后处置形本裁即授权+hotpatch 回源债 P1 checklist 钉+TS2339 P3 归 N4a)+fsd 补勘码修令+SDE checklist 钉知会 @m-cto @m-fsd @m-sde
+  - f7fb8019d docs(ledger): 1500——件③毕报采录(bin 落位三点一致+回滚锚在位+零触现役·单文件 C 形手术定性三条理由·码锚五要素·白盒 6/6)+残缝/债面三条转 CTO 候勘 @m-fsd @m-cto
+- registry：未知版本；今日 registry 提交无变化
