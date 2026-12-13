@@ -2,3 +2,6 @@
 {"item":"B6-2","seat":"m-fsd","status":"pending","ts":"2026-12-13T00:09:42Z"}
 {"item":"B6-3","seat":"m-fsd","status":"pending","ts":"2026-12-13T00:09:42Z"}
 {"item":"B6-5","seat":"m-ste","status":"pending","ts":"2026-12-13T00:09:42Z"}
+{"item":"B6-1","seat":"m-sde","status":"dispatched","ts":"2026-12-13T00:12:17Z","note":"COO 联署毕即派工令（5574093c7）·COS 派工（msg de9460be）·落箱回查=sde busy 在链证"}
+{"item":"B6-2","seat":"m-fsd","status":"dispatched","ts":"2026-12-13T00:12:17Z","note":"同令源·COS 派工（msg 9cb6476b）·落箱回查=fsd busy 在链证"}
+{"item":"B6-3","seat":"m-fsd","status":"dispatched","ts":"2026-12-13T00:12:17Z","note":"同信并行派工"}

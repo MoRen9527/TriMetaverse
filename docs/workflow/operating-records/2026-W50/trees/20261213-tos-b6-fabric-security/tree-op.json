@@ -21,9 +21,9 @@
       "verify": "unit 落仓 commit 锚+T-18 断言（断隧道重建+告警一次+8710 无 token 401）",
       "rollback": "unit 面 revert（零不可逆）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-13T00:09:42Z"
+      "status": "dispatched",
+      "status_evidence": "COO 联署毕（5574093c7·08:10:44+0800）即派工令·COS 派工（msg de9460be）·落箱回查 sde busy 在链证",
+      "status_updated_at": "2026-12-13T00:12:17Z"
     },
     {
       "id": "B6-2",
@@ -33,9 +33,9 @@
       "verify": "代码落仓 commit 锚+两端点无 token 拒断言（401/403 形照 B1 族）",
       "rollback": "代码 revert（零不可逆）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-13T00:09:42Z"
+      "status": "dispatched",
+      "status_evidence": "同令源·COS 派工一信两件（msg 9cb6476b）·落箱回查 fsd busy 在链证",
+      "status_updated_at": "2026-12-13T00:12:17Z"
     },
     {
       "id": "B6-3",
@@ -45,9 +45,9 @@
       "verify": "代码落仓 commit 锚+入口面白盒（BOD 投递路由+鉴权）",
       "rollback": "代码 revert（零不可逆）",
       "depends": [],
-      "status": "pending",
-      "status_evidence": "",
-      "status_updated_at": "2026-12-13T00:09:42Z"
+      "status": "dispatched",
+      "status_evidence": "同令源·COS 派工一信两件（msg 9cb6476b）·落箱回查 fsd busy 在链证",
+      "status_updated_at": "2026-12-13T00:12:17Z"
     },
     {
       "id": "B6-5",
@@ -56,7 +56,11 @@
       "owner_seat": "m-ste",
       "verify": "门禁读数卷落树（逐项+全过+快照不退化）",
       "rollback": "读数卷撤（只读面）",
-      "depends": ["B6-1", "B6-2", "B6-3"],
+      "depends": [
+        "B6-1",
+        "B6-2",
+        "B6-3"
+      ],
       "status": "pending",
       "status_evidence": "",
       "status_updated_at": "2026-12-13T00:09:42Z"
