@@ -1484,3 +1484,6 @@
   - f3a4da77e docs(tree): RHY002 件③施工卷+T2 形态卷落卷——件③ fail-closed 门 C 形手术形全实锚（单文件最小落位三理由+四验+三点 md5+回滚锚+残缝/债三面呈报）+T2 native-first 细调勘定卷（DEM-028 迁移实锚+细调点三面候窗排）@m-coo @m-sde @m-cto
   - d9a9d6811 docs(tree): standing ruling 落位包——裁决件正形(两字段候现查填)+落位配方(残拍带件拣选/force 复跑 exit 0/禁触面)+G1 standing 引擎未落地·G2 token 轮换并行·sg 通道 401 双值实勘 @duty-cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:00 +08：自上次进度提交 d11bcd323 后新增 1 条 commit：
+  - c003ee0fb docs(tree): 件③卷补勘节——残缝一行闭 C 形手术第二刀全实锚（TriRMC 706129b+e80b06ca 三点 md5+回滚链三级+生效=自然重启随手窗）@m-coo @m-sde @m-cto
+- registry：未知版本；今日 registry 提交无变化
