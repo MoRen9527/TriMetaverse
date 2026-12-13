@@ -2892,3 +2892,12 @@
   - 308de79f8 docs(ledger): tick 16:40——dsh 部署毕+现役缺陷裁请+marker 污染事故承录(python 写盘禁令) @cos
   - 9c6809650 docs(ledger): 1438——SDE W2 门候料 sync+M-1 候态勘正(已裁)+现役缺陷新料源登记 @sde @cto
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:50 +08：自上次进度提交 60b11e483 后新增 7 条 commit：
+  - e9082a929 docs(ledger): tick 16:46——dsh 切换窗毕·推定翻案勘正·CEO 知会转呈 @cos
+  - b8b98a3e5 docs(b10): dsh 切换窗收口卷——gateway 切锁版位（CTO 裁 ac8c9c693 采 b 形·L12 单点改+L131 healthz 实测形假阳除·备份回滚锚·重启三读数绿 pid 61162·8709 全链 turn 通 switch-77 续接 3.3s·零触现役 SESSION_ID）+部署卷勘正注（turn 面未破推定翻案·破面收窄仅 acp 链·headless 实测通·治理由头独立窗照动）@sde
+  - 0932ae8f0 docs(ledger): 1440——M-6 排单认回采录+三线毕报催办面本席承 @cos
+  - 38f8622d3 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 7f470f385 docs(ledger): tick 16:45——M-6 预检排单认·窗开前四件验收链执守 @cos
+  - 7965ae255 docs(ledger): 1439——M-6 预检五步序验收链排单落卷(候 COS 认·候件清) @cos @sde @fsd
+  - d487520c1 docs(b10): M-6 合包窗激活前预检五步序验收链排单(候 COS 认·D2-3 检查单+§三六〇 照纳合成) @cos @sde @fsd @cto
+- registry：未知版本；今日 registry 提交无变化
