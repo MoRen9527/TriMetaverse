@@ -3097,3 +3097,15 @@
   - 087237dfd Merge remote-tracking branch 'sg-server/dev' into dev
   - 701c0f236 docs(ledger): tick 23:14——暂停态巡检·落卷稀疏自洽·零派工 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @23:40 +08：自上次进度提交 6155929cf 后新增 10 条 commit：
+  - c51e91fce docs(ledger): 1481——恢复令承+树二联署毕(RHY001 归并裁)+双派(T1/B10-4 分批形) @cos @fsd @ste
+  - c3f7e3bc9 docs(ledger): tick 23:42——巡检·恢复后链全速三席 busy @cos
+  - 79c49dd3a docs(ledger): tick 23:41——树二联署毕·RHY001 归并裁·T1 即派 @cos
+  - 7b24b18ca docs(tree): 河源 TriRMC 施工批树联署(COS-AUTH-20261213-RHY002·hardRules 七条全承+RHY001 归并裁=废止·三件转挂账候窗·T1 即派) @cos @m-fsd @m-sde
+  - 0d6c4c763 docs(ledger): tick 23:40——CTO 销催承·冗余催办自领 @cos
+  - 95e6a0d1e docs(ledger): tick 23:39——恢复+双开树承·树二上链·联署并请 @cos
+  - ff703ba08 docs(tree): 河源 TriRMC 施工批开树——COS-AUTH-20261213-RHY002（三步③·§三七〇 九项三类·BOD 23:35 令）·T1 防线类三件(seats 移植+cron degraded+常驻化 keeper 移植)/T2 形态类(native-first 细调)/T3 安全类(8710 裸监听加固)/T4 STE 独立验/T5 验收段归并注(FADE-001/IPD/FADE-008=本树毕后验收树候令)·hardRules 七条·RHY001 挂起归并候裁注·候 COO 联署 @m-coo @m-fsd @m-ste @bod
+  - 34a5f5657 Merge sg-server/dev (2026-12-13 23:3x)
+  - 4f867e5a4 docs(bod): §三七〇——三步走路线承录(B10 现形态收尾验收→R 面差距实勘→TriMLC 施工 TriRMC)+派工链通定谳(delivered_bridge+15 席现成+401 假象自勘)+R 面接线差距盘点九项(防线/形态/安全三类) @bod
+  - c547523ce docs(ledger): 1480——警腿拍(无事)+周拍备料核(一齐两候·preflight 自护照) @cos
+- registry：未知版本；今日 registry 提交无变化
