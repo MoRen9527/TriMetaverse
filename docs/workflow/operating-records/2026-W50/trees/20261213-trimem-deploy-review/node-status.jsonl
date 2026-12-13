@@ -3,3 +3,4 @@
 {"node": "D1", "status": "in_progress", "by": "m-duty-cto", "at": "2026-12-13T12:31:40+0800", "note": "门禁两签齐（9c30788e1/5e039e608 开树·COO 343dbb1e0）开审"}
 {"node":"D2","status":"done","by":"m-duty-coo","at":"2026-12-13T12:33:26+0800","note":"coo-trimem-deploy-review-20261213.md 落树·有条件通过"}
 {"node": "D1", "status": "done", "by": "m-duty-cto", "at": "2026-12-13T12:33:42+0800", "note": "cto-trimem-deploy-review-20261213.md 落树·有条件通过·T-1 自动回切死代码 P1·T-2 untrack 未做 P1·9ca29db 事后追认"}
+{"node": "D3", "status": "done", "by": "m-duty-cpo", "at": "2026-12-13T12:34:35+0800", "note": "cpo-trimem-deploy-review-20261213.md 落树·有条件通过（L0 基线实例部署·非「可使用」）·TOS 只读探针 users=0/wallets=0·C 件「可使用」=无锁层·U1-U9 金丝雀用户路径·P1 三件（忘记密码假发送/无钱包查看/无使用方）"}
