@@ -19,7 +19,7 @@
    "title": "COO 纪律与过程审",
    "owner_seat": "m-duty-coo",
    "depends": [],
-   "status": "dispatched",
+   "status": "in_progress",
    "verify": "coo-b1b6-review-20261213.md 落树"
   },
   {
@@ -48,8 +48,9 @@
   "source_order": "BOD 联审令＋D-27＋树执行门禁",
   "cos_dispatch": "m-duty-cos·已签",
   "cos_signed_at": "2026-12-13T11:56:58+0800",
-  "coo_countersign": "候签（m-duty-coo）",
-  "expires_at": "2026-12-16T12:00:00+0800"
+  "coo_countersign": "m-duty-coo·已签（D-27 v4：R1/R2/R3 三席并行无依赖·R4 依赖前三合卷·M 面止步审核零施工硬边界在 §〇·产出与实施归属节齐）",
+  "expires_at": "2026-12-16T12:00:00+0800",
+  "coo_signed_at": "2026-12-13T11:57:50+0800"
  },
  "status": "open"
 }
