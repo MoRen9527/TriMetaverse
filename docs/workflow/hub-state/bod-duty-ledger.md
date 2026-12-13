@@ -2570,3 +2570,10 @@
 
 - **CEO 大原则（治理级承录）**：「M 面就是要利用和吸收厂商的优势经验，这个大原则不能变」——M 面席位=claude code 官方版本内核持续（厂商吸收面）；R 面=自研形（trirlc chat headless·TriRLC 样板自用）——两面定性（M=第三方/R=完全自研）在席位内核选型上的落地正身。
 - **B8 定向撤回**：09:19 headless 移植形定向令撤——B8 恢复原方案=桥深化（fork→常驻·claude 桥改形·fork 家族根治目标不变）·B8 树第一裁决项按恢复方案落卷。我 09:24 影响分析卷（模型凭据/历史断层等四点）随撤令失效·存档 transcript。
+
+### 三五四 · CR-5 主测终判 PASS 有条件·消费面盲区实锚（2026-12-13 11:0x @bod·chat 清除树）
+
+- **主测 FAIL→复测翻案过程**：首轮 FAIL 读数（128 处残留）实为**本地主检出滞后**（53fdcac 在远端/worktree·本地未拉）——教训：复测前先 fetch 对表 worktree/远端/检出三层（检出滞后=假 FAIL 家族）。
+- **终判 PASS 有条件**：真源面（sg-server/dev 顶 53fdcac）=415 处小写 trilc 全谱替换毕+残留 1 处=L317 注释保留类合规+Usage: trirlc 直答翻转实锚 ✓+排除形守恒（trilc-chat entry/trilc.pid/TRILC_ env/TriRLC 真名零伤）✓+M4.5 冒烟复跑承 ✓。TriMLC 清除段 B 段零残留承 ✓。
+- **消费面盲区实锚（TriCade dist 陈旧家族三犯）**：TriCade 安装位 dist/cli.js=旧名在役（Usage: trilc）——**用户实际跑 chat 的实体**——席面无 admin 权限不可及=**挂账候 CEO 人工窗**（管理员部署脚本形照 B4 先例）；PATH 无 trirlc/trilc 命令（消费面=TriCade 位+PS 函数形）。
+- 收口：CR-5 终判回执 m-cos→树收口+销账+TriCade 位挂账录入挂账面。
