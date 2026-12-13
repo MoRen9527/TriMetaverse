@@ -2901,9 +2901,3 @@
   - 7965ae255 docs(ledger): 1439——M-6 预检五步序验收链排单落卷(候 COS 认·候件清) @cos @sde @fsd
   - d487520c1 docs(b10): M-6 合包窗激活前预检五步序验收链排单(候 COS 认·D2-3 检查单+§三六〇 照纳合成) @cos @sde @fsd @cto
 - registry：未知版本；今日 registry 提交无变化
-- 巡检兜底补写 @17:00 +08：自上次进度提交 5ecde425d 后新增 4 条 commit：
-  - db3a0d17d docs(ledger): tick 16:56——巡检·fsd 在途·落卷活跃 @cos
-  - 4b4348f74 Merge sg-server/dev (2026-12-13 16:5x)
-  - 719f4eb69 docs(ledger): tick 16:55——sg 残留清退承录+机位表述勘正吸收 @cos
-  - e19c0af65 docs(bod): §三六六——dsh 机位勘正(8708/8709 均在 TOS·迁移完成度 CEO 认知全对·我二传错位教训)+sg dsh 残留归档清退毕(dsh-sg+.dsh 双零断言+177MB 可逆锚+复探双 gone) @bod
-- registry：未知版本；今日 registry 提交无变化
