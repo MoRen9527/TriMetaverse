@@ -9,8 +9,10 @@
    "id": "D1",
    "owner_seat": "m-duty-cto",
    "title": "架构审",
-   "status": "dispatched",
-   "depends": []
+   "status": "done",
+   "depends": [],
+   "status_evidence": "cto-duty-b10-1-design-review-20261213.md（9a72186dc）",
+   "status_updated_at": "2026-12-13T14:13:19+0800"
   },
   {
    "id": "D2",
@@ -18,26 +20,30 @@
    "title": "运维与节奏审",
    "status": "done",
    "depends": [],
-   "status_evidence": "coo-b10-1-design-review-20261213.md 落树·修订后再裁·D2-1 中继生命周期绑死 BOD 会话（拆 stdio 持有/中继逻辑两 unit）/D2-2 巡检告警不能走 BOD/D2-3 bod-chat 写入口/D2-5 B8 有人交互席无落点",
-   "status_updated_at": "2026-12-13T14:08:12+0800"
+   "status_evidence": "coo-b10-1-design-review-20261213.md（ba2c76145）",
+   "status_updated_at": "2026-12-13T14:13:19+0800"
   },
   {
    "id": "D3",
    "owner_seat": "m-duty-cpo",
    "title": "产品审",
-   "status": "dispatched",
-   "depends": []
+   "status": "done",
+   "depends": [],
+   "status_evidence": "cpo-b10-1-design-review-20261213.md（b7325a112）",
+   "status_updated_at": "2026-12-13T14:13:19+0800"
   },
   {
    "id": "D4",
    "owner_seat": "m-duty-cos",
    "title": "J9 一致性＋合卷＋收签＋呈 BOD",
-   "status": "pending",
+   "status": "done",
    "depends": [
     "D1",
     "D2",
     "D3"
-   ]
+   ],
+   "status_evidence": "cos-b10-1-design-opinion-20261213.md 四席回信联署（CTO 14:12:27／COO 14:12:36／CPO 14:12:40）",
+   "status_updated_at": "2026-12-13T14:13:19+0800"
   }
  ],
  "authorization": {
@@ -49,5 +55,7 @@
   "expires_at": "2026-12-16T14:10:00+0800",
   "coo_signed_at": "2026-12-13T14:06:05+0800"
  },
- "status": "open"
+ "status": "closed",
+ "closed_at": "2026-12-13T14:13:19+0800",
+ "closeout_evidence": "B10-1 预审四席一致修订后再施工：M-1 中继重启丢会话(拆 holder/relay)/M-2 14 席人工接入定为第二段/M-3 鉴权与 CEO 身份/M-4 现役 BOD 关系；作为 B10-2 v1.1 修订输入经 BOD 转 m-cto"
 }
