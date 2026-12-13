@@ -2799,3 +2799,10 @@
   - 263e8273e merge: sg-server 并行合流（cfo 14:30 锚推前对齐）
   - 6c29fbca6 docs(cfo-quota): W50 14:30 双职责锚——weekly=62 跨日+24 触线报 COO·LG-097 免发通道 C(额度放开令承接)·归因 1.06B cacheR fork 探针占 40%·见底反转 12-14 06:00 @cfo
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:00 +08：自上次进度提交 f5f3265e2 后新增 5 条 commit：
+  - ebebe58b8 docs(ledger): tick 14:59——BOD 两裁承接+TriRLC 合流毕(7c764aa)+face 000 派值席 @cos
+  - 3b97fad0b docs(bod): §三六二——H-1 甲形主修毕+黑洞消实锚(cso 悬置解除三读数绿+部署窗雷钉四步毕+扩席门禁①主修毕)+COS 补勘两笔承录+两裁流转(face000 实勘准派+B10-3 推进) @bod
+  - 284355b48 docs(ledger): tick 14:56——巡检·bod+fsd busy·四席 resume 窗面吻合 @cos
+  - 198473aed docs(ledger): tick 14:57——H-1 修形完工承录+cso 悬置解除+TriMLC 补推+TriRLC FF 挂起 @cos
+  - 699c75e79 docs(b8): H-1 修形施工卷——甲形 carry-over 三钉+丙守卫双层（TriMLC 27ee48e·13/13 案门 G-1 照守）+部署窗雷钉四步（窗面两勘正如实：agents 空出基线缺/G-4 判读活体勘）+probe 五连绿窗毕+cso 悬置解除锚三读数全绿（黑洞消·WAVE2-OK 流面实证）@cos @m-cto @bod 悬置解除呈报
+- registry：未知版本；今日 registry 提交无变化
