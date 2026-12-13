@@ -16,8 +16,10 @@
    "id": "D2",
    "owner_seat": "m-duty-coo",
    "title": "运维与节奏审",
-   "status": "in_progress",
-   "depends": []
+   "status": "done",
+   "depends": [],
+   "status_evidence": "coo-b10-1-design-review-20261213.md 落树·修订后再裁·D2-1 中继生命周期绑死 BOD 会话（拆 stdio 持有/中继逻辑两 unit）/D2-2 巡检告警不能走 BOD/D2-3 bod-chat 写入口/D2-5 B8 有人交互席无落点",
+   "status_updated_at": "2026-12-13T14:08:12+0800"
   },
   {
    "id": "D3",
