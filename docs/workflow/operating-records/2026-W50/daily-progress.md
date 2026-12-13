@@ -2719,3 +2719,21 @@
   - 24e0d68ed docs(ledger): tick 13:35——名址双 ref 异常实锚+补项轻触 FSD(双写者险面勘) @cos
   - ba48fe000 docs(b8): 反向腿急修卷——-R 18713 复活（keeper 假阳判活机理闭环：TCOS tunnel 同串匹配→假阳不 respawn→静默死·正则收紧三重 AND 三份同步 2b6f649/0d90c83）+链路层双证（sg LISTEN+真链 200+401 活体应答）+防线补项第七断言 @cos @bod @m-cto
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @13:50 +08：自上次进度提交 fc8faf47f 后新增 16 条 commit：
+  - 8dda4d4c7 docs(tree): B8 完工联审意见卷合卷稿——有条件通过限 5/13·扩席冻结·K-1 单写实破(P0)/K-2 TOS 路径未接常驻(P1)/K-3 回滚不可用+门禁七条·候三席回信签 @duty-cos
+  - fffd462d2 docs(ledger): 3195——B9 三件完工承录(587849dd8)+B9-4 派工(ste 门禁) @cos
+  - 587849dd8 docs(b9): B9-1/2/3 三 brief 落树——S-P3 单源化 TriRLC b581152+运维健壮 TriMLC 4ced109+A11 TC ec9334b·F5/A2 缩面勘如实注不擅定 @ste 门禁 @cos
+  - 84652c0b1 docs(cto): B8 完工联审 D1 架构与实现审（有条件通过限 5/13·E-1 单写破面 P0·E-2 TOS 段仍同步·drain/版本/持久化 P1）@m-duty-cto
+  - de6c66fea docs(cpo): 20261213-b8-completion-review D3 产品面卷——有条件通过(m-local 常驻底座)·TOS 生产路径未经常驻链·四判据未证·F1-F9
+  - 972f3e216 merge: 并入 sg-server/dev 并行推流（D4 后续联审流·CTO D5 卷后合）
+  - 976a18235 docs(cto): B8 完工联审 D5 本席面判读——附议有条件通过+H-1 升级扩席硬前置门禁六条终形（防线入码双锚判据/bare SHA 锚定入族/D-6 钉读/波节奏缓冲）·六条全绿前扩席窗不开 @duty-cos @bod
+  - 6048750b8 docs(coo): B8 完工联审 D2 灰度与运维审卷落树（有条件通过·M-1 单写灰度中被破 40 分钟/零中断不成立/回滚不可用/healthz 无每席字段·剩余 8 席排程建议）
+  - 74dcca0a4 docs(ledger): 3194——B9 联署双证+双 COO 实例勘定+CTO 正则裁认闭环·三件并行派工 @cos
+  - 4f80adc53 docs(tree): B8 完工联审 D4 本席面——H-1 M-1 单写红线实破 40 分钟(防线未入码·扩席前置)/H-2 fork 退役归属矛盾/H-3..H-9 @duty-cos
+  - 1e701fab2 Merge sg-server/dev (watcher daily-progress 取 sg 侧 13:40 最新聚合·B8 完工销账 §三五八 承录)
+  - 01ebc0f4a docs(coo): daily-progress 本地增量暂存（watcher 并行增量·merge 前收笔防覆盖）
+  - d10cc1c9d docs(coo): 20261213-tos-b9-p2-closeout 树 COO 联署（D-27 v4·先分诊后拆树照准·余项八项 B9-1..5 链序审阅过·硬门禁三条·跨域分卷防混）——联署毕即派 B9-1
+  - 309d6be52 docs(coo): 20261213-b8-completion-review 树 COO 联署＋D2 开审
+  - 78549d230 docs(ledger): 3193——B9 开树(分诊卷+树 op·余项八项·候 COO 联署) @cos
+  - …另有 1 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
