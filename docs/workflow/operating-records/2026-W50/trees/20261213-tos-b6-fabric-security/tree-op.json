@@ -74,5 +74,22 @@
     "coo_countersign": "COO·已签·本树即派工令（D-27 v4·COS+COO 联署）",
     "coo_signed_at": "2026-12-13T08:10:44+0800（date 现查原值·写前现查）",
     "coo_review_note": "联署审阅（COO 亲读 tree-op 正身）：①令源链合规（§三五二 完工判随令+§三五〇 续批节律·B5 闭后批次表序）②拆形依赖合规（B6-1/B6-2/B6-3 并行异面〔unit 面/TC admin 面/TC G-a 面零交·TC 两件同仓文件族零交候勘已注〕→B6-5 门禁 deps 三件→部署段 tri-deploy 定稿形照 3104 卷）③B6-1 核可（TN1 keeper 正形化产物入库〔af15b5d9a 源〕+T-18 断隧道重建告警一次+8710 无 token 401 随件）④B6-2 核可（admin 门 fail-closed·BOD §三五二 实测两端点闭合清单照入——实测面如实注正形）⑤B6-3 核可（G-a TOS 码面入口·B6a S6 blocked 候派件承接入树〔bf2aae100〕——候派件承接正形零悬空）⑥**跨机面候令注显式标核可**（TriRMC 门形候 CTO/域席排／G-b sg 侧候 m-duty-cos 线令／M 面接线启用协调裁量启用即知会 BOD——三面候令不入本树施工面·随收口面一并对表·候令注纪律正形）⑦窗三再后移注核可（caller 引用形改造候本树后·src/os 位序·3086/同仓竞态防连续承）+纪律四条照族形+拆树合格门三件齐（CB5 TSG-01 照）"
+  },
+  "closeout": {
+    "status": "closed",
+    "closedAt": "2026-12-13T03:43:00Z+08=11:43",
+    "verdict": "BOD 终判 PASS（§三五六·TMV 244478ab2·独立实测四读数：S0 auth 双 true/S1 admin 门闭合翻转 200→404/401 四探/S2 G-a 双态/S4 keeper pid 15068 alive）",
+    "evidenceAnchors": [
+      "B6-1 keeper 三件 TriRLC f7e603a+TriMLC 5727671（install 窗 pid 15068·ALERT 门活体化）",
+      "B6-2/B6-3 TC 43fef7c（admin 门 fail-closed+G-a 入口·TOS 8708 活体 pid 51348）",
+      "B6-5 门禁四面 PASS 9c403f2c6",
+      "deploy 段 237b4b7c4（J8 九步首实战·两线全绿）",
+      "BOD §三五六"
+    ],
+    "carryoverNotes": [
+      "journal 落痕 BOD 查询形未命中（FSD probe-1 实锚承·recordBodEvent→board_event_log 面勘候定·非缺陷判）",
+      "S6 后半 TriHubWatchdog 消费位对接候窗（照 B6-3 卷形·B6a S6 前半已闭）",
+      "定稿形修正注两处候 tri-deploy 定稿卷勘正"
+    ]
   }
 }
