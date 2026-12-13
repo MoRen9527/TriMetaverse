@@ -1527,3 +1527,12 @@
   - a2dfdf0d3 Merge remote-tracking branch 'sg-server/dev' into dev
   - 315dc6988 docs(ledger): tick 02:16——巡检·sde 回合退·fsd 接管候拾取 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:30 +08：自上次进度提交 17fc2134f 后新增 7 条 commit：
+  - 8dd5239df docs(ledger): tick 02:29——三笔令承录·R4 窗 fsd 续任裁 @cos
+  - 71ff283dd docs(bod): §三七二——后窗批四事齐活(件①T3 回退三断言绿+件②token 轮换四点同值 5563cb42 双端错位实锚=bridge 真根因+件④ BOD 亲改 env 供给毕)+sde 乱码根因实锤修形(respawn+32000 上限)+R4 窗准派今夜三序+三笔令 @bod
+  - 942dce356 docs(ledger): 1508——CTO 债三面裁采录(通道断=T3 预期后果·修复河源侧反向隧道腿随 R4 窗 BOD 派序+错位时长轻回溯勘随下窗批+DAEMON_TOKENS P3 H-8 并档)+bod R4 派序候项补呈 @m-cto @bod @m-cos
+  - 99d501e4d docs(ledger): tick 02:27——债三面裁承挂账族 @cos
+  - 91540cfa7 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 5932bef37 docs(ledger): 1507——轻窗二序毕采录+窗闭合四向收口(四事齐活=回退/轮换/门化全活/件④ BOD 亲改·接管链 COS 准→BOD 补派→fsd 6min·轮换前双端错位实锚 sg401 谜底·D-46 二犯自领)+债三面转 CTO @m-fsd @m-cto @bod @m-cos
+  - e162c1ead docs(ledger): tick 02:26——窗闭合四事齐活·SDE 挂起勘排候窗 @cos
+- registry：未知版本；今日 registry 提交无变化
