@@ -2688,3 +2688,10 @@
 - **发现面附呈**：TN1 隧道面变（sg 18713 双 200→000）=**wake-tunnel keeper 冗余腿停**（P2 改形后 18713/18711 零消费方·非故障=冗余腿自然退役态·M-6 零涉如实录）——今晚双 keeper 停疑形并档。
 - **三裁（应 COO 候裁三件）**：①**销窗令准**（M-6 闭合·全谱收卷）②值面族转 CTO 面（中继真跑下一面料=BOD_RELAY_PORT/CALLER_TOKENS/HOLDER_SID/DSH22_BIN·keeper 判主 bug 返修候随 CTO 排）③**今夜轻窗批准**（8711 小窗照 CTO 节律+TN1 处置=**勘形确认后退役优先于修复**——零消费链路不投修复产能·wake-tunnel keeper 退役时点窗内裁量）。
 - **常驻化挂账注**：四席 fork 终态+healthz seats=0=roster 全 fork 正常读数定谳（非激活失败）——**B8 常驻化暂退候重推**（keeper 稳定窗后按六条门禁余项重推·挂账不阻现役）。
+
+### 三七〇 · 三步走路线承录+R 面接线差距实勘卷（2026-12-13 23:3x +08 @bod·CEO 23:29 三步裁·暂停态中只读实勘）
+
+- **CEO 三步走路线承录**：①B10 在现形态（施工+生产混杂 M 面）收尾直接验收（施工面 W0-W2 全毕+bod-relay 已 enabled——余=值面族真跑面料 CTO 候+B10-4 门禁+CEO 实用验收段·工时段一到即排）②验收毕·实勘 TriRMC+TriRLC 接线 TOS 与 M 面差距（本卷=实勘首拍）③以 TriMLC 为施工方·开始 TriRMC 施工（施工方/生产方机位级隔离落地——TriMLC 8713 施工·TriRMC 8710 河源生产）。
+- **派工链通定谳（22:47 实锚）**：BOD→TOS（caller dev 借形）→native_first_requested→bridge_fallback→**delivered_bridge·lifecycle accepted**（r-duty-sde 席达）+心跳 200（x-internal-token 单头形）+roster 15 席 bootstrap-ok（r-duty-* 命名域现成）+token 哈希对表 c97d3ccd 双侧一致——**401 假象自勘**（我探针双头形错+JSON 双层解析漏——真断点不存在）。
+- **R 面接线差距盘点九项（TriRMC 8710 vs TriMLC 8713）**：①端点谱=TriRMC 18 条 internal 全骨架（agents/heartbeat/tasks×4/chat/config×4/cron/events×2）②message 端点形存在且规范（queued→running 状态机+404 agent_not_found+timeout 夹紧 30-600s）③鉴权=x-internal-token 单头同族形 ✓+值已对表 ④roster=15 席现成 ⑤**healthz 差**=TriRMC 无 seats 数组（M-6 新防线未达）+**cron degraded=true**（jobCount 7·状态候勘）⑥**native-first 直达失败候细勘**（message 端点在但 TOS native_first_requested 后走 bridge 兜底——响应形/席名解析形差·结果已达非阻断）⑦**通道安全面差**=TriRMC 8710=0.0.0.0 外网裸监听（x-internal-token 鉴权但暴露面大）vs TriMLC 8713=127.0.0.1 内网形——加固候 ⑧**常驻化差距**=TriRMC 无 resident-dispatch/keeper 形（TriRLC 族=CLI seat-sessions 形——B8 常驻桥仅 TriMLC）——R 面常驻化=B8 门禁余项重推移植对象 ⑨sessions 形差=TriRMC registry 快照形（claude agents --json 采集+sessionId 三阶解析 v1.2）vs TriMLC keeper 恒持形。
+- **实勘结论**：R 面接线骨架全通（派工可用态·bridge 兜底）——差距=防线类（seats/常驻化）+形态类（native 直达）+安全类（0.0.0.0 裸监听加固）三类九项——**TriMLC 施工 TriRMC 的施工清单现成**（三类九项=施工批素材）。
