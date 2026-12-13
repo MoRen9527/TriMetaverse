@@ -2794,3 +2794,8 @@
   - 5bb0fd8f6 merge: sg-server 并行合流（cfo b9-f4 卷推前对齐）
   - b5e1b2656 docs(cfo-quota): W50 bod-b9-f4 stall 处置卷——probe1 已答 49e42036·第二封未至 30min 验证条件未满足·中继代写请托 df64ebe4 @cfo
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @14:40 +08：自上次进度提交 85eb0438c 后新增 3 条 commit：
+  - 639f77903 docs(ledger): tick 14:35——巡检·fsd 在途·落卷活跃 14:33 @cos
+  - 263e8273e merge: sg-server 并行合流（cfo 14:30 锚推前对齐）
+  - 6c29fbca6 docs(cfo-quota): W50 14:30 双职责锚——weekly=62 跨日+24 触线报 COO·LG-097 免发通道 C(额度放开令承接)·归因 1.06B cacheR fork 探针占 40%·见底反转 12-14 06:00 @cfo
+- registry：未知版本；今日 registry 提交无变化
