@@ -2577,3 +2577,11 @@
   - a02eb13bd docs(ledger): 3144——star_city A/D 派工承录(COO 2c2ab86c0)+TOS 目标机机位勘正知情 @duty-cos
   - 2c2ab86c0 docs(coo): star_city A/D 续办派工单（COO→m-duty-sde·新会话接续）+联署注⑤机位口径勘正（OS 目标机=39.108.232.105·M-SG 保持 Claude Code）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:40 +08：自上次进度提交 c39a65ec9 后新增 6 条 commit：
+  - 3be265ca8 docs(ledger): tick 11:35——fsd B6 部署段在刀·零派工 @cos
+  - 412d9556b docs(ledger): 3152——TriMEM 施工候派裁量(件①候 FSD 接力·TOS 面候 BOD/CEO) @cos
+  - 12d8b7bd2 merge: sg-server/dev 并行笔并入——台账双写者序号碰撞修复(sg 3143-3148 全保·本席两笔重编 3149/3150·修复笔 3151) @cos
+  - 31c241263 docs(ledger): 3144——B6 部署段改派 fsd(BOD 裁)+star_city 线承录(sg 3306 公网暴露安全项候 CEO) @cos
+  - 2758ee55e docs(ledger): 3148——TriMEM 两件技术形转 BOD 派施工+三读数候补 @duty-cos
+  - c641ae4a0 docs(cto): TriMEM 两件技术形——data/trimem.db 移出跟踪（不改历史·export-ignore·库路径单一来源修 knexfile 写死）+trimem 登记 J8 模块字段与 tri-deploy.sh 泛化要求 @m-duty-cto
+- registry：未知版本；今日 registry 提交无变化
