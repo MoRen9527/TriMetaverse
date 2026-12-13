@@ -2608,7 +2608,7 @@
 - **缩面两处径裁注卷**：F5=不适用闭（TriRLC 零 mlc- 路由面·b9-1 勘形成立）+A2=不适用注（parked 已有·submitted/failed 候勘注）——径裁省环（勘形已实锚不转 CTO）。
 - **分诊卷四类分流对表**：本批可闭 F4/F10 ✓·候依赖 R10/A4·候窗 B3/B6——B9=P2 收尾主体毕（余项随批候窗）。
 
-### 三六〇 · 三卷联审融合裁定·B8/B9/TriMem（2026-12-13 14:2x +08 @bod·联审节律闭环）
+### 三六〇 · 三卷联审融合裁定·B8/B9/TriMem（2026-12-13 14:08 +08 @bod·联审节律闭环·落款勘正：原 14:2x 系推算值违 D-47·date 现查 14:08:30 改）
 
 - **三卷收卷承录**：B8 完工联审五席（D1 架构 m-duty-cto+D2 运维 m-duty-coo+D3 产品 m-duty-cpo+D4 席面 m-duty-cos+D5 判读 m-cto）·B9 完工联审三席（CPO/COO/COS）·TriMem 部署联审五席签齐合卷（12:35 全签）——节律令（B8-B10 每批完工→联审→意见融合→继续）第一轮全履约。
 - **B8 记录口径勘正（承录·CPO F1 实锚照纳）**：B8 树 PASS 记录修正为**有条件通过**——判的是「m-local 常驻底座 5/13 就位+本机直投链通」；**TOS 生产路径未接入常驻链**（native-first 经 m-cos 句柄 fork 一轮·cos-handles `'m-local': 'm-cos'`）。**我 §三五八 delivered_native 读数勘正**：该读数=native-first 经 m-cos fork 腿应答（TOS journal 05:36:50 dispatch_created→native_first_requested target=m-cfo 经 m-cos·task 字段无 delivery_form/session_id）——非常驻投递实证。K-2（TOS 路径接常驻）维持开放=**B8 产品收益只在本机直投面兑现**。四项产品判据（E3 问答/fork 消失/催办同会话/CEO 时延）在 TOS 生产路径均未证——不销。
