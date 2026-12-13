@@ -15,7 +15,9 @@
     "cosAuthorization": "COS-AUTH-20261213-B1001",
     "cosAuthorizedBy": "COS(m-cos)",
     "authorizationBasis": "BOD 14:0x 开树放行令+3112②（施工可开·切换时点另裁）+J9 代裁定案（裁毕即生效形）",
-    "cooCountersign": "候签（D-27 双证验·联署毕回填）"
+    "cooCountersign": "COO·已签·本树即派工令（D-27 v4·COS+COO 联署）·sign_seat=m-coo（本机）",
+    "cooSignedAt": "2026-12-13T14:00:38+08=06:00:38Z（date 现查原值·写前现查）",
+    "cooReviewNote": "联署审阅（COO 亲读 tree-op 正身）：①令源链合规（BOD 14:0x 开树放行+3112② 照守·开工前置已满足〔P0-1=B1 修好+B8 灰度 5/13 常驻在役 TUI 消费席就位〕+J9 代裁定案正身〔CEO 明示 m-duty-cos 代裁·CTO+CPO 联署评估卷 9fe57eea4〕）②**设计先行·不预拆施工形核可**（B10-1 设计卷→B10-2 架构裁→B10-3 候裁拆三域分卷——B8 同形候裁不预拆照）③rulingCore 五条核可（统一采纳 TriCode r-ink-tui 一份自研多后端/中继前台带鉴权〔dsh 单写入+ACP resume 不回放+J7 写笔租约〕/UX4/UX5 硬门+CEO 优先 ≤5s/不与 J7 S3 同窗/bod-chat 过渡保留退役随 J7 S4）④hardRules 七条核可（UX4/UX5+禁 --acp 直 resume+禁种子 fork/CEO 优先 ≤5s/dsh 精确锁版契约测试先行〔rc 版风险〕/切换不裁/零触现役 daemon 改码候重启窗合排/临时进程形不通过形）⑤B10-4 门禁核可（UX1-UX7 硬门逐条+E2 ≤5s 实测+非作者手测+jsdom 首启冒烟+真链路案——UI 渲染门家族照守）⑥跨域分卷防混注核可（TriCode 本地域+TOS 域经 BOD 派·7-10 人日估候裁定向拆分控粒）⑦B10-1 提前联审转投随（节律令·候 m-duty-cos CPO/CTO/COO 意见——**sign_seat=m-duty-coo 意见回流时与本签显性分**）——派工序确认：联署毕即派 B10-1（含提前联审转投）·B10-2 依赖门槛·B10-3 候裁补增·B10-4 门禁·B10-5 COS+BOD 收口；派工后落箱回查照正形"
   },
   "nodes": [
     {
