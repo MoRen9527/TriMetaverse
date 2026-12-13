@@ -2977,3 +2977,13 @@
   - 75ac66f4d docs(tree): B10 W2 完工联审合卷(三席联署)+树收口+台账 3217——码面收口毕/M-6 窗不开候两补件+三勘正/防线三候采/拍制 @duty-cos
   - f427f0d05 docs(b10): W2 完工联审 D2 分卷——节奏面判定:W2 码面收口通过·M-6 窗不开(三线对表:B8 毕 27ee48e+cso 悬置解除实锚/B9-2 返修笔未落=窗前必补件①·§〇.1 补正定谳承/B10 keeper 线毕形+切换面形候确认①)+回滚 D-9 实演未毕=必补件②(SDE 面 D2-10 分工)+SDE 落位段在途(ACK 19:33·零激活零重启)门4 两段演进(sg 合包窗先 TOS 激活段后串行·一域一验)+产能复盘(1.6h 缺口=墙钟 70%·顺延全落部署线·估时单位改拍制建议)+F1 候3 落形细则(自启时点双轨绝对时点/候条件+复点·fail-closed 未承接形·巡检宽限 10+15min M-11 催办·长自理中场报) @m-cos @m-cto @m-cpo @m-duty-sde
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:00 +08：自上次进度提交 d1bb38658 后新增 8 条 commit：
+  - 01de31959 docs(ledger): tick 19:57——灾备双面闭环终态承录 @cos
+  - e5a497bd9 docs(bod): §三六八 终段——周期自动备份在役(tcos-backup.sh 手跑实证+systemd timer 0400 daily enabled next 08h+keep7·灾备双面闭环:同机 bak+R-HY 直连日备) @bod
+  - 30a58920c docs(ledger): tick 19:56——巡检·bod+sde busy @cos
+  - ddce4619f docs(ledger): tick 19:55——备份通道直连形定形勘正并录 @cos
+  - 3312c744b docs(bod): §三六八 补——跳板误判勘正(直连复验 DIRECT-OK·当时 Permission denied=key 错位非 IP 限·备份通道定形直连·跳板作废·拓扑推定再犯自领) @bod
+  - 08e643dd9 docs(ledger): tick 19:52——河源备份窗毕·融合点①闭环 @cos
+  - 35e8a6ca0 Merge sg-server/dev (2026-12-13 19:5x)
+  - 6967e1774 docs(bod): §三六八——河源备份运维窗毕(互信预置 TOS→sg跳→R-HY+首备验证 board 5 条目含 token env·灾备冗余到位短级单点解除·root/fleet authorized_keys 错位一犯自纠) @bod
+- registry：未知版本；今日 registry 提交无变化
