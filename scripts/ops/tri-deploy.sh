@@ -249,6 +249,9 @@ cmd_deploy() {
   if deps_reusable "$src"; then
     msg "J8 步3 deps: lockstep 零变→毕面复用 current node_modules"
     cp -a "$M_CUR/node_modules" "$src/node_modules"
+    # 解封（首实战二勘实锚 2026-12-13）：cp -a 保 current 的 a-w 封存位→npm 后续
+    # 动 .bin 即 EACCES——staging 面恢复 u+w（release 面在步 6 重封存）
+    chmod -R u+w "$src/node_modules"
   else
     msg "J8 步3 deps: mode=$M_DEPS_MODE -> $M_DEPS_INSTALL_CMD"
     ( cd "$src" && eval "$M_DEPS_INSTALL_CMD" )
@@ -323,13 +326,14 @@ PY
   fi
   ln -sfn "$rel" "$M_CUR.tmp"
   mv -T "$M_CUR.tmp" "$M_CUR"
+  jlog "$M_KEY" "$rel_id" "deploy-switched" "${prev_target:-}" "sha=$sha mode=$M_DEPS_MODE" # 审计链：切换毕即记（验证 FAIL 不丢切换事实）
 
   msg "J8 步8 restart+三读数"
   service_restart || { warn "restart FAIL→自动回切 previous"; [ -n "$prev_target" ] && { ln -sfn "$prev_target" "$M_CUR.tmp"; mv -T "$M_CUR.tmp" "$M_CUR"; sudo systemctl restart "$M_SERVICE"; }; jlog "$M_KEY" "$rel_id" "auto-rollback" "$prev_target" "restart fail after switch"; die "deploy 中止（已回切）"; }
   post_activate_verify "$OLD_PID" "$rel" || { warn "切后验证 FAIL→自动回切 previous（§2.3 条 4）"; [ -n "$prev_target" ] && { ln -sfn "$prev_target" "$M_CUR.tmp"; mv -T "$M_CUR.tmp" "$M_CUR"; sudo systemctl restart "$M_SERVICE"; }; jlog "$M_KEY" "$rel_id" "auto-rollback" "$prev_target" "post-activate verify fail"; die "deploy 中止（已回切）"; }
 
   msg "J8 步9 记录 deploy.log"
-  jlog "$M_KEY" "$rel_id" "deploy" "${prev_target:-}" "sha=$sha mode=$M_DEPS_MODE"
+  jlog "$M_KEY" "$rel_id" "deploy-verified" "${prev_target:-}" "sha=$sha mode=$M_DEPS_MODE 三读数+listen+health 全绿"
   msg "deploy 完成: current -> $rel_id（prev=${prev_target:-无}）"
 }
 
