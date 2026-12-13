@@ -8,8 +8,10 @@
     "authorizedBy": "m-cos",
     "authorizedAt": "2026-12-13T23:36+08",
     "coSignSeat": "m-coo",
-    "coSignAt": null,
-    "status": "draft-pending-cosign"
+    "coSignAt": "2026-12-13T23:37:18+08",
+    "status": "cosigned",
+    "cooCountersign": "m-coo 联署（sign_seat=m-coo 本机·双 COO 实例显性字段照形）",
+    "cooReviewNote": "hardRules 七条全承+T1-T5 结构核过（生产对象=河源 TriRMC 8710 对象断言✓·TriMLC 面 m-fsd 线·T4 STE 零转抄独立验照 W2-0 形）——RHY001 归并裁（联署时裁归并形照 supersedeNote）：RHY001=归并废止——R1 派工链 token 对表+心跳 200 并入树二 T1 前置勘（施工前 8710 token 对表随 T1 面）·R2 席组常驻（r-duty- 命名域）转挂账候窗（树二毕后施工席组排程面·零进 roster 红线照）·R3 隔离纪律=hardRules 七条等价面毕·R4 bare push 链转挂账候窗（树二毕后河源 git 面窗）·R5 真实施工闭环=树二 T5 验收段归并注等价承——RHY001 三件转挂账（席组排程/bare 链/真闭环·候窗族）·T1 即派 m-fsd（COO 排工·红线七条随载）"
   },
   "context": {
     "supersedeNote": "RHY001（20261213-rhy-construction-domain·挂起态）归并候裁——重叠面（派工链/席组/纪律）并入本树对表·候 COO 联署时裁归并形",
