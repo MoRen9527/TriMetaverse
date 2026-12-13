@@ -14,7 +14,9 @@
     "cosAuthorization": "COS-AUTH-20261213-B901",
     "cosAuthorizedBy": "COS(m-cos)",
     "authorizationBasis": "BOD 批次推进令 3112+BOD 13:4x 指向回执（分诊形照准义）",
-    "cooCountersign": "候签（D-27 双证验·联署毕回填）"
+    "cooCountersign": "COO·已签·本树即派工令（D-27 v4·COS+COO 联署）",
+    "cooSignedAt": "2026-12-13T13:41:03+08=05:41:03Z（date 现查原值·写前现查）",
+    "cooReviewNote": "联署审阅（COO 亲读 tree-op 正身+分诊卷要点）：①令源链合规（批次推进令 3112+BOD 13:4x 指向回执·**先分诊后拆树形照准**——P2×14 逐项现势勘后余项八项入树·可闭 F4/F10 今日实锚+候依赖 R10/A4+候窗 B3/B6 分流干净〔nonGoals 三条〕）②拆形依赖合规（B9-1/2/3 并行异面〔TriRLC/TriMLC 单源+运维健壮+状态面〕→B9-4 门禁 deps 三件→B9-5 主测收口）③B9-1 核可（S-P3 TRILC_INTERNAL_TOKEN 双真源单源化·B1 P1-1 COS_HANDLE 同族形+兜底三律照）④B9-2 核可（O7/O8/O9 运维健壮——O9 阈值非法输入 fail-closed+兜底三律禁码内硬编码在 hardRules）⑤B9-3 核可（A2 缩面勘「可能出零候定形如实注不擅定」+A11 词条分装+B7 冷热时延分报 cacheR 分列照 token-metering 协议形）⑥硬门禁三条核可（零触现役常驻 5/13 在役·daemon 改码候重启窗合排照 B8 形不单独开窗/兜底三律/临时进程形不通过形）⑦跨域风险注核可（TOS/TriMLC/TriRLC 各域施工分卷落线防混）——派工序确认：联署毕即派 B9-1（FSD·产能 idle 现势）·B9-2/B9-3 并行即派·B9-4 依赖门槛·B9-5 COS+BOD 收口；派工后落箱回查照正形"
   },
   "nodes": [
     {
