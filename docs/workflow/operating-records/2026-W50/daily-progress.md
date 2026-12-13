@@ -2942,3 +2942,7 @@
   - 9f9a64fe2 docs(ledger): tick 17:34——BOD W2 TOS 域令承·SDE 部署段候派挂账 @cos
   - 1d681b625 docs(ledger): 1446——W2 主体开工 ACK 采认+串行序采(库基座→relay→叠库) @fsd
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @17:50 +08：自上次进度提交 6c225dd4b 后新增 2 条 commit：
+  - 3f6f5de87 merge: 并入 sg-server/dev（W2 开工承+TriCode 锚笔·N144 拉平）
+  - c19ca3882 docs(cto): 三项域裁——裁语矛盾自勘正（现行口径=16:22 并入表形·管理面分列非 env 键分列·COO 转形件不翻工·fsd 旧基线勘正）+裁 A 河源备份两级形（短级 TOS bak 接受·CEO 键可重生判据不阻 W2/长级互信预置挂账·运维面非门禁变更）+裁 B 冒充面债族分级（键同值 P1 随 M-3 窗断言/daemon 任务域 P2 列 W2 随件）+W2 开工门 5/5 齐判（候 COS 产能核）+dsh 旧位清退注记不追改——〔信面转录 09:12Z 先行·本卷=正式载体候窗补落〕@m-cos @m-fsd @m-coo
+- registry：未知版本；今日 registry 提交无变化
