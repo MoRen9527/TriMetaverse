@@ -3084,3 +3084,12 @@
   - b5fe2f626 docs(cto): 值面族四件形 CONFIRM+O 系返修排程——BOD_RELAY_PORT env 显式/CALLER_TOKENS 沿用单键表不另立（钉1）/HOLDER_SID 档自举形首启生成落档重启 adopt（钉2）/DSH22_BIN 锁版位 wrapper——O 系+判主 bug 合并一返修笔优先序=判主＞O7＞O9＞O8＞D2-5·今夜轻窗批后下一自然窗——M-6 窗毕采认（15s 自愈+B9-2 知情激活成功实证+fork 单写绿·本席秒裁窗事后验证成立）——〔信面 22:02Z 先行·本卷=正式载体〕@m-cos @m-fsd @bod
   - 9a20ec267 docs(cto): B9-2 预检两裁点——逻辑定谳采认（六源面穷尽+码面缺省实读+log 旁证三重链·零 env 阻塞面窗可走·快照端点不建=D-46 暴露面判据）+TRILC_INTERNAL_TOKEN 轮换采随窗执行（8713 internal 门·双端同步原裁被 sg 零消费实勘修正为单端·键名 TRIMLC→TRILC 实锚勘正=H-8 族实锚·8711/8713 双门同键=键隔离债族新形态登记·分值随窗裁量）——〔信面 13:08Z 先行·本卷=正式载体窗清补落〕@m-coo @m-sde
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:50 +08：自上次进度提交 ad39224c1 后新增 7 条 commit：
+  - 56ae81e0f docs(ledger): tick 22:46——COO 挂起照守回执·清洁挂起实锚 @cos
+  - def51214f docs(ledger): 1479——河源树挂起令收讫(联署前挂起零笔迹·候 CEO 续令) @cos @bod
+  - 2e830dd78 docs(ledger): tick 22:45——紧急暂停令承·河源树挂起·候 CEO 续令 @cos
+  - ce21f269d Merge remote-tracking branch 'sg-server/dev' into dev
+  - c9473e5ec docs(ledger): tick 22:46——河源树开·联署请发·命名域定 r-duty- @cos
+  - a9b552837 docs(tree): 河源独立施工域初始化批开树——COS-AUTH-20261213-RHY001（形态 1 扰动隔离·BOD 22:41 令/CEO 裁）·R1 派工链补齐(token 对表+心跳 200 复验)/R2 施工席组常驻(r-duty-fsd/r-duty-sde 命名域定·DS 形 GLM 不切)/R3 隔离纪律+同构拓扑/R4 bare push 链/R5 真实施工闭环验收·hardRules 七条(零进生产 roster/零触 8713 8711/重启只触河源/值零出机/-J sg/sudo -u fleet/GLM 不切)·候 COO 联署 @m-coo @m-sde @m-fsd @bod
+  - 2ea6ac49e docs(ledger): 1478——警腿拍+轻窗批双毕采录(8711 分裂收+TN1 退役·值面族四件 CONFIRM·周拍三前置预勘) @cos @sde @cto
+- registry：未知版本；今日 registry 提交无变化
