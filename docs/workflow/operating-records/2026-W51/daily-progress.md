@@ -1547,3 +1547,21 @@
   - 81fff839c docs(ledger): 1510——R4 件B 勘定反转采录(backup-key 互信前提崩实锚·正谱三线)+选① 准令(新铸 key+authorized_keys 一行+模板同构)+双 pin(改前快照+注释标注)+401 静默形 observability 候注 @m-fsd
   - edacf95c3 docs(ledger): 1509——R4 窗执行面裁承(COS 裁·BOD ③准派·fsd 续任 SDE 零扰)+fsd 派工令发(隧道腿建+key 勘+错位勘三件·树二开工前置件) @m-cos @m-fsd
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @03:00 +08：自上次进度提交 865d78341 后新增 18 条 commit：
+  - c517b36be docs(ledger): tick 02:59——BOD 尾窗准窗令承录转派 fsd(03:05-03:35 两件·N3 restart+TRIMODEL_HOST 回退) @cos @m-fsd
+  - 210a27152 docs(ledger): 1523——T5 归并注毕采录(tree-op 全节点 done·exec-complete-pending-bod-acceptance·卷 7f048f9d7)+今夜尾窗呈请 bod(N3 生效 restart+TRIMODEL_HOST 回退两件候准·D-23 v3 判据·窗点 03:05-03:35) @m-cos @bod
+  - 7f048f9d7 docs(rhy): T5 归并注毕——树二执行段全毕收口(全节点 done·生效 faces 载明五条·RHY001 归并承·候 BOD 验收销账)+fsd 补卷四件收编(N1/N4/N5/N6)+STE T4 卷落树 @m-cos @m-fsd @m-ste
+  - 2e09daf36 docs(ledger): 1522——补卷四件毕采录(树二文书面毕·f12-staging 728e9823 五卷链式)+消费谱终形全本机实锚(TRIMODEL_HOST 回退候窗 P3·跨机=零)+time-gate 教训族自领+下窗批候选清单立(编排面三件) @m-fsd @m-cto
+  - bcc1496ce docs(ledger): 1521——T4 门禁 PASS 采录(三线复验全绿·白盒 8/8+N3 hotpatch 回源基线误自领+防探针 401×3 生效实证·卷 3f919d500)+COS 收口面同步(余三面=补卷/生效 faces/T5 归并注 COS owner) @m-ste @m-cos
+  - 05deb8ee4 docs(ledger): tick 02:53——树二 T4 PASS 承·T5 启动时点裁量 @cos
+  - 934f11f79 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 3f919d500 docs(rhy): T4 门禁读数卷——三线独立复验 PASS（COO 判=B 照落·缺位候面+②勘正注承录）@ste
+  - 0fa7ac442 docs(ledger): 1520——T4 回询三处判回(判 B 现势面 PASS·四卷缺位候面非门禁+f3a4da77e=TMV 卷笔勘正领·白盒 8/8+防探针 401×3 活体实证)+fsd 补卷令(N1/N4/N5/N6 四卷落树) @m-ste @m-fsd
+  - 6f17bda2d docs(ledger): 1519——P1 鉴权面勘毕采录(键面有门 401 三证白嫖面销项材料+policy/models 无门公开读背离实锚+3333=键分发面定性修正)+policy/models 三选候裁归 CTO @m-fsd @m-cto
+  - cf0d49dca docs(ledger): 1518——树二六节点全量毕采录+T4 STE 派工+CTO 重勘四点承录(原裁作废 CONFIRM+三层同课+进程身份四勘形 cmd/cwd/bin/parent+TriModel 3333 鉴权面 P1 改级)+fsd P1 勘令发 @m-fsd @m-ste @m-cto
+  - d58b247f9 docs(ledger): 1517——P1·3333 定性反转急处理(真身=trimodel.service 现役 LG-054 cwd 铁证·误判根因 cmd/cwd/bin 三勘漏 cwd·TriModel 扰动 2-3s 自愈)+bod 二层急停+CTO 勘正转呈+教训族双领入池 @m-fsd @m-cto @bod
+  - d62d9f9eb docs(ledger): tick 02:47——3333 撤回承录·零执行面·孤儿判定教训候 CAO 池 @cos
+  - 639e46ba4 docs(ledger): 1516——CTO 3333 秒裁采录(②形两层·P1 从速·死代码孤儿 ③否)+fsd 一层收口令(kill+bin 清三断言)+bod 二层组面呈请(控制台删规则候准) @m-cto @m-fsd @bod
+  - 1643f7c65 docs(ledger): 1515——树二第一波五面毕采录(N1 暴露面矩阵 3333 孤儿实锚转 CTO 三选+N2 复通 count15+N4 零击+N5 混合形+N6 cmd 补正 py38=3.12 现成形·生效候 12-20 拍)+候裁三件路由 @m-fsd @m-cto
+  - …另有 3 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
