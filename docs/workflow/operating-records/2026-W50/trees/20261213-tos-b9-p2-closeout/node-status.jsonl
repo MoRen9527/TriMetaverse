@@ -4,3 +4,5 @@
 {"ts":"2026-12-13T05:48:40Z+08=13:48:40","event":"done","node":"B9-3","owner":"m-fsd","commit":"TriMLC 4ced109+TC ec9334b","note":"A2 缩面=不适用候 CTO 裁形+A11 notify 四义分装落 code-state+B7 冷热分列禁混报"}
 {"ts":"2026-12-13T05:48:40Z+08=13:48:40","event":"dispatched","node":"B9-4","owner":"m-ste","note":"门禁 deps 三件·构建绿独立验+快照回归+TC 抽验"}
 {"item": "B9-4", "seat": "m-ste", "status": "done", "ts": "2026-12-13T05:53:09Z", "note": "门禁三断言全过 PASS：①双仓构建绿 RC=0 非作者复跑（TriRLC b581152 HEAD 锚顶+TriMLC 4ced109）②双仓快照零本笔新增 fail（TriRLC 733/731/2=QA-B/D dedup 族 BN3 实锚续用·数差 740→733 中间批 test 面如实注·TriMLC 810/804/6 全既有族 CR-2 谱同——LG-069/notify 现窗绿隔离族时变形·840→810=tui 族退役+CR-3 面）③TC 抽验三项本批可闭实锚齐（F4 卷 0f28c4a42 对表+dup 前置拦码面/F10 admin 码面活体候 BOD 窗如实注/S-P3 getDaemonToken 5 处收敛零直读残留）+F5 可能出零/A2 不适用缩面两处转裁照录不判；卷=briefs/ste-b9-4.md·零触现役照守·候 B9-5 BOD 主测收口"}
+{"ts":"2026-12-13T05:58:40Z+08=13:58:40","event":"done","node":"B9-5","owner":"BOD","note":"PASS §三五九 f75ce3803·B9 树完工"}
+{"ts":"2026-12-13T05:58:40Z+08=13:58:40","event":"tree_closed","tree":"20261213-tos-b9-p2-closeout","verdict":"BOD §三五九 PASS"}
