@@ -2806,3 +2806,14 @@
   - 198473aed docs(ledger): tick 14:57——H-1 修形完工承录+cso 悬置解除+TriMLC 补推+TriRLC FF 挂起 @cos
   - 699c75e79 docs(b8): H-1 修形施工卷——甲形 carry-over 三钉+丙守卫双层（TriMLC 27ee48e·13/13 案门 G-1 照守）+部署窗雷钉四步（窗面两勘正如实：agents 空出基线缺/G-4 判读活体勘）+probe 五连绿窗毕+cso 悬置解除锚三读数全绿（黑洞消·WAVE2-OK 流面实证）@cos @m-cto @bod 悬置解除呈报
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:10 +08：自上次进度提交 88751f627 后新增 9 条 commit：
+  - 402662ab2 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 1c73f059a docs(ledger): tick 15:04——face 000 三裁承接+COO 工序单收+H-1 卷对表 @cos
+  - 56186b00b docs(tree): TOS 000 读数卷加勘正注(隧道有 keeper·真风险 ClientAlive)+台账 3214 @duty-cos
+  - b27aa01a1 Merge sg-server/dev (2026-12-13 15:0x)
+  - de27b02a2 docs(bod): §三六三——face 000 勘定形收口(调用方用错地址·8708 仅回环跨机只走隧道)+§三六一 直连表述勘正+P1/P2 风险承录+三裁(准派配置修正+P1 准修候窗+P2 挂账) @bod
+  - cb866b1ed docs(cto): TOS face 000 勘定形（非安全组差集·回环+隧道现役设计·隧道有 systemd keeper·真风险=sg sshd 无 ClientAlive 致旧绑定阻重连 P1）@m-duty-cto
+  - e8e0042aa docs(ledger): 3213——TOS face 000 实勘毕(8708 仅回环非安全组差集·18708 隧道正路) @duty-cos
+  - 52b752144 docs(coo): B10-3 工序单落卷（W0 前置清零四件并行 P1-P4→W0 串行 W0-1/2·合包窗依赖即门槛三线齐·v1.1 §四产能顺序承）——回单交 COS
+  - 4aaef3f11 docs(tree): TOS face 000 三步实勘读数卷——8708 仅绑 127.0.0.1＋firewalld 只放 ssh＝非安全组差集·sg 正路 18708 隧道 200·dev 直连实为隧道·新风险单隧道无 keeper @duty-cos
+- registry：未知版本；今日 registry 提交无变化
