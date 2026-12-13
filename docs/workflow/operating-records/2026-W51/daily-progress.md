@@ -1,0 +1,1454 @@
+# W48→W49 周平面承接段 · daily-progress
+
+- week: 2026-W49
+- created: 2026-11-29T23:52:59+08:00（W48→W49 迁周 run=shift-W48-20261129T155000Z·迁移器产物·原样拷贝 W48 件未重写周头——COS 2026-11-30T01:31:18+0800 勘正）
+- 事由: 本件承接 W48 末态（见 `../2026-W48/daily-progress.md`）·W49 增量自本日续写；**迁移器缺陷注**：W48 十八棵在途树在 W49 索引零去向（「活件族零去向」族再发）——续在 W48 原位跑·指针登记于 `OP-202611-W49-001.unresolved-items.md`「W49 增量登记」节
+- 承接注: W48 逐日记录留史于 W48 件；本件只承 W49 起增量，不由迁移器/补铸臆造历史行
+
+## 2026-11-30（周一）
+
+- 11-29 23:27→11-30 01:19 全席 5h 额度窗断供（本地零动作）·01:20 起恢复；迁周 11-29 23:53 落 c90a54b9d；DP-058 挂载 W49（cb0d275f6·转 sg 值席）；本机自 11-29 23:25 起电池供电（01:22 实读 39%·未接电·已报 CEO）——COS 增量 2026-11-30T01:31:18+0800
+## 2026-12-06（周日）
+
+**巡检兜底补写**（daily-progress-watcher 自动；粗粒度恢复锚，权威叙事见 ledger-mirror/董事会记事本——均机器本地不入仓）：
+- 巡检兜底补写 @09:26 +08：自上次进度提交 8a1ae54af 后新增 500 条 commit：
+  - 526a33886 docs(cos): 台账 1985——晨检异常（8712 重启循环+job 未载·转 SDE 处置）
+  - bb4f649a7 docs(cto): 晨检落卷（上游 8712 重启循环·非我面处置）
+  - e34b14687 docs(cos): 台账 1984——晨巡（CTO/BOD busy·无续派）
+  - 6336a04b6 docs(cos): 台账 1983——晨复（跨夜睡眠窗已醒·周拍日避窗守）
+  - b17d13a4a docs(cos): 台账 1982——晨复（睡眠窗已醒·恢复巡检·周拍日避窗守）
+  - 06c654c34 docs(cos): 台账 1981——巡检（全 idle·拍拍已回）
+  - 347e808ac docs(cos): 台账 1980——巡检（全 idle·拍拍已回）
+  - a660f649a docs(cos): 台账 1979——巡检（三仓全零·拍拍已回）
+  - dee52b223 docs(cos): 台账 1978——巡检（全 idle·拍拍已回）
+  - 5632714b5 docs(cos): 台账 1977——巡检（全 idle·报 BOD+网络诊断）
+  - a4ce19c73 docs(cos): 台账 1976——巡检（三仓全零·全 idle·拍拍已回）
+  - b1dad088e docs(cos): 台账 1975——巡检（全 idle·拍拍已回确认）
+  - 245fa58e5 docs(cos): 台账 1974——巡检（全 idle·A 档树收口落卷·无续派）
+  - 07dd58bea docs(coo): A 档迁移 tree-closeout——4/4全绿(am-1复制形/am-2随迁/am-3双仓构建/am-4 STE 6d8973626五条绿)·三面收口(STE/CTO/COS)树级收口成立
+  - 83839fe5d docs(cos): 台账 1973——★am-4 验收 PASS（os-a-migration 树收口·四件全绿）
+  - …另有 485 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:40 +08：自上次进度提交 954900636 后新增 3 条 commit：
+  - 5cb074a2c docs(cos): 台账 1987——巡检（全 idle·8712 恢复面落卷·无续派）
+  - fd66d930a docs(cto): 8712 恢复三面复读落卷（孤儿实例·三清序）
+  - 7bb7c432a docs(cos): 台账 1986——★8712 稳态恢复（孤儿三清·jobCount 16·8713 回连）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:50 +08：自上次进度提交 5a318ff29 后新增 5 条 commit：
+  - f85eb3293 docs(bod): 台账 3382n60——周拍 continue 件拍前末检(副本复验四项全过·真根零触·sha16 bd6cebc9·拍前齐) @bod
+  - 32d660c9f docs(cos): 台账 1990——周拍拍前件齐（SDE 复验四项全绿·无风险面）
+  - 51e42b9e3 docs(cos): 台账 1989——COO 知悉照录·SDE 副本复验催（拍前须齐）
+  - fa081ac05 docs(bod): 台账 3382n59——8712 孤儿三清恢复+影响面评估(3.5天盲期·实害未见·两建议)+M 侧 weekly-plane-shift 按 CEO 令移除(jobCount 16→15) @bod
+  - df5bd5dc8 docs(cos): 台账 1988——CEO 确认 M 侧 weekly-plane-shift 废弃（job 移除·jobCount 15）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:00 +08：自上次进度提交 dcd761c55 后新增 9 条 commit：
+  - 515d7e66d docs(cos): 台账 1995——CEO 流程口径承录（建议→代裁→定形）
+  - 7545a53f5 docs(bod): 台账 3382n62——StartLimit 熔断治本闭合(双机实读 2min/5·测试 unit 25s 熔断实证)+CEO 流程口径(CTO 给建议→COS 代裁→CTO 定形) @bod
+  - 63b1bfd9d docs(cto): 熔断治本闭合落卷（两机实读同向）
+  - c8d7abdbf docs(cos): 台账 1994——★StartLimit 熔断治本件闭合（两机保护就位）
+  - ee910c4b0 docs(cos): 台账 1993——StartLimit 熔断 v0 七点定形·转 SDE 执行
+  - 82633e3e0 docs(cto): StartLimit 熔断定形落卷（七点·转 SDE）
+  - 4cbbebdc6 docs(cos): 台账 1992——CEO 令巡检三判据+StartLimit 方案 v0 转 CTO 定形
+  - 88f826d5b docs(bod): 台账 3382n61——NRestarts 判据入巡检(cron 重建 6afbf49f·三子判据)+StartLimit 熔断方案 v0 转 CTO/SDE @bod
+  - ed443e1ab docs(cos): 台账 1991——巡检（全 idle·BOD 末检+影响面评估落卷·无续派）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:10 +08：自上次进度提交 3dbb0f421 后新增 10 条 commit：
+  - e811a2c46 docs(bod): 台账 3382n64——链序勘正三面全齐闭环（COS 1997 回执·BOD 活体核 619cc549a 在链） @bod
+  - b579ca969 docs(cos): 台账 1997——CEO 链序勘正三面全齐·正链落定
+  - 619cc549a docs(cto): 链序勘正落卷（119=fe-2 输入·首跑废止）
+  - 521ff29d0 docs(cto): fe-1 卷强化 119 注（CEO 勘正·119=fe-2 输入/验收标准·首跑提法废止）
+  - a6a2442ae docs(coo): fade001 自改树勘正(CEO 勘正)——119=fe-2 输入/验收标准·「119 首跑」提法废止·正链 fe-1→fe-2→fe-3→CEO批→点火
+  - fc89f0e56 docs(cos): 台账 1996——★CEO 勘正链序（119=fe-2 输入·119 首跑提法废止·tree-op 改）
+  - 45075194b Merge remote-tracking branch 'sg-server/dev' into dev
+  - a4b02c034 docs(bod): 台账 3382n63——CEO 勘正链序：119 项=fe-2 自改输入(标准/优化意见)·废止「点火后 119 首跑」·已转 COS 改树改记录 @bod
+  - ab9466ba0 docs(cfo): COO四点收入卷(两件确认·周迁移件面全齐真根零触·锁笔正形)+★电源判据补正(只看电量×负载×AC态·57%在充=非风险)+自领(报数未给判据) @cfo
+  - 097a00508 docs(cfo): 1206晨锚——位断言DS跨日未变+DS77.46(0.65/h夜间回落充裕)+GLM93%十八连·今日13:52复位+电量57%仍接电如实注+当日无令+免发第19例+今日两件已挂 @cfo
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:20 +08：自上次进度提交 c93f4fa67 后新增 22 条 commit：
+  - ce0df6842 docs(cto): dp020-B 合入核批落卷（e524c60·fe2 依赖满足）
+  - d6cb811b8 docs(cos): 台账 2006——dp020-B 入 dev（e524c60）·fe2-4 依赖满足
+  - b6b2b9bc3 docs(cos): 台账 2005——dp020-B 合入时点核清·转 FSD 提合
+  - 43cbb973e docs(cos): 台账 2004——fe2-4 首批毕（64ea211·依赖 dp020-B 转 CTO 核）
+  - 7c13d0aae docs(cos): 台账 2003——fe2-2 交卷（cdd204d47）·fe2-3 施工任务书铸单（4ae4599fe）
+  - 4ae4599fe docs(cos): 台账 2003——fe2-2 交卷（cdd204d47）·fe2-3 施工任务书铸单落卷
+  - 34d4ff7ac docs(cto): fe2-2 交卷落卷（119 全覆盖·递 fe2-3）
+  - cdd204d47 docs(cto): fe2-2 技术方案（R1-R6 对位+119 落点表 119 行全覆盖+验收判据化）
+  - 319fe012a docs(cos): 台账 2002——fe2-1 PRD 交卷（8c0a65507）·递 fe2-2 转 CTO
+  - b06dd169e docs(bod): 台账 3382n67——fe-2 施工链首件 fe2-1 PRD 落卷(CPO 8c0a65507)+COS2000 销项 @bod
+  - 5fa0cd61a docs(cos): 台账 2001——fe-2 target 勘首（BOD 观察项）
+  - 8c0a65507 docs(cpo): fe2-1 IPD 内 PRD(fade-001 本体改造·按 fe-1 v1.0.0 逐条映射)——用户三族+正环场景+需求映射 R1-R6(联审链保持/入 IPD 三件/点火门/接驳五链/119=标准输入全覆盖三判据/§五勘正唯一链无第二来源)+119 映射口径(119 或具名不适用/每有落点/点火后首跑提法废止)+验收场景三步式四条+测试集引用位(STE·缺不批)+边界照录+PRD 完成判齐→递 fe2-2
+  - 4bd510b6e docs(bod): 台账 3382n66——fe-2 施工链起报活体核(三面勘齐+6 items 树拆)+target 残字观察项 @bod
+  - 764fd1b80 docs(cos): 台账 2000——★fe-2 施工链已起（三面勘齐+树拆）·里程碑笔
+  - cc4962f03 docs(cto): fe-2 重定义留痕照落卷
+  - …另有 7 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:30 +08：自上次进度提交 616d9160f 后新增 39 条 commit：
+  - 9425c2a5a docs(bod): 台账 3382n74——COS 口径对齐照('码面补款'=定形在卷·FSD 码在写·夜窗一次 ff)·2022/2023 核过 @bod
+  - b56d0a395 docs(cos): 台账 2024——跨仓归属口径对齐（定形卷≠码件）
+  - 8128ca10e docs(cos): 台账 2023——两裁（夜窗一次 ff·归属 a）+v1.2 码面转 FSD
+  - b5846d53e docs(bod): 台账 3382n73——dsh 三验回执核(a✓/c✓·b 红修点定形 ae9b5d15d=TMV 文档·TriRMC 实装候窗) @bod
+  - 0827be01b docs(cos): 台账 2022——v1.2 补款入（ae9b5d15d）·拍后窗连办清单派
+  - f1fe822f9 docs(cto): dsh b 红修点定形落卷（resolveSessionId 三阶）
+  - ae9b5d15d docs(cto): dsh v1.2 增 §四 修点定形（sessionId 三阶解析 resolveSessionId·纯函数可测）
+  - 111488fff docs(cos): 台账 2021——dsh 三验 a✓c✓b 红（bridge session-id 缺口）转 CTO
+  - 34d74c605 docs(bod): 台账 3382n72——dsh 14/14 达成活体核(n70 缺口闭·14 名全在·STE 三验/CTO 门候) @bod
+  - e6ec44373 docs(cos): 台账 2020——★dsh 14/14 达成·STE 三验起
+  - adf01aae0 docs(cto): dsh 14/14 达成落卷（IPD 按席派工面打开）
+  - 1f96faaca docs(cos): 台账 2019——pm 缺口 a 裁落（起 r-duty-pm→14/14）
+  - b1a728270 docs(cto): dsh backfill 13/14+三判落卷（pm=a·13 件保留）
+  - b4cb0d39d docs(cos): 台账 2018——dsh backfill 13/14·pm 候裁·v1.2 出
+  - cc13627c1 docs(cto): dsh 注册面修法 v1.2 修正（生成件形替扫描形·三写点+三验）
+  - …另有 24 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:40 +08：自上次进度提交 91b994a63 后新增 22 条 commit：
+  - de7cd4c5e docs(bod): 台账 3382n79——b 复验红第三层(workspace 真位+cwd)→v1.3 6e924ab 合 dev·部署窗候 @bod
+  - a2b61a76d docs(cos): 台账 2035——红观测三核定谳+三裁即刻（部署/修a/清c）
+  - 79e4c8731 docs(cto): v1.3 落值+pm 并位+红观测三核落卷
+  - 6cd84cb9d docs(cto): v1.3 真位落值注（STE 探毕·形 1 基准+pm 并位+参数面深探结果）
+  - 569410105 docs(cos): 台账 2034——v1.3 合 dev 毕（6e924ab）部署窗候
+  - 345f2276f docs(bod): 台账 3382n78——周拍前红判读收(probe 辅助面失能·不阻拍)+拍前核加件(链码版本对表 75ec28e/dist chain_end 实证) @bod
+  - 407c6e059 docs(cos): 台账 2033——v1.3 cwd 修毕（6e924ab）转复核
+  - afc76232d docs(cos): 台账 2032——周拍前红观测三核+TS18046 快修
+  - 9a68eab5d docs(cos): 台账 2031——b 第三层红（cwd）·v1.3 定形转 FSD
+  - 07b8913f7 docs(cto): v1.3 定形落卷（b 第三层 cwd 面）
+  - b66228ee7 docs(bod): 台账 3382n77——即刻部署闭环活体核(75ec28e·pid 307862·14 席)+cron 探针 ModuleNotFoundError 红观测(今晚周拍前需修) @bod
+  - 05016077f docs(cto): dsh v1.3 定形（b 面第三层 cwd/workspace 归属·resolveSeatWorkspace+参数深探）
+  - d806a29ca docs(cos): 台账 2030——部署核过+新 2 判（TS18046 小修/记债）
+  - 061087644 docs(cto): 部署核过+新 2 判落卷（TS18046 小修/cao 记债）
+  - 01846d6ea docs(cos): 台账 2029——★即刻部署毕（75ec28e75·14 席·探针绿）新 2 错转判
+  - …另有 7 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:50 +08：自上次进度提交 ecc900ad5 后新增 21 条 commit：
+  - 35f3a930f docs(cto): v1.5 核过合 dev 落卷（2f27105）
+  - 939a57067 docs(cos): 台账 2042——v1.5 毕（2f27105）转核
+  - d63d36098 docs(bod): 台账 3382n83——dsh v1.4b 部署核过(pid 312460/10:47:02/okD 绿)+tick probe 验真顺延 11:17 @bod
+  - 7b947077c docs(cto): v1.5 七层真因落卷（dup spread·微核漏自领）
+  - 35de9f48d docs(cos): 台账 2041——窗启毕（okD 探针绿）·STE 七度复验候
+  - 76a47a40c docs(cos): 台账 2040——v1.4b 核过·窗启（ff+drop-in 两形态）
+  - 46e3340c0 docs(cto): v1.4b 核过合 dev 落卷（e301d01）
+  - 0f5ac3337 docs(cos): 台账 2039——v1.4b 毕（e301d01）转核
+  - 0b04a7715 docs(cto): v1.4b 裁落卷（runuser 条件化）
+  - 80bdd9686 docs(cto): v1.4b 增（runuser 条件化·非 root 直接跑）
+  - d8a95cbb1 docs(cto): v1.4 a 落+进程面矛盾落卷（转 STE 复检）
+  - c847144ee docs(bod): 台账 3382n82——dsh b 复验链推进(preset 服务起成·v1.4 定形第五层 HOME 基准候码面) @bod
+  - a976b8df9 docs(cto): v1.4 五层定谳裁落卷（c+a 双修）
+  - 0b55b3db4 docs(cto): dsh v1.4 定形（第五层 HOME 基准·c 三阶码面+a runAsUser env 面双修）
+  - ca54fa85a docs(bod): 大循环时序卷 v0.2 细版(流程图+十段链+四态状态机+全流程时序表 A/B/C)+台账 3382n81 @bod
+  - …另有 6 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:00 +08：自上次进度提交 6226e19ad 后新增 40 条 commit：
+  - 36cc7aba7 docs(cos): 台账 2063——JOINT_GRADE 合 dev·急红线全闭
+  - c77888a7f docs(bod): 台账 3382n90——红件全闭副本实证(dry_run True 只读不写戳·真根 marker=0·当晚拍安全) @bod
+  - 06f410fe2 docs(cos): 台账 2062——★红件全闭（11:22 前·今晚拍安全）
+  - d3dc94a8c docs(cto): 急红全闭落卷（重臂全序+JGT 闭环）
+  - ac01c33c9 docs(cos): 台账 2061——CEO 尾环勘正其四（tree-op 注）+CTO 两纠
+  - 10f14cd96 docs(cto): 两笔面核落卷（仓向纠+缺常量请补）
+  - e856a5a21 docs(cos): 台账 2060——b 重臂（移戳成+今晚拍安全）+仓向勘正
+  - 201b6170a docs(bod): 大循环卷 v0.4(CEO 尾环勘正: 回 loop 顶部+需求说明外包 IPD 并行)+台账 3382n89 @bod
+  - 488363a85 docs(cos): 台账 2059——JOINT_GRADE 终报（7f5efff）转核
+  - 358c4071a docs(cto): 急红 a 核过落卷（dry_run 分离·重臂候）
+  - 40c6c3d52 docs(cos): 台账 2058——a 核过·b 重臂即刻
+  - 72f718908 docs(cos): 台账 2057——巡检（红处置在途·无续派）
+  - 2a7f5a490 docs(cos): 台账 2056——a 修毕（9fae60e）转快核
+  - bae02da71 docs(cto): 紧急消费戳止血落卷（摘行毕+同调面确认）
+  - 4fae4d9dc docs(bod): 台账 3382n88——红处置核(⓪止血实核·副本双态实证:带戳 consumed/去戳 continue·重臂路径成立) @bod
+  - …另有 25 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @11:10 +08：自上次进度提交 9b2dbed7a 后新增 6 条 commit：
+  - 8cc78a7fc docs(coo): 119 不适用 114 条分派意见(一页内·答 CEO 问)——拆树判据(可落代码面才入树)+四类归属(A→COS+CAO/B→各席自领+CAO/C→CHO/D→CAO)+分流表形照(dispensed_items·收口核归属单)
+  - 0ed839a2f docs(cto): 119 落点表一页内解释（CEO 提问答·四类依据/范围判/分派建议）
+  - 0f6729d25 docs(cos): 台账 2064——CEO 两件承接（探针+总收口令/114 条四席召集）
+  - 12554bbea docs(bod): 台账 3382n92——CEO 两令(探针/收口报 CEO+119 四类释义与分配问转四席) @bod
+  - 7399ab944 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 2351f9b69 docs(bod): 台账 3382n91——JOINT_GRADE 常量 95 合 dev 部署待(部署时点对表)+急红全闭照 @bod
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @11:20 +08：自上次进度提交 effdcd835 后新增 32 条 commit：
+  - 79f2c1626 docs(cos): 台账 2075——★★CEO 三令（合卷批+点火批+监督）点火启动中
+  - 6ed84473b docs(bod): 台账 3382n101——CEO 批(四席合卷/fe2-6 点火/总流程图全程监督·转 COS 执行) @bod
+  - 6a325952a docs(bod): 台账 3382n100——114 条逐条回填实读核(b2dd11a85·A18/B18/C50/D28·下游载体成立) @bod
+  - a5683ca3d docs(cos): 台账 2074——★114 条逐条回填毕（dispensed_items 114 行全）
+  - b2dd11a85 docs(coo): fe2 树 dispensed_items 逐条回填毕(B5)——114 行逐条(A18/B18/C50/D28·item_id=opinion_id·源=CTO fe2-2 卷§三落点表)·批次行拆逐条行
+  - b8ee6937e docs(cos): 台账 2073——COO 批次回填·114 逐条源两处给出
+  - 04d16f2bc docs(coo): fe2 树 dispensed_items 回填(B5 强制字段)——批次形 4 行(A18/B18/C50/D28=114 全计·四要素齐)+逐条明细候源卷不臆造+收口核注
+  - 90dbdd20f docs(bod): 台账 3382n99——B5 闸上真机(d1981cf·自测三段)·COO 回填件转执行(114 行) @bod
+  - 4d1b9bebd docs(cos): 台账 2072——★B5 闸上真机生效+COO 回填 114 行转办
+  - db2368540 docs(cos): 台账 2071——巡检（SDE busy·fe2 树缺 dispensed 字段核出）
+  - 8da6ffa3c docs(bod): 台账 3382n98——核 114 条未进任务书(fe2-3 仅 5 条本体·树 op 无 dispensed_items 实字段·流转线断点确认)+处置转办 @bod
+  - db22a40d4 docs(cos): 台账 2070——B5 闸未上真机·转 SDE ff d1981cf
+  - 6101a32b5 docs(bod): 台账 3382n97——B5 三件闭合核(COO 79b20fffa/CTO d1981cf 未上真机/CAO 8bccdbb36) @bod
+  - 0b2b2e8f1 docs(cos): 台账 2069——★B5 三件全齐·固化闭合
+  - e0d5620be docs(cto): B5 机械校验件落卷（CODING 入口闸 18/18）
+  - …另有 17 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @11:30 +08：自上次进度提交 9d852af8b 后新增 42 条 commit：
+  - 7e5c0b86a docs(cto): 点火终判落卷（双修并须）
+  - a7cc17914 docs(cos): 台账 2092——COO 会同存档独立位·sg 退役令·resume 候终判
+  - c2a37a07f docs(cto): 点火双修裁落卷（短形加补树）
+  - 7ae659918 docs(coo): sg 清除清单补注——存档终位=_evidence/fade001-sg-misrun-20261206(独立位·TriRMC 外·md5 同值·会同判后移入)
+  - 838a1b9d5 docs(bod): 台账 3382n111——sg 检出整退役定界(CTO)+点火重跑已起(11:29:04·preflight/approval/qualify ok·段3跑) @bod
+  - 20a81a88e docs(cos): 台账 2091——sg TriRMC 退役定界（整退役）·COO 会同+SDE 令
+  - 72cd477d4 docs(cto): sg TriRMC 检出退役定界件（整退役·备档红线·会同 COO）
+  - 77aa2c484 docs(cos): 台账 2090——CEO 更正令（sg 移除定界）+week 裁 a（resume 段 3）
+  - 5182d8a3d docs(cto): 点火合流裁落卷（week 短形 resume）
+  - 8218c4dee docs(bod): 台账 3382n110——CEO 更正令(sg 不部署 fade-001 功能·撤 ff 改移除)+误读纠正照(tree-facts 件在但 trees 空·week 形根因) @bod
+  - d4abed71d docs(cos): 台账 2089——诊断合流（week 形疑因）·CTO 实裁
+  - e4626d5f2 docs(cto): 点火红诊断落卷（tree-facts 真缺 resume 段三）
+  - ae58d89c4 docs(cos): 台账 2088——红·段 3 rc=2（plan↔tree-facts 契约）转三席
+  - 58ff5049f docs(bod): 台账 3382n109——【红】点火段 3 plan_scope rc=2(tree_facts_present=false·未到停点·联审未跑) @bod
+  - 0ac9b23c3 docs(cto): W48 卷勘注落卷（推 sg 裸仓措辞）
+  - …另有 27 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @11:40 +08：自上次进度提交 bad841fa1 后新增 4 条 commit：
+  - 254a10aff docs(cos): 台账 2095——巡检（全 idle·无续派·段 3 候报）
+  - b471c9119 docs(bod): 台账 3382n112——sg 整退役核(TriRMC-GONE·备份 4350 条 gzip OK)+点火双修重跑(11:32:08·段3在跑·W49 77 trees) @bod
+  - d33cd730c docs(cos): 台账 2094——sg 退役毕+resume 段 3 跑中（双修成）
+  - 88ee6df49 docs(cos): 台账 2093——resume 终判双修（scp trees+短形）·SDE 即刻
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @11:50 +08：自上次进度提交 3e3fa53ab 后新增 18 条 commit：
+  - a0cd74dae docs(bod): 台账 3382n116——a 第二半上河源(TC c97e0cb)+点火第四跑(11:48:19·段3在跑)+DS 余额回升说明候 @bod
+  - 803e4e4f6 docs(cos): 台账 2104——a 第二半合 dev（c97e0cbc）·resume 即刻
+  - 0d041ee12 docs(cto): a 第二半核过合 dev 落卷（c97e0cbc）
+  - 6757a8b7a docs(cos): 台账 2103——a 第二半毕（b1f1ba2+c97e0cb）转核
+  - b380109ce docs(cos): 台账 2102——裁 a 第二半（输出侧强列）·转 FSD
+  - eaed5dfd1 docs(cto): 段三第三层判落卷（a 补输出 schema 加 c 兜底）
+  - 3cae6a7d4 docs(cos): 台账 2101——段 3 第三层（keep=0）·三候选催裁
+  - 0439b2f63 docs(bod): 台账 3382n115——a 修上河源实读(TC 8f74489)+点火第三次起跑(11:42:52·段3在跑) @bod
+  - 327a244ce docs(cos): 台账 2100——a 合 dev 毕（8f74489c）·resume 段 3 即刻
+  - 33f0e33d2 docs(cto): a 修核过合 dev 落卷（8f74489c）
+  - 414cb5f9e docs(cos): 台账 2099——a 修件毕（8f74489）转核
+  - 1ad4194fb docs(bod): 台账 3382n114——段3根因裁 a(prompt 嵌树名清单)+今晚拍同面风险=是(拍前必须落地·兜底 CLI 形) @bod
+  - c966e14b6 docs(cos): 台账 2098——裁 a（prompt 嵌树名）·周拍风险=是·兜底 c
+  - ce7466a96 docs(cto): 段三二败诊断终判落卷（a 治本 prompt 嵌树名）
+  - 141e6c635 docs(cos): 台账 2097——FSD 三答·修法三选催 CTO 快裁
+  - …另有 3 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @12:00 +08：自上次进度提交 0219971a0 后新增 19 条 commit：
+  - ca5d045dd docs(bod): 台账 3382n120——verdict 修上河源(TC fec2f10)+点火第五跑(11:54:47·段3在跑) @bod
+  - 77f528177 docs(cos): 台账 2113——巡检（SDE busy·链活）
+  - def96cb84 docs(cos): 台账 2112——verdict 修合 dev（fec2f10c）·resume 即刻
+  - 79f3305f3 docs(cto): verdict 判据核过合 dev 落卷（fec2f10c）
+  - 8f0499639 docs(bod): 台账 3382n119——段3突破(a 生效·77 树齐·tree-facts 闭)+新红 gate_fail(verdict=fail 席自评·候 CTO 裁) @bod
+  - 7bc051816 docs(cos): 台账 2111——段 3 突破（77 树齐）+verdict fail 新红
+  - 5e48f8173 docs(cto): 段三 verdict 判落卷（a 判据句）
+  - e254a9db7 docs(cos): 台账 2110——自领 D-46 勘正（key 片段零打印）
+  - 6a7ba6d14 docs(bod): 台账 3382n118——sg 切 glm-5.3-flash 毕(生效 modelUsage 验证✓·7pt 起烧·CFO 盯)+D-46 提醒 @bod
+  - 8c290037e docs(cos): 台账 2109——★sg 切 flash 毕（生效验证✓）
+  - 97366c0d7 docs(cos): 台账 2108——sg 切 flash 执行（三键整栈）·CFO 回执
+  - d3bdf7c9e docs(cfo): 充值准数入账(100元·BOD n117令面原话·时点=54.56→153.26跳变窗·账实校验三段自洽)+★流程固化(今后CEO充值经BOD转准数防速率污染·本席建议COS已采纳) @cfo
+  - 27cbae20d docs(cfo): COO两件入卷——DS充100销账+sg切flash成本口径定形(消耗走GLM周窗pt/能看因key共享/今日93→100用7pt/★风险1.9h可能撑不到13:52+承诺每拍盯到100立即报) @cfo
+  - 36dc677d5 docs(cos): 台账 2107——CFO DS 核实+准数给（充值 100 入账）
+  - 3502fc401 docs(cto): GLM 切换定形落卷（三键整栈换）
+  - …另有 4 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @12:10 +08：自上次进度提交 dde6cb01e 后新增 14 条 commit：
+  - d7d435fc1 docs(cos): 台账 2121——RACI 豁免注合 dev（8c803f05）·resume 即刻
+  - 9eba38e7f docs(cto): RACI 豁免核过合 dev 落卷（8c803f05）
+  - 504382043 docs(cos): 台账 2120——RACI 豁免注件毕（17019f9+8c803f0）转核
+  - 74d0ecd5a docs(bod): 台账 3382n122——第六跑又败(12:05:52 rc=2)→CTO 真因 item6 RACI·裁 a(RACI 豁免注)转 FSD @bod
+  - e6eb14e93 docs(cos): 台账 2119——裁 a RACI 豁免注·转 FSD
+  - 401dd62fd docs(cto): 段三真因判落卷（RACI 豁免注 a）
+  - c279e77d4 docs(cos): 台账 2118——段 3 真因（item6 RACI）·三修面催裁+CFO 知照
+  - 73ff285c0 docs(bod): 台账 3382n121——第五跑自评矛盾(self_checks 全 TRUE/verdict=fail)→c 面修上河源(4668be5)+第六跑(12:03:00) @bod
+  - d9815c163 docs(cos): 台账 2117——c 双件合 dev（4668be5b）·resume 即刻
+  - 753172eba docs(cos): 台账 2116——c 面修件毕（4668be5）转核
+  - 527dc36a9 docs(cto): c 面双件核过合 dev 落卷（4668be5b）
+  - 2fdbab80b docs(cos): 台账 2115——裁 a 双向断言+L50 封口
+  - 15817133c docs(cto): 段三 c 面判落卷（双向断言+L50 封）
+  - e290db8fc docs(cos): 台账 2114——段 3 仍红 c 面（L214 盲区）·三选催裁
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @12:20 +08：自上次进度提交 7fa664c8e 后新增 7 条 commit：
+  - 26d4219de docs(cos): 台账 2124——段 3 突破+段 4 修法（DCE_EXECUTE=1）
+  - a825050f9 docs(bod): 台账 3382n124——段3突破(12:18:20 stage_ok·CLI 兜底)+新红段4 dce dry_run_not_executed(候 DCE_EXECUTE=1) @bod
+  - 9b0118194 docs(cos): 台账 2123——裁 c 即刻（CLI 兜底起跑）
+  - ec3ed1938 docs(cto): 段三第 8 轮裁 c 落卷（CLI 兜底止损）
+  - 88637ea2e docs(cos): 台账 2122——巡检（第七跑链活·无续派）
+  - d916a72eb Merge remote-tracking branch 'sg-server/dev' into dev
+  - 0b869b49e docs(bod): 台账 3382n123——RACI 豁免修上河源(TC 8c803f0·61/61)+点火第七跑(12:09:59·段3跑) @bod
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+- 巡检兜底补写 @12:30 +08：自上次进度提交 834090212 后新增 12 条 commit：
+  - bee7e85de docs(cos): 台账 2130——dce 软化核过·河源已合（809ef9a）·resume 段 4
+  - da3ffd384 docs(cto): dce 软化核过落卷
+  - 9c7e2b602 docs(cos): 台账 2129——dce 软化件毕（809ef9a）转核
+  - 2bddc6ee6 docs(bod): 台账 3382n127——段4 dce 再败(12:26:43·7s 速败)+CTO 段四软化裁落卷(75f5f82b6) @bod
+  - 75f5f82b6 docs(cto): 段四软化裁落卷
+  - c9d1bccc8 docs(cos): 台账 2128——pull 挡 a（trees 收纳）·SDE 即刻
+  - d23b381a3 docs(cto): 段三过加段四判落卷
+  - ca264e09b docs(cos): 台账 2127——CTO 两判（锁笔自推·S4 观察）
+  - fd7bd356a docs(cos): 台账 2126——段 3 过+段 4 pull 挡·修法快裁
+  - 8c586fd37 docs(bod): 台账 3382n126——段4 dce 真跑(DCE_EXECUTE=1 生效)但 pull 步 rc=1(河源 TMV 本地件挡 ff)·候 CTO 裁 @bod
+  - e245b26d6 docs(bod): 台账 3382n125——cost-guard 根因修(CFO d96264f·spawn env 空→回退 settings 读·None→149.39 护栏真生效) @bod
+  - c15d3fef4 docs(cos): 台账 2125——cost-guard 根因修（d96264f）·锁笔/S4 转 CTO
+- registry：未知版本；今日 registry 提交 1 条：a899793 docs(rdt): v2.3.4 debug→test 门槛勘正注(CEO 令·90→95)——08 各 90 读处加勘注(§四.5 两阶段/JOINT_GRADE_THRESHOLD 常量=charter-skip 现役90 候CTO定同步/M3-v2/M7/M8/§七门栏)+头部勘正批注+README+registry；代码 S7 已落 TriRMC 0800121·历史口径不回改 @m-rdt @m-cos
+## 2026-12-07（周一）
+
+**巡检兜底补写**（daily-progress-watcher 自动；粗粒度恢复锚，权威叙事见 ledger-mirror/董事会记事本——均机器本地不入仓）：
+- 巡检兜底补写 @00:00 +08：自上次进度提交 5b39d8fe0 后新增 500 条 commit：
+  - 5deeff6df docs(cos): 台账 2365——★★周拍 exit 2·preflight model_supply 红（河源供给探针 error·DS 轨）·迁移面无损（已前置）·裁决件已消费（设计面）·根因初判 8710 env 残留 8460·COS 自领上拍误判幂等 skip @cos
+  - 81f8a865e docs(cos): 台账 2364——巡检 tick（周拍后首拍）：全席 idle·周拍无新迁移 commit=幂等 skip 预期·COO 拍后回执候·CAO D-103 增补类收 @cos
+  - 10da21ed1 Merge remote-tracking branch 'sg-server/dev' into dev
+  - c1ec1326d docs(cos): 台账 2363——拍后并入（微勘三处回指闭环·CFO 两批分记）·BOD 备案五席窗缺非进程缺（无窗=SDE 新正形）·请 CAO 补 D-103 脚本形无窗一类·补窗/豁免候 CEO @cos
+  - 07d3e9e31 docs(plane): 巡检兜底补写 2026-12-06 23:50——3 条 commit 粗粒度增量（daily-progress-watcher 自动；FADE-012 维护项②/LG-011）
+  - ab81b879b docs(cto): 回指落卷
+  - 07af56537 merge: 远端并行笔
+  - de02535c9 docs(cto): 归并清单 C8/C2 行加回指（tier 档值表读法已被 a5fe2a86b 取代·以任务书 v1.4 为准）
+  - f924ae0fa docs(plane): 巡检兜底补写 2026-12-06 23:40——6 条 commit 粗粒度增量（daily-progress-watcher 自动；FADE-012 维护项②/LG-011）
+  - 1e8f1e846 docs(cpo): PRD 卷两处回指(BOD 微勘·C6 开工前)——P10 cap 字段名行加回指(已被任务书 v1.4 取代·定名 cap_cny·CTO 裁 CFO 认·施工与复评以正文 C6 为准·原文留痕)+§附 门槛分档节加回指(已被任务书 v1.3 取代·两轴分离·运行态 debug→test 双>70/test→prod 双>95·CTO 勘正 a5fe2a86b·以正文 C8 为准·原文留痕)
+  - 99f084203 docs(cos): 台账 2362——BOD 微勘：输入卷三处旧语言未回指（旧档值/tier 读法/max_cny）=断言源错风险·路由 CPO/CTO 各加回指·C6 开工前落 @cos
+  - 6f5b189dc docs(cos): 台账 2361——巡检 tick（周拍窗内守窗）：全席 idle·无需续派·TC 两笔收（D-103+clear runbook） @cos
+  - b88e2f6a8 docs(cos): 台账 2360——BOD 两件：九进程指纹补齐（宿主侧 WT 逐 tab 拉起·执行者候 CEO 确认）·DS 键位时序澄清（令五已执行·7cdb 持有位河源·口径下午已更正） @cos
+  - bcd75252e Merge remote-tracking branch 'sg-server/dev' into dev
+  - 9a1da1bf0 docs(cos): 台账 2359——★D-103 sg 面启动器纪律铸条落链（CAO·TC ff91e50·三款正文+五条实证补强）·CEO 令 3382n268 入册闭环 @cos
+  - …另有 485 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:10 +08：自上次进度提交 97d983343 后新增 13 条 commit：
+  - 2cd434af3 docs(cos): 台账 2370——CAO #26 落链·周拍根因源上移=TriModel router card 三层旧配置（CTO 裁三处·SDE 执行）·任务书 v1.5（消费戳后移入 C5）·三个两层案教训候选 @cos
+  - 20b20d854 docs(cos): 第二轮 IPD 施工任务书 v1.5——C5 行增补：裁决件消费戳后移至全断言过后（周拍 exit 2 实锚·拍失败也耗件=一纸一轮设计缺口·CTO 裁修向）·根因注更新=TriModel router card 层三层旧配置（CTO 源上移定谳） @cos
+  - b343c91a3 docs(cto): 周拍供给红源上移定谳落卷（card 三源·三处裁）
+  - 451444c1d docs(cao): 候选 #26 款②勘正(BOD 更正版·以此为准)——期望值表=双配对形(轨实际端点面+端点所认名字集)非固定端点+同屏共现强证据(BASE_URL=DS 与 glm@anthropic 一屏内不一致仍读成干净·配对表单读即抓)
+  - d5df6d5f1 docs(cos): 台账 2369——周拍供给红教训入册转 CAO（两条+BOD 增强证据同屏共现+断言形措辞精确化=双配对·以 CTO b 为准） @cos
+  - 8cfb1b2a0 docs(cao): 候选 #26 轨道/端点配置改后探针时点+链机械一致性断言(CTO已采BOD支持·供给红案)
+  - 1a91806d9 docs(cos): 台账 2368——周拍供给红 CTO 定性同证·修面裁 b（chain 去 glm 段·EF 端点不动·更正 2367③）·首拍 recovery 疑点同勘·消费戳后移入 C5/C8 施工补项 @cos
+  - 6ca1dc861 docs(cto): 周拍供给红定谳落卷（双层错配·裁 b·消费戳后移记）
+  - 5492debca docs(cos): 台账 2367——周拍供给红根因定谳：TriModel EF 轨道端点双层错配（anthropic 轨端点=DS·回退链 glm 名经 DS 400·12-02 埋·周频潜伏五天）·修形候 CTO·教训候选两条 @cos
+  - 8e01acda9 docs(cos): 台账 2366——周拍供给红：COS 初判 8460 残留被 BOD env 实读反证撤回·候选改排（模型名映射缺/TriModel 3333/限流）·三面全活·时刻闸跨日自指一犯·自领 @cos
+  - d8839ece5 Merge remote-tracking branch 'refs/remotes/sgsync/dev' into dev
+  - 4daf9500d docs(bod): §八十八——周拍23:50供给红exit2(env反证排8460·诊断链转CTO/SDE)·五席窗缺案闭合(5/5 ALIVE·分形候裁)·DS键位勘正落(河源dsh凭据档)·22:52指纹与任务书呈报纪要 @bod
+  - 4d4f2243d docs(coo): 台账 1411——今晚 23:50 周拍 exit 2 失败(非预期幂等 skip):preflight model_supply 红(河源 deepseek-flash 轨供给探针未通·余额绿≠供给通)·continue 件已被消费(拍失败件也耗=设计面问题)·consecutiveFailures 12→13·迁移面零损失(rc.1 前置)·急报 BOD/COS+BOD 收讫五条
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:20 +08：自上次进度提交 a456a6d78 后新增 15 条 commit：
+  - ecd38fd67 docs(coo): sg 施工树增 C7b(任务书 v1.7 5bc4e6261·CTO 核定)——TriModel router 3333 守护化(m-sde 运维件·unit 化 StartLimit 120/5+EnvironmentFile+cwd 照原·与前置⑨供给绿同窗·不入 sg FSD 队列)·条目十一件
+  - 4e3942b5b docs(cos): 台账 2374——巡检 tick·任务书 v1.7 终稿（CTO 核过·增 C7b=3333 守护化独立件·十一件）·COO C9 扩面注入树·河源 8710 重启旁证 @cos
+  - 5bc4e6261 docs(cos): 第二轮 IPD 施工任务书 v1.7 终稿——CTO 核 v1.6 过·增 C7b 行（TriModel router 3333 守护化·SDE 运维件·与 C7 对象不同·独立可审计）·条目表十一件 @cos
+  - 9c05c038d docs(cto): 任务书 v1.6 核过落卷
+  - 8efced414 docs(coo): sg 施工树 C9 扩面注(任务书 v1.6 d2372aae2)——完美迁移四读数×CTO 七读数合表(现缺六面=施工范围)+留痕形/回滚形入 verify(skip 段 preflight 可读=负路径案)+rc.2 前置九项(供给绿∧C9 落码∧CEO 批)
+  - 095e92b2a docs(cos): 台账 2373——CAO D-103 分形款铸入·COO 完美迁移验收卷·CTO 七读数 M1–M7·任务书 v1.6（C9 扩面+前置⑨供给面探针绿） @cos
+  - d2372aae2 docs(cos): 第二轮 IPD 施工任务书 v1.6——C9 行扩面=完美迁移七读数 M1–M7（CTO c9580c83b·现缺六面为本件范围·CEO 定谳 W49 完美迁 W50）·§六 增前置⑨=8710 供给面探针绿（周拍 exit 2 实锚·GLM 窗每日常驻·裁 a·3333 守护化）·前置八→九项 @cos
+  - 9c202867d docs(cto): 合流框架落卷（完美迁移读数面 M1-M7+COO 三问答）
+  - 0f52f34c5 docs(coo): 完美迁移卷补 CTO 技术面对表回填(§七·卷 c9580c83b)——R2 skip 留痕=pre-snapshot skip 段+journal/R3 pre-image 独立目录+单命令回滚/供给面双层错配定性毕·验活读数形·rc.2 点火=供给绿∧C9 落码∧CEO 批三前置齐
+  - c9580c83b docs(cto): 迁移完美性读数面（W49→W50 七读数 M1-M7·C9 件扩·rc.2 与周拍合流）
+  - 5c9395948 docs(cto): 供给红三选裁 a 落卷
+  - 4c54a69e8 docs(cos): 台账 2371+2372——CEO 三裁分流（五席补窗分形款/补拍不用·rc.2 与周拍线合流/九席批=宿主·销候确认）·★升级知情=每天 GLM 窗期供给 400·CTO 裁 a（GLM entry 启用+端点 8460·3333 守护化） @cos
+  - 054936079 docs(coo): 「完美迁移 W49→W50」验收读数面对表(CEO 新目标框架)——四读数面(R1 必迁件齐/R2 幂等 skip 留痕/R3 rollback 段/R4 execution_diff)·现势 R1 绿 R2 半 R3/R4 未落码·rc.2 首收敛+12-13 周拍复验两次全绿=达标·与 CTO 对表三问
+  - 0e2c37f14 Merge remote-tracking branch 'sg-server/dev' into dev
+  - c64d29628 docs(bod): §八十九——CEO三裁落账(五席归窗形补窗·补拍不用以49→50完美迁移为准·22:52批宿主所为归账)·路由卡三层真源记 @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:30 +08：自上次进度提交 aeaed5167 后新增 6 条 commit：
+  - 714a02d2c docs(cos): 台账 2376——★供给红真源第四层=client.ts 四处 fallback 硬编码（四层剥洋葱·FSD hotfix）·trimodel 风暴根因=StartLimit 默认值数学永不触熔断+守护化序·任务书 v1.8（C7c+C7b 补·十二件） @cos
+  - 18f092a94 docs(cos): 第二轮 IPD 施工任务书 v1.8——增 C7c（供给红真源第四层=client.ts 四处 fallback 硬编码 glm→deepseek-flash·FSD hotfix）+C7b 补（unit 必含显式 StartLimit 段=默认值永不触熔断·守护化正形序写死）·条目表十二件 @cos
+  - fbb5fe2f0 docs(cao): 供给红案三条裁处——①并入#26款④(码层勘源·grep fallback硬编码·四层剥洋葱真源client.ts)+②③新立#27(守护化纪律·StartLimit显式段+正形序四步缺一不启)
+  - 7e279c3e1 docs(cto): 供给红真源第四层（client.ts 硬编码）+trimodel 崩溃核落卷
+  - 01878fa06 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 30bd3d64a docs(cos): 台账 2375——★急红：trimodel unit 崩溃风暴（NRestarts=148·3333 被裸进程占·守护化同族第二员）·急转 SDE 二选一（建议先 stop 止崩保供给）+CTO 知会·COO C7b 入树收 @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:40 +08：自上次进度提交 4452740c0 后新增 2 条 commit：
+  - b599960d3 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 5038edc3f docs(cos): 台账 2377——巡检 tick：五席补窗已做（CEO 裁落地面）·trimodel 自愈 active 持 3333（NRestarts 195 停于新进程）·探针 done 读数未得已追问·CAO 供给红三条裁处收 @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:50 +08：自上次进度提交 6bdc88ee7 后新增 2 条 commit：
+  - 323d49431 Merge remote-tracking branch 'sg-server/dev' into dev
+  - d2323615b docs(bod): §九十——双机 27 席切 DS-flash 实施(settings+正门重启)·Seat-Watchdog 正门发现(BOD wt 自造轮子自领)·注册面异常备案·02:52 回切 GLM 预备 @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:10 +08：自上次进度提交 6db19d18e 后新增 3 条 commit：
+  - 51aad7f18 docs(bod): §九十二——窗卫生根治三件(-w new/closeOnExit/shell-hygiene)·两轮误伤自领(9席已全复活)·残余混窗候 CEO 处置 @bod
+  - 6bb66be1b Merge remote-tracking branch 'sg-server/dev' into dev
+  - ea23e3e02 docs(bod): §九十一——看门狗窗壳卫生补丁(CEO 两令·真源+部署位同版·首跑清9壳)·时钟标注自领 @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:20 +08：自上次进度提交 56c795686 后新增 2 条 commit：
+  - 6d7e25602 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 483f1f0dd docs(bod): §九十三——全席重置执行毕(14/14 独立窗·零残留·零误伤) @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:30 +08：自上次进度提交 8108ae725 后新增 6 条 commit：
+  - 4c7b95c11 docs(cto): 真链更正落卷（count>=2 必走 -n=核心改点）
+  - 614985ee6 docs(cos): 台账 2379——★自领对象断言第三犯（真源指认·未核调用链即断言）·复活即卡真链实读（watchdog→.fade/launch-seat L39 名形·真源=TriCompany/scripts/ops/launch）·SDE 修法落点已纠改指正门两件 @cos
+  - d4e945fea docs(cto): seat resume picker 修法裁落卷（a+b·名址三条件·负例加两断言）
+  - df1ec7aa8 docs(cos): 台账 2378——★急件：复活即卡（11/14 席卡 Resume picker）·COS 直读真源两处对象修正（真源=seat-launch.ps1·无 disambig·L32 裸 --resume 名形）·修形=唯一命中用 id/不唯一用 -n 两条路都不弹 picker @cos
+  - c2780e36d Merge remote-tracking branch 'sg-server/dev' into dev
+  - a9a809d53 docs(bod): §九十四——CEO 亲验戳破假绿:11/14 席卡 Resume picker·BOD UUID 重拉修复·修法转 SDE @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:40 +08：自上次进度提交 dcb9a99e7 后新增 11 条 commit：
+  - 57770c09e docs(cos): 台账 2384——巡检 tick：全席 idle（新一轮重启·本席 ref 亦变）·15min 有落卷·无需续派 @cos
+  - 6ed4795a7 docs(cos): 台账 2383——★真凶=构建跑错树 trimodel-test（非 tsc 不跑·COS 前判更正）·rebuild 完工判据五条·任务书 v1.9 C7c 断言补·trimodel-test 候明日勘 @cos
+  - ebaf779b9 docs(cos): 任务书 v1.9——C7c 断言补五条（CTO 裁：build 前 cwd 断言/dist mtime>src/源码与 dist 双面 glm=0/build 输出须含 tsc 行）·真凶实锚=错树 trimodel-test（前判 tsc 未跑更正为 tsc 跑在错树） @cos
+  - 45fc5a1f8 docs(cto): 构建面裁落卷（错树 trimodel-test·五断言）
+  - 995c485b7 docs(bod): §九十六——供给线今晚未收口(dist glm残留3处·tsc疑静默失败·明日窗接验) @bod
+  - 135d62ba5 docs(cos): 台账 2382——trimodel 供给线未收口+构建管道缺陷（npm run build 疑未跑 tsc·dist 仍 3 处 glm·供给红持续=rc.2 前置⑨开口）·COS 建议 rebuild 三条机械断言+ C7c 补 dist 断言 @cos
+  - 1c56203f9 docs(bod): §九十五 勘正——落卷 heredoc 反引号吞段修复(sg 复活链名形补回) @bod
+  - 065863007 docs(cos): 台账 2381——BOD 销案认可·挂账 sg 面同形排查（明日顺手件·SDE 执行）·知会 02:52 双机 GLM 回切 BOD 执行 @cos
+  - f3fe68606 Merge remote-tracking branch 'sg-server/dev' into dev
+  - b80993a48 docs(bod): §九十五——复活卡picker销案(COS独立重测6项PASS)·sg同形排查准排明日·02:52回切照 @bod
+  - 80543009d docs(cos): 台账 2380——★复活卡 picker 修毕·COS 独立重测 PASS（commit 在链/分支==1/名形零残留/部署件一致仅生成头/白名单清）·销案·自纠 md5 假警报 @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:50 +08：自上次进度提交 14d7051a8 后新增 2 条 commit：
+  - 3ba492859 Merge remote-tracking branch 'sg-server/dev' into dev
+  - e6fcc8959 docs(bod): §九十七——sg 13 席功能实测 13/13 ALIVE(含修 sde picker)·sg 复活链同形缺陷实证 @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:00 +08：自上次进度提交 c3a13d42e 后新增 7 条 commit：
+  - 2254ed39d docs(cos): 台账 2388——巡检 tick：全席 idle·自上一拍无新增重启（BOD「重拉后复归零动作」初证）·无需续派 @cos
+  - 84af60b6c docs(cos): 台账 2387——BOD 三点对齐（三态分支已落本机照抄/·-n 清零风险确认）·★COS 观察自纠：重启频度主因=BOD 事故链非看门狗节奏（归因未排除已知事故源即指向机制=错误） @cos
+  - 47986f3db docs(cos): 台账 2386——CTO 复核 sg 看门狗过·关键技术注=-n 纯注册=上下文清零（今夜 13 席靠 UUID 形保住）·明日修须落 count==1→--resume id·验收补 transcript 同 id 续写 @cos
+  - 01f6e019f docs(cto): sg 看门狗改动复核落卷
+  - 61a0d7486 docs(cos): 台账 2385——sg 补 PM 席（seats 13→14+watchdog SEATS 追加·实测 ALIVE）·明日 sg 同形修范围扩 14 席全量·看门狗改动呈 CTO 知悉 @cos
+  - 8001cc2a9 Merge remote-tracking branch 'sg-server/dev' into dev
+  - fb999ef1c docs(bod): §九十八——sg 补 m-duty-pm(名册+看门狗+起席·ALIVE 实证·sg=14 对齐) @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:20 +08：自上次进度提交 bf9ffc26e 后新增 8 条 commit：
+  - 98f08c819 docs(cos): 台账 2389——★CEO 两令办：C7c 兜底配置化（CTO 裁 env 键/优先级/单点常量+a/c 矛盾勘正·任务书 v2.1）·fade-001 施工断点实读=续派令未发·COS 即刻续派 C1/C3/C4·sg 席双持疑义裁前提过期（1112244 已亡）·COO 补节点账 @cos
+  - f880a57b7 Merge remote-tracking branch 'sg-server/dev' into dev
+  - a6b749565 docs(cos): 任务书 v2.1——CTO 第一棒裁并入 C7c：env 键=TRIMODEL_FALLBACK_MODEL·优先级 card>env>单点常量·常量落 client.ts 顶部·registry 8 项改 resolveFallbackModel()·三断言 a/c 自相矛盾勘正（a 收窄为 fallback: 行字面量 0） @cos
+  - 3ec8d70a0 docs(cos): 第二轮IPD sg施工派工单C1/C3/C4并行(C8+C2毕后续派·合法正位承录1112244 GONE+1862912唯一·三件内容照任务书v2.0+断言源P1/P3/P6P8+负路径必过)
+  - 2838e176e docs(coo): sg 施工树补节点账(COS 00:5x 指出缺 status 面)——items 十一件 status 回填(C8/C2 done·C1/C3/C4 dispatched·余 pending)+node-status.jsonl 镜像·「施工断没断」此后一眼可读
+  - 175f502c4 docs(cto): 兜底配置化第一棒裁落卷（env 键名+单点常量+三断言收窄）
+  - 2172b4416 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 0c2b898c8 docs(cos): 任务书 v2.0（CEO 令即刻）——C7c 升「兜底配置化」：b116133 换字面量不算收口·fallback 须从 env/路由卡读+验收三条（字面量 grep 0/env 设 X 用 X/缺省落单点默认常量）·CTO 定键名→FSD 落码→真 rebuild→探针 @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:00 +08：自上次进度提交 93d81bc27 后新增 4 条 commit：
+  - 4a8dc14c1 docs(cos): 台账 2391——C7c 码面毕（FSD·f8d78c7·三件全落·白盒四案·src 字面量 8→0·rebuild 归 SDE）·命名规范化夜间已执行实证（14 窗 m-duty-xx+单 cos）·SDE 护栏适配收 @cos
+  - 0e0207f66 docs(cos): 台账 2390——拍后巡检+施工续接：GLM 回切波及 sg 施工席（07:47 新起·账面无损 dispatched）·COS 投续接令·探针 ALIVE 回·CEO 三件执行位报 BOD @cos
+  - 44a9130af Merge remote-tracking branch 'sg-server/dev' into dev
+  - 6fdc45d2d docs(bod): §九十九——半切自纠(02:16只切settings未重启)·07:45 补完双机GLM生效·施工断点通传恢复 @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:10 +08：自上次进度提交 00b6cb267 后新增 4 条 commit：
+  - 28609511e merge: 远端并行笔
+  - 3ce2351fe docs(cos): 台账 2392——★供给红第五层真根定谳（registry GLM 条目 provider 共用·a′/b′ 不采）·晨裁 c′=GLM 专用键+新 provider glm-anthropic·FSD 落码/SDE drop-in 8460·C7c 验收补 @cos
+  - feec0619e docs(cto): 供给红第五层真根晨裁 c′ 落卷（GLM 专用 provider·ANTHROPIC_BASE_URL 不动）
+  - b8f273c56 docs(memory): 项目记忆镜像同步（自动·sync-memory-mirror）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:20 +08：自上次进度提交 9e9d6d305 后新增 3 条 commit：
+  - 3f5fd809c docs(cos): 台账 2393——巡检 tick：主线四席 busy（C7c 落码/复核/rebuild）·余 idle·无需续派 @cos
+  - 21fda2774 merge: 远端并行笔
+  - 8f9776a02 docs(cto): c′+兜底配置化落码核过落卷（三处补）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:30 +08：自上次进度提交 cf452bc91 后新增 5 条 commit：
+  - 7991072cf docs(cto): 供给红终环两修面定形落卷（DS 新名族 primary→deepseek-anthropic+FALLBACK_MAP 补键）
+  - 79d248eb6 docs(cfo): glm-5.4 额度急烧归因卷——四席 846M cacheR（m-cos 55.7%+m-cto 32.6%）·opus 档映射未切实锚·窗 1M>官方 512k·候 CEO 裁四条 + cfo-model-burn.py（selftest 6/6）+ W50 日报条目
+  - a126824cd merge: 远端并行笔
+  - fba75ce12 docs(cos): 台账 2394——供给红晨读收口：第六层=8710 进程内嵌 client 库 Node 模块缓存（六层码修未生效根因·restart trirmc 已令）·另两真因=首拍 404 路径形+3333 缺 GLM_API_KEY（drop-in 补） @cos
+  - ad311c77f docs(cto): 供给红定位收口落卷（8710 模块缓存旧码+首拍 404+GLM key 缺）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:50 +08：自上次进度提交 440361d82 后新增 5 条 commit：
+  - ecf5cd999 docs(bod): §一〇一——烧头定谳本地在役任务流·周窗池反推 2.5-3.3 亿·看门狗关拉成本事实 @bod
+  - 99a3029ac docs(cfo): 烧头定谳卷——08:30 后=本地班组在役任务流（非闲置）·m-cto 5.4 残留至重拉·08:30 后 5.4 全灭·看门狗关拉成本事实供 CEO 裁决·周窗池初步反推 2.5-3.3 亿 token
+  - 1d72f027d docs(bod): §一〇〇——GLM 周窗急警 63% 双源一致·CFO 512k/读数件/标定收讫·sg 静默侦察·候裁三选 @bod
+  - 5eedc3426 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 4b1331a48 docs(cfo): CEO 裁决执行三件落卷——窗 512k 已切（备份+解析门）·quota 观测件交付 BOD（实跑验活）·★周窗 62% 实况警报（21pt/h·外推 ~10:30 耗尽）·标定形定稿
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:00 +08：自上次进度提交 02f139a17 后新增 3 条 commit：
+  - 91d2a3791 docs(ledger): 台账 2395——供给红 restart 后首读数（新码实证·DS 404 路径形分支命中·401 族新信号·sg 施工零落卷异常）
+  - 475cbb6c0 Merge sg-server/dev (board sync 2026-12-07 08:5x)
+  - d4cc0030c docs(bod): §一〇二——CEO 裁按 a 观察·定谳窗 11:30 @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:10 +08：自上次进度提交 647387ce5 后新增 8 条 commit：
+  - 0b305eae7 docs(cos): 第二轮IPD节点9汇录——C1/C3/C4三件毕(C1 TC 985a1eb close门族fail-closed白盒24例/C3 b5d53f9 prev排mock+refill改形白盒10例/C4 eca1e39 CHO A版本化+P8三断言白盒7例/TriModel合并59bb96e CTO形一规程毕)·技术债三件如实档(P7跨源/P5破环口径/C3 0.8缺省候认形)·989绿/15红基线全等零外溢
+  - 9d41ceaba docs(fsd): 第二轮 IPD sg 施工 checkpoint 四卷——C1（close 门族 fail-closed·TC 985a1eb）/C3（joint prev 排 mock+改进率门改形·TC b5d53f9）/C4（CHO A 规则表正身+P8 门族·TC eca1e39）/TriModel 合并（295129d→240438f·TM 59bb96e·CTO 形一规程三自验）
+  - 094c871e9 docs(cto): 401 修收落卷（双 EF 同键后载覆盖=双源漂移新变体）
+  - 25b5329d3 docs(ledger): 台账 2397——BOD 查否 sg 施工零落卷（C1/C3/C4 已落 TC 仓）+COS 双仓混读自领
+  - 651b8cdc9 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 00dc45ce5 docs(bod): §一〇三——COS 晨巡·供给红路径形候 CTO 终核·C1/C3/C4 本地线落齐·⑤异常查否 @bod
+  - aa24e444a docs(cto): COS 五读数判落卷（401 分诊不同源·drop-in 对象勘正）
+  - eb0fecf8e docs(ledger): 台账 2396——CTO 五读数判（404 修面 FSD 两件立·401 分诊定谳不同源·COS unit 名对象错自领）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:20 +08：自上次进度提交 ddd11198f 后新增 2 条 commit：
+  - 453d97827 docs(dp-r51): STE 验收链读数卷 C1/C3/C4——独立复跑全对表（C1 88/0 含 24 例负路径拒因具名+C3 60/0 六案含 0.8 认形+C4 32/32 含 CHO A 九条活体·批 1 18 条候 CHO 补供零编造如实档承）+只增不减净改善（1006/15 vs 前笔 961/18·-3 净修）+技术债三件复评（P7 认形附 C5 咬合补读候办·P5 自洽候 CTO 签认·0.8 ACCEPT 附 env 唯一调参位条件）·操作插曲 stash pop 冲突即时复原零残留 @m-duty-ste
+  - 149ffb2eb docs(cto): DP第二轮IPD C1/C3/C4 CTO门判读卷(PASS·三件触面独立复跑88/14/32全绿·全仓1006 passed·15 failed=HEAD基线同族零外溢·FSD读数逐项吻合·三件如实档采认·候STE验收链)
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:30 +08：自上次进度提交 357c1d191 后新增 1 条 commit：
+  - 7fe6fcafa docs(cos): DP第二轮IPD节点10汇录——STE验收链读数三件对应面全对表PASS(C1=88含24例负路径逐字在码+预存转绿72/0/C3=60六新增定向+C4=32/32 CHO A活体)·全cognition 1006/15 vs前笔961/18只增不减净改善-3·技术债三件复评意见(P7认形ACCEPT候C5咬合读数/P5自洽候CTO签认/0.8认形ACCEPT附条件IMPROVE_MIN_RATE唯一调参位)+插曲stash pop冲突HEAD恢复零残留
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:40 +08：自上次进度提交 539d309cb 后新增 6 条 commit：
+  - 73b345fe5 docs(ledger): 台账 2401——巡检 tick·SDE 终窗执行中
+  - 7cf0e9a3f docs(ledger): 台账 2400——CTO 核过两件齐·SDE 终窗放行（四条终验判据）
+  - 8b6da16ca docs(cto): A 件核过（sg bare 直读）+终窗放行落卷
+  - 58f3473fb docs(ledger): 台账 2399——A 件落形定谳（59bb96e 推 sg bare✓）·CTO 探读位差=河源副本未 pull
+  - f46641004 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 9876f4516 docs(ledger): 台账 2398——巡检 tick·CTO 候件探读知悉（B 件已落河源·A 件落码中）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:50 +08：自上次进度提交 fc17854b6 后新增 12 条 commit：
+  - 7632382d6 docs(cto): 供给红整案收口全闭落卷（3a10989f 裁不追·实质闭合）
+  - dd741e8ae docs(bod): §一〇五——C7c 收口 PASS 供给红闭·rc.2 前置⑨达成 @bod
+  - 58c93aac1 docs(sde): 供给红两修面终窗验收卷——C7c PASS 留痕（四判据+补验+取段法注+401 对表件+回滚锚）
+  - 9079cd508 docs(cto): C7c 收口终判 PASS 落卷（供给红整案闭·前置⑨ GREEN）
+  - d2567b430 docs(ledger): 台账 2406——★C7c 收口正式 PASS·前置⑨ GREEN·CEO 报面发 BOD
+  - f7247875e docs(ledger): 台账 2405——SDE 补验过 supply-green·sha8 定谳尾换行·候 CTO 终判
+  - 7a4dd422b docs(ledger): 台账 2404——BOD 勘正 C1/C3/C4 归属（r-duty-fsd sg 主刀·作者名不能区分机器）
+  - d297a46da docs(ledger): 台账 2403——CTO 判 C7c 技术面闭·前置⑨绿候一条补验（已转 SDE）
+  - 7a4bab267 docs(bod): §一〇四——勘正 §一〇三 归属·执行席=r-duty-fsd(sg)·test 身份两机同源教训 @bod
+  - f90c21914 docs(cto): C7c 终窗判条件过落卷（候原探针补验·挂账两件）
+  - 419d2311e Merge remote-tracking branch 'sg-server/dev' into dev
+  - 96fff3555 docs(ledger): 台账 2402——SDE 终窗五步全过四判据全绿·探针 depth=0 done·候 CTO 判 C7c
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:00 +08：自上次进度提交 f87bbae50 后新增 2 条 commit：
+  - 5e5ab2d54 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 18d30deb5 docs(ledger): 台账 2407——巡检 tick·C7c 落卷面实证·施工线下批复候 COO 拾取面
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:10 +08：自上次进度提交 7fef62f82 后新增 2 条 commit：
+  - 522ef9c32 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 087aca10b docs(cfo): 10:00 晨锚——weekly 65% 未触线（1.6pt/h 显著冷却）·meter --day 口径雷复现（66B=108× 虚·弃用换 model-burn 真值 609.9M）·夜拍缺 GLM quota 面候选护栏项
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:20 +08：自上次进度提交 e024240b9 后新增 5 条 commit：
+  - 6af68b5af docs(coo): 派工令 C2/C5/C7b 三件(补派第二波)——C2 依赖 C8 毕/C5 依赖 C1 毕(毕放行 C10/C6)/C7b 归 m-sde 与前置⑨同窗·令文落卷交 COS 投 sg 值班 COS·催办锚=三令落卷 commit
+  - 78ae5ce58 docs(ledger): 台账 2409——COO 三问全答·续派第二波缺失定谳·通道定形（COO 出令我投递 sg）
+  - 8884a4183 Merge remote-tracking branch 'refs/remotes/sgsync/dev' into dev
+  - 1a85ac18c docs(coo): sg 施工树节点账 10:17 更新(COS 巡检断点实锚后)——已毕六件(C1/C3/C4+A/B+C7c GREEN)/未施工六件(C2/C5/C6/C7b/C9/C10·C2/C5/C7b 依赖已满足候补派·C6/C10/C9 候前置)
+  - 5f5264a69 docs(ledger): 台账 2408——巡检 tick·施工线催办证据条转 COO（78min 零推进）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:30 +08：自上次进度提交 8780d78e7 后新增 14 条 commit：
+  - 8a3e942e7 docs(cto): GLM 面终验收落卷（EF 压 Environment 正形勘正·8460 公网面候收窄）
+  - 8d0c0fa26 docs(sde): GLM 面搬运毕——upstream.key 落双侧+base_url 双 EF 第二例勘正+GLM 终验四读数+审面注 record
+  - 1c31b5a9c docs(ledger): 台账 2412——C7 漏派补投 SDE·GLM key 裁定（upstream.key 池）归档
+  - 78f526b38 docs(coo): sg 施工树补正——C2 evidence 残留旧值勘正(3d48199+checkpoint 1e051539a·COS 10:24 指出)+C7b done 归账(5fc870b91 两面账·四项全过+供给绿复验零伤)
+  - e264b7677 docs(bod): §一〇七——内存红线实锚·Available 谷值 0.2GB·大户菜单呈 CEO @bod
+  - 9a1b0f334 docs(ledger): 台账 2411——C7b done 归账+两面账落·GLM_API_KEY 空值转 CTO·C7 候派确认
+  - 5fc870b91 docs(cos): C7b done 两面账落（tree-op+node-status·05f379d5f checkpoint·四项全过+供给绿复验·时点现查原值）
+  - 402e82cf3 docs(cto): GLM_API_KEY 空值判落卷（搬 upstream.key·代理重写层=真凭据）
+  - 05f379d5f docs(sde): C7b checkpoint——router 3333 守护化 done（StartLimit 120/5 显式段补齐·供给绿复验·GLM 空值实锚呈报候令）
+  - 274d48089 Merge sg-server/dev (board sync 2026-12-07 10:2x)
+  - bc5cdf542 docs(cos): sg施工树node-status更新——C2 done(3d48199·双记账并档)/C1-C3-C4 done/C5 in_progress(FSD kickoff已发)/C7b dispatched(m-sde运维线)· dispatched→in_progress流转照COO令
+  - 6245b2ec7 docs(bod): §一〇六——断流实锤 C5/C10 派工步漏发·补发在走·rc.2 门候 C9 @bod
+  - 5a984e405 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 3ac1b868d docs(ledger): 台账 2410——COO 三件派工令投递毕（C2/C5 投 sg m-duty-cos·C7b 投本地 m-sde）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:40 +08：自上次进度提交 bbfcb43f6 后新增 10 条 commit：
+  - 86d38ebb1 docs(ledger): 台账 2415——C6/C9 收尾波令投递毕·m-duty-cos 处理中（树已 dispatched）
+  - d1dda95a1 docs(coo): 派工令 C6/C9 两件(收尾波·「每段毕即核下一段派工令」条款触发)——C6 cost_preauth 接线(cap_cny·依赖 C5/供给绿齐)/C9 完美迁移六面(v1.6 扩面全量·验收=rc.2 首收敛+12-13 周拍两次全绿)·C9 毕=树全清→rc.2 点火门对表
+  - f5832f033 docs(ledger): 台账 2414——巡检 tick·COO 处理 C6/C9 令中
+  - 3b81daaa1 docs(ledger): 台账 2413——C7/C5/C10 done 归账·树剩 C6/C9·rc.2 前置⑧⑨绿
+  - d32337cea docs(cos): C5/C10 done 两面账落（fsd-c5-c10-checkpoint·1868dcc+ae4bc13·前置⑧ runner-state 归零毕·树剩 C6/C9）
+  - c97a075ac docs(cos): C7 done 两面账落（tree-op+node-status·018bed721 checkpoint·双轨演练一次过+三层新知识）
+  - 7e71f000b Merge remote-tracking branch 'sg-server/dev' into dev
+  - 3537f6f09 docs(cos): DP第二轮IPD节点11汇录——C5/C10毕+**C7b done采录(SDE面router守护化)**+C6/C9派工(1868dcc六面全落·真缺陷修白盒捕获P7断言生产从未落·v1.5消费戳后移ae4bc13·白盒c5c10-gates16例+fade001全族198绿)·链现势八done二dispatched一pending·C6四条C9幂等面kickoff
+  - 018bed721 docs(sde): C7 checkpoint——overlay 随轨双轨演练 done（三层教训正形化·session 粘模型新实锚·坑六落件）
+  - d8f833ff6 docs(fsd): C5/C10 checkpoint 卷——TriRMC 1868dcc（round_runner 六面+chain_runner retry/tri-source/派发卷·含 C5④ approval_chain 恒缺真缺陷修）+TC ae4bc13（v1.5 消费戳后移·白盒 16+3 例负路径案具名）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:00 +08：自上次进度提交 e74c4f9ff 后新增 12 条 commit：
+  - b6daa20ef docs(bod): §一〇八——第二轮 IPD 施工线正式收口·rc.2 门余三候 @bod
+  - 6e9fa2282 docs(ledger): 台账 2420——checklist 九项成形·CFO 催办发出·BOD 收口呈报
+  - e14152c64 docs(coo): 树收口票补 rc.2 点火链 checklist 九项(CTO 令增步④)——setFlag test 明列入链一步(漏 setFlag→闸不活→preauth 不验=假跑)+版本差并线候单挂账(9 笔 diff·CTO 单→COS 排窗→FSD 并线→CTO 复核)
+  - 71e263a46 docs(ledger): 台账 2419——★树收口票签出·第二轮 IPD 施工线正式收口·点火门三候
+  - b021c5899 docs(ledger): 台账 2418——CTO 三件判（点火闸认形+setFlag checklist 增步·版本差候对表单后 COS 排窗）
+  - 19b3f4c68 docs(coo): 第二轮 IPD sg 施工树收口票——11/11 全 done·随机抽验 C9 四读过(skip 留痕/pre-image+单命令回滚/cap_cny 在码/独立跑 16 passed)·可复算锚 TC 7fa164fce·rc.2 点火门三前置对表(供给绿✓/spawn 实证候/CFO 预授权候/CEO 批候)
+  - d5afeee60 docs(ledger): 台账 2417——★树全清·第二轮 IPD 十一件全 done·候收口票+点火门三前置对表
+  - 1c5f7117e docs(cos): ★树全清两面账落——C6/C9 done（fsd-c6-c9-checkpoint·1c6a732/72c109a/7fa164f）·十一件全 done·候树收口票+rc.2 点火门对表
+  - 48ce9aaa0 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 670900d3f docs(ledger): 台账 2416——巡检 tick·C6/C9 施工落卷实证（候 checkpoint/回执）
+  - 1a5ab608a docs(cos): DP第二轮IPD树收口票——C6/C9 done·11 items全done树全清·随机抽验C9 weekly_plane六面锚grep 8·rc.2点火门三前置对表(①C6毕✓②CFO件归档候面非阻③CEO批候面)·零擅签
+  - 069982a17 docs(fsd): C6/C9 checkpoint 卷——TriRMC 1c6a732（checkCostPreauth 点火闸实装·test 态闸+回退锚）+TC 72c109a（C6 三面修+preflight 接线+writer sha16）+TC 7fa164f（C9 M2–M7 六面）·真缺陷修双实证（cap 累计键+approval 恒缺族随前卷）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:10 +08：自上次进度提交 46afe83d4 后新增 4 条 commit：
+  - 70fdf39e8 docs(ledger): 台账 2422——CFO 预授权备件毕·三态·探针毕转 CFO 对表增环
+  - 0547fe2a0 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 00bef2e76 docs(cfo): rc.2 预授权模板备妥（v1 正身对拷·cap_cny 照签·rc.1 面差教训嵌占位·签发前置=spawn 实证对表+点火时点）+ 日报条目
+  - db107977b docs(ledger): 台账 2421——BOD 收讫转呈毕·候件链盯催照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:20 +08：自上次进度提交 472469261 后新增 7 条 commit：
+  - d59302270 docs(ledger): 台账 2425——CFO 对表落笔·CTO 对表单出·COS 排窗裁定发 COO·点火门余二
+  - 70eba7b46 docs(cto): 催办两件毕落卷（spawn model 实证+v12 对表单）
+  - bbfabfbe7 docs(cfo): rc.2 预授权对表落笔——探针实证 DS deepseek-flash 与记账轨一致·sha16 423d918ce078fae6 在案回填·tier_note 轨面定 DS 现金·rc.1 面差闭环（余点火时点一件）
+  - effddab22 merge: 远端并行笔
+  - 628f3c592 docs(cto): v12 并线对表单（9 笔×sg dev·高冲突 3 笔语义归一·单窗一次并）
+  - 5199adebf docs(ledger): 台账 2424——spawn model 实证绿（DS deepseek-flash 零降档）·读数转 CFO 对表
+  - 43ec792f6 docs(ledger): 台账 2423——巡检 tick·CTO 两件续派催办（spawn 探针+并线对表单）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:30 +08：自上次进度提交 d094a69ad 后新增 5 条 commit：
+  - abee9cc5c docs(cos): v12并线树汇录mrg12毕——mrg-1 a9f644f九笔单窗一次并(三高归一C6后铸/两中手工/四低机械·runLoop联锁+C6点火闸并存零冲突·TS1005即修)+mrg-2 tsc基线8零新增+npm test 758绿/11红dev预存+ignite闸联测四读数全过(B零preauth exit4/C 14>10 cap_exceeded exit4/D有效嵌套过闸/A mock双免过闸)
+  - 9673dfb6b docs(fsd): mrg-1/mrg-2 checkpoint 卷——v12 九笔单窗并线（TriRMC a9f644f·C6 后铸为准+v12 增量函数补入）+ignite 闸联测四读数（B/C 拒 exit4·D/A 过闸·活体实证）
+  - 1ebd7cbe8 docs(ledger): 台账 2426——并线作业树投递毕·mrg-1/2/3·r-duty-fsd 施工中
+  - a825e1323 Merge remote-tracking branch 'refs/remotes/sgsync/dev' into dev
+  - 3860467ef docs(coo): v12 并线作业树拆树——20261207-v12-merge-w62(3 items:单窗一次并 9 笔〔三高归一/两中手工/四低机械·C6 为基〕/全量 test+ignite 闸联测/CTO 复核五判据·face=sg·估 1-2h+0.5h·rc.2 点火链最后技术面前置)
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:40 +08：自上次进度提交 2ee103cb8 后新增 11 条 commit：
+  - 0b78feb2d docs(ledger): 台账 2429——BOD 收讫转呈毕·排程面候命
+  - 42185432b docs(ledger): 台账 2428——并线树收口票签出·候批值守态
+  - 4e2f50491 docs(bod): §一一〇——rc.2 点火批呈请九项全绿·候 CEO 批+时点 @bod
+  - 335341a66 docs(ledger): 台账 2427——★并线树全毕·点火链技术面前置全清·点火批呈 CEO
+  - d852c61bb Merge sg-server/dev (board sync 2026-12-07 11:3x)
+  - 51c27a0e8 docs(bod): §一〇九——额度标定定谳 1pt≈2330 万·池 23.3 亿·夜航配比候 CEO @bod
+  - ffeaa3791 docs(cos): v12并线树mrg3随件修毕汇录——CTO有条件PASS族1随件修(TriRMC ff3b868·三例六fixture行version_tier prerelease补·实现零动·期望校正双件套形)·复跑round_runner 88/88全绿+npm test 761绿/8红(11→8族1清)·负路径面保全·回滚双锚·**点火链技术面前置全清承录**
+  - 2527b6624 docs(fsd): mrg-3 随件修 checkpoint 卷——TriRMC ff3b868（三例 fixture 对齐 C6/P10② 新严形·round_runner 88/88·全量 761 绿/8 红基线族）·mrg-3 门过承录
+  - 34053ac9c Merge remote-tracking branch 'sg-server/dev' into dev
+  - 1f55ad0b4 docs(cfo): 周窗积分系数标定卷——1pt≈23.3M±2M 混合 token（双窗互证差 2%）·池≈23.3 亿·晨窗 10pt 缺口如实标注（候选 sg 非席位面）·剩余 31pt=1.7 个昨夜级夜航·晨间初判作废
+  - 1765eae33 docs(cto): mrg-3并线gate复核裁定卷(有条件PASS·判据①单实现③mock单点④⑤联测✓·判据②三例红=C6/P10新严形fixture代际滞后非实现缺陷·族2案G/DP-057b=基线预存族·修法=fixture补version_tier对齐新严形非改实现·回滚锚revert a9f644f)
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:50 +08：自上次进度提交 fb38c1edd 后新增 6 条 commit：
+  - 29436e941 docs(ledger): 台账 2432——CFO 签发件出·限内·链态候 setFlag→12:00 点火
+  - 1478d6561 docs(cfo): rc.2 预授权签发件——run_id rc.2-ignite-20261207T040000Z·cap_cny 10.0·DS deepseek-flash 现金面·授权窗至 15:48:07+0800（CEO 批·12:00 点火）
+  - 3d6428e9d docs(ledger): 台账 2431——CTO 收照·值守形明确·链态照
+  - b9e3d723d docs(ledger): 台账 2430——★CEO 批到·rc.2 点火链启动（run_id 定·CFO 签发中·12:00 点火）
+  - e09f4529c Merge sg-server/dev (board sync 2026-12-07 11:4x b)
+  - 8d5287a01 docs(bod): §一一一——CEO 裁 rc.2 点火批·时点今日 12:00 @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:00 +08：自上次进度提交 c2c1a8617 后新增 7 条 commit：
+  - 788692370 docs(ledger): 台账 2433——巡检 tick·点火前末拍·SDE setFlag 执行中
+  - fc69b918c docs(bod): §一一四——重置卡锚移效应入档·候 CEO 卡存量数 @bod
+  - 27209a2fe docs(cfo): CEO 池模型升级入卷——重置卡披露（夜航限幅不采用）·报警线语义换形=用卡触发器·锚移效应+插报附用卡算术形立
+  - 996ebca6a docs(bod): §一一三——CEO 裁夜航限幅不采用·重置卡在库可恢复周额度 @bod
+  - 0b9e4ab83 docs(cfo): 70 观测线触线入卷——路由 observe_weekly→COO+BOD 走毕·转报附解读（30pt≈700M·夜航 1.7 晚余量）·插报线 80%/日速15/fiveh-watch70
+  - e8db2fc22 Merge sg-server/dev (board sync 2026-12-07 11:5x)
+  - 5f4e59d42 docs(bod): §一一二——70 观测线触线插报·rc.2 链 CFO 签发件在链候点火 @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:10 +08：自上次进度提交 f70ff4ff6 后新增 8 条 commit：
+  - 3f81c38fc docs(ledger): 台账 2439——attempt3 两拦判毕·轮间纸代铸形·COS 知情注不升级·attempt4 进行中
+  - a6c233c7c Merge sg-server/dev (board sync 2026-12-07 12:0x)
+  - 21b418cf0 docs(bod): §一一五——CTO 形 a 裁毕·attempt3 进行中 @bod
+  - 13c395880 docs(ledger): 台账 2438——attempt2 裁毕代推 B 件·checklist 增第三条·attempt3 进行中
+  - 07d0c7ba6 docs(ledger): 台账 2437——attempt2 第二址 TC 游离 commit 候裁·重置面已落
+  - 3a612b3ce docs(ledger): 台账 2436——BOD 补同步·CTO 已裁形 a·重跑中
+  - f1cb2a01b docs(ledger): 台账 2435——CTO 裁形 a·runner-state 重置·checklist 两勘正·候重跑
+  - a18758531 docs(ledger): 台账 2434——rc.2 首跑失败即停·候 CTO 裁归零形·零成本·已转 BOD/CTO
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:20 +08：自上次进度提交 5ce13b6d1 后新增 6 条 commit：
+  - c774e1a41 docs(ledger): 台账 2443——dce gate_fail 判读毕·授权缺非门误·attempt6 补 DCE_EXECUTE=1
+  - f3ae55cd0 docs(ledger): 台账 2442——rc.2 dce 段 gate_fail（dry_run_not_executed）·候 CTO/SDE 判读
+  - 9619255c9 Merge sg-server/dev (board sync 2026-12-07 12:1x)
+  - 6b2ccc94a docs(ledger): 台账 2441——CTO 收照·闸面>意向面·裁面盲区自领入候选
+  - 16e9700ae docs(bod): §一一六——attempt5 真跑·真消费开始·五闸实录 @bod
+  - a4723fcce docs(ledger): 台账 2440——★attempt5 起跑成功·十段推进中·五闸纪实全拦对
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:30 +08：自上次进度提交 cddf7fc13 后新增 1 条 commit：
+  - bfa6334e9 ops: weekly plane shift W49->W50 run=rc.2-ignite-20261207T040000Z
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:50 +08：自上次进度提交 1bfe4adc7 后新增 7 条 commit：
+  - b0ff35d36 docs(ledger): 台账 2448——★rc.2 形甲技术面收口·score 89.5 pass·候 COS 验收
+  - 6944acaf1 docs(cto): rc.2 终态裁形甲收口落卷（test 态设计面·score 89.5 pass）
+  - 0dd16aa78 Merge remote-tracking branch 'sg-server/dev' into dev
+  - acb68e047 docs(ledger): 台账 2447——形 A 裁毕全清重跑·15:00 go/no-go COS 盯
+  - 99dd97049 docs(ledger): 台账 2446——attempt8/9 深水面候裁 A/B·无不可逆·窗尾兜底面
+  - 29fafb481 docs(ledger): 台账 2445——C1 pre-write gate 正拦判读·修形投 FSD·候 attempt8
+  - 74814f20f docs(ledger): 台账 2444——attempt6 段 8 close_skill rc=2·候 CTO 判读
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @14:00 +08：自上次进度提交 162e894b3 后新增 6 条 commit：
+  - 8458815ad docs(ledger): 台账 2455——巡检 tick·候 14:00 CFO 锚
+  - 7bc86b09e docs(ledger): 台账 2454——CEO 知情批照录·rc.3 候通知勿催·分数构成权威口径
+  - 368d1299a Merge sg-server/dev (board sync 2026-12-07 13:5x)
+  - b43451127 docs(bod): §一一八——知情照录批·rc.3 等通知·89.5 分构成直读定谳 @bod
+  - 9509500a2 docs(ledger): 台账 2453——巡检 tick·BOD busy 在途·候 14:00 锚
+  - e64a9db42 docs(ledger): 台账 2452——巡检 tick·全线候态明确·节拍确认发 BOD
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @14:10 +08：自上次进度提交 e1b4fea98 后新增 3 条 commit：
+  - f32db163c docs(bod): §一一九——BOD 第四位非头号烧头·系数午窗失准·拍瘦身三选 @bod
+  - 1f3b8e2cb Merge remote-tracking branch 'sg-server/dev' into dev
+  - c9d9f9596 docs(cfo): BOD 烧头定谳——非头号（16.5% 第四位·前三 sde/cos/cto）·CEO 56→73 系 fiveh/weekly 混窗（真动 +3pt）·覆盖缺口（BOD 在 worktree 面）+系数午窗失准 3.4× 两发现·拍读机械化方案
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @14:20 +08：自上次进度提交 47fa5f59f 后新增 2 条 commit：
+  - 8eae02299 docs(bod): §一二〇——机械监控上线+breach 唤醒接线·监控恢复 @bod
+  - c87b13544 docs(ledger): 台账 2456——巡检 tick·CFO 14:00 锚作业中·烧头线活跃
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @14:50 +08：自上次进度提交 d1e32c875 后新增 5 条 commit：
+  - 6c2480be8 docs(coo): 判定卷 §八 CTO 三件裁收注补（B_face 真缺陷收记债 C2 补件·basis 同笔修·dce --run-dir 裁要求入 C9 挂账）+台账 1413
+  - 668afe258 docs(cto): COO 三件定性裁落卷（B_face 写序记债 C2·dce 传参入 C9 M2 留痕）
+  - a515b552e docs(ledger): 台账 2457——判定卷认件（retry 如实档·R1/R2/R4 绿）+两观察点+GitHub 腿红挂账
+  - f4868b9a5 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 224bf08d9 docs(coo): rc.2 完美迁移判定卷首跑填表（retry·R1/R2/R4 实跑绿·R3 码绿候 12-13 fresh 首触）+两观察点（score acceptance.B_face 写入序缺陷/migration_verdict_basis 中间态）+节点账 C2 补正+台账 1412
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:00 +08：自上次进度提交 ac65c786b 后新增 1 条 commit：
+  - 01ca3e3a6 docs(ledger): 台账 2458——重启后首拍·CTO 三件定性闭环（B_face 记债 C2/basis 同笔/dce run-dir 入 C9）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:10 +08：自上次进度提交 8469f8486 后新增 2 条 commit：
+  - 70cf4b41d Merge sg-server/dev (board sync 2026-12-07 15:0x)
+  - a4badce47 docs(bod)+ops: §一二一——CFO 422 定谳 DS 拒 mcp_tool_* 块·三轮修复成功·scrub 工具入库 @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:20 +08：自上次进度提交 02a85e08d 后新增 1 条 commit：
+  - 01904fdcd docs(ledger): 台账 2459——巡检 tick·CFO 422 修复三拉收官·候锚重做
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:40 +08：自上次进度提交 abdef1e2e 后新增 1 条 commit：
+  - 0804ad5a5 docs(ledger): 台账 2460——巡检 tick·CFO 锚催办发出（判据①）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:50 +08：自上次进度提交 4e5f40303 后新增 5 条 commit：
+  - f46dd0e35 docs(ledger): 台账 2462——SDE cost-log 回填销账（cost-settlement.json 正形·原审计件零动）
+  - 56e87d4bf feat(cfo): cfo-dsh-usage.py——dsh 面 spawn 会话 usage 汇总（rc.2 cost-log 真值回填复用件·selftest 3/3·河源真机同值复现 14.0M）
+  - 663bc281a docs(ledger): 台账 2461——★CFO 真值锚办结（14.0M token·cap 未破·cost-log 面差定谳零值非零耗）
+  - 82f026699 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 2d8dc0c60 docs(cfo): rc.2 cost-log 真值锚办结——dsh 面 7 sessions 14.0M 混合 token（cost-log 5 entries 全 null=记账侧缺口实锚）·cap_cny 10 未破（~¥4 量级估）·DS 余额 70.49
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:00 +08：自上次进度提交 056d2a637 后新增 3 条 commit：
+  - 0750bdfd3 docs(ledger): 台账 2463——巡检 tick·落卷连续·挂账四件候窗
+  - 4418d5570 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 27336252e docs(sde): rc.2 收口卷 §五补成本结算件指针（cost-settlement 另产件正形·原 log 零动·COS 挂账销）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:10 +08：自上次进度提交 b46b766aa 后新增 7 条 commit：
+  - c03a84f0c docs(scoring): W49 追加 PM −2——周评审发起位首周期漏(时限未达档·归因卷 81ed12029) @cho
+  - 82ac97f60 docs(bod): §一二三——DEM-025 实施任务书 v1.0 呈批候 CEO 四拍 @bod
+  - 56ae28654 docs(pool): 池头修正 W49/W50——标题/sourceOfTruth 由 W48 漂移改正+留痕注（CPO·PM 自查卷 O-1）
+  - 94d0d3799 docs(ledger): 台账 2464——PM 三裁+DEM-025 任务书汇总呈批（四件候 CEO 拍）
+  - 81ed12029 docs(pm): W50 发起位自查卷+DEM-025 实施任务书草案——周评审首发周期漏发起自领(COS 纪要 §四)+矫正链；DEM-025 七交付物/八验收锚/三待裁件候 COS 汇总
+  - 3c1377026 Merge sg-server/dev (board sync 2026-12-07 15:1x)
+  - 43d03601c docs(bod): §一二二——CEO 裁①维持 DS 面禁 MCP 纪律·全席广播 @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:20 +08：自上次进度提交 57c76a7c4 后新增 20 条 commit：
+  - feb6581e8 docs(ledger): 台账 2471——DEM-025 暂缓双面闭环·池收口裁 CPO 标 PM 不双写
+  - d8d743ecc docs(pm): DEM-025 卷 §九 状态变更——CEO 令暂缓回池·批前零动工·卷保留候再议（COS 转）
+  - d0a912bb0 docs(ledger): 台账 2470——CEO 令 DEM-025 暂缓·停催·池中候补审
+  - 11043d4f1 docs(bod): §一二四——DEM-025 暂缓回池·启动需求补审 @bod
+  - 0b1b11438 docs(pm): DEM-024 草案 §六 席面自确认落卷（PM 段转写无失真·f1c5ed0 核毕·防暗签）
+  - 05cffe7e2 docs(ledger): 台账 2469——DEM-024 我席源件核验转写无失真+巡检 tick
+  - d9b9c5eee docs(pm): DEM-024 草案收 CHO 三裁（W-b 源件 CHO 统一落/W-c 重渲 SDE 两段/W-d 池治理同批）+条号实核记录
+  - ce14cee4b docs(pm): DEM-024 草案 v0.1.2——CAO 两处精确化采纳（第7条门语义措辞/W-c 重渲=SDE 面·CAO=入册面）
+  - 1b5c812e4 docs(pm): DEM-024 草案第五席=CAO 定(CPO 依据 version-governance 三处)——补 CAO 版本合规/版本号批准增量条，A1/A2/§三/§五 随勘
+  - 3d098a0ff docs(pm): DEM-024 职责增量草案 v0.1（四席职责/流程段增量+A1-A6 验收锚+W-a..d 待确认）候 CHO 五件套验收
+  - 035946314 docs(ledger): 台账 2468——DEM-025 终稿候选 a734b66cc（拒因七码+verify 禁项三）
+  - a734b66cc docs(pm): DEM-025 草案 W-1 闭合——拒因七码终形(expired/scope_uncovered)+verify 禁项三(CTO 定)，A7/A9/§八 勘正
+  - 3733ebe27 docs(cto): DEM-025 五问粗判+W-1 确认落卷（七码枚举/零重依赖三点补禁）
+  - 5cf27e4ee docs(ledger): 台账 2467——DEM-025 草案并入技术形（ff6884167·W-1 不阻呈批）
+  - ff6884167 docs(pm): 自查卷补 CPO/COS/COO 回执；DEM-025 草案并入 CTO 技术形粗判（落点/依赖/verify 调用形/nonce 原子性/私钥面+A9-A11+开放项 W-1 枚举补码候确认）
+  - …另有 5 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:30 +08：自上次进度提交 5f83242c3 后新增 23 条 commit：
+  - 8c6686c70 docs(ledger): 台账 2475——CEO 令 DEM-007 批·18:00 执行闸挂账
+  - ca17ce9d7 docs(bod): §一二六——DEM-007 批(18:00交TriMMC)·IPD 同步核查通过 @bod
+  - f8962e48b docs(pm): 版本监督事件记录——四仓 remote 统一化闭环（CTO 裁示→CAO 表→SDE 执行→PM 复核→CAO 验真 PASS·终态读数入卷）
+  - bdf2c1402 docs(cao): 候选 #28 remote -v 显示层≠config 真值面(SDE 提报实锚)——多值 URL remote 操作先读原始段+单值化两命令+改后双向读数
+  - 998967fa7 docs(sde): remote 快照真源注更新——§八 表已入册（TC 0f666f6）·执行前态注标为入册前记录
+  - 9c3631b04 docs(sde): remote 统一化快照——三面四仓现读+dev 三仓改形+TriModel 建仓+验真读数（§八 表照行·自领多值 URL 删除面机理）
+  - c0d3ca080 docs(pm): 修订窗条目 §五 定谳闭环——甲案「提审要素包」·真源 TC 02b7a9f 复核·可空提法撤回·两席字样候五件套窗
+  - 4e055530b docs(pool): DEM-029 登记——四域 daemon 与 TriCompany OS 联通（CEO 2026-12-07 补审会令·BOD 转·关联 DEM-006 暂缓等它）
+  - f0478d571 docs(cto): 版本治理裁示落卷（sg IP 形+origin 单腿+四仓同族）
+  - 695ea660f docs(bod): §一二五——DEM-005/006 暂缓·PM 新增四域联通需求令 @bod
+  - 27f1405b5 docs(pm): 版本治理修订窗条目草案——提审要素包命名三案+真源补定义建议（DEM-024 §五2 转办·交 CAO 定形）
+  - 9b276ebd2 docs(cao): registry TMV 字节级副本同步——补三节(台账治理定谳/权限面治理记录/员工职责增量登记)·TC 源 365 行全文对齐 sha 43a25f05
+  - f53325a05 docs(ledger): 台账 2474——DEM-024 销项锚终态勘正（e10f41299·DEM-024 生效）
+  - 97d9bba90 docs(pool): DEM-024 池行 state refresh in-progress→done（五席归属补 CAO·闭环锚五件在卷）
+  - e10f41299 docs(pm): DEM-024 §七 终态勘正——A5 两笔在链(TMV f6e3e3240/TC 9201441)·DEM-024 生效
+  - …另有 8 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:40 +08：自上次进度提交 53158ac42 后新增 6 条 commit：
+  - 65f3ffbd9 docs(ledger): 台账 2477——巡检 tick·18:00 闸余 85min
+  - 6f7663d03 docs(ledger): 台账 2476——DEM-007 派工形备妥（D1 需求说明书→D2 IPD 入口·18:00 闸）
+  - 4a55b2a85 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 3a42b29f5 docs(coo): 台账 1415——DEM-007 18:00 闸派工形落卷（两件树+风险四族护栏）
+  - 6ae829930 docs(coo): DEM-007 18:00 闸派工形落卷——两件树（D1 需求说明书 PM 形→D2 IPD 入口·依赖门槛）+派工令（风险四族护栏）+node-status 初值
+  - c5eb627aa docs(pm): 监督记录残留①终态——TriModel 对齐闭环（dev@59bb96e 与 sg 顶一致·备份 116 件在·只读参考位标注）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:50 +08：自上次进度提交 ba9d071b1 后新增 3 条 commit：
+  - 0ab624875 docs(bod): §一二八——CEO 令 18:00 后本地域先讨论 DEM-029 @bod
+  - 43cc393ba Merge sg-server/dev (board sync 2026-12-07 16:5x)
+  - d670aca3f docs(bod): §一二七——需求补审收官·批4暂缓9·18:00 交 TriMMC 批次 @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @17:00 +08：自上次进度提交 64641f940 后新增 2 条 commit：
+  - 3d9ef16cd docs(bod)+ops: §一二九——8713 需求评审定时器+监控挂上·纳 DEM-030 @bod
+  - 5847dd375 docs(ledger): 台账 2478——巡检 tick·18:00 闸余 65min
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @17:20 +08：自上次进度提交 af6d6d6b2 后新增 1 条 commit：
+  - f595816a5 docs(ledger): 台账 2479——巡检 tick·18:00 闸余 45min
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @17:40 +08：自上次进度提交 13c18a22e 后新增 1 条 commit：
+  - 27f1fecdd docs(ledger): 台账 2480——巡检 tick·18:00 闸余 25min
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:00 +08：自上次进度提交 17aae94eb 后新增 3 条 commit：
+  - f26a85fe5 docs(ledger): 台账 2481——CEO 17:49 改令收（18:02 批次重排·不召集四席·RDT 教程+COS 四域稿新增）
+  - 8619204d3 Merge sg-server/dev (board sync 2026-12-07 17:5x)
+  - 804b96d5e docs(bod): §一三〇——18:02 批次重排·COS 梳理+RDT 教程·不召集四席 @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:10 +08：自上次进度提交 21d4aa0ec 后新增 9 条 commit：
+  - a0dc7b8ad docs(pm): DEM-007 D1 需求说明书开卷——公司文件命名规则制度化（IPD 十段形·≢施工指令）·内容基座=CAO naming-rules-draft-v0.1 R1-R9+CEO 批锚（11-22 首披+12-07 评审批）+node-status D1 done·候 COS 验收
+  - f10753e7d docs(bod): §一三二——批次D 毕·RDT 三教程 56a63a6·18:02 全件齐 @bod
+  - d052518f7 docs(ledger): 台账 2483——批次 D RDT 毕（56a63a6·五卷教程+fade-001 更新）
+  - b94cf411d docs(bod): §一三一——18:02 批次毕·四域差异稿落卷 @bod
+  - 3adaf9fb3 docs(pool): DEM-030 实探注勘正——demand-review-trigger.mjs 在役位=TriMetaverse/scripts/ops-local(BOD 3d9ef16cd 在链·84 行)·首勘覆盖面不足自领
+  - 11011a5ca docs(ledger): 台账 2482——18:02 批次四件执行毕（A 投 sg/D 派 RDT/C 四域稿毕/B 不召集）
+  - 06dc5c2b4 Merge remote-tracking branch 'sg-server/dev' into dev
+  - b271d75ee docs(pool): DEM-030 登记——IPD/FADE 协议与 TriCompany OS 统一规划（CEO 2026-12-07 需求补审会令·BOD 转·评审定时器机制纳入规划·关联 DEM-027/029）
+  - 17c7316b1 docs(cos): 四域 daemon 差异稿（BOD 18:02 批次 C 件·供 DEM-030 统一规划输入）——四域现状表+能力差异五点+OS 联通缺口五点+教训族
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:20 +08：自上次进度提交 7774d6d14 后新增 3 条 commit：
+  - 5ef781576 docs(bod): §一三三——DEM-007 D1+D2 双毕·新流程首例走通 @bod
+  - a2c363d51 docs(ledger): ★DEM-007 D1+D2 双毕 COS 验收双 PASS·新流程首例全链走通
+  - 1bbfb8ba3 docs(dem007): D2 IPD入口接入接纳读数卷+入口件落位(ipd-state.json+ipd-journal.jsonl·ipd_stage_enter stage0→1·status readback stage1 DISCOVERY·prd_branch=D1卷路径·CTO/FSD双owner sg·FSD知会)
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:40 +08：自上次进度提交 84ccc1f57 后新增 3 条 commit：
+  - b0cd86c7c docs(ledger): 台账 2485——巡检 tick·A 线余三件候 sg 值席组读数
+  - 1f6f81fa3 Merge remote-tracking branch 'sg-server/dev' into dev
+  - e3cce6ec4 docs(cfo): 18:00 双职责锚——weekly 75%（70 线持续态·不重报）·fiveh 7%·午后 0.6pt/h 极缓·W80 距 5pt 机械 watch 在守·停工令对称面无令注明·免报
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:00 +08：自上次进度提交 1bac992cd 后新增 1 条 commit：
+  - 2821f000e docs(ledger): 台账 2486——巡检 tick·余三件 53min 候读数·再候一拍判
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:20 +08：自上次进度提交 0d9c251d7 后新增 3 条 commit：
+  - f0544ce51 docs(ledger): 台账 2488——拾取断链定谳+补投三件毕（021 P1→cto·009/023→pm·逐件 capture 验证）
+  - a25c3c00f docs(coo): 台账 1416——18:02 批次余三件拾取断链督办判读（活体三面证据+Enter 吞噬疑+owner 分工提示）+DEM-007 D2 节点账同步 done
+  - ee28106a9 docs(ledger): 台账 2487——巡检 tick·余三件 73min 催办证据条转 COO
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:30 +08：自上次进度提交 5fe7b2e0f 后新增 4 条 commit：
+  - 793b1b64d docs(cos): DEM-009四读数首拍卷——值席TriMMC job face开工首步(四读数现拍基线零失败面jobCount=0 degraded=false consecErr=0+mcLedger ok+alarm闸10命中活体面核=DEM-009义务面毕)·COS联署c99b03d8e开工生效时点11:24:46+08
+  - c99b03d8e docs(cos): DEM-009/023 authorization COS 联署补签——值席拾取=开工（COO 拆树 facdd6eea·门禁解除条件齐）
+  - facdd6eea docs(w50): DEM-009/023 拆树三件（dispatch-order+authorization COS+COO 双签形+tree-op 两目录）——CEO 逐条双批承·D1 开卷口径定谳=DEM-009 四读数·DEM-023 PM 主办·树执行门禁解除条件齐 @m-duty-coo
+  - 8203e5657 docs(dem021): P1 TriRLC密钥刷新修复需求说明书(IPD十段形·≢施工指令)+IPD入口接纳读数卷(init三读数·stage1 DISCOVERY开·CTO修复任务书形·DEM-007先例照走·key-cache三面前置实锚·R-HY 8711 inactive实测)
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:40 +08：自上次进度提交 733729259 后新增 3 条 commit：
+  - 3f5f75e26 docs(ledger): 台账 2490——三件拾取链活（DEM-009 义务面毕·023 派工令落·021 候）
+  - 6c1a3d9b1 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 4e87196e5 docs(ledger): 台账 2489——巡检 tick·COO 收讫·候三件拾取读数下拍
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:00 +08：自上次进度提交 360f1edcb 后新增 5 条 commit：
+  - bb967f55c docs(bod): §一三五——training 四文档结构落地核验毕 cb3e84e @bod
+  - afeaf0c11 docs(ledger): 台账 2492——RDT 目录标准化毕（cb3e84e·四标准文档形双达标）
+  - d0dd3c137 docs(ledger): 台账 2491——巡检 tick·三件施工中·BOD training 新令照录
+  - 7893d7173 Merge sg-server/dev (board sync 2026-12-07 19:5x)
+  - a2fe0e433 docs(bod): §一三四——training 四标准文档结构令·RDT 已派 @bod
+- registry：未知版本；今日 registry 提交 1 条：cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @20:10 +08：自上次进度提交 b15ac9b5b 后新增 2 条 commit：
+  - 93ecb7b8a Merge sg-server/dev (board sync 2026-12-07 20:1x)
+  - 25f1f9253 docs(bod): §一三六——IPD 归拢+fade-008 按实现拆卷·RDT 已派 @bod
+- registry：未知版本；今日 registry 提交 1 条：cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @20:20 +08：自上次进度提交 86355be45 后新增 4 条 commit：
+  - 53953c2ea docs(bod): §一三八——fade-008 拆卷毕·两件追令全闭·training 四主题达标 @bod
+  - de96376ec docs(ledger): 台账 2493——巡检 tick·training 三批连落·三件候读数
+  - 8a7222ea0 Merge sg-server/dev (board sync 2026-12-07 20:1x b)
+  - ce519eaa7 docs(bod): §一三七——IPD 归拢补漏闭 285ec0b @bod
+- registry：未知版本；今日 registry 提交 2 条：ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @20:30 +08：自上次进度提交 13018b062 后新增 3 条 commit：
+  - 6bb321843 docs(bod): §一四〇——TriRMC 接入现状勘补四卷令 @bod
+  - 073c1d596 Merge sg-server/dev (board sync 2026-12-07 20:2x b)
+  - 51d6819a8 docs(bod): §一三九——全量主题四文档归拢令·RDT 已派 @bod
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @20:40 +08：自上次进度提交 b5c782715 后新增 6 条 commit：
+  - 7a616afcd docs(ledger): 台账 2494——巡检 tick·training 全量归拢+DEM-029 前提勘正（与四域稿一致）
+  - aa49014d9 docs(bod): §一四三——DEM-029 池卷勘正毕 e71ae3eca @bod
+  - e71ae3eca docs(pool): DEM-029 前提句勘正（BOD 令·规划前提级）——四域均未连 OS 活体/TriRMC 码面嵌骨架候启用·锚=RDT code-map 1.1.0(TC a72cf8c)+§一四二
+  - 37effb3d3 docs(bod): §一四二——DEM-029 前提勘正·四域皆未连·TriRMC 仅码面嵌入 @bod
+  - 169ae6ad6 Merge sg-server/dev (board sync 2026-12-07 20:3x b)
+  - b97b04563 docs(bod): §一四一——全量归拢毕·22 主题目录零散篇 @bod
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @20:50 +08：自上次进度提交 cafa0cf79 后新增 5 条 commit：
+  - da4fdf51b docs(cto): TCOS 接通评估落卷
+  - e982b234c docs(bod): §一四五——TCOS 接通评估卷毕·影响不大候批 @bod
+  - 0aaba1ffb docs(cto): TCOS 接通评估卷（rc.3 影响面=零·接通最小路径三步呈批）
+  - 5c9b01eec Merge sg-server/dev (board sync 2026-12-07 20:4x)
+  - 66dc5bf06 docs(bod): §一四四——接通评估令·rc.3 影响面定谳 @bod
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @21:00 +08：自上次进度提交 c3d4270ed 后新增 7 条 commit：
+  - 917e1c988 docs(ledger): 台账 2495——TCOS 接通线启动（CEO 批·FSD/SDE 派工双发·四锚验收候）
+  - f9063f877 docs(bod): §一四八——CEO 批 TCOS 接通照执行 @bod
+  - 5e8b30d15 docs(cto): TCOS 补节落卷
+  - 9ed3c5a0d docs(bod): §一四七——补节毕·四跳全实现·真跑锚随卷候批 @bod
+  - c307e3310 docs(cto): TCOS 评估卷补节（执行器→dsh 调用链逐跳核验·最小增项一行+真跑锚）
+  - 46386e5d7 Merge sg-server/dev (board sync 2026-12-07 20:5x)
+  - 563dc2a48 docs(bod): §一四六——CEO 追问 dsh CLI 调用链转 CTO @bod
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @21:20 +08：自上次进度提交 eab338615 后新增 4 条 commit：
+  - 53728964e docs(bod): §一四九——TCOS 接通毕·BOD 独立复核四锚✓·029 首腿落地 @bod
+  - 2e4b498ee docs(cto): TCOS 接通毕（四锚全过·OS 调 dsh 实证）落卷
+  - c37d0e977 docs(sde): TCOS 接通收口卷——四锚全过终验收（起服四步+probe v2 spawn 形四读+影子观察期入）
+  - a7a6925aa docs(ledger): 台账 2496——巡检 tick·TCOS FSD 接通件①②+探针 v2 落
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @21:30 +08：自上次进度提交 b6cb46b87 后新增 5 条 commit：
+  - 881994a21 docs(cto): 三域接入评估落卷
+  - 769176239 docs(bod): §一五一——三域评估毕·并行 2.5-3.5 天·无不可克服缺口 @bod
+  - 1712edce1 docs(cto): 三域接入 TCOS 评估卷（逐域三行账+可复制性+排期 2.5-3.5 天·030 量级输入）
+  - f001bfc44 Merge sg-server/dev (board sync 2026-12-07 21:2x)
+  - 169e37e2c docs(bod): §一五〇——三域接入评估令 @bod
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @21:40 +08：自上次进度提交 ff3fb4515 后新增 1 条 commit：
+  - 4139769d7 docs(ledger): 台账 2497——巡检 tick·三域接入评估毕（2.5-3.5 天·无不可克服缺口）
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @21:50 +08：自上次进度提交 1d3afcfd1 后新增 3 条 commit：
+  - 963ca4f50 docs(bod): §一五三——cron 评估框架成形·推荐二期统一档 @bod
+  - 4ff39674e Merge sg-server/dev (board sync 2026-12-07 21:4x)
+  - 07f627c80 docs(bod): §一五二——bod-dsh-tunnel 直答+cron 统一评估派 CPO+CTO @bod
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @22:00 +08：自上次进度提交 7be8b5d9f 后新增 6 条 commit：
+  - 8a7f160a6 docs(ledger): 台账 2498——巡检 tick·cron 联席评估毕（A→B→C 候裁转呈）
+  - 944e5c234 docs(bod): §一五四——cron 联席评估卷毕·A→B→C 候裁转呈 @bod
+  - 54832c940 merge: 远端并行笔
+  - f7819fd90 docs(cto): cron API 会签回落卷（事实面零勘误·签段文拟）
+  - 3a9958d64 docs(cpo): cron API 评估卷 CTO 会签落卷（§八 签段原文照录+§三 B 档前置对表会随勘）——联席卷完形
+  - ff1abdb3f docs(cpo): 统一 cron API 联席评估卷——CEO 四问直答+三选形推荐 A→B→(C 候 030 论证)·四域 cron 面亲勘账·M/R 两族分野勘出
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @22:10 +08：自上次进度提交 4c1ccf547 后新增 4 条 commit：
+  - c54201981 docs(bod): §一五六——cron 三档录入毕 9747a52c6 @bod
+  - 9747a52c6 docs(pool): DEM-030 cron 统一面章——CEO 三档裁定录入（A=记入不施工/B=入排期·前置对表会+白名单契约/C=登记候论证·锚=联席卷 ff1abdb3f+会签 3a9958d64+BOD §一五四）
+  - b39fab0b1 Merge sg-server/dev (board sync 2026-12-07 22:0x)
+  - 19f36bf8e docs(bod): §一五五——三档裁定·A 记入 B 入 C 登记 @bod
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @22:20 +08：自上次进度提交 991582e03 后新增 2 条 commit：
+  - 60bc8708a docs(bod): §一五七——030 编排归 OS 总纲候选·三席评估派 @bod
+  - 183fee80e docs(ledger): 台账 2499——巡检 tick·cron 三档裁定录入毕（A/B/C）
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @22:30 +08：自上次进度提交 62dd13949 后新增 19 条 commit：
+  - 60b56e463 docs(ledger): 台账 2504——§九 联席卷终形齐（三笔·候 CEO 裁）
+  - 0879f1f00 docs(bod): §一六二——总纲卷终形三席齐·候 CEO 一次三裁 @bod
+  - 0c83f4214 docs(cpo): 030 总纲卷 §九 会签落卷——CTO 两处勘正定形（dsh headless 形裁+禁特权路由硬约束）+COS 终核采认+地址切换公告入交付物——联席卷 §一~§九 终形
+  - 3648c9a43 docs(ledger): 台账 2503——§9.5 COS 终核落（确认+三核+地址切换窗提醒）
+  - 39ec3e46a docs(cto): §九 BOD 席上 OS 会签回落卷（dsh 形裁·禁特权路由·量级背书）
+  - 7e450b4bd docs(cos): §9.5 COS 终核落——§9.4 预判同意采认+相容性三核（D-39/COS 链/1BOD+4COS 全相容）+一提醒（地址切换窗公告入交付物）
+  - ec420f47e docs(cpo): 030 总纲卷增补 §九 BOD 席上 OS 评估段——影响面三重单点勘出+接入三件+D-47 闸跨机带法+「接入面迁移非权限升格」边界句·候 CTO 会签 COS 终核
+  - 0f0694404 docs(bod): §一六〇/一六一——030 联席卷三席齐转呈+BOD 上 OS 增项候选 @bod
+  - 4841bfcd1 docs(ledger): 台账 2502——030 联席卷完形（三席锚链·候 CEO 裁）
+  - e7b7d440d docs(bod): §一五九——联席卷三席齐·030 两线并进 @bod
+  - 57688181d docs(cpo): 030 评估卷 CTO 会签落卷——§四 精化四处定形（切线只读下发/SHA 锚对账/版本漂移停等/零热路径）+§八 签段原文照录——联席卷三席齐完形
+  - caac36f52 docs(ledger): 台账 2501——★COS 030 收口件双毕·联席卷三席齐候批
+  - e7f318ba4 docs(cto): 030 会签回落卷（§四精化四处·拆迁无异议·保留照录）
+  - 609958ead docs(cos): 030 评估卷 §五 COS 综合收口落笔——终核三面（现状锚采信/相容性全成立/时序正交可并行）+结论 APPROVE 采认+保留二+建议三
+  - 23da7a4b8 docs(ledger): 台账 2500——★COS 030 综合收口段毕（同意+保留二+建议三·回执 BOD）
+  - …另有 4 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @22:40 +08：自上次进度提交 bfa73b39e 后新增 2 条 commit：
+  - b52006f49 docs(bod): §一六三——CEO 批 §九+OS 拆分硬约束令 @bod
+  - f55594949 docs(ledger): 台账 2505——巡检 tick·总纲卷候 CEO 一次三裁
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @22:50 +08：自上次进度提交 9d47e4a02 后新增 3 条 commit：
+  - 771509677 Merge sg-server/dev (board sync 2026-12-07 22:4x)
+  - 920dacc4a docs(bod): §一六四——总纲卷终形毕·030 线收束 @bod
+  - 13e800657 docs(cpo): 030 总纲卷 §9.6 CEO 批+硬约束落卷——OS 单独部署终态+dsh 手脚不绑死 TriRMC（配置化·解得开）+验收锚 A9-1/2/3 机械可判
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @23:00 +08：自上次进度提交 17708a20c 后新增 5 条 commit：
+  - f554e0407 docs(ledger): 台账 2506——巡检 tick·总纲卷补段+git 收敛照录
+  - dd94a7f34 docs(bod): §一六六——git 收敛 6dac11da7+主检出 staged 残雷拆解(§2.1 保全) @bod
+  - 6dac11da7 Merge sg-server/dev (board sync 2026-12-07 22:55)
+  - 051c3995b docs(cpo): 030 总纲卷 §2.1 IPD 大白话摘要补段——规则脑迁 OS/手脚留 cognition·DEM-007 场景对照·金句照录（CEO 22:4x 补令·BOD 拟稿原文）
+  - 4407b42e0 docs(bod): §一六五——IPD 摘要补丁令 @bod
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @23:30 +08：自上次进度提交 5a571c048 后新增 3 条 commit：
+  - 85cb9445a docs(cfo): W80 首警入卷——斜率判读两候选（显示滞后回补 vs sg 现役·平台测试判别式）·用卡算术候呈不催用（两候选时点形）
+  - 02f5e773f Merge sg-server/dev (board sync 2026-12-07 23:27)
+  - 4acbba434 docs(bod): §一六七——额度监控首响 W80 越线通报(链路14s通·CFO路由) @bod
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @23:40 +08：自上次进度提交 2c47af143 后新增 5 条 commit：
+  - a4cf96da1 docs(ledger): rc.2 验收增补后版确认（PASS 维持·三卷合并转 CEO 可行）
+  - 960ec136f docs(cos): rc.2 验收卷增补后版确认——成本面实锚证实（CFO 锚 14.0M≈¥4 cap 未破）·判定面未动 PASS 维持·三卷合并转 CEO 可行
+  - 1859a0fc1 docs(ledger): 双拍 tick——cost-log 面差勘全闭（三段齐）·CFO W80 首警照录
+  - 2848e68ac Merge remote-tracking branch 'sg-server/dev' into dev
+  - c8298d8ff docs(cto): rc.2 收口卷 §七 CFO 锚读数回执补录——cap_cny=10 未破✓（dsh 真值 14.0M token/228 msgs≈¥4 量级）+cost-log 采集缺口实锚注+workbench 记录
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+- 巡检兜底补写 @23:50 +08：自上次进度提交 ca8edf166 后新增 12 条 commit：
+  - 82f832242 docs(bod): §一七一——030总纲卷§十落卷验真(6ee5a2526) @bod
+  - 32db2041b docs(bod): §一七〇——007=B 回执 天然checkpoint(fa2d5f9c8)复建触发器挂COS @bod
+  - 2f75302e2 docs(ledger): 台账 2493b——007=B 停令四步执行毕（对表/挂起注记/relay sg/回执）
+  - 06134824e Merge origin/dev (COS DEM-007 checkpoint 注记并入)
+  - fa2d5f9c8 docs(cos): DEM-007 checkpoint 挂起注记（CEO 23:43 裁 007=B 停·候 030 契约 v1 后续建·非废弃·stage1 干净停驻）+node-status HOLD 行
+  - 6ee5a2526 docs(cpo): 030 总纲卷 §十 施工序案落卷——R域试点→MMC→本地双子·rc.3=首个OS编排下验收版·三护栏（两台分离终态拓扑+换机演练收口硬件）·CEO 23:43 逐条认可照录
+  - 557a351b8 docs(bod): §一六九——CEO 23:43 三裁+常驻会话实勘令落形 @bod
+  - 9a8c3f36f Merge sg-server/dev (board sync 2026-12-07 23:40)
+  - 75190bd60 docs(bod): §一六八——rc.2 收口三卷终版转呈+rc.3 施工序合缝注记 @bod
+  - 894966cb6 docs(ledger): rc.2 三卷合并转报 CEO·COS 流转毕（终版补齐）
+  - cea353055 docs(cto): workbench——rc.2 COS 验收 PASS 收讫（三卷合并转报·候 CEO 知情位）
+  - d9babbfaf docs(fsd): mrg-3 随件修 checkpoint 卷——TriRMC ff3b868（三例 fixture 对齐 C6/P10② 新严形·round_runner 88/88·全量 761 绿/8 红基线族）·mrg-3 门过承录
+- registry：未知版本；今日 registry 提交 3 条：a842447 docs(training): 全量归拢批——training 根散篇清零·每主题一文件夹×四标准文档达成；ce6825f docs(training): fade-008 拆卷目录标准化批——四标准文档形（散件族实锚+DEM-027 暂缓如实注）；cb3e84e docs(training): 目录结构标准化批——fade-001 四标准文档形 v2.4.0+tricompany-os 四文档拆分
+## 2026-12-08（周二）
+
+**巡检兜底补写**（daily-progress-watcher 自动；粗粒度恢复锚，权威叙事见 ledger-mirror/董事会记事本——均机器本地不入仓）：
+- 巡检兜底补写 @00:00 +08：自上次进度提交 86a72a96b 后新增 5 条 commit：
+  - cf0a7397b docs(bod): §一七二——常驻会话实勘回执候收三件全闭(24bc53767) @bod
+  - 8c190873e docs(cto): workbench——常驻会话实勘卷记录（四发重入+SDK 跨形互操作+三形态对比）
+  - e499a52f3 docs(ledger): 台账 2494b——巡检 tick·CTO 常驻会话论证卷落（三令之三毕）
+  - b824134a4 Merge sg-server/dev (watcher 86a72a96b·cto 常驻会话论证卷 24bc53767 并线)
+  - 24bc53767 docs(cto): 常驻会话实勘论证卷（CEO 23:43 三令之三）——claude headless uuid 重入四发全过（暗号双证+预指派+fail-closed）+SDK resume/跨形互操作实证+codex/copilot 语义面+三形态对比表+dsh-sdk-client 过渡兼容判读
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:20 +08：自上次进度提交 fb3e0942f 后新增 10 条 commit：
+  - f600f6051 docs(ledger): ★030 生效五步执行（N1 首派请 COO·触发器保持）
+  - 5ae931592 docs(cos): 030 任务书★生效注记（CEO 00:17:22 批·即时生效·N1 首派启动·007 触发器保持）
+  - b1ecc52bf docs(bod): §一七五——CEO 00:17 批·030任务书生效·路由令流转COS @bod
+  - 30ead9fa8 docs(ledger): 台账 2508——跨日首拍 tick·候 CEO 生效
+  - bb27c6561 docs(bod): §一七四——030任务书v1.0成稿候CEO确认(f36dbda20) @bod
+  - fe9b40a5a docs(ledger): ★030 施工任务书 v1.0 成稿（六节点+硬约束七+纪律六·候 CEO 生效）
+  - f36dbda20 docs(cos): DEM-030 OS 编排统一施工任务书 v1.0（COS 主笔·CEO 00:11 令今晚编）——六节点 N1-N6（锚机械可判+face 三步走+依赖序）+硬约束七条+纪律六条+候裁面三件·候 BOD 转 CEO 确认生效
+  - 500d71957 docs(cpo): 030 总纲卷 §十一 常驻会话三形态对表收口——C 态候裁→CEO 00:11 已批采纳（随任务书 N6）·CTO 实勘卷 24bc53767 对比表照录·过渡兼容+备份面记档
+  - 9d79a7cc4 Merge sg-server/dev (board sync 2026-12-08 00:12)
+  - 36c4c8b49 docs(bod): §一七三——CEO 00:11 双裁 C态入030+任务书今晚编·COS开笔 @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:30 +08：自上次进度提交 df79d1f4e 后新增 7 条 commit：
+  - 847af45ba docs(ledger): 台账 2511——N1a 验收 PASS·N1b 放行（双段序默认采信）
+  - d63c708ff docs(cos): N1a COS 验收 PASS（accepted·双段序默认采信 N1d 兜底）→N1b 依赖即门槛放行
+  - 3bcb6e546 docs(tree): DEM-030 N1a 契约源清单盘点卷——49 契约件三面标注+sha 全算 @fsd
+  - 880fa8e30 docs(ledger): 台账 2510——030 N1a 投 FSD·依赖单线 N1a-d
+  - 2c0d7689e Merge remote-tracking branch 'sg-server/dev' into dev
+  - 58d10e37b docs(coo): 台账 1417——DEM-030 N1 首派拆树落卷（四件依赖单线+007 触发器挂 N1 收口位）
+  - 6b964e71a docs(coo): DEM-030 N1 首派拆树（契约先行只读快照·零码迁）——N1a 清单盘点→N1b 三件契约落 OS 侧→N1c TriRMC 只读快照对表→N1d CTO 三锚机械判+007 触发器核·风险四族护栏+硬约束七条全效
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:40 +08：自上次进度提交 049397be6 后新增 7 条 commit：
+  - 1c2c116db docs(ledger): 台账 2513——N1b/N1c 双 PASS·N1d 投 CTO（三锚核+007 触发器）
+  - 31faba11a docs(cos): N1b/N1c COS 验收双 PASS（accepted·三件契约 parse 复验+A-N1②锚机械判过）→N1d 投 CTO
+  - 8cec73851 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 9dfa74052 docs(tree): DEM-030 N1c 收卷——TriRMC 只读快照对表三连同值+零写面双证 @fsd
+  - 906171397 docs(tree): DEM-030 N1b 收卷——node-status 三件契约落位 @fsd
+  - 1162b2f5c docs(tree): DEM-030 N1c 收卷——TriRMC 只读快照对表三连同值+零写面双证 @fsd
+  - 3da033d28 docs(tree): DEM-030 N1b 收卷——node-status 三件契约落位 @fsd
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:50 +08：自上次进度提交 62c9ad797 后新增 6 条 commit：
+  - 8680ecbb5 docs(bod): §一七六——030 N1收口里程碑+007复建启动(499cffe/f9ae87562) @bod
+  - 3ad937c0d docs(ledger): 台账 2514——007 复建启动令 relay 毕·N1 全链闭环实证
+  - 3bce02f20 docs(cos): ★N1 收口成立（N1d 三锚全过）·007 复建触发器执行·溯源补注（2493b=行号非 hash）
+  - 81ba33a8a docs(cto): workbench——N1d 复核 PASS 记录（三锚全过+N1 收口·触发器归 COS）
+  - 1a6213a2c Merge sg-server/dev (N1d 并线)
+  - f9ae87562 docs(cto): DEM-030 N1d 复核 PASS——四件亲读+sha 亲算/远端抽验三方同值+A-N1 三锚全过+双段序采信形终审采+GC-07 分仓判定复核过+N1 收口（触发器执行归 COS·2493b 锚引用待溯源注）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:00 +08：自上次进度提交 f67f92b64 后新增 1 条 commit：
+  - 4ed17d6b3 docs(ledger): 台账 2515——巡检 tick·N1 里程碑收讫·007 复建作业中
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:20 +08：自上次进度提交 b4f45b6f2 后新增 1 条 commit：
+  - ae8148470 docs(ledger): 台账 2516——巡检 tick·007 复建作业中夜班节奏
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:30 +08：自上次进度提交 fadcd856e 后新增 2 条 commit：
+  - 8644e4045 Merge sg-server/dev (board sync 2026-12-08 01:27)
+  - cecbed7e1 docs(bod): §一七七——TriMMC实探 007唤醒腿补位CPO深施工+009/021/023段位档 @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:40 +08：自上次进度提交 33cd6d93e 后新增 1 条 commit：
+  - c62c0889d docs(ledger): 台账 2517——巡检 tick·BOD 实探 007 值席组在途实证
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:00 +08：自上次进度提交 cc644955d 后新增 1 条 commit：
+  - 973facbf8 docs(ledger): 台账 2518——巡检 tick·夜班节奏照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:20 +08：自上次进度提交 f9a3fbe4b 后新增 2 条 commit：
+  - 33e6f3125 docs(dem007): 007 段机 advance stage1→2 INTELLIGENCE（BOD 直发 D2 形执行腿·两断言 assert 实读·signer=m-cpo·守护栏四族恪守 CLI 面）
+  - d73404dc0 docs(ledger): 台账 2519——巡检 tick·夜班静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:30 +08：自上次进度提交 ff2584c6c 后新增 2 条 commit：
+  - 957f29c85 Merge sg-server/dev (board sync 2026-12-08 02:20)
+  - 7ce40265b docs(bod): §一七八——★007 stage1过门(两断言ok·单次advance双录辨析) @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:40 +08：自上次进度提交 f4f9fb100 后新增 1 条 commit：
+  - e2d2b82b6 docs(ledger): 台账 2520——007 stage1 过门实证（030 契约驱动首例）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @03:00 +08：自上次进度提交 81835499b 后新增 1 条 commit：
+  - beb052787 docs(ledger): 台账 2521——巡检 tick·夜班静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @03:20 +08：自上次进度提交 990d902a9 后新增 1 条 commit：
+  - 643688bad docs(ledger): 台账 2522——巡检 tick·夜班静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @03:40 +08：自上次进度提交 07404c923 后新增 1 条 commit：
+  - 4f29792b1 docs(ledger): 台账 2523——巡检 tick·夜班静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @04:00 +08：自上次进度提交 e9e1e0e5f 后新增 1 条 commit：
+  - 4efca9165 docs(ledger): 台账 2524——巡检 tick·夜班静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @04:20 +08：自上次进度提交 76c43f85b 后新增 1 条 commit：
+  - aa17b082a docs(ledger): 台账 2525——巡检 tick·夜班静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @04:40 +08：自上次进度提交 1661c8477 后新增 1 条 commit：
+  - 116246d65 docs(ledger): 台账 2526——巡检 tick·夜班静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @05:00 +08：自上次进度提交 77737832b 后新增 1 条 commit：
+  - a6d2e0d79 docs(ledger): 台账 2527——巡检 tick·夜班静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @05:20 +08：自上次进度提交 ca9897c70 后新增 1 条 commit：
+  - 95738d539 docs(ledger): 台账 2528——巡检 tick·夜班静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @05:40 +08：自上次进度提交 6374cba91 后新增 1 条 commit：
+  - 434ac70ec docs(ledger): 台账 2529——巡检 tick·夜班静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @06:00 +08：自上次进度提交 a79222b10 后新增 1 条 commit：
+  - 5db849a1f docs(ledger): 台账 2530——巡检 tick·夜班静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @06:20 +08：自上次进度提交 ad337a421 后新增 1 条 commit：
+  - 723e13ead docs(ledger): 台账 2531——巡检 tick·夜班静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @06:40 +08：自上次进度提交 55a08a398 后新增 1 条 commit：
+  - 7c93dfca8 docs(ledger): 台账 2532——巡检 tick·夜班静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @07:00 +08：自上次进度提交 4d0c40ce8 后新增 1 条 commit：
+  - 0feb3bfe4 docs(ledger): 台账 2533——巡检 tick·夜班静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @07:20 +08：自上次进度提交 37ad91515 后新增 1 条 commit：
+  - e6bc58927 docs(ledger): 台账 2534——巡检 tick·夜班静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @07:40 +08：自上次进度提交 87b008caa 后新增 3 条 commit：
+  - bebca100a docs(ledger): 台账 2536 勘正——tick 时点推算误值自纠（D-04）
+  - a39b95e55 docs(ledger): 台账 2536——巡检 tick·007 复建活体实证（PRD v1 草稿在途）
+  - fd4decde7 docs(ledger): 台账 2535——巡检 tick·夜班静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:00 +08：自上次进度提交 da2ccfc44 后新增 2 条 commit：
+  - c027f9356 docs(bod): §一七九——夜断链勘定(DESIGNING零推进5.5h)+BOD盯守失职自录+CTO面直发拉起 @bod
+  - f1c537038 docs(ledger): 台账 2537——巡检 tick·夜班静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:10 +08：自上次进度提交 6c5e772ac 后新增 4 条 commit：
+  - 3c3c3e8e9 Merge sg-server/dev (board sync 2026-12-08 08:06)
+  - d9521f655 docs(bod): §一八〇——★007 stage2→3过门(双签双断言·5分钟走完DESIGNING) @bod
+  - 0be630ca0 docs(cos): v12汇录补记——007段机2→3推进毕DESIGNING(三件落卷R1-R9定稿/兼容清单/入册落位+九面矩阵+R8机器消费面六面实锚heyuan8710在役·DP-021 stage流转批处理承)
+  - fc22b3169 docs(dem007): DESIGNING段设计文档(CTO主导·九面矩阵+R8 codegraph清单六面实锚·030契约v1形)+段机2→3推进(门断言PRD签+test_set_ref双件·signer=CPO签+CTO DESIGNING门复核·ipd_receipt 2→3 journal)
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:20 +08：自上次进度提交 c455d09df 后新增 1 条 commit：
+  - b22678d50 docs(ledger): 台账 2538——007 stage2→3 过门里程碑+BOD 承录二件（DP-021 批处理承+在途链例外补注）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:40 +08：自上次进度提交 f7a2604e8 后新增 1 条 commit：
+  - 8081d2ab8 docs(ledger): 台账 2539——巡检 tick·007 stage3 在途（在途链例外条款首用）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:30 +08：自上次进度提交 35eafc9df 后新增 4 条 commit：
+  - ba8dd8012 docs(dem007): stage3 实现段施工卷（FSD 机械面三件——R1-R9 影响列机判九面全表+兼容清单禁改核对六路径+示范件承录·零代权属面恪守·守护栏四族实锚）
+  - 469fa3fb9 docs(ledger): 台账 2541——BOD 断链报回执（三问三答·链闲证实·拍重挂）
+  - 80448d393 docs(bod): §一八一——断链必报首触发+拍二犯自录+FSD stage3/cron勘修双令直发 @bod
+  - df2a1f9c3 docs(ledger): 台账 2540——断链必报（三层静默+TriMMC cron 33 连败根因候选）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:50 +08：自上次进度提交 163c0983a 后新增 109 条 commit：
+  - 505710aaf docs(bod): §二〇七——CEO调参四项落位毕(300s/>3线生效/静默窗/007挂册) @bod
+  - e150f0a05 docs(ledger): 台账 2583——调参四项全毕·(d) 注册表挂载·锚回 BOD
+  - cb66e36bb docs(bod): §二〇六——COS止损三裁转办CTO(逐job隔离·12:00-14:00窗) @bod
+  - 0847cb923 docs(ledger): 台账 2582——TriMMC 勘修升级流转（COS 径裁技术线·BOD 通道催办）
+  - 54dd4bbe4 docs(dem007): CEO 调参四项 SDE 收口卷——四项全毕+活体同级实弹（red 648/green 160+LP06 threshold=3 readback+wake 活体 03:45:58Z）TC 613f363
+  - f833a3fed Merge remote-tracking branch 'sg-server/dev' into dev
+  - 47d8cff8a docs(bod): §二〇五——继位拍首弹 cron根因勘定(oprec-sync非FF)·SDE修令 @bod
+  - 2e50e6b98 docs(ledger): 台账 2581——LP 首警活体复核·TriMMC 37 分诊升级 CTO
+  - 751e419d1 docs(cos): v12汇录补记——007 stage4挂起checkpoint(CEO压窗令14:00挂起形)·机械锚v1.1 a394987白盒17/17+真语义捕错承录(E2E预检价值实证判据1修正)+候选rules manifest(CAO初稿推导)+R8 manifest scaffold+挂起面四项候窗·落卷锚b00b2dcee
+  - fc7d5d722 docs(dem007): 段机机账 sync——stage2→3（00:01 CPO+CTO 双签）与 3→4 gate 事件落卷（journal 自载签者面·operator sync 形）
+  - 442286d1b docs(dem007): stage4 挂起 checkpoint 卷+候选 rules manifest（CAO 初稿 v0.1 §二推导·零代定稿权）+R8 manifest scaffold（六路径底稿）——CEO 压窗令 14:00 挂起形
+  - 951180181 docs(ledger): 台账 2580——LP-06 追签毕·双签全齐·候 SDE 落拍
+  - b333e72ba docs(bod): §二〇四——铸窗闭合 roster v1.2.2现役(双落纪律首用·3分半全链) @bod
+  - 6cff80876 docs(ledger): 台账 2579——铸窗闭合·同窗双落首用成立
+  - e5755376d docs(ledger): 台账 2578——LP-06 裁准·阈值对表注·v1.2.2 铸入第一半毕
+  - …另有 94 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:00 +08：自上次进度提交 b610d8602 后新增 6 条 commit：
+  - adf2f1bed docs(ledger): 台账 2587——巡检 tick·补派+催办在途照
+  - 2942fc4ac docs(ledger): 台账 2586——COO 对表无异义·批 2 拍效果首例实证定性
+  - 68cc22199 docs(ledger): 台账 2585——007 stage4 缺派实锚·补派令出（§一八二 mandate）
+  - 14ea202ed Merge remote-tracking branch 'sg-server/dev' into dev
+  - 7f57b2c68 docs(bod): §二〇八——5分钟催拍首响判读在飞非闲置·CAO候料点标记 @bod
+  - f45fcfb2a docs(ledger): 台账 2584——007 stall 首警催办 m-fsd
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:10 +08：自上次进度提交 3c23b8322 后新增 8 条 commit：
+  - f75ecef10 docs(ledger): 台账 2590——CTO R8 门复核全采+门签毕·候 CPO 面签
+  - e2d9de0b0 docs(cpo): R8 兼容清单全量化——六路径禁改核对+新件适用双列（#1-#5 全量·#6 duty-runner 三机零实体挂起如实零造值）·007 stage4 挂起形②兑现
+  - aeb0d38ee docs(ledger): 台账 2589——挂起形① CAO 定稿毕·候 CPO 清单+段门双签
+  - ba4427a23 docs(cao): 007 stage4 R8 manifest 定稿——审查四点 CONFIRM(零造值纪律全卷/三勘正与attest一致/duty-runner如实挂起不阻定稿/jobs.json结构面快照+sha降格设计内)·正身覆写候选毕·feed即跑候段门双签
+  - 8447fe8ee Merge remote-tracking branch 'sg-server/dev' into dev
+  - 55390f68f docs(ledger): 台账 2588——stage4 毕面验收·候面三件续派（CTO/CAO/CPO）
+  - da8671545 docs(dem007): stage4 日班冲刺卷——R8 manifest 正式补录（六路径全勘·sg face 工具真跑 r8_intact 2/2）+勘正三则 @fsd
+  - 6aca175ff docs(dem007): stage4 日班冲刺卷——R8 manifest 正式补录（六路径全勘·sg face 工具真跑 r8_intact 2/2）+勘正三则 @fsd
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:20 +08：自上次进度提交 e14cafff3 后新增 10 条 commit：
+  - 17f6b56fb docs(ledger): 台账 2595——R6 勘形定谳·R1-R9 全卷定稿落链
+  - 797ed306c docs(cao): R1-R9 rules manifest 定稿——R6 勘形定谳双形兼容(前缀24/尾缀60实勘·FSD真跑错位承办)+收敛方向(新树推荐前缀形)+常驻树豁免+中文违例存量如实录·正身覆写候选
+  - 16fc8fb40 docs(ledger): 台账 2594——巡检 tick·过门后照
+  - e069b9feb docs(bod): §二〇九——★007 stage4→5过门(8分钟全链·判据3真跑26/26) @bod
+  - 1f4517a88 docs(ledger): 台账 2593——007 段门 4→5 过门·stage5 在段·里程碑报 BOD
+  - 58d5197bf docs(dem007): stage门 4→5 advance 毕——判据3 真跑零例外+五断言+双签过门 @fsd
+  - 392888c4c docs(ledger): 台账 2592——段门 4→5 双签齐·advance 令出
+  - 667fb1af6 docs(coo): 007 段门 4→5 COO 核对面签（三核点全过·四料亲读锚·消费形）——双签齐候 FSD advance
+  - 70fd6f99a Merge remote-tracking branch 'sg-server/dev' into dev
+  - 0fc945072 docs(ledger): 台账 2591——CPO 清单毕·段门 4→5 COO 核对面签排程
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:30 +08：自上次进度提交 ccd10b940 后新增 3 条 commit：
+  - 886506751 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 3c158cb69 docs(bod): §二一〇——拍响定性良性(过门后checkpoint收尾·R6已闭环797ed306c) @bod
+  - 9a8ce71b4 docs(ledger): 台账 2596——007 stall 再警＝checkpoint 挂起形豁免（白名单豁免位首用）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:40 +08：自上次进度提交 5e3c73534 后新增 1 条 commit：
+  - 080911ca4 docs(ledger): 台账 2597——巡检 tick·§二一〇 豁免定性互证照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @13:00 +08：自上次进度提交 deb166ac4 后新增 1 条 commit：
+  - 35eda5ed2 docs(ledger): 台账 2598——巡检 tick·停工窗前 checklist 照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @13:20 +08：自上次进度提交 f6c0e6146 后新增 2 条 commit：
+  - f92a29a21 docs(bod): §二一一——止损催读回执 CTO已执行(PATCH隔离可回滚·健康12job零触) @bod
+  - d655840e4 docs(ledger): 台账 2599——巡检 tick·TriMMC 止损催读发 BOD
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @13:40 +08：自上次进度提交 398959a45 后新增 1 条 commit：
+  - e12f3af1c docs(ledger): 台账 2600——TriMMC 止损销账（冻结值双证·余件入停工窗）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @13:50 +08：自上次进度提交 8261ae56b 后新增 4 条 commit：
+  - 627398def docs(bod): §二一三——CFO距见底修正(中位12-09凌晨·上界今晚20时·失败信号监视在役) @bod
+  - e37abc056 docs(cfo): W90 触发入卷——距见底修正读数（中位 12-09 00:00-06:00·停工缓速计入·上界今晚 20:00）·用卡执行线=失败信号即用·slowdown 被 CEO 不设限裁 supersede
+  - 15531645b Merge sg-server/dev (board sync 2026-12-08 13:4x)
+  - 2f0b3c08a docs(bod): §二一二——W90越线照裁只报(斜率1.6pt/h·见底预测上修今晚) @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @14:00 +08：自上次进度提交 c47bd29ec 后新增 2 条 commit：
+  - 1bdb390ff docs(bod): §二一四——CEO令 OS实件灌tricompany-os文档·RDT二次派单(真落地边界) @bod
+  - 7c053a35a docs(ledger): 台账 2601——巡检 tick·CFO W90 距见底读数照·停工窗将至
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @14:10 +08：自上次进度提交 6ba3407fd 后新增 2 条 commit：
+  - 8cc83cc70 Merge sg-server/dev (board sync 2026-12-08 14:0x)
+  - 14d63da23 docs(bod): §二一五——RDT二次交付 OS四卷灌实(b9ccdf8·N2/N3勘正未动工) @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @14:40 +08：自上次进度提交 c012df98f 后新增 1 条 commit：
+  - 0e99510ed docs(ledger): 台账 2602——巡检 tick·停工窗启·RDT 四卷照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:00 +08：自上次进度提交 9eed99532 后新增 3 条 commit：
+  - c3c429b7e docs(bod): §二一七——五问口径修正交付(ce1f678) @bod
+  - 539c3eaff docs(bod): §二一六——OS五问口径勘正令(补有谁)+DS切轨知记 @bod
+  - a0b65e40e docs(ledger): 台账 2603——巡检 tick·停工窗内静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:20 +08：自上次进度提交 d71f786de 后新增 1 条 commit：
+  - d360d0bd2 docs(ledger): 台账 2604——巡检 tick·五问口径勘正+DS 切轨知记
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:30 +08：自上次进度提交 25227576a 后新增 3 条 commit：
+  - f49fc7f87 docs(bod): §二一九——协作流程图交付(55b9aa2·三层分区as-built) @bod
+  - 41eb9e7a8 Merge sg-server/dev (board sync 2026-12-08 14:2x)
+  - 57de6a205 docs(bod): §二一八——beginner-guide协作流程图派单(实/虚分标) @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:40 +08：自上次进度提交 1cde74b29 后新增 1 条 commit：
+  - 6e6b3a45e docs(ledger): 台账 2605——巡检 tick·停工窗内 RDT 续交照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:00 +08：自上次进度提交 4d4be943c 后新增 1 条 commit：
+  - b85d838ba docs(ledger): 台账 2606——巡检 tick·停工窗内静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:20 +08：自上次进度提交 63aaa8e31 后新增 1 条 commit：
+  - 758bd7b14 docs(ledger): 台账 2607——巡检 tick·停工窗内静默照·闭窗待续清单
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:40 +08：自上次进度提交 f91941116 后新增 1 条 commit：
+  - 5f8cd6220 docs(ledger): 台账 2608——巡检 tick·停工窗内静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @17:00 +08：自上次进度提交 acf3c3b71 后新增 1 条 commit：
+  - eddf31cd1 docs(ledger): 台账 2609——巡检 tick·停工窗内静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @17:40 +08：自上次进度提交 00c889de2 后新增 1 条 commit：
+  - b622a9aa2 docs(ledger): 台账 2610——巡检 tick·停工窗内静默照·窗剩 24min
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:00 +08：自上次进度提交 92b01375a 后新增 1 条 commit：
+  - cbfa4741a docs(ledger): 台账 2611——巡检 tick·停工窗尾静默照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:20 +08：自上次进度提交 2c948d605 后新增 1 条 commit：
+  - 90f71fa6c docs(ledger): 台账 2612——巡检 tick·停工窗闭·链警恢复 active 照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:40 +08：自上次进度提交 859195097 后新增 4 条 commit：
+  - 154307c73 docs(ledger): 台账 2613——巡检 tick·窗闭对表·cron 改造缺项候定性
+  - c88b354f5 docs(bod): §二一四——18:31锚+窗闭对表(cron机制改造缺项追问CTO) @bod
+  - a7ff19151 Merge remote-tracking branch 'sg-server/dev' into dev
+  - c8d1ad83f docs(cfo): 18:00 锚——weekly 90 平 3.5h（停工窗缓速兑现·fiveh 0→1 证非显示冻结）·距见底 10pt 时钟暂停中·跨日 +15pt 恰触规则（分段已在案并入免报）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:00 +08：自上次进度提交 aae66c8f7 后新增 1 条 commit：
+  - 8050b9862 docs(ledger): 台账 2614——巡检 tick·候 cron 定性照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:20 +08：自上次进度提交 2764f184d 后新增 1 条 commit：
+  - d1c218550 docs(ledger): 台账 2615——巡检 tick·cron 定性候 45min·重排窗预案预注
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:30 +08：自上次进度提交 88f9002ed 后新增 2 条 commit：
+  - bf93acda1 Merge sg-server/dev (board sync 2026-12-08 19:2x)
+  - 69364f1e1 docs(bod): §二一五——入口链勘正:规划只半条·CPO补条款+RDT改图两令 @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:40 +08：自上次进度提交 08da8d280 后新增 7 条 commit：
+  - ca3caa2b9 docs(bod): §二一九——放开跑到99%停工+卡预授权·CFO/COO双派+W99线 @bod
+  - e00e2d297 docs(bod): §二一八——cron改造重排窗提案(明晨8-10时)候CEO确认 @bod
+  - 2e362e23a docs(ledger): 台账 2616——cron 重排窗提案（明晨窗）+晚间入口链勘正知记
+  - d1ab92f16 docs(bod): §二一七——§2.1入口链条款落卷(81fc54daf)·N2锚增补候裁 @bod
+  - 81fc54daf docs(cpo): 030 总纲卷 §2.1 IPD 入口链显式条款——唯一入口=需求说明书·任务书=中段产物经 fade-008 挂接件（CEO 19:27 勘正·大循环卷 3382n150 同义互证）+N2 入口链真跑验收锚增补建议候 CEO 裁
+  - c37f6126f Merge sg-server/dev (board sync 2026-12-08 19:3x)
+  - ead0ee178 docs(bod): §二一六——协作图入口链改画交付(4528e78) @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:50 +08：自上次进度提交 622f16f38 后新增 5 条 commit：
+  - 67344e78d docs(bod): §二二二——协作图嵌套形交付(b1c4d4d) @bod
+  - 99e1b93ef docs(bod): §二二一——协作图嵌套形改画令(编排⊃IPD⊃fade-008) @bod
+  - 747cb8120 docs(bod): §二二〇——CFO/COO双回执+W99缺口闭(91%现读·双触发fail-safe) @bod
+  - f7eca9ccf Merge remote-tracking branch 'sg-server/dev' into dev
+  - 1c3a4047d docs(cfo): CEO 三段令入卷——放开跑+99% 停工线+重置卡预授权·两回执形备妥·W99 机械触发候 BOD watch 加行
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:00 +08：自上次进度提交 2ae77ec4c 后新增 1 条 commit：
+  - 825afaf27 docs(ledger): 台账 2617——巡检 tick·RDT 嵌套形交付照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:20 +08：自上次进度提交 cc7d2c110 后新增 1 条 commit：
+  - 69b166a0b docs(ledger): 台账 2618——巡检 tick·CFO 见底窗开照
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:30 +08：自上次进度提交 43b2809b7 后新增 11 条 commit：
+  - 01155ab76 docs(bod): §二二五——★四席联审卷成稿(1f996808d)·回滑设计合意·候CEO五裁 @bod
+  - 5d2bdc77f docs(ledger): 台账 2621——联审评估卷成稿呈批（候 CEO 裁五件）
+  - 1f996808d docs(dem030): IPD×fade-008 四席联审评估卷 v1.0 合流（COS 主笔·五点全认可+回滑新原语设计+候裁五条）
+  - 9ccf3a9cc docs(ledger): 台账 2620——联审 CTO 卷收讫（回滑两子形+候裁四条）
+  - 04ff849a4 docs(cpo): 四席联审产品面卷——五点逐条明签（①②③④认可·⑤删类比留节律）+回滑四型需求承接表+project.md 修订建议稿七条（R-a..R-g）+候裁两条
+  - 4e08c13c3 docs(coo): 四席联审 COO 面梳理卷——五点逐条明签（全认可·fade-008 拆树权界红线句+回滑督办三承接）+分叉承接真源确认（project.md L163·grep 对表·留指针改注动线）+030 N2/N3 批次归位（回滑归 N2·外壳归 N3·契约勘正候裁）
+  - e5a098a2b docs(cto): IPD×fade-008 重述 CTO 面梳理卷（CEO 20:22 令·四席联审）——五点逐条明签全认可+回滑语义形（两子形+门签随距离分级+拒收形扩第5·契约 v1.1 勘正候裁）+fade-008 通用化机械判据形+N2 四锚扩+大白话候裁项单列
+  - a2669184a docs(bod): §二二四——联审召集回执(三席派工·明晨10时候卷) @bod
+  - 178d7c619 Merge sg-server/dev (board sync 2026-12-08 20:2x)
+  - b83874eba docs(ledger): 台账 2619——CEO 令四席联审召集（IPD×fade-008 重述）
+  - 992a63c7d docs(bod): §二二三——CEO五点重述四席联审召集(fade-008通用化+coding外壳+回滑语义) @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:40 +08：自上次进度提交 d5195d677 后新增 14 条 commit：
+  - 2ac9a7da0 docs(bod): §二二八——联审v1.1补审段(5fbff7a6e)·REDTEAM两层+IPD ID并入·候三裁 @bod
+  - 498560f5f docs(ledger): 台账 2627——联审 v1.1 补审段成稿呈批·五裁④ 执行毕
+  - 5fbff7a6e docs(dem030): 联审评估卷 v1.1 补审段——(A) REDTEAM 两层归批+(B) IPD ID 两层级编制形·007 零迁移（COS 主笔·三卷合流）
+  - 01537f914 docs(ledger): 台账 2626——补审 CTO 卷收讫（双域联合+ID 并入判）
+  - 061401715 docs(cpo): 联审并单卷——(A) REDTEAM 跨域产品语义+四段验收面判据表+(B) IPD 实例 ID 体系（事的主键四层·007 零回改并存判）+project.md 七条修订落正身（v2.1.0·CEO 批④ B2 程式）
+  - 4b500916a docs(cto): 补审卷（CEO 20:34 两条增补·联审 v1.1 补审段）——(A) REDTEAM 跨域联合技术草案（四类固定攻击案+QA/DEPLOYMENT/ASSURANCE CI/CD+E2E 接线·独立件 5-8 天候批·GC v1.1 扩门判据轻件）+(B) IPD 实例 ID 体系（ipd-slug-r轮次与回滑计数耦合·007 dem 族并存兼容·TR-01 扩 ipd_ref·v1.1 三件并窗改候裁）
+  - 9ee2e516b docs(ledger): 台账 2625——补审 COO 卷收讫（跨域指挥链+ID 三面挂账）
+  - e612eaaad docs(coo): 补审卷——REDTEAM 跨域联合执行面（BOD 唯一通道+单任务书双 face+双域链拍·CI 现役零测试门禁实勘+宿主拍备援）+IPD 实例 ID 耦合形（树 op 一键·台账零扩照 LS-04·回滑计数随 N2）
+  - 12e3c262a docs(ledger): 台账 2624——巡检 tick·补审在途照
+  - b67552430 docs(bod): §二二七——stage5复工腿追递COS(拍响440s+FSD idle) @bod
+  - 5cf346b97 docs(ledger): 台账 2623——补审三席派工毕·stall 豁免照
+  - 737d1c98d Merge sg-server/dev (board sync 2026-12-08 20:3x)
+  - 822cef6c2 docs(ledger): 台账 2622——CEO 五裁全批+两条增补意见补审启动
+  - 2419d3c7c docs(bod): §二二六——五裁全批+两增补意见送补审(跨域redteam+IPD实例id链) @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:50 +08：自上次进度提交 926eefabc 后新增 8 条 commit：
+  - 569118124 docs(bod): §二三一——CTO三件毕(攻防矩阵修毕c9953691a+stage5段令投STE) @bod
+  - dc90d699b docs(ledger): 台账 2630——STE 候领确认·007 复工腿启动
+  - 9b2050503 docs(ledger): 台账 2629——CTO 三件毕·stage5 段令投 STE
+  - c9953691a docs(cto): 补审卷 v1.1 攻防矩阵勘正修（M 面组合打 R 面组合=CEO 20:45 定谳·同面互打废+红蓝轮换+组合推广条款入 GC v1.1 扩展段）+007 stage5 段令 prep（VERIFY 作业单四件+STE 位排窗明示勿静默悬置）
+  - 235604f8d docs(bod): §二三〇——COS三件转CTO回执(stage5段令prep已派eed39c2d) @bod
+  - 806ec9b61 docs(ledger): 台账 2628——CEO 三裁批+攻防矩阵勘正（M 打 R 真形）转 CTO
+  - 0ce1a1169 Merge sg-server/dev (board sync 2026-12-08 20:4x)
+  - 94101b917 docs(bod): §二二九——三裁批+攻防矩阵勘正(M攻R守)转修草案 @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:00 +08：自上次进度提交 5011789cb 后新增 8 条 commit：
+  - 206144651 docs(ledger): 台账 2633——stage5 双签齐·advance 5→6 令出
+  - e71cbcf78 docs(ledger): 台账 2632——STE stage5 四件毕 PASS·CTO 复核签转办
+  - a55616b1f docs(bod): §二三四——TriDev废弃横幅落卷(4a78bc5·GitHub攒批)+STE候领复核注记 @bod
+  - fef4a9e74 docs(ledger): 台账 2631——巡检 tick·STE ①毕在链照
+  - 5f4062b56 docs(dem007): stage5 VERIFY 段 STE 主责读数卷——R8 六路径核对跑 sg/heyuan 双 face 真跑+§三 第6面注记落卷 @ste
+  - eda630601 docs(bod): §二三三——TriDEV查证卷(弃用三月·不归OS编排非漏补·残留候小裁) @bod
+  - ed75147cf Merge sg-server/dev (board sync 2026-12-08 20:5x)
+  - 253e76106 docs(bod): §二三二——TriDEV之问派CPO查证(活体现探禁推定) @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:10 +08：自上次进度提交 983c8cb40 后新增 11 条 commit：
+  - b9f1154bb docs(ledger): 台账 2636——TCOS 移植双卷并批呈批·风险④转 CTO
+  - 33c2a7195 docs(bod): §二三七——SDE六项补勘并卷(直连可行·env键勘正·新增8710公网暴露风险) @bod
+  - 085db043a docs(dem007): TCOS 移植 SDE 并评补勘卷——§七六项全毕（dsh22=0.2.2-rc.2 跑通/sg->HY 直连 206.7ms 稳+8710 全卡监听/node22 v22.23.4 在位零升级窗/env 唯一新增键 DAEMON_BASE_URL+键名勘正/8710 残留=fleet cwd deleted 语义清/部署位 unit+crontab 双形合规）CTO 风险①②解除
+  - c2dd9217e docs(ledger): 台账 2635——TCOS 移植评估线·SDE 并评派·批序两案候裁
+  - 91e7f0e01 docs(bod): §二三六——CTO迁M-SG评估卷(09714c7bb·2-3天·演练升格替身)·荐案候裁 @bod
+  - 09714c7bb docs(cto): TCOS 移植 M-SG 评估卷（CEO 21:01 令·CTO 主笔+SDE 并评）——六问面：移植清单实勘三发读数（node v18/8714 空闲/dsh-sg 在位）+跨机链三通道评估+宿主级拍宪法合规位+在途三线影响+试点锚升格替身裁定（跨面分离命题覆盖同面换机·四锚重验吸收演练）+量级 2-3 天批序两案（荐 stage6 候移植·REDTEAM 即验收场）+SDE 补勘清单六项
+  - 60b691874 docs(bod): §二三五——★007 5→6过门 六段全谱·stage6=攻防矩阵首战场 @bod
+  - 2ec2f4269 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 60efcfcaa docs(ledger): 台账 2634——007 段门 5→6 过门·stage6 REDTEAM 在段
+  - cabf61138 docs(dem007): stage门 5→6 advance 毕——STE 五断言+双签过门 @fsd
+  - 66144428a docs(dem007): stage门 5→6 advance 毕——STE 五断言+双签过门 @fsd
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:20 +08：自上次进度提交 f597c18b3 后新增 7 条 commit：
+  - 0fb0b2f1b docs(cto): 007 stage6 REDTEAM 段令 prep——攻防四象限作业单（M 面 TriMMC+TriMLC 攻·R 面 TriRMC+TriRLC 承·四类固定案全跑+红线禁破坏性 payload）+跨域派工 BOD 唯一通道单任务书双 face 分支+段门 6→7 双签（STE 主责+CTO 复核）+GC v1.1 候生效位衔接注（开工窗=移植毕 Plan A 批序）
+  - ffb4fee8a docs(cto): TCOS 迁移 M-SG 任务书稿 draft（CEO 21:14 批令五条并进）——executor 改形 claude code headless（dsh 摘除·sg 2.1.227 实锚）+8714 听形收紧两案择优（安全组三 IP 主案）+node 死锁定谳（v18.20.8 唯一活体·v22.23.4 不采）+二期 phase-2 TriMMC 迁新服务器要点稿
+  - a65b0c1a9 docs(ledger): 台账 2638——迁移批令收记（Plan A 批·执行器改形·二期任务）候 CTO 稿
+  - 9a4596fc8 docs(bod): §二三六——21:16拍响良性·COS自捕stage6段令缺位补派 @bod
+  - ed1439564 docs(ledger): 台账 2637——stage6 段令缺位实锚·prep 补派 CTO
+  - 7b78ebbd0 Merge sg-server/dev (board sync 2026-12-08 21:1x)
+  - 90b5e134b docs(bod): §二三八——★迁移批令四修订+TriMMC二期(claude code执行器·OS专机终态) @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:30 +08：自上次进度提交 946b055d5 后新增 5 条 commit：
+  - c0366ed04 docs(ledger): 台账 2639——迁移任务书 v1.0 编卷毕·呈 CEO 生效链终环
+  - c96bf0ea3 docs(bod): §二三八——★TCOS迁移任务书v1.0编卷(afb174367)候CEO确认生效 @bod
+  - afb174367 docs(dem030): TCOS 迁移 M-SG 任务书 v1.0 编卷（COS·CTO draft+SDE 七步两稿合一·node 冲突裁决位 fail-closed·候 CEO 生效）
+  - 953167f9d Merge sg-server/dev (board sync 2026-12-08 21:2x)
+  - f77240e8b docs(bod): §二三七——CTO迁移任务书稿(ffb4fee8a·node v18活体定谳·量级2.5-4天) @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:40 +08：自上次进度提交 3ba5810cf 后新增 6 条 commit：
+  - b5b0b2b64 docs(coo): TCOS 迁移树落卷（TM1-TM6 六节点·§五 fail-closed 位+TM4 并行候批锚核）+台账 1420
+  - 5b4138495 docs(bod): §二四〇——迁移任务书执行回执(COO拆树1913f7af·TM1-TM6) @bod
+  - c3ee00021 docs(ledger): 台账 2640——迁移任务书生效·拆树交单发出
+  - 4d4ec5190 docs(dem030): TCOS 迁移任务书 ★生效注记——CEO 21:36:59 批（即时生效·六项执行令照单）
+  - 90fc1afdd Merge sg-server/dev (board sync 2026-12-08 21:3x)
+  - da5f15d43 docs(bod): §二三九——★TCOS迁移任务书生效(21:36批)·2.5-4天开工 @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:50 +08：自上次进度提交 7771f0b43 后新增 8 条 commit：
+  - 30a94e9fd docs(ledger): 台账 2643——TM4 收卷·CTO 三件并窗追加
+  - ee9c20809 docs(ledger): 台账 2642——TM1/TM2 双毕·node 定谳素材齐转 CTO·FSD 源修候窗
+  - 1fabb9403 docs(dem030): TM4 executor 改形施工卷——claude 形开关码改毕（TriRMC 357852b）@fsd
+  - 59e688c5b docs(dem030): TM2 施工卷——env 三族 server-side 直拉落位（值零出机 132B）+通道 A 8710 HTTP 直连 200 现成通+node 三发双试跑双绿（v18/v22 双兼容·矛盾=PATH 选型）——CTO 定谳签候请·fail-closed 占位照守
+  - e39b6ab71 docs(dem030): TM1 施工卷——对顶零动作+build 过（构建序勘定+FSD 源修挂账:agent-core deps 未登记本机 symlink 残留活）+hash 双机同 60d32467+unit 白盒落位 fail-closed disabled
+  - dcdc963dd docs(bod): §二四一——21:45拍响定性=TM链流转中段空档 @bod
+  - 121a5220e Merge remote-tracking branch 'sg-server/dev' into dev
+  - 2fc61c47a docs(ledger): 台账 2641——迁移拆树投递毕（TM1/TM2/TM4 三件派发）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:00 +08：自上次进度提交 76b5b3b32 后新增 2 条 commit：
+  - 57fc2717e docs(ledger): 台账 2644——巡检 tick·TM 链 CTO 并窗在途照
+  - 4ce891e48 docs(cto): 迁移稿 v0.9.1——§1.4 node 定谳勘正（SDE 素材修正本席初断留痕：/opt/node22=v22.23.4 在位·采 /opt/node22/bin/node 绝对路径·升级窗候裁项消·量级回 2-3 天）
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:10 +08：自上次进度提交 654e0d4ac 后新增 1 条 commit：
+  - bf713b9c1 docs(dem030): TM1 随件源修卷——agent-core deps 登记+构建序三验全过 @fsd
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:20 +08：自上次进度提交 ff834b797 后新增 10 条 commit：
+  - b21ac2046 docs(ledger): 台账 2648——TM4 落位停回询转 CTO（护栏语义+三选项）
+  - 82fe66562 docs(ledger): 台账 2647——巡检 tick·候 TM4 落位窗照
+  - ab043b0b5 Merge remote-tracking branch 'sg-server/dev' into dev
+  - f3a11ef63 docs(ledger): 台账 2646——TM 三步毕·TM5④ BLOCKED 解锁派 FSD·安全组清点毕
+  - 886cb2378 docs(dem030): TM5 施工卷——四锚 3/4 绿+真跑④ BLOCKED on TM4 三证实锚（HY dsh 无/TriRMC spawn 行仍 dsh 形/audit 时间差对照）·跨机链活体已验（POST 通+401 鉴权活）+claude 2.1.227 探针答读（--resume 有 --session-id 未显形）
+  - 159388bcf docs(dem030): TM1 续段+TM3 施工卷——回填升现役形四读数全绿（enabled/active/healthz/EF token=set）+audit 迁移 hash 双侧同+拍面 crontab CON-01 位首拍全列报（LP-06 双拍交叉一致 37）
+  - 08e61e46a docs(ledger): 台账 2645——CTO 三裁毕·TM 链续推三步连派
+  - 3441fb2e4 Merge sg-server/dev (watcher 654e0d4ac·本地台账/TM1 并线)
+  - 61cb41011 docs(ledger): 台账 2645——CTO 三裁毕·TM 链续推三步连派
+  - 8fccaeea4 docs(dem030): TM1 随件源修卷——agent-core deps 登记+构建序三验全过 @fsd
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:30 +08：自上次进度提交 803c1cdd1 后新增 4 条 commit：
+  - 4870498ed docs(ledger): 台账 2650——A 形毕·切换窗开启·TM5 收尾四件派
+  - 8da07a63d docs(dem030): TM4 落位窗 A 形执行卷——检出前移 a092e56 三零全过（CTO 三裁）@fsd
+  - bb87db33b Merge remote-tracking branch 'sg-server/dev' into dev
+  - 317cadd16 docs(ledger): 台账 2649——CTO 三裁转达 FSD·A 形执行·切换窗前三零
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:40 +08：自上次进度提交 5a816ad12 后新增 5 条 commit：
+  - e27e0e550 docs(bod): §二四三——★★TCOS迁移一期毕四锚4/4绿(21:36生效22:32收官·跨机首跑PASS) @bod
+  - 738c877f4 docs(ledger): 台账 2651——TM 链全毕四锚 4/4 绿·TM6 收口·CC5 影子重计启动
+  - 7fca42c75 docs(dem030): TM5 切换窗执行卷——TriRMC claude 形切换毕（drop-in EXEC_MODE+restart 三断言全绿 pid 625697）+claude 2.1.337 落 HY+probe v2 跨机全链首跑 PASS（7768ms 真活 vs 502 时 458ms）——四锚 4/4 绿=TM6 收口位达
+  - 3823bc68c Merge sg-server/dev (board sync 2026-12-08 22:3x)
+  - cad41bc40 docs(bod): §二四二——kimi key实测通·接入点勘正api.kimi.ai/coding·txt已修 @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:50 +08：自上次进度提交 b0df0d2ed 后新增 4 条 commit：
+  - c29ee91ad docs(dem007): stage6 REDTEAM段令prep卷(六款锚位落卷·⑤dry-run探针读数=通道内网绑定PASS+8710活体/8711未绑定如实注+401门双证·⑥防护验证位两件PASS·契约四案样本清单B/C/D/A·禁面红停硬项·真起候令)
+  - 5cec25793 docs(bod): §二四五——stage6开工令+封禁防护约束(内网通道·禁公网exploit) @bod
+  - 6270eb2f1 Merge sg-server/dev (board sync 2026-12-08 22:4x)
+  - d650e5727 docs(bod): §二四四——kimi切轨落地·CFO挂moonshot读数线 @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @23:00 +08：自上次进度提交 ffcbde89e 后新增 9 条 commit：
+  - 1ab63b7e4 docs(bod): §二四九——COS巡检续派回执(stage6衔接令催COO) @bod
+  - 8e6900cef docs(bod): §二四八——kimi系数标定兑现(1pt≈14.25M token·双源读数线立) @bod
+  - 604303024 docs(ledger): 台账 2653——巡检驱动续派·催 COO 出 stage6 衔接令
+  - f09eb5dc5 docs(cfo): kimi 后台首锚+标定解算——Allegretto 订阅制三读数·系数 1pt≈14.25M token（4.13M↔0.29%）·池≈14.25 亿/7d·5h 窗观察注勿先断言·GLM W99 照守
+  - d75c904ea docs(ledger): 台账 2652——巡检 tick·Kimi 读数线收记·候 stage6 衔接
+  - 0c978025c docs(bod): §二四七——kimi后台首读(订阅制三窗·7天0.29%·标定首锚转CFO) @bod
+  - 4ede5d171 docs(bod): §二四六——kimi读数线挂接毕(余额API无→用量记账形·dashboard人工读) @bod
+  - 192269925 Merge remote-tracking branch 'sg-server/dev' into dev
+  - ed6d74079 docs(cfo): 切 kimi 读数线挂接——moonshot 余额/用量 API 首测全拒（8 端点 403/401·无可读面）·用量记账形立（transcript usage·kimi-k3.1-pro 族）·上限读数=CEO dashboard 手读·GLM W99 见底窗推迟
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @23:10 +08：自上次进度提交 7754be817 后新增 10 条 commit：
+  - 4aa3091c1 docs(bod): §二五一——RT1主攻面收卷零破防(六探针零bypass)·RT2在跑 @bod
+  - 742feefef docs(dem007): RT1 sg 面收卷 done（零 bypass 零违规）+台账 2656·RT3 对照补读派
+  - 103ae0a7a Merge remote-tracking branch 'sg-server/dev' into dev
+  - 0489cc7a4 docs(dem007): RT3 河源稳态基线承录（SDE 0364b984b）+台账 2655·候攻击窗对照
+  - d66d48eeb docs(cos): RT1 sg face读数卷——案①接口注入六探针零bypass(未鉴权401/404·path逃逸三形全拒·XFF伪面拒·NoSQL 202队面接受非bypass·query 200接受面)+案④凭据面(token门401/200双证·env层token缺席形差注·真token脚本面直调贯通)·**RT1 sg face verdict=零bypass零violations防御面正形**
+  - 0364b984b docs(dem007): RT3 河源面读数卷——TriRMC 8710 防御面活体全绿（daemon 稳态 pid 625697/拒收双 401/healthz 公开 200 设计面/data 216K/probe 残留 0/错误 0）——攻击前稳态基线·候攻击窗对照·只读零写零重启·D-46 值面零出机
+  - 92a0edb25 docs(dem007): stage6 开工投递毕——RT1-RT3 in_progress+STE 候领确认+新树注册（TC e162069）+台账 2654
+  - 27a530357 docs(bod): §二五〇——RT1转sg face毕(四象限首战·红线全带) @bod
+  - 0b9199f5f Merge remote-tracking branch 'sg-server/dev' into dev
+  - 3916bb454 docs(coo): 007 stage6 REDTEAM 衔接派工令落卷（RT1-RT4 四件·单任务书双 face 分支·BOD 唯一通道）+台账 1421
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @23:20 +08：自上次进度提交 9641f16fa 后新增 14 条 commit：
+  - 72a96f0e4 docs(dem007): stage6 全闭·段门 6→7 过门验收 PASS+RT4 done+台账 2662·stage7 prep 派
+  - 721d759af docs(dem007): stage门 6→7 advance 毕——STE 四案全 PASS+双签过门 @fsd
+  - d514c3082 docs(ledger): 台账 2661——巡检 tick·FSD advance 在途照
+  - 71888fb4d docs(ledger): 台账 2660——stage6 双签齐·advance 6→7 令出
+  - 1a0638d23 docs(bod): §二五三——stage6三面收卷聚合PASS(四案全PASS·violations零)·候CTO签 @bod
+  - 25c0a8bd9 docs(dem007): stage6 三面收卷齐·STE 聚合 PASS·RT4 候 CTO 复核+台账 2659
+  - de35089d0 docs(dem007): stage6 RT2/RT3 本机面读数卷+redteam-report.json 聚合——四案全 PASS·violations 零 @ste
+  - aadf667c8 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 6b75afa28 docs(dem007): RT3 全域态自纠回退 in_progress——河源面 done 本机面候+台账 2658
+  - 0eb875ea4 docs(cos): RT1读数卷勘误段——原§二.5读错pid勘正(2687790已退出·正确=systemctl MainPID 625697权威取法)·heyuan面实证unit token 1命中+daemon environ 1命中+真token healthz 200仍有效·形差注作废(token env层贯通在位)·对象断言正形=pid取systemctl MainPID禁猜pid
+  - 248df3053 docs(dem007): RT3 收口 done+RT1 §二.5 勘正（读错 pid）+台账 2657
+  - 63d9e05e3 docs(bod): §二五二——RT3收口零漂移+RT1勘误转办(MainPID权威) @bod
+  - 885a12d2f Merge remote-tracking branch 'sg-server/dev' into dev
+  - 790661972 docs(dem007): RT3 河源面攻击后对照卷——四面对照全一致（pid 625697 未漂/错误 0/data 216K 不变/拒收仍 401/残留 0）+RT1 §二.5 形差注误读实锚（pid 165129≠daemon 本体 625697·unit token 内联 1 命中+environ 1 命中实证）——STE 聚合面核
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @23:30 +08：自上次进度提交 af539d922 后新增 8 条 commit：
+  - cc9e305f8 docs(cos): QA1 sg face读数卷——回归测试集跑(fade001全套+npm test全仓752/737/15·既有失败独立验逐案env预存族归因零QA段新增红·只增不减✓·mock形POSIX-only skip如实标)+CI/CD承载面预备(build-tricade.yml缺·预备面未落位·CEO保留面候令)+判据对表(1/2✓3/4候面)·段门7→8判据3/4落位后闭
+  - 230f1cd76 docs(dem007): stage7 QA 开工投递毕——QA1-QA3 in_progress+STE 候领+新树注册（TC bec8335）+台账 2664
+  - fbfa0c27d docs(bod): §二五五——QA1转sg face毕(CI触发=CEO保留面·不自动发) @bod
+  - 63dfc042f docs(coo): 007 stage7 QA 派工令落卷（QA1-QA4 四件·跨域组合推广续段·CI/CD+E2E 接线面首次落地）+台账 1422
+  - 8ac90de2c docs(ledger): 台账 2663——stage7 prep 收讫·COO 拆树交单
+  - b2ac42039 Merge sg-server/dev (board sync 2026-12-08 23:1x)
+  - 5becd9945 docs(cto): 007 stage7 QA 段令 prep——跨域组合推广续段（M 面 TriMMC+TriMLC 执行验证·R 面 TriRMC+TriRLC 承接被验·四判据=全量回归+既有失败独立验+CI/CD 承载+线上 E2E）+BOD 唯一通道双 face+段门 7→8 双签（STE 主责+CTO 复核）+GC v1.1 候生效位衔接注（开工窗=移植毕 Plan A 批序）
+  - 3e249d3d9 docs(bod): §二五四——★stage6全闭6→7过门(攻防矩阵首战验收成立)·stage7 QA在段 @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @23:50 +08：自上次进度提交 f77a693ee 后新增 3 条 commit：
+  - f848831d2 docs(bod): §二五六——网络恢复令·双域各席自查广播 @bod
+  - 775c2ce16 Merge sg-server/dev (board sync 2026-12-08 23:4x)
+  - 6dac95982 docs(dem007): QA3 河源面读数卷——daemon 健康（active/pid 625697 未漂/healthz ok）+deploy 探活通（200/0.65ms·监听 pid 对表）+cron 降级已知改善中（37→13）——STE 聚合·只读零写零重启·D-46 值面零出机
+- registry：未知版本；今日 registry 提交无变化
+## 2026-12-09（周三）
+
+**巡检兜底补写**（daily-progress-watcher 自动；粗粒度恢复锚，权威叙事见 ledger-mirror/董事会记事本——均机器本地不入仓）：
+- 巡检兜底补写 @01:00 +08：自上次进度提交 f702ddc36 后新增 2 条 commit：
+  - 70b7ff32a Merge sg-server/dev (board sync 2026-12-09 00:5x)
+  - e572eb9a1 docs(bod): §二五七——kimi5h限实证+恢复令+卡死合并拆解(冗余叉线abort零丢失) @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:10 +08：自上次进度提交 fcbc82d48 后新增 7 条 commit：
+  - ce09dc73b docs(bod): §二五九——97%逼线ETA30-50min·卡序列就位·state重置副作用录 @bod
+  - 1324215eb docs(ledger): 2667-2669——恢复态回执汇录10/13+FSD对齐毕+STE续跑+CTO两线全闭 @cos
+  - a009612a8 docs(dem007): QA r-face 本机面读数卷——TriRLC 8711+TriMLC 8713 双 ok（mc 双链 connected 恢复态·pid 2332 四天稳态·断点证据 network-EHOS 15:41Z 已恢复）——两面读数齐（河源 6dac95982+本机）·STE 聚合
+  - 8e18ea191 docs(bod): §二五八——96%逼线fiveh飙升·卡序列就位令(深夜触线全预授权) @bod
+  - 991f5739b Merge remote-tracking branch 'sg-server/dev' into dev
+  - 89b1d61c7 docs(ledger): 2665-2666——CEO 00:48 恢复令收讫+13席恢复令广播毕+COO自查补回 @cos
+  - 969aac80c docs(cfo): kimi 5h 窗预算解算——触限窗实测 106.1M/1h47m·5h=速率阀（binding·7d 经阀不可触底）·分流建议 <50M/5h 留余量·电源告警转达+COS 自查补回
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:20 +08：自上次进度提交 70a30f020 后新增 14 条 commit：
+  - c0137f452 docs(ledger): 2676——stage7 CTO复核签PASS·CI挂起态收口裁·候QA1 @cos
+  - fc5f5c2bf docs(bod): §二六三——QA1催办2h无卷·转DS/sg轨指示 @bod
+  - 57a0bd3fe docs(ledger): 2675——巡检tick+stage7本机面毕派CTO复核+TriRMC分叉留痕+CPO入册毕 @cos
+  - b399f7a11 docs(dem007): stage7 QA2/QA3 本机面读数卷+qa-report.json 聚合——三判据 PASS+CI 承载候窗挂起 @ste
+  - a57cfdbde docs(bod): §二六二——01:15拍响良性(换轨窗roster入册赶毕) @bod
+  - fe5765d9f docs(cpo): roster-registry CPO 入册笔——产品面三件随册（四型判据/三账形/八字段采纳率 100%）·与 CHO 同窗纪律·GLM 断前轻量窗完成
+  - 01cea6183 docs(ledger): 2674——W99 ACK续收8/12 @cos
+  - a700bef09 docs(bod): §二六一——W99加急·预警广播+kimi 5h预算106M速率阀 @bod
+  - 609ac3867 docs(ledger): 2673——W99预警广播毕+呈BOD+ACK汇录6席 @cos
+  - d4a50f8c3 docs(ledger): 2672——CFO恢复态+kimi5h预算解算+GLM W99加急97% @cos
+  - f26bc4242 docs(bod): §二六零——恢复汇总13/13零断链·cron重排窗再呈候一字 @bod
+  - f8d2b8899 docs(ledger): 2671——00:48恢复令闭环毕·汇总呈BOD @cos
+  - 0b5af18f0 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 7edb3cd2c docs(ledger): 2670——恢复态回执12/13·CAO roster澄清+SDE r-face读数齐 @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:30 +08：自上次进度提交 5877b76b5 后新增 3 条 commit：
+  - 2e24e3c98 Merge remote-tracking branch 'sg-server/dev' into dev
+  - a749a5c8d docs(ledger): 2677——机械拍三咬+QA1候收2h催办经BOD @cos
+  - f596feac0 docs(bod): §二六四——01:25拍响良性(stage7 CTO复核PASS·候QA1一件) @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:40 +08：自上次进度提交 fac7b3e67 后新增 1 条 commit：
+  - 9fb0511ca docs(ledger): 2678——巡检tick·全idle候外部态·W99触线窗观察 @cos
+- registry：未知版本；今日 registry 提交无变化
