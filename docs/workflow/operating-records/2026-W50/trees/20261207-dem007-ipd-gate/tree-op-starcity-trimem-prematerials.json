@@ -20,9 +20,9 @@
       "verify": "卷落树（分步形+预检+回滚三节齐·本机=dsh 目标机/M-SG=Claude Code 双面拓扑断言）",
       "rollback": "卷撤（零不可逆）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "复工拍开工判定：四件队列投递在案（sg 队列线·先者生效）+停工窗安全点核毕——复工续办·SDE A/D 队列卷+FSD C 卷已毕（1cf97e30e）+BOD 侧 DB schema 导出（39 机只读 mysqldump·即执行）候并卷入 D 件＋m-cos POST 并案补充通知（ntf-mxhe7142u689y5 A+D/ntf-mxhe71a0z6vo9f B·10:06:34Z·非独立派工）",
-      "status_updated_at": "$Z",
+      "status": "in_progress",
+      "status_evidence": "A 卷已落树=sde-starcity-a-deploy-steps-20261213.md（commit c75478cef）：三节齐（预检 P0-P12+分步 8 步+回滚锚六层）+机位断言照 COO 派工单；候件 8 项见卷第七节。状态=卷已交付候 COO 验收，非「已毕」。勘正：此前 status_evidence「SDE A/D 队列卷…已毕」系误记（当时仅 16 行壳卷，已入库 e69d75da1）",
+      "status_updated_at": "2026-12-13T11:25+0800",
       "dispatch_order_20261213": "dispatch-order-starcity-ad-sde-20261213.md（COO→m-duty-sde·SDE 新会话接续）"
     },
     {
@@ -58,9 +58,9 @@
       "verify": "卷落树（清单表齐+健康面齐+清杀后现势注含 39.108.232.105）",
       "rollback": "卷撤（零不可逆·只读盘点）",
       "depends": [],
-      "status": "dispatched",
-      "status_evidence": "复工拍开工判定：四件队列投递在案（sg 队列线·先者生效）+停工窗安全点核毕——复工续办·SDE A/D 队列卷+FSD C 卷已毕（1cf97e30e）+BOD 侧 DB schema 导出（39 机只读 mysqldump·即执行）候并卷入 D 件＋m-cos POST 并案补充通知（ntf-mxhe7142u689y5 A+D 同信·10:06:34Z·非独立派工）",
-      "status_updated_at": "$Z",
+      "status": "in_progress",
+      "status_evidence": "D 卷已落树=sde-starcity-d-instance-inventory-20261213.md（commit c75478cef）：分装齐（TriOPC 系 gw/q 现役在 sg｜TriMem 生产实例=0｜TriCompany OS 单列）+现势注+redteam 素材仅索引；候件 7 项见卷第六节；PM 对表见卷第三节。状态=卷已交付候 COO 验收+PM 回对，非「已毕」。勘正：旧 status_evidence「已毕」误记，壳卷已入库 e69d75da1",
+      "status_updated_at": "2026-12-13T11:25+0800",
       "dispatch_order_20261213": "dispatch-order-starcity-ad-sde-20261213.md（COO→m-duty-sde·SDE 新会话接续）"
     }
   ],
