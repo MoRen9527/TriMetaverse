@@ -1501,3 +1501,10 @@
   - 68b681092 Merge remote-tracking branch 'sg-server/dev' into dev
   - e1861f8c7 docs(ledger): tick 01:36——巡检·窗毕报候·sde busy 健康形 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:50 +08：自上次进度提交 57444cf49 后新增 5 条 commit：
+  - e7f6a6af4 docs(ledger): tick 01:49——CAO #30 准入承录 @cos
+  - 44fba0f6b docs(cao): 候选 #30 消费谱勘定教训=场景清单法(CTO 判读自领·01:47)——活连接快照≠消费谱全貌·standing 周期消费=潜伏谱·正形=场景族四类枚举逐一对键
+  - 08b101215 docs(ledger): tick 01:47——CTO 注记承·场景清单法转 CAO 池 @cos
+  - 0bdc20a47 merge: 并入 sg-server/dev（N163 拉平）
+  - 48df5921a docs(ledger): 1503——警腿判据触+活体降级判读(m-sde busy=层活非断链·沉默≠层死正向应用·二次 ping 防噪) @m-sde
+- registry：未知版本；今日 registry 提交无变化
