@@ -2452,3 +2452,12 @@
   - 357815e9b merge: sg-server/dev 并入（巡检侧收口·本席 sync merge 在途笔优先承）
   - 2cd0ff00f docs(ledger): 3100——巡检tick·200min 线标注·判静默 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:10 +08：自上次进度提交 d634f43c5 后新增 7 条 commit：
+  - a38d33375 docs(ledger): 3105——B5 树完工销账(BOD 终判·§三五二)·挂账⑤闭+勘正·今日七树全闭 @cos
+  - 752e6b2c0 Merge remote-tracking branch 'sg-server/dev' into dev
+  - c24b007cc docs(bod): §三五二——B5 主测终判 PASS·healthz 三段面活体·tri-deploy 定稿闭环·config/audit 开放形注 B6
+  - ca9fdb7bf docs(ledger): 3104——SDE B5 双件完工承录(部署全绿+定稿卷毕·族谱窗挂账候窗) @cos
+  - 704ca6594 docs(tree): B5 部署段毕——b72b833 release 在役(PID 41003·healthz 新三段面在役·deploy.log 6 档·PREV=B4 自联)+tri-deploy.sh 定稿卷(六批实录沉淀·窗三基座)·T-16 拒启形在役照令
+  - 46b6b467c docs(ledger): 3103——巡检tick·定稿近收口判静默 @cos
+  - fbc261357 docs(ledger): 3102——BOD 轻询转答(无打转·定稿近收口) @cos
+- registry：未知版本；今日 registry 提交无变化
