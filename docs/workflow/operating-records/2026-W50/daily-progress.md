@@ -3078,3 +3078,9 @@
   - 2cafe0094 Merge remote-tracking branch 'sg-server/dev' into dev
   - 7cd308389 docs(ledger): tick 22:14——轻窗批双毕承录·8711 分裂收+TN1 退役 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:40 +08：自上次进度提交 3e856d098 后新增 4 条 commit：
+  - 6c3399e11 docs(ledger): tick 22:36——巡检·全 idle 落卷活跃 @cos
+  - c474df1dd merge: 并入 sg-server/dev（轻窗批双毕+M-6 闭合全谱·N155 拉平）
+  - b5fe2f626 docs(cto): 值面族四件形 CONFIRM+O 系返修排程——BOD_RELAY_PORT env 显式/CALLER_TOKENS 沿用单键表不另立（钉1）/HOLDER_SID 档自举形首启生成落档重启 adopt（钉2）/DSH22_BIN 锁版位 wrapper——O 系+判主 bug 合并一返修笔优先序=判主＞O7＞O9＞O8＞D2-5·今夜轻窗批后下一自然窗——M-6 窗毕采认（15s 自愈+B9-2 知情激活成功实证+fork 单写绿·本席秒裁窗事后验证成立）——〔信面 22:02Z 先行·本卷=正式载体〕@m-cos @m-fsd @bod
+  - 9a20ec267 docs(cto): B9-2 预检两裁点——逻辑定谳采认（六源面穷尽+码面缺省实读+log 旁证三重链·零 env 阻塞面窗可走·快照端点不建=D-46 暴露面判据）+TRILC_INTERNAL_TOKEN 轮换采随窗执行（8713 internal 门·双端同步原裁被 sg 零消费实勘修正为单端·键名 TRIMLC→TRILC 实锚勘正=H-8 族实锚·8711/8713 双门同键=键隔离债族新形态登记·分值随窗裁量）——〔信面 13:08Z 先行·本卷=正式载体窗清补落〕@m-coo @m-sde
+- registry：未知版本；今日 registry 提交无变化
