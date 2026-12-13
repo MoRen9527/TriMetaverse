@@ -1,0 +1,74 @@
+{
+  "tree_id": "20261213-tos-b6-fabric-security",
+  "parent_charter": "BOD §三五二 完工判随令（B5 增量呈报·B6 续批本席裁量）+§三五〇 续批节律：**B6 开树**（P1 织物/安全收尾）——keeper/tunnel unit 入库+告警门·admin 门 fail-closed（BOD 实测两开放端点闭合清单入）·TriRMC 门形 fail-closed·8710 S6 三前置并入织物面收口；主测窗候 BOD·CEO 直令节律照",
+  "week": "2026-W50",
+  "face": "本地域（TriMLC 施工·TC 仓 src/os/ 主面+TriRLC/TriMLC keeper unit 面本机仓·跨机面候令注显式标）",
+  "dispatch_channel": "SendMessage 直达常驻席（M-004·落箱回查照正形）",
+  "owner_seat": "m-sde（B6-1 keeper/tunnel unit 面·TN1 产出入库主刀）／m-fsd（B6-2 admin 门+B6-3 G-a 入口）／m-ste（B6-5 门禁）",
+  "executor_domain": "TC 仓 src/os/（B6-2/B6-3·基线含 B5 链）+TriRLC/TriMLC 仓 keeper unit 面（B6-1·TN1 产物）——**同仓竞态防：窗三 caller 引用形改造候本树后**（B5 已闭→本树占 src/os 位·窗三再后移）——跨机面（TriRMC 门形/G-b sg 侧/M 面接线）=候令注显式标不入本树施工面",
+  "deps": "B6-1/B6-2/B6-3 并行（异面·unit 面/TC admin 面/TC G-a 面零交·TC 两件同仓文件族零交候勘）→B6-5 门禁门槛（deps 三件）→部署段（J8 复用+tri-deploy.sh 定稿形照·定稿卷已毕 3104）",
+  "sla": "不排窗·顺序推进·产能裁量续（连值 14h+·本树派工后席面夜航轮转候勘）",
+  "dispensed_items": [],
+  "created_by": "m-cos（§三五二 随令续批·B6 开树·COO 联署窗候签）",
+  "routed_input": "方案正身=总判卷 L85/L113（B6 批定义+织物门禁表：T-18=断隧道自动重建且告警一次·8710 无 token 401/TC-F9/TC-F10/F11）+BOD §三五二 admin 门两开放端点闭合清单（config/snapshot+/v1/audit 实测开放形如实注）+B6a 树（20261213-b6a-sg8710-shadow-retire·bf2aae100·S6 blocked=G-a/G-b 候派承接入）+TN1 keeper 卷（af15b5d9a·正形化产物入库源）+tri-deploy 定稿卷（704ca6594·部署基座）",
+  "ipd_ref_note": "TOS dispatch 架构 B6 批=P1 织物/安全收尾（B5 毕续批·批次表序·8710 项对表 B6a 卷）",
+  "items": [
+    {
+      "id": "B6-1",
+      "title": "keeper/tunnel unit 入库+告警门（主刀·TriRLC/TriMLC 仓 unit 面）：TN1 keeper 正形化产物（keeper.ps1+任务形+周期重拉守形）入库仓 unit 面+断隧道自动重建告警一次（T-18 形·keeper log 守形+告警门 fail-closed）——8710 无 token 401 断言面随件",
+      "target": "keeper unit 入库（TriRLC/TriMLC 两仓 unit 面）+告警门实现",
+      "owner_seat": "m-sde",
+      "verify": "unit 落仓 commit 锚+T-18 断言（断隧道重建+告警一次+8710 无 token 401）",
+      "rollback": "unit 面 revert（零不可逆）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-13T00:09:42Z"
+    },
+    {
+      "id": "B6-2",
+      "title": "admin 门 fail-closed（主刀·TC 仓 src/os/）：config/snapshot+/v1/audit 两开放端点闭合（BOD §三五二 实测清单照）+TC-F10/F11 断言面（admin 面 token 门形）",
+      "target": "admin 门 fail-closed 实现（两端点+TC-F10/F11）",
+      "owner_seat": "m-fsd",
+      "verify": "代码落仓 commit 锚+两端点无 token 拒断言（401/403 形照 B1 族）",
+      "rollback": "代码 revert（零不可逆）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-13T00:09:42Z"
+    },
+    {
+      "id": "B6-3",
+      "title": "G-a TOS 码面「投给 BOD」入口（主刀·TC 仓 src/os/·B6a S6 候派件承接入树）：B6a 树 bf2aae100 S6 blocked 件①——TOS 码面投给 BOD 入口实现（催办切 TOS 统一链前半·G-b sg 侧=候令注跨机面）",
+      "target": "TOS 码面「投给 BOD」入口实现（B6a S6 承接）",
+      "owner_seat": "m-fsd",
+      "verify": "代码落仓 commit 锚+入口面白盒（BOD 投递路由+鉴权）",
+      "rollback": "代码 revert（零不可逆）",
+      "depends": [],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-13T00:09:42Z"
+    },
+    {
+      "id": "B6-5",
+      "title": "门禁全量（B6 验收锚）：T-18（断隧道自动重建告警一次+8710 无 token 401）+TC-F9/TC-F10/F11+快照不退化（独立重测全量读数纪律照族形）",
+      "target": "门禁读数卷（逐项+全过+快照对照）",
+      "owner_seat": "m-ste",
+      "verify": "门禁读数卷落树（逐项+全过+快照不退化）",
+      "rollback": "读数卷撤（只读面）",
+      "depends": ["B6-1", "B6-2", "B6-3"],
+      "status": "pending",
+      "status_evidence": "",
+      "status_updated_at": "2026-12-13T00:09:42Z"
+    }
+  ],
+  "cross_plane_note": "跨机面候令注（不入本树施工面·显式标）：①TriRMC 门形 fail-closed=河源独立仓·候 CTO/域席排（跨机路由 BOD 直 SSH/值席线）②G-b sg 侧 TOS 催办链=sg 值席线（BOD §三五〇 双发 B6a 面·候 m-duty-cos 线令）③M 面接线启用时机=与 m-duty-cos 协调裁量（CEO 终裁条件已满足·启用即知会 BOD）——三面候令随本树收口面一并对表",
+  "deploy_note": "部署段=B6-1/2/3 毕+B6-5 绿后 J8 复用照形（tri-deploy.sh 定稿形照 3104 卷·值面探针+缺省落点扫描+healthz 三段）·主测候 BOD 窗",
+  "authorization": {
+    "source_order": "BOD §三五二 完工判随令（B6 续批本席裁量）＋§三五〇 续批节律（CEO 直令）＋总判卷 L85/L113（方案+门禁正身）＋BOD §三五二 admin 门闭合清单＋D-27（COO 联署窗）＋树执行门禁（COS+COO 联署拆树）",
+    "cos_dispatch": "m-cos（本席·树 op 起草+投递+台账·全程代裁）",
+    "coo_countersign": "候签（D-27 联署窗·联署毕本树即派工令）",
+    "coo_signed_at": "",
+    "coo_review_note": ""
+  }
+}
