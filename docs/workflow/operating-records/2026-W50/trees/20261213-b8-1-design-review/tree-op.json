@@ -9,8 +9,10 @@
    "id": "D1",
    "owner_seat": "m-duty-cto",
    "title": "架构审",
-   "status": "dispatched",
-   "depends": []
+   "status": "done",
+   "depends": [],
+   "status_evidence": "cto-b8-1-design-review-20261213.md（3eaac035e）",
+   "status_updated_at": "2026-12-13T12:27:10+0800"
   },
   {
    "id": "D2",
@@ -18,26 +20,30 @@
    "title": "灰度与运维审",
    "status": "done",
    "depends": [],
-   "status_evidence": "coo-b8-1-design-review-20261213.md 落树·总体=修订后再进 B8-2·D2-1..D2-11·§六 七项倾向",
-   "status_updated_at": "2026-12-13T12:23:09+0800"
+   "status_evidence": "coo-b8-1-design-review-20261213.md（4a6ce1ac4）",
+   "status_updated_at": "2026-12-13T12:27:10+0800"
   },
   {
    "id": "D3",
    "owner_seat": "m-duty-cpo",
    "title": "产品判据审",
-   "status": "dispatched",
-   "depends": []
+   "status": "done",
+   "depends": [],
+   "status_evidence": "cpo-b8-1-design-review-20261213.md（0b4bc3430）",
+   "status_updated_at": "2026-12-13T12:27:10+0800"
   },
   {
    "id": "D4",
    "owner_seat": "m-duty-cos",
    "title": "P1-17 口径＋合卷＋联署＋呈 BOD",
-   "status": "pending",
+   "status": "done",
    "depends": [
     "D1",
     "D2",
     "D3"
-   ]
+   ],
+   "status_evidence": "cos-b8-1-design-opinion-20261213.md 四席联署（CPO 254a4bd47 含 CTO 签／COO 4372ab75d）",
+   "status_updated_at": "2026-12-13T12:27:10+0800"
   }
  ],
  "authorization": {
@@ -49,5 +55,7 @@
   "expires_at": "2026-12-16T12:20:00+0800",
   "coo_signed_at": "2026-12-13T12:21:02+0800"
  },
- "status": "open"
+ "status": "closed",
+ "closed_at": "2026-12-13T12:27:10+0800",
+ "closeout_evidence": "B8-1 设计段预审意见卷四席联署齐：M-1 会话属主 P0（四席同判）＋M-2..M-11＋与 B8-2 v1.0 差异表；作为 B8-2 v1.1 修订输入经 BOD 转 m-cto"
 }

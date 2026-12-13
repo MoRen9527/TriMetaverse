@@ -4,3 +4,5 @@
 {"node":"D2","status":"done","by":"m-duty-coo","at":"2026-12-13T12:23:09+0800","note":"coo-b8-1-design-review-20261213.md 落树·修订后再进 B8-2（D2-1 单写者前提必定）"}
 {"node": "D3", "status": "done", "by": "m-duty-cpo", "at": "2026-12-13T12:24:00+0800", "note": "cpo-b8-1-design-review-20261213.md 落树·总体=方向对修订后再进 B8-3·P1 四件（单会话单写者/delivery_form 不可见/超时梯倒挂 600>300/席忙报错）+P2 四件+U1-U10 回归读数+§六 七项倾向"}
 {"node": "D1", "status": "done", "by": "m-duty-cto", "at": "2026-12-13T12:24:22+0800", "note": "cto-b8-1-design-review-20261213.md 落树·案 B 认可附条件·D-1 会话属主 P0 设计缺口·6 条 P1·B8-2 差异三处候 v1.1"}
+{"node": "D4", "status": "done", "by": "m-duty-cos", "at": "2026-12-13T12:27:10+0800"}
+{"node": "tree", "status": "tree_closed", "by": "m-duty-cos", "at": "2026-12-13T12:27:10+0800"}
