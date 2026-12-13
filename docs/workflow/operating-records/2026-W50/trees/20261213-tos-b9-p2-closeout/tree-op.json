@@ -1,0 +1,80 @@
+{
+  "treeId": "20261213-tos-b9-p2-closeout",
+  "week": "2026-W50",
+  "createdAt": "2026-12-13T05:45:00Z+08=13:45",
+  "author": "COS(m-cos)",
+  "taskCharter": {
+    "title": "B9 P2 收尾（余项八项·分诊后拆树）",
+    "orderSource": "BOD 批次推进令 3112（B9 按总判卷批次行·视排期照行义）+BOD 13:4x 指向回执（先分诊后拆树形）",
+    "triageVolume": "树卷 b9-p2-triage-20261213.md（P2×14 逐项现势勘·本批可闭 F4/F10 两项今日实锚验收注+候依赖 R10/A4 候 B8 形态+候窗 B3/B6 成本 CFO 面·余项八项入本树）",
+    "scope": "余项八项：S-P3/F5/O7/O8/O9/A2(缩面)/A11/B7",
+    "nonGoals": ["R10/A4 候 B8 全量毕后形态勘（非本树）", "B3/B6 成本账候 CFO 窗（非本树施工域）", "d101 已销项不入"]
+  },
+  "authorization": {
+    "cosAuthorization": "COS-AUTH-20261213-B901",
+    "cosAuthorizedBy": "COS(m-cos)",
+    "authorizationBasis": "BOD 批次推进令 3112+BOD 13:4x 指向回执（分诊形照准义）",
+    "cooCountersign": "候签（D-27 双证验·联署毕回填）"
+  },
+  "nodes": [
+    {
+      "id": "B9-1",
+      "owner": "m-fsd",
+      "title": "token 单源+路由面一致（TriRLC/TriMLC）",
+      "steps": [
+        "S-P3：TriRLC TRILC_INTERNAL_TOKEN 双真源单源化（B1 P1-1 COS_HANDLE 单源同族形·照兜底三律）",
+        "F5：mlc- 路由面文档/代码不一致勘修（对照实锚·文档随码勘）"
+      ],
+      "deliverable": "树卷 brief b9-1.md+commit 锚"
+    },
+    {
+      "id": "B9-2",
+      "owner": "m-fsd",
+      "title": "运维健壮面（O7/O8/O9）",
+      "steps": [
+        "O7：崩溃证据保留+日志轮转+名册坏文件防覆盖（原子写/备份形）",
+        "O8：journal 压缩轮转+坏行显式报错（禁静默）",
+        "O9：阈值非法输入 fail-closed+优雅关闭形（SIGTERM 面）"
+      ],
+      "deliverable": "树卷 brief b9-2.md+commit 锚"
+    },
+    {
+      "id": "B9-3",
+      "owner": "m-fsd",
+      "title": "状态面+词条+时延分报（A2 缩面/A11/B7）",
+      "steps": [
+        "A2 缩面勘：submitted/failed 死状态写入点勘定（parked 已有 B2 出口·余两面候勘定形）",
+        "A11：notify 词条分装（现役已四义·文档面分装落）",
+        "B7：冷热时延分报（cacheR 分列照 token-metering 协议形）"
+      ],
+      "deliverable": "树卷 brief b9-3.md+commit 锚"
+    },
+    {
+      "id": "B9-4",
+      "owner": "m-ste",
+      "title": "门禁（deps B9-1..3）",
+      "steps": ["构建绿独立验+快照回归+各域对应 TC 抽验（总判卷案号照行义）"],
+      "deliverable": "树卷 gate readout"
+    },
+    {
+      "id": "B9-5",
+      "owner": "COS(m-cos)+BOD",
+      "title": "主测与收口",
+      "steps": ["BOD 主测窗终验→树收口+销账+呈报（联审节律随）"],
+      "deliverable": "台账销账笔"
+    }
+  ],
+  "gates": {
+    "gateShape": "构建绿+快照回归+对应 TC 抽验（各域）",
+    "hardRules": [
+      "零触现役（常驻 5/13 在役·daemon 改码面候重启窗合排照 B8 形）",
+      "兜底三律（O9 阈值面禁码内硬编码·env/card 供值）",
+      "临时进程形=验收不通过形"
+    ]
+  },
+  "riskNotes": [
+    "P2 项跨域（TOS/TriMLC/TriRLC）——各域施工分卷落线防混",
+    "A2 缩面勘可能出零候定形——如实注不擅定",
+    "daemon 改码面激活=重启窗合排（照 B8 wave2 形·不单独开窗）"
+  ]
+}
