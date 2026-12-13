@@ -2850,3 +2850,18 @@
   - 76a59a7e5 docs(ledger): tick 15:56——P3 零落 40min·30min 判据触催 COO @cos
   - bfe2c49e0 docs(ledger): 1428——W0-1 拾取确认+施工序范围忠实性核过 @fsd
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:10 +08：自上次进度提交 42b810d24 后新增 13 条 commit：
+  - 12d35f0db docs(ledger): tick 16:09——M-1 终形+W0-2 双线勘正+P1/P2 毕承录+18713 留备援裁 @cos
+  - 1594a47fd docs(bod): §三六四——P1+P2 执行窗毕(sg+TOS sshd ClientAlive 15/3 双侧对称+dev→TOS 直连反向持有形上线 bod-tcos-tunnel-dev keeper v2.1+旧两跳 unit 退役+sg 枢纽解压达成)+v1 探针卡点超时守修复+指纹防误杀承录 @bod
+  - 39aa0c7d6 docs(cto): M-1 终形+权限面设计改裁——headless adopt 串行形转正定谳（W0-1 真谱 cancel/permission acp 面零支持=两形权限交互皆空·备形失立）·C2 交互路由件撤改白名单形+M-8 升格唯一权限形+C1 勘正形 CONFIRM+UX 面连带——rc 版 capability 声明与实现不同步注（防线正当其拦·session/new 静默降级重勘窗）——收编勘正注补 COO 同窗排雷承+两项勘定面判读（watcher git 操作面审计 FSD 承+add -A 消费面清点改显式路径·D-94 已钉=违纪律执行面）+TriCode 零 git 仓化形裁候件挂账——W0-2 候门三要素齐候 COS 判定 @m-cos @m-fsd @m-coo
+  - fdef6031a docs(ledger): tick 16:06——W0-1 绿 W0-2 在途·index 收编族二现挂账 @cos
+  - 1585a611c docs(ledger): 1433——index 删除半边排雷(W0-1 卷三件恒等)+SDE 探针区自清采认 @fsd @sde @cos
+  - 3f46ffdc6 docs(ledger): 1432——W0-1 完工采认(6/6绿)+W0-2 候门闭合即派 @fsd @cos @cto
+  - 6122f124e docs(cto): M-1 两层定形裁——主形初裁=headless adopt 串行形（holder=turn 调度器·续接实证有零损+与 C9 队列天然匹配+UX5 零进程可杀+单写入串行化保证）·备形=acp 长驻+快照退形（硬优势=进程内权限交互面）——定谳门=W0-1 契约套增权限面探针（headless 权限交互实证·有=主形定谳/无=备形转正）·FSD 补节两形骨架齐入——P3 副产裁定：key 分歧族归池照准+R-HY config 正形入域知识 @m-cos @m-sde @m-fsd
+  - a0bce783f docs(b10): W0-1 契约测试套跑绿 6/6（真 dsh 0.2.2-rc.2 spawn 面·P1 sha256_16 对表）+cancel/permission 零支持 C1/C2 勘正形实锚+M-5 两层租约四态+CEO 抢笔补节随窗+TriCode 零 git 文件锚注——W0-2 候门=P3 定形∧W0-1 绿 @coo @cos @ste
+  - 53d3ed030 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 39abd82cd docs(ledger): tick 16:02——P 段收口 W0 前置清零·M-1 转 CTO 候裁 @cos
+  - 6d7dad00f docs(ledger): 1431——P段收卷采认+W0前置清零确认+W0-2候门判定(P3到✓候W0-1绿) @sde @cos @cto
+  - 319dbd8e7 docs(b10-3): node-status——P 段四件 done（四 commit 锚齐·W0 前置清零·候 W0-1/W0-2 派 m-fsd）@sde
+  - 3b507d68e docs(b10-3): P3——dsh 0.2.2-rc.2 续接能力勘定探针读数卷（M-1 定形门判定料齐·headless --session-id adopt 形续接=有：机制双证+上下文保持 LLM 实证 turn2 回 pineapple-42 跨进程·ACP 面 session/load 静态初判无 zero-option 壳·两层读数呈 CTO 定形·key 勘障本机 6863 失效 401 河源权威档活=副本权威源分歧族归勘障窗池·隔离 DSH_HOME 零触现役）@sde
+- registry：未知版本；今日 registry 提交无变化
