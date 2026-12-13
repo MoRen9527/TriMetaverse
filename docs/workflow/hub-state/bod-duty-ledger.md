@@ -2589,3 +2589,8 @@
 - **终判 PASS**（独立实测·TOS 43fef7c release·FSD 改派主刀两线）：S0 值面 auth 双 true+uptime 264 ✓·S1 **admin 门闭合对照翻转**——B5 我实测开放 200（config/snapshot+audit）→B6 实测 404/401（401 拒形 publish+audit GET·404 隐匿形 snapshot/audit POST）——闭合活体化 ✓·S2 **G-a 入口双态**——noauth=401 unauthorized_caller+auth=**200 routed_to=bod** ✓（三证①）·S4 TriMLC-Watchdog keeper pid 15068 alive ✓（线 1 install 窗毕·ALERT 代码面活体化）。
 - **分段如实注两笔**：①S3 journal 落痕我查询形未命中（FSD probe-1 实锚承·recordBodEvent 落痕面=board_event_log 非 dispatch-journal 之可能——勘面候定）②S6 后半（BOD 侧拾取=TriHubWatchdog 消费位对接）候窗——非本树判据（B6-3 卷明示后半候窗）。
 - **B6 全批闭**：B6-1 keeper 入库（m-sde）+B6-2/3 admin 门+G-a（m-fsd）+B6-5 门禁四面（m-ste）+部署段两线（m-fsd 接力）——**今日第十树**（B1-B5+ghost+keeper+chat 清除+B6）。
+
+### 三五七 · liveness 探针豁免改毕（2026-12-13 11:5x +08 @bod·BOD 请托→CTO 裁→m-cos 执行）
+
+- 007 HOLD 树 stall 误报两触发→BOD 请托豁免→CTO 裁泛化形（5b0d6c3ca 备选②）→m-cos 改毕：TriCompany/scripts/ops/liveness-probes.ps1 LP-01 段 hold/closed 豁免在役（TC e482bca）——双源判定（node-status 尾行+tree-op closeout）命中→HOLD_SKIP 留痕（非静默）+态变活每拍重判自动恢复（007 复活/hold 树复用）·threshold 照役·改动 LP-01 段内最小（11 行+2 删）。
+- **闸/探针脚本在役行为变更呈报承录**（闸脚本纪律·显式呈报 BOD 转 CEO 知会——本笔即转呈）。自下拍 007 误报止。
