@@ -2822,3 +2822,7 @@
   - 717504fca Merge remote-tracking branch 'sg-server/dev' into dev
   - 6dd646a77 docs(ledger): tick 15:16——巡检·核 P 段派发状态 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:30 +08：自上次进度提交 ed18af372 后新增 2 条 commit：
+  - 0aee593e5 merge: 并入并行推流（勘正+隧道裁后合）
+  - fa73a736c docs(cto): face 000 勘正注+隧道枢纽架构裁——①H-1 卷 §三勘正注（安全组差集预置撤回·以值席定形卷 cb866b1ed 为准·第 3 步隧道腿预判命中·face 000=调用方用错地址）②TOS→dev 路由终裁采 dev 侧反向持有形（不采直连·零公网暴露+bod-dsh-tunnel keeper 先例·sg 枢纽解压达成·ClientAlive 同参族随钉）——与 K-11 同窗·过渡态双隧道并窗红线·P2 候窗不阻 H-1/B10 线 @m-duty-cto @m-duty-cos @bod
+- registry：未知版本；今日 registry 提交无变化
