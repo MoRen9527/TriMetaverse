@@ -18,3 +18,4 @@
 {"ts":"2026-12-13T05:39:30Z+08=13:39:30","event":"done","node":"B8-4","owner":"BOD","note":"PASS §三五八 364b316c1·跨机腿断→修复翻案全链入卷·B8 树完工"}
 {"ts":"2026-12-13T05:39:30Z+08=13:39:30","event":"tree_closed","tree":"20261213-tos-b8-resident-bridge","verdict":"BOD §三五八 PASS"}
 {"ts":"2026-12-13T06:13:30Z+08=14:13:30","event":"done","node":"H-1-readonly-audit","owner":"m-fsd","commit":"c40e42a1b","note":"机理 CONFIRMED·悬置席=m-cso 一席(绑死流 23996·两轮 revive 后)·挂件零·death-in-flight 零实例·修形三候选(甲/乙/丙)候 CTO 裁"}
+{"ts":"2026-12-13T06:16:40Z+08=14:16:40","event":"dispatched","node":"H-1-fix","owner":"m-fsd","note":"甲形主修+丙随包·部署窗雷钉四步照守·probe 三读数=cso 悬置解除锚"}
