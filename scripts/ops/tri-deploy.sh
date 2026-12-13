@@ -186,16 +186,17 @@ post_activate_verify() { # $1=旧 PID（可为空） $2=new release 路径
   cwd="$(readlink "/proc/$pid/cwd" 2>/dev/null || true)"
   [ "$cwd" = "$2" ] || die "三读数 FAIL: /proc/$pid/cwd=$cwd != $2"
   msg "三读数 1/2 PASS: MainPID=$pid（已换新）CWD=$cwd"
-  # listen 断言（可选）
+  # listen 断言（可选·PORT 须已从 env_file sourced——空 port=拒防宽匹配假绿）
   if [ -n "$M_LISTEN_ASSERT" ] && [ "$M_LISTEN_ASSERT" != "null" ]; then
-    ss -ltn 2>/dev/null | grep -q "${M_LISTEN_ASSERT}:${M_PORT}" || die "listen 断言 FAIL: 未见 ${M_LISTEN_ASSERT}:${M_PORT}"
-    msg "listen 断言 PASS: ${M_LISTEN_ASSERT}:${M_PORT}"
+    [ -n "${PORT:-}" ] || die "listen 断言 FAIL: PORT 未设（env_file sourced 面缺）"
+    ss -ltn 2>/dev/null | grep -q "${M_LISTEN_ASSERT}:${PORT}" || die "listen 断言 FAIL: 未见 ${M_LISTEN_ASSERT}:${PORT}"
+    msg "listen 断言 PASS: ${M_LISTEN_ASSERT}:${PORT}"
   fi
   # health（env_file 已 sourced·$PORT 可用；URL 打印仅含 host:port 非密值）
   url="$(eval echo "$(printf '%s' "$M_HEALTH_URL")")"
   local code; code="$(curl -s -o /tmp/tri-deploy-health.$$ -w '%{http_code}' --max-time 8 "$url" || true)"
   [ "$code" = "200" ] || { rm -f /tmp/tri-deploy-health.$$; die "health FAIL: HTTP $code ($url)"; }
-  expect="$(mget1 "$M_KEY" health | "$PY" -c 'import json,sys;d=json.load(sys.stdin);print(d.get("expect_json",""))' 2>/dev/null || true)"
+  expect="$(mget1 "$M_KEY" health | "$PY" -c 'import json,sys;d=json.load(sys.stdin);e=d.get("expect_json");print(json.dumps(e) if e else "")' 2>/dev/null || true)"
   if [ -n "$expect" ] && [ "$expect" != "" ]; then
     EXPECT="$expect" BODY="/tmp/tri-deploy-health.$$" "$PY" - <<'PY' || { rm -f /tmp/tri-deploy-health.$$; die "health expect_json 对表 FAIL"; }
 import json, os, sys
@@ -380,7 +381,6 @@ M_DEPS_MODE="$(mget1 "$M_KEY" deps_mode)"
 M_DEPS_INSTALL_CMD="$(mget1 "$M_KEY" deps_install_cmd)"
 M_HEALTH_URL="$(mget1 "$M_KEY" health | "$PY" -c 'import json,sys;print(json.load(sys.stdin)["url"])')"
 M_LISTEN_ASSERT="$(mget1 "$M_KEY" listen_assert)"
-M_PORT="${PORT:-}"
 case "$ACTION" in
   deploy)   cmd_deploy "${3:-}" ;;
   rollback) cmd_rollback ;;
