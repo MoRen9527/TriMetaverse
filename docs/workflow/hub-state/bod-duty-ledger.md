@@ -2583,3 +2583,9 @@
 - **CEO admin 窗执行毕**（两段：初版脚本三步+快修 v2 五包 robocopy）——验证点 B=**Usage: trirlc 实锚**（TriCade 位 cli 真跑新名）·TriCade dist 更新挂账**销**。
 - 过程教训两笔：①部署脚本初版漏依赖闭包（dist 单面非完整运行形·CEO 实跑 ERR_MODULE_NOT_FOUND 抓出）②FSD 快修勘验过度（claude-agent-sdk/sdk 两包实为 TriCade 位旧遗留非依赖·package.json/src 零引用——**部署依赖勘验以构建真源 package.json 为准**）——两笔入 tri-deploy.sh 定稿卷注承。
 - 终态：TriCade 位=trirlc 新名 cli+五依赖包构建版（tricode/agent-core/croner/yaml/trimodel）·回滚线 dist.bak.20261213-111256 保留备查。
+
+### 三五六 · B6 主测终判 PASS·今日第十树收口（2026-12-13 11:4x +08 @bod·CEO 直令节律）
+
+- **终判 PASS**（独立实测·TOS 43fef7c release·FSD 改派主刀两线）：S0 值面 auth 双 true+uptime 264 ✓·S1 **admin 门闭合对照翻转**——B5 我实测开放 200（config/snapshot+audit）→B6 实测 404/401（401 拒形 publish+audit GET·404 隐匿形 snapshot/audit POST）——闭合活体化 ✓·S2 **G-a 入口双态**——noauth=401 unauthorized_caller+auth=**200 routed_to=bod** ✓（三证①）·S4 TriMLC-Watchdog keeper pid 15068 alive ✓（线 1 install 窗毕·ALERT 代码面活体化）。
+- **分段如实注两笔**：①S3 journal 落痕我查询形未命中（FSD probe-1 实锚承·recordBodEvent 落痕面=board_event_log 非 dispatch-journal 之可能——勘面候定）②S6 后半（BOD 侧拾取=TriHubWatchdog 消费位对接）候窗——非本树判据（B6-3 卷明示后半候窗）。
+- **B6 全批闭**：B6-1 keeper 入库（m-sde）+B6-2/3 admin 门+G-a（m-fsd）+B6-5 门禁四面（m-ste）+部署段两线（m-fsd 接力）——**今日第十树**（B1-B5+ghost+keeper+chat 清除+B6）。
