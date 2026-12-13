@@ -2594,3 +2594,10 @@
 
 - 007 HOLD 树 stall 误报两触发→BOD 请托豁免→CTO 裁泛化形（5b0d6c3ca 备选②）→m-cos 改毕：TriCompany/scripts/ops/liveness-probes.ps1 LP-01 段 hold/closed 豁免在役（TC e482bca）——双源判定（node-status 尾行+tree-op closeout）命中→HOLD_SKIP 留痕（非静默）+态变活每拍重判自动恢复（007 复活/hold 树复用）·threshold 照役·改动 LP-01 段内最小（11 行+2 删）。
 - **闸/探针脚本在役行为变更呈报承录**（闸脚本纪律·显式呈报 BOD 转 CEO 知会——本笔即转呈）。自下拍 007 误报止。
+
+### 三五八 · B8-4 终判 PASS·B8 树收口（2026-12-13 13:4x +08 @bod·含跨机腿断快修翻案）
+
+- **终判 PASS**（独立实测·msg bod-b8-4-final-*）：TOS dispatch target=m-cfo（常驻席）=**200 delivered_native lifecycle=accepted+TCOS_RESULT 协议回执**·route=[created→native_first→delivered_native]（native_first 直达不经 fallback）——**跨机腿修复后端到端全通**。
+- **跨机腿断→修复翻案全程**：S1 亲测 escalated「daemon unreachable」→三查定谳 dev→sg 反向腿（-R 18713）死→FSD 急修真因=**wake-tunnel keeper CIM 正则假阳匹配 TCOS tunnel（CommandLine 同含 18713/18711 串）判活永不 respawn 静默死**（上游静默降级家族再证）→修形三重 AND 收紧（防误杀双面同修·keeper 正则改动=在役消费面·CTO 裁请+呈报承录）→重建四行 LISTEN+终判翻转 ✓。
+- **B8-3 全毕承录**：灰度 5/13（m-rdt+w2 四席 cso/cmo/cho/cfo·同 sid 恒持+投递真链路 202×4 LINK-OK×4·m-cmo 我亲收）+回滚演 32.8s+D-9 补步载卷候验+管理器固化 402 行（自愈环 11.2s revive 实锚）。
+- **B8 树收口候 m-cos**（B8-1 设计[联审随行注 D3 判据融合]→B8-2 CTO 架构裁→B8-3 实现段+灰度两波→B8-4 终判）——B9/B10 续批照批次推进令。M-2/3/4/5 接线毕=wave2 前置兑现 ✓。
