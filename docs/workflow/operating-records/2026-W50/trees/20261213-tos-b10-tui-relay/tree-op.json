@@ -1,0 +1,81 @@
+{
+  "treeId": "20261213-tos-b10-tui-relay",
+  "week": "2026-W50",
+  "createdAt": "2026-12-13T06:01:00Z+08=14:01",
+  "author": "COS(m-cos)",
+  "taskCharter": {
+    "title": "B10 统一 TUI 中继（J9 代裁定案落地·C1-C9 三域）",
+    "orderSource": "BOD 14:0x 开树放行令（3112② 照守·开工前置已满足：P0-1=B1 修好+中继开放条件达+B8 灰度 5/13 常驻在役=TUI 消费席就位）",
+    "rulingBasis": "代裁卷 cos-ruling-j9-and-handoff-to-trimlc-20261212.md §二 J9 代裁定案（CEO 明示 m-duty-cos 代裁·裁毕即生效·依据 cto-cpo-tui-unify-assessment 9fe57eea4 CTO+CPO 联署）",
+    "rulingCore": "①统一采纳=TriCode r-ink-tui 一份自研 TUI 多后端（14 席 daemon 后端·BOD 走 ACP 后端·不改造 dsh 为 claude 同族 stream-json）②接入=中继前台（TOS 常驻 dsh stdio 持有方做带鉴权中继·TUI socket 接入·J7 写笔租约发言·禁 trilc chat --acp 直 resume·禁种子 resume 与 fork）③硬门=UX4 接入不复制/UX5 退出不杀会话/CEO 输入优先自动派工·入队回执 ≤5s（J7④ E2）④时序=不与 J7 S3 同窗（bod-chat 先完成写主切换稳定再切·新 TUI 可 J7 S1/S2 只读期试用）⑤bod-chat 过渡保留·过 UX1-UX7+J7④ 验收后退役随 J7 S4",
+    "scope": "C1-C9 三域：TriCode 补（cancel/权限应答/传输可插拔/历史回填/展示兜底/锁版契约测试）+TriRLC --bod 分支（禁种子 resume 与 fork）+TOS 建带鉴权中继（dsh 单写入/ACP resume 不回放）+C9 两级队列（入队回执·显式打断）",
+    "nonGoals": ["不改造 dsh 为 claude 同族 stream-json（J9 裁①）", "bod-chat 功能对齐不含（另计 7-10 人日注）", "切换时点本树不裁（J7 S3 稳定后另裁·bod-chat 过渡保留照守）"]
+  },
+  "authorization": {
+    "cosAuthorization": "COS-AUTH-20261213-B1001",
+    "cosAuthorizedBy": "COS(m-cos)",
+    "authorizationBasis": "BOD 14:0x 开树放行令+3112②（施工可开·切换时点另裁）+J9 代裁定案（裁毕即生效形）",
+    "cooCountersign": "候签（D-27 双证验·联署毕回填）"
+  },
+  "nodes": [
+    {
+      "id": "B10-1",
+      "owner": "m-fsd",
+      "title": "设计卷（C1-C9 三域设计·设计先行）",
+      "steps": [
+        "TriCode C1-C9 补全设计（cancel/权限应答/传输可插拔/历史回填/展示兜底/锁版契约测试——CTO+CPO 联署评估卷 9fe57eea4 正身亲读照）",
+        "TOS 中继设计（带鉴权·dsh 单写入/ACP resume 不回放·socket 面·J7 写笔租约接线）",
+        "TriRLC --bod 分支设计（禁种子 resume 与 fork·C9 两级队列·入队回执·显式打断）",
+        "dsh 精确锁版+契约测试先行形（J9 裁④·rc 版风险面）",
+        "UX1-UX7 验收映射表（硬门逐条·J7④ E2 入队回执 ≤5s 判据）"
+      ],
+      "deliverable": "树卷 brief b10-1-design.md+提前联审转投（节律令·候 m-duty-cos CPO/CTO/COO 意见）"
+    },
+    {
+      "id": "B10-2",
+      "owner": "m-cto",
+      "title": "架构裁（deps B10-1·联审意见融合随）",
+      "steps": ["设计卷裁（含联审意见双线融合照 B8 形）→施工拆分定向"],
+      "deliverable": "树卷 cto-b10-2-verdict.md"
+    },
+    {
+      "id": "B10-3",
+      "owner": "候裁定向",
+      "title": "施工段（候 B10-2 拆·三域分卷防混）",
+      "steps": ["TriCode/TriRLC/TOS 三域施工——候补增节点（设计先行形·不预拆）"],
+      "deliverable": "候补"
+    },
+    {
+      "id": "B10-4",
+      "owner": "m-ste",
+      "title": "门禁（UX1-UX7+契约测试）",
+      "steps": ["UX1-UX7 硬门逐条验（UX4/UX5 重点）+J7④ E2 入队回执 ≤5s 实测+dsh 锁版契约测试跑+非作者手测（UI 交付渲染门家族照守·jsdom 首启链冒烟+真链路案）"],
+      "deliverable": "树卷 gate readout"
+    },
+    {
+      "id": "B10-5",
+      "owner": "COS(m-cos)+BOD",
+      "title": "主测与收口（切换时点另裁面）",
+      "steps": ["BOD 主测窗终验→树收口+销账+呈报；切换时点=J7 S3 稳定后另裁（本树不裁·bod-chat 过渡保留）"],
+      "deliverable": "台账销账笔"
+    }
+  ],
+  "gates": {
+    "gateShape": "UX1-UX7 硬门逐条+J7④ E2 ≤5s 实测+dsh 锁版契约测试+非作者手测+jsdom 首启冒烟+真链路案",
+    "hardRules": [
+      "UX4 接入不复制/UX5 退出不杀会话（J9 裁③硬门）",
+      "禁 trilc chat --acp 直 resume BOD 常驻会话·禁种子 resume 与 fork 入口（J9 裁②）",
+      "CEO 输入优先于自动派工·入队回执 ≤5s（J7④ E2）",
+      "dsh 精确锁版（契约测试先行·rc 版风险）",
+      "切换时点本树不裁（J7 S3 稳定后另裁·bod-chat 过渡保留）",
+      "零触现役（常驻 5/13 在役·daemon 改码候重启窗合排）",
+      "临时进程形=验收不通过形"
+    ]
+  },
+  "riskNotes": [
+    "TOS 中继=dsh 单写入面（鉴权+租约）——设计卷必载鉴权形（B1 鉴权中间件族复用）",
+    "rc 版风险=dsh 锁版契约测试先行（J9 裁④·前置面）",
+    "7-10 人日估（不含 bod-chat 功能对齐）——施工段候裁定向拆分控粒",
+    "TriCode 仓域卷落线（本地域）+TOS 域经 BOD 派——跨域分卷防混"
+  ]
+}
