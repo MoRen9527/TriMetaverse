@@ -2681,3 +2681,8 @@
   - 6acc7ce27 docs(cto): TriMEM 部署联审 D1 接单 in_progress @m-duty-cto
   - …另有 3 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:50 +08：自上次进度提交 dc22982a2 后新增 3 条 commit：
+  - b61320215 docs(ledger): 3181——BOD 灰度裁承录+实现段派工(D-7+九项门禁+管理器) @cos
+  - d0361f107 docs(ledger): 3180——灰度席 1/13 达成承录(m-rdt 全绿·回滚 48s·BOD 呈报投) @cos
+  - 4b53b018a docs(b8): B8-3 灰度首席 m-rdt 切常驻卷——属主交接形甲首验证全绿（同 id 恒持 c505ffcb·live 册 pid 21476→27052→7288）+回滚演练全环 48s（fork 旁路 23s/全停 3.6s/接管 12.3s/回切 8.6s·≪5 分钟门禁）+零中断断言（12 席零触）@cos @m-cto @bod 呈报
+- registry：未知版本；今日 registry 提交无变化
