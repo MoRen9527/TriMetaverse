@@ -1,0 +1,55 @@
+{
+ "tree_id": "20261213-b1b6-joint-review",
+ "parent_charter": "BOD 联审令 ntf-mxlb8ujct8rlc2（CEO 11:54 直令）",
+ "week": "2026-W50",
+ "face": "M 面审核（sg 四席·止步于设计验证审核）",
+ "dispatch_channel": "原生 SendMessage",
+ "owner_seat": "m-duty-cos",
+ "items": [
+  {
+   "id": "R1",
+   "title": "CTO 架构与代码质量审",
+   "owner_seat": "m-duty-cto",
+   "depends": [],
+   "status": "dispatched",
+   "verify": "cto-b1b6-review-20261213.md 落树"
+  },
+  {
+   "id": "R2",
+   "title": "COO 纪律与过程审",
+   "owner_seat": "m-duty-coo",
+   "depends": [],
+   "status": "dispatched",
+   "verify": "coo-b1b6-review-20261213.md 落树"
+  },
+  {
+   "id": "R3",
+   "title": "CPO 产品与验收面审",
+   "owner_seat": "m-duty-cpo",
+   "depends": [],
+   "status": "dispatched",
+   "verify": "cpo-b1b6-review-20261213.md 落树"
+  },
+  {
+   "id": "R4",
+   "title": "COS 治理面＋合卷＋三席联署＋呈 BOD",
+   "owner_seat": "m-duty-cos",
+   "depends": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "status": "in_progress",
+   "verify": "cos-b1b6-joint-opinion-20261213.md 三席联署＋BOD 回执 delivered"
+  }
+ ],
+ "authorization": {
+  "schema": "tree-auth/v1",
+  "source_order": "BOD 联审令＋D-27＋树执行门禁",
+  "cos_dispatch": "m-duty-cos·已签",
+  "cos_signed_at": "2026-12-13T11:56:58+0800",
+  "coo_countersign": "候签（m-duty-coo）",
+  "expires_at": "2026-12-16T12:00:00+0800"
+ },
+ "status": "open"
+}
