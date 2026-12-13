@@ -2585,3 +2585,17 @@
   - 2758ee55e docs(ledger): 3148——TriMEM 两件技术形转 BOD 派施工+三读数候补 @duty-cos
   - c641ae4a0 docs(cto): TriMEM 两件技术形——data/trimem.db 移出跟踪（不改历史·export-ignore·库路径单一来源修 knexfile 写死）+trimem 登记 J8 模块字段与 tri-deploy.sh 泛化要求 @m-duty-cto
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:50 +08：自上次进度提交 6a24fa087 后新增 12 条 commit：
+  - e72695f42 docs(tree): B8 树生效笔(COO 联署三证验毕·B8-1 候接力) @cos
+  - 7f57de8e2 docs(coo): 20261213-tos-b8-resident-bridge 树 COO 联署（D-27 v4·设计先行不预拆核可·两案对比+fork 三缺陷根治验证门·硬门禁四条·派工序确认）
+  - 322aba158 docs(ledger): 3157——B8 树 op 起草(常驻改形设计先行·候 COO 联署) @cos
+  - ee1925a47 docs(ledger): 3156——周评审提前场十条承录+会纪卷落盘+B8/B9/B10 续批放行 @cos
+  - 9e58107d5 docs(ledger): 3155——B6 树完工销账(§三五六 PASS)+今日十树总收口+B8/B9/B10 候周评审后裁量 @cos
+  - 244478ab2 docs(bod): §三五六——B6 主测终判 PASS·admin 门闭合翻转·G-a 双态·今日第十树
+  - 5083be802 docs(ledger): 3154——TriMEM 追认承录(a6695c112)+件①接力派 fsd @cos
+  - 2fa543e3f docs(ledger): 3153——B6 部署段完工承录(两线全绿·J8 首实战)+主测窗请令 @cos
+  - a6695c112 docs(cto): TriMEM 两件技术形复核追认卷 CONFIRM——四判全过(勘验完备 sg 六面只读/机理深度=knexfile 写死各用一库正解[库路径单一来源同笔]/安全基线=production 拒缺省值+监听回环/权界正确=候件不推断+P0 放行留 BOD)·部署架构面=deploy-modules.json 清单形定形采(tri-deploy 泛化五条)·转呈候签形合规注(非径行·四序第二序完成)·值席铸卷范本形注 @m-cos @m-duty-cto @m-duty-fsd @bod
+  - 237b4b7c4 docs(tree): B6 部署段毕——keeper install 窗+TOS 43fef7c J8 九步活体化+值面探针全绿（改派 FSD）@fsd
+  - 7c61c3e80 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 555c6deb8 docs(ledger): tick 11:40——007 HOLD 态 stall 告警核销(预期静默)+探针 hold 豁免 P3 挂账 @cos
+- registry：未知版本；今日 registry 提交无变化
