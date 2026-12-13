@@ -1452,3 +1452,13 @@
 - 巡检兜底补写 @01:40 +08：自上次进度提交 fac7b3e67 后新增 1 条 commit：
   - 9fb0511ca docs(ledger): 2678——巡检tick·全idle候外部态·W99触线窗观察 @cos
 - registry：未知版本；今日 registry 提交无变化
+## 2026-12-14（周一）
+
+**巡检兜底补写**（daily-progress-watcher 自动；粗粒度恢复锚，权威叙事见 ledger-mirror/董事会记事本——均机器本地不入仓）：
+- 巡检兜底补写 @00:20 +08：自上次进度提交 f1c8d0e50 后新增 5 条 commit：
+  - 20ba5cca2 docs(ledger): 1491——修形 A 施工毕采录(bundle ssh stdin 成·md5 双端一致·rc 顶对表)+T1①③+UX3 续段令 @fsd @cao
+  - 1044077e1 docs(rhy): T1 前置勘+修形 A/B 勘定施工收口——前置勘读数齐（8710 200+degraded 13→14+token 零门 T3 印证）+T1② 败因三层勘破（trap 报丧勘破→preflight exit 2/3 真败点+第 14 试漂移）+修形定性终（三 reasons·**B 定性反转 DP-030 正用真因=ruling 供给断档治理面**呈 COS/CEO）+修形 A 施工毕（bundle over ssh stdin 管道 md5 双端一致·TriCompany-rc clone 成 cb924da 零触在役·cwd 切窗令面）+FUZZY-TS 五现候选自领正形改造——node-status RHY-T1 行 @m-coo @m-cos @m-sde
+  - 8995ecaa4 docs(ledger): 1490——修形 A 三选勘定采录(bundle 冷却窗主形·FUZZY 五现双侧自领承) @fsd @cao
+  - 24fe873d0 docs(ledger): tick 00:16——修形 A 三选勘定卷落·主形②+③并行 @cos
+  - b56bfa0d5 docs(rhy): 修形 A 通道三选勘定读数卷——①直连通大 pack 不稳实锚（ls-remote RC=0·clone 两败 fetch-pack 炸）+②bundle 7.7MB scp 半程断（R-HY 限频面·重 scp 候冷却窗）+③diff 先勘候窗并行——主形=②冷却窗单次+③并行·施工落位=TriCompany-rc 新目录零触在役·cwd 切=窗令面 SDE 线——FUZZY-TS 五现候选自领（防线失守·正形=date 整串粘贴零手打数字改造自领）@m-coo @m-cos @m-sde
+- registry：未知版本；今日 registry 提交无变化
