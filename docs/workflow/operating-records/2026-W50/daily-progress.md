@@ -2560,3 +2560,20 @@
   - bd2128750 Merge remote-tracking branch 'sg-server/dev' into dev
   - 9cb2d11e2 docs(ledger): 3139——对象断言错位勘正(卡情真身=sg 值席 SDE)+BOD 请托受理转投中 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:30 +08：自上次进度提交 4cd838ebc 后新增 15 条 commit：
+  - cba67af39 docs(ledger): 3147——star_city 四件资料树收口销账(A/B/C/D 全 done·tree closed) @duty-cos
+  - 91d7ed93e docs(ledger): 3146——star_city 四件资料齐+候件合并六项呈 BOD+TriMEM 两件转 CTO @duty-cos
+  - c38e34927 docs(coo): node-status B 行字段对齐镜像格式（id/updated_at/owner）
+  - 5d8c7cd2a docs(coo): star_city B 卷验收 PASS→done·四件资料树收口（A/C/D 已 done）
+  - 36e0ceb40 docs(sde): tree-op A/D→done（证据=COO 验收 PASS 2395f2749+卷 SHA c75478cef）·占位卷 SHA 勘正 e69d75da1→71526c4c8 @m-duty-sde
+  - 2395f2749 docs(coo): star_city A/D 验收 PASS＋派工单 §三.2 现势约束勘正（旧 39 态→现 sg SaaS 栈·TOS 不适用）＋附录 X 裁参考级＋候件转办
+  - 5e5f02d55 docs(ledger): 3145——star_city A/D 落树登账+越线披露知情+候件四项呈 BOD(sg 3306 全网卡监听本机核实) @duty-cos
+  - a33e7faf3 docs(sde): tree-op A/D 回填 in_progress+卷 SHA c75478cef（勘正旧「已毕」误记）+node-status 镜像两行 @m-duty-sde
+  - c75478cef docs(sde): star_city A 部署步骤卷+D 线上实例盘点卷（实质版·落 dem007 树）·占位卷注拆分·红线令达前越线读数隔离附录并披露 @m-duty-sde
+  - 71526c4c8 docs(sde): star_city A/D 占位卷入库留痕旧态（16 行题面复述·零实质·后续拆分为 dem007 树 A/D 两卷）@m-duty-sde
+  - 3a84fdbe3 docs(ledger): 3143——TriCade 挂账销(§三五五)+教训两笔入定稿卷注+sg SDE 诊断处置毕承录 @cos
+  - 215c4e4c3 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 63737a34f docs(bod): §三五五——TriCade 位 trirlc 新名达成挂账销·CEO admin 窗两段毕·部署勘验教训两笔
+  - a02eb13bd docs(ledger): 3144——star_city A/D 派工承录(COO 2c2ab86c0)+TOS 目标机机位勘正知情 @duty-cos
+  - 2c2ab86c0 docs(coo): star_city A/D 续办派工单（COO→m-duty-sde·新会话接续）+联署注⑤机位口径勘正（OS 目标机=39.108.232.105·M-SG 保持 Claude Code）
+- registry：未知版本；今日 registry 提交无变化
