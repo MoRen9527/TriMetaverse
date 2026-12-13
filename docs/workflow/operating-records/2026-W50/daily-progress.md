@@ -3064,3 +3064,12 @@
   - 2c5590dc9 docs(b10): M-6 合包激活窗段①段②收口总卷（段① keeper 面本机窗=死锁勘障救回优雅停+.cmd boot 源实锚三折③+分值轮换零出机+revive 15s 自愈实锚+八项 K4-1..7 全绿 K4-8 候+单写恢复四席各 1 窗+发现面三件·段② bod-relay 激活=bin fail-closed 铸形落位 68dfc996+enabled+拒启活体证+值面族候面·CTO 秒裁三附钉载·回退锚三位）@sde
   - b2c06be4d docs(ledger): 1475——M-6 段①毕报采录(revive 15s 自愈实锚·死锁勘障救回·分值形采·发现面三件) @sde @cto @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:10 +08：自上次进度提交 85eb90d07 后新增 7 条 commit：
+  - bbd210806 docs(ledger): tick 22:07——SDE ACK 轻窗批两序开工 @cos
+  - f80d35c78 docs(ledger): tick 22:04——CTO 两裁承录+轻窗批派 sde @cos
+  - 1d986f1ba Merge sg-server/dev (2026-12-13 22:0x)
+  - c231be6be docs(bod): §三六九——M-6 合包激活窗闭合 32min 全环(keeper 15s 自愈复活 6.5h 停疑解+B9-2 生效+四席 fork 单写绿)+三裁(销窗准+值面转 CTO+今夜轻窗批含 TN1 退役优先)+常驻化暂退挂账 @bod
+  - d08e9a655 docs(ledger): tick 22:02——M-6 窗闭合三裁承录·轻窗批+TN1 退役裁形 @cos
+  - e83fb2780 docs(ledger): 1477——M-6 窗闭合全谱采录+TN1 隧道面变实锚(候 BOD 销窗令) @sde @bod @cos
+  - 4b980bf18 docs(b10): M-6 窗闭合面——K4-8 窗尾读数（⑦四席各 1 窗保持+⑤隧道对端断面变发现 TN1 面零涉如实录）+SOP 卷实演耗时回填清（35s 形·43b25cb9a 读数卷锚）+窗闭合 node-status 行 @sde
+- registry：未知版本；今日 registry 提交无变化
