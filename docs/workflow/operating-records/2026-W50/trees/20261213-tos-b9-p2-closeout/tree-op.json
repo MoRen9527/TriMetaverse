@@ -8,11 +8,7 @@
     "orderSource": "BOD 批次推进令 3112（B9 按总判卷批次行·视排期照行义）+BOD 13:4x 指向回执（先分诊后拆树形）",
     "triageVolume": "树卷 b9-p2-triage-20261213.md（P2×14 逐项现势勘·本批可闭 F4/F10 两项今日实锚验收注+候依赖 R10/A4 候 B8 形态+候窗 B3/B6 成本 CFO 面·余项八项入本树）",
     "scope": "余项八项：S-P3/F5/O7/O8/O9/A2(缩面)/A11/B7",
-    "nonGoals": [
-      "R10/A4 候 B8 全量毕后形态勘（非本树）",
-      "B3/B6 成本账候 CFO 窗（非本树施工域）",
-      "d101 已销项不入"
-    ]
+    "nonGoals": ["R10/A4 候 B8 全量毕后形态勘（非本树）", "B3/B6 成本账候 CFO 窗（非本树施工域）", "d101 已销项不入"]
   },
   "authorization": {
     "cosAuthorization": "COS-AUTH-20261213-B901",
@@ -59,18 +55,14 @@
       "id": "B9-4",
       "owner": "m-ste",
       "title": "门禁（deps B9-1..3）",
-      "steps": [
-        "构建绿独立验+快照回归+各域对应 TC 抽验（总判卷案号照行义）"
-      ],
+      "steps": ["构建绿独立验+快照回归+各域对应 TC 抽验（总判卷案号照行义）"],
       "deliverable": "树卷 gate readout"
     },
     {
       "id": "B9-5",
       "owner": "COS(m-cos)+BOD",
       "title": "主测与收口",
-      "steps": [
-        "BOD 主测窗终验→树收口+销账+呈报（联审节律随）"
-      ],
+      "steps": ["BOD 主测窗终验→树收口+销账+呈报（联审节律随）"],
       "deliverable": "台账销账笔"
     }
   ],
@@ -86,25 +78,5 @@
     "P2 项跨域（TOS/TriMLC/TriRLC）——各域施工分卷落线防混",
     "A2 缩面勘可能出零候定形——如实注不擅定",
     "daemon 改码面激活=重启窗合排（照 B8 wave2 形·不单独开窗）"
-  ],
-  "closeout": {
-    "status": "closed",
-    "closedAt": "2026-12-13T05:58:00Z+08=13:58",
-    "verdict": "BOD 终判 PASS（§三五九·TMV f75ce3803·admin 门四探闭合+F4 dup 幂等前置拦实锚+S-P3 单源 5 处收敛·缩面两处径裁注卷 F5/A2 不适用·分诊四类分流对表毕）",
-    "evidenceAnchors": [
-      "分诊卷 b9-p2-triage-20261213.md(P2×14 四类分流)",
-      "B9-1 TriRLC b581152(S-P3 token 单源化 5 处收敛)",
-      "B9-2 TriMLC 4ced109(O7/O8/O9 运维健壮全落·build rc=0+10/10)",
-      "B9-3 TC ec9334b(A11 四义分装+B7 冷热分列)",
-      "B9-4 门禁 9e7a0a0e8(三断言全过·commit -- 原子封竞态实锚)",
-      "BOD §三五九"
-    ],
-    "carryoverNotes": [
-      "F5/A2 缩面径裁注卷(BOD 径裁省环)",
-      "R10/A4 候 B8 全量毕形态勘",
-      "B3/B6 成本账候 CFO 窗",
-      "daemon 改码面(B9-2 健壮面)候重启窗合排激活",
-      "TriMLC 四笔推 sg bare 候(值席联审请求 13:5x)"
-    ]
-  }
+  ]
 }

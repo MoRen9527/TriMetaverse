@@ -1,0 +1,104 @@
+{
+  "schema": "fade-training-check-read/v1",
+  "run_id": "fade011-daily-20261212-033026",
+  "families": [
+    {
+      "name": "fade-001",
+      "all_present": false,
+      "missing": [
+        "01-beginner-guide.md",
+        "02-product-guide.md",
+        "03-code-map.md",
+        "04-deep-research.md",
+        "05-trigger-chain-draft.md"
+      ],
+      "files": [
+        {
+          "file": "01-beginner-guide.md",
+          "exists": false,
+          "bytes": 0,
+          "mtime": ""
+        },
+        {
+          "file": "02-product-guide.md",
+          "exists": false,
+          "bytes": 0,
+          "mtime": ""
+        },
+        {
+          "file": "03-code-map.md",
+          "exists": false,
+          "bytes": 0,
+          "mtime": ""
+        },
+        {
+          "file": "04-deep-research.md",
+          "exists": false,
+          "bytes": 0,
+          "mtime": ""
+        },
+        {
+          "file": "05-trigger-chain-draft.md",
+          "exists": false,
+          "bytes": 0,
+          "mtime": ""
+        },
+        {
+          "file": "README.md",
+          "exists": true,
+          "bytes": 14972,
+          "mtime": "2026-12-07T12:27:23.101Z"
+        }
+      ]
+    },
+    {
+      "name": "fade-011",
+      "all_present": false,
+      "missing": [
+        "01-beginner-guide.md",
+        "02-product-guide.md",
+        "03-code-map.md",
+        "04-deep-research.md",
+        "fade-011-improvement-draft.md"
+      ],
+      "files": [
+        {
+          "file": "01-beginner-guide.md",
+          "exists": false,
+          "bytes": 0,
+          "mtime": ""
+        },
+        {
+          "file": "02-product-guide.md",
+          "exists": false,
+          "bytes": 0,
+          "mtime": ""
+        },
+        {
+          "file": "03-code-map.md",
+          "exists": false,
+          "bytes": 0,
+          "mtime": ""
+        },
+        {
+          "file": "04-deep-research.md",
+          "exists": false,
+          "bytes": 0,
+          "mtime": ""
+        },
+        {
+          "file": "fade-011-improvement-draft.md",
+          "exists": false,
+          "bytes": 0,
+          "mtime": ""
+        },
+        {
+          "file": "README.md",
+          "exists": true,
+          "bytes": 4460,
+          "mtime": "2026-12-07T12:26:42.802Z"
+        }
+      ]
+    }
+  ]
+}
