@@ -3093,3 +3093,7 @@
   - a9b552837 docs(tree): 河源独立施工域初始化批开树——COS-AUTH-20261213-RHY001（形态 1 扰动隔离·BOD 22:41 令/CEO 裁）·R1 派工链补齐(token 对表+心跳 200 复验)/R2 施工席组常驻(r-duty-fsd/r-duty-sde 命名域定·DS 形 GLM 不切)/R3 隔离纪律+同构拓扑/R4 bare push 链/R5 真实施工闭环验收·hardRules 七条(零进生产 roster/零触 8713 8711/重启只触河源/值零出机/-J sg/sudo -u fleet/GLM 不切)·候 COO 联署 @m-coo @m-sde @m-fsd @bod
   - 2ea6ac49e docs(ledger): 1478——警腿拍+轻窗批双毕采录(8711 分裂收+TN1 退役·值面族四件 CONFIRM·周拍三前置预勘) @cos @sde @cto
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @23:20 +08：自上次进度提交 bed2914f5 后新增 2 条 commit：
+  - 087237dfd Merge remote-tracking branch 'sg-server/dev' into dev
+  - 701c0f236 docs(ledger): tick 23:14——暂停态巡检·落卷稀疏自洽·零派工 @cos
+- registry：未知版本；今日 registry 提交无变化
