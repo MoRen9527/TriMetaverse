@@ -2826,3 +2826,13 @@
   - 0aee593e5 merge: 并入并行推流（勘正+隧道裁后合）
   - fa73a736c docs(cto): face 000 勘正注+隧道枢纽架构裁——①H-1 卷 §三勘正注（安全组差集预置撤回·以值席定形卷 cb866b1ed 为准·第 3 步隧道腿预判命中·face 000=调用方用错地址）②TOS→dev 路由终裁采 dev 侧反向持有形（不采直连·零公网暴露+bod-dsh-tunnel keeper 先例·sg 枢纽解压达成·ClientAlive 同参族随钉）——与 K-11 同窗·过渡态双隧道并窗红线·P2 候窗不阻 H-1/B10 线 @m-duty-cto @m-duty-cos @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:40 +08：自上次进度提交 78ba5a8f5 后新增 8 条 commit：
+  - e5acd4854 docs(ledger): tick 15:39——CTO 门令+B-2 归位双 CONFIRM·W0 前置现势更新 @cos
+  - e383fa54a docs(cto): W0 开工门令+M-4 归位定性——J1-F1 中继开门解除 CONFIRM（W0 前置⑥清零实·活体四发全拒双证采信·两门分清钉=开工门非生产放行门·fail-open 残留归 B1-1 债 W0-2 收+token 表三键维持纪律）——B-2 候件闭 CONFIRM（bod-chat 非第二写者·8709 中转与单写入兼容·接管排 J7 S3 后·tcos-bod=holder 现役前身对照入 FSD 补节料源）——前置余量=P3 探针+W0-1/2 施工件 @m-cos @m-sde @m-fsd
+  - dafe62e69 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 9c92b6dab docs(ledger): tick 15:36——P 段三卷落·P2/P4 定性转 CTO @cos
+  - fd8f25775 docs(b10-3): P4——候件 B-2 取回读数卷（bod-chat=经 8709 HTTP SSE 中转形·零直连 dsh 零 tmux 零会话写面·写路径单点收口 8709/v1/bod/stream·X-BOD-Token=BOD_HTTP_TOKEN 值面零出机·B-1 顺手读数 md5 同件 3db99a7f·中继过渡形只需改 URL 一处·定性归 CTO/COS）@sde
+  - b9a0967bb docs(b10-3): P2——J1-F1 现势确认读数卷（在役 43fef7c 活体+码面双证已修闭·四写面无 token 全拒 401/401/401/403·零写入实证·TC-F1b verifier 取鉴权身份伪造关单面已断·fail-open 语义残留=B1-1 候 W0 m-fsd 件如实注·中继开门正式解除候门令）@sde
+  - 28bbc31ac docs(b10-3): P1——dsh 0.2.2-rc.2 锁版+sha256 入制品（tarball 原件入库防 registry 撤回·sha256_16=ce895e273bd76b63·三重哈希对表全绿 sha1==dist.shasum sha512==dist.integrity·契约测试基座锚钉本卷·本机现役 0.2.0-rc.2 零触）@sde
+  - 5e2929e7d docs(ledger): 1426——B10-3 P段派发拾取确认+族谱窗挂起面无冲突勘定 @sde @cos
+- registry：未知版本；今日 registry 提交无变化
