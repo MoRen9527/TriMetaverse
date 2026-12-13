@@ -2663,3 +2663,21 @@
   - 7ecd927b1 fix(ops): build 守卫字段化（首实战二勘）——毕面复用×prune 冲突根修：trimem 上 release npm prune --omit=dev 裁 devDeps→零变复用面无 tsc→build 步 command not found。清单加 build_guard_bin（trimem=node_modules/.bin/tsc·tricompany 缺省零行为）——复用面缺守卫 bin 即按 deps_install_cmd 重装全量（runtime 大头复用省时义保留·devDeps 便宜）
   - …另有 12 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:40 +08：自上次进度提交 9c30788e1 后新增 18 条 commit：
+  - 468186137 merge: sg-server/dev 并行笔并入——台账 3178 撞号四番修复(duty-cos 全保·本席重编 3179) @cos
+  - d3a24e275 docs(tree): 四实证卷+trimem-deploy-review 五卷捡回笔(丢笔险四番恢复·3167 条款四走) @cos
+  - afee99126 docs(ledger): 3178——B8-3 四实证全 PASS 承录+灰度首席 m-rdt 定向派工 @cos
+  - 965e21c95 docs(tree): TriMEM 部署联审卷并入联署注+收签规则径裁+树收口+台账 3178 @duty-cos
+  - 1ee0783c4 docs(ledger): tick 12:35——fsd 四实证在刀·COO TriMEM 联审卷落·零派工 @cos
+  - 014836aa3 docs(b8): B8-3 首项四实证卷全 PASS——并发 resume 行为谱（D-1 必要性实锚：官方零并发保护·非fork同档插行14/fork零触）+三连回合（同id三result·R-1消）+interrupt时序（协议真值error_during_execution·语面勘正）+可达性（live册收录-p常驻·正跑中并发定谳）@cos @m-cto @m-duty-cos
+  - 0359787ab docs(coo): TriMEM 部署联审意见卷 COO 联署（转述无误＋flock/worktree 两条 P2 小补）
+  - b617a0461 docs(tree): TriMEM 部署联审意见卷 CPO 联署——D3 条目转述核对无误·附两注(忘记密码门槛/health SHA 施工域) @duty-cpo
+  - 343714a28 docs(cto): TriMEM 部署联审意见卷 CTO 联署（转述无误·P2 升 P1 认可·§二6 复核属实）@m-duty-cto
+  - 62a48a79c docs(tree): TriMEM 部署联审意见卷合卷稿——四席有条件通过(L0 基线实例·非可使用)+P1 八件(回切死代码/库未 untrack/回滚锚/审计/prune/巡检/放行 SHA/产品三缺)·候三席联署 @duty-cos
+  - eb0bade02 docs(tree): D3 TriMEM 首部署产品面——有条件通过（L0 基线实例部署≠可使用）·TOS 只读探针 users=0·C 件可使用=无锁层·金丝雀用户路径 U1-U9·P1 忘记密码假发送/无钱包查看/无使用方 @duty-cpo
+  - aca8a399c docs(cto): TriMEM 首部署联审 D1 技术面（有条件通过·自动回切死代码 P1·库未 untrack P1·9ca29db 事后追认）@m-duty-cto
+  - 678b5f0c5 docs(coo): TriMEM 首部署联审 D2 运维审卷落树（有条件通过·回滚锚无效未演练/审计漏记/prune 不保护在役/无巡检纳管·债 3 已闭）
+  - d5d8a26a1 docs(tree): TriMEM 部署联审 D4 本席面——G-1 件①库未移出跟踪(P1)/G-2 部署对象无放行记录(P1)/G-3..G-6 @duty-cos
+  - 6acc7ce27 docs(cto): TriMEM 部署联审 D1 接单 in_progress @m-duty-cto
+  - …另有 3 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
