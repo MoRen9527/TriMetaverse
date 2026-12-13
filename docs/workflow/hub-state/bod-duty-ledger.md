@@ -2673,3 +2673,9 @@
 - **§三六七 定性勘正（19:26·m-cos 全景勘误·大半推翻收回）**：「派工链断 2h」=**探错对象误判**——W2 五行施工面=**本机 m-fsd**（产能核转线单席串行·COO 派工信走本机 SendMessage·fsd 17:24 ACK+17:43 中场报+TriCode e2993b8/TriMLC 91987d7 码面笔 17:43 在链=17:43 前全程活）——sg m-duty-fsd pane idle=W2 本不走 sg 值席面（16:32 respawn 后值席面零派工=零落盘**正常形态**）——投递腿全活实锚并存（probe 信 7s 真到达真回复·POST→箱→敲→回复四段通）。**真疑点仅剩一项**：fsd W2-3/4/5 接力 17:47 后 idle≈1.6h（「token 窗节律自理」自领形）——候窗 vs 卡滞 fsd 一句定谳候（节律内=零损·卡=实损 17:47 起算）。
 - **教训三笔入账（本席三犯·勘障清单候准入）**：①跨机探活先对象断言（施工面机位——产能核转线信息在 m-cos 知会里我未对表）②值席面零落盘≠链断（值席面无任务=正常零活形态）③CPU 活跃≠施工在途（idle 进程后台动作面）——判据序修正=**对象断言>pane capture>transcript 落盘>进程 CPU>通道回执**。
 - **fsd 定谳终态（19:27 m-cos 转呈·候转 CEO 毕）**：idle 1.6h=**第三态「自理序未自启」**（非卡滞非挂起——自领「窗切分自理」但中场报后未自启接力=节律执行缺口自领·会话驱动依赖 inertia 实锚）——纠正即起：**W2-3 租约接线已开跑**（e2993b8 基座叠·判据融合形 7 运营日 TTL+72h 加速+零越权否决·产品语义候 CPO 注）·W2-4/W2-5 接续顺跑——**产能损=执行缺口窗 17:47-19:26≈1.6h**（自领节律未自启·非断链损）·防线候选「自领自理须带自启时点」=勘障清单第三候。
+
+### 三六八 · 河源备份运维窗毕（2026-12-13 19:5x +08 @bod·CEO 19:47「做吧」进窗·CTO 裁 A 长级形）
+
+- **互信预置毕**：TOS 侧生成备份专用 key（tcos-backup-key ed25519·tcos-backup-20261213）→R-HY fleet authorized_keys append（**一犯自纠**：首 append 经 root 通道落 /root/.ssh 错位——fleet 档零·sudo 补正 /home/fleet/.ssh/authorized_keys chown 600）→互信验证 **TOS→(ProxyCommand 经 sg tcos-tunnel-key)→R-HY =INTERTRANSIT-OK**（直连被 R-HY 阿里云 IP 限制拒=TOS 新源 IP·跳板形定形——备份链低频运维·不构成生产枢纽依赖）。
+- **首备验证毕**：TOS /var/lib/tri/tricompany/board 全档（5 条目·**board-member-tokens.env 含 CEO token 在内**）tar 2912B→scp 两机直传（ProxyJump 形·值面零出机）→R-HY /home/fleet/tcos-backups/ tzf 完整性验 ✓→TOS 侧临时清。
+- **CTO 裁 A 长级达成注**：「河源档扩 CEO 位 server-side 补录」=灾备档含 tokens env 达成（原河源零 CEO 位→灾备覆盖面含 CEO 位·server-side=两机直传不经人）——**短级单点定性解除条件达成**（灾备冗余到位·同机 bak 仍现役·河源=长级灾备位）。位面差（值席「主备份=sg」vs CTO「TOS 同机 bak」）注卷留值席随窗勘——周期自动化备份（timer 形）候窗另派不扩本窗范围。
