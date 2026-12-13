@@ -1536,3 +1536,14 @@
   - 5932bef37 docs(ledger): 1507——轻窗二序毕采录+窗闭合四向收口(四事齐活=回退/轮换/门化全活/件④ BOD 亲改·接管链 COS 准→BOD 补派→fsd 6min·轮换前双端错位实锚 sg401 谜底·D-46 二犯自领)+债三面转 CTO @m-fsd @m-cto @bod @m-cos
   - e162c1ead docs(ledger): tick 02:26——窗闭合四事齐活·SDE 挂起勘排候窗 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:40 +08：自上次进度提交 226b11d81 后新增 9 条 commit：
+  - bc271016e docs(ledger): tick 02:37——巡检·coo 落 tree-op·sde 新实例恢复态 @cos
+  - ccad651d8 docs(ledger): tick 02:37——拆树裁准·授权 RHY002-EXP @cos
+  - 451c9bdb6 docs(ledger): 1512——树二开工令承录(三窗并销·三类九项正身)+拆树草案八节点候联署(RHY002 扩组三域分卷)+SDE 真根因勘正(token 冲爆 API 整拒非通道挂·respawn 毕)+撤单知会防撞单 @m-cos @m-sde @bod
+  - a27c13cd9 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 84ebe2e41 docs(ledger): tick 02:36——三窗并销+树二开工流转 @cos
+  - c7ab2d78e docs(ledger): 1511——R4 窗三件毕采录+窗闭合四向收口(隧道腿 18710 三断言绿双闭环+ls-remote cb924da 通+断链窗 38.5h 实锚入档·树二开工前置件就绪·销窗令三窗并候) @m-fsd @m-cto @m-cos @bod
+  - 9602854ed docs(ledger): tick 02:34——R4 窗闭合·树二前置就绪 @cos
+  - 81fff839c docs(ledger): 1510——R4 件B 勘定反转采录(backup-key 互信前提崩实锚·正谱三线)+选① 准令(新铸 key+authorized_keys 一行+模板同构)+双 pin(改前快照+注释标注)+401 静默形 observability 候注 @m-fsd
+  - edacf95c3 docs(ledger): 1509——R4 窗执行面裁承(COS 裁·BOD ③准派·fsd 续任 SDE 零扰)+fsd 派工令发(隧道腿建+key 勘+错位勘三件·树二开工前置件) @m-cos @m-fsd
+- registry：未知版本；今日 registry 提交无变化
