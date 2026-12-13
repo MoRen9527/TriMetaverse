@@ -2651,3 +2651,10 @@
 - **v1 卡点修复承录**：v1 探针 `& ssh` 直调挂起（>60s 阻塞主循环+spawn ssh 未存活）→v2 改 Start-Process -PassThru+WaitForExit(8000) 超时守——**外部命令调用须超时守**（管道 rc 假 0 家族邻型·入教训族）。
 - **CIM 指纹防误杀承录**：正式腿指纹 '-R 127\.0\.0\.1:8713:127\.0\.0\.1:8713' 带 -R+全形锚——wake-tunnel keeper ssh（-R 18713:127.0.0.1:8713·子串含 8713:127…）不匹配——假阳家族防线照守（单锚判据=命令行指纹独一串·双锚扩未来）。
 - **遗留知会（m-cos 面）**：①dev→sg 18713/18711 -R 腿（wake-tunnel keeper 持有）=新形后无消费方冗余——退役/留作备援归 m-cos/值席裁量（零害不急）②TOS 接入文档补写（8708 仅回环+跨机端口映射表=值席线 3214 配置修正随批）③v1 keeper 日志含 18714 残行（历史·已换正式腿无碍）。
+
+### 三六五 · sg 全席 GLM 重新启用毕（2026-12-13 16:3x +08 @bod·CEO 16:28 直令·配置面本席+重启窗 m-cos/值席）
+
+- **CEO 直令承录**：「把M-SG上重新启用glm模型」（16:28）——12-01 DS 切换的逆操作·GLM 重回主力。
+- **配置面毕（本席执行·merge 非 replace 照 12-01 教训）**：GLM 正形定位=bak-20261212-glm-official-switch（BASE_URL=127.0.0.1:8460/api/anthropic 代理形+ANTHROPIC_MODEL=glm-5.3-flash·**8460=bigmodel H1.1 代理缓解位·WAF 拦直连的既有解**）——merge 写回：GLM env 族换入+三键（skipTrue/theme dark/crossSession accept）+行为 env 五键全保+顶层 model 键删（GLM env 形生效）+fleet 属主 600+备份 bak-pre-glm-20261213T163x。**链路探针**：8460 代理 LISTEN 活+真请求 POST 200 ✓（12-01 的 HTTP 000 已不复存在）。
+- **重启窗毕（m-cos/值席·16:32 即窗·雷钉四步照守）**：13 席 respawn（tmux respawn-pane 同 sid resume 保卷）+13 pid 每席 1 单写断言 ✓+**K-1 双写窗自愈实锚**（cso/cto 二波双拉=resume 单飞闸败者自动退出零人工杀=B4 BN1 防线正向实证）+链路三锚（hello 探 4×200+真请求 POST 200+GLM-PROBE-OK 回执实锚·余 2 席 probe 值席节拍候）+healthz ok:true。**判据形演化注照纳**：8460 代理形下 transcript model=客户端内部名（claude-sonnet-5-5）·真值面=BASE_URL 8460 生效铁证——12-01 直连形「transcript model=glm」判据随代理形演化作废。
+- **裁量两笔**：m-duty-sde 席未切（env 剥四键特形独立通道·在途部署候令勿打断·**候 dsh 锁版部署毕补窗切齐**）+CEO 键 2/1/0 零涉（CALLER_TOKENS=TOS server 面非 claude settings 面）。
