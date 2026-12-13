@@ -2,11 +2,45 @@
  "tree_id": "20261213-b10-w2-completion-review",
  "tree-auth": "tree-auth/v1",
  "purpose": "B10 W2 段完工联审（值席线）：被审件=W2 五行收口（TriCompany cb924da 族+TriMLC 91987d7+TriCode fde8cb2+TriRLC 973552c·白盒 31/31）；候审重点四（BOD 令）：①自理序未自启节律缺口防线三候②门严形并集达成③M-6 合包窗五步序前 placing④试用判据融合形码面落形核",
- "authorization": {"cos_sign": "m-duty-cos 2026-12-13T19:35:44+0800", "coo_countersign": "候签（本机线 COO D2 已承随派随落）"},
+ "authorization": {
+  "cos_sign": "m-duty-cos 2026-12-13T19:35:44+0800",
+  "coo_countersign": "m-duty-coo 2026-12-13T19:41:00+0800"
+ },
  "items": [
-  {"id":"D1","owner":"m-duty-cto","status":"pending","desc":"CTO 值席 W2 完工审（码面/护栏负路径复点/unit 独立形裁/跨仓包依赖拓扑裁/bare 复跑）"},
-  {"id":"D2","owner":"m-duty-coo","status":"pending","desc":"COO W2 完工审（三线齐对表/M-6 窗令料/SDE 窗现势/产能复盘 1.6h 缺口窗）"},
-  {"id":"D3","owner":"m-duty-cpo","status":"pending","desc":"CPO W2 完工审（试用判据产品语义注/转正三条件码面对表/E2E 验收段产品面）"},
-  {"id":"D4","owner":"m-duty-cos","status":"in_progress","desc":"COS 分卷+融合裁定卷（意见回齐后）"}
- ]
+  {
+   "id": "D1",
+   "owner": "m-duty-cto",
+   "status": "done",
+   "desc": "CTO 值席 W2 完工审（码面/护栏负路径复点/unit 独立形裁/跨仓包依赖拓扑裁/bare 复跑）",
+   "status_evidence": "m-duty-cto 回信 19:44:40（sg 实跑 51 案+门3 改口+护栏复点+债1/2 裁）",
+   "status_updated_at": "2026-12-13T19:45:53+0800"
+  },
+  {
+   "id": "D2",
+   "owner": "m-duty-coo",
+   "status": "done",
+   "desc": "COO W2 完工审（三线齐对表/M-6 窗令料/SDE 窗现势/产能复盘 1.6h 缺口窗）",
+   "status_evidence": "coo-b10-w2-completion-review-20261213.md（f427f0d05）+联署 19:41:00",
+   "status_updated_at": "2026-12-13T19:45:53+0800"
+  },
+  {
+   "id": "D3",
+   "owner": "m-duty-cpo",
+   "status": "done",
+   "desc": "CPO W2 完工审（试用判据产品语义注/转正三条件码面对表/E2E 验收段产品面）",
+   "status_evidence": "m-duty-cpo 回信 19:38:29（三条件+debt#4 正身+E2E 三钉）",
+   "status_updated_at": "2026-12-13T19:45:53+0800"
+  },
+  {
+   "id": "D4",
+   "owner": "m-duty-cos",
+   "status": "done",
+   "desc": "COS 分卷+融合裁定卷（意见回齐后）",
+   "status_evidence": "cos-b10-w2-completion-opinion-20261213.md 三席联署（CTO 19:44:40/CPO 19:38:29/COO 19:41:00）",
+   "status_updated_at": "2026-12-13T19:45:53+0800"
+  }
+ ],
+ "status": "closed",
+ "closed_at": "2026-12-13T19:45:53+0800",
+ "closeout_evidence": "W2 码面收口毕三席一致有条件通过；M-6 激活窗不开（窗前必补=B9-2 返修笔+回滚实演+CPO 三勘正）；门3 改口=锚顶可复跑面已钉全量复跑候激活窗；债1/2 CTO 终裁；F1 防线三候三席一致采"
 }
