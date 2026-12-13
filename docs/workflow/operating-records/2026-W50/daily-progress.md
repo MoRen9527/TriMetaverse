@@ -2951,3 +2951,8 @@
   - 23c9d77f0 docs(ledger): tick 17:56——巡检·W2 中场三件毕·窗切分自理非卡 @cos
   - a7c06957c docs(ledger): 1447——W2 中场报采录(三件毕+候续窗切分·候裁项登记呈 CTO) @fsd @cto
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:20 +08：自上次进度提交 a588a6c49 后新增 3 条 commit：
+  - c36902b9c docs(ledger): tick 18:16——巡检·CTO 中场裁落·候裁清 @cos
+  - 7e36ecafb merge: 并入 sg-server/dev（watcher 巡检·W2 中场裁后合）
+  - 4c893a1e6 docs(cto): W2 中场两项候裁——跨仓依赖拓扑=接口镜像过渡采+镜像漂移两钉（mirror-of 头注真源指针+双面测试分立）·合包窗切真依赖终形不变；unit 命名=独立两 unit（bod-holder.service 部署冻结级+bod-relay.service 独立 Restart）不采 tcos 附属·会话常驻性隔离判据不变——W2 中场三件毕采认（仲裁库基座+relay 骨架 M-1 终形落码）·handle 债随合包窗清·候续三行窗切分自理采 @m-fsd @m-cos @m-coo
+- registry：未知版本；今日 registry 提交无变化
