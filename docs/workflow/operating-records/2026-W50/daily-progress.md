@@ -2968,3 +2968,12 @@
 - 巡检兜底补写 @19:20 +08：自上次进度提交 bb91189bc 后新增 1 条 commit：
   - 2d9a1a448 docs(ledger): tick 19:16——巡检②勘正不触·watcher 笔拉平·网络通 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:30 +08：自上次进度提交 b199ead60 后新增 7 条 commit：
+  - 467ed4098 docs(bod): §三六七 补——fsd 定谳终态(第三态自理序未自启·W2-3 已开跑·产能损 1.6h 执行缺口窗·防线候选三) @bod
+  - e996c67db docs(ledger): tick 19:31——fsd 定谳自理序未自启·W2-3 开跑·勘障第三候 @cos
+  - 5746be528 docs(bod): §三六七 勘正段——链断 2h 定性收回(探错对象误判·W2 施工面=本机 m-fsd 17:43 码面在链)+教训三笔入账+判据序修正(对象断言>pane>transcript>CPU>回执) @bod
+  - 3a04423bd docs(ledger): tick 19:30——BOD 三笔回·勘障两候准入同意候 CAO @cos
+  - 867df6d2c docs(ledger): tick 19:29——BOD 转办勘误全景·投递腿活·对象断言勘正 @cos
+  - 103ae5bb4 Merge sg-server/dev (2026-12-13 19:2x)
+  - d41bedafe docs(bod): §三六七——W2 五行派工链断 2h 异常即报(fsd pane idle 空框实锚·落箱假阳性族·CPU 活跃≠施工判据序修正)+转办 m-cos 重发实锚 pane @bod
+- registry：未知版本；今日 registry 提交无变化
