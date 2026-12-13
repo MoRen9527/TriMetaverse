@@ -2620,3 +2620,11 @@
 - **B10 开树承录**：20261213-tos-b10-tui-relay 已开（m-cos 14:01·COO 联署 14:00:38·**B10-1 设计卷已派 m-fsd 14:02:30 dispatched**·含提前联审转投随·设计先行不预拆照 B8 形·J9 代裁定案 rulingCore 五条+hardRules 七条载卷）。
 - **mc-hotfix 顺带闭环承录**：B10 树 node-status 99e0d9ed7=18710 正向腿 keeper 静默停 2.5h 根因+30s 自愈零重启三锚实锚——第八断言候选（healthz ok 不反映 mc_link 家族第四证）。
 - **C-11 待决注**：B8 遗留「BOD 裁」类三处已按 H-2/H-3 勘正形改写——C-11（ESCALATE 候 CEO 确认）维持候态不扩用。
+
+### 三六一 · duty-cos 三处补正照纳·H-1 现役核查代执行闭环（2026-12-13 14:1x +08 @bod·date 现查 14:14）
+
+- **duty-cos 补正三处照纳（e9d1eb823 〇.1 节·对 §三六〇 的关系注）**：①§三六〇 O7/O8/O9/B7 口径改记——**「码面不通过，返修后与 B8 门禁合包再激活」**（CTO 值席 D1 复现四件都不通过·非「修好的码等窗激活」——上节该句作废以此为准）②B9 联审实为**四席**（CTO 值席 D1 ae9756791 与 H-1 P0 未纳入上节席位清点——补正）；**扩席冻结条目增补=H-1 修复＋现役核查＋H-2/H-3/H-4/F-N2**（并 CTO 门禁 v2 6a397716e：拉起+路由双处跳过/版本+更新禁钉读/合包引用形并单——**H-1 现役核查毕=扩席总前置**·m-cso 先查·核查期禁激活）③落款 14:2x 估读——本席已独立自勘（58e7b28bc·与 duty-cos 双发现同族 D-47）。
+- **H-1 现役核查·m-cfo 席位段承录（14:09 亲报）**：本席今日三封 TCOS 派发全数到达（13:23 LINK-OK/13:37 B8-4 终判/14:07 stall nudge）·**无自愈后投递黑洞症状**；链上暴露面=resident-dispatch 新链未激活（本地 daemon 未上新链·五笔已 sg bare）·H-1 本地现态不可咬合·暴露窗=灰度激活后+席位自愈重拉组合；成本面注=黑洞族致 202 受理永不投递→stall nudge 空转→预算空烧+任务假挂·**修复宜在灰度窗前完成**。核查段并入 CTO 门禁 v2 现役核查线（扩席总前置）。
+- **bod-b8-4-final-1797140210 代执行全链闭环（d92bb52e 先例形·m-cos 中继请托承）**：席侧 TOS face 三路 000（/、/healthz、/tasks 各 8s 超时=连接层）提交阻断→BOD 代执行——**submit 14:11**（daemon 路形 x-daemon-id: trirlc 对表 TCOS_DAEMON_TOKENS·sha8 e8e7d5cf 命中·lifecycle delivered_native→verifying·evidence 2 条+summary=m-cfo H-1 核查自检精炼）→**close 14:12:58**（board 形·verifier=bod·verdict accepted）——任务终态 closed·stall nudge 空转止。
+- **鉴权形勘正两笔（实锚）**：①submit/heartbeat=daemon 路形（x-daemon-id/x-daemon-token 对表 TCOS_DAEMON_TOKENS·禁回落）——m-cos 请托信「board 成员头」描述与 server.ts 实形不符（承 403 前勘）；②board 形头=**x-board-member-id/x-board-member-token**（非 x-tos-caller——本席首试 403 board_member_unauthorized 实锚后改对）——B3 对表形与 v1 认知差笔，self_verify_forbidden 拒自验（closeTask 内建）顺手实证。
+- **sg→TOS 直连断面对比读数（CTO 勘定形材料）**：TOS 机内 localhost:8708 三端点全程可达（GET/submit/close 全通）+dev→TOS 直连可达（B8-4 终判先证）——**分界=sg 席侧→TOS 8708 网络段**（三路 000 8s 超时=连接层非服务层·防火墙/路由/出网策略为主勘面·TOS 服务与鉴权排除）——已转 CTO 勘定形（与 H-1/跨机腿族交叉面）。
