@@ -45,8 +45,9 @@
       "title": "防线类三件",
       "owner": "m-fsd",
       "desc": "seats 数组移植（B8 门禁② healthz 九字段形→TriRMC 面）+cron degraded 勘修+常驻化/keeper 移植（M-6 keeper revive 形照·雷钉四步纪律随载）",
-      "status": "pending",
-      "deliverable": "三件码面+白盒+卷锚（树卷线）"
+      "status": "done",
+      "deliverable": "三件码面+白盒+卷锚（树卷线）",
+      "closeNote": "T1①③ 毕（0fcfd9f seats 三参形+T3 bin e80b06ca 加固段·T5 归并注 §一承）"
     },
     {
       "id": "T2",
@@ -55,7 +56,8 @@
       "desc": "native-first 直达细调（河源 TriRMC 形态面）",
       "status": "in-progress",
       "deliverable": "细调卷+实锚",
-      "note": "细调卷毕（c003ee0fb 合笔在树）·复通验证=N2 承接续"
+      "status": "done",
+      "note": "细调卷毕（c003ee0fb 合笔在树）·复通验证=N2 承接毕（STE T4 复通卷承）"
     },
     {
       "id": "T3",
@@ -71,23 +73,25 @@
       "title": "STE 独立验+门禁",
       "owner": "m-ste",
       "desc": "T1-T3 码面独立验（零转抄·7 败谱对表防误判照 W2-0 形）",
-      "status": "pending",
-      "deliverable": "验证卷+门禁读数"
+      "status": "done",
+      "deliverable": "验证卷+门禁读数",
+      "closeNote": "PASS（briefs/ste-t4-20261214.md·卷锚 TMV 3f919d500·三线独立复验全绿·COO 判=B 照落）"
     },
     {
       "id": "T5",
       "title": "验收段归并注",
       "owner": "m-cos",
       "desc": "FADE-001/IPD/FADE-008 验收面=本树毕后验收树（三步走后段候令·本节点=归并注记挂账）",
-      "status": "pending",
-      "deliverable": "归并注记卷"
+      "status": "done",
+      "deliverable": "归并注记卷",
+      "closeNote": "归并注毕=t5-merge-note-cos-20261214.md（全节点毕采录+生效 faces 载明五条+RHY001 归并承·启动条件两条件毕承录 tick 02:53 裁量）"
     },
     {
       "id": "N1",
       "title": "安全域余加固",
       "owner": "m-fsd",
       "desc": "⑦ 尾项：安全组规则勘定收口（R-HY 公网入方向·后窗批附钉③随窗勘承）+暴露面复验卷——回环化已毕承录（T3 closeNote）",
-      "status": "pending",
+      "status": "done",
       "deliverable": "安全组勘定读数+暴露面复验卷"
     },
     {
@@ -95,7 +99,7 @@
       "title": "形态域 native-first 直达复通验证",
       "owner": "m-fsd",
       "desc": "⑥=T2 承接：native-first 直达细调（勘定卷毕 c003ee0fb）+复通验证（响应形/席名解析形差细勘·结果已达非阻断基线向上）",
-      "status": "pending",
+      "status": "done",
       "deliverable": "复通验证卷+实锚读数"
     },
     {
@@ -103,7 +107,7 @@
       "title": "防线域 healthz seats 数组移植",
       "owner": "m-fsd",
       "desc": "⑤：M-6 防线九字段形照搬（TriRMC healthz 补 seats 数组·B8 门禁② 形）",
-      "status": "pending",
+      "status": "done",
       "deliverable": "码面+白盒+卷锚（树卷线）"
     },
     {
@@ -111,7 +115,7 @@
       "title": "防线域 R 面常驻化 keeper 形移植",
       "owner": "m-fsd",
       "desc": "⑧：resident-dispatch/keeper 形移植勘定（TriRLC 族 CLI seat-sessions 形/B8 门禁余项重推对象）——先勘定后施工候裁形（施工面候 COS 裁）",
-      "status": "pending",
+      "status": "done",
       "deliverable": "勘定卷+施工候裁单"
     },
     {
@@ -119,7 +123,7 @@
       "title": "防线域 sessions 形勘定",
       "owner": "m-fsd",
       "desc": "⑨：keeper 恒持形 vs registry 快照形（claude agents --json 采集+sessionId 三阶解析 v1.2）勘定+移植评估",
-      "status": "pending",
+      "status": "done",
       "deliverable": "勘定评估卷"
     },
     {
@@ -127,12 +131,12 @@
       "title": "扩项域 weekly-plane-shift job 修复",
       "owner": "m-fsd",
       "desc": "§三七一 三缺陷链收尾：job cmd 空补正+py38 决策随批（系统 3.12.3 现成 vs dnf module install python38——决策随批出）+河源 cron degraded 清零验证",
-      "status": "pending",
+      "status": "done",
       "deliverable": "修复卷+job 活体验证读数（degraded 清零）"
     }
   ],
   "closeout": {
-    "status": "open",
-    "notes": "扩组联署毕（COS-AUTH-20261213-RHY002-EXP·2026-12-14 02:36）·N1-N6 连发派工中·T4 候 N1-N6+T1/T2 毕·T5 候 T4·三窗销窗承录（M-6+后窗批+R4·BOD 三笔令+02:34 开工令）·R4 前置件毕（隧道 18710+key 勘+ls-remote cb924da）·T1② 治理面独行（G1 引擎面候 BOD 派令）"
+    "status": "exec-complete-pending-bod-acceptance",
+    "notes": "执行段全毕（2026-12-14 02:5x T5 归并注毕=t5-merge-note-cos-20261214.md·owner m-cos·启动条件两条件毕承 tick 02:53 裁量）·T4 STE PASS（3f919d500 三线复验全绿）·全节点 done（T1①③/T2/T3/N1-N6/T4/T5）·生效 faces 候窗载明五条（N3 restart 窗令 COO 编排/M-6 中继真跑候 CEO 验收段/N6 12-20 第 15 试/T1② G1 候 BOD 派/N4 施工候 COS 裁）·树协议阶段 6 验收销账=BOD（本卷+RHY001 归并承并案核）·FADE-001/IPD/FADE-008 验收面=后段验收树候令"
   }
 }
