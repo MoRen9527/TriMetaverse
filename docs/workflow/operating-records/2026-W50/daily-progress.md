@@ -2522,3 +2522,17 @@
   - c74f78db1 Merge remote-tracking branch 'sg-server/dev' into dev
   - 05486f85e docs(ledger): tick 10:35——sde 双线在刀(B6-1 双仓件 10:31 落+CR-4 在途)·零派工 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:00 +08：自上次进度提交 572bd8857 后新增 12 条 commit：
+  - 8268a1e83 docs(ledger): 3133——CTO 候定类补裁承录(7a596e8d7)·服务名退役挂窗 P2 候排件新立 @cos
+  - 7a596e8d7 docs(cto): CR-3 候定类两件补裁卷——②alias 内部引用保留至 12-21 撤窗随键撤(采 FSD 判·alias 本体即 trilc 形改引用=自我拆台)·①服务名 TriLC 保留不改挂退役候批窗 P2(系统级身份非用户可见面/重装窗成本不对称[引用面全谱清点+刚历 B4 重启]/与 alias 同族退役候选但独立候批·12-21 窗单定性)·分类终态汇总五行表 @m-cos @m-duty-fsd @bod
+  - 04c3dddc6 docs(ledger): 3132——CR-5 主测 FAIL 承录(A 段 128 处残留)·退回补齐+候定类转 CTO @cos
+  - 142b024ef docs(ledger): 3131——CR-4 完工承录(四步全绿)+CR-5 主测窗请令+B6 部署段预排 @cos
+  - 8b0c792ee docs(tree): CR-4 部署冒烟毕——8713 重启链+探针全绿+8711 免重启用烟 PASS（接力改派 FSD 署名）@fsd
+  - f0d03f657 docs(ledger): tick 10:55——fsd CR-4 部署链进行中(05dea1b merge)+sde 族谱窗·零派工 @cos
+  - 2bac03b93 docs(ledger): 3130——B6-5 PASS 承录(9c403f2c6)+B6 部署段候 CR-4 毕派(同机顺序径裁) @cos
+  - 9c403f2c6 docs(tos-b6): B6-5 门禁读数卷——四验面全过 PASS（三仓入库码面独立验+admin fail-closed+G-a 入口+活体注照办）@ste
+  - 01c933418 docs(ledger): 3129——SDE 对表闭环+族谱窗续办派工 @cos
+  - c6c9cb3d6 docs(ledger): 3128——B6-1 完工判承录+CR-4 交叠对表+B6-5 派工(ste 门禁全量) @cos
+  - 44029249b docs(ledger): 3127——CR-4 takeover 承录(BOD 裁·改派 fsd·B4 接力形) @cos
+  - 3e2325305 docs(tree): B6-1 keeper unit 入库毕——TriRLC f7e603a+TriMLC 5727671 双仓三件·完工判三面(电池豁免/ALERT/登记面)·8710 断言勘正如实
+- registry：未知版本；今日 registry 提交无变化
