@@ -1,0 +1,75 @@
+{
+  "treeId": "20261213-rhy-construction-domain",
+  "title": "河源独立施工域初始化批（形态 1·扰动隔离）",
+  "createdAt": "2026-12-13T22:42+08",
+  "orderedBy": "BOD 22:41 开树令（CEO 22:41 裁·形态 1=M 面保持生产+河源=独立施工环境）",
+  "cosAuth": {
+    "authId": "COS-AUTH-20261213-RHY001",
+    "authorizedBy": "m-cos",
+    "authorizedAt": "2026-12-13T22:43+08",
+    "coSignSeat": "m-coo",
+    "coSignAt": null,
+    "status": "draft-pending-cosign"
+  },
+  "context": {
+    "planeForm": "形态 1=M 面保持生产+河源=独立施工环境（扰动隔离）",
+    "modelForm": "河源不切 GLM·DS 现成凭据直用（CEO 裁·GLM 不切注载）",
+    "accessForm": "河源访问=经 sg 跳板或 TOS 中继·R-HY IP 限=高频连用 -J sg",
+    "liveAnchor": "BOD 活体探实锚=TOS 路由表 r-duty-→8710 条目在+河源 8710 healthz 200 活+心跳 401=token 对表缺失唯一断点"
+  },
+  "hardRules": [
+    "施工席零进生产 roster（本机/sg roster 零涉）",
+    "施工席零触生产 daemon（8713/8711 全零触·M-6 窗 keeper revive 面零扰）",
+    "施工重启只触河源侧（R-HY 8710 面·生产侧零窗操作）",
+    "两机操作值零出机（D-46 照·token 对表面掩码布尔）",
+    "R-HY IP 限=高频连用 ssh -J sg（跳板形·备份通道直连形分场景）",
+    "产出物 git 操作=sudo -u fleet（河源侧·root 残留雷防）",
+    "GLM 不切注载（河源 DS 形 settings·CEO 裁承）"
+  ],
+  "nodes": [
+    {
+      "id": "R1",
+      "title": "派工链补齐（第一优先）",
+      "owner": "m-sde",
+      "desc": "河源 8710 daemon token→TOS TCOS_DAEMON_TOKENS 对表（两机操作值零出机）→心跳 200 复验=BOD→TOS→河源派工链通（r-duty- 前缀直达）",
+      "status": "pending",
+      "deliverable": "token 对表读数卷+心跳 200 复验实锚（树卷线）"
+    },
+    {
+      "id": "R2",
+      "title": "施工席组常驻河源",
+      "owner": "m-sde",
+      "desc": "r-duty-fsd/r-duty-sde 命名域（COS 定·照 TOS 路由表 r-duty- 前缀对齐·非 m-fsd-t 形）+DS 形 settings（河源现役 DS 凭据现成·GLM 不切）+常驻拉起形照 duty-runner 先例",
+      "status": "pending",
+      "deliverable": "席组常驻实锚+settings 形卷"
+    },
+    {
+      "id": "R3",
+      "title": "隔离纪律+同构拓扑入卷",
+      "owner": "m-fsd",
+      "desc": "hardRules 七条入树卷+五件套/工作区同构拓扑（/srv/fleet/ 形）+GLM 不切注载",
+      "status": "pending",
+      "deliverable": "拓扑卷+纪律卷（树卷线）"
+    },
+    {
+      "id": "R4",
+      "title": "产出物流转链",
+      "owner": "m-sde",
+      "desc": "河源→sg bare push 链通（今天 bare 推送先例形·sudo -u fleet 照）",
+      "status": "pending",
+      "deliverable": "bare push 链通实锚"
+    },
+    {
+      "id": "R5",
+      "title": "验收：真实施工闭环测试任务",
+      "owner": "r-duty-fsd(候 R2 毕)",
+      "desc": "施工席在河源完成一个真实施工闭环测试任务（真码面真卷·R4 链产出真值）",
+      "status": "pending",
+      "deliverable": "闭环测试任务卷+真码面 commit 锚"
+    }
+  ],
+  "closeout": {
+    "status": "open",
+    "notes": "R1 第一优先即派·R2-R5 依序·B10-4 门禁面/验收段/O 系返修并行走零阻"
+  }
+}
