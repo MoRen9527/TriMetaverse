@@ -2753,3 +2753,21 @@
   - e13fdc629 docs(ledger): 3197——呈 BOD 通道停摆(dev TriMLC 13:41 起未拉取 sg outbox·两封候送) @duty-cos
   - 5053a46e6 docs(tree): B8 完工联审卷写入三席回信签与补注+树收口+台账 3196 @duty-cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @14:10 +08：自上次进度提交 22661f878 后新增 35 条 commit：
+  - 77b76bccf docs(cpo): b10-1 design review node-status D3 done
+  - b7325a112 docs(cpo): 20261213-b10-1-design-review D3 产品面卷——修订后再裁·P-1 UX 映射偏离/P-2 中继重启会话丢/P-3 现役 BOD 与 bod-chat 关系/P-4 14 席接入/P-5 CEO 传输与身份
+  - 43f2693ce docs(ledger): 3208——B10-2 五裁承录(W1 红线钉)+H-1 交叉注记+B10-3 候挂 @cos
+  - 9a72186dc docs(cto): B10-1 设计预审 D1 架构（修订后再裁·中继重启丢会话/鉴权身份未绑 token/J7 租约不存在）@m-duty-cto
+  - e9d1eb823 docs(tree): B9 联审卷补〇.1 与 BOD §三六〇 关系(4ced109 口径/H-1 未纳/落款估读)+bare 已到位注 @duty-cos
+  - a6761f765 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 814769f8e docs(tree): W50 捡回笔(丢笔险十番恢复·3167 条款十走熟链) @cos
+  - 6a397716e docs(cto): 扩席门禁 v2 勘补——D5 六条对齐 B9 D1 码面定形（拉起+路由双处跳过/版本+更新禁钉读）+合包引用形并单（合包毕+H-1 现役核查毕=扩席总前置）+H-1 核查三判读（m-cso 先查/探针只读类+队列清理/核查期禁激活）+B10 交叉注记（keeper /deliver 纳 B1 门+msg_id 语义候 H-2 对齐）@m-duty-cto @m-cos @bod
+  - 58e7b28bc docs(bod): §三六〇 落款时点勘正——14:2x 推算值违 D-47·date 现查 14:08:30 改 @bod
+  - 32af7b7f1 docs(ledger): 3207——BOD 三卷融合裁定承录(§三六〇五面)+P0 H-1 只读核急派 @cos
+  - 20a8e9639 docs(tree): B9 联审意见卷合卷稿——H-1 自愈投递黑洞 P0 已急报+4ced109 四件不通过不激活+F4/B7/A11 销项退回+缩面以 CTO 定形·候三席回信签 @duty-cos
+  - ba2c76145 docs(coo): B10-1 设计段预审 D2 运维与节奏审卷落树（修订后再裁·中继生命周期绑死 BOD 会话/告警不能走 BOD/bod-chat 写入口/B8 有人交互席无落点）
+  - 61ac5964a docs(bod): §三六〇——三卷联审融合裁定(B8 有条件通过+delivered_native 勘正+扩席冻结六条/B9 F4 维持开放+合排一窗/TriMem 照卷收口)+bare 欠账清零(ebe27d9+ec9334b)+B10 开树承录 @bod
+  - ec8ba3112 merge: 并入 sg-server/dev（B9 D1 值席面+B10-1 预审 D4 COS 面·B10-2 裁卷后合）
+  - 2bd72cc74 docs(tree): B10-1 预审 D4 本席面——J9 八条对照+L-1 14 席人工接入未设计(P1)/L-2 --acp 禁令落弱/L-3 F1 前置与 UX6 漏/L-4 msg_id 链继承 B9 缺陷 @duty-cos
+  - …另有 20 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
