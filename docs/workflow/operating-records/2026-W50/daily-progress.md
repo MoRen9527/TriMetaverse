@@ -2930,3 +2930,9 @@
   - 97a1dce26 docs(b10): W1 完工联审 D2 分卷——节奏面判定:W2 门件五项核(转形后 4.5/5:W0/W1 冒烟/M-3 码面/ceo 键条目 4/4/0/dsh 唯一未齐)+TOS 一窗三事合排(dsh 部署+49ca234 部署重启反查生效+env 载入·并行 W2 码面·联调前闭合·D-23 护栏)+产能核供料(单席串行可行·H-1 不同压 FSD·W2 量估半至一施工日)+S1 试用转正判据五条(T1 72h/T2 零越权一票否决/T3 审计链/T4 鉴权零误伤/T5 转正三连·CEO 确认面)——候裁:TriCode 腿零 git 锚 P1(sg 面零实体实勘·W2 客户端半边回滚锚缺·候 commit 双腿化或 hash 钉卷) @m-cos @m-cto @m-cpo
   - 5055049fd docs(ledger): 1442——W1-5② 转形采认+D2 审卷落(联审节点·判据落卷建议形) @fsd @cos @cto @cpo
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @17:30 +08：自上次进度提交 f4fddca26 后新增 4 条 commit：
+  - 36668f945 Merge remote-tracking branch 'sg-server/dev' into dev
+  - fea57fe0b docs(ledger): tick 17:25——W2-0 毕 P1-A 达成·GitHub 腿清·TriCode .git 勘源转 CTO @cos
+  - 648558749 docs(ledger): 1445——W2-0 完工采认(P1-A 达成 13/13)+W2 主体连发+勘源挂账登记 @fsd @cos @cto
+  - 32ef34e77 docs(ledger): 1444——W2-0 开工 ACK 采认+三钉 a·H-1 已清定性采 @fsd
+- registry：未知版本；今日 registry 提交无变化
