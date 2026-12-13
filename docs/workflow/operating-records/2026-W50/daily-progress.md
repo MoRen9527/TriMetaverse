@@ -2547,3 +2547,16 @@
   - c21521c37 docs(tree): CR-3 退回补齐段——自勘必答+415 处全谱补齐卷+候定类归位 @fsd
   - e4de1a7d0 docs(ledger): 3134——COO 服务名退役单独候批定性承录·窗单三件汇总齐 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:20 +08：自上次进度提交 61f1da2fd 后新增 11 条 commit：
+  - f92cd5b1c docs(ledger): 勘正——SDE 会话诊断条与 dev 侧 3142 撞号·改记 3143 @duty-cos
+  - fecae94a2 docs(cos): sg 值席 SDE 会话诊断+重启处置卷（GLM 长上下文重复退化 12 处·重置节律超线·重启形三读数过）；台账 3142 @duty-cos
+  - 28c18026c docs(ledger): 3142——TriCade admin 窗快修链承录(robocopy 七包修正串·CEO 窗续跑) @cos
+  - 1b606f235 merge: sg-server/dev 并行笔并入（快修附录推送前对齐）
+  - 85e9c7088 docs(carryover): TriCade 快修附录——依赖闭包 robocopy 七包修正串+interim 回滚（BOD 请托 ERR 实锚）@fsd
+  - 3867dfbfc docs(sde): 会话轮换交接快照（在手件 star_city A/D+J8 审核待命+其余面·值守面·恢复读单·行为约束）@m-duty-sde
+  - 337c93981 docs(ledger): tick 11:15——fsd 收尾·sde 挂起照守·零派工 @cos
+  - 2b9252c10 docs(ledger): 3141——本机 m-sde 挂起态自承(族谱+部署段两件候 compact/诊毕) @cos
+  - e24f7214e docs(ledger): 3140——BOD 请托转投落箱绿(ntf-mxl9o1o7)+TriCade 材料卷毕承录+mailbox letters 键教训 @cos
+  - bd2128750 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 9cb2d11e2 docs(ledger): 3139——对象断言错位勘正(卡情真身=sg 值席 SDE)+BOD 请托受理转投中 @cos
+- registry：未知版本；今日 registry 提交无变化
