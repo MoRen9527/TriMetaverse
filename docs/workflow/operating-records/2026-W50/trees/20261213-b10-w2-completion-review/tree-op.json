@@ -1,0 +1,12 @@
+{
+ "tree_id": "20261213-b10-w2-completion-review",
+ "tree-auth": "tree-auth/v1",
+ "purpose": "B10 W2 段完工联审（值席线）：被审件=W2 五行收口（TriCompany cb924da 族+TriMLC 91987d7+TriCode fde8cb2+TriRLC 973552c·白盒 31/31）；候审重点四（BOD 令）：①自理序未自启节律缺口防线三候②门严形并集达成③M-6 合包窗五步序前 placing④试用判据融合形码面落形核",
+ "authorization": {"cos_sign": "m-duty-cos 2026-12-13T19:35:44+0800", "coo_countersign": "候签（本机线 COO D2 已承随派随落）"},
+ "items": [
+  {"id":"D1","owner":"m-duty-cto","status":"pending","desc":"CTO 值席 W2 完工审（码面/护栏负路径复点/unit 独立形裁/跨仓包依赖拓扑裁/bare 复跑）"},
+  {"id":"D2","owner":"m-duty-coo","status":"pending","desc":"COO W2 完工审（三线齐对表/M-6 窗令料/SDE 窗现势/产能复盘 1.6h 缺口窗）"},
+  {"id":"D3","owner":"m-duty-cpo","status":"pending","desc":"CPO W2 完工审（试用判据产品语义注/转正三条件码面对表/E2E 验收段产品面）"},
+  {"id":"D4","owner":"m-duty-cos","status":"in_progress","desc":"COS 分卷+融合裁定卷（意见回齐后）"}
+ ]
+}
