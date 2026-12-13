@@ -1,0 +1,46 @@
+{
+ "tree_id": "20261213-b10-w1-completion-review",
+ "tree-auth": "tree-auth/v1",
+ "purpose": "B10 W1 段完工联审（值席线）：被审件=W1 五行收口（TriCompany 49ca234+TriRLC 2291760+TMV e70aba30b 三仓双腿+TriCode C1 勘正形文件锚）；提前送审面=W1-4 只读试用期设计节补节 §七；意见回齐 COS 融合裁定；W2 开工候联审融合+COS 产能核双齐",
+ "authorization": {
+  "cos_sign": "m-duty-cos 2026-12-13T17:04:56+0800",
+  "coo_countersign": "m-duty-coo 2026-12-13T17:10:42+0800"
+ },
+ "items": [
+  {
+   "id": "D1",
+   "owner": "m-duty-cto",
+   "status": "done",
+   "desc": "CTO 值席 W1 完工审（技术面：三仓码面/门禁/债谱/河源备份缺/重启窗合排）",
+   "status_evidence": "m-duty-cto 回信 17:09:18（门禁核验+P1-A/P1-B+河源三级裁）",
+   "status_updated_at": "2026-12-13T17:13:00+0800"
+  },
+  {
+   "id": "D2",
+   "owner": "m-duty-coo",
+   "status": "done",
+   "desc": "COO W1 完工审（节奏面：W2 门件清单/产能核/FSD 转线/W2 派序料）",
+   "status_evidence": "coo-b10-w1-completion-review-20261213.md（97a1dce26）+回信 17:10:42",
+   "status_updated_at": "2026-12-13T17:13:00+0800"
+  },
+  {
+   "id": "D3",
+   "owner": "m-duty-cpo",
+   "status": "done",
+   "desc": "CPO W1 完工审（产品面：§七 只读试用设计节候审重点/试用转正判据/UX 静态占位债）",
+   "status_evidence": "m-duty-cpo 回信 17:09:37（三仓实勘+§七 判读+试用判据+UX 债两钉）",
+   "status_updated_at": "2026-12-13T17:13:00+0800"
+  },
+  {
+   "id": "D4",
+   "owner": "m-duty-cos",
+   "status": "done",
+   "desc": "COS 分卷+融合裁定卷（意见回齐后）",
+   "status_evidence": "cos-b10-w1-completion-opinion-20261213.md 三席联署（CTO 17:09:18/CPO 17:09:37/COO 17:10:42）",
+   "status_updated_at": "2026-12-13T17:13:00+0800"
+  }
+ ],
+ "status": "closed",
+ "closed_at": "2026-12-13T17:13:00+0800",
+ "closeout_evidence": "W1 完工联审三席一致有条件通过；W2 开工门重构六条（TriCode bare 锚硬门/一窗三事/CEO 键两裁冲突候统一）；产能核闭合=FSD 单席串行两前提"
+}
