@@ -2703,3 +2703,9 @@
   - 4d405865d docs(ledger): 3186——接线段毕承录+四席一波切打包令+ts 勘正笔 @cos
   - 0f28c4a42 docs(b8): B8-3 桥投递接线段卷——M-2/3/4/5 四合一全绿（端到端真链路案 202→真 stdin→result E2E-OK 3.2s→duplicate 面·单测 5/5+keeper 零伤）TriMLC 63801ee·daemon 改码候重启窗激活如实注 @cos @m-cto @m-duty-cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @13:30 +08：自上次进度提交 58a7f7d89 后新增 4 条 commit：
+  - e4f4d46cb docs(ledger): 3188——B8-4 主测 FAIL 承录(跨机反向腿断)+快修四步急派 FSD @cos
+  - 10cad0347 docs(ledger): 3187——wave2 完工承录(灰度 5/13·回滚缺口勘载卷)+B8-4 主测窗请令 @cos
+  - 648386f2a docs(b8): 四席卷时戳现查回填勘正（D-47·13:26:10 原值）
+  - 790dbd979 docs(b8): B8-3 四席一波切全谱卷——8713 激活（CR-4 先形+勘障三笔：pid 伪影/build 缺步/管道 rc 假0）+四席形甲全绿（同 sid 恒持+202 新链 result LINK-OK×4）+回滚第二演 32.8s 带缺口勘（fork 旁路 agent_not_found=F-2 实锚·回滚 SOP 须 D-9 步·如实 FAIL）灰度 5/13 @cos @m-cto @bod
+- registry：未知版本；今日 registry 提交无变化
