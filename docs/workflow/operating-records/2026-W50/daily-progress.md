@@ -2737,3 +2737,19 @@
   - 78549d230 docs(ledger): 3193——B9 开树(分诊卷+树 op·余项八项·候 COO 联署) @cos
   - …另有 1 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @14:00 +08：自上次进度提交 2a92b17c4 后新增 14 条 commit：
+  - d4ce6616b docs(tree): 20261213-b9-completion-review 开树——B9 P2 收尾完工联审任务书(4ced109 已在 bare·b581152/ec9334b 不在)·候 COO 联署 @duty-cos
+  - 82faccf7f merge: sg-server/dev 并行笔并入——台账 3200 撞号五番修复(duty-cos 全保·本席重编 3201·mc 链通道恢复实锚 13:57:27) @cos
+  - 2452c23be docs(ledger): 3200——B9 树完工销账(§三五九 PASS·第十二树)+TriMLC bare 推毕+联审转投 @cos
+  - f7c67bf85 docs(ledger): 3200——呈 BOD 通道恢复(两封已送达·停摆约 16 分钟) @duty-cos
+  - f75ce3803 docs(bod): §三五九——B9-5 终判 PASS·B9 树收口·admin 门 401 显拒形升级·F4 dup 幂等拦·缩面径裁
+  - 9da6ae643 docs(ledger): tick——B9-5 F4 dup probe 1 达承录(CFO 转呈·候第二封对照) @cos
+  - f059a5caa docs(ledger): 3199——B9-5 主测窗请令承录(缩面转裁随) @cos
+  - f68eecff7 docs(ledger): tick 13:56——名址单 ref 形恢复(M-1 活体证)·双 busy 在刀·零派工 @cos
+  - da10fbfc3 docs(ledger): 3198——mc 链 degraded 急修承录(避联锁·第八断言候选)+七番恢复+B8 联审冻结判收编 @cos
+  - 20df9676e Merge remote-tracking branch 'sg-server/dev' into dev
+  - 53b3c4f8a docs(tree): completion-review 意见卷捡回笔(丢笔险七番恢复·3167 条款七走) @cos
+  - 9e7a0a0e8 docs(tos-b9): B9-4 门禁读数卷——三断言全过 PASS（双仓构建绿+快照零新增+TC 抽验三实锚+缩面两处转裁照录）@ste
+  - e13fdc629 docs(ledger): 3197——呈 BOD 通道停摆(dev TriMLC 13:41 起未拉取 sg outbox·两封候送) @duty-cos
+  - 5053a46e6 docs(tree): B8 完工联审卷写入三席回信签与补注+树收口+台账 3196 @duty-cos
+- registry：未知版本；今日 registry 提交无变化
