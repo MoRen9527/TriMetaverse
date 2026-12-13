@@ -1,0 +1,10 @@
+{
+  "decision": "continue",
+  "standing": true,
+  "run_scope": "shift-W51 起 weekly-plane-shift 常驻授权",
+  "signed_at": "2026-12-14T00:32:00+0800",
+  "signer": "CEO via BOD 直令落件",
+  "ruling_ref": "BOD 令 ntf-mxm2e5ism0a071（CEO 00:32 直令·DP-030 一纸一轮→standing 常驻纸机制定谳）",
+  "run_id": "<落位人现查填：目标 run_dir 正身名（见配方 §二）>",
+  "round_count": "<落位人现查填：≥ runs_root 内更早轮已签件 round_count 最大值（DP-030 T2a 单调）>"
+}
