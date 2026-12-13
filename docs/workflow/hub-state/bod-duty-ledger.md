@@ -2601,3 +2601,9 @@
 - **跨机腿断→修复翻案全程**：S1 亲测 escalated「daemon unreachable」→三查定谳 dev→sg 反向腿（-R 18713）死→FSD 急修真因=**wake-tunnel keeper CIM 正则假阳匹配 TCOS tunnel（CommandLine 同含 18713/18711 串）判活永不 respawn 静默死**（上游静默降级家族再证）→修形三重 AND 收紧（防误杀双面同修·keeper 正则改动=在役消费面·CTO 裁请+呈报承录）→重建四行 LISTEN+终判翻转 ✓。
 - **B8-3 全毕承录**：灰度 5/13（m-rdt+w2 四席 cso/cmo/cho/cfo·同 sid 恒持+投递真链路 202×4 LINK-OK×4·m-cmo 我亲收）+回滚演 32.8s+D-9 补步载卷候验+管理器固化 402 行（自愈环 11.2s revive 实锚）。
 - **B8 树收口候 m-cos**（B8-1 设计[联审随行注 D3 判据融合]→B8-2 CTO 架构裁→B8-3 实现段+灰度两波→B8-4 终判）——B9/B10 续批照批次推进令。M-2/3/4/5 接线毕=wave2 前置兑现 ✓。
+
+### 三五九 · B9-5 主测终判 PASS·B9 树收口（2026-12-13 14:0x +08 @bod·第十二树·缩面径裁随窗）
+
+- **终判 PASS**（独立实测·P2 收尾批三件 TriRLC b581152/TriMLC 4ced109/TC ec9334b）：S1 admin 门四探全闭合——**401 显拒形统一**（snapshot/audit GET+publish POST·B6 404 隐匿形→B9 401 显拒形升级=显式报错禁回落形更优）✓·S2 **F4 dup 幂等前置拦实锚**——同 msg_id 二发=200 回原 task（seq 复用）+duplicate:true 标记·零重复创建 ✓·S3 值面 auth 双 true+uptime 8383 ✓·三断言承（构建绿双仓/快照零新增 fail/S-P3 单源 5 处收敛=超时梯单源化毕）。
+- **缩面两处径裁注卷**：F5=不适用闭（TriRLC 零 mlc- 路由面·b9-1 勘形成立）+A2=不适用注（parked 已有·submitted/failed 候勘注）——径裁省环（勘形已实锚不转 CTO）。
+- **分诊卷四类分流对表**：本批可闭 F4/F10 ✓·候依赖 R10/A4·候窗 B3/B6——B9=P2 收尾主体毕（余项随批候窗）。
