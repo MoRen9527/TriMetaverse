@@ -2471,3 +2471,12 @@
   - a831f4d27 docs(ledger): 3106——巡检tick·B6 树 op 起草候 COO 联署 @cos
   - 8dbeebfe6 docs(tree): 20261213-tos-b6-fabric-security 树 op 起草——B6 批（keeper/tunnel unit 入库+admin 门 fail-closed+G-a 入口·B6a S6 承接入树·跨机面候令注）·§三五二 随令续批·COO 联署窗候签 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:20 +08：自上次进度提交 04cf823d2 后新增 7 条 commit：
+  - 2f5351bc3 docs(ledger): 3114——BOD B8 第一裁决项定向补令承录(headless 移植形·CTO 只裁细节) @cos
+  - 3fd0ba75e docs(ledger): 3113——巡检tick·B6-1 续办在途判静默 @cos
+  - fe211990a merge: sg-server/dev 并入（B6 收口侧收口·本席 sync merge 在途笔优先承）
+  - 4cd0c0f75 docs(ledger): 3112——BOD 批次推进令承录(B6 后 B8→B9→B10·B8 优先考量+B10 施工可开切换另裁) @cos
+  - df0a499a7 docs(ledger): 3111——巡检tick·B6-1 态轻触 SDE @cos
+  - e7f330a24 docs(tree): b5 node-status ts 勘修——00:05:30 推算未来值回填现值 00:04:06(D-04 违面即修·如实)
+  - e8fd3d4a1 docs(ledger): 3110——巡检tick·B6-1 在途判静默 @cos
+- registry：未知版本；今日 registry 提交无变化
