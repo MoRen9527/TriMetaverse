@@ -1,3 +1,4 @@
 {"ts":"2026-12-13T03:51:30Z+08=11:51:30","event":"tree_authorized","tree":"20261213-tos-b8-resident-bridge","note":"COO 联署 7f57de8e2 三证验毕·B8-1 候 FSD TriMEM 件①毕接力派"}
 {"ts":"2026-12-13T03:56:50Z+08=11:56:50","event":"dispatched","node":"B8-1","owner":"m-fsd","by":"COS(m-cos)","note":"设计卷主刀·接力形(TriMEM 件①②毕)·五步+联审随行注"}
 {"ts":"2026-12-13T03:56:50Z+08=11:56:50","event":"done","node":"B8-0-trimem-件①②","owner":"m-fsd","commit":"TriMEM 6052eb1+TMV 804cb3c30","note":"码面即止·后三环候令(TOS 前置/P0 放行/首部署)"}
+{"ts":"2026-12-13T04:18:50Z+08=12:18:50","event":"done","node":"B8-1","owner":"m-fsd","commit":"ef683d18e","brief":"fsd-b8-1-design.md(160 行·对象库捞回落卷)","note":"五步全毕+F-1~F-5 缺陷谱+案 B 倾向+请裁 7 条·提前联审已转投落箱 ntf-mxlc339n920vp7"}
