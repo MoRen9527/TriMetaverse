@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "_comment": "tri-deploy.sh 模块清单。真源=CTO 卷 cto-trimem-db-untrack-and-j8-registration-20261213.md §2.2 登记字段+§2.3 泛化五条（dem007 树 2026-W50）。tricompany=迁入第一项（行为不变），trimem=第二项（K-T2 PORT 候 BOD 现查后回填 env_file；TOS hostname 实勘后回填 hostname_alias 候补）。",
+  "modules": {
+    "tricompany": {
+      "key": "tricompany",
+      "repo": "TriCompany",
+      "ref": "dev",
+      "hosts": ["tos"],
+      "hostname_alias": [],
+      "kind": "gate-files+node-daemon",
+      "node": "/opt/node22/bin/node",
+      "deps_mode": "reuse-or-install-nolock",
+      "deps_install_cmd": "npm install --install-links",
+      "deps_lockstep_files": ["package.json"],
+      "deps_extra_copy": [
+        { "src": "node_modules/trimodel", "dst": "TriModel" },
+        { "src": "packages/agent-core/node_modules", "dst": "packages/agent-core/node_modules" }
+      ],
+      "build": ["npm run build"],
+      "faces": [
+        "dist/os/server.js",
+        "dist/os/task-supervisor.js",
+        "dist/os/board-store.js",
+        "dist/os/trilc-executor.js"
+      ],
+      "pre_activate": [],
+      "service": "tcos",
+      "data_dir": "/var/lib/tri/tricompany",
+      "env_file": "~/.config/tri/tricompany.env",
+      "env_required": ["TCOS_AUDIT_PATH", "TCOS_DISPATCH_JOURNAL", "TCOS_BOARD_DATA_DIR"],
+      "env_secret_keys": ["TCOS_CALLER_TOKENS", "TCOS_DAEMON_TOKENS"],
+      "env_secret_defaults": [],
+      "health": { "url": "http://127.0.0.1:8708/healthz" },
+      "listen_assert": null,
+      "landing_scan": ["!data"],
+      "retain": 5,
+      "rollback_db": "manual"
+    },
+    "trimem": {
+      "key": "trimem",
+      "repo": "TriMEM",
+      "ref": "dev",
+      "hosts": ["tos"],
+      "hostname_alias": [],
+      "kind": "node-daemon",
+      "node": "/opt/node22/bin/node",
+      "deps_mode": "npm-ci-lock",
+      "deps_install_cmd": "npm ci",
+      "deps_lockstep_files": ["package.json", "package-lock.json"],
+      "deps_extra_copy": [],
+      "build": ["npm run build", "npm prune --omit=dev"],
+      "faces": [
+        "dist/index.js",
+        "dist/config.js",
+        "dist/db/knex.js",
+        "dist/db/migrate.js",
+        "dist/db/migrations/"
+      ],
+      "pre_activate": [
+        "if [ -n \"${DB_PATH:-}\" ] && [ -f \"$DB_PATH\" ]; then cp -a \"$DB_PATH\" \"$DB_PATH.bak-$RELEASE_ID\" && echo \"pre_activate: db backup -> $DB_PATH.bak-$RELEASE_ID\"; else echo \"pre_activate: no existing db at DB_PATH, skip backup\"; fi",
+        "node dist/db/migrate.js latest"
+      ],
+      "service": "trimem.service",
+      "data_dir": "/var/lib/tri/trimem",
+      "env_file": "~/.config/tri/trimem.env",
+      "env_required": ["NODE_ENV", "HOST", "PORT", "DB_PATH", "JWT_SECRET"],
+      "env_secret_keys": ["JWT_SECRET"],
+      "env_secret_defaults": ["dev-secret-change-me"],
+      "health": { "url": "http://127.0.0.1:${PORT}/api/health", "expect_json": { "status": "ok", "module": "TriMem" } },
+      "listen_assert": "127.0.0.1",
+      "landing_scan": ["!data", "!*.db"],
+      "retain": 5,
+      "rollback_db": "manual"
+    }
+  }
+}
