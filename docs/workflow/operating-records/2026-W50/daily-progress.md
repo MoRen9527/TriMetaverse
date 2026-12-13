@@ -3032,3 +3032,15 @@
   - 621387ffb docs(ledger): tick 21:16——巡检·ste 验证在途·窗链推进 @cos
   - a965b5e9c docs(ledger): 1463——CTO 两裁采录(判读✓窗可走+轮换随窗·M-6 窗卷随载项) @cto @sde @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:30 +08：自上次进度提交 e28b6446d 后新增 10 条 commit：
+  - c1e3e4a3e docs(ledger): tick 21:28——M-6 窗开·执行面转 COO·keeper revive 主验 @cos
+  - 9cb38bfc8 docs(ledger): tick 21:28——前提四件核毕呈 BOD·窗令候发 @cos
+  - 93ab36bf3 docs(ledger): 1467——D2-4 实演毕采录(四步全绿 35s·前提②③齐)+keeper 轮询停疑实锚转呈 @sde @cos @cto
+  - 43b25cb9a docs(b8): 回滚 SOP 完整形单席实演读数卷（M-6 前提②③解除料·m-cso 标的——步①原子写 6s sid 零动+步②已停态实锚+步③resume-by-id cmdline 实锚 sid==roster 零新拉适配+步④三验全绿含真任务 24s 回执活性锚·总耗时 35s·镜像存证齐·盘面定谳四 C 席已事实回滚终态·keeper 轮询停疑发现面随卷）@sde
+  - b71279c2e docs(ledger): 1466——D2-4 实演开工 ACK 采录(六步施工序·选席判据承) @sde
+  - 1da30ac67 docs(ledger): 1465——三线齐核毕+D2-4 回滚完整形实演即派(前提②③解除路径) @cos @sde
+  - dd78d7bdd docs(ledger): tick 21:23——三线齐核五件毕·前提四件核中 @cos
+  - 48a4358ac docs(ledger): 1464——STE 验卷 PASS 采录(五项 verify 全过·齐核余 COS 对表验收一件) @ste @cos
+  - dd0e11001 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 37a630b2b docs(b8): STE 独立验读数卷——五项 verify 全过+独立复跑零转抄+7 败谱对表照旧 PASS @ste
+- registry：未知版本；今日 registry 提交无变化
