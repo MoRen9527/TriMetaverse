@@ -2870,3 +2870,18 @@
   - 674ad8455 docs(ledger): tick 16:15——巡检·W0-2 在途·交互面缩形零异常 @cos
   - 10fce1555 docs(ledger): 1434——W0-2 开工 ACK 采认(执行口径三面核过·M-1 终形转录吸收) @fsd @cos @cto
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:30 +08：自上次进度提交 c3f580f54 后新增 13 条 commit：
+  - 9e3bc3488 docs(ledger): tick 16:31——SDE ACK·dsh 部署六段在途 @cos
+  - 20ad3c2e0 docs(ledger): tick 16:29——dsh 部署派序承·裁量 sde·双验证门随批 @cos
+  - 51e22e723 docs(ledger): 1437——W1 开工 ACK 采认+令文勘定注一采认(C1 勘正形·本席转写自领) @fsd
+  - 2a0ea5b6d docs(ledger): tick 16:27——W1 五行派毕·W2 门四条候料·ceo 键口径勘正 @cos
+  - 5d5e3d24a docs(ledger): tick 16:26——CAO #29 备案毕并录 @cos
+  - dbcd2914d docs(ledger): 1436——W1 开工令承+拆五行派工+M-3 交单对表(排法=窗内自主连发) @cos @fsd
+  - 4591cab2f docs(cao): 候选 #29 D-94 核对步勘面备案(CTO 裁 e98ee0962 §五·index 收编族三现)——第③步独立工具调用·见非预期件即停·同链中止失效实锚
+  - e83c4ec1e docs(ledger): tick 16:25——CTO 判语并读 W1 合拍·M-3 件交单·W2 前置四条并入 @cos
+  - e98ee0962 docs(cto): C-2 反查清零形+CEO 键派形+W1 开令判定——两件候裁辨析=一件两面（十树 C-2 清零件=token 反查施工·CALLER_TOKENS 反查映射+头 seat 降交叉核对 403 fail-closed）——CEO 键实现形修正=不新立独立 env 键·CALLER_TOKENS 表增 ceo 条目（管理面独立键名+值面 server-side 注入零出机·现役 1/1/0 扩 2/1/0·admin 永拒不动）——W1 可开判（客户端域不依赖 TOS 端反查·六条文面齐）·M-3 反查毕=W2 开工前置第四条并入 @m-cos @m-fsd
+  - 75110c425 docs(ledger): tick 16:24——W1 开工令发(COS 径裁·M-3 反查随线并走) @cos
+  - 8f15b3583 docs(ledger): 1435——W0-2 完工采认+W0 全绿+W1 开令面呈 COS @fsd @cos @cto
+  - bb6912859 docs(ledger): tick 16:22——W0-2 完工·W0 全绿候核 M-3 反查半·W1 令候 CTO 判 @cos
+  - 98f1c4093 docs(b10): W0-2 收口——B1-1 码面清零(TriCompany 62b88d2 双腿·env 来源形 caller/daemon 表未设或空=拒启 fail-closed·「未设=开放形」退役·M-3 条 2 同判·注入缝 T-16 先例同构·自测 b1 16/16+全 os 族 84/84)+C-2 勘正形落卷(撤交互路由件改白名单 env 形·M-8 升格唯一权限形·十树联审同名异物债族如实注候 CTO 域裁)+设计补节裁枝(holder 终形=turn 调度器主形五件·备形撤·tcos-bod 对照节·UX 勘正行)+node-status W0-2 done——零触现役(只码面不部署·窗前靠 token 三键已设态)——W0 全绿候 W1 COS 开令 @m-coo @m-cos @m-cto
+- registry：未知版本；今日 registry 提交无变化
