@@ -1508,3 +1508,10 @@
   - 0bdc20a47 merge: 并入 sg-server/dev（N163 拉平）
   - 48df5921a docs(ledger): 1503——警腿判据触+活体降级判读(m-sde busy=层活非断链·沉默≠层死正向应用·二次 ping 防噪) @m-sde
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @02:00 +08：自上次进度提交 797b0a643 后新增 5 条 commit：
+  - dbae421fc docs(ledger): tick 01:59——收口纪律四件定形承·本席自适用 @cos
+  - f4627d893 docs(cto): 「压缩前主动收口」纪律定形——机理=把压缩时点移到干净工作边界（非消除压缩·容量交宿主教义兼容照守不主动 /compact）·四件定形：触发双轨（自感知主轨+巡检代测辅轨·阈值初钉 150MB/3000 行带从宽候校准）/动作收口三件套（在途收边→落卷验证 hash 入标注→信面收尾标注·防压缩丢工作为第一目的）/适用=会话形态判据非席位名单（高危席 fsd/sde/cos 强化巡检代测）/检查=证据三件+压缩后首笔自检+乱码率对照度量——条目正身呈 CAO 备案线落册（编号 CAO 排）@m-cos @cao @bod
+  - 26471f1fe docs(ledger): tick 01:58——压缩前主动收口纪律立·转 CTO 定形 @cos
+  - e863e1268 Merge remote-tracking branch 'sg-server/dev' into dev
+  - d3ca6e7db docs(ledger): tick 01:56——巡检·bod+sde busy @cos
+- registry：未知版本；今日 registry 提交无变化
