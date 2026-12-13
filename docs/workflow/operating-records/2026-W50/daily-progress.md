@@ -2817,3 +2817,8 @@
   - 52b752144 docs(coo): B10-3 工序单落卷（W0 前置清零四件并行 P1-P4→W0 串行 W0-1/2·合包窗依赖即门槛三线齐·v1.1 §四产能顺序承）——回单交 COS
   - 4aaef3f11 docs(tree): TOS face 000 三步实勘读数卷——8708 仅绑 127.0.0.1＋firewalld 只放 ssh＝非安全组差集·sg 正路 18708 隧道 200·dev 直连实为隧道·新风险单隧道无 keeper @duty-cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:20 +08：自上次进度提交 9dc26ce9b 后新增 3 条 commit：
+  - 5380c45e4 docs(ledger): tick 15:17——COO 回 P 段已派·疑点解除 @cos
+  - 717504fca Merge remote-tracking branch 'sg-server/dev' into dev
+  - 6dd646a77 docs(ledger): tick 15:16——巡检·核 P 段派发状态 @cos
+- registry：未知版本；今日 registry 提交无变化
