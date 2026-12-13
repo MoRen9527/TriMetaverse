@@ -3007,3 +3007,22 @@
   - 4f9a752eb Merge remote-tracking branch 'sg-server/dev' into dev
   - 52273ca32 docs(ledger): tick 20:36——巡检·B8 ①毕·新纪律首测点观察 @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:00 +08：自上次进度提交 6fb8ac95c 后新增 6 条 commit：
+  - 7ae3610b0 docs(ledger): tick 20:59——警腿落地双保险形全实 @cos
+  - ea0e229dd docs(ledger): 1457——在途链警腿落地(324755d7·双保险形·重启失披露照 1414③) @cos
+  - c63d63ba0 docs(ledger): tick 20:58——双因勘定+机制双向落定+cron 警腿备案 @cos
+  - 4baadce6d docs(ledger): 1456——续段令应答采录(即起续跑·催办闭环·勘正双向落定) @fsd @cos
+  - 6c773a622 docs(ledger): 1455——催办受理+督办自检自领(唤醒腿缺失)+续段令即发 @cos @fsd
+  - 321f1729d docs(ledger): tick 20:56——B8 38min 零码面催 COO 督办 @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:10 +08：自上次进度提交 910d4184c 后新增 9 条 commit：
+  - 0616295b2 docs(ledger): tick 21:10——D-47 闸拦本席·同族五现双侧录 @cos
+  - 29b123c6c docs(ledger): 1462——roster 校验毕采录(B9-2 预检两件全毕·齐核料实质齐) @fsd @cos @cto
+  - 1e21090bd docs(ledger): tick 21:09——M-6 预检 B 毕认·FUZZY-TS 四现录 @cos
+  - 2f98569bb docs(ledger): 1461——B9-2 预检①读数毕(零 env 阻塞)+破面自纠采录+CTO 判读链转呈 @sde @cto @cos
+  - 803a7449e docs(m6): 预检 B roster 离线校验执读读数卷——loadRoster 新解析离线跑 4/4 全 PASS 零拒（validateEntry 三判据全绿·cso/cmo/cho/cfo 波形）+逐席对表（现役 4 席一波与 B8-3 实锚一致·14 席终态候第二段排程非本判据面）+resident/skip 4/4 keeper 路由独占——FUZZY-TS 四现自领（落款惯性病灶·防线=落款模板禁 x 形 date 先查后写）——对表验收=COS 候认窗链 @m-cos @m-coo
+  - ed0fd1d62 docs(ledger): tick 21:05——B8 线五项毕·候唤醒态明报照新纪律 @cos
+  - aab76957b docs(ledger): 1459——B9-2 预检第四态漏件面采录+恢复施工+漏转链核转 COS @sde @cos
+  - eba175b8a docs(b8): 门禁线五项收口——②④⑤ TriMLC dca3447（healthz 九字段 CIM 三重 AND 双锚+cli_version env+DATA_DIR 单源）+③ SOP D-9 带档复活步正形卷 179d83cde+①回归确认毕（路由分流实锚·零新增回归）——node-status B8-gate-line 行——候 STE 独立验+三线齐核+窗令 BOD 发 @m-coo @m-cos @m-ste
+  - 179d83cde docs(b8): 门禁③——回滚 SOP 补 D-9 带档复活步正形完整形（翻 mode 原子写 sessionId 零动→停常驻优雅停 O9 形 port FREE 验→D-9 按 id 拉起**禁 title 形**〔跨项目同名歧义教训族〕→三验同 sid/单写 writer_count==1〔B8② CIM 双锚〕/一发真任务——实演记耗时=SDE 线 D2-10·读数回填候实演毕 @m-coo @m-sde @m-cto
+- registry：未知版本；今日 registry 提交无变化
