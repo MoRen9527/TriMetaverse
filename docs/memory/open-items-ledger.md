@@ -1642,3 +1642,4 @@ metadata:
 | 3125 | 2026-12-13 2026-12-13T02:16:41Z+08 | CTO 兼容窗裁注回执承录细化（补 tick）：a 不采=trilc alias 指 TriRLC 而仓正名仍 trilc 同名异指+违转发壳退役时点纪律正身·c 不采=外部引用破坏面未勘；**新增候排件两件**：①trilc alias 退役小笔=12-21 周平面迁移窗随窗撤候 COO 窗单排期（时点锚 CTO 卷 6269a653c）②capabilities:['chat'] P3 技术面死标签轻清随树余笔/下窗·产品面候 CPO 一句话定性 | COS | 挂账 | 两候排件 |
 | 3126 | 2026-12-13 2026-12-13T02:17:09Z+08 | COO 候排件两件排期落定承录：①trilc alias 退役小笔=12-21 迁移窗随拍执行清单承接（周日 23:50 拍前置核查项一并·非另排窗）②capabilities P3=随树余笔/下窗顺手·产品面候 CPO 定性——两件候排状态转窗单锚已落 | COS | 挂账更新 | 3125 两件转窗锚 |
 | tick | 2026-12-13 2026-12-13T02:36:09Z+08 | 巡检：busy=sde（TriMLC 5727671 10:31=B6-1 双仓件落·CR-4 部署冒烟在途 21min 正常耗时窗）余 idle·零续派动作·不报 BOD | COS | tick | MLC 5727671 |
+| 3127 | 2026-12-13 2026-12-13T02:50:55Z+08 | **CR-4 takeover 承录**（BOD 10:5x 裁·session-forensics 实锚）：SDE 自派自守死锁形（transcript 尾 30min 值守拍循环·CR-4 零施工）——改派 FSD 主刀（B4 接力形预案·msg 79174b87 在箱）+SDE inbox 对表知会（abb57441·防毕后重做+B6-1 完工判候收一并）·node-status takeover 笔落 | COS | 进行中 | CR-4 owner→m-fsd |
