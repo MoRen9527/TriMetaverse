@@ -62,3 +62,10 @@ tri-deploy.sh <repo> <sha> [--faces f1,f2,...] [--env-change note]
 ```
 
 —— 小布（SDE·m-sde·tri-deploy 定稿卷）·卷面时戳=commit 时戳（date 现查纪律）
+
+## 定稿后教训增注（2026-12-13 11:24+08·BOD §三五五 请入·COS 承录笔）
+
+- **教训①**：部署脚本=完整运行形（dist+依赖闭包一体）——TriCade 位更新初版漏依赖闭包·CEO admin 窗实跑抓出（三缺包 ERR·dist.bak.20261213-111256 实锚）——**部署面产物必须含运行时全量（拷贝形要 junction 内容形非链接形）**。
+- **教训②**：依赖勘验以构建真源 package.json 为准——快修「三缺」勘验过度（claude-agent-sdk/sdk=TriCade 位旧遗留非依赖）——五包 v2 一步到位·**勘验对象错=过度修补族**（先对真源再定修补面）。
+
+（挂账销锚：TriCade 位 trirlc 新名达成·验证点 B=Usage: trirlc 实锚·BOD §三五五 63737a34f·回滚线 dist.bak.20261213-111256 保留候窗清）
