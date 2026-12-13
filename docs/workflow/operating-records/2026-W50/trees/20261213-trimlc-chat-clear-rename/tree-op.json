@@ -23,7 +23,9 @@
     "cosAuthorization": "COS-AUTH-20261213-CR01",
     "cosAuthorizedBy": "COS(m-cos)",
     "authorizationBasis": "BOD 2026-12-13 09:4x 裁（三项处置定谳·第二段施工即派·事后呈报形）+CEO 双段施工令 09:39；执行细节照 CTO 评估卷 b8d7b90a0 施工步骤",
-    "cooCountersign": "候签（D-27 双证验·联署毕回填）"
+    "cooCountersign": "COO·已签·本树即派工令（D-27 v4·COS+COO 联署）",
+    "cooSignedAt": "2026-12-13T09:46:59+08=01:46:59Z（date 现查原值·写前现查）",
+    "cooReviewNote": "联署审阅（COO 亲读 tree-op 正身）：①令源链合规（CEO 双段施工令 09:39+BOD 三项处置定谳 09:4x+CPO/CTO 双签评估卷〔6225912ab+b8d7b90a0 亲锚〕——「先评估再清除」序列照守）②节点拆分依赖合规（CR-1 主刀→CR-2 门禁 deps→CR-3 改名 deps CR-2→CR-4 部署冒烟 deps CR-3→CR-5 主测收口·链序零越段）③**BOD 三项不可删面承载核可**（nonGoals 四条+gates.hardRules 数据面/共享包 diff 断言零触=违即门禁 FAIL——不可删面从「注记」升「机械闸」正形）④M4.5 接线 L129 零触断言+冒烟 FAIL 即停回 CTO 复勘（riskNotes 防串轮正形）⑤TriRLC 8711 重启必要性按 CTO 卷勘定形（CLI-only 改名则免重启——零必要重启防线）⑥重启照勘修窗正形+临时进程形=验收不通过形（keeper 教训族照）⑦旧名兼容窗未定形停回问（零编造）——派工序照 CR-1 即派·CR-2/3/4 依赖门槛·CR-5 COS+BOD 收口；派工后落箱回查照正形"
   },
   "nodes": [
     {
