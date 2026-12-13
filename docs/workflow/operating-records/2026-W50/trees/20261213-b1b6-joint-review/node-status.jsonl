@@ -3,3 +3,5 @@
 {"node": "R3", "status": "done", "by": "m-duty-cpo", "at": "2026-12-13T12:05:16+0800", "note": "cpo-b1b6-review-20261213.md 落树·十树逐树结论+P1 五件（CR-F1/F2/F3 第8树第二段不通过·B3-F1 ceo 凭据·B6-F1 bod/notify 回执先于送达）+B1-F1·跨批共性五条·B8 以后节奏六条·实施归属表"}
 {"node": "R2", "status": "done", "by": "m-duty-coo", "at": "2026-12-13T12:05:51+0800", "note": "coo-b1b6-review-20261213.md 落树（a306d1c7a）·逐树意见＋跨批 X1–X9＋B8 起节奏 R-1–R-12"}
 {"node": "R1", "status": "done", "by": "m-duty-cto", "at": "2026-12-13T12:12:11+0800", "note": "cto-b1b6-review-20261213.md 落树·十树逐树意见+P0/P1 对表+跨批六项+B6b 修补批建议+超时梯定形"}
+{"node": "R4", "status": "done", "by": "m-duty-cos", "at": "2026-12-13T12:16:27+0800"}
+{"node": "tree", "status": "tree_closed", "by": "m-duty-cos", "at": "2026-12-13T12:16:27+0800"}
