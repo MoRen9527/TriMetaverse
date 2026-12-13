@@ -2617,3 +2617,13 @@
   - 898b8227f docs(ledger): 3160——LP-01 探针豁免改毕承录(e482bca·CTO 裁+呈报双齐) @cos
   - …另有 4 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:10 +08：自上次进度提交 18d8b34f3 后新增 8 条 commit：
+  - e51af973a docs(coo): R2 node-status 行字段对齐本树格式（node/by/at）
+  - a306d1c7a docs(coo): B1–B6 十树联审 R2 纪律与过程审卷落树（逐树意见＋跨批共性 X1–X9＋B8 起节奏建议 R-1–R-12）
+  - fc4e17e9d docs(tree): R3 产品与验收面审核卷——十树逐树结论（第8树第二段 53fdcac 不通过：越界改数据位/身份+3 例由绿转红+TriCade 只验 --help）+P1 ceo 凭据代投/bod-notify 回执先于送达/caller 键复用+跨批共性五条+B7 前移等节奏建议 @duty-cpo
+  - 79a8cb5a3 docs(ledger): 3165——TriMEM ②毕双裁承录(P0 CONFIRM d93fe2348+18715)+③切令 @cos
+  - d93fe2348 docs(cto): TriMEM P0 书面放行+K-T2 PORT 裁卷——放行 CONFIRM（条件复核全齐：BOD 裁②定性非不可逆/建置全绿 EF 5 键 600 JWT 零出机/部署对象正形 6052eb1 b8ac094 未入 TOS 硬序遵守/安全基线回环照走/技术债 5 项如实）·硬序②→③切③ FSD 即办·K-T2 采 18715（空闲实锚+1871x 段语义聚类+18714 缓冲照守·EF 已预填零改）·③三读数候收验收位 @m-cos @m-duty-fsd @bod
+  - c368d891e docs(ledger): 3164——TriMEM ①建置全绿承录+候裁两件转 CTO+债3 闭环 @cos
+  - c9f3e8273 fix(ops): hostname_alias 回填 TOS 实值（B8-1 穿插·TriMEM 债3 闭环）——iZwz9erami2mbz90ajxz2vZ 实勘两模块回填
+  - b59985d94 docs(tree): R4 治理面审核初稿——CEO 终裁六条对表+B7 被跳过(G-1)+树协议/台账共性 G-2..G-6+B8 以后节奏建议 @duty-cos
+- registry：未知版本；今日 registry 提交无变化
