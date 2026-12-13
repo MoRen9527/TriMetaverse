@@ -98,6 +98,8 @@
 
 | 28 | remote -v 显示层≠config 真值面——多值 URL remote 操作先读原始段（候编 D-10x） | **多值 URL remote 增删改前先读原始 config 段**（`sed -n '/\[remote/,/^\[/p' .git/config` 定 url/pushurl 归属——`git remote -v` 把多 url 的 push 语义以 (push) 标记合并显示·凭显示层推定归属=误判）；**单值化正形**=`git config --unset-all remote.X.pushurl`+`git config --replace-all remote.X.url <目标>`；**改后双向读数**（get-url --all 应=1 目标）+`git ls-remote` 验真。 | 12-07 SDE 提报实锚（remote 统一化执行：`set-url --delete --push origin <IP-URL>` 后 get-url --all 仍见双条+一仓 url 复制误痕·根因=IP 腿在 remote.origin.url 多值面非 pushurl 面）；落点引证=TMV W50 remote-unify-snapshot-20261207.md §六（9c3631b04·998967fa7 更新）；归属族=版本治理/remote 执行面（SDE）·与「键存在性抽验≠值面验证」同族（面差异→先验真值面） | 12-07 | CAO 裁：入候选（SDE 提报·按教训池流程收录·不越权定形照）·铸册前置=①与 `key-presence-vs-value-validation` 对表（同族·互引）②与 D-94 提交形无冲突（不同面）③改后双向读数形与「验后必断言」族互引——候铸册窗 |
 
+| 29 | D-94 核对步勘面——独立工具调用·见非预期件即停（候 D-94 条款勘正·制度化窗） | **D-94 第③步（diff 先验空）从今=独立工具调用·非同链命令段**——「中止查因」在同链命令中形同虚设（&&链内核对失败仍继续跑后续·机械防不住人 continuing）；见非预期件（暂存区多出非本席路径）**即停**·禁同链续跑任何 add/commit。 | CTO 裁语 e98ee0962 §五（2026-12-13·index 收编族三现后）；实证=16:21 COO 核对窗非预期件路径限定防住但同链中止失效——「核对成功才走下一步」写成 && 链=形同虚设 | 12-13 | CAO 备案：入候选·候制度化窗对 D-94 条款勘正（第③步独立调用形+第④步 commit 前非预期件检查正形）·铸册前置=①与 D-94 五步形现行文对表（勘面非新条）②与 #22（replace 锚断言）同族对表——「断言即停」跨面通用 |
+
 ## 族册合并件（候今日窗·COS 2026-12-01 晨间请托）
 
 **任务**：把八例并成一份族册（供纪律册引用·防散落）——六例旧（COO 卷走／CTO 边界当实值／CFO 段级门当全局线／CFO 越裁／CTO 裁语／CFO 速率外推）+ 今日两起（D-46 第 16 例／BOD settings merge）。
