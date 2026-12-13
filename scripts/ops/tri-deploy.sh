@@ -255,6 +255,17 @@ cmd_deploy() {
   fi
   deps_extra_copy "$src"
 
+  # build 守卫（首实战实锚 2026-12-13）：清单 build_guard_bin 非空时，毕面复用的
+  # node_modules 若经 npm prune --omit=dev 已裁 devDeps（tsc 等构建工具链不在）
+  # →按 deps_install_cmd 重装全量再 build（lockstep 零变的省时义=runtime 大头复用，
+  # devDeps 便宜）。字段缺省=零行为（tricompany install 形不裁 dev·不受此影响）。
+  local guard_bin
+  guard_bin="$(mget1 "$M_KEY" build_guard_bin)"
+  if [ -n "$guard_bin" ] && [ ! -e "$src/$guard_bin" ]; then
+    msg "J8 步3.5 build 守卫触发: $guard_bin 缺（复用面已裁 devDeps）→ $M_DEPS_INSTALL_CMD 重装"
+    ( cd "$src" && eval "$M_DEPS_INSTALL_CMD" )
+  fi
+
   msg "J8 步4 build+face 断言"
   local b
   while IFS= read -r b; do [ -n "$b" ] && ( cd "$src" && eval "$b" ); done < <(mget "$M_KEY" build)

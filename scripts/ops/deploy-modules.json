@@ -50,6 +50,7 @@
       "deps_lockstep_files": ["package.json", "package-lock.json"],
       "deps_extra_copy": [],
       "build": ["npm run build", "npm prune --omit=dev"],
+      "build_guard_bin": "node_modules/.bin/tsc",
       "faces": [
         "dist/index.js",
         "dist/config.js",
