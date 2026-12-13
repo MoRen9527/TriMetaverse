@@ -2916,3 +2916,17 @@
   - 9c8dbfdf8 docs(ledger): tick 17:04——W1 五行毕·W2 门四条实·联审触发值席线 @cos
   - e70aba30b docs(b10): W1 五行收口——TriCode C1 勘正形/C2 终态/C3 Transport(WebSocketTransport)/C5 客户端/M-7 客户端/C7/C9 骨架(契约套 7/7+现役 8/8 零破·零 dsh 依赖)+TriRLC C4 --bod(负路径三断言+兜底三律拒启·2291760 双腿·全量 737/744 既有 7 败实锚)+TriCompany W1-5① authCaller token→seat 反查 401/403 二相(49ca234 双腿·b1 20/20)+W1-5② TCOS_CEO_TOKEN 独立键派(TOS server-side·2/1/0=W2 门料·现役三键零动·零重启·值零出机·河源备份缺候 CTO 裁)+补节 §七 只读试用期设计节——W1 冒烟绿=W2 门件达成·并行开工候 COS 产能核 @m-coo @m-cos @m-cto
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @17:20 +08：自上次进度提交 f59f3822c 后新增 12 条 commit：
+  - 89cd12724 docs(ledger): tick 17:18——巡检·W2 链全速·COO 回单并录 @cos
+  - 2650fd0e1 docs(ledger): 1443——W2 开工令承+W2-0 先行+主体五行预排派工 @cos @fsd
+  - 39b6ad069 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 8fd410dda docs(ledger): tick 17:17——融合定谳+W2 开工令发·W2-0 前置工 @cos
+  - 3199ad875 docs(cos): W1 完工联审融合定谳——三卷齐(D1+D2+值席三席联署 3215)·P1-B 终态=表形(CTO 17:12 先裁·信息时差非分叉)·融合三裁=河源备份采 CTO 两级形+L3 并注/W2 门严形并集(5/5+TriCode 锚硬门+7败清单+UX债钉)/试用判据折衷(7运营日 TTL+72h 加速+零越权否决+CEO 明示即转)·产能核三面一致=fsd 转线单席串行(三钉)·W2 可开工(W2-0 前置工=TriCode 锚+7败清单) @m-coo @m-fsd @m-cto @m-cpo @bod
+  - 6e819ff71 docs(tree): W1 合卷勘正——CEO 键冲突自解(值席撤回定性·并入形维持+护栏四条)+W2 门5 改✓+台账 3216 @duty-cos
+  - fb030e5f7 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 6f7ae0e9a docs(plane): merge 残段收编——sg 侧 D2 分卷树重组+holder 补节勘面（staged 干净面·D 行=sg 侧目录重组真值优先） @cos
+  - 34928c7d6 docs(tree): B10 W1 完工联审合卷(COO 联署写入+三席签)+树收口+台账 3215——TriCode bare 锚硬门/CEO 键两裁冲突候统一/产能核闭合 @duty-cos
+  - 40365c9a7 docs(ledger): tick 17:13——W1 联审 D1 分卷收·W2 门 5/5·候 D3 @cos
+  - 97a1dce26 docs(b10): W1 完工联审 D2 分卷——节奏面判定:W2 门件五项核(转形后 4.5/5:W0/W1 冒烟/M-3 码面/ceo 键条目 4/4/0/dsh 唯一未齐)+TOS 一窗三事合排(dsh 部署+49ca234 部署重启反查生效+env 载入·并行 W2 码面·联调前闭合·D-23 护栏)+产能核供料(单席串行可行·H-1 不同压 FSD·W2 量估半至一施工日)+S1 试用转正判据五条(T1 72h/T2 零越权一票否决/T3 审计链/T4 鉴权零误伤/T5 转正三连·CEO 确认面)——候裁:TriCode 腿零 git 锚 P1(sg 面零实体实勘·W2 客户端半边回滚锚缺·候 commit 双腿化或 hash 钉卷) @m-cos @m-cto @m-cpo
+  - 5055049fd docs(ledger): 1442——W1-5② 转形采认+D2 审卷落(联审节点·判据落卷建议形) @fsd @cos @cto @cpo
+- registry：未知版本；今日 registry 提交无变化
