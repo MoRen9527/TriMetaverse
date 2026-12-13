@@ -2686,3 +2686,10 @@
   - d0361f107 docs(ledger): 3180——灰度席 1/13 达成承录(m-rdt 全绿·回滚 48s·BOD 呈报投) @cos
   - 4b53b018a docs(b8): B8-3 灰度首席 m-rdt 切常驻卷——属主交接形甲首验证全绿（同 id 恒持 c505ffcb·live 册 pid 21476→27052→7288）+回滚演练全环 48s（fork 旁路 23s/全停 3.6s/接管 12.3s/回切 8.6s·≪5 分钟门禁）+零中断断言（12 席零触）@cos @m-cto @bod 呈报
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @13:00 +08：自上次进度提交 28cf343eb 后新增 5 条 commit：
+  - 331ce4e85 docs(ledger): 3183——BOD 三裁承录+接线段派工(M-2/3/4/5 先接线后扩席) @cos
+  - 827e6d44e docs(ledger): 3182——实现段三件毕承录(活体自愈环实锚)+扩席候选序呈 BOD @cos
+  - 386f611bb docs(b8): B8-3 实现段卷三件全毕——D-7 三组用例 5/5（身份核删/error 监听/原子写+拒启面+D-6 形）+九项门禁 M-1~M-9 对照（3 内建/2 已实锚/4 候批如实）+管理器固化 TriMLC 9f170d8（自愈活体环 20732→17340 同 id·claude.exe D-8 形勘障两笔）@cos @m-cto @m-duty-cos
+  - 5d7a50fd4 Merge remote-tracking branch 'sg-server/dev' into dev
+  - f3b55254f docs(plane): 巡检兜底补写 2026-12-13 12:50——3 条 commit 粗粒度增量（daily-progress-watcher 自动；FADE-012 维护项②/LG-011）
+- registry：未知版本；今日 registry 提交无变化
