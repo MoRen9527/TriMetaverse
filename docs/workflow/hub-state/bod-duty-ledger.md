@@ -2565,3 +2565,8 @@
 - **主测终判 PASS**（独立实测·TOS b72b833 release）：healthz **新三段面活体全绿**——supervisor（last_sweep=现刷 1min 内·interval 30000ms·startup_grace false）+board ok+build 段（git_commit/began/node v22.23.4）✓·auth 双 true ✓·T-16 拒启形承 3096（五驱动件 11 案双证闭）✓·tri-deploy.sh 定稿卷毕（挂账⑤闭环·64 行六批实录谱）✓。T-05/09/11/12/15 真跑面=supervisor 活体+门禁白盒承（T-05..T-17 全量 STE 门禁 PASS 3096 前）。
 - **如实注（B6 范围非 B5 漏项）**：config/snapshot 与 /v1/audit 读面现开放形（noauth 200）——admin 门 fail-closed=B6 批次施工项（快照 config 当前空无值面泄漏实害·候 B6 闭合）。
 - 收口：B5 树收口+销账归 COS（含挂账⑤闭环注）·B6 续批候 m-cos 裁量（8710 项对表 B6a 卷）。
+
+### 三五三 · CEO 治理原则承录·B8 定向撤回（2026-12-13 09:3x +08 @bod·CEO 09:35 直令）
+
+- **CEO 大原则（治理级承录）**：「M 面就是要利用和吸收厂商的优势经验，这个大原则不能变」——M 面席位=claude code 官方版本内核持续（厂商吸收面）；R 面=自研形（trirlc chat headless·TriRLC 样板自用）——两面定性（M=第三方/R=完全自研）在席位内核选型上的落地正身。
+- **B8 定向撤回**：09:19 headless 移植形定向令撤——B8 恢复原方案=桥深化（fork→常驻·claude 桥改形·fork 家族根治目标不变）·B8 树第一裁决项按恢复方案落卷。我 09:24 影响分析卷（模型凭据/历史断层等四点）随撤令失效·存档 transcript。
