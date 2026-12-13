@@ -2693,3 +2693,29 @@
   - 5d7a50fd4 Merge remote-tracking branch 'sg-server/dev' into dev
   - f3b55254f docs(plane): 巡检兜底补写 2026-12-13 12:50——3 条 commit 粗粒度增量（daily-progress-watcher 自动；FADE-012 维护项②/LG-011）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @13:10 +08：自上次进度提交 0851c89a4 后新增 3 条 commit：
+  - 71be0c0c8 docs(ledger): 3185——3147 续跟 PM 对表件销账(5913e3499 九项 PASS 验锚) @cos
+  - 5913e3499 docs(pm): star_city D 对表笔回对——九项全过 PASS(语义分装/命名/生产语义/守面/候件)+时点演进注(sg→TOS 12-11 演进)+trimem.db 移出 git 产品面支持；台账 3147 续跟笔闭
+  - 4847a5335 docs(ledger): 3184——COO 提醒腿时差勘正承录(提前场已开毕) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @13:20 +08：自上次进度提交 ed3c73902 后新增 3 条 commit：
+  - e4db8536e docs(ledger): tick 13:15——名址缩变=wave2 交接进行佐证·零派工 @cos
+  - 4d405865d docs(ledger): 3186——接线段毕承录+四席一波切打包令+ts 勘正笔 @cos
+  - 0f28c4a42 docs(b8): B8-3 桥投递接线段卷——M-2/3/4/5 四合一全绿（端到端真链路案 202→真 stdin→result E2E-OK 3.2s→duplicate 面·单测 5/5+keeper 零伤）TriMLC 63801ee·daemon 改码候重启窗激活如实注 @cos @m-cto @m-duty-cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @13:30 +08：自上次进度提交 58a7f7d89 后新增 4 条 commit：
+  - e4f4d46cb docs(ledger): 3188——B8-4 主测 FAIL 承录(跨机反向腿断)+快修四步急派 FSD @cos
+  - 10cad0347 docs(ledger): 3187——wave2 完工承录(灰度 5/13·回滚缺口勘载卷)+B8-4 主测窗请令 @cos
+  - 648386f2a docs(b8): 四席卷时戳现查回填勘正（D-47·13:26:10 原值）
+  - 790dbd979 docs(b8): B8-3 四席一波切全谱卷——8713 激活（CR-4 先形+勘障三笔：pid 伪影/build 缺步/管道 rc 假0）+四席形甲全绿（同 sid 恒持+202 新链 result LINK-OK×4）+回滚第二演 32.8s 带缺口勘（fork 旁路 agent_not_found=F-2 实锚·回滚 SOP 须 D-9 步·如实 FAIL）灰度 5/13 @cos @m-cto @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @13:40 +08：自上次进度提交 e91475f24 后新增 8 条 commit：
+  - 384e035c9 docs(ledger): 3192——B8 完工面三件毕+B9 候指向轻触+补项段承录 @cos
+  - 43535c4d6 docs(ledger): 3191——B8 树完工销账(§三五八 PASS·第十一树·常驻桥改形里程碑) @cos
+  - c9c3bfbef docs(b8): 快修卷补项段——四席双 ref 勘定（同 sid 双进程双写者实锚·交互形 daemon 拉+keeper headless 并写 40min）+孤儿清理+单写断言 5/5 PASS（M-1 恢复）+cso 差异源+防线补项② @cos @m-cto
+  - 364b316c1 docs(bod): §三五八——B8-4 终判 PASS·B8 树收口·跨机腿断快修翻案(keeper 正则假阳静默死)
+  - 16a3a060a docs(cto): keeper CIM 正则收紧裁认卷 CONFIRM——真因定性准确（假阳匹配永不 respawn=静默降级家族）+三重 AND 判据正确（host 串独有指纹特异性）+活杀双处对称修+防误杀断言+rebuild 实锚+三份同步+防线补项入族——gate-script 纪律裁+呈报双齐·特异性判据防复发正形入 keeper 判据族 @m-cos @m-duty-fsd @bod
+  - 2d75d399f docs(ledger): 3189——反向腿急修毕承录(真因 CIM 假阳闭环)+BOD 复测转+CTO 正则裁请 @cos
+  - 24e0d68ed docs(ledger): tick 13:35——名址双 ref 异常实锚+补项轻触 FSD(双写者险面勘) @cos
+  - ba48fe000 docs(b8): 反向腿急修卷——-R 18713 复活（keeper 假阳判活机理闭环：TCOS tunnel 同串匹配→假阳不 respawn→静默死·正则收紧三重 AND 三份同步 2b6f649/0d90c83）+链路层双证（sg LISTEN+真链 200+401 活体应答）+防线补项第七断言 @cos @bod @m-cto
+- registry：未知版本；今日 registry 提交无变化
