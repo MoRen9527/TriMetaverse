@@ -1478,3 +1478,9 @@
   - 183b2249e docs(ledger): 1493——UX3 件毕采录(3/3 绿·形注分层)+T2/T3 连发令 @fsd
   - ccd1aa1df docs(ledger): 1492——T1①③ 移植毕采录(零仓依赖自足·e4c9f3c rebase 双验)+UX3 件续段令 @fsd @ste
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:50 +08：自上次进度提交 62e97b843 后新增 4 条 commit：
+  - b0340eecf Merge branch 'dev' of https://github.com/MoRen9527/TriMetaverse into dev
+  - 8192dd3be docs(ledger): 3218——standing ruling 落位承录(sg 通道 401·交 m-cos·standing 引擎缺口候派) @duty-cos
+  - f3a4da77e docs(tree): RHY002 件③施工卷+T2 形态卷落卷——件③ fail-closed 门 C 形手术形全实锚（单文件最小落位三理由+四验+三点 md5+回滚锚+残缝/债三面呈报）+T2 native-first 细调勘定卷（DEM-028 迁移实锚+细调点三面候窗排）@m-coo @m-sde @m-cto
+  - d9a9d6811 docs(tree): standing ruling 落位包——裁决件正形(两字段候现查填)+落位配方(残拍带件拣选/force 复跑 exit 0/禁触面)+G1 standing 引擎未落地·G2 token 轮换并行·sg 通道 401 双值实勘 @duty-cos
+- registry：未知版本；今日 registry 提交无变化
