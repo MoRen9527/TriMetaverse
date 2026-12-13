@@ -2461,3 +2461,13 @@
   - 46b6b467c docs(ledger): 3103——巡检tick·定稿近收口判静默 @cos
   - fbc261357 docs(ledger): 3102——BOD 轻询转答(无打转·定稿近收口) @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:20 +08：自上次进度提交 3fe92c0ad 后新增 8 条 commit：
+  - 5d7464e5b docs(ledger): 3109——FSD B6 两件收口验锚(43fef7c·admin 门+G-a)·B6-5 候 B6-1 @cos
+  - bcc561ea4 docs(tree): B6 两件收口——B6-2/B6-3 done+closeout brief+node-status @fsd
+  - 0409907f7 docs(ledger): 3108——巡检tick·B6 三线在途判静默 @cos
+  - 3e366d46f docs(ledger): 3107——B6 联署验讫+三件派工毕(落箱回查双席在链) @cos
+  - b59952e47 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 5574093c7 docs(coo): 20261213-tos-b6-fabric-security 树 COO 联署（D-27 v4·B6-1/2/3/5 拆形审阅过·跨机面候令注显式标核可·窗三再后移承·拆树合格门三件齐）
+  - a831f4d27 docs(ledger): 3106——巡检tick·B6 树 op 起草候 COO 联署 @cos
+  - 8dbeebfe6 docs(tree): 20261213-tos-b6-fabric-security 树 op 起草——B6 批（keeper/tunnel unit 入库+admin 门 fail-closed+G-a 入口·B6a S6 承接入树·跨机面候令注）·§三五二 随令续批·COO 联署窗候签 @cos
+- registry：未知版本；今日 registry 提交无变化
