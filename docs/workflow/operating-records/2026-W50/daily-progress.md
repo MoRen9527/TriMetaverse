@@ -2627,3 +2627,21 @@
   - c9f3e8273 fix(ops): hostname_alias 回填 TOS 实值（B8-1 穿插·TriMEM 债3 闭环）——iZwz9erami2mbz90ajxz2vZ 实勘两模块回填
   - b59985d94 docs(tree): R4 治理面审核初稿——CEO 终裁六条对表+B7 被跳过(G-1)+树协议/台账共性 G-2..G-6+B8 以后节奏建议 @duty-cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:20 +08：自上次进度提交 92c8f9b3f 后新增 26 条 commit：
+  - 353febda1 docs(ledger): tick 12:19——TriMEM ③ 续派(条件全齐)+联审正本承 @cos
+  - 37633db60 docs(ledger): 3172——B8-1 完工承录(ef683d18e)+联审转投落箱+B8-2 裁请+TriMEM ③ 挂账 @cos
+  - 7bb70ebdc Merge remote-tracking branch 'sg-server/dev' into dev
+  - 09ba3830f merge: sg-server/dev 并行笔并入——台账 3170 撞号二番修复(duty-cos 全保·本席重编 3171·3151 先例形) @cos
+  - ef683d18e docs(b8): B8-1 claude 常驻改形设计卷——两案对比（案B 单常驻 stream-json 倾向）+三缺陷根治映射+灰度形+风险回滚 @duty-cos 联审 @cos 转 CTO
+  - 6f0812b8d Merge remote-tracking branch 'sg-server/dev' into dev
+  - e65996897 docs(b8): B8-1 设计卷落卷(对象库 blob 58ed00c99 捞回·FSD 件毕暂切 TriMEM 前落·候联审+CTO 裁) @fsd @cos
+  - dd9914b08 docs(tree): 联审树 R1/R3 节点状态回填 done(收口前未同步·即勘·正是本卷 C-8 所指) @duty-cos
+  - 28c16d335 docs(tree): B1-B6 联审树收口(R4 done·tree closed)+台账 3170 @duty-cos
+  - f01dca13c docs(ledger): 3170——数据迁移完工承录(三断言 PASS)+撤 env 转请 BOD @cos
+  - 45228c08e docs(tree): 联审意见卷并入 COO 三注(产能串行前提/值面探针门禁/通知失败率告警)+CPO 两注(B6a 改有条件通过/CR-F6 入挂账)·四席联署齐 @duty-cos
+  - a30586403 docs(tree): 联审意见卷 CPO 联署——R3 条目转述核对无误·附两注(B6a 合判口径/CR-F6 入挂账) @duty-cpo
+  - 168ac2d93 docs(tree): 联审意见卷并入 CTO 联署三处勘正(§〇 P0-1 措辞/§五 #12 T-14 随 B7/§五 #16 施工域 TriMLC) @duty-cos
+  - dfc70dfe9 docs(coo): B1–B6 联审意见卷 COO 联署（转述核对无误＋三条补注：产能串行前提/值面探针门禁/通知失败率告警）
+  - 780c556bb docs(cto): B1–B6 联审意见卷 CTO 联署（转述核对无误·三处分歧合判认可·附三处小勘正候 COS 并入）@m-duty-cto
+  - …另有 11 条略（全量见 git log）
+- registry：未知版本；今日 registry 提交无变化
