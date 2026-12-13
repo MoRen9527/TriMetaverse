@@ -1,3 +1,5 @@
 {"node": "tree", "status": "opened", "by": "m-duty-cos", "at": "2026-12-13T13:59:59+0800"}
 {"node":"D2","status":"in_progress","by":"m-duty-coo","at":"2026-12-13T14:00:25+0800","note":"COO 联署毕·D2 开审"}
 {"node":"D2","status":"done","by":"m-duty-coo","at":"2026-12-13T14:02:31+0800","note":"coo-b9-completion-review-20261213.md 落树·有条件通过"}
+{"node":"D1","status":"in_progress","by":"m-duty-cto","at":"2026-12-13T14:00:47+0800","note":"门禁两签齐(COS 22661f878+COO 8ee8f8d4a)·D1 开审"}
+{"node":"D3","status":"done","by":"m-duty-cpo","at":"2026-12-13T14:03:20+0800","note":"cpo-b9-completion-review-20261213.md·有条件通过(O7/O8/O9+S-P3)·本席三项均不能销项：F4 去重≠冲突检测 TOS 层零改·B7 字段零读者且域错·A11 落点/覆盖不符(卷面判)·码面新发现 F-N1 daemon 现造 msg_id/F-N2 keeper 在途重复二投"}

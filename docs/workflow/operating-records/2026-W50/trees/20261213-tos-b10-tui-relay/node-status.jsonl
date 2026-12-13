@@ -1,3 +1,2 @@
 {"ts":"2026-12-13T06:02:30Z+08=14:02:30","event":"dispatched","node":"B10-1","owner":"m-fsd","note":"设计卷五步+提前联审转投随·J9 代裁正形照载"}
 {"ts":"2026-12-13T06:01:50Z+08=14:01:50","event":"done","node":"mc-hotfix","owner":"m-fsd","commit":"99e0d9ed7","note":"根因=18710 keeper 静默停 2.5h(零 ERROR)·wscript 触发 respawn pid 23276·30s 自动重连零重启·三锚全实锚(两封 delivered 13:57:27/28 与值席吻合)·第八断言候选承"}
-{"ts":"2026-12-13T06:04:00Z+08=14:04:00","event":"done","node":"B10-1","owner":"m-fsd","commit":"a8e8dea0e","brief":"b10-1-design.md","note":"五步全毕：C1-C9 设计+TOS 中继 systemd 形(B1 鉴权族复用+ACP resume 零用 D2 根除)+负路径双禁+dsh 0.2.2-rc.2 钉禁^契约先行+UX1-UX7 映射+C9 两级队列 CEO 优先·请裁五项候 CTO"}
