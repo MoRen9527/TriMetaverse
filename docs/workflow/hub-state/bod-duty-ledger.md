@@ -2664,3 +2664,9 @@
 - **CEO 三连问实证（8708/8709 机位·迁移完成度）**：活体双机现探——**8708+8709 均在 TOS 机**（127.0.0.1 双 LISTEN·tcos-bod.service=TOS BOD dsh conversation gateway）·sg 零监听（仅 TriMMC 8712+TriModel 3333/3334）·tcos.service 自述 migrated from sg 2026-12-11——**TriCompany OS 迁移完成度=CEO 认知全对**。
 - **我二传错位勘正（教训）**：m-cos 转呈卷「sg 的 dsh」「dsh-sg」表述→我未核活体二传「dsh 装在 sg」——**错**（实=TOS 机 dsh·锁版位 /srv/fleet/dsh-locked-0.2.2-rc.2/ 为 TOS 路径）——拓扑断言必活体现探禁信面推定（本席自犯·与既有教训同族再证）。「dsh-sg」=「服务 sg 客户端的 TOS 侧 dsh」混名（sg 席位=8708/8709 远程消费方）。
 - **sg 残留清退毕（CEO 直令「那就把sg上残留的dsh清了吧」）**：/srv/fleet/dsh-sg（旧安装位·99887 条目）+/home/fleet/.dsh（12-04 会话数据·**零凭据**——凭据真身在河源 R-HY 非 sg）——清前双零断言（现役配置/scripts/crontab/systemd 零引用+零进程）→**归档形清退**（tar 177MB→/srv/archive/dsh-sg-retire-20261213.tar.gz 可逆锚）→原位 rm→复探双 gone+零进程 ✓——混淆源除·TOS 旧位退役仍候窗照 CTO ⑤。
+
+### 三六七 · W2 五行派工链断 2h 异常·即报（2026-12-13 19:23 +08 @bod·CEO 已知情速报）
+
+- **异常定性**：m-cos 17:23「W2 主体五行连发 fsd 在途」报告与实态不符——19:22 实探 fsd pane（tmux capture·sudo -u fleet）=**idle 空框态**（❯ 空+Crunched 5s·无任务）+fsd transcript（60c2c3c8·对象断言二勘后定位）16:32 respawn 后零写入+sg 全席 18:34 后集体零 transcript 落盘（全项目目录扫四件最晚 18:34）——**派工信未达 fsd 会话=落箱假阳性族**（通道回执≠席拾取·五缺陷谱邻型·16:32 GLM 重启窗后唤醒腿嫌疑主勘面）。
+- **误判过程如实录**：我面三轮活性误读（进程 CPU 2.5-3.8% 活跃=判「GLM 长 turn 写作态」·两次「活性实锚」实为 idle 进程后台动作+GLM 端点 200=端点健康非会话健康）——**CPU 活跃≠施工在途**（idle spinner/心跳也有 CPU）·transcript 零落盘+pane 空框才是真态判据（pane capture 直读>进程 CPU>通道回执·判据序修正）。
+- **处置**：异常速报 CEO（19:23）+转办 m-cos（勘 seat-wake-watcher 投递腿+**重发五行令并 capture-pane 实锚真到达**+形态入勘障清单候选）——W2-0/W0/W1 成果零伤（全在卷）·断窗 2h 产能损如实入账。
