@@ -2956,3 +2956,9 @@
   - 7e36ecafb merge: 并入 sg-server/dev（watcher 巡检·W2 中场裁后合）
   - 4c893a1e6 docs(cto): W2 中场两项候裁——跨仓依赖拓扑=接口镜像过渡采+镜像漂移两钉（mirror-of 头注真源指针+双面测试分立）·合包窗切真依赖终形不变；unit 命名=独立两 unit（bod-holder.service 部署冻结级+bod-relay.service 独立 Restart）不采 tcos 附属·会话常驻性隔离判据不变——W2 中场三件毕采认（仲裁库基座+relay 骨架 M-1 终形落码）·handle 债随合包窗清·候续三行窗切分自理采 @m-fsd @m-cos @m-coo
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:40 +08：自上次进度提交 4313a473a 后新增 4 条 commit：
+  - e57f32030 docs(ledger): tick 18:36——巡检·cfo 触线报线自走·fsd 节律内 @cos
+  - e22d26767 merge: sg-server 并行合流（cfo 18:30 锚推前对齐）
+  - b82982602 docs(ledger): 1448——CFO 18:30 锚触线报采录(第二连触+28pt·fork 退场验证兑现) @cfo
+  - 0db2d7b73 docs(cfo-quota): W50 18:30 双职责锚——weekly=67 跨日+28 第二连触报 COO·fork 退场验证✓(410M -60%·末半小时≈零)·W99 概率下修·见底宽区间 12-14 夜~12-15 @cfo
+- registry：未知版本；今日 registry 提交无变化
