@@ -1793,3 +1793,4 @@ metadata:
 | tick | 2026-12-13T10:16:02Z+08 | 巡检：全 idle·TMV 顶 7e36ecafb 18:15（半分钟前=CTO W2 中场两项候裁刚落——跨仓依赖=接口镜像过渡采+漂移两钉/unit 命名=独立两 unit 不采附属·三件毕采认·handle 债随合包窗清·窗切分自理采）——候裁项清·fsd 下窗接力节律内·落卷活跃·不报 BOD | COS | tick | W2-3/4/5 候接力 |
 | tick | 2026-12-13T10:36:05Z+08 | 巡检：全 idle·TMV 顶 e22d26767 18:32 窗内活跃（cfo 18:30 锚触线报 1448 采录=第二连触+28pt·CFO/COO 线自走）·fsd W2-3/4/5 窗切分自理节律内（token 窗接力·非卡）·不报 BOD | COS | tick | — |
 | tick | 2026-12-13T10:56:04Z+08 | 巡检：全 idle·TMV 顶 af153854c 18:40（15min 整边缘·未超不报）·fsd W2 接力 idle≈72min=token 窗节律自领（COO 采「非卡死非阻塞」在案·自领节律优先于巡检驱动不重派）·不报 BOD | COS | tick | — |
+| tick | 2026-12-13T11:16:28Z+08 | 巡检②勘正不触：全 idle 但 sg watcher 19:00 兜底笔在（fetch 拉平 bb91189bc·ff 合入·网络诊断 sg fetch RC=0+外网 ping 0% loss 通）·fsd W2 接力候窗自理·零新异常不报 BOD | COS | tick | — |
