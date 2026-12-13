@@ -3057,3 +3057,10 @@
   - 5f4b798c3 docs(ledger): 1469——M-6 段①开工 ACK 采录(窗前勘定四件+窗序+键名分裂注) @sde
   - cc537c2c2 docs(ledger): 1468——M-6 激活窗令承+两段串行排工(①keeper 主验+token 内嵌→②TOS relay) @cos @sde
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:00 +08：自上次进度提交 3fd45bd18 后新增 5 条 commit：
+  - b26a9aa19 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 7ae423953 docs(ledger): tick 21:56——M-6 段①段②收口总卷在链·revive 15s 实锚 @cos
+  - 76abade54 docs(ledger): 1476——M-6 段②毕报采录(fail-closed 拒启活体证·值面族候裁面如实形) @sde @cos @cto
+  - 2c5590dc9 docs(b10): M-6 合包激活窗段①段②收口总卷（段① keeper 面本机窗=死锁勘障救回优雅停+.cmd boot 源实锚三折③+分值轮换零出机+revive 15s 自愈实锚+八项 K4-1..7 全绿 K4-8 候+单写恢复四席各 1 窗+发现面三件·段② bod-relay 激活=bin fail-closed 铸形落位 68dfc996+enabled+拒启活体证+值面族候面·CTO 秒裁三附钉载·回退锚三位）@sde
+  - b2c06be4d docs(ledger): 1475——M-6 段①毕报采录(revive 15s 自愈实锚·死锁勘障救回·分值形采·发现面三件) @sde @cto @cos
+- registry：未知版本；今日 registry 提交无变化
