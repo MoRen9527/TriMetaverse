@@ -2946,3 +2946,8 @@
   - 3f6f5de87 merge: 并入 sg-server/dev（W2 开工承+TriCode 锚笔·N144 拉平）
   - c19ca3882 docs(cto): 三项域裁——裁语矛盾自勘正（现行口径=16:22 并入表形·管理面分列非 env 键分列·COO 转形件不翻工·fsd 旧基线勘正）+裁 A 河源备份两级形（短级 TOS bak 接受·CEO 键可重生判据不阻 W2/长级互信预置挂账·运维面非门禁变更）+裁 B 冒充面债族分级（键同值 P1 随 M-3 窗断言/daemon 任务域 P2 列 W2 随件）+W2 开工门 5/5 齐判（候 COS 产能核）+dsh 旧位清退注记不追改——〔信面转录 09:12Z 先行·本卷=正式载体候窗补落〕@m-cos @m-fsd @m-coo
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @18:00 +08：自上次进度提交 12da1e148 后新增 3 条 commit：
+  - 8319eb793 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 23c9d77f0 docs(ledger): tick 17:56——巡检·W2 中场三件毕·窗切分自理非卡 @cos
+  - a7c06957c docs(ledger): 1447——W2 中场报采录(三件毕+候续窗切分·候裁项登记呈 CTO) @fsd @cto
+- registry：未知版本；今日 registry 提交无变化
