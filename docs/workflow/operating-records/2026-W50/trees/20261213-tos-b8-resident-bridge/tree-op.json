@@ -85,5 +85,26 @@
     "常驻进程资源面（N 进程内存/句柄）——设计卷必载容量账",
     "claude code 版本升级窗与常驻进程兼容——设计卷必载升级姿态",
     "FSD 在 TriMEM 件①——B8-1 候件①毕接力派（产能并行度 COS 裁量）"
-  ]
+  ],
+  "closeout": {
+    "status": "closed",
+    "closedAt": "2026-12-13T05:39:00Z+08=13:39",
+    "verdict": "BOD 终判 PASS（§三五八·TMV 364b316c1·delivered_native+TCOS_RESULT+常驻席 resume 真收全谱·探针活体证经 CFO 转呈双实锚齐）",
+    "evidenceAnchors": [
+      "B8-1 设计卷 ef683d18e(F-1~F-5 缺陷谱+案 B 两案对比)",
+      "B8-2 v1.1 裁 a3f9eb6b0(M-1 属主裁甲形+七条修订+D-4~D-8)",
+      "四实证 014836aa3(全 PASS·D-1 行为学必需)",
+      "灰度首席 4b53b018a+实现段 386f611bb/TriMLC 9f170d8(活体自愈 11.2s)+接线段 0f28c4a42/63801ee+wave2 648386f2a(5/13·新链全通)",
+      "跨机腿快修 ba48fe000(TCOS tunnel CIM 假阳真因闭环·三重 AND 收紧·防线第七断言)",
+      "BOD §三五八"
+    ],
+    "carryoverNotes": [
+      "回滚 SOP 完整形补 D-9 带档复活步(缺口勘 32.8s 演载卷)",
+      "M-2/5 候批面(B7 异步 202/输入队列 B10 共用层)",
+      "daemon 拉起面 roster mode=resident 跳过候批码面",
+      "m-rdt 旧 pyw keeper 迁 v3 候窗统一",
+      "灰度扩席余 8 席候节奏(3-5 席一波 BOD 裁③)",
+      "fork 退役候 B8-4 后 BOD 裁(v1.1 裁⑥)"
+    ]
+  }
 }
