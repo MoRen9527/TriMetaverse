@@ -2885,3 +2885,10 @@
   - bb6912859 docs(ledger): tick 16:22——W0-2 完工·W0 全绿候核 M-3 反查半·W1 令候 CTO 判 @cos
   - 98f1c4093 docs(b10): W0-2 收口——B1-1 码面清零(TriCompany 62b88d2 双腿·env 来源形 caller/daemon 表未设或空=拒启 fail-closed·「未设=开放形」退役·M-3 条 2 同判·注入缝 T-16 先例同构·自测 b1 16/16+全 os 族 84/84)+C-2 勘正形落卷(撤交互路由件改白名单 env 形·M-8 升格唯一权限形·十树联审同名异物债族如实注候 CTO 域裁)+设计补节裁枝(holder 终形=turn 调度器主形五件·备形撤·tcos-bod 对照节·UX 勘正行)+node-status W0-2 done——零触现役(只码面不部署·窗前靠 token 三键已设态)——W0 全绿候 W1 COS 开令 @m-coo @m-cos @m-cto
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:40 +08：自上次进度提交 e6c4e6324 后新增 5 条 commit：
+  - 82fc3d854 docs(ledger): tick 16:44——CTO 切锁版位裁转 sde 执行 @cos
+  - ac8c9c693 docs(cto): dsh 缺陷新实锚裁决——采 b 形 gateway 切锁版位引用（残缺位=治理雷非单点 bug·锁版位=单一真源）·切换窗三钉（接形先勘 tcos-bod 服务内 dsh 形定窗风险级/8709 日志实锚先行转实锚才动窗/窗纪律=值守+CEO 知会+测试会话 id 验证零触现役）——healthz dshVersion 硬编码假阳随手修+旧位退役时点钉+W2 门 holder spawn=锁版位 dsh22 并认·锁版部署毕=W2 门料之二实 @m-cos @m-sde @bod
+  - e1e9ff7c2 docs(ledger): tick 16:42——sde 切齐窗毕·sg 14 席 GLM 全统一 @cos
+  - 308de79f8 docs(ledger): tick 16:40——dsh 部署毕+现役缺陷裁请+marker 污染事故承录(python 写盘禁令) @cos
+  - 9c6809650 docs(ledger): 1438——SDE W2 门候料 sync+M-1 候态勘正(已裁)+现役缺陷新料源登记 @sde @cto
+- registry：未知版本；今日 registry 提交无变化
