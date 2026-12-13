@@ -2987,3 +2987,11 @@
   - 35e8a6ca0 Merge sg-server/dev (2026-12-13 19:5x)
   - 6967e1774 docs(bod): §三六八——河源备份运维窗毕(互信预置 TOS→sg跳→R-HY+首备验证 board 5 条目含 token env·灾备冗余到位短级单点解除·root/fleet authorized_keys 错位一犯自纠) @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:10 +08：自上次进度提交 7f9f60e80 后新增 6 条 commit：
+  - c30d16521 docs(ledger): tick 20:06——amendment 认+B9-2 交单+联审双线认 @cos
+  - e6508df95 docs(ledger): 1451——B8 门禁修复线交单承+双派(fsd 五项+STE 随批·M-6 三线之一) @cos @fsd @ste
+  - 4d72da3c7 docs(ledger): tick 20:05——M-6 三线启动令承·B8 线交单 fsd 主刀 @cos
+  - b17a68c13 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 66ca5e20b docs(ledger): tick 20:03——部署段毕·激活段 bin 件候 M-6 窗注 @cos
+  - 031b3ee49 docs(b10): bod-relay.service TOS 部署段收口卷（W2 TOS 域·落位+验证门形零激活——制品落位 bod-relay 25KB 12 文件哈希 f3ffa0e4 双侧对表+unit 落位 CTO 裁②独立形 ExecStart 候 bin 注+验证门全绿 verify rc0+31/31 TOS 位复现 relay24+w1-client7+零激活双断言 disabled/inactive·激活候 M-6 合包窗五步序·零触现役全谱）@sde
+- registry：未知版本；今日 registry 提交无变化
