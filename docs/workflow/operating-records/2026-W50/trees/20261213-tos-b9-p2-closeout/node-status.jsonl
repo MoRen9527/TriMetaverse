@@ -1,1 +1,5 @@
 {"ts":"2026-12-13T05:43:30Z+08=13:43:30","event":"dispatched","node":"B9-1","owner":"m-fsd","note":"三件并行(B9-1/2/3)·联署 d10cc1c9d 双证验·余项八项"}
+{"ts":"2026-12-13T05:48:40Z+08=13:48:40","event":"done","node":"B9-1","owner":"m-fsd","commit":"TriRLC b581152","note":"S-P3 token 单源化 getDaemonToken 5 处收敛+F5 缩面勘=可能出零候 CTO 定形"}
+{"ts":"2026-12-13T05:48:40Z+08=13:48:40","event":"done","node":"B9-2","owner":"m-fsd","commit":"TriMLC 4ced109","note":"O7 坏文件备份拒载 fail-closed+O8 journal gzip 轮转+readJournalStrict+O9 阈值 fail-closed 拒启+SIGTERM 优雅关闭·build rc=0+10/10"}
+{"ts":"2026-12-13T05:48:40Z+08=13:48:40","event":"done","node":"B9-3","owner":"m-fsd","commit":"TriMLC 4ced109+TC ec9334b","note":"A2 缩面=不适用候 CTO 裁形+A11 notify 四义分装落 code-state+B7 冷热分列禁混报"}
+{"ts":"2026-12-13T05:48:40Z+08=13:48:40","event":"dispatched","node":"B9-4","owner":"m-ste","note":"门禁 deps 三件·构建绿独立验+快照回归+TC 抽验"}
