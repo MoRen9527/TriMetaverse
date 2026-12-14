@@ -1936,3 +1936,4 @@ metadata:
 | tick | 2026-12-14T14:16:24Z+08 | 巡检 22:16：全 idle 除 bod busy（呈批面）·TMV 顶 e913e1e3b=22:03 收编笔（13min 前·15min 窗内）·判据②不触发·B10 收口关后静默·零异常 | COS | tick | 静默 |
 | tick | 2026-12-14T14:36:08Z+08 | 巡检 22:35：bod busy+fsd busy（两席在途）·余 12 席 idle·TMV 顶 12506f704=22:17 收编笔（19min 前）——非全 idle 判据②不触发·零异常 | COS | tick | bod/fsd 在途·静默 |
 | tick | 2026-12-14T14:56:05Z+08 | 巡检 22:55：全 idle 除 fsd busy（在途）·TMV 顶 92d7995fb=22:36（19min58s 前上拍我 tick）——非全 idle 判据②不触发·零异常 | COS | tick | fsd 在途·静默 |
+| tick | 2026-12-14T15:25:20Z+08 | 巡检 23:24（拍间 ~29min）：全 idle 除 fsd busy（长程在途）·TMV 顶 2d659f4b5=22:56（28min59s 前上拍收编笔·>15min 零新落卷但 fsd 在途非全 idle 判据②不触发）·零异常 | COS | tick | fsd 长程在途·静默 |
