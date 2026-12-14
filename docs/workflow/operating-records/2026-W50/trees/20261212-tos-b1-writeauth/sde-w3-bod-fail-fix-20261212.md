@@ -14,7 +14,7 @@
 - **解析形勘正**：TCOS_CALLER_TOKENS/TCOS_DAEMON_TOKENS=**parseJsonEnv JSON 对象形**（`{caller名: token}`·头 x-tos-caller+x-tos-caller-token 对表·x-daemon-id+x-daemon-token）——非列表形
 - **EF 位勘正**：BOD 勘位=TOS 侧 /srv/fleet/tcos-env/tcos.env（TCOS 迁 TOS 时 env 随迁·非 sg 侧残留——SDE 首勘 sg 侧零命中=勘误自纠）
 - **现役 8 键全谱**：TRIRMC_INTERNAL_TOKEN/TCOS_DAEMON_BASE_URL/TCOS_PORT/TCOS_TOKEN_MMC/DEV/RLC（三把）/TCOS_DAEMON_ROUTES/TCOS_BOARD_TRANSCRIPT
-- **裁量定案（复用对齐·四域零迁移）**：CALLER_TOKENS={trimmc:TCOS_TOKEN_MMC, dev:TCOS_TOKEN_DEV, trirlc:TCOS_TOKEN_RLC}（三把现值复用·bod 把候 BOD 呈报追加——T3 实证三把内含可复测形）·DAEMON_TOKENS={trirmc:TRIRMC_INTERNAL_TOKEN 现值}
+- **裁量定案（复用对齐·四域零迁移）**：CALLER_TOKENS={trimmc:TCOS_TOKEN_MMC, dev:TCOS_TOKEN_MLC, trirlc:TCOS_TOKEN_RLC}（三把现值复用·bod 把候 BOD 呈报追加——T3 实证三把内含可复测形）·DAEMON_TOKENS={trirmc:TRIRMC_INTERNAL_TOKEN 现值}
 - **产发形=全 server-side 自铸**（TOS 侧 python 读 EF 现值铸 JSON→直写 EF append·值零出机零打印零树卷·D-46 ✓）
 
 ## §三 · 修复步 2·restart（重启窗纪律）+两笔插曲实录

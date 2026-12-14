@@ -9,12 +9,12 @@
 ## 一、根因
 
 1. 本机 User 域 `TRILC_INTERNAL_TOKEN` 对 8711、8713 的 `/internal/v1/staffing/roster` 均为 **200**，SHA256 前缀均为 `89fa0b84ca6a`，证明两 daemon 现役门值相同且可用。
-2. TOS `/srv/fleet/tcos-env/tcos.env` 原 `TCOS_TOKEN_RLC=e8e7d5cfd603…`、`TCOS_TOKEN_DEV=b6f72424d7a7…`（此处仅记哈希前缀），与本机不一致；TOS 侧 r-local、m-local 探针均 **401**。
+2. TOS `/srv/fleet/tcos-env/tcos.env` 原 `TCOS_TOKEN_RLC=e8e7d5cfd603…`、`TCOS_TOKEN_MLC=b6f72424d7a7…`（此处仅记哈希前缀），与本机不一致；TOS 侧 r-local、m-local 探针均 **401**。
 3. `TRIRMC_INTERNAL_TOKEN` 原哈希 `5563cb421b9e…`：18710 `/healthz` 与 `/internal/v1/agents` 均 **200**，故不是 token 错。`/internal/v1/staffing/roster`=404 是 TriRMC 无此端点，不能按 401 同族处理。
 
 ## 二、改笔
 
-- 通过 PowerShell→SSH stdin 直传本机 canonical token，TOS Python 原子更新同一份 env 的 `TCOS_TOKEN_RLC`、`TCOS_TOKEN_DEV` 两键；前置旧哈希逐键断言，写后逐键值面断言。
+- 通过 PowerShell→SSH stdin 直传本机 canonical token，TOS Python 原子更新同一份 env 的 `TCOS_TOKEN_RLC`、`TCOS_TOKEN_MLC` 两键；前置旧哈希逐键断言，写后逐键值面断言。
 - 回滚锚：`/srv/fleet/tcos-env/tcos.env.bak-fsd-b10-auth-20261214`。
 - 两键修后哈希均为 `89fa0b84ca6a…`；`TRIRMC_INTERNAL_TOKEN` 未改。
 - `tcos.service` 优雅重启：pid **101232→146451**，active；healthz `ok:true/routes_loaded:true/auth.caller:true/auth.daemon:true`。

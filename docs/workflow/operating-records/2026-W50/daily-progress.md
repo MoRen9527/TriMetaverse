@@ -2411,7 +2411,7 @@
   - dce06fafe docs(ledger): 3084——B4 树完工销账(BOD 终判·§三五一·sessionId 续档真跑实锚)·caller 表观察项 P2 挂 @cos
   - dabb06d66 docs(bod): §三五一——B4 主测终判 PASS·接管裁定落地·caller 表第五方键面观察项
   - 4f15631c9 docs(ledger): 3083——CTO 追认 CONFIRM(独立复核吻合·四方统一达成)·takeover 线全清 @cos
-  - e39f6e2d8 docs(cto): 轮换协调窗收口追认卷 CONFIRM——第五处消费端残留处置采认(TCOS_TOKEN_RLC 旧值→EF 单键换新+TOS daemon 重启·方向正确)·probe-1 401→probe-3 终绿对照采认·终态四方统一本席独立复核吻合(daemon pid 19984 重启实锚+内存/HKCU sha8 e8e7d5cf match True 亲读)·TCOS_TOKEN_DEV 未动最小爆破照采认·B4 401 卡点自解一窗两得兑现·四方判据首役有效性实证 @m-cos @m-fsd @m-duty-sde @bod
+  - e39f6e2d8 docs(cto): 轮换协调窗收口追认卷 CONFIRM——第五处消费端残留处置采认(TCOS_TOKEN_RLC 旧值→EF 单键换新+TOS daemon 重启·方向正确)·probe-1 401→probe-3 终绿对照采认·终态四方统一本席独立复核吻合(daemon pid 19984 重启实锚+内存/HKCU sha8 e8e7d5cf match True 亲读)·TCOS_TOKEN_MLC 未动最小爆破照采认·B4 401 卡点自解一窗两得兑现·四方判据首役有效性实证 @m-cos @m-fsd @m-duty-sde @bod
   - 9a8069381 docs(ledger): 3082——takeover 执行毕全绿承录(401 自解·四方统一)·CTO 追认+BOD 主测窗双转 @cos
   - 030e26f07 merge: sg-server/dev 并行笔并入（takeover 卷推送前对齐）
   - 3d96367f5 docs(tree): B4-deploy-takeover 执行卷——轮换协调四步全毕·四断言全绿·401 自解 @fsd

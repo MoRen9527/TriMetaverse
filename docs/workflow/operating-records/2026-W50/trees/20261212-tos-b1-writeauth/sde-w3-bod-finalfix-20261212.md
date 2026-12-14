@@ -8,7 +8,7 @@
 ## §一 · P0-1 终验 PASS 复认＋新缺陷实锚（BOD 深读数一致）
 
 - **P0-1 四态独立实测全绿**（BOD 终验 PASS·修复面毕确认 ✓）
-- 新缺陷：T3 深读数 **r-local 腿 escalated**——TOS env TCOS_TOKEN_RLC（sha8 76f3e3533a38）≠dev TRILC_INTERNAL_TOKEN（sha8 **b6f72424d7a7**·恰与 TCOS_TOKEN_DEV 同值）=**凭据漂移**（M4.5 RLC 值与 dev 对齐·TOS 部署段复制时漂移）·链形三段隧道全通·纯 token 值不匹配
+- 新缺陷：T3 深读数 **r-local 腿 escalated**——TOS env TCOS_TOKEN_RLC（sha8 76f3e3533a38）≠dev TRILC_INTERNAL_TOKEN（sha8 **b6f72424d7a7**·恰与 TCOS_TOKEN_MLC 同值）=**凭据漂移**（M4.5 RLC 值与 dev 对齐·TOS 部署段复制时漂移）·链形三段隧道全通·纯 token 值不匹配
 
 ## §二 · 修复步 1·RLC 值对齐（值面管道形零打印）
 

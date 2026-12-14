@@ -2421,7 +2421,7 @@
 - **重装+基座**（Phase A/B）：AL4 重装毕（CEO 控制台·内核 6.6.102/40G/7.4G）→临时 root 密码文件消费毕**当场删除**（ls 断言）→ed25519 双钥（root/fleet）装钉+纯密钥验证→fleet+NOPASSWD sudo→sshd 加固（prohibit-password+PasswordAuth no·drop-in 00 生效）→firewalld 仅 ssh→git/rsync 补齐。**坑锚**：heredoc 内裸 cat>> 吞 stdin（authorized_keys 吞脚本残行·独立 stdin 通道重装）。
 - **载荷迁移**：rsync sg→TOS 桥钥直拉 1.25G（dsh-sg 1.1G+TriCompany 143M+tcos-env）·/srv/fleet 需预建（fleet 无 /srv 写权首拉失败实锚）→**21 仓 git clone 自 M-SG bare**（拓扑合规·clone 链自动接力 11:51 全毕·TriMetaverse 526M）·node22 v22.23.4 对齐 sg（npmmirror）·git 署名族 TriCompany OS <tcos@tri.company>（候 CAO 核）。
 - **OS 上线**：tcos.service 同形复制（enable）→tcos.env 增 TCOS_PORT=8708→起服务 healthz 绿 {service:tri-company-os, port:8708}·dsh22 v0.2.2-rc.2 探针过。
-- **四域路由补丁**（COS 代裁·统一调度位核心）：executor 加 opts.routes（TCOS_DAEMON_ROUTES env JSON·employeeId 精确键→前缀键→回退 daemonBaseUrl）+per-route tokenEnv（token 按键名取 env）→src TS+dist JS 双补（**npm build 被 TriModel clone 无 dist 类型件阻塞·TS2307×5 全 trimodel·后续 rsync TriModel/dist 候修**）→journal 实锚 routes=4。路由表：r-*→河源 8710 直连/TRIRMC token·m-*→sg 18712 隧道/TCOS_TOKEN_MMC·rlc-*→18711/TCOS_TOKEN_DEV·mlc-*→18713/TCOS_TOKEN_DEV。
+- **四域路由补丁**（COS 代裁·统一调度位核心）：executor 加 opts.routes（TCOS_DAEMON_ROUTES env JSON·employeeId 精确键→前缀键→回退 daemonBaseUrl）+per-route tokenEnv（token 按键名取 env）→src TS+dist JS 双补（**npm build 被 TriModel clone 无 dist 类型件阻塞·TS2307×5 全 trimodel·后续 rsync TriModel/dist 候修**）→journal 实锚 routes=4。路由表：r-*→河源 8710 直连/TRIRMC token·m-*→sg 18712 隧道/TCOS_TOKEN_MMC·rlc-*→18711/TCOS_TOKEN_MLC·mlc-*→18713/TCOS_TOKEN_MLC。
 - **token 对表**（活体）：TriRMC=tcos.env 同值（c97d…）·TriMMC=trimmc.env TRIMC_INTERNAL_TOKEN（edb5…·**首探 401=token 穿双跳 ssh 管道变形——token 挑战一律 daemon 本机自打形**）·dev 双 daemon=同值 TRILC_INTERNAL_TOKEN（b6f7…·TriMLC 门键同名·psutil 进程 env 直读·提权进程拒读靠同值挑战破）。四 daemon token 门全严（形态一致）。
 - **隧道织物**：TOS→sg=systemd tcos-tunnel-sg.service（Restart=always·18712）正式化；dev→TOS=用户 Startup VBS keeper（D-29 隐窗形·单 ssh 三向 -L 18708→8708/-R 18711/-R 18713·**首版漏写转发旗空挂实锚**）；Windows OpenSSH 密钥 ACL 门（CodexSandboxUsers 可读=拒用）→icacls 收紧过。BOD→TOS 腿=18708 healthz 绿（**探针跑错机器实锚：18708 是 dev 侧·TOS 块内 curl 必败**）。
 - **四域桥协议级证明**（tcos-dispatch.mjs 驱动器·OS executor 直驱）：r-*/m-* 探针=daemon 真语 404 target-not-found（河源 roster 15 r-duty-*·sg roster 0）·rlc-*/mlc-*=403（**dev 双 daemon 无 /internal/v1/agents/{id}/message 桥端点=家族分野·TriRMC 独有 M1 Phase-2 桥**）——路由+隧道+auth+daemon API 四层全绿。
@@ -2500,7 +2500,7 @@
 
 - **终验 PASS 面（P0-1 写入面鉴权·独立实测）**：healthz 值面 auth caller:true+daemon:true ✓·T1 无头=401 unauthorized_caller ✓·T2 错 token=401（token 头消费）✓·T3 token 过层=200 dispatch 创建+journal 1→2 增 ✓——上轮 FAIL 四态正面闭环，**P0-1 达生效态**。
 - **T3 深读数·r-local 腿 escalated**（msg_id bod-terverify-1797076696）：state=escalated「daemon dispatch returned 401」·target_domain=r-local 推断 ✓·鉴权层过·**下半程 TOS→TriRLC 8711 被拒**（对照 SDE r-hy 腿 delivered_bridge 通）。escalated 态处置（BOD 裁·全域授权面）=superseded 留 journal 作 r-local 腿 401 缺陷实证·验证职能由修复后复测 T3 承接。
-- **根因定谳（哈希对表·值零出机）**：TOS env TCOS_TOKEN_RLC sha8=76f3e3533a38 ≠ dev TriRLC daemon 门值 TRILC_INTERNAL_TOKEN（HKCU·sha8=b6f72424d7a7=恰与 TCOS_TOKEN_DEV 同值）——**凭据漂移家族**（M4.5 时 RLC 值与 dev 对齐·TOS 机迁移/部署段复制时漂移；链形 TOS→sg:18711→dev 8711 三段隧道全通·401=token 不匹配非链断）。TOS 发送头形=trilc-executor x-internal-token ✓·dev daemon 活（healthz ok）✓。
+- **根因定谳（哈希对表·值零出机）**：TOS env TCOS_TOKEN_RLC sha8=76f3e3533a38 ≠ dev TriRLC daemon 门值 TRILC_INTERNAL_TOKEN（HKCU·sha8=b6f72424d7a7=恰与 TCOS_TOKEN_MLC 同值）——**凭据漂移家族**（M4.5 时 RLC 值与 dev 对齐·TOS 机迁移/部署段复制时漂移；链形 TOS→sg:18711→dev 8711 三段隧道全通·401=token 不匹配非链断）。TOS 发送头形=trilc-executor x-internal-token ✓·dev daemon 活（healthz ok）✓。
 - **修复令已发**：荐形 a=TOS env TCOS_TOKEN_RLC 对齐 dev TRILC_INTERNAL_TOKEN 现值（管道形零打印）→restart tcos→healthz+T3 r- 路复测（期待 200 delivered_bridge）；备选 b（动 dev daemon）不荐。修复毕 BOD 复测终判→B1 完工。
 
 ### 三四三 · B1 主测终判 PASS·完工（2026-12-12 20:1x @bod·独立终复测）
@@ -2556,7 +2556,7 @@
 ### 三五一 · B4 主测终判 PASS·收口（2026-12-13 05:2x @bod·CEO 直令节律·含接管裁定）
 
 - **B4-deploy-takeover 全程**（155-200min 超窗裁定线）：SDE turn 打转嫌疑（活性真在干但零产出 200min）→三询升级→**裁 b 接力执行照发**（明标接管形）——FSD 线主刀四步毕（执行卷 3d96367f5）：HKCU←档值 e8e7d5cf 收敛+daemon 重启（原 401 卡点自解·终态 pid 19984）+四断言全绿（probe-3 delivered_bridge 对照翻转）+§三增量=消费端 TCOS_TOKEN_RLC 旧值残留单键换（候 CTO 追认已转）——**终态四方统一全 e8e7d5cf**。
-- **主测终判 PASS**（CEO 直令「部署完直接主测绿了直接收口呈报」节律·独立实测）：S0 值面 auth 双 true ✓·T-main=caller dev+TCOS_TOKEN_DEV 值→**200 delivered_bridge lifecycle=accepted+reply 到手（小贾真实应答·重启后席位 resume 真跑=sessionId 落盘续档实锚）**·journal 12→13 ✓·T-10 超时梯=BN2/BN3 门禁白盒承（单源形在役）。
+- **主测终判 PASS**（CEO 直令「部署完直接主测绿了直接收口呈报」节律·独立实测）：S0 值面 auth 双 true ✓·T-main=caller dev+TCOS_TOKEN_MLC 值→**200 delivered_bridge lifecycle=accepted+reply 到手（小贾真实应答·重启后席位 resume 真跑=sessionId 落盘续档实锚）**·journal 12→13 ✓·T-10 超时梯=BN2/BN3 门禁白盒承（单源形在役）。
 - **新观察项（候 CTO 追认件并入）**：caller 表第五方键面——TCOS_CALLER_TOKENS.dev 值=b6f7（铸形时 RLC 复制）·FSD 换 RLC 键值未随动 caller 表→新 RLC 值调用=401（我首探实锚）·DEV 值耦合可用=非阻断——**token 换值家族「同键多副本未同步」缺陷**（B1 三把复用铸形债）·建议 caller 表引用形或换值流程加同步步·P2 候定级。
 - 收口：B4 树收口+台账销账归 COS；接管形裁定（§三五一）一并入卷。
 
@@ -2727,7 +2727,7 @@
   3. **bod-chat 未统一 TUI（P2）✅**：relay=W2 骨架（唯 healthz）+旧 tcos-bod（dsh gateway python TUI）在役。修三段全毕（m-fsd 完工回执 12:22）：①dispatch=routeDispatch 合同真同构+WS RFC6455 最小实现（TC c45bda3/936948c/bc92179·白盒 49/49·**bridge_failed 虚报 delivered_bridge 缺口关死**）②bod-chat 传输层切 relay WS（TRLC_BOD_RELAY_URL=ws://127.0.0.1:18709 已设+401 指引笔 RLC baaddd0·e2e 全链通）③tcos-bod 退役（COS 12:11:56+CAO 12:21:35 双回执无依赖→disable+stop）。
 - **BOD 独立复测**（12:22）：bod-relay active+healthz 绿（queue 0）·tcos-bod disabled+inactive·8709 FREE·18709 腿通——三断言 PASS 销账。
 - **CEO 侧复测**：bod-chat 统一 TUI 形+trirlc chat --agent ceo-chief-of-staff COS 人格载入（候 CEO 工时随测）。
-- **技术债六项挂账**（随批）：①relay 部署构建链手动 scp 无管线（候 SDE 部署窗）②holder 会话原生投递通道四堵点（8713 token 名错位 TCOS_TOKEN_DEV vs TRILC_INTERNAL_TOKEN/工具面无 SendMessage/dsh 无 send/18712 502——native 腿 fallback 闭合候修）③seatDirectory 未注入（SEAT_NOT_FOUND 面缺位·候 CTO 裁数据源）④dispatch 轮不入 chat 回填环（UX 定形候裁）⑤TriRLC TUI 运行中 token 轮换 401 仍 raw ⑥relay 零 prompt 级运行日志（候观察窗）。
+- **技术债六项挂账**（随批）：①relay 部署构建链手动 scp 无管线（候 SDE 部署窗）②holder 会话原生投递通道四堵点（8713 token 名错位 TCOS_TOKEN_MLC vs TRILC_INTERNAL_TOKEN/工具面无 SendMessage/dsh 无 send/18712 502——native 腿 fallback 闭合候修）③seatDirectory 未注入（SEAT_NOT_FOUND 面缺位·候 CTO 裁数据源）④dispatch 轮不入 chat 回填环（UX 定形候裁）⑤TriRLC TUI 运行中 token 轮换 401 仍 raw ⑥relay 零 prompt 级运行日志（候观察窗）。
 - **教训笔**：①流式乱码机理（双通道异步+截断重试叠印·落盘层只记终态）入 W51 共学周记条 2.1（journal-cli 链 run 6d727240·CEO 11:41 令）②「压缩前主动收口」纪律 CTO 定形卷出（01:55 令）候 CAO 落册③m-fsd/ste 同族压缩乱码=值席线高危形态实证。
 - commit：0be0c979c（周记）/梳理卷 6efc741a8/修复笔 TC 72bee55+68a66f1+c45bda3+936948c+bc92179·RLC bbf1f49+baaddd0。
 
@@ -2754,7 +2754,7 @@
 
 - **时段**：2026-12-14 19:00～20:17（CEO TOS transport not running→诊断修→双绿→CEO 消息发不出→token 对齐→真收真回）
 - **端到端修复（m-fsd 19:42 完工+CTO 20:0x 合入 APPROVE）**：三层根因——①acp-client CONNECTING 时 boot initialize 已 writeLine 旧守卫抛 transport not running ②relay 扇出 dsh raw type:text/final vs TUI 只认 ACP sessionUpdate ③本机 wrapper 嵌套 cmd AutoRun 重置 PATH+UTF-8 注释误读。修=TriCode 3927980（pendingLines+raw→ACP 归一）·**CTO 合入 dev 56d8f5d→3927980 fast-forward**（独立门禁 tsc+tui 98/98+acp 9/9+digest 17/17 全过·裁决卷 0501a383d）·wrapper 单 cmd+ASCII+CRLF（hash A83B2982FC52 BOD 复核一致）。CEO TOS 实测 OK 已是新 TUI。
-- **投递面鉴权修复（m-fsd 20:17 完工）**：根因=TOS tcos.env TCOS_TOKEN_RLC（e8e7d5…）/TCOS_TOKEN_DEV（b6f724…）与本机现役门值（89fa0b84ca6a）不一致——本机同一 User TRILC token 对 8711/8713 roster 均 200·TOS 两域 401。修=机内值面直传（PowerShell→SSH stdin）TOS 原子更新两键+tcos 重启（pid 101232→146451·/proc 三键 hash 全 match）。**RIRMC 未改**（原值探 18710 healthz+agents 双 200·staffing/roster 404=端点未实现非同族 token 错）。r-local disabled=seat-registry.ts 固定投影非鉴权失败。
+- **投递面鉴权修复（m-fsd 20:17 完工）**：根因=TOS tcos.env TCOS_TOKEN_RLC（e8e7d5…）/TCOS_TOKEN_MLC（b6f724…）与本机现役门值（89fa0b84ca6a）不一致——本机同一 User TRILC token 对 8711/8713 roster 均 200·TOS 两域 401。修=机内值面直传（PowerShell→SSH stdin）TOS 原子更新两键+tcos 重启（pid 101232→146451·/proc 三键 hash 全 match）。**RIRMC 未改**（原值探 18710 healthz+agents 双 200·staffing/roster 404=端点未实现非同族 token 错）。r-local disabled=seat-registry.ts 固定投影非鉴权失败。
 - **BOD 独立复测**：TOS TCOS_TOKEN_RLC 哈希 89fa0b84ca6a=本机值一致·roster 401→200·tcos active+routes/auth 双真·relay queue 0。
 - **断言**：TOS 三域 seats/summary m-local ok 15/15+r-hy ok+m-sg ok 14/14·holder 实跑 tcos-dispatch --employee r-cos ok:true 4811ms 回 R-COS-HOLDER-OK·journal 仅 dispatch_created→delivered_bridge 无 fallback（直达 COS 正形）。
 - **候 CEO 复测**：TOS bod-chat 重发原消息（小贾没回么）——r-cos 真收真回。
