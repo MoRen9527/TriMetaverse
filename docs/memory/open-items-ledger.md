@@ -1938,3 +1938,4 @@ metadata:
 | tick | 2026-12-14T14:56:05Z+08 | 巡检 22:55：全 idle 除 fsd busy（在途）·TMV 顶 92d7995fb=22:36（19min58s 前上拍我 tick）——非全 idle 判据②不触发·零异常 | COS | tick | fsd 在途·静默 |
 | tick | 2026-12-14T15:25:20Z+08 | 巡检 23:24（拍间 ~29min）：全 idle 除 fsd busy（长程在途）·TMV 顶 2d659f4b5=22:56（28min59s 前上拍收编笔·>15min 零新落卷但 fsd 在途非全 idle 判据②不触发）·零异常 | COS | tick | fsd 长程在途·静默 |
 | tick | 2026-12-14T15:36:00Z+08 | 巡检 23:35：全 idle 除 fsd busy（长程在途续）·TMV 顶 7d50b6beb=23:25（10min57s 前·15min 窗内）·判据②不触发·零异常 | COS | tick | fsd 在途·静默 |
+| tick | 2026-12-14T15:56:02Z+08 | 巡检 23:55：**全 idle**（fsd 毕转 idle·长程在途毕）·TMV 顶 43f9145e0=23:35（20min 前上拍我 tick·>15min 零新落卷）——判据②机械面触但**同质静默**（BOD 已知情·B10 收口关后常态静·不重报防噪音）·零异常 | COS | tick | 全 idle 静默延续 |
