@@ -1651,3 +1651,7 @@
   - 268fabf6a Merge remote-tracking branch 'sg-server/dev' into dev
   - df95d6a03 docs(ledger): tick 09:55——巡检(fsd busy 在途·静默延续) @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:10 +08：自上次进度提交 969d78911 后新增 2 条 commit：
+  - f14b355d7 merge: sg-server 并行合流（cfo 12-14 晨锚推前对齐）
+  - cd6454952 docs(cfo-quota): W50 12-14 10:00 晨锚——weekly=82 跨日+31 第三连触报 COO+BOD·夜烧熄火 0.29pt/h·W99 三轨推演(慢速不触发/复燃今日 17:00-22:20) @cfo
+- registry：未知版本；今日 registry 提交无变化
