@@ -1868,3 +1868,7 @@
   - 49fd4972b docs(ledger): tick 00:35——巡检(全 idle 静默·不重报) @cos
   - 402a2b77b docs(b10): 债单 7→9——状态栏 cwd 显示面+token 计数断流两笔入债（CEO 00:34 实测·候窗债 P3 非阻断·冷启动修实锚附注） @bod @m-bod @m-fsd
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:00 +08：自上次进度提交 f5b26ff0c 后新增 2 条 commit：
+  - 27eda252a docs(bod): 技术债活台账立起（hub-state/tech-debt-ledger.md·19 条在册+3 条已闭·单一真源·CEO 00:45 令①） @bod
+  - 7f897e504 docs(ledger): tick 00:55——巡检(三次会话重启面承+满电+静默) @cos
+- registry：未知版本；今日 registry 提交无变化
