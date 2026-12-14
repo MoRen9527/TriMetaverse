@@ -15,7 +15,7 @@
 
 | ID | 内容 | 来源锚 | 优先级 | 修复归口 | 状态 | 修点/备注 |
 | --- | --- | --- | --- | --- | --- | --- |
-| TD-001 | `listAgentsForDisplay`（TriRLC agent-tool.ts）仍拉 `TRIMC_BASE_URL` 的 M 面注册表——现役靠域认知注入标注「他域」缓解；正修=per-seat 工具视图过滤（R 面席只见 R 面名册·需 TriRLC 侧名册视图端点·涉工具面改造） | 四点修简报§八-1（b10-four-point-fix-closeout-20261214.md） | P2 | CTO 域排期 | wait-ruling | 与 TD-005 并单候窗一次勘清（per-seat 工具白名单/视图过滤）；产品面部分已转 DEM-034（CEO 2026-12-15 批③转·候 CPO 判） |
+| TD-001 | `listAgentsForDisplay`（TriRLC agent-tool.ts）仍拉 `TRIMC_BASE_URL` 的 M 面注册表——现役靠域认知注入标注「他域」缓解；正修=per-seat 工具视图过滤（R 面席只见 R 面名册·需 TriRLC 侧名册视图端点·涉工具面改造） | 四点修简报§八-1（b10-four-point-fix-closeout-20261214.md） | P2 | CTO 域排期 | wait-ruling | 与 TD-005 并单候窗一次勘清（per-seat 工具白名单/视图过滤）；产品面部分已转 DEM-034（CEO 2026-12-15 批③转·CPO 初判已落池：进方案候选 P2·候周日评审四态裁） |
 | TD-005 | seat 自由写面无白名单：r-cos 探针轮出现一次 `tool_call:Write`（未落工作副本·status 净）——安全面 | 四点修简报§八-5＋CTO 23:51 安全部裁定（裁决卷 61a4633f4） | P1（安全·**急线**） | CTO 域 | **open（急线·CEO 批生效）** | 有施工席空闲即修·不等评审（已转 CTO 域排施工：派工单卷 cto-td005-security-dispatch-20261215.md·TMV 19c2983dd·已发 m-fsd 空闲即修）；值守口径（候窗前 r- 席不承接承载写操作任务）继续有效至修毕；正修与 TD-001 并单；trirlc-repo 工作副本 git 可回滚过渡缓解 |
 | TD-007 | token 触发式轮换：caller token 不立即轮换——下次 relay 重启窗顺手轮换（外传即立即） | 四点修简报§八-7＋m-fsd 完工回执 2026-12-14 19:42 随批裁 | P2 | relay 运维窗 | wait-window | m-fsd 初勘 systemctl cat 时 caller token 值进工具输出（未写仓未转发） |
 | TD-004 | TriCode 全量 npm test 家族并行偶发挂死（干扰形·单跑全绿）——与 TriRLC postHeartbeat 同族测试隔离债 | 四点修简报§八-4 | P2 | STE 窗 | wait-window | 并修 |
