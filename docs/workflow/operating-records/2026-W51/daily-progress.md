@@ -1664,3 +1664,7 @@
   - cafb368f7 merge: 并入 sg-server/dev（审阅卷后合）
   - 8b5d9c208 docs(cto): BOD 全链梳理卷审阅——卷面质量采认（五跳/代码地图/三件套定性准确·技术真源无冲突）+两勘注（bod 借键过渡态/escalated 线时点差）+优化草案 O1-O5 技术意见随卷（O1 采优先级高=可观测欠账收口/O3 采首例实走/O5 采低成本高收益/O2 候点火门证据链核/O4 候评）——优先序建议 O1→O5→O3→O2→O4 成本递增序·CEO 圈选为准·第 4 步候圈选后展开 @bod @ceo @m-cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:40 +08：自上次进度提交 eca1f3d58 后新增 2 条 commit：
+  - 8e640ff01 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 6c014cbfb docs(ledger): tick 10:35——巡检(B10 线活跃·审阅卷后合) @cos
+- registry：未知版本；今日 registry 提交无变化
