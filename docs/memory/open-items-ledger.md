@@ -1898,3 +1898,4 @@ metadata:
 | tick | 2026-12-14T01:36:05Z+08 | 巡检 09:35：全 idle（上拍 cto/coo busy 已毕转 idle——在途面收）·TMV 顶 523ed7c62=09:34:09（1min48s 前·并行席收编笔在链）——15min 窗内落卷零越·同质静默（BOD 已知情·不重报）·零异常 | COS | tick | 静默守夜延续 |
 | tick | 2026-12-14T01:56:03Z+08 | 巡检 09:55：全 idle 除 m-fsd busy（在途面活动）·TMV 顶 f2affbaa3=09:36:05（19min51s 前·上拍我 tick）——非全 idle 判据②不触发·零异常 | COS | tick | fsd 在途观察·静默延续 |
 | tick | 2026-12-14T02:16:08Z+08 | 巡检 10:15：全 idle 除 m-fsd busy（**BOD 三缺陷修复令执行在途**——TriRLC bbf1f49=10:10 fix b10-①b cli.ts --agent 注入失败禁静默+TriCompany 72bee55=10:10 fix b10-① contract schema v4.2 扩·双仓 15min 内落卷判据②不触发）·TMV 顶 bdb6b1547=10:01:34（1532 CFO 晨锚采录**第三连触+31pt**·夜烧面——W90 急停阈值注视项照守）·零异常 | COS | tick | B10 缺陷修复在途·CFO 水位注视 |
+| tick | 2026-12-14T02:36:04Z+08 | 巡检 10:35：bod busy+fsd busy（B10 缺陷修复线活跃·审阅卷后合并 cafb368f7=10:28:39 在链 7min16s）·余 12 席 idle——15min 窗内落卷·判据②不触发·零异常 | COS | tick | B10 线活跃·静默延续 |
