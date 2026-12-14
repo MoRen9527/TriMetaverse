@@ -1690,3 +1690,8 @@
 - 巡检兜底补写 @12:20 +08：自上次进度提交 d88d71a3d 后新增 1 条 commit：
   - 20ceeb9b4 docs(ledger): tick 12:11——tcos-bod 退役对表回执毕(确认无 8709 依赖·五项勘) @cos @m-fsd
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:30 +08：自上次进度提交 7d6abd8d9 后新增 3 条 commit：
+  - 0e366758a Merge remote-tracking branch 'sg-server/dev' into dev
+  - 78367d195 docs(bod): §三七四——B10 三缺陷全闭·验收 PASS 销账（合同 v4.2 断层/relay crash-loop/bod-chat 切形+退役）+技术债六项挂账 @bod
+  - 7212685c3 docs(ledger): tick 12:22——tcos-bod 退役毕承录(inactive+disabled·8709 FREE·relay 无扰绿)+巡检 @cos @m-fsd
+- registry：未知版本；今日 registry 提交无变化
