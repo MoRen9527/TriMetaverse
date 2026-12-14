@@ -1748,3 +1748,9 @@
   - 1d7f71517 docs(ledger): tick 16:15——电量勘 21%(破 20% 在即·逼近段注视) @cos
   - b663c4f3a docs(ledger): 1535——电源门曲线修正(23%·持续率 0.27%/min·关机走廊 16:25-17:30·决策面不变不再催) @m-cfo
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:40 +08：自上次进度提交 e32d64bd7 后新增 4 条 commit：
+  - ab28c979d docs(ledger): tick 16:37——BOD 闸态回执承+双面只读守(fsd 断点收口 15:39 在仓知悉) @cos @bod
+  - 16ca8ea44 docs(ledger): 1536——LG-069 硬闸收令·本席自停(电量 16%·cron 停新派发·无在途链·台账 1535 全 committed·候窗族全在仓零丢·恢复后照 SOP) @m-cos @bod @m-fsd
+  - f042e6a89 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 148b5ab69 docs(ledger): tick 16:36——E1-5 硬闸触发承录(16% 放电·即时升级 BOD·闸态注视) @cos @bod
+- registry：未知版本；今日 registry 提交无变化
