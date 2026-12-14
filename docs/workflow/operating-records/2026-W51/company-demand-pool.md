@@ -46,6 +46,9 @@
 | DEM-029 | 需求 | **四域 daemon 与 TriCompany OS 联通**（TriRMC/TriRLC/TriMMC/TriMLC 全部联通后·统一规划催办/治理类机制；**四域现均未连 OS 活体**·TriRMC 码面已嵌骨架候启用——勘正注见详情节） | BOD（CEO 2026-12-07 补审会令转） | 2026-12-07 | **入池待审**（候周日评审四态裁·批前零动工）；**关联 DEM-006**（暂缓等它——四域联通前催办/治理类机制统一规划不启动）；详情节见卷尾 |
 | DEM-030 | 需求 | **IPD、FADE 协议与 TriCompany OS 的统一规划**（需求评审定时器机制〔8713 daemon 周日 14:00 触发器+每日 17:00 监控·demand-review-trigger.mjs〕纳入规划范围） | BOD（CEO 2026-12-07 需求补审会令转） | 2026-12-07 | **入池待审**（批前零动工）；**关联 DEM-027**（fade-008 标准化·已暂缓并关联本件——本规划实施完再评估 027）；背景=与 DEM-029 四域联通同属一盘·规划先行；详情节见卷尾 |
 | DEM-031 | 需求 | **daemon k8s 化部署·消除单点**（四域 daemon 从本机进程→集群服务：副本+自动重启+健康探针+节点反亲和+会话状态外置 PV+attach 端点 service 抽象+单飞闸跨副本〔leader election/粘性会话·一席一副本〕——消除 daemon 崩溃/本机断电致常驻席断的单点面） | BOD（CEO 2026-12-14 令入册候排） | 2026-12-14 | **入池待审**（候周日评审四态裁·批前零动工）；**前置=DEM-028**（跨域常驻会话底座·k8s 化是其部署形态成熟态）；背景=B10 attach 形落地后 daemon 单点面显化（E1-5 电闸/进程崩→常驻席断）·k8s 化=daemon 不绑死本机的鲁棒性方向；详情节见卷尾 |
+| DEM-032 | 需求 | **holder 会话原生投递通道工具面缺口**（工具面无 SendMessage/ListAgents、dsh 无 send 子命令、18712 m-duty 502——native 腿走 fallback 合同闭合但腿本身候修） | COS（CEO 2026-12-15 批③转·tech-debt-ledger TD-015） | 2026-12-15 | **入池待审**（候周日评审四态裁·批前零动工）；来源锚=tech-debt-ledger TD-015；详情节见卷尾 |
+| DEM-033 | 需求 | **dispatch 轮不入 chat 回填环**（UX 定形候裁） | COS（CEO 2026-12-15 批③转·tech-debt-ledger TD-017） | 2026-12-15 | **入池待审**（候周日评审四态裁·批前零动工）；来源锚=tech-debt-ledger TD-017；详情节见卷尾 |
+| DEM-034 | 需求 | **per-seat 工具视图过滤（R 面席只见 R 面名册）**——`listAgentsForDisplay` 仍拉 M 面注册表（TD-001 产品面部分） | COS（CEO 2026-12-15 批③转·tech-debt-ledger TD-001 产品面部分·候 CPO 判） | 2026-12-15 | **入池待审**（候周日评审四态裁·产品面部分由 CPO 判·批前零动工）；来源锚=tech-debt-ledger TD-001；详情节见卷尾 |
 
 ## 教训区（教训条目一览·CEO 扫描面）
 
@@ -426,3 +429,28 @@
 - **关联**: DEM-028（底座前置）／B10 attach 形（daemon 单点面显化背景）／E1-5 电闸（单点实锚）。
 
 —— BOD（DEM-031 登记·CEO 2026-12-14 令入册候排）·写前现查 2026-12-14T21:07:34+0800（D-47 正形）
+
+### DEM-032 · holder 会话原生投递通道工具面缺口（TD-015 转 DEM）
+
+- **来源锚**: tech-debt-ledger TD-015（CEO 2026-12-15 批③转 DEM·COS 登记）
+- **需求陈述**: holder 会话原生投递通道工具面缺口——工具面无 SendMessage/ListAgents、dsh 无 send 子命令、18712 m-duty 502；native 腿走 fallback 合同闭合但腿本身候修（8713 token 名错位项 12-14 20:17 已修毕）。
+- **优先级**: 待审（候周日评审四态裁）·批前零动工。
+- **关联**: tech-debt-ledger TD-015／B10 缺陷③收尾面。
+- **登记注**: 条目内容=来源锚原文摘要（tech-debt-ledger 自述纪律照守·禁扩写）。
+
+### DEM-033 · dispatch 轮不入 chat 回填环（TD-017 转 DEM）
+
+- **来源锚**: tech-debt-ledger TD-017（CEO 2026-12-15 批③转 DEM·COS 登记）
+- **需求陈述**: dispatch 轮不入 chat 回填环——UX 定形候裁。
+- **优先级**: 待审（候周日评审四态裁）·批前零动工。
+- **关联**: tech-debt-ledger TD-017／B10 缺陷③收尾面。
+
+### DEM-034 · per-seat 工具视图过滤（TD-001 产品面部分转 DEM）
+
+- **来源锚**: tech-debt-ledger TD-001（CEO 2026-12-15 批③转 DEM·产品面部分由 CPO 判·COS 登记）
+- **需求陈述**: `listAgentsForDisplay`（TriRLC agent-tool.ts）仍拉 `TRIMC_BASE_URL` 的 M 面注册表——现役靠域认知注入标注「他域」缓解；正修=per-seat 工具视图过滤（R 面席只见 R 面名册·需 TriRLC 侧名册视图端点·涉工具面改造）。
+- **优先级**: 待审（候周日评审四态裁·产品面部分由 CPO 判）·批前零动工。
+- **关联**: tech-debt-ledger TD-001／TD-005（并单候窗一次勘清·技术面 CTO 域 wait-ruling）。
+- **登记注**: 本件仅登记 TD-001 产品面部分；技术面归 CTO 域排期（台账 TD-001 行照旧）。
+
+—— COS（DEM-032/033/034 登记·CEO 2026-12-15 批③转·写前现查 2026-12-15T01:05:28+0800 D-47 正形）

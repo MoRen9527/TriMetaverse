@@ -2,10 +2,10 @@
 
 - sourceOfTruth: 本件（docs/workflow/hub-state/tech-debt-ledger.md）
 - syncMode: write-time
-- lastSyncedAt: 2026-12-15T01:03:12+0800（date 现查原值）
+- lastSyncedAt: 2026-12-15T01:05:28+0800（date 现查原值·CEO 批②③④生效落笔）
 - 立账令: CEO 2026-12-15 00:45 令「现在就落①（活台账立起）」；CEO 2026-12-15 01:03 指正（BOD 收令即修）「台账应由 COS 统一维护」——维护权归 COS·单一账本不分账·BOD 仅依令立账起草。
 - 定位: 技术债唯一在册真源——树卷简报/裁决卷只作来源锚，条目状态以本件为准；防「散落三处→翻周沉档→被遗忘」。
-- 维护: **COS 统一维护**（单一账本·不分账）；BOD 依 CEO 00:45 令立账起草·此后 BOD 只作来源锚查询不另持账本；复查节律/转 DEM/安全急线（②③④）候 CEO 批后由 COS 统一执行。
+- 维护: **COS 统一维护**（单一账本·不分账）；BOD 依 CEO 00:45 令立账起草·此后 BOD 只作来源锚查询不另持账本；复查节律/转 DEM/安全急线（②③④）**CEO 2026-12-15 批已生效**——COS 统一执行（BOD 转达令·COS 落笔 2026-12-15 01:05:28 +0800 date 现查）。
 - 状态词表: `open` 待排｜`wait-window` 候窗｜`wait-ruling` 候裁｜`in-progress` 在办｜`closed` 已闭（附验真锚）。
 - 编号规则: `TD-###` 续号不重用；闭债不删行（改状态+附验真锚）。
 - 自述纪律: 条目内容=来源锚原文摘要，禁扩写；优先级取原卷现读或注「未定」。
@@ -15,8 +15,8 @@
 
 | ID | 内容 | 来源锚 | 优先级 | 修复归口 | 状态 | 修点/备注 |
 | --- | --- | --- | --- | --- | --- | --- |
-| TD-001 | `listAgentsForDisplay`（TriRLC agent-tool.ts）仍拉 `TRIMC_BASE_URL` 的 M 面注册表——现役靠域认知注入标注「他域」缓解；正修=per-seat 工具视图过滤（R 面席只见 R 面名册·需 TriRLC 侧名册视图端点·涉工具面改造） | 四点修简报§八-1（b10-four-point-fix-closeout-20261214.md） | P2 | CTO 域排期 | wait-ruling | 与 TD-005 并单候窗一次勘清（per-seat 工具白名单/视图过滤） |
-| TD-005 | seat 自由写面无白名单：r-cos 探针轮出现一次 `tool_call:Write`（未落工作副本·status 净）——安全面 | 四点修简报§八-5＋CTO 23:51 安全部裁定（裁决卷 61a4633f4） | P1（安全） | CTO 域 | wait-window（值守口径生效中） | 候窗前 r- 席位不承接承载写操作的任务；正修与 TD-001 并单；trirlc-repo 工作副本 git 可回滚过渡缓解 |
+| TD-001 | `listAgentsForDisplay`（TriRLC agent-tool.ts）仍拉 `TRIMC_BASE_URL` 的 M 面注册表——现役靠域认知注入标注「他域」缓解；正修=per-seat 工具视图过滤（R 面席只见 R 面名册·需 TriRLC 侧名册视图端点·涉工具面改造） | 四点修简报§八-1（b10-four-point-fix-closeout-20261214.md） | P2 | CTO 域排期 | wait-ruling | 与 TD-005 并单候窗一次勘清（per-seat 工具白名单/视图过滤）；产品面部分已转 DEM-034（CEO 2026-12-15 批③转·候 CPO 判） |
+| TD-005 | seat 自由写面无白名单：r-cos 探针轮出现一次 `tool_call:Write`（未落工作副本·status 净）——安全面 | 四点修简报§八-5＋CTO 23:51 安全部裁定（裁决卷 61a4633f4） | P1（安全·**急线**） | CTO 域 | **open（急线·CEO 批生效）** | 有施工席空闲即修·不等评审（已转 CTO 域排施工）；值守口径（候窗前 r- 席不承接承载写操作任务）继续有效至修毕；正修与 TD-001 并单；trirlc-repo 工作副本 git 可回滚过渡缓解 |
 | TD-007 | token 触发式轮换：caller token 不立即轮换——下次 relay 重启窗顺手轮换（外传即立即） | 四点修简报§八-7＋m-fsd 完工回执 2026-12-14 19:42 随批裁 | P2 | relay 运维窗 | wait-window | m-fsd 初勘 systemctl cat 时 caller token 值进工具输出（未写仓未转发） |
 | TD-004 | TriCode 全量 npm test 家族并行偶发挂死（干扰形·单跑全绿）——与 TriRLC postHeartbeat 同族测试隔离债 | 四点修简报§八-4 | P2 | STE 窗 | wait-window | 并修 |
 | TD-010 | 挂起族 P2 第二例：TriRLC `seat-sessions-reliability` 套文件级挂起（base stash 对照同挂=既有收尾债非本包引入） | CTO 裁决卷 6ebcb7558（cto-daemon-attach-merge-verdict） | P2 | STE 窗 | wait-window | 与 TriCode 契约套同族随窗并修 |
@@ -29,9 +29,9 @@
 | TD-012 | transcript 游标匹配法在单写入形下成立（串行保证）·并发形须改 id 对齐 | CTO 裁决卷 6ebcb7558 | P3 | 设计注记 | open | 随卷记注 |
 | TD-013 | 18709 前向腿 keeper 持久化：原 wscript keeper 挂起窗后未复；BOD 侧 schtasks 注册曾 Access denied——当前裸 ssh 腿在役（VBS+CMD 件已备 %LOCALAPPDATA%\bod-chat\） | e2e 诊断简报§四＋attach 简报 | P2 | 运维窗 | wait-window | 持久化恢复候后续运维窗 |
 | TD-014 | relay 部署构建链手动 scp 无管线（含 TriRLC 部署包 tar 三返教训：robocopy @splat 吞名+/XJ 缺跟 junction·64.7MB 自含集配方在案） | m-fsd 缺陷③完工回执 2026-12-14 12:22（会话回执）＋四点修附录 | P2 | SDE 部署窗 | wait-window | 固化部署脚本 |
-| TD-015 | holder 会话原生投递通道工具面缺口：工具面无 SendMessage/ListAgents、dsh 无 send 子命令、18712 m-duty 502——native 腿走 fallback 合同闭合但腿本身候修（8713 token 名错位项已于 12-14 20:17 修毕：TCOS_TOKEN_RLC/DEV 对齐·r-cos 真收真回） | m-fsd 缺陷③完工回执 2026-12-14 12:22＋投递面鉴权修回执 20:17 | P2 | BOD/CTO 域 | open | 余项候修 |
+| TD-015 | holder 会话原生投递通道工具面缺口：工具面无 SendMessage/ListAgents、dsh 无 send 子命令、18712 m-duty 502——native 腿走 fallback 合同闭合但腿本身候修（8713 token 名错位项已于 12-14 20:17 修毕：TCOS_TOKEN_RLC/DEV 对齐·r-cos 真收真回） | m-fsd 缺陷③完工回执 2026-12-14 12:22＋投递面鉴权修回执 20:17 | P2 | BOD/CTO 域 | open | 余项候修；已转 DEM-032（CEO 2026-12-15 批③转·候周日评审四态裁） |
 | TD-016 | seatDirectory 未注入（SEAT_NOT_FOUND 面缺位）——候 CTO 裁数据源 | m-fsd 缺陷③完工回执 2026-12-14 12:22 | P2 | CTO 裁 | wait-ruling | 数据源裁 |
-| TD-017 | dispatch 轮不入 chat 回填环（UX 定形候裁） | m-fsd 缺陷③完工回执 2026-12-14 12:22 | P3 | 产品定形 | wait-ruling | UX 定形 |
+| TD-017 | dispatch 轮不入 chat 回填环（UX 定形候裁） | m-fsd 缺陷③完工回执 2026-12-14 12:22 | P3 | 产品定形 | wait-ruling | UX 定形；已转 DEM-033（CEO 2026-12-15 批③转·候周日评审四态裁） |
 | TD-018 | TriRLC TUI 运行中 token 轮换 401 仍 raw（boot 链已护，运行中未护） | m-fsd 缺陷③完工回执 2026-12-14 12:22 | P3 | FSD 候窗 | wait-window | 运行中 401 指引 |
 | TD-019 | relay 零 prompt 级运行日志——候观察窗 | m-fsd 缺陷③完工回执 2026-12-14 12:22 | P3 | 观察窗 | open | 观察 |
 
@@ -43,10 +43,10 @@
 | TD-021 | TriRLC 部署包 tar 三返教训（并入 TD-014 记录） | m-fsd 断点报 15:39 | 并入 TD-014 |
 | TD-022 | TCOS_TOKEN_RLC/TCOS_TOKEN_DEV 与本机 TriRLC 门值不一致（r-local/m-local 401·投递面鉴权） | BOD 双机对表 2026-12-14 20:05（派工前实勘） | 12-14 20:17 m-fsd 修复回执＋BOD 复测（哈希 89fa0b84ca6a 一致·roster 200）；键名正名 TCOS_TOKEN_MLC 同日（2f3ca40） |
 
-## 入账/闭账规则（COS 统一维护口径草案·候 CEO 批）
+## 入账/闭账规则（COS 统一维护口径·CEO 2026-12-15 批已生效）
 
 1. 新债识别即入账：任何完工回执/裁决卷所述「技术债/候窗项/债面」同步抄入本件（ID 续号），并在来源卷注「已入 tech-debt-ledger TD-###」。
 2. 闭债三件：改状态 `closed`＋附验真锚（commit/hash/实测读数）＋行不删。
-3. 复看节律（候批）：COS 周巡检加项逐条报状态变化；翻周 carry-over 强制含本件。
-4. 转 DEM（候批）：功能增强类（如 TD-015/TD-017/TD-001 中产品面部分）可转需求池走周日评审。
-5. 安全面例外：TD-005 挂紧急线（有施工席空闲即修·不等评审）。
+3. 复看节律（CEO 已批生效）：COS 周巡检加项逐条报状态变化；翻周 carry-over 强制含本件。
+4. 转 DEM（CEO 已批生效）：功能增强类（如 TD-015/TD-017/TD-001 中产品面部分）可转需求池走周日评审四态裁——已登记 DEM-032（TD-015）/DEM-033（TD-017）/DEM-034（TD-001 产品面部分·候 CPO 判）·来源锚注「tech-debt-ledger TD-###」。
+5. 安全面例外（CEO 已批生效）：TD-005 挂紧急线（有施工席空闲即修·不等评审）——已转 CTO 域排施工；值守口径（候窗前 r- 席不承接承载写操作任务）继续有效至修毕。
