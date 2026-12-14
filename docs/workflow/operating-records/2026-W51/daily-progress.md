@@ -1797,3 +1797,7 @@
   - 24423d685 docs(b10): 投递面 RLC/DEV 鉴权对齐收口
   - 10bf29e98 docs(ledger): tick 20:16——电源态回退升级(AC 又断 75% 放电·~4-5h 窗) @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:40 +08：自上次进度提交 46c4e3f9f 后新增 2 条 commit：
+  - bff8d0505 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 21fb64d58 docs(ledger): tick 20:36——AC 恢复实锚(88% 充电·二次电断闭环) @cos
+- registry：未知版本；今日 registry 提交无变化
