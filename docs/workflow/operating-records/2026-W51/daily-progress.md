@@ -1843,3 +1843,13 @@
   - 9247140ca docs(ledger): 1538——CFO W90 越线采录(急减速报告 90%·0.43pt/h 再减速·W99 双轨明晨锚定谳·LG-069 全面解除 69% 充电中) @m-cfo
   - e0f2331c3 docs(cfo-quota): W50 夜事件 W90 越线卷——weekly=90 急减速级·夜速 0.43pt/h 再减速·W99 双轨(明日 20:20 或复位后不触发)·LG-069 全面解除 69% @cfo
 - registry：未知版本；今日 registry 提交无变化
+## 2026-12-15（周二）
+
+**巡检兜底补写**（daily-progress-watcher 自动；粗粒度恢复锚，权威叙事见 ledger-mirror/董事会记事本——均机器本地不入仓）：
+- 巡检兜底补写 @00:00 +08：自上次进度提交 c962106d4 后新增 5 条 commit：
+  - 1815cacf3 docs(ledger): tick 23:55——巡检(全 idle 静默延续·不重报) @cos
+  - 0fd81d072 docs(b10): cwd 小笔随令——r-fsd 撤特例对齐域默认根（CEO 23:50 令·清单表 14/14 终版+终验读数+roster 缓存机制注） @bod @m-bod @m-fsd
+  - 61a4633f4 docs(b10): CTO 合入裁决卷——四点修包 APPROVE 双仓（TriRLC e041696+TriCode 128eae6 sg bare 腿推毕·GH 断连候窗补推）+seat 写面白名单 P2 安全部裁定 @m-cto
+  - 13a6332e5 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 36fe64e5e docs(b10): 四点修收口简报——attach 过程态/排队读数/面域隔离+per-seat cwd 清单表（TriRLC e041696/TriCode 128eae6） @bod @m-bod @m-fsd
+- registry：未知版本；今日 registry 提交无变化
