@@ -1,8 +1,8 @@
 # B10 四点修收口简报（attach 过程态/排队观感/面域隔离）
 
-- sourceOfTruth: 本简报（CEO 2026-12-14 22:14 TOS bod-chat 四点实测反馈修令·22:47/22:49 定谳补笔并入·FSD 实现/验证记录）
+- sourceOfTruth: 本简报（CEO 2026-12-14 22:14 TOS bod-chat 四点实测反馈修令·22:47/22:49 定谳补笔并入·23:50 cwd 对齐令终版·FSD 实现/验证记录）
 - syncMode: write-time
-- lastSyncedAt: 2026-12-14T15:44:22Z（2026-12-14 23:44:22 +0800）
+- lastSyncedAt: 2026-12-14T15:52:29Z（2026-12-14 23:52:29 +0800·23:50 令修订）
 - 状态: READY_FOR_REVIEW；白盒+活体断言 ①②③④⑤ 全 PASS
 - 代码锚: TriRLC `e041696`（base=`373bf39`）+ TriCode `128eae6`（base=`b5d6315`），均未推送（DEM-024 提审面）
 
@@ -31,13 +31,14 @@
 | r-cpo | chief-product-officer | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
 | r-cso | customer-success-officer | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
 | r-cto | chief-technology-officer | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
-| r-fsd | full-stack-developer | `D:\Code\ai\trirlc-repo\TriRLC` | per-seat 配置（seats-rlocal.json·⑤活体验锚） |
+| r-fsd | full-stack-developer | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
 | r-pm | product-manager | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
 | r-rdt | rd-trainer | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
 | r-sde | senior-deployment-engineer | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
 | r-ste | senior-test-engineer | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
 
-- 注：r-fsd per-seat 配置=R 面 FSD 施工 R 面仓的语义实例（兼断言⑤活体验锚）；各席按需改 `seats-rlocal.json` 即生效（下次 spawn 读取）。
+- **14/14=域默认根（CEO 23:50 令终版）**：r-fsd 曾按 22:49 令以 per-seat 配置（`trirlc-repo\TriRLC`）作断言⑤活体验锚（链段 1 实证生效·读数见 §四.4）；23:50 令撤特例——`seats-rlocal.json` 已删 r-fsd cwd 覆盖条目（现文件无任何席特例），r-fsd 重启后终验 cwd=域默认根与其余 13 席一致（§四.4 终验读数）。
+- 机制注：roster 为 daemon 生命周期缓存（首读后不重载）——`seats-rlocal.json` 改动经 daemon 重启进 spawn 链（本次实测链）；per-seat cwd 能力保留（字段+三段链+白盒），用不用=配置面自由。
 
 ## 三、白盒与构建
 
@@ -49,12 +50,12 @@
 1. **过程态可见（②）**：WS attach 订阅 r-cos＋触发工具轮——**88 帧 progress** 活捕（`tool_call:shell_exec`→`tool_result`→`tool_call:Write`→`tool_result`→`text_delta` 流「输出数字：42」）；修复前同链=0 帧。TUI 渲染面=草稿卡流式+工具行白盒+首启 smoke 四 backend 构造全绿；**实机 TUI 终验留 TOS bod-chat 窗（需求源实测位）**。
 2. **排队态读数+超时（③）**：在途轮中第二拍 deliver→`409 seat_busy busyTurnSeq=2 busyStartedAt=2026-12-14T15:43:30.458Z`；TUI 据此实时显「在跑第 N 轮·已等 Xs」；超时上限 180s 明示拒投（白盒三态文案+env 配置优先）。
 3. **面域隔离（④）**：重启后 r-cos 懒拉起 init 行 `cwd=D:\Code\ai\trirlc-repo`；探针答=自称 **r-cos**＋名册 **r- 系 14 席**全列＋「m- 系=他域视图非同僚面」正确标注；r-fsd 同验证（自称 r-fsd）。
-4. **per-seat cwd（⑤）**：r-fsd（seats-rlocal.json 配 `cwd=D:\Code\ai\trirlc-repo\TriRLC`）spawn 实测 init cwd=同值——优先级链段 1 活体生效；r-cos（未配置）落域默认根=段 2 活体；段 3（daemon cwd 回退）白盒覆盖。
+4. **per-seat cwd（⑤）＋23:50 令终验**：r-fsd 配置期（`cwd=D:\Code\ai\trirlc-repo\TriRLC`）spawn 实测 init cwd=同值=链段 1 活体生效；r-cos（未配置）落域默认根=段 2 活体；段 3（daemon cwd 回退）白盒覆盖。CEO 23:50 令撤特例后：`seats-rlocal.json` 无 r-fsd 条目＋daemon 重启（pid **5924**）＋r-fsd 懒拉起终验 init cwd=`D:\Code\ai\trirlc-repo`（14/14 一致·cd 实测同值·同 session c4463c07 跨 cwd 变更续档=迁移垫片二度实锚 `seat-migrate.log`）。
 5. **历史续档**：迁移垫片实绩=`seat-migrate.log` 记 `3c60212b C--Users-jedih → moved`；新 slug `D--Code-ai-trirlc-repo/3c60212b….jsonl` 在位；attach 回填 history=69 条续档无缝；trirlc-repo 工作副本 `git status` 净。
 
 ## 五、部署/生命周期证据
 
-- 重启链（纪律形）：watchdog Disable→`/shutdown`=200→8711 port FREE（23:41:38）→旧席 pid 33376/4320 自然退（stdin EOF 链）→schtasks 冷起→新 pid=**33064**（23:41:46·healthz 绿）→watchdog Enable。
+- 重启链（纪律形）：watchdog Disable→`/shutdown`=200→8711 port FREE（23:41:38）→旧席 pid 33376/4320 自然退（stdin EOF 链）→schtasks 冷起→新 pid=**33064**（23:41:46·healthz 绿）→watchdog Enable。二度重启（23:50 令·roster 重载）：同链→port FREE→冷起 pid=**5924**（healthz 绿·watchdog 停启用全链）。
 - 启动器变更：`TRILC_PROJECT_ROOT` pin＋`Set-Location` 换根（备份在卷）；名册变更：r-fsd cwd 字段（其余 13 席零改动）。
 - token 取值注：daemon 现役 token=User 环境块值（env 文件行形异常 len=1——**候查项**·不影响现役行为，已入债⑦）。
 
