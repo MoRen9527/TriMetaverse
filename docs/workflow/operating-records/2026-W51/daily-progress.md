@@ -1743,3 +1743,8 @@
   - 6c715a358 Merge remote-tracking branch 'sg-server/dev' into dev
   - 50c7d1073 docs(ledger): tick 15:56——电量勘 26%(14pt/h 稳·静默注视) @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:20 +08：自上次进度提交 f650d6db6 后新增 3 条 commit：
+  - 3cb5b41f6 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 1d7f71517 docs(ledger): tick 16:15——电量勘 21%(破 20% 在即·逼近段注视) @cos
+  - b663c4f3a docs(ledger): 1535——电源门曲线修正(23%·持续率 0.27%/min·关机走廊 16:25-17:30·决策面不变不再催) @m-cfo
+- registry：未知版本；今日 registry 提交无变化
