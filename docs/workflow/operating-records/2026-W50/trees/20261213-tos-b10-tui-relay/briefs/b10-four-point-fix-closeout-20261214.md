@@ -1,8 +1,8 @@
 # B10 四点修收口简报（attach 过程态/排队观感/面域隔离）
 
-- sourceOfTruth: 本简报（CEO 2026-12-14 22:14 TOS bod-chat 四点实测反馈修令·22:47/22:49 定谳补笔并入·23:50 cwd 对齐令终版·FSD 实现/验证记录）
+- sourceOfTruth: 本简报（CEO 2026-12-14 22:14 四点修令·22:47/22:49/23:50 定谳并入·2026-12-15 00:08 冷启动 P1 修令·FSD 实现/验证记录）
 - syncMode: write-time
-- lastSyncedAt: 2026-12-14T15:52:29Z（2026-12-14 23:52:29 +0800·23:50 令修订）
+- lastSyncedAt: 2026-12-14T16:18:04Z（2026-12-15 00:18:04 +0800·冷启动修令增补）
 - 状态: READY_FOR_REVIEW；白盒+活体断言 ①②③④⑤ 全 PASS
 - 代码锚: TriRLC `e041696`（base=`373bf39`）+ TriCode `128eae6`（base=`b5d6315`），均未推送（DEM-024 提审面）
 
@@ -65,7 +65,18 @@
 - TriCode：branch=dev／tip=`128eae6`／base=`b5d6315`／diffstat=**3 files, 199 insertions(+), 19 deletions(-)**／selftest=上二节。
 - journal=本简报＋两仓 commit message；两仓均未直推 dev（候 COS 收口链+CTO 审批合入）。
 
-## 七、技术债标记
+## 七、冷启动必败修（CEO 2026-12-15 00:08 实测②③全败令·P1）
+
+- **根因实锤**：daemon 重启后全席 stopped（懒拉起形·deliver 时才 spawn）→`selectAttachSeat` running-only 过滤→冷场景零候选→必回退自起。本窗此前六断言=测试序掩盖（先 holder 投递触发 spawn 后才测 attach）；冷 daemon=真实用户首路径。
+- **修三层**：
+  - (a) discovery：stopped 配置席放行（running 优先直连语义保留；sessionId 缺席亦可——ignite 新起/续档兜底）。
+  - (b) attach WS 侧懒拉起：`SeatSessionManager.ignite()` 公有化（幂等·照 deliver 同构·deliver 内联收敛复用）；attach 建立时席 stopped→先 ignite 再 attach。附手：seat exit handler 归属判（旧席迟到 exit 事件不得误删新 ignite proc——真子进程测试抓到的竞态）。
+  - (c) 附笔令：`discoverDaemonAttach` onFallback 载因回吐（no_token/discovery_http_fail/discovery_body_invalid/no_candidate/probe_failed/probe_error）＋CLI 显式 stderr「attach 预检失败已回退自起·原因=X」／成功载「attach 常驻席=<seat>」——禁静默换形。
+- **白盒**：selectAttachSeat 冷场景三态（stopped 放行/running 优先/名册外零映射）＋onFallback 四因＋ignite 语义（幂等/名册外 throw/stop 后 deliver 重拉·伪 spawn——tsx 测试环境 distDir 解析 src/cli.js 不存在，真子进程链=生产 dist 形活体覆盖）＋WS 冷席 ignite 链路。check/build 绿；本族 **17/17**；全量 **756 案=7 既有谱+0 新增**。
+- **活体断言⑦（全链 PASS）**：冷 daemon 重启（running 0/14 确认）→CEO 形 `trirlc chat --agent ceo-chief-of-staff` 直跑（管道 stdio 14s 窗）→stderr=`[trirlc] attach 常驻席=r-cos（daemon 持有·WS 预检通过）` **零回退行**→daemon 侧 r-cos 于 attach 时点 spawn（`[lifecycle] spawn pid=9356 resume=3c60212b`·时点=CLI 启动刻）→WS 零投递探针：`attached sessionId=3c60212b history=71 条`（末条=上窗「输出数字：42」轮·**续档内容非 0 tokens**）。
+- **代码锚**：TriRLC `426696b`（base=`e041696`·6 files, 193 insertions(+), 21 deletions(-)）；TriCode 零改动。提审包更新：TriRLC branch=dev／tip=`426696b`／base=`e041696`（四点修 tip 线性承接）。
+
+## 八、技术债标记
 
 1. `listAgentsForDisplay`（TriRLC agent-tool.ts）仍拉 `TRIMC_BASE_URL` 的 M 面注册表——现役靠域认知注入标注「他域」缓解；**per-seat 工具视图过滤（R 面席只见 R 面名册）=正修候窗**（需 TriRLC 侧名册视图端点·涉工具面改造·候 CTO 域排期）。
 2. `turnSeq`/`busyStartedAt` 为 daemon 当前生命周期读数——daemon 重启后序数归零（显示语义非会话语义·resume 会话不断档）。
