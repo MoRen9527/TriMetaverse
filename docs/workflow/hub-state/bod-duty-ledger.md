@@ -2716,3 +2716,17 @@
 - **3333 双门收口急停撤回**（02:47 COO 急停·最高优先）：前勘误判反转——3333 真身=**trimodel.service 现役单元（TriModel config-plane·LG-054）守护拉起**非孤儿（cmd 相对路径跨仓推定漏 cwd 勘=对象断言教训再犯实例·COO/fsd 面自领）——一层 kill 亦作废（systemd 即拉恢复 pid 1206007·零实质损）——3333=合法公开监听面照守·TriModel 鉴权加固=另题候 CTO。
 - **树二施工段 6 分钟全节点毕+验收 PASS 销账**（02:53 启动→02:57 归并注→03:11 销账）：T1-T4/N1-N6 全节点 PASS·**主测=BOD 独立复测**（件② 三断言亲测全绿+件① 防线字段翻转 seats_degraded=False✓——**字段名分野自勘**：首测查 seats 数组=查错面·真字段=seats_degraded 布尔）+seats null=常驻化候窗正常态+cron degraded 残=正常形（12-20 第 15 试自然清）——**escalated 真读数=细勘线非窗判据**（TOS dispatch r-duty- 席 bridge_fallback→escalated 维持·native 形态+桥形双败根因候 COO/CTO 细勘）——销账 exec-complete→accepted·随批挂账（escalated 细勘/常驻化候窗/12-20 第 15 试/FADE-001-IPD-FADE008 验收树候令）。
 - **quota 面**：GLM W80 穿越（03:10·weekly 80%·fiveh 16pt/h——W70 已过·W90 急停阈值接近——CFO W99 链在岗·值守照守·施工无停工令承通道 C）。
+
+## §三七四·B10 三缺陷全闭（CEO 实用验收段·验收 PASS 销账）
+
+- **时段**：2026-12-14 09:47～12:22（CEO 实测反馈→三缺陷修复→BOD 验收毕·约 2.5h）
+- **令源**：CEO 实用验收段实测三反馈（09:47）+BOD 实勘定位+修复令三发（09:48 初派/10:35 续工裁定/11:22 重派自包含形——m-fsd 两犯压缩乱码 CEO 手动 clear 后重派）
+- **三缺陷处置**：
+  1. **合同版本断层（P1）✅**：TriCompany 席合同已升 v4.2·TriRLC resolver 停 ContractV3（3.0/3.1）→loadAll 全灭→M4.5 注入静默兜底 tricade。修=agent-core schema v4.2 四面扩（TC 72bee55）+cli.ts 禁静默显式报错（RLC bbf1f49）。BOD 独立复测：13 席载入+COS prompt 15027 字符实锚（head=小贾人格）。pm 合同 v3.0 债面捎带修毕（TC 68a66f1·loadAll=14 全量齐）。
+  2. **bod-relay crash-loop（P1）✅**：根因=BOD_RELAY_PORT 未设 fail-closed 拒启（循环 8265 次）。修=unit env 四键补毕（值面零出机投影形）。is-active=active+5min 稳定实锚。
+  3. **bod-chat 未统一 TUI（P2）✅**：relay=W2 骨架（唯 healthz）+旧 tcos-bod（dsh gateway python TUI）在役。修三段全毕（m-fsd 完工回执 12:22）：①dispatch=routeDispatch 合同真同构+WS RFC6455 最小实现（TC c45bda3/936948c/bc92179·白盒 49/49·**bridge_failed 虚报 delivered_bridge 缺口关死**）②bod-chat 传输层切 relay WS（TRLC_BOD_RELAY_URL=ws://127.0.0.1:18709 已设+401 指引笔 RLC baaddd0·e2e 全链通）③tcos-bod 退役（COS 12:11:56+CAO 12:21:35 双回执无依赖→disable+stop）。
+- **BOD 独立复测**（12:22）：bod-relay active+healthz 绿（queue 0）·tcos-bod disabled+inactive·8709 FREE·18709 腿通——三断言 PASS 销账。
+- **CEO 侧复测**：bod-chat 统一 TUI 形+trirlc chat --agent ceo-chief-of-staff COS 人格载入（候 CEO 工时随测）。
+- **技术债六项挂账**（随批）：①relay 部署构建链手动 scp 无管线（候 SDE 部署窗）②holder 会话原生投递通道四堵点（8713 token 名错位 TCOS_TOKEN_DEV vs TRILC_INTERNAL_TOKEN/工具面无 SendMessage/dsh 无 send/18712 502——native 腿 fallback 闭合候修）③seatDirectory 未注入（SEAT_NOT_FOUND 面缺位·候 CTO 裁数据源）④dispatch 轮不入 chat 回填环（UX 定形候裁）⑤TriRLC TUI 运行中 token 轮换 401 仍 raw ⑥relay 零 prompt 级运行日志（候观察窗）。
+- **教训笔**：①流式乱码机理（双通道异步+截断重试叠印·落盘层只记终态）入 W51 共学周记条 2.1（journal-cli 链 run 6d727240·CEO 11:41 令）②「压缩前主动收口」纪律 CTO 定形卷出（01:55 令）候 CAO 落册③m-fsd/ste 同族压缩乱码=值席线高危形态实证。
+- commit：0be0c979c（周记）/梳理卷 6efc741a8/修复笔 TC 72bee55+68a66f1+c45bda3+936948c+bc92179·RLC bbf1f49+baaddd0。
