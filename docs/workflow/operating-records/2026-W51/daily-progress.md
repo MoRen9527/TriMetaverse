@@ -1647,3 +1647,7 @@
   - 523ed7c62 Merge remote-tracking branch 'sg-server/dev' into dev
   - 6efc741a8 docs(plane): BOD->TOS->TriRMC/TriRLC 全链梳理卷（四步走第1+2步·原理/架构/代码地图+三件套定位与实现程度+优化草案） @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:00 +08：自上次进度提交 6baab81e8 后新增 2 条 commit：
+  - 268fabf6a Merge remote-tracking branch 'sg-server/dev' into dev
+  - df95d6a03 docs(ledger): tick 09:55——巡检(fsd busy 在途·静默延续) @cos
+- registry：未知版本；今日 registry 提交无变化
