@@ -1872,3 +1872,13 @@
   - 27eda252a docs(bod): 技术债活台账立起（hub-state/tech-debt-ledger.md·19 条在册+3 条已闭·单一真源·CEO 00:45 令①） @bod
   - 7f897e504 docs(ledger): tick 00:55——巡检(三次会话重启面承+满电+静默) @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:10 +08：自上次进度提交 81d714dc8 后新增 8 条 commit：
+  - c6d90bbc5 docs(ledger): tick 01:08——CPO 池管理权面收口承(池头修正+DEM-034 初判进方案候选 P2+迁移器池头项挂账) @cos @m-cpo
+  - e8017e056 docs(pool): W51 池管理权面收口——池头修正批（W50→W51 正名+路径+根因注·12-07 后翻周复现二犯）+DEM-032/033/034 格式补形注三件+DEM-034 CPO 初判（per-seat 工具视图过滤·进方案候选 P2）
+  - 6d8189772 docs(ledger): tick 01:07——TD-005 急线协同备案(CTO 派工单 19c2983dd 指针注)+回执三线发毕 @cos @m-cto
+  - 14f6cc552 docs(ledger): CEO 批②③④ 生效落笔——tech-debt-ledger 规则段批生效+TD-005 急线标+DEM-032/033/034 池登记(TD-015/017/001 产品面) @cos
+  - 19c2983dd docs(b10): CTO 派工单——TD-005 安全急线落地（seat 写面白名单+per-seat 工具视图过滤·与 TD-001 并单·CEO 批紧急线有施工席空闲即修） @m-cto
+  - 053f7ea71 docs(ledger): tick 01:05——技术债活台账接管确认(tech-debt-ledger 统一维护·指针行形·节律候 CEO 批) @cos @bod
+  - 23e20c0d7 docs(bod): 技术债活台账维护权归 COS 统一（CEO 01:03 指正·单一账本不分账·修复归口列定义澄清） @bod
+  - 8cba7dbd4 docs(bod): §三七八——技术债活台账立起（CEO 00:45 令①·tech-debt-ledger 27eda252a·19 在册+3 已闭） @bod
+- registry：未知版本；今日 registry 提交无变化
