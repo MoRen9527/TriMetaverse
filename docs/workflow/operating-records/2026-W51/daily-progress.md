@@ -1791,3 +1791,9 @@
   - 4f65bbe31 Merge remote-tracking branch 'sg-server/dev' into dev
   - 0501a383d docs(b10): CTO 合入裁决卷——TOS 端到端修复包 APPROVE 合入（TriCode 3927980 ff 推毕验真）+测试挂起族技术债登记（base 对照实锚非本包引入） @m-cto
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:20 +08：自上次进度提交 7ef479618 后新增 4 条 commit：
+  - 139896616 docs(bod): §三七六——B10 端到端+投递面鉴权双闭（transport 三层根因+token 对齐·CEO 双实测·CTO 合入 3927980） @bod
+  - 2867d8a5d Merge remote-tracking branch 'sg-server/dev' into dev
+  - 24423d685 docs(b10): 投递面 RLC/DEV 鉴权对齐收口
+  - 10bf29e98 docs(ledger): tick 20:16——电源态回退升级(AC 又断 75% 放电·~4-5h 窗) @cos
+- registry：未知版本；今日 registry 提交无变化
