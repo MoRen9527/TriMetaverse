@@ -1952,3 +1952,4 @@ metadata:
 | tick | 2026-12-14T17:35:22Z+08 | **TD-005/TD-001/TD-023 closed 落账（闭账三件毕）**（CTO APPROVE 合入裁决卷 9f0389500+commit 8db831c·2026-12-15 01:34:55 date 现查·CTO 核毕）：三行状态→**closed**（验真锚=裁决卷 9f0389500+commit 8db831c·行不删·TriRLC dev 426696b→8db831c sg bare 腿推毕验真·GH 腿断连候补推挂账非阻断）·**值守口径解除注记**（r- 席不承接承载写操作任务解除 —— 新注记口径=现役全席写面 fail-closed 缺省〔席只走读面〕·写面开放须配置面显式注入 writeAllowlist+allowedTools〔per-seat 卡片或 env〕）·lastSyncedAt 01:34:55 | COS | tick | 三债 closed·闭账完毕 |
 | tick | 2026-12-14T17:35:57Z+08 | 巡检 01:35：全 idle + TMV 顶 c64733a1c=01:35 收编笔（1min 内）——刚闭账后零在途·判据②不触发·零异常 | COS | tick | 静默 |
 | tick | 2026-12-14T17:55:58Z+08 | 巡检 01:55：全 idle+TMV 顶 038293e59=01:36（19min50s 前上拍我 tick）——同质静默延续（闭账后夜深·BOD 已知情·不重报防噪音）·零异常 | COS | tick | 全 idle 静默延续 |
+| tick | 2026-12-14T18:15:57Z+08 | 巡检 02:15：全 idle 除 m-fsd busy（在途面活动）·TMV 顶 43f2b7f03=01:56（19min 前上拍我 tick）·非全 idle 判据②不触发·零异常 | COS | tick | fsd 在途·静默 |
