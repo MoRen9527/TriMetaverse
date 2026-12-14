@@ -2749,3 +2749,16 @@
 - **关键实锚**：**全程零断电**（宿主/会话/14 席/双 daemon 全程在跑·COS 承录一致）——17:31→18:02 31min 空窗=宿主临界段低功耗/挂起窗（非断电）·18:02 拍自动恢复；D-52 报到链不适用（无死亡无复活）
 - **闸态台账六笔全链**（COS 面 16:36 触闸→16:37 承→16:55→17:15 临界→18:49 恢复→本笔收尾）零丢在链
 - **教训笔**：①放电加速段读数三源（CFO/COS/COO）活体复勘节奏比单源快照可靠——末段 8% 估 40min 裕度实际被接电截断（估线保守化无害·预案照走零损失）②挂账族全在仓预案（§三七五断点卷）全程未启用但构筑了零焦虑值守底盘——预案价值=「不需要用」也是价值
+
+## §三七六·B10 端到端+投递面鉴权双闭（CEO 双实测·验收 PASS）
+
+- **时段**：2026-12-14 19:00～20:17（CEO TOS transport not running→诊断修→双绿→CEO 消息发不出→token 对齐→真收真回）
+- **端到端修复（m-fsd 19:42 完工+CTO 20:0x 合入 APPROVE）**：三层根因——①acp-client CONNECTING 时 boot initialize 已 writeLine 旧守卫抛 transport not running ②relay 扇出 dsh raw type:text/final vs TUI 只认 ACP sessionUpdate ③本机 wrapper 嵌套 cmd AutoRun 重置 PATH+UTF-8 注释误读。修=TriCode 3927980（pendingLines+raw→ACP 归一）·**CTO 合入 dev 56d8f5d→3927980 fast-forward**（独立门禁 tsc+tui 98/98+acp 9/9+digest 17/17 全过·裁决卷 0501a383d）·wrapper 单 cmd+ASCII+CRLF（hash A83B2982FC52 BOD 复核一致）。CEO TOS 实测 OK 已是新 TUI。
+- **投递面鉴权修复（m-fsd 20:17 完工）**：根因=TOS tcos.env TCOS_TOKEN_RLC（e8e7d5…）/TCOS_TOKEN_DEV（b6f724…）与本机现役门值（89fa0b84ca6a）不一致——本机同一 User TRILC token 对 8711/8713 roster 均 200·TOS 两域 401。修=机内值面直传（PowerShell→SSH stdin）TOS 原子更新两键+tcos 重启（pid 101232→146451·/proc 三键 hash 全 match）。**RIRMC 未改**（原值探 18710 healthz+agents 双 200·staffing/roster 404=端点未实现非同族 token 错）。r-local disabled=seat-registry.ts 固定投影非鉴权失败。
+- **BOD 独立复测**：TOS TCOS_TOKEN_RLC 哈希 89fa0b84ca6a=本机值一致·roster 401→200·tcos active+routes/auth 双真·relay queue 0。
+- **断言**：TOS 三域 seats/summary m-local ok 15/15+r-hy ok+m-sg ok 14/14·holder 实跑 tcos-dispatch --employee r-cos ok:true 4811ms 回 R-COS-HOLDER-OK·journal 仅 dispatch_created→delivered_bridge 无 fallback（直达 COS 正形）。
+- **候 CEO 复测**：TOS bod-chat 重发原消息（小贾没回么）——r-cos 真收真回。
+- **值面事件裁**：m-fsd 自领初勘 systemctl cat caller token 值进工具输出（未写仓未转发）——BOD 裁触发式轮换不立即（下次 relay 重启窗顺手轮换·外传即立即轮换）。
+- **债挂账**：TriRLC 零 URL 测试 env 继承面·18709 keeper 持久化候运维窗（schtasks 注册 Access denied·当前裸 ssh 腿）·测试挂起族 P2（CTO 随卷登记非本包引入）。
+- **电源态回退**（COS 20:16）：AC 又断 75% 放电（快充 1.5h 6%→79% 后断·疑插头松脱）——再触闸估 ~4-5h 窗非紧急·请 CEO 核插座。
+- commit：TriCode 3927980（CTO 合入）·journal 24423d685·本卷随发。
