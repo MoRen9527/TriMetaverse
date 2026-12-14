@@ -1660,3 +1660,7 @@
   - db3339cac docs(ledger): tick 10:15——巡检(BOD 缺陷修复令在途双仓落卷·CFO 晨锚三连触注) @cos
   - bdb6b1547 docs(ledger): 1532——CFO 10:00 晨锚采录(第三连触+31pt·夜烧熄火 0.29pt/h·W99 三轨推演午段 14:00 锚分岔观察点) @m-cfo
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:30 +08：自上次进度提交 5d68d2501 后新增 2 条 commit：
+  - cafb368f7 merge: 并入 sg-server/dev（审阅卷后合）
+  - 8b5d9c208 docs(cto): BOD 全链梳理卷审阅——卷面质量采认（五跳/代码地图/三件套定性准确·技术真源无冲突）+两勘注（bod 借键过渡态/escalated 线时点差）+优化草案 O1-O5 技术意见随卷（O1 采优先级高=可观测欠账收口/O3 采首例实走/O5 采低成本高收益/O2 候点火门证据链核/O4 候评）——优先序建议 O1→O5→O3→O2→O4 成本递增序·CEO 圈选为准·第 4 步候圈选后展开 @bod @ceo @m-cos
+- registry：未知版本；今日 registry 提交无变化
