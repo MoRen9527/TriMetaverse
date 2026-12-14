@@ -2730,3 +2730,15 @@
 - **技术债六项挂账**（随批）：①relay 部署构建链手动 scp 无管线（候 SDE 部署窗）②holder 会话原生投递通道四堵点（8713 token 名错位 TCOS_TOKEN_DEV vs TRILC_INTERNAL_TOKEN/工具面无 SendMessage/dsh 无 send/18712 502——native 腿 fallback 闭合候修）③seatDirectory 未注入（SEAT_NOT_FOUND 面缺位·候 CTO 裁数据源）④dispatch 轮不入 chat 回填环（UX 定形候裁）⑤TriRLC TUI 运行中 token 轮换 401 仍 raw ⑥relay 零 prompt 级运行日志（候观察窗）。
 - **教训笔**：①流式乱码机理（双通道异步+截断重试叠印·落盘层只记终态）入 W51 共学周记条 2.1（journal-cli 链 run 6d727240·CEO 11:41 令）②「压缩前主动收口」纪律 CTO 定形卷出（01:55 令）候 CAO 落册③m-fsd/ste 同族压缩乱码=值席线高危形态实证。
 - commit：0be0c979c（周记）/梳理卷 6efc741a8/修复笔 TC 72bee55+68a66f1+c45bda3+936948c+bc92179·RLC bbf1f49+baaddd0。
+
+## §三七五·断电前断点收口卷（本机 16:25± 关机线·复电复活锚）
+
+- **时段**：2026-12-14 14:30～15:40（CFO 电源门 FAIL→COO 加急 31%→收边令两发→全席断点收口）
+- **电面全谱**：53%（14:30 CFO）→43%（14:56 COS）→37%（15:16 COS 二催）→31%（15:36 COO·放电加速 0.6%/min）——**关机线提前 ~16:25±**；COS 知情值守加密注视在挂·E1-5 低电闸触发即升级；CEO 三转呈未回示下（默认不知情/离机·预案照走）
+- **B10 TOS 统一 TUI 部署段·断点（m-fsd 断点报 15:39·收边线内）**：四层毕三——①TriRLC dist+依赖闭包（64.7MB 自含集）部署 TOS ✅ boot 冒烟绿 ②bod-chat node wrapper ✅（bash 包装+env 投影值面零出机·python rich 旧件归档 .bak-pre-node-tui-20261214）③上游两仓两笔修 ✅（TriCode b9a8bf3 bodRelayMode 路由修+f02f38f transport 注入修·build+patch 已落 TOS）④**端到端一发断言 ⏳ 未绿**（401/ENOENT 均消但回执未现·疑 pty 驱动窗时序/TUI boot 态）——**复电续作锚**：TOS pty 驱动器 /tmp/bodchat-pty-drive3.py 在+判读 capture3+疑点 relay WS 活体诊断
+- **本机侧**：bod-chat.cmd→trirlc chat --bod 链不受扰；TriCode 本机 dist 已更新（本机下次 chat --bod 吃两修）
+- **断电预案在挂**：TOS/sg/河源三机不受扰（relay/holder/部署物全在 TOS）·挂账族全在仓（台账 committed）·复电后 BOD 按上线报到链复活（D-52·向 cao 发报到信请上线工作清单）·m-fsd 按断点报续作
+- **今日已毕面**（复电后无需重做）：B10 三缺陷全闭（§三七四）·梳理卷（四步走 1+2 步）·W51 周记条 2.1·standing ruling·W51 手工补迁·河源灾备 timer·GLM 重启用·sg dsh 清退
+- **候令族**（复电后）：B10 TOS 端到端断言毕报·技术债七项裁序·FADE-001/IPD/FADE-008 四步走 3+4 步（优化方案圈选+测试验收）·B10 CEO 实用验收（本机 bod-chat/trirlc chat 复测）·W6 12-20 周迁第 15 试
+- 技术债累计七项：①部署构建链无管线 ②holder 原生投递四堵点 ③seatDirectory 缺位 ④dispatch 不入 chat 回填环 ⑤TUI 运行中 401 raw ⑥relay 零 prompt 级日志 ⑦TriRLC 部署包 tar 三返教训（robocopy @splat+/XJ 坑·64.7MB 自含集配方在案）
+- commit：78367d195（§三七四）·本卷随发
