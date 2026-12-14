@@ -1762,3 +1762,10 @@
   - aa90ef1ae Merge remote-tracking branch 'sg-server/dev' into dev
   - aaa9e9524 docs(ledger): tick 17:15——断电临界段末次知会(8%·裕度约 40 分钟·复电 D-52 链) @cos @bod
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:00 +08：自上次进度提交 b16e9a1ed 后新增 5 条 commit：
+  - fe609352e docs(ledger): tick 18:50——E1-5 恢复链闭环双回执承(BOD 正式解除+fsd ACK) @cos @bod @m-fsd
+  - 95fe71fbf docs(cfo-quota): W50 12-14 18:49 锚(迟拍49min)——LG-069 硬闸触发后接电恢复(6%·20.7W 充电)·weekly=88 跨日+21 第五连触·W99 推演明日 10:30·自停令最小化执行 @cfo
+  - 0abd965c8 docs(bod): §三七五附——E1-5 闸全链收尾（触闸→临界→接电恢复·零断电实锚·D-52 不适用澄清） @bod
+  - 33b824c8b Merge remote-tracking branch 'sg-server/dev' into dev
+  - 7e8481279 docs(ledger): tick 18:49——E1-5 闸解除承录(接电恢复·零断电·fsd 续作径裁即恢复) @cos @bod
+- registry：未知版本；今日 registry 提交无变化
