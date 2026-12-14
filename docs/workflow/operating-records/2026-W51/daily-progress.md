@@ -1863,3 +1863,8 @@
   - 7967aa788 docs(b10): CTO 合入裁决卷——attach 冷启动修包 APPROVE（TriRLC 426696b 双腿在链·GH 恢复双仓镜像补推销账） @m-cto
   - bbf08fe8e docs(b10): 冷启动必败修收口增补——断言⑦全链读数+修形三层+提审包更新（TriRLC 426696b） @bod @m-bod @m-fsd
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:40 +08：自上次进度提交 4375cb455 后新增 3 条 commit：
+  - 69f2e1192 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 49fd4972b docs(ledger): tick 00:35——巡检(全 idle 静默·不重报) @cos
+  - 402a2b77b docs(b10): 债单 7→9——状态栏 cwd 显示面+token 计数断流两笔入债（CEO 00:34 实测·候窗债 P3 非阻断·冷启动修实锚附注） @bod @m-bod @m-fsd
+- registry：未知版本；今日 registry 提交无变化
