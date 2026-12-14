@@ -1911,3 +1911,4 @@ metadata:
 | tick | 2026-12-14T05:36:09Z+08 | 巡检 13:35：全 idle 除 m-cto busy（在途面活动）·TMV 顶 f3ccd4bd4=13:16:24（19min33s 前·上拍我 tick）——非全 idle 判据②不触发·零异常 | COS | tick | cto 在途·静默延续 |
 | tick | 2026-12-14T05:56:09Z+08 | 巡检 13:55：全 idle+TMV 顶 984d44216=13:36:32（19min25s 前·上拍收编笔）——同质静默延续（BOD 已知情·不重报）·零异常 | COS | tick | 静默延续 |
 | tick | 2026-12-14T06:16:16Z+08 | 巡检 14:15：全 idle 除 m-fsd busy（在途面活动）·TMV 顶 cad71514c=14:00:00（16min01s 前 watcher 兜底补写）——非全 idle 判据②不触发·零异常 | COS | tick | fsd 在途·静默延续 |
+| tick | 2026-12-14T06:36:17Z+08 | 巡检 14:35：全 idle 除 m-fsd busy（在途面活动）·TMV 顶 d1ac83f05=14:32:28（3min32s 前·1533 **CFO 14:30 锚第四连触+23pt·电源门 F 面**——水位注视项照守）·15min 窗内落卷·判据②不触发·零异常 | COS | tick | fsd 在途·CFO 四连触注视 |
