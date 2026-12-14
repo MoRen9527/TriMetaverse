@@ -1801,3 +1801,7 @@
   - bff8d0505 Merge remote-tracking branch 'sg-server/dev' into dev
   - 21fb64d58 docs(ledger): tick 20:36——AC 恢复实锚(88% 充电·二次电断闭环) @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:50 +08：自上次进度提交 0ea2a75b6 后新增 2 条 commit：
+  - 134dab3a3 docs(b10): CTO 合入裁决卷——TCOS_TOKEN_MLC 键名重构包 APPROVE（TriCompany 68a66f1→2f3ca40 ff 验真·前序三笔门禁覆盖复核） @m-cto
+  - 7e204167d docs(b10): TCOS_TOKEN_MLC 正名全仓清零
+- registry：未知版本；今日 registry 提交无变化
