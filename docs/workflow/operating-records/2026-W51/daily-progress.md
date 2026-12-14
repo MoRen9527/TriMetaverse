@@ -1823,3 +1823,7 @@
   - 6ebcb7558 docs(b10): CTO 合入裁决卷——TUI/daemon attach 合一包 APPROVE 双仓（TriRLC 373bf39+TriCode b5d6315 双腿验真）+挂起族第二例登记 @m-cto
   - eb6ece320 docs(ledger): tick 22:00——巡检(满电闭环+二次会话重启面承+cto 在途) @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:20 +08：自上次进度提交 6836d0264 后新增 2 条 commit：
+  - 12506f704 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 60f1e8eea docs(ledger): tick 22:16——巡检(bod busy·静默) @cos
+- registry：未知版本；今日 registry 提交无变化
