@@ -1902,3 +1902,4 @@ metadata:
 | tick | 2026-12-14T02:56:04Z+08 | 巡检 10:55：bod busy（呈批处理面）·fsd 毕转 idle·TMV 顶 8e640ff01=10:36:13（19min43s 前）但 TriCompany 顶 68a66f1=10:53:45（2min11s 前 fix b10-pm contract v4.2 形修 BOD 捎带单·**15min 窗内落卷**）·判据②不触发·零异常 | COS | tick | B10 线活跃·静默延续 |
 | tick | 2026-12-14T03:16:04Z+08 | 巡检 11:15：全 idle+TMV 顶 04e2c71fb=10:56:13（19min43s 前）+TriCompany 顶 68a66f1=10:53:45（22min11s 前）——双仓超 15min 零新落卷·**同质静默延续**（B10 线三笔毕后转静·BOD 已知情·不重报）·零异常 | COS | tick | 静默延续 |
 | tick | 2026-12-14T03:36:05Z+08 | 巡检 11:35：全 idle 除 m-fsd busy（在途面活动）·TMV 顶 b69a4c941=11:20:00（15min57s 前 watcher 兜底补写）·15min 窗边缘零越·判据②不触发·零异常 | COS | tick | fsd 在途·静默延续 |
+| tick | 2026-12-14T03:56:05Z+08 | 巡检 11:55：全 idle 除 m-fsd busy（**B10 捎带单+缺陷③①(c) 修复线活跃**——TriRLC baaddd0=11:41 chat 401 指引笔+TriCompany bc92179=11:54:07 fallback 腿 TCOS_RESULT marker 同构·1min50s 前双仓落卷·判据②不触发）·TMV 顶 11fd6456d=11:42 收编笔·零异常 | COS | tick | B10 修复线活跃·静默延续 |
