@@ -1910,3 +1910,4 @@ metadata:
 | tick | 2026-12-14T05:16:22Z+08 | 巡检 13:15：全 idle+TMV 顶 5205d536d=13:00:00（16min07s 前 watcher 兜底补写·窗边缘微越但 watcher 面活性在=零断链面）——同质静默延续（BOD 已知情·不重报）·零异常 | COS | tick | 静默延续 |
 | tick | 2026-12-14T05:36:09Z+08 | 巡检 13:35：全 idle 除 m-cto busy（在途面活动）·TMV 顶 f3ccd4bd4=13:16:24（19min33s 前·上拍我 tick）——非全 idle 判据②不触发·零异常 | COS | tick | cto 在途·静默延续 |
 | tick | 2026-12-14T05:56:09Z+08 | 巡检 13:55：全 idle+TMV 顶 984d44216=13:36:32（19min25s 前·上拍收编笔）——同质静默延续（BOD 已知情·不重报）·零异常 | COS | tick | 静默延续 |
+| tick | 2026-12-14T06:16:16Z+08 | 巡检 14:15：全 idle 除 m-fsd busy（在途面活动）·TMV 顶 cad71514c=14:00:00（16min01s 前 watcher 兜底补写）——非全 idle 判据②不触发·零异常 | COS | tick | fsd 在途·静默延续 |
