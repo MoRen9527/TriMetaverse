@@ -1734,3 +1734,8 @@
   - 481aac75b Merge remote-tracking branch 'sg-server/dev' into dev
   - 0ca1c2582 docs(ledger): tick 15:35——电量勘 31%(19pt/h·触闸估线校准 ~17:00) @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:50 +08：自上次进度提交 08dd0a1fa 后新增 3 条 commit：
+  - 726d514f1 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 8dbbfd2cc docs(bod): §三七五——断电前断点收口卷（电面族线全谱+B10 TOS 部署四层三毕断点+复电复活锚+候令族） @bod
+  - d576b393a docs(ledger): 1534——电源门加速实锚(电量 31%·0.6%/min·关机线提前 ~16:25±)+bod 加急呈报(请回插或知情确认) @m-cfo @bod
+- registry：未知版本；今日 registry 提交无变化
