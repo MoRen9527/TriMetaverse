@@ -85,3 +85,5 @@
 5. r-cos 探针轮内出现一次 `tool_call:Write`（未落工作副本·status 净）——seat 自由写面无白名单约束，安全面候 CTO 域评估。
 6. daemon env 文件 `TRILC_INTERNAL_TOKEN` 行形异常（len=1）vs 实际生效 token=User 块值——取值链候勘（现役行为正常·仅记录）。
 7. token 触发式轮换（附笔既录）：caller token 不立即，下次 relay 重启窗顺手。
+8. **状态栏 cwd 显示面**（CEO 00:34 实测·候窗债 P3）：attach 形状态栏显 TUI 前端进程自身 cwd（从 TriMetaverse 启动显 TriMetaverse·从 System32 启动显 System32）——应显所 attach 席真身 cwd（r-cos=trirlc-repo）或双标（前端+席）避免误导。修点=attach 链把席 cwd 带到 TUI（attached 帧增字段或 history 端点投影）+状态栏消费。
+9. **token 计数断流**（CEO 00:34 实测·候窗债 P3）：attach 形 ctx:71% 有值但 tokens=0——席侧 usage 未流到 TUI（turn_end/progress 帧携 usage 或 history 端点投影·修点候窗）。冷启动修实锚：CEO 复测 attach 成功（attach:r-cos+常驻 r-cos+ctx:71% 三标志全对）。
