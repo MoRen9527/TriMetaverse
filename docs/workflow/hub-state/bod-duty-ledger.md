@@ -2774,3 +2774,11 @@
 - **安全部裁定执行**（CTO 23:51 随卷）：seat 自由写面无白名单=在役风险面——**候窗前 r- 席位不承接承载写操作的任务**（BOD 派工面照守）·正修（per-seat 工具白名单/视图过滤）与债①并单候窗。
 - **债面**：attach 全链零新增（简报§八 7 条维持——最重=seat Agent 工具拉 M 面注册表+写面白名单）·TRILC 零 URL 测试 env 继承面·18709 keeper 持久化（裸腿在役）。
 - commit 链：TriRLC 373bf39→e041696→426696b·TriCode b5d6315→128eae6·简报 4be572351/36fe64e5e/bbf08fe8e+cwd 0fd81d072·裁决卷 6ebcb7558/61a4633f4/7967aa788·台账本卷随发。
+
+## §三七八·技术债活台账立起（CEO 00:45 令①落·单一真源）
+
+- **令源**：CEO 00:45「现在就落①（活台账立起）」——回应 BOD 呈报「债散落三处（树卷简报/台账叙事/裁决卷）有被遗忘风险+治理修形四件（①活台账②复查节律③转DEM④安全急线）」之第①件。
+- **产物**：`docs/workflow/hub-state/tech-debt-ledger.md`（commit 27eda252a·推达 sg dev）——19 条在册（TD-001~TD-019·含四点修简报§八 9 条+attach/裁决卷/缺陷③回执扩展）+3 条已闭记录（TD-020~022 留档不删行）；状态词表 open/wait-window/wait-ruling/in-progress/closed；编号续号不重用。
+- **条目要点**：P1 安全=TD-005 seat 自由写面无白名单（CTO 值守口径在效：候窗前 r- 席不接承载写操作任务）；P2=TD-001 工具视图过滤（与 TD-005 并单）·TD-004/TD-010 测试挂起族·TD-007 token 轮换·TD-013 18709 keeper·TD-014 部署管线·TD-015 holder 原生工具面·TD-016 seatDirectory；P3 含 CEO 00:34 实测两笔（TD-008 cwd 显示面/TD-009 token 计数）。
+- **候批三件**（②③④·本卷§草案规则段已记）：复查节律（COS 周巡检+翻周 carry-over 强制含本件）·功能增强类转 DEM·安全面 TD-005 急线。
+- commit：27eda252a（tech-debt-ledger 立起）·本卷随发。
