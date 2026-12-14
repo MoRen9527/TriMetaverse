@@ -2,7 +2,7 @@
 
 - sourceOfTruth: 本件（docs/workflow/hub-state/tech-debt-ledger.md）
 - syncMode: write-time
-- lastSyncedAt: 2026-12-15T01:05:28+0800（date 现查原值·CEO 批②③④生效落笔）
+- lastSyncedAt: 2026-12-15T01:19:15+0800（date 现查原值·TD-023 入账）
 - 立账令: CEO 2026-12-15 00:45 令「现在就落①（活台账立起）」；CEO 2026-12-15 01:03 指正（BOD 收令即修）「台账应由 COS 统一维护」——维护权归 COS·单一账本不分账·BOD 仅依令立账起草。
 - 定位: 技术债唯一在册真源——树卷简报/裁决卷只作来源锚，条目状态以本件为准；防「散落三处→翻周沉档→被遗忘」。
 - 维护: **COS 统一维护**（单一账本·不分账）；BOD 依 CEO 00:45 令立账起草·此后 BOD 只作来源锚查询不另持账本；复查节律/转 DEM/安全急线（②③④）**CEO 2026-12-15 批已生效**——COS 统一执行（BOD 转达令·COS 落笔 2026-12-15 01:05:28 +0800 date 现查）。
@@ -17,6 +17,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | TD-001 | `listAgentsForDisplay`（TriRLC agent-tool.ts）仍拉 `TRIMC_BASE_URL` 的 M 面注册表——现役靠域认知注入标注「他域」缓解；正修=per-seat 工具视图过滤（R 面席只见 R 面名册·需 TriRLC 侧名册视图端点·涉工具面改造） | 四点修简报§八-1（b10-four-point-fix-closeout-20261214.md） | P2 | CTO 域排期 | wait-ruling | 与 TD-005 并单候窗一次勘清（per-seat 工具白名单/视图过滤）；产品面部分已转 DEM-034（CEO 2026-12-15 批③转·CPO 初判已落池：进方案候选 P2·候周日评审四态裁） |
 | TD-005 | seat 自由写面无白名单：r-cos 探针轮出现一次 `tool_call:Write`（未落工作副本·status 净）——安全面 | 四点修简报§八-5＋CTO 23:51 安全部裁定（裁决卷 61a4633f4） | P1（安全·**急线**） | CTO 域 | **open（急线·CEO 批生效）** | 有施工席空闲即修·不等评审（已转 CTO 域排施工：派工单卷 cto-td005-security-dispatch-20261215.md·TMV 19c2983dd·已发 m-fsd 空闲即修）；值守口径（候窗前 r- 席不承接承载写操作任务）继续有效至修毕；正修与 TD-001 并单；trirlc-repo 工作副本 git 可回滚过渡缓解 |
+| TD-023 | 面域纠偏复发——域认知注入不敌旧会话历史：CEO 01:13 问 r-cos「TriRLC 14 席在干嘛」→ r-cos 跑旧探针脚本（`C:\Users\jedih\.trimetaverse\cos-seat-census.cjs` 枚举 m- 系 14 席）+旧 lastmsg 脚本→自称「m-cos（本席）」把 m- 系当自己人；根因=session 3c60212b 旧历史 548 条含 41 处「m-cos/本席」旧陈述+22:03 旧探针脚本残留（四点修 23:45 探针直问时域认知注入有效答 r-cos·开放问被旧上下文带偏）；另 Write 新文件 cos-fsd-tail.cjs（=TD-005 写面无白名单实锚更新） | BOD 报·CEO 2026-12-15 01:13 实测（BOD 转） | P2 | m-fsd TD-001/TD-005 批（并单） | open | 修形已并 m-fsd TD-001/TD-005 批（msg 8662b0e5）：①每回合/首回合域认知重声明 ②旧脚本清理 ③断言补；cos-fsd-tail.cjs Write 实锚入 TD-005 面 |
 | TD-007 | token 触发式轮换：caller token 不立即轮换——下次 relay 重启窗顺手轮换（外传即立即） | 四点修简报§八-7＋m-fsd 完工回执 2026-12-14 19:42 随批裁 | P2 | relay 运维窗 | wait-window | m-fsd 初勘 systemctl cat 时 caller token 值进工具输出（未写仓未转发） |
 | TD-004 | TriCode 全量 npm test 家族并行偶发挂死（干扰形·单跑全绿）——与 TriRLC postHeartbeat 同族测试隔离债 | 四点修简报§八-4 | P2 | STE 窗 | wait-window | 并修 |
 | TD-010 | 挂起族 P2 第二例：TriRLC `seat-sessions-reliability` 套文件级挂起（base stash 对照同挂=既有收尾债非本包引入） | CTO 裁决卷 6ebcb7558（cto-daemon-attach-merge-verdict） | P2 | STE 窗 | wait-window | 与 TriCode 契约套同族随窗并修 |
