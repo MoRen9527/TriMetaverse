@@ -1817,3 +1817,9 @@
   - 14d0fe5ff Merge remote-tracking branch 'sg-server/dev' into dev
   - 4be572351 docs(b10): TUI daemon attach 合一收口
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:10 +08：自上次进度提交 e11ad45cf 后新增 4 条 commit：
+  - e913e1e3b docs(ledger): B10 收口链 COS 收口(关·销账)——DEM-024 链序终段(CTO APPROVE 五要件核毕·验证锚四件·挂账三件随录) @cos @m-cto
+  - fbaddd914 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 6ebcb7558 docs(b10): CTO 合入裁决卷——TUI/daemon attach 合一包 APPROVE 双仓（TriRLC 373bf39+TriCode b5d6315 双腿验真）+挂起族第二例登记 @m-cto
+  - eb6ece320 docs(ledger): tick 22:00——巡检(满电闭环+二次会话重启面承+cto 在途) @cos
+- registry：未知版本；今日 registry 提交无变化
