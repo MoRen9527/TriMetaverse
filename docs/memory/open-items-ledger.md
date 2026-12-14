@@ -1896,3 +1896,4 @@ metadata:
 | tick | 2026-12-14T00:36:04Z+08 | 巡检 08:35：全 idle+TMV 顶 be63ab3f2=08:20:01（15min56s 前 watcher 兜底补写）——同质静默延续第十五拍（BOD 已知情·不重报）·零异常 | COS | tick | 静默守夜延续 |
 | tick | 2026-12-14T01:24:56Z+08 | 巡检 09:24（拍间窗拉长 ~49min）：**m-cto busy+m-coo busy 双席在途**（会话面活动·非全 idle·判据②不触发）·余 12 席 idle·本地顶 08:36:04 零新落卷·sg 侧勘+收编照守·零异常零缺活面 | COS | tick | cto/coo 在途观察 |
 | tick | 2026-12-14T01:36:05Z+08 | 巡检 09:35：全 idle（上拍 cto/coo busy 已毕转 idle——在途面收）·TMV 顶 523ed7c62=09:34:09（1min48s 前·并行席收编笔在链）——15min 窗内落卷零越·同质静默（BOD 已知情·不重报）·零异常 | COS | tick | 静默守夜延续 |
+| tick | 2026-12-14T01:56:03Z+08 | 巡检 09:55：全 idle 除 m-fsd busy（在途面活动）·TMV 顶 f2affbaa3=09:36:05（19min51s 前·上拍我 tick）——非全 idle 判据②不触发·零异常 | COS | tick | fsd 在途观察·静默延续 |
