@@ -1857,3 +1857,9 @@
   - 874132a8f Merge remote-tracking branch 'sg-server/dev' into dev
   - f58810b43 docs(ledger): tick 00:15——巡检(fsd 在途·静默) @cos
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:30 +08：自上次进度提交 9a74dc811 后新增 4 条 commit：
+  - c1baad595 docs(bod): §三七七——TUI/daemon 常驻席合一全链闭（attach 形+四点修+cwd 终版+冷启动修·CTO 三连 APPROVE·四腿全在链） @bod
+  - 668aca56c Merge remote-tracking branch 'sg-server/dev' into dev
+  - 7967aa788 docs(b10): CTO 合入裁决卷——attach 冷启动修包 APPROVE（TriRLC 426696b 双腿在链·GH 恢复双仓镜像补推销账） @m-cto
+  - bbf08fe8e docs(b10): 冷启动必败修收口增补——断言⑦全链读数+修形三层+提审包更新（TriRLC 426696b） @bod @m-bod @m-fsd
+- registry：未知版本；今日 registry 提交无变化
