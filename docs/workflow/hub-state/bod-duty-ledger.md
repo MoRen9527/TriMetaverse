@@ -2762,3 +2762,15 @@
 - **债挂账**：TriRLC 零 URL 测试 env 继承面·18709 keeper 持久化候运维窗（schtasks 注册 Access denied·当前裸 ssh 腿）·测试挂起族 P2（CTO 随卷登记非本包引入）。
 - **电源态回退**（COS 20:16）：AC 又断 75% 放电（快充 1.5h 6%→79% 后断·疑插头松脱）——再触闸估 ~4-5h 窗非紧急·请 CEO 核插座。
 - commit：TriCode 3927980（CTO 合入）·journal 24423d685·本卷随发。
+
+## §三七七·TUI/daemon 常驻席合一全链闭（attach 形落地+冷启动修·19:00～00:21）
+
+- **令源**：CEO 20:4x 定谳「TUI 与 daemon 常驻席合一=attach 形」（daemon 唯一会话持有者·TUI=渲染+输入前端）+origin 标记/渲染区分补笔（20:4x）+冷启动必败 P1（CEO 00:08 实测）。
+- **attach 形施工**（m-fsd 21:11 完工·CTO 22:03 APPROVE）：TriRLC 373bf39+TriCode b5d6315——SeatSessionManager 订阅/扇出/transcript 回填+loopback WS attach 端点（token 首帧鉴权）+deliver 复用单飞闸+daemon-attach 第三后端+origin 四标签（Holder [daemon]/You [tui]/回 holder/回我）+seat_busy 排队重试+退出不杀席。六断言全 PASS+BOD 复测（attach history 200·26KB 在流）。
+- **四点修**（CEO 22:14 TOS 实测四点·m-fsd 23:45 完工·CTO 23:51 APPROVE）：②attach 中间态三路透传（token 流/tool_call/tool_result·修复前全丢=死机感根因·88 帧 progress 活捕）③排队 409 读数+180s 超时④面域隔离（TRILC_PROJECT_ROOT+per-seat cwd 机制+历史档迁移垫片+域认知注入——r-cos 自称 r-cos+列全 r-14 席+m- 系标他域）。TriRLC e041696+TriCode 128eae6。
+- **cwd 终版**（CEO 22:47/22:49/23:50 三定谳）：trirlc-repo 新建域默认根+七仓工作副本（TriRLC/TriCode/TriCompany/TriMetaverse/TriRMC/TriMEM/TriTraining·BOD 23:58 拉入+探针清）+**14/14 席=域默认根**（r-fsd 特例撤·seats-rlocal.json 零覆盖条目·per-seat 机制保留候用）。
+- **冷启动修**（CEO 00:08 实测②③全败+BOD 根因实锤=discovery 只挑 running·测试序掩盖冷场景·m-fsd 00:18 完工·CTO 00:21 APPROVE）：discovery stopped 放行+ignite 公有化幂等（attach 时点懒拉起）+onFallback 六因显式 stderr（禁静默换形·CEO 债单笔）+exit handler 竞态修。TriRLC 426696b·**BOD 复测承证**（冷场景直跑 attach 成功·pid 9356·resume 3c60212b 续档）·**GH 腿恢复补推·四腿全在链**（挂账销账）。
+- **面域勘正笔**（CEO 22:28 指正）：TriMLC=施工面/TriRLC=生产面——BOD 误派 r-fsd 施工令已撤（r-fsd 只读摸底零实害·候令态）——码面施工归施工方 TriMLC（m-fsd·GLM 形换防后不撞限流）——矩阵 R-local 适用=生产运维勘修非码面施工。
+- **安全部裁定执行**（CTO 23:51 随卷）：seat 自由写面无白名单=在役风险面——**候窗前 r- 席位不承接承载写操作的任务**（BOD 派工面照守）·正修（per-seat 工具白名单/视图过滤）与债①并单候窗。
+- **债面**：attach 全链零新增（简报§八 7 条维持——最重=seat Agent 工具拉 M 面注册表+写面白名单）·TRILC 零 URL 测试 env 继承面·18709 keeper 持久化（裸腿在役）。
+- commit 链：TriRLC 373bf39→e041696→426696b·TriCode b5d6315→128eae6·简报 4be572351/36fe64e5e/bbf08fe8e+cwd 0fd81d072·裁决卷 6ebcb7558/61a4633f4/7967aa788·台账本卷随发。
