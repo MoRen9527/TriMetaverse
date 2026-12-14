@@ -1,0 +1,75 @@
+# B10 四点修收口简报（attach 过程态/排队观感/面域隔离）
+
+- sourceOfTruth: 本简报（CEO 2026-12-14 22:14 TOS bod-chat 四点实测反馈修令·22:47/22:49 定谳补笔并入·FSD 实现/验证记录）
+- syncMode: write-time
+- lastSyncedAt: 2026-12-14T15:44:22Z（2026-12-14 23:44:22 +0800）
+- 状态: READY_FOR_REVIEW；白盒+活体断言 ①②③④⑤ 全 PASS
+- 代码锚: TriRLC `e041696`（base=`373bf39`）+ TriCode `128eae6`（base=`b5d6315`），均未推送（DEM-024 提审面）
+
+## 一、四点修实现
+
+- **②UX 中间过程态（P1）**：daemon `handleProtocolLine` 原只吃 init/assistant/result 三路——`stream_event`（token 流）/`tool_call`/`tool_result` 及空 content 带 tool_calls 的 assistant 行全部静默丢弃=投递后只等终态「像死机」根因。修=三路中间事件扇出 `type='progress'` 事件（瞬态：不落 sidecar、不进历史、attach 重开不回放）；TUI 侧 text_delta 100ms 并稿刷 per-turn streaming 草稿卡（终态 message 抵达即草稿退场防重影），tool_call/tool_result 渲 `⏺`/`⎿` 工具行——对齐 CC TUI 过程态形。
+- **③排队观感（P2）**：daemon 侧 deliver 受理即计 `turnSeq`＋waiter `startedAt`，`busyInfo()` 暴露读数，`/internal/v1/seats/{seat}/deliver` 409 体携 `busyTurnSeq`/`busyStartedAt`；TUI 排队态实时显「席忙·排队中·在跑第 N 轮·已等 Xs」（daemon 读数权威源·本地首拍兜底），等待超上限（env `TRICODE_TUI_BUSY_TIMEOUT_MS` 显式配置优先≥10s·缺省 180s）明示拒投+输入态释放——无限静默消除。
+- **④面域隔离（P1）**：根因实锚=启动器 `Set-Location C:\Users\jedih`＋seat Agent 工具拉 `TRIMC_BASE_URL` 的 M 面员工注册表（agent-tool.ts）＋合同 prompt=M 面人格→r-cos 读 m- 名册自称 m-cos。修两层：
+  - (a) 短修：启动器 `trirlc-daemon.ps1` 设 `$env:TRILC_PROJECT_ROOT='D:\Code\ai\trirlc-repo'`＋`Set-Location` 同值（备份 `trirlc-daemon.ps1.bak-20261214-b10`·PSParser 零错）。
+  - (b) 正修（CEO 22:47 定谳并入）：`seatDomainCwd` 优先级链 `def.cwd ?? TRILC_PROJECT_ROOT ?? daemon cwd`（`SeatDefinition.cwd` 可选字段·`seats-rlocal.json` 配置面可编辑·零硬编码单一根）；`migrateSeatHistory` 历史档迁移垫片（uuid 跨 slug 搬档——防 resolveResume 命中旧档+写入新档的同 id 双档劈叉）；`TRILC_SEAT_DOMAIN_NOTE` 域认知注入（daemon 按现役名册生成「自称+同僚面+他域警示」三要素·CLI chat-headless 追加系统提示，CLI 不自造域事实）。
+- **附手（隔离债顺手修）**：全量回归第 8 败实锚=`tui-acp-cli` C4 兜底三律负路径假败——母链 env `TRLC_BOD_RELAY_URL=ws://127.0.0.1:18709` 泄漏入测试子进程→门被 env 供值侧通→startChatTui 无 TTY 挂死。码面门形正确（env 本为兜底三律合法供值源）；修=测试 `runCli` 洗键（registry 隔离债族+1·5/5 复绿）。
+
+## 二、CEO 22:47/22:49 定谳落实
+
+- R 面项目根新建：`D:\Code\ai\trirlc-repo\`；TriRLC 工作副本已 clone（本地路径零远端依赖·HEAD=`373bf39`·`git status` 净）；其他仓按席需后续拉。
+- **14 席 cwd 配置清单（验收对表·22:49 令）**：
+
+| 席 | agent | cwd 实配值 | 来源 |
+|---|---|---|---|
+| r-cos | ceo-chief-of-staff | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
+| r-cao | chief-administrative-officer | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
+| r-cfo | chief-financial-officer | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
+| r-cho | chief-human-resources-officer | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
+| r-cmo | chief-marketing-officer | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
+| r-coo | chief-operating-officer | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
+| r-cpo | chief-product-officer | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
+| r-cso | customer-success-officer | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
+| r-cto | chief-technology-officer | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
+| r-fsd | full-stack-developer | `D:\Code\ai\trirlc-repo\TriRLC` | per-seat 配置（seats-rlocal.json·⑤活体验锚） |
+| r-pm | product-manager | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
+| r-rdt | rd-trainer | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
+| r-sde | senior-deployment-engineer | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
+| r-ste | senior-test-engineer | `D:\Code\ai\trirlc-repo` | TRILC_PROJECT_ROOT 默认 |
+
+- 注：r-fsd per-seat 配置=R 面 FSD 施工 R 面仓的语义实例（兼断言⑤活体验锚）；各席按需改 `seats-rlocal.json` 即生效（下次 spawn 读取）。
+
+## 三、白盒与构建
+
+- TriRLC：check/build 绿；attach/discovery/cli 门 **14/14**（seat-attach 7——新增 progress 透传/busy 读数/三段链/domainNote/迁移垫片五测）；全量 753 案=**7 既有谱（registry W2-0② 固化谱逐条对上）+0 新增**（第 8 案=上述隔离债已修）。
+- TriCode：check/build 绿；attach/smoke/组件族 **58/58**＋components/toolcall **45/45**；B10 契约 **6/6**＋W1 客户端契约 **8/8**＋既有 ACP **9/9**。家族并行跑偶发挂死=干扰形（单跑全绿·registry 同族先例）；全量 npm test 超时（dsh-env e2e 重族·非本改面·收口基线沿用定向族惯例）。
+
+## 四、活体断言读数（五条全 PASS）
+
+1. **过程态可见（②）**：WS attach 订阅 r-cos＋触发工具轮——**88 帧 progress** 活捕（`tool_call:shell_exec`→`tool_result`→`tool_call:Write`→`tool_result`→`text_delta` 流「输出数字：42」）；修复前同链=0 帧。TUI 渲染面=草稿卡流式+工具行白盒+首启 smoke 四 backend 构造全绿；**实机 TUI 终验留 TOS bod-chat 窗（需求源实测位）**。
+2. **排队态读数+超时（③）**：在途轮中第二拍 deliver→`409 seat_busy busyTurnSeq=2 busyStartedAt=2026-12-14T15:43:30.458Z`；TUI 据此实时显「在跑第 N 轮·已等 Xs」；超时上限 180s 明示拒投（白盒三态文案+env 配置优先）。
+3. **面域隔离（④）**：重启后 r-cos 懒拉起 init 行 `cwd=D:\Code\ai\trirlc-repo`；探针答=自称 **r-cos**＋名册 **r- 系 14 席**全列＋「m- 系=他域视图非同僚面」正确标注；r-fsd 同验证（自称 r-fsd）。
+4. **per-seat cwd（⑤）**：r-fsd（seats-rlocal.json 配 `cwd=D:\Code\ai\trirlc-repo\TriRLC`）spawn 实测 init cwd=同值——优先级链段 1 活体生效；r-cos（未配置）落域默认根=段 2 活体；段 3（daemon cwd 回退）白盒覆盖。
+5. **历史续档**：迁移垫片实绩=`seat-migrate.log` 记 `3c60212b C--Users-jedih → moved`；新 slug `D--Code-ai-trirlc-repo/3c60212b….jsonl` 在位；attach 回填 history=69 条续档无缝；trirlc-repo 工作副本 `git status` 净。
+
+## 五、部署/生命周期证据
+
+- 重启链（纪律形）：watchdog Disable→`/shutdown`=200→8711 port FREE（23:41:38）→旧席 pid 33376/4320 自然退（stdin EOF 链）→schtasks 冷起→新 pid=**33064**（23:41:46·healthz 绿）→watchdog Enable。
+- 启动器变更：`TRILC_PROJECT_ROOT` pin＋`Set-Location` 换根（备份在卷）；名册变更：r-fsd cwd 字段（其余 13 席零改动）。
+- token 取值注：daemon 现役 token=User 环境块值（env 文件行形异常 len=1——**候查项**·不影响现役行为，已入债⑦）。
+
+## 六、提审包（DEM-024 五要素）
+
+- TriRLC：branch=dev／tip=`e041696`／base=`373bf39`／diffstat=**5 files, 270 insertions(+), 9 deletions(-)**／selftest=上二节。
+- TriCode：branch=dev／tip=`128eae6`／base=`b5d6315`／diffstat=**3 files, 199 insertions(+), 19 deletions(-)**／selftest=上二节。
+- journal=本简报＋两仓 commit message；两仓均未直推 dev（候 COS 收口链+CTO 审批合入）。
+
+## 七、技术债标记
+
+1. `listAgentsForDisplay`（TriRLC agent-tool.ts）仍拉 `TRIMC_BASE_URL` 的 M 面注册表——现役靠域认知注入标注「他域」缓解；**per-seat 工具视图过滤（R 面席只见 R 面名册）=正修候窗**（需 TriRLC 侧名册视图端点·涉工具面改造·候 CTO 域排期）。
+2. `turnSeq`/`busyStartedAt` 为 daemon 当前生命周期读数——daemon 重启后序数归零（显示语义非会话语义·resume 会话不断档）。
+3. progress 瞬态不回放（by design）：工具行/草稿卡 attach 重开不重现，历史=canonical 正本消息。
+4. TriCode 全量 npm test 家族并行偶发挂死（干扰形·单跑全绿）——与 TriRLC postHeartbeat 同族测试隔离债，候 STE 窗并修。
+5. r-cos 探针轮内出现一次 `tool_call:Write`（未落工作副本·status 净）——seat 自由写面无白名单约束，安全面候 CTO 域评估。
+6. daemon env 文件 `TRILC_INTERNAL_TOKEN` 行形异常（len=1）vs 实际生效 token=User 块值——取值链候勘（现役行为正常·仅记录）。
+7. token 触发式轮换（附笔既录）：caller token 不立即，下次 relay 重启窗顺手。
