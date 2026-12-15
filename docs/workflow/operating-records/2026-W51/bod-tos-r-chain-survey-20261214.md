@@ -13,7 +13,7 @@
 ### 跳 1：BOD（CEO 直连会话）
 - 形态：claude 宿主会话（会议机制·非人格 agent），派工令=结构化信（target_seat/message/msg_id）。
 - **勘正（CEO 2026-12-15 21:24 令·BOD 位三形）**：TOS 上 BOD=**自研 TUI+DSH**（7×24 在线·随时接入·接入灵活——**未来统一使用形**）；现 claude 宿主会话（TriMLC 侧）=**暂时 BOD 位**（过渡形）。本卷跳 1 以下以过渡形为现势叙述·目标形=TOS BOD。
-- 入口：HTTP POST TOS 8708 `/internal/v1/dispatch`（或 board 形 close 面），鉴权头 `x-tos-caller`（caller 表 bod/dev/trimmc/trirlc 四键；bod 借 dev 键形）。
+- 入口：HTTP POST TOS 8708 `/internal/v1/dispatch`（或 board 形 close 面），鉴权头 `x-tos-caller`（caller 表 bod/dev/trimmc/trirlc 四键；bod 借 dev 键形）。**勘正（TD-024 D3 批·2026-12-15）**：caller 表目标形=派单权 5 席键（ceo/m-duty-cos/r-duty-cos/r-cos/m-cos）+**dev 键退役**+bod 转形预留（董事会成立前 bod 动作视为 CEO·成立后=董事会决议）——随 D3 P2 落地切换·落地前现势仍 bod 借 dev 键过渡；daemon 表同步改 4 域键（mmc/mlc/rmc/rlc）。本句叙述面归 BOD·代码修改面归 CTO/FSD（P3 归口分工）。
 
 ### 跳 2：TOS 8708（tcos.service·TriCompany/src/os/server.ts）
 - 机位：39.108.232.105（TOS·star-city），监听 127.0.0.1 回环，前置由本机 keeper 反向隧道（bod-tcos-tunnel-dev·-R 8713/8711 双腿）与各域直连。
