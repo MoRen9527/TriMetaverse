@@ -1991,3 +1991,4 @@ metadata:
 | tick | 2026-12-15T07:35:59Z+08 | 巡检 15:35：全 idle+TMV 顶 ba86793e5=15:16:04（19min51s 前上拍我 tick）——同质静默延续（13:55 已报 BOD 知情·不重报）·零异常 | COS | tick | 静默延续 |
 | tick | 2026-12-15T07:55:59Z+08 | 巡检 15:55：全 idle+TMV 顶 35b17d634=15:35:59（19min56s 前上拍我 tick）——同质静默延续（13:55 已报 BOD 知情·不重报）·零异常 | COS | tick | 静默延续 |
 | tick | 2026-12-15T08:15:59Z+08 | 巡检 16:15：全 idle·TriCompany 顶 66410d7=16:11:26（4min29s 前·docs(training) tricompany-os 派工信三字段并入四标准文档）+TMV 顶 e5f158a11=15:56:00（19min55s 前上拍我 tick）——15min 窗内落卷·判据②不触发·零异常 | COS | tick | 静默 |
+| tick | 2026-12-15T08:36:00Z+08 | 巡检 16:35：全 idle+TMV 顶 0a7ce9c17=16:15:59（19min56s 前上拍我 tick）·TriCompany 顶 66410d7=16:11:26（24min29s）——同质静默延续（13:55 已报 BOD 知情·不重报）·零异常 | COS | tick | 静默延续 |
