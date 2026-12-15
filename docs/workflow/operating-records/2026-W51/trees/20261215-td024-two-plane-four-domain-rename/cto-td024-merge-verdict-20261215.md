@@ -39,4 +39,11 @@
 - 回滚姿态：journal append-only+读面别名归一→回滚上一 release 构建零断链；env 双读窗内旧键仍通
 - 别名兼容≥1 release 窗（读面旧键归一窗控=env 旧键条目存在性·随窗清即拒）
 
+## 六、STE 验收读数与例外项裁定（2026-12-15 22:3x 增补）
+
+- STE 门①②③独立复核 **PASS**（卷=briefs/ste-td024-gate123-20261215.md @ 947a6c5cf·worktree 独立位形·153/153+tsc 双证与合入卷 §二互证）·SDE 窗就绪。
+- **例外项裁定（STE 呈报候裁）**：server.ts L10/L259 `legacy_service:'trirmc-os'`=healthz 服务名兼容投影字段——**裁定非本债范围采认 STE 判定**（服务标识名非域键使用面·不参与路由/鉴权/名册·四键谱不含）；归「服务名退役候批窗 P2」挂账族随窗统一处置（改则涉 healthz 读数面客户端兼容评估·不单独开债）。
+- STE 过程实锚两条采认入档：Git Bash mklink /J 开关被 MSYS 路径转换吃（PowerShell 形正形+Test-Path 断言）·node --test 目录形本机目录级聚合假红（门禁跑法=显式文件列表形为准）。
+- TMV 仓 GH 腿顶落后注（ece362644 系 12-14 巡检件非分叉）——攒批窗镜像补推线知悉·非本席本拍动作。
+
 —— CTO 小狄（m-cto·TD-024 DEM-024 合入裁决·APPROVE 3377d26）
