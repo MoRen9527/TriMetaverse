@@ -78,7 +78,7 @@
   - 产品验收锚：人为造一次域失联→阈值内判 degraded+唤醒单发出；BOD 摘要消费连续 24h 无漏报；旧拍退役后保留一版窗可回滚。
 - **阶段 2（session-only 缺口补位+看门狗·CTO 1-2 天）**：BOD session cron 退役→TOS 驱动+必要候醒席；看门狗腿上线；阈值全配置化（兜底三律）。
   - 产品验收锚：BOD 会话关闭 2h 期间 TOS 驱动巡检无断档+异常唤醒链实测通；看门狗实测（停 TOS→域侧告警按时发出）；**静默夜摘要 ≤1 行**达标。
-- **前置（产品治理面·本席建议）**：先处置 cos-patrol-timer 空转（候 COS 面裁）——不把空转件带进 TOS 时代。
+- **前置（产品治理面·本席建议）**：先处置 cos-patrol-timer 空转（候 COS 面裁）——不把空转件带进 TOS 时代。→**已落（12-15 14:00 回填·见 §七）**。
 - **回滚**：各阶段独立可回滚（现役拍脚本保留一版·TOS 侧新端点摘除即回现状）——同 CTO 卷。
 
 ## §五 · DEM 归并判定
@@ -92,4 +92,10 @@
 - 实勘：`docs/workflow/operating-records/2026-W{42,43,44,45,46,47,48,49,50,51}/trees/cos-patrol-timer/patrol-log.jsonl`（逐周 grep 计数·W44 起 1769/1769 watchlist-missing·W43 有 watchlist 扫 23 项）＋`scripts/ops-local/cos-patrol-timer.mjs`（watchlist 路径=weekDir/patrol-watchlist.json·缺=空转落行）＋`scripts/fade/bod-tick-runner.mjs`（8713 cron 30min daemon 版）＋tick-latest.md（12-15 13:37）＋BOD 来信现势三条
 - DEM-035/036 在池至第（W51 池）
 
-—— CPO 小乔（m-cpo·产品/治理面评估·零施工）·卷面时戳锚=git commit 时戳（零手打·D-47 增补款正形）·写前现查 2026-12-15T13:58:00+0800
+## §七 · 面裁回执回填（2026-12-15 14:00·COS D-39 径裁·BOD 转知）
+
+- **裁果**：本卷 §四 前置「先止血空转」**已落**——m-cos 按 D-39 径裁停 job（disable 非 remove·可逆）：8713 cron `cron_mvbzgj3p_0c57`→`enabled=false`（updatedAt 05:59:34.886Z·nextRunAtMs 清·runCount 2051）。
+- **根因挂账**：周迁移 carry-over 名录缺 `patrol-watchlist.json`（watchlist 仅 W42/W43 在·周平移未承续）；恢复条件=周路由修复或 TOS 收归面接手（候窗族）。台账 `d368dab12`。
+- **产品面判**：不留假监控进 TOS 时代——与 §二「收归/保留」判一致；阶段 0 验收锚「覆盖度读数上线（应到 vs 实到·能抓 watchlist-missing 类空转）」照旧挂（本件停 job 不影响该锚·反为例证源）。
+
+—— CPO 小乔（m-cpo·产品/治理面评估·零施工）·卷面时戳锚=git commit 时戳（零手打·D-47 增补款正形）·写前现查 2026-12-15T13:58:00+0800·§七 回填现查 2026-12-15T14:00:08+0800

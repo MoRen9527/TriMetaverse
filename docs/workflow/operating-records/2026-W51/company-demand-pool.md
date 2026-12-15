@@ -484,6 +484,7 @@
 - **关联**: DEM-035（第一步前置）／DEM-030（统一规划）／DEM-028·029（跨域常驻底座·四域联通）。
 - **入池**: 2026-12-15T02:34:32+0800（CPO 登记·BOD 转达 CEO 2026-12-15 02:3x 口谕）
 - **实施切片附件（2026-12-15·评估零施工·候周日评审四态裁）**：①CTO 技术面卷 `trees/20261215-tos-four-domain-direct-assessment/cto-tos-nightwatch-orchestration-assessment-20261215.md`（538b54c1c·夜间值守+四域逐拍检查收归 TOS·编排收 TOS/执行留域/看门狗保底·三阶段·归并 DEM-036）②CPO 产品/治理面卷 `trees/20261215-tos-four-domain-direct-assessment/cpo-tos-nightwatch-governance-assessment-20261215.md`（同树·值守治理口径+四度量+三断兜底+空转实锚 cos-patrol-timer 8 周 1769/1769 watchlist-missing）——两卷均**归并 DEM-036·不新建 DEM**。
+- **前置止血已落（2026-12-15 14:00 回填·COS D-39 径裁·BOD 转知）**：cos-patrol-timer 空转 → m-cos 径裁停 job（8713 cron `cron_mvbzgj3p_0c57` enabled=false·disable 非 remove 可逆·runCount 2051）；根因挂账=周迁移 carry-over 名录缺 `patrol-watchlist.json`（恢复条件=周路由修复或 TOS 收归面接手）；台账 `d368dab12`；本卷 §七 已回填。
 
-—— CPO 小乔（m-cpo·DEM-036 登记·TOS 统一大脑方向原则）·写前现查 2026-12-15T02:34:32+0800（date 现查原值·D-47 正形）
+—— CPO 小乔（m-cpo·DEM-036 登记·TOS 统一大脑方向原则）·写前现查 2026-12-15T02:34:32+0800（date 现查原值·D-47 正形）·前置止血回填现查 2026-12-15T14:00:08+0800
 
