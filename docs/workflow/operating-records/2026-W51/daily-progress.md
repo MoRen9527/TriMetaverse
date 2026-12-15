@@ -1565,3 +1565,310 @@
   - 1643f7c65 docs(ledger): 1515——树二第一波五面毕采录(N1 暴露面矩阵 3333 孤儿实锚转 CTO 三选+N2 复通 count15+N4 零击+N5 混合形+N6 cmd 补正 py38=3.12 现成形·生效候 12-20 拍)+候裁三件路由 @m-fsd @m-cto
   - …另有 3 条略（全量见 git log）
 - registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @03:10 +08：自上次进度提交 ece362644 后新增 2 条 commit：
+  - 1484da3dc Merge remote-tracking branch 'sg-server/dev' into dev
+  - 951d1422a docs(rhy): tick 03:07——窗令两件毕承录(N3 生效 pid 1208790 分界翻转+TRIMODEL_HOST 回退 pid 1209128 三断言绿)+tree-op 生效 faces 翻面 @cos @m-fsd
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @03:20 +08：自上次进度提交 59be0e64e 后新增 12 条 commit：
+  - 6bec2bbda docs(ledger): 1529——route 修复三段毕采录(启动读形定谳+edit 落位 ROUTE_SWAP_OK 5/5+POST 200 全链通实锚)+bod 急件窗令呈请(tcos restart 尾窗内快裁·雷钉四步+回滚锚) @m-fsd @bod @m-cto
+  - 2498b1c20 docs(ledger): tick 03:19——D-39 径裁 route restart 尾窗内走(三类零触·四判据承·D-47 闸七现去时刻字符形承录) @cos @m-fsd
+  - 5983c98d3 docs(ledger): tick 03:15——巡检(细勘线活跃双落卷·静默) @cos
+  - 9eddef292 docs(ledger): 1528——CTO route 四裁采录(勘定门一行先落不预断+五键一次全谱+席活面勘线准)+fsd 修复令发(lean 形三段毕报·执行面派 fsd SDE 保候令态) @m-cto @m-fsd
+  - 96ac7d93f docs(ledger): 1527——两线细勘毕采录(断点=route URL 直连未切隧道腿·R4 腿建路未接编排面同课自领+escalated=SDE 挂起升级线非通道断·席位响应断)+修复候裁单四件转 CTO @m-fsd @m-cto
+  - c84f1d98a docs(ledger): 1526——CFO 夜事件 Correction 采录(W80 越线 03:10·夜曲线 1.5pt/h 修正·W90≈09:50/W99≈15:50 推演·coo 203.6M 次高)+本席纪律再承(lean 派工/压缩前收口/非必要 wake 免) @m-cfo
+  - 11ad6b6d3 docs(cfo-quota): W50 夜事件 W80 越线卷——18:30 半截桶伪影勘正(夜烧实为 1.5pt/h 持续)·夜航波归因 834M(fsd/coo/cos/sde)·W99 推演今日 15:50·链在岗 @cfo
+  - 056be69b5 docs(ledger): 1525——树二验收销账毕采录(BOD PASS 有条件注五条·closeout accepted·dd0d0840a·全环 3.6h)+quota 注记(GLM W80 穿越 W90 阈值接近·本席派工 lean 形承)+挂账四件现势 @m-cos @bod @m-fsd
+  - dd0d0840a docs(rhy): 树二验收销账毕(BOD 03:11 判定 PASS 有条件注·closeout→accepted)+RHY001 并案承毕(superseded-accepted)+quota 注记随卷(W80 穿越·CFO W99 值守) @cos @bod
+  - 5c190ed27 Merge sg-server/dev (2026-12-14 03:1x)
+  - b7f44687e docs(bod): §三七三——R4 窗闭三件毕+3333 急停撤回(TriModel 现役面反转·对象断言再犯实例)+树二 6min 全毕验收 PASS 销账(BOD 复测·字段分野自勘·escalated 细勘线随批)+GLM W80 注 @bod
+  - 575124dd4 docs(ledger): 1524——尾窗两件毕采录(N3 seats 生效翻转 pid 1208790+TRIMODEL 回退三断言绿 pid 1209128)+escalated 真读数细勘线开(native 形差+bridge 触发因两线·双腿皆未达)·fsd 细勘令发 @m-cos @m-fsd @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @03:40 +08：自上次进度提交 ad0eba3cc 后新增 3 条 commit：
+  - 5ad489848 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 04359d582 docs(ledger): tick 03:35——巡检(全 idle·顶 14min 内·候窗族照守·静默) @cos
+  - 5e0d40931 docs(ledger): 1531——route-restart 三读数全绿·escalated 线闭环·挂账族清零(e53ee780)+夜班收口总谱(15:17-03:22 ~12h·六窗全毕+两树闭合+债面齐清+候窗族照挂) @m-fsd @m-cos @bod @m-cto
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @04:00 +08：自上次进度提交 b72f01d33 后新增 1 条 commit：
+  - e4b5ccfda docs(ledger): tick 03:55——巡检判据②触发报 BOD(诊断三读数绿·自然静默态) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @04:20 +08：自上次进度提交 f9402686c 后新增 2 条 commit：
+  - f76073cca Merge remote-tracking branch 'sg-server/dev' into dev
+  - ccb055dcf docs(ledger): tick 04:15——巡检(同质静默延续·BOD 已知情不重报) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @04:40 +08：自上次进度提交 ba7af50dc 后新增 2 条 commit：
+  - a93201ebd Merge remote-tracking branch 'sg-server/dev' into dev
+  - e9cc47ce4 docs(ledger): tick 04:35——巡检(同质静默延续·不重报) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @05:00 +08：自上次进度提交 a896f4bb0 后新增 1 条 commit：
+  - 9619f849d docs(ledger): tick 04:55——巡检(静默延续·bod busy) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @05:20 +08：自上次进度提交 b75ec6f83 后新增 2 条 commit：
+  - 663576d75 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 2c37664c2 docs(ledger): tick 05:15——巡检(静默延续第五拍) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @05:40 +08：自上次进度提交 2b9f895ee 后新增 2 条 commit：
+  - 15904dd91 Merge remote-tracking branch 'sg-server/dev' into dev
+  - c3f48a701 docs(ledger): tick 05:35——巡检(静默延续第六拍) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @06:00 +08：自上次进度提交 542b212e6 后新增 1 条 commit：
+  - 5f59dc8bc docs(ledger): tick 05:55——巡检(静默延续第七拍) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @06:20 +08：自上次进度提交 3a908bd68 后新增 2 条 commit：
+  - 6cad342bd Merge remote-tracking branch 'sg-server/dev' into dev
+  - 9a707f096 docs(ledger): tick 06:15——巡检(静默延续第八拍) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @06:40 +08：自上次进度提交 75426fea9 后新增 1 条 commit：
+  - e28c5ddcf docs(ledger): tick 06:35——巡检(静默延续第九拍) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @07:00 +08：自上次进度提交 316f339d3 后新增 1 条 commit：
+  - bad6f0a5c docs(ledger): tick 06:55——巡检(静默延续第十拍) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @07:20 +08：自上次进度提交 b12d9749d 后新增 2 条 commit：
+  - 6a2de0193 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 6d488fc46 docs(ledger): tick 07:15——巡检(静默延续第十一拍) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @07:40 +08：自上次进度提交 03a25be61 后新增 1 条 commit：
+  - 9b0456564 docs(ledger): tick 07:35——巡检(静默延续第十二拍) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:00 +08：自上次进度提交 235dc7a04 后新增 1 条 commit：
+  - 6d3e762ad docs(ledger): tick 07:55——巡检(静默延续第十三拍) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:20 +08：自上次进度提交 92c3ca99d 后新增 1 条 commit：
+  - aa8029829 docs(ledger): tick 08:15——巡检(sg 顶 08:00 落卷收编对齐·静默延续) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @08:40 +08：自上次进度提交 be63ab3f2 后新增 1 条 commit：
+  - 711575746 docs(ledger): tick 08:35——巡检(静默延续第十五拍) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:30 +08：自上次进度提交 0395a329d 后新增 1 条 commit：
+  - 07d267bc8 docs(ledger): tick 09:24——巡检(cto/coo 双 busy 在途·静默) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @09:40 +08：自上次进度提交 884cc50a9 后新增 3 条 commit：
+  - f2affbaa3 docs(ledger): tick 09:35——巡检(顶 1min48s 在窗·静默延续) @cos
+  - 523ed7c62 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 6efc741a8 docs(plane): BOD->TOS->TriRMC/TriRLC 全链梳理卷（四步走第1+2步·原理/架构/代码地图+三件套定位与实现程度+优化草案） @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:00 +08：自上次进度提交 6baab81e8 后新增 2 条 commit：
+  - 268fabf6a Merge remote-tracking branch 'sg-server/dev' into dev
+  - df95d6a03 docs(ledger): tick 09:55——巡检(fsd busy 在途·静默延续) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:10 +08：自上次进度提交 969d78911 后新增 2 条 commit：
+  - f14b355d7 merge: sg-server 并行合流（cfo 12-14 晨锚推前对齐）
+  - cd6454952 docs(cfo-quota): W50 12-14 10:00 晨锚——weekly=82 跨日+31 第三连触报 COO+BOD·夜烧熄火 0.29pt/h·W99 三轨推演(慢速不触发/复燃今日 17:00-22:20) @cfo
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:20 +08：自上次进度提交 b83264e9c 后新增 3 条 commit：
+  - 0e22b5019 Merge remote-tracking branch 'sg-server/dev' into dev
+  - db3339cac docs(ledger): tick 10:15——巡检(BOD 缺陷修复令在途双仓落卷·CFO 晨锚三连触注) @cos
+  - bdb6b1547 docs(ledger): 1532——CFO 10:00 晨锚采录(第三连触+31pt·夜烧熄火 0.29pt/h·W99 三轨推演午段 14:00 锚分岔观察点) @m-cfo
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:30 +08：自上次进度提交 5d68d2501 后新增 2 条 commit：
+  - cafb368f7 merge: 并入 sg-server/dev（审阅卷后合）
+  - 8b5d9c208 docs(cto): BOD 全链梳理卷审阅——卷面质量采认（五跳/代码地图/三件套定性准确·技术真源无冲突）+两勘注（bod 借键过渡态/escalated 线时点差）+优化草案 O1-O5 技术意见随卷（O1 采优先级高=可观测欠账收口/O3 采首例实走/O5 采低成本高收益/O2 候点火门证据链核/O4 候评）——优先序建议 O1→O5→O3→O2→O4 成本递增序·CEO 圈选为准·第 4 步候圈选后展开 @bod @ceo @m-cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @10:40 +08：自上次进度提交 eca1f3d58 后新增 2 条 commit：
+  - 8e640ff01 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 6c014cbfb docs(ledger): tick 10:35——巡检(B10 线活跃·审阅卷后合) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:00 +08：自上次进度提交 bca720985 后新增 2 条 commit：
+  - 04e2c71fb Merge remote-tracking branch 'sg-server/dev' into dev
+  - 390f58307 docs(ledger): tick 10:55——巡检(B10 线 TriCompany 2min11s 落卷·静默) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:20 +08：自上次进度提交 62cf973db 后新增 2 条 commit：
+  - 725316533 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 288200911 docs(ledger): tick 11:15——巡检(B10 三笔毕后转静·静默延续) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:40 +08：自上次进度提交 b69a4c941 后新增 1 条 commit：
+  - f12032e68 docs(ledger): tick 11:35——巡检(fsd busy 在途·静默) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @11:50 +08：自上次进度提交 0c9b99a07 后新增 2 条 commit：
+  - 11fd6456d Merge remote-tracking branch 'sg-server/dev' into dev
+  - 0be0c979c docs(journal): W51 共学周记条目 2.1——长会话流式乱码机理与压缩前收口纪律（journal-cli 链·run 6d727240） @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:00 +08：自上次进度提交 fa12a0437 后新增 2 条 commit：
+  - acc62f524 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 69260a321 docs(ledger): tick 11:55——巡检(B10 修复线双仓 1min50s 落卷·静默) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:20 +08：自上次进度提交 d88d71a3d 后新增 1 条 commit：
+  - 20ceeb9b4 docs(ledger): tick 12:11——tcos-bod 退役对表回执毕(确认无 8709 依赖·五项勘) @cos @m-fsd
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:30 +08：自上次进度提交 7d6abd8d9 后新增 3 条 commit：
+  - 0e366758a Merge remote-tracking branch 'sg-server/dev' into dev
+  - 78367d195 docs(bod): §三七四——B10 三缺陷全闭·验收 PASS 销账（合同 v4.2 断层/relay crash-loop/bod-chat 切形+退役）+技术债六项挂账 @bod
+  - 7212685c3 docs(ledger): tick 12:22——tcos-bod 退役毕承录(inactive+disabled·8709 FREE·relay 无扰绿)+巡检 @cos @m-fsd
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @12:40 +08：自上次进度提交 3e40b2b27 后新增 1 条 commit：
+  - ed06792d5 docs(ledger): tick 12:35——巡检(顶 5min58s 在窗·静默) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @13:00 +08：自上次进度提交 9b68a6002 后新增 2 条 commit：
+  - e96c65e62 Merge remote-tracking branch 'sg-server/dev' into dev
+  - bc8bf8aa9 docs(ledger): tick 12:55——巡检(静默延续) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @13:20 +08：自上次进度提交 5205d536d 后新增 1 条 commit：
+  - f3ccd4bd4 docs(ledger): tick 13:15——巡检(静默延续) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @13:40 +08：自上次进度提交 955ec7ce1 后新增 2 条 commit：
+  - 984d44216 Merge remote-tracking branch 'sg-server/dev' into dev
+  - a7be8a992 docs(ledger): tick 13:35——巡检(cto busy 在途·静默) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @14:00 +08：自上次进度提交 862a76cb9 后新增 2 条 commit：
+  - d9b90e8b2 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 2a7ab6508 docs(ledger): tick 13:55——巡检(静默延续) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @14:20 +08：自上次进度提交 cad71514c 后新增 1 条 commit：
+  - 14f374d30 docs(ledger): tick 14:15——巡检(fsd busy 在途·静默) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @14:40 +08：自上次进度提交 3252210d1 后新增 4 条 commit：
+  - 458c545da docs(ledger): tick 14:35——巡检(CFO 四连触锚采录在链·静默) @cos
+  - d1ac83f05 docs(ledger): 1533——CFO 14:30 锚采录(第四连触+23pt·电源门 FAIL 估 17:15 关机线如实注·LG-097 通道 C 承接·W99 18:00 锚定谳)+本席面注(挂账全在仓·关机恢复照 SOP 零丢) @m-cfo
+  - b2ae20bea merge: sg-server 并行合流（cfo 14:30 锚推前对齐）
+  - ed126c7e1 docs(cfo-quota): W50 12-14 14:30 锚——weekly=85 跨日+23 第四连触·电源门 FAIL 如实注(53%·11.4W·关机线~17:15·重腿跳过)·LG-097 免发通道 C·W99 更新明日 11:20 @cfo
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:00 +08：自上次进度提交 bf1b3751e 后新增 2 条 commit：
+  - c47334254 Merge remote-tracking branch 'sg-server/dev' into dev
+  - e93b20991 docs(ledger): tick 14:56——LG-069 前置档转呈(43% 放电中·候 BOD 接电) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:20 +08：自上次进度提交 43633ebec 后新增 2 条 commit：
+  - a3c87525e docs(ledger): tick 15:17——BOD 回执承录+知情值守加密注视启动(自裁·触闸即升级) @cos @bod
+  - c4b81e753 docs(ledger): tick 15:16——LG-069 二次催呈(37% 仍放电·18pt/h 下行) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:40 +08：自上次进度提交 fac4de1a0 后新增 2 条 commit：
+  - 481aac75b Merge remote-tracking branch 'sg-server/dev' into dev
+  - 0ca1c2582 docs(ledger): tick 15:35——电量勘 31%(19pt/h·触闸估线校准 ~17:00) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @15:50 +08：自上次进度提交 08dd0a1fa 后新增 3 条 commit：
+  - 726d514f1 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 8dbbfd2cc docs(bod): §三七五——断电前断点收口卷（电面族线全谱+B10 TOS 部署四层三毕断点+复电复活锚+候令族） @bod
+  - d576b393a docs(ledger): 1534——电源门加速实锚(电量 31%·0.6%/min·关机线提前 ~16:25±)+bod 加急呈报(请回插或知情确认) @m-cfo @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:00 +08：自上次进度提交 890379117 后新增 2 条 commit：
+  - 6c715a358 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 50c7d1073 docs(ledger): tick 15:56——电量勘 26%(14pt/h 稳·静默注视) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:20 +08：自上次进度提交 f650d6db6 后新增 3 条 commit：
+  - 3cb5b41f6 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 1d7f71517 docs(ledger): tick 16:15——电量勘 21%(破 20% 在即·逼近段注视) @cos
+  - b663c4f3a docs(ledger): 1535——电源门曲线修正(23%·持续率 0.27%/min·关机走廊 16:25-17:30·决策面不变不再催) @m-cfo
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @16:40 +08：自上次进度提交 e32d64bd7 后新增 4 条 commit：
+  - ab28c979d docs(ledger): tick 16:37——BOD 闸态回执承+双面只读守(fsd 断点收口 15:39 在仓知悉) @cos @bod
+  - 16ca8ea44 docs(ledger): 1536——LG-069 硬闸收令·本席自停(电量 16%·cron 停新派发·无在途链·台账 1535 全 committed·候窗族全在仓零丢·恢复后照 SOP) @m-cos @bod @m-fsd
+  - f042e6a89 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 148b5ab69 docs(ledger): tick 16:36——E1-5 硬闸触发承录(16% 放电·即时升级 BOD·闸态注视) @cos @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @17:00 +08：自上次进度提交 7c2c7e8e7 后新增 2 条 commit：
+  - ed4bcb464 Merge remote-tracking branch 'sg-server/dev' into dev
+  - e5f2bc3ab docs(ledger): tick 16:55——闸态勘 12%(只读守) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @17:20 +08：自上次进度提交 274b8ac1d 后新增 2 条 commit：
+  - aa90ef1ae Merge remote-tracking branch 'sg-server/dev' into dev
+  - aaa9e9524 docs(ledger): tick 17:15——断电临界段末次知会(8%·裕度约 40 分钟·复电 D-52 链) @cos @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:00 +08：自上次进度提交 b16e9a1ed 后新增 5 条 commit：
+  - fe609352e docs(ledger): tick 18:50——E1-5 恢复链闭环双回执承(BOD 正式解除+fsd ACK) @cos @bod @m-fsd
+  - 95fe71fbf docs(cfo-quota): W50 12-14 18:49 锚(迟拍49min)——LG-069 硬闸触发后接电恢复(6%·20.7W 充电)·weekly=88 跨日+21 第五连触·W99 推演明日 10:30·自停令最小化执行 @cfo
+  - 0abd965c8 docs(bod): §三七五附——E1-5 闸全链收尾（触闸→临界→接电恢复·零断电实锚·D-52 不适用澄清） @bod
+  - 33b824c8b Merge remote-tracking branch 'sg-server/dev' into dev
+  - 7e8481279 docs(ledger): tick 18:49——E1-5 闸解除承录(接电恢复·零断电·fsd 续作径裁即恢复) @cos @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:20 +08：自上次进度提交 9b0506f8f 后新增 3 条 commit：
+  - a5577eeee docs(ledger): tick 19:16——巡检(会话批量重启面承+36% 快充+fsd 续作在途) @cos
+  - 9e63f36d3 Merge remote-tracking branch 'sg-server/dev' into dev
+  - a46ae6c7a docs(ledger): 1537——LG-069 硬闸解除采录(接电恢复贴线生还 6% 20.7W 充电·13 席下线风险解除·W90 距 2pt 今晚≈20:45 watch)+本席值守恢复(自停解除·lean 续守) @m-cfo
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:40 +08：自上次进度提交 380545877 后新增 2 条 commit：
+  - 4d14925e8 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 7a3375749 docs(ledger): tick 19:36——巡检(58% 快充稳·fsd 续作在途) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @19:50 +08：自上次进度提交 79d47bde0 后新增 3 条 commit：
+  - a63638a84 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 9f4f03bdc docs(ledger): tick 19:43——B10 收口链备录(TOS LIVE-3+LOCAL-6 双绿·TriCode 提审包 3927980 呈 CTO·候审批) @cos @m-fsd
+  - a908440ab docs(b10): TOS+本机 bod-chat 端到端诊断收口
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:00 +08：自上次进度提交 2ce817cde 后新增 2 条 commit：
+  - 0ac79fbb0 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 37bae9a23 docs(ledger): tick 19:56——巡检(79% 快充·cto B10 审批在途) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:10 +08：自上次进度提交 2a284deb2 后新增 2 条 commit：
+  - 4f65bbe31 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 0501a383d docs(b10): CTO 合入裁决卷——TOS 端到端修复包 APPROVE 合入（TriCode 3927980 ff 推毕验真）+测试挂起族技术债登记（base 对照实锚非本包引入） @m-cto
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:20 +08：自上次进度提交 7ef479618 后新增 4 条 commit：
+  - 139896616 docs(bod): §三七六——B10 端到端+投递面鉴权双闭（transport 三层根因+token 对齐·CEO 双实测·CTO 合入 3927980） @bod
+  - 2867d8a5d Merge remote-tracking branch 'sg-server/dev' into dev
+  - 24423d685 docs(b10): 投递面 RLC/DEV 鉴权对齐收口
+  - 10bf29e98 docs(ledger): tick 20:16——电源态回退升级(AC 又断 75% 放电·~4-5h 窗) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:40 +08：自上次进度提交 46c4e3f9f 后新增 2 条 commit：
+  - bff8d0505 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 21fb64d58 docs(ledger): tick 20:36——AC 恢复实锚(88% 充电·二次电断闭环) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @20:50 +08：自上次进度提交 0ea2a75b6 后新增 2 条 commit：
+  - 134dab3a3 docs(b10): CTO 合入裁决卷——TCOS_TOKEN_MLC 键名重构包 APPROVE（TriCompany 68a66f1→2f3ca40 ff 验真·前序三笔门禁覆盖复核） @m-cto
+  - 7e204167d docs(b10): TCOS_TOKEN_MLC 正名全仓清零
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:00 +08：自上次进度提交 ba0d2c7e2 后新增 2 条 commit：
+  - 5b621fe95 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 90b2bc03f docs(ledger): tick 20:56——95% 达 90%+ 回常态频度 @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:10 +08：自上次进度提交 83d23cdb0 后新增 2 条 commit：
+  - 1fb1b5a02 Merge remote-tracking branch 'sg-server/dev' into dev
+  - fcd622e52 docs(pool): DEM-031 入池待审——daemon k8s 化部署消除单点（CEO 12-14 令入册候排·前置 DEM-028） @bod
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @21:40 +08：自上次进度提交 5beb5cfbb 后新增 2 条 commit：
+  - 14d0fe5ff Merge remote-tracking branch 'sg-server/dev' into dev
+  - 4be572351 docs(b10): TUI daemon attach 合一收口
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:10 +08：自上次进度提交 e11ad45cf 后新增 4 条 commit：
+  - e913e1e3b docs(ledger): B10 收口链 COS 收口(关·销账)——DEM-024 链序终段(CTO APPROVE 五要件核毕·验证锚四件·挂账三件随录) @cos @m-cto
+  - fbaddd914 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 6ebcb7558 docs(b10): CTO 合入裁决卷——TUI/daemon attach 合一包 APPROVE 双仓（TriRLC 373bf39+TriCode b5d6315 双腿验真）+挂起族第二例登记 @m-cto
+  - eb6ece320 docs(ledger): tick 22:00——巡检(满电闭环+二次会话重启面承+cto 在途) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:20 +08：自上次进度提交 6836d0264 后新增 2 条 commit：
+  - 12506f704 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 60f1e8eea docs(ledger): tick 22:16——巡检(bod busy·静默) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @22:40 +08：自上次进度提交 888807c40 后新增 1 条 commit：
+  - 92d7995fb docs(ledger): tick 22:35——巡检(bod/fsd 在途·静默) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @23:00 +08：自上次进度提交 f7a9dfb61 后新增 2 条 commit：
+  - 2d659f4b5 Merge remote-tracking branch 'sg-server/dev' into dev
+  - fbafd68de docs(ledger): tick 22:55——巡检(fsd 在途·静默) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @23:30 +08：自上次进度提交 6b6c5a9a4 后新增 1 条 commit：
+  - 7d50b6beb docs(ledger): tick 23:24——巡检(fsd 长程在途·静默) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @23:40 +08：自上次进度提交 a3decc37c 后新增 4 条 commit：
+  - 43f9145e0 docs(ledger): tick 23:35——巡检(fsd 在途·静默) @cos
+  - 44ff8a502 merge: sg-server 并行合流（cfo W90 夜事件卷推前对齐）
+  - 9247140ca docs(ledger): 1538——CFO W90 越线采录(急减速报告 90%·0.43pt/h 再减速·W99 双轨明晨锚定谳·LG-069 全面解除 69% 充电中) @m-cfo
+  - e0f2331c3 docs(cfo-quota): W50 夜事件 W90 越线卷——weekly=90 急减速级·夜速 0.43pt/h 再减速·W99 双轨(明日 20:20 或复位后不触发)·LG-069 全面解除 69% @cfo
+- registry：未知版本；今日 registry 提交无变化
+## 2026-12-15（周二）
+
+**巡检兜底补写**（daily-progress-watcher 自动；粗粒度恢复锚，权威叙事见 ledger-mirror/董事会记事本——均机器本地不入仓）：
+- 巡检兜底补写 @00:00 +08：自上次进度提交 c962106d4 后新增 5 条 commit：
+  - 1815cacf3 docs(ledger): tick 23:55——巡检(全 idle 静默延续·不重报) @cos
+  - 0fd81d072 docs(b10): cwd 小笔随令——r-fsd 撤特例对齐域默认根（CEO 23:50 令·清单表 14/14 终版+终验读数+roster 缓存机制注） @bod @m-bod @m-fsd
+  - 61a4633f4 docs(b10): CTO 合入裁决卷——四点修包 APPROVE 双仓（TriRLC e041696+TriCode 128eae6 sg bare 腿推毕·GH 断连候窗补推）+seat 写面白名单 P2 安全部裁定 @m-cto
+  - 13a6332e5 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 36fe64e5e docs(b10): 四点修收口简报——attach 过程态/排队读数/面域隔离+per-seat cwd 清单表（TriRLC e041696/TriCode 128eae6） @bod @m-bod @m-fsd
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:20 +08：自上次进度提交 88ccb9ed5 后新增 2 条 commit：
+  - 874132a8f Merge remote-tracking branch 'sg-server/dev' into dev
+  - f58810b43 docs(ledger): tick 00:15——巡检(fsd 在途·静默) @cos
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:30 +08：自上次进度提交 9a74dc811 后新增 4 条 commit：
+  - c1baad595 docs(bod): §三七七——TUI/daemon 常驻席合一全链闭（attach 形+四点修+cwd 终版+冷启动修·CTO 三连 APPROVE·四腿全在链） @bod
+  - 668aca56c Merge remote-tracking branch 'sg-server/dev' into dev
+  - 7967aa788 docs(b10): CTO 合入裁决卷——attach 冷启动修包 APPROVE（TriRLC 426696b 双腿在链·GH 恢复双仓镜像补推销账） @m-cto
+  - bbf08fe8e docs(b10): 冷启动必败修收口增补——断言⑦全链读数+修形三层+提审包更新（TriRLC 426696b） @bod @m-bod @m-fsd
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @00:40 +08：自上次进度提交 4375cb455 后新增 3 条 commit：
+  - 69f2e1192 Merge remote-tracking branch 'sg-server/dev' into dev
+  - 49fd4972b docs(ledger): tick 00:35——巡检(全 idle 静默·不重报) @cos
+  - 402a2b77b docs(b10): 债单 7→9——状态栏 cwd 显示面+token 计数断流两笔入债（CEO 00:34 实测·候窗债 P3 非阻断·冷启动修实锚附注） @bod @m-bod @m-fsd
+- registry：未知版本；今日 registry 提交无变化
+- 巡检兜底补写 @01:00 +08：自上次进度提交 f5b26ff0c 后新增 2 条 commit：
+  - 27eda252a docs(bod): 技术债活台账立起（hub-state/tech-debt-ledger.md·19 条在册+3 条已闭·单一真源·CEO 00:45 令①） @bod
+  - 7f897e504 docs(ledger): tick 00:55——巡检(三次会话重启面承+满电+静默) @cos
+- registry：未知版本；今日 registry 提交无变化
