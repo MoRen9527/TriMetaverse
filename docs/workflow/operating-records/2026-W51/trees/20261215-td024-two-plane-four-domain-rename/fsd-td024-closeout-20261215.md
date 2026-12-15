@@ -6,14 +6,22 @@
 - 落卷时刻: 2026-12-15T13:54:21Z / 21:54:21+0800（date 现查原值）
 - 状态: `ready-for-review`（CTO DEM-024 审批合入→STE 验→SDE release 窗）
 
-## 一、版本提审五要素（DEM-024）
+## 一、版本提审五要素（DEM-024·返修后重发 2026-12-15T14:09:37Z）
 
 - **分支**: `td024-two-plane-four-domain-keys`（TriCompany 仓·本地分支·未推远端——禁直推 dev，合入走 CTO 审批）
-- **tip**: `1a4905ffeb05e4b4af666a53c6613dc5d8227e7a`（短 SHA 1a4905f）
+- **tip**: `3377d26fa6e7893917d2e2814ebbf90813e0d65d`（短 SHA 3377d26·同分支续笔两笔=1a4905f 首笔+3377d26 返修笔）
 - **base**: `f1e630a`（本地 dev HEAD·含 CAO P1 术语正身 89b9ad8/f1e630a 与 RDT P4 培训 68009f3 先行批；与 origin/dev 的 merge-base=11434a8=上一 release 构建位）
-- **diffstat**: 25 files changed, +580/−106（src/os 9 文件〔含新增 auth-keys.ts〕·test 12 文件〔含新增 td024 白盒案 345 行〕·docs/engineering 4 卷）
-- **selftest**: mjs 轨 `TCOS_COMPANY_ROOT="D:/Code/ai/TriCompany" node --test test/os/*.test.mjs test/os/relay/*.test.mjs` → **153/153 pass 0 fail**（改前基线同命令 142/142 全绿·新增 11 案全过）；tsx 轨 `npx tsx --test test/*.test.ts` → 11/21 pass·10 fail **与改前基线完全同谱**（n3b-dual-run+RCS CSD-01..03/04/05/07+A-N2 锚 1/2/5/6/7——链驱动/双跑集成族环境依赖既有红·独立复跑归因非转抄·零新增失败）；`npx tsc -p tsconfig.json` rc=0（dist 同步构建）
-- **journal 摘要**: 单提交 1a4905f 承载 §一 A/B/C/D 全部码面+测试+P3 四卷；施工读数与例外清单见本卷 §三/§四
+- **diffstat**: 25 files changed, +601/−106（base→tip 累计；src/os 9 文件〔含新增 auth-keys.ts〕·test 12 文件〔含新增 td024 白盒案 361 行〕·docs/engineering 4 卷）
+- **selftest**（返修后重跑·批次锚=下方落卷时刻现查值）: mjs 轨 `TCOS_COMPANY_ROOT="D:/Code/ai/TriCompany" node --test test/os/*.test.mjs test/os/relay/*.test.mjs` → **153/153 pass 0 fail**（改前基线同命令 142/142 全绿·新增 11 案全过）；tsx 轨 `npx tsx --test test/*.test.ts` → 11/21 pass·10 fail **与改前基线完全同谱**（n3b-dual-run+RCS CSD-01..03/04/05/07+A-N2 锚 1/2/5/6/7——链驱动/双跑集成族环境依赖既有红·独立复跑归因非转抄·零新增失败）；`npx tsc -p tsconfig.json` rc=0（dist 同步构建）
+- **journal 摘要**: 续笔两笔——1a4905f 承载 §一 A/B/C/D 全部码面+测试+P3 四卷·3377d26 承载 FREEZE 返修三点（§〇）；施工读数与例外清单见本卷 §三/§四
+
+## 〇、FREEZE 返修段（CTO 裁决卷 cto-td024-review-verdict-20261215.md·208b64f3d）
+
+- **阻断缺陷定谳**: auth-keys.ts DAEMON_KEY_ALIASES.trirlc 现值 'mlc' 错（TriRLC 主控名键被归一到 TriMLC 域=域身份错挂）——**FSD 映射笔误·如实认账**；且 TD024-09 只测 trirmc 未兜 trirlc/trimlc/r-local 方向=案盲区属实。
+- **trirlc 归一依据段（裁决卷 §二证据链收录·返修落码依据）**: ①字面唯一读法 trirlc=TriRLC——与 trirmc→rmc／trimmc→mmc 完全同构（tri+域短名）；②现役探针对表 scripts/ops/liveness-probes.ps1 L84-85——trirlc=8711（TriRLC）·trimlc=8713（TriMLC）·主控名族含独立 trimlc 键恰证 trirlc≠mlc；③env 现值实勘（TOS /srv/fleet/tcos-env/tcos.env 键名面零值面）daemon 表=trirmc/trimmc/r-local/trirlc 四键无 trimlc；④RLC/MLC 两仓 grep 无 daemon 上报实现（DEM-035 阶段 1/2 候窗）=零行为证据·归一只认字面+同构。附注随录：若 env trirlc token 实配 MLC=env 配置误——正解=SDE 键迁移窗 env 侧勘正（不迁就码内·兜底三律）。
+- **修形三点落码**（返修笔 3377d26）: ①`trirlc: 'rlc'`+补 `trimlc: 'mlc'`（主控名族全量·DAEMON_KEY_ALIASES 现五条=trirmc/trimmc/trirlc/trimlc/r-local）；②TD024-09 补四旧键方向全归一断言+落痕域键双面断言（GET /v1/domains/heartbeat 读数=['mlc','rlc','rmc'] 全标准键+domains-heartbeat 落盘件零旧键字面量·store 正脸；heartbeatPath 注入缝随批防 cwd 污染）；③本卷依据段即本段。
+- **门禁重跑**: tsc rc=0·mjs 153/153 全绿·tsx 与基线同谱（读数见 §一 selftest 行·重发五要素批现跑）。
+- **release 窗**: CTO 裁定不变（STE 绿后 2026-12-16 凌晨·修正窗内完成窗照进）；SDE 窗增补注照裁决卷 §三.3（env daemon 表现值键族已录裁决卷 §二·键迁移窗含 trirlc token 对位核）。
 
 ## 二、施工面清单（照派工单 §一）
 
