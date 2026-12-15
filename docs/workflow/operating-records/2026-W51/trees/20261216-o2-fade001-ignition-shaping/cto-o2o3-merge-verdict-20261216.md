@@ -15,7 +15,7 @@
 **线二 O3 TriCompany（13e8414·4 files+281/−9）**：
 - workflow-plane 15/15 全绿 rc=0+全谱 117/116（唯 M1=机位依赖既有红·基线同红零新增）+relay 40/40+tsc rc=0（全独立跑）✓
 - diff 审读对表：校验链四步七拒族全落·batch 双层字段级扩（零协议改）·anchor_depth 三档 AAT 顶层增段（默认随 type 联动·覆不机械拦·零新契约件）·legacy type_status 读面标注·batch-reports.jsonl 状态根+POST/GET 段——**五项全照定形卷 7c61eb663 ✓**
-- 小差记录（不阻断）：必填拒文案名用现役 checkText 形（*_must_be_string）非定形卷草拟名（*_required）——语义等价 400 具名拒·消费面以实际码为准（CPO 衔接提示面已含）
+- 小差记录（**勘正撤销·2026-12-16 01:1x FSD 承录勘正采认**）：原记「必填拒文案名用现役 checkText 形非定形草拟名」系本席审读误读——checkText 必填形实产 `charter_type_required`/`charter_source_required` 正名·**与定形拒码族对表一致·零差**
 
 ## 二、合入执行
 
