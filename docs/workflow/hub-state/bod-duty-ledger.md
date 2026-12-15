@@ -2791,3 +2791,15 @@
 - **边界**：TCOS_DAEMON_ROUTES 键=路由前缀非域名**保留不动**；token 键名不在本债；历史 journal append-only 不改写·读面旧→新别名归一≥1 release 窗。
 - **候裁件出清**：TD-024 全族（D1/D2/D3）批毕在途——候 CTO P2 完工回执+STE 验；W51 四步走候决 1 仍候 CEO（O1-O5 圈选·CEO 指示停在候决 1 不进 2/5）。
 - commit：本笔随发（梳理卷勘正+本卷两路径一笔）。
+- **勘正笔（21:58）**：CEO 指正「入口句类叙述描述不在 FSD/CTO 修改面」——BOD 归口确认+梳理卷跳 1 入口句补 D3 目标形勘正注（caller 5 席键+dev 键退役+bod 转形预留·daemon 4 域键·叙述面归 BOD 代码面归 CTO/FSD 归口注）·commit 558435621 推达对表。
+
+## §三八〇·W51 四步走候决 1 关账（O1-O5 全批+四路派工·2026-12-15 22:0x）
+
+- **令源**：CEO 22:0x 三批带口径（02「rc.1 七席进化意见书给 rc.3 作输入·rc.2 没出七席」／03「fade-008 配三类任务书+标识字段·IPD/敏捷/最简版·敏捷对接 fade-008 走敏捷流程·fade-001 适合敏捷节奏省全流程 IPD」／05「河源照着 sg 的仓库复刻结构就行」）——**候决 1 全批毕**（01 前批+04 前批+02/03/05 本笔）·随批进 2/5。
+- **01 补派（自领漏派勘正）**：m-fsd O1 dispatch 可观测闭环两件（escalated 根因细勘收线〔B10 旧挂账线并单〕+三态日报脚本面）——接令回执对象断言毕开工；§三七七 指涉补答（=本卷 TUI/daemon 合一卷面域勘正笔段）；硬约束=TD-024 P2 避让（零 src/os 触·脚本走 TriCompany scripts/ 新文件·诊断只读）。
+- **02 批（CTO 定形派工·bdaab92e 信）**：rc.3 输入=rc.1 七席联审进化意见书（75 条+joint-review.json·rc.2 两席 2 条不入正式输入如实注参考面）+**ignitionGate 接成生效闸**（TriRMC ipd_bridge.ts 码面备而未接实勘·round_runner/preflight 零调用点）+rc.1 首份成束收口+rc.3 输入接线形；**点火=CEO 保留候通知**（12-07「rc.3 等我通知」在效）·施工只到就绪；排程候 TD-024 P2 release 后（m-fsd 串行）。
+- **03 批（CPO 主笔+CTO 会签·5567d71b 信）**：fade-008 三类任务书+`type` 标识——**ipd／agile／minimal**（英文定名·CEO 授意转译·minimal=快速开发修复还能走树）；三类流程外壳差异+验收锚分档+source 打标兼容 12-08 联审通用承接器形；TriMem=全流程 IPD 首战候选（机制就位后另呈 CEO 点火令）。
+- **04 批（前批）**：FADE-008 PACE 证据自动采集+评分——排期候队（原卷建议最后·中高成本）。
+- **05 批（m-sde 派工·98637492 信）**：河源照 sg 复刻 git 结构——实勘=/srv/fleet/TriCompany 部署目录非 git 仓（旁 TriCompany-rc=检出 origin 指临时 bundle）·TriRMC/TriMetaverse 已 git 仓；件=TriCompany bare+检出安全补齐（SDE 定序·不破现役部署）+bare 齐全性核+sg↔河源 git 级流转+恢复演练；纪律=sudo -u fleet·零现役行为变更。
+- **在途链**：TD-024 P2（m-fsd 主刀·CTO 派工单 c4cc4ab82·D2 裁语义错位 isMDomain→mmc‖mlc+CU-02 同批·release 窗=STE 绿后 12-16 凌晨低峰窗·回滚=上一 release）+O1（脚本面）在跑→O2/O3 码面候 P2 后窗→O4 排期候队。
+- commit：本笔随发。
