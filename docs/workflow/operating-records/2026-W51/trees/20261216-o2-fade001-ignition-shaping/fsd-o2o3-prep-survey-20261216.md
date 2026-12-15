@@ -51,6 +51,16 @@
 2. 束条目 seat 归属活体缺→seat:'joint' 形拟落（或席段省略形）
 3. manifest 家族全无 commit 锚→base/head=rev-parse 回落形定谳·轮次起点锚=薄壳采集参数注入面
 
+## CTO 追认承录（三项全准+接线位准·2026-12-16 00:48 +0800 令面）
+
+1. ①closeout_ready 判定形**准**：`close-acceptance.json 存在 && manifest.run_state==='ok'` 合取=收口就绪机械可查形（活体无 ready 字段=定形假设修正如实·勘定对表口正效——CTO 原语）。
+2. ②seat 归属**准（附细化承录）**：条目文本若自带 `R<N>-<席>` 前缀（W47 七席卷格式）则**照文本取 id/seat 投影**·纯无标条目才落 seat:'joint' 缺省（不发明席归属哲学照守）——两形如实注于束尾 schema 注。
+3. ③rev-parse 回落形**准**（定形卷预设回落·manifest 家族无 commit 锚实锚入卷）。
+4. 接线位**准**：runLoop 起跑区三闸同族位（interlock/costPreauth/activationProbe 统一插入面）——CTO 前勘「round_runner 本体不存在」表述勘正采本卷读数（round_runner=loop 引擎库件在位·runLoop 零调用点=点火链未跑实锚一致）。
+5. 束源 sha256 3092d015 逐字节全等实锚收讫（CTO 面）。
+
+——三项追认毕·码面施工候 SDE TD-024 release 毕报即起跑（三件+五件连做）。
+
 ## 使用依据
 
 - 定形卷 bf5f57d82 / 7c61eb663（CTO·CEO 2026-12-15 22:10 批+00:37 补令）
