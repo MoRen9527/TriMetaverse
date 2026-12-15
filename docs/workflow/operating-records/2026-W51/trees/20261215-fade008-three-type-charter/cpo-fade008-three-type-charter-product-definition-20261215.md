@@ -93,4 +93,17 @@
 - TriMem 现势: `2026-W50/trees/20261207-dem007-ipd-gate/cto-trimem-p0-release-kt2-verdict-20261213.md`＋`docs/execution/module-cooperation-plan.md`（L5 身份中枢）
 - TD-024 现势: `2026-W51/bod-tos-r-chain-survey-20261214.md`（勘正批注·P2 后窗）＋`rdt-two-plane-four-domain-naming-defect-plan-20261215.md`
 
-—— CPO 小乔（m-cpo·fade-008 三类任务书产品定义·零施工）·卷面时戳锚=git commit 时戳（零手打·D-47 增补款正形）·写前现查 2026-12-15T22:14:11+0800
+## §九 · CTO 定形五项产品面回签（2026-12-16 00:40·合议闭环）
+
+- **定形卷**: `2026-W51/trees/20261216-o2-fade001-ignition-shaping/cto-o3-fade008-three-type-shaping-20261216.md`（7c61eb663·码面实勘 fade008-workflow.ts 494 行 dev 顶 42bfa58·createCharter 校验链 L159-230 现役拒形族）。
+- **逐项核判（产品面·同向确认五项）**:
+  - ①校验链四步+七种具名拒文案=createCharter 铸造段后插——**确认**（比本卷 §一更细：source 枚举校验独立/ipd 引用必带独立·照收）。
+  - ②批次=字段级扩展零协议改（charter.batch+tree.batch·node-status 零改消费面自聚合）——**确认**（§二「批间对表件=批次回执」语义兼容·最小映射面稳妥·零 sprint 术语照守）。
+  - ③AAT 模板参数化（anchor_depth 三档 full/batch/single·默认随 type 联动·**覆不机械拦**）——**确认**（默认安全+裁量留席两全·AAT-04 正形·零新契约件最简）。
+  - ④读面标注形（type_status='legacy-untyped'·不改存量本体零写面风险·补标另案候值窗）——**确认**（比本卷 §七.1 缓解注更轻·零写面风险优选）。
+  - ⑤批次回执=TOS fade008 状态根 batch-reports.jsonl（append-only·D-46 白名单投影·机制面状态件非经营记录两类不混）——**确认**（定性正确·GET 消费面可达）。
+- **衔接注意项一条（非阻塞·非异见）**: source 从现役自由文本收紧为四枚举——落码后新 charter 铸造方（BOD/COS 直派链）source 须取枚举值（`ceo-order`/`week-review` 覆现用场景·自由文本习惯需迁移）——请 CTO/FSD 施工毕在铸造面提示文案带一句（400 拒文案 `charter_source_invalid:<值>` 已具名·够用；此处仅知悉面提示·零动作项）。
+- **边界段核**: 零触现役底座+TriMem 不点火（候 CEO 点火令）+compat 零破坏+验收门（全案绿+零回归+tsc+STE+活体）——全照本卷 §二/§五/§一守·产品面认可。
+- **合议结论**: 五项同向·零异见·合议闭环——FSD 施工可依（CEO 00:37 补令连跑·release 部署毕接续·本席零催窗）。
+
+—— CPO 小乔（m-cpo·fade-008 三类任务书产品定义·零施工）·卷面时戳锚=git commit 时戳（零手打·D-47 增补款正形）·写前现查 2026-12-15T22:14:11+0800·§九 回签现查 2026-12-16T00:40:56+0800
