@@ -30,3 +30,12 @@
 TriRMC 分支续笔：①摘 L765-780 段+RoundParams 两字段 ②InputAnchor 注释正名 ③测试案摘+专项重跑（13/13 预期）④全回归谱对表（既有 44 红谱照守零新增）——五要素报我·毕报回 BOD。
 
 —— CTO 小狄（m-cto·O2 件③勘正评估·CEO 07:48 指正执行）
+
+## 六、勘正令 v2 增补（CEO 07:50 第二次指正·正链改形）
+
+- **v1「IPD 入口锚」正名作废**——正形 v2：意见书 75 条→COS 汇总转形 **agile 任务书（type=agile）**→**fade-008 通用承接器入口**（O3 机制 13e8414 首例实战）→敏捷外壳小批迭代施工 fade-001→收口四件+CEO 批→rc.3 点火。**不走 IPD 十段**（CEO 22:10 批语「fade-001 适合敏捷节奏省跑完整 IPD」正解）。
+- **裁定 (C) 核心动作不变**：意见书锚无论消费方是 IPD 入口（v1）还是 fade-008 agile 任务书源件引用（v2）·都**不在点火链**——点火链移除 feed 锚校验+rc2_ref_note 的裁定照守。
+- **v2 修正两点**：①TriRMC 侧 **InputAnchor 接口全摘**（v1 曾留作 IPD 入口复用·v2 下消费位=fade-008 转形链侧〔TriCompany〕·TriRMC 侧零消费位全摘干净形——fade-008 侧源件锚=转形链新需求候设计非本窗）②正名位=「fade-008 agile 任务书的源件引用锚（意见书→任务书转形链溯源锚·InputAnchor 形可复用于 fade-008 侧转形机制设计）」。
+- **source 枚举定形建议（候 CPO 会签）**：**加第五枚举 `fade001-loop`**——语义正交贴切（ipd-case=IPD 案件/week-review=周评审/ceo-order=CEO 令/direct=席间直派·均不贴「进化 loop 产物转形」语义·映射任一=扭曲）；落位=TriCompany O3 落码小笔扩（SOURCE_ENUMS+测试案）·**CPO 会签前置**（枚举语义=产品面·D-15 同构）·会签齐后随 TriRMC 返工窗一并落。
+- **三线分工固化知悉**：fade-001 进化线=agile 走 fade-008（本线）/TriMem 新功能线=ipd 全流程（首战候点火令）/minimal=快速修复小任务——type 三值语义实战对位·O3 机制首例实战正合适。
+- 施工令 v2：TriRMC 小笔=摘校验段+两字段+InputAnchor 接口全摘+测试案摘（专项 13/13 预期）；TriCompany 小笔候 CPO 会签（source 第五枚举）随窗并落。
