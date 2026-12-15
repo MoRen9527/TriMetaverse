@@ -2815,3 +2815,13 @@
 - **挂账三笔（候窗不催）**：git-over-R4 备援不在役（隧道仅 8710 口无 ssh 腿·架构增强候窗）／TriRLC mc_link degraded 7914 failures（本机直连河源限 IP 家族·-J sg 绕行先例在档）／河源 cron degraded consecutiveFailures=14（周迁移 job 既有线·DEM-009 关联）。
 - **件①后半 ⏸**：部署目录切 git 检出形态——候 TD-024 release 窗后（SDE 主活优先·切换候窗另呈）。
 - commit：本笔随发。
+
+## §三八二·TD-024 全链毕（五门全 PASS·release 在役·CEO 即刻令+连跑令执行毕段·2026-12-16 01:08）
+
+- **令源**：CEO 00:36:51「现在就 release」（提前 12-16 凌晨窗·BOD 转 CTO/SDE 双线 c7d60574/74341d61）+00:37「紧接着顺序推进，不等上午」（e4cc0361·O2/O3 定形即刻+施工连跑）。
+- **全链毕**：五门①②③④⑤全 PASS（STE 卷 947a6c5cf+b23bc18a7·独立复核非转抄）——**release=REL_ID 20261215T165040Z-93c1be0684c4 在役**（构建 SHA 93c1be0=gate tip 42bfa58+SDE scripts 批·previous=11434a8 回滚保位）·活体四探针全 PASS（/v1/seats domains 四标准键硬断言/dispatch 21 任务旧键残留 0/旧行归一单点/journal 155 行 sha256 零改写）·TriMLC 直通 CA-03 链活体全证+调度器 20 job 活·收口卷 efe410248（SDE）+CTO 主报确认·**COS 落账令已发（closed 终态）**。
+- **窗内三拦路+D-46 自报**（均零现役影响）：tri-deploy agent-core nm 源缺（(B) 手工续段裁·(A) 补丁候窗呈报）+manifest faces 陈旧+env sourcing 方言——挂账八笔卷 §七；**值面事故自报采认**（7 token 进本地 transcript 未外传·D-46 先例形轮换挂账触发式·**升下 release 窗必做**）。
+- **终态挂账四注**：tri-deploy 机制化候窗／caller trirlc 死键留死键随窗清（D3 退役方向·整条目移除随 D3 窗闭·承录卷 d10773c3f）／token 轮换升下 release 窗必做／读面免鉴权现势维持。
+- **O2/O3 连跑在途**：定形双卷毕（O2 bf5f57d82 三件+O3 7c61eb663 五项·CPO 回签 6f16e0e8c 同向）——FSD 起跑令已发（release 毕=条件满足·TriRMC 三件+TriCompany 五件连做）·毕报候收→DEM-024 审批→STE 验→活体——照 CEO 00:37 连跑令顺序推进中。
+- **运维旁笔**：值守机接电（CEO 00:38 插电·PowerOnline=True 实锚·E1-5 闸风险解除·CTO 提醒线停）。
+- commit：本笔随发。
