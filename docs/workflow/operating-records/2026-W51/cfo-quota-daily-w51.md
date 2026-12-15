@@ -1,9 +1,10 @@
-# CFO 额度日报·W48（cfo-quota-daily-w48）
+# CFO 额度日报·W51（cfo-quota-daily-w51）
 
-- sourceOfTruth: 本卷（operating-records/2026-W48/cfo-quota-daily-w48.md·CFO 面 append-only）
+- sourceOfTruth: 本卷（docs/workflow/operating-records/2026-W51/cfo-quota-daily-w51.md·CFO 面 append-only）
 - syncMode: write-time
 - lastSyncedAt: 卷面时戳锚=git commit 时戳（零手打·D-47 正形）
-- 周窗期: 2026-11-23 ~ 2026-11-29（W48 平面·11-23 点火形迁移翻面承接 W47 卷）
+- 周窗期: 2026-12-14 ~ 2026-12-20（W51 平面·W50 全量补搬承接+12-15 首锚）
+- 卷头修正注（2026-12-15 10:02:57 +0800 date 现查·COS 经营记录卷头修正批·同 CPO 池头先例形）：原 W48 形系种子缺陷继承（W50→W51 迁移未改头）——本批正名 W51 标题/sourceOfTruth/周窗期；内容零变（W50 全量补搬 261 行增量+12-15 10:00 首锚=CFO a10766a56 笔照旧）。两卷并存如实注：12-14 四笔锚+两夜事件原落 W50 卷尾（周迁移 00:14 后卷位切换未及·CFO 面已报）。
 - 承接注: W47 卷末现势（11-22 18:30→20:36 拍）=GLM 周窗 92% 八拍零增长（0pt/32.5h·reset 11-26 16:47:23 未变）·DS 轨二经 CEO 充值 ¥100 后基线 135.46@20:35:57（涨额 +94.08 自洽）·消费可见性缺口（spawn 有账/会话无账）为结构性发现·token 实测协议口径勘正（timestamp 过滤）完成——本卷首笔即 11-23 晨锚承接拍。记账面正身=docs/workflow/cfo-cost-accounting.md（批 5 四件）。
 
 ## 2026-11-23（周一）10:00 晨锚（W48 首笔·**GLM 九拍后首动 92→94%**·电源门 FAIL 跳重腿）
