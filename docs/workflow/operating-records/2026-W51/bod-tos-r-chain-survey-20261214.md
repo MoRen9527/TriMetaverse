@@ -4,6 +4,7 @@
 - 令源：CEO 直令「不走验收树，先梳理实现原理/架构/代码地图，再定位 IPD/fade-001/fade-008 位置与实现程度，再完善优化方案，再测试验收」
 - 承办：BOD（CEO 通道直接实勘——三仓本地活体+TOS/河源 ssh 实探+文档真源核读）
 - 定性：认知梳理卷·非验收树·非施工件；第 3 步（完善优化方案）在本卷 §六 草案层，候 CEO 过目后展开
+- **勘正批注（2026-12-15 TD-024 CEO 统一批随批·BOD 归口）**：本卷域名代指原用机器名派生键（r-hy/r-local/m-sg/m-local）——按 CEO 2026-12-15 标准命名口径勘正为 rmc/rlc/mmc/mlc（§一 跳2 已改·码面现值至 TD-024 P2 落地前仍旧键·读面别名兼容）；跳 1 补 BOD 位三形勘正（CEO 21:24 令）。
 
 ---
 
@@ -11,12 +12,13 @@
 
 ### 跳 1：BOD（CEO 直连会话）
 - 形态：claude 宿主会话（会议机制·非人格 agent），派工令=结构化信（target_seat/message/msg_id）。
+- **勘正（CEO 2026-12-15 21:24 令·BOD 位三形）**：TOS 上 BOD=**自研 TUI+DSH**（7×24 在线·随时接入·接入灵活——**未来统一使用形**）；现 claude 宿主会话（TriMLC 侧）=**暂时 BOD 位**（过渡形）。本卷跳 1 以下以过渡形为现势叙述·目标形=TOS BOD。
 - 入口：HTTP POST TOS 8708 `/internal/v1/dispatch`（或 board 形 close 面），鉴权头 `x-tos-caller`（caller 表 bod/dev/trimmc/trirlc 四键；bod 借 dev 键形）。
 
 ### 跳 2：TOS 8708（tcos.service·TriCompany/src/os/server.ts）
 - 机位：39.108.232.105（TOS·star-city），监听 127.0.0.1 回环，前置由本机 keeper 反向隧道（bod-tcos-tunnel-dev·-R 8713/8711 双腿）与各域直连。
 - 鉴权三族：`x-tos-caller/-token`（caller 表）·`x-daemon-id/-token`（TCOS_DAEMON_TOKENS 四键 trirmc/trimmc/r-local/trirlc）·`x-board-member/-token`（board close 形）。
-- 派工核：`dispatch-proxy.ts` 收 DispatchRequest→`inferTargetDomain()` 前缀路由（**r-duty-\*→r-hy / r-\*→r-local / m-duty-\*→m-sg / m-\*→m-local / rlc-\*→r-local / mlc-\*→m-local**——此函数=FADE-008 §3 四面路由矩阵的代码正身）→`dispatch-journal.ts` 记账→HTTP 转投目标域 daemon。
+- 派工核：`dispatch-proxy.ts` 收 DispatchRequest→`inferTargetDomain()` 前缀路由（**r-duty-\*→rmc / r-\*→rlc / m-duty-\*→mmc / m-\*→mlc**——此函数=FADE-008 §3 四面路由矩阵的代码正身；**勘正 2026-12-15 TD-024 批**：原记 r-hy/r-local/m-sg/m-local=修复前码面现值·按 CEO 标准域名口径勘正·代码面随 TD-024 P2 落标准键+旧键别名兼容〔r-hy↔rmc·r-local↔rlc·m-sg↔mmc·m-local↔mlc〕）→`dispatch-journal.ts` 记账→HTTP 转投目标域 daemon。
 - 投递核：`native-first-router.ts`（M2 形：native-first domain-COS ingress + one explicit bridge fallback）——席存在性校验（SeatDirectory·G1 ghost-a-fix 注入缝·refresh-then-recheck）→`TCOS_ROUTE` 信封投席→席回 `TCOS_RESULT` marker→`task-lifecycle.markDelivered()` 销账。
 - 在役实锚：今晨 healthz 全绿（routes_loaded/auth caller+daemon 双真/board ok）；route-restart 后 dispatch 复通（escalated→delivered_bridge 翻转）。
 - 周边模块：seat-registry（席注册）·employee-registry/scheduler（员工注册/调度）·task-lifecycle/task-supervisor（任务生命周期/监督）·pickup-governance（拾取治理）·cost-controller（成本护栏）·audit-journal（审计）·cron-adapter（cron 适配）·trilc-executor（R 面执行形态）·board-store（board 鉴权 store）。

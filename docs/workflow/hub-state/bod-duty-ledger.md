@@ -2782,3 +2782,12 @@
 - **条目要点**：P1 安全=TD-005 seat 自由写面无白名单（CTO 值守口径在效：候窗前 r- 席不接承载写操作任务）；P2=TD-001 工具视图过滤（与 TD-005 并单）·TD-004/TD-010 测试挂起族·TD-007 token 轮换·TD-013 18709 keeper·TD-014 部署管线·TD-015 holder 原生工具面·TD-016 seatDirectory；P3 含 CEO 00:34 实测两笔（TD-008 cwd 显示面/TD-009 token 计数）。
 - **候批三件**（②③④·本卷§草案规则段已记）：复查节律（COS 周巡检+翻周 carry-over 强制含本件）·功能增强类转 DEM·安全面 TD-005 急线。
 - commit：27eda252a（tech-debt-ledger 立起）·本卷随发。
+
+## §三七九·TD-024 两面四域命名缺陷统一批+四路派工+BOD 位三形勘正（2026-12-15 21:24～21:29）
+
+- **令源**：CEO 21:24 两件——①**跳 1 勘正（BOD 位三形）**：TOS 上 BOD=**自研 TUI+DSH**（7×24 在线·随时接入·接入灵活=**未来统一使用形**）；现 claude 宿主会话（TriMLC 侧）=**暂时 BOD 位**（过渡形）②**TD-024 统一批**（「此方案一并在这里统一批，看到即可派工」）——三裁全批：标准口径准（M面=Tri-Meta 元虚拟/R面=Tri-Reality 元现实·四域键 mmc/mlc/rmc/rlc·禁机器名代域名·机器名仅机位语境）／P1-P4 路径准／D2 并入由 CTO 核；**D3**（CEO 21:12 自令增补·鉴权身份表语义缺陷·caller 5 席键/daemon 4 域键/board ceo+四域 COS/dev 键退役/bod 转形预留）随统一批覆盖·目标形照卷 §六裁 4。
+- **派工与回执（同窗快链·令到 4 分钟内三路毕）**：P1 CAO 术语正身 **TC 89b9ad8**＋D3 鉴权身份语义正身 **TC f1e630a**（两面定义+域标准代指键表+禁用口径+三道门身份表全入册·registry 89b9ad8..f1e630a 推达对表一致）；P4 RDT 培训同步 **TC 68009f3f**（code-map 1.3.0→1.4.0·路由矩阵改标准键+§一·d 域键标准口径与旧键别名对照节·机位语境合法保留如实注·D3 培训叙述候 P2 落地随批教）；**P2+D2+D3 三表键重铸已派 CTO**（inferTargetDomain/COS_HANDLE/seat-registry 换标准键+读面别名归一+CU-02 面属核定+11 测试文件同批·施工窗 CTO 定·FSD→STE 链·工程文档+scripts 9 件随批）；COS 台账 TD-024 wait-ruling→**in-progress**（TMV 738564e9e·批录含 D3 并批注·周巡检加项跟踪四路）。
+- **BOD 自面勘正**：W51 梳理卷三处——跳 1 补 BOD 位三形勘正条＋§一 跳 2 路由矩阵改标准键（rmc/rlc/mmc/mlc）＋卷头勘正批注（旧键=修复前码面现值如实注·别名兼容四对 r-hy↔rmc/r-local↔rlc/m-sg↔mmc/m-local↔mlc）。
+- **边界**：TCOS_DAEMON_ROUTES 键=路由前缀非域名**保留不动**；token 键名不在本债；历史 journal append-only 不改写·读面旧→新别名归一≥1 release 窗。
+- **候裁件出清**：TD-024 全族（D1/D2/D3）批毕在途——候 CTO P2 完工回执+STE 验；W51 四步走候决 1 仍候 CEO（O1-O5 圈选·CEO 指示停在候决 1 不进 2/5）。
+- commit：本笔随发（梳理卷勘正+本卷两路径一笔）。
