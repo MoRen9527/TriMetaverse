@@ -1,0 +1,417 @@
+{
+  "schema_version": "1.0",
+  "object_type": "FADE001_EVOLUTION_OPINIONS_BUNDLE",
+  "run_id": "rc.1-ignite-20261206T095359Z",
+  "source": {
+    "host": "R-HY",
+    "path": "/srv/fleet/TriRMC/fade001-runs-fe2b/rc.1-ignite-20261206T095359Z/joint-review.json",
+    "sha256": "3092d015489f5aeabdaf138413adbb47195462a51befa534233ce8a0f9368fff"
+  },
+  "opinions_total": 75,
+  "seats": [
+    "cos",
+    "coo",
+    "cao",
+    "cpo",
+    "cto",
+    "cho",
+    "cfo"
+  ],
+  "seat_source": {
+    "table": [
+      "cao",
+      "cfo",
+      "cho",
+      "coo",
+      "cos",
+      "cpo",
+      "cto"
+    ],
+    "single_source": "table",
+    "aligned": true
+  },
+  "collection_ref": [
+    "collection/collection-A.json",
+    "collection/collection-F.json",
+    "collection/collection-H.json"
+  ],
+  "opinions": [
+    {
+      "id": "R1-joint-1",
+      "seat": "joint",
+      "text": "回执收件人为空且 handoff 未落，flow 收口腿未闭"
+    },
+    {
+      "id": "R2-joint-2",
+      "seat": "joint",
+      "text": "closure_rate 以 committed 冒充 closed，upgrade_ledger 空账销账"
+    },
+    {
+      "id": "R3-joint-3",
+      "seat": "joint",
+      "text": "A/B 双列未落：ab_columns 全 null 且 final 只有单列均值"
+    },
+    {
+      "id": "R4-joint-4",
+      "seat": "joint",
+      "text": "score 门在 5 件必填产物缺失下放行且 close 后未复算"
+    },
+    {
+      "id": "R5-joint-5",
+      "seat": "joint",
+      "text": "score/close 自哈希失真且 recheck 只查 2 件"
+    },
+    {
+      "id": "R6-joint-6",
+      "seat": "joint",
+      "text": "七席齐以 devmock 前轮借用冒充且本轮 joint 缺席"
+    },
+    {
+      "id": "R7-joint-7",
+      "seat": "joint",
+      "text": "三绑全空且审批链 linked 误报"
+    },
+    {
+      "id": "R8-joint-8",
+      "seat": "joint",
+      "text": "requirement_trace 11 项全 fulfilled 但缺陷原样在卷（回呈被吞）"
+    },
+    {
+      "id": "R9-joint-9",
+      "seat": "joint",
+      "text": "A面｜5 次未成链与 4h40m 早落卷未入台账，缺 plan_timetable/阈值"
+    },
+    {
+      "id": "R10-joint-10",
+      "seat": "joint",
+      "text": "A面｜score pass 89.5 与 migration retry 65 双账，commit 形判据假绿且无停手线"
+    },
+    {
+      "id": "R11-joint-11",
+      "seat": "joint",
+      "text": "A面｜11 条 U 项 consumed+fulfilled 与 landed_commit=pending 双账，closure 1.0 无复盘件"
+    },
+    {
+      "id": "R12-joint-12",
+      "seat": "joint",
+      "text": "B面｜真迁移拍至读数齐静默 8.4s 未落 quiet_s/window_s/超窗判据"
+    },
+    {
+      "id": "R13-joint-13",
+      "seat": "joint",
+      "text": "A面｜W50 OP 未随 11:19 迁移刷新，快照 dest 名与实盘不符且无目标 hash"
+    },
+    {
+      "id": "R14-joint-14",
+      "seat": "joint",
+      "text": "B面｜score manifest 在 close 前生成误记 5 件 missing，close-acceptance 9≠89.5 仍判一致"
+    },
+    {
+      "id": "R15-joint-15",
+      "seat": "joint",
+      "text": "A面｜migration 快照目标件无 hash/runId，plan/dce/score 未入 evidence_hashes 且 close 自哈希失配"
+    },
+    {
+      "id": "R16-joint-16",
+      "seat": "joint",
+      "text": "B面｜close 自哈希仍失配且 recheck 自排除，cost-log/chain-journal 未入 hash"
+    },
+    {
+      "id": "R17-joint-17",
+      "seat": "joint",
+      "text": "A面｜本轮仅 2 席且借 092137Z 记七席 ok，A/B 双列全 null、5.71 分差 0 对"
+    },
+    {
+      "id": "R18-joint-18",
+      "seat": "joint",
+      "text": "B面｜joint 缺席仍记 seven_seats.ok=true 并发 notify，refill total=null 且 closure 1.0"
+    },
+    {
+      "id": "R19-joint-19",
+      "seat": "joint",
+      "text": "A面｜任务书 e0dfa6481 未入 run_dir，三绑 0/3 且 ceo_ruling=skip 无 signed_at"
+    },
+    {
+      "id": "R20-joint-20",
+      "seat": "joint",
+      "text": "B面｜approval_chain 事件全 null 仍记 linked=true，partial 终态发空收件 notify"
+    },
+    {
+      "id": "R21-joint-21",
+      "seat": "joint",
+      "text": "U-11 自指条款未入册即标生效"
+    },
+    {
+      "id": "R22-joint-22",
+      "seat": "joint",
+      "text": "score.json 写后追加致 manifest 自哈希失效"
+    },
+    {
+      "id": "R23-joint-23",
+      "seat": "joint",
+      "text": "prev-borrow 引用 devmock 卷充当七席实到"
+    },
+    {
+      "id": "R24-joint-24",
+      "seat": "joint",
+      "text": "patrol 设计缺口以 ok=true 收口"
+    },
+    {
+      "id": "R25-joint-25",
+      "seat": "joint",
+      "text": "refresh_log 与 score 终值双账（65.0 vs 89.5）"
+    },
+    {
+      "id": "R26-joint-26",
+      "seat": "joint",
+      "text": "composite 锚含 close 自哈希不可复算"
+    },
+    {
+      "id": "R27-joint-27",
+      "seat": "joint",
+      "text": "joint 缺席时 refill missing 空且 closure_rate=1.0"
+    },
+    {
+      "id": "R28-joint-28",
+      "seat": "joint",
+      "text": "three_pieces_ok 与三绑脱钩虚标"
+    },
+    {
+      "id": "R29-joint-29",
+      "seat": "joint",
+      "text": "迁移快照 dest_rel 与 W50 pass 态实盘不符"
+    },
+    {
+      "id": "R30-joint-30",
+      "seat": "joint",
+      "text": "A面｜71/91 未判树仍计入 keep，13 顶层件与 13 超界树无去向且 .shift-ade runId=null"
+    },
+    {
+      "id": "R31-joint-31",
+      "seat": "joint",
+      "text": "B面｜requirement_trace 11/11 fulfilled 与 upgrade_ledger 11/11 consumed 掩盖 U-01..U-11 全 pending"
+    },
+    {
+      "id": "R32-joint-32",
+      "seat": "joint",
+      "text": "B面｜W50 需求池与 W49 同哈希、任务总表仅 6 行且 plan 仍指 W49 件"
+    },
+    {
+      "id": "R33-joint-33",
+      "seat": "joint",
+      "text": "A面｜score 89.5 与 acceptance 65.0/migration_verdict retry 双账，deferred 仍以 closure_rate=1.0 闭合"
+    },
+    {
+      "id": "R34-joint-34",
+      "seat": "joint",
+      "text": "A面｜无 exam.json/逐案 label，91 条 confidence 全 null 且族点名清单缺失"
+    },
+    {
+      "id": "R35-joint-35",
+      "seat": "joint",
+      "text": "B面｜subjective 仍写「七席中位聚合（n=2）」且 B 面无 T1-T10 逐题判据"
+    },
+    {
+      "id": "R36-joint-36",
+      "seat": "joint",
+      "text": "A面｜close 自哈希 404dda4e≠实测 a8a63769，recheck 排除 close 且 score.json hash 过期"
+    },
+    {
+      "id": "R37-joint-37",
+      "seat": "joint",
+      "text": "B面｜close 自哈希失配且 score.json 自述 13575B≠实存 14187B，哈希仅覆盖 3 件"
+    },
+    {
+      "id": "R38-joint-38",
+      "seat": "joint",
+      "text": "A面｜七席仅到 2 席且借 prev 记 ok，joint-review absent、AB 双列全 null"
+    },
+    {
+      "id": "R39-joint-39",
+      "seat": "joint",
+      "text": "B面｜closure_rate 2/2=1.0 与 items_consumed=0/digest 0 假闭合，refill 计数同源缺失"
+    },
+    {
+      "id": "R40-joint-40",
+      "seat": "joint",
+      "text": "A面｜three_bindings 全 null/all_bound=false，任务书 e0dfa6481 未入卷、D-91 not_configured"
+    },
+    {
+      "id": "R41-joint-41",
+      "seat": "joint",
+      "text": "B面｜run_state=partial 仍发空收件 notify，three_pieces_ok=true 与三绑 null 并存"
+    },
+    {
+      "id": "R42-joint-42",
+      "seat": "joint",
+      "text": "A｜迁移器强制注入 runId，carry_over skip 时也逐项落卷"
+    },
+    {
+      "id": "R43-joint-43",
+      "seat": "joint",
+      "text": "A｜dce.execution_diff 纳入 .shift-ade 两处实变更"
+    },
+    {
+      "id": "R44-joint-44",
+      "seat": "joint",
+      "text": "B｜5 次 chain_start/4 次 stage_fail 补 retry_seq/retry_of/failure_class"
+    },
+    {
+      "id": "R45-joint-45",
+      "seat": "joint",
+      "text": "A｜A 族首拍不得直接 pass，补同轮 dest 双读"
+    },
+    {
+      "id": "R46-joint-46",
+      "seat": "joint",
+      "text": "B｜score 与 score-skill 两账补同源对表"
+    },
+    {
+      "id": "R47-joint-47",
+      "seat": "joint",
+      "text": "A｜W49 索引原地退休补 pre-image 与 rollback 段"
+    },
+    {
+      "id": "R48-joint-48",
+      "seat": "joint",
+      "text": "B｜补 risk_grading（等级/owner/due）与链级 rollback_anchor"
+    },
+    {
+      "id": "R49-joint-49",
+      "seat": "joint",
+      "text": "B｜补终态 final_form 指纹与 ts/python 归一化产物等值件"
+    },
+    {
+      "id": "R50-joint-50",
+      "seat": "joint",
+      "text": "B｜score.artifacts_manifest 终态重扫：消除假 missing/陈旧 size"
+    },
+    {
+      "id": "R51-joint-51",
+      "seat": "joint",
+      "text": "B｜mock prev-borrow 不得记 seven_seats.ok=true；A/B 缺列即 fail"
+    },
+    {
+      "id": "R52-joint-52",
+      "seat": "joint",
+      "text": "B｜three_bindings/approval_link/three_pieces_ok 由字段派生，禁假绿"
+    },
+    {
+      "id": "R53-joint-53",
+      "seat": "joint",
+      "text": "plan 91 条中 71 条 family/confidence 仍 null，13 超界件未入 pending_review（58≠71）"
+    },
+    {
+      "id": "R54-joint-54",
+      "seat": "joint",
+      "text": "close.upgrade_ledger 11/11 owner=unassigned，新增 U-05..U-11 亦无主责"
+    },
+    {
+      "id": "R55-joint-55",
+      "seat": "joint",
+      "text": "plan.agent_readings 91 条证据仍符号化：none_markers 38/classify_dir 20/slow_path_limit 13/top_level 13"
+    },
+    {
+      "id": "R56-joint-56",
+      "seat": "joint",
+      "text": "close 自报哈希 404dda4e 与实测 a8a63769 不符，recheck 排除 close 仅查 2 件"
+    },
+    {
+      "id": "R57-joint-57",
+      "seat": "joint",
+      "text": "pending_review 58 与 failed_fallback 71 差 13 超界件，plan 无 digest/closure 字段"
+    },
+    {
+      "id": "R58-joint-58",
+      "seat": "joint",
+      "text": "close.refill total/items_consumed/digest 全 null，closure_rate rate=1.0 与 consumed=0 并存"
+    },
+    {
+      "id": "R59-joint-59",
+      "seat": "joint",
+      "text": "plan/preflight 无 batch_authority/五要件/form_review，13 超界件无续批授权"
+    },
+    {
+      "id": "R60-joint-60",
+      "seat": "joint",
+      "text": "approval_chain 三值 null、D-91 not_configured，notify 仍 sent 且 to/cc 空"
+    },
+    {
+      "id": "R61-joint-61",
+      "seat": "joint",
+      "text": "实判仅 20/91 fast_path，batch 45 封顶弃 13，retry_enabled_trees=0，failure_rate=1.0 仍 pass"
+    },
+    {
+      "id": "R62-joint-62",
+      "seat": "joint",
+      "text": "seven_seats 借 devmock-092137 的 mock 轮记 7 席 ok，实际仅 cos/coo 2 席"
+    },
+    {
+      "id": "R63-joint-63",
+      "seat": "joint",
+      "text": "migration-pre-snapshot 无 run_id/captured_at，4 件无 dest hash；W49 OP 源哈希 7ed3f5→1e7c77"
+    },
+    {
+      "id": "R64-joint-64",
+      "seat": "joint",
+      "text": "score.artifacts_manifest 记 score-skill/close/notify/manifest/opinions present=false，但 5 件均已在盘"
+    },
+    {
+      "id": "R65-joint-65",
+      "seat": "joint",
+      "text": "score-skill.ab_columns cos/coo 的 a/b 全 null，opinions 仅 2 条，divergence count=0"
+    },
+    {
+      "id": "R66-joint-66",
+      "seat": "joint",
+      "text": "close.joint_review.ok=false（joint-review.json absent），seven_seats 却 ok=true/prev-borrow；subjective 仍写七席 n=2"
+    },
+    {
+      "id": "R67-joint-67",
+      "seat": "joint",
+      "text": "three_bindings round_count/charter_ref/runid_origin 全 null，W50 charter-staging 无 e0dfa6481 任务书"
+    },
+    {
+      "id": "R68-joint-68",
+      "seat": "joint",
+      "text": "5 次 chain_start/4 次 stage_fail 无 retry_of，manifest ok vs close partial vs notify ok 三账并存"
+    },
+    {
+      "id": "R69-joint-69",
+      "seat": "joint",
+      "text": "cost-log 两行归属面缺位且预授权账户 sha16 与计费账户不一致"
+    },
+    {
+      "id": "R70-joint-70",
+      "seat": "joint",
+      "text": "cost-preauth 件在位但 assert_cost_preauth 未接线且 cap 字段错名"
+    },
+    {
+      "id": "R71-joint-71",
+      "seat": "joint",
+      "text": "七席联审 spawn 无成本行，unit_econ 两通道全 null"
+    },
+    {
+      "id": "R72-joint-72",
+      "seat": "joint",
+      "text": "closure_rate=1.0 与 items_consumed=0/refill mismatch 并存，deferred 缺 how/when"
+    },
+    {
+      "id": "R73-joint-73",
+      "seat": "joint",
+      "text": "close/score 自哈希失配且 recheck 仅查 2 件、排除 close"
+    },
+    {
+      "id": "R74-joint-74",
+      "seat": "joint",
+      "text": "本轮仅 2 席且 ab_columns 全 null，seven_seats 借 prev 记 ok"
+    },
+    {
+      "id": "R75-joint-75",
+      "seat": "joint",
+      "text": "three_bindings 全 null 与 three_pieces_ok=true 并存，任务书 e0dfa6481 未入卷"
+    }
+  ],
+  "inherited_pending_note": "24 条另族参考面不入正束（inherited_pending·如实附注）",
+  "schema_note": "seat 归属两形（CTO 追认承录 2e1704d17）：条目自带 R<N>-<席> 前缀照文本取 id/seat 投影·纯无标条目 seat=joint 缺省（不发明席归属哲学）——text=源条目原样全串禁改写禁裁剪"
+}
