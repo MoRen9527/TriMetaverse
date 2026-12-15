@@ -18,7 +18,7 @@
 - **daemon 表 4→8 键**：新增 mmc←trimmc·rmc←trirmc·rlc←r-local·**mlc=新生成**（openssl 级 secrets.token_hex(32) 机内生成·零出机）；旧键 trirmc/trimmc/r-local/trirlc 双读窗保留（窗控=条目存在性·窗闭=下一 release 窗 SDE 清键）
 - **caller 表 4→8 键**：新增 m-duty-cos/r-duty-cos/r-cos/m-cos 各新生成·旧键 dev/trimmc/trirlc/ceo 双读窗保留；值全异断言+JSON 重解析断言+600 权限保持
 - **对位核（布尔面·CTO 采认归档）**：daemon trirlc==r-local=**True**（TriRLC 同源双键自洽）；==TCOS_TOKEN_RLC=False·==TCOS_TOKEN_MLC=False→**「实配 TriMLC 侧」不成立·env 无误配·TD-024 返修 trirlc→rlc 勘正与实配一致终局实锚**；daemon trimmc==TCOS_TOKEN_MMC=True（MMC 一致）
-- **caller trirlc 腐蚀值不动候 CTO 终裁**（详读：值=dev token 前缀+粘附旧整行 `TCOS_CALLER_TOKENS={...}` 字面——append 腐蚀族形态；若修复为 dev 同值→dev+trirlc 同 token 双键→新码多命中 401 歧义面伤 bod 调用；窗内腐蚀值=不匹配任何真值=死键·行为安全）
+- **caller trirlc 腐蚀值·CTO 终裁（00:54+08 令）=留死键随窗清**：理由——trirlc=主控名键 D3 已裁退役方向·修为独立新 token=给退役键续命（bod 误用通=身份混淆面回归）；死键窗内行为安全（不匹配任何调用=401 自然拒）·**零动作即最优**；清理随下一 release 窗 env 清理窗闭动作同批（D3 双读窗窗闭项并单：清 dev/trimmc/trirlc+caller trirlc 死键同批）。原详读留档：值=dev token 前缀+粘附旧整行 `TCOS_CALLER_TOKENS={...}` 字面（append 腐蚀族形态）·修复→dev+trirlc 同值双键→新码多命中 401 歧义面伤 bod 调用
 
 ## §三、TOS release 部署（③毕 ✅·两拦路·CTO (B) 裁手工续段）
 
