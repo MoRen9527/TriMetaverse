@@ -2825,3 +2825,11 @@
 - **O2/O3 连跑在途**：定形双卷毕（O2 bf5f57d82 三件+O3 7c61eb663 五项·CPO 回签 6f16e0e8c 同向）——FSD 起跑令已发（release 毕=条件满足·TriRMC 三件+TriCompany 五件连做）·毕报候收→DEM-024 审批→STE 验→活体——照 CEO 00:37 连跑令顺序推进中。
 - **运维旁笔**：值守机接电（CEO 00:38 插电·PowerOnline=True 实锚·E1-5 闸风险解除·CTO 提醒线停）。
 - commit：本笔随发。
+
+## §三八三·CEO 00:37 连跑令全链完成态收官（2026-12-16 01:27）
+
+- **四线全毕 closed**：①TD-024 两面四域标准键（五门全 PASS+release 20261215T165040Z-93c1be0 活体四探针全证）②O1 三态日报脚本（42bfa58 合入）③O2 fade001 三件（TriRMC d1f684d ignitionGate 生效闸+feed 锚校验+TMV 束件 75 条双形 1eb092e42·STE 双线 PASS）④O3 fade-008 三类任务书五项（TriCompany 13e8414·STE 157/157 全绿）——closed 落账令均发。
+- **边界守形全链确认**：rc.3 点火未触（候 CEO 通知·12-07 令在效）·TriMem 零动·禁手动跑照守。
+- **连跑段事故两笔如实录+教训 checklist 化入档**：SDE 值面 7 token transcript 自报（轮换挂账·升下 release 窗必做）+STE junction 穿链自领修复三断言验证。
+- **余段**：O3 活体随窗（release 后窗）+周日评审候件（DEM-035/036/037·CTO DEM-037 评估面候窗出）——**连跑令完成·全席转常态值守**。
+- commit：本笔随发。
