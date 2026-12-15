@@ -2803,3 +2803,15 @@
 - **05 批（m-sde 派工·98637492 信）**：河源照 sg 复刻 git 结构——实勘=/srv/fleet/TriCompany 部署目录非 git 仓（旁 TriCompany-rc=检出 origin 指临时 bundle）·TriRMC/TriMetaverse 已 git 仓；件=TriCompany bare+检出安全补齐（SDE 定序·不破现役部署）+bare 齐全性核+sg↔河源 git 级流转+恢复演练；纪律=sudo -u fleet·零现役行为变更。
 - **在途链**：TD-024 P2（m-fsd 主刀·CTO 派工单 c4cc4ab82·D2 裁语义错位 isMDomain→mmc‖mlc+CU-02 同批·release 窗=STE 绿后 12-16 凌晨低峰窗·回滚=上一 release）+O1（脚本面）在跑→O2/O3 码面候 P2 后窗→O4 排期候队。
 - commit：本笔随发。
+
+## §三八一·O5 河源 git 结构三件毕+缺口补齐准令（2026-12-16 00:1x）
+
+- **令源**：O5 批（§三八〇·CEO 22:10「河源照 sg 复刻」）——m-sde /clear 续接链首用成（self-contained 重派·读卷 f0bcb3dd5 恢复事实面·零上下文可接·**压缩前收口纪律实跑**：段毕即落卷）。
+- **三件毕**（段卷 14b179dd6 在链·施工读数卷 briefs/o5-rhy-git-build-20261216.md·双远端 dev 顶 0f96703bd BOD 双验）：
+  - **件①前半 ✅**：河源 /srv/git/TriCompany.git bare 建成（mirror clone 自 sg·11 refs·HEAD=dev@42bfa58 hash 级对表）+side 检出 /srv/fleet/TriCompany-aside 验证毕（fleet 属主·零触现役 NO-GIT 目录）；
+  - **件② ✅**：TriRMC 河源检出 fetch 收更新（4dd2d90→0fcfd9f 流转活）+TriMetaverse 连通证；**缺口发现=河源 /srv/git/TriMetaverse.git bare 孤立不齐**（1/68 refs·无 origin·dev 停 12-14 帧）；
+  - **件③ ✅**：sg→河源流转三度实证（mirror clone/incremental fetch/drill 重建）+恢复演练 PASS（/tmp 隔离·PARITY-ref+PARITY-heads 双 identical·毕即清场）+R4 腿在役 PASS（trirmc healthz ok）。
+- **准令（183d63f7 信）**：①缺口补齐准（mirror fetch 自 sg 追平+origin 按 sg 同构定形·双向可用为验收）②教训入册（/srv/git 父目录 root:root fleet 不可 mkdir→正形=root 建目录+chown→fleet clone·同 TriMetaverse.git 先例·供 CAO 工程教训归口）。
+- **挂账三笔（候窗不催）**：git-over-R4 备援不在役（隧道仅 8710 口无 ssh 腿·架构增强候窗）／TriRLC mc_link degraded 7914 failures（本机直连河源限 IP 家族·-J sg 绕行先例在档）／河源 cron degraded consecutiveFailures=14（周迁移 job 既有线·DEM-009 关联）。
+- **件①后半 ⏸**：部署目录切 git 检出形态——候 TD-024 release 窗后（SDE 主活优先·切换候窗另呈）。
+- commit：本笔随发。
