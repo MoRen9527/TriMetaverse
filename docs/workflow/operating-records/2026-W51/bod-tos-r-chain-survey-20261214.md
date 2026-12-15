@@ -136,6 +136,9 @@
 | O3 | IPD↔TOS 业务串联 | IPD case 从 TOS 派工触发的端到端验证（ipd_bridge 已备·业务面首例实走） | 中 |
 | O4 | FADE-008 段链证据自动采集 | PACE 四段证据链自动出题/自动评分（考卷机制接 dispatch journal） | 中高 |
 | O5 | 河源 bare git 级流转 | sg→河源 key 面勘后修，文件级流转升 git 级（灾备完整性） | 低 |
+| O6 | TOS 鉴权身份表语义重铸（TD-024 D3） | 三表键按员工/域/收口三视角立身份：caller=派单权 5 席键（ceo〔来自 bod〕/m-duty-cos〔mmc〕/r-duty-cos〔rmc〕/r-cos〔rlc〕/m-cos〔mlc〕）·daemon=4 域键 mmc/mlc/rmc/rlc（并 D1）·board=ceo+四域 COS；dev 键舍弃（git 仓不进产品/代码概念）；bod 身份转形预留（董事会成立前=bod 动作视为 CEO·成立后=董事会决议）+TriMLC 侧 bod 暂态→未来统一 TOS 设 bod；中继已备 ceo 键先例（relay-server.ts L7） | 中 |
+
+> O6 增补注（2026-12-15 21:12 CEO 直令·RDT 执笔转录）：原设计鉴权身份表语义缺陷补报 TD-024（D3 段）；细节与四阶段并入见 `rdt-two-plane-four-domain-naming-defect-plan-20261215.md` §二 D3/§四 增补行。
 
 ---
 

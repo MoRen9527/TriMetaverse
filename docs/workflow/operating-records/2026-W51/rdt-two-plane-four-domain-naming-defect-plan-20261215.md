@@ -48,6 +48,24 @@ TOS 派工与名册链路的 **domain 键** 仍用 `r-hy` / `r-local` / `m-sg` /
 
 `src/os/contracts/cron-unified.contract.json` L53（CU-02）把面属写成「**M 面（mmc/rmc）**=直通形……**R 面（rlc/mlc）**=翻译形」，`src/os/cron-adapter.ts` L45-46 `isMDomain = domain==='mmc' || domain==='rmc'` 同分组。按标准面属：**M 面 = {mmc, mlc}，R 面 = {rmc, rlc}**——现分组实际按「MC 服务域 / LC 本地域」层级划分，却挂 M/R 面标签，`isMDomain` 对 `rmc`/`mlc` 各错一面。请 CTO 裁定：是文案错位还是语义错位（语义错位=行为缺陷，需并修）。
 
+### D3（鉴权身份表语义缺陷·CEO 2026-12-15 21:12 直令增补）
+
+**缺陷**：TOS 三族鉴权表的键语义混浊——三道门各自该按什么立身份没有清晰模型，键表里混入了非身份概念（git 仓名、主控名、借键形），与员工组织结构不对齐。原设计存在设计缺陷、理念不清（CEO 令语）。
+
+| 门·表 | 现行键（12-14 梳理卷实勘） | 缺陷点 | 目标形（CEO 令） |
+| --- | --- | --- | --- |
+| caller 门·`TCOS_CALLER_TOKENS`（谁在派单） | bod/dev/trimmc/trirlc 四键（bod 借 dev 键形） | ①`dev`=git 仓名——「一个 git 仓不该进到产品或代码概念里，应当舍弃」；②bod 借 dev 键形=身份与凭证错位；③trimmc/trirlc=主控名冒充调用方身份，且缺 mlc 域 | 按派单权立 **5 席键**：`ceo`（来自 bod）、`m-duty-cos`（mmc 域）、`r-duty-cos`（rmc 域）、`r-cos`（rlc 域）、`m-cos`（mlc 域） |
+| daemon 门·`TCOS_DAEMON_TOKENS`（哪台域机回话） | trirmc/trimmc/r-local/trirlc 四键 | 键名混形（tri- 前缀与 r-local 本地描述符并存）——域视角失准，与 D1 同族 | 按域立 **4 域键**：`mmc`/`mlc`/`rmc`/`rlc` |
+| board 门·boardStore（谁参与收口） | board member 表（现成员构成候勘） | 未对齐决策结构 | `ceo`（bod）+四域 COS |
+
+**组织语义注记（CEO 令义·身份随时点转形）**：
+- 董事会现未成立——bod 是形式上的非人格 agent，其动作视为 CEO 作出；董事会成立后，其动作视为董事会决议。caller/board 表的身份语义须容纳此转形（bod→董事会）。
+- 暂态注记：现在 TriMLC（本机）有一个 bod 是暂态，未来统一在 TOS 设 bod。
+
+**码面佐证（目标方向已有先例·非从零起）**：`src/os/relay/relay-server.ts` L7 已有「CEO 键=TCOS_CALLER_TOKENS 表 ceo 条目（转形后·L0 判据=反查 seat==ceo·M-3 细则 3 管理面分列）」——`ceo` 身份键在中继门族已入形；L42 `RelayPriority = 'ceo' | 'human' | 'task' | 'remind'` 仲裁优先级同向（按身份分级）。
+
+**与 D1 的关系**：D1=域**键名**失准（r-hy 等），D3=鉴权表的**身份语义**失准（键该按谁立）。daemon 表键名部分与 D1 同族（四域键标准），caller/board 表键位重构超出命名问题=设计缺陷本体。建议两债一并裁、同一施工窗修。
+
 ## 三、影响面与兼容考量
 
 1. **API/数据结构面**：dispatch journal 的 `target_domain` 值、`GET /v1/dispatch/:msg_id` 与 `/v1/dispatch/journal` 读数、`GET /v1/seats` / `/v1/seats/summary` 的 `domains` 键、`SeatDirectory` 相关单测。
@@ -69,6 +87,8 @@ TOS 派工与名册链路的 **domain 键** 仍用 `r-hy` / `r-local` / `m-sg` /
 **估工**：低-中（3 源文件＋11 测试文件＋文档归口多席；≤1 施工窗）。
 **风险**：API 读数键名变更（别名兼容＋release 窗兜底）；测试耦合面大（11 文件）。
 
+**D3 增补（2026-12-15 21:12 令）**：修复并入本表阶段——P1 增「鉴权身份语义正身」（CAO：派单权 5 席键表/收口身份表入术语册）；P2 增「三表键重铸」（CTO/FSD：caller 5 席键+dev 键退役+daemon 四域键〔并 D1〕+board 成员形+token 迁移窗与别名兼容；中继 ceo 键先例 `relay-server.ts` L7）。仍候裁·裁定前零施工。
+
 ## 五、技术债台账入账建议（供 COS·单一账本 COS 维护）
 
 - ID: 建议续号 `TD-024`（COS 定）
@@ -78,12 +98,14 @@ TOS 派工与名册链路的 **domain 键** 仍用 `r-hy` / `r-local` / `m-sg` /
 - 修复归口: CTO 域（代码+工程文档）／CAO（术语正身）／RDT（培训）／BOD·SDE（文档脚本归口）
 - 状态: `wait-ruling`（候 CEO 审批；裁定前零施工）
 - 修点/备注: 方案 P1-P4 见本卷 §四；D2 并入本债候 CTO 核
+- 增补（2026-12-15 21:12 令）: TD-024 行补 **D3 摘要**——鉴权三表（caller/daemon/board）键语义失准+目标形（caller 5 席键／daemon 4 域键／board=ceo+四域 COS；dev 键舍弃；bod 转形预留+TriMLC bod 暂态→TOS 统一）；内容以本卷 D3 段为准（禁扩写口径）
 
 ## 六、待 CEO 审批裁定（三裁）
 
 1. **标准口径**：两面四域标准命名（M面=Tri-Meta 元虚拟 / R面=Tri-Reality 元现实；四域=TriMMC/TriMLC/TriRMC/TriRLC；域标准代指键 mmc/mlc/rmc/rlc；机器名只准机位语境）——准否。
 2. **修复路径与归口**：P1 CAO 术语→P2 CTO/FSD 代码→P3 文档归口→P4 培训同步；优先级建议 P2；准否。
 3. **D2 面属归组**（CU-02「M面（mmc/rmc）/R面（rlc/mlc）」与 `isMDomain`）：是否并入本债一并由 CTO 核；准否。
+4. **D3 鉴权身份表目标形**（2026-12-15 21:12 令增）：caller 表=派单权 5 席键（ceo/m-duty-cos/r-duty-cos/r-cos/m-cos）·daemon 表=4 域键（mmc/mlc/rmc/rlc·与 D1 同窗）·board 表=ceo+四域 COS；dev 键舍弃；bod 身份转形预留（董事会成立前=bod 动作视为 CEO·成立后=董事会决议）+TriMLC 侧 bod 暂态→未来统一 TOS 设 bod——准否。
 
 ## 使用依据
 
