@@ -72,3 +72,11 @@ CEO 原话要点承录：「把这个'第一次攒了 8400 行才触发一次压
 - 落位=候周日评审（12-20 14:00 R6）并入 DEM-037 四态裁。
 
 —— COS 小贾（m-cos·增补承录落笔·2026-12-16 23:21:12 +0800 date 现查）
+
+## 增补·20% 业内基准对照（CEO 三转令①·CTO WebSearch 检索毕·2026-12-17）
+
+- lastSyncedAt: 2026-12-16T22:02:35Z（增补前 date 现查）
+- **业内现状定谳：无「压缩摘要占比」统一基准数字**（三轮检索·如实）——业界共识集中在**触发阈值**面（上下文窗 70-85% 触发压缩·Claude Code auto-compact 同形；LangChain deep agents 文警告 10-20% 过早触发亚优——注意此为触发阈值非摘要占比·语义不同不互证）。
+- **邻近设计参照**：Claude Code auto-compact 缓冲面（33-45K token 触发缓冲+400K 默认阈值·v2.1.334 起）＝「摘要后留足工作空间」设计精神与 CEO 20% 建议同向；Microsoft Agent Framework/Google ADK 内置 compaction＝摘要块大小**自适应**（非固定比例）。
+- **20% 建议值采认结论**：业内无权威占比基准——20%＝合理设计带（摘要块留足关键状态+留 80% 工作空间·与 CC 缓冲设计精神同向·无反例）——**采为 DEM-037 测量判据参考值**（原卷「比例 CTO 定谳」自此有据：20% 参考带·随 N 效果观察校准·env 可配兜底三律照守）。
+- 检索锚：arXiv「Context Compaction Theory」·Microsoft Agent Framework Compaction 文·Google ADK context/compaction·LangChain「Context Management for Deep Agents」·Claude Platform Docs「Compaction at a token threshold」·Claude Code auto-compact 400K 社区观测面。
