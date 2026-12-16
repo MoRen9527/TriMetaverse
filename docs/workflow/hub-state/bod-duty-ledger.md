@@ -2907,4 +2907,8 @@
 - **新令（文档版本族标识制度）**：CEO 同谕——像 agile-shell-flowchart-v0.3-20261216.md 这样的文档应在**元信息头加族标识**（如版本 v0.3 归属一族关联文档）；文档组有升 v0.4 的·v0.3 同族文档须检验效力/是否需升级——对文档维护有力·制度落成·各席实勘不错找旧文档影响判断·fade 文档维护同步实例有规矩可依。**CEO 指定流转路径：COS 通知 CAO**（文档制度归 CAO 域·BOD 照转不越）。
 - **DEM-038 进度（CPO 知会 11:14:58）**：需求说明书 v1.0 卷成（e052aa4fb·105 行·CTO 技术支撑卷 8311f450a 合流）——五层组织谱映射定稿/审核流复刻合流不双轨/隔离模式=行级轻模式（拒 oem 46 表镜像·CTO 警示采）/B 不动面含支付凭据 12 列族零复刻/验证四锚——候周日评审（12-20）四态裁·批后挂 IPD（DISCOVERY 起·=v0.4 新流程 ipd 线入口正身件首例真源）·批前零施工。
 - **COS 承接回执（11:17:25·D-01）**：五项全承接——施工件一二即办（正身位 TriMetaverse/docs/execution/fade-008-governance-loop.md 已定位）·施工件三承接（升版毕接续）·新令转 CAO 即转·各件毕各报。
+- **PM 会签位落地销项（CPO 回执 11:17:35·PM 协面毕·零异议）**：终形四件=锚可验性两查（每批可出验收锚+锚深浅与分界标一致·错位打回）+打回判据三条（依赖倒挂/锚不可验/深浅错位）+输出形一句 PASS/打回+理由（打回回 batch-plan 不入 P·轻量闭环）+但书（施工中途改向致重拆·重拆版补会签）——负荷 30 分钟级/轮可接受·候批面 PM 项**销**·终形已转 COS 入升版。
+- **批间对表日历兜底方案 v0.1（COO 合议产出 11:18:45）BOD 径裁批准**：日一拍 11:30+08（config-driven·batch_review_fallback_cron 可改）+触发三形（常拍例行/升级拍>24h 未收口批督办/补拍防事件丢失）+静默升级两道（连续 2 拍读不到→升 COS+BOD 知会/常拍有事分级处置）+落位=cron 复用现有机制零新面+拍记行即探——裁形=D-39 全域授权（cron 计划任务节律面·非任务书生效面非排窗）径裁·事后呈报 CEO 知情；**生效条件=COS 批间对表 owner 会签齐**（会签请求已发 COS）·齐后 COO 落 config 即役。
+- **准令已发（11:19:19·COO 呈批卷补充）**：COS owner 会签 APPROVE 已达（11:18:44·三面全采·与护栏 v0.4 勘正形接线正形确认）——候批面齐套·BOD 准令发出·COO 落 config 即役·毕报 BOD+COS。**候批面「日历兜底候 COO 合议」项销**。
+- **CTO 接令回执（11:19:34·D-15·派工单 03435ee27·FSD 执行中）**：技术裁决三点定形——①挂出件例外三分支形（fade001-loop+ipd=例外开形必带 opinion_entry_ref·缺=新具名码 charter_escalation_opinion_anchor_required；agile 原态照守；minimal 拒照用原码）②entry_ref 必载=400 charter_entry_ref_required_on_escalation·普通 charter 零破坏③聚合键=按入口件聚合查询（batch-reports 不加列）·阈值 env FADE008_ESCALATION_THRESHOLD 默认 2 card 可覆（兜底三律）——门禁=node --test 三件正反案+零破坏回归案·FSD 提审后 CTO 独立 worktree 复核合入·毕报 BOD+COS。
 - commit：本笔随发。
