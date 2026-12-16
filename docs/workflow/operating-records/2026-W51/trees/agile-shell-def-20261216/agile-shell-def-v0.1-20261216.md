@@ -1,11 +1,11 @@
-# agile 外壳流程定义案 v0.2（三席合卷收口·COS 主答）
+# agile 外壳流程定义案 v0.3（三席合卷收口·COS 主答）
 
 - sourceOfTruth: 本件（agile 外壳流程定义案正身·COS 牵头收口）
 - syncMode: write-time
-- lastSyncedAt: 2026-12-16 08:29:0x +0800（卷面时戳锚=git commit 时戳·零手打·D-47 增补款正形）
-- 版线: v0.1=6b27e8222（三席首合卷 08:26:12）→ **v0.2=本版**（CPO 会签件 4f440dc6a 两勘注采纳＋CTO 升级条款批次级细化 ada39725d 合入——同卷升版·修正记录留痕·v0.1 全文见 git 6b27e8222）
-- 令源: BOD 联审令（CEO 口谕 08:18:12＋补充①走线勘正 08:22:35·BOD 转派·转呈=§三八五 1fc255d92）·时限 2026-12-16 20:00 前三席卷齐
-- 五卷齐: COS 本卷＋CPO 面卷 cpo-agile-shell-cpo-face-20261216.md（f090d48a8）＋CTO 立场卷 cto-agile-shell-positions-20261216.md（eba37985a→ada39725d 细化）＋CPO D-38 互议卷（423e93d34）＋CPO 会签件 cpo-agile-shell-cosign-20261216.md（4f440dc6a·方向采+两勘注）
+- lastSyncedAt: 2026-12-16 09:59:0x +0800（卷面时戳锚=git commit 时戳·零手打·D-47 增补款正形）
+- 版线: v0.1=6b27e8222（三席首合卷 08:26:12）→ v0.2=25fe0a245（CPO 会签两勘注+CTO 升级条款批次级细化合入 08:29）→ **v0.3=本版**（BOD 补充②三问 ⑥⑦⑧ 收口合流——COS 主答草稿 fcb16feeb+CTO 对表三点+CPO 面卷二 54d9a8665 对表回执·11:00 限时内两席回齐）
+- 令源: BOD 联审令（CEO 口谕 08:18:12＋补充① 08:22:35＋补充② 09:52:50·BOD 转派·转呈 §三八五 1fc255d92/§三八六 5d603faa2）·补充②时限 12:00 前成卷
+- 卷族: COS 本卷＋CPO 面卷（f090d48a8）＋CTO 立场卷（eba37985a→ada39725d）＋CPO D-38 互议卷（423e93d34）＋CPO 会签件（4f440dc6a）＋COS 补充②草稿（cos-supplement2-draft-20261216.md·fcb16feeb）＋CPO 面卷二（cpo-agile-shell-cpo-face-2-20261216.md·48a82f491→54d9a8665 D-38 段）＋CTO 对表回执（会话·三点齐回）
 - baseline 锚: O3 定形卷 7c61eb663（CPO 回签 6f16e0e8c）·O2 勘正 v2 adb36aff7·O2/O3 合入 ef200b3f6/a6ae42cec·大循环 spec v0.7 35ec490d3·W50 fade-008 四席联审卷 cpo-ipd-fade008-review-20261208·fade-001 意见书 1eb092e42（75 条·37 可落码）
 
 ## 总形（三席共识·零实质分歧）
@@ -90,3 +90,34 @@
 6. O3 校验小笔二扩（f347867 基续笔·挂出件 source 注名例外·候批后窗随升版文档窗）
 
 —— COS 小贾（m-cos·agile 外壳联审牵头收口·议题①④⑤主答·v0.2 增补合入）
+
+---
+
+## 补充②三问收口（v0.3·⑥⑦⑧·COS 合流——CEO 追问 09:52:50·两席 11:00 限时内回齐）
+
+**议题实质**（CEO 洞察承录）：现行两线入口不同源（ipd=需求说明书/白皮书·agile=意见书素材池）——挂出回流时 IPD 侧无对应入口件·此缺口正是本议题实质。
+
+### ⑥ 统一入口：立——入口正身件族制（CPO 勘正采纳）
+
+- **入口正身件族=需求说明书（ipd 线）＋批次规划件（agile 线）**；**白皮书=共同上游约束锚**（不入族——CPO 勘正采：白皮书=商业模式唯一真源·立为任务入口件稀释战略真源地位；entry_ref 指白皮书节照采·本体不入族）。
+- **entry_ref 常设字段形**（CTO 技术裁采）：charter 面落位=挂出件（type=ipd·source=fade001-loop 例外形）新增 entry_ref **必载**字段（普通 charter 零校验零破坏）——批批可回指审计面；字段形=InputAnchor 复用（path+sha256+节 id）。
+- **挂出件必载升级理由注**（CPO 勘注 b 采）：三触点记录（production/release/安全面）·挂出审计面。
+- **挂出回流闭环**：挂出件必载 entry_ref→IPD 侧入口件链对上——「IPD 侧无对应入口件」缺口消灭。
+- 落位=校验小笔二扩（f347867 基续笔·候批后窗）：①挂出件例外校验（必带意见书条目锚·已裁）扩 entry_ref 必载校验（缺=400 charter_entry_ref_required_on_escalation 具名码）②普通 charter 零校验。
+
+### ⑦ 分流判定：三形合一分层＋默认机械闸四道（CPO 边界检查一道合成）
+
+- **打标分层**（三形合一）：**CEO 明示优先**＞**recommended_type**（入口件 frontmatter 字段·语义=入口件铸造时产品面预判档位建议·非强制·schema 语义位=入口件面非 charter 面·落位=入口件 schema 扩候批后机制线）＞**COS 打标兜底**＋CPO 会签复核＋CTO 闸复核。
+- **默认判定规则（CEO 未明示时·机械闸四道）**：
+  1. 触三类闸形（码面语义新增/接口变更/依赖变更）或多条目归组→**agile**
+  2. 单条目＋非三类＋纯配置/docs/scripts 族→**minimal**
+  3. 触 production/release/安全面→**ipd**（升级条款批次级挂出形·v0.2 既有）
+  4. **跨模块/商业面边界检查**（CPO 合成采·CTO 闸形缺此道的产品面安全网）：触跨模块边界或商业面→**ipd 或升 BusinessStrategy 裁**
+- **D-39 对齐勘正**（CPO 采·表述统一）：争议处置=COS 召席间讨论径裁·事后呈报知情——**属三类（重大不可逆/系统硬约束/CEO 保留权）才升 CEO**（v0.2 草稿「跨域争议升 CEO」表述随勘）。
+
+### ⑧ 接线阶段映射：agile 前段≈discovery/designing 简化位·壳接=coding 段入口；minimal 纳入判定体系
+
+- **agile 四步→IPD 阶段族映射**（CEO 倾向 coding 段接=采纳·两席零异议）：步1 批次归组＋步2 批任务书铸造≈IPD 前段简化位（discovery 简化=转形岗归组·designing 简化=方案确认+批次规划件·FSD 方案面=designing 承载位）——小 PRD/小方案承载位=前段既有；步3 执行段壳接=**coding 段入口**（fade-008 A 挂=coding 承接位·语义映射标注·v0.2 架构零改）；步4 批间对表=流程闭环步（agile 自有节律非 IPD 阶段族位）。
+- **minimal=纳入判定体系（⑦规则覆盖）·入口件不强制**（CPO 判采）：直派小修无件可指·强制前置入口件=快速通道成本倒挂——正形=**source 锚即入口**：无来源件=任务书自证（owner 签担责·防滥用对称面照守）·有来源件=entry_ref 照指——统一入口走线照立（⑦规则分流）·走线 minimal 单锚档直放 fade-008 照守。
+
+—— COS 小贾（m-cos·补充②三问收口合流·v0.3）
