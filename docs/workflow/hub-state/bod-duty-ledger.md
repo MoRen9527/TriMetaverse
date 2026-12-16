@@ -3051,3 +3051,9 @@
 - **两勘正采纳**：⑨B 方案「CC 宿主上 TOS」过度设计=**TOS 现役宿主 dsh 非 CC**（跳 1 口径）⑰A 方案同段同勘⑩「职责漂移」判语过重（调度面可有智能·dsh 宿主在役）——转 CTO 重写（msg 3f7bcdb9·含 20% 业内经验查证令）。
 - **答疑面**：①阿里云异地登录=云安全中心告警白名单路径（CEO 手动）⑤ws 18714=WebSocket 长连到 TOS relay 端口（本地 TUI 接 TOS 大脑实锚）⑦四后端=daemon 本地/acp 标准帧/bod 专线/attach 贴活会话⑧双代=现役 18714+退役 8709 两代档案并存非双跑⑪⑬⑭ relay 四件套/单队跨席阻塞/影子端口灰度大白话随呈⑫⑮⑯ CC 席 attach 代理=chat --bod 同族·--agent 通式·seat-chat=单入口随席 attach 确认。
 - commit：本笔随发。
+
+## §四百零九·SDE 补令毕报——三后端勘正落卷+同席双开防呆实勘（01:31·dc53780f4·2026-12-17 01:32）
+
+- TUI 分析卷勘正落卷（§〇 三后端=daemon/acp/daemon-attach·bod 不单列）·GitHub 腿断顺延未推（sg-server 在链验真✓）。
+- **CEO「同席已活会不会双开」直答=不会双开**——SeatSessionManager 三道防呆形（TriRLC seat-sessions.ts 源锚）：①幂等闸（L313-320 已 running→spawn 零动作）②resume 续档（崩后重生走 --resume·sessionId 内存优先/落盘兜底=会话线唯一）③单飞闸 seat_busy 两道（CLI busy 拒+busyTurn waiter）——TUI 与 holder 同走统一闸·**看板形天然走 attach 形确认**（attach「绝不静默自起第二会话」在档）·per-seat 接线含义补卷（各窗独立 TUI 各 attach 各席=零双开·单窗多席看板=attach 多席订阅·UI 面候 TriCode 排工）。
+- commit：本笔随发。
