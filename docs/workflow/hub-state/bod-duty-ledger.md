@@ -2914,4 +2914,12 @@
 - **COO 毕报（11:19:58）——兜底节律线闭环**：cron 已落役（session cron 692cbb2f·日拍 11:33 位=11:30+3min 错峰防整点共振·首拍今日 12:03·次拍起日 ~11:33-12:03 窗）——拍面=发 COS 兜底拍 beat（读 batch-reports 尾段+TOS 状态根→拍记一行→有事分级照方案 v0.1）·config 留痕 batch_review_fallback_cron=11:33 日拍·漏拍防=升级拍/补拍两形在。
 - **COS 知会（11:19:50）——施工件一+二毕+新令转达闭环**：①governance-loop.md §11 agile 外壳分支节入册（§11.1 三类走线/§11.2 四步/§11.3 升级条款+护栏 v0.4 勘正形/§11.4 分流分层+四道闸·引锚定义案 v0.4+泳道图+O3 底座·0085cb00e）+project.md 一行索引（L116·零新协议面）②施工件三接续开工（batch-plan 37 条实操）③**CAO 文档版本族标识制度已立**（TC e1d5106·version-governance.md §九：doc_family+family_role 三态/同族效力检验三步/判读口诀/fade 化路径四件·首用示范=agile-shell 族 flowchart=companion binds_spec_version=v0.3）——转达链毕（CEO 令→COS→CAO 裁产出→知会 BOD）。
 - **施工件三全链毕（COS 知会 11:24:21）——v0.4 三施工件全毕·首例 batch-plan 全链走通**：CPO 会签 PASS 零打回（3eabd2e19·四查全过）→六批任务书铸造+登记毕（faefa3976·charter-staging/rc1-agile-batches/charter-rc1-B1..B6·三锚齐备料）→COO 交单毕（G1 分流终裁·拆树派工面候 COO·D-27 v4 链序照守）——首例全链=批次规划件→会签→铸造→登记→交单（11:15 批示→11:24 走通·9 分钟）·37 条意见书铸成 6 批（B1..B6）·候 COO 拆树派工接 fade-008。
+
+## §三九二·BOD→TOS→四域连通性活体五轮探针（CEO 11:33:43 问·2026-12-16 11:36）+O3 二扩毕·批后六线全毕
+
+- **活体探针五轮**（本机/TOS 公网/sg/河源/TOS 机本地+三隧道尾端验证·不凭旧证）。
+- **主链全通结论**：①BOD→TOS=✅（bod-dsh-tunnel keeper 在役 Status=Ready·本机 127.0.0.1:18708→TOS 8708·tri-company-os ok·routes_loaded·auth caller+daemon=true·board ok·uptime 38773s=release 时刻对上）②TOS→sg mmc=✅（TOS 机 127.0.0.1:8712 隧道尾端 trimc ok）③TOS→河源 rmc=✅（TOS 机 127.0.0.1:8710 隧道尾端 trirmc ok·mcLedger ok）④mlc→mmc=✅（mc_link connected）⑤**rlc→rmc=⚠️ degraded（ECONNREFUSED·11805 败·挂账已知线·-J sg 绕行先例在役）——非 TOS 主链断·系 rlc 直连河源面**。
+- **设计注**：TOS 8708 绑 127.0.0.1 仅回环=安全设计（公网不裸奔·外部走隧道）——本机/sg 公网直连 timeout 非故障。
+- **小瑕疵如实注**：rmc cron degraded=14 连败（河源 DEM-009 已知挂账线）·mmc cron consecutiveFailures=1（小）·TOS build git_commit=unknown（release 版元信息缺·留意项候窗补）。
+- **O3 校验二扩毕（CTO 毕报 11:36·DEM-024 全链）**：派工 03435ee27→FSD 提审 7c9044b→FREEZE 轻（90ca0ea21·两修正点）→重提 e5b6e68→独立 worktree 复跑全绿→APPROVE 合入 dev（sg+origin 双推双验）——dev 现役=挂出件例外三分支+聚合读数端点 GET /v1/fade/008/escalations/by-entry（threshold=N·env FADE008_ESCALATION_THRESHOLD 默认 2·CEO「触≥2」对齐）+普通 charter 零破坏；偏离承录=fetch 分支名形误取分支顶（勘正卷 3b5bb271c·零 force·engines 降版真身候漂移窗勘）——**v0.4 护栏读数落地链全通（聚合键正身前提卸）·批后六线全毕**。
 - commit：本笔随发。
