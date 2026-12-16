@@ -2985,4 +2985,11 @@
 - 落点=TriCompany/docs/engineering/trilc-trimc-runtime-parity.md §11（两面共享 runtime 设计卷·V1.1→V1.2·即 CEO 所指「该卷」正身）——八件谱全验证零缺+谱外补注 contracts/index.ts。
 - **增量发现**：§2 旧读数（08-13）七件缺 message-guard/session-history 两件——§11 八件为准·§2 作历史读数不改写；用法节=差距回填 §4 或新立评估卷不混入 §11；复刻参考链（claude-code-2.1.88 restored-src）锚在盘。
 - git 注：commit 落 td026-gate-ext 分支（FSD TD-026 施工线在途）+ff-only dev 快进同位·工作区零动·**远端腿未推候主线**（不抢推）；培训课程卷候需求单不抢跑。
+
+## §四百·transcript 归档机制上线毕（SDE 毕报 21:28·首跑 LIVE 621MB 十八件归·2026-12-16 21:29）
+
+- CEO 21:15 令全链毕：施工卷 d5d8a608f（TMV dev 顶）+脚本 5de5e79（TC dev 顶·双远端验齐）。
+- 机制八要点承：①落点=inbox/transcripts 子域（保知识四区工作流）②**安全闸先闸后归**（host-assets/.gitignore 两规则+git check-ignore/dummy 探针/git status 三验绿·归档件绝不入 git）③move 原位消失④schtasks TCOS-TranscriptArchive 每日 04:30 pythonw 无窗⑤8h mtime 阈值（活席滴答永活永不过窗）⑥映射=D-13 正名行+句签共现·8MB 头窗帽·最早位置仲裁（三代实锚+三误三如实录）⑦resume 断链照令接受⑧D-46 零内容出机（脚本只读名/量/标记）。
+- **首跑读数（21:26 LIVE）**：moved=18 failed=0·**621MB 七桶**（CAO1/CFO2/CMO3/CPO1/CSO3/RDT6/SDE2·SDE 2 件 313MB=本席前会话卷对表）·活体 10 席零触·任务 Last Result=0。
+- 挂账：席外留位 157 件/900MB（pre-D-13 旧代体/无体 spawn/board 面）候扩谱 iter-2·活席终局 transcript 会话终死后次窗自归档（机制内）。
 - commit：本笔随发。
