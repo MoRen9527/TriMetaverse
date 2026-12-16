@@ -3016,3 +3016,11 @@
 - TriMC 现值零依赖行=设计消费未接线（差距如实注·培训不把计划讲成已实现）·消费 junction 三处实接（TriRLC/TriRMC/仓内 orchestration-kit）。
 - 候批面：四标准文档铺卷/TriMC 接线后差距收口/深潜素材——候需求不抢跑。
 - commit：本笔随发。
+
+## §四百零四·transcript 归档四域化毕（SDE 22:17·v2 5a11d6d38/66b1fc3·2026-12-16 22:18）
+
+- CEO 22:08 令②b/②d 全链毕：四域矩阵定形——①trimlc=move 两段通知②**trirlc 实勘改形=v2.db SQLite 状态库→在线快照形**（backup API·retain 7·非破坏零截断故豁免通知——自研 face 会话态不在 jsonl）③trimmc=ssh tar 流取回+正名匹配+远端 rm 守卫（fleet .claude 5 项目 46 jsonl=席组主库）④trirmc=同构·-J 绕行每日单连。域标识=transcripts/<域名>/ 子域形。
+- **两段式（CEO 收口令正形落地）**：run N=notice 落 pending→run N+1=noticed≥24h 且无 veto 归档→veto=永久跳；**COS 巡检联动契约面已定**（COS 读 pending→通知席收口→需拦截追加 veto——席侧接线候 COS 排工）。
+- 首 run（22:15 LIVE）：trirlc 快照 1 件·trimmc notice 40+trirmc notice 1 落 pending（24h 明窗）·legacy 18 迁 trimlc/·git 零可见复验✓·bug 一笔如实录（变量遮蔽致快照日志行 TypeError·快照本体建成·已修）。
+- 挂账：sg root 1 jsonl 域谱外候勘/COS 席侧接线候 COS 排工/resume 依赖链 CTO 实勘中知悉不越域。
+- commit：本笔随发。
