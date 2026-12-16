@@ -2923,4 +2923,13 @@
 - **小瑕疵如实注**：rmc cron degraded=14 连败（河源 DEM-009 已知挂账线）·mmc cron consecutiveFailures=1（小）·TOS build git_commit=unknown（release 版元信息缺·留意项候窗补）。
 - **O3 校验二扩毕（CTO 毕报 11:36·DEM-024 全链）**：派工 03435ee27→FSD 提审 7c9044b→FREEZE 轻（90ca0ea21·两修正点）→重提 e5b6e68→独立 worktree 复跑全绿→APPROVE 合入 dev（sg+origin 双推双验）——dev 现役=挂出件例外三分支+聚合读数端点 GET /v1/fade/008/escalations/by-entry（threshold=N·env FADE008_ESCALATION_THRESHOLD 默认 2·CEO「触≥2」对齐）+普通 charter 零破坏；偏离承录=fetch 分支名形误取分支顶（勘正卷 3b5bb271c·零 force·engines 降版真身候漂移窗勘）——**v0.4 护栏读数落地链全通（聚合键正身前提卸）·批后六线全毕**。
 - **rc1-B1 施工毕（FSD 收呈抄报 11:44·COO 主收）——6 批首件真活毕**：close_skill 文件族修形（G1 最大件）树执行毕（TriCompany b1-close-skill-20261216 tip=f1dbdfa·n3 两 gate+白盒案族四案+notify best-effort 修复）·白盒 4/4+tsc rc=0+零回归·勘定结论=rc.1 缺陷族大半已被后修形批次落码（勘定-first 防盲修·gap 五面收窄落形）·候裁三件随毕报（consumed 拒形升级/三绑源侧范围/notify 复核）·链=候 COO 复核位核→CTO 合入（毕报卷 de6bbcf32）——**agile 首单从定形（11:15）到首件施工毕（11:4x）<40 分钟**。
+
+## §三九三·CEO 令修 rlc→rmc 直通（半程毕）+TriCode 本地仓空壳事故（2026-12-16 11:46-11:55）
+
+- **CEO 11:46:30 令**：「本机rlc->rmc也是能直通的，不用绕行。参见mlc直通rmc」——BOD 活体五探定根因：rlc daemon.ps1 写死 TRIMC_BASE_URL=河源公网 IP 直连（8710 绑 127.0.0.1→refused·11805 败吻合）；mlc 正形=TRIMC_BASE_URL=127.0.0.1:18710 本地隧道口（sg-trimc-tunnel keeper 形）。
+- **BOD 施工（半程毕）**：①rhy-trimc-tunnel keeper 建成在役（%LOCALAPPDATA%\rhy-trimc-tunnel·ps1+vbs+HKCU Run·18712→root@8.155.54.79→河源 127.0.0.1:8710·尾端 trirmc ok✅·首版 fleet@ 认证败即修 root@）②rlc daemon.ps1 TRIMC_BASE_URL 改指 127.0.0.1:18712（勘正注随改·旧公网目标即 11805 败根因）③rlc 优雅 shutdown（HTTP 200·User 块 token 形勘定=env 文件值≠进程值·dotenv 不覆盖已存在键教训）——**port FREE 后冷起踩雷见下**。
+- **事故（链式发现 11:52）**：rlc 冷起=ERR_MODULE_NOT_FOUND @trimetaverse/tricode/trimodel-cli→溯源=node_modules/@trimetaverse/tricode junction→**TriCode 本地仓空壳**（D:\Code\ai\TriCode 仅剩 test/（mtime **01:23:45**）+tsconfig.json·**.git 一并无·not a git repository**）——与 TD-005 并单施工窗同刻·动作发起方候 CTO 溯源。
+- **影响面**：rlc 8711 down 中（shutdown 完成起不来）·TriMLC 8713 现役活但重启同险（依赖链同构候勘）·mmc/rmc/TOS 不涉。
+- **恢复路径已勘**：sg git server **/srv/git/TriCode.git 在**（bare 全史）+/srv/fleet/TriCode 完整工作副本（src/dist/docs 全）——两面同构留底救。
+- **流转**：已转 CTO 紧急（恢复施工+溯源+rlc 冷起+TriMLC 同险勘定·msg 3da6cecf）·BOD 未自行 clone（权威恢复面归 CTO）·rlc 直通隧道与配置面已就绪（TriCode 恢复后 rlc 冷起即全通）。
 - commit：本笔随发。
