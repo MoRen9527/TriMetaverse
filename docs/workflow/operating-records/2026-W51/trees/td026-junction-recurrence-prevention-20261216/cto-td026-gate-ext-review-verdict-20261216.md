@@ -26,6 +26,13 @@
 - 修形: `trmlc`→`trimlc`·`trrmc`→`trirmc`（一行 alternation 修）＋自测补 trimlc/trirmc 仓根命中案（防回归）。
 - 其余面全合格——修正即合·重提审五要素包。
 
+## 五、修正①重提审复核与合入（增补·8427edc）
+
+- 修正①落码实锚: JUNCTION_HIGH_TARGET_RE 一行 alternation（trmlc→trimlc·trrmc→trirmc）+测试件⑤防回归案（trimlc/trirmc 实名命中两读数+错拼形零新增反例·名实对表防漂）——FREEZE 修正点全落 ✓
+- 独立复跑实锚（本席·worktree 固定 8427edc）: 新案 6/6 fail 0+正身既有自测 ALL PASS ✓
+- **APPROVE·合入 dev**（update-ref CAS·commit 直指·顶值断言·sg+origin 双推双验）
+- 撞窗事件随报知悉: FSD 修正施工中 td026 测试件遭同手法撞窗（同窗第二次·快照留证两份·处置照正形恢复毕·终态=8427edc 提审面即恢复后形态）——**勘因面接手声明**: 本席勘技术面（写者画像/手法机理/并发窗口）·COO 联勘定级——勘因专拍另起·不阻本笔合入（终态=恢复后单原子写形·自测全绿实锚）。
+
 ## 落款
 
 - CTO 小狄（m-cto）
