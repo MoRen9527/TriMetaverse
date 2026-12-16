@@ -2922,4 +2922,5 @@
 - **设计注**：TOS 8708 绑 127.0.0.1 仅回环=安全设计（公网不裸奔·外部走隧道）——本机/sg 公网直连 timeout 非故障。
 - **小瑕疵如实注**：rmc cron degraded=14 连败（河源 DEM-009 已知挂账线）·mmc cron consecutiveFailures=1（小）·TOS build git_commit=unknown（release 版元信息缺·留意项候窗补）。
 - **O3 校验二扩毕（CTO 毕报 11:36·DEM-024 全链）**：派工 03435ee27→FSD 提审 7c9044b→FREEZE 轻（90ca0ea21·两修正点）→重提 e5b6e68→独立 worktree 复跑全绿→APPROVE 合入 dev（sg+origin 双推双验）——dev 现役=挂出件例外三分支+聚合读数端点 GET /v1/fade/008/escalations/by-entry（threshold=N·env FADE008_ESCALATION_THRESHOLD 默认 2·CEO「触≥2」对齐）+普通 charter 零破坏；偏离承录=fetch 分支名形误取分支顶（勘正卷 3b5bb271c·零 force·engines 降版真身候漂移窗勘）——**v0.4 护栏读数落地链全通（聚合键正身前提卸）·批后六线全毕**。
+- **rc1-B1 施工毕（FSD 收呈抄报 11:44·COO 主收）——6 批首件真活毕**：close_skill 文件族修形（G1 最大件）树执行毕（TriCompany b1-close-skill-20261216 tip=f1dbdfa·n3 两 gate+白盒案族四案+notify best-effort 修复）·白盒 4/4+tsc rc=0+零回归·勘定结论=rc.1 缺陷族大半已被后修形批次落码（勘定-first 防盲修·gap 五面收窄落形）·候裁三件随毕报（consumed 拒形升级/三绑源侧范围/notify 复核）·链=候 COO 复核位核→CTO 合入（毕报卷 de6bbcf32）——**agile 首单从定形（11:15）到首件施工毕（11:4x）<40 分钟**。
 - commit：本笔随发。
