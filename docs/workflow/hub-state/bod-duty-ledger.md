@@ -2957,4 +2957,12 @@
 - CEO 问：「如何避免凌晨那种juction穿透删除的问题」——立为 TD-026 勘因窗正式产出方向：**防复发方案卷**（纪律条+闸形+知识库并档·与四族并档同窗）。
 - BOD 集散三层骨架随转 CTO（候选形·落形候裁）：①删前断言纪律（Remove-Item -Recurse 前必查 LinkType/ReparsePoint·是即改道 rmdir 断链·node_modules 禁裸递归删·npm ci/rimraf 正形）②闸扩形候选（D-47/D-101 在役闸扩 junction 高危区拦形——闸改动=在役行为变更·照 gate-script-change 口径 CTO 裁+呈批）③备份常态（sg bare 常推现役+施工前快照·TriCode.test-rescue 已挂账）。
 - 已派 CTO（msg da6ae192）·产出候批落形。
+
+## §三九七·TD-026 防复发方案卷落形毕·转 CEO 候批（CTO 17:03·2026-12-16 17:04）
+
+- CTO 方案卷=e311bfce2（树 td026-junction-recurrence-prevention-20261216/）——**三层裁形总判=全做**：
+- 层①删前断言纪律=采认入册（CAO 校准窗·与既有教训条勘并一条正形）——**无需批**；
+- 层②**闸扩=裁「做·两步走」候 CEO 批**（在役行为变更呈批载体=本卷）：第一步=d47-gate-hook 扩 junction 高危区拦段（文本特征拦+显式确认放行·**log-only 观察窗起步防闸自误伤**）第二步=动态 LinkType 实勘候性能勘定——批后窗 FSD 施工+CTO 门禁·白名单 env 可配（兜底三律）；
+- 层③备份常态=采认排程化（六仓族 sg bare 每窗收口常推+cron 化兜底候窗·施工前快照入纪律 checklist·GitHub 镜像腿候组合排程）——**无需批**。
+- 实施排程五项随卷（CAO 入册/FSD 闸施工/SDE 四族并档同窗/排程窗/bare 常推）——转 CEO 候批层②·①③随窗落。
 - commit：本笔随发。
