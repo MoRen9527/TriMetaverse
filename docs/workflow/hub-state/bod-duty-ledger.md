@@ -2967,5 +2967,7 @@
 - 实施排程五项随卷（CAO 入册/FSD 闸施工/SDE 四族并档同窗/排程窗/bare 常推）——转 CEO 候批层②·①③随窗落。
 - **CEO 批示（19:23:22）**：「批，两步走，观察窗起步」——层②闸扩批准（两步走·log-only 观察窗起步）·转令 CTO 排程 FSD 闸施工。
 - **CTO 接令回执（19:25·派工单 37132d3ab·FSD 已派）**：log-only 起步形（本步零行为变更·上线即合入即生效）·切拦判据=命中≥3 且误命中 0 或观察满 72h 先到先裁（切形二次呈报）·层①③照排程役。
-- **周共学记录入册毕（CEO 19:24:40 令·ADE 全链 run 1f00f7cc·APPROVED）**：W51 周记条目 2.2「Windows junction 穿透删除：一次仓库被清空事故的排障思路与三层防复发」——①删前断言纪律步骤原理②闸扩两步走流程原理③排障思路全链（沿依赖链反溯→异机 bare 恢复→三层防法）——QUALIFIED→APPENDED→score S 80/80 满地板+W 自评 18/20→close 五查过 APPROVED（REJECTED 补字段一轮=CLI 键名 projExp/modelSelfCheck 勘正·正常路径）·commit 328ae8e21 推 sg 验真。
+- **周共学记录入册毕（CEO 19:24:40 令·ADE 全链 run 1f00f7cc·APPROVED）**：W51 周记条目 2.2「Windows junction 穿透删除：一次仓库被清空事故的排障思路与三层防复发」——①删前断言纪律步骤原理②闸扩两步走流程原理③排障思路全链（沿依赖链反溯→异机 bare 恢复→三层防法）——QUALIFIED→APPENDED→score S 80/80 满地板+W 自评 18/20→close 五查过 APPROVED（REJECTED 补字段一轮=CLI 键名 projExp/modelSelfCheck 勘正·正常路径）·commit 328ae8e21 推 sg 验真；19:32 CEO 令补时间线→REVISED 修订毕（潜伏期 10.5h 触发链/恢复全谱/防复发尾注）61d9be699 APPROVED 推 sg 验真。
+- **闸扩第一步上线毕（CTO 毕报三抄 19:37·gate-script-change 口径）**：链=派工 37132d3ab→FSD 提审 de1c83f→FREEZE 轻 279ac69a7→修正 8427edc→复跑 6/6→APPROVE 合入（1472cd62f·双验）——**d101 junction 观察段 log-only 正式上线**（零行为变更·样本落·判据=命中≥3 且误 0 或 72h·切拦二次呈报候裁）·层②第二步候闸窗性能勘定·层①③照役。
+- **撞窗事件升级（同窗第二例）**：FSD 施工 td026 测试件遭「旧版全文拼接」同手法撞窗（B2 test_score_engine.py 首例·快照两份留证）——CTO 接手技术面勘因（写者画像/手法机理/并发窗对表）·定级联 COO·勘因毕另报。
 - commit：本笔随发。
