@@ -3030,3 +3030,10 @@
 - 值守机电量 49% 且未接电（E1-5 前置档·非闸不动派发）——今晨 10:33 CEO 曾确认已插电（mlc 探针 acOnline=true 实锚）→现势未接电=中途断开·值守机角色=8711+8713 双 daemon+多席常驻宿主（Adaptive Standby 冻结风险中等电量即存在）·rc1 B3/B5/B6 施工序在途——待机冻结若发生=在途批受扰。
 - 接电=物理操作（席位面无法代行·不催办只知会）——已转达 CEO 知情/安排。
 - commit：本笔随发。
+
+## §四百零六·CEO 23:19 八条收执（DEM-040 入池+三令派发+机理四答·2026-12-16 23:20）
+
+- **入池**：DEM-040 模块仓 docs 结构标准化+engineering×IPD 阶段联动引用规范（c3bd6f87a·CAO 主笔·候周日评审）。
+- **派发**：①河源直连实勘删绕行+②归档周频并入周迁移前置（自动类+CEO 手动类两类序列）+③TOS per-seat TUI 详细分析文档→SDE 三令（msg cd6e341d）④DEM-037 评估标准增补（N 收敛判据：压缩占窗口 20%±CTO 定·不达标降 N 3→2→1·N=1 地板·**定后锁定禁反复**）→COS（msg bf33ed5b）。
+- **答疑四条随呈**：①jsonl/transcript=同物异名（transcript=概念·jsonl=文件格式）②自研 cli 会话管理=v2.db+session-history 在役·b10 attach 链已修·残项 TD-008/009 显示类 P3 候窗③bridge 消息 vs CC SendMessage 对比（跨机+审计留痕 vs 会话内直达+零基建——互补并存）④压缩机理两问=compact 摘要 append 到 jsonl 尾（185 次=185 条摘要行）+**resume 装上下文=最后一次摘要+其后增量·摘要输入含旧摘要=摘要摞摘要实锤（CEO 推理后半句命中·模糊风险真实）**+jsonl 损坏影响 resume 非日常对话。
+- commit：本笔随发。
