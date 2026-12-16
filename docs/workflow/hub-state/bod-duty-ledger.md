@@ -2966,4 +2966,6 @@
 - 层③备份常态=采认排程化（六仓族 sg bare 每窗收口常推+cron 化兜底候窗·施工前快照入纪律 checklist·GitHub 镜像腿候组合排程）——**无需批**。
 - 实施排程五项随卷（CAO 入册/FSD 闸施工/SDE 四族并档同窗/排程窗/bare 常推）——转 CEO 候批层②·①③随窗落。
 - **CEO 批示（19:23:22）**：「批，两步走，观察窗起步」——层②闸扩批准（两步走·log-only 观察窗起步）·转令 CTO 排程 FSD 闸施工。
+- **CTO 接令回执（19:25·派工单 37132d3ab·FSD 已派）**：log-only 起步形（本步零行为变更·上线即合入即生效）·切拦判据=命中≥3 且误命中 0 或观察满 72h 先到先裁（切形二次呈报）·层①③照排程役。
+- **周共学记录入册毕（CEO 19:24:40 令·ADE 全链 run 1f00f7cc·APPROVED）**：W51 周记条目 2.2「Windows junction 穿透删除：一次仓库被清空事故的排障思路与三层防复发」——①删前断言纪律步骤原理②闸扩两步走流程原理③排障思路全链（沿依赖链反溯→异机 bare 恢复→三层防法）——QUALIFIED→APPENDED→score S 80/80 满地板+W 自评 18/20→close 五查过 APPROVED（REJECTED 补字段一轮=CLI 键名 projExp/modelSelfCheck 勘正·正常路径）·commit 328ae8e21 推 sg 验真。
 - commit：本笔随发。
