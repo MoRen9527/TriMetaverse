@@ -2993,3 +2993,12 @@
 - **首跑读数（21:26 LIVE）**：moved=18 failed=0·**621MB 七桶**（CAO1/CFO2/CMO3/CPO1/CSO3/RDT6/SDE2·SDE 2 件 313MB=本席前会话卷对表）·活体 10 席零触·任务 Last Result=0。
 - 挂账：席外留位 157 件/900MB（pre-D-13 旧代体/无体 spawn/board 面）候扩谱 iter-2·活席终局 transcript 会话终死后次窗自归档（机制内）。
 - commit：本笔随发。
+
+## §四百零一·CEO 22:08 十一条收执（批准四令五答+DEM-039 入池·2026-12-16 22:10）
+
+- **批准**：①撞窗平台层两候选批（debug 蹲守+支持面线索包·定级联勘 COO 照走）→CTO 四令转达（msg 78d3c5b9：线索包+debug 蹲守施工/**TriMLC watchdog 席复活 resume 依赖实勘（关键）**/dsh ACP+relay 深勘/README 补 bridge 替代注记）⑩agent-core onboarding 课程卷落→RDT（msg e4e47a08）。
+- **新令派发**：②CHO 席闲 wiki 知识沉淀制→CAO 立制（msg d548969a·inbox→wiki·llm-wiki 形·CHO 派闲席轮值）②b 四域归档扩展+归档前 COS 收口→SDE（msg bb2d4b19·MMC/RMC/RLC 标识区分·TriRMC -J 绕行照守）。
+- **实勘两连**：TriRLC cli.ts 帮助文实锤 `chat [--resume <id>]`（席启动带 resume·复活链依赖坐实·**TriMLC 域 CC 席复活链候 CTO 勘**）+`--acp 与 --resume 并给=启动即报错`（两模式互斥已入闸）；relay/executor 面=TC/src/os/relay/（relay-server/backfill/trilc-executor/seat-registry·dsh 命中在 relay-server）。
+- **DEM-039 入池**（76c6b3c2a·sg 验真）：relay 群聊面多席 TUI 同频道（CEO 21:15 讨论令·transport 底座实锚·待审）。
+- **答疑五条随呈**：token 值面 75146=含 token 字样行计数（真凭据行子集·D-46 定 7 token 实锤）；压缩间隔递密=摘要摞占窗口→增量空间变小→触发更频；§11 落 engineering=研发设计真源属性可追溯（commit+版本线）；agile B3/B5/B6=不需新批（v0.4 批示已覆盖·授权链内在役施工）；背大卷五害=摘要糊化/窗口效率/token 重复计费/解析崩溃风险/取证难。
+- commit：本笔随发。
