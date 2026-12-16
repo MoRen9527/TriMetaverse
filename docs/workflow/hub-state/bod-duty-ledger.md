@@ -3099,3 +3099,11 @@
 - CEO 令：dsh 有 web 界面——网上搜 dsh 看板插件+会议室插件——在 dsh web 界面用插件实现两功能·无现成则自写。
 - 三步评估令转 CTO（msg c83cea8c）：①dsh web 面实勘（profile 谱有 web 实锚·活体现势+**插件架构有无**——dsh=自研私有工具·「网上现成 dsh 插件」前提大概率不成立·实勘定）②业界参考检索（多会话实时看板/会议 UI 开源参考件·sg 席组或 web 面）③可行性结论（看板与 seat-chat 看板定位合流·会议室与 DEM-043 联动·技术路径+工作量估）——结论报 BOD 转 CEO（自写=需求池候审）。
 - commit：本笔随发。
+
+## §四百一十六·dsh web 看板+会议室可行性评估毕（CTO 05:30·c9ab7fbcf·2026-12-17 05:31）
+
+- **总结论：「现成插件」前提部分成立·自写路径官方一等**——dsh 本体=完整插件化架构（比预期完整一个量级）：①web profile 官方在谱（dsh-web-app bundle·认证 HTTP·测试面齐）②**插件架构官方一等实锚**——profile/bundles 叠层+patch 按 id 定位+profile 自有 node_modules 装 out-of-tree plugins（自写官方路径）+plugin-manager（dsh-base 内置·Web/Agent 共用）+**plugin-market 插件市场索引面**+UI 扩展点族+HMR 热重载③**看板数据源现成**——agent 生命周期事件流=多会话实时状态正身·无新后端。
+- 工作量：看板=web app 新 dashboard 面板（中低·主要工时=UI+多会话聚合）·会议室=面板+多席编排+14 席化身面（中高·化身面随 DEM-043 裁定·**建议两案合流评估**）。
+- 实施形建议（若批）：out-of-tree plugin 形（不触上游·升级兼容）·**看板先行→会议室随 DEM-043**·需求池建议=看板 DEM-044 候议+会议室并入 DEM-043 联动——候 CEO 批后进流程。
+- 业界参考检索面候 sg 席组外网补（不阻结论——架构证据自足）。
+- commit：本笔随发。
