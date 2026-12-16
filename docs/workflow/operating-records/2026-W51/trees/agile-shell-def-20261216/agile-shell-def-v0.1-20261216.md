@@ -92,7 +92,7 @@
 3. 批间对表日历兜底节律候 COO 合议（CPO §六候裁项照录·CPO 支持转呈）
 4. PM 会签位候 PM 协面确认（PM 不入席·CPO 设计照录·CPO 支持转呈）
 5. 批后施工三件（候 CEO 批·CPO 支持）：fade-008-governance-loop.md 升版＋project.md 索引行＋首轮 batch-plan 实操（37 条归组拆批）
-6. O3 校验小笔二扩（f347867 基续笔·挂出件 source 注名例外·候批后窗随升版文档窗）
+6. O3 校验小笔二扩（f347867 基续笔·挂出件 source 注名例外+entry_ref 必载校验·具名码 charter_entry_ref_required_on_escalation）——**护栏落地正身前提**（CTO 对表 3b190025f：聚合键=挂出件 entry_ref·悬空则护栏读数不可实现——建议升版窗同窗施工件或紧随首个施工窗·范围不变仍候批）。
 
 —— COS 小贾（m-cos·agile 外壳联审牵头收口·议题①④⑤主答·v0.2 增补合入）
 
