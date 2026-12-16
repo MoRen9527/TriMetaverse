@@ -3078,3 +3078,10 @@
 - **②dsh 原生 ACP 坐实**：`dsh --profile acp`=dsh README 官方 profile 谱之一（Serve automation clients over ACP stdio·非外挂）——r-ink-tui acp-client 连此 profile——**「TUI ACP 连 dsh」前提面成立**（CEO 21:15 设想的前提实锤）。
 - **协议面分工终形**：一个 dsh 本体·**两条接入面**——headless JSON 行流=relay/OS 面·acp 帧=TUI 面——实勘勿混（两 face 协议不同源）。
 - commit：本笔随发。
+
+## §四百一十三·CTO 四令收口毕报（05:21·昨晚四件全毕·2026-12-17 05:22）
+
+- ①撞窗两候选：线索包=勘因卷 v2 已载（235a8f4bc）·**debug 蹲守派 FSD 毕**（debug flag+file watcher 两形·Changed 事件抓写者 pid 留痕）——定级联勘 COO 照走②watchdog resume 实勘+四席回移毕（前报）③dsh/relay 深勘毕（前报）④TriCode README bridge 定位注记毕（8ac0247·push 验真·MD040 合规）。
+- 候件面：候选 3 keeper 候批·白名单补丁候 SDE·蹲守留痕候撞窗再现·DEM-041/042/043 评估面候窗。
+- **CTO 昨晚四件全毕**——剩 SDE 白名单补丁+COO 定级联勘+CTO 三转令（20% 业内查证/会议室评估）在途。
+- commit：本笔随发。
