@@ -3024,3 +3024,9 @@
 - 首 run（22:15 LIVE）：trirlc 快照 1 件·trimmc notice 40+trirmc notice 1 落 pending（24h 明窗）·legacy 18 迁 trimlc/·git 零可见复验✓·bug 一笔如实录（变量遮蔽致快照日志行 TypeError·快照本体建成·已修）。
 - 挂账：sg root 1 jsonl 域谱外候勘/COS 席侧接线候 COS 排工/resume 依赖链 CTO 实勘中知悉不越域。
 - commit：本笔随发。
+
+## §四百零五·值守机未接电前置档告警（COS 转报 22:56·物理面·2026-12-16 22:57）
+
+- 值守机电量 49% 且未接电（E1-5 前置档·非闸不动派发）——今晨 10:33 CEO 曾确认已插电（mlc 探针 acOnline=true 实锚）→现势未接电=中途断开·值守机角色=8711+8713 双 daemon+多席常驻宿主（Adaptive Standby 冻结风险中等电量即存在）·rc1 B3/B5/B6 施工序在途——待机冻结若发生=在途批受扰。
+- 接电=物理操作（席位面无法代行·不催办只知会）——已转达 CEO 知情/安排。
+- commit：本笔随发。
