@@ -14,7 +14,7 @@
 | 旧链 | tcos-bod 8709（dsh 直服）=**inactive**（退役 standby·bod-chat python 复刻件已归档 bak-pre-node-tui） |
 | relay 面 | relay-server.js 库形+relay-main.js 入口（active）·鉴权=X-Internal-Token 族 token→seat 反查（seat==ceo）·ArbiterQueue 优先级 ceo/human/task/remind·journal=/srv/fleet/bod/relay-dispatch-journal.jsonl·回填 200 轮·loopback only |
 | 席会话宿主矩阵 | BOD=TOS 本地（dsh22·relay 专用）；**13 席=全在域机**（本机 8711/8713·sg 8712·河源 8710——TCOS /v1/seats/summary 员工 14/live 43/online 29 全域机承载）·**TOS 零非 BOD 席进程** |
-| TUI 后端族 | TriCode B10 TUI 四后端=daemon/acp/bod/**daemon-attach**（attach 形已实现+活体六断言 PASS·r-cos 实证：TUI↔daemon-held 帧双通·退出不杀席·重开续史） |
+| TUI 后端族 | TriCode B10 TUI **三后端=daemon/acp/daemon-attach**（CEO 01:13 勘正：bod 不单列=acp 的 TOS 预设形·协议层同族·「出厂预插好 TOS 线」现成形）；attach 形已实现+活体六断言 PASS·r-cos 实证：TUI↔daemon-held 帧双通·退出不杀席·重开续史 |
 | 跨机口 | TOS 本机回环：8710（R4 隧道→河源 daemon）·8712（tunnel-sg→sg daemon）·8711/8713（本机笔记本腿 sshd 端点→本机 daemon）——**四域 daemon 口 TOS 回环全可达** |
 | 鉴权新料 | TD-024 今日 release：caller 表新 5 席键（ceo/m-duty-cos/r-duty-cos/r-cos/m-cos）+daemon 表四域键（mmc/mlc/rmc/rlc）双读窗在役——**per-seat TUI 的 token 形料已备** |
 
@@ -79,6 +79,20 @@
 ## §总路线建议（候裁决）
 
 **建议组合=①A+②泛化+③TUI 接线+④B**：TOS 零新增席进程；TUI `seat-chat <席>` 经现役回环隧道腿 attach 域席（近途）；relay 泛化按席（远途/无人值守 face 备用）；分两窗走——窗1=§③ TUI 接线（1-2 天·attach 形活体已验证风险最低·CEO 可先得 per-seat 能力）；窗2=§② relay 泛化（2-4 天·在役面改形走 CTO 窗裁+灰度）。**批前零动工照守**。
+
+## §补·daemon 后端同席防呆实勘（CEO 01:13 问句「同席已活会不会双开」·2026-12-17 01:29 源面实勘）
+
+**直答：不会双开——SeatSessionManager 三道防呆形**（TriRLC src/orchestration/seat-sessions.ts 源锚）：
+
+| # | 防呆形 | 源锚 | 语义 |
+|---|---|---|---|
+| 1 | **幂等闸** | L313-320「幂等：已 running 零动作」`existing && exitCode===null && !killed → return` | 同席进程在位=spawn 请求零动作（不产第二进程） |
+| 2 | **resume 续档** | L5「崩溃后下次 deliver 自动 --resume 重连」+L144-145 sessionId 落盘续档（内存态优先·落盘档兜底） | 进程死后重生=同一 sessionId 续线（会话唯一·非新开线） |
+| 3 | **单飞闸 seat_busy 两道** | L10/L87-88：CLI 内层 busy 拒=第一道+管理器层 busyTurn waiter=第二道 | 同席并发轮不重叠（拒/排队·B10 四点修③排队观感在档） |
+
+- **看板形路线确认**：多席同屏天然走 **daemon-attach 形**（attach 总线订阅已活席·「绝不静默自起第二会话」在档——daemon-attach 收口卷）——CEO 判断与实现一致；daemon 后端（默认新起形）仅用于席未活时的首轮拉起（懒拉起=首次 deliver 时 spawn·L5）
+- TUI daemon 后端与 holder 同走 SeatSessionManager（attach 收口卷：deliver 复用原单飞闸·holder /agents/{id}/message 路径不改）——防呆闸对所有调用方统一生效
+- per-seat 看板接线含义（§③ 续）：`seat-chat <席>` 各窗独立 TUI 进程各 attach 各席=零双开风险面；单窗多席看板=attach 形多席订阅（后端能力在档·UI 面候 TriCode 排工）
 
 ## §使用依据
 
