@@ -2932,4 +2932,5 @@
 - **影响面**：rlc 8711 down 中（shutdown 完成起不来）·TriMLC 8713 现役活但重启同险（依赖链同构候勘）·mmc/rmc/TOS 不涉。
 - **恢复路径已勘**：sg git server **/srv/git/TriCode.git 在**（bare 全史）+/srv/fleet/TriCode 完整工作副本（src/dist/docs 全）——两面同构留底救。
 - **流转**：已转 CTO 紧急（恢复施工+溯源+rlc 冷起+TriMLC 同险勘定·msg 3da6cecf）·BOD 未自行 clone（权威恢复面归 CTO）·rlc 直通隧道与配置面已就绪（TriCode 恢复后 rlc 冷起即全通）。
+- **兜底拍#1（COS 12:03:55·首拍·例行零异常）**：batch-reports 未立=非读数失败（六批尚无 A 挂挂接 charter·per-charter 形路径勘定毕=charters/<id>/batch-reports.jsonl·CTO 定形 7c61eb663 §⑤ 实锚 fade008-workflow.ts L574-613）·批况=B1/B2 合入 dev·B3/B5/B6 值席施工中·B4 候五素验——次拍起候首批收口落笔即有读数面·零升级。
 - commit：本笔随发。
