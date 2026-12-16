@@ -2979,3 +2979,10 @@
 - **agent-core 本体锁定（CEO 记忆全对·实锚）**：=**TriCompany/packages/agent-core**（@tricompany/agent-core·3288e13 8-12 迁入·TriRMC/TriRLC 双 junction 共用）·复刻链=07-16 CTO-008 立项→**08-10 从 CC 2.1.88 sourcemap 还原源码参考**（extract-sources.js/restored-src 仍在）→08-12 迁 TriCompany——件名 loop/permissions-engine/tools/sub-agent/message-guard/process-supervisor/scheduler/session-history 全类 CC 谱。
 - **CEO 八条讨论收执（21:15·零动工）**：①撞窗 v2 已呈②**transcript 定期归档机制排工**（落点 knowledge/employees/<席>/inbox 现成·**安全闸实锤=m-sde transcript 含 token 值面 75,146 处→inbox 必先 gitignore**·D-46 教训·resume 断链 CEO 明示接受）→COS 承接回执 21:17:23（SDE 派工八项已发·COO 知会·台账 3660fc272）③压缩 8000→2000=窗口内容行机理④agent-core=自研 cli 干活引擎·TriRMC 薄壳=死活候勘（回切保底+切换插座）⑤junction 共用=历史·双轨价值确认⑥**CC 内核件名对照转 RDT 知识库**（两面设计卷补全·msg 312afc2a）⑦bridge 已替代 TriCode 胶水层原始意图确认⑧r-ink-tui ACP 连任席/群聊=架构可行（dsh ACP 帧候勘·群聊=relay 1:N 广播增量）。
 - commit：本笔随发。
+
+## §三九九·CC 内核对照谱落卷毕（RDT 毕报 21:19·7b60ffc·2026-12-16 21:20）
+
+- 落点=TriCompany/docs/engineering/trilc-trimc-runtime-parity.md §11（两面共享 runtime 设计卷·V1.1→V1.2·即 CEO 所指「该卷」正身）——八件谱全验证零缺+谱外补注 contracts/index.ts。
+- **增量发现**：§2 旧读数（08-13）七件缺 message-guard/session-history 两件——§11 八件为准·§2 作历史读数不改写；用法节=差距回填 §4 或新立评估卷不混入 §11；复刻参考链（claude-code-2.1.88 restored-src）锚在盘。
+- git 注：commit 落 td026-gate-ext 分支（FSD TD-026 施工线在途）+ff-only dev 快进同位·工作区零动·**远端腿未推候主线**（不抢推）；培训课程卷候需求单不抢跑。
+- commit：本笔随发。
