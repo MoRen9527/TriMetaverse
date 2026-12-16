@@ -2943,3 +2943,9 @@
 - **挂账新三条**：①溯源证据补全候 FSD 窗 ②TriCode.test-rescue 备份区候 B10 窗 ③rlc 启动器 env 固化候窗（重启须显式 TRIMC_BASE_URL=18712·现役约束）。
 - **rlc→rmc 直通全闭环**（CEO 11:46 令）：keeper+配置+rlc 冷起三段全通——mc_link connected·绕行线退役。
 - commit：本笔随发。
+
+## §三九五·TD-027 转 COS 入账+TriCode README 派工（CEO 14:09:39 两令·2026-12-16 14:10）
+
+- **TD-027（mc 链路连接端点域化债）转 COS 落 tech-debt-ledger**（维护权=COS·CEO 12-15 指正口径照守·BOD 只转达不直接落账）：CEO 口谕=rhy-trimc-tunnel 这类命令跟 TD-024 类技术债类似——不需要识别连接 mc 面哪台具体机器（如 rhy）·只需知道连上哪个域（TriMMC/TriRMC）——k8s 部署后连上任一节点即可·那时可能需要域名。条目六处绑定面实勘随转（rhy/sg/tcos 三 keeper+mlc env+rlc ps1+TOS 机内隧道）·目标形=域抽象+Service 域名/服务发现·与 TD-024 同族（TD-024=命名面域化·TD-027=连接面域化）·归口 CTO·k8s 部署窗触发。
+- **TriCode README 派工转 CTO**（CEO 同令）：仓根 README.md·内容锚五点随转（模块定位/结构/构建/依赖关系图/TD-026 恢复锚+TD-027 交叉引用）·毕报 BOD。
+- commit：本笔随发。
