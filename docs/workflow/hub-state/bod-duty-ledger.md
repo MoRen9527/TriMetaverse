@@ -3037,3 +3037,10 @@
 - **派发**：①河源直连实勘删绕行+②归档周频并入周迁移前置（自动类+CEO 手动类两类序列）+③TOS per-seat TUI 详细分析文档→SDE 三令（msg cd6e341d）④DEM-037 评估标准增补（N 收敛判据：压缩占窗口 20%±CTO 定·不达标降 N 3→2→1·N=1 地板·**定后锁定禁反复**）→COS（msg bf33ed5b）。
 - **答疑四条随呈**：①jsonl/transcript=同物异名（transcript=概念·jsonl=文件格式）②自研 cli 会话管理=v2.db+session-history 在役·b10 attach 链已修·残项 TD-008/009 显示类 P3 候窗③bridge 消息 vs CC SendMessage 对比（跨机+审计留痕 vs 会话内直达+零基建——互补并存）④压缩机理两问=compact 摘要 append 到 jsonl 尾（185 次=185 条摘要行）+**resume 装上下文=最后一次摘要+其后增量·摘要输入含旧摘要=摘要摞摘要实锤（CEO 推理后半句命中·模糊风险真实）**+jsonl 损坏影响 resume 非日常对话。
 - commit：本笔随发。
+
+## §四百零七·SDE 三令毕报（23:27·8035dfcd2/dd7628b·2026-12-16 23:28）
+
+- **①河源直连删绕行毕**：实勘 5/5 全 PASS（15s 隔频零限流·历史限 IP=高频触发·现役日 cron 用量低于触发线两数量级）→**删谱 4 处 -J 形全删**（archive trirmc argv/liveness 远程探针/DS 余额/check-seat-dispatchable）·直连形功能实证（SelfTest 河源 registry 真读✓）·残留 -J 零断言✓·R4 隧道与 dsh keeper 非 -J 形不涉照役——**CEO 令①绕行退役完成**。
+- **②归档周频+周迁移前置序列定形毕**：TCOS-TranscriptArchive 日频→周频 SUN 21:00（Next Run=12-20 21:00·周迁移 23:50 前置 2.75h 缓冲）·**周迁移前置序列表**（序1=四域归档[自动]·序2=需求池评审[自动+CEO 手动]·候补位结构备好随批扩）——CEO 令②落形。
+- **③TUI per-seat 分析文档呈 CEO**（批前零动工）：四块全展开·实勘新证=**bod-relay 已 active+enabled（M-6 激活·8709 旧链退役 standby）**·CEO TUI=TriRLC cli.js chat --bod→ws 18714 relay·四域 daemon 口 TOS 回环全通（零新隧道）——总路线建议=客户端化①A+relay 按席泛化②+TUI seat-chat 接线③+TOS 不启席进程④B·**分两窗（窗1=TUI 接线 1-2 天低风险·窗2=relay 泛化 2-4 天 CTO 窗裁灰度）**——候 CEO 裁。
+- commit：本笔随发。
