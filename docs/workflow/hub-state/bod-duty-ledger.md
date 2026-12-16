@@ -2951,3 +2951,10 @@
 - **TD-027 入账毕（COS 回执 14:11:07·d761c8d4d 推 sg 验顶）**：内容/目标形/TD-024 同族分工/优先级未定如实注+归口 CTO+wait-window 四项照录落账——CEO 两令之①闭环·之②README 候 CTO 毕报。
 - **TriCode README 落笔毕（CTO 毕报 14:12:57·91e696c·TriCode dev sg 验真·67 行五段）——CEO 两令全闭环**：①模块定位（exports 三口全指 dist·CORE_VERSION 门 0.2.1-wave3）②目录速览③构建依赖（engines≥20·兄弟目录同构硬前提）④消费方 junction 链形图（daemon 冷起依赖链）⑤TD-026/027 交叉引用（junction 穿透=删除链必检项教训+**rlc 冷起现役约束入注**：正形=daemon.ps1·shell 直起落默认链必 degraded——TD-027 六处绑定面读数入注）。
 - commit：本笔随发。
+
+## §三九六·junction 穿透删除防复发令（CEO 17:00:48 问·TD-026 产出令源更新·2026-12-16 17:01）
+
+- CEO 问：「如何避免凌晨那种juction穿透删除的问题」——立为 TD-026 勘因窗正式产出方向：**防复发方案卷**（纪律条+闸形+知识库并档·与四族并档同窗）。
+- BOD 集散三层骨架随转 CTO（候选形·落形候裁）：①删前断言纪律（Remove-Item -Recurse 前必查 LinkType/ReparsePoint·是即改道 rmdir 断链·node_modules 禁裸递归删·npm ci/rimraf 正形）②闸扩形候选（D-47/D-101 在役闸扩 junction 高危区拦形——闸改动=在役行为变更·照 gate-script-change 口径 CTO 裁+呈批）③备份常态（sg bare 常推现役+施工前快照·TriCode.test-rescue 已挂账）。
+- 已派 CTO（msg da6ae192）·产出候批落形。
+- commit：本笔随发。
