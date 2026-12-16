@@ -38,7 +38,7 @@
 ## 施工面与验收门
 
 - **FSD 落码**（TriCompany src/os·release 部署毕接续连跑）: ①校验链四步+拒文案 ②接口扩（type/source/ipd_case_id/ipd_stage/batch·charter+tree 双层）③AAT 契约 anchor_depth 参数档 ④读面 type_status 标注 ⑤batch-reports.jsonl 落位+GET 段——测试：铸造校验全案（必填/枚举/两条一致性/ipd 引用必带/anchor_depth）+legacy 读面标注案+批次映射案+既有 fade008 套零回归。
-- **边界**: 零触现役 PACE 四段/拾取三门/收口四件/裁留席（三类零档差·CPO §二照守）；TriMem 预注不点火零动工（CPO §五边界照守·候 CEO 点火令另呈）；compat=落码前现役 charter 零 type 照跑零破坏。
+- **边界**: 零触现役 PACE 四段/拾取三门/收口四件/裁留席（三类零档差·CPO §二照守）；TriMem 预注不点火零动工（**勘正 2026-12-16 08:0x CEO 令：TriMem 线无点火概念〔IPD 无点火流程〕——「候点火令」作废·改「候需求说明书批后挂 IPD」·DEM-038 需求说明书=star_city 反向总结联合评估在途**）；compat=落码前现役 charter 零 type 照跑零破坏。
 - **验收门**: 全案绿+既有零回归+tsc rc=0→STE 独立复核→活体（release 后窗）。
 
 —— CTO 小狄（m-cto·O3 定形五项·CPO 定义卷 8955a0f1a 回签）
