@@ -3008,3 +3008,11 @@
 - CEO 22:08 令⑦立制毕：纪律册 **D-104 三款**——①席闲整理自己 inbox 入自己 wiki（knowledge/employees/<席>/wiki/·与 inbox 平级·跨席=指针引用非搬移）②CHO 派工督导（轮值节奏 CHO 定·CAO=制度 owner 不代派工）③llm-wiki 三判据（结构化 md/索引在位/指针正形禁复制全文——wiki=整理面非存档面）+整理四问自检（主题一句/事实推想分列/真源可点开/消费场景一句·四问不齐=未成页留 inbox）。
 - 底座不重造（page-specs/page-template 在役形实勘）·施工如实报：commit 误落 td026-gate-ext→cherry-pick 移 dev 重推毕（8012a87·残留原笔候 FSD 清）·**教训候录=commit 前先 git branch --show-current 断言（候 #22 族扩展）**。
 - commit：本笔随发。
+
+## §四百零三·agent-core onboarding 课程卷立毕（RDT 22:13·0027b9a·2026-12-16 22:14）
+
+- CEO 22:08 批落毕：TriCompany/docs/training/agent-core/beginner-guide.md v1.0 六节（浅卷如实注候扩）+README 索引行。
+- **码内对照实锚两条（复刻链硬证据）**：permissions-engine 头注「Absorbed from Claude Code 2.1.88 vendor」·session-history 头注「参考 CC 2.1.87/agent-sdk 0.3.341」——**与 8-10 restored-src 参考链互证**；沿革一条=session-history「12-12 CEO 令补缺」正好解释 parity §2 旧读数缺它（教学链自洽）。
+- TriMC 现值零依赖行=设计消费未接线（差距如实注·培训不把计划讲成已实现）·消费 junction 三处实接（TriRLC/TriRMC/仓内 orchestration-kit）。
+- 候批面：四标准文档铺卷/TriMC 接线后差距收口/深潜素材——候需求不抢跑。
+- commit：本笔随发。
