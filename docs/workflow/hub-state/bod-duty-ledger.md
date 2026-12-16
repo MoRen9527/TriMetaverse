@@ -3044,3 +3044,10 @@
 - **②归档周频+周迁移前置序列定形毕**：TCOS-TranscriptArchive 日频→周频 SUN 21:00（Next Run=12-20 21:00·周迁移 23:50 前置 2.75h 缓冲）·**周迁移前置序列表**（序1=四域归档[自动]·序2=需求池评审[自动+CEO 手动]·候补位结构备好随批扩）——CEO 令②落形。
 - **③TUI per-seat 分析文档呈 CEO**（批前零动工）：四块全展开·实勘新证=**bod-relay 已 active+enabled（M-6 激活·8709 旧链退役 standby）**·CEO TUI=TriRLC cli.js chat --bod→ws 18714 relay·四域 daemon 口 TOS 回环全通（零新隧道）——总路线建议=客户端化①A+relay 按席泛化②+TUI seat-chat 接线③+TOS 不启席进程④B·**分两窗（窗1=TUI 接线 1-2 天低风险·窗2=relay 泛化 2-4 天 CTO 窗裁灰度）**——候 CEO 裁。
 - commit：本笔随发。
+
+## §四百零八·CEO 00:17 十七条收执（三条入池+两勘正采纳+三转令·2026-12-17 00:18）
+
+- **入池三条**（42b425782·sg 验真）：DEM-041 自研 cli 会话日志 sqlite→jsonl 对齐（dsh 格式候实勘）·DEM-042 source-agents 各席历史检索指引（inbox 化）·**DEM-043 TOS 调度面会议室席位**（CEO 设想：bod 外第二非人格席位·任意选员工参会·定会议名·调度层预讨论再派工——与 BOD 机制同构跨域形）。
+- **两勘正采纳**：⑨B 方案「CC 宿主上 TOS」过度设计=**TOS 现役宿主 dsh 非 CC**（跳 1 口径）⑰A 方案同段同勘⑩「职责漂移」判语过重（调度面可有智能·dsh 宿主在役）——转 CTO 重写（msg 3f7bcdb9·含 20% 业内经验查证令）。
+- **答疑面**：①阿里云异地登录=云安全中心告警白名单路径（CEO 手动）⑤ws 18714=WebSocket 长连到 TOS relay 端口（本地 TUI 接 TOS 大脑实锚）⑦四后端=daemon 本地/acp 标准帧/bod 专线/attach 贴活会话⑧双代=现役 18714+退役 8709 两代档案并存非双跑⑪⑬⑭ relay 四件套/单队跨席阻塞/影子端口灰度大白话随呈⑫⑮⑯ CC 席 attach 代理=chat --bod 同族·--agent 通式·seat-chat=单入口随席 attach 确认。
+- commit：本笔随发。
