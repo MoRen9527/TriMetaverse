@@ -37,6 +37,12 @@
 
 ## 附注
 
+### 勘正注（FSD 活体勘定采认·19:2x 请示裁形）
+
+- **施工面勘正**: 原单「d47-gate-hook.mjs 同文件扩段」系本席凭族名笼统指定·FSD 活体勘定实锚 d47=SendMessage 专挂 wrapper（无 Bash/PowerShell 拦面·扩段零效果）——**正形=d101 域**: 挂载 wrapper=.claude/hooks/d101-gate-hook.mjs（Bash/PowerShell/Write/Edit 四工具喂面·零动）+正身=TriCompany/scripts/ops/gate/d101-denied-retry-gate.mjs（924 行·DELETE_CMDS/PS_DELETE v1.6.1 解析器复用·gate-d101.log 留痕形同构）——junction 观察段落 d101 正身·**本席对象断言错误自领**（对象断言纪律 FSD 实证执行）。
+- **边界钉（防牵动）**: junction 新增段行为**独立于 d101 既有 --mode observe|enforce 语义**——既有段与 mode 消费面零动·junction 段以 GATE_JUNCTION_LOG_ONLY/ALLOWLIST 独立 env 开关（平行段形）。
+- 原单「d47-gate-hook.mjs 同文件扩段」字样自此以本勘正注为准（d101 正身扩段形）。
+
 - 观察窗毕报判据（切拦候选时点）: 命中样本≥3 且误命中=0 或观察满 72h——两判据先到先裁·本席读数裁形。
 - 闸改动呈报口径: log-only 上线毕报 BOD+CEO（gate-script-change 口径·本单即批准载体——CEO 19:23:22 批）。
 
