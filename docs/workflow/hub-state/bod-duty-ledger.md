@@ -2933,4 +2933,13 @@
 - **恢复路径已勘**：sg git server **/srv/git/TriCode.git 在**（bare 全史）+/srv/fleet/TriCode 完整工作副本（src/dist/docs 全）——两面同构留底救。
 - **流转**：已转 CTO 紧急（恢复施工+溯源+rlc 冷起+TriMLC 同险勘定·msg 3da6cecf）·BOD 未自行 clone（权威恢复面归 CTO）·rlc 直通隧道与配置面已就绪（TriCode 恢复后 rlc 冷起即全通）。
 - **兜底拍#1（COS 12:03:55·首拍·例行零异常）**：batch-reports 未立=非读数失败（六批尚无 A 挂挂接 charter·per-charter 形路径勘定毕=charters/<id>/batch-reports.jsonl·CTO 定形 7c61eb663 §⑤ 实锚 fade008-workflow.ts L574-613）·批况=B1/B2 合入 dev·B3/B5/B6 值席施工中·B4 候五素验——次拍起候首批收口落笔即有读数面·零升级。
+
+## §三九四·TriCode 事故恢复毕·全链 UP（CTO 毕报 12:07·BOD 独立三探复核全绿·2026-12-16 12:08）
+
+- **CTO 接手毕**（恢复卷 ef3da82f2·树 tricode-restore-20261216/）：TriCode 仓 dev=128eae6b（**sg bare 全史 clone 原位**+build 毕·junction 双侧通）·零数据损（sg 全史无缺·残件备份区在）。
+- **运行现势（BOD 独立三探复核·不凭转述）**：rlc 8711 UP·**mc_link=connected·totalFailures=0**（11805 败清零·新链 18712 tunnel 真身河源 trirmc ok）·keeper 18712 ESTABLISHED·TriCode 目录 src/dist/docs/node_modules 全回·TriMLC 8713 UP 现役活（junction 同构自愈·import OK·重启随时安全）。
+- **根因（假设链闭合·证据候补）**：TD-005 施工窗 node_modules 重建链×junction 穿透删除（PS Remove-Item 穿链接面教训族实锚·TriCode mtime 01:23:45 与施工自测窗吻合）——FSD transcript 取证候补不阻运行。
+- **CTO 两失误自领（卷内如实）**：sg 工作副本方向误读（CAS 回移零外害）+rlc 首冷起 env 未注入（TriRLC 无 .env 面教训）。
+- **挂账新三条**：①溯源证据补全候 FSD 窗 ②TriCode.test-rescue 备份区候 B10 窗 ③rlc 启动器 env 固化候窗（重启须显式 TRIMC_BASE_URL=18712·现役约束）。
+- **rlc→rmc 直通全闭环**（CEO 11:46 令）：keeper+配置+rlc 冷起三段全通——mc_link connected·绕行线退役。
 - commit：本笔随发。
