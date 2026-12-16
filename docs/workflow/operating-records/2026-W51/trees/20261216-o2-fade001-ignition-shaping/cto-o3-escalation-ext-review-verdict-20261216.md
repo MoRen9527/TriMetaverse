@@ -35,9 +35,14 @@
 - 判读: 依赖面恢复链产物（FSD 如实注）但 **engines 降版=版本约束语义变更**——不应藏于功能笔；jsdom/playwright-core 无二扩关联。
 - 修形（优选）: lock 变更剥离出本笔（独立 commit 留 o3-escalation-ext 分支或独立分支）·主笔 3 文件先行合入；根 lock 未动·主仓测试（test/os+workflow-plane）不受 agent-core 子包 lock 影响·剥离可行。备选（若剥离破坏提审树一致性）: 同笔合入+engines 降版勘因挂账环境漂移窗·毕报须含勘因段。
 
-## 四、独立 worktree 复跑
+## 四、独立 worktree 复跑（已毕·增补）
 
-- 本席独立 worktree 固定 7c9044b 复跑门禁——读数随合入卷增补（或打回重提时 FSD 重验）。
+- 独立 worktree 固定 7c9044b（tc-wt-o3rev·junction 借主仓 nm+build 先行 rc=0）：
+  - tsc rc=0 ✓
+  - workflow-plane 17/17 pass rc=0 ✓（与 FSD 报一致——selftest 体系可信·修正点唯一性成立）
+  - test/os 关键案（td024+seat-registry·TCOS_COMPANY_ROOT 注入）13/13 rc=0 ✓——M1「既有红」在本机 env 注入后实绿（TM-025 挂账侧证读数）
+  - 清理: junction 断链先于 remove·worktree 已除·主仓 node_modules 完好断言 ✓
+- 复核结论不变: FREEZE 轻·两修正点修正即合；门禁体系未漏其他实质问题。
 
 ## 落款
 
