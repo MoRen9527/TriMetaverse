@@ -2971,4 +2971,11 @@
 - **闸扩第一步上线毕（CTO 毕报三抄 19:37·gate-script-change 口径）**：链=派工 37132d3ab→FSD 提审 de1c83f→FREEZE 轻 279ac69a7→修正 8427edc→复跑 6/6→APPROVE 合入（1472cd62f·双验）——**d101 junction 观察段 log-only 正式上线**（零行为变更·样本落·判据=命中≥3 且误 0 或 72h·切拦二次呈报候裁）·层②第二步候闸窗性能勘定·层①③照役。
 - **撞窗事件升级（同窗第二例）**：FSD 施工 td026 测试件遭「旧版全文拼接」同手法撞窗（B2 test_score_engine.py 首例·快照两份留证）——CTO 接手技术面勘因（写者画像/手法机理/并发窗对表）·定级联 COO·勘因毕另报。
 - **撞窗勘因 v2 定谳（CTO 呈报 19:43·卷 235a8f4bc·候 COO 定级联勘+CEO 平台层裁定）**：①初判推翻——「append 自伤」经 FSD 终验证伪·CTO 初判错误自领入档②**外部写者实存**——写入窗=FSD 读-测-写秒级窗口内·手法=持旧版全文缓存+现态拼接写回（两案同构串联实锚）·写入窗均落 rc1 值席施工活跃窗③**高嫌疑=CC harness 文件态管理层**（checkpoint/会话快照机制 bug·施工会话在工具调用间隙回写旧态）——席位侧证据链到顶·平台内部黑盒唯用户侧可勘④席位侧防复发=post-write wc 断言入施工 checklist+快照→恢复→单原子写正形（FSD 处置链已实证）⑤候 CEO 裁=是否提请用户面勘（CC checkpoints/版本日志）·定级联勘候 COO 面。
+- **CEO 架构考古四点实测（20:00 怀疑链·全只读）**：①TriCode=对接 CC 的胶水层非仿写（adapters/API header）②claude-code-2.1.88=3-31 npm 包+8-10 解包参考（与撞窗无时间关联）③CC 上传/删仓无证据（settings 无 telemetry 键）④**TriCode 无 GitHub remote**（唯一远端=sg bare·dev==远端顶一致·全史 4 ref 齐）——三不成立一开放（harness 内部回写嫌疑·BOD 独立三探复核=撞窗两窗内无任何会话对撞窗文件存写前版=写回不走 CC 正常写面的反证）。
+
+## §三九八·架构考古讨论线+transcript 归档与 CC 对照两令（CEO 20:16-21:15 五问八条·2026-12-16 21:18）
+
+- **考古四问实勘**：①ClaudeCodeAdapter=07-16 立仓骨架件（早于 OS 半年·非配合 OS）②trimodel-cli=09-26 CEO 批 CORE-SPLIT 裁（共享 core+域演化禁入+CORE_VERSION 锁）③TUI 三段迁徙史（TriRLC src/tui→11-04 共有化→TriCode src/r-ink-tui→12 月 TOS BOD 前端底座）·TriRMC 无 agent-core 名（实为 agent-loop 薄壳·loop.ts 自认 DI 层+re-export）④TriMLC=CC 宿主纠错采纳（r-ink-tui 消费者=TriRLC+TOS BOD 两家）。
+- **agent-core 本体锁定（CEO 记忆全对·实锚）**：=**TriCompany/packages/agent-core**（@tricompany/agent-core·3288e13 8-12 迁入·TriRMC/TriRLC 双 junction 共用）·复刻链=07-16 CTO-008 立项→**08-10 从 CC 2.1.88 sourcemap 还原源码参考**（extract-sources.js/restored-src 仍在）→08-12 迁 TriCompany——件名 loop/permissions-engine/tools/sub-agent/message-guard/process-supervisor/scheduler/session-history 全类 CC 谱。
+- **CEO 八条讨论收执（21:15·零动工）**：①撞窗 v2 已呈②**transcript 定期归档机制排工**（落点 knowledge/employees/<席>/inbox 现成·**安全闸实锤=m-sde transcript 含 token 值面 75,146 处→inbox 必先 gitignore**·D-46 教训·resume 断链 CEO 明示接受）→COS 承接回执 21:17:23（SDE 派工八项已发·COO 知会·台账 3660fc272）③压缩 8000→2000=窗口内容行机理④agent-core=自研 cli 干活引擎·TriRMC 薄壳=死活候勘（回切保底+切换插座）⑤junction 共用=历史·双轨价值确认⑥**CC 内核件名对照转 RDT 知识库**（两面设计卷补全·msg 312afc2a）⑦bridge 已替代 TriCode 胶水层原始意图确认⑧r-ink-tui ACP 连任席/群聊=架构可行（dsh ACP 帧候勘·群聊=relay 1:N 广播增量）。
 - commit：本笔随发。
