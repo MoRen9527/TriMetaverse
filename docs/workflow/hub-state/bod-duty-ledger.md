@@ -3002,3 +3002,9 @@
 - **DEM-039 入池**（76c6b3c2a·sg 验真）：relay 群聊面多席 TUI 同频道（CEO 21:15 讨论令·transport 底座实锚·待审）。
 - **答疑五条随呈**：token 值面 75146=含 token 字样行计数（真凭据行子集·D-46 定 7 token 实锤）；压缩间隔递密=摘要摞占窗口→增量空间变小→触发更频；§11 落 engineering=研发设计真源属性可追溯（commit+版本线）；agile B3/B5/B6=不需新批（v0.4 批示已覆盖·授权链内在役施工）；背大卷五害=摘要糊化/窗口效率/token 重复计费/解析崩溃风险/取证难。
 - commit：本笔随发。
+
+## §四百零二·D-104 席闲知识沉淀制立毕（CAO 22:12·TC 8012a87·2026-12-16 22:13）
+
+- CEO 22:08 令⑦立制毕：纪律册 **D-104 三款**——①席闲整理自己 inbox 入自己 wiki（knowledge/employees/<席>/wiki/·与 inbox 平级·跨席=指针引用非搬移）②CHO 派工督导（轮值节奏 CHO 定·CAO=制度 owner 不代派工）③llm-wiki 三判据（结构化 md/索引在位/指针正形禁复制全文——wiki=整理面非存档面）+整理四问自检（主题一句/事实推想分列/真源可点开/消费场景一句·四问不齐=未成页留 inbox）。
+- 底座不重造（page-specs/page-template 在役形实勘）·施工如实报：commit 误落 td026-gate-ext→cherry-pick 移 dev 重推毕（8012a87·残留原笔候 FSD 清）·**教训候录=commit 前先 git branch --show-current 断言（候 #22 族扩展）**。
+- commit：本笔随发。
