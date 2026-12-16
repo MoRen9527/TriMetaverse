@@ -2970,4 +2970,5 @@
 - **周共学记录入册毕（CEO 19:24:40 令·ADE 全链 run 1f00f7cc·APPROVED）**：W51 周记条目 2.2「Windows junction 穿透删除：一次仓库被清空事故的排障思路与三层防复发」——①删前断言纪律步骤原理②闸扩两步走流程原理③排障思路全链（沿依赖链反溯→异机 bare 恢复→三层防法）——QUALIFIED→APPENDED→score S 80/80 满地板+W 自评 18/20→close 五查过 APPROVED（REJECTED 补字段一轮=CLI 键名 projExp/modelSelfCheck 勘正·正常路径）·commit 328ae8e21 推 sg 验真；19:32 CEO 令补时间线→REVISED 修订毕（潜伏期 10.5h 触发链/恢复全谱/防复发尾注）61d9be699 APPROVED 推 sg 验真。
 - **闸扩第一步上线毕（CTO 毕报三抄 19:37·gate-script-change 口径）**：链=派工 37132d3ab→FSD 提审 de1c83f→FREEZE 轻 279ac69a7→修正 8427edc→复跑 6/6→APPROVE 合入（1472cd62f·双验）——**d101 junction 观察段 log-only 正式上线**（零行为变更·样本落·判据=命中≥3 且误 0 或 72h·切拦二次呈报候裁）·层②第二步候闸窗性能勘定·层①③照役。
 - **撞窗事件升级（同窗第二例）**：FSD 施工 td026 测试件遭「旧版全文拼接」同手法撞窗（B2 test_score_engine.py 首例·快照两份留证）——CTO 接手技术面勘因（写者画像/手法机理/并发窗对表）·定级联 COO·勘因毕另报。
+- **撞窗勘因 v2 定谳（CTO 呈报 19:43·卷 235a8f4bc·候 COO 定级联勘+CEO 平台层裁定）**：①初判推翻——「append 自伤」经 FSD 终验证伪·CTO 初判错误自领入档②**外部写者实存**——写入窗=FSD 读-测-写秒级窗口内·手法=持旧版全文缓存+现态拼接写回（两案同构串联实锚）·写入窗均落 rc1 值席施工活跃窗③**高嫌疑=CC harness 文件态管理层**（checkpoint/会话快照机制 bug·施工会话在工具调用间隙回写旧态）——席位侧证据链到顶·平台内部黑盒唯用户侧可勘④席位侧防复发=post-write wc 断言入施工 checklist+快照→恢复→单原子写正形（FSD 处置链已实证）⑤候 CEO 裁=是否提请用户面勘（CC checkpoints/版本日志）·定级联勘候 COO 面。
 - commit：本笔随发。
