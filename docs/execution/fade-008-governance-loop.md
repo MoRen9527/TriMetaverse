@@ -178,7 +178,7 @@ R1 零巡检原则（判定一律 daemon 确定性代码，严禁定时唤醒 LL
 
 - **批次级升（非线级）**：批触 production/release/安全面→**该批挂出为独立 ipd 类任务书**（ipd 十段走完回流）·其余批照 agile 续跑——挂出件必载 entry_ref（IPD 侧入口件链对上）+升级理由注（三触点审计面）
 - **挂出率护栏（读数信号非机械拦）**：计数对象=**同一入口件拆批集合**内挂出任务书数·连续或不连续均计；触阈值≥2→**该入口件整体转 ipd 型**——存量（已完成+在途批）成果保留·增量（未开工批）统一按完整 IPD 处理；判断回铸造岗 COS·裁留席照守
-- **入口正身件族**：需求说明书（ipd 线）+批次规划件（agile 线）——**白皮书=共同上游约束锚不入族**；挂出件 source 标法=注名例外开形（source=fade001-loop && type=ipd && 必带意见书条目锚引用——O3 校验小笔二扩落位·f347867 基续笔·护栏落地正身前提·候批窗施工件）
+- **入口正身件族**：需求说明书（ipd 线）+批次规划件（agile 线）——**白皮书=共同上游约束锚不入族**；挂出件 source 标法=注名例外开形（source=fade001-loop && type=ipd && 必带意见书条目锚引用）——**O3 校验小笔二扩已落码合入**（TriCompany dev=e5b6e68·2026-12-16 11:31:35·CTO APPROVE 双推双验·挂出件例外校验三分支+entry_ref 具名码 charter_entry_ref_required_on_escalation+聚合读数路由全落·护栏落地正身前提已卸）；**聚合消费面读数形**=GET /v1/fade/008/escalations/by-entry（读数形 {escalations:[{entry_ref,escalation_count,over_threshold}],threshold}·threshold=N=触≥N 对齐 CEO 口谕）——护栏读数消费面据此锚
 
 ### §11.4 分流判定（打标分层+机械闸四道）
 
