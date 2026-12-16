@@ -3071,3 +3071,10 @@
 - 四席档 move 形回移 ~/.claude/projects/D--Code-ai-TriMLC/（metadata 对表先行：四件头行 sessionId 与文件名 id 全对表✓）——终验四件全在位·**行数保全零损**（CMM 2718/CPO 31822/CSO 1937/SDE 94156 行）——**复活链复通·13 带席 jsonl 全在位·断链风险清零**（下次复活四席 resume 可达·move 零拷贝回移前后行数对表毕）。
 - 候选 1 白名单补丁候 SDE 施工照令·候选 3 keeper 接线候批（纵深防御不急）。
 - commit：本笔随发。
+
+## §四百一十二·dsh/relay 深勘终报（CTO 05:20·CEO 两悬问双答·2026-12-17 05:21）
+
+- **①「relay dispatch dsh=bridge 那套」判语成立**（附协议面精化）：relay=每 turn 一短命 dsh headless 进程（`dsh headless --session-id` adopt 形）+JSON 行流→两级队列扇出——**=bridge 管线的 OS 侧实现形**（同族同链·relay/executor 即 bridge 语义承载）；「ACP resume 不回放铁律」在位（中继永不对 dsh 发 resume·短命 adopt+session-id 续）。
+- **②dsh 原生 ACP 坐实**：`dsh --profile acp`=dsh README 官方 profile 谱之一（Serve automation clients over ACP stdio·非外挂）——r-ink-tui acp-client 连此 profile——**「TUI ACP 连 dsh」前提面成立**（CEO 21:15 设想的前提实锤）。
+- **协议面分工终形**：一个 dsh 本体·**两条接入面**——headless JSON 行流=relay/OS 面·acp 帧=TUI 面——实勘勿混（两 face 协议不同源）。
+- commit：本笔随发。
