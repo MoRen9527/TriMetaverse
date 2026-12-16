@@ -2948,4 +2948,5 @@
 
 - **TD-027（mc 链路连接端点域化债）转 COS 落 tech-debt-ledger**（维护权=COS·CEO 12-15 指正口径照守·BOD 只转达不直接落账）：CEO 口谕=rhy-trimc-tunnel 这类命令跟 TD-024 类技术债类似——不需要识别连接 mc 面哪台具体机器（如 rhy）·只需知道连上哪个域（TriMMC/TriRMC）——k8s 部署后连上任一节点即可·那时可能需要域名。条目六处绑定面实勘随转（rhy/sg/tcos 三 keeper+mlc env+rlc ps1+TOS 机内隧道）·目标形=域抽象+Service 域名/服务发现·与 TD-024 同族（TD-024=命名面域化·TD-027=连接面域化）·归口 CTO·k8s 部署窗触发。
 - **TriCode README 派工转 CTO**（CEO 同令）：仓根 README.md·内容锚五点随转（模块定位/结构/构建/依赖关系图/TD-026 恢复锚+TD-027 交叉引用）·毕报 BOD。
+- **TD-027 入账毕（COS 回执 14:11:07·d761c8d4d 推 sg 验顶）**：内容/目标形/TD-024 同族分工/优先级未定如实注+归口 CTO+wait-window 四项照录落账——CEO 两令之①闭环·之②README 候 CTO 毕报。
 - commit：本笔随发。
