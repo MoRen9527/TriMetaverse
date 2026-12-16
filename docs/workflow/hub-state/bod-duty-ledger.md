@@ -3057,3 +3057,11 @@
 - TUI 分析卷勘正落卷（§〇 三后端=daemon/acp/daemon-attach·bod 不单列）·GitHub 腿断顺延未推（sg-server 在链验真✓）。
 - **CEO「同席已活会不会双开」直答=不会双开**——SeatSessionManager 三道防呆形（TriRLC seat-sessions.ts 源锚）：①幂等闸（L313-320 已 running→spawn 零动作）②resume 续档（崩后重生走 --resume·sessionId 内存优先/落盘兜底=会话线唯一）③单飞闸 seat_busy 两道（CLI busy 拒+busyTurn waiter）——TUI 与 holder 同走统一闸·**看板形天然走 attach 形确认**（attach「绝不静默自起第二会话」在档）·per-seat 接线含义补卷（各窗独立 TUI 各 attach 各席=零双开·单窗多席看板=attach 多席订阅·UI 面候 TriCode 排工）。
 - commit：本笔随发。
+
+## §四百一十·watchdog resume 实勘急报+四席档断链急修（CTO 05:18·BOD 两裁·2026-12-17 05:20）
+
+- **CTO 实勘坐实**：15 进程中 13 席命令行带 `--resume <id>`（FSD/RDT no-resume）——现役复活链=外部启动器+CC resume 直形；TriMLC keeper 组件=孤立候役（src/dist 零消费方）。**受影响面：4 席档已缺**（CMM/CPO/CSO/SDE·被归档机制移走）——下次复活必断（`-p --resume` 缺 id 无 fallback）·活体进程不受影响（resume 仅启动时用）。
+- **BOD 落点验证**：四席档**全部在档**（host-assets/knowledge/employees/<席>/inbox/transcripts/trimlc/·18 件全量同构）——路径供 CTO。
+- **BOD 两裁（D-39 运维修复面径裁·事后呈报）**：①候选 2 立即=四席档回移（CTO 执·move 形复通复活链）②候选 1 转必做=**归档白名单纪律补丁转 SDE**（归档前抓活体 `--resume <id>` 清单·命中不归·与 8h 阈值叠加——防再断）③候选 3（keeper 接线+fallback 新起·工程韧性）候窗呈批。
+- **机理注**：归档机制无错（4 席确 8h+ 闲置）——暴露的是**归档"闲置"标准与 resume"档恒在"依赖的冲突**——白名单闸=两全正解。
+- commit：本笔随发。
