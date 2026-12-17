@@ -47,3 +47,23 @@ sg TriMMC 8710 内建调度器 daily-progress-watcher（23:10，M 面 sg）
 ## 使用依据
 
 R-HY weekly-plane-shift job log 实勘（2026-09-27T15:00Z 帧，SSH R-HY-8.155.54.79 只读）；align-rehearsal-and-form-study.md §二（策略原文）/§五（载体勘正）/§六（三候选实勘）；LG-056 任务书 87d1b44b（A3 锚）；工作区记忆条：周平面迁移执行点/多 agent git index 卫生/收口 commit 卫生。
+
+## 五、周迁移前置对表步（DEM-037 W3·2026-12-17 增补·CEO 20:39:49 批·COO 派工）
+
+**位序**：周迁移前置段（现役=周日 21:00 transcript 四域归档 TCOS-TranscriptArchive，早于 23:50 迁移 job）——归档毕自动接**三方对表**（`--reconcile` 已接线于归档脚本 --live 尾步·零候门间隙），亦可独立手动跑：
+
+```
+python TriCompany/scripts/ops/transcript-archive.py --reconcile --live
+```
+
+**三集零差集机械断言**：
+- ①活体扫描集=本机 projects 席位会话（正名行映射）
+- ②注册表集=`_archive-logs/session-registry.jsonl`（append-only 流水·sessionId 主键）
+- ③已搬集=四域 `inbox/transcripts/<domain>/` 实档
+- 断言形：①−②/③−② 差集=**自动补登记+告警行**（机械生成非手工·活体为源+注册表为账两手）；②−③（账面 archived 缺档）=**损告警即停迁移线**报 SDE/CTO；①∩③ 同 id 两栖=复活/复制异常告警。
+
+**视图**：`_archive-logs/session-manifest.jsonl`（一行一会话·sessionId/席位/周归属/归档时点 ISO/归档位路径/行数/sha256/状态 pending|archived·tmp+rename 原子再生）。
+
+**边界**：本步只读对表+登记面·零迁移动作（迁移本体=R-HY weekly-plane-shift job·§四路由指针照守）；远端域（trimmc/trirmc）resume-scan 候扩 iter-3（挂账）。
+
+- 增补依据：CEO 2026-12-17 20:39:49 批 DEM-037 W2/W3·COO 派工·联评卷 f9306730f
