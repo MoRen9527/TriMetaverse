@@ -2119,6 +2119,7 @@ metadata:
 | tick | 2026-12-17T04:35:57Z+08 | 巡检 12:36：全 idle+TMV 顶 593dc3036（上拍我 tick·约 13min30s 前·零落卷）——判据②不满（13min30s<15min）·同质静默延续（13:55 已报 BOD 知情·不重报）·零异常 | COS | tick | 静默延续 |
 | tick | 2026-12-17T04:55:57Z+08 | 巡检 12:56：全 idle+TMV 顶 7a3a09b13（上拍我 tick·约 19min47s 前·零落卷）——同质静默延续（13:55 已报 BOD 知情·不重报）·零异常 | COS | tick | 静默延续 |
 | tick | 2026-12-17T05:16:22Z+08 | 巡检 13:16：全 idle+TMV 顶 facfb3a6b（上拍我 tick·约 20min11s 前·零落卷）——同质静默延续（13:55 已报 BOD 知情·不重报）·零异常 | COS | tick | 静默延续 |
+| tick | 2026-12-17T05:36:14Z+08 | 巡检 13:36：全 idle+TMV 顶 8c8f3cb24（上拍我 tick·约 19min18s 前·零落卷）——同质静默延续（13:55 已报 BOD 知情·不重报）·零异常 | COS | tick | 静默延续 |
 | TOS job 案①过 | 2026-12-17T04:22:14Z+08 | TOS 复盘 job 验收案①活体确认过承录（CTO 验收 owner 12:22:03·值席施工 ffa7ee51d 账面）：addJob 三查全过（job weekly-review-materials 在役 total 17+enabled=True+schedule 值面=cron 0 9 * * 0 tz Asia/Shanghai 逐字一致+nextRun=2026-12-20 09:00 北京精确吻合）+healthz 旁证（ok=true·degraded=false·consecutiveFailures=1）；候项=案②手动空跑格式断言/案③白名单过门案（CA-02 门候重建毕 403→201）/案④周日首触发毕报（12-20 10 点前 standing）——硬 deadline=周六前全毕照守 | COS | ct tos-review | 案①过候二三④ |
 | tick | 2026-12-16T15:35:58Z+08 | 巡检 23:36：全 idle（cto waiting）+TMV 顶 859e28d14=23:27:51（bod §四百零七 SDE 三令毕·8min7s 前）+TriCompany 顶 dd7628b=23:26:30（河源直连删 -J 绕行笔）——SDE 施工序推进·零异常 | COS | tick | 静默延续 |
 | tick | 2026-12-16T15:55:58Z+08 | 巡检 23:56：全 idle（cto waiting）+TMV 顶 7e1035193（上拍我 tick·约 19min42s 前·零落卷）——同质静默延续（13:55 已报 BOD 知情·不重报）·零异常 | COS | tick | 静默延续 |
