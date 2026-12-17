@@ -3694,3 +3694,9 @@
 ## §五百一十四·umadev 对标分析令（CEO 02:36:38·池 3c7e77ce4+转 COS msg f0d68978）
 
 - CEO 令：分析 github.com/umacloud/umadev（特点/规范/知识库）用在 IPD 上——**DEM-046 对标学习输入**（repo 存在性候验·外网任务）——转 COS 分诊（候选 sg 席组外网通道或 CTO 并入选型·材料流向四席合卷）——活性定性=准备活。
+
+## §五百一十五·5 分钟拍挂上+DEM-046 合卷核读毕呈报（CEO 02:39 令）
+
+- **5 分钟拍挂上**（CEO 02:39:14 令·照 2026-12-04 DEM-028 先例形）: cron a27f17bf（*/5·session-only·首拍 02:45）——三线检查（施工队列时距/在途件三查/COS+财务读数）+红线即报+新读数入账——副本顺杀改报不杀（治理候令面）。
+- **DEM-046 四席合卷核读毕**（cos-dem046-merged-checklist·四席联署齐）——大白话呈报随信（astryx 实锚 MIT 36548 stars/安全四件套/Intelligence 三面合一/25 skills 全遍历/三段无专 skill 如实注/现役零新装起步）——**候 CEO 终批**（批后 minimal 流程管理施工）。
+- COS umadev 分诊回执录（CTO 主笔并入+sg 席组承外网检索·材料流向 DEM-046）。
