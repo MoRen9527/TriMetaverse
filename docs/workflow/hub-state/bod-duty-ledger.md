@@ -3273,3 +3273,9 @@
 - **DEM-039 澄清勘正 v2**（CEO 四点·7883bd7dc）：①群聊不需要 BOD（BOD 未来=标准董事会）②**会议室=新建非人格 agent（默认主持+记录）**·替代 BOD 做：群聊监督+入会席实时协作③可命名·永久/临时两形④DEM-039/043=同功能双接入皮（TUI/web 聊天框）。
 - **三问直答**（协议分工终形 CTO 深勘锚）：①web 版会议室≠纯接通——**通道成立**（dsh web app+acp profile 官方在）·通道之上还需三层增量=relay 1:N 广播（DEM-039 本体）+多席聚合 UI（看板同族）+**会议主持 agent**（主持+记录·DEM-043 新增角色）②**chat --bod 不是 dsh acp 模式**——实况=r-ink-tui+WS transport+relay 18714（relay 再起 dsh headless JSON 行流）——acp 帧与 JSON 行流=dsh 两条不同接入面（勿混）③ssh tos→chat-bod=TOS 本机 r-ink-tui+dsh（中间仍经 relay 本机回环）——大体"本地 tui+dsh cli"成立·精确形=tui+dsh 经 relay。
 - commit：本笔随发。
+
+## §四百四十四·DEM-037 排工双回齐（COS 续报 20:44·收执入账）
+
+- **CAO 入册毕**：D-105/D-106 两条铸入纪律册（TC 4fe4934·dev·push sg 对表一致·D-104 顺延零跳号）——候项=D-13 指向 confirm（COS/CAO 面自理·COS 通知 CAO 时点）。
+- **COO 排工毕**：D-27 v4 拆四件——W1 占比测量前置勘定→FSD；W2 席位会话注册表→SDE（今夜窗连发）；W3 周迁移三方对表→SDE（W2 毕零间隙）；W4 clear-executor 三步链→候件（双依赖=DEM-036 接线定向〔CTO 在途〕+W1 定谳；TCOS 跨机落位候 COS 加签五护栏）。CTO 架构关口预告在链。
+- BOD 收执：无候裁项——W4 候件依赖面在 CTO/COS 自理域，不入任务书候裁区（候裁面纯净性）。毕报义务 BOD+CEO 双达由 COS 照单履。
