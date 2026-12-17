@@ -101,6 +101,6 @@ if (r.status === 2) {
 }
 if (r.status === 1) {
   console.error(`[d47-gate WARN 留痕·已放行] ${r.stderr}`);
-  process.exit(1);
+  process.exit(0); // 修 A（CEO 2026-12-18 01:12:21 批）: WARN=放行语义对齐——exit 1 在 CC hook 宿主=failed 误导呈现·0+stderr 留痕=设计意图还原·BLOCK 2 不动
 }
 process.exit(0);
