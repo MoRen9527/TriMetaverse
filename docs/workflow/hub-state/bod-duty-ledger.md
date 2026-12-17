@@ -3586,3 +3586,9 @@
 
 - 修 B→CAO 铸册（c4267f80·队列 #31 转正式批）+FADE skill 归仓→CAO 承办（盘点/迁移/立法三件）——CEO 对 D-110 修 B 批前候裁面**全部闭环**。
 - 候 CAO 铸册毕报+FADE skill 盘点回话。
+
+## §四百九十三·两令承办毕收执（CAO 毕报 01:39·D-111 铸入+盘点零迁移·候立法批）
+
+- **①D-111 铸入毕**（TC 202a2cf·落款行独立成行+引/现定性标·零跳号）——**修 B 全链毕**（WARN 诊断→修 A 裁批施工→修 B 批→铸册）。
+- **②FADE skill 归仓准备活毕**（盘点卷 065bfc6a9·43 行）——盘点结论=**现势已归仓完备零迁移动作**（TriSkill 25 skills 实勘·tri-fade011 族+tri-weekly-shift 已在仓·FADE registry 十条目逐一对键零独立 skill·anchors=脚本工具非 skill 形边界已注）。
+- **立法正形候批**: 「FADE 实例 skill 一律落 TriSkill 仓」——候 D-112 或 D-110 增补款（新实例配套 skill 一律 TriSkill 落位禁散落·存量合规零迁移）——**候 CEO 选落位+批**。
