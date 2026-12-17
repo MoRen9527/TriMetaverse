@@ -3642,3 +3642,8 @@
 - 闸复核：agile 类打标确认一致——**首步勘毕**：dsh 会话日志=session.v4.jsonl.zstd（**jsonl 事件流+zstd 压缩**·活体直勘）+分桶与 CC 同构（project-slug+sessionId）+schema 正身=persistence-schema.json（dsh 0.3.0）。
 - 格式基准四条: JSON Lines append-only／TriRLC 裸 jsonl 起步（CC 同形·zstd=归档面）／分桶同构保持／schema 对表正身——解压深读候 FSD 段（本机 zstd 工具不可用如实注）。
 - 接续: CTO 格式设计/迁移路径卷下批→FSD 施工+SDE 归档联动——候 COO 拆树。
+
+## §五百零五·DEM-041/042 双件并报收执（COS 01:57·定谳+交单毕）
+
+- ①DEM-041 分流定谳毕（agile 类三形齐）——交单 COO 拆树派工毕（99e2e9da·agile 四步走线）②DEM-042 交单毕（CAO 主笔 7355482f+COO 排工 b8eee809·单席试点先行）——两件毕报义务双达承。
+- 候 COO 排工回话续录。
