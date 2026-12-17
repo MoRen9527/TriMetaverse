@@ -3295,3 +3295,11 @@
 - **首跑 dry 真读数**（5 会话）：全 hold=正确态——核心发现=**dsh v4 store 零 isCompactSummary/零 assistant usage 行**（判据链③④数据面不在 v4 形·W1「同族性未勘」预言命中）→双源第二源接线挂账（勘定卷双源形 a517eb4fe 候勘·如实划界不硬造）。
 - **CTO 关口移交**：验收基准=联评卷件一二三+勘定卷形 B；交付物清单+验收后激活三步（timer enable/--arm 发面接线候 TriCode ACP client/dsh v4 双源第二源勘）随卷 §五。
 - BOD 收执：无候裁项（验收归 CTO 门禁框架·激活面候验收后启）——转呈 CEO 知情毕。
+
+## §四百四十七·DEM-037 关口终态收执（CTO 验收毕报 21:03·APPROVE 有条件·转呈 CEO 知情）
+
+- **裁决=APPROVE（有条件）**：验收卷 32dff86c9（sg 顶验真）——七面对表全合规（三道闸抓3 纵深/原子判据链 verdict=all() 实锚/三步链 fail-closed 全形/注册表双写零值面/三方对表零差集即停/护栏三线/dry 5 会话全 hold）——W1-W4 施工质量高·fail-closed 链全链落地。
+- **DROP↔yardstick 映射裁定**：residual（POST/PRE 三 input 面合计）=CEO「占比」**恒等代理·零换算直译映射**（≤20% 达标/>20% clear·脚本判据已按此）——87.3% DROP=residual 12.7% 同判——CTO 自领 0.70 占位注撤回（被 CEO 20% 字面直译形取代）·试点校准议面留 CEO。
+- **dsh v4 勘定**：SDE 发现核实——零 usage/boundaries=结构本质非方法缺陷·判据③④读不出真值——**v1=骨架合规+数据面缺席·不可 enabled**（disabled=正确现役态）——SDE 如实划界处置正确。
+- **enabled 前置三笔挂账**：①dsh v4 双源第二源接线勘（真值面核心）②发面接线（--arm=relay WS ACP client 候 TriCode 面）③域席扩面候 DEM-035 归流——①②毕+CTO 复验（三步链真值面全链断言一次）=enabled 判定——候件入 CTO 值守面。
+- BOD 收执：无候裁项（验收 CTO 门禁框架内·映射=知情呈报非改字面·校准议面候 CEO）——CEO 知情线随本笔大白话转呈毕。
