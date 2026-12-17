@@ -3526,3 +3526,11 @@
 
 - ①D-107/108/109 交 CAO 铸册（16b1acdc）②修 A→CTO 裁（072dded3·worktree staged 修复一并勘）+修 B→CAO 候批（16b1acdc 同卷）③纪律 skill 立制→CAO+CTO 协同评估。
 - 候 CAO 铸册毕报+CTO 修 A 裁回话——CEO 达随本笔转呈。
+
+## §四百八十三·修 A 裁定呈报（CTO 01:09·同意采候批·在役行为变更纪律显式呈报）
+
+- 裁定卷 8a2f1fa0f——**CTO 裁=同意采·候 CEO 批后改**（批前零改动）。
+- 技术判据: 病根=设计意图与宿主语义错位（闸本体设计注「1=WARN 放行留痕」vs wrapper exit 1 被 CC 呈现「hook failed」）——修 A=WARN exit 1→0+stderr 保 WARN 留痕字样·**BLOCK exit 2 不动拦截力零变化**——语义对齐=设计意图还原非行为弱化。
+- 两层架构勘正: 判定本体（TriCompany 闸脚本·不动）/消费面 wrapper（TMV 三副本=主+board+ceo-cos）——分立实锚。
+- 附带勘毕: 11-22 staged 修复=CTO 本席所修——修 A 施工窗=**双改一窗**（新改+staged 一并 commit·一次呈报一次批）+三副本一致化+回归双案断言。
+- **候 CEO 批**——批毕转 COS 交单 CTO 施工窗。
