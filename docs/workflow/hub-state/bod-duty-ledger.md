@@ -3636,3 +3636,9 @@
 
 - 批令转达（CAO 主笔 14 席管线批量·单席试点 m-fsd 先行→铺开·周日 21:00 首档前最佳窗）——活性定性=施工活。
 - 池批注录毕（节内锚定形·041/042 同文行防串）。
+
+## §五百零四·DEM-041 首步勘毕收执（CTO 01:56·dsh=jsonl 实锚·格式基准四条）
+
+- 闸复核：agile 类打标确认一致——**首步勘毕**：dsh 会话日志=session.v4.jsonl.zstd（**jsonl 事件流+zstd 压缩**·活体直勘）+分桶与 CC 同构（project-slug+sessionId）+schema 正身=persistence-schema.json（dsh 0.3.0）。
+- 格式基准四条: JSON Lines append-only／TriRLC 裸 jsonl 起步（CC 同形·zstd=归档面）／分桶同构保持／schema 对表正身——解压深读候 FSD 段（本机 zstd 工具不可用如实注）。
+- 接续: CTO 格式设计/迁移路径卷下批→FSD 施工+SDE 归档联动——候 COO 拆树。
