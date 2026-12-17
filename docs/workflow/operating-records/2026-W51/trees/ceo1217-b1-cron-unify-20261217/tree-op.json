@@ -1,0 +1,80 @@
+{
+  "tree_id": "ceo1217-b1-cron-unify-20261217",
+  "charter_ref": "ceo1217-B1",
+  "charter_path": "docs/workflow/operating-records/2026-W51/charter-staging/ceo-1217-batches/charter-ceo1217-B1-cron-unify.md",
+  "face": "M-local",
+  "type": "agile",
+  "source": "ceo-order",
+  "batch": "ceo-1217-B1",
+  "owner_seat": "m-fsd",
+  "status": "tree-cast-pending-coo-review",
+  "cast_by": "m-fsd",
+  "cast_at": "2026-12-17T03:23:34Z（+0800 2026-12-17 11:23:34·date 现查原值）",
+  "review_gate": { "reviewer": "m-coo", "role": "复核位（拆树权=执行域·复核权=COO 总调度照 charter §时长）", "state": "pending" },
+  "window_gate": {
+    "hard_rule": "CEO 口谕「14 点-18 点不施工」窗界硬约束（COO 11:20 令载明排）",
+    "split": "勘定/只读 faces=14 点前窗走；码面落位 faces=18 点后窗走（>2h 跨 14:00 线·拆树分段照窗界）",
+    "violation_ban": "窗界违反禁——若窗内未毕=18 点后接续·窗界标逐 brief 载"
+  },
+  "target": {
+    "summary": "四 daemon cron API 统一（DEM-030②·CEO 三档裁定 12-07 既定方案 A 档+B 档落地）——B 档契约正形候选=agent-core 形升格（M 面 MMC/RMC 已共享已验证）·R 面（RLC/MLC）两家 adapter——**联通≠收编**照守（执行引擎/策略层全保留本地·F-3 家族三查不受影响）",
+    "entry_ref": "docs/workflow/operating-records/2026-W51/company-demand-pool.md DEM-030 行",
+    "assessment_ref": "docs/workflow/operating-records/2026-W50/trees/unified-cron-api-assessment-20261207/cpo-cto-unified-cron-api-assessment-20261207.md（ff1abdb3f·CTO 会签 3a9958d64）",
+    "source_ref": "CEO 六条裁定（BOD 施工令 11:18:14 转派·五进施工一留池）",
+    "plane_map": "TriRLC 8711 本机仓 D:/Code/ai/TriRLC ｜ TriMLC 8713 本机仓（位候勘）｜ TriMMC 8712 sg 机 /srv/fleet ｜ TriRMC 8710 河源机 /srv/fleet——跨机勘定只读·机位断言活体现探禁推定"
+  },
+  "acceptance": {
+    "primary": "四 daemon cron addJob/query API 形一致（contract 对表读数）·既有 job 存量兼容（cron-job-state-hygiene 纪律照守·nextRunAtMs 禁抹族）·测试绿+tsc 绿",
+    "precondition": "B 档动工前置照评估卷 §三：四域 adapter 语义对表会（n1 材料卷=对表会输入）+白名单升格契约必选件形",
+    "boundary": "联通≠收编（CPO 边界提醒照守）——执行引擎/策略层（RLC/MLC roster 校验+白名单门+SQLite·MMC/RMC runAs+week-math+degraded）一概不迁不改"
+  },
+  "nodes": [
+    {
+      "id": "n1-recon",
+      "title": "四域 adapter 语义对表前置勘定（只读·跨机活体）",
+      "deps": [],
+      "read_only": true,
+      "window": "14点前窗",
+      "brief": "briefs/n1-recon.md",
+      "outputs": ["四域 cron API 现形逐域活体读数卷（RLC/MLC 本机仓读+MMC/RMC 跨机 ssh 只读）", "agent-core scheduler 正形候选勘（CronJob{schedule 三形+payload 信封}·JSON store）", "白名单族谱（RLC/MLC app.ts L301-312 同构门+ALLOWLIST 精确等值族）", "对表会材料卷（语义对表会输入·B 档前置件）"]
+    },
+    {
+      "id": "n2-contract",
+      "title": "统一契约形草案（agent-core 形升格+白名单必选件形）",
+      "deps": ["n1-recon"],
+      "touch": "src",
+      "window": "18点后窗",
+      "brief": "briefs/n2-contract.md",
+      "雷钉三件套": { "影响面": "TriCompany agent-core scheduler 契约面+白名单必选件形（新增段零改既有）", "回滚形": "git revert 单 commit+契约草案卷留树", "测试判据": "契约对表读数（四域 API 形一致 contract 对表）+白盒" }
+    },
+    {
+      "id": "n3-rface-adapter",
+      "title": "R 面 adapter×2（RLC/MLC 顶层 command+白名单门翻译形）",
+      "deps": ["n2-contract"],
+      "touch": "src",
+      "window": "18点后窗",
+      "brief": "briefs/n3-rface-adapter.md",
+      "雷钉三件套": { "影响面": "TriRLC/TriMLC cron API 面（adapter 新增层·引擎零改）", "回滚形": "git revert 单 commit/域", "测试判据": "白盒 adapter 翻译案+白名单门过门案+存量兼容案" }
+    },
+    {
+      "id": "n4-mface-adapter",
+      "title": "M 面 adapter×2（MMC/RMC payload 信封形验证/补差）",
+      "deps": ["n2-contract"],
+      "touch": "src",
+      "window": "18点后窗",
+      "brief": "briefs/n4-mface-adapter.md",
+      "雷钉三件套": { "影响面": "TriMMC/TriRMC cron API 面（正形候选验证或补差·跨机落位候窗令面）", "回滚形": "git revert 单 commit/域", "测试判据": "三形 schedule 对表案+payload 信封案+degraded 设计内形照守" }
+    },
+    {
+      "id": "n6-tests-report",
+      "title": "联测+白盒+存量兼容读数卷+tsc 绿+毕报",
+      "deps": ["n3-rface-adapter", "n4-mface-adapter"],
+      "touch": "test+docs",
+      "window": "18点后窗",
+      "brief": "briefs/n6-tests-report.md",
+      "outputs": ["白盒案族（contract 对表/存量兼容/白名单门/翻译形）", "四域 addJob/query contract 对表读数卷", "tsc 绿读数", "B1 毕报（分段+卷锚+窗界执行如实载+候唤醒态）"]
+    }
+  ],
+  "execution_order": "n1（14点前窗只读）→ n2→n3→n4→n6（18点后窗码面·窗界违反禁）",
+  "notes": "跨机勘定只读照守（MMC=sg/RMC=河源 ssh·fleet 属主纪律·值面零出机）·TriMLC 本机仓位=n1 活体勘定项·CTO P 段复核照守（charter 落点路由）·n5 空号=n1 六节点惯例对齐免歧义"
+}
