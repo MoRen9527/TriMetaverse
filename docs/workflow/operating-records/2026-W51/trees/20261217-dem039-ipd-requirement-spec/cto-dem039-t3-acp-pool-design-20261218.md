@@ -13,7 +13,7 @@ TOS 机 daemon 宿主形 acp 常驻池——**有状态长进程+会话可恢复
 
 | # | 件 | 量级（修订） | 设计要点 |
 |---|---|---|---|
-| 1 | acp 客户端 | 中 | 帧协议 client（@agentclientprotocol/sdk refs 实锚·W4 挂账②同族复用面） |
+| 1 | acp 客户端 | 中 | 帧协议 client（@agentclientprotocol/sdk refs 实锚·W4 挂账②同族复用面）——**澄清注（CTO 00:35 裁定）: refs=协议参照实锚（帧名/形对表基准·dsh 服务端面用官方 SDK）非客户端依赖引入——客户端=现役 acp-client.ts 自写 newline-delimited JSON-RPC 帧层（D' 段裁决①维持·与官方 SDK 帧形对表兼容）** |
 | 2 | 客户端历史缓存层 | **小（下修）** | 展示历史薄层（UI 面·框架第 2 条）——**会话态恢复走服务端 replay**（勘③·dsh Session 事件溯源 log 原生） |
 | 3 | 会话亲和路由 | 小 | daemon 内 sessionId→进程映射表 |
 | 4 | 守护自愈 | 小-中 | watchdog 同构+健康探针+崩拉起+**replay 接回**（勘③·非纯 resume 句柄） |
