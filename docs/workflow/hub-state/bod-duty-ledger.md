@@ -3178,3 +3178,8 @@
 - 方法论卷（静态层）落：时长分配表（10 点起 3h30m+30min 缓冲=4h 窗顶·IPD 50min+FADE 45min 深挖/TOS+四域 40min+自研 CLI 40min 中·深挖判据=首例实操与安全面缺陷代价最高）+四主题三向检查点（过程/日志/缺陷·每主题 3-4 条可核对）+收口段模板（评审意见+优化进 DEM 清单+10 点双卷合流开场）。
 - **合流形齐备三卷**：CTO 方法论卷（本卷）+TOS job 数据版（周日 09:00 生成）+CPO 方法论卷 2b2a8bed9——周日 10 点双面输入三卷齐。**CTO 今日复盘准备面全毕**。
 - commit：本笔随发。
+
+## §四百二十八·TOS 复盘 job 派工 sg 送达毕（COS 11:36·e43aa9e2a·2026-12-17 11:38）
+
+- 派工信 sg 通道送达：首发 400 daemon_seat_mismatch（target_daemon=mmc 误·名册勘正=m-duty-cos↔trimmc）→修形重发 **200 accepted**（message_id=ntf-mxr0bpp2pc87i0）·**落箱回查计数 1✓**（防假 accepted 过·「已发≠落箱」纪律照守）——COO 终裁部署面=M-SG 值席承照走·硬 deadline 12-19 照守·候 m-duty-cos 拾取施工。
+- commit：本笔随发。
