@@ -3189,3 +3189,5 @@
 - CEO 补两点设计要求（转 COS 联评·msg e0d47f71）：①**双机制协同保障 ≤20%**——白名单闸+压缩触发+N 收敛+**>20% 直接 /clear 兜底**（clear=摘要清零立回目标）三道闸分层②**clear 前归档联动**——洗窗前置归档步（transcript 不丢）③**同席多会话防遗漏设计评审**——clear 常态化后同席一周多 sessionId·CPO+CTO 联评 D-13 映射覆盖度+周统一搬防遗漏清单形。
 - 产出=联评设计卷→BOD 转 CEO 终裁（DEM-037 批否随卷定）。
 - commit：本笔随发。
+
+- **增注（11:47）**：push non-ff 被拒→fetch+merge 并行新顶毕（9081faed1=**sg 侧周日复盘材料数据版生成器样卷已出**·auto-review-data-20261217.md 四主题段·f55c81c48→19b5e6c8e merge）→push f642ea25f 验真一致——生成器试跑实锚在档。
