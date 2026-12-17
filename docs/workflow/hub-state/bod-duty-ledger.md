@@ -3552,3 +3552,9 @@
 - **A 档先批 6 条**: D-47（零扩）/D-09 BOM/D-02 nextRunAtMs/D-59 属主+D-46 模式面/D-94 独立调用形——细设计 2 条（D-22/D-45 候精化）·**降档复核诚实**: D-24/D-109/D-63 语义面降双层（CTO 判读·CAO 同意）。
 - **工具面五项**: D 系索引查函数/A 档 6 闸建/family_check 扩/D-22 D-45 细设计/D-105 闸（DEM-037 同批）。
 - **COS 问三件并批**: BOD 建议=D-110+修 B 并批（同为纪律册铸条面·一窗铸成）·修 A 已批在施工不并——候 CEO 裁读。
+
+## §四百八十七·CEO 追加令——skill 统一放 TriSkill（01:15:07）
+
+- CEO 追加（对 §四百八十六 D-110 候批呈报）：「skill 要统一放在 TriSkill」——纪律 skill（D-110 工具面①·D 系索引+查函数·skill 速查层承载）**统一落 TriSkill 仓**。
+- **TriSkill 实锚**（BOD 现勘）: 独立仓已在位=/d/Code/ai/TriSkill（GitHub MoRen9527/TriSkill·AGENTS.md+docs+skills+vendor·既有 tri-fade011 族 skill 立法先例·BOD/CAO 参与过铸例）——追加令=落位约束随 D-110 批产生效。
+- 追加转 COS 补录随发——候 D-110+修 B 并批裁示一并转达。
