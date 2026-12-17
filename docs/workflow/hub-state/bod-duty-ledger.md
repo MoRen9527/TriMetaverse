@@ -3686,3 +3686,11 @@
 ## §五百一十三·DEM-046 star-city 全链实例录池（CEO 02:33:35·ec931b1d8）
 
 - CEO 例「R 面已部署 star-city+reference 有源码→IPD 流程全面使用拆解复刻」——**双资料源=R 面部署实例（活体）+reference 源码（静态）**——Intelligence 阶段全链样板（活体使用+静态拆解→复刻目标）——池补录毕（锚修正二犯自修·括号位教训）。
+
+## §五百一十四·umadev 对标分析令（CEO 02:36:38·池 3c7e77ce4+转 COS msg f0d68978）
+
+- CEO 令：分析 github.com/umacloud/umadev（特点/规范/知识库）用在 IPD 上——**DEM-046 对标学习输入**（repo 存在性候验·外网任务）——转 COS 分诊（候选 sg 席组外网通道或 CTO 并入选型·材料流向四席合卷）——活性定性=准备活。
+
+## §五百一十四·umadev 对标分析令（CEO 02:36:38·池 3c7e77ce4+转 COS msg f0d68978）
+
+- CEO 令：分析 github.com/umacloud/umadev（特点/规范/知识库）用在 IPD 上——**DEM-046 对标学习输入**（repo 存在性候验·外网任务）——转 COS 分诊（候选 sg 席组外网通道或 CTO 并入选型·材料流向四席合卷）——活性定性=准备活。
