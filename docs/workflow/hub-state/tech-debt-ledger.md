@@ -2,7 +2,7 @@
 
 - sourceOfTruth: 本件（docs/workflow/hub-state/tech-debt-ledger.md）
 - syncMode: write-time
-- lastSyncedAt: 2026-12-16T14:11:07+08:00（date 现查原值·TD-027 入账——CEO 14:09:39 口谕 BOD 转达）
+- lastSyncedAt: 2026-12-17T06:43:30+08:00（date 现查原值·TD-028 入账——B1 对表会⑤ RMC 部署对齐升 P2）
 - 立账令: CEO 2026-12-15 00:45 令「现在就落①（活台账立起）」；CEO 2026-12-15 01:03 指正（BOD 收令即修）「台账应由 COS 统一维护」——维护权归 COS·单一账本不分账·BOD 仅依令立账起草。
 - 定位: 技术债唯一在册真源——树卷简报/裁决卷只作来源锚，条目状态以本件为准；防「散落三处→翻周沉档→被遗忘」。
 - 维护: **COS 统一维护**（单一账本·不分账）；BOD 依 CEO 00:45 令立账起草·此后 BOD 只作来源锚查询不另持账本；复查节律/转 DEM/安全急线（②③④）**CEO 2026-12-15 批已生效**——COS 统一执行（BOD 转达令·COS 落笔 2026-12-15 01:05:28 +0800 date 现查）。
@@ -23,6 +23,7 @@
 | TD-025 | O2/O3 技术债标记单五项（FSD 毕报卷载·全既有零新增）——随 O2/O3 双线 closed 终态入账 | FSD 毕报卷 d1a53c5f7（技术债五项如实载·CTO 落账令转） | P3 | FSD 候窗 | wait-window | 五项明细见毕报卷；随 O2/O3 验收面候窗 |
 | TD-026 | TriCode 主检出仓级异常（.git 缺·环境漂移窗新面）＋环境漂移四族并档（①TriRMC agent-core 链断②TriCompany packages 事故③TriCode 仓异常④devDeps tsx 缺口）——devDeps tsx 补齐已随 O3 枚举笔（TriCompany f347867）混装落地如实注，余三族候勘因窗 | CTO 终态落账令 2026-12-16 08:22:33+08（STE 双笔 PASS 卷 89b6dd371·随终态挂账承录·date 现查） | P2 | SDE 勘因窗（勘障族并档同步入知识库） | wait-window | 候 SDE 勘因窗照役；四族并档产出归 knowledge/org/ 勘障族 |
 | TD-027 | mc 链路连接端点机器绑定债（keeper/env 硬编码具体机器 IP+用户·域抽象缺失）——现役绑定面六处：rhy-trimc-tunnel（18712→root@8.155.54.79→TriRMC·2026-12-16 新建）/sg-trimc-tunnel（18710→fleet@47.245.122.61→TriMMC）/bod-tcos-tunnel-dev（18708→39.108.232.105→TOS 8708）/mlc env TRIMC_BASE_URL=127.0.0.1:18710/rlc daemon.ps1 TRIMC_BASE_URL=127.0.0.1:18712/TOS 机内隧道（127.0.0.1:8710/8712→河源/sg）——目标形：连接语义=域（TriMMC/TriRMC）非机器·k8s 部署后连上任一节点即可（Service 域名/服务发现形·CEO 口谕自含「那时可能得需要个域名」）；与 TD-024 同族分工=TD-024 域名代指域化（命名面）·TD-027 连接端点域化（连接面） | CEO 14:09:39 口谕（BOD 转达令 14:11·date 现查）+§三九三/三九四 BOD 台账（keeper 六处实勘） | 未定（CEO 未定·纪律照注） | CTO 域（k8s 部署窗触发） | wait-window | k8s 部署窗触发改形（Service 域名/服务发现）；六处绑定面清单照 CEO 口谕原文摘要 |
+| TD-028 | RMC 活体白名单门缺位（部署漂移实锚：本机副本 gate 件领先活体——RMC 7 job 现役无门在跑·安全缺口）——处置形态=独立部署对齐小单（河源侧 gate 件部署+TRIMC 键 ALLOWLIST env 注入·部署面操作非码面·B1 对表会⑤判点升 P2） | B1 对表会⑤（COO 排工承录升 P2·定谳卷 cos-b1-n2-verdict-20261217.md 1fad9748e·date 现查） | P2（安全缺口） | SDE 部署面（河源侧部署对齐小单·候窗走） | wait-window | B 档动工验收门禁四案含白名单过门案（统一 command 过三域门 403 拒形断言）——RMC 门重建毕方可全绿 |
 | TD-007 | token 触发式轮换：caller token 不立即轮换——下次 relay 重启窗顺手轮换（外传即立即） | 四点修简报§八-7＋m-fsd 完工回执 2026-12-14 19:42 随批裁 | P2 | relay 运维窗 | wait-window | m-fsd 初勘 systemctl cat 时 caller token 值进工具输出（未写仓未转发） |
 | TD-004 | TriCode 全量 npm test 家族并行偶发挂死（干扰形·单跑全绿）——与 TriRLC postHeartbeat 同族测试隔离债 | 四点修简报§八-4 | P2 | STE 窗 | wait-window | 并修 |
 | TD-010 | 挂起族 P2 第二例：TriRLC `seat-sessions-reliability` 套文件级挂起（base stash 对照同挂=既有收尾债非本包引入） | CTO 裁决卷 6ebcb7558（cto-daemon-attach-merge-verdict） | P2 | STE 窗 | wait-window | 与 TriCode 契约套同族随窗并修 |
