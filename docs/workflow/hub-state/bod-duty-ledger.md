@@ -3286,3 +3286,12 @@
 - **答疑二**（TUI 会议室是否需 headless→acp）：**不用改**——会议室=房间总线形（席间通道 headless 照旧+主持+记录+聚合皮）；acp=1:1 前端驱动单会话协议非群聊协议（受 resume 不回放限）——留 daemon-attach 单席直连场景。
 - **答疑三**（绕 relay 18714 意涵）：**治理汇流非网络中转**——127.0.0.1 本机 IPC；双客户端（TUI 人敲+OS turn runner 系统派工）汇同管家=会话登记/日志/闸/派工同源；acp 直捅技术上通但=终端自管会话绕开公司面。
 - commit：池 v3+本笔同发。
+
+## §四百四十六·DEM-037 W4 施工毕收执（SDE 毕报 21:00·候 CTO 关口·转呈 CEO 知情）
+
+- **锚**：卷=TriMetaverse dev e17acc97d（sde-dem037-w4-closeout-20261217.md）·脚本=TriCompany dev 8ab99d0（clear-executor.py 248 行·sg 在链·GH 断顺延）。
+- **形 B 承毕**：TOS 独立脚本宿主（/srv/deploy/clear-executor/ fleet 属主·oneshot+timer daily 04:00 **disabled**·零 daemon 改造零在役面扰·回滚锚=卸载即回滚）——**落位≠生效双保险**（timer 关+clear gated stub --arm 门）。
+- **要件六条全承**：①原子判据链四条件单轮全判②占比替代形（W1 四设计注·PRE_UNAVAILABLE 跳过）③三步链=复制非移动 fail-closed→单遍流式三查（禁增量 hash）→clear gated stub ④抓3 纵深⑤DEFER 队列→COS 处置链⑥env 键族落 tcos.env（3/0.20·备份锚在）。
+- **首跑 dry 真读数**（5 会话）：全 hold=正确态——核心发现=**dsh v4 store 零 isCompactSummary/零 assistant usage 行**（判据链③④数据面不在 v4 形·W1「同族性未勘」预言命中）→双源第二源接线挂账（勘定卷双源形 a517eb4fe 候勘·如实划界不硬造）。
+- **CTO 关口移交**：验收基准=联评卷件一二三+勘定卷形 B；交付物清单+验收后激活三步（timer enable/--arm 发面接线候 TriCode ACP client/dsh v4 双源第二源勘）随卷 §五。
+- BOD 收执：无候裁项（验收归 CTO 门禁框架·激活面候验收后启）——转呈 CEO 知情毕。
