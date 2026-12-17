@@ -3576,3 +3576,8 @@
 
 - 工具面五项排工随发（f222e70e·TriSkill 落位+A 档 6 条形）+CAO 铸册单随发（f71572ec·FADE 统一实例演进注记随条）——修 B 候裁态照守。
 - 候 CAO 铸册/COO 排工回话。
+
+## §四百九十一·CEO 两令（01:36:43）——修 B 批+FADE skill 全量归 TriSkill·转 COS msg 31ed9142
+
+- **令①修 B 批**: 落款行独立成行纪律随号铸册（与 D-107~110 同铸窗·案源=00:45 WARN 诊断）。
+- **令②FADE skill 归仓令**: 「所有 fade 实例的 skill 也归 TriSkill 仓统一管理」——交 CAO：现役 FADE skill 全量盘点→统一迁 TriSkill（独立仓已在位·tri-fade011 族先例）→后续 FADE skill 立法一律走 TriSkill——纪律 skill 落位扩大至全 FADE 实例 skill 面（准备活·迁移动作候批）。
