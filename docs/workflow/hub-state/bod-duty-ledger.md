@@ -3558,3 +3558,10 @@
 - CEO 追加（对 §四百八十六 D-110 候批呈报）：「skill 要统一放在 TriSkill」——纪律 skill（D-110 工具面①·D 系索引+查函数·skill 速查层承载）**统一落 TriSkill 仓**。
 - **TriSkill 实锚**（BOD 现勘）: 独立仓已在位=/d/Code/ai/TriSkill（GitHub MoRen9527/TriSkill·AGENTS.md+docs+skills+vendor·既有 tri-fade011 族 skill 立法先例·BOD/CAO 参与过铸例）——追加令=落位约束随 D-110 批产生效。
 - 追加转 COS 补录随发——候 D-110+修 B 并批裁示一并转达。
+
+## §四百八十八·修 A 施工毕收执+board 副本自 sync（CTO 毕报 01:15·生效实锚齐）
+
+- **修 A 生效**（断言过=生效·纪律正形）: wrapper WARN exit 1→0+stderr WARN 留痕字样·BLOCK exit 2 不动——回归双案断言过（WARN rc=0 留痕在/BLOCK rc=2）+判定本体 SELFTEST ALL PASS·回滚锚在案未触发——主检出在役。
+- **11-22 staged 勘毕**: board staged 版与主检出逐字节一致（零新改·历史暂存残留）——CTO 裁「他人 staged 不动·候两面自 sync」。
+- **board 面 sync 自处置毕**（BOD 面·本笔前操作）: wt/board staged 清残留（restore·零丢失）+merge dev --ff-only 快进（80dd723f0 顶）——修 A wrapper 在 board worktree 在位（WARN 留痕字样 grep=1 命中实锚）——**三副本 sync 进度: 主✓/board✓/ceo-cos 候 COS 面**。
+- CEO 达转呈随本笔——修 A 全链毕（批→施工→断言→生效→副本同步·三之二）。
