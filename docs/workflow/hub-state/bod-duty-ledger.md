@@ -3565,3 +3565,9 @@
 - **11-22 staged 勘毕**: board staged 版与主检出逐字节一致（零新改·历史暂存残留）——CTO 裁「他人 staged 不动·候两面自 sync」。
 - **board 面 sync 自处置毕**（BOD 面·本笔前操作）: wt/board staged 清残留（restore·零丢失）+merge dev --ff-only 快进（80dd723f0 顶）——修 A wrapper 在 board worktree 在位（WARN 留痕字样 grep=1 命中实锚）——**三副本 sync 进度: 主✓/board✓/ceo-cos 候 COS 面**。
 - CEO 达转呈随本笔——修 A 全链毕（批→施工→断言→生效→副本同步·三之二）。
+
+## §四百八十九·D-110 批+DEM-045 入池+修 B 候裁说明（CEO 01:31·转 COS msg c1320e2c）
+
+- **D-110 批**（三层形批准·CAO 铸册·skill 落 TriSkill）——工具面五项随批排施工。
+- **DEM-045 入池**（ecae2221a）: CEO 附疑问「闸+skill 统一 FADE 实例=机械/语义统一判定」——候周日评审·CAO/CTO 知悉。
+- **修 B 候裁**: CEO 问修 B 干啥——BOD 随信解释（落款行独立成行纪律·WARN 根因信文形态修复·候选 #31）——**批不批候 CEO 裁·暂不入铸册窗**。
