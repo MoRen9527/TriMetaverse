@@ -9,3 +9,6 @@
 **/.ruff_cache/
 **/.coverage
 **/coverage/
+# 各席 transcript 归档区（值面零入 git·BOD 实勘 75k 级 token 值面·D-46 纪律·2026-12-16 SDE 归档机制）
+knowledge/employees/*/inbox/transcripts/
+knowledge/employees/_archive-logs/

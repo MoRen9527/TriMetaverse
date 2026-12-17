@@ -1,0 +1,79 @@
+{
+  "tree_id": "rc1-b1-close-skill-20261216",
+  "charter_ref": "rc1-B1",
+  "charter_path": "docs/workflow/operating-records/2026-W51/charter-staging/rc1-agile-batches/charter-rc1-B1-close-skill.md",
+  "face": "M-local",
+  "type": "agile",
+  "source": "fade001-loop",
+  "batch": "rc1-B1",
+  "owner_seat": "m-fsd",
+  "status": "tree-cast-pending-coo-review",
+  "cast_by": "m-fsd",
+  "cast_at": "2026-12-16T03:29:45Z（+0800 2026-12-16 11:29:45·date 现查原值）",
+  "review_gate": { "reviewer": "m-coo", "role": "复核位（拆树权=执行域·复核权=COO 总调度照 charter §时长）", "state": "pending" },
+  "target": {
+    "repo": "TriCompany",
+    "primary_file": "runtime/cognition/close_skill_spawn.py",
+    "summary": "close_skill 文件族修形——G1 本体（哈希终写前算扩全卷/三绑入卷+时点倒挂/joint 未生成 partial 禁发/consumed 与 items_consumed 互斥/D-91 落证）+G4 子项（notify 回执面·收件人空禁发）+G5 子项（evidence_hashes/recheck 全量·排除 close 语义勘正）",
+    "entry_ref": "docs/workflow/operating-records/2026-W51/trees/agile-shell-def-20261216/batch-plan-rc1-37-20261216.md",
+    "source_ref": "docs/workflow/operating-records/2026-W50/charter-staging/rc.1-ignite-20261206T095359Z/evolution-opinions-rc1.json（1eb092e42）+映射表 docs/workflow/operating-records/2026-W49/trees/bigloop-interconnect-20261205/cpo-second-round-mapping-table-20261206.md（G1/G4/G5 行）"
+  },
+  "acceptance": {
+    "primary": "映射表 G1/G4/G5 行 rc.1 复现证据列全数消解（close/score/recheck/notify 四面读数复验·同维不涨=改码未生效归因条款照映射表 §三）",
+    "whitebox": "白盒测试覆盖六子项（哈希扩全卷终写前算/三绑入卷+时点倒挂/joint partial 禁发/consumed 互斥/D-91 落证/notify 收件人空禁发+recheck 全量）",
+    "gate": "tsc 绿（TriCompany 仓门禁）+既有案零回归",
+    "雷钉": "涉 src/ 触批照轻量三件套闸形（影响面/回滚形/测试判据·逐节点载）"
+  },
+  "nodes": [
+    {
+      "id": "n1-recon",
+      "title": "close_skill_spawn.py 现役勘定读数卷",
+      "deps": [],
+      "read_only": true,
+      "brief": "briefs/n1-recon.md",
+      "outputs": ["现役五段面读数（哈希段/三绑段/joint 段/consumed 段/notify+recheck 段）", "rc.1 复现证据位定位（四面读数对应码面）", "py 测试基建勘定（白盒案族落位形）"]
+    },
+    {
+      "id": "n2-hash-full",
+      "title": "G1-①哈希终写前算扩全卷+G5 evidence_hashes 全量（同段联动）",
+      "deps": ["n1-recon"],
+      "touch": "src",
+      "brief": "briefs/n2-hash-full.md",
+      "雷钉三件套": { "影响面": "close_skill_spawn.py 哈希段（cos-4/cpo-5/cho-8/cos-4G5/cfo-3/coo-6）", "回滚形": "git revert 单 commit+n2 前置 bak 卷", "测试判据": "白盒哈希案+rc.1 cfo-73/cho-56/63 消解读数" }
+    },
+    {
+      "id": "n3-bindings",
+      "title": "G1-②三绑入卷+时点倒挂+false-pass 阻断+cho-2 digest0",
+      "deps": ["n2-hash-full"],
+      "touch": "src",
+      "brief": "briefs/n3-bindings.md",
+      "雷钉三件套": { "影响面": "close_skill_spawn.py 三绑段（cho-10/cao-6/cho-2）", "回滚形": "git revert 单 commit", "测试判据": "白盒三绑案+rc.1 cos-2/5/7·cao-26/27/28 消解读数" }
+    },
+    {
+      "id": "n4-partial-interlock",
+      "title": "G1-③joint partial 禁发+④consumed 互斥+⑤D-91 落证+G4 notify 收件人空禁发",
+      "deps": ["n3-bindings"],
+      "touch": "src",
+      "brief": "briefs/n4-partial-interlock.md",
+      "雷钉三件套": { "影响面": "close_skill_spawn.py joint 段/consumed 段/notify 段（cfo-4/cto-10/cfo-5/cos-0）", "回滚形": "git revert 单 commit", "测试判据": "白盒 partial/互斥/notify 案+rc.1 coo-11/16/18/20·cho-54/58/62/66/67·cfo-72/75·cos-1·cpo-41·cho-60 消解读数" }
+    },
+    {
+      "id": "n5-recheck",
+      "title": "G5 recheck 全量+排除 close 语义勘正",
+      "deps": ["n2-hash-full"],
+      "touch": "src",
+      "brief": "briefs/n5-recheck.md",
+      "雷钉三件套": { "影响面": "close_skill_spawn.py recheck 段（cho-8/cfo-3/coo-6）", "回滚形": "git revert 单 commit", "测试判据": "白盒 recheck 案+rc.1 cos-5/coo-15/16·cao-26·cho-56/63·cpo-36/37·cfo-73 消解读数" }
+    },
+    {
+      "id": "n6-tests-report",
+      "title": "白盒案族+rc.1 复现证据消解读数卷+tsc 绿断言+毕报",
+      "deps": ["n2-hash-full", "n3-bindings", "n4-partial-interlock", "n5-recheck"],
+      "touch": "test+docs",
+      "brief": "briefs/n6-tests-report.md",
+      "outputs": ["白盒案族（六子项）", "rc.1 复现证据消解读数卷（映射表逐条对表）", "tsc 绿读数", "B1 毕报（分段+卷锚+候唤醒态）"]
+    }
+  ],
+  "execution_order": "n1 → n2 → n3 → n4 → n5 → n6（同文件族串行正形·零并行触同文件）",
+  "notes": "B2 并行旗候 B1 联验（COO 令面）·B3/B5/B6 直批连发非本树域·B4 单独线跨面候 COO 复核位"
+}

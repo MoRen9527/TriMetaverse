@@ -14,3 +14,21 @@
 {"runId":"7a85e3e0","ts":"2026-08-28T18:38:46.800Z","action":"score","verdict":"PASS","week":"2026-W35","subtotal_s":80,"total":98,"omission":false}
 {"runId":"7a85e3e0","ts":"2026-08-28T18:38:47.212Z","action":"close","verdict":"APPROVED","week":"2026-W35","agentVerdict":"approved","note":"升档首评：score 全链 PASS（素材=LG-012 crash loop 潜伏损坏诊断），W 自评 18/20 双席抽验在案"}
 {"runId":"a7854734","ts":"2026-11-05T07:54:51.258Z","action":"init","week":"2026-W45","path":"D:\\Code\\ai\\TriMetaverse\\docs\\workflow\\operating-records\\2026-W45\\project-ai-community-weekly-2026-W45.md"}
+{"runId":"6d727240","ts":"2026-12-14T03:41:30.736Z","action":"begin","week":"2026-W51","title":"长会话流式乱码机理与压缩前收口纪律","dupHint":null}
+{"runId":"6d727240","ts":"2026-12-14T03:41:49.579Z","action":"qualify","verdict":"QUALIFIED"}
+{"runId":"6d727240","ts":"2026-12-14T03:41:49.671Z","action":"append","verdict":"BLOCKED","week":"2026-W51"}
+{"runId":"a0d232ed","ts":"2026-12-14T03:41:52.851Z","action":"init","week":"2026-W51","path":"D:\\Code\\ai\\TriMetaverse\\docs\\workflow\\operating-records\\2026-W51\\project-ai-community-weekly-2026-W51.md"}
+{"runId":"6d727240","ts":"2026-12-14T03:41:52.970Z","action":"append","verdict":"APPENDED","week":"2026-W51","entryNo":1,"title":"长会话流式乱码机理与压缩前收口纪律","path":"D:\\Code\\ai\\TriMetaverse\\docs\\workflow\\operating-records\\2026-W51\\project-ai-community-weekly-2026-W51.md"}
+{"runId":"6d727240","ts":"2026-12-14T03:41:56.292Z","action":"close","verdict":"ESCALATED","week":"2026-W51","agentVerdict":"approved","note":"读回核：条目准确承载机理详解与收口纪律（CEO 11:41 令源），脱敏过、口径达对外分享、无误伤"}
+{"runId":"1f00f7cc","ts":"2026-12-16T11:25:25.362Z","action":"begin","week":"2026-W51","title":"Windows junction 穿透删除：一次仓库被清空事故的排障思路与三层防复发","dupHint":null}
+{"runId":"1f00f7cc","ts":"2026-12-16T11:25:41.479Z","action":"qualify","verdict":"REJECTED","problems":["缺字段或为空: projExp","缺字段或为空: modelSelfCheck"]}
+{"runId":"1f00f7cc","ts":"2026-12-16T11:25:41.825Z","action":"score","verdict":"FAIL","week":"2026-W51","subtotal_s":20,"total":null,"omission":true}
+{"runId":"1f00f7cc","ts":"2026-12-16T11:25:55.235Z","action":"qualify","verdict":"QUALIFIED"}
+{"runId":"1f00f7cc","ts":"2026-12-16T11:25:55.399Z","action":"append","verdict":"APPENDED","week":"2026-W51","entryNo":2,"title":"Windows junction 穿透删除：一次仓库被清空事故的排障思路与三层防复发","path":"D:\\Code\\ai\\TriMetaverse\\docs\\workflow\\operating-records\\2026-W51\\project-ai-community-weekly-2026-W51.md"}
+{"runId":"1f00f7cc","ts":"2026-12-16T11:25:55.601Z","action":"score","verdict":"PASS","week":"2026-W51","subtotal_s":80,"total":null,"omission":false}
+{"runId":"1f00f7cc","ts":"2026-12-16T11:26:02.775Z","action":"score","verdict":"PASS","week":"2026-W51","subtotal_s":80,"total":null,"omission":false}
+{"runId":"1f00f7cc","ts":"2026-12-16T11:26:03.011Z","action":"close","verdict":"ESCALATED","week":"2026-W51","agentVerdict":"approved","note":"条目准确反映事故与三层防复发·脱敏过·对外口径小白可读"}
+{"runId":"1f00f7cc","ts":"2026-12-16T11:26:13.070Z","action":"close","verdict":"APPROVED","week":"2026-W51","agentVerdict":"approved","note":"C4 已补提交·条目准确脱敏过·对外口径小白可读"}
+{"runId":"1f00f7cc","ts":"2026-12-16T11:33:37.189Z","action":"append","subtype":"revision","verdict":"REVISED","week":"2026-W51","entryNo":2,"title":"Windows junction 穿透删除：一次仓库被清空事故的排障思路与三层防复发","path":"D:\\Code\\ai\\TriMetaverse\\docs\\workflow\\operating-records\\2026-W51\\project-ai-community-weekly-2026-W51.md"}
+{"runId":"1f00f7cc","ts":"2026-12-16T11:33:37.365Z","action":"score","verdict":"PASS","week":"2026-W51","subtotal_s":80,"total":null,"omission":false}
+{"runId":"1f00f7cc","ts":"2026-12-16T11:33:37.676Z","action":"close","verdict":"ESCALATED","week":"2026-W51","agentVerdict":"approved","note":"CEO 令修订·时间线补全·run 链 REVISED+score PASS·脱敏口径不变"}

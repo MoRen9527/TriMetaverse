@@ -2782,3 +2782,399 @@
 - **条目要点**：P1 安全=TD-005 seat 自由写面无白名单（CTO 值守口径在效：候窗前 r- 席不接承载写操作任务）；P2=TD-001 工具视图过滤（与 TD-005 并单）·TD-004/TD-010 测试挂起族·TD-007 token 轮换·TD-013 18709 keeper·TD-014 部署管线·TD-015 holder 原生工具面·TD-016 seatDirectory；P3 含 CEO 00:34 实测两笔（TD-008 cwd 显示面/TD-009 token 计数）。
 - **候批三件**（②③④·本卷§草案规则段已记）：复查节律（COS 周巡检+翻周 carry-over 强制含本件）·功能增强类转 DEM·安全面 TD-005 急线。
 - commit：27eda252a（tech-debt-ledger 立起）·本卷随发。
+
+## §三七九·TD-024 两面四域命名缺陷统一批+四路派工+BOD 位三形勘正（2026-12-15 21:24～21:29）
+
+- **令源**：CEO 21:24 两件——①**跳 1 勘正（BOD 位三形）**：TOS 上 BOD=**自研 TUI+DSH**（7×24 在线·随时接入·接入灵活=**未来统一使用形**）；现 claude 宿主会话（TriMLC 侧）=**暂时 BOD 位**（过渡形）②**TD-024 统一批**（「此方案一并在这里统一批，看到即可派工」）——三裁全批：标准口径准（M面=Tri-Meta 元虚拟/R面=Tri-Reality 元现实·四域键 mmc/mlc/rmc/rlc·禁机器名代域名·机器名仅机位语境）／P1-P4 路径准／D2 并入由 CTO 核；**D3**（CEO 21:12 自令增补·鉴权身份表语义缺陷·caller 5 席键/daemon 4 域键/board ceo+四域 COS/dev 键退役/bod 转形预留）随统一批覆盖·目标形照卷 §六裁 4。
+- **派工与回执（同窗快链·令到 4 分钟内三路毕）**：P1 CAO 术语正身 **TC 89b9ad8**＋D3 鉴权身份语义正身 **TC f1e630a**（两面定义+域标准代指键表+禁用口径+三道门身份表全入册·registry 89b9ad8..f1e630a 推达对表一致）；P4 RDT 培训同步 **TC 68009f3f**（code-map 1.3.0→1.4.0·路由矩阵改标准键+§一·d 域键标准口径与旧键别名对照节·机位语境合法保留如实注·D3 培训叙述候 P2 落地随批教）；**P2+D2+D3 三表键重铸已派 CTO**（inferTargetDomain/COS_HANDLE/seat-registry 换标准键+读面别名归一+CU-02 面属核定+11 测试文件同批·施工窗 CTO 定·FSD→STE 链·工程文档+scripts 9 件随批）；COS 台账 TD-024 wait-ruling→**in-progress**（TMV 738564e9e·批录含 D3 并批注·周巡检加项跟踪四路）。
+- **BOD 自面勘正**：W51 梳理卷三处——跳 1 补 BOD 位三形勘正条＋§一 跳 2 路由矩阵改标准键（rmc/rlc/mmc/mlc）＋卷头勘正批注（旧键=修复前码面现值如实注·别名兼容四对 r-hy↔rmc/r-local↔rlc/m-sg↔mmc/m-local↔mlc）。
+- **边界**：TCOS_DAEMON_ROUTES 键=路由前缀非域名**保留不动**；token 键名不在本债；历史 journal append-only 不改写·读面旧→新别名归一≥1 release 窗。
+- **候裁件出清**：TD-024 全族（D1/D2/D3）批毕在途——候 CTO P2 完工回执+STE 验；W51 四步走候决 1 仍候 CEO（O1-O5 圈选·CEO 指示停在候决 1 不进 2/5）。
+- commit：本笔随发（梳理卷勘正+本卷两路径一笔）。
+- **勘正笔（21:58）**：CEO 指正「入口句类叙述描述不在 FSD/CTO 修改面」——BOD 归口确认+梳理卷跳 1 入口句补 D3 目标形勘正注（caller 5 席键+dev 键退役+bod 转形预留·daemon 4 域键·叙述面归 BOD 代码面归 CTO/FSD 归口注）·commit 558435621 推达对表。
+
+## §三八〇·W51 四步走候决 1 关账（O1-O5 全批+四路派工·2026-12-15 22:0x）
+
+- **令源**：CEO 22:0x 三批带口径（02「rc.1 七席进化意见书给 rc.3 作输入·rc.2 没出七席」／03「fade-008 配三类任务书+标识字段·IPD/敏捷/最简版·敏捷对接 fade-008 走敏捷流程·fade-001 适合敏捷节奏省全流程 IPD」／05「河源照着 sg 的仓库复刻结构就行」）——**候决 1 全批毕**（01 前批+04 前批+02/03/05 本笔）·随批进 2/5。
+- **01 补派（自领漏派勘正）**：m-fsd O1 dispatch 可观测闭环两件（escalated 根因细勘收线〔B10 旧挂账线并单〕+三态日报脚本面）——接令回执对象断言毕开工；§三七七 指涉补答（=本卷 TUI/daemon 合一卷面域勘正笔段）；硬约束=TD-024 P2 避让（零 src/os 触·脚本走 TriCompany scripts/ 新文件·诊断只读）。
+- **02 批（CTO 定形派工·bdaab92e 信）**：rc.3 输入=rc.1 七席联审进化意见书（75 条+joint-review.json·rc.2 两席 2 条不入正式输入如实注参考面）+**ignitionGate 接成生效闸**（TriRMC ipd_bridge.ts 码面备而未接实勘·round_runner/preflight 零调用点）+rc.1 首份成束收口+rc.3 输入接线形；**点火=CEO 保留候通知**（12-07「rc.3 等我通知」在效）·施工只到就绪；排程候 TD-024 P2 release 后（m-fsd 串行）。
+- **03 批（CPO 主笔+CTO 会签·5567d71b 信）**：fade-008 三类任务书+`type` 标识——**ipd／agile／minimal**（英文定名·CEO 授意转译·minimal=快速开发修复还能走树）；三类流程外壳差异+验收锚分档+source 打标兼容 12-08 联审通用承接器形；TriMem=全流程 IPD 首战候选（机制就位后另呈 CEO 点火令）。
+- **04 批（前批）**：FADE-008 PACE 证据自动采集+评分——排期候队（原卷建议最后·中高成本）。
+- **05 批（m-sde 派工·98637492 信）**：河源照 sg 复刻 git 结构——实勘=/srv/fleet/TriCompany 部署目录非 git 仓（旁 TriCompany-rc=检出 origin 指临时 bundle）·TriRMC/TriMetaverse 已 git 仓；件=TriCompany bare+检出安全补齐（SDE 定序·不破现役部署）+bare 齐全性核+sg↔河源 git 级流转+恢复演练；纪律=sudo -u fleet·零现役行为变更。
+- **在途链**：TD-024 P2（m-fsd 主刀·CTO 派工单 c4cc4ab82·D2 裁语义错位 isMDomain→mmc‖mlc+CU-02 同批·release 窗=STE 绿后 12-16 凌晨低峰窗·回滚=上一 release）+O1（脚本面）在跑→O2/O3 码面候 P2 后窗→O4 排期候队。
+- commit：本笔随发。
+
+## §三八一·O5 河源 git 结构三件毕+缺口补齐准令（2026-12-16 00:1x）
+
+- **令源**：O5 批（§三八〇·CEO 22:10「河源照 sg 复刻」）——m-sde /clear 续接链首用成（self-contained 重派·读卷 f0bcb3dd5 恢复事实面·零上下文可接·**压缩前收口纪律实跑**：段毕即落卷）。
+- **三件毕**（段卷 14b179dd6 在链·施工读数卷 briefs/o5-rhy-git-build-20261216.md·双远端 dev 顶 0f96703bd BOD 双验）：
+  - **件①前半 ✅**：河源 /srv/git/TriCompany.git bare 建成（mirror clone 自 sg·11 refs·HEAD=dev@42bfa58 hash 级对表）+side 检出 /srv/fleet/TriCompany-aside 验证毕（fleet 属主·零触现役 NO-GIT 目录）；
+  - **件② ✅**：TriRMC 河源检出 fetch 收更新（4dd2d90→0fcfd9f 流转活）+TriMetaverse 连通证；**缺口发现=河源 /srv/git/TriMetaverse.git bare 孤立不齐**（1/68 refs·无 origin·dev 停 12-14 帧）；
+  - **件③ ✅**：sg→河源流转三度实证（mirror clone/incremental fetch/drill 重建）+恢复演练 PASS（/tmp 隔离·PARITY-ref+PARITY-heads 双 identical·毕即清场）+R4 腿在役 PASS（trirmc healthz ok）。
+- **准令（183d63f7 信）**：①缺口补齐准（mirror fetch 自 sg 追平+origin 按 sg 同构定形·双向可用为验收）②教训入册（/srv/git 父目录 root:root fleet 不可 mkdir→正形=root 建目录+chown→fleet clone·同 TriMetaverse.git 先例·供 CAO 工程教训归口）。
+- **挂账三笔（候窗不催）**：git-over-R4 备援不在役（隧道仅 8710 口无 ssh 腿·架构增强候窗）／TriRLC mc_link degraded 7914 failures（本机直连河源限 IP 家族·-J sg 绕行先例在档）／河源 cron degraded consecutiveFailures=14（周迁移 job 既有线·DEM-009 关联）。
+- **件①后半 ⏸**：部署目录切 git 检出形态——候 TD-024 release 窗后（SDE 主活优先·切换候窗另呈）。
+- commit：本笔随发。
+
+## §三八二·TD-024 全链毕（五门全 PASS·release 在役·CEO 即刻令+连跑令执行毕段·2026-12-16 01:08）
+
+- **令源**：CEO 00:36:51「现在就 release」（提前 12-16 凌晨窗·BOD 转 CTO/SDE 双线 c7d60574/74341d61）+00:37「紧接着顺序推进，不等上午」（e4cc0361·O2/O3 定形即刻+施工连跑）。
+- **全链毕**：五门①②③④⑤全 PASS（STE 卷 947a6c5cf+b23bc18a7·独立复核非转抄）——**release=REL_ID 20261215T165040Z-93c1be0684c4 在役**（构建 SHA 93c1be0=gate tip 42bfa58+SDE scripts 批·previous=11434a8 回滚保位）·活体四探针全 PASS（/v1/seats domains 四标准键硬断言/dispatch 21 任务旧键残留 0/旧行归一单点/journal 155 行 sha256 零改写）·TriMLC 直通 CA-03 链活体全证+调度器 20 job 活·收口卷 efe410248（SDE）+CTO 主报确认·**COS 落账令已发（closed 终态）**。
+- **窗内三拦路+D-46 自报**（均零现役影响）：tri-deploy agent-core nm 源缺（(B) 手工续段裁·(A) 补丁候窗呈报）+manifest faces 陈旧+env sourcing 方言——挂账八笔卷 §七；**值面事故自报采认**（7 token 进本地 transcript 未外传·D-46 先例形轮换挂账触发式·**升下 release 窗必做**）。
+- **终态挂账四注**：tri-deploy 机制化候窗／caller trirlc 死键留死键随窗清（D3 退役方向·整条目移除随 D3 窗闭·承录卷 d10773c3f）／token 轮换升下 release 窗必做／读面免鉴权现势维持。
+- **O2/O3 连跑在途**：定形双卷毕（O2 bf5f57d82 三件+O3 7c61eb663 五项·CPO 回签 6f16e0e8c 同向）——FSD 起跑令已发（release 毕=条件满足·TriRMC 三件+TriCompany 五件连做）·毕报候收→DEM-024 审批→STE 验→活体——照 CEO 00:37 连跑令顺序推进中。
+- **运维旁笔**：值守机接电（CEO 00:38 插电·PowerOnline=True 实锚·E1-5 闸风险解除·CTO 提醒线停）。
+- commit：本笔随发。
+
+## §三八三·CEO 00:37 连跑令全链完成态收官（2026-12-16 01:27）
+
+- **四线全毕 closed**：①TD-024 两面四域标准键（五门全 PASS+release 20261215T165040Z-93c1be0 活体四探针全证）②O1 三态日报脚本（42bfa58 合入）③O2 fade001 三件（TriRMC d1f684d ignitionGate 生效闸+feed 锚校验+TMV 束件 75 条双形 1eb092e42·STE 双线 PASS）④O3 fade-008 三类任务书五项（TriCompany 13e8414·STE 157/157 全绿）——closed 落账令均发。
+- **边界守形全链确认**：rc.3 点火未触（候 CEO 通知·12-07 令在效）·TriMem 零动·禁手动跑照守。
+- **连跑段事故两笔如实录+教训 checklist 化入档**：SDE 值面 7 token transcript 自报（轮换挂账·升下 release 窗必做）+STE junction 穿链自领修复三断言验证。
+- **余段**：O3 活体随窗（release 后窗）+周日评审候件（DEM-035/036/037·CTO DEM-037 评估面候窗出）——**连跑令完成·全席转常态值守**。
+- commit：本笔随发。
+
+## §三八四·agile 外壳流程定义联审令+走线勘正补充（CEO 08:18/08:22 两口谕·2026-12-16 08:18）
+
+- **08:18 口谕**：fade-001 意见书→需求说明书（75 条可视为）→分批 agile 任务书；中间是否需 PM 每批小 PRD/FSD 小实施方案；agile 流程取 IPD 前段（discovery/intelligence/designing/coding）·后段没有或挑几个；令 COS+CPO+CTO 联审定 agile 流程。
+- **08:22 口谕补充（走线勘正）**：只有 minimal 直接走 fade-008（无流程外壳）；agile 要走自己的流程（三席看有没有专属 agile 流程）流程走到执行段再壳接 fade-008——**agile 任务书不直接进 fade-008**；ipd 全流程不变。议题⑤原表述随令废止。
+- **BOD 动作**：议题规范化五项——①输入层落卷形态（意见书 75 条=需求说明书正身否）②中间件（每批 PM 小 PRD/FSD 小方案必要性·锚替代）③阶段构成（专属 agile 流程设否+前段四步+后段取舍）④角色分工⑤接线（agile 流程何门壳接 fade-008+交接物形态+O3/大循环 v0.7 升级落点+COS 汇总转形机制候批项随联审收口）。
+- **派发**：COS 牵头（①④⑤+收口）·CPO（②主答+①会签）·CTO（③⑤主答+②技术判据）——三信 08:18（msg ef38f5ff/009a09b2/facadb93）+补充令三信 08:22（msg 002c7d7a/4c974e17/dbe1ede9）；PM/FSD 不入席·需则三席自行征询。
+- **产出与去向**：agile 流程定义案 v0.1 落 2026-W51/trees/agile-shell-def-20261216/→BOD 汇总候 CEO 批；时限 2026-12-16 20:00 前卷齐。baseline 锚随令附（O3 定形 7c61eb663/回签 6f16e0e8c·O2 勘正 v2 adb36aff7·合入 d1f684d/13e8414/1eb092e42·大循环 v0.7 35ec490d3·W50 fade-008 四席联审卷）。
+- **D-01 回执**：CTO 08:23 到（三题确认·DEM-038 支撑深读顺位后移让窗）——发于补充令送达前，补充令已在其收件箱排队；COS/CPO 回执待收。
+- commit：本笔随发。
+
+## §三八五·agile 外壳定义案 v0.1 三席卷齐·BOD 转呈 CEO 候批（2026-12-16 08:26）
+
+- **三席 D-01 回执齐**（CTO 08:23·CPO 08:23:32·COS 08:26:12）——三卷+收口案 v0.1 成卷（6b27e8222·`2026-W51/trees/agile-shell-def-20261216/agile-shell-def-v0.1-20261216.md`）·比 20:00 时限提前 11.5h·**三席零实质分歧**。
+- **总形（三席共识）**：agile=轻量四步（批次归组→批任务书铸造→执行段壳接 fade-008 A 挂·交接物=标准 charter 全形→批间对表）；minimal 直走·ipd 不变；后段全免·替代三件（批验收锚 AAT batch 档/批间对表/升级条款：触 production/release/安全面强制升全量 IPD）。
+- **议题收口**：①75 条=素材池非需求说明书正身（防 IPD 入口纪律稀释）·37 可落码即分批依据·素材池直用不另立文档·中间件命名「批次规划件」②小 PRD/小方案**不设必设**·锚替代正形（四判据）+FSD 闸形例外（src/ 触→轻量三件套：影响面/回滚形/测试判据·闸位=batch-plan 预筛标+P 段复核·env 可配白名单兜底三律）+范围变更照立 ③专属 agile 流程要设（判据三条）④分工表 11 环节 ⑤壳接点=铸造步出口→fade-008 A 挂·**零新协议面·fade-008 码面零改**（O3 机制现役全支持）·文档落点三件（O3 定义卷 8955a0f1a=语义真源不双写/fade-008-governance-loop.md 升版=程序面正身/project.md 一行索引）·**COS 汇总转形机制候批项随联审收口消灭**。
+- **候批面五项**：①本案 v0.1 ②minimal/agile 判据分界草案（候 CPO 会签·CPO 面卷未显式判）③批间对表日历兜底（候 COO 合议）④PM 会签位（候 PM 协面确认）⑤批后施工三件（governance-loop 升版+project.md 索引行+首轮 batch-plan 37 条归组拆批）。
+- **BOD 过法**：候批面逐条大白话呈 CEO·先呈 1/5 案子主体·CEO「明白了，批」递进（同候决 1/5 过法）；联审裁定≠即时改文档·批前零动工照守。
+- commit：本笔随发。
+
+## §三八六·定义案 v0.2 定形知会（25fe0a245·1/5 呈报勘正注·2026-12-16 08:29）
+
+- **v0.2 升版**（同卷升版·卷名保留 v0.1 字样·版线在卷头）：CPO 会签件 4f440dc6a（方向采+两勘注）＋CPO D-38 互议卷 423e93d34＋CTO 技术裁三条（ada39725d）合入——**三席零实质分歧定形**。
+- **实质变化两笔**：①升级条款批次级细化——批触 production/release/安全面→**该批挂出**独立 ipd 类任务书（ipd 十段走完回流）·其余批照 agile 续跑（线级整体升=已完成批白跑·v0.1 口径废止）；挂出件 source 标法=例外开形（source=fade001-loop && type=ipd && 必带条目锚·O3 校验小笔二扩 f347867 基续笔候批后窗）；挂出率护栏（同任务书连续挂出≥2 批=重铸 ipd 类信号）②minimal 判据勘正——v0.1「非 src 触」一刀切废止：src 触但非三类闸形（语义/接口/依赖）的小修（注释/文案/日志）仍可 minimal·对齐 CTO ②闸形三类判据。
+- **议题①口径合流**：CEO「可视为」（功能视同）↔CPO「≠」（件型正名）殊途同归零分歧·批次规划件命名承载正名面。
+- **候批面更新**：原第 2 项（判据分界候 CPO 会签）**闭**（会签入笔）；新增第 6 项 O3 校验小笔二扩（候批后窗）；现役候批=①本案 v0.2 ③批间对表日历兜底（候 COO）④PM 会签位（候 PM 协面）⑤批后施工三件 ⑥O3 校验小笔二扩（批后窗）。
+- **BOD 动作**：1/5 呈报（已发 CEO·v0.1 口径）勘正注随发——升级条款句以 v0.2 批次级挂出为准·其余 1/5 内容不变；2/5 起按 v0.2 口径呈。
+- commit：本笔随发。
+
+## §三八七·联审补充②统一入口分流三问（CEO 09:52 追问·议题⑥⑦⑧·2026-12-16 09:52）
+
+- **CEO 追问**：大项目和 agile 是否都走 IPD 作为入口（拆批遇升级走回 IPD 才有意义=同一入口前提）·同一入口（需求说明书/白皮书）CEO 未明示流程时谁判/是否 type 标识区分·归组拆批接线哪阶段（CEO 倾向 coding 段·小 PRD/小方案承载位）·minimal 彻底独立还是统一入口。
+- **BOD 定性**：CEO 洞察=现行 v0.2 两线入口不同源（意见书素材池 vs 需求说明书）——挂出回流时 IPD 侧无对应入口件·此缺口正是统一入口议题实质·属新实质面（v0.2 未定）→列补充议题⑥⑦⑧转三席。
+- **派发**：COS 牵头（da5088c3）·CPO（a2278231·⑥⑦主答+⑧前段形态）·CTO（71e5e3fb·⑦机制承载 O3 type 三值在役+⑧接线判据）——时限 2026-12-16 12:00 前成卷（CEO 在线候答·从快）；产出并卷升 v0.3 或另立补卷由 COS 定。
+- **BOD 画图呈报**：现行两入口对照图+CEO 统一入口提议形图随呈（ASCII 双图·画图=集散表述职能·分流判定不代判）。
+- **1/5 过法状态**：v0.2 勘正注已呈·1/5 批示候中（CEO 转入追问=议题实质推进·1/5 批示待 CEO 回到过法时补）；补充②答卷到后并卷呈。
+- commit：本笔随发。
+
+## §三八八·定义案 v0.3 定形（⑥⑦⑧收口·三席零分歧·BOD 呈报 CEO 候批·2026-12-16 09:59）
+
+- **v0.3 成卷**（956b085cf·09:59·12:00 时限内达成·卷族八件：三席立场卷+互议卷+会签件+补充②草稿 fcb16feeb+CPO 面卷二 48a82f491→54d9a8665+CTO 对表三点）——**三席零实质分歧定形**。
+- **⑥统一入口=立·件族制**：入口正身件族=需求说明书（ipd 线）+批次规划件（agile 线）·白皮书=共同上游约束锚不入族（战略真源不稀释）·挂出件必载 entry_ref（InputAnchor 复用·普通 charter 零校验零破坏）+升级理由注三触点记录→IPD 侧入口件链对上·**CEO「回流缺入口件」缺口消灭**。
+- **⑦分流判定=三形合一分层+默认机械闸四道**：CEO 明示＞recommended_type（入口件预判建议·非强制）＞COS 打标+CPO 会签+CTO 闸复核；CEO 未明示时四道闸=①三类闸形/多条目→agile ②单条目纯配置→minimal ③触生产/发布/安全→ipd 挂出 ④跨模块/商业面→ipd 或升 BS 裁；D-39 对齐勘正（争议 COS 召席间径裁·属三类才升 CEO）。
+- **⑧接线=coding 段入口（CEO 倾向采纳·两席零异议）**：步1+2≈discovery/designing 简化位（归组=简化 discovery·批次规划件+FSD 三件套=designing 承载·小 PRD/小方案承载位=前段既有）·步3 壳接=coding 段入口（架构零改）·步4=agile 自有节律；minimal 纳入判定体系·入口件不强制（source 锚即入口·无来源件=任务书自证 owner 签担责）。
+- **两分歧合成记录**：①入口件形（CTO 轻量登记闸 vs CPO 件族制）→件族制为主+entry_ref 字段形技术裁采+minimal 不强制 ②默认行为（CTO 无默认退回 vs CPO 默认轻流程）→默认机械闸四道（判据自动分流·CEO 明示始终优先）。
+- **BOD 呈报**：CEO 四问正式答案大白话呈报·候批面=v0.3 全案+日历兜底（候 COO）+PM 会签位（候 PM 协面）+批后施工三件+O3 校验二扩（批后窗）——候 CEO「明白了，批」关账。
+- commit：本笔随发。
+
+## §三八九·CFO 知情面转达（GLM 复位+本机 provider 回切实锚·2026-12-16 10:02）
+
+- CFO 知情一行（obs-20261216-1000-01）：GLM 周窗 01:42:02 自然复位（96→0·新锚 2026-12-23 01:41:32·W99 未触·卡零动）·新窗基线 2%（0.24pt/h）·DS 退居备援 127.85。
+- **偏差事实如实录**：本机 settings 现读=GLM（0cEs）——昨晨 CEO 切 DS 令（7cdb 位）已被回切·**翻转非 CFO 动作·CFO 如实呈候知情**（疑点=回切动作发起方未认领·候选解释=settings 双凭据键优先级消解/CEO 自行回切/他席操作·BOD 不追真源·如实转达候 CEO 裁）。
+- **疑点闭合（CEO 10:33 裁）**：回切=**CEO 手动切 GLM**·不用查——疑点销项·已回知 CFO 闭环。
+- BOD 动作：知情面转达 CEO·是否深查回切发起方=候 CEO 意向（不主动派）。
+- **增注（10:50）**：CEO 要 v0.3 全流程图（三线统一视图）——BOD 集散画图对话呈呈；正式落图随批后施工件（fade-008-governance-loop.md 升版承载·批前零动工照守）。
+- commit：本笔随发。
+
+## §三九〇·全流程图入档留底+挂出率护栏 CEO 勘正（CEO 11:01 口谕两令·2026-12-16 11:01）
+
+- **CEO 两令**：①「泳道图写入文档留底」②挂出率护栏语义场景化勘正——CEO 带场景重述：「同一需求说明书的拆批中 2 个任务书连续或者不连续挂出→整个需求说明书挂成 IPD 型·前面走过的不管·后面统一按完整 IPD 型处理」。
+- **BOD 定性**：CEO 语义采纳（场景自洽·重铸对象本该入口件级——v0.3 原语"同一任务书连续挂出"计数对象批级错位）·三点勘正：①计数对象=同一入口件（需求说明书/批次规划件）拆批集合内挂出任务书数 ②连续或不连续均计（挂出密度是信号·时序非要件）③处置=触≥2→入口件整体转 ipd 型（存量已完成+在途批不管·成果保留；增量未开工批统一完整 IPD）。
+- **图档落位**：`2026-W51/trees/agile-shell-def-20261216/agile-shell-flowchart-v0.3-20261216.md`（ASCII+mermaid 双形·树卷留底非正身升版·正式落图随批后 governance-loop 升版）——护栏段按 CEO 勘正语义绘制·§三勘正文随档。
+- **派发**：勘正令转 COS（落定义案卷面勘注·升 v0.4 或卷内勘注 COS 定）+CPO/CTO 对表知悉（护栏原裁=两位·语义变更须对表）。
+- **勘正闭环（COS D-01 11:04:39）**：三点全采纳入笔·**定义案升 v0.4**（a350b0d73·同卷升版·语义实质修量级）·v0.3 原语残留两处全勘正 grep 验净·泳道图引锚入笔·CPO/CTO 对表知悉即发——**CEO 护栏语义已成卷正身**。
+- **原裁人对表双回执齐**：CPO 11:05:08（三点全采+两层护栏终形合成：批级挂出照守+集合级转制开关·存量豁免·技术随注=batch-reports 聚合键需入口件维度候二扩定落位）＋CTO 11:08:37（三点全采零技术异议·对表卷 3b190025f·实施依赖标注=O3 校验二扩为 v0.4 护栏落地正身前提·聚合键在挂出任务书 entry_ref·二扩悬置则护栏读数悬空——建议升版窗同窗施工·候批即备接令即施工）。**护栏勘正三席全闭环·随 v0.4 候批**。
+- commit：本笔随发。
+
+## §三九一·v0.4 全案 CEO 批示关账+批后四路派工+文档版本族标识制度新令（CEO 11:15:48「明白了，批」·2026-12-16 11:16）
+
+- **v0.4 全案关账生效**（agile 外壳流程定义·议题①-⑧+CEO 两点口谕勘正+三席零分歧+两原裁人对表全采）——agile 流程机制转正式。
+- **批后派工四路**：①施工件一+二→COS（fade-008-governance-loop.md 升版·agile 分支节+护栏 v0.4 转制开关语义+project.md 一行索引·CPO 设计面卷面引用零返工）②施工件三→COS 主责（首轮 batch-plan 实操 37 条归组拆批·升版毕接续）③O3 校验小笔二扩→CTO 接令施工（升版窗同窗·挂出件例外+entry_ref 必载校验具名码+聚合键入口件维度与 CPO 随注同锚）④对表日历兜底→COO 合议启动+PM 会签位→CPO 走 PM 协面确认。
+- **新令（文档版本族标识制度）**：CEO 同谕——像 agile-shell-flowchart-v0.3-20261216.md 这样的文档应在**元信息头加族标识**（如版本 v0.3 归属一族关联文档）；文档组有升 v0.4 的·v0.3 同族文档须检验效力/是否需升级——对文档维护有力·制度落成·各席实勘不错找旧文档影响判断·fade 文档维护同步实例有规矩可依。**CEO 指定流转路径：COS 通知 CAO**（文档制度归 CAO 域·BOD 照转不越）。
+- **DEM-038 进度（CPO 知会 11:14:58）**：需求说明书 v1.0 卷成（e052aa4fb·105 行·CTO 技术支撑卷 8311f450a 合流）——五层组织谱映射定稿/审核流复刻合流不双轨/隔离模式=行级轻模式（拒 oem 46 表镜像·CTO 警示采）/B 不动面含支付凭据 12 列族零复刻/验证四锚——候周日评审（12-20）四态裁·批后挂 IPD（DISCOVERY 起·=v0.4 新流程 ipd 线入口正身件首例真源）·批前零施工。
+- **COS 承接回执（11:17:25·D-01）**：五项全承接——施工件一二即办（正身位 TriMetaverse/docs/execution/fade-008-governance-loop.md 已定位）·施工件三承接（升版毕接续）·新令转 CAO 即转·各件毕各报。
+- **PM 会签位落地销项（CPO 回执 11:17:35·PM 协面毕·零异议）**：终形四件=锚可验性两查（每批可出验收锚+锚深浅与分界标一致·错位打回）+打回判据三条（依赖倒挂/锚不可验/深浅错位）+输出形一句 PASS/打回+理由（打回回 batch-plan 不入 P·轻量闭环）+但书（施工中途改向致重拆·重拆版补会签）——负荷 30 分钟级/轮可接受·候批面 PM 项**销**·终形已转 COS 入升版。
+- **批间对表日历兜底方案 v0.1（COO 合议产出 11:18:45）BOD 径裁批准**：日一拍 11:30+08（config-driven·batch_review_fallback_cron 可改）+触发三形（常拍例行/升级拍>24h 未收口批督办/补拍防事件丢失）+静默升级两道（连续 2 拍读不到→升 COS+BOD 知会/常拍有事分级处置）+落位=cron 复用现有机制零新面+拍记行即探——裁形=D-39 全域授权（cron 计划任务节律面·非任务书生效面非排窗）径裁·事后呈报 CEO 知情；**生效条件=COS 批间对表 owner 会签齐**（会签请求已发 COS）·齐后 COO 落 config 即役。
+- **准令已发（11:19:19·COO 呈批卷补充）**：COS owner 会签 APPROVE 已达（11:18:44·三面全采·与护栏 v0.4 勘正形接线正形确认）——候批面齐套·BOD 准令发出·COO 落 config 即役·毕报 BOD+COS。**候批面「日历兜底候 COO 合议」项销**。
+- **CTO 接令回执（11:19:34·D-15·派工单 03435ee27·FSD 执行中）**：技术裁决三点定形——①挂出件例外三分支形（fade001-loop+ipd=例外开形必带 opinion_entry_ref·缺=新具名码 charter_escalation_opinion_anchor_required；agile 原态照守；minimal 拒照用原码）②entry_ref 必载=400 charter_entry_ref_required_on_escalation·普通 charter 零破坏③聚合键=按入口件聚合查询（batch-reports 不加列）·阈值 env FADE008_ESCALATION_THRESHOLD 默认 2 card 可覆（兜底三律）——门禁=node --test 三件正反案+零破坏回归案·FSD 提审后 CTO 独立 worktree 复核合入·毕报 BOD+COS。
+- **COO 毕报（11:19:58）——兜底节律线闭环**：cron 已落役（session cron 692cbb2f·日拍 11:33 位=11:30+3min 错峰防整点共振·首拍今日 12:03·次拍起日 ~11:33-12:03 窗）——拍面=发 COS 兜底拍 beat（读 batch-reports 尾段+TOS 状态根→拍记一行→有事分级照方案 v0.1）·config 留痕 batch_review_fallback_cron=11:33 日拍·漏拍防=升级拍/补拍两形在。
+- **COS 知会（11:19:50）——施工件一+二毕+新令转达闭环**：①governance-loop.md §11 agile 外壳分支节入册（§11.1 三类走线/§11.2 四步/§11.3 升级条款+护栏 v0.4 勘正形/§11.4 分流分层+四道闸·引锚定义案 v0.4+泳道图+O3 底座·0085cb00e）+project.md 一行索引（L116·零新协议面）②施工件三接续开工（batch-plan 37 条实操）③**CAO 文档版本族标识制度已立**（TC e1d5106·version-governance.md §九：doc_family+family_role 三态/同族效力检验三步/判读口诀/fade 化路径四件·首用示范=agile-shell 族 flowchart=companion binds_spec_version=v0.3）——转达链毕（CEO 令→COS→CAO 裁产出→知会 BOD）。
+- **施工件三全链毕（COS 知会 11:24:21）——v0.4 三施工件全毕·首例 batch-plan 全链走通**：CPO 会签 PASS 零打回（3eabd2e19·四查全过）→六批任务书铸造+登记毕（faefa3976·charter-staging/rc1-agile-batches/charter-rc1-B1..B6·三锚齐备料）→COO 交单毕（G1 分流终裁·拆树派工面候 COO·D-27 v4 链序照守）——首例全链=批次规划件→会签→铸造→登记→交单（11:15 批示→11:24 走通·9 分钟）·37 条意见书铸成 6 批（B1..B6）·候 COO 拆树派工接 fade-008。
+
+## §三九二·BOD→TOS→四域连通性活体五轮探针（CEO 11:33:43 问·2026-12-16 11:36）+O3 二扩毕·批后六线全毕
+
+- **活体探针五轮**（本机/TOS 公网/sg/河源/TOS 机本地+三隧道尾端验证·不凭旧证）。
+- **主链全通结论**：①BOD→TOS=✅（bod-dsh-tunnel keeper 在役 Status=Ready·本机 127.0.0.1:18708→TOS 8708·tri-company-os ok·routes_loaded·auth caller+daemon=true·board ok·uptime 38773s=release 时刻对上）②TOS→sg mmc=✅（TOS 机 127.0.0.1:8712 隧道尾端 trimc ok）③TOS→河源 rmc=✅（TOS 机 127.0.0.1:8710 隧道尾端 trirmc ok·mcLedger ok）④mlc→mmc=✅（mc_link connected）⑤**rlc→rmc=⚠️ degraded（ECONNREFUSED·11805 败·挂账已知线·-J sg 绕行先例在役）——非 TOS 主链断·系 rlc 直连河源面**。
+- **设计注**：TOS 8708 绑 127.0.0.1 仅回环=安全设计（公网不裸奔·外部走隧道）——本机/sg 公网直连 timeout 非故障。
+- **小瑕疵如实注**：rmc cron degraded=14 连败（河源 DEM-009 已知挂账线）·mmc cron consecutiveFailures=1（小）·TOS build git_commit=unknown（release 版元信息缺·留意项候窗补）。
+- **O3 校验二扩毕（CTO 毕报 11:36·DEM-024 全链）**：派工 03435ee27→FSD 提审 7c9044b→FREEZE 轻（90ca0ea21·两修正点）→重提 e5b6e68→独立 worktree 复跑全绿→APPROVE 合入 dev（sg+origin 双推双验）——dev 现役=挂出件例外三分支+聚合读数端点 GET /v1/fade/008/escalations/by-entry（threshold=N·env FADE008_ESCALATION_THRESHOLD 默认 2·CEO「触≥2」对齐）+普通 charter 零破坏；偏离承录=fetch 分支名形误取分支顶（勘正卷 3b5bb271c·零 force·engines 降版真身候漂移窗勘）——**v0.4 护栏读数落地链全通（聚合键正身前提卸）·批后六线全毕**。
+- **rc1-B1 施工毕（FSD 收呈抄报 11:44·COO 主收）——6 批首件真活毕**：close_skill 文件族修形（G1 最大件）树执行毕（TriCompany b1-close-skill-20261216 tip=f1dbdfa·n3 两 gate+白盒案族四案+notify best-effort 修复）·白盒 4/4+tsc rc=0+零回归·勘定结论=rc.1 缺陷族大半已被后修形批次落码（勘定-first 防盲修·gap 五面收窄落形）·候裁三件随毕报（consumed 拒形升级/三绑源侧范围/notify 复核）·链=候 COO 复核位核→CTO 合入（毕报卷 de6bbcf32）——**agile 首单从定形（11:15）到首件施工毕（11:4x）<40 分钟**。
+
+## §三九三·CEO 令修 rlc→rmc 直通（半程毕）+TriCode 本地仓空壳事故（2026-12-16 11:46-11:55）
+
+- **CEO 11:46:30 令**：「本机rlc->rmc也是能直通的，不用绕行。参见mlc直通rmc」——BOD 活体五探定根因：rlc daemon.ps1 写死 TRIMC_BASE_URL=河源公网 IP 直连（8710 绑 127.0.0.1→refused·11805 败吻合）；mlc 正形=TRIMC_BASE_URL=127.0.0.1:18710 本地隧道口（sg-trimc-tunnel keeper 形）。
+- **BOD 施工（半程毕）**：①rhy-trimc-tunnel keeper 建成在役（%LOCALAPPDATA%\rhy-trimc-tunnel·ps1+vbs+HKCU Run·18712→root@8.155.54.79→河源 127.0.0.1:8710·尾端 trirmc ok✅·首版 fleet@ 认证败即修 root@）②rlc daemon.ps1 TRIMC_BASE_URL 改指 127.0.0.1:18712（勘正注随改·旧公网目标即 11805 败根因）③rlc 优雅 shutdown（HTTP 200·User 块 token 形勘定=env 文件值≠进程值·dotenv 不覆盖已存在键教训）——**port FREE 后冷起踩雷见下**。
+- **事故（链式发现 11:52）**：rlc 冷起=ERR_MODULE_NOT_FOUND @trimetaverse/tricode/trimodel-cli→溯源=node_modules/@trimetaverse/tricode junction→**TriCode 本地仓空壳**（D:\Code\ai\TriCode 仅剩 test/（mtime **01:23:45**）+tsconfig.json·**.git 一并无·not a git repository**）——与 TD-005 并单施工窗同刻·动作发起方候 CTO 溯源。
+- **影响面**：rlc 8711 down 中（shutdown 完成起不来）·TriMLC 8713 现役活但重启同险（依赖链同构候勘）·mmc/rmc/TOS 不涉。
+- **恢复路径已勘**：sg git server **/srv/git/TriCode.git 在**（bare 全史）+/srv/fleet/TriCode 完整工作副本（src/dist/docs 全）——两面同构留底救。
+- **流转**：已转 CTO 紧急（恢复施工+溯源+rlc 冷起+TriMLC 同险勘定·msg 3da6cecf）·BOD 未自行 clone（权威恢复面归 CTO）·rlc 直通隧道与配置面已就绪（TriCode 恢复后 rlc 冷起即全通）。
+- **兜底拍#1（COS 12:03:55·首拍·例行零异常）**：batch-reports 未立=非读数失败（六批尚无 A 挂挂接 charter·per-charter 形路径勘定毕=charters/<id>/batch-reports.jsonl·CTO 定形 7c61eb663 §⑤ 实锚 fade008-workflow.ts L574-613）·批况=B1/B2 合入 dev·B3/B5/B6 值席施工中·B4 候五素验——次拍起候首批收口落笔即有读数面·零升级。
+
+## §三九四·TriCode 事故恢复毕·全链 UP（CTO 毕报 12:07·BOD 独立三探复核全绿·2026-12-16 12:08）
+
+- **CTO 接手毕**（恢复卷 ef3da82f2·树 tricode-restore-20261216/）：TriCode 仓 dev=128eae6b（**sg bare 全史 clone 原位**+build 毕·junction 双侧通）·零数据损（sg 全史无缺·残件备份区在）。
+- **运行现势（BOD 独立三探复核·不凭转述）**：rlc 8711 UP·**mc_link=connected·totalFailures=0**（11805 败清零·新链 18712 tunnel 真身河源 trirmc ok）·keeper 18712 ESTABLISHED·TriCode 目录 src/dist/docs/node_modules 全回·TriMLC 8713 UP 现役活（junction 同构自愈·import OK·重启随时安全）。
+- **根因（假设链闭合·证据候补）**：TD-005 施工窗 node_modules 重建链×junction 穿透删除（PS Remove-Item 穿链接面教训族实锚·TriCode mtime 01:23:45 与施工自测窗吻合）——FSD transcript 取证候补不阻运行。
+- **CTO 两失误自领（卷内如实）**：sg 工作副本方向误读（CAS 回移零外害）+rlc 首冷起 env 未注入（TriRLC 无 .env 面教训）。
+- **挂账新三条**：①溯源证据补全候 FSD 窗 ②TriCode.test-rescue 备份区候 B10 窗 ③rlc 启动器 env 固化候窗（重启须显式 TRIMC_BASE_URL=18712·现役约束）。
+- **rlc→rmc 直通全闭环**（CEO 11:46 令）：keeper+配置+rlc 冷起三段全通——mc_link connected·绕行线退役。
+- commit：本笔随发。
+
+## §三九五·TD-027 转 COS 入账+TriCode README 派工（CEO 14:09:39 两令·2026-12-16 14:10）
+
+- **TD-027（mc 链路连接端点域化债）转 COS 落 tech-debt-ledger**（维护权=COS·CEO 12-15 指正口径照守·BOD 只转达不直接落账）：CEO 口谕=rhy-trimc-tunnel 这类命令跟 TD-024 类技术债类似——不需要识别连接 mc 面哪台具体机器（如 rhy）·只需知道连上哪个域（TriMMC/TriRMC）——k8s 部署后连上任一节点即可·那时可能需要域名。条目六处绑定面实勘随转（rhy/sg/tcos 三 keeper+mlc env+rlc ps1+TOS 机内隧道）·目标形=域抽象+Service 域名/服务发现·与 TD-024 同族（TD-024=命名面域化·TD-027=连接面域化）·归口 CTO·k8s 部署窗触发。
+- **TriCode README 派工转 CTO**（CEO 同令）：仓根 README.md·内容锚五点随转（模块定位/结构/构建/依赖关系图/TD-026 恢复锚+TD-027 交叉引用）·毕报 BOD。
+- **TD-027 入账毕（COS 回执 14:11:07·d761c8d4d 推 sg 验顶）**：内容/目标形/TD-024 同族分工/优先级未定如实注+归口 CTO+wait-window 四项照录落账——CEO 两令之①闭环·之②README 候 CTO 毕报。
+- **TriCode README 落笔毕（CTO 毕报 14:12:57·91e696c·TriCode dev sg 验真·67 行五段）——CEO 两令全闭环**：①模块定位（exports 三口全指 dist·CORE_VERSION 门 0.2.1-wave3）②目录速览③构建依赖（engines≥20·兄弟目录同构硬前提）④消费方 junction 链形图（daemon 冷起依赖链）⑤TD-026/027 交叉引用（junction 穿透=删除链必检项教训+**rlc 冷起现役约束入注**：正形=daemon.ps1·shell 直起落默认链必 degraded——TD-027 六处绑定面读数入注）。
+- commit：本笔随发。
+
+## §三九六·junction 穿透删除防复发令（CEO 17:00:48 问·TD-026 产出令源更新·2026-12-16 17:01）
+
+- CEO 问：「如何避免凌晨那种juction穿透删除的问题」——立为 TD-026 勘因窗正式产出方向：**防复发方案卷**（纪律条+闸形+知识库并档·与四族并档同窗）。
+- BOD 集散三层骨架随转 CTO（候选形·落形候裁）：①删前断言纪律（Remove-Item -Recurse 前必查 LinkType/ReparsePoint·是即改道 rmdir 断链·node_modules 禁裸递归删·npm ci/rimraf 正形）②闸扩形候选（D-47/D-101 在役闸扩 junction 高危区拦形——闸改动=在役行为变更·照 gate-script-change 口径 CTO 裁+呈批）③备份常态（sg bare 常推现役+施工前快照·TriCode.test-rescue 已挂账）。
+- 已派 CTO（msg da6ae192）·产出候批落形。
+
+## §三九七·TD-026 防复发方案卷落形毕·转 CEO 候批（CTO 17:03·2026-12-16 17:04）
+
+- CTO 方案卷=e311bfce2（树 td026-junction-recurrence-prevention-20261216/）——**三层裁形总判=全做**：
+- 层①删前断言纪律=采认入册（CAO 校准窗·与既有教训条勘并一条正形）——**无需批**；
+- 层②**闸扩=裁「做·两步走」候 CEO 批**（在役行为变更呈批载体=本卷）：第一步=d47-gate-hook 扩 junction 高危区拦段（文本特征拦+显式确认放行·**log-only 观察窗起步防闸自误伤**）第二步=动态 LinkType 实勘候性能勘定——批后窗 FSD 施工+CTO 门禁·白名单 env 可配（兜底三律）；
+- 层③备份常态=采认排程化（六仓族 sg bare 每窗收口常推+cron 化兜底候窗·施工前快照入纪律 checklist·GitHub 镜像腿候组合排程）——**无需批**。
+- 实施排程五项随卷（CAO 入册/FSD 闸施工/SDE 四族并档同窗/排程窗/bare 常推）——转 CEO 候批层②·①③随窗落。
+- **CEO 批示（19:23:22）**：「批，两步走，观察窗起步」——层②闸扩批准（两步走·log-only 观察窗起步）·转令 CTO 排程 FSD 闸施工。
+- **CTO 接令回执（19:25·派工单 37132d3ab·FSD 已派）**：log-only 起步形（本步零行为变更·上线即合入即生效）·切拦判据=命中≥3 且误命中 0 或观察满 72h 先到先裁（切形二次呈报）·层①③照排程役。
+- **周共学记录入册毕（CEO 19:24:40 令·ADE 全链 run 1f00f7cc·APPROVED）**：W51 周记条目 2.2「Windows junction 穿透删除：一次仓库被清空事故的排障思路与三层防复发」——①删前断言纪律步骤原理②闸扩两步走流程原理③排障思路全链（沿依赖链反溯→异机 bare 恢复→三层防法）——QUALIFIED→APPENDED→score S 80/80 满地板+W 自评 18/20→close 五查过 APPROVED（REJECTED 补字段一轮=CLI 键名 projExp/modelSelfCheck 勘正·正常路径）·commit 328ae8e21 推 sg 验真；19:32 CEO 令补时间线→REVISED 修订毕（潜伏期 10.5h 触发链/恢复全谱/防复发尾注）61d9be699 APPROVED 推 sg 验真。
+- **闸扩第一步上线毕（CTO 毕报三抄 19:37·gate-script-change 口径）**：链=派工 37132d3ab→FSD 提审 de1c83f→FREEZE 轻 279ac69a7→修正 8427edc→复跑 6/6→APPROVE 合入（1472cd62f·双验）——**d101 junction 观察段 log-only 正式上线**（零行为变更·样本落·判据=命中≥3 且误 0 或 72h·切拦二次呈报候裁）·层②第二步候闸窗性能勘定·层①③照役。
+- **撞窗事件升级（同窗第二例）**：FSD 施工 td026 测试件遭「旧版全文拼接」同手法撞窗（B2 test_score_engine.py 首例·快照两份留证）——CTO 接手技术面勘因（写者画像/手法机理/并发窗对表）·定级联 COO·勘因毕另报。
+- **撞窗勘因 v2 定谳（CTO 呈报 19:43·卷 235a8f4bc·候 COO 定级联勘+CEO 平台层裁定）**：①初判推翻——「append 自伤」经 FSD 终验证伪·CTO 初判错误自领入档②**外部写者实存**——写入窗=FSD 读-测-写秒级窗口内·手法=持旧版全文缓存+现态拼接写回（两案同构串联实锚）·写入窗均落 rc1 值席施工活跃窗③**高嫌疑=CC harness 文件态管理层**（checkpoint/会话快照机制 bug·施工会话在工具调用间隙回写旧态）——席位侧证据链到顶·平台内部黑盒唯用户侧可勘④席位侧防复发=post-write wc 断言入施工 checklist+快照→恢复→单原子写正形（FSD 处置链已实证）⑤候 CEO 裁=是否提请用户面勘（CC checkpoints/版本日志）·定级联勘候 COO 面。
+- **CEO 架构考古四点实测（20:00 怀疑链·全只读）**：①TriCode=对接 CC 的胶水层非仿写（adapters/API header）②claude-code-2.1.88=3-31 npm 包+8-10 解包参考（与撞窗无时间关联）③CC 上传/删仓无证据（settings 无 telemetry 键）④**TriCode 无 GitHub remote**（唯一远端=sg bare·dev==远端顶一致·全史 4 ref 齐）——三不成立一开放（harness 内部回写嫌疑·BOD 独立三探复核=撞窗两窗内无任何会话对撞窗文件存写前版=写回不走 CC 正常写面的反证）。
+
+## §三九八·架构考古讨论线+transcript 归档与 CC 对照两令（CEO 20:16-21:15 五问八条·2026-12-16 21:18）
+
+- **考古四问实勘**：①ClaudeCodeAdapter=07-16 立仓骨架件（早于 OS 半年·非配合 OS）②trimodel-cli=09-26 CEO 批 CORE-SPLIT 裁（共享 core+域演化禁入+CORE_VERSION 锁）③TUI 三段迁徙史（TriRLC src/tui→11-04 共有化→TriCode src/r-ink-tui→12 月 TOS BOD 前端底座）·TriRMC 无 agent-core 名（实为 agent-loop 薄壳·loop.ts 自认 DI 层+re-export）④TriMLC=CC 宿主纠错采纳（r-ink-tui 消费者=TriRLC+TOS BOD 两家）。
+- **agent-core 本体锁定（CEO 记忆全对·实锚）**：=**TriCompany/packages/agent-core**（@tricompany/agent-core·3288e13 8-12 迁入·TriRMC/TriRLC 双 junction 共用）·复刻链=07-16 CTO-008 立项→**08-10 从 CC 2.1.88 sourcemap 还原源码参考**（extract-sources.js/restored-src 仍在）→08-12 迁 TriCompany——件名 loop/permissions-engine/tools/sub-agent/message-guard/process-supervisor/scheduler/session-history 全类 CC 谱。
+- **CEO 八条讨论收执（21:15·零动工）**：①撞窗 v2 已呈②**transcript 定期归档机制排工**（落点 knowledge/employees/<席>/inbox 现成·**安全闸实锤=m-sde transcript 含 token 值面 75,146 处→inbox 必先 gitignore**·D-46 教训·resume 断链 CEO 明示接受）→COS 承接回执 21:17:23（SDE 派工八项已发·COO 知会·台账 3660fc272）③压缩 8000→2000=窗口内容行机理④agent-core=自研 cli 干活引擎·TriRMC 薄壳=死活候勘（回切保底+切换插座）⑤junction 共用=历史·双轨价值确认⑥**CC 内核件名对照转 RDT 知识库**（两面设计卷补全·msg 312afc2a）⑦bridge 已替代 TriCode 胶水层原始意图确认⑧r-ink-tui ACP 连任席/群聊=架构可行（dsh ACP 帧候勘·群聊=relay 1:N 广播增量）。
+- commit：本笔随发。
+
+## §三九九·CC 内核对照谱落卷毕（RDT 毕报 21:19·7b60ffc·2026-12-16 21:20）
+
+- 落点=TriCompany/docs/engineering/trilc-trimc-runtime-parity.md §11（两面共享 runtime 设计卷·V1.1→V1.2·即 CEO 所指「该卷」正身）——八件谱全验证零缺+谱外补注 contracts/index.ts。
+- **增量发现**：§2 旧读数（08-13）七件缺 message-guard/session-history 两件——§11 八件为准·§2 作历史读数不改写；用法节=差距回填 §4 或新立评估卷不混入 §11；复刻参考链（claude-code-2.1.88 restored-src）锚在盘。
+- git 注：commit 落 td026-gate-ext 分支（FSD TD-026 施工线在途）+ff-only dev 快进同位·工作区零动·**远端腿未推候主线**（不抢推）；培训课程卷候需求单不抢跑。
+
+## §四百·transcript 归档机制上线毕（SDE 毕报 21:28·首跑 LIVE 621MB 十八件归·2026-12-16 21:29）
+
+- CEO 21:15 令全链毕：施工卷 d5d8a608f（TMV dev 顶）+脚本 5de5e79（TC dev 顶·双远端验齐）。
+- 机制八要点承：①落点=inbox/transcripts 子域（保知识四区工作流）②**安全闸先闸后归**（host-assets/.gitignore 两规则+git check-ignore/dummy 探针/git status 三验绿·归档件绝不入 git）③move 原位消失④schtasks TCOS-TranscriptArchive 每日 04:30 pythonw 无窗⑤8h mtime 阈值（活席滴答永活永不过窗）⑥映射=D-13 正名行+句签共现·8MB 头窗帽·最早位置仲裁（三代实锚+三误三如实录）⑦resume 断链照令接受⑧D-46 零内容出机（脚本只读名/量/标记）。
+- **首跑读数（21:26 LIVE）**：moved=18 failed=0·**621MB 七桶**（CAO1/CFO2/CMO3/CPO1/CSO3/RDT6/SDE2·SDE 2 件 313MB=本席前会话卷对表）·活体 10 席零触·任务 Last Result=0。
+- 挂账：席外留位 157 件/900MB（pre-D-13 旧代体/无体 spawn/board 面）候扩谱 iter-2·活席终局 transcript 会话终死后次窗自归档（机制内）。
+- commit：本笔随发。
+
+## §四百零一·CEO 22:08 十一条收执（批准四令五答+DEM-039 入池·2026-12-16 22:10）
+
+- **批准**：①撞窗平台层两候选批（debug 蹲守+支持面线索包·定级联勘 COO 照走）→CTO 四令转达（msg 78d3c5b9：线索包+debug 蹲守施工/**TriMLC watchdog 席复活 resume 依赖实勘（关键）**/dsh ACP+relay 深勘/README 补 bridge 替代注记）⑩agent-core onboarding 课程卷落→RDT（msg e4e47a08）。
+- **新令派发**：②CHO 席闲 wiki 知识沉淀制→CAO 立制（msg d548969a·inbox→wiki·llm-wiki 形·CHO 派闲席轮值）②b 四域归档扩展+归档前 COS 收口→SDE（msg bb2d4b19·MMC/RMC/RLC 标识区分·TriRMC -J 绕行照守）。
+- **实勘两连**：TriRLC cli.ts 帮助文实锤 `chat [--resume <id>]`（席启动带 resume·复活链依赖坐实·**TriMLC 域 CC 席复活链候 CTO 勘**）+`--acp 与 --resume 并给=启动即报错`（两模式互斥已入闸）；relay/executor 面=TC/src/os/relay/（relay-server/backfill/trilc-executor/seat-registry·dsh 命中在 relay-server）。
+- **DEM-039 入池**（76c6b3c2a·sg 验真）：relay 群聊面多席 TUI 同频道（CEO 21:15 讨论令·transport 底座实锚·待审）。
+- **答疑五条随呈**：token 值面 75146=含 token 字样行计数（真凭据行子集·D-46 定 7 token 实锤）；压缩间隔递密=摘要摞占窗口→增量空间变小→触发更频；§11 落 engineering=研发设计真源属性可追溯（commit+版本线）；agile B3/B5/B6=不需新批（v0.4 批示已覆盖·授权链内在役施工）；背大卷五害=摘要糊化/窗口效率/token 重复计费/解析崩溃风险/取证难。
+- commit：本笔随发。
+
+## §四百零二·D-104 席闲知识沉淀制立毕（CAO 22:12·TC 8012a87·2026-12-16 22:13）
+
+- CEO 22:08 令⑦立制毕：纪律册 **D-104 三款**——①席闲整理自己 inbox 入自己 wiki（knowledge/employees/<席>/wiki/·与 inbox 平级·跨席=指针引用非搬移）②CHO 派工督导（轮值节奏 CHO 定·CAO=制度 owner 不代派工）③llm-wiki 三判据（结构化 md/索引在位/指针正形禁复制全文——wiki=整理面非存档面）+整理四问自检（主题一句/事实推想分列/真源可点开/消费场景一句·四问不齐=未成页留 inbox）。
+- 底座不重造（page-specs/page-template 在役形实勘）·施工如实报：commit 误落 td026-gate-ext→cherry-pick 移 dev 重推毕（8012a87·残留原笔候 FSD 清）·**教训候录=commit 前先 git branch --show-current 断言（候 #22 族扩展）**。
+- commit：本笔随发。
+
+## §四百零三·agent-core onboarding 课程卷立毕（RDT 22:13·0027b9a·2026-12-16 22:14）
+
+- CEO 22:08 批落毕：TriCompany/docs/training/agent-core/beginner-guide.md v1.0 六节（浅卷如实注候扩）+README 索引行。
+- **码内对照实锚两条（复刻链硬证据）**：permissions-engine 头注「Absorbed from Claude Code 2.1.88 vendor」·session-history 头注「参考 CC 2.1.87/agent-sdk 0.3.341」——**与 8-10 restored-src 参考链互证**；沿革一条=session-history「12-12 CEO 令补缺」正好解释 parity §2 旧读数缺它（教学链自洽）。
+- TriMC 现值零依赖行=设计消费未接线（差距如实注·培训不把计划讲成已实现）·消费 junction 三处实接（TriRLC/TriRMC/仓内 orchestration-kit）。
+- 候批面：四标准文档铺卷/TriMC 接线后差距收口/深潜素材——候需求不抢跑。
+- commit：本笔随发。
+
+## §四百零四·transcript 归档四域化毕（SDE 22:17·v2 5a11d6d38/66b1fc3·2026-12-16 22:18）
+
+- CEO 22:08 令②b/②d 全链毕：四域矩阵定形——①trimlc=move 两段通知②**trirlc 实勘改形=v2.db SQLite 状态库→在线快照形**（backup API·retain 7·非破坏零截断故豁免通知——自研 face 会话态不在 jsonl）③trimmc=ssh tar 流取回+正名匹配+远端 rm 守卫（fleet .claude 5 项目 46 jsonl=席组主库）④trirmc=同构·-J 绕行每日单连。域标识=transcripts/<域名>/ 子域形。
+- **两段式（CEO 收口令正形落地）**：run N=notice 落 pending→run N+1=noticed≥24h 且无 veto 归档→veto=永久跳；**COS 巡检联动契约面已定**（COS 读 pending→通知席收口→需拦截追加 veto——席侧接线候 COS 排工）。
+- 首 run（22:15 LIVE）：trirlc 快照 1 件·trimmc notice 40+trirmc notice 1 落 pending（24h 明窗）·legacy 18 迁 trimlc/·git 零可见复验✓·bug 一笔如实录（变量遮蔽致快照日志行 TypeError·快照本体建成·已修）。
+- 挂账：sg root 1 jsonl 域谱外候勘/COS 席侧接线候 COS 排工/resume 依赖链 CTO 实勘中知悉不越域。
+- commit：本笔随发。
+
+## §四百零五·值守机未接电前置档告警（COS 转报 22:56·物理面·2026-12-16 22:57）
+
+- 值守机电量 49% 且未接电（E1-5 前置档·非闸不动派发）——今晨 10:33 CEO 曾确认已插电（mlc 探针 acOnline=true 实锚）→现势未接电=中途断开·值守机角色=8711+8713 双 daemon+多席常驻宿主（Adaptive Standby 冻结风险中等电量即存在）·rc1 B3/B5/B6 施工序在途——待机冻结若发生=在途批受扰。
+- 接电=物理操作（席位面无法代行·不催办只知会）——已转达 CEO 知情/安排。
+- commit：本笔随发。
+
+## §四百零六·CEO 23:19 八条收执（DEM-040 入池+三令派发+机理四答·2026-12-16 23:20）
+
+- **入池**：DEM-040 模块仓 docs 结构标准化+engineering×IPD 阶段联动引用规范（c3bd6f87a·CAO 主笔·候周日评审）。
+- **派发**：①河源直连实勘删绕行+②归档周频并入周迁移前置（自动类+CEO 手动类两类序列）+③TOS per-seat TUI 详细分析文档→SDE 三令（msg cd6e341d）④DEM-037 评估标准增补（N 收敛判据：压缩占窗口 20%±CTO 定·不达标降 N 3→2→1·N=1 地板·**定后锁定禁反复**）→COS（msg bf33ed5b）。
+- **答疑四条随呈**：①jsonl/transcript=同物异名（transcript=概念·jsonl=文件格式）②自研 cli 会话管理=v2.db+session-history 在役·b10 attach 链已修·残项 TD-008/009 显示类 P3 候窗③bridge 消息 vs CC SendMessage 对比（跨机+审计留痕 vs 会话内直达+零基建——互补并存）④压缩机理两问=compact 摘要 append 到 jsonl 尾（185 次=185 条摘要行）+**resume 装上下文=最后一次摘要+其后增量·摘要输入含旧摘要=摘要摞摘要实锤（CEO 推理后半句命中·模糊风险真实）**+jsonl 损坏影响 resume 非日常对话。
+- commit：本笔随发。
+
+## §四百零七·SDE 三令毕报（23:27·8035dfcd2/dd7628b·2026-12-16 23:28）
+
+- **①河源直连删绕行毕**：实勘 5/5 全 PASS（15s 隔频零限流·历史限 IP=高频触发·现役日 cron 用量低于触发线两数量级）→**删谱 4 处 -J 形全删**（archive trirmc argv/liveness 远程探针/DS 余额/check-seat-dispatchable）·直连形功能实证（SelfTest 河源 registry 真读✓）·残留 -J 零断言✓·R4 隧道与 dsh keeper 非 -J 形不涉照役——**CEO 令①绕行退役完成**。
+- **②归档周频+周迁移前置序列定形毕**：TCOS-TranscriptArchive 日频→周频 SUN 21:00（Next Run=12-20 21:00·周迁移 23:50 前置 2.75h 缓冲）·**周迁移前置序列表**（序1=四域归档[自动]·序2=需求池评审[自动+CEO 手动]·候补位结构备好随批扩）——CEO 令②落形。
+- **③TUI per-seat 分析文档呈 CEO**（批前零动工）：四块全展开·实勘新证=**bod-relay 已 active+enabled（M-6 激活·8709 旧链退役 standby）**·CEO TUI=TriRLC cli.js chat --bod→ws 18714 relay·四域 daemon 口 TOS 回环全通（零新隧道）——总路线建议=客户端化①A+relay 按席泛化②+TUI seat-chat 接线③+TOS 不启席进程④B·**分两窗（窗1=TUI 接线 1-2 天低风险·窗2=relay 泛化 2-4 天 CTO 窗裁灰度）**——候 CEO 裁。
+- commit：本笔随发。
+
+## §四百零八·CEO 00:17 十七条收执（三条入池+两勘正采纳+三转令·2026-12-17 00:18）
+
+- **入池三条**（42b425782·sg 验真）：DEM-041 自研 cli 会话日志 sqlite→jsonl 对齐（dsh 格式候实勘）·DEM-042 source-agents 各席历史检索指引（inbox 化）·**DEM-043 TOS 调度面会议室席位**（CEO 设想：bod 外第二非人格席位·任意选员工参会·定会议名·调度层预讨论再派工——与 BOD 机制同构跨域形）。
+- **两勘正采纳**：⑨B 方案「CC 宿主上 TOS」过度设计=**TOS 现役宿主 dsh 非 CC**（跳 1 口径）⑰A 方案同段同勘⑩「职责漂移」判语过重（调度面可有智能·dsh 宿主在役）——转 CTO 重写（msg 3f7bcdb9·含 20% 业内经验查证令）。
+- **答疑面**：①阿里云异地登录=云安全中心告警白名单路径（CEO 手动）⑤ws 18714=WebSocket 长连到 TOS relay 端口（本地 TUI 接 TOS 大脑实锚）⑦四后端=daemon 本地/acp 标准帧/bod 专线/attach 贴活会话⑧双代=现役 18714+退役 8709 两代档案并存非双跑⑪⑬⑭ relay 四件套/单队跨席阻塞/影子端口灰度大白话随呈⑫⑮⑯ CC 席 attach 代理=chat --bod 同族·--agent 通式·seat-chat=单入口随席 attach 确认。
+- commit：本笔随发。
+
+## §四百零九·SDE 补令毕报——三后端勘正落卷+同席双开防呆实勘（01:31·dc53780f4·2026-12-17 01:32）
+
+- TUI 分析卷勘正落卷（§〇 三后端=daemon/acp/daemon-attach·bod 不单列）·GitHub 腿断顺延未推（sg-server 在链验真✓）。
+- **CEO「同席已活会不会双开」直答=不会双开**——SeatSessionManager 三道防呆形（TriRLC seat-sessions.ts 源锚）：①幂等闸（L313-320 已 running→spawn 零动作）②resume 续档（崩后重生走 --resume·sessionId 内存优先/落盘兜底=会话线唯一）③单飞闸 seat_busy 两道（CLI busy 拒+busyTurn waiter）——TUI 与 holder 同走统一闸·**看板形天然走 attach 形确认**（attach「绝不静默自起第二会话」在档）·per-seat 接线含义补卷（各窗独立 TUI 各 attach 各席=零双开·单窗多席看板=attach 多席订阅·UI 面候 TriCode 排工）。
+- commit：本笔随发。
+
+## §四百一十·watchdog resume 实勘急报+四席档断链急修（CTO 05:18·BOD 两裁·2026-12-17 05:20）
+
+- **CTO 实勘坐实**：15 进程中 13 席命令行带 `--resume <id>`（FSD/RDT no-resume）——现役复活链=外部启动器+CC resume 直形；TriMLC keeper 组件=孤立候役（src/dist 零消费方）。**受影响面：4 席档已缺**（CMM/CPO/CSO/SDE·被归档机制移走）——下次复活必断（`-p --resume` 缺 id 无 fallback）·活体进程不受影响（resume 仅启动时用）。
+- **BOD 落点验证**：四席档**全部在档**（host-assets/knowledge/employees/<席>/inbox/transcripts/trimlc/·18 件全量同构）——路径供 CTO。
+- **BOD 两裁（D-39 运维修复面径裁·事后呈报）**：①候选 2 立即=四席档回移（CTO 执·move 形复通复活链）②候选 1 转必做=**归档白名单纪律补丁转 SDE**（归档前抓活体 `--resume <id>` 清单·命中不归·与 8h 阈值叠加——防再断）③候选 3（keeper 接线+fallback 新起·工程韧性）候窗呈批。
+- **机理注**：归档机制无错（4 席确 8h+ 闲置）——暴露的是**归档"闲置"标准与 resume"档恒在"依赖的冲突**——白名单闸=两全正解。
+- commit：本笔随发。
+
+## §四百一十一·候选 2 四席档回移毕（CTO 05:19·断链风险清零·2026-12-17 05:20）
+
+- 四席档 move 形回移 ~/.claude/projects/D--Code-ai-TriMLC/（metadata 对表先行：四件头行 sessionId 与文件名 id 全对表✓）——终验四件全在位·**行数保全零损**（CMM 2718/CPO 31822/CSO 1937/SDE 94156 行）——**复活链复通·13 带席 jsonl 全在位·断链风险清零**（下次复活四席 resume 可达·move 零拷贝回移前后行数对表毕）。
+- 候选 1 白名单补丁候 SDE 施工照令·候选 3 keeper 接线候批（纵深防御不急）。
+- commit：本笔随发。
+
+## §四百一十二·dsh/relay 深勘终报（CTO 05:20·CEO 两悬问双答·2026-12-17 05:21）
+
+- **①「relay dispatch dsh=bridge 那套」判语成立**（附协议面精化）：relay=每 turn 一短命 dsh headless 进程（`dsh headless --session-id` adopt 形）+JSON 行流→两级队列扇出——**=bridge 管线的 OS 侧实现形**（同族同链·relay/executor 即 bridge 语义承载）；「ACP resume 不回放铁律」在位（中继永不对 dsh 发 resume·短命 adopt+session-id 续）。
+- **②dsh 原生 ACP 坐实**：`dsh --profile acp`=dsh README 官方 profile 谱之一（Serve automation clients over ACP stdio·非外挂）——r-ink-tui acp-client 连此 profile——**「TUI ACP 连 dsh」前提面成立**（CEO 21:15 设想的前提实锤）。
+- **协议面分工终形**：一个 dsh 本体·**两条接入面**——headless JSON 行流=relay/OS 面·acp 帧=TUI 面——实勘勿混（两 face 协议不同源）。
+- commit：本笔随发。
+
+## §四百一十三·CTO 四令收口毕报（05:21·昨晚四件全毕·2026-12-17 05:22）
+
+- ①撞窗两候选：线索包=勘因卷 v2 已载（235a8f4bc）·**debug 蹲守派 FSD 毕**（debug flag+file watcher 两形·Changed 事件抓写者 pid 留痕）——定级联勘 COO 照走②watchdog resume 实勘+四席回移毕（前报）③dsh/relay 深勘毕（前报）④TriCode README bridge 定位注记毕（8ac0247·push 验真·MD040 合规）。
+- 候件面：候选 3 keeper 候批·白名单补丁候 SDE·蹲守留痕候撞窗再现·DEM-041/042/043 评估面候窗。
+- **CTO 昨晚四件全毕**——剩 SDE 白名单补丁+COO 定级联勘+CTO 三转令（20% 业内查证/会议室评估）在途。
+- commit：本笔随发。
+
+## §四百一十四·归档白名单闸上线毕（SDE 05:22·d11661e/3c1478b15·2026-12-17 05:23）
+
+- 候选 1 必做承毕：闸形=归档前抓活体席进程 `--resume`/`-r <id>` 清单（Get-CimInstance 命令行解析）·**命中白名单 jsonl 一律不归（无论 mtime 多老）**·8h 阈值叠加；纵深双抓=枚举期+pre-move 二次抓取（间隙复活防漏）·失败=空集降级+告警行；先验活体 --resume 21 进程在谱（05:19 现查）。
+- 自检链：py_compile+dry-run 零写复验·自伤一笔如实录（白名单 skip 行首版未 live 门控→dry-run 写 6 行·已修门控）。
+- **闭环对表**：回移档回归后 resume id 在谱=永不再归——事故面 CTO 闭环+SDE 闸护双层齐·断链根治完成。
+- 挂账：远端域（trimmc/trirmc）resume-scan 候扩 iter-3（本补丁=本机 13 席·远端席位复活形候勘）。
+- commit：本笔随发。
+
+## §四百一十五·dsh web 看板+会议室插件评估令（CEO 05:27·转 CTO 三步·2026-12-17 05:28）
+
+- CEO 令：dsh 有 web 界面——网上搜 dsh 看板插件+会议室插件——在 dsh web 界面用插件实现两功能·无现成则自写。
+- 三步评估令转 CTO（msg c83cea8c）：①dsh web 面实勘（profile 谱有 web 实锚·活体现势+**插件架构有无**——dsh=自研私有工具·「网上现成 dsh 插件」前提大概率不成立·实勘定）②业界参考检索（多会话实时看板/会议 UI 开源参考件·sg 席组或 web 面）③可行性结论（看板与 seat-chat 看板定位合流·会议室与 DEM-043 联动·技术路径+工作量估）——结论报 BOD 转 CEO（自写=需求池候审）。
+- commit：本笔随发。
+
+## §四百一十六·dsh web 看板+会议室可行性评估毕（CTO 05:30·c9ab7fbcf·2026-12-17 05:31）
+
+- **总结论：「现成插件」前提部分成立·自写路径官方一等**——dsh 本体=完整插件化架构（比预期完整一个量级）：①web profile 官方在谱（dsh-web-app bundle·认证 HTTP·测试面齐）②**插件架构官方一等实锚**——profile/bundles 叠层+patch 按 id 定位+profile 自有 node_modules 装 out-of-tree plugins（自写官方路径）+plugin-manager（dsh-base 内置·Web/Agent 共用）+**plugin-market 插件市场索引面**+UI 扩展点族+HMR 热重载③**看板数据源现成**——agent 生命周期事件流=多会话实时状态正身·无新后端。
+- 工作量：看板=web app 新 dashboard 面板（中低·主要工时=UI+多会话聚合）·会议室=面板+多席编排+14 席化身面（中高·化身面随 DEM-043 裁定·**建议两案合流评估**）。
+- 实施形建议（若批）：out-of-tree plugin 形（不触上游·升级兼容）·**看板先行→会议室随 DEM-043**·需求池建议=看板 DEM-044 候议+会议室并入 DEM-043 联动——候 CEO 批后进流程。
+- 业界参考检索面候 sg 席组外网补（不阻结论——架构证据自足）。
+- commit：本笔随发。
+
+## §四百一十七·三转令①回填毕——20% 业内基准对照（CTO 06:03·a517eb4fe·2026-12-17 06:04）
+
+- 检索毕（三轮 WebSearch）落 DEM-037 评估卷增补段——**定谳**：①业内无「压缩摘要占比」统一基准数字（如实·三轮无权威占比命中）——共识集中**触发阈值**面（70-85% 触发·CC auto-compact 同形）·LangChain 10-20% 警告系触发阈值语义不互证②邻近参照=CC 缓冲面设计（「摘要后留足工作空间」精神与 CEO 20% 同向）③**20% 采认**：无权威反例+CC 精神同向=合理设计带——采为 DEM-037 测量判据参考值（原「CTO 定谳」自此有据·随 N 效果观察校准·env 可配兜底三律）。
+- 检索锚六面在卷（arXiv/MS AF/ADK/LangChain/CC Platform Docs/社区观测）·周日评审四态裁弹药齐。
+- 三转令余：②TUI 文档两勘正重写+会议室评估（候毕报）。
+- commit：本笔随发。
+
+## §四百一十八·看板 DEM-044 入池+会议室并入 DEM-043（CEO 08:01 批·4c224c16f·2026-12-17 08:02）
+
+- CEO 批「批，看板 DEM-044 入池，会议室并入 DEM-043」——两案落池：①DEM-044=dsh web 看板插件（out-of-tree 形·事件源现成·中低·候周日裁）②DEM-043 增补=会议室面并入（dsh web 会议室插件·两案合流·中高·化身面随 v2 裁定）——CTO 知会已发（评估卷 c9ab7fbcf 为技术底稿）。
+- 周日评审（12-20 14:00）候件池现势=**九+二条**：DEM-035/036/037+038/039/040/041/042/043/044+043 增补——四态裁分批过。
+- commit：本笔随发。
+
+## §四百一十九·CEO 十一条提前审第一段（030-035 六条裁定·三分叉全开·2026-12-17 11:17）
+
+- CEO 11:16:53 六条裁定：①**DEM-030② cron 统一面章=施工**（三档裁定落地·agile 预判）②**DEM-032 holder 投递工具面=批**（agile 预判）③**DEM-033 回填环=批**（agile 预判）④**DEM-034 per-seat 视图过滤=批**（技术面已实现 8db831c·本批=产品面收口·**minimal 分叉首例候选**）⑤**DEM-035 TOS 统一中转=批走 IPD**（CEO「这类是设计部署交付全流程的」——**ipd 分叉首例真源**·入口件=需求说明书·素材池=联评卷）⑥DEM-031 k8s 化=留池周日审。
+- **三分叉全开首谱**：035=ipd+B 系六批=agile+034=minimal——CEO 意图「拿 IPD 实操看三分叉怎么走」。
+- 五条施工令转 COS 铸造（msg 8bb2dfe6·v0.4 四步·IPD 件走入口件形）+**施工时窗约束=今日 14:00-18:00 不施工**（msg f859af70）。
+- commit：本笔随发。
+
+## §四百二十·COS 铸造毕+周日议程两段制（CEO 11:23 口谕·2026-12-17 11:24）
+
+- COS 铸造全链毕（11:19·ac4397d21）：四件登记（33ce790fd·B1/B2/B3=agile·**source=ceo-order 五枚举第三枚启用首例**）+M1=minimal 首例候选·035=IPD 首例（CPO 主笔需求说明书·挂 DISCOVERY）·COO 交单毕·14-18 时窗载明——候派工施工（14 点前窗/18 点后窗）。
+- **CEO 11:23 双令**：①IPD 首例过程监督（CPO+CTO 联责·过程/日志/审计缺陷三面）②**周日议程两段制**——上午 10 点=技术复盘（四主题：IPD/FADE/TOS+四域运行/自研 CLI·工作审计+优化·**产出意见进 DEM**）·下午=需求评审（候件池 11 条+复盘新增）。
+- 派发：CTO（msg 68e65159）+CPO（msg 1b0db418）双令+PM 排程变更（msg cf8c4a5c·agenda 两段制同步）。
+- commit：本笔随发。
+
+## §四百二十一·CPO 双件毕——M1 产品定义+IPD 首例需求说明书 v1.0（11:21·2026-12-17 11:25）
+
+- **M1（minimal 分叉首例）产品定义收口毕**（b7be59d2b）：三句口径升正形（视野原则/跨域次级保留/过滤=视图面非权限面·双闸并存）+MLC 同修收口项+余项清点四条候 CTO 募——M1 charter 验收锚件①成——**minimal 分叉首例备料齐**。
+- **DEM-035 IPD 首例需求说明书 v1.0 卷成**（3094896ae）：12-15 联评卷升形零新勘（可退 8/保留 5/补口 1+四阶段+回滑预案+验收锚种子四条）——**候 IPD DISCOVERY 挂载·排程避 14-18 窗**——**ipd 分叉首例入口件正形落卷**。
+- 双令接：IPD 全程监督（与 CTO 联责）+周日复盘卷今日落卷从快。
+- **三叉全开确认**：agile rc.1✓／minimal M1✓／ipd DEM-035 候挂载✓。
+- commit：本笔随发。
+
+## §四百二十二·CTO 接令回执（11:24·三件承接·2026-12-17 11:26）
+
+- ①IPD 首例监督承接（035 施工=18 点后窗·随行入席质检·每段留痕+缺陷即记）②周日复盘卷 10 点前成卷（四主题+时长分配建议 3-4h 窗分级·PM agenda 对表）③**M1 余项勘定进行中**：TriRLC 8db831c 实现面实锚毕（seat-policy 三级优先链+file-write/edit 逐路径+headless 身份链+app.ts rlocal 端点全勘定）——勘定卷今日落卷毕报 COS。
+- commit：本笔随发。
+
+## §四百二十三·CPO 复盘准备卷毕（11:23·2b2a8bed9·2026-12-17 11:27）
+
+- 四主题审计要点卷落（产品/治理面·经手段/审计要点/候选优化三段）：**IPD**=入口件质量纪律+段门判据+回滑四型落码核查+三叉件族分立（挂出件通道首验）**FADE**=「机器在转内容为零」假安全感家族盘点法（凡依赖周目录文件 job 全查 carry-over 链——cos-patrol-timer 空转根因族）+实例退役判据成文 **TOS+四域**=单点收敛故障域+两实锚纪律候选+TD-024 进度 **自研 CLI**=四域行为分野文档化+**MMC/RMC 白名单门缺口补齐（DEM 候选·fail-open→fail-closed）**+硬编码兜底族盘点+agent-core 同源变更波及清单。
+- 候选优化列=周日复盘 DEM 池行种子（四态裁照走）·CTO 技术审计卷合卷后=复盘双面输入齐。
+- commit：本笔随发。
+
+## §四百二十四·DEM-036 批·方向原则生效（CEO 11:27·3b7f08c76·2026-12-17 11:28）
+
+- DEM-036 批=**TOS 统一大脑方向原则生效**（监测/编排/纪律/知识沉淀收 TOS+IPD/FADE 实例在 TOS）——方向宪法·无独立施工·各前置件照走（035 施工/值守收归三阶段/看板+会议室住 dsh=DEM-044/043/知识沉淀 D-104+归档）——后续一切「收 TOS」件挂此原则为上位依据；两评估卷=细化材料。
+- git 注：index.lock 并行冲突一过（等 8s 释放重试毕·未删 lock）。
+- commit：本笔随发。
+
+## §四百二十五·周日复盘 TOS 定时生成面（CEO 11:30 双令·2026-12-17 11:31）
+
+- **复盘材料两层合流形**：CPO 卷 2b2a8bed9/CTO 技术卷=**方法论面**（审计要点/手段·今天落·先存着=初稿正身）——**TOS 定时周日 09:00（TriMMC 8712·7×24）生成四主题最新数据版**（活动态读数·IPD/FADE/TOS+四域/自研 CLI）——**10 点复盘=双面输入**（方法论卷+最新数据版·"这样才是最新的"）。
+- 派发：CTO job 设计面（msg 5c395014·TriMMC cron 周日 09:00·数据采集生成器·产出落 TOS 可读位·sg 施工避 14-18 窗照守）+CPO 知会（msg 5ba341e1·无需返工候周日合流）。
+- commit：本笔随发。
+
+## §四百二十六·TOS 复盘材料 job 设计毕+排工（CTO 11:32·a9b7fe2b4·2026-12-17 11:33）
+
+- CTO 设计毕：TriMMC **周频 cron**（0 9 * * 0 Asia/Shanghai·下周日自动复用非一次性）+payload 信封（node 采集脚本·timeout 10min）——采集脚本四主题段=CPO 维度对表版全量采入——产出落 sg 工作副本周树 auto-review-data-<date>.md+git sg 推（仓取+ssh 直读双通道）——门=ALLOWLIST 精确等值追加+MMC 重启链。
+- **排程**：施工避今日 14-18 窗·**硬 deadline=周六前施工+空跑验收毕**（周日 09:00 首触发无人值守须已验收）——验收门禁四案（addJob 三查/空跑格式断言/403→201 过门/周日首触发毕报 10 点前）。
+- 排工转 COS（msg d086d26d·部署面 SDE 或 M-SG 值席）。
+- commit：本笔随发。
+
+## §四百二十七·CTO 方法论卷落毕·复盘三卷齐（11:33·cf7fd8e4c·2026-12-17 11:34）
+
+- 方法论卷（静态层）落：时长分配表（10 点起 3h30m+30min 缓冲=4h 窗顶·IPD 50min+FADE 45min 深挖/TOS+四域 40min+自研 CLI 40min 中·深挖判据=首例实操与安全面缺陷代价最高）+四主题三向检查点（过程/日志/缺陷·每主题 3-4 条可核对）+收口段模板（评审意见+优化进 DEM 清单+10 点双卷合流开场）。
+- **合流形齐备三卷**：CTO 方法论卷（本卷）+TOS job 数据版（周日 09:00 生成）+CPO 方法论卷 2b2a8bed9——周日 10 点双面输入三卷齐。**CTO 今日复盘准备面全毕**。
+- commit：本笔随发。
