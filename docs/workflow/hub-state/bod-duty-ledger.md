@@ -3581,3 +3581,8 @@
 
 - **令①修 B 批**: 落款行独立成行纪律随号铸册（与 D-107~110 同铸窗·案源=00:45 WARN 诊断）。
 - **令②FADE skill 归仓令**: 「所有 fade 实例的 skill 也归 TriSkill 仓统一管理」——交 CAO：现役 FADE skill 全量盘点→统一迁 TriSkill（独立仓已在位·tri-fade011 族先例）→后续 FADE skill 立法一律走 TriSkill——纪律 skill 落位扩大至全 FADE 实例 skill 面（准备活·迁移动作候批）。
+
+## §四百九十二·两令承录回执（COS 01:37·候裁面闭环）
+
+- 修 B→CAO 铸册（c4267f80·队列 #31 转正式批）+FADE skill 归仓→CAO 承办（盘点/迁移/立法三件）——CEO 对 D-110 修 B 批前候裁面**全部闭环**。
+- 候 CAO 铸册毕报+FADE skill 盘点回话。
