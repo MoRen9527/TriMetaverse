@@ -3183,3 +3183,9 @@
 
 - 派工信 sg 通道送达：首发 400 daemon_seat_mismatch（target_daemon=mmc 误·名册勘正=m-duty-cos↔trimmc）→修形重发 **200 accepted**（message_id=ntf-mxr0bpp2pc87i0）·**落箱回查计数 1✓**（防假 accepted 过·「已发≠落箱」纪律照守）——COO 终裁部署面=M-SG 值席承照走·硬 deadline 12-19 照守·候 m-duty-cos 拾取施工。
 - commit：本笔随发。
+
+## §四百二十九·DEM-037 设计补全评估令（CEO 11:42·三点·2026-12-17 11:44）
+
+- CEO 补两点设计要求（转 COS 联评·msg e0d47f71）：①**双机制协同保障 ≤20%**——白名单闸+压缩触发+N 收敛+**>20% 直接 /clear 兜底**（clear=摘要清零立回目标）三道闸分层②**clear 前归档联动**——洗窗前置归档步（transcript 不丢）③**同席多会话防遗漏设计评审**——clear 常态化后同席一周多 sessionId·CPO+CTO 联评 D-13 映射覆盖度+周统一搬防遗漏清单形。
+- 产出=联评设计卷→BOD 转 CEO 终裁（DEM-037 批否随卷定）。
+- commit：本笔随发。
