@@ -3266,3 +3266,10 @@
 - 锚=757c7be2a（执窗毕报卷·雷钉变体如实录三笔：dist 构建层缺项/env 单引号截断/shutdown 路由 404 降级）·回滚双锚在（env bak+routes.ts.bak）·挂账三笔候窗（shutdown 路由补齐裁/gate 编码演进/dist 步骤入 n4 工序）。
 - **TD-028 销账**——ceo1217-B1 n4 落位层+生效层全闭环·agile 批 B1 全生命周期+生效收尾双毕。
 - commit：本笔随发。
+
+## §四百四十三·DEM-037 批施工+DEM-039 v2 勘正+三问直答（CEO 20:39·2026-12-17 20:41）
+
+- **DEM-037 批**（N=3 起步·判据联评卷 f9306730f 随批生效·定后锁定禁反复）——施工令转 COS（msg 1c6b6efb·SDE/CTO 施工窗+纪律两条随批 CAO 入册）。
+- **DEM-039 澄清勘正 v2**（CEO 四点·7883bd7dc）：①群聊不需要 BOD（BOD 未来=标准董事会）②**会议室=新建非人格 agent（默认主持+记录）**·替代 BOD 做：群聊监督+入会席实时协作③可命名·永久/临时两形④DEM-039/043=同功能双接入皮（TUI/web 聊天框）。
+- **三问直答**（协议分工终形 CTO 深勘锚）：①web 版会议室≠纯接通——**通道成立**（dsh web app+acp profile 官方在）·通道之上还需三层增量=relay 1:N 广播（DEM-039 本体）+多席聚合 UI（看板同族）+**会议主持 agent**（主持+记录·DEM-043 新增角色）②**chat --bod 不是 dsh acp 模式**——实况=r-ink-tui+WS transport+relay 18714（relay 再起 dsh headless JSON 行流）——acp 帧与 JSON 行流=dsh 两条不同接入面（勿混）③ssh tos→chat-bod=TOS 本机 r-ink-tui+dsh（中间仍经 relay 本机回环）——大体"本地 tui+dsh cli"成立·精确形=tui+dsh 经 relay。
+- commit：本笔随发。
