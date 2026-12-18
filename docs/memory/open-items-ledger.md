@@ -2549,3 +2549,5 @@ metadata:
 | IPD 培训件废叙事勘正毕承录 | 2026-12-18T17:16:58Z+08 | RDT 勘正毕（TC 5386452 验锚双证〔sg 腿顶实达+message 吻合·sg 同窗即推〕）：①三 case（WORKFLOW-002/PLATFORM-001×2）四卷清扫=留痕形（四退役框各在位·复扫 grep 验证残留全在框覆盖区）②示范处现行形=deep-research §5 重写+beginner §0/§15（minimal 挂 fade-008·DEM-046 升版链实例）——毕报 BOD+CEO 双达已行·本件闭环 |
 
 | CEO 答疑令·dev-task 入口对齐交 CTO | 2026-12-18T17:24:09Z+08 | CEO 01:23:46 点名 CTO 答疑：tmv.cmd dev-task 一句话入口 vs 需求说明书入口对得上么——答（runtime/CLI 面）：dev-task 一句话进来走七问磨锐→批→需求说明书→进 IPD 还是直挂段机·两入口归一形——已交 CTO 2686d090·答疑卷呈报 CEO 双达+回台账 |
+
+| dev-task 入口对齐答疑毕承录+转呈 | 2026-12-18T17:26:12Z+08 | CTO 答疑卷毕（bceceb86b 验锚·sg 已推·全 runtime 实锚直读）：**正答=对得上**——两入口非平行系同一入口节点（task-intake）两档成熟度：①dev-task 一句话=粗任务直入→autopilot 自动推进（七槽磨锐=case 链内建实锚·chief_of_staff_ipd_case.py L277「seven-slot fields can be refined」）到「需真实执行证据」点停（tmv.ps1 帮助行原文）——磨锐在链内完成②需求说明书入口=成熟件进同一 task-intake（DEM-007 先例实锚：批→需求说明书→IPD·18:00 闸）磨锐已前置 intake 后快进③直挂段机=否（autopilot=段机推进自动化形态·D-107/108 程序化一致）——**一句话总结：同一管道·两档入口件·一段机——「过去一句话开始」与「现在需求说明书开始」是前后件关系非两套流程**——转呈 CEO 双达 |
