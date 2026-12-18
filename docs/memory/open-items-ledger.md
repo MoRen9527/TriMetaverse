@@ -2355,3 +2355,5 @@ metadata:
 | IPD 主文档 1.0.8 CEO 形收编+LR 补齐毕承录 | 2026-12-18T03:08:19Z+08 | CAO 毕报+COS 验锚双证（ls-remote sg-server dev 顶=d36ec79+message 吻合·照裁执行）：①CEO 两处直改原样收编（门全删+L43「共同」·零覆盖）②CAO 补 LR 半边（TB→LR）③升版记录载收编存证+COS 三段证据链+防再撞成例入册·毕报 BOD 双达 098e5b34·**1.0.1→1.0.8 八连升链毕**；GH 腿候窗挂账扩五笔（+d36ec79） |
 
 | 巡检拍·GH 腿恢复续派补推五笔 | 2026-12-18T03:16:36Z+08 | 14 席全 idle·TMV/TC 8-10min 内有落卷（1.0.8 链刚闭·①②不触发）；**GH 腿恢复实勘**（ls-remote origin RC=0 正常回·GH 顶=62aad4a 落后五笔）——③触发：续派 CAO 补推五笔（8af5983/32842ed/1cf6fe9/c873ab6/d36ec79·推毕 ls-remote 验真粘贴毕报·销账锚=GH 顶读数） |
+
+| ✅ 销账·TC GH 腿补推五笔挂账 | 2026-12-18T03:17:13Z+08 | CAO 补推毕（git push origin dev RC=0·62aad4a..d36ec79 五笔一次推毕 8af5983/32842ed/1cf6fe9/c873ab6/d36ec79）——COS 独立验锚双证（ls-remote origin dev 顶=d36ec79 实勘与 CAO 锚同值·sg=GH 双腿同步）——销账锚=d36ec79 GH 腿顶读数·验证锚齐禁裸销达成 |
