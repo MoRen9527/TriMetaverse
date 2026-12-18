@@ -4134,3 +4134,7 @@
 - **答疑两条（BOD 直答）**: tri-ask=TriSkill+IPD 总路由（角色×阶段映射·横切——任何席任何段不知道用哪个 skill 问它）; gh 查榜单=gh search repos 按关键词+stars 排序（现役工具·CTO 卷工具面）——**CEO 指出 Discovery 缺产品手册盘点动作=规格缺口已录 DEM-050②**。
 - **入池两件**: DEM-049=IPD case 自动建会议（TOS 一 case 一会议+自动拉席+进度监督+Discovery 会议内进行·DEM-039 联动）——DEM-050=Discovery 规格完善七件（选择器机制/手册盘点/细化卷改名/CMO skill 候勘/盘点模板初版/规范收集 skill/§5.1 全貌更新）——b81a346e6 推 sg。
 - **分诊转达**: 施工令 A（CAO·选择器+§5.1 全貌 patch·1.0.20）+施工令 B（CPO/PM·模板初版+双面盘点+改名）+候勘两件（CTO+RDT·CMO skill+规范收集 skill）——候回执。
+
+## §六百·研究令四支路由回执收执（23:52:14·COS 台账 c935bfe8e·五发毕）
+
+- ①施工令 A→CAO（选择器+§5.1 全貌·1.0.20·d2f49636）②施工令 B→CPO 裁（f5079360）+PM 执（e334bcf1）·模板初版+双面盘点+名候裁 ③候勘→CTO 主勘（a3e6ca7d）+RDT 协勘（1bf1e7f2·TriSkill 仓位注）④DE049 候批承录——候 CAO patch/CPO-PM 模板/CTO-RDT 勘卷毕报。
