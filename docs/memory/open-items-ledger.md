@@ -2455,3 +2455,5 @@ metadata:
 | BOD 转达令·§4 大白话重写交 CAO·1.0.13+RDT 分诊 | 2026-12-18T12:55:11Z+08 | CEO 20:54:19 口谕：主文档 §4「IPD 公司需求线」大白话重写（准备活）——①文体基准=§3 雷达线形（一句定性+阶段表+规则条）②过细技术内容（canonical/stage line/contract owner/autopilot/七槽位机读/case paused 等）正文不展开·去处=RDT code-map+deep research③七槽位业务含义大白话保留（总助问清才放行）④升版 1.0.13 留痕两分照守+经验入 DEM-047 卷——**COS 分诊裁：RDT 承接面=单挂候勘**（技术细节讲解归培训资产面·非 047 经验卷——已知会 RDT d0e51e6b·1.0.13 毕后摘出清单随 CAO 毕报转 RDT）·已交 CAO d591274c·毕报 BOD+CEO 双达+回台账 |
 
 | RDT 承接裁量回执承录 | 2026-12-18T12:55:56Z+08 | RDT 裁量（单挂候勘件·分诊面）：承接形=落点现成两卷（code-map 585 行+deep-research 515 行·TriCompany/docs/training/ipd/·四卷族实勘约十处细节面已命中）增量补全对表非从零写卷+每项四件套（大白话一句+分层机制讲解+锚+回链主文档）+教程按学习者旅程重组不搬运摘出原文+真源回链不替代；细节面预分=canonical/stage line/contract owner/七槽位机读/case paused→code-map·autopilot 签核逻辑→deep-research（候清单核）；**触发件=CAO 1.0.13 毕报+摘出清单到件**（CAO 重写在途不动卷防双写竞态·清单到件后单培训窗入卷毕 commit 锚回执 COS+CAO·评估卷照例）——候裁不入施工守·候清单态 |
+
+| 巡检拍 | 2026-12-18T12:56:32Z+08 | 12 idle+cao busy（1.0.13 施工中）+bod busy（§4 链收执·两层活）·TMV 刚落两笔（20:55 承录链）——②巡检不触发（窗内活跃）；增补①=CAO 施工中不催·增补②=无件；①③不触发·无事静默 |
