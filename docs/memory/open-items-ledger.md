@@ -2545,3 +2545,5 @@ metadata:
 | CEO 勘正令·培训件废弃叙事清扫交 RDT | 2026-12-18T17:13:31Z+08 | CEO 01:13:00 勘正令：RDT 培训件引废弃内容勘正——①废弃叙事三 case 全文清扫（IPD-20260612-WORKFLOW-002 process-improvement/IPD-20260610-PLATFORM-001 project-delivery/IPD-20260611-PLATFORM-001 proving-ground——主文档 1.0.5 已退役两旧流程命名·RDT 从旧 planned 章残留找错素材）②现行口径补正（改善 IPD 直接走 minimal 模式挂 fade-008——DEM-046 本次优化=minimal 管理·示范处照现行形改）·已交 RDT a45f2821·毕报 BOD+CEO 双达+回台账 |
 
 | 巡检拍 | 2026-12-18T17:16:09Z+08 | 13 idle+rdt busy（勘正施工毕报在途·TC 顶 5386452 勘正笔 01:15:33 已落 sg——四卷废叙事清扫+现行形补正在链）·TMV 窗内活跃（BOD §六百一十收执 01:14）——②不触发；增补①=施工在途不催·增补②=无件；①③不触发·无事静默候毕报 |
+
+| IPD 培训件废叙事勘正毕承录 | 2026-12-18T17:16:58Z+08 | RDT 勘正毕（TC 5386452 验锚双证〔sg 腿顶实达+message 吻合·sg 同窗即推〕）：①三 case（WORKFLOW-002/PLATFORM-001×2）四卷清扫=留痕形（四退役框各在位·复扫 grep 验证残留全在框覆盖区）②示范处现行形=deep-research §5 重写+beginner §0/§15（minimal 挂 fade-008·DEM-046 升版链实例）——毕报 BOD+CEO 双达已行·本件闭环 |
