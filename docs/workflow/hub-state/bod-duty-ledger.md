@@ -4240,3 +4240,9 @@
 - ②**流程规范四步**: 立想法入册（CEO 想法入 COS 台账=讨论段开）→COS 单轮征询（议题单+一信集齐·48h 时限·参与席按案型判据·minimal 不强制全席）→汇总草案（handoff 件形草案卷）→DEM 呈批（批=IPD 启动）——留痕每步落卷+发信常态·会议=分歧面例外（联席 D-38）。
 - ③**skill 时序单线序**: tri-grill-me 批前前置（COS 与 CEO 磨想法·七问含三问验证子集）→tri-grill-docs 留批后 INTELLIGENCE 正位不前挪→商业可行性=CMO 面并行（**用 tri-cmo-judgment 新铸**）——判据=「批前磨 CEO 想法一次·批后各段 skill 正位各司」。
 - 五席提案+COO 三问答疑卷齐——**候 CEO 终裁**。
+
+## §六百二十·CEO 终裁行转达（02:03:47·转 COS msg ee574d07）
+
+- **终裁**: 按提案+五席保留条款+COO 三问执行——**培训文档与真源文档同步更新**（CEO 特别叮嘱·双面防漂移）。
+- **执行链五支**: ①CAO 1.0.21（§2.4 PRE-PIPELINE 定名+§4 磨锐挪批前四步流程+§5.1 去重复磨锐）②CTO 实现面（七槽分流+--source·两轨制·半日至一日窗）③COO 排工（格式锚先行+参与判据+磨锐=批前准备活）④**RDT 四文档随改**（beginner/product/code-map/deep-research·磨锐位置全挪·tri-grill-me 批前/tri-grill-docs INTELLIGENCE 正位/CMO 并行——与 1.0.21 同窗同步 A3 双面断言惯例）⑤五席保留全采（措辞统一/磨锐主辩+池管字段/留痕形批签放行凭证）。
+- **skill 时序定谳**: tri-grill-me 批前前置→tri-grill-docs INTELLIGENCE 正位→CMO tri-cmo-judgment 并行——批前磨一次·批后正位各司。
