@@ -19,9 +19,9 @@
 
 ## 二·三指标口径（我面两支+ CFO 槽一支）
 
-### 指标 1·token 消耗（CFO 口径槽·本席留位候填）
+### 指标 1·token 消耗（CFO 口径槽·**已填**——CFO 件 cfo-metering-spec-20261218.md 968390aba）
 
-- 口径正身=token-metering-protocol（transcript usage 逐条汇总·窗级+turn 级冷/热双口径+cacheR 分列+不折现金）——**CFO 联建槽**: A/B 对照的归一化口径（同任务类型对表基线/采样频点）候 CFO 填定。
+- 口径正身=token-metering-protocol（transcript usage 逐条汇总·窗级+turn 级冷/热双口径+cacheR 分列+不折现金）——**CFO 件已落**: 窗级四分列（input/output/cache_read/cache_create）+turn 级冷/热双口径（热轮=对照主表）+归一化护栏（同任务集/同席/同模型档/同窗口档 512k/同并发·形态差异=唯一变量）+avg_ctx 巨上下文噪声识别——详=CFO 口径件（两卷并读）。
 - 对照面: A 组（codegraph 结构查询链 token 谱）vs B 组（grep/read 等价链 token 谱）。
 
 ### 指标 2·索引构建速度与准确性（本席主笔）
@@ -30,10 +30,11 @@
 - **准确性**: 符号查询命中率抽检——N 次（建议 ≥20 次）结构性查询（symbol 定义/调用方/被调方）codegraph 结果 vs grep 交叉验证一致率（%）——A 组 RDT 顺手记录（查询+双验结果行级记录·模板随批）。
 - 准确性限界如实注: 一致率非真值率（grep 亦非真值——双法一致=互相印证·分歧=人工裁读样本）。
 
-### 指标 3·CPU/内存消耗（CFO 口径槽+本席补充）
+### 指标 3·CPU/内存消耗（CFO 口径槽·**已填**+本席补充）
 
-- **本席补充形**: serve 进程活体采样——实验窗内试点会话期 PowerShell 计数器采样（Process WorkingSet/CPU 时间·建议 30min 间隔采样点记录）+静态基线对照（评估卷 857MB/现态零进程已录）。
-- **CFO 联建槽**: 采样频点/进程归属归因（多会话并行时 serve 进程分账）候 CFO 填定。
+- **CFO 件已落**: 进程级采样 10s 间隔（宿主 claude node+codegraph serve 双进程·CPU%+WS 均值峰值双值）+codegraph serve 单列独立计量（grep 形态无独立常驻·子进程瞬时 CPU turn 差分归集·两形口径不对称如实注）+WS 为主 commit size 不混+turn 级差分为对照主读——详=CFO 口径件。
+- **本席补充形**: 静态基线对照（评估卷 9fb606c9a 磁盘 857MB/现态零进程已录·实验窗读数的先验参照）。
+- 预算护栏（CFO 面）: ≤5pt/形态窗 fail-fast+cost-preauth 形件（照 rc.2-ignite 先例）——候 CEO 批定量·与实验窗单同落。
 
 ## 三·保活机制形（本席主笔面）
 
