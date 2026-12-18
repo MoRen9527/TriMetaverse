@@ -2357,3 +2357,5 @@ metadata:
 | 巡检拍·GH 腿恢复续派补推五笔 | 2026-12-18T03:16:36Z+08 | 14 席全 idle·TMV/TC 8-10min 内有落卷（1.0.8 链刚闭·①②不触发）；**GH 腿恢复实勘**（ls-remote origin RC=0 正常回·GH 顶=62aad4a 落后五笔）——③触发：续派 CAO 补推五笔（8af5983/32842ed/1cf6fe9/c873ab6/d36ec79·推毕 ls-remote 验真粘贴毕报·销账锚=GH 顶读数） |
 
 | ✅ 销账·TC GH 腿补推五笔挂账 | 2026-12-18T03:17:13Z+08 | CAO 补推毕（git push origin dev RC=0·62aad4a..d36ec79 五笔一次推毕 8af5983/32842ed/1cf6fe9/c873ab6/d36ec79）——COS 独立验锚双证（ls-remote origin dev 顶=d36ec79 实勘与 CAO 锚同值·sg=GH 双腿同步）——销账锚=d36ec79 GH 腿顶读数·验证锚齐禁裸销达成 |
+
+| BOD 令转达·IPD 双支线定义交 CAO·1.0.9 | 2026-12-18T03:30:08Z+08 | CEO 11:29:32 直改主文档两支线定义（IPD 市场雷达线=CMO 主责只出机会候选不启动开发/IPD 公司需求线=CEO+CEOChiefOfStaff 审批后成正式需求说明书·挂接段机项目级十阶段）交 CAO 四段：①审核直改形（mtime 时序照 1.0.8 成例）②散布面全扫同步③衔接规则 mermaid 图落主文档（两支线汇聚审批点）④升版 1.0.8→1.0.9；CMO 岗位联动候 CHO 面如实注不扩权·毕报 BOD+CEO 双达+回台账 |
