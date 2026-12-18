@@ -4104,3 +4104,8 @@
 
 - **五席自报全零调用**（近两周）: SDE（部署域跨仓 read+grep 即毕）/FSD（跨仓切 per-project 自然回退 grep·transcript 计数 0 可查）/PM（定向阅读+DS 面 MCP 禁令封）/STE（兄弟仓不在索引域+门禁 git 原生）/RDT（零实调用·可预期真用场景=agent-core 深潜卷候批后·索引覆盖域未验证不臤断）。
 - **终裁材料齐**: CTO 两面板（857MB 大头 TMV591+MMC247·全席零实调用·CLAUDE.md 双规则面制度依赖）+五席自报——③降配结论强化——随卷呈 CEO 三选一终裁。
+
+## §五百九十五·DEM-048 入池+对照实验令转达（CEO 22:42:14 mid-turn·转 COS msg eaf4d9f6）
+
+- **CEO 令**: codegraph vs 纯 grep 双形态对照实验（现无法直接对比）→CTO+CFO 构建方案——三指标（token 消耗/索引构建速度与准确性/CPU 内存消耗）——雏形=RDT 下周研究 IPD 实现挂 codegraph 保活 vs 其他席正常 grep·观察一周——**记入 DEM 待审**。
+- **执行毕**: DEM-048 入池（894266c7d·待审·候 CPO 池管确认）+转达 COS 路由（CTO 方案主笔+CFO 计量口径+RDT 承载席·候实验窗令）——**三选一终裁面保留不撤**（实验数据回填后裁形更硬）。
