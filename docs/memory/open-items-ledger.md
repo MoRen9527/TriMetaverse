@@ -2501,3 +2501,5 @@ metadata:
 | codegraph 各席自报汇卷（3/5 到） | 2026-12-18T14:13:58Z+08 | 征集回执三到全零调用：**SDE**=两周零次（部署域跨仓脚本/ssh 探/文档卷·候选场景单文件 read+grep 即毕）；**FSD**=零直接调用·结构性查询全走 grep+sed 定点段读+Read（跨仓 TriRLC/MLC/Company/Code 切换=per-project 索引面自然回退 grep·O2/n1-n6 全程同形·transcript 计数 0 预期可查）；**PM**=零（池/文档卷/git 断言+定点源码走查均定向阅读·12-07 起 DS 面 MCP 禁令期占大半亦封 codegraph_*·禁令前亦无结构性查询触发）——候 STE/RDT 两回齐汇卷补呈 CEO |
 
 | codegraph 各席自报汇卷齐（5/5 全零） | 2026-12-18T14:14:22Z+08 | 征集回执 5/5 齐**全零调用**（SDE/FSD/PM/STE/RDT）：STE=零（工作面兄弟仓 TriCompany/RLC/MLC 检出不在索引域+门禁形态=commit diff 审读/git 原生非 symbol 查询）；RDT=零实调用（任务面=字面串+文档卷+跨仓件名·均非符号结构查询·**可预期真用场景=agent-core 深潜卷候批后讲调用链届时 context/explore 预计真用**·索引覆盖域未验证不臤断注）——五席自报+CTO 卷两面板汇卷齐·补呈 CEO 随行（候裁读数全·倾向降配结论强化） |
+
+| 巡检拍 | 2026-12-18T14:16:12Z+08 | 14 席全 idle·TMV 1min 内有落卷（BOD §五百九十四五席汇卷齐收执 22:15·codegraph 候裁材料齐呈 CEO）——②不触发；增补①②判定无件·①③不触发·无事静默候 CEO 裁 |
