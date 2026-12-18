@@ -3787,3 +3787,8 @@
 - **§4.3.1 DISCOVERY 段优化呈现核读**: 十维度时序图嵌入（mermaid sequenceDiagram·CEO/CPO/CTO/COO/FSD/GATE 六泳道·①-⑩对号图注）+优化前一句话对照（「散聊裸奔」形）+段位衔接注（五件套 contract=机械门消费面·时序图=流程呈现·两层同义不混）——**优化后 DISCOVERY 全形=CPO 主（七问磨锐 tri-grill 双 skill）→CTO 盘点（gh cli+star-history 现役零新装）→功能矩阵成表（逐条标参照来源可溯无版权纠纷）→段门 D-107 三件留痕校验→四步接力 handoff 进 INTELLIGENCE**。
 - **附知悉**: supportPublishedCopy 字段勘正随 patch 1.0.2 落（COS 裁·事后知情形）。
 - CEO 达随本笔大白话转呈。
+
+## §五百三十一·CEO 质询转达——主文档过时内容清理（09:48:01·点名 CAO·转 COS msg be2f38c0）
+
+- CEO 质询: 主文档 1.0.1 更新时只做 §4.3.1 呈现增补**未清旧账**——TriDev/Tride/TriHost 旧架构表述（§5 TriDev 接入规则整段+§5 补充边界 Tride 旧态段+散布引用）仍在——「过时删掉了么·怎么不更新·cao」。
+- 清理任务交 CAO: 按现行架构勘正（两机四 daemon+TOS/dsh+agent-core 现役谱·IPD 现行正形=D-107 段机+stage-order 契约）——升版 1.0.1→1.0.2（可与 supportPublishedCopy 字段勘正同窗）——**勘正面先盘点过时清单呈报后动**（防误删现行）。
