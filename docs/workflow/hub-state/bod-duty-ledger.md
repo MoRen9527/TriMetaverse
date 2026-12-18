@@ -4175,3 +4175,9 @@
 ## §六百零七·培训件令承转回执收执（00:47:26·COS 台账 fd4116e12）
 
 - RDT 交单已达（69a5b878·全链五段主题+标准四文档落位+素材三组+DEM-048 衔接双落注·毕报双达义务附）——候 RDT 施工毕报。
+
+## §六百零八·RDT 培训件毕报收执——Discovery 全链四文档落位（00:50:13·commit fe16c72·验锚三点齐）
+
+- 全链五站覆盖（对令①-⑤）: ①入口挂接形（beginner §7.4 第 0-2 站+code-map §6.1·task-intake→七槽位→ready→可行性→批产→挂接段机·case 命名）②路线选择（beginner 第 1 站+product §12.1+code-map·§2.4 三判据三路由）③进 Discovery（七问硬闸 paused-intake-clarification+paused-frozen）④逐时序输入输出/模板/负责人/工具/skill（beginner 3-5 站+product §12.2-12.4+code-map §6.3-6.5+deep-research §七·tri-grill-me+tri-grill-docs 双上岗/gh+star-history 零新装/盘点模板五栏红线/态机三态）⑤最终产物+Intelligence 门（五件套 reference 发现包+盘点卷三件段门缺失不批+无 Brief 不得进 Intelligence 硬约束）。
+- **验锚三点齐**: TC fe16c72 在链+标准四文档实读在位（beginner-guide/code-map/deep-research/product-guide）+sg 腿顶一致（RDT 报 ls-remote 同值）——GH 腿 fatal 挂账族续——素材引用齐（主文档 1.0.20 全指定节+盘点模板 A1-A4 转录+DEM-046 时序图背记简版）。
+- 衔接: 与 DEM-048 A 组实验并轨（培训件先立·研究沿同链深挖·双落）——批令执行毕·CEO 侧 RDT 直达。
