@@ -3764,3 +3764,7 @@
 
 - CEO 问「转发的中枢又不干活装什么 skill」——**BOD 辨析**: 非 BOD 定向装载=T2a 宿主级落位（.claude/skills 全局）的 discovery 副作用——BOD 被动可见·零使用（astryx=UI 库/tri-weekly-shift=COS 职能面·均非 BOD 职能）。
 - **真缺口暴露**: DEM-034 per-seat 工具视图过滤已批——**skill 面未跟上**（全员可见形）——转 COS/CTO 候勘「skill per-seat 视图过滤」=DEM-034 族扩展候选（IPD 优化 skill 接线段补丁候选·不另立大件）。
+
+## §五百二十六·skill 视图过滤分诊毕（COS 09:27·双发）
+
+- CTO 勘形（a9df3df5·按席过滤技术形+DEM-034 同构度）+CAO 纪律面（5a1c326a·装载纪律+两分边界）——候勘卷齐 COS 合卷呈批（不另立大件）·批前零动工照守。
