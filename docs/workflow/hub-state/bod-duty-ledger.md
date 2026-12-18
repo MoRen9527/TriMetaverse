@@ -4160,3 +4160,9 @@
 
 - **批令**: 两 skill 实写都批排工开写（施工活·CTO 主写+RDT 协勘并卷·TriSkill 落位 D-112）——CMO 补位 skill=判断框架+提问清单两模块·规范收集 skill=四步方法论。
 - **追加令**: 开发规范源谱增补——umadev（umacloud/umadev·分析卷 1efac5a45 有底）里有很多开发规范**先去实勘吸收**·自写 skill 检索步骤以 umadev 为优先源谱（规范可搬/映射进方法论）。
+
+## §六百零五·两 skill 实写毕转呈收执（跨日 12-19 00:01·TriSkill commit e89df9a·D-112 照守）
+
+- **件① tri-cmo-judgment**: 商业逻辑三模块（机会评估四问〔谁会买/为什么现在/最小验证/护城河〕+取舍三栏〔收益/代价/可逆性〕+商业模式提问清单）+市场判断三面（竞品清单/用户信号有限证据原则〔缺一手访谈=判断降级如实注〕/定价直觉面）+判断卷产出规范——CMO 席立后降级对表参照。
+- **件② tri-standards-harvest**: 四步法（检索→筛选→结构化落卷→门禁对表去重·D 系优先冲突升 CAO）——**umadev 优先源谱已实勘映射**（CONFIG.md fail-open 配置规范形与兜底三律同构样例引用+文档族清单形〔SECURITY/CONTRIBUTING/CHANGELOG/CONFIG/ADR〕参照）——CEO 追加令执行毕。
+- 落位=TriSkill e89df9a——GH 腿断连推挂账攒批窗·TriSkill 无 sg remote 备援如实注（remote 加配=基建面候）——RDT 协勘随行件候并卷——批令执行毕实态·呈 CEO 知悉。
