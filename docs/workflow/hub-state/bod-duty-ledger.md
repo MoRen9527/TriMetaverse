@@ -4155,3 +4155,8 @@
 - ①**CMO 补位 skill=自写**——TriSkill 25 件零商业/市场判断类（tri-research=研究方法论非市场面·缺位成立）·官方 15 件零直接候选（brand-guidelines 结构形可借鉴）·社区零命中——自写形=判断框架+提问清单（skill=方法论承载非数据面·商业逻辑+市场判断两模块）。
 - ②**开发规范收集 skill=自写**——TriSkill 零规范收集类·官方/社区零候选——自写形=检索→筛选→结构化落卷→与现役门禁对表去重四步方法论（源谱 OWASP/Google styleguide/Airbnb 等·对表 DEM-046 补全标准②·tri-d-lookup 索引族扩展候选）。
 - **实写=施工活候批后另走排工**（RDT 协勘随行件候并卷）——施工令 B 已销（模板 v0.1 验收过）——**两 skill 实写候 CEO 批**。
+
+## §六百零四·两 skill 实写批+umadev 源谱增补令转达（CEO 23:56:51·转 COS msg ee19608a）
+
+- **批令**: 两 skill 实写都批排工开写（施工活·CTO 主写+RDT 协勘并卷·TriSkill 落位 D-112）——CMO 补位 skill=判断框架+提问清单两模块·规范收集 skill=四步方法论。
+- **追加令**: 开发规范源谱增补——umadev（umacloud/umadev·分析卷 1efac5a45 有底）里有很多开发规范**先去实勘吸收**·自写 skill 检索步骤以 umadev 为优先源谱（规范可搬/映射进方法论）。
