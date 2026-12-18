@@ -3780,3 +3780,10 @@
 ## §五百二十九·落位勘正转达（CEO 09:34:01·更新在 IPD 主文档）
 
 - CEO 补充：时序图+十维度内容**更新在 IPD 主文档**（流程定义正身卷·真源落位·非另开呈报卷）——四席直接更新主文档对应段位（升版留痕照版本族纪律）→COS 合卷确认→BOD 转呈——呈报=从主文档读。
+
+## §五百三十·IPD 主文档 DISCOVERY 段更新毕呈报（COS 转呈 09:40·BOD 核读毕）
+
+- **主文档正身定谳**: TriCompany/docs/workflow/integrated-product-development-flow.md（唯一书面真源·SO-01 契约=stage-order.contract.json 机械面两层不混）——升版 1.0.0→1.0.1 patch（CAO 签注·语义零变更纯呈现层增补·合规三查全过·TC 31620be）。
+- **§4.3.1 DISCOVERY 段优化呈现核读**: 十维度时序图嵌入（mermaid sequenceDiagram·CEO/CPO/CTO/COO/FSD/GATE 六泳道·①-⑩对号图注）+优化前一句话对照（「散聊裸奔」形）+段位衔接注（五件套 contract=机械门消费面·时序图=流程呈现·两层同义不混）——**优化后 DISCOVERY 全形=CPO 主（七问磨锐 tri-grill 双 skill）→CTO 盘点（gh cli+star-history 现役零新装）→功能矩阵成表（逐条标参照来源可溯无版权纠纷）→段门 D-107 三件留痕校验→四步接力 handoff 进 INTELLIGENCE**。
+- **附知悉**: supportPublishedCopy 字段勘正随 patch 1.0.2 落（COS 裁·事后知情形）。
+- CEO 达随本笔大白话转呈。
