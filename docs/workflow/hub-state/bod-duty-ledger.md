@@ -4197,3 +4197,8 @@
 - ①三 case 全文清扫（留痕形照例）: beginner §0 现行形声明/§6 历史命令形注/§15 现行形+漏同步教训句——product §2 前退役档案框（§2-§6 旧双线定性留痕·现行指针=本卷 §12+beginner §7.4）——code-map 附录 A 退役注——deep-research 卷首档案注升级（§1-§5 全定性退役）——**复扫验证**=四卷废 case 号 grep 计数（beginner 2/code-map 3/deep-research 13/product 10·全落退役框覆盖区全为留痕语境）。
 - ②现行口径补正: deep-research §5 重写现行形（改善 IPD=minimal 挂 fade-008 四步外壳·升版链施工不立 sprint case·1.0.1→1.0.20 即实例）+FREEZE 五项表改历史回流留档+beginner 同款+V0.4 入册。
 - 验锚: TC 5386452 在链+sg 顶一致（RDT ls-remote 同值）——GH 腿仍停 ae9bcd1（1.0.20）挂账族续——**历史教学价值留档+现行语气清扫+示范处照现行**——新人不再把废叙事当现行学。
+
+## §六百一十二·dev-task 入口对齐答疑令转达（CEO 01:23:46·问 CTO·转 COS msg ab2a96eb）
+
+- CEO 问题: `tmv.cmd dev-task "做一个完整模型 API 平台 MVP"`——过去 IPD 从一句话开始·现在入口=需求说明书——**对的上么？**
+- 转达 CTO 答（runtime/CLI 面）: 一句话 dev-task vs 需求说明书两入口归一形（dev-task 进来走七问磨锐→批→说明书→IPD？还是直挂段机？）——候答疑双达。
