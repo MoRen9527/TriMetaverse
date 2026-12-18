@@ -4271,3 +4271,9 @@
 
 - **双面断言锚**: 主文档 1.0.21（03415cb）→培训四卷 8111be7 父子正接·两面对表成立（ls-remote 验真）——四卷改面全谱（beginner 第 0/2/3 站+product §12+code-map §六 skill 表拆三行+deep-research §7.2+新增 §7.7 取舍·五席工程化保留要点入卷）。
 - **⚠ A3 差面一处（如实报）**: 主文档 1.0.21 图注⑤「tri-grill 双（批前用）」vs 终裁令文「tri-grill-docs INTELLIGENCE 正位」有差——RDT 按令文改正确·**主文档图注候 CAO 勘正**（BOD 已转提请 msg 02c2c847）——双面一致后 A3 互验闭环。
+
+## §六百二十五·CAO 1.0.22 毕报收执——图注⑤ skill 分家勘正·A3 双面闭环（02:08:29·commit 11fa306·验锚三点齐）
+
+- 图注⑤勘正=tri-grill-me 批前前置+tri-grill-docs INTELLIGENCE 正位（RDT 差面对表裁定令文本意形）——**A3 双面一致闭环**: 真源=11fa306·培训四卷=8111be7·父子正接两窗同落——skill 时序定谳双面齐。
+- **验锚三点齐**: TC 11fa306 在链+version 1.0.22+**GH 腿双腿同值实勘**（BOD ls-remote origin=11fa306cffff）——**GH 候验真族随链全清销账**（1.0.21 笔+更早疑笔）——无候决项。
+- 终裁链现势: CAO 1.0.22✓+RDT 四卷✓+COO 排工✓——**余=CTO 实现面候窗令**（单线）。
