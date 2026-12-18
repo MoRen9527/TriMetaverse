@@ -2505,3 +2505,5 @@ metadata:
 | 巡检拍 | 2026-12-18T14:16:12Z+08 | 14 席全 idle·TMV 1min 内有落卷（BOD §五百九十四五席汇卷齐收执 22:15·codegraph 候裁材料齐呈 CEO）——②不触发；增补①②判定无件·①③不触发·无事静默候 CEO 裁 |
 
 | 巡检拍 | 2026-12-18T14:36:12Z+08 | 14 席全 idle·TMV 20min/TC 62min/RMC 正常——②成立但不重报（候裁面〔codegraph 候 CEO 裁〕候批纪律禁催+BOD 收执链在卷不失知）；RHY 十六探同症（隔拍探·解析抖持续）；增补①②判定无件·①③不触发·无事静默 |
+
+| CEO mid-turn 令·DEM-048 四支路由承录 | 2026-12-18T14:43:36Z+08 | CEO 22:42:14 mid-turn：DEM-048 已入池（codegraph vs 纯 grep 双形态对照实验·池 commit 894266c7d 待审）——四支路由：①CTO 主笔方案（形态/指标口径/保活机制形）+CFO 联建（token/CPU/内存计量口径照 token-metering-protocol）——方案卷呈批后开实验窗（候批不入施工·00875da1/1b16b016）②RDT=承载席（下周 IPD 实现研究挂 codegraph 保活 vs 其他席 grep·观察一周·候窗令·cb09b3ff）③codegraph 三选一终裁=本实验真实数据回填后再裁（三选一候裁面保留不撤转回填形态）④DEM-048 候 CPO 池管确认（2fbaeb42）·回执 BOD |
