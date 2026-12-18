@@ -2463,3 +2463,5 @@ metadata:
 | RDT tech_details 入卷毕承录+TC 缺笔催办 | 2026-12-18T13:01:31Z+08 | RDT 毕报（TMV 评估卷 3745e95e9 验锚✓·TC d28df88 本地在链）：入卷形四件套照裁量（code-map 增 §五机制谱六节+deep-research 增 §六取舍三则与现势边界〔未完成四件如实注〕）·覆盖率 tech_details 三块全谱零遗漏·真源回链在位替代零发生·顺手勘得=deep-research 旧双线叙事=1.0.5 已退役面卷首历史注防误读·旧章重写候批面本窗未动——**缺笔发现**：TC 本地 dev 两笔（d28df88 入卷笔+0027b9a agent-core 卷笔）未达 sg 腿（sg 顶实勘仍=afda7fd·RDT 推送注两腿均候窗——sg 真值位不应候窗照纪律）——**催 RDT 补推 sg 腿即推**+GH 腿候窗照守·候补推毕承录销账 |
 
 | ✅ 销账·TC sg 腿缺笔两笔补推 | 2026-12-18T13:02:15Z+08 | RDT 补推毕（git push sg-server dev·afda7fd..d28df88 两笔一次到达 d28df88+0027b9a）——COS 独立验锚（ls-remote sg-server dev 顶=d28df88 实勘与 RDT 销账锚同值）——**销账锚=d28df88 sg 腿顶读数**；GH 腿候窗差 2 笔挂账照守（+d28df88+0027b9a·GH 腿顶=530d1b7 差三笔累计）；教训收讫在卷=真值位推送不候窗（sg/GH 两分）·RDT 培训卷面本件全链闭环 |
+
+| BOD 转达令·机读标志统一化交 CAO·1.0.14 | 2026-12-18T13:07:05Z+08 | CEO 21:06:43 口谕：主文档机读标志统一化——①CEO 已手标 §2.2/§2.3 两节（形制=节标题尾缀「（机读部分，人读忽略）」+正文一行指针）②CAO 全文扫同类（所有已迁 json 机读节/段对应正文残留位：tech_details/merge_hooks/historical_records/plane_definitions/automation_notes 等）统一加同形标志③升版 1.0.14·留痕两分照守（活体标志非勘正留痕·正文可加两分不混）·毕报 BOD+CEO 双达+回台账·已交 CAO 24bdd1e0 |
