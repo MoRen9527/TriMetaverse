@@ -3830,3 +3830,7 @@
 
 - 四点全落（8af5983）: ①十段 mermaid 简图嵌执行层段（L35 flowchart·段序+九段门点位+D-107 段门注）②机器名/端口/「河源」全清=TD-024 域键形三处（L31/L194/L322·升版记录历史引注除外留痕）③三层句改「存在或流经」+**三术语正名入档**（项目十段=IPD 十段同指·process-improvement=流程优化线非十段·project-delivery=交付 case 类别非阶段名——CEO 两问答）④Copilot 旧叙事六处清（L34 整段+L5/L90/L189/L370-372·宿主阶段归 binding profile 不入本文档）。
 - **BOD 核验毕**: 「河源」grep=仅升版记录历史引注（正当留痕）·Copilot-host grep=零·简图 flowchart 在位——四点全落无残。
+
+## §五百四十·两旧流程命名删除令转达（CEO 10:42:20·转 COS msg 3bd02419）
+
+- CEO 勘正: process-improvement/project-delivery=**过去改进 IPD 产生的两个流程命名·现在不需要了——删除这类叙事和流程（留痕）**——BOD 核读定位三处（L41 正名段②③/L63-66 双线反复闭环段/L76 workflow sprint 旧 case 引用族）+全文 case 号引用族候扫——留痕形照例（退役注·现行优化形=DEM-046 minimal）——升版 1.0.5 patch。
