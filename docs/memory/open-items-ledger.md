@@ -2541,3 +2541,5 @@ metadata:
 | IPD Discovery 全链培训件毕承录 | 2026-12-18T16:51:07Z+08 | RDT 施工毕（TC fe16c72 验锚双证〔sg 腿顶=fe16c72 实达+message 吻合·**sg 即推验真真值位不候窗教训内化**〕）：四卷落位——beginner §7.4 全链 walkthrough 主叙事八站（被批点→三流程选择器→七问硬闸→主线六步→模块两支线→五件套→三态暂停键→Intelligence 门·十维度背记）/product §12 产品面速查五节（原真源回链节顺延 §13）/code-map §六 机制谱五节（挂接链/态机三态分野/工具 skill 清单/段门核门非核人/模块两状态机）/deep-research §七 设计逻辑六则（版本历史顺延 §8）——令文①-⑤逐项覆盖+素材三件（主文档 1.0.20/盘点卷 v0.1/DEM-046 十维度）全引·毕报 BOD+CEO 双达已行 |
 
 | 巡检拍 | 2026-12-18T16:56:06Z+08 | 14 席全 idle·TMV/TC 4-5min 内有落卷（培训件链刚闭 00:50-00:51·BOD §六百零八收执）——②不触发；增补①②判定无件·①③不触发·无事静默 |
+
+| CEO 勘正令·培训件废弃叙事清扫交 RDT | 2026-12-18T17:13:31Z+08 | CEO 01:13:00 勘正令：RDT 培训件引废弃内容勘正——①废弃叙事三 case 全文清扫（IPD-20260612-WORKFLOW-002 process-improvement/IPD-20260610-PLATFORM-001 project-delivery/IPD-20260611-PLATFORM-001 proving-ground——主文档 1.0.5 已退役两旧流程命名·RDT 从旧 planned 章残留找错素材）②现行口径补正（改善 IPD 直接走 minimal 模式挂 fade-008——DEM-046 本次优化=minimal 管理·示范处照现行形改）·已交 RDT a45f2821·毕报 BOD+CEO 双达+回台账 |
