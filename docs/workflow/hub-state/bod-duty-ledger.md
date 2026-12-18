@@ -3948,3 +3948,9 @@
 
 - **双勘齐毕验锚成立**: ①CHO Copilot host 勘毕（10ec30ab8·CHO 自行双达·BOD 已收执 §五百六十一）②CTO astryx marketplace.json 评估毕（e5d7078fc·41 行）——三面结论=分发面适用管理面不替代（TriSkill 真源↔marketplace 分发清单两件套互补·与文档地图分离哲学同构）/结构三借一不借/选择性吸收候裁。
 - **COS 径裁知情面**（D-39 域内·事后呈报）: 吸收方向定谳=**选择性吸收**——TriSkill 仓根铸 .claude-plugin/marketplace.json 伴生分发清单·D-112 制度与 SKILL.md/索引零变更·三借一不借照评估卷——施工面转 COO 候窗排工（不并今夜窗·候下窗/周日评审）·零动工守至排工——**CEO 另有裁意以 CEO 为准**（D-39 三类面不受此裁约束）——BOD 转呈 CEO 知情。
+
+## §五百六十三·FSD 毕报收执——DEM-041 B1 整批毕+8713 破案（18:15·卷 f4bc36bc4·请转 CEO 已转）
+
+- **批 1 双写试跑整批毕**: 验收锚①全绿（gate on 重启链毕+jsonl 落位 31 文件 heartbeat 族全落+抽样会话四面对表全等值 user/assistant/status/message_count）/验收锚②自证绿（批 2 建读取链后复验注）/落位首验=dataDir 主面 ✓。
+- **8713 EADDRINUSE 破案销账**: 根因=TRILC_PORT User 块 8713 残留（发 3 起错口撞 trimlc·占位方=trimlc 实锚）——残留已撤清根+CLI --port 双保险——**挂账谜清**（§五百零九/§五百五十五 挂账线闭）。
+- 现役 daemon 活（46332 gate on 形·试跑态）——**批 2 施工门开**（全链回归批候排工·COO 窗令节律）——候批 2 排工+复验注落。
