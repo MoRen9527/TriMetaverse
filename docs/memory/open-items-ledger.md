@@ -2531,3 +2531,5 @@ metadata:
 | 两 skill 实写毕承录+转呈 | 2026-12-18T16:01:17Z+08 | CTO 实写毕（TriSkill e89df9a 验锚〔独立仓 TriSkill D:/Code/ai/TriSkill·tri-cmo-judgment 落位在列〕·D-112 照守·GH 腿断连推挂账攒批窗·TriSkill 无 sg remote 备援如实注〔remote 加配=基建面候〕）：**件① tri-cmo-judgment**=商业逻辑三模块（机会评估四问〔谁会买/为什么现在/最小验证/护城河〕+取舍三栏〔收益/代价/可逆性〕+商业模式提问清单）+市场判断三面（竞品清单/用户信号有限证据原则〔缺一手访谈=判断降级如实注〕/定价直觉面）+判断卷产出规范——skill=方法论承载非数据源·CMO 席立后降级对表参照；**件② tri-standards-harvest**=四步法（检索〔源谱三级〕→筛选〔适用域/权威/时效三判据〕→结构化落卷→现役门禁对表去重〔D 系优先冲突升 CAO〕）——**umadev 优先源谱已实勘映射**（CONFIG.md fail-open by contract 与兜底三律同构样例引用位+文档族清单形 SEC/CONTRIB/CHANGELOG/CONFIG/ADR 参照）·RDT 协勘随行件候并卷·窗内毕零恋战守——转呈 BOD+CEO 候批面·跨日 12-19 00:01 注 |
 
 | BOD 两 skill 实写收执承录 | 2026-12-18T16:02:44Z+08 | BOD 收悉（§六百零五·TMV dc4255617 推毕）——两 skill 实写链两侧全闭环（tri-cmo-judgment+tri-standards-harvest+umadev 映射全录·GH 挂账+TriSkill 无 sg 备援注如实·RDT 并卷候）——深夜跨日收口完毕·候下批 |
+
+| 巡检拍（跨日深夜拍 00:16） | 2026-12-18T16:16:10Z+08 | 14 席全 idle·TMV 顶距现查 13min15s 窗内压线（跨日收口链 00:02·BOD §六百零五收执）——②不触发；TC 24min/RMC 正常；增补①②判定无件·①③不触发·无事静默 |
