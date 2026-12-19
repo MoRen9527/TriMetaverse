@@ -2755,3 +2755,5 @@ metadata:
 | SDE 配合面就绪通报承录·TUI | 2026-12-19T05:41:02Z+08 | SDE 三料齐+接缝规格单直发 FSD（e10c4d96 机对机直通）：①serve 拉起面②帧序全录（session/new mcpServers 必填/agent_message_chunk 流形）③**跨进程续话铁证刚勘实**——session/resume 帧形 {sessionId,cwd,mcpServers} 实锚：进程1 记「灯塔」→kill→进程2 resume→答「灯塔」（=CEO 验收核心实证·session.v4 档机制）——工件面 acp-chat.py+manager v3+15 profiles 现役 0.3.0-rc.4·三扩形已备（relay 端点 daemon 化/批量会话管理/凭据 env 面）——FSD 码面毕=CEO 实连验收形·静默 |
 
 | TUI 先行接通毕报承录 | 2026-12-19T05:46:29Z+08 | FSD 毕报：**码面毕+链路活体证**（实连面候宿主接线拍）——①客户端形定谳=**ssh 直跑传输形**（零 relay daemon/零端点服务/零 fleet 部署增量——SDE 三扩形不采·许可面=authorized_keys 零限制 SDE 实锚+CEO 同机同 key 零新增授权）②码面四件=TriCode tui-acp-ssh-relay 顶 bec4f92·153 行（SshTransport C3 形+backend acp-ssh 形+三处接线+白盒 3 案）③真连联调探 PASS（本机 ssh 直跑 initialize 握手活体回·本机→TOS 链路全通·resume 在册）④跨进程续话=sessionResume 帧 SDE 帧序直合（铁证形对表）——**CEO 实连面=候宿主 CLI 接线拍**（acp-ssh 形 host=TOS seat=席名跑 TUI 即实连）·卷=fsd-tui-ssh-relay-brief-20261219.md（TMV 4eeccd3d6）——转 BOD/CEO 双达 |
+
+| TUI 毕报转达已发 | 2026-12-19T05:46:48Z+08 | SendMessage bod msg_id=44b65ffe（四件全呈+CEO 实连面候宿主接线拍）——候 CEO 知情与接线拍定谳·TUI 接通盯单面候单闭 |
