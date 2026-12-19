@@ -2673,3 +2673,5 @@ metadata:
 | DEM-054 T-A hash 仓向澄清补锚承录 | 2026-12-19T03:06:33Z+08 | FSD 澄清+验证毕：cf1aec1 所在仓=**TriCompany**（D:/Code/ai/TriCompany·分支 dem054-ta-profiles-gen·基 dev·COS 验证 git log dem054-ta-profiles-gen -1→cf1aec1 feat(scripts) 成立·profiles 生成器=TriCompany/scripts/ops/acp-pool-profiles-generate.py）——COS 双仓未命中=**跨仓 hash 断言不带仓向=混读族再实锚**（「跨仓 git hash 混读」教训族正形照守——hash 断言必带仓向）——补锚入卷·DEM-054 T-A 线锚齐（毕报卷 03ba82254+生成器 cf1aec1）·候 SDE 部署线 |
 
 | CEO 批令·DEM-054 gated 解封承录 | 2026-12-19T03:08:35Z+08 | CEO 11:08:07 批令：**gated 解封**——DEM-054 的 spawn --arm+T4b 候 minimal 批令照批（minimal 路径批令形）——SDE 落位即起（周日窗前硬时限倒排继续）——T-A 铸形线毕（03ba82254+cf1aec1 承录毕·烟测 PASS）·SDE 部署线解封开工——已转 COO（52605ba1）·回执 BOD |
+
+| CEO 口谕·DEM-054 增补 BOD acp 殿后段承录 | 2026-12-19T03:16:24Z+08 | CEO 11:15:29 口谕：DEM-054 增补已录池（f007682b9）——TOS 上 **BOD 也重启用 acp 接入**——时序=**等 14 席 acp 部署完毕后**做（14 席先·bod 重启殿后）——TOS 侧全席 acp 统一形——随 COO 排工面并入增补段（不挤 14 席主线周日硬时限）·已发 COO ac7698f9 |
