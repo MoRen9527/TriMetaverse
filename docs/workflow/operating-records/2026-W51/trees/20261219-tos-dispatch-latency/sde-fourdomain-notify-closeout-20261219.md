@@ -54,6 +54,14 @@
 - **五域读数表终态**：TOS→TOS COS（acp 池）✓／TOS→MLC（m-cos）✓ 五读数+错位消解／TOS→MMC（m-duty-cos）✓ 修通断言达／TOS→RMC（河源）**桥面形态候修面**（token 分发面毕+bridge 形实锚·resume 链面候 FSD）／TOS→RLC（8711）**收端铸形候裁面**（TriRLC 码面·TriMLC 同族端点铸形随）。
 - **修通终态判**：三域修通断言达（TOS/MMC/MLC）+两域候修面清形（RMC resume 链候 FSD/RLC 收端铸形候 CTO 裁）——CEO 终验实派面=候两域修面毕全通形。
 
+## 段④·①出口改指施工毕（FSD 构件衔接面·冒烟全链 PASS）
+
+- **executor 增量面落 TOS**：TriCompany d35a1df（dev 顶·executor acp 池增量路由 77 行——roster 动态寻址+TCOS_ACP_BRIDGE_BIN 桥 CLI 真身+存量零触「routes 未命中分支增量」四约束正形）——**sg 发布 dem054-executor-acp 分支（我代推形）+TOS fetch checkout+build RC=0**（resolveAcpProfile 2 处落 dist 实锚）——分叉面实锚录（本地 dev d35a1df vs origin/dev 93c1be0 TD-024 面分叉·TOS 侧取 d35a1df 支面形）。
+- **TCOS_ACP_BRIDGE_BIN 键落**（tcos.env 显式配置·兜底三律照——值=/srv/fleet/TriCode/dist/r-ink-tui/acp/dispatch-bridge.js 现役新面）。
+- **冒烟全链 PASS**：tcos-dispatch --employee board（executor 增量路由·routes 未命中→roster 判别→acp-board 桥）——**audit ok=true elapsed 4414ms+board 席真回复**（「已确认…按集散规则转交 COS 链核读并执行流转」=五件套集散语境人格实效）——**executor 面+bridge 两段通道+席真回复全链活**。
+- **存量零触照役**：routes 四域匹配照旧零触（executor 增量=routes 未命中分支形——存量投递链零断照守）。
+- **硬门断言一=idle 秒级唤醒实测达成**（FSD 构件卷 2.435s+我面 4414ms 全链双实测承录）——**断言二 busy DEFER 留箱零丢信=候窗面**（m-cos busy 形窗候实测——v6 busy-guard 先例照验·CTO 关随）。
+
 ## 挂账与 next_agent
 
 - TOS→sg COS=MMC routes.js 白名单 bod 注册（码改+sg MMC 重启窗）——候 CTO 裁窗
