@@ -5200,3 +5200,9 @@
 - CEO 反馈: 老毛桃一键装机报「不是有效的镜像」——BOD 勘定: ISO 挂载验完好（H:·install.wim 7.6GB）——**根因=老毛桃一键装机扫 WIM/ESD/GHO 形不认 ISO**。
 - 修法毕: install.wim 8,158,846,937B 提取落 F 盘根（robocopy 后台形·防 2min timeout 教训照役）——老毛桃装机重扫即认。
 - Usage 已呈: 装机选 F:\install.wim→版本列表→Surface Pro 1 目标机 TPM 检测绕法候（Shift+F10 注册表三命令形）。
+
+## §七百九十二·修复盘改形——setup.exe 覆盖安装路径就绪（05:05:42）
+
+- CEO 令: 做成坏机直接跑 setup.exe 覆盖当前系统（省事面）——**就地覆盖升级形已就绪**: 老毛桃盘 Win11_24H2_x64.iso 8.44GB 在案——坏机系统内挂载 ISO→setup.exe→保留文件应用→覆盖重装（系统文件全换新·DLL/网络栈随覆盖消）。
+- FAT32 4GB 上限破面: ISO/install.wim 均超限——install.swm 分卷形（seg4 提权拆分中·备用修复件）+修复脚本源 swm 化随。
+- 26H2 ISO（26300.10253）路径候 CEO——到后拷盘做版本升级覆盖形（同效升级）。
