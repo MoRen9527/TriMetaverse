@@ -3125,3 +3125,5 @@ metadata:
 | COS 卷判读纪律面补笔 | 2026-12-19T12:35:05Z+08 | COS 评估卷 §四 补笔（CEO 准确性问随卷对表）：判读纪律面=监控族三件照役（>30min 无落卷必报+产出锚铁证判读+沉默不是信息）——**看板双面形（聊天流+产出锚）**准确性到可用级——卷 commit 补笔随下轮 |
 
 | 巡检 2026-12-19T12:35:58Z+08 | TMV 20:34 f31183f00（本席补笔行）1min 内落卷·LC 域三卷齐候 CPO·三件套①候 SDE 出口改指——有落卷·静默 |
+
+| CEO 增补评估面承录·acp 化 vs 裸 -p | 2026-12-19T12:38:05Z+08 | CEO 20:37:38（BOD 直收）：**四席评估增补一维——是否把 claude code 的 headless 也升级成 acp 方式**（演进参照：TriRMC=dsh 的 headless→TOS=dsh 的 acp 形式）——LC 域 headless 选形=claude code 裸 -p resume vs dsh acp 化——是否有优势？加入核心评估——优势候选面五（①会话管理统一 session.v4②profile 寻址/守卫现成 busy DEFER 先例③与 TOS 14 席同构跨域形态一致看板聚合易④notify/bridge 通道族现成 --via trimlc 构件可复用⑤成本=dsh serve 按需开销+acp 池部署面+河源已装 0.3.0-rc.4 实锚）——CTO 主评（形态优劣实测对表）+CPO 长期形态+COO 部署成本+COS 流程面——并入四卷合流——COS 流程面增补段随卷补笔 |
