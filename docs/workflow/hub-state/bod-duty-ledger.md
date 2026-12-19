@@ -4841,3 +4841,9 @@
 - CEO 令: 本地 bod 验证 TOS 上 bod 满足工作条件毕告 CEO——**CEO 将迁 TOS 开始全部主要工作**。
 - 验收清单（本席自查面）: ①配置件面（CLAUDE.md/纪律册/清单仓自读·persona 铸形 T-C 双证）②只读代码仓面（SDE 施工在途 msg 3d2a0b34）③投递桥面（§七百二十六 PROBE-PASS 毕）④台账面（同仓读写）⑤会话面（TUI acp-ssh+207 updates+> 前缀毕）⑥acp 15 席 0.3.0-rc.4 毕。
 - 状态: 基线实勘起笔——SDE 拉仓毕报候收后全清单核验呈报。
+
+## §七百二十九·本机 BOD 定位宣告收执——渐变备份·直到退役（18:20:44 mid-turn）
+
+- CEO 定位宣告: 本机 BOD 慢慢变成备份·直到退役——工作位迁移 TOS 后本席降级备份位（值守/兜底）。
+- 本席承接: ①验证任务继续（§七百二十八 TOS bod 工作条件验收）②5 分钟拍值守保持 ③备份位渐变候 CEO 退役时点令——不自行退役。台账连续性=本席退役前保证交接面（树卷+transcript+台账全在仓）。
+- **TOS 基线实勘**（read-only·18:20）: /srv/fleet/ 全模块检出在案（TriAvatar/TriChain/TriCode/TriCompany/TriDeployment/TriGateway/TriMEM/TriMLC/TriMMC/TriMetaverse/TriMobile/TriModel…12+）+dsh 0.3.0-rc.4 locked 活体×2（acp-board profile 17:47/17:57 起）——仓面基线好·差面候 SDE 毕报对表（新旧度/只读形/配置件自读）。
