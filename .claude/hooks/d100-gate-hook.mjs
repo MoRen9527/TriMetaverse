@@ -98,6 +98,6 @@ if (r.status === 2) {
 }
 if (r.status === 1) {
   console.error(`[d100-gate WARN·已放行] ${r.stderr}`);
-  process.exit(1);
+  process.exit(0); // 修 A 同款（CEO 2026-12-19 11:24:37 令）: WARN=放行语义对齐——exit 1 在 CC hook 宿主=failed 误导呈现·0+stderr 留痕=设计意图还原·BLOCK 2 不动·missing 1 不动（闸缺失=故障非 WARN）
 }
 process.exit(0);
