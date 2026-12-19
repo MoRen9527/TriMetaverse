@@ -4787,3 +4787,8 @@
 
 - **令 A（施工·已裁可执行）**: 投递/寻址接 acp 池 14 席（旧 bridge 存量不认 acp 命名族·T4b 窗对应）——归口 CTO/FSD。
 - **令 B（实勘·本席初探毕）**: TOS acp 池 15 席形在案（acp-board 全族+headless+_bod-relay-access.txt）·acp 池=cordis 载形（dsh cli 不在 PATH）——**同步差面初判**: 本机 BOD 会话与 TOS acp-board 席两会话零共享（上下文/历史/台账各自独立·无同步机制在案）——候 CTO 同步方案卷（树卷/transcript 镜像/resume 形裁量）候 CEO 批。
+
+## §七百二十一·PM 周日 agenda 通报收执（18:02·树 aad10bbca·时段确认回执 b45ad27f）
+
+- PM 周日 12-20 两段制 agenda 出：10:00 复盘段（四主题·时长候 CPO 复盘卷对表）+14:00 评审段四组——第一组=上期裁果未落池 6 天+索引行缺 16 条（同族第三发）本会即办建议+真待审 16 条四态建议列附。
+- BOD 时段确认回 PM：两段照走·BOD 值守会议室位候命（DEM-051 过渡态·会后记账照役）——即办与否会中 CEO 裁。
