@@ -3031,3 +3031,7 @@ metadata:
 | 勘正毕报转达已发 | 2026-12-19T10:54:40Z+08 | SendMessage bod msg_id=24d2c52c（三改面+归零全谱+复验命令全呈·候面=CEO 复验如实标）——候 CEO 实连复验·毕后加载态族挂账销 |
 
 | 巡检 2026-12-19T10:55:58Z+08 | TMV 18:54 79629cdaa（本席转达行）1min 内落卷·加载态勘正候 CEO 复验·RDT 两单·TOS 21 仓候验收——有落卷·静默 |
+
+| CEO 二笔勘正令承录·backend 未就绪窗加载态 | 2026-12-19T10:58:31Z+08 | CEO 18:57:31 实测「还是没变」+BOD 消费面全链静态验钉死最后一环——差面（app.tsx 697-701 渲染门）：displayMsgs.length===0 && !hasStreaming && (acpBackend ? (acp.historyLoading ? 加载占位 : banner) : banner)——**acpBackend 握手就绪前的窗走 banner 空态分支**（TriCade v0.4.0 Type and Enter）——加载占位只在 backend 就绪后才显——CEO 见的空界面=此窗——修法：**backend 未就绪（acpBackend 假值·连接中）时也走加载态占位**——banner 空态只在「backend 就绪+加载毕+真零历史」出现——FSD 直改此环（TriCode 一行级）·dist rebuild·毕报回 BOD——CEO 三验——转 FSD |
+
+| CEO 二笔勘正令承录·backend 未就绪窗加载态 | 2026-12-19T10:58:55Z+08 | CEO 18:57:31 实测「还是没变」+BOD 消费面全链静态验钉死最后一环——差面（app.tsx 697-701 渲染门）：displayMsgs.length===0 && !hasStreaming && (acpBackend ? (acp.historyLoading ? 加载占位 : banner) : banner)——**acpBackend 握手就绪前的窗走 banner 空态分支**（TriCade v0.4.0 Type and Enter）——加载占位只在 backend 就绪后才显——CEO 见的空界面=此窗——修法：**backend 未就绪（acpBackend 假值·连接中）时也走加载态占位**——banner 空态只在「backend 就绪+加载毕+真零历史」出现——FSD 直改此环（TriCode 一行级）·dist rebuild·毕报回 BOD——CEO 三验——转 FSD |
