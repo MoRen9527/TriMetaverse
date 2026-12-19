@@ -4872,3 +4872,9 @@
 - ②已裁=选项 c: TriMetaverse+TriCompany 两仓写面打开（pushurl 改回真值·其余 fetch-only）——归 SDE。
 - ③已裁=D-52 正本落: onboard-work-registry.md 正本落位——TOS bod 激活领单照役。
 - 活性定性: ②③=已裁可直接执行·①=候 CEO 定。
+
+## §七百三十四·COS ②③毕报验锚+CEO 13 仓令转达（18:35:44/56·msg 17bf4ffc）
+
+- **②写面 c 验锚毕**（本席 TOS 直探）: TriMetaverse origin pushurl 真值✓+TriCompany=origin 仍禁占位+**sg-server/github 两 remote 双真值**（sg-server push dry-run「Everything up-to-date」通=活性实证）——**勘正 COS 报口径**: 非 origin 改写·双腿=新 remote——TOS bod 台账记账走 sg-server remote。
+- **③上线清单验锚毕**: TOS 直探 onboard-work-registry.md=11019B+正本题行+sourceOfTruth 指针在——D-52 领单面就绪。
+- **CEO 13 仓令已转**（18:35:56 裁）: 13 历史仓拉新+禁写同八仓形——归 SDE 续施工。
