@@ -3091,3 +3091,5 @@ metadata:
 | 勘定现势转达已发 | 2026-12-19T12:01:03Z+08 | SendMessage bod msg_id=c02c21f2（端点族全形+四域全通+①候构件全呈）——候 FSD bridge 构件部署毕=①出口改指单窗+硬门真打 |
 
 | CEO TriRMC 实勘令承录 | 2026-12-19T12:02:14Z+08 | CEO 20:01:51（BOD 直收）：**「那也不对啊·我们在 TriRMC 上也是 bridge 实现的 14 席消息互通·那 14 席是没有 acp 的·让 cto 去 TriRMC 实勘一下」**——实勘要点（归口 CTO·河源机 TriRMC 8710）：①TriRMC bridge 14 席互通的实现形态（消息投递走什么/怎么寻址/怎么唤醒·daemon 侧 API 面）②对「跨宿主必须走对端宿主 daemon API」叙事的修正或补充——TriRMC 形=无 acp 跨宿主互达的现成正形？③对三件套①的可复用性判断（TriRMC 通道形能否作为 TOS→TriMLC 直派参照实现——省自研）④机位纪律=TriRMC 河源 8710 独立仓（ssh -J sg R-HY 通道·D-24 机位断言照役）——实勘卷回 BOD 呈 CEO——三件套①实现路径可能因此改形（TriRMC 参照 vs 自研 bridge 构件）——转 CTO |
+
+| 实勘令转 CTO 已发 | 2026-12-19T12:02:40Z+08 | SendMessage m-cto msg_id=9c3ddec7（四要点实勘·河源 8710 独立仓·-J sg 通道·D-24 照役）——候实勘卷呈 CEO·三件套①路径候改形 |
