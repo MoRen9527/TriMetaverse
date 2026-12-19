@@ -2959,3 +2959,7 @@ metadata:
 | 两令路由 CTO 已发 | 2026-12-19T10:01:18Z+08 | SendMessage m-cto msg_id=8a3701d2（令 A 分工定谳+令 B 方案卷候批双面）——候 CTO 分工/方案卷·令 B 候批面不催 |
 
 | CTO 令 A 分工定谳承录 | 2026-12-19T10:01:40Z+08 | CTO 定谳：投递/寻址 bridge 接 acp 池 14 席=**FSD 主执+CTO 审形**（薄层①③链上下文连续·dsh-acp/relay 面已熟·SDE 升级链并行在途不混派）——技术要点四条（施工约束）：其一**寻址映射正形**=席位 ID→acp-<seat> profile 名（roster=employee-roster.json 正身动态读·零硬编码席位表·board=acp-board 15th 单席形照 T-C）其二**投递通道**=notify→bridge→acp serve（serve 按需形每客户端一进程无客户端 EOF 即退·v3 机理勘正照——bridge=客户端面禁常驻 pid 假说·v3 退役形照守）其三**旧 bridge 存量兼容**=不认 acp 的既有路由保持原形（增量 acp 路由加面非替换·防存量投递链断）其四**值面纪律+patch 化纪律照役**（dsh 侧 patch 化承载·bridge 侧 TriCode 仓正身直改入仓）——审形窗=施工毕呈审形（先例照）·毕报双达——令 B 方案卷 CTO 本席即落——转 FSD 开工令（四约束全附） |
+
+| 令 A 开工令已发 | 2026-12-19T10:02:11Z+08 | SendMessage m-fsd msg_id=4903dc5c（四约束全附+审形窗标注）——候施工毕报·令 B 方案卷 CTO 在落候批面不催 |
+
+| 令 A 开工令已发 | 2026-12-19T10:02:36Z+08 | SendMessage m-fsd msg_id=4903dc5c（四约束全附+审形窗标注）——候施工毕报·令 B 方案卷 CTO 在落候批面不催 |
