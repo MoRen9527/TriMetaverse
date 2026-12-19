@@ -4709,3 +4709,10 @@
 - **毕报要点**: CEO 盘改章题「IPD full-ipd路由十阶段全解」原样收编（成例八现）；①§5 开场句带路由语境+补边界句「minimal 单层壳直走、agile 四步外壳不经本章十段」②§3 旧语义残留修（「默认挂接十段」→「磨锐后按分支路由挂接」）③§6 接入规则补「full-ipd 路由下」④专名/泛称两类分开（full-ipd 十阶段改齐 3 处·minimal/agile 语境泛称不混改）⑤子节标题保持动作名。GH 复验被网络抖阻=候验真不销照口径。
 - **验锚齐**（本席独立验四点）: bd65c8d IN-CHAIN sg 腿+version=1.0.27+「full-ipd路由十段」开场落笔在+§5 章题收编在——二十八连升链 1.0.1→1.0.27。候决项：无。
 - 同拍在途: FSD TriRLC dist 重建（§七百零五急件）毕报候收。
+
+## §七百零七·FSD 毕报收执+BOD 错案勘正——TUI 历史接不上真根因=显示面零接线（16:58:53）
+
+- **FSD 勘正 BOD §七百零五破案**: TriRLC dist=tsc per-file 编译面**非 bundle 单文件面**——BOD grep dist/cli.js 0 命中=**探面错位**（r-ink-tui 面 runtime 动态 import→symlink→TriCode dist 直面·junction 实锚 readlink=/d/Code/ai/TriCode 照）——runtime 一直是新码非陈旧。修法单①rebuild 毕（16:42 RC=0）②冒烟=正确探面读数（TriCode dist 新码三面全+runtime 新码照面）。
+- **真根因定谳**（FSD 承 bd1e8c8d3 卷）: CEO「没接上历史」=**显示面零接线面**——dsh replay 通道零协议帧+display-history rebuild 候接线（通道面定后）——③显示面=薄层窗面候面态，实连接不上=预期内候面非故障。
+- **差面对账**: COS 16:34 汇齐报标题「三薄层全毕」有夸面——③报文本体含「候面注记」如实但标题级「全毕」措辞误导 BOD 收执口径——知会 COS 勘正。
+- 教训留痕: 探面先问编译形态（per-file/bundle/junction）再选 grep 目标——「grep 0 命中≠码不在」家族第四向。
