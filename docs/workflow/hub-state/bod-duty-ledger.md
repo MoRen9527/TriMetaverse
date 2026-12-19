@@ -5125,3 +5125,8 @@
 - **三域通**: ①TOS→m-cos 五读数重跑全绿（notify v2+SendMessage 正形补段+席侧「收到」唤醒即读活）+**bod 单席隔离断言达**（档面铁证 bod 零信——§七百七十七 反证样本对应销·错位消解）②TOS→TOS COS 切换冒烟族通③TOS→sg COS 白名单已备零码改+真投 PASS+值席响应铁证（m-duty-cos 16s）。
 - **河源候裁**: b 桥链活+token 前置缺（TRIRMC_INTERNAL_TOKEN 门恒启用·8710 公网 P0 加固）——候 CTO 裁 token 分发形+TriRMC daemon 重启窗（值面纪律照守）。
 - **CEO 终验面**: 三通形下可先实派 m-cos/TOS COS/sg COS 三域——河源候 token 裁毕全通。
+
+## §七百七十九·CEO token 裁+TriRLC COS 疏漏补令转达（22:47:08·msg be1c1f9c）
+
+- ①裁: 河源 TRIRMC_INTERNAL_TOKEN 分发形批准（CTO 落+重启窗·值面纪律照守）。
+- ②**TriRLC COS 疏漏确认**: 四域拆解把 R 面归河源一处——**TriRLC 8711 本地 R 面 COS 未修通验证**——补第五域（8711 同族本机直连+白名单同窗）——**五域全谱**（TOS/MLC/MMC/RMC/RLC）读数齐=修通终态。
