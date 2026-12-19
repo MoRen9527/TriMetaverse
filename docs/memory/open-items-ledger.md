@@ -3025,3 +3025,5 @@ metadata:
 | CEO 加载态勘正令承录·置位时机提前 | 2026-12-19T10:51:47Z+08 | CEO 18:51:29 实测反馈（BOD 直收）：**「先显示空聊天界面→再显示正在加载（很短）→然后有历史——根本问题没解决」**——差面定位（FSD 勘正）：historyLoading 置位时机太晚——replayHistory 调用才置 true·**boot 链从 UI 挂载到调 replayHistory 之间有空渲染窗**（先空后加载态=误导窗仍在）——修法方向：置位时机**提前到会话连接启动**——useAcpSession 初始态=true（或 connect/sessart 发起即置）——从第一帧起就是「正在加载历史聊天…」占位·直到历史到达或加载完成探针确认无历史才归零——**空界面在任何时刻都不该出现**（除非真零历史且加载已毕）——D-109 已裁即执（勘正小件）——毕报回 BOD·CEO 实连复验——转 FSD |
 
 | 勘正令转 FSD 已发 | 2026-12-19T10:52:10Z+08 | SendMessage m-fsd msg_id=7faf515d（置位提前连接启动+空界面禁形）——候修毕·CEO 实连复验 |
+
+| FSD 加载态勘正毕承录 | 2026-12-19T10:54:11Z+08 | FSD 毕报（CEO 18:51 勘正施工毕·TriCode 2e8e1bc）：**加载态置位提前勘正毕·候 CEO 实连复验**——①**初始态 useState(true)**=hook mount 第一帧起即「正在加载历史聊天…」占位（根因实锚：置位晚于 UI 挂载=boot 连接期空渲染窗）②**归零点全谱**=replayHistory finally（历史到达/降级/空历史探针毕=真零历史）+boot 双 catch（failed 态非加载态）+bodMode backfill 毕+onExit（进程死=加载中断）——空界面只在真零历史且加载毕出现照令③渲染门 acpBackend=非 acp 后端（attach 面）零触空态照旧——验证链：tsc RC=0+白盒 12/12 绿+dist 勘正形冒烟全命中——junction 链即取·CEO 下次实连自动新形——转 BOD |
