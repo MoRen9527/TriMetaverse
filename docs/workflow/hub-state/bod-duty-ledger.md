@@ -4414,3 +4414,7 @@
 - 五护栏全程对照（值零出机/零 daemon 触零现役扰/fleet 属主/机位活探/回滚锚=rm profiles+池树即净）。
 - **三机理勘正实锚**（重要工程读数）: ①dsh profile=entry-list 引擎 schema（canary 崩→v2 patch 叠层正形）②stdio serve=每客户端一进程按需形（EOF 即退→spawn 退役·v3 探针/台账形）③--from-default-profile=REPLACE 语义（覆盖事故→bootstrap 先行+patch 后写入序）——T-A 拟名差异+版本面（locked 0.2.2-rc.2 vs 五谱 0.3.0-rc.4）候 CTO 对表。
 - 候: T-C（bod 接入段殿后·15th profile+relay 面）明晨窗照排（14 席毕条件已达）/生效深探候 T4b relay 窗/CTO 三勘对表窗——周日 14:00 窗余量足。
+
+## §六百五十三·CEO 盯单令转达（11:22:36·转 COS msg 9152c61d）
+
+- CEO 点名盯 DEM-054 两尾巴——**做完毕报 CEO**（双达明示）: ①会话级深探（T4b relay 窗）②BOD 重启 acp 接入（15th·明晨窗）——BOD 5 分钟拍盯+巡检①催办随行——毕报即到即转。
