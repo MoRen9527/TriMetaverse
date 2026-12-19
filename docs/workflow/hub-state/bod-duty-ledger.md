@@ -5206,3 +5206,9 @@
 - CEO 令: 做成坏机直接跑 setup.exe 覆盖当前系统（省事面）——**就地覆盖升级形已就绪**: 老毛桃盘 Win11_24H2_x64.iso 8.44GB 在案——坏机系统内挂载 ISO→setup.exe→保留文件应用→覆盖重装（系统文件全换新·DLL/网络栈随覆盖消）。
 - FAT32 4GB 上限破面: ISO/install.wim 均超限——install.swm 分卷形（seg4 提权拆分中·备用修复件）+修复脚本源 swm 化随。
 - 26H2 ISO（26300.10253）路径候 CEO——到后拷盘做版本升级覆盖形（同效升级）。
+
+## §七百九十三·修复支线现势——主线移交 CEO 坏机 setup 覆盖（05:21）
+
+- 主线=CEO 坏机 setup.exe 覆盖安装进行中（触摸操作形·键盘废不阻）——装完收尾包已呈（netsh reset/驱动重装/手机 USB 网络共享族）。
+- BOD 侧备件线: install.swm 拆分中断（dism 反复 87/静默退出·只落 1.82GB 卷）——暂停留盘作部分备件——**工具链教训族**: DISM split 参数名=/ImageFile（imagepath 形 87 三犯）+PS5.1 传参分裂 cmd 直传照役+FAT32 4GB 上限 swm 解法正形。
+- 盘面现役: F=THC-RECOVERY+FAT32（boot/EFI/sources+setup.exe 双击形+install-auto.cmd+修复脚本）——CEO 坏机进展随报收支线。
