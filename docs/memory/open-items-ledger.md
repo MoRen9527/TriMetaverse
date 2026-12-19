@@ -2727,3 +2727,5 @@ metadata:
 | 两机 dsh 升级 SDE 预勘三读数承录 | 2026-12-19T05:26:36Z+08 | SDE 候令预勘（零动工）：①TOS 现役=dsh-locked-0.2.2-rc.2（npm @deepseek-ai/dsh@0.2.2-rc.2·双 wrapper）升级面=新 locked 目录并置形（wrapper 切指·旧目录即回滚锚）②**河源 R-HY 零现役 dsh 引擎**（/srv/fleet 无引擎目录·全勘零命中·.dsh 数据面+5 profiles 形在·egress-proxy=代理面非引擎）——河源「升级」实=**首装形**·候语境确认（CLI 引擎=首装 vs TriRMC daemon 内 dsh 组件=另勘 TriRMC 仓）③上游最新=**0.3.0-rc.4**（npm versions tail 实锚·与五谱①语境吻合·跨 minor 升级）——回滚锚预案=两机均 locked 并置形（旧目录不动+wrapper 切指·零卸载面）·工时预估 1h 级内——转 CTO 定谳（版本+河源语境双项） |
 
 | 预勘料转 CTO 已发 | 2026-12-19T05:27:07Z+08 | SendMessage m-cto msg_id=8d62f36d（定谳双项：升级目标版本+河源语境）——D-47 闸拦一犯（落款 xx 模糊段形）当场重跑 date 原值粘贴过闸·候 CTO 定谳毕转 SDE 开工令 |
+
+| 两机 dsh 升级 CTO 双项定谳承录 | 2026-12-19T05:27:42Z+08 | CTO 裁（活体互证与 SDE 预勘全吻合）：**项①升级目标=0.3.0-rc.4**（裁据：npm tail 实锚·该包发布通道全系 rc 无 stable 线 rc 即现行·两机同版对齐防漂移·跨 minor 兼容风险显性化=**升级后回归探针硬门**〔canary 深探≥1 席+握手级 15/15 照 DEM-054 验收锚同形·全绿=毕·红=locked 并置切回旧目录秒回〕·T4a 骨架 gated 形不动）——**项②河源语境=CLI 引擎首装形**（认 SDE 判读·裁据：.dsh 数据面+5 profiles 预置=接入面已备只缺引擎·dsh-smoke 旧探针=CLI 语境历史实锚·TriRMC daemon 内 dsh 组件=消费面非引擎面·施工中发现仓内另有引擎面组件即停回勘本席）——附注：npm 操作走 fleet 属主（sudo -u fleet 形）·工时 1h 级认·硬时限 12-20 14:00 链不阻——转 SDE 开工令 |
