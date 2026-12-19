@@ -2675,3 +2675,5 @@ metadata:
 | CEO 批令·DEM-054 gated 解封承录 | 2026-12-19T03:08:35Z+08 | CEO 11:08:07 批令：**gated 解封**——DEM-054 的 spawn --arm+T4b 候 minimal 批令照批（minimal 路径批令形）——SDE 落位即起（周日窗前硬时限倒排继续）——T-A 铸形线毕（03ba82254+cf1aec1 承录毕·烟测 PASS）·SDE 部署线解封开工——已转 COO（52605ba1）·回执 BOD |
 
 | CEO 口谕·DEM-054 增补 BOD acp 殿后段承录 | 2026-12-19T03:16:24Z+08 | CEO 11:15:29 口谕：DEM-054 增补已录池（f007682b9）——TOS 上 **BOD 也重启用 acp 接入**——时序=**等 14 席 acp 部署完毕后**做（14 席先·bod 重启殿后）——TOS 侧全席 acp 统一形——随 COO 排工面并入增补段（不挤 14 席主线周日硬时限）·已发 COO ac7698f9 |
+
+| 巡检拍 | 2026-12-19T03:17:06Z+08 | 12 idle+bod busy+sde busy（**DEM-054 SDE 部署线施工中**·TC 顶 bb97ba2 T-B acp-pool-manager v3 探针/台账形 11:15:36 刚落·TMV 窗内活跃）——②不触发；增补①=SDE busy 施工中不催·增补②=无件；①③不触发·无事静默 |
