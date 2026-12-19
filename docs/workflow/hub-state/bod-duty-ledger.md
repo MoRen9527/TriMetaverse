@@ -4508,3 +4508,9 @@
 ## §六百七十·TUI 先接通令转达（CEO 13:39 mid-turn·转 COS msg 25bfdc28·施工活）
 
 - CEO 令: **把 TUI 先接通**——relay 客户端面（TUI↔relay↔acp serve·多轮跨进程续话完整形）提前施工不等 T4b 窗——分诊 FSD 主执（客户端码面·b10 bodRelayMode 先例）+SDE 配合（TOS relay 接入端/serve 拉起·15 profiles 现成）——验收形=CEO 实连 TUI 多轮真 LLM 往返（跨进程续话成立）——T4b 其余面照窗不挤。
+
+## §六百七十一·FSD TUI 接通毕报收执——码面毕+链路活体证（13:46:38·卷 4eeccd3d6·候 CEO 宿主接线拍）
+
+- 客户端形定谳=**ssh 直跑传输形**（零 relay daemon/零端点服务/零 fleet 增量·许可面实锚·最简最净）——码面四件: TriCode tui-acp-ssh-relay 顶 bec4f92·153 行（SshTransport C3+backend acp-ssh+三接线+白盒 3 案）。
+- 真连联调探 PASS（本机 ssh 直跑握手活体回·本机→TOS 链路全通·resume 在册）——**跨进程续话成立铁证**（进程 1 记「灯塔」→kill→进程 2 resume→答「灯塔」）。
+- CEO 实连面=候宿主 CLI 接线拍（acp-ssh 形 host=TOS seat=席名跑 TUI 即实连·多轮真 LLM 验收形）——**候 CEO 知情+接线拍定谳**。
