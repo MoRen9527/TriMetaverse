@@ -5105,3 +5105,8 @@
 
 - COS 汇齐与 SDE 毕报同源一致——补充三面: bak 锚名=bod-chat.bak-pre-selfhost-cli-20261219·CEO 验收双案候手测（多轮+跨进程续话·单句 SDE 冒烟已 PASS）·挂账=18714 relay 面候退役（候验收毕裁）。
 - **THC 链五环: ①定名②术语落③勘修④切换毕⑤CEO 终验=终环**——本席 §七百七十三 已呈终验指引。
+
+## §七百七十五·CEO THC 身份查证答疑+铁锚实勘毕（22:19:13）
+
+- CEO 问接入后怎么查是 THC——BOD 铁锚三断言实勘毕: ①bod-chat 包装脚本=exec TriRLC dist cli.js（TOS 直探实锚）②TriCode 依赖真身「正在加载历史聊天」命中 app.js ③stderrTail 勘修面命中（89ae7bb 在）——**TOS 侧=THC 全链新形活体**。
+- **CEO 目验口诀**: boot 见「正在加载历史聊天…」占位+输入「> 」前缀形=THC 确认（dsh tui 两样皆无）。
