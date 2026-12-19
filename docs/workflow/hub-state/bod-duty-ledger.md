@@ -4825,3 +4825,13 @@
 - 全链毕: ①TriCode dist+trilc-executor scp+tcos.env 两键（备份 bak-dem054-dispatch 回滚锚）②探针两发形——第一发勘正（resume 最新=跨席抢活·session.v4 桶零 profile 键实锚·单写者拒=dsh 设计正确）→桥修直 new 形（9cbfceb）→第二发 **PROBE-PASS**（audit ok:true 3.7s+daemon_task_id=86a9e849 双域对账锚+**fsd 席人格真回复「小全在线待命」=persona 注入活**）③投递全链活（executor 判别→桥 spawn→serve 拉→new→prompt→回复→回执）④治理候注如实: 桶膨胀 +1 会话/投递（现勘 10）——TTL/清理面候裁非本令面。
 - 验锚（本席独立验）: TMV 2549ded61（前拍在链）+efe58b3a3 IN-CHAIN——TriCode/TriCompany 侧锚同攒批窗族。承录 3f9cae9bb。
 - 令 B（board 分身被动响应形）随 bridge 通=首投即达——T4b 提前毕。候 CEO 知情验收。
+
+## §七百二十七·CEO TOS 只读仓准备令转达（18:19:28·转 COS msg 3d2a0b34）
+
+- 令文三段: ①TOS bod 配置件补足（按本机 BOD 配置件·仓自读·承形 a 定谳）②TOS 本地代码仓准备——所有模块 github/sg 拉一份·**只读实勘用**（TOS 不干活只调度/设计/验证·无写权限·代码文档用来看）③仓结构学 TriMMC。
+- 施工归口=SDE+CTO 审形: 模块清单按 workspace layout 兄弟目录族·拉取源/只读形裁量·D-24 机位断言照役。活性定性=已裁可直接执行。
+
+## §七百二十七·CEO TOS 只读仓准备令转达（18:19:28·转 COS msg 3d2a0b34）
+
+- 令文三段: ①TOS bod 配置件补足（按本机 BOD 配置件·仓自读·承形 a 定谳）②TOS 本地代码仓准备——所有模块 github/sg 拉一份·**只读实勘用**（TOS 不干活只调度/设计/验证·无写权限·代码文档用来看）③仓结构学 TriMMC。
+- 施工归口=SDE+CTO 审形: 模块清单按 workspace layout 兄弟目录族·拉取源/只读形裁量·D-24 机位断言照役。活性定性=已裁可直接执行。
