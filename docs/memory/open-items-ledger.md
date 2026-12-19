@@ -3247,3 +3247,5 @@ metadata:
 | FSD 8713 心跳超时分诊承录·宿主睡眠面 | 2026-12-19T15:50:03Z+08 | FSD 分诊答（本机活体快勘 15:49Z）：**8713 心跳超时 66min=宿主睡眠面实锚确证**——healthz ok（daemon 活 pid 18808）+mc_link connected+power 段实锚：sleepAt=15:09:08Z→wakeAt=15:45:13Z·durationMs=2164606（**36min 睡眠窗**）——心跳超时=睡眠窗产物（家族两案 10-12/10-16 先例形✓）——零 daemon 死零隧道断（lastWakeSeenAt/handledWakeAt=15:45:13Z 面活）——零处置零动作（活体自复面）——电源面=acOnline:false+percent 44（电量面非告警面·D-46/本机断电系纪律面照守）——知会 sg 值席面（NOTIFY 腿消面）随发 |
 
 | sg 值席知会转达毕 | 2026-12-19T15:50:59Z+08 | 8713 心跳超时分诊知会转 sg 值席面——**notify 直投 token 取位未命中·不盲试值面**（正形=token 变量读入·印面禁——值面纪律守）——转 BOD 通道（msg 506c4aa7）——NOTIFY 腿消面知会毕 |
+
+| sg 值席知会投递回执承录 | 2026-12-19T15:52:55Z+08 | BOD 回执：sg 值席知会已投——BOD 通道=sg 机内 notify-mailbox.json 安全 append（sudo -u fleet·load→改→dump 纪律照役·属主 fleet 保·**APPENDED 102**）——信 id=bod-relay-20261219T1550Z-host-sleep（宿主睡眠面实锚知悉·零处置形）——watcher 活体在役拾取——**token 未命中面=正确不盲试处置认**——闭环毕 |
