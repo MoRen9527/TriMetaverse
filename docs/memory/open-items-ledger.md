@@ -2769,3 +2769,5 @@ metadata:
 | SDE 联署料齐通报承录·TUI | 2026-12-19T05:55:36Z+08 | SDE 勘定收口+联署四件全齐：①拉起面（符链+15 profiles+0.3.0-rc.4）②许可面（authorized_keys 零限制+CEO 同通道）③续话铁证（resume 帧形跨进程「灯塔」）④FSD 码面（bec4f92+87b73a3·白盒+tsc 0+真连联调探）——活体实测注：cli.js daemon ready+TUI 起实证·acp-ssh 分支=CEO 命令形独立零 daemon 依赖·误跑 --help timeout 清理零写入零扰——候 CEO 实连（node dist/cli.js chat --acp-ssh <seat>@39.108.232.105·双案）——实连毕=四席联署验收（FSD+SDE+CEO 手测+COS 毕报双达）·静默 |
 
 | 巡检 2026-12-19T05:55:59Z+08 | TMV 13:55 b1aa642c0（本席承录行）数秒前落卷·TUI 接通链在途（候 CEO 实连·FSD/SDE 料齐）——有落卷·静默 |
+
+| CEO 实连报错承录·acp-ssh cwd 跨机映射 bug | 2026-12-19T06:10:21Z+08 | CEO 实连报错（14:09:42 照命令跑 board@39.108.232.105）：Error rpc -32602 Invalid params: cwd must be an absolute path: D:\Code\ai\TriRLC——**BOD 诊断**：acp-ssh 形 session/new 的 cwd 传了客户端本机 Windows 路径·session 在 TOS（Linux）侧开→TOS 无此路径→invalid——**修向=session/new cwd 应取 host 侧路径**（per-seat profile 装配形 cwd=/srv/fleet/<仓>·DEM-054 定谳形·或 CLI 暴露 --cwd 参数调用者指定 TOS 侧路径）——跨机 cwd 映射缺口——交 FSD 快修（bug 级·毕报双达）·修毕 CEO 重连验收 |
