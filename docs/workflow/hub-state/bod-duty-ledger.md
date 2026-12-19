@@ -4424,3 +4424,8 @@
 - CEO 令: 检查并快速修复 D-100 hook failed——**BOD 实勘已毕**: wrapper d100-gate-hook.mjs WARN 形 exit(1)（行 101）——**与修 A（D-47）完全同族**（WARN=放行语义但 exit 1 在 CC=failed 误导呈现·stderr 留痕字样已在）——修法=WARN exit 1→0+留痕保留（BLOCK exit 2 不动）——observe 只记不拦=设计行为非 bug。
 - 本应拦截内容=Bash 内嵌 PS 5.1（本席 5 分钟拍命令内嵌 powershell -NoProfile 电量读数触闸）——闸设计意图照记。
 - 闸脚本改动=在役行为变更——CTO 裁+施工毕呈报 BOD 转 CEO 照修 A 先例（8a2f1fa0f）——候 CTO 快修毕报。
+
+## §六百五十五·SDE 盯单件①终报收执——会话级深探毕（提前于 T4b 窗·11:24:36·卷补 3a0284f5b）
+
+- CEO 盯单件①毕——**提前于 T4b 窗**（协议帧手工形零客户端码）: ACP 三帧（initialize→session/new→session/prompt）直打 canary 席·真 LLM 往返（DS API 小探针·值面零出）——**生效铁证 sid 6aebc2fa stopReason=end_turn**: canary 席自报原文五件套正名+职责语义全数命中=**patch personaPrefix 会话内实效**（机理勘正②人格面生效闭环·不止握手绿·人格真在驱动）。
+- 深探三证=①协议链通②LLM 往返真跑③persona 值面实锚——canary 深探+13 席握手级（全席深探循环化候窗）——件②（BOD 15th）明晨窗照排毕后 CEO 终报面照走。
