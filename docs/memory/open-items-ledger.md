@@ -2811,3 +2811,5 @@ metadata:
 | CEO 重连反馈承录·TUI 自动接续意向 | 2026-12-19T06:36:40Z+08 | CEO 14:36:22 反馈：TUI 起来了（EPIPE 修生效）但**没自动接上聊天记录**——期待=启动自动接续上次对话——①现状=session/list 手动自管入口（非自动）②**CEO 意向=自动接续**：TUI 启动自动 resume 最近 session（session.v4 档在·acp sessionResume 帧铁证形现成）——或启动时提示选择历史会话（形 FSD 裁·自动接最近=CEO 意向主形）——交 FSD 小件快修（毕报双达·dist 同步）·修毕 CEO 再验 |
 
 | 自动接续快修令已发 | 2026-12-19T06:37:05Z+08 | SendMessage m-fsd msg_id=d3399e7d（自动 resume 最近=CEO 主形·形 FSD 裁·毕报双达）——候修毕 CEO 再验 |
+
+| FSD 探针先行承录·自动接续 | 2026-12-19T06:37:55Z+08 | FSD 收令承：现役 boot 链勘定先行——bootSession 现形=自动 resume 最近 session 形**已在**（sessions[0] updatedAt 排序→resumeSession）——CEO「没接上」体感根因候三面（a)resume 接回但 TUI 消息面零渲染〔展示历史缺=T4b 薄层面〕b)resume 炸静默 fallback new〔空新会话〕c)session/list 跨进程可见性面）——**链路探针先行**（ssh 直跑三帧链 list/resume/prompt 活体读数·boot 链同构验形·禁猜修）——探针读数定修面后落修·dist 同步+毕报双达照令——施工在途静默 |
