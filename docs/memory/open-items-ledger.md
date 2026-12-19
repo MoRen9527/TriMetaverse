@@ -2771,3 +2771,5 @@ metadata:
 | 巡检 2026-12-19T05:55:59Z+08 | TMV 13:55 b1aa642c0（本席承录行）数秒前落卷·TUI 接通链在途（候 CEO 实连·FSD/SDE 料齐）——有落卷·静默 |
 
 | CEO 实连报错承录·acp-ssh cwd 跨机映射 bug | 2026-12-19T06:10:21Z+08 | CEO 实连报错（14:09:42 照命令跑 board@39.108.232.105）：Error rpc -32602 Invalid params: cwd must be an absolute path: D:\Code\ai\TriRLC——**BOD 诊断**：acp-ssh 形 session/new 的 cwd 传了客户端本机 Windows 路径·session 在 TOS（Linux）侧开→TOS 无此路径→invalid——**修向=session/new cwd 应取 host 侧路径**（per-seat profile 装配形 cwd=/srv/fleet/<仓>·DEM-054 定谳形·或 CLI 暴露 --cwd 参数调用者指定 TOS 侧路径）——跨机 cwd 映射缺口——交 FSD 快修（bug 级·毕报双达）·修毕 CEO 重连验收 |
+
+| bug 快修令已发 | 2026-12-19T06:10:40Z+08 | SendMessage m-fsd msg_id=5a2bb5a9（BOD 诊断形+修向 host 侧 cwd+/srv/fleet 形·SDE 接缝料对表）——候 FSD 修毕毕报双达·CEO 重连验收 |
