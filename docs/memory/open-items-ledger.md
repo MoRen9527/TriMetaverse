@@ -3067,3 +3067,5 @@ metadata:
 | 补勘令转 CTO 已发 | 2026-12-19T11:50:11Z+08 | SendMessage m-cto msg_id=cccdf05a（注入+唤醒一体正形+idle 席秒级唤醒验证锚）——候补勘毕随卷呈 CEO 合流 |
 
 | CTO 唤醒段补勘毕承录 | 2026-12-19T11:51:02Z+08 | CTO 补勘毕（5bbc8dae4 sg 达验真顶·随卷呈 CEO 与架构裁合流）：**CEO 追问成立**——「注入≠唤醒」差面实锚（idle 席队列消息睡到下次激活=实时性落空·只写队列形态不合格认）——补勘段落卷三点：①正形=**注入+唤醒一体两段绑定**——现役参照=sg watcher 形（seat-wake-watcher 12-09·POST notify→自动敲席=注通+唤醒一体·busy 席 v6 busy-guard DEFER 留箱零丢信先例形）②TriMLC 8713 daemon 端点绑定形=SDE 施工面实勘项（notify/steer 端点族·与隧道拓扑施工同窗勘）③**验收硬门随施工**=idle 席投信秒级唤醒实测（idle m-cos 投信→响应秒级读数随施工毕报）+busy DEFER 留箱零丢信断言照验——三案卷③推荐形自此=notify 直派**注入+唤醒一体形**（非裸队列写）——随卷候 CEO 架构裁——承录毕 |
+
+| 补勘合流呈报已发 | 2026-12-19T11:51:35Z+08 | SendMessage bod msg_id=a4eb16c5（一体形正形+硬门+合流架构裁全呈）——三案卷全卷候 CEO 架构裁·候批面不催 |
