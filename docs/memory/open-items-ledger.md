@@ -3077,3 +3077,5 @@ metadata:
 | CAO D-113 fork 例外制落册毕承录 | 2026-12-19T11:55:54Z+08 | CAO 毕报（19:55:09·BOD 双达 e45d63d4+COO 回执 ab7d36ed 已自达）：**D-113 fork 派生三场景白名单显式开关制落册毕**——锚 TC 1459fda（双腿同值 1459fdadc0…双 ls-remote 实勘·纪律册 D-112 顺延零跳号）——三段读数：①开关位三场景默认关（long-task/sandbox/parallel-batch）②判据启用条件+留痕随卷③例外退出回落+产物钉名归档正形承袭——M-004 对表勘在条（spawn 面 vs fork 面·零双写原文不动）——CTO 闸域协同候示已发（8af1d96f·闸 hook 拦截形候其面对表·条文注不阻生效）——三件套批令件②落册面毕——承录验锚毕 |
 
 | 巡检 2026-12-19T11:56:07Z+08 | TMV 19:55 af6a5a817（本席承录行）1min 内落卷·三件套件②落册毕件①③排工在途——有落卷·静默 |
+
+| CEO 派工路由定形承录·两级形+宿主同异答疑 | 2026-12-19T11:57:46Z+08 | CEO 19:57:15（BOD 直收）：**令文=TOS 只给各域 cos 写信就够——本域 cos 同构其他席·先可用自有通信机制更高效（如 claude code 的 SendMessage）·没有时用 bridge 方式通信——TOS bod 派工路由两级形（①同池自有通信优先②跨域 bridge）——随三件套排工对表落位**——**CEO 疑问（请 CTO 卷正面回答）**：「我们在 dsh 上用 bridge 就实现了 14 席互发消息·比 notify 更优·怎么到了 TOS 发 TriMLC 这·消息就不能发了？」——BOD 答疑试答（候 CTO 卷正身确认）：差别在**宿主同异**——dsh acp 池 14 席全在 TOS 本机同一 dsh 实例下（同宿主·会话状态 dsh 掌握·ACP prompt 帧进程内直达=互发天然通）vs TOS→m-cos 常驻席=**跨机跨宿主**（m-cos 活在 dev 机 TriMLC daemon 8713 下的 Claude Code 会话——dsh 的 ACP 帧够不着另一台机另一个宿主的会话树）——必须走对端宿主（TriMLC daemon）的 API——三件套①正建的就是跨宿主通道（注入+唤醒一体）——bridge「更优」=同宿主专有优·跨宿主的等价物=daemon 直派——CTO 按此对表确认或修正随施工卷答 CEO |
