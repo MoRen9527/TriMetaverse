@@ -3039,3 +3039,5 @@ metadata:
 | 二笔勘正令转 FSD 已发 | 2026-12-19T10:59:21Z+08 | SendMessage m-fsd msg_id=35eb0a18（差面渲染门钉死+修法一行级·CEO 三验）——候修毕复验 |
 
 | FSD 二笔勘正毕承录 | 2026-12-19T11:00:17Z+08 | FSD 毕报（一行级修毕·TriCode 0d89d3c）：**二笔勘正毕（backend 未就绪窗加载态）·候 CEO 三验**——渲染门改形=(acpBackend && acp.historyLoading) || acp.phase === 'booting'→加载占位行·否则 banner——**banner 只在「backend 就绪+加载毕」出现**（差面实锚收口：acp-ssh 连接中窗 phase=booting→加载行——CEO 见的空 banner 窗全谱消）——**attach 面零污染**：纯 attach 形 phase=idle 恒→banner 照旧（phase 判别形避开 acpBackend 假恒加载误挂——BOD 静态验钉的环+attach 负路径双面同笔收）——验证链：tsc RC=0+白盒 12/12 绿+dist 冒烟全命中（booting 判别+加载行）——junction 即取·CEO 下次实连自动新形——转 BOD |
+
+| 二笔毕报转达已发 | 2026-12-19T11:00:46Z+08 | SendMessage bod msg_id=8948a421（渲染门改形+attach 零污染+三验命令全呈·候面=CEO 三验如实标）——候 CEO 三验·毕后加载态族挂账销 |
