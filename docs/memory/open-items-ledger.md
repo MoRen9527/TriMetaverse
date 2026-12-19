@@ -2947,3 +2947,5 @@ metadata:
 | CEO TUI UI 改形令承录·You 标改 > 前缀 | 2026-12-19T09:52:59Z+08 | CEO 17:52:43（BOD 直收）：**TUI 用户消息标记太傻——现形「─── ▎ You」横线+竖标形·改 Claude Code 风格直接一个「>」前缀**（如 >用户输入的消息）——施工（FSD·TriCode r-ink-tui 渲染面）：用户输入消息渲染形改 > 前缀行——去掉横线分隔+You 竖标形（agent/thought/tool 等其他消息形不动）·rebuild 链照役（TriCode dist→junction 即取）——D-109 已裁即执（UI 小件）——毕报回 BOD·候 CEO 实连目验即终验（UI 渲染验证门）——转 FSD |
 
 | 吞段勘正笔·反引号教训再实锚 | 2026-12-19T09:53:32Z+08 | 09:52 承录行「直接一个 `>` 前缀」反引号对内 > 被 bash 命令替换吞成空（seg-backtick-shell-substitution 教训再实锚）——Edit 补笔修复（「>」→「>」直书形）·heredoc 内反引号禁令重申：行内代码一律「」形禁 markdown 反引号 |
+
+| FSD TUI 前缀形毕承录 | 2026-12-19T09:55:45Z+08 | FSD 毕报：**TUI 用户消息「> 」前缀形改毕·候 CEO 实连目验**——①UserMessage 改 CC 风格「> content」单行前缀形（零竖标零 You 标行·origin 区分保留=色面：daemon 蓝/tui 橙）②消息间横线分隔全去（间距由各消息 paddingBottom:1 承载·零贴脸）③Markdown blockquote/hr 语义形零触（agent 消息 markdown 内部不在令面）——验证链：tsc RC=0+测试族 fail=0+dist rebuild 17:55 新面+新形冒烟全命中（> 前缀在·sep 零）——junction 链即取·CEO 下次实连自动新形——TriCode d85f193（tui-acp-ssh-relay 分支）——候 CEO 实连目验即终验（UI 渲染验证门）——转 BOD |
