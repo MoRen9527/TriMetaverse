@@ -2933,3 +2933,5 @@ metadata:
 | 命名 json 令转 CAO 已发 | 2026-12-19T09:43:58Z+08 | SendMessage m-cao msg_id=bfa023fa（四处施工面·1.0.29 新建命名 json）——候毕报验锚·RDT 对表随锚形 |
 
 | FSD ③显示面全链毕承录 | 2026-12-19T09:44:17Z+08 | FSD 毕报（CTO 三附带全齐）：**③显示面薄层④全链毕·候 CEO 终验硬门**——①apply 毕（09:42:03Z 六段全毕+备份两件·node 真身 /opt/node22/bin/node 补跑 SYNTAX_OK+APPLIED-ASSERT PASS〔六 new 各恰 1+两 old 链消失反断言〕）②实连探针 PROBE-PASS（TOS 本机 dsh22 --profile acp-board 直连真跑：initialize→list 9 会话→resume 最新→**session/history updates=207**〔user:6/agent:3/thought:52/tool_call:73/tool_call_update:73·nextOffset=None 单页收齐〕+投影形面断言过〔chunk 族 content 嵌套形=客户端 reducer 消费形〕）③客户端生效链毕（TriCode rebuild RC=0·dist 17:43 新面+新码面冒烟全命中〔replayHistoryUpdates/sessionHistory〕——junction 链即取新面·CEO 实连下次连接自动生效）——**候面=CEO 终验硬门（非作者手测）**：CEO 实连 TUI boot 链即见历史渲染接上（207 updates 折叠渲染）或 /session 切换任选会话同验——落卷链：TMV b63178cd8+b8c0a5b8e/TriCode 198feb0/TriCompany d3c64d1+95e9426——验锚记账+转呈 BOD+CEO 终验面 |
+
+| ③显示面毕报转达已发 | 2026-12-19T09:44:46Z+08 | SendMessage bod msg_id=e803c377（三附带+207 updates+实连命令全呈·候面=CEO 终验硬门如实标）——候 CEO 实连终验·终验毕=③显示面挂账销 |
