@@ -2859,3 +2859,5 @@ metadata:
 | CEO 补充勘正承录·minimal 套壳直走 | 2026-12-19T08:10:39Z+08 | CEO 16:10:15 mid-turn 补充（并 16:09 勘正令）：minimal 直接走 fade-008 **也要套壳**（fade-008 四步外壳形照走——方便更换 fade·壳=可替换边界·fade 实例更换不动业务面）——**minimal≠裸走 fade·是「套壳直走」**（跳 discovery→coding 段壳·fade-008 外壳形保留）——随 CAO patch 令并入（简图+流程语义同步此补充）——补发 CAO |
 
 | 补充转 CAO 已发 | 2026-12-19T08:11:08Z+08 | SendMessage m-cao msg_id=6ea6a1a6（两笔 mid-turn 补充全载·minimal=单层壳直走/agile=多层完整壳/层次差=流程差异点）——随 CAO patch 令并入·候 CAO 1.0.24 施工 |
+
+| CPO 取名候选承录·候 CEO 裁 | 2026-12-19T08:11:26Z+08 | CPO 取名候选（16:11:03 写前现查）：**首选=full-ipd**（CEO 原案照采·四理由：①消歧达成〔full-ipd=全流程类·IPD=体系名·一名两用解除〕②与既有定名零冲突〔agile/minimal 不动·改名成本零〕③full 与 minimal 语义对仗直觉可读④CEO 已给方向=最小改动路径）——**备选=maximal**（minimal/maximal 自然词对·三词皆英文形容词长度有序 maximal>agile>minimal·族内构形一致最强——但丢 ipd 词根·与体系名关联断·候选提呈裁权归 CEO）——**不建议=ipd- 前缀族**（推翻 agile/minimal 既有定名改名成本高·日常读冗长）——命名语义注：磨锐后分叉树·分叉点标注「磨锐毕」（CAO 简图用）——**候 CEO 裁**·转 BOD |
