@@ -4986,3 +4986,10 @@
 
 - CEO 新质疑: TriRMC 上也是 bridge 实现 14 席互通——**该 14 席无 acp**——「无 acp 跨宿主互达」现役跑着=机理叙事活参照（宿主同异叙事或需修正）。
 - 实勘转 CTO（河源 8710·ssh -J sg R-HY 通道·D-24 照役）: ①TriRMC bridge 互通实现形态 ②叙事修正/补充 ③三件套①可复用性（TriRMC 形作 TOS→TriMLC 参照实现 vs 自研构件——路径或改形）。
+
+## §七百五十四·CTO TriRMC 实勘卷汇齐收执——候 CEO 合流裁（20:05:00·卷 cto-trirmc-bridge-recon·TMV e339a2761）
+
+- ①TriRMC 形=**CLI resume 重入形**: daemon 寻址 registry（三阶解析成熟态）+每投递 spawn claude --resume <id> -p msg（同会话 UUID 重入=接回会话档+处理+reply）——**注入+唤醒天然一体**（-p 即触发轮·无 idle 睡信面——CEO 19:49 唤醒面结构性存在）。
+- ②叙事修正: 「跨宿主必须走对端宿主 API」维持成立（TriRMC=同机同宿主不构成反例）——**关键补充=触发器与通道两段解耦**（触发器不止 daemon API 一形·CLI resume 重入=等效触发力）。
+- ③可复用=改形候选成立: session-bridge.ts 形参照移植（三阶解析/timeout 梯形/registry/同步 reply 全有）——**自研面从「注入+唤醒 API 新建」降为「参照移植」（工时/风险双降）**——差异如实注: TriRMC=同步 RPC vs notify 异步·异步化=task 面薄改候形·参照新写非跨仓 copy。
+- **候 CEO 合流裁**: 架构方向回归常驻席直派不变·**触发器实现二选一: notify API vs resume 重入端点**——验收硬门重入形下 idle 唤醒结构性满足·busy 并发面=CC 会话重入锁候 SDE 实勘。
