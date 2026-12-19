@@ -4884,3 +4884,8 @@
 - 13 仓拉新+禁写毕（TriMEM 9ca29db+TriMLC f72b797 真更新落·TriOrchKit master 形对表跑通）；**总终态=21 仓全谱**: 2 仓写面（TriMetaverse origin+TriCompany sg-server/github 双腿·台账写面）+19 仓 fetch-only 只读——TOS=调度/设计/验证+台账写·零上游写权限闭环。
 - **本席末轮抽验**: TriAvatar（§七百三十 缺口仓）/TriChain/TriModel/TriWeb4 全 FETCH-ONLY-DISABLED——缺口闭合。
 - **验收终态**: 五绿全维持+三候裁点全闭（TriAvatar 禁写✓/台账写面 c 落地✓/上线清单 D-52 正本落位✓）——**TOS bod 工作条件=满足·CEO 迁位开工无阻**。三段令全闭。
+
+## §七百三十六·CEO TUI 加载态优化令转达（18:44:48·转 COS msg 3082a359）
+
+- CEO 令: --acp-ssh 进 bod 先显无历史界面→过会才加载历史——开局误导「无历史」。优化=boot 历史加载期间显加载态占位（「正在加载历史聊天…」）·历史到达替换渲染·**零历史才是真零历史**（加载完成探针后才显无历史态）。
+- 施工面归 FSD（TriCode r-ink-tui boot/replay-rejoin 渲染层小件）。活性定性=已裁可直接执行。候 CEO 实连目验即终验。
