@@ -2819,3 +2819,5 @@ metadata:
 | 定谳转达已发 | 2026-12-19T06:41:02Z+08 | SendMessage bod msg_id=6b868078（零码面改+双面验形全呈）——候 CEO 重连验收·显示面薄层窗挂账（display-history 候 dsh replay 通道勘窗） |
 
 | CEO 架构答疑令承录·TUI 会话切换机理（点名 FSD） | 2026-12-19T06:42:18Z+08 | CEO 14:41:49 三问（自动接续实现后的切换机理）：①切换聊天时当前 serve 进程怎么处理（同进程发新 sessionResume 重载？还是旧进程退新进程起？）②session.v4 jsonl 与进程关系（resume=re-derivation 重建上下文确切语义·「进程读 jsonl」准确形）③切换后旧聊天有无悬空态（无进程挂着的聊天怎么保证状态不丢·落盘面）——另如实注：TUI 内 /session 切换非最近聊天实现面现在在不在（现状=boot 自动接最近+session/list 手动入口·切换选择实现完备度）——点名 FSD 答实现面机理·答疑即回（CEO 等机理）——即转 |
+
+| 答疑令已发 | 2026-12-19T06:42:45Z+08 | SendMessage m-fsd msg_id=1e79e77f（三问+实现完备度如实注·答疑即回直转 CEO）——候答毕即转 |
