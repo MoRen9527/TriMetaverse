@@ -4901,3 +4901,9 @@
 - CEO 实测: 时序仍=空界面→加载态（短）→历史——**根本问题没解决**（空窗在加载态之前）。
 - 差面定位: historyLoading 置位时机太晚（replayHistory 调用才置·boot 挂载到调用间有空渲染窗）。
 - 修法方向: 置位提前到会话连接启动（useAcpSession 初始态 true）——第一帧起即加载态占位·历史到达或探针毕才归零——**空界面任何时刻不该出现**（除真零历史且加载毕）。
+
+## §七百三十九·COS 加载态勘正毕报收执（18:54:21·TriCode 2e8e1bc·候 CEO 复验）
+
+- 勘正要点: **初始态 useState(true)**——hook mount 第一帧起即加载占位（根因实锚=置位晚于 UI 挂载 boot 空渲染窗）+归零点全谱（replayHistory finally/boot 双 catch/bodMode backfill/onExit）——空界面只在「真零历史且加载毕」出现照令。
+- **验锚**（本席独立验）: 2e8e1bc 在案（tui-acp-ssh-relay 分支·commit 文含 CEO 18:51 实测反馈）+useState(true) 落位 1 处+dist rebuild 18:53+junction 即取。
+- 候面=CEO 实连复验即终验。
