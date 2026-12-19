@@ -2983,3 +2983,5 @@ metadata:
 | 令 B 定谳呈报已发 | 2026-12-19T10:14:10Z+08 | SendMessage bod msg_id=1381d1ea（形 a 径裁事后知情+错配注+通知面全呈）——令 B 全链闭（裁正→裁量→形裁→呈报）·令 B 挂账候销（CEO 知情后） |
 
 | FSD 令 A 投递桥部署毕承录 | 2026-12-19T10:15:52Z+08 | FSD 毕报（CTO 五件放行全毕·验收卷 efe58b3a3）：**令 A 投递桥部署毕·探针两发形 PROBE-PASS**——①TriCode dist 两文件 scp ②trilc-executor.js scp+备份 bak-dem054-dispatch（回滚锚形）③tcos.env 两显式键+备份④**探针两发形**：第一发勘正（resume 最新=跨席抢 CEO board 活会话——session.v4 桶 cwd 维度零 profile 键实锚·单写者拒=dsh 设计正确）→桥修直 new 形（9cbfceb）→**第二发 PROBE-PASS**：audit ok:true 3.7s+daemon_task_id=86a9e849 双域对账锚+**fsd 席人格真回复「小全在线待命」**（persona 注入活）——投递全链活：executor 判别→桥 spawn→serve 拉→new→prompt→回复收集→回执回传⑤TOS 仓对齐挂账候批窗照录——治理候注如实（桶膨胀 +1 会话/投递现勘 10——TTL/清理面候裁非本令面）——值面两护栏承录（不立即轮换+触发器/顺手窗照 CTO 裁）——落卷链 TriCode 09d16e9+9cbfceb/TriCompany d35a1df/TMV 2549ded61+efe58b3a3——双达 BOD+CEO |
+
+| 令 A 毕报双达已发 | 2026-12-19T10:16:22Z+08 | SendMessage bod msg_id=2565c551（五件放行+两发探针+全链活+落卷链全呈）——T4b 投递/寻址面提前落地毕·候 CEO 知情验收·令 A 挂账候销 |
