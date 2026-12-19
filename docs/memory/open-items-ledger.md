@@ -3021,3 +3021,5 @@ metadata:
 | FSD TUI 加载态毕承录 | 2026-12-19T10:47:11Z+08 | FSD 毕报（CEO 18:44 口谕施工毕·TriCode a2853ff tui-acp-ssh-relay 分支）：**TUI 历史加载态 UI 小件毕·候 CEO 实连目验**——①historyLoading 态面=replayHistory 调用即置 true·finally 无条件归 false（毕/降级/空历史全路径态归零）·boot 链与 /session 切换链共用置位②渲染层=messages 空且 historyLoading=true→「正在加载历史聊天…」dim 占位行·态归零后空表=现役空态行（**零历史才是真零历史**照令）——先空后有误导窗消（boot 期即见加载态·历史帧到达替换渲染）——验证链：tsc RC=0+白盒 12/12 绿+dist rebuild 新形冒烟全命中（historyLoading app.js/useAcpSession.js+加载行在）——junction 链即取·CEO 下次实连自动新形——转 BOD |
 
 | 加载态毕报转达已发 | 2026-12-19T10:47:40Z+08 | SendMessage bod msg_id=ba4290fa（两改面+验证链+目验命令全呈·候面=CEO 目验如实标）——候 CEO 实连目验·毕后挂账销 |
+
+| CEO 加载态勘正令承录·置位时机提前 | 2026-12-19T10:51:47Z+08 | CEO 18:51:29 实测反馈（BOD 直收）：**「先显示空聊天界面→再显示正在加载（很短）→然后有历史——根本问题没解决」**——差面定位（FSD 勘正）：historyLoading 置位时机太晚——replayHistory 调用才置 true·**boot 链从 UI 挂载到调 replayHistory 之间有空渲染窗**（先空后加载态=误导窗仍在）——修法方向：置位时机**提前到会话连接启动**——useAcpSession 初始态=true（或 connect/sessart 发起即置）——从第一帧起就是「正在加载历史聊天…」占位·直到历史到达或加载完成探针确认无历史才归零——**空界面在任何时刻都不该出现**（除非真零历史且加载已毕）——D-109 已裁即执（勘正小件）——毕报回 BOD·CEO 实连复验——转 FSD |
