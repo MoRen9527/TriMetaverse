@@ -4539,3 +4539,9 @@
 ## §六百七十六·CEO 实连报错快修令转达（14:09:42·转 COS msg 06e40658·bug 级交 FSD）
 
 - CEO 实连报错: `Error: rpc error -32602: Invalid params: cwd must be an absolute path: D:\Code\ai\TriRLC`——**BOD 诊断**: acp-ssh 形 session/new cwd 传了客户端本机 Windows 路径——session 在 TOS（Linux）侧开→invalid——**修向=cwd 取 host 侧路径**（per-seat profile 装配形 /srv/fleet/<仓>·DEM-054 定谳形或 --cwd 参数暴露）——跨机 cwd 映射缺口——FSD 快修毕报双达·修毕 CEO 重连验收。
+
+## §六百七十七·cwd bug 快修毕转达收执（14:13:14·FSD f1f591b·候 CEO 重连验收）
+
+- 根因承（BOD 诊断机理）: useAcpSession boot 段 cwd=process.cwd() 硬取本机 Windows 路径传 session/new→TOS 校验拒 -32602。
+- 修形: options cwd 覆盖注入+acp-ssh 面缺省 **/srv/fleet**（host 侧路径·DEM-054 统一起点定谳形照）——--cwd 参数面精化候载——tsc 0+白盒回归绿+build OK·dist 新面同步毕。
+- **CEO 重连命令（同形重跑）**: `cd D:\Code\ai\TriRLC; node dist/cli.js chat --acp-ssh board@39.108.232.105`——多轮+续话照验——候重连验收。
