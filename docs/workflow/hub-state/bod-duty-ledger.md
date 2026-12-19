@@ -4597,3 +4597,8 @@
 ## §六百八十五·聊天记录自动接续令转达（CEO 14:36:22 反馈·转 COS msg 7e7556b7·FSD 小件）
 
 - CEO 重连反馈: TUI 起来了（EPIPE 修生效）但**没自动接上聊天记录**——现状=session/list 手动入口非自动——**CEO 意向=自动接续**（启动自动 resume 最近 session·session.v4 档+sessionResume 帧铁证形现成·或启动提示选择·形 FSD 裁）——FSD 小件快修毕报双达。
+
+## §六百八十六·TUI 自动接续探针定谳收执（14:40:43·卷 bd1e8c8d3·零码面改）
+
+- FSD 探针定谳（两轮 ssh 直跑活体实锚）: **boot 链自动接续=已工作形**——session/list 9 会话跨进程可见通+最新首序对表实锚+resume 通（LLM 上下文=re-derivation 重建·新轮对话=上次上下文续）。
+- **CEO 重连双面验形**: ①对话接上实证=问「上次说了什么」LLM 答得出（核心语义达成）②显示面如实注=聊天区历史行零渲染候薄层窗（resume 态接上≠历史显示——dsh session/list 零历史键+replay 协议拉帧零面·display-history 薄层已落码 bec4f92 候 dsh replay 通道勘窗接线）——候重连验收。
