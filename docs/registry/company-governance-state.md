@@ -238,6 +238,54 @@
 - 维护 owner：CAO（本表）；变更须 CEO 或 quad-migration-spec 升版联动
 - **现役端口勘正注（2026-11-04 术语入册随批·CAO）**：本表 MMC 行「healthz 8710」与 RMC 行「未来部署面 :8712」系 quad-migration 时代快照（as-of 2026-08-31）——**现役机位端口=MMC daemon sg 8712／RMC daemon 河源 8710**（daemon 机位矩阵在案·2026-10-14 CEO 面授定性），以下方「四控制器统称术语」节现值绑定为准；本表兼容面载体列（物理旧名冻结面）不受影响。
 
+## 两面定义与域标准代指键（TD-024 P1·2026-12-15 CEO 21:24 统一批·BOD 派工·CAO 入册）
+
+**两面定义（面标准名）**：
+- **M 面 = Tri-Meta（元虚拟）**——成员域：TriMMC、TriMLC
+- **R 面 = Tri-Reality（元现实）**——成员域：TriRMC、TriRLC
+
+**域标准代指键表（domain 键唯一正形）**：
+
+| 面 | 成员域 | 域标准代指键 |
+|---|---|---|
+| M 面（Tri-Meta 元虚拟） | TriMMC | `mmc` |
+| M 面（Tri-Meta 元虚拟） | TriMLC | `mlc` |
+| R 面（Tri-Reality 元现实） | TriRMC | `rmc` |
+| R 面（Tri-Reality 元现实） | TriRLC | `rlc` |
+
+**禁用口径（CEO 令同批）**：
+1. 不得用 `M-SG`、`R-HY` 这类**机器名代替域名**（机器名只准用在机位语境——如「M-SG 机」「R-HY 机」·**不得用机器名去混淆域名**）。
+2. `r-local`／`m-local` **非标准**——应为 `rlc`／`mlc`；`m-sg`／`r-hy` 更错——应为 `mmc`／`rmc`。
+
+**定义句改·指涉句兼容**：本节与术语表/白皮书/模块说明定义句统一改（量小一次性·已随本批）；监控/配置/操作面指涉句零改动（11-04 判据承·监控语境知情注照）。
+
+**条目源**：RDT 缺陷方案卷（TMV `0d387409a`·TD-024·CEO 2026-12-15 21:24 统一批「此方案一并在这里统一批，看到即可派工」）——三裁①标准口径准/②修复路径 P1-P4 准/③D2 并入本债 CTO 核。P2-P4（代码/文档/脚本键改面）随 CTO 核链·不随本笔。
+
+—— CAO 入册（TD-024 P1 术语正身·BOD 派工·见 commit 时戳）
+
+## 鉴权身份语义正身（TD-024 D3·CEO 21:12 令增·21:24 统一批覆盖·CAO 入册）
+
+**三道门身份语义正身（键该按谁立）**：
+
+| 门·表 | 身份语义 | 正身键形 |
+|---|---|---|
+| caller 门·`TCOS_CALLER_TOKENS`（谁在派单） | **派单权 5 席键表** | `ceo`／`m-duty-cos`／`r-duty-cos`／`r-cos`／`m-cos` |
+| daemon 门·`TCOS_DAEMON_TOKENS`（哪台域机回话） | **4 域键**（域视角非机器视角） | `mmc`／`mlc`／`rmc`／`rlc`（D1 代指键同源） |
+| board 门·boardStore（谁参与收口） | **决策结构对齐** | `ceo`（bod 形）+ 四域 COS |
+
+**身份转形预留（组织语义·CEO 令义）**：
+- **`dev` 键退役语义**：`dev`=git 仓名——「一个 git 仓不该进到产品或代码的身份面」——caller 门 `dev` 键退役（借键形废）。
+- **bod 身份转形预留**：董事会现未成立——**bod 是形式上的非人格 agent，其动作视为 CEO 作出**；**董事会成立后，其动作视为董事会决议**——caller/board 表的 bod 身份语义随时点转形（转形触发=董事会成立时点·届时表内 `ceo`（bod 形）条目随形改）。
+- **暂态注记**：现在 TriMLC（本机）有一个 bod 是暂态，未来统一在 TOS 设 bod。
+
+**码面先例**：`src/os/relay/relay-server.ts` L7 已有「CEO 键=TCOS_CALLER_TOKENS 表 ceo 条目（转形后·L0 判据=反查 seat-registry）」——目标方向已有先例非从零起。
+
+**兼容注**：历史 journal append-only 旧行含旧键值**历史不改写**·读面旧→新别名归一（`r-hy`→`rmc` 等·至少覆盖 1 个 release 窗）；`TCOS_DAEMON_ROUTES` 路由前缀键（`r-duty-`/`r-`/`m-duty-`/`m-`）**不是域名**·保留不动（文档口径不把它们叫域名）。
+
+**条目源**：RDT 缺陷方案卷 D3 段（TMV `894a67f80` 版·CEO 21:12 令增·21:24 统一批覆盖）·P2 码面改造随 CTO 核链。
+
+—— CAO 入册（见 commit 时戳）
+
 ## 四控制器统称术语（2026-11-04 CEO 概念审核令入册·联审两席零分歧）
 
 - 生效：2026-11-04，CEO 13:25 概念审核令（「审核通过通知CAO明确术语」）·CPO 产品语义面＋CTO 技术架构面联审零分歧·COS 13:31:03 转办·CAO 铸册（本节=术语制度化正身）。
@@ -363,3 +411,22 @@
 **注记**：version-governance「五要素包」命名观察（实列六项）归一入修订窗（候窗）。
 
 —— CAO 入册（date 现查 2026-12-07T16:23:05+0800）
+
+## 员工编制结构数据面变更登记（roster v1.2.2·2026-12-08·同窗双落）
+
+**变更**：`docs/registry/employee-roster.json` v1.2.1→**v1.2.2**（CHO 变更笔 TC `a0ae4d1`·sg 顶 11:40:15）——crewTopology.dutyInstance 扩 `instances[]`（**空数组初始化·候活体探笔补·不预填**）+`mutualCover` 两键（model=「1 编制 N 实例·实例互备不顶编制」／note=实例增减零编制变更 headcount 14 恒定·实例转正编制席=T1 类升 BOD+BusinessStrategy 协同）。
+
+**核（CAO 对象断言 11:41:23）**：version=1.2.2／rosterDate=2026-12-08／headcount=14 恒定 ✓／instances=[]／mutualCover 双键 camelCase ✓（照拟稿卷 4de84f607·字段名式我联署意见全采形）。
+
+**令源链**：CEO 2026-12-08 11:38 铸窗令→拟稿卷（49ddc7061/4de84f607）→CHO 变更笔 a0ae4d1→本入册笔（**同窗双落**·roster-registry 联合卷 §二防漏窗形首用）。
+
+—— CAO 入册（date 现查 2026-12-08T11:41:28+0800）
+
+## 自研 CLI 统称术语（THC·2026-12-19 CEO 定名入册）
+
+- **术语**：THC = TriMetaverse Harness CLI（自研 cli 统称正名）。
+- **生效**：CEO 2026-12-19 21:51:14 定名确认（CEO 建议 THC·CPO 裁名采纳毕）；梗语义注记照 CEO 口谕如实载——「玩 harness 就像吸大麻」，俚语梗=加分项采纳·风险面 CEO 权衡毕。
+- **链序**：CEO 21:47:32 令③（自研 cli 命名·CEO 建议 THC·CPO 裁名中）→CPO 定名→CEO 21:51:14 定名确认→CAO 术语落位（本节）→FSD 勘修毕→SDE 切换→验收呈 CEO。
+- **落位**：公司级术语表对表（本节=术语制度化正身·照四控制器统称术语节形）。
+
+—— CAO 入册（date 现查 2026-12-19T21:51:54+08）
