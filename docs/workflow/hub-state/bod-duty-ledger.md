@@ -5146,3 +5146,7 @@
 
 - COS 补推 58010afac 达 sg 腿（竞态族·验真顶一致✓）——43min 零新落卷=自然低谷非异常（五域候实派/LC 域候终裁/THC 候验收·候批族静默期）。
 - 本席 37min cron 空窗（23:08→23:45）与 COS 43min 判读同窗——自然低谷双面互证·非断链。
+
+## §七百八十三·sg 值席知会转达毕——BOD 通道投递（23:50:50）
+
+- COS 知会请求（其面 notify token 未命中不盲试·BOD 通道转达照守）——BOD 通道=sg 机内 mailbox 安全 append（sudo -u fleet python3 load→改→dump·shared-json-ledger 纪律照役·属主 fleet 保✓·APPENDED 102）——信=bod-relay-20261219T1550Z-host-sleep（8713 宿主睡眠面实锚知悉·零处置知会形）——watcher 活体在役（16s 响应铁证前置）拾取。
