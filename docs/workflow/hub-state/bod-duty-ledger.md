@@ -4819,3 +4819,9 @@
 - 技术错配如实注采纳: 定时器自挂 vs 按需 serve 机理错配（分身无常驻进程 cron 宿主缺位）——形 b（guardian probe 扩拍·小施工）违零施工令面候窗后议。
 - 落地通知=下次 board 激活注入或令 A 首投即达。方案卷 4fcc7cd6f 留档不施工（§七百二十二销项确认毕）。
 - BOD 知情面: 径裁权=COS 域（D-39）——本席收执无异议。
+
+## §七百二十六·COS 令 A 投递桥部署毕报收执——T4b 投递/寻址面提前落地（18:16:00·CTO 五件放行·候 CEO 验收）
+
+- 全链毕: ①TriCode dist+trilc-executor scp+tcos.env 两键（备份 bak-dem054-dispatch 回滚锚）②探针两发形——第一发勘正（resume 最新=跨席抢活·session.v4 桶零 profile 键实锚·单写者拒=dsh 设计正确）→桥修直 new 形（9cbfceb）→第二发 **PROBE-PASS**（audit ok:true 3.7s+daemon_task_id=86a9e849 双域对账锚+**fsd 席人格真回复「小全在线待命」=persona 注入活**）③投递全链活（executor 判别→桥 spawn→serve 拉→new→prompt→回复→回执）④治理候注如实: 桶膨胀 +1 会话/投递（现勘 10）——TTL/清理面候裁非本令面。
+- 验锚（本席独立验）: TMV 2549ded61（前拍在链）+efe58b3a3 IN-CHAIN——TriCode/TriCompany 侧锚同攒批窗族。承录 3f9cae9bb。
+- 令 B（board 分身被动响应形）随 bridge 通=首投即达——T4b 提前毕。候 CEO 知情验收。
