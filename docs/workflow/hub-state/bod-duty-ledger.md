@@ -5088,3 +5088,10 @@
 
 - CEO 裁: **THC 定名确认**——「大麻语义挺好·玩 harness 就像吸大麻·这个梗不错」——俚语梗=加分项采纳（风险面权衡毕）。
 - 链走: CAO 术语落（梗语义注记如实载）→FSD 勘修毕 -32603→SDE 切换施工。双层案（TriHarness/thc）CEO 未单独明裁=候面如实载。
+
+## §七百七十二·FSD -32603 勘修毕收执——四面全绿·SDE 切换解锁（22:06:56·TriCode 89ae7bb·卷 ede77a4cb）
+
+- 根因定谳: -32603=**owner 冲突面产物**（SDE 试装 serve 持写窗·TUI boot resume 同 sid=already owned）——**TUI 码面零缺陷**（python drive 五发实录全绿·SDE 面 prompt -32603=已过窗产物）。
+- 勘修: boot resume 失败→降级 new 接上（owner 冲突误导 Error 面·历史面零降级零伪造）+stderrTail 诊断面。
+- **四面全绿**（活体读数）: boot resume 零拒窗+降级韧形／历史接续 219 updates 渲染活／加载态行活／LLM 往返 end_turn 全绿。
+- **SDE 切换解锁**: BOD 单席切换施工可起（14 席 dsh acp 不动·试装 serve 残留清窗随）——THC 链现势: 定名✓术语落✓FSD 修✓——④SDE 切换⑤验收呈 CEO 候。
