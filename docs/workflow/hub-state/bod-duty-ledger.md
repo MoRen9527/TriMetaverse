@@ -4691,3 +4691,9 @@
 - **三薄层毕**（CEO 15:42:55 批令·FSD 兼执①+主执②③·CTO 审形链走毕）: ①dsh profile 过滤键（防错配根因件·勘正复核放行 f04fe547+勘正笔 TC 80ad57e·patch 版本化入仓）②TUI /session 手动切换 UI（TriCode e7fdbe4·loadSession 实装）③显示面薄层（bec4f92 卷·dsh replay 通道面勘定如实载）——毕报卷 TMV 919fbde3a。挂账面二（persistence header profile 键三面 patch）候窗照役。
 - **验锚**（本席独立验）: TMV 919fbde3a IN-CHAIN✓+TC 80ad57e IN-CHAIN✓+TriCode e7fdbe4/bec4f92 本地链在案（e7fdbe4=tui-acp-ssh-relay 分支顶✓）——TriCode sg 腿 hung up 网络抖=候验真族挂攒批窗（与 GH 腿双断同族·不阻现行）。
 - 候决项：无（候 CEO 知情验收）。
+
+## §七百零四·CEO 十阶段叙事对齐令转达（16:37:53·转 COS msg 2fe9952a·盘改实勘带转）
+
+- CEO 令：执行层十段按「IPD full-ipd路由十阶段」叙事对齐检查更新真源文档。**盘改实勘（成例八现）**: CEO 16:34:40 盘上直改 §5 章题→「IPD full-ipd路由十阶段全解」（工作区未提交·diff 唯一此面）——收编入笔。
+- 差面清单带转: ①§5 首句执行层总览语境 ②全文引用面 grep（专名/泛称区分——minimal 单层壳不进十段·agile 四步外壳非十段）③§5.1-5.5 子节语境裁量 CAO ④培训四卷 RDT 对表 ⑤meta.json 1.0.27 键族。
+- 活性定性=已裁可直接执行。待毕报验锚记账。
