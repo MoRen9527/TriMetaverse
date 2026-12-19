@@ -3107,3 +3107,5 @@ metadata:
 | CEO 三问答疑+TriRMC 实勘误勘正承录 | 2026-12-19T12:15:40Z+08 | CEO 20:14:46 三问（BOD 直收）——**实勘误勘正（CTO）**：CEO 指正成立——TriRMC 14 席=dsh 形非 claude code 形（实勘卷载体面有误——勘正卷出·机理结论「resume 重入=注入唤醒一体」不受影响·载体面改写）——**三问答疑呈报（BOD 机理答·候 CTO 卷确认）**：①claude code -p 重入 resume 同一会话=可用形（会话档 jsonl 持久）②resume 重入不如 SendMessage 高效——对（每投递冷启+全量历史重载税 vs 常驻零投递税——席在场时 SendMessage 严格更优）③fork 邮递员形不如 notify——notify=纯 API 双 POST 零 LLM 轮次（2.435s 实测）·fork 邮递员=多一层 agent 冷启+至少一轮 LLM——**排序：SendMessage 直达>notify API>fork 邮递员>resume 重入**——**三件套① notify 直派形维持·fork 邮递员不采纳**——候 CEO 面补充：若对 notify 注入后席侧收信体验（vs SendMessage 形态等价性）有疑——CTO 施工毕报带席侧收信形态对照——转 CTO |
 
 | 三问答疑令转 CTO 已发 | 2026-12-19T12:16:44Z+08 | SendMessage m-cto msg_id=f4646fc1（勘正卷令+三问确认令+席侧收信形态对照要求）——候 CTO 勘正卷+确认卷 |
+
+| 巡检 2026-12-19T12:17:02Z+08 | TMV 20:15 e1ac8baaa（本席转达行）1min 内落卷·三件套①构件毕候 SDE 出口改指·CTO 勘正卷在途——有落卷·静默 |
