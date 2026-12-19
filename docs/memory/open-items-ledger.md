@@ -2723,3 +2723,5 @@ metadata:
 | CEO 口谕施工令承录·两机 dsh 升级 | 2026-12-19T05:25:11Z+08 | BOD 转达 CEO 13:24:51 口谕：**TOS+TriRMC（河源 R-HY）两机 dsh 升级最新版**——分诊：①CTO 版本定谳（勘最新 release 形·DEM-054 验收裁 0.2.2-rc.2 活体实测为准 vs 五谱语境 0.3.0-rc.4·升级目标版本候 CTO 定谳）②SDE 施工（两机部署面·DEM-054 15 profiles 兼容性核随行=升级后 15 席 profiles/人格面回归探针）③回滚锚照役（升级前备份）——双发候回执 |
 
 | 两机 dsh 升级分诊双发已转 | 2026-12-19T05:25:41Z+08 | CTO msg=44a3a4dc（版本定谳请勘·DEM-054 验收裁 0.2.2-rc.2 vs 五谱 0.3.0-rc.4 对表）+SDE msg=aaf4e5c3（施工预告·候令中可先勘两机现役版本对表·15 profiles 回归探针+备份回滚锚照役）——候 CTO 定谳毕转 SDE 开工令·候回执 |
+
+| 两机 dsh 升级 SDE 预勘三读数承录 | 2026-12-19T05:26:36Z+08 | SDE 候令预勘（零动工）：①TOS 现役=dsh-locked-0.2.2-rc.2（npm @deepseek-ai/dsh@0.2.2-rc.2·双 wrapper）升级面=新 locked 目录并置形（wrapper 切指·旧目录即回滚锚）②**河源 R-HY 零现役 dsh 引擎**（/srv/fleet 无引擎目录·全勘零命中·.dsh 数据面+5 profiles 形在·egress-proxy=代理面非引擎）——河源「升级」实=**首装形**·候语境确认（CLI 引擎=首装 vs TriRMC daemon 内 dsh 组件=另勘 TriRMC 仓）③上游最新=**0.3.0-rc.4**（npm versions tail 实锚·与五谱①语境吻合·跨 minor 升级）——回滚锚预案=两机均 locked 并置形（旧目录不动+wrapper 切指·零卸载面）·工时预估 1h 级内——转 CTO 定谳（版本+河源语境双项） |
