@@ -4584,3 +4584,8 @@
 ## §六百八十三·EPIPE bug 快修令转达（CEO 14:33:10·转 COS msg b93075ed·交 FSD）
 
 - CEO 实连报错: shift+enter 修后首跑炸 EPIPE（InputPipeline.start→setRawMode→write·errno -4047）——**BOD 诊断**: kitty 使能序列（CSI > 1u）写错流——**写 stdin（ReadStream 不可写）炸·应写 stdout**——修向=使能序列/配对恢复改写 stdout——FSD 快修毕报双达·CEO 等实连。
+
+## §六百八十四·EPIPE 快修毕转达收执（14:35:22·FSD d7815f1·候重连三面验形）
+
+- BOD 诊断形照采: kitty 使能/配对恢复两序列改写 **process.stdout**（终端控制序列=输出流）+try 包零 crash 防护（写失败 best-effort 吞零二次炸）——tsc 0+build RC=0·dist 同步毕。
+- **CEO 重连三面验形（同形重跑）**: ①EPIPE 消（启动不炸）②shift+enter=换行（WT 1.22+ 形）③多轮对话真 LLM 往返（-32602 修面承）——候重连验收。
