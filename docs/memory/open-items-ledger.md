@@ -2763,3 +2763,5 @@ metadata:
 | 接线拍路由已发 | 2026-12-19T05:48:53Z+08 | SendMessage m-fsd msg_id=84e046e9（接线施工即起·发布照批形·毕报含实连命令面经 COS 双达 CEO 实连验收）——候毕报 |
 
 | 宿主接线毕报承录·TUI 发布即用态 | 2026-12-19T05:54:04Z+08 | FSD 毕报：宿主 CLI 接线毕（拍照批照形·**发布即用态**）——TriRLC dem054-tui-ssh-entry 顶 87b73a3（cli.ts 七点接线 41 行）+TriCode bec4f92 包面+**两 dist 已构建**（TriCode=SDE 重构建·TriRLC=本窗 build RC=0）——**CEO 实连命令（照抄跑形）**：cd D:\Code\ai\TriRLC; node dist/cli.js chat --acp-ssh full-stack-developer@39.108.232.105（形=<seat>@<host> 双段·user 缺省 fleet·试验席=board@形）——多轮=TUI 内连发·跨进程续话=TUI 内 session/list 自管入口（重跑同命令+选旧会话→resume 接回 SDE 铁证形）——终读数：tsc 0+build RC=0+拒启两形终验正效（零参/单段 fail-closed）+真连链路活体证承——卷=fsd-tui-ssh-relay-hostwire-brief-20261219.md（TMV e7f34ef67）——转 BOD/CEO 双达 |
+
+| 宿主接线毕报转达已发 | 2026-12-19T05:54:32Z+08 | SendMessage bod msg_id=99aaec96（实连命令+session/list 续话形+终读数+锚全呈）——候 CEO 实连验收·TUI 接通盯单面候单闭 |
