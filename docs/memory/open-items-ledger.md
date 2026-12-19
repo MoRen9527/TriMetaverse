@@ -2735,3 +2735,5 @@ metadata:
 | CEO 答疑令承录·TOS 接入方式（点名 SDE） | 2026-12-19T05:30:22Z+08 | BOD 转达 CEO 13:29:58 口谕（dsh 升级毕）：**连 TOS 上 bod 和 14 席的方式和命令是？**——两层：①现在立即可用接入形（手工 ACP 协议帧形？ssh TOS 后具体命令行/端口/帧序=深探用的那套）②正式通道现状（relay 客户端面候 T4b gated 解封窗·建好后 CEO 外部连入形）——**实操级命令**（CEO 要真连）·点名 SDE 答·答疑即回（CEO 等着连）——即转 SDE |
 
 | 答疑令转 SDE 已发 | 2026-12-19T05:30:42Z+08 | SendMessage m-sde msg_id=2727d6bc（两层答疑即回形·实操级命令·答毕经 COS 直转 CEO 不走候批面）——候 SDE 答毕即转 |
+
+| SDE 答疑毕承录·TOS 接入实操级 | 2026-12-19T05:31:53Z+08 | SDE 即答（落款 13:31:38+08）：**①现役接入形=一行即连**：ssh TOS "python3 /srv/deploy/acp-pool/bin/acp-chat.py board \"你是谁，一句话自报\""——席名替换换席（board/deployment-engineer/ceo-chief-of-staff/chief-technology-officer…=acp-<席名> profile 全 15 席）·裸跑=交互逐句空行退·机制注=每次运行 new session（session.v4 档存 .dsh/sessions·resume 接回=T4b 窗）·真 LLM 往返（DS API·值面零出机）·acp-chat.py 刚冒烟毕（board 响应正形示例在案）②正式通道=relay 候 T4b gated 解封窗（预设形=TUI/客户端↔relay 接入端↔acp serve 按会话拉起+session.v4 resume 续话·b10 bodRelayMode 先例形·客户端码面 FSD 线）——**现役①形=深探同款生产可用面（单句/多轮均真 LLM）**——直转 CEO（答疑即回形） |
