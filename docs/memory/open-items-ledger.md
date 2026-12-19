@@ -2737,3 +2737,5 @@ metadata:
 | 答疑令转 SDE 已发 | 2026-12-19T05:30:42Z+08 | SendMessage m-sde msg_id=2727d6bc（两层答疑即回形·实操级命令·答毕经 COS 直转 CEO 不走候批面）——候 SDE 答毕即转 |
 
 | SDE 答疑毕承录·TOS 接入实操级 | 2026-12-19T05:31:53Z+08 | SDE 即答（落款 13:31:38+08）：**①现役接入形=一行即连**：ssh TOS "python3 /srv/deploy/acp-pool/bin/acp-chat.py board \"你是谁，一句话自报\""——席名替换换席（board/deployment-engineer/ceo-chief-of-staff/chief-technology-officer…=acp-<席名> profile 全 15 席）·裸跑=交互逐句空行退·机制注=每次运行 new session（session.v4 档存 .dsh/sessions·resume 接回=T4b 窗）·真 LLM 往返（DS API·值面零出机）·acp-chat.py 刚冒烟毕（board 响应正形示例在案）②正式通道=relay 候 T4b gated 解封窗（预设形=TUI/客户端↔relay 接入端↔acp serve 按会话拉起+session.v4 resume 续话·b10 bodRelayMode 先例形·客户端码面 FSD 线）——**现役①形=深探同款生产可用面（单句/多轮均真 LLM）**——直转 CEO（答疑即回形） |
+
+| CEO 答疑直转已发 | 2026-12-19T05:32:15Z+08 | SendMessage bod msg_id=18a7795f（一行即连命令全呈·换席法+多轮形+机制注+relay 预设形）——答疑即回闭环毕·候 CEO 真连 |
