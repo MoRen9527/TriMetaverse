@@ -3201,3 +3201,5 @@ metadata:
 | 巡检 2026-12-19T14:16:00Z+08 | TMV 22:11 ae19d36b8（本席呈报行）4min 内落卷·THC 链候 CEO 实连验收·LC 域候终裁——有落卷·静默 |
 
 | CEO 四域 notify 修通令承录 | 2026-12-19T14:23:37Z+08 | CEO 22:23:08（BOD 直收）：**「把 TOS 到 TOS COS 还有四域的 COS 的 notify 修通并验证·让我可以正常派活」**——施工面（归口 CTO/SDE）：①**白名单扩席**（§七百五十五 候裁面就此解·CEO 派活授权即裁）=TriMLC SOURCE_SEAT_WHITELIST 码内单席（mc-echo-pull）→扩 TOS 来源席（bod/TOS bod 派工源形）——码一行+daemon 重启窗照纪律（重启链 watchdog 禁→/shutdown→port FREE→冷启→pid 对表→Enable）②**四域通道修通**：TOS→TOS COS（acp 池内 dsh 面·现役通）/TOS→m-cos（dev 8713 notify 两段·构件毕硬门一达成）/TOS→sg COS（M-SG 值席·隧道/路由面勘）/TOS→河源 COS（R-HY·-R 隧道实锚形）——四域各形对表勘缺③**验证面（硬门照役）**：四域各一发真投探针——回执+审计双域对账+席侧人格真回复读数（令 A fsd 形照）+idle 秒级唤醒实测形——四读数齐=修通断言——毕报四域读数表回 BOD 呈 CEO——**「让我可以正常派活」=验收判据**（CEO 实派一单为终验）——转 CTO/SDE |
+
+| 四域修通令转 CTO 已发 | 2026-12-19T14:24:12Z+08 | SendMessage m-cto msg_id=167199d2（①白名单扩席②四域通道③验证硬门全载·SDE 分工随 CTO 裁）——候毕报四域读数表·CEO 实派一单为终验 |
