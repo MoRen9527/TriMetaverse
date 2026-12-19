@@ -5095,3 +5095,8 @@
 - 勘修: boot resume 失败→降级 new 接上（owner 冲突误导 Error 面·历史面零降级零伪造）+stderrTail 诊断面。
 - **四面全绿**（活体读数）: boot resume 零拒窗+降级韧形／历史接续 219 updates 渲染活／加载态行活／LLM 往返 end_turn 全绿。
 - **SDE 切换解锁**: BOD 单席切换施工可起（14 席 dsh acp 不动·试装 serve 残留清窗随）——THC 链现势: 定名✓术语落✓FSD 修✓——④SDE 切换⑤验收呈 CEO 候。
+
+## §七百七十三·SDE BOD 单席切换毕报收执——THC 链⑤切换毕（22:10·卷 8b9cd35cd·验收呈 CEO）
+
+- 切换毕: 自研 cli 直连形落（**bod-chat acp-ssh board@localhost**·bak 锚照役回滚秒回）+单句往返真跑 **PASS**（board D-52 语境人格实效——人格注入活铁证）+89ae7bb 勘修面全链通 **-32603 消**+**并存断言 14 席零动**（dsh acp 形照守）。
+- THC 链全环毕: ①THC 定名②CAO 术语落③FSD 勘修④SDE 切换——⑤验收=本呈报候 CEO 终验（实连 bod-chat 目验）。
