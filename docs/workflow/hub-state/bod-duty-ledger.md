@@ -4607,3 +4607,10 @@
 
 - CEO 三问: ①切换聊天时当前 serve 进程怎么处理（同进程重载 vs 旧退新起）②session.v4 jsonl 与进程关系（resume=re-derivation 确切语义）③切换后旧聊天悬空态（无进程挂着怎么保状态不丢）——另如实注: TUI 内 /session 切**非最近**聊天的实现面完备度。
 - BOD 先垫机理推演（基于 SDE 三勘正②stdio 按需形）: serve 进程=按需形 EOF 即退无常驻——聊天持久态=session.v4 落盘不靠进程——resume=新进程从 jsonl 重建上下文——**待 FSD 实现面确证**（候选偏差转答疑）。
+
+## §六百八十八·FSD 切换机理三问答卷收执（14:44:19·实现面实锚）
+
+- ①serve 进程=**一会话一进程**（生命周期=客户端连接）——TUI 内切换=**同 serve 进程发新 sessionResume 帧**（re-derivation 重建会话态·非旧退新起）·跨进程形=TUI 重启（灯塔铁证形）。
+- ②session.v4=**append-only log of typed SessionEvents**（dsh 单一真源·LLM 消息史 derived never stored separately）——resume=加载事件流→内存 Session 全量重建（**零 LLM 调用面**·本地重建非重推理）——写面=新轮事件即时 append（jsonl.zstd 持久）。
+- ③**零悬空丢面**——每事件即时落档 durable（fleet 侧 9 档实锚）——无进程挂着的聊天=内存态消但档=真源（derived 可重建·crash recovery=persistence seam 设计内）——随时 resume 零丢失。
+- ④如实注: **TUI 内 /session 切换选择面=未实现**（app.tsx 零 /session 命令注册勘实锚）——候面（同进程 sessionResume 帧切+薄层历史重建·机理同①零新协议面）。
