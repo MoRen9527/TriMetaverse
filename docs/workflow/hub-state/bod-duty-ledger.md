@@ -5162,3 +5162,9 @@
 - CEO 令: F 盘做 WinRE 修复启动盘插坏机。BOD 执行面: 三段式（seg1 备料零破坏→seg2 清盘构建候 CEO 发令）——**BOM 坑二犯实锚**（Write 工具无 BOM·PS5.1 乱码闪退·probe/make-recovery 差面对照——补 BOM 教训族二犯入档）。
 - 备料毕: WinRE.wim 1.4GB+boot.sdi 3MB→C:\RecoveryUSB\stage（disk0 partition4 只读挂载·本机零伤·F 盘原样未动）。
 - seg2 备置: 三重断言（5-20GB 单卷 USB+disk0 硬 abort+多分区 abort）——**候 CEO 发令跑清盘**。mountvol GLOBALROOT 形拒=参数错误·diskpart 形通（seg1c 实锚）。
+
+## §七百八十六·THC-RECOVERY 修复启动盘构建毕（00:44:40·cmd dir 铁证·CEO 取用）
+
+- 构建毕: F 盘=THC-RECOVERY FAT32——boot.wim 1,395,241,356B 完整（certutil MD5 双侧对表真 14ce5caf92d592fdd1e52eb1ac753556）+bootx64.efi+BCD（copype 模板形）+boot.sdi 全齐——seg2 断言三修形（multi-part warn+USB 硬锁/Initialize 冗余裹/USB 盘定位形）。
+- 用法已呈 CEO: 插坏机 UEFI 启动→WinRE→启动修复/bootrec+bcdboot。
+- 支线教训族: BOM 二犯（Write 工具无 BOM）+PS5.1 文件栈怪（Test-Path/Get-Item 翻转·cmd/robocopy/certutil 族绕开）+假大小残留（进程退出早于 flush·截断伪影族变体）+mountvol GLOBALROOT 形拒 diskpart 形通。
