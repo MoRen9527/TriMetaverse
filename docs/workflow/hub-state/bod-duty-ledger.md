@@ -4518,3 +4518,9 @@
 ## §六百七十二·CEO 接线拍转达（13:48:21·转 COS msg 42163423）
 
 - CEO 批令: **拍**——宿主 CLI 接线拍照批（TUI acp-ssh 形接线发布）——FSD 接线施工毕呈报（验收=CEO 实连 TUI 多轮真 LLM 往返）。
+
+## §六百七十三·D-100 副本面遗漏自捕补齐（13:50·CEO 13:49 催修·worktree 2220d596b）
+
+- **根因实锚**: CTO 修复（b08868fbc）只改主检出——**board worktree 副本（本席会话 hook 加载面）行 101 仍 exit(1) 旧版**——本席 13:47 拍仍呈 failed（11:29 验证拍用的是主检出路径读数=验证面错位教训）。
+- **补齐毕**: worktree 副本行 101→exit(0) 镜像 CTO 裁形（同款注释·missing/BLOCK 不动）——commit wt/board 2220d596b（GH 腿断连·sg 推 wt/board）——**下拍生效验证**。
+- **教训录**: 多副本 hook 修复须全副本面清点（主检出+worktrees+ceo-cos 形·修 A 三副本先例）——CTO 毕报"现役链即时"验证面须含全部加载面。
