@@ -2749,3 +2749,5 @@ metadata:
 | CEO mid-turn 令承录·TUI 先行接通 | 2026-12-19T05:39:53Z+08 | BOD 转达 CEO 13:39 mid-turn 令：**TUI 先行接通**（relay 客户端面提前施工不等 T4b 窗）——①范围=TUI 客户端→relay 接入端→acp serve 按会话拉起（stdio+session.v4 resume 续话）多轮跨进程续话链路通②分诊=FSD 主执（客户端码面·b10 bodRelayMode 先例形）+SDE 配合（TOS 侧 relay 接入端/serve 拉起面·15 profiles 现成）③验收=CEO 实连 TUI 多轮对话真 LLM 往返（跨进程续话成立）④与 T4b 窗关系=本件提前施工·T4b 其余面（全席深探循环化等）照窗不挤——双发路由候回执 |
 
 | TUI 接通路由双发已转 | 2026-12-19T05:40:15Z+08 | FSD msg=e3c22383（主执·客户端码面·b10 bodRelayMode 先例形·三接缝与 SDE 直接对齐）+SDE msg=cda9f886（配合面·TOS 侧 relay 接入端/serve 拉起·15 profiles 料·三接缝对齐）——验收=CEO 实连 TUI 多轮真 LLM 往返·T4b 其余面照窗不挤——候施工毕报 |
+
+| FSD 接令承录·TUI 接通 | 2026-12-19T05:40:44Z+08 | FSD 收令承（范围/配合/验收/T4b 不挤四承）·即起勘序四步=b10 bodRelayMode 现役链形勘定（「已备唯接线缺」）→SDE 工件面→接缝对齐→落码联调·毕报经 COS 转 BOD+CEO 双达——施工在途静默 |
