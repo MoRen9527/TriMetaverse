@@ -4956,3 +4956,8 @@
 - 补勘要点: 「注入≠唤醒」差面实锚认——**正形=notify 直派·注入+唤醒一体两段绑定**（现役参照=sg watcher 形 seat-wake-watcher·busy 席 v6 busy-guard DEFER 留箱零丢信先例）——TriMLC 8713 端点绑定形=SDE 施工面实勘项（与隧道拓扑同窗勘）。
 - 验收硬门随施工: idle 席投信秒级唤醒实测+busy DEFER 留箱零丢信断言。
 - 三案卷合流候 CEO 架构裁: ①慢因撤回修正+③notify 直派回归（注入+唤醒一体形）+②隧道拓扑 SDE 主执。
+
+## §七百四十八·CEO 三件套批令转达（19:53:52·转 COS msg 7723de1d·走 COO 排工）
+
+- CEO 裁: 三件套批——①notify 直派回归（bridge 出口改指 TriMLC daemon·注入+唤醒一体·硬门=idle 秒级唤醒实测+busy DEFER 零丢信）②fork 降例外（三场景白名单·显式开关）③隧道拓扑（SDE 主执·TOS 直派全 daemon 面+白名单族+sg 回退）。
+- 活性定性=已裁可直接执行——COO 排工。分档路由不在批面（缓行照守）。
