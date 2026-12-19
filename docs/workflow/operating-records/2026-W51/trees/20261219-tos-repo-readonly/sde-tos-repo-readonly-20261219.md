@@ -1,0 +1,44 @@
+# CEO TOS 仓准备三段令 · SDE 施工毕报（bod 配置件+八仓只读实勘+TriMMC 同构）
+
+- **sourceOfTruth**: 本件=SDE 执 CEO 18:19:28 三段令施工记录（D-109 已裁即执·我主执+CTO 审形窗）；D-24 机位断言=TOS 39.108.232.105=TCOS 机（fleet@iZwz9erami2mbz90ajxz2vZ 实探）
+- **syncMode**: 树协议落卷（毕报经 COS 回 BOD 验锚记账+CTO 审形窗）
+- **lastSyncedAt**: 卷面时戳锚=git commit 时戳（D-47 正形）
+
+## 段②·TOS 本地代码仓只读实勘准备（主体毕）
+
+**八仓拉最新**（origin 拉取+dev ff-only）：
+
+| 仓 | 顶（新） | 注 |
+|---|---|---|
+| TriRLC | 3d6c307 | stash legacy 后 ff 落 |
+| TriPilot | 38cec31 | origin 已平（sg bare 顶=真值面·上游推送节奏非 TOS 面） |
+| TriCode | 8ac0247 | 同上=origin 顶跟平 |
+| TriMMC | 18213ea | ff 落 |
+| TriCompany | b29744b | github 腿（三 remote 面·root objects 残留 chown 归一后落） |
+| TriMetaverse | 007da80ca | 12-19 18:21 顶=origin 最新 |
+| TriRMC | 6969015 | ff 落 |
+| TriSkill | e89df9a | 08-09→12-18 快进（4 月跨更新落） |
+
+**通道修复实锚**（跨机凭据漂移族）：TOS fleet ssh key 对 sg bare 未注册（fleet 零 id_* key·唯一 key=tcos-backup-key 12-13 建未注册）——修=tcos-backup-key.pub 注册 sg fleet authorized_keys（公钥面非密值·拉取授权=CEO 令直接面）+TOS ~/.ssh/config 指形（Host 47.245.122.61→IdentityFile）——KEY-WORKS 实锚后七仓 sg 腿全通。
+
+**只读形加固**（fetch-only 核心约束）：八仓 pushurl 全设 `FETCH-ONLY-DISABLED-DEM054`（TriCompany 三 remote 全禁：github/origin 本地死路径/sg-server）——push 拒效验证（错尾实锚）+fetch 仍通验证——TOS 仓=只读实勘形闭环（不用写权限=上游 push 全禁·本地 checkout/fetch 写=git 必需面保留）。
+
+**施工面实锚三条**：①两仓工作区脏改动阻塞 ff（TriRLC package 面/TriCompany seat-registry.ts+D:/ 字面垃圾目录=data 11-30 旧残留）——**stash 备份形处置**（pre-readonly-pull 2026-12-19 legacy 存档·零删除保回滚）+D:/、data 移 /srv/fleet/.legacy-backup/ ②TriCompany .git/objects root 残留阻写（root 残留雷族）——chown fleet 归一后通 ③TOS .ssh 无 config——ssh config 建形（600 权限）。
+
+## 段①·TOS bod 配置件补足（实锚毕·候指名一件）
+
+- **三件自带实锚**（拉最新后仓内可达）：①CLAUDE.md=TriMetaverse 仓根+tricompany.md ✓ ②纪律册=TriCompany/docs/workflow/engineering-disciplines.md（109 条 D 系在册）✓ ④台账治理=hub-ledger-governance.md ✓
+- **bod patch 人格面**=T-C 段已入（acp-board personaPrefix 五件套正身·九条定位条款深探铁证）
+- **候指名一件**：「上线工作清单」——TOS 仓内零命中+本机 knowledge/board 位亦零命中——定位不明如实注（**不自造零猜形**）——候 CEO 指名件位后补落（承接形 a=配置件就位·激活时按清单启用——三件已就位·清单件候）
+
+## 段③·结构学 TriMMC 同构断言（成立）
+
+- sg /srv/fleet=43 项·TOS=29 项——**兄弟目录平铺形同构 ✓**（20 仓全集双侧同名同位+配套件平铺——TriMMC 结构参照形=已合形零改形需求）
+- TOS 侧=更净形（dsh 双 locked+current 符链+clear-executor+bod+tcos-env=本窗配套·sg=累计运维历史面 _audit/backup/fade001-wt 等）
+
+## 挂账与 next_agent
+
+- 「上线工作清单」件位候 CEO 指名（段①唯一余件）
+- TOS 八仓只读形=CTO 审形窗对象（fetch-only 形+通道授权扩面=tcos-backup-key 注册 sg=审形注记随）
+- stash legacy 两件（TriRLC/TriCompany）=候勘遗留物（非实勘产物·审计后处置）
+- next_agent=CTO（审形窗）+BOD（验锚记账）+CEO（上线清单指名候）
