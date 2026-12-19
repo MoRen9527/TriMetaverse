@@ -4619,3 +4619,9 @@
 
 - CEO 三追问: ①session.v4 归属（dsh 侧还是 acp 协议层）②**跨席边界定谳级**——同 serve 内切 jsonl 可跨席吗（per-seat profile serve 拉起形下切其他席会话=跨 profile——同 serve 可切还是新连接新 serve·边界在哪层）③session/list 入口实况（CEO 实跑没见到——boot 面入口到底在哪/什么形态可见·实锚直验）。
 - BOD 垫推演: ②per-seat serve 拉起形下同 serve 切跨席=疑不行（serve 绑 profile）——跨席=新连接新 serve——待 FSD 确证。
+
+## §六百九十·FSD 三追问精确答收执（14:59:00·四源实锚·架构边界定谳）
+
+- ①**session.v4 归属=dsh 侧会话管理**（dsh-session 模块·append-only log 原文实锚·档=~/.dsh/sessions/--srv-fleet--/<sid>/session.v4.jsonl.zstd=dsh 核写）——acp 协议层=帧接口面（dsh-acp 插件 inject）——分层定谳: 档/会话管理真身=dsh 侧·acp=协议接口层。
+- ②**per-seat 边界=serve 进程/profile 层（架构边界定谳）**: 技术面事实=桶=cwd slug 维度零 profile 键（board serve list 9 会话跨 profile 可见+resume 技术通）——**边界纪律面=人格错配形不采**——**规范形=跨席切=新连接新 serve**（acp-<新席> 形·人格对齐）·同 serve 内切=限本席会话族——dsh 精化候注: session/list 零 profile 过滤键=桶面宽（TUI 自动接最近=错配候选面）候 profile 键精化/客户端 seat 过滤。
+- ③**「没见到可用地方」=零 UI 面实锚**（非 WT 面）: session/list=boot 内部协议调用（自动·sessions[0] resume 最近·非用户入口零 UI 形）——「可用的地方」=对话面本身（新轮 send=上下文续）——手动切换 UI=未实现面（候薄层窗同族）。
