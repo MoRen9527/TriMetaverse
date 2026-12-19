@@ -4497,3 +4497,10 @@
 
 - ①立即可用形（手工 ACP 帧·真 LLM）: `ssh TOS "python3 /srv/deploy/acp-pool/bin/acp-chat.py board \"一句话自报\""`——换席=改席名（15 席同名可用）·多轮=登入裸跑交互逐句空行退出——每次=new session（session.v4 档存·resume 属 T4b 窗）——acp-chat.py 冒烟毕（board 响应正形示例）。
 - ②正式通道（预设形非现役）: relay 客户端面候 T4b gated 解封窗（TUI↔relay 接入端↔acp serve 按会话拉起+resume 续话·客户端码面 FSD 线）——**现役①形=深探同款生产可用·CEO 现在就能连**。
+
+## §六百六十九·两机 dsh 升级毕报收执（13:39:13·11 分钟全链毕·硬门全绿零回滚·呈 CEO 知情验收）
+
+- **TOS**: locked 并置升级（0.2.2-rc.2→0.3.0-rc.4·fleet npm 389 包）——回归 15/15 握手全绿（guardian 14/14+board probe）+canary 会话级深探 PASS（人格实效铁证）。
+- **河源**: 首装形（原零引擎实锚）+同版同形+acp profile 握手 PASS+headless 真跑 PASS（「收到」）——v2 patch 叠层跨 minor 兼容实证（15 profiles 零 schema 崩）。
+- 护栏全守（T4a gated 零触/TriRMC 停勘零触发/值零出机）——勘定三实锚随卷——锚 TC b8cabb0+TMV de819ada1——挂账四件随卷（headless launcher/河源符链 chown/拟名候批 2/深探循环化·T4b 窗或候批面）。
+- **两机 dsh 同版 0.3.0-rc.4·候 CEO 知情验收**。
