@@ -3017,3 +3017,5 @@ metadata:
 | CEO TUI 加载态优化令承录 | 2026-12-19T10:45:07Z+08 | CEO 18:44:48（BOD 直收）：**--acp-ssh board 进 bod 后先显示无历史聊天界面→过一会才加载出历史——体验差·开局像无聊天历史误导用户**——优化方向（FSD 裁量落笔）：boot 链历史加载期间显**加载态**（界面顶部/历史区显「正在加载历史聊天…」占位行或 spinner·历史帧到达后替换渲染）——**零历史才是真零历史**（加载完成探针后无历史再显无历史态）·杜绝先空后有误导窗——实现面=TriCode r-ink-tui boot/replay-rejoin 链渲染层（码面已有·加态 UI 小件）——D-109 已裁即执（优化小件）——毕报回 BOD·候 CEO 实连目验即终验（UI 渲染验证门）——转 FSD |
 
 | 加载态开工令已发 | 2026-12-19T10:45:33Z+08 | SendMessage m-fsd msg_id=565e20d9（加载态+真零历史探针形·rebuild 照役）——候毕报·CEO 实连目验即终验 |
+
+| FSD TUI 加载态毕承录 | 2026-12-19T10:47:11Z+08 | FSD 毕报（CEO 18:44 口谕施工毕·TriCode a2853ff tui-acp-ssh-relay 分支）：**TUI 历史加载态 UI 小件毕·候 CEO 实连目验**——①historyLoading 态面=replayHistory 调用即置 true·finally 无条件归 false（毕/降级/空历史全路径态归零）·boot 链与 /session 切换链共用置位②渲染层=messages 空且 historyLoading=true→「正在加载历史聊天…」dim 占位行·态归零后空表=现役空态行（**零历史才是真零历史**照令）——先空后有误导窗消（boot 期即见加载态·历史帧到达替换渲染）——验证链：tsc RC=0+白盒 12/12 绿+dist rebuild 新形冒烟全命中（historyLoading app.js/useAcpSession.js+加载行在）——junction 链即取·CEO 下次实连自动新形——转 BOD |
