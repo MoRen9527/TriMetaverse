@@ -4759,3 +4759,9 @@
 - **全链毕**（CTO 三附带全齐·三态分立）: ①TOS apply 毕（SYNTAX_OK+APPLIED-ASSERT PASS·备份两件）②实连探针 PROBE-PASS（list 9 会话→resume 最新→session/history updates=207 单页收齐·chunk 投影形过）③客户端生效链毕（TriCode 198feb0 rebuild 17:43 新面+junction 链即取）。
 - **落卷链验锚**: TMV b63178cd8（前拍已在链验）+b8c0a5b8e/TriCode 198feb0/TriCompany d3c64d1+95e9426·承录 41e53c3a4——TMV 双锚在链验毕·TriCode/TriCompany 侧锚 sg 腿族候网复验（同攒批窗族）。
 - **候面=CEO 终验硬门**（非作者手测·UI 交付渲染验证门）: 实连命令照形——boot 即见 207 updates 折叠渲染接上。本席已呈 CEO 终验指引。
+
+## §七百一十六·CEO 勘正令转达——关联键=完整编号整串（17:47:49·转 COS msg 35f9bedb）
+
+- CEO 勘正: 14 类材料共用非裸序号——**日期+简称+编号三元组**才能唯一对应（序号只同日同简称下唯一·跨日跨简称会撞）。
+- 施工面归 CAO 快勘升版 1.0.30: ipd-case-naming.json id_as_relation_key 键面勘正（关联键=完整编号串）+14 类材料清单表述同勘+§4 同表述顺勘。
+- 活性定性=已裁可直接执行。待毕报验锚记账。
