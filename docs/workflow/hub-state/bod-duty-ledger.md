@@ -4576,3 +4576,11 @@
 
 - ①实连 -32602 快修毕（cwd 缺省 /srv/fleet·BOD 诊断向采）②shift+enter 换行毕（kitty 键帧 parse 已备·修=InputPipeline 发 CSI > 1u/配对恢复·WT 1.22+ 判活·不支持终端零变化）——tsc 0+白盒绿+build OK·dist 即用态。
 - **CEO 重连命令（同形重跑·双案验形）**: `cd D:\Code\ai\TriRLC; node dist/cli.js chat --acp-ssh board@39.108.232.105`——案①多轮真 LLM（报错消）·案②shift+enter 换行——候重连验收。
+
+## §六百八十三·EPIPE bug 快修令转达（CEO 14:33:10·转 COS msg b93075ed·交 FSD）
+
+- CEO 实连报错: shift+enter 修后首跑炸 EPIPE（InputPipeline.start→setRawMode→write·errno -4047）——**BOD 诊断**: kitty 使能序列（CSI > 1u）写错流——**写 stdin（ReadStream 不可写）炸·应写 stdout**——修向=使能序列/配对恢复改写 stdout——FSD 快修毕报双达·CEO 等实连。
+
+## §六百八十三·EPIPE bug 快修令转达（CEO 14:33:10·转 COS msg b93075ed·交 FSD）
+
+- CEO 实连报错: shift+enter 修后首跑炸 EPIPE（InputPipeline.start→setRawMode→write·errno -4047）——**BOD 诊断**: kitty 使能序列（CSI > 1u）写错流——**写 stdin（ReadStream 不可写）炸·应写 stdout**——修向=使能序列/配对恢复改写 stdout——FSD 快修毕报双达·CEO 等实连。
