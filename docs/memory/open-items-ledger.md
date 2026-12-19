@@ -3179,3 +3179,5 @@ metadata:
 | 三席路由已发 | 2026-12-19T13:48:53Z+08 | CPO msg=a626d322（THC 建议形裁名·链首）+FSD msg=4d8a507e（-32603 勘修令·全绿为切换前置·与命名并行）+CAO msg=d5117e61（术语落位预告·候定名）——SDE 切换=候 FSD 修毕（SDE 现势已知求证卷）——链序 CPO 定名→CAO 术语→FSD 修毕→SDE 切换→验收呈 CEO |
 
 | CPO 自研 cli 取名候选承录·候 CEO 裁 | 2026-12-19T13:49:15Z+08 | CPO 取名候选（21:48:52 写前现查·候 CEO 裁确认·链首知悉）：**首选=THC（CEO 建议照采·四理由）**——①TriMetaverse 词根一致②Harness 语义准（自家 harness 一词到位）③thc <cmd> 三字母短好敲好记④full-ipd 成例形同构——**风险如实注（裁时知悉）**：THC 在英文俚语=大麻（tetrahydrocannabinol 缩写）——**内部主用无碍·对外呈现面**（开源发布/对外文档/社交）可能成梗信号——CEO 权衡（内部工具为主=风险可控·对外产品化时再评估）——**备选=TMH**（避俚语·读感偏乱码）——**双层命名案（产品面建议）**=体系/包名 TriHarness（Tri 族惯例同构·将来独立仓正名位）+命令名 thc（两层各司）——**不建议形**=TriCC（对标过近）/tmcli（失 Harness 语义）/tac（撞 linux 命令）——定名后链首交棒 CAO→FSD→SDE——呈 CEO |
+
+| 取名候选呈 CEO 已发 | 2026-12-19T13:49:45Z+08 | SendMessage bod msg_id=0fb16507（THC 首选+俚语风险权衡+TMH 备选+双层命名案全呈）——候 CEO 裁确认·CAO 候办登记承录（达即办不积压） |
