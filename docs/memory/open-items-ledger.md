@@ -3111,3 +3111,5 @@ metadata:
 | 巡检 2026-12-19T12:17:02Z+08 | TMV 20:15 e1ac8baaa（本席转达行）1min 内落卷·三件套①构件毕候 SDE 出口改指·CTO 勘正卷在途——有落卷·静默 |
 
 | CTO 实勘勘正+三问确认毕承录 | 2026-12-19T12:17:40Z+08 | CTO 毕报（勘正卷 5f17fafc7 sg 达验真顶·随卷呈 CEO）：**载体面误认领**=TriRMC 14 席=dsh 形（CEO 指正成立·初稿「CC 会话」=推定笔——session-bridge.ts 代码两形分支≠现役席形态·活体席形态未验即推定=**防幻觉断言教训族再实锚入档**）——同机同宿主结论不变·机理结论「resume 重入=注入唤醒一体」不受载体面勘正影响（dsh --session-id 重入同构）——**三问确认全**：①claude -p resume 重入=可用形（jsonl 持久）✓②resume 重入不如 SendMessage 确认（每投递冷启+全量历史重载税 vs 常驻零投递税）✓③fork 邮递员不如 notify 确认（2.435s 实测收·fork=冷启+≥一轮 LLM）✓——**排序定形确认：SendMessage 直达>notify API>fork 邮递员>resume 重入**——三件套① **notify 直派形维持·fork 邮递员不采纳**——本卷③参照移植候选**降权备用**（机理不变·效率面 notify 优）——notify API 直派=首选正形维持——席侧收信形态对照=施工毕报附带项照录候 CEO 面——承录毕 |
+
+| 勘正确认毕转达已发 | 2026-12-19T12:18:37Z+08 | SendMessage bod msg_id=aadad3f3（载体面认领+三问确认+排序定形+降权备用全呈）——勘正确认面闭·notify 首选正形维持·候 SDE ①出口改指施工 |
