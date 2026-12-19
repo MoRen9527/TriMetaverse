@@ -3029,3 +3029,5 @@ metadata:
 | FSD 加载态勘正毕承录 | 2026-12-19T10:54:11Z+08 | FSD 毕报（CEO 18:51 勘正施工毕·TriCode 2e8e1bc）：**加载态置位提前勘正毕·候 CEO 实连复验**——①**初始态 useState(true)**=hook mount 第一帧起即「正在加载历史聊天…」占位（根因实锚：置位晚于 UI 挂载=boot 连接期空渲染窗）②**归零点全谱**=replayHistory finally（历史到达/降级/空历史探针毕=真零历史）+boot 双 catch（failed 态非加载态）+bodMode backfill 毕+onExit（进程死=加载中断）——空界面只在真零历史且加载毕出现照令③渲染门 acpBackend=非 acp 后端（attach 面）零触空态照旧——验证链：tsc RC=0+白盒 12/12 绿+dist 勘正形冒烟全命中——junction 链即取·CEO 下次实连自动新形——转 BOD |
 
 | 勘正毕报转达已发 | 2026-12-19T10:54:40Z+08 | SendMessage bod msg_id=24d2c52c（三改面+归零全谱+复验命令全呈·候面=CEO 复验如实标）——候 CEO 实连复验·毕后加载态族挂账销 |
+
+| 巡检 2026-12-19T10:55:58Z+08 | TMV 18:54 79629cdaa（本席转达行）1min 内落卷·加载态勘正候 CEO 复验·RDT 两单·TOS 21 仓候验收——有落卷·静默 |
