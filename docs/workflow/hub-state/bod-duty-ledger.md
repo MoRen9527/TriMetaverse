@@ -5150,3 +5150,9 @@
 ## §七百八十三·sg 值席知会转达毕——BOD 通道投递（23:50:50）
 
 - COS 知会请求（其面 notify token 未命中不盲试·BOD 通道转达照守）——BOD 通道=sg 机内 mailbox 安全 append（sudo -u fleet python3 load→改→dump·shared-json-ledger 纪律照役·属主 fleet 保✓·APPENDED 102）——信=bod-relay-20261219T1550Z-host-sleep（8713 宿主睡眠面实锚知悉·零处置知会形）——watcher 活体在役（16s 响应铁证前置）拾取。
+
+## §七百八十四·COS 三件套①全链毕汇齐收执——notify 直派回归全毕（00:06:27·卷 60b953599·候 CEO 验收）
+
+- 出口改指毕: executor 增量面落 TOS（TC d35a1df 四约束正形+resolveAcpProfile 落 dist）+TCOS_ACP_BRIDGE_BIN 键落（兜底三律显式配置）——tcos-dispatch --employee board 冒烟 audit ok=true **4414ms**+board 席真回复（集散语境人格实效）+存量 routes 零触照役。
+- **硬门: 断言一 idle 秒级唤醒达成（2.435s+4414ms 双实测）**——断言二 busy DEFER 候窗（CTO 关随）。
+- 全链环: 构件 96c86ee8→出口改指→探针→白名单扩席→五读数→出口改指施工毕——**notify 直派回归（①主件）施工面全毕·候 CEO 验收**。COO 台账 1690 采录先行（30628601d）已呈（§七百八十二拍报）。
