@@ -2835,3 +2835,5 @@ metadata:
 | FSD 三追问精确答承录 | 2026-12-19T06:58:51Z+08 | FSD 答（四源实锚）：①**session.v4 归属=dsh 侧会话管理**（dsh-session 模块 packages/core/session·append-only SessionEvents 单一真源·档=~/.dsh/sessions/--srv-fleet--/<sid>/session.v4.jsonl.zstd=dsh 核写·acp=协议接口层〔dsh-acp 插件 inject 接线〕——分层定谳：档/会话管理真身=dsh·acp=帧接口面）②**per-seat 边界=serve 进程/profile 层（定谳）**：session.v4 桶=cwd slug 维度**零 profile 键**（list 返回桶内全部跨 profile 可见探针实锚·resume 技术面可）——**边界纪律面=人格错配形不采**（board 人格接 CTO 历史=错配）——**规范形=跨席切=新连接新 serve**（acp-<新席> 形·人格对齐）·同 serve 内切限本席会话族——**dsh 精化候注**：list 零 profile 过滤键=桶面宽（TUI 自动接最近=桶面宽下错配候选面·多席 serve 并跑形面·候 dsh list profile 键精化/客户端 seat 过滤面）③**「没见到」=零 UI 面实锚**（session/list=boot 内部协议调用自动接最近·非用户入口零 UI 形·对话面本身=可用面·手动切换 UI=未实现候薄层窗·WT 面=shift+enter 另一层无关）——直转 CEO |
 
 | 三追问答直转已发 | 2026-12-19T06:59:21Z+08 | SendMessage bod msg_id=2c2704ab（分层定谳+跨席边界规范形+零 UI 实锚全呈·dsh 桶面宽精化候注如实报）——答疑即回闭环毕·候面挂账=显示薄层+/session 切换 UI+list profile 键精化（dsh 面候窗族三件） |
+
+| 巡检 2026-12-19T07:16:00Z+08 | TMV 14:59 93434ce70（本席直转行）16min 边缘·TUI 修链答链全闭环候 CEO 令——临窗零落卷·静默待观察（连续②态刚过窗界·候下拍再判不误报） |
