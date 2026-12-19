@@ -4602,3 +4602,8 @@
 
 - FSD 探针定谳（两轮 ssh 直跑活体实锚）: **boot 链自动接续=已工作形**——session/list 9 会话跨进程可见通+最新首序对表实锚+resume 通（LLM 上下文=re-derivation 重建·新轮对话=上次上下文续）。
 - **CEO 重连双面验形**: ①对话接上实证=问「上次说了什么」LLM 答得出（核心语义达成）②显示面如实注=聊天区历史行零渲染候薄层窗（resume 态接上≠历史显示——dsh session/list 零历史键+replay 协议拉帧零面·display-history 薄层已落码 bec4f92 候 dsh replay 通道勘窗接线）——候重连验收。
+
+## §六百八十七·/session 切换机理答疑令转达（CEO 14:41:49·转 COS msg ccc9ca22·交 FSD）
+
+- CEO 三问: ①切换聊天时当前 serve 进程怎么处理（同进程重载 vs 旧退新起）②session.v4 jsonl 与进程关系（resume=re-derivation 确切语义）③切换后旧聊天悬空态（无进程挂着怎么保状态不丢）——另如实注: TUI 内 /session 切**非最近**聊天的实现面完备度。
+- BOD 先垫机理推演（基于 SDE 三勘正②stdio 按需形）: serve 进程=按需形 EOF 即退无常驻——聊天持久态=session.v4 落盘不靠进程——resume=新进程从 jsonl 重建上下文——**待 FSD 实现面确证**（候选偏差转答疑）。
