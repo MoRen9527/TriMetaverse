@@ -4504,3 +4504,7 @@
 - **河源**: 首装形（原零引擎实锚）+同版同形+acp profile 握手 PASS+headless 真跑 PASS（「收到」）——v2 patch 叠层跨 minor 兼容实证（15 profiles 零 schema 崩）。
 - 护栏全守（T4a gated 零触/TriRMC 停勘零触发/值零出机）——勘定三实锚随卷——锚 TC b8cabb0+TMV de819ada1——挂账四件随卷（headless launcher/河源符链 chown/拟名候批 2/深探循环化·T4b 窗或候批面）。
 - **两机 dsh 同版 0.3.0-rc.4·候 CEO 知情验收**。
+
+## §六百七十·TUI 先接通令转达（CEO 13:39 mid-turn·转 COS msg 25bfdc28·施工活）
+
+- CEO 令: **把 TUI 先接通**——relay 客户端面（TUI↔relay↔acp serve·多轮跨进程续话完整形）提前施工不等 T4b 窗——分诊 FSD 主执（客户端码面·b10 bodRelayMode 先例）+SDE 配合（TOS relay 接入端/serve 拉起·15 profiles 现成）——验收形=CEO 实连 TUI 多轮真 LLM 往返（跨进程续话成立）——T4b 其余面照窗不挤。
