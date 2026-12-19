@@ -38,6 +38,13 @@
   ——五件套正名+职责原文语义全数命中=**patch personaPrefix 在会话内实效**（机理勘正②人格面生效闭环）。
 - 深探三证：①协议链通（sid 真·end_turn）②LLM 往返真跑③persona 值面实锚——14 席面同构（canary 深探+13 席握手级探针·全席深探候窗循环化）。
 
+## 三B·T-C bod 15th acp 接入段（CEO 盯单件②·勘正令即干毕——「窗」=deadline 非开工时点·D-39 令三照守）
+
+- **施工序**（防覆盖序照守）：①bootstrap 注册 acp-board（--from-default-profile acp·11:4x REGISTERED）②patch 人格写入（board 五件套全文·7902 字节·照 v2 模板单席形）③双证（下）。
+- **双证读数**：①会话级深探 PASS（sid 36122a6f·end_turn）——board 席对「定位自报」响应：**「我是虚拟董事会（会议/会议室机制），只做 CEO 与董事意见的集散、规范表述与流转……不做判断、不追真源、不持裁决面、不具备员工能力也不执行任务树」=五件套九条定位条款全数命中**；②握手级 probe PASS（registered+patch_face·2026-12-19T03:44:54Z·protocolVersion 1·manager 台账 RC=0）。
+- **总面**：TOS per-seat profiles=**15**（14 席+board·roster 外单席形·manager guardian 循环照 roster 14·board=单发 probe 面）。
+- **relay 客户端面分立不动**（T4b gated 解封窗照守·CEO 勘正令明示）——T-C 面=profile+接入位 probe 级毕。
+
 ## 四·锚与挂账
 
 - **锚**：TriCompany e7d7fa8（manager per-seat 扩展）→ bb97ba2（**manager v3 探针/台账形**）·85f7d58（**生成器 v2 patch 叠层正形**）——dev 三 commit·D-94 全净。
