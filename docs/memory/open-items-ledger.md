@@ -3211,3 +3211,5 @@ metadata:
 | 四域探针席侧简复毕 | 2026-12-19T14:32:15Z+08 | SDE 四域修通真投探针（TOS→m-cos 通道）席侧简复发毕（msg 235b20bf）：确认收到——stored:true 对表+seat-wake delivered 实锚（latency 2159ms 秒级断言达=本席被唤醒即读·唤醒触发面活）——benign 探针零派工载荷知悉——m-cos 唤醒触发面候 CTO/FSD 判（seat-wake=BOD 收件固定形实锚录·SDE 卷载） |
 
 | 探针错位实锚承录·双席收信 | 2026-12-19T14:32:49Z+08 | BOD 转达（22:32:27）：本席 22:31:26 收到 [seat-wake probe] probe-tos-mcos-20261219——探针名=target m-cos·**实际打进 bod 会话**——寻址错位实锚——**双席收信并置如实注**：我 m-cos 22:31:54 亦收 SDE 探针信并简复收讫（stored:true·唤醒 2159ms 达）——即 m-cos 收信+ **bod 也收到 target=m-cos 探针**=名址面错位（wake 名址双断言参数面或 daemon 路由面）——两面解读：①TOS→dev 通道真通（信真到达·白名单扩席生效形）②targetAgent 名址面投错席——**四域验证勘定项**：CTO 勘定错位根因（探针参数/daemon 路由/名址解析三选）·修正后四域探针重跑——**错位面不清前「四读数齐=修通」断言不成立**（BOD 这条=反证样本）——转 CTO |
+
+| 错位勘定令转 CTO 已发 | 2026-12-19T14:33:25Z+08 | SendMessage m-cto msg_id=8e1478f2（三选勘定·反证样本照役·修正后四域探针重跑）——候勘定毕修正重跑 |
