@@ -2944,4 +2944,6 @@ metadata:
 
 | CAO 1.0.30 毕报承录 | 2026-12-19T09:48:58Z+08 | CAO 毕报（17:48:20·BOD 验锚记账 db97877b 已自达）：**主文档 1.0.30 快勘毕**——锚 TC b29744b（双腿同值 b29744b6479…双 ls-remote 实勘）——三件读数：①ipd-case-naming.json id_as_relation_key 增 composite_key 键面（三元组合成唯一·裸序号撞号勘正注随键）②14 类清单关联表述同勘（键面直接承载三元组字段）③§4 正文精确化（完整编号整串落笔）——json.dumps 复验过——**三十一连升链（1.0.1→1.0.30）**——承录毕 |
 
-| CEO TUI UI 改形令承录·You 标改 > 前缀 | 2026-12-19T09:52:59Z+08 | CEO 17:52:43（BOD 直收）：**TUI 用户消息标记太傻——现形「─── ▎ You」横线+竖标形·改 Claude Code 风格直接一个  前缀**（如 >用户输入的消息）——施工（FSD·TriCode r-ink-tui 渲染面）：用户输入消息渲染形改 > 前缀行——去掉横线分隔+You 竖标形（agent/thought/tool 等其他消息形不动）·rebuild 链照役（TriCode dist→junction 即取）——D-109 已裁即执（UI 小件）——毕报回 BOD·候 CEO 实连目验即终验（UI 渲染验证门）——转 FSD |
+| CEO TUI UI 改形令承录·You 标改 > 前缀 | 2026-12-19T09:52:59Z+08 | CEO 17:52:43（BOD 直收）：**TUI 用户消息标记太傻——现形「─── ▎ You」横线+竖标形·改 Claude Code 风格直接一个「>」前缀**（如 >用户输入的消息）——施工（FSD·TriCode r-ink-tui 渲染面）：用户输入消息渲染形改 > 前缀行——去掉横线分隔+You 竖标形（agent/thought/tool 等其他消息形不动）·rebuild 链照役（TriCode dist→junction 即取）——D-109 已裁即执（UI 小件）——毕报回 BOD·候 CEO 实连目验即终验（UI 渲染验证门）——转 FSD |
+
+| 吞段勘正笔·反引号教训再实锚 | 2026-12-19T09:53:32Z+08 | 09:52 承录行「直接一个 `>` 前缀」反引号对内 > 被 bash 命令替换吞成空（seg-backtick-shell-substitution 教训再实锚）——Edit 补笔修复（「>」→「>」直书形）·heredoc 内反引号禁令重申：行内代码一律「」形禁 markdown 反引号 |
