@@ -4370,3 +4370,10 @@
 
 - ①§2.2 分支简图落位（flowchart LR·任务进门→intake 分诊→三判三路由·PRE-PIPELINE+批签定稿要点入图·十段简图同款横排）②**CEO 大重组盘收编**（§1 大白话化/§2 概述重组/§3 需求入口两线合并/§4 命名独立章·mtime 10:26:40 成例四现·实勘原样收编一处未动）——十章结构在档。
 - **验锚三点齐**: TC d3c55f8 在链+version 1.0.23+flowchart 三处实读（L17/L47/L71）——GH 抖候验真族续——无候决项（简图 CEO 直调照例盘上改我收编）。
+
+## §六百四十四·CTO DEM-051 TOS 细化勘定卷收执（10:45:41·卷 79420940f·三勘定谳）
+
+- ①job 承载位正身=/var/lib/trimc/cron/jobs.json（sg TriMMC·15KB·mtime 今日 10:42 刚写=watcher 活证）——weekly-review-materials count=2 在列·healthz 投影 cron.enabled=true **jobCount=17 degraded=false——job 群活没有消失**。
+- ②消失面定谳=**端点形混淆面非真消失**——「count=0」读数端点=/internal/v1/jobs（401 挡）≠cron store listing（job-store.js 源码实锚）——正形勘形=healthz cron 投影或 store 直读——COS 前催办答已按此更正 COO（端点形前置判据采纳）。
+- ③TOS 8708 端点族与 TriMMC 不同形（404）——TOS daemon 端内勘候窗（404 实锚必开）。
+- **面①细化形**: TOS 侧 shell 脚本+TriMMC API 调用形（过渡正形·发起/路由/执行三层分离·CEO 终裁承接）·面②=case 元数据 schema 雏形（domainTag 三值）+落地三步——随卷呈 CEO 裁。
