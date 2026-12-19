@@ -2915,3 +2915,5 @@ metadata:
 | CEO 接线令承录·③显示面接线 | 2026-12-19T09:24:41Z+08 | CEO 17:24:23 口谕（BOD 直收）：**③显示面接线接上**——D-109 已裁可直接执行（候窗面解封即干·不再候通道面定时点）——施工单（归口 FSD）：①dsh replay 通道协议帧面定形+display-history 接线（TriCode r-ink-tui 面·承接定谳卷 bd1e8c8d3+勘验卷 c83e828d4）②rebuild 链照役（TriCode dist→TriRLC 实连面冒烟）③验收锚=实连探针 boot 链进会话断言历史渲染接续——**硬门按 UI 交付渲染验证门（非作者手测=CEO 实连终验）**——毕报回 BOD 验锚记账（三态分立口径照役）——转 FSD |
 
 | 接线开工令已发 | 2026-12-19T09:25:02Z+08 | SendMessage m-fsd msg_id=cff9343c（三步施工单+UI 渲染验证门硬门·CEO 实连终验）——候毕报验锚记账 |
+
+| FSD 接线开工回执承录 | 2026-12-19T09:25:22Z+08 | FSD 收令（令时 09:24:45Z 对表毕）：施工序=先实勘 dsh-acp 协议方法面（TOS ssh·session/load 或历史面方法形——fetchReplay 帧源定形前置）+TriCode RejoinIo/DisplayHistory 既有接口对表（bec4f92 gated 码）→①帧面定形+接线→②rebuild 冒烟→③实连探针+CEO 终验硬门——毕报经 COS 回 BOD 验锚·三态如实标——施工在途静默 |
