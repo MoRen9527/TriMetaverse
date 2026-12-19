@@ -2741,3 +2741,5 @@ metadata:
 | CEO 答疑直转已发 | 2026-12-19T05:32:15Z+08 | SendMessage bod msg_id=18a7795f（一行即连命令全呈·换席法+多轮形+机制注+relay 预设形）——答疑即回闭环毕·候 CEO 真连 |
 
 | 巡检 2026-12-19T05:36:03Z+08 | TMV 13:32 8ef0eeb68（BOD 收执答疑）3min 内落卷·TriCompany 13:32 b8cabb0（**SDE dsh 升级施工在途读数**=TOS 侧消费面切换 DSH22 符链名义位·locked 并置回滚锚形+acp-chat.py 同窗入库）——有落卷·升级施工进行中·静默 |
+
+| 两机 dsh 升级毕报承录 | 2026-12-19T05:39:04Z+08 | SDE 毕报（落款 13:38:45+08·13:27 开工→13:38 全链毕约 11 分钟）：**CTO 硬门全绿·零回滚面**——①TOS=locked 并置升级（0.2.2-rc.2→0.3.0-rc.4·fleet 属主 npm 腾讯镜像 389 包）+dsh22-current 符链名义位首建+消费面切换——回归 **15/15 握手全绿**（guardian 14/14+board probe）+**canary 深探 PASS**（deployment-engineer 人格实效铁证 0.3.0 下）②河源=首装形（CTO 定谳承）+同版同形+acp profile 握手 PASS+headless 真跑 PASS ③v2 patch 叠层形跨 minor 兼容实证（15 profiles 零 schema 崩）。勘定三实锚随卷：headless credentials 通道演进（两机对照+env 导出官方通道 PASS 值零出机）/sudo -u fleet -H env HOME+cd 形河源 launcher 铸形/回滚锚未触发。护栏全守：T4a gated 零触·TriRMC 停勘条款零触发·值零出机。锚=TC b8cabb0+TMV de819ada1（毕报卷·sg 验真一致）。挂账四件随卷（headless launcher T4b 窗/河源符链 chown 归一/拟名候批 2/全席深探循环化 T4b 窗）——转 BOD/CEO 双达 |
