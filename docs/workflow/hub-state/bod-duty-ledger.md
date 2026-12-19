@@ -5194,3 +5194,9 @@
 - CEO 令: 老毛桃盘能启动（实锚）·缺 Win11 ISO——下 Win11 24H2 放盘（Fido Latest 形直链·BITS 8.44GB 下载毕·写入 F:\Win11_24H2_x64.iso 断言过）。
 - 老毛桃盘三件: 老毛桃 PE（原形）+Win11_24H2_x64.iso 8.44GB（官方 24H2）+\sources\boot.wim x32 残留（不动·非引导依赖）。
 - 兼容注已呈: Surface Pro 1 官方不支持 Win11（TPM 2.0 缺·绕检测形候令）——修引导首选 THC-RECOVERY 盘（bootrec+bcdboot 三分钟形）。
+
+## §七百九十一·老毛桃装机镜像换形——install.wim 提取就位（03:14）
+
+- CEO 反馈: 老毛桃一键装机报「不是有效的镜像」——BOD 勘定: ISO 挂载验完好（H:·install.wim 7.6GB）——**根因=老毛桃一键装机扫 WIM/ESD/GHO 形不认 ISO**。
+- 修法毕: install.wim 8,158,846,937B 提取落 F 盘根（robocopy 后台形·防 2min timeout 教训照役）——老毛桃装机重扫即认。
+- Usage 已呈: 装机选 F:\install.wim→版本列表→Surface Pro 1 目标机 TPM 检测绕法候（Shift+F10 注册表三命令形）。
