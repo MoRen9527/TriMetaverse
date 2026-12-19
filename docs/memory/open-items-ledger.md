@@ -3013,3 +3013,5 @@ metadata:
 | SDE 13 仓令毕承录·TOS 21 仓终态闭环 | 2026-12-19T10:39:13Z+08 | SDE 毕报（18:36 接令→18:36 毕同窗续·卷增补段 d3ca4c349 sg 验真一致）：13 仓拉新+pushurl 全 DISABLED（fetch 活性抽验 PASS）——TriMEM 9ca29db+TriMLC f72b797 真更新落·11 仓 origin 已平（旧模块顶=上游真值）·TriOrchKit=master 分支形（逐仓 branch 对表跑通）——**总面终态=TOS 模块仓全谱 21 仓**：两仓写面（TM+TC 双腿·台账写面）+19 仓 fetch-only 只读实勘形——TOS=调度/设计/验证+台账写·零上游写权限终态闭环——勘正说明对表收讫（TriCompany=origin 保持 DISABLED+sg-server/github 双真值恰合）——转 BOD 验锚记账 |
 
 | 13 仓毕报转达已发 | 2026-12-19T10:39:41Z+08 | SendMessage bod msg_id=0d4cb4b6（21 仓终态全呈）——TOS 仓准备族全闭候 CEO 知情验收·族挂账候销 |
+
+| CEO TUI 加载态优化令承录 | 2026-12-19T10:45:07Z+08 | CEO 18:44:48（BOD 直收）：**--acp-ssh board 进 bod 后先显示无历史聊天界面→过一会才加载出历史——体验差·开局像无聊天历史误导用户**——优化方向（FSD 裁量落笔）：boot 链历史加载期间显**加载态**（界面顶部/历史区显「正在加载历史聊天…」占位行或 spinner·历史帧到达后替换渲染）——**零历史才是真零历史**（加载完成探针后无历史再显无历史态）·杜绝先空后有误导窗——实现面=TriCode r-ink-tui boot/replay-rejoin 链渲染层（码面已有·加态 UI 小件）——D-109 已裁即执（优化小件）——毕报回 BOD·候 CEO 实连目验即终验（UI 渲染验证门）——转 FSD |
