@@ -5115,3 +5115,7 @@
 
 - CEO 令: TOS→TOS COS+四域 COS notify 修通并验证——「让我可以正常派活」=验收判据（CEO 实派一单终验）。
 - 施工面: ①白名单扩席（§七百五十五 候裁面就此解——CEO 派活授权即裁·TriMLC 码一行+重启窗照纪律）②四域通道勘缺修通（TOS 池内/dev 8713/sg/河源——各形对表）③四域真投探针验证（回执+审计双域对账+人格真回复+idle 秒级唤醒·四读数齐=修通断言）。
+
+## §七百七十七·seat-wake probe 错位实锚——probe-tos-mcos 打进 bod 会话（22:31:26）
+
+- 探针报文 `[seat-wake probe] probe-tos-mcos-20261219` 到达**本席 bod 会话**（应达 m-cos）——**寻址错位面实锚**: TOS→dev 通道通了（信真到了）·targetAgent 名址面投错席——四域验证勘定项如实转 CTO（wake 名址双断言参数面或 daemon 路由面勘定）。
