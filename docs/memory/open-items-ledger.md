@@ -2757,3 +2757,5 @@ metadata:
 | TUI 先行接通毕报承录 | 2026-12-19T05:46:29Z+08 | FSD 毕报：**码面毕+链路活体证**（实连面候宿主接线拍）——①客户端形定谳=**ssh 直跑传输形**（零 relay daemon/零端点服务/零 fleet 部署增量——SDE 三扩形不采·许可面=authorized_keys 零限制 SDE 实锚+CEO 同机同 key 零新增授权）②码面四件=TriCode tui-acp-ssh-relay 顶 bec4f92·153 行（SshTransport C3 形+backend acp-ssh 形+三处接线+白盒 3 案）③真连联调探 PASS（本机 ssh 直跑 initialize 握手活体回·本机→TOS 链路全通·resume 在册）④跨进程续话=sessionResume 帧 SDE 帧序直合（铁证形对表）——**CEO 实连面=候宿主 CLI 接线拍**（acp-ssh 形 host=TOS seat=席名跑 TUI 即实连）·卷=fsd-tui-ssh-relay-brief-20261219.md（TMV 4eeccd3d6）——转 BOD/CEO 双达 |
 
 | TUI 毕报转达已发 | 2026-12-19T05:46:48Z+08 | SendMessage bod msg_id=44b65ffe（四件全呈+CEO 实连面候宿主接线拍）——候 CEO 知情与接线拍定谳·TUI 接通盯单面候单闭 |
+
+| CEO 批令承录·宿主 CLI 接线拍照批 | 2026-12-19T05:48:33Z+08 | BOD 转达 CEO 13:48:21 批令：**宿主 CLI 接线拍照批**（TUI acp-ssh 形接线发布）——FSD 接线施工毕呈报·验收形=CEO 实连 TUI 多轮真 LLM 往返——路由 FSD 施工候毕报 |
