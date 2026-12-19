@@ -4854,3 +4854,9 @@
 - **本席独立验**: /srv/fleet 30 项在案+7/8 仓 pushurl=FETCH-ONLY-DISABLED 断言过。
 - **一缺口**: TriAvatar pushurl=真值未禁写（ssh://fleet@47.245.122.61/...）——SDE 补一分钟级（不阻总验收）。
 - **一矛盾面候裁**: 台账写面 vs 只读令——TOS bod 台账记账需 push 面，fetch-only 形禁 push。选项 a=TOS bod 台账走 sg 直推（另 remote）/b=本机 BOD 备份位代记账/TOS 只读不记/c=TOS 侧台账路径专用写位。**候 CEO 裁或 COS 径裁**——裁定前 CEO 迁位不影响（调度/设计/验证面全绿）。
+
+## §七百三十一·COS 三段毕报汇齐+验收报告终版呈 CEO（18:26:32·差面定性补正）
+
+- COS 汇齐补正 §七百三十 TriAvatar 差面定性: TriAvatar **不在八仓令面**（SDE 拉=TriRLC/TriPilot/TriCode/TriMMC/TriCompany/TriMetaverse/TriRMC/TriSkill 八仓）——其 pushurl 真值=基线既有检出历史遗留形非 SDE 漏——归 CTO 审形窗一并勘（与 fetch-only 形+通道授权扩面+stash legacy 两件同窗）。
+- 上线清单差面: 「上线工作清单」TOS 仓内零命中候 CEO 指名（D-52 正本=TriCompany/docs/workflow/onboard-work-registry.md 在案可指）——不自造零猜形照役。
+- **验收报告终版**: 五绿（仓/配置件/桥/会话/acp）+三候裁点（TriAvatar 只读缺口归审形窗/台账写面矛盾候裁 a-d 三选/上线清单候指名）——**调度/设计/验证主面全绿·CEO 可迁**（三候裁点均非阻塞）。
