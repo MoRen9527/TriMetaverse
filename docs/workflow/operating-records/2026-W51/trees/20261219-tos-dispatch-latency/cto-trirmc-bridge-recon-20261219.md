@@ -17,13 +17,15 @@ TriRMC bridge=**「CLI resume 重入形」**：daemon=寻址 registry（席名�
 
 ## ② 「跨宿主」叙事修正/补充
 
-**修正**：TriRMC 14 席=CC 会话（Claude Code 宿主）·daemon 同机（河源）——**同机同宿主段**（daemon 与 claude CLI 同机·会话档同机）——TriRMC 形**不是跨宿主互达实例**·它验证的是「同宿主内 CLI resume 重入形」正形。「跨宿主必须走对端宿主 API」叙事**维持成立**（TriRMC 不构成反例）。
+**修正**：TriRMC 14 席=**dsh 会话形**（CEO 20:14:46 指正勘正·本卷初稿「CC 会话」=载体面推定笔——session-bridge.ts 代码两形分支（claude/dsh resolveExecMode）≠现役席形态·活体席形态未验即推定=防幻觉断言教训族实锚）·daemon 同机（河源）——**同机同宿主段**结论不变（dsh 与 daemon 同机·会话档同机）——TriRMC 形**不是跨宿主互达实例**·验证的是「同宿主内 CLI resume 重入形」正形（dsh --session-id 重入·dsh session.v4 档接回——机理结论「resume 重入=注入唤醒一体」不受载体面勘正影响）。「跨宿主必须走对端宿主 API」叙事**维持成立**（TriRMC 不构成反例）。
 
 **补充（关键架构洞察）**：TriRMC 形揭示**触发器与通道两段解耦**——对端宿主触发器不止「daemon 进程内 API」一形·**「CLI resume 重入」=等效触发力**（`--resume -p`=注入消息+唤醒完整轮+回 reply 三合一·天然注入+唤醒一体——CEO 19:49 追问的唤醒面在 resume 重入形下结构性地存在）。跨宿主段=通道（隧道/网络到对端机）+触发器（对端机任一形式的重入/API）——两段独立选形。
 
 ## ③ 三件套①可复用性判断（实现路径改形候选·候 CEO 裁）
 
 **判断：可参照复用·改形候选成立**——
+
+**勘正段（2026-12-19 20:15 CEO 指正+三问确认·载体面勘正+权重修正）**：三问确认全——①claude -p resume 重入=可用形（会话档 jsonl 持久）✓②**resume 重入不如 SendMessage 高效确认**（每投递冷启+全量历史重载税 vs 常驻零投递税——席在场时 SendMessage 严格更优）✓③fork 邮递员不如 notify 确认（notify=纯 API 双 POST 零 LLM 轮次·**2.435s 实测**·fork=多一层 agent 冷启+至少一轮 LLM）✓。**排序定形确认：SendMessage 直达>notify API>fork 邮递员>resume 重入**——三件套① **notify 直派形维持·fork 邮递员不采纳**。本卷③「TriRMC 参照移植改形候选」**降权为备用参照**（resume 重入每投递冷启税·非首选实现路径——机理结论「注入唤醒一体」不变·效率面 notify API 优）·notify API 直派形=首选正形维持。席侧收信形态对照（notify 注入 vs SendMessage 等价性）=施工毕报附带项照录。
 
 - **TriRMC session-bridge.ts 形=对端宿主触发器现成正形参照**：三阶解析/timeout 梯形/registry 形/同步 reply 回全有（v1.2 红修后成熟态）——TriMLC daemon（本机 8713）加 bridge 端点=参照移植（非零自研·构件面现成）·TOS bridge 出口改指该端点。
 - **与三件套①原形对照**：原形=daemon notify/注入 API+唤醒段绑定（注入与唤醒两段绑定设计）——TriRMC 参照形=resume 重入端点（**注入+唤醒结构性一体·零绑定设计面**）——实现面更简（一个端点+一个 resume 调用·两段问题消失）。
