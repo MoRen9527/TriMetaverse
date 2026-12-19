@@ -36,9 +36,15 @@
 - sg /srv/fleet=43 项·TOS=29 项——**兄弟目录平铺形同构 ✓**（20 仓全集双侧同名同位+配套件平铺——TriMMC 结构参照形=已合形零改形需求）
 - TOS 侧=更净形（dsh 双 locked+current 符链+clear-executor+bod+tcos-env=本窗配套·sg=累计运维历史面 _audit/backup/fade001-wt 等）
 
+## 段②③·CEO 18:33:15 勘正令增补（已裁即执·18:34 毕）
+
+- **②台账写面=选项 c（毕）**：TriMetaverse pushurl 恢复真值（sg bare）+TriCompany 双腿恢复（github+sg-server）——写面活性实证（TM dry-run 通道走通 non-ff 拓扑拒+TC sg Everything up-to-date 全通）；TC origin（本地死路径）保持禁；**六仓 fetch-only 不动照役**——终态=TOS 八仓两仓写面+六仓只读并存零冲突。
+- **③上线清单=D-52 正本落（毕）**：正本实锚=onboard-work-registry.md（11019 字节·「非人格类 agent 上线工作清单（正本）」·CAO 唯一写入维护·D-52 条款正身链在）——**候指名件自此解**（CEO 18:33:15 指名=D-52 正本）——TOS bod 激活时按 D-52 领单照役。
+- 毕报=COS 回 BOD 验锚记账（64db8a0d）。
+
 ## 挂账与 next_agent
 
-- 「上线工作清单」件位候 CEO 指名（段①唯一余件）
+- ~~「上线工作清单」件位候 CEO 指名~~（**已解**=D-52 正本落位确认毕·见段②③）
 - TOS 八仓只读形=CTO 审形窗对象（fetch-only 形+通道授权扩面=tcos-backup-key 注册 sg=审形注记随）
 - stash legacy 两件（TriRLC/TriCompany）=候勘遗留物（非实勘产物·审计后处置）
 - next_agent=CTO（审形窗）+BOD（验锚记账）+CEO（上线清单指名候）
