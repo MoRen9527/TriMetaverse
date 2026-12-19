@@ -42,6 +42,18 @@
 - **TOS→河源 COS=b 桥链活+token 前置缺（候裁）**：sg→R-HY 链活=r-sync-ed25519 现役形（RSYNC-KEY-WORKS·零注册面）——TriRMC gate=**TRIRMC_INTERNAL_TOKEN 门恒启用**（8710 公网可达 P0 加固面·token 供给=部署前置件）——**daemon env+配置文件双零实锚**（TRIRMC_INTERNAL_TOKEN 未配置=8710 /internal/* 全 401 形）——**b 桥面活**（链通+bridge 端点形+v1.2 正形）+**token 前置缺**（TRIRMC_INTERNAL_TOKEN 分发形+TriRMC daemon 重启窗=候 CTO 裁面——值面纪律照守注：token 分发=通道面非印面）。
 - **假阳性自捕录**：sg fleet pubkey 读空串→grep -qF 空串恒真假阳性（「ALREADY」误显）——链验拒实锚纠——**grep 前非空守卫缺自捕**（chained-command-assert-abort 族再内化·CTO 同族自捕双席互锚）。
 
+## 段①②落形增补（token 分发形+五域全谱勘定·CTO 分发形落承录）
+
+- **token 分发形落（D-46 全链照守·值面零印零出机零打印路径）**：①真身位勘=河源 daemon env+配置文件双零实锚→未有值形=河源侧生成（server-side secrets·管道形值面零印）②传输通道=ssh -J sg R-HY（CTO 裁形照走）+cat pipe 形（值面零 transcript）③落盘=河源 systemd drop-in（trirmc.service.d/override.conf·600）+TOS tcos.env（600·[Service] 污染行清形+TRIRMC 行清+append 形修）+RLC 侧 User env（TRIRMC_INTERNAL_TOKEN·64len）④**TriRMC daemon 重启窗毕**（systemd 形实锚=trirmc.service active·non-watchdog 面 systemd Restart 照役·cron snapshot 补读=jobs.json 7 jobs 0 degraded 形实锚录·degraded 14 面差=面异注候对表）⑤值面探针=**无 LF 三侧值串 SHA 一致 05c196394eb4**（LF 差面实锚=有 LF hash 形差非值面差·D-46 面注）。
+- **第五域 TOS→TriRLC（8711）勘定**：roster 活（13 席族 agents 面·TRILC_INTERNAL_TOKEN 管道形）+**RLC 零 notify 收端端点实锚**（发端形=fetch sg notify·零收端 whitelist 面——同 TriRMC 形）——**RLC notify 修通=收端铸形前置（TriRLC 码面·候 CTO 裁）**——RLC mc_link=degraded 现值 snapshot 留痕照令（degraded 独立挂账不混面照守）。
+- **TOS→sg COS 真投 PASS（MMC 形=target_daemon 必填勘出补）**：accepted/pending/enqueued 14:37:01Z——**值席响应铁证**（tmux capture m-duty-cos：「四域修通真投探针已收到——TOS→sg COS 链通，值席在役」16s Cogitated）——**白名单 bod 已在实锚**（MMC SOURCE_SEAT_WHITELIST=LG-052+10-13 并集 bod 已在·CTO 裁形码改面=实勘已备形零改零重启——裁面勘定修正随录）——**TOS→sg COS 修通断言达**。
+
+## 段③续·河源 b 桥真投读数（桥面形态实锚·候修面）
+
+- b 桥真投双席实录：r-duty-cos+**r-duty-sde 复验同形**=bridge_failed（task_1/task_2·timedOut:false·controller=trimc-main·tasks 面零持久=内存态零档）——**桥面形态实锚=全席 failed 形**（非席独有面）——resume 族面=**候 FSD 面**（-32603 owner 冲突族同谱——TriRMC bridge resume 链面实勘候）。
+- **五域读数表终态**：TOS→TOS COS（acp 池）✓／TOS→MLC（m-cos）✓ 五读数+错位消解／TOS→MMC（m-duty-cos）✓ 修通断言达／TOS→RMC（河源）**桥面形态候修面**（token 分发面毕+bridge 形实锚·resume 链面候 FSD）／TOS→RLC（8711）**收端铸形候裁面**（TriRLC 码面·TriMLC 同族端点铸形随）。
+- **修通终态判**：三域修通断言达（TOS/MMC/MLC）+两域候修面清形（RMC resume 链候 FSD/RLC 收端铸形候 CTO 裁）——CEO 终验实派面=候两域修面毕全通形。
+
 ## 挂账与 next_agent
 
 - TOS→sg COS=MMC routes.js 白名单 bod 注册（码改+sg MMC 重启窗）——候 CTO 裁窗
