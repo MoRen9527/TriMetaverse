@@ -3043,3 +3043,5 @@ metadata:
 | 二笔毕报转达已发 | 2026-12-19T11:00:46Z+08 | SendMessage bod msg_id=8948a421（渲染门改形+attach 零污染+三验命令全呈·候面=CEO 三验如实标）——候 CEO 三验·毕后加载态族挂账销 |
 
 | CEO TOS 实测双问承录·CTO 双案卷 | 2026-12-19T11:11:52Z+08 | CEO 19:11:14（自 TOS bod 侧·**CEO 已迁 TOS 工作位**）——TOS bod 探针全链通（TOS→TriMLC daemon→m-cos·M-COS-PROBE-OK·audit ok 14.97s·双域 id 对账）——**问 1（慢因查）**：发一条消息全程几分钟才完成太慢——探针 dispatch 环节实测 15.0s（含 dev 机 claude fork 往返）·CEO 体感几分钟=全程含 TOS bod 自身链（LLM 轮次+工具循环）——请 CTO 域勘慢因分解：①dispatch 15s 构成（fork 往返/daemon 队列/隧道三跳 TOS→sg→dev）②TOS bod 会话链轮次构成③可优化面候选（fork 形开销/模型配置/隧道形态）——方案卷候批**问 2（常驻席零感知）**：TOS bod 说 m-cos 回了消息·CEO 在 m-cos 常驻席没看到发来也没看到回复——**根因=dispatch 探针走 --fork-session 形**（fork 标题 m-cos-fork-mlc-task-…·会话不落回原交互会话——常驻席上下文零感知·技术债注已自答）——**架构性差面非故障**——请 CTO 域出设计面方案：dispatch 路径回执/消息是否需同步常驻席（双写/摘要注入/回执转发形）——与 M-004 派工形（SendMessage 直达常驻席）对表——方案卷候批——技术债族照录：沙箱 PATH 无 node 须 /opt/node22/bin 显式+fork 标题污染面（fork-title-pollution 前科族·-n 钉名纪律照役）+桶会话增长治理候注（与令 A 同族）——两案卷毕报回 BOD 呈 CEO 候批——转 CTO |
+
+| 双案卷令转 CTO 已发 | 2026-12-19T11:12:17Z+08 | SendMessage m-cto msg_id=247ab993（慢因分解+常驻席感知设计两案卷·M-004 对表·技术债族照录）——候两案卷毕呈 CEO 候批·候批面不催 |
