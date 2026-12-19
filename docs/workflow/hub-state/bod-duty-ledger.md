@@ -4535,3 +4535,7 @@
 
 - **CEO 实连命令（照抄跑形）**: `cd D:\Code\ai\TriRLC; node dist/cli.js chat --acp-ssh full-stack-developer@39.108.232.105`——形=<seat>@<host>（user 缺省 fleet）·试验席 board@39.108.232.105——多轮=TUI 内连发真 LLM 往返·跨进程续话=TUI 内 session/list 自管入口（resume 接回·SDE 铁证形）。
 - 终读数: tsc 0+build RC=0+拒启两形终验正效（零参/单段 fail-closed）+真连链路活体证承——候 CEO 实连验收（多轮+续话双案）。
+
+## §六百七十六·CEO 实连报错快修令转达（14:09:42·转 COS msg 06e40658·bug 级交 FSD）
+
+- CEO 实连报错: `Error: rpc error -32602: Invalid params: cwd must be an absolute path: D:\Code\ai\TriRLC`——**BOD 诊断**: acp-ssh 形 session/new cwd 传了客户端本机 Windows 路径——session 在 TOS（Linux）侧开→invalid——**修向=cwd 取 host 侧路径**（per-seat profile 装配形 /srv/fleet/<仓>·DEM-054 定谳形或 --cwd 参数暴露）——跨机 cwd 映射缺口——FSD 快修毕报双达·修毕 CEO 重连验收。
