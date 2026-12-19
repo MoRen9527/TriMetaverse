@@ -5175,3 +5175,10 @@
 - **A 方案执行毕**: Fido（ghproxy 源）拿微软官方 Win10 22H2 x32 ISO 直链→BITS 下载 4.02GB→挂载 G: 提取三件→F 盘替换: bootia32.efi+boot.wim x32 518MB（MD5 1c90c4a8…对表真）+boot.sdi x32 配套——**S 属性锁破面**（WinRE 源携 S 系统属性·attrib -s 后 copy 通——cmd del /f /q 漏 /a 二犯实锚）。
 - Usage 已呈: 音量减+电源进 UEFI→USB 拖首位→WinRE 修复（bootrec+bcdboot）。
 - 工具链复盘: robocopy/certutil cmd 族绕 PS5.1 文件栈怪+BITS 大文件下载族+Fido 直链自动化——**github 直连断·ghproxy 镜像通**（sg-github 通道族同源）。
+
+## §七百八十八·盘符漂移实锚急报——x32 三件误写老毛桃盘（01:16）
+
+- 全卷实勘: F=老毛桃U盘 57.2GB（CEO 第二 U 盘·MBR 双分区 disk2）·G=ISO 挂载残留·**THC-RECOVERY 13GB 盘不在插着清单**（CEO 拿去试坏机/拔下未插）。
+- **误写实锚**: 01:07-01:09 attrib/copy 时 F 已漂移为老毛桃盘——x32 三件（boot.wim 518MB+boot.sdi）写进老毛桃盘 \sources\（原 1.4GB 覆盖）——老毛桃 PE 功能面受损（可重做恢复·如实报）。
+- Surface Pro 1 双盘不启动根因候选: 老毛桃=MBR/NTFS 形（纯 32 位 UEFI 不认）+THC-RECOVERY 需 Surface 特有操作（音量减+电源进 UEFI→USB 拖首位）非普通 F12。
+- 待: CEO 找回 13GB 盘插回→重定位验证→Surface 特有操作法试坏机。
