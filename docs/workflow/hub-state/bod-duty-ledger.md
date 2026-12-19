@@ -4545,3 +4545,8 @@
 - 根因承（BOD 诊断机理）: useAcpSession boot 段 cwd=process.cwd() 硬取本机 Windows 路径传 session/new→TOS 校验拒 -32602。
 - 修形: options cwd 覆盖注入+acp-ssh 面缺省 **/srv/fleet**（host 侧路径·DEM-054 统一起点定谳形照）——--cwd 参数面精化候载——tsc 0+白盒回归绿+build OK·dist 新面同步毕。
 - **CEO 重连命令（同形重跑）**: `cd D:\Code\ai\TriRLC; node dist/cli.js chat --acp-ssh board@39.108.232.105`——多轮+续话照验——候重连验收。
+
+## §六百七十八·CEO 架构定性澄清承录（14:19:31·转达知会随行）
+
+- **CEO 定谳**: 我们只是用了**自研 TUI 通过 acp 接的 dsh**——**所有调用工具都是 dsh 的能力**——TUI/CLI=接入通道（壳）·dsh=能力宿主（工具面全在 dsh 侧跑）——能力归属定谳（防"TUI 有工具能力"的机读混淆）。
+- 知会随行: FSD 接线形语义对表+培训件/文档面同口径扫描（若有机读混淆面照勘）。
