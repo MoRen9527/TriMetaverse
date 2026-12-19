@@ -4391,3 +4391,7 @@
 
 - ①profiles 生成器（dem054-ta-profiles-gen·cf1aec1·烟测 14 profiles+bod relay note PASS 零 warn）②部署单元定谳=**拉起脚本族**（manager per-seat 扩展·非 systemd·T4a 守护自愈同构/fleet 权限零增量/回滚简形四理由·systemd 远期注）③14 席装配形（roster 实锚+per-seat profile+cwd=/srv/fleet/<仓>+bod 接入位=池外 relay 面）——CTO 五谱全对表+两条件 B 回填注。
 - gated 解封（spawn --arm+T4b）**候 CEO minimal 批令如实注**——硬时限 12-20 14:00 前首环毕在谱。
+
+## §六百四十八·CEO 批 gated 解封转达（11:08:07·转 COS msg f2574bf1）
+
+- 批令: DEM-054 gated 解封（spawn --arm+T4b）候 minimal 批令照批（minimal 路径批令形）——SDE 落位即起（周日窗前倒排继续）——请路由 COO/SDE。
