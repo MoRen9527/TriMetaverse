@@ -5076,3 +5076,10 @@
 
 - 三面分诊: ①BOD 切自研 CLI（前置=FSD 勘修毕 -32603 全绿→SDE 切换·**14 席保持 dsh acp 不动**）②CPO 命名——CEO 建议 **THC（TriMetaverse Harness CLI）**·取名流程裁名 ③CAO 定名后记入公司级术语。
 - 链序: CPO 定名→CAO 术语落→FSD 勘修毕→SDE 切换→验收呈 CEO。
+
+## §七百七十·CPO 取名候选收执——自研 cli 命名候 CEO 裁（21:49:23·链首·full-ipd 成例形）
+
+- **首选=THC**（CEO 建议照采·四理由: TMV 词根一致/Harness 语义准/thc 三字母好敲/full-ipd 成例同构）+**风险如实注**: THC 英文俚语=大麻——内部主用无碍·对外呈现面（开源/文档/社交）可能成梗信号——CEO 权衡面。
+- 备选=TMH（避俚语·读感偏乱码）；**双层命名案**（CPO 建议）: 体系/包名=**TriHarness**（Tri 族同构·独立仓正名位）+命令名=**thc**——两层各司。
+- 不建议形: TriCC/tmcli/tac（理由如实载）。
+- **候 CEO 裁确认**——定名毕链走 CAO 术语落→FSD 勘修毕→SDE 切换→验收。
