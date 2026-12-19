@@ -2857,3 +2857,5 @@ metadata:
 | 两路分诊已发 | 2026-12-19T08:10:22Z+08 | CAO msg=726d4c10（①主文档 patch·语义四条+简图重画形·1.0.24 照走）+CPO msg=61d7f0ba（②full-ipd 取名候裁·三名族定形后主文档+培训件全线对表）——候两路回执·CPO 取名候 CEO 裁·CAO 1.0.24 验锚承录族照走 |
 
 | CEO 补充勘正承录·minimal 套壳直走 | 2026-12-19T08:10:39Z+08 | CEO 16:10:15 mid-turn 补充（并 16:09 勘正令）：minimal 直接走 fade-008 **也要套壳**（fade-008 四步外壳形照走——方便更换 fade·壳=可替换边界·fade 实例更换不动业务面）——**minimal≠裸走 fade·是「套壳直走」**（跳 discovery→coding 段壳·fade-008 外壳形保留）——随 CAO patch 令并入（简图+流程语义同步此补充）——补发 CAO |
+
+| 补充转 CAO 已发 | 2026-12-19T08:11:08Z+08 | SendMessage m-cao msg_id=6ea6a1a6（两笔 mid-turn 补充全载·minimal=单层壳直走/agile=多层完整壳/层次差=流程差异点）——随 CAO patch 令并入·候 CAO 1.0.24 施工 |
