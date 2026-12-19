@@ -2843,3 +2843,5 @@ metadata:
 | CEO 批令承录·三薄层小件全补 | 2026-12-19T07:43:12Z+08 | CEO 15:42:55 批令：**三薄层小件全补·dsh profile 过滤键优先**——①**dsh profile 过滤键**（优先·防错配根因件——session/list 桶面加 profile 键·跨 profile 可见→本席过滤·TUI 自动接最近多席并跑防错配·dsh 核面 CTO/FSD 分工定）②TUI 内 /session 手动切换 UI 薄层（对话中 /session 命令选会话·同 serve sessionResume 帧切·限本席会话族·app.tsx 注册面）③显示面薄层（聊天区历史行渲染·display-history 已落码 bec4f92·候 dsh replay 通道接线）——顺序=①→②③——FSD 主执+dsh 核面 CTO 定分工——小件族快修形（毕报双达·dist 同步）——双发候回执 |
 
 | 三薄层分诊 CTO 已发 | 2026-12-19T07:43:42Z+08 | SendMessage m-cto msg_id=b9461224（①dsh 核面归属定谳请裁·②③FSD 主执预告）——候 CTO 分工定谳毕转 FSD 开工令 |
+
+| CTO 分工定谳承录·三薄层 | 2026-12-19T07:44:11Z+08 | CTO 定谳：**①dsh profile 过滤键=FSD 兼执+CTO 审形**（裁据：小件族语境+②③同 session 侧语境链 FSD 上下文连续·单执行席降协调成本·additive 小改 FSD 可执）——**架构约束三条随分工**：其一 **patch 化纪律**（dsh=npm 上游包·node_modules 裸改=脏改禁令〔D-112 发布拷贝禁手改同构〕——改动必须 patch 文件承载〔patch-package 形或等效〕·补丁入仓版本化+升级重放注记）其二 **profile 键语义**（session/list 加键=向后兼容 additive 改·键值对齐 acp-<seat> profile 语义·照 0.3.0-rc.4 现役 schema 实改不臆造）其三 **升级重放挂账**（补丁对 0.3.0-rc.4 定版·未来升级须补丁重放验证注记挂账）——②③认 COS 排形·顺序①→②③认·审形窗=①patch 落位后本席勘形（补丁文件面+语义面+兼容面三审点）——转 FSD 开工令（附三约束原文） |
