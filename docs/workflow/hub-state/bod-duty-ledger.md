@@ -4697,3 +4697,9 @@
 - CEO 令：执行层十段按「IPD full-ipd路由十阶段」叙事对齐检查更新真源文档。**盘改实勘（成例八现）**: CEO 16:34:40 盘上直改 §5 章题→「IPD full-ipd路由十阶段全解」（工作区未提交·diff 唯一此面）——收编入笔。
 - 差面清单带转: ①§5 首句执行层总览语境 ②全文引用面 grep（专名/泛称区分——minimal 单层壳不进十段·agile 四步外壳非十段）③§5.1-5.5 子节语境裁量 CAO ④培训四卷 RDT 对表 ⑤meta.json 1.0.27 键族。
 - 活性定性=已裁可直接执行。待毕报验锚记账。
+
+## §七百零五·CEO 实连急件破案——TUI 历史接不上=TriRLC dist 陈旧（16:40:05 报·转 FSD msg fe2ba275）
+
+- 现象: CEO 实连 --acp-ssh board@39.108.232.105 没接上历史（三薄层 16:34 汇齐后首测）。
+- **根因破案**（BOD 实勘证据链）: TriRLC dist/cli.js mtime=13:52 bundle 快照——replay-rejoin/display-history 0 命中（③新码没进）+sessionResume 仅 4 处旧形（②没进）；TriCode dist 15:51 新码在案（replay-rejoin.js 落位·app.js loadSession 8 处）；file: symlink 依赖但 bundle 形不吃 symlink 现值——dist 陈旧陷阱（TriModel 同族三现）。
+- 修法转 FSD: ①npm run build 重建 TriRLC dist ②冒烟到消费面（关键字计数+实连 boot 链历史接续探针）③毕报带构建时戳锚回 BOD。
