@@ -5156,3 +5156,9 @@
 - 出口改指毕: executor 增量面落 TOS（TC d35a1df 四约束正形+resolveAcpProfile 落 dist）+TCOS_ACP_BRIDGE_BIN 键落（兜底三律显式配置）——tcos-dispatch --employee board 冒烟 audit ok=true **4414ms**+board 席真回复（集散语境人格实效）+存量 routes 零触照役。
 - **硬门: 断言一 idle 秒级唤醒达成（2.435s+4414ms 双实测）**——断言二 busy DEFER 候窗（CTO 关随）。
 - 全链环: 构件 96c86ee8→出口改指→探针→白名单扩席→五读数→出口改指施工毕——**notify 直派回归（①主件）施工面全毕·候 CEO 验收**。COO 台账 1690 采录先行（30628601d）已呈（§七百八十二拍报）。
+
+## §七百八十五·CEO 修复盘构建支线现势（00:08-00:18·另一台机 winload.efi 0xc000000f 修复）
+
+- CEO 令: F 盘做 WinRE 修复启动盘插坏机。BOD 执行面: 三段式（seg1 备料零破坏→seg2 清盘构建候 CEO 发令）——**BOM 坑二犯实锚**（Write 工具无 BOM·PS5.1 乱码闪退·probe/make-recovery 差面对照——补 BOM 教训族二犯入档）。
+- 备料毕: WinRE.wim 1.4GB+boot.sdi 3MB→C:\RecoveryUSB\stage（disk0 partition4 只读挂载·本机零伤·F 盘原样未动）。
+- seg2 备置: 三重断言（5-20GB 单卷 USB+disk0 硬 abort+多分区 abort）——**候 CEO 发令跑清盘**。mountvol GLOBALROOT 形拒=参数错误·diskpart 形通（seg1c 实锚）。
