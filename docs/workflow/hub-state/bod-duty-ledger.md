@@ -4724,3 +4724,9 @@
 ## §七百零九·COS 破案三步勘验卷汇齐收执（17:01:37·卷 c83e828d4·口径同 §七百零七）
 
 - COS 勘验卷（fsd-dist-rebuild-verdict-20261219.md）汇齐呈 CEO：①rebuild 毕 ②BOD bundle 面差如实注（tsc per-file+junction→TriCode dist 新码照面·dist/cli.js grep 0=结构事实非缺码）③真面=显示面零接线候窗——**三态分立口径自用示范**（毕/不成立如实注/候窗）。与 BOD §七百零七 勘正口径一致零冲突——CEO 知情面已由本席 16:58 大白话覆盖。卷锚 c83e828d4 IN-CHAIN 验毕。
+
+## §七百一十·CEO ③显示面接线令转达（17:24:23·转 COS msg cfe0a664）
+
+- CEO 令「③显示面接线接上」——候窗面解封即干（活性定性=已裁可直接执行·不再候通道面定时点）。
+- 施工单归 FSD: ①dsh replay 通道协议帧面定形+display-history 接线（承 bd1e8c8d3+c83e828d4 两卷勘定）②rebuild 链照役③验收锚=实连探针历史渲染接续（硬门·CEO 实连终验）。
+- 待：FSD 毕报回本席验锚记账。
