@@ -2805,3 +2805,5 @@ metadata:
 | EPIPE 快修毕承录 | 2026-12-19T06:35:12Z+08 | FSD 修毕（d7815f1·dist 新面同步·junction 零重 build）：**BOD 诊断形照采**——kitty 使能/配对恢复两序列改写 process.stdout（终端控制序列=输出流·stdin ReadStream 不可写实锚照）+**try 包零 crash 防护**（写失败 best-effort 吞零二次炸）——tsc 0+build RC=0——**CEO 重连命令（同形）**：cd D:\Code\ai\TriRLC; node dist/cli.js chat --acp-ssh board@39.108.232.105——验形三面：①EPIPE 消（启动不炸）②shift+enter=换行（WT 1.22+）③多轮真 LLM 往返（-32602 修面承）——转 BOD/CEO 双达候重连 |
 
 | EPIPE 修毕转达已发 | 2026-12-19T06:35:39Z+08 | SendMessage bod msg_id=6517f08e（三面验形+重连命令全呈）——候 CEO 重连验收·EPIPE 挂账候销 |
+
+| 巡检 2026-12-19T06:35:57Z+08 | TMV 14:35 96a512df2（本席转达行）31s 前落卷·TUI 三修链在途候 CEO 重连——有落卷·静默 |
