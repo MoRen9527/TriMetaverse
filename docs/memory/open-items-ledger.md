@@ -2791,3 +2791,7 @@ metadata:
 | CEO 口谕承录·TUI shift+enter 换行小件 | 2026-12-19T06:25:43Z+08 | CEO 14:25:33 口谕：**自研 TUI 输入框增加 shift+enter 换行**——Enter=发送（照守）·Shift+Enter=输入框内换行（多行输入）——归口 FSD（TriRLC CLI chat TUI 输入框面·TriCode tui 包）·小件快修形（毕报双达·dist 同步）——派工候毕报 |
 
 | 派工已发 | 2026-12-19T06:26:04Z+08 | SendMessage m-fsd msg_id=c339a3d9（Enter 发送照守+Shift+Enter 换行·小件快修·毕报双达·dist 同步）——候毕报 |
+
+| TUI 双小件毕报承录 | 2026-12-19T06:31:36Z+08 | FSD 双件毕：①实连 -32602 快修毕（f1f591b·修形=acp-ssh 面 cwd 缺省 /srv/fleet host 侧·BOD 诊断承）②**shift+enter 换行毕**（7291e9d）：kitty 键帧全链 parse 面已备实锚（CSI_U_RE+shift 判别分支现役）·唯一缺=enable 序列零发出——修=InputPipeline 发 CSI > 1u/配对 CSI < u 恢复（WT 1.22+ 判活·不支持终端零变化零破坏）——tsc 0+白盒绿+build OK（dist 即用态）——**CEO 重连命令**：cd D:\Code\ai\TriRLC; node dist/cli.js chat --acp-ssh board@39.108.232.105——双案验形（-32602 消+shift+enter 换行·WT 1.22+ 形）+session/list 跨进程续话——卷=fsd-tui-fixes-brief-20261219.md（TMV 73571ef6e）——转 BOD/CEO 双达 |
+
+| TUI 双小件毕报承录 | 2026-12-19T06:31:56Z+08 | FSD 双件毕：①实连 -32602 快修毕（f1f591b·修形=acp-ssh 面 cwd 缺省 /srv/fleet host 侧·BOD 诊断承）②**shift+enter 换行毕**（7291e9d）：kitty 键帧全链 parse 面已备实锚（CSI_U_RE+shift 判别分支现役）·唯一缺=enable 序列零发出——修=InputPipeline 发 CSI > 1u/配对 CSI < u 恢复（WT 1.22+ 判活·不支持终端零变化零破坏）——tsc 0+白盒绿+build OK（dist 即用态）——**CEO 重连命令**：cd D:\Code\ai\TriRLC; node dist/cli.js chat --acp-ssh board@39.108.232.105——双案验形（-32602 消+shift+enter 换行·WT 1.22+ 形）+session/list 跨进程续话——卷=fsd-tui-fixes-brief-20261219.md（TMV 73571ef6e）——转 BOD/CEO 双达 |
