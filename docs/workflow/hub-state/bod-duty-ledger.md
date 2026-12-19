@@ -4907,3 +4907,8 @@
 - 勘正要点: **初始态 useState(true)**——hook mount 第一帧起即加载占位（根因实锚=置位晚于 UI 挂载 boot 空渲染窗）+归零点全谱（replayHistory finally/boot 双 catch/bodMode backfill/onExit）——空界面只在「真零历史且加载毕」出现照令。
 - **验锚**（本席独立验）: 2e8e1bc 在案（tui-acp-ssh-relay 分支·commit 文含 CEO 18:51 实测反馈）+useState(true) 落位 1 处+dist rebuild 18:53+junction 即取。
 - 候面=CEO 实连复验即终验。
+
+## §七百四十·CEO「还是没变」二笔勘正令转达（18:57:31 实测·转 COS msg 45886483·BOD 静态验钉死）
+
+- CEO 三测仍见空界面窗——BOD 消费面全链静态验（dist 编译形✓/消费链 import 链✓/useState(true)✓）钉死**最后一环**: app.tsx 697-701 渲染门外层 `acpBackend` 条件——backend 握手就绪前走 banner 空态分支，加载占位只在就绪后才显。
+- 修法转 FSD: backend 连接中也走加载占位（banner 空态只认「backend 就绪+加载毕+真零历史」）——一行级直改。
