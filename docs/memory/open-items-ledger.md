@@ -3019,3 +3019,5 @@ metadata:
 | 加载态开工令已发 | 2026-12-19T10:45:33Z+08 | SendMessage m-fsd msg_id=565e20d9（加载态+真零历史探针形·rebuild 照役）——候毕报·CEO 实连目验即终验 |
 
 | FSD TUI 加载态毕承录 | 2026-12-19T10:47:11Z+08 | FSD 毕报（CEO 18:44 口谕施工毕·TriCode a2853ff tui-acp-ssh-relay 分支）：**TUI 历史加载态 UI 小件毕·候 CEO 实连目验**——①historyLoading 态面=replayHistory 调用即置 true·finally 无条件归 false（毕/降级/空历史全路径态归零）·boot 链与 /session 切换链共用置位②渲染层=messages 空且 historyLoading=true→「正在加载历史聊天…」dim 占位行·态归零后空表=现役空态行（**零历史才是真零历史**照令）——先空后有误导窗消（boot 期即见加载态·历史帧到达替换渲染）——验证链：tsc RC=0+白盒 12/12 绿+dist rebuild 新形冒烟全命中（historyLoading app.js/useAcpSession.js+加载行在）——junction 链即取·CEO 下次实连自动新形——转 BOD |
+
+| 加载态毕报转达已发 | 2026-12-19T10:47:40Z+08 | SendMessage bod msg_id=ba4290fa（两改面+验证链+目验命令全呈·候面=CEO 目验如实标）——候 CEO 实连目验·毕后挂账销 |
