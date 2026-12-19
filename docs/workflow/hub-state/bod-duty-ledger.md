@@ -4776,3 +4776,9 @@
 - CEO 令: TUI 用户消息标记改形——「─── ▎ You」横线+竖标形改 Claude Code 风格 `>` 前缀行（如 >用户输入的消息）。
 - 施工面归 FSD（TriCode r-ink-tui 渲染面）: 用户输入消息渲染形改 > 前缀——其他消息形不动·rebuild 链照役。
 - 活性定性=已裁可直接执行（UI 小件）。候 CEO 实连目验即终验。
+
+## §七百一十九·COS TUI 改形毕报收执——用户消息 CC 风格 > 前缀形（17:55:53·TriCode d85f193·候 CEO 目验）
+
+- **毕报要点**: UserMessage 改「> content」单行前缀形（零竖标零 You 标行·origin 区分留色面 daemon 蓝/tui 橙）+消息间横线分隔全去（间距 paddingBottom 承载）+其他消息形不动（令面外）。
+- **验锚**（本席独立验）: TriCode d85f193 在案（tui-acp-ssh-relay 分支顶·commit 文含 CEO 17:52 口谕）+dist app.js rebuild 17:55 新面+junction 链即取（TriRLC dist 16:42 不阻——r-ink-tui 面 runtime 动态 import 直取 TriCode dist·§七百零七 结构事实照用）。
+- 候面=CEO 实连目验即终验（UI 渲染验证门·非作者手测）。验证链 tsc RC=0+测试 fail=0（FSD 面）。
