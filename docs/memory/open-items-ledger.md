@@ -2789,3 +2789,5 @@ metadata:
 | RDT 零改勘毕承录+双席知会已发 | 2026-12-19T06:21:14Z+08 | RDT 勘毕：培训件四文档 TUI 口径扫描=零命中零勘（定谳与卷无冲突点·后续新写按 dsh=能力宿主口径）——双席零改勘毕知会 BOD msg_id=9ab8971d——轻知会闭环毕 |
 
 | CEO 口谕承录·TUI shift+enter 换行小件 | 2026-12-19T06:25:43Z+08 | CEO 14:25:33 口谕：**自研 TUI 输入框增加 shift+enter 换行**——Enter=发送（照守）·Shift+Enter=输入框内换行（多行输入）——归口 FSD（TriRLC CLI chat TUI 输入框面·TriCode tui 包）·小件快修形（毕报双达·dist 同步）——派工候毕报 |
+
+| 派工已发 | 2026-12-19T06:26:04Z+08 | SendMessage m-fsd msg_id=c339a3d9（Enter 发送照守+Shift+Enter 换行·小件快修·毕报双达·dist 同步）——候毕报 |
