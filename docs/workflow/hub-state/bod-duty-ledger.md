@@ -4981,3 +4981,8 @@
 - 勘定面: TriMLC 8713 端点族全形——投递=POST /internal/v1/notifications（SOURCE_SEAT_WHITELIST 码内写死一期 mc-echo-pull 单席·扩席=码面改动+重启窗）+唤醒=POST /internal/v1/seat-wake——**两段绑定=bridge 侧顺序调用形**（daemon 内零自动 wake·storeLetter 纯存储）+mailbox=可见/已读非投递（撞词勘误录）。
 - ③拓扑已通形实锚: 现役 -R 隧道已背书 TOS 8711/8713 直端口——四域路由全通活体验证（routes 表 TD-024 死路由全活）——余面=-R keeper 稳态化候归属+白名单族候窗呈报（零急迫）。
 - ①现势: 候 FSD bridge 构件部署毕——构件毕=出口改指单窗动作+CTO 硬门双断言真打随施工毕报。
+
+## §七百五十三·CEO TriRMC 实勘令转达（20:01:51·转 COS msg 35b170e2）
+
+- CEO 新质疑: TriRMC 上也是 bridge 实现 14 席互通——**该 14 席无 acp**——「无 acp 跨宿主互达」现役跑着=机理叙事活参照（宿主同异叙事或需修正）。
+- 实勘转 CTO（河源 8710·ssh -J sg R-HY 通道·D-24 照役）: ①TriRMC bridge 互通实现形态 ②叙事修正/补充 ③三件套①可复用性（TriRMC 形作 TOS→TriMLC 参照实现 vs 自研构件——路径或改形）。
