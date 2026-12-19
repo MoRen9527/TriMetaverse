@@ -2967,3 +2967,5 @@ metadata:
 | PM 周日两段制 agenda 通报承录 | 2026-12-19T10:03:05Z+08 | PM 通报：周日 12-20 两段制 agenda 已出（树 aad10bbca·卷 2026-W51/pm-weekly-review-agenda-20261219.md·双证）——评审段四组（①上期裁果落池催收 029/030/025/027/026 索引行裁果 6 天未落池②索引缺失族第三发 16 条 039~054 批量补授权+入池双写纪律候条③直令件刷新 6④真待审 16 条四态建议列附）+复盘段时长候 CPO 复盘卷对表——13:30 会前确认照发——承录毕·周日评审窗在望 |
 
 | CTO 令 B 方案卷毕承录·候 CEO 批 | 2026-12-19T10:04:02Z+08 | CTO 方案卷毕=cto-bod-tos-board-sync-design-20261219.md（TMV 4fcc7cd6f sg 达验真顶）：**三层状态镜像形·git 仓=同步总线**——L1 台账/head-state=双仓 git push/pull（已有机制零新建·TOS /srv/fleet 检出实锚）L2 会话上下文摘要=树卷落卷纪律已有+BOD 侧落卷→TOS board fleet pull 读注入（摘要级 head-state+裁决卷指针·context 预算纪律）L3 transcript 全量镜像=**缓行不建**（高成本低收益·隐私/存储/带宽三输）——技术定性=两会话引擎异构（Claude Code vs dsh/cordis）——「同步」真义=**状态面共享非会话面合并**（异构硬约束）——同步语义：git 自然节律无 cron·降级态=各自独立运转零耦合风险·写权限单侧化（board 只读注入零写面）防双写冲突——三不做=会话合并/transcript 全量/实时通道——与令 A bridge 分线并行（bridge=指令投递实时通道·本方案=状态镜像异步总线·汇合点=board boot 注入段候令 A 毕统一勘）——施工预算=半日级（FSD·board 注入段薄件·回滚=注入段摘除即净）·BOD 侧零改——**候 CEO 批·批后排工走 COO**——呈 CEO |
+
+| 令 B 呈 CEO 已发 | 2026-12-19T10:04:31Z+08 | SendMessage bod msg_id=9790930f（三层镜像形+三不做+预算全呈）——候 CEO 批·批后排工走 COO·候批面不催 |
