@@ -4889,3 +4889,9 @@
 
 - CEO 令: --acp-ssh 进 bod 先显无历史界面→过会才加载历史——开局误导「无历史」。优化=boot 历史加载期间显加载态占位（「正在加载历史聊天…」）·历史到达替换渲染·**零历史才是真零历史**（加载完成探针后才显无历史态）。
 - 施工面归 FSD（TriCode r-ink-tui boot/replay-rejoin 渲染层小件）。活性定性=已裁可直接执行。候 CEO 实连目验即终验。
+
+## §七百三十七·COS TUI 加载态毕报收执（18:47:21·TriCode a2853ff·候 CEO 目验）
+
+- 毕报要点: historyLoading 态面（replayHistory 即置 true·finally 无条件归 false——毕/降级/空历史全路径态归零）+渲染层（messages 空且加载中→「正在加载历史聊天…」dim 占位行·态归零空表=现役空态行）——boot 与 /session 切换链共用置位。
+- **验锚**（本席独立验）: a2853ff 在案（tui-acp-ssh-relay 分支·commit 文含 CEO 18:44 口谕）+historyLoading/加载占位码面 2+6 处命中+dist app.js rebuild 18:46+junction 即取。
+- 候面=CEO 实连目验即终验（UI 渲染验证门）。验证链 tsc RC=0+白盒 12/12 绿（FSD 面）。
