@@ -3195,3 +3195,5 @@ metadata:
 | 切换解锁双发已转 | 2026-12-19T14:07:42Z+08 | BOD msg=0671e69f（勘修毕全呈·呈 CEO）+SDE msg=277a09ee（解锁转达·残留清窗知会·施工要素照求证卷）——THC 链：①定名②术语落③勘修毕——④SDE 切换施工解锁⑤验收候 |
 
 | SDE BOD 单席切换毕承录·THC 链④毕 | 2026-12-19T14:11:26Z+08 | SDE 切换毕报（卷 8b9cd35cd 树 20261219-tos-repo-readonly·sg 验真一致）：**切换施工毕**——①残留清窗=零动作达成（165426 已逝零活体·档面照存）②勘修面就绪=89ae7bb 双推汇合（TOS fetch+build RC=0）③**切换落**=bod-chat 切自研 cli 直连形（chat --acp-ssh board@localhost·ssh 环回→dsh22-current acp-board serve·**bak 锚=bod-chat.bak-pre-selfhost-cli-20261219 回滚秒回**）④**单句往返真跑 PASS**（89ae7bb 勘修面全链通 -32603 消——board 席响应=工作清单/D-52 上线报到语境人格实效·ctx:5%）⑤**并存断言全绿**（符链 0.3.0-rc.4 照役/15 profiles 全在/dsh serve 零批量扰动/bak 在位——其余 14 席 dsh acp 形零动照守）——**CEO 验收面**=TOS 本机 /srv/fleet/bin/bod-chat 实连（多轮+跨进程续话双案候手测——单句往返 SDE 冒烟已 PASS）——挂账：18714 relay 面候退役（候验收毕裁）——求证→勘修→切换全链闭环——候 CEO 验收——THC 链⑤环 |
+
+| 切换毕报呈 CEO 已发 | 2026-12-19T14:12:06Z+08 | SendMessage bod msg_id=ac6ca75e（切换读数五面+验收命令+回滚锚全呈）——THC 链⑤环=CEO 实连验收（/srv/fleet/bin/bod-chat·多轮+续话双案）·18714 relay 退役候验收毕裁 |
