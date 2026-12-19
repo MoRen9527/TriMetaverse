@@ -5007,3 +5007,8 @@
 - CEO 三问: ①claude code -p 重入 resume 同一会话可否②resume 重入 vs SendMessage 效率③fork 邮递员 SendMessage vs notify。
 - BOD 机理答: ①可用形（jsonl 持久）②对——resume 每投递冷启+全量重载税·SendMessage 常驻零投递税（席在场时严格更优）③notify 仍更高效（纯 API 双 POST 零 LLM 轮 2.435s 实测 vs fork 邮递员一层 agent 冷启+LLM 轮）——**排序: SendMessage 直达>notify API>fork 邮递员>resume 重入**——三件套① notify 形维持·fork 邮递员不采纳。
 - TriRMC 实勘误勘正转 CTO: 14 席=dsh 形非 claude code（载体面误·机理结论不受影响）。
+
+## §七百五十七·CTO 勘正卷+三问确认毕收执（20:17:49·5f17fafc7·notify 形首选维持）
+
+- 实勘误认领: TriRMC 14 席=dsh 形（CEO 指正成立·「CC 会话」系推定笔=防幻觉断言教训族再实锚入档）——同机同宿主结论不变·resume 重入机理不受影响（dsh --session-id 重入同构）。
+- 三问确认全 ✓（BOD 答疑三点全收）: 排序定形 SendMessage 直达>notify API>fork 邮递员>resume 重入——**三件套① notify 直派形维持·fork 邮递员不采纳·参照移植候选降权备用**。席侧收信形态对照=施工毕报附带项候 CEO 面。
