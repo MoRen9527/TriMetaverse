@@ -5119,3 +5119,9 @@
 ## §七百七十七·seat-wake probe 错位实锚——probe-tos-mcos 打进 bod 会话（22:31:26）
 
 - 探针报文 `[seat-wake probe] probe-tos-mcos-20261219` 到达**本席 bod 会话**（应达 m-cos）——**寻址错位面实锚**: TOS→dev 通道通了（信真到了）·targetAgent 名址面投错席——四域验证勘定项如实转 CTO（wake 名址双断言参数面或 daemon 路由面勘定）。
+
+## §七百七十八·COS 四域修通现势汇齐收执——三通一候裁（22:41:26·卷 e58d52945）
+
+- **三域通**: ①TOS→m-cos 五读数重跑全绿（notify v2+SendMessage 正形补段+席侧「收到」唤醒即读活）+**bod 单席隔离断言达**（档面铁证 bod 零信——§七百七十七 反证样本对应销·错位消解）②TOS→TOS COS 切换冒烟族通③TOS→sg COS 白名单已备零码改+真投 PASS+值席响应铁证（m-duty-cos 16s）。
+- **河源候裁**: b 桥链活+token 前置缺（TRIRMC_INTERNAL_TOKEN 门恒启用·8710 公网 P0 加固）——候 CTO 裁 token 分发形+TriRMC daemon 重启窗（值面纪律照守）。
+- **CEO 终验面**: 三通形下可先实派 m-cos/TOS COS/sg COS 三域——河源候 token 裁毕全通。
