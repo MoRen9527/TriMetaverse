@@ -71,6 +71,15 @@ export function extractTimes(text) {
       continue;
     }
     const d = new Date();
+    // 历史日期锚（CPO 族三案实锚 2026-12-19 勘修）: 裸 HH:MM:SS 所在行含完整日期且早于今日=历史时点描述——跳过未来判。
+    // 真拦面=无日期限定的裸时分秒未来推算（D-47 v1.2 同源）——无日期行保持保守拦不漏。
+    const lineStart = text.lastIndexOf('\n', idx) + 1;
+    const lineEnd = text.indexOf('\n', idx) === -1 ? text.length : text.indexOf('\n', idx);
+    const lineDate = text.slice(lineStart, lineEnd).match(/\d{4}-\d{2}-\d{2}/);
+    if (lineDate) {
+      const today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+      if (lineDate[0] < today) continue; // 历史日期行·裸时分秒=历史时点——不判未来
+    }
     const candidate = new Date(d.getFullYear(), d.getMonth(), d.getDate(), +hh, +mm, +ss).getTime();
     out.push({ kind: 'hms', text: full, ms: candidate, isFuture: candidate - now > FUTURE_TOLERANCE_MS });
   }
@@ -142,6 +151,8 @@ function selftest() {
     ['5 code 豁免（ts 含 $( ）', { tool_name: 'Write', tool_input: { file_path: 'a/xxx.ts', content: 'const t = $(date);' } }, 'pass'],
     ['6 旧文合法时刻', { tool_name: 'SendMessage', tool_input: { message: '落款 2026-12-01T09:00:00+0800（旧）' } }, 'pass'],
     ['7 误伤面（英文词含工具名子串·v1.0.1 词边界修）', { tool_name: 'Write', tool_input: { file_path: 'x.md', content: '字段 update validate 候选 说明' } }, 'pass'],
+    ['8 历史日期行裸时分秒（CPO 族三案勘修·历史日期锚）', { tool_name: 'SendMessage', tool_input: { message: '研究令时戳 2026-12-18 23:49:30 转达完毕' } }, 'pass'],
+    ['9 裸时分秒无日期未来（保守拦保持·勘修不漏面）', { tool_name: 'SendMessage', tool_input: { message: `落款 ${pad2(future.getHours())}:${pad2(future.getMinutes())}:${pad2(future.getSeconds())}` } }, 'block'],
   ];
   let fail = 0;
   for (const [name, env, want] of cases) {
