@@ -2809,3 +2809,5 @@ metadata:
 | 巡检 2026-12-19T06:35:57Z+08 | TMV 14:35 96a512df2（本席转达行）31s 前落卷·TUI 三修链在途候 CEO 重连——有落卷·静默 |
 
 | CEO 重连反馈承录·TUI 自动接续意向 | 2026-12-19T06:36:40Z+08 | CEO 14:36:22 反馈：TUI 起来了（EPIPE 修生效）但**没自动接上聊天记录**——期待=启动自动接续上次对话——①现状=session/list 手动自管入口（非自动）②**CEO 意向=自动接续**：TUI 启动自动 resume 最近 session（session.v4 档在·acp sessionResume 帧铁证形现成）——或启动时提示选择历史会话（形 FSD 裁·自动接最近=CEO 意向主形）——交 FSD 小件快修（毕报双达·dist 同步）·修毕 CEO 再验 |
+
+| 自动接续快修令已发 | 2026-12-19T06:37:05Z+08 | SendMessage m-fsd msg_id=d3399e7d（自动 resume 最近=CEO 主形·形 FSD 裁·毕报双达）——候修毕 CEO 再验 |
