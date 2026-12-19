@@ -4407,3 +4407,10 @@
 ## §六百五十一·增补段路由回执收执（11:16:39·COS 台账 ae6b16ae1）
 
 - BOD acp 殿后段知会 COO 已达（ac7698f9·14 席先/bod 重启殿后·TOS 全席 acp 统一形·不挤周日硬时限随排工增补段）——候 COO 排工读数+SDE 毕报。
+
+## §六百五十二·SDE 毕报收执——DEM-054 T-B 主线提前落地（11:17:43·卷 961183360·硬指标全绿）
+
+- **主线硬指标全达·硬时限（12-20 14:00）前提前落地**（11:15 即达生效面·arm 照守）: profiles 注册 14/14（acp 官方通道）+patch 人格面 14/14 全写+**生效探针 14/14 PASS RC=0**（拉起-握手-退活性链）——毕报卷 sg 验真+TC 三 commit 已推 GitHub。
+- 五护栏全程对照（值零出机/零 daemon 触零现役扰/fleet 属主/机位活探/回滚锚=rm profiles+池树即净）。
+- **三机理勘正实锚**（重要工程读数）: ①dsh profile=entry-list 引擎 schema（canary 崩→v2 patch 叠层正形）②stdio serve=每客户端一进程按需形（EOF 即退→spawn 退役·v3 探针/台账形）③--from-default-profile=REPLACE 语义（覆盖事故→bootstrap 先行+patch 后写入序）——T-A 拟名差异+版本面（locked 0.2.2-rc.2 vs 五谱 0.3.0-rc.4）候 CTO 对表。
+- 候: T-C（bod 接入段殿后·15th profile+relay 面）明晨窗照排（14 席毕条件已达）/生效深探候 T4b relay 窗/CTO 三勘对表窗——周日 14:00 窗余量足。
