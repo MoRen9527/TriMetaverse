@@ -2911,3 +2911,5 @@ metadata:
 | 破案呈报已发 | 2026-12-19T09:01:57Z+08 | SendMessage bod msg_id=eb82f7bd（三步+候面态如实载·三态分立口径首用）——候 CEO/CTO 判·dist 面差（BOD bundle 快照形）候定性 |
 
 | 巡检 2026-12-19T09:15:57Z+08 | TMV 17:02 ec10afe0a（本席呈报行）13min 内落卷·dist 破案候 CEO/CTO 判+RDT 候锚勘在途——有落卷·静默 |
+
+| CEO 接线令承录·③显示面接线 | 2026-12-19T09:24:41Z+08 | CEO 17:24:23 口谕（BOD 直收）：**③显示面接线接上**——D-109 已裁可直接执行（候窗面解封即干·不再候通道面定时点）——施工单（归口 FSD）：①dsh replay 通道协议帧面定形+display-history 接线（TriCode r-ink-tui 面·承接定谳卷 bd1e8c8d3+勘验卷 c83e828d4）②rebuild 链照役（TriCode dist→TriRLC 实连面冒烟）③验收锚=实连探针 boot 链进会话断言历史渲染接续——**硬门按 UI 交付渲染验证门（非作者手测=CEO 实连终验）**——毕报回 BOD 验锚记账（三态分立口径照役）——转 FSD |
