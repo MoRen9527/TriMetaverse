@@ -4860,3 +4860,8 @@
 - COS 汇齐补正 §七百三十 TriAvatar 差面定性: TriAvatar **不在八仓令面**（SDE 拉=TriRLC/TriPilot/TriCode/TriMMC/TriCompany/TriMetaverse/TriRMC/TriSkill 八仓）——其 pushurl 真值=基线既有检出历史遗留形非 SDE 漏——归 CTO 审形窗一并勘（与 fetch-only 形+通道授权扩面+stash legacy 两件同窗）。
 - 上线清单差面: 「上线工作清单」TOS 仓内零命中候 CEO 指名（D-52 正本=TriCompany/docs/workflow/onboard-work-registry.md 在案可指）——不自造零猜形照役。
 - **验收报告终版**: 五绿（仓/配置件/桥/会话/acp）+三候裁点（TriAvatar 只读缺口归审形窗/台账写面矛盾候裁 a-d 三选/上线清单候指名）——**调度/设计/验证主面全绿·CEO 可迁**（三候裁点均非阻塞）。
+
+## §七百三十二·CFO 18:30 触线锚收执——weekly 67% 第六连触（W70 今夜 20:54 越线）
+
+- 读数: weekly=67%（跨日 +22·午段 1.25pt/h）——**第六连触**；W70 今夜 ~20:54 越线·W90≈12-20 06:00·W99≈12-20 15:00（复位前）——三窗链候命。电源满态。obs-20261219-1830-01。
+- BOD 即报 CEO（CEO 迁 TOS 过渡窗中·越线链为既有治理件候命形态——无新增处置令即按链自转）。
