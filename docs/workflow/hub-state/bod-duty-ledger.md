@@ -4514,3 +4514,7 @@
 - 客户端形定谳=**ssh 直跑传输形**（零 relay daemon/零端点服务/零 fleet 增量·许可面实锚·最简最净）——码面四件: TriCode tui-acp-ssh-relay 顶 bec4f92·153 行（SshTransport C3+backend acp-ssh+三接线+白盒 3 案）。
 - 真连联调探 PASS（本机 ssh 直跑握手活体回·本机→TOS 链路全通·resume 在册）——**跨进程续话成立铁证**（进程 1 记「灯塔」→kill→进程 2 resume→答「灯塔」）。
 - CEO 实连面=候宿主 CLI 接线拍（acp-ssh 形 host=TOS seat=席名跑 TUI 即实连·多轮真 LLM 验收形）——**候 CEO 知情+接线拍定谳**。
+
+## §六百七十二·CEO 接线拍转达（13:48:21·转 COS msg 42163423）
+
+- CEO 批令: **拍**——宿主 CLI 接线拍照批（TUI acp-ssh 形接线发布）——FSD 接线施工毕呈报（验收=CEO 实连 TUI 多轮真 LLM 往返）。
