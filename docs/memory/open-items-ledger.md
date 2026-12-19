@@ -3005,3 +3005,5 @@ metadata:
 | COS ③正本落位验锚毕 | 2026-12-19T10:35:23Z+08 | 活体验锚（TOS 侧直探）：/srv/fleet/TriCompany/docs/workflow/onboard-work-registry.md=11019 字节+首行「# 非人格类 agent 上线工作清单（正本）」+sourceOfTruth 指针在——正本真身可达·D-52 领单面就绪——③COS 件闭·三段令②③全闭（①13 仓候 CEO 批面不催）——转 BOD 验锚记账 |
 
 | 巡检 2026-12-19T10:35:59Z+08 | TMV 18:35 9c73d3094（本席验锚行）1min 内落卷·三段令②③闭·①候批·令 A 毕候 CEO·RDT 两单——有落卷·静默 |
+
+| CEO 13 仓令承录·②验锚勘正吸收 | 2026-12-19T10:36:23Z+08 | CEO 18:35:56 mid-turn：**13 个仓也拉新加禁写·一起弄了**——§七百三十三候定项①已裁——归 SDE（与②③同形续）：13 仓清单=TriChain/TriDeployment/TriGateway/TriMEM/TriMLC/TriMobile/TriModel/TriOrchKit/TriStaciss/TriTest/TriTraining/TriWeb4/TriAvatar——拉最新+pushurl 禁 FETCH-ONLY-DISABLED 形（与八仓同形）——**另附②验锚勘正说明吸收（COS 汇齐报口径微差如实注）**：TriCompany「双腿恢复」实勘=origin pushurl 仍 FETCH-ONLY-DISABLED 占位+**新加 sg-server/github 两 remote 双真值**（sg-server push dry-run 通=写面活性实证过）——非 origin 改写——台账写面走 sg-server remote 照役——TOS bod 记账时注意 remote 指向——转 SDE |
