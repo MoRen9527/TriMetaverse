@@ -5182,3 +5182,9 @@
 - **误写实锚**: 01:07-01:09 attrib/copy 时 F 已漂移为老毛桃盘——x32 三件（boot.wim 518MB+boot.sdi）写进老毛桃盘 \sources\（原 1.4GB 覆盖）——老毛桃 PE 功能面受损（可重做恢复·如实报）。
 - Surface Pro 1 双盘不启动根因候选: 老毛桃=MBR/NTFS 形（纯 32 位 UEFI 不认）+THC-RECOVERY 需 Surface 特有操作（音量减+电源进 UEFI→USB 拖首位）非普通 F12。
 - 待: CEO 找回 13GB 盘插回→重定位验证→Surface 特有操作法试坏机。
+
+## §七百八十九·13GB 盘回插重验毕——x32 完备形六面全绿（01:20）
+
+- **反转勘定**: 01:07 x32 三件当时已写对目标（13GB 盘·01:09 完成）——「误写老毛桃」=CEO 换盘后本席误判（盘符漂移发生在 copy 后·老毛桃盘零被写虚惊——§七百八十八 误判段随勘正）。
+- **六面终态全绿**: bootia32.efi/bootx64.efi 双栈+boot.wim 518MB x32（MD5 真）+boot.sdi×2+BCD copype 形全通+FAT32——盘功能完备零问题。
+- Surface Pro 1 专属操作法已呈（音量减+电源进 UEFI→USB 拖首位）——两盘均不起=坏机 USB 口坏判据成立。
