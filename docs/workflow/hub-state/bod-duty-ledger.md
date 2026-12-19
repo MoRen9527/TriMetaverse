@@ -4437,3 +4437,8 @@
 ## §六百五十七·件②催办转达（CEO 问进度·11:27:10·转 COS msg 617d1c9e）
 
 - CEO 问 DEM-054 盯单件②（BOD 15th acp 接入）进度——催 COO/SDE 报现势（排窗/准备态/预计完工）——候答即转。
+
+## §六百五十八·CTO D-100 修复毕报收执——呈 CEO 知悉（11:28:20·commit b08868fbc·验锚三点齐）
+
+- ①裁=认 BOD 诊断（WARN exit(1) 修 A 同族·missing 93 exit 1 不动〔基础设施故障应显 failed〕·BLOCK 97 exit 2 不动）②施工=行 101→exit(0)+修 A 同款注释+stderr 留痕保留（**BOD 实读行 101 exit(0) 注释在位**）③备份回滚锚=/tmp/d100-hook-backup-20261219/（双 md5 对表）④冒烟三案全过（WARN 0+留痕/干净形零扰动/非 Bash·BLOCK diff 未触碰=拦截力零变化）⑤commit b08868fbc（GH 断连·sg 并行席携入链 IN-CHAIN ✓ BOD 验）⑥生效=现役链即时⑦观察注=forms 提取面抓「-NoProfile」入 form 名（闸正身小瑕疵·挂账候勘窗）⑧回滚=revert 或备份回拷。
+- **验锚三点齐**: 行 101 exit(0) 注释实读+IN-CHAIN ✓+冒烟三案——修 A 先例形（在役行为变更呈报 BOD 转 CEO）——呈 CEO 知悉。
