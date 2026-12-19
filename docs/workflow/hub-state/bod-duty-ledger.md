@@ -4703,3 +4703,9 @@
 - 现象: CEO 实连 --acp-ssh board@39.108.232.105 没接上历史（三薄层 16:34 汇齐后首测）。
 - **根因破案**（BOD 实勘证据链）: TriRLC dist/cli.js mtime=13:52 bundle 快照——replay-rejoin/display-history 0 命中（③新码没进）+sessionResume 仅 4 处旧形（②没进）；TriCode dist 15:51 新码在案（replay-rejoin.js 落位·app.js loadSession 8 处）；file: symlink 依赖但 bundle 形不吃 symlink 现值——dist 陈旧陷阱（TriModel 同族三现）。
 - 修法转 FSD: ①npm run build 重建 TriRLC dist ②冒烟到消费面（关键字计数+实连 boot 链历史接续探针）③毕报带构建时戳锚回 BOD。
+
+## §七百零六·CAO 1.0.27 毕报收执——十阶段叙事对齐毕（16:39:06·TC bd65c8d·验锚齐）
+
+- **毕报要点**: CEO 盘改章题「IPD full-ipd路由十阶段全解」原样收编（成例八现）；①§5 开场句带路由语境+补边界句「minimal 单层壳直走、agile 四步外壳不经本章十段」②§3 旧语义残留修（「默认挂接十段」→「磨锐后按分支路由挂接」）③§6 接入规则补「full-ipd 路由下」④专名/泛称两类分开（full-ipd 十阶段改齐 3 处·minimal/agile 语境泛称不混改）⑤子节标题保持动作名。GH 复验被网络抖阻=候验真不销照口径。
+- **验锚齐**（本席独立验四点）: bd65c8d IN-CHAIN sg 腿+version=1.0.27+「full-ipd路由十段」开场落笔在+§5 章题收编在——二十八连升链 1.0.1→1.0.27。候决项：无。
+- 同拍在途: FSD TriRLC dist 重建（§七百零五急件）毕报候收。
