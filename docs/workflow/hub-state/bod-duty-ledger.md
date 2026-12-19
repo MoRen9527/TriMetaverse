@@ -4492,3 +4492,8 @@
 ## §六百六十七·接入方式答疑令转达（CEO 13:29:58·转 COS msg 605dee39）
 
 - CEO 问: 连 TOS 上 bod 和 14 席的方式和命令（dsh 已升级毕）——SDE 答两层: ①现在立即可用形（手工 ACP 帧形·ssh TOS+命令行/端口/帧序·实操级）②正式通道现状（relay 客户端面候 T4b gated 解封窗·建好后的形）——CEO 要真连·答疑即回。
+
+## §六百六十八·SDE 接入答疑收执——现役生产可用形一行即连（13:32:02）
+
+- ①立即可用形（手工 ACP 帧·真 LLM）: `ssh TOS "python3 /srv/deploy/acp-pool/bin/acp-chat.py board \"一句话自报\""`——换席=改席名（15 席同名可用）·多轮=登入裸跑交互逐句空行退出——每次=new session（session.v4 档存·resume 属 T4b 窗）——acp-chat.py 冒烟毕（board 响应正形示例）。
+- ②正式通道（预设形非现役）: relay 客户端面候 T4b gated 解封窗（TUI↔relay 接入端↔acp serve 按会话拉起+resume 续话·客户端码面 FSD 线）——**现役①形=深探同款生产可用·CEO 现在就能连**。
