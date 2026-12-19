@@ -4918,3 +4918,10 @@
 - 改正形读验过（本席直读源码）: 渲染门改 `(acpBackend && acp.historyLoading) || acp.phase === 'booting'`——**backend 连接中（phase booting）也走「正在加载历史聊天…」占位**——banner 空态只认「backend 就绪+加载毕」；attach 面 phase=idle 恒 banner 零误挂护栏注释在（一行级+2 注）。
 - 验锚: 0d89d3c 在案（tui-acp-ssh-relay 顶·commit 文含 CEO 18:57 二笔勘正）+dist app.js rebuild 18:59+junction 即取。
 - 候面=CEO 三验（UI 渲染验证门）——boot 第一帧起应全程加载占位直到历史渲染。
+
+## §七百四十二·CEO TOS 实测双问转达（19:11:14·自 TOS bod 侧·CEO 已迁 TOS 工作位·转 COS msg 46b75e2d）
+
+- 探针实绩: TOS→TriMLC daemon→m-cos 全链通（M-COS-PROBE-OK·audit ok 14.97s·routes m- 前缀直连 8713 隧道）。
+- **问 1 慢因查**: 全程几分钟 vs dispatch 15s——转 CTO 域勘分解（dispatch 构成/TOS bod 链轮次/隧道三跳/可优化面）方案卷候批。
+- **问 2 常驻席零感知**: 根因=记录技术债注自答——dispatch 走 `--fork-session` 形（fork 标题 m-cos-fork-mlc-task-…）**会话不落回原交互会话**——常驻席零感知=架构性差面非故障——转 CTO 设计面（回执同步常驻席双写/摘要注入形·与 M-004 对表）方案卷候批。
+- 技术债族照录: PATH 显式 node/fork 标题污染前科族/桶增长治理候注。
