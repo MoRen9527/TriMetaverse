@@ -4646,3 +4646,8 @@
 ## §六百九十五·minimal 单层壳补充②转达（CEO 16:10:35 mid-turn·转 COS msg 8a223eeb）
 
 - 再补充: minimal 只是**不用套 agile 那么多——一层就够**（单层 fade-008 外壳·非多层堆叠）——层次差=minimal 与 agile 两流程差异之一——随 CAO patch 令并入。
+
+## §六百九十六·CPO 取名候选收执（16:11:35·候 CEO 裁）
+
+- **首选=full-ipd**（CEO 原案照采·四理由: 消歧/零冲突改名成本零/full 与 minimal 语义对仗/最小改动路径）——**备选=maximal**（minimal/maximal 自然词对·词源同构·但丢 ipd 词根关联断）——不建议=ipd- 前缀族（推翻既有定名成本高）。
+- 命名语义注（CAO 简图用）: 磨锐后分叉树〔full-ipd|agile·决策点磨锐毕〕+旁路〔minimal 即时支〕——**候 CEO 裁**。
