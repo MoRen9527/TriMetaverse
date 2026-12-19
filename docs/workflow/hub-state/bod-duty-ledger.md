@@ -5100,3 +5100,8 @@
 
 - 切换毕: 自研 cli 直连形落（**bod-chat acp-ssh board@localhost**·bak 锚照役回滚秒回）+单句往返真跑 **PASS**（board D-52 语境人格实效——人格注入活铁证）+89ae7bb 勘修面全链通 **-32603 消**+**并存断言 14 席零动**（dsh acp 形照守）。
 - THC 链全环毕: ①THC 定名②CAO 术语落③FSD 勘修④SDE 切换——⑤验收=本呈报候 CEO 终验（实连 bod-chat 目验）。
+
+## §七百七十四·COS THC 上线汇齐收执——候 CEO 终验（22:11:36·卷 8b9cd35cd 与 §七百七十三 同源录）
+
+- COS 汇齐与 SDE 毕报同源一致——补充三面: bak 锚名=bod-chat.bak-pre-selfhost-cli-20261219·CEO 验收双案候手测（多轮+跨进程续话·单句 SDE 冒烟已 PASS）·挂账=18714 relay 面候退役（候验收毕裁）。
+- **THC 链五环: ①定名②术语落③勘修④切换毕⑤CEO 终验=终环**——本席 §七百七十三 已呈终验指引。
