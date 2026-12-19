@@ -3241,3 +3241,5 @@ metadata:
 | SDE 五域读数表即交承录 | 2026-12-19T15:03:24Z+08 | SDE 读数表终态卷=b89727bf1（树 20261219-tos-dispatch-latency 增补段·sg 验真一致）——**三通修通断言达**：TOS→TOS COS ✓（board acp 池切换冒烟族）｜TOS→m-cos ✓（五读数全绿+错位消解铁证〔档面 bod 零信+席侧零收信实录·BOD 反证样本销〕）｜TOS→sg COS ✓（真投 PASS+值席 capture 铁证）——**两域候修面清形**：TOS→河源 COS=token 分发形毕（TRIRMC_INTERNAL_TOKEN 三侧一致 05c196·D-46 全链零印）+TriRMC systemd 重启窗毕（active）+b 桥链活——**桥面形态候修面**（bridge_failed 双席实录·resume 链面=FSD 域候）｜TOS→RLC 8711=零收端端点实锚——**收端铸形候 CTO 裁面**（TriMLC 同族端点铸形随）——**CEO 终验实派面**=三通形可实派（m-cos/sg COS/board 三席活）——两候修面毕=五域全通形——LG-069 前置档知悉随（本机电量 49% 未接电·E1-5 前置档非闸不动·接电=物理面非 SDE 面·知情值守面呈 CEO 知悉）——呈 CEO |
 
 | 五域读数表呈 CEO 已发 | 2026-12-19T15:04:01Z+08 | SendMessage bod msg_id=f57e5c32（三通可实派+两候修面清+LG-069 知情呈报全载）——候 CEO 实派（三席活）·两候修面（桥面形态/RLC 收端铸形）候 CTO 裁面 |
+
+| 巡检 2026-12-19T15:49:22Z+08 | ②态+并行漏推补推：TMV 顶 23:05 58010afac（COO 台账 1687 采录行）至现查 23:48=43min 零新落卷——**并行漏推补推**（58010afac 未达 sg 腿——COO 23:05 落卷我 23:04 push 快照错过·竞态族）——已补推验真 sg 顶=58010afac ✓——②态简报 BOD（五域读数表已呈候 CEO 实派·LC 域候终裁·THC 链候验收·候批族静默期·自然低谷非异常）·网络 sg ✓ |
