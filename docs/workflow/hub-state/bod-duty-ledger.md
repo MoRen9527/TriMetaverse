@@ -4638,3 +4638,7 @@
 
 - **CAO 路（1.0.24）**: ①分支路由需求说明书形态不同=**模板区分**（三分支入口件模板各形）②minimal=即时审批+池挂账+fade-008 直走（不用 discovery→coding 壳）③agile 与 full-ipd（新名候 CPO）**决策前同形**（都池候审/周日评审/可单审/都磨锐段）——**决策点=磨锐段之后**——简图照此重画（共同前置+分叉点后移+minimal 即时支路）。
 - **CPO 路**: "IPD"改叫 **full ipd 之类**——CPO 取名候 CEO 裁（三名族定形后主文档+培训件全线对表）。
+
+## §六百九十四·minimal 套壳补充转达（CEO 16:10:15 mid-turn·转 COS msg 700a9db4）
+
+- 补充勘正: minimal 直接走 fade-008 **也要套壳**（四步外壳形照走——壳=可替换边界·fade 实例更换不动业务面）——minimal≠裸走 fade=「套壳直走」（跳 discovery→coding 段壳·fade-008 外壳保留）——随 CAO patch 令并入。
