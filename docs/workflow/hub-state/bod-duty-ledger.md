@@ -4629,3 +4629,7 @@
 ## §六百九十一·COS 巡检②态通报收执（15:36·TUI 修答链全闭环候 CEO 令）
 
 - 14 席全 idle·TMV 顶 15:16 至 15:36 约 20 分钟零落卷——TUI 修答链全闭环候 CEO 令·候批族禁催·周日评审窗前静默期自然低谷——sg ✓（顶一致）·RHY 29 探同症挂账不变。
+
+## §六百九十二·三薄层小件批令转达（CEO 15:42:55·转 COS msg 8a7fc424）
+
+- CEO 批令: 三薄层小件都补——**①dsh profile 过滤键优先**（session/list 桶面加 profile 键·防多席并跑自动接最近错配——dsh 核面 CTO/FSD 分工定）②TUI 内 /session 手动切换 UI 薄层（同 serve sessionResume 帧切·限本席族）③显示面薄层（历史行渲染·display-history 已落码候 replay 通道接线）——顺序 ①→②③——FSD 主执小件族快修形。
