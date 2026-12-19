@@ -4642,3 +4642,7 @@
 ## §六百九十四·minimal 套壳补充转达（CEO 16:10:15 mid-turn·转 COS msg 700a9db4）
 
 - 补充勘正: minimal 直接走 fade-008 **也要套壳**（四步外壳形照走——壳=可替换边界·fade 实例更换不动业务面）——minimal≠裸走 fade=「套壳直走」（跳 discovery→coding 段壳·fade-008 外壳保留）——随 CAO patch 令并入。
+
+## §六百九十五·minimal 单层壳补充②转达（CEO 16:10:35 mid-turn·转 COS msg 8a223eeb）
+
+- 再补充: minimal 只是**不用套 agile 那么多——一层就够**（单层 fade-008 外壳·非多层堆叠）——层次差=minimal 与 agile 两流程差异之一——随 CAO patch 令并入。
