@@ -4530,3 +4530,8 @@
 - CTO 认领如实: 毕报⑥「生效=现役链即时」验证面只含主检出=缺口如实认——hook 消费面=全部会话加载面——副本面漏清点=呈现 failed 持续。
 - **立规挂账照役**: ①hook 修复类施工=全副本面清点步（git worktree list 全量+逐副本 grep 目标行）②毕报「生效」断言=逐加载面验证读数 ③下轮修 A 族（d47/d100/d101 enforce 切换窗）照此清点形施工。
 - **D-100 修复链真闭环=双面齐**（主检出 b08868fbc+worktree 2220d596b）——board worktree 加载面恢复·CEO 催修面闭合。
+
+## §六百七十五·FSD 宿主接线毕报收执——TUI 发布即用态（13:54:22·锚 TriRLC 87b73a3+TriCode bec4f92·两 dist 构建）
+
+- **CEO 实连命令（照抄跑形）**: `cd D:\Code\ai\TriRLC; node dist/cli.js chat --acp-ssh full-stack-developer@39.108.232.105`——形=<seat>@<host>（user 缺省 fleet）·试验席 board@39.108.232.105——多轮=TUI 内连发真 LLM 往返·跨进程续话=TUI 内 session/list 自管入口（resume 接回·SDE 铁证形）。
+- 终读数: tsc 0+build RC=0+拒启两形终验正效（零参/单段 fail-closed）+真连链路活体证承——候 CEO 实连验收（多轮+续话双案）。
