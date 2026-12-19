@@ -2953,3 +2953,5 @@ metadata:
 | 前缀形毕报转达已发 | 2026-12-19T09:56:12Z+08 | SendMessage bod msg_id=5cfe3056（三改面+验证链+实连命令全呈·候面=CEO 目验如实标）——候 CEO 实连目验·毕后 UI 改形挂账销 |
 
 | 巡检 2026-12-19T09:56:41Z+08 | TMV 17:56 518e7e907（本席转达行）43s 前落卷·候 CEO 双实连（③显示面+前缀形）·RDT 两单随改在途——有落卷·静默 |
+
+| CEO 两令承录·令 A relay 接池+令 B 同步方案卷 | 2026-12-19T10:00:52Z+08 | CEO 17:59:32 两令——**令 A（施工令·D-109 已裁即干）**：「ACP 接线没问题·缺的是把投递/寻址接到 acp 池的那段自研 relay/bridge（对应 T4b 窗）·旧 bridge 本身也还在·只是它不认 acp 池这 14 席——把 TOS 上席位的这些接线接上」——施工面=投递/寻址（notify/寻址 bridge）接 acp 池 14 席（旧 bridge 存量不认 acp 命名族）·归口 CTO/FSD（TriCode relay/bridge 面·T4b 窗对应）——**令 B（实勘令→方案卷候批）**：「实勘下 TOS 上 bod 如果启用·你这有些跟他是不同步的」——BOD 初探（read-only）：TOS profiles 桶 acp 15 席形在案+headless+_bod-relay-access.txt·acp-board 桶=cordis 载形（dsh cli 不在 PATH·session.v4 形未见）·**同步差面初判**=本机 BOD（Claude Code 会话·transcript 本机·台账 TMV 仓）与 TOS acp-board 席（cordis 面·连续性载体 TOS 本地）**两会话零共享**（上下文/会话历史/台账状态各自独立·无同步机制在案）——CEO 经 TUI 接 TOS board 席读到=TOS 侧独立会话非本机值班态——**候施工裁量**：同步面怎么接（树卷/transcript 镜像/会话 resume 形）属 CTO 域设计——分诊 CTO 方案卷候 CEO·令 A 排工即干 |
