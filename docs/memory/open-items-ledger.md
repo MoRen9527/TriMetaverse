@@ -2821,3 +2821,5 @@ metadata:
 | CEO 架构答疑令承录·TUI 会话切换机理（点名 FSD） | 2026-12-19T06:42:18Z+08 | CEO 14:41:49 三问（自动接续实现后的切换机理）：①切换聊天时当前 serve 进程怎么处理（同进程发新 sessionResume 重载？还是旧进程退新进程起？）②session.v4 jsonl 与进程关系（resume=re-derivation 重建上下文确切语义·「进程读 jsonl」准确形）③切换后旧聊天有无悬空态（无进程挂着的聊天怎么保证状态不丢·落盘面）——另如实注：TUI 内 /session 切换非最近聊天实现面现在在不在（现状=boot 自动接最近+session/list 手动入口·切换选择实现完备度）——点名 FSD 答实现面机理·答疑即回（CEO 等机理）——即转 |
 
 | 答疑令已发 | 2026-12-19T06:42:45Z+08 | SendMessage m-fsd msg_id=1e79e77f（三问+实现完备度如实注·答疑即回直转 CEO）——候答毕即转 |
+
+| FSD 三问机理答承录 | 2026-12-19T06:44:09Z+08 | FSD 答（码面/协议面/档面三源实锚）：①**一会话一进程**（进程=客户端连接生命周期）——TUI 内切换=同 serve 进程发新 sessionResume 帧重载（re-derivation 重建·非旧退新起）·跨进程形=TUI 重启（旧 serve 断退+新 serve boot+resume·SDE 铁证形）②session.v4=**append-only log of typed SessionEvents**（dsh 单一真源·消息史 derived never stored separately）——resume=re-derivation：加载事件流档→内存 Session 全量重建（**零 LLM 调用面**·本地重建非重推理·下轮 prompt=derived 史为上下文）·写面=新轮事件即时 append（jsonl.zstd 压缩持久）③**零悬空丢面**——每事件即时 append 落档（durable·fleet 侧 9 档实锚）·无进程挂着=内存态消但档=真源（derived 可重建·crash recovery=persistence seam 设计内）④如实注：**TUI 内 /session 切换选择面=未实现**（app.tsx 零命令注册勘实锚）——候薄层窗同族面（实现面=同进程 sessionResume 帧切+薄层历史重建·机理同①零新协议面）——直转 CEO |
