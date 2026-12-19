@@ -4589,3 +4589,11 @@
 
 - BOD 诊断形照采: kitty 使能/配对恢复两序列改写 **process.stdout**（终端控制序列=输出流）+try 包零 crash 防护（写失败 best-effort 吞零二次炸）——tsc 0+build RC=0·dist 同步毕。
 - **CEO 重连三面验形（同形重跑）**: ①EPIPE 消（启动不炸）②shift+enter=换行（WT 1.22+ 形）③多轮对话真 LLM 往返（-32602 修面承）——候重连验收。
+
+## §六百八十五·聊天记录自动接续令转达（CEO 14:36:22 反馈·转 COS msg 7e7556b7·FSD 小件）
+
+- CEO 重连反馈: TUI 起来了（EPIPE 修生效）但**没自动接上聊天记录**——现状=session/list 手动入口非自动——**CEO 意向=自动接续**（启动自动 resume 最近 session·session.v4 档+sessionResume 帧铁证形现成·或启动提示选择·形 FSD 裁）——FSD 小件快修毕报双达。
+
+## §六百八十五·聊天记录自动接续令转达（CEO 14:36:22 反馈·转 COS msg 7e7556b7·FSD 小件）
+
+- CEO 重连反馈: TUI 起来了（EPIPE 修生效）但**没自动接上聊天记录**——现状=session/list 手动入口非自动——**CEO 意向=自动接续**（启动自动 resume 最近 session·session.v4 档+sessionResume 帧铁证形现成·或启动提示选择·形 FSD 裁）——FSD 小件快修毕报双达。
