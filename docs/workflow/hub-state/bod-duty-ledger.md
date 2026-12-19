@@ -5033,3 +5033,7 @@
 
 - CEO 增补: LC 域 headless 是否升级 acp 方式（演进参照 TriRMC=dsh headless→TOS=dsh acp）——claude code 裸 -p resume vs dsh acp 化选形——**加入核心评估**。
 - 优势候选带转: 会话管理统一（session.v4）/profile 守卫现成（DEFER 先例）/与 TOS 同构看板聚合易/通道族现成（--via trimlc 可复用）/成本面（serve 按需+河源 0.3.0-rc.4 已装实锚）——CTO 主评四席并入合流。
+
+## §七百六十二·CEO 增补面勘正转达——四象限评估矩阵（20:39:11·msg fa98e8a3）
+
+- CEO 勘正: 评估矩阵=**两行两列四象限**——行 1 claude code（-p 裸 headless vs acp 化）·行 2 dsh（headless vs acp·TOS 现役形）——四象限全谱评估并入四席合流（CTO 主勘 claude code acp 化可行形/优势/成本）。
