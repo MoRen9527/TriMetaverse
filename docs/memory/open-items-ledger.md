@@ -2997,3 +2997,5 @@ metadata:
 | TOS 仓准备毕报转达已发 | 2026-12-19T10:26:53Z+08 | SendMessage bod msg_id=785ffa2c（三段+候面如实载〔上线工作清单候 CEO 指名〕+审形窗注记）——候 CEO 指名+CTO 审形·三段挂账候销 |
 
 | CEO 三段令承录·①候批+②③施工 | 2026-12-19T10:33:58Z+08 | CEO 18:33:15 三段令——**①仓清单疑问（BOD 实勘澄清·候 CEO 定）**：TOS /srv/fleet=21 Tri* 仓+9 系统件——比 SDE 八仓清单**多 13 仓**（TriChain/TriDeployment/TriGateway/TriMEM/TriMLC/TriMobile/TriModel/TriOrchKit/TriStaciss/TriTest/TriTraining/TriWeb4/TriAvatar——历史部署副本形·新旧度未验·pushurl 形未验）+大小写形态差（TOS=TriAvatar/TriMEM vs 本机=Triavatar/TriMem）——候 CEO 定这 13 仓是否也拉新+禁写**②台账写面=选项 c（已裁即执）**：TriMetaverse+TriCompany 两仓写面打开——pushurl FETCH-ONLY-DISABLED 改回真值（sg bare 仓 push 面）·其余仓保持 fetch-only——归 SDE**③上线清单=D-52 正本落（已裁即执）**：正本=TriCompany/docs/workflow/onboard-work-registry.md——按正本落位（TriCompany 写面打开后同仓可达）——TOS bod 激活时按 D-52 领单照役——归 SDE/COS——②③转 SDE·①候 CEO 批面不催 |
+
+| 三段令②③转 SDE 已发 | 2026-12-19T10:34:26Z+08 | SendMessage m-sde msg_id=b6e24c71（②两仓写面打开+③D-52 正本落位·COS 件=正本落位确认随验锚）——候毕报·①13 仓拉新禁写候 CEO 批面不催 |
