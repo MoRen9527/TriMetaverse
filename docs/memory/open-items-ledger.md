@@ -2907,3 +2907,5 @@ metadata:
 | BOD 收执承录·三态分立照役 | 2026-12-19T09:00:21Z+08 | BOD 收执（§七百零八·5bbd1a003 推 sg）：自纠认领+承录入账——**三态分立（毕/候面/挂账·候面禁标毕）自今起照役——BOD 收执口径同规**——双向纪律面闭环毕 |
 
 | FSD dist 陈旧破案三步毕承录 | 2026-12-19T09:01:30Z+08 | FSD 急件毕报（BOD 转派修法单三步·勘验卷 c83e828d4·dem054 树 fsd-dist-rebuild-verdict-20261219.md）：①TriRLC rebuild 毕（dist/cli.js mtime 16:42 新面·RC=0）②**BOD「bundle 快照形」面差如实注**：TriRLC dist=tsc per-file 编译面非 bundle 单文件——r-ink-tui 面=runtime 动态 import 经 junction symlink（node_modules/@trimetaverse/tricode→TriCode 实锚）解析到 **TriCode dist**——正确探面=TriCode dist 新码三面全命中（replay-rejoin.js 在位+loadSession 4 处+app.js acp-ssh 5 处）·**runtime=新码照面非陈旧**·dist/cli.js grep=0 系入口不含 r-ink-tui 的结构事实非缺码③**CEO「没接上历史」真面=显示面零接线**（定谳卷 bd1e8c8d3 承：boot 链自动 resume 已工作·缺 dsh replay 通道协议帧+③显示面薄层候接线窗）——**dist 陈旧面不成立如实注不代裁·候 CEO/CTO 判**——转呈 CEO 盯单面+知会 BOD |
+
+| 破案呈报已发 | 2026-12-19T09:01:57Z+08 | SendMessage bod msg_id=eb82f7bd（三步+候面态如实载·三态分立口径首用）——候 CEO/CTO 判·dist 面差（BOD bundle 快照形）候定性 |
