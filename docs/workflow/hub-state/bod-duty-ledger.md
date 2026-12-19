@@ -5001,3 +5001,9 @@
 - 勘定料: 端点真名=notify 非 notifications（app.ts L3905 实锚）+wake 名址双断言参数化修缺省零命中。
 - 白名单扩席候裁面: 生产 source_seat 扩=TriMLC 码一行+重启窗——源席名候选（bod/m-cos/m-coo）候裁·本构件零触现役。
 - SDE 依赖门槛信号达——①出口改指施工可即起。
+
+## §七百五十六·CEO 三问答疑转达+TriRMC 实勘误勘正令（20:14:46·转 COS msg c8cf6bff）
+
+- CEO 三问: ①claude code -p 重入 resume 同一会话可否②resume 重入 vs SendMessage 效率③fork 邮递员 SendMessage vs notify。
+- BOD 机理答: ①可用形（jsonl 持久）②对——resume 每投递冷启+全量重载税·SendMessage 常驻零投递税（席在场时严格更优）③notify 仍更高效（纯 API 双 POST 零 LLM 轮 2.435s 实测 vs fork 邮递员一层 agent 冷启+LLM 轮）——**排序: SendMessage 直达>notify API>fork 邮递员>resume 重入**——三件套① notify 形维持·fork 邮递员不采纳。
+- TriRMC 实勘误勘正转 CTO: 14 席=dsh 形非 claude code（载体面误·机理结论不受影响）。
