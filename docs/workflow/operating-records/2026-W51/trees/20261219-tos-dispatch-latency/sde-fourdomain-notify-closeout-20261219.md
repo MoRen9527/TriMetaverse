@@ -30,6 +30,18 @@
 
 - **审计面**：daemon log [trilc:notify-in] stored=true 形在 log（serverTime 面）+m-cos 席侧 stored 对表双域对账 ✓。
 
+## 段③续·CTO 三裁定落与修正五读数（错位消解·增补）
+
+- **错位根因收敛承录**（CTO 定谳）：seat-wake target=bod 固定（W2 链）+notify/store 投 m-cos=双席收信机理——探针错位根因落地（与路由面主嫌判收敛）。
+- **TriRMC v1.2 拒盲传形照录**：bridge 端点=POST /internal/v1/agents/{id}/message（body={message,timeoutMs?}·30s-600s 夹紧）——sessionId 三阶解析（registry 席名下探→UUID 零=502 明报不盲传）——**v1.2 正形在桥面实锚**（TriRMC 既有 L281 族）。
+- **五读数重跑（TOS→m-cos 修正形·全绿）**：①notify v2 注入 stored:true（probe-tos-mcos-v2-20261219·14:35:40Z）②SendMessage 正形补段发 14:35:47.270Z ③席侧人格真回复=m-cos 简复「收到」（22:36:0x m-cos 原文形·信可见面读=信在+唤醒即读活）④唤醒面=SendMessage 推到即激活（**两段分读形如实注**：激活面=推到秒级·回复面=模型推理时延分离）⑤**bod 单席隔离断言达**（档面铁证=notify-mailbox.json 全 target=m-cos 分布 bod 零信+本会话 bod 席零收信事件实录（零推唤零信触发））——**错位消解铁证·修通断言成立**。
+
+## 段②裁定落·两域勘定增补（CTO 三裁承录）
+
+- **TOS→sg COS=白名单已备实锚（零码改零重启）**：MMC routes.js 族 SOURCE_SEAT_WHITELIST=['m-duty-cos','bod','m-cos','m-coo','power-gate','m-duty-coo','trirlc-conn']（LG-052 扩治理链+10-13 BOD 变更令并集——**bod 已在**）——CTO 裁形「routes.js 码改+重启窗」=实勘**已备形**（零改零重启——裁面勘定修正随录）——**真投 PASS**：POST /internal/v1/notify {source:bod,target_daemon:trimmc,target_seat:m-duty-cos}（MMC 形=target_daemon 必填勘出补形）——**accepted/pending/enqueued 14:37:01Z**——**值席响应铁证**（tmux capture m-duty-cos 面：「四域修通真投探针已收到——TOS→sg COS 链通，值席在役」16s Cogitated）——**TOS→sg COS 修通断言达**。
+- **TOS→河源 COS=b 桥链活+token 前置缺（候裁）**：sg→R-HY 链活=r-sync-ed25519 现役形（RSYNC-KEY-WORKS·零注册面）——TriRMC gate=**TRIRMC_INTERNAL_TOKEN 门恒启用**（8710 公网可达 P0 加固面·token 供给=部署前置件）——**daemon env+配置文件双零实锚**（TRIRMC_INTERNAL_TOKEN 未配置=8710 /internal/* 全 401 形）——**b 桥面活**（链通+bridge 端点形+v1.2 正形）+**token 前置缺**（TRIRMC_INTERNAL_TOKEN 分发形+TriRMC daemon 重启窗=候 CTO 裁面——值面纪律照守注：token 分发=通道面非印面）。
+- **假阳性自捕录**：sg fleet pubkey 读空串→grep -qF 空串恒真假阳性（「ALREADY」误显）——链验拒实锚纠——**grep 前非空守卫缺自捕**（chained-command-assert-abort 族再内化·CTO 同族自捕双席互锚）。
+
 ## 挂账与 next_agent
 
 - TOS→sg COS=MMC routes.js 白名单 bod 注册（码改+sg MMC 重启窗）——候 CTO 裁窗
