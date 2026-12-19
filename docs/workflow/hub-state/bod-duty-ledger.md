@@ -4633,3 +4633,8 @@
 ## §六百九十二·三薄层小件批令转达（CEO 15:42:55·转 COS msg 8a7fc424）
 
 - CEO 批令: 三薄层小件都补——**①dsh profile 过滤键优先**（session/list 桶面加 profile 键·防多席并跑自动接最近错配——dsh 核面 CTO/FSD 分工定）②TUI 内 /session 手动切换 UI 薄层（同 serve sessionResume 帧切·限本席族）③显示面薄层（历史行渲染·display-history 已落码候 replay 通道接线）——顺序 ①→②③——FSD 主执小件族快修形。
+
+## §六百九十三·三分支流程语义勘正转达（CEO 16:09:15·转 COS msg bf13eac4·两路分诊）
+
+- **CAO 路（1.0.24）**: ①分支路由需求说明书形态不同=**模板区分**（三分支入口件模板各形）②minimal=即时审批+池挂账+fade-008 直走（不用 discovery→coding 壳）③agile 与 full-ipd（新名候 CPO）**决策前同形**（都池候审/周日评审/可单审/都磨锐段）——**决策点=磨锐段之后**——简图照此重画（共同前置+分叉点后移+minimal 即时支路）。
+- **CPO 路**: "IPD"改叫 **full ipd 之类**——CPO 取名候 CEO 裁（三名族定形后主文档+培训件全线对表）。
