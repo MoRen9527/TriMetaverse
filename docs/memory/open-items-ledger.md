@@ -2841,3 +2841,5 @@ metadata:
 | 巡检 2026-12-19T07:36:02Z+08 | ②态：14 席全 idle·TMV 顶 15:16 73541caed（本席巡检行）至现查 15:36=20min 零落卷——报 BOD 简短形（TUI 修答链全闭环候 CEO 令·候批族禁催·周日窗前静默期·自然低谷非异常）·网络：sg ✓（顶=73541caed 与本地一致）·RHY 沿 29 探同症挂账不变 |
 
 | CEO 批令承录·三薄层小件全补 | 2026-12-19T07:43:12Z+08 | CEO 15:42:55 批令：**三薄层小件全补·dsh profile 过滤键优先**——①**dsh profile 过滤键**（优先·防错配根因件——session/list 桶面加 profile 键·跨 profile 可见→本席过滤·TUI 自动接最近多席并跑防错配·dsh 核面 CTO/FSD 分工定）②TUI 内 /session 手动切换 UI 薄层（对话中 /session 命令选会话·同 serve sessionResume 帧切·限本席会话族·app.tsx 注册面）③显示面薄层（聊天区历史行渲染·display-history 已落码 bec4f92·候 dsh replay 通道接线）——顺序=①→②③——FSD 主执+dsh 核面 CTO 定分工——小件族快修形（毕报双达·dist 同步）——双发候回执 |
+
+| 三薄层分诊 CTO 已发 | 2026-12-19T07:43:42Z+08 | SendMessage m-cto msg_id=b9461224（①dsh 核面归属定谳请裁·②③FSD 主执预告）——候 CTO 分工定谳毕转 FSD 开工令 |
