@@ -4895,3 +4895,9 @@
 - 毕报要点: historyLoading 态面（replayHistory 即置 true·finally 无条件归 false——毕/降级/空历史全路径态归零）+渲染层（messages 空且加载中→「正在加载历史聊天…」dim 占位行·态归零空表=现役空态行）——boot 与 /session 切换链共用置位。
 - **验锚**（本席独立验）: a2853ff 在案（tui-acp-ssh-relay 分支·commit 文含 CEO 18:44 口谕）+historyLoading/加载占位码面 2+6 处命中+dist app.js rebuild 18:46+junction 即取。
 - 候面=CEO 实连目验即终验（UI 渲染验证门）。验证链 tsc RC=0+白盒 12/12 绿（FSD 面）。
+
+## §七百三十八·CEO 加载态勘正令转达（18:51:29 实测·转 COS msg 06ddb075）
+
+- CEO 实测: 时序仍=空界面→加载态（短）→历史——**根本问题没解决**（空窗在加载态之前）。
+- 差面定位: historyLoading 置位时机太晚（replayHistory 调用才置·boot 挂载到调用间有空渲染窗）。
+- 修法方向: 置位提前到会话连接启动（useAcpSession 初始态 true）——第一帧起即加载态占位·历史到达或探针毕才归零——**空界面任何时刻不该出现**（除真零历史且加载毕）。
