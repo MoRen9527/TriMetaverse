@@ -4377,3 +4377,8 @@
 - ②消失面定谳=**端点形混淆面非真消失**——「count=0」读数端点=/internal/v1/jobs（401 挡）≠cron store listing（job-store.js 源码实锚）——正形勘形=healthz cron 投影或 store 直读——COS 前催办答已按此更正 COO（端点形前置判据采纳）。
 - ③TOS 8708 端点族与 TriMMC 不同形（404）——TOS daemon 端内勘候窗（404 实锚必开）。
 - **面①细化形**: TOS 侧 shell 脚本+TriMMC API 调用形（过渡正形·发起/路由/执行三层分离·CEO 终裁承接）·面②=case 元数据 schema 雏形（domainTag 三值）+落地三步——随卷呈 CEO 裁。
+
+## §六百四十五·DEM-054 立+排工转达（CEO 10:58:07·转 COS msg 4708390f）
+
+- **DEM-054 立**（0cb6c0e0c·已裁行）: TOS 侧 14 席 dsh 部署（从 039/043 拆出）——线上不同位置接入 bod+调动 TOS 14 席——支撑 COO 周日发起评审（051 首用前提件）。
+- **定谳三条**: ①acp 十四席非 headless（046 口径）②本地施工 minimal 最快（不经评审窗）③**周日窗前落地硬时限**——排工已发（COO 排工·CTO/FSD/SDE 执·TOS 部署面）——候回执+毕报。
