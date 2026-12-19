@@ -2815,3 +2815,5 @@ metadata:
 | FSD 探针先行承录·自动接续 | 2026-12-19T06:37:55Z+08 | FSD 收令承：现役 boot 链勘定先行——bootSession 现形=自动 resume 最近 session 形**已在**（sessions[0] updatedAt 排序→resumeSession）——CEO「没接上」体感根因候三面（a)resume 接回但 TUI 消息面零渲染〔展示历史缺=T4b 薄层面〕b)resume 炸静默 fallback new〔空新会话〕c)session/list 跨进程可见性面）——**链路探针先行**（ssh 直跑三帧链 list/resume/prompt 活体读数·boot 链同构验形·禁猜修）——探针读数定修面后落修·dist 同步+毕报双达照令——施工在途静默 |
 
 | TUI 自动接续探针定谳承录 | 2026-12-19T06:40:32Z+08 | FSD 探针定谳（两轮 ssh 直跑活体实锚·**零码面改**）：①session/list 9 会话跨进程可见通②list 返回序=档 mtime 序最新首（57e75f32 对表实锚·updatedAt sort 失效但原序保持零害）③**resume 通**（最新会话态接上·LLM 上下文=re-derivation 重建——新轮对话=上次上下文续）——**boot 链自动接续=已工作形**——CEO 验收双面：重连照命令跑①对话接上实证=问「上次说了什么？」→LLM 答得出（核心语义面达成）②显示面如实注：**聊天区历史行零渲染=候薄层窗面**（resume 态接上≠历史显示——dsh session/list 零历史键+replay 协议拉帧零面·display-history 薄层已落码 bec4f92·候 dsh replay 通道勘窗接线）——卷=fsd-tui-autoresume-verdict-20261219.md（TMV bd1e8c8d3）——转 BOD/CEO 双达 |
+
+| 定谳转达已发 | 2026-12-19T06:41:02Z+08 | SendMessage bod msg_id=6b868078（零码面改+双面验形全呈）——候 CEO 重连验收·显示面薄层窗挂账（display-history 候 dsh replay 通道勘窗） |
