@@ -2827,3 +2827,5 @@ metadata:
 | 机理答直转已发 | 2026-12-19T06:44:38Z+08 | SendMessage bod msg_id=27785bbe（三问+完备度如实注全呈）——答疑即回闭环毕·/session 切换面候薄层窗挂账 |
 
 | 巡检 2026-12-19T06:55:58Z+08 | TMV 14:44 2977912b5（本席直转行）11min 内落卷·TUI 修链候 CEO 重连在途——有落卷·静默 |
+
+| CEO 三追问承录·session.v4 归属/跨席边界/session.list 实况 | 2026-12-19T06:57:29Z+08 | CEO 14:57:07 三追问（实锚直验·②架构边界定谳级）：①session.v4 是 dsh acp 的会话管理么（归属确认——dsh 侧 or acp 协议层）②会话里切其他会话可否跨席（serve=per-seat profile 拉起·同 serve 内切跨席吗——切 CTO 席会话=跨 profile·同 serve 可切 or 新连接新 serve·per-seat 边界在哪层）③「启动选 session/list 没见到可用地方」——实况勘：boot 面 session/list 入口现在到底在哪/什么形态可见（实锚非描述）——交 FSD 精确答·候答即转 |
