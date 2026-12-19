@@ -4748,3 +4748,14 @@
 - **实勘三差面**: ①§4 简称来源未定形 ②编号↔产出文档关联无承载 ③独立命名 json 不存在（meta.json 仅 naming_rules_detail 键）。
 - 施工面归 CAO 升版 1.0.29: 简称来源定形（取段规则 CAO 裁量）+编号关联键族+新建命名管理 json+§4 对齐+培训四卷 RDT 对表。
 - 活性定性=已裁可直接执行。待毕报验锚记账。
+
+## §七百一十四·CAO 1.0.29 毕报收执——命名 json 毕（17:43:57·TC e9ceaca·验锚四点齐）
+
+- **毕报要点**: ①简称来源定形=需求说明书标题取 2-4 大写英文关键词（取不出总助拟定留痕）②编号=关联键·14 类材料清单 ③新建 ipd-case-naming.json（1634B·五顶层键 schema_note/naming_rule/short_name_source/id_as_relation_key/registry）——与 meta.json 旧档互指针不重复④§4 主规则句补来源+指针。RDT 培训四卷随改单另派。
+- **验锚四点齐**（本席独立验）: e9ceaca IN-CHAIN+version=1.0.29+json 在案五顶层键齐+落笔 1 处——三十连升链 1.0.1→1.0.29。候决项：无。
+
+## §七百一十五·COS ③显示面接线全链毕报收执（17:44:25·候 CEO 终验硬门）
+
+- **全链毕**（CTO 三附带全齐·三态分立）: ①TOS apply 毕（SYNTAX_OK+APPLIED-ASSERT PASS·备份两件）②实连探针 PROBE-PASS（list 9 会话→resume 最新→session/history updates=207 单页收齐·chunk 投影形过）③客户端生效链毕（TriCode 198feb0 rebuild 17:43 新面+junction 链即取）。
+- **落卷链验锚**: TMV b63178cd8（前拍已在链验）+b8c0a5b8e/TriCode 198feb0/TriCompany d3c64d1+95e9426·承录 41e53c3a4——TMV 双锚在链验毕·TriCode/TriCompany 侧锚 sg 腿族候网复验（同攒批窗族）。
+- **候面=CEO 终验硬门**（非作者手测·UI 交付渲染验证门）: 实连命令照形——boot 即见 207 updates 折叠渲染接上。本席已呈 CEO 终验指引。
