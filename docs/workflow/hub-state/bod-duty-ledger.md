@@ -5110,3 +5110,8 @@
 
 - CEO 问接入后怎么查是 THC——BOD 铁锚三断言实勘毕: ①bod-chat 包装脚本=exec TriRLC dist cli.js（TOS 直探实锚）②TriCode 依赖真身「正在加载历史聊天」命中 app.js ③stderrTail 勘修面命中（89ae7bb 在）——**TOS 侧=THC 全链新形活体**。
 - **CEO 目验口诀**: boot 见「正在加载历史聊天…」占位+输入「> 」前缀形=THC 确认（dsh tui 两样皆无）。
+
+## §七百七十六·CEO 四域 notify 修通令转达（22:23:08·转 COS msg dffad640）
+
+- CEO 令: TOS→TOS COS+四域 COS notify 修通并验证——「让我可以正常派活」=验收判据（CEO 实派一单终验）。
+- 施工面: ①白名单扩席（§七百五十五 候裁面就此解——CEO 派活授权即裁·TriMLC 码一行+重启窗照纪律）②四域通道勘缺修通（TOS 池内/dev 8713/sg/河源——各形对表）③四域真投探针验证（回执+审计双域对账+人格真回复+idle 秒级唤醒·四读数齐=修通断言）。
