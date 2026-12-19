@@ -5188,3 +5188,9 @@
 - **反转勘定**: 01:07 x32 三件当时已写对目标（13GB 盘·01:09 完成）——「误写老毛桃」=CEO 换盘后本席误判（盘符漂移发生在 copy 后·老毛桃盘零被写虚惊——§七百八十八 误判段随勘正）。
 - **六面终态全绿**: bootia32.efi/bootx64.efi 双栈+boot.wim 518MB x32（MD5 真）+boot.sdi×2+BCD copype 形全通+FAT32——盘功能完备零问题。
 - Surface Pro 1 专属操作法已呈（音量减+电源进 UEFI→USB 拖首位）——两盘均不起=坏机 USB 口坏判据成立。
+
+## §七百九十·Win11 ISO 就位——老毛桃盘三件形（02:04·A 方案扩展支线）
+
+- CEO 令: 老毛桃盘能启动（实锚）·缺 Win11 ISO——下 Win11 24H2 放盘（Fido Latest 形直链·BITS 8.44GB 下载毕·写入 F:\Win11_24H2_x64.iso 断言过）。
+- 老毛桃盘三件: 老毛桃 PE（原形）+Win11_24H2_x64.iso 8.44GB（官方 24H2）+\sources\boot.wim x32 残留（不动·非引导依赖）。
+- 兼容注已呈: Surface Pro 1 官方不支持 Win11（TPM 2.0 缺·绕检测形候令）——修引导首选 THC-RECOVERY 盘（bootrec+bcdboot 三分钟形）。
