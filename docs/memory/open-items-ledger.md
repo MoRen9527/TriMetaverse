@@ -3131,3 +3131,5 @@ metadata:
 | COS 卷 acp 化增补段补笔 | 2026-12-19T12:38:34Z+08 | COS 评估卷增补段（CEO 20:37 面随卷对表）：**acp 化在协作流程面结构性占优**——统一寻址守卫通道看板聚合三形（busy DEFER 留箱=协作流程关键护栏·裸 -p 无此面·两级路由四域全谱统一）vs 裸 -p（散档无管理面·协作退化回找不到人面）——代价=dsh serve 按需开销（与裸 -p 冷启同量级非新增税）+acp 池部署面（一次成本换长期流程统一）——**若 headless 化定行·dsh acp 化=LC 域执行面正形候选**（与 CTO 形态实测对表合流）——卷补笔 commit 随下轮 |
 
 | CEO 增补面矩阵勘正承录·四象限 | 2026-12-19T12:39:29Z+08 | CEO 20:39:11（BOD 直收）：**增补评估面矩阵勘正——两行两列四象限非二元选形**——行 1 claude code 形态=claude code -p（裸 headless·resume 重入）vs claude code acp 化·行 2 dsh 形态=dsh headless vs dsh acp（TOS 现役形）——四象限全谱评估（CTO 主勘：claude code acp 化的可行形/优势/成本·与 dsh acp 对照）——并入四席合流卷——前转优势候选面对 claude code acp 化列同样适用（会话管理统一/守卫现成/看板聚合/通道族复用——claude code 侧 acp 支持形态候 CTO 勘定）——COS 卷增补段对表勘正随笔（我的「裸 -p vs dsh acp」二元表述勘正为四象限语境）——转 CTO |
+
+| COS 卷四象限勘正补笔 | 2026-12-19T12:39:51Z+08 | COS 评估卷增补段勘正补笔——「裸 -p vs dsh acp」二元表述改四象限语境（claude code[-p|acp 化]×dsh[headless|acp]·acp 化两列共同占优语·claude code acp 化列候 CTO 主勘）——四席合流卷按四象限语境并入 |
