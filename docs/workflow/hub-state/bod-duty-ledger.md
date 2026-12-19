@@ -4357,3 +4357,7 @@
 
 - 路由毕: COO 排工已交（e04a89ad·review 实现+周日窗 12-21 14:00 首用 5 条候审）·CTO 技术细化已交（60220a9d·发起位宿主改 TOS+job 承载位对表并入+TOS 路由分发位推进）·RDT 无改动注。
 - **TOS job 催办答（COO 三问·活体现勘）**: 两机端点皆未命中——sg TriMMC 8712 jobs count=0/TOS 8708 healthz 活但 /api/v1/jobs=not_found+cron 端点族六路径全 404——三问候 job 承载位定位（并入 CTO 细化面）——**周日评审材料 COS 侧补供兜底不空窗**（5 条候审材料直供）。
+
+## §六百四十一·§2.2 选择器画简图令转达（CEO 10:40:21·交 CAO·转 COS msg 1d3a1490·1.0.23）
+
+- CEO 令: 主文档 §2.2 三流程分支选择器画简图更直观——三分支路由 flowchart（intake 分诊→minimal 直走/agile 外壳/IPD→PRE-PIPELINE 磨锐→DEM 呈批→十段）——图形照图族先例 CAO 主笔·CEO 直调照撞窗成例——1.0.23 升版。
