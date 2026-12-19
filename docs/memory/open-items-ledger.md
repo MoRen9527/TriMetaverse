@@ -2679,3 +2679,5 @@ metadata:
 | 巡检拍 | 2026-12-19T03:17:06Z+08 | 12 idle+bod busy+sde busy（**DEM-054 SDE 部署线施工中**·TC 顶 bb97ba2 T-B acp-pool-manager v3 探针/台账形 11:15:36 刚落·TMV 窗内活跃）——②不触发；增补①=SDE busy 施工中不催·增补②=无件；①③不触发·无事静默 |
 
 | DEM-054 T-B 部署毕承录 | 2026-12-19T03:18:11Z+08 | SDE 毕报（TMV 961183360 验锚+TC 三锚 e7d7fa8/bb97ba2/85f7d58 验锚·GitHub 已推·BOD/CEO 面 693e093a 已达）：**TOS 14 席 acp 部署生效毕（硬时限前提前达）**——profiles 14/14 注册+patch 人格面 14/14+生效探针 **14/14 PASS RC=0**（台账 03:15:40Z 起全录）；三机理勘正实锚随卷（引擎 entry-list schema/stdio serve 按需形无常驻模型/REPLACE 语义——v1 canary 两崩与覆盖事故全录为改形依据·bb97ba2 v3 探针/台账形）；T-C（bod 殿后段）明晨窗照排（14 席毕条件已达）·生效深探候 T4b relay 窗——**DEM-054 主线毕·周日窗支撑面就绪** |
+
+| CEO 盯单令·DEM-054 两尾巴承录 | 2026-12-19T03:23:20Z+08 | CEO 11:22:36 盯单令：DEM-054 两尾巴点名盯毕——①**会话级深探**（真开 session 验 prompt 生效·候 T4b relay 窗）②**BOD 重启 acp 接入**（15th profile+relay 面·明晨窗照排·14 席毕条件已达）——两件毕报 **BOD+CEO 双达**（CEO 明示要终报）·BOD 5 分钟拍盯+巡检①催办随行·不催不乱节律毕报即到即转——已发 SDE（c34dae91）/COO（1d713131）·回执 BOD |
