@@ -4614,3 +4614,8 @@
 - ②session.v4=**append-only log of typed SessionEvents**（dsh 单一真源·LLM 消息史 derived never stored separately）——resume=加载事件流→内存 Session 全量重建（**零 LLM 调用面**·本地重建非重推理）——写面=新轮事件即时 append（jsonl.zstd 持久）。
 - ③**零悬空丢面**——每事件即时落档 durable（fleet 侧 9 档实锚）——无进程挂着的聊天=内存态消但档=真源（derived 可重建·crash recovery=persistence seam 设计内）——随时 resume 零丢失。
 - ④如实注: **TUI 内 /session 切换选择面=未实现**（app.tsx 零 /session 命令注册勘实锚）——候面（同进程 sessionResume 帧切+薄层历史重建·机理同①零新协议面）。
+
+## §六百八十九·三追问转达（CEO 14:57:07·转 COS msg 60332812·交 FSD）
+
+- CEO 三追问: ①session.v4 归属（dsh 侧还是 acp 协议层）②**跨席边界定谳级**——同 serve 内切 jsonl 可跨席吗（per-seat profile serve 拉起形下切其他席会话=跨 profile——同 serve 可切还是新连接新 serve·边界在哪层）③session/list 入口实况（CEO 实跑没见到——boot 面入口到底在哪/什么形态可见·实锚直验）。
+- BOD 垫推演: ②per-seat serve 拉起形下同 serve 切跨席=疑不行（serve 绑 profile）——跨席=新连接新 serve——待 FSD 确证。
