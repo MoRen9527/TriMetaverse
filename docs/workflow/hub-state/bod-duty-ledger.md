@@ -4418,3 +4418,9 @@
 ## §六百五十三·CEO 盯单令转达（11:22:36·转 COS msg 9152c61d）
 
 - CEO 点名盯 DEM-054 两尾巴——**做完毕报 CEO**（双达明示）: ①会话级深探（T4b relay 窗）②BOD 重启 acp 接入（15th·明晨窗）——BOD 5 分钟拍盯+巡检①催办随行——毕报即到即转。
+
+## §六百五十四·D-100 WARN 呈现快修令转达+修 A 同款诊断（CEO 11:24:37·交 CTO·转 COS msg 26b35ffe）
+
+- CEO 令: 检查并快速修复 D-100 hook failed——**BOD 实勘已毕**: wrapper d100-gate-hook.mjs WARN 形 exit(1)（行 101）——**与修 A（D-47）完全同族**（WARN=放行语义但 exit 1 在 CC=failed 误导呈现·stderr 留痕字样已在）——修法=WARN exit 1→0+留痕保留（BLOCK exit 2 不动）——observe 只记不拦=设计行为非 bug。
+- 本应拦截内容=Bash 内嵌 PS 5.1（本席 5 分钟拍命令内嵌 powershell -NoProfile 电量读数触闸）——闸设计意图照记。
+- 闸脚本改动=在役行为变更——CTO 裁+施工毕呈报 BOD 转 CEO 照修 A 先例（8a2f1fa0f）——候 CTO 快修毕报。
