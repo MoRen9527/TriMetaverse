@@ -2677,3 +2677,5 @@ metadata:
 | CEO 口谕·DEM-054 增补 BOD acp 殿后段承录 | 2026-12-19T03:16:24Z+08 | CEO 11:15:29 口谕：DEM-054 增补已录池（f007682b9）——TOS 上 **BOD 也重启用 acp 接入**——时序=**等 14 席 acp 部署完毕后**做（14 席先·bod 重启殿后）——TOS 侧全席 acp 统一形——随 COO 排工面并入增补段（不挤 14 席主线周日硬时限）·已发 COO ac7698f9 |
 
 | 巡检拍 | 2026-12-19T03:17:06Z+08 | 12 idle+bod busy+sde busy（**DEM-054 SDE 部署线施工中**·TC 顶 bb97ba2 T-B acp-pool-manager v3 探针/台账形 11:15:36 刚落·TMV 窗内活跃）——②不触发；增补①=SDE busy 施工中不催·增补②=无件；①③不触发·无事静默 |
+
+| DEM-054 T-B 部署毕承录 | 2026-12-19T03:18:11Z+08 | SDE 毕报（TMV 961183360 验锚+TC 三锚 e7d7fa8/bb97ba2/85f7d58 验锚·GitHub 已推·BOD/CEO 面 693e093a 已达）：**TOS 14 席 acp 部署生效毕（硬时限前提前达）**——profiles 14/14 注册+patch 人格面 14/14+生效探针 **14/14 PASS RC=0**（台账 03:15:40Z 起全录）；三机理勘正实锚随卷（引擎 entry-list schema/stdio serve 按需形无常驻模型/REPLACE 语义——v1 canary 两崩与覆盖事故全录为改形依据·bb97ba2 v3 探针/台账形）；T-C（bod 殿后段）明晨窗照排（14 席毕条件已达）·生效深探候 T4b relay 窗——**DEM-054 主线毕·周日窗支撑面就绪** |
