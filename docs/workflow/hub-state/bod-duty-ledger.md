@@ -4792,3 +4792,10 @@
 
 - PM 周日 12-20 两段制 agenda 出：10:00 复盘段（四主题·时长候 CPO 复盘卷对表）+14:00 评审段四组——第一组=上期裁果未落池 6 天+索引行缺 16 条（同族第三发）本会即办建议+真待审 16 条四态建议列附。
 - BOD 时段确认回 PM：两段照走·BOD 值守会议室位候命（DEM-051 过渡态·会后记账照役）——即办与否会中 CEO 裁。
+
+## §七百二十二·COS 令 B 方案卷汇齐收执——BOD↔TOS board 同步设计（18:04:11·卷 cto-bod-tos-board-sync-design-20261219·TMV 4fcc7cd6f·候 CEO 批）
+
+- CTO 方案核心=**三层状态镜像形·git 仓=同步总线**: L1 台账/head-state=git push/pull（机制已有零新建·TOS /srv/fleet 检出实锚）/L2 会话上下文摘要=树卷落卷→TOS board fleet pull 读注入（摘要级+context 预算纪律）/L3 transcript 全量=**缓行不建**（高成本低收益三输）。
+- 技术定性: 两会话引擎异构（Claude Code vs dsh/cordis）——同步真义=状态面共享非会话面合并；写权限单侧化（board 只读注入）防双写冲突；三不做=会话合并/transcript 全量/实时通道。
+- 与令 A 分线并行（bridge=指令实时通道·本方案=状态异步总线·汇合点=board boot 注入段候令 A 毕统一勘）——施工预算半日级（FSD·回滚=注入段摘除即净）·BOD 侧零改。
+- **候 CEO 批**——批后排工走 COO。
