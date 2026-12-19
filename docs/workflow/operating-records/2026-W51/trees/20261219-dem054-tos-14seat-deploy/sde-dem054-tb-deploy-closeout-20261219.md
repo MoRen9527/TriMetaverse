@@ -29,6 +29,15 @@
 | fleet 属主 | 池树 fleet·profiles fleet（fleet 位跑）——sg root 通道纪律照现行 |
 | 机位断言活体现探 | TOS=dsh22 0.2.2-rc.2 locked 形实测（两 wrapper 同版）·20 仓全集·净场起点——装后探针面 14/14 全绿 |
 
+## 三A·会话级深探（CEO 盯单件①·提前毕——原候 T4b 窗·协议帧手工形达成）
+
+- **探针形**：ACP 三帧手工管道交互（initialize→session/new(mcpServers:[])→session/prompt）——零客户端码·T4a 探针同款手法；真 LLM 往返（DS API·小探针微消耗·值面零出）。
+- **帧 schema 勘定**（随探迭代）：session/new params 必填 cwd+mcpServers（zod -32602 实锚）；session/update 流帧=sessionUpdate:agent_message_chunk+content.text 形。
+- **生效铁证读数**（canary=acp-deployment-engineer·sid 6aebc2fa·stopReason=end_turn）：
+  > 「我是小布（SeniorDeploymentEngineer / SDE），负责自动化部署、发布流水线与环境管理，以回滚可用、自检通过、全程可审计为准则执行部署并出收口报告，发布 readiness 裁决归 CTO。」
+  ——五件套正名+职责原文语义全数命中=**patch personaPrefix 在会话内实效**（机理勘正②人格面生效闭环）。
+- 深探三证：①协议链通（sid 真·end_turn）②LLM 往返真跑③persona 值面实锚——14 席面同构（canary 深探+13 席握手级探针·全席深探候窗循环化）。
+
 ## 四·锚与挂账
 
 - **锚**：TriCompany e7d7fa8（manager per-seat 扩展）→ bb97ba2（**manager v3 探针/台账形**）·85f7d58（**生成器 v2 patch 叠层正形**）——dev 三 commit·D-94 全净。
