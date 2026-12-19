@@ -5168,3 +5168,10 @@
 - 构建毕: F 盘=THC-RECOVERY FAT32——boot.wim 1,395,241,356B 完整（certutil MD5 双侧对表真 14ce5caf92d592fdd1e52eb1ac753556）+bootx64.efi+BCD（copype 模板形）+boot.sdi 全齐——seg2 断言三修形（multi-part warn+USB 硬锁/Initialize 冗余裹/USB 盘定位形）。
 - 用法已呈 CEO: 插坏机 UEFI 启动→WinRE→启动修复/bootrec+bcdboot。
 - 支线教训族: BOM 二犯（Write 工具无 BOM）+PS5.1 文件栈怪（Test-Path/Get-Item 翻转·cmd/robocopy/certutil 族绕开）+假大小残留（进程退出早于 flush·截断伪影族变体）+mountvol GLOBALROOT 形拒 diskpart 形通。
+
+## §七百八十七·THC-RECOVERY x32 兼容形毕——Surface Pro 1 修复盘终态（01:06-01:12）
+
+- CEO 反馈: 坏机=Surface Pro 1（32 位 UEFI 固件 ia32·TPM/SecureBoot 已 disable）——x64 引导件不认=根因。
+- **A 方案执行毕**: Fido（ghproxy 源）拿微软官方 Win10 22H2 x32 ISO 直链→BITS 下载 4.02GB→挂载 G: 提取三件→F 盘替换: bootia32.efi+boot.wim x32 518MB（MD5 1c90c4a8…对表真）+boot.sdi x32 配套——**S 属性锁破面**（WinRE 源携 S 系统属性·attrib -s 后 copy 通——cmd del /f /q 漏 /a 二犯实锚）。
+- Usage 已呈: 音量减+电源进 UEFI→USB 拖首位→WinRE 修复（bootrec+bcdboot）。
+- 工具链复盘: robocopy/certutil cmd 族绕 PS5.1 文件栈怪+BITS 大文件下载族+Fido 直链自动化——**github 直连断·ghproxy 镜像通**（sg-github 通道族同源）。
