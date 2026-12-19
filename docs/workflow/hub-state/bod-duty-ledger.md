@@ -4993,3 +4993,11 @@
 - ②叙事修正: 「跨宿主必须走对端宿主 API」维持成立（TriRMC=同机同宿主不构成反例）——**关键补充=触发器与通道两段解耦**（触发器不止 daemon API 一形·CLI resume 重入=等效触发力）。
 - ③可复用=改形候选成立: session-bridge.ts 形参照移植（三阶解析/timeout 梯形/registry/同步 reply 全有）——**自研面从「注入+唤醒 API 新建」降为「参照移植」（工时/风险双降）**——差异如实注: TriRMC=同步 RPC vs notify 异步·异步化=task 面薄改候形·参照新写非跨仓 copy。
 - **候 CEO 合流裁**: 架构方向回归常驻席直派不变·**触发器实现二选一: notify API vs resume 重入端点**——验收硬门重入形下 idle 唤醒结构性满足·busy 并发面=CC 会话重入锁候 SDE 实勘。
+
+## §七百五十五·FSD notify 构件毕报收执——硬门断言一达成（20:07:08·TriCode 96c86ee8·候 CEO）
+
+- 构件毕: dispatch-bridge 加 `--via trimlc` 两段通道（段一 POST /internal/v1/notify 信箱注入五键+token·段二 /internal/v1/seat-wake 推唤 target+targetAgent 名址双断言）——缺省 via=acp 现役零触。
+- **硬门断言一达成**: idle 席投信秒级唤醒实测——第二发 stored:true+wake delivered:true status:idle 全链 real **2.435s**（socket 帧真投 m-cos 席连接 pid 15620·replied:false 异步语义）+seat-wake probe 报文本席读达=链活性互证。断言二 busy DEFER 候面如实（席现役 idle·busy 窗候实测）。
+- 勘定料: 端点真名=notify 非 notifications（app.ts L3905 实锚）+wake 名址双断言参数化修缺省零命中。
+- 白名单扩席候裁面: 生产 source_seat 扩=TriMLC 码一行+重启窗——源席名候选（bod/m-cos/m-coo）候裁·本构件零触现役。
+- SDE 依赖门槛信号达——①出口改指施工可即起。
