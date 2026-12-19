@@ -4555,3 +4555,11 @@
 
 - FSD（628d7b16）: 接线笔注释面（TriRLC cli.ts+TriCode 三件）「TUI 能力」混写 grep=零命中——笔面语义全=通道/传输形·对表成立零改面·后续新笔沿 dsh 侧表述形照守。
 - RDT（efec029e）: 培训件四文档 TUI 口径扫描=零命中零勘——定谳与卷无冲突点·后续按 dsh=能力宿主口径落笔——双席零改·轻知会闭环毕。
+
+## §六百八十·TUI shift+enter 换行令转达（CEO 14:25:33·转 COS msg 31c790ae·FSD 小件）
+
+- CEO 令: 自研 TUI 输入框增加 shift+enter 换行——Enter=发送照守·Shift+Enter=框内换行（多行输入）——FSD 小件快修形（毕报双达·dist 同步）。
+
+## §六百八十·TUI shift+enter 换行令转达（CEO 14:25:33·转 COS msg 31c790ae·FSD 小件）
+
+- CEO 令: 自研 TUI 输入框增加 shift+enter 换行——Enter=发送照守·Shift+Enter=框内换行（多行输入）——FSD 小件快修形（毕报双达·dist 同步）。
