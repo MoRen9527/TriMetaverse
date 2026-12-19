@@ -2989,3 +2989,5 @@ metadata:
 | 巡检 2026-12-19T10:16:36Z+08 | TMV 18:16 2410a27a2（本席双达行）31s 前落卷·令 A 毕候 CEO·RDT 两单·令 B 闭——有落卷·静默 |
 
 | CEO TOS 仓准备令承录·SDE+CTO 审形 | 2026-12-19T10:19:53Z+08 | CEO 18:19:28 三段令：①**TOS bod 配置件补足**（按本机 BOD 配置件 CLAUDE.md/纪律册/上线工作清单/台账——全在仓自读给自己补足·承接形 a 定谳激活时按清单启用）②**TOS 本地代码仓准备**（所有模块从 github 或 sg 拉取一份·**只读实勘用**——TOS 不干活只调度/只设计/只验证不用写权限·代码和文档是用来看的）③**代码仓结构学 TriMMC**（结构参照 TriMMC 仓形·sg 侧 /srv/fleet 同构布局形）——归口=SDE（部署/环境管理域）+CTO 审形：模块清单按 CLAUDE.md workspace layout（TriRLC/TriPilot/TriCode/TriMMC/TriCompany/TriMetaverse/TriRMC/TriSkill 兄弟目录族）·拉取源裁量（sg 腿内网快/github 备选）·只读形裁量（fetch-only remote/权限面）·D-24 机位断言照役——D-109 已裁即执——双发 |
+
+| TOS 仓准备令转 SDE 已发 | 2026-12-19T10:20:24Z+08 | SendMessage m-sde msg_id=755e0957（三段令+施工要素全载·D-24 照役）——候毕报验锚+CTO 审形窗 |
