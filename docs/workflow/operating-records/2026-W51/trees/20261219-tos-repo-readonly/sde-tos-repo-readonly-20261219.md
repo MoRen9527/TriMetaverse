@@ -42,6 +42,12 @@
 - **③上线清单=D-52 正本落（毕）**：正本实锚=onboard-work-registry.md（11019 字节·「非人格类 agent 上线工作清单（正本）」·CAO 唯一写入维护·D-52 条款正身链在）——**候指名件自此解**（CEO 18:33:15 指名=D-52 正本）——TOS bod 激活时按 D-52 领单照役。
 - 毕报=COS 回 BOD 验锚记账（64db8a0d）。
 
+## 段②③续·13 仓令（CEO 18:35:56 mid-turn·与②③同窗续·18:36 毕）
+
+- **13 仓拉新+禁写**（与八仓同形）：TriChain/TriDeployment/TriGateway/TriMEM/TriMLC/TriMobile/TriModel/TriOrchKit/TriStaciss/TriTest/TriTraining/TriWeb4/TriAvatar——fetch+ff（逐仓 branch 对表形·TriOrchKit=master 形跑通）——TriMEM 9ca29db+TriMLC f72b797 真更新落·11 仓 origin 已平（旧模块顶=上游真值非滞后）——13 仓 pushurl 全 DISABLED+fetch 活性抽验 PASS。
+- **总面**：TOS 模块仓全谱 21 仓=两仓写面（TM+TC 双腿·台账写面）+19 仓 fetch-only 只读实勘形——**TOS=调度/设计/验证+台账写·零上游写权限**终态闭环。
+- 勘正说明对表收讫：TriCompany「双腿恢复」实作形=origin 保持 DISABLED+sg-server/github 双真值（非 origin 改写·台账写面走 sg-server remote）——与 COS 勘正形恰合录。
+
 ## 挂账与 next_agent
 
 - ~~「上线工作清单」件位候 CEO 指名~~（**已解**=D-52 正本落位确认毕·见段②③）
