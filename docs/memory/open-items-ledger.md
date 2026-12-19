@@ -3035,3 +3035,5 @@ metadata:
 | CEO 二笔勘正令承录·backend 未就绪窗加载态 | 2026-12-19T10:58:31Z+08 | CEO 18:57:31 实测「还是没变」+BOD 消费面全链静态验钉死最后一环——差面（app.tsx 697-701 渲染门）：displayMsgs.length===0 && !hasStreaming && (acpBackend ? (acp.historyLoading ? 加载占位 : banner) : banner)——**acpBackend 握手就绪前的窗走 banner 空态分支**（TriCade v0.4.0 Type and Enter）——加载占位只在 backend 就绪后才显——CEO 见的空界面=此窗——修法：**backend 未就绪（acpBackend 假值·连接中）时也走加载态占位**——banner 空态只在「backend 就绪+加载毕+真零历史」出现——FSD 直改此环（TriCode 一行级）·dist rebuild·毕报回 BOD——CEO 三验——转 FSD |
 
 | CEO 二笔勘正令承录·backend 未就绪窗加载态 | 2026-12-19T10:58:55Z+08 | CEO 18:57:31 实测「还是没变」+BOD 消费面全链静态验钉死最后一环——差面（app.tsx 697-701 渲染门）：displayMsgs.length===0 && !hasStreaming && (acpBackend ? (acp.historyLoading ? 加载占位 : banner) : banner)——**acpBackend 握手就绪前的窗走 banner 空态分支**（TriCade v0.4.0 Type and Enter）——加载占位只在 backend 就绪后才显——CEO 见的空界面=此窗——修法：**backend 未就绪（acpBackend 假值·连接中）时也走加载态占位**——banner 空态只在「backend 就绪+加载毕+真零历史」出现——FSD 直改此环（TriCode 一行级）·dist rebuild·毕报回 BOD——CEO 三验——转 FSD |
+
+| 二笔勘正令转 FSD 已发 | 2026-12-19T10:59:21Z+08 | SendMessage m-fsd msg_id=35eb0a18（差面渲染门钉死+修法一行级·CEO 三验）——候修毕复验 |
