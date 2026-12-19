@@ -4386,3 +4386,8 @@
 ## §六百四十六·DEM-054 排工交单回执收执（10:59:08·COS 台账 8b0e4a83a）
 
 - COO 排工已交（ef1b04fb·TOS 14 席 dsh 部署·acp 定谳·minimal 直接施工·**周日窗前落地硬时限倒排**·CTO/FSD/SDE 执 TOS 部署面）——候排工读数+执行席毕报——巡检增补①主动催办随行（硬时限面）。
+
+## §六百四十七·FSD 毕报收执——DEM-054 T-A 铸形三件毕（11:05·卷 03ba82254·请转 CEO 已转）
+
+- ①profiles 生成器（dem054-ta-profiles-gen·cf1aec1·烟测 14 profiles+bod relay note PASS 零 warn）②部署单元定谳=**拉起脚本族**（manager per-seat 扩展·非 systemd·T4a 守护自愈同构/fleet 权限零增量/回滚简形四理由·systemd 远期注）③14 席装配形（roster 实锚+per-seat profile+cwd=/srv/fleet/<仓>+bod 接入位=池外 relay 面）——CTO 五谱全对表+两条件 B 回填注。
+- gated 解封（spawn --arm+T4b）**候 CEO minimal 批令如实注**——硬时限 12-20 14:00 前首环毕在谱。
