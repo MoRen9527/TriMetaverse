@@ -5060,3 +5060,8 @@
 
 - CEO 令（终裁前补勘定）: ①TriRMC headless vs TriMMC 常驻 ②TriRLC headless vs TriMLC 常驻——两组同构对照·服务域层面（daemon 形态/席组/任务形态谱/通信形/资源账·M/R 两面对表）——补进试点观察矩阵。
 - 归口 CTO 主勘+COO 任务形态面。随合流卷呈候终裁。
+
+## §七百六十七·CEO 宿主换装勘定令转达（21:22:33·转 COS msg 85f23f34）
+
+- CEO 令: SDE 把 TOS 上 BOD 的宿主从 dsh cli 换成自研 cli——**可行性勘定**（试装非生产切换）。
+- 勘定面: TOS 本机部署自研 cli（node 环境实锚在案）+acp 接线形（本机 board 席）+boot/历史/加载态三面冒烟+与 dsh cli 并存零冲突（回滚=换回即净）+可行结论缺口清单如实载。
