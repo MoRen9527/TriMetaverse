@@ -2849,3 +2849,5 @@ metadata:
 | 三薄层开工令已发 | 2026-12-19T07:44:46Z+08 | SendMessage m-fsd msg_id=8a373d79（三约束原文全附+审形窗标注·顺序①→②③）——候毕报（①候 CTO 三审点勘形·②③毕报双达） |
 
 | FSD 三薄层开工令承录 | 2026-12-19T07:45:28Z+08 | FSD 全补收令承：①dsh profile 过滤键=兼执+CTO 审形（CTO 三约束全录照守——patch 文件+apply 脚本等效形裁〔零 npm 依赖增量+locked 符链回滚秒回同构〕·schema 正身=/tmp/dsh-survey 0.3.0-rc.4 拉取包源码实改·升级重放挂账）②/session 手动切换=主执（sessionResume 帧切+限本席过滤+app.tsx 注册）③显示面=主执（display-history 待命·dsh replay 通道面勘定随卷如实载）——顺序①→②③·候 CTO 审形窗——施工在途静默 |
+
+| 巡检 2026-12-19T07:55:58Z+08 | TMV 15:45 f30b33df4（本席承录行）10min 内落卷·三薄层施工在途（FSD ①→②③）——有落卷·静默 |
