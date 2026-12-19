@@ -4782,3 +4782,8 @@
 - **毕报要点**: UserMessage 改「> content」单行前缀形（零竖标零 You 标行·origin 区分留色面 daemon 蓝/tui 橙）+消息间横线分隔全去（间距 paddingBottom 承载）+其他消息形不动（令面外）。
 - **验锚**（本席独立验）: TriCode d85f193 在案（tui-acp-ssh-relay 分支顶·commit 文含 CEO 17:52 口谕）+dist app.js rebuild 17:55 新面+junction 链即取（TriRLC dist 16:42 不阻——r-ink-tui 面 runtime 动态 import 直取 TriCode dist·§七百零七 结构事实照用）。
 - 候面=CEO 实连目验即终验（UI 渲染验证门·非作者手测）。验证链 tsc RC=0+测试 fail=0（FSD 面）。
+
+## §七百二十·CEO 两令转达——TOS 投递/寻址接线+board 同步差面（17:59:32·转 COS msg 2467febb）
+
+- **令 A（施工·已裁可执行）**: 投递/寻址接 acp 池 14 席（旧 bridge 存量不认 acp 命名族·T4b 窗对应）——归口 CTO/FSD。
+- **令 B（实勘·本席初探毕）**: TOS acp 池 15 席形在案（acp-board 全族+headless+_bod-relay-access.txt）·acp 池=cordis 载形（dsh cli 不在 PATH）——**同步差面初判**: 本机 BOD 会话与 TOS acp-board 席两会话零共享（上下文/历史/台账各自独立·无同步机制在案）——候 CTO 同步方案卷（树卷/transcript 镜像/resume 形裁量）候 CEO 批。
