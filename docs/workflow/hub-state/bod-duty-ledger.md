@@ -4912,3 +4912,9 @@
 
 - CEO 三测仍见空界面窗——BOD 消费面全链静态验（dist 编译形✓/消费链 import 链✓/useState(true)✓）钉死**最后一环**: app.tsx 697-701 渲染门外层 `acpBackend` 条件——backend 握手就绪前走 banner 空态分支，加载占位只在就绪后才显。
 - 修法转 FSD: backend 连接中也走加载占位（banner 空态只认「backend 就绪+加载毕+真零历史」）——一行级直改。
+
+## §七百四十一·FSD 二笔勘正毕收执（19:00·TriCode 0d89d3c·候 CEO 三验）
+
+- 改正形读验过（本席直读源码）: 渲染门改 `(acpBackend && acp.historyLoading) || acp.phase === 'booting'`——**backend 连接中（phase booting）也走「正在加载历史聊天…」占位**——banner 空态只认「backend 就绪+加载毕」；attach 面 phase=idle 恒 banner 零误挂护栏注释在（一行级+2 注）。
+- 验锚: 0d89d3c 在案（tui-acp-ssh-relay 顶·commit 文含 CEO 18:57 二笔勘正）+dist app.js rebuild 18:59+junction 即取。
+- 候面=CEO 三验（UI 渲染验证门）——boot 第一帧起应全程加载占位直到历史渲染。
