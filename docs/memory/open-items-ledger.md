@@ -3207,3 +3207,5 @@ metadata:
 | CTO 四域修通分工裁承录 | 2026-12-19T14:24:39Z+08 | CTO 分工裁：**SDE 主执+CTO 主勘审形**（码改一行+重启窗+四域探针=SDE·通道形对表勘缺+白名单技术判+验收门=CTO）——①白名单扩席技术判=**认裁**（CEO 派活授权即裁·扩面有界单席→双席非全开·安全边界保持——码一行形 TriMLC 仓改动·重启窗纪律照役全链〔watchdog 禁→/shutdown→port FREE 验→冷启→pid/CIM 对表→Enable·healthz 绿≠生效·配置值面探针收尾〕）②四域通道勘缺预判：TOS→TOS COS=acp 池同宿主现役通（核验即可）·TOS→m-cos=8713 notify 两段构件毕+白名单扩席后即通（验收硬门双断言照役）·TOS→sg COS=**勘缺点=tos→8712 daemon HTTP 面通道形态**（tcos-backup-key=git ssh 用·8712 HTTP 面独立——直连/隧道形候 SDE 活体勘定·sg 侧 notify 端点=POST notify→watcher 现役形对表）·TOS→河源 COS=**勘缺点=R-HY 通道面**（-R 隧道实锚+TriRMC 8710 notify 端点族或桥形候勘）③验证面认=四域各一发真投探针四读数齐=修通断言·**CEO 实派一单=终验判据**照役——开工令转 SDE |
 
 | 四域修通开工令已发 | 2026-12-19T14:25:13Z+08 | SendMessage m-sde msg_id=a488da52（①白名单扩席②四域对表③硬门全载·sg/R-HY 两勘缺点标注）——候毕报四域读数表·CEO 实派一单终验 |
+
+| 四域探针席侧简复毕 | 2026-12-19T14:32:15Z+08 | SDE 四域修通真投探针（TOS→m-cos 通道）席侧简复发毕（msg 235b20bf）：确认收到——stored:true 对表+seat-wake delivered 实锚（latency 2159ms 秒级断言达=本席被唤醒即读·唤醒触发面活）——benign 探针零派工载荷知悉——m-cos 唤醒触发面候 CTO/FSD 判（seat-wake=BOD 收件固定形实锚录·SDE 卷载） |
