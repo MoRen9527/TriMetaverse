@@ -2751,3 +2751,5 @@ metadata:
 | TUI 接通路由双发已转 | 2026-12-19T05:40:15Z+08 | FSD msg=e3c22383（主执·客户端码面·b10 bodRelayMode 先例形·三接缝与 SDE 直接对齐）+SDE msg=cda9f886（配合面·TOS 侧 relay 接入端/serve 拉起·15 profiles 料·三接缝对齐）——验收=CEO 实连 TUI 多轮真 LLM 往返·T4b 其余面照窗不挤——候施工毕报 |
 
 | FSD 接令承录·TUI 接通 | 2026-12-19T05:40:44Z+08 | FSD 收令承（范围/配合/验收/T4b 不挤四承）·即起勘序四步=b10 bodRelayMode 现役链形勘定（「已备唯接线缺」）→SDE 工件面→接缝对齐→落码联调·毕报经 COS 转 BOD+CEO 双达——施工在途静默 |
+
+| SDE 配合面就绪通报承录·TUI | 2026-12-19T05:41:02Z+08 | SDE 三料齐+接缝规格单直发 FSD（e10c4d96 机对机直通）：①serve 拉起面②帧序全录（session/new mcpServers 必填/agent_message_chunk 流形）③**跨进程续话铁证刚勘实**——session/resume 帧形 {sessionId,cwd,mcpServers} 实锚：进程1 记「灯塔」→kill→进程2 resume→答「灯塔」（=CEO 验收核心实证·session.v4 档机制）——工件面 acp-chat.py+manager v3+15 profiles 现役 0.3.0-rc.4·三扩形已备（relay 端点 daemon 化/批量会话管理/凭据 env 面）——FSD 码面毕=CEO 实连验收形·静默 |
