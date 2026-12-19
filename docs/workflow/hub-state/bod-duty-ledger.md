@@ -5134,3 +5134,10 @@
 ## §七百八十·CEO 盯单令收执——五域读数表到即报（22:50:02）
 
 - CEO 令: 五域读数表到了报 CEO——本席盯守首位挂（继 §七百五十八 出口改指毕报直呈形）——COS/CTO 五域读数表到件即验锚直呈不积压。
+
+## §七百八十一·五域读数表直呈 CEO（23:03:35·卷 b89727bf1·盯单首位闭环）
+
+- **三通可实派**: ①TOS→board（acp 池切换冒烟族）②TOS→m-cos（五读数全绿——latency 2159ms 秒级+席侧「收到」唤醒即读+**bod 零信档面=§七百七十七 错位消解铁证**）③TOS→sg COS（真投 PASS+值席 capture 铁证——COS 汇齐 23:03 最新态·SDE 表 22:32 时点 sg 候裁面已过）。
+- **两候修面清形（候 CTO 裁）**: ①河源=token 分发毕+桥链活但 **bridge_failed 双席实录**（resume 链面=FSD 域候）②RLC 8711=**零收端端点实锚**（TriMLC 同族端点铸形候选）。
+- 技术实锚随录: notify 端点正身=/internal/v1/notify（notifications 形勘误）+**seat-wake target=bod 固定形实锚**（W2 BOD 收件链零 target 键——m-cos 唤醒触发面候 CTO/FSD 判）。
+- LG-069 前置档: dev 机电量 49% 未接电（E1-5 非闸不动·接电=物理面 CEO 裁量）知情呈报。
