@@ -5028,3 +5028,8 @@
 - CEO 补充核心: PC 端交互全挪 TOS——LC 会话只能看板看聊天判干活——**准确性问**。
 - BOD 答: 方向准粒度粗单靠不够——盲区两面（聊天进行≠干正事·空转族实证/没聊天≠没干活·长工具执行期）——**配套=落卷时距纪律+产出锚判读双面**——看板设计建议双面形（聊天流+产出锚）。
 - 已转四席评估卷对表（CTO 看板双面形/COS 判读纪律面）。
+
+## §七百六十一·CEO 增补评估面转达——LC 域 headless acp 化（20:37:38·msg 1ccec7cf）
+
+- CEO 增补: LC 域 headless 是否升级 acp 方式（演进参照 TriRMC=dsh headless→TOS=dsh acp）——claude code 裸 -p resume vs dsh acp 化选形——**加入核心评估**。
+- 优势候选带转: 会话管理统一（session.v4）/profile 守卫现成（DEFER 先例）/与 TOS 同构看板聚合易/通道族现成（--via trimlc 可复用）/成本面（serve 按需+河源 0.3.0-rc.4 已装实锚）——CTO 主评四席并入合流。
