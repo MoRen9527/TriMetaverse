@@ -4847,3 +4847,10 @@
 - CEO 定位宣告: 本机 BOD 慢慢变成备份·直到退役——工作位迁移 TOS 后本席降级备份位（值守/兜底）。
 - 本席承接: ①验证任务继续（§七百二十八 TOS bod 工作条件验收）②5 分钟拍值守保持 ③备份位渐变候 CEO 退役时点令——不自行退役。台账连续性=本席退役前保证交接面（树卷+transcript+台账全在仓）。
 - **TOS 基线实勘**（read-only·18:20）: /srv/fleet/ 全模块检出在案（TriAvatar/TriChain/TriCode/TriCompany/TriDeployment/TriGateway/TriMEM/TriMLC/TriMMC/TriMetaverse/TriMobile/TriModel…12+）+dsh 0.3.0-rc.4 locked 活体×2（acp-board profile 17:47/17:57 起）——仓面基线好·差面候 SDE 毕报对表（新旧度/只读形/配置件自读）。
+
+## §七百三十·TOS bod 工作条件验收报告呈 CEO（18:26 SDE 毕报+本席独立验·六项核验）
+
+- **五绿**: ①仓面=八仓拉最新毕（SDE 卷 8404257f4·TriMMC 同构断言成立）②配置件面=bod 配置件三件自带实锚（上线清单候 CEO 指名）③投递桥面=PROBE-PASS+fsd 人格真回复④会话面=TUI acp-ssh+207 updates 接续+> 前缀新形⑤acp 面=15 席 0.3.0-rc.4 活体×2（acp-board 17:47/17:57 起）。
+- **本席独立验**: /srv/fleet 30 项在案+7/8 仓 pushurl=FETCH-ONLY-DISABLED 断言过。
+- **一缺口**: TriAvatar pushurl=真值未禁写（ssh://fleet@47.245.122.61/...）——SDE 补一分钟级（不阻总验收）。
+- **一矛盾面候裁**: 台账写面 vs 只读令——TOS bod 台账记账需 push 面，fetch-only 形禁 push。选项 a=TOS bod 台账走 sg 直推（另 remote）/b=本机 BOD 备份位代记账/TOS 只读不记/c=TOS 侧台账路径专用写位。**候 CEO 裁或 COS 径裁**——裁定前 CEO 迁位不影响（调度/设计/验证面全绿）。
