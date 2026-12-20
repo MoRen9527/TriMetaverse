@@ -5212,3 +5212,8 @@
 - 主线=CEO 坏机 setup.exe 覆盖安装进行中（触摸操作形·键盘废不阻）——装完收尾包已呈（netsh reset/驱动重装/手机 USB 网络共享族）。
 - BOD 侧备件线: install.swm 拆分中断（dism 反复 87/静默退出·只落 1.82GB 卷）——暂停留盘作部分备件——**工具链教训族**: DISM split 参数名=/ImageFile（imagepath 形 87 三犯）+PS5.1 传参分裂 cmd 直传照役+FAT32 4GB 上限 swm 解法正形。
 - 盘面现役: F=THC-RECOVERY+FAT32（boot/EFI/sources+setup.exe 双击形+install-auto.cmd+修复脚本）——CEO 坏机进展随报收支线。
+
+## §七百九十四·ISO 自拷+setup 指引（08:01-08:03）
+
+- CEO 自主把 Win11.iso 拷到另一张 U 盘（F·NTFS 15GB·8.44GB 完整在案——FAT32 上限避开形）——问 setup 给法。
+- **指引呈**: ISO 内自带完整 setup（单件离 sources 跑不了）——坏机双击 ISO 挂载→挂载盘符内双击 setup.exe→保留文件应用→覆盖装。
