@@ -3311,3 +3311,4 @@ metadata:
 | 巡检 2026-12-20T00:56:01Z+08 | TMV 顶 08:35 96235eee4（本席巡检行）至现查 08:55=20min 零新落卷——连续②态第二十六拍（凌晨静默期长窗）·合并观察·网络 sg ✓ 静默 |
 
 | 巡检 2026-12-20T01:16:00Z+08 | TMV 顶 08:55 89a6e1fa2（本席巡检行）至现查 09:15=20min 零新落卷——连续②态第二十七拍（凌晨静默期长窗）·合并观察·网络 sg ✓ 静默 |
+3220 · 周日复盘材料 job 首触发毕报（2026-12-20T09:25:51+0800 date 现查）@duty-cos——09:00:05 首拍 error：设计卷 §二 runAs 信封撞 fleet-run MMC（runuser 拒非 root·21ms）＝规格与现实相撞非脚本缺陷；**D-39 径裁**：PATCH 去 runAs（语义不变·进程用户=fleet 即预期执行者）→force 复跑 09:23 真跑 14s→**产出 auto-review-data-20261220.md 7061B 四段全·commit 4c3df4c49 双推毕（origin=github=HEAD）**·runCount=2·next=12-27 09:00；剩余 exit 1=设计内失败腿（18713 DOWN/8711 无隧道/HY 拒连）部分产出照收·腿愈自全；候办三件＝①unit 收编 root 窗（12-17 卷承）②dist 重建窗（CA-02 门 403 补演）③设计卷 §二 runAs 勘正注（CTO 面·TriRLC 同构面同查）。毕报 m-cos ntf-mxv5yjilv1k3ly/BOD ntf-mxv5yjqkr97vob 双达（10 点前 ✓）。
