@@ -5249,3 +5249,8 @@
 
 - CEO 令: Win10 上 5.1 升 7 命令——呈三条 cmd 形: curl.exe aka.ms 短链 MSI→msiexec /qn /norestart→pwsh -v 验证（5.1 保留·7 并存 pwsh 入口）。
 - 备用: bitsadmin 下载形+本机代下 MSI 搬运形（内网全闭候选）。
+
+## §八百·quota-watch W80/H70 越线收报（11:19:03·watch 自动路由形）
+
+- quota-watch 自动路由（CFO 阈值 W80/H70=报 CFO+BOD 形首用）: **W80 越线**（weekly=80·fiveh=9·11:19:03）——非 W90 紧急慢行形（通报级）——BOD 收报入账·CFO 侧同步收——W90/H90 时点 watch 再报。
+- 同窗在办: 目标机 PS7 MSI 代下 BITS 中（ghproxy 32.5/104.1MB）——CEO 目标机 setup 修复支线照 CEO 侧推进。
