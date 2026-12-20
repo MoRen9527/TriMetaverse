@@ -5264,3 +5264,8 @@
 
 - CEO 反馈: 目标机 copy 报「用户名或密码不正确」——SMB 认证层（/grant everyone 只管共享权限·认证另过）。
 - 双路呈: 路 A=目标机 net use 带本机凭据（jedih·一次输入）+copy；路 B=本机 HTTP server 零认证形（curl -O http://172.16.199.72:8000/）候 CEO 选。
+
+## §八百零三·HTTP 零认证传输路起——目标机 curl 一条（11:33:26）
+
+- CEO 问: 本机 sshd+ssh 隧道形——实勘**本机无 sshd**（装形多两步）——**HTTP 零认证形直接起**（python http.server 8000·独立进程 57212·本机自验 Content-Length 109203456 真）。
+- **目标机一条**: curl -O http://172.16.199.72:8000/pwsh-7.4.6.msi → msiexec 装。
