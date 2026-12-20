@@ -3328,3 +3328,5 @@ metadata:
 | 巡检 2026-12-20T03:55:59Z+08 | TMV 顶 11:35 9869ef3b5（本席巡检行）至现查 11:55=20min 零新落卷——连续②态第三十四拍（凌晨静默期长窗）·合并观察·网络 sg ✓ 静默 |
 
 | 巡检补笔 | 2026-12-20T03:56:31Z+08 | 11:55 拍 push non-ff 拒——fetch rebase 后重推验真——并行漏推竞态族照处置 |
+
+| CEO TriRLC 迁移方案卷令承录 | 2026-12-20T04:00:53Z+08 | BOD 转达 CEO 12:00:07：**CEO 裁 TriRLC 迁目标机（172.16.221.78·Surface Pro 1·LC 域 headless 提案第一台新 PC）——BOD 已呈三形对比（形 A 净装迁移推荐/形 B 整盘克隆不推荐/形 C k8s 终态中期）——CEO 裁转 CTO 出正式方案卷**——方案卷要求（归口 CTO）：①形 A 净装迁移骨架步骤级（node22+git→兄弟仓族 clone（file:../TriCode 依赖布局）→npm build→env/mc_link 凭据分发→schtasks keeper→反隧道接回 routes 注册→并存验证期→切指→本机 8711 退役）②三关键坑定谳：file: 依赖兄弟仓布局/mc_link 跨机凭据分发/反隧道+routes 注册③回滚锚形+并存验证期判据④**CEO 现场施工线并行**：目标机 node+THC cli 先装+目标机→TOS ssh 隧道先建（TriRLC→TOS→TriMLC 间接通·迁移通道先行）——方案卷与此线衔接（通道面定谳）——毕报回 BOD 呈 CEO——转 CTO |
