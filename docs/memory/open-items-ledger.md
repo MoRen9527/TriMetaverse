@@ -3334,3 +3334,5 @@ metadata:
 | 迁移方案卷令转 CTO 已发 | 2026-12-20T04:01:27Z+08 | SendMessage m-cto msg_id=17287527（形 A 骨架四件+三坑定谳+CEO 现场线衔接）——候方案卷毕呈 CEO |
 
 | CTO TriRLC 迁移形 A 方案卷毕承录·候 CEO 批 | 2026-12-20T04:03:00Z+08 | CTO 方案卷毕=cto-trlc-migration-forma-plan-20261220.md（TMV 2a25c09e9 sg 达验真顶）四段全：**①S1-S9 步骤级骨架**（基座 PATH 断言/兄弟仓 clone 顺序依赖仓先/npm build junction 坑/凭据分发 D-46 全链/schtasks keeper D-29 无窗+闪断族照役/反隧道 routes 注册时序/并存验证/切指单操作秒级/退役仓留锚）——CEO 现场线④两段=S1 前置+S6 隧道先建对表收（通道先行施工序收益=clone/凭据分发可走通道面如实注）——**②三坑定谳**：file:=Windows junction 形（教训族全链）+clone 顺序错=断链+布局深度一致·mc_link 凭据=值面全链+RLC→RMC degraded 根因随迁勘（独立面）·反隧道+routes=keeper 自愈面+注册时序错=路由指旧位——**③回滚锚+并存判据六**：本机 8711 全程不动至切指（回滚=切回秒级）·目标机隔离面零染现役·判据=healthz/真投探针 N 发/keeper 自愈实测/cron jobs 对表/mc_link 面如实录/**24h 全绿窗**（候 CEO 定谳时长）·切指后 24h 零回滚→退役——**④通道拓扑定谳**：目标机→TOS→TriMLC 间接通·mc_peer 面=候施工活体定谳·隧道形态=Windows ssh+schtasks keeper·端口映射面候 SDE 勘定——**degraded 顺带机会面如实注**：目标机重建对端链=9444 degraded 链消解候选（非迁移目标本体）——分工=SDE 主执+CEO 现场并行+CTO 审形窗·无硬时限候 COO 排工窗——呈 CEO |
+
+| 形 A 方案卷呈 CEO 已发 | 2026-12-20T04:03:33Z+08 | SendMessage bod msg_id=3640a2c2（四段全+degraded 顺带机会+分工全呈）——候 CEO 批（含 24h 全绿窗时长定谳）·批后 COO 排工窗 |
