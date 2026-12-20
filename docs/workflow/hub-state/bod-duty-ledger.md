@@ -5269,3 +5269,9 @@
 
 - CEO 问: 本机 sshd+ssh 隧道形——实勘**本机无 sshd**（装形多两步）——**HTTP 零认证形直接起**（python http.server 8000·独立进程 57212·本机自验 Content-Length 109203456 真）。
 - **目标机一条**: curl -O http://172.16.199.72:8000/pwsh-7.4.6.msi → msiexec 装。
+
+## §八百零四·TriRLC 迁移方案咨询呈（11:55:18·LC 域架构面）
+
+- CEO 令: TriRLC 迁目标机（172.16.221.78·LC 域 headless 提案第一台新 PC 语境）——方案咨询。
+- 三形对比呈: **形 A 净装迁移形（推荐）**（node22+git→兄弟仓族整体 clone（file:../TriCode 依赖坑）→npm build→env/mc_link 凭据分发→schtasks keeper→反隧道接回 routes 注册→并存验证期切指→本机 8711 退役）/形 B 整盘克隆（不推荐）/形 C k8s 容器化（提案终态中期形）。
+- 三关键坑带转 CTO: file: 依赖兄弟仓布局/mc_link 跨机凭据分发/反隧道+routes 注册——**候 CEO 裁「转 CTO 出正式方案卷」**。
