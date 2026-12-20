@@ -5259,3 +5259,8 @@
 
 - BITS 交付毕: **C:\RecoveryUSB\pwsh-7.4.6.msi**（104.1MB 完整——TransientError 自恢复形·JOB-GONE 终态）。
 - Usage 已呈: 拷目标机→msiexec /i 静默装（或双击）→pwsh -v 验证（5.1 保留·pwsh 7.4.6 并存）——OpenSSH 三条 pwsh 内照跑。
+
+## §八百零二·SMB 认证面+双路呈（11:30:59）
+
+- CEO 反馈: 目标机 copy 报「用户名或密码不正确」——SMB 认证层（/grant everyone 只管共享权限·认证另过）。
+- 双路呈: 路 A=目标机 net use 带本机凭据（jedih·一次输入）+copy；路 B=本机 HTTP server 零认证形（curl -O http://172.16.199.72:8000/）候 CEO 选。
