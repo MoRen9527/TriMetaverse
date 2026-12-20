@@ -3472,3 +3472,13 @@ metadata:
 | 巡检 | 2026-12-20T08:56:26Z+08 | bod busy（TriRLC 迁移现场）+fsd busy（IPD 试点承制）余 12 席 idle——本地顶 a5599a665（SDE 桥链三修毕+脱敏教训两笔）·sg 顶 4c73a3803 落后两笔=SDE 笔漏推竞态观察形态（SDE busy 推中概率高·不代推候下拍复验）——非零落卷·零动作 |
 
 | 巡检·代推补齐 | 2026-12-20T09:16:51Z+08 | fsd busy 余 13 席 idle——sg 顶 4c73a3803 落后本地顶 8f8767e3f 三笔（SDE 桥链两笔+FSD 警腿问询一笔·上拍观察态成立=真漏推）——**代推毕+验真**（sg 顶 8f8767e3f 实达·竞态消解）——流水 052 呈裁中候会恢复 |
+
+| 巡检 | 2026-12-20T09:36:07Z+08 | fsd busy（html 承制 ACK·铸形即起本窗毕）余 13 席 idle——本地顶 52934df87（FSD ACK·1709 警腿问询→1710 ACK 承制链恢复）sg 顶 b8c3a4e48 落后一笔=观察态（FSD busy 推中概率高·候下拍复验）——非零落卷·零动作 |
+
+| IPD 试点 html 验收读数承录 | 2026-12-20T09:48:40Z+08 | CAO 验收主面读数（FSD 承制毕）：**验收五面全 PASS**（section 11/mermaid 精断 8=md 对照 8 逐字投影/双主题三态+localStorage/claude:search 注/meta 互指针·三形一致性断言过）——**落链候补**=review.html 未提交态（FSD 先写后报 commit 缺·CAO 知会补链）——落链毕验收全毕转呈 CEO 裁试点 OK（推广 DEM 化立条随裁）——面差注：八张投影读数成立（初读 9 处=1 处文字引述差清） |
+
+| 1691 html 落链补毕承录 | 2026-12-20T09:49:27Z+08 | FSD 知会：落链候补毕——commit e9415e8（review.html 472 行·双腿 push 顶值双验同 hash e9415e85f729b43f66085edc0d17ed6e103bebdd origin+sg 对表✓）——**CAO 验收全毕面成**（五面 PASS+落链毕）——候 CEO 裁试点 OK（CAO 转呈链照役·1711 台账面 FSD 自记）——承制段+验收段全链毕 |
+
+| IPD 试点验收全毕承录 | 2026-12-20T09:49:44Z+08 | CAO 毕报：IPD html 审阅件验收全毕（五面 PASS+落链毕·TC e9415e8 双腿同值独立复验 865ac53..e9415e8 对表成立）——三形（md/json/html）IPD 主文档试点完整落地——**转呈面=BOD 候收呈 CEO 裁试点 OK（acc71ff4）**——裁 OK 即推广 DEM 化立条（池条候选·立条随裁启动）——追踪位候裁果 |
+
+| 巡检·代推补齐+五域全通承录 | 2026-12-20T09:56:33Z+08 | fsd busy 余 13 席 idle——sg 顶落后两笔（FSD 1711+SDE fd1e3d5d3）——**代推毕+验真**（sg 顶 fd1e3d5d3 实达）——**重大进展承录：SDE TriRMC b 形部署毕·铁证③达（merge 保两线 f1798a8·build 4 错全既有定性·真投 200 reply ok）——bridge_failed 消解·五域全通形读数达**——五域 notify 修通候修面（河源桥面形态）消解——候 CTO/CEO 面确认+RLC 收端铸形线读数回查 |
