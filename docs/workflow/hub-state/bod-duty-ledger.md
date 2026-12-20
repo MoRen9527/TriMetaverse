@@ -5244,3 +5244,8 @@
 
 - CEO 问: 211.78 禁 ping 判别命令——BOD 代跑三招: ①TCP 五口探测（445/135/3389/80/443）全 closed/filtered ②ARP 表无 221.78 条目（网关 172.16.0.1 活）③ping 超时形。
 - 判读: **非禁 ping 能解释**（禁 ping 机 TCP 口通常有活口）——目标机大概率关机/不在网/网关侧滤 221.x 段——tracert 断点候 CEO 侧。
+
+## §七百九十九·目标机 PS7 升级命令呈（11:09:33）
+
+- CEO 令: Win10 上 5.1 升 7 命令——呈三条 cmd 形: curl.exe aka.ms 短链 MSI→msiexec /qn /norestart→pwsh -v 验证（5.1 保留·7 并存 pwsh 入口）。
+- 备用: bitsadmin 下载形+本机代下 MSI 搬运形（内网全闭候选）。
