@@ -1,0 +1,99 @@
+{
+  "objectType": "ADE_SHIFT",
+  "status": "pass",
+  "from_week": "W49",
+  "to_week": "W50",
+  "start_date": "2026-12-07",
+  "dry_run": false,
+  "steps": [
+    {
+      "step": "create",
+      "result": {
+        "status": "pass",
+        "summary": {
+          "created": false,
+          "skipped": "already_exists",
+          "observation": "to_week 已存在=空转观察·幂等安全"
+        },
+        "changes": [],
+        "errors": [],
+        "check_time": "2026-12-07T04:25:31.423307+00:00"
+      }
+    },
+    {
+      "step": "migrate",
+      "result": {
+        "status": "pass",
+        "summary": {
+          "migrated": false,
+          "skipped": "already_exists",
+          "from_week": "W49",
+          "to_week": "W50"
+        },
+        "changes": [
+          {
+            "action": "skipped",
+            "reason": "already_exists",
+            "week": "W49"
+          }
+        ],
+        "errors": [],
+        "check_time": "2026-12-07T04:25:31.423834+00:00"
+      }
+    },
+    {
+      "step": "carry_over",
+      "result": {
+        "status": "skip",
+        "reason": "target unresolved-items already exists"
+      }
+    },
+    {
+      "step": "validate",
+      "result": {
+        "status": "pass",
+        "summary": {
+          "valid": true,
+          "total_checks": 16,
+          "errors": 0
+        },
+        "changes": [],
+        "errors": [],
+        "check_time": "2026-12-07T04:25:31.428860+00:00"
+      }
+    },
+    {
+      "step": "validate_live_family",
+      "result": {
+        "status": "pass",
+        "missing": []
+      }
+    },
+    {
+      "step": "agent_close",
+      "result": {
+        "status": "pass",
+        "from_week": "W49",
+        "to_week": "W50",
+        "checks": {
+          "new_index_active": true,
+          "unresolved_items_present": true
+        },
+        "escalation_8w": [],
+        "errors": []
+      }
+    }
+  ],
+  "escalation_8w": [],
+  "runId": null,
+  "carry_over_items": [],
+  "stage_artifacts": [
+    "create",
+    "migrate",
+    "validate",
+    "validate_live_family",
+    "agent_close"
+  ],
+  "check_time": "2026-12-07T04:25:31.433808+00:00",
+  "notify_failures": []
+}

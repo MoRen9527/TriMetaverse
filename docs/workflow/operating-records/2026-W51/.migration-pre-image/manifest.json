@@ -1,0 +1,26 @@
+{
+  "run_id": null,
+  "at": "2026-12-13T16:08:10.581034+00:00",
+  "from_week": "W50",
+  "to_week": "W51",
+  "files": [
+    {
+      "name": "from-index.json",
+      "source": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W50/OP-202612-W50-001.json",
+      "dest_sha256_16": "22f8fda31d284b5f",
+      "bytes": 98624
+    },
+    {
+      "name": "to-index.json",
+      "source": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W51/OP-202612-W51-001.json",
+      "dest_sha256_16": "d6e34cb3fd0a7e69",
+      "bytes": 1243
+    },
+    {
+      "name": "shift-ade.json",
+      "source": "/srv/fleet/TriMetaverse/docs/workflow/operating-records/2026-W50/.shift-ade.json",
+      "dest_sha256_16": "d60fcc5719704fb4",
+      "bytes": 2152
+    }
+  ]
+}
