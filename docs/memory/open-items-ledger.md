@@ -3584,3 +3584,25 @@ metadata:
 | 巡检 | 2026-12-21T01:56:20Z+08 | bod busy+m-sde busy（预演补跑面在办）余 12 席 idle·TMV 顶 c5bcbe556（我承录·1min）sg 验顶同——preflight 转办链闭转呈毕·零动作 |
 
 | preflight 安全预演毕承录 | 2026-12-21T01:58:56Z+08 | SDE 补笔（卷补节 9c26ce0a5·授权面执毕）：入口勘定=preflight main 纯检查面零迁移风险→预演毕——**预演读数**：git_hygiene/healthz/ceo_ruling 三 True+diverge=behind verdict（非 fork·12-28 绿）——**唯余 week_math 红=预期内**（周一预演日·时点挪动错周防线·12-28 周日拍自然绿）——**修形达锚实锤：--repo 真消费实证**（jedih 会话形首跑报错对象从「TriCompany 非 git 仓」变「TriMetaverse 属主拒」=原根因红消形·fleet 形 git 族全绿=在役推定坐实）——自捕二笔随卷（tail 吃 RC+键盲解析）——**本件收口毕** |
+
+| 巡检·W99 最高戒备知悉 | 2026-12-21T02:16:10Z+08 | bod busy 余 13 席 idle·本地顶 75593a299（COS-LEDGER 1715·新笔观察态）——**重大知悉：CFO W99 最高戒备站位（weekly=92·大减速 0.39pt/h）——触发带今夜~12-22 晨·必然触发算术·运营冻结面知悉**——1715 笔落后 sg 观察态候下拍——零动作 |
+
+| 巡检·灾后恢复毕知悉 | 2026-12-21T02:36:10Z+08 | 14 席全 idle·TMV 顶 ead589d80（BOD §833·15min 内）sg 验顶同（1715 笔已推齐）——**知悉：TriRLC 重启灾后全链恢复毕（RDP 启用 CEO 内网自测成+keeper v5 现役两口+SYSTEM key 族解+TOS 规整补完·终验全绿）**——W99 最高戒备线照挂——零动作 |
+
+| 巡检 | 2026-12-21T02:56:08Z+08 | bod busy（在办）余 13 席 idle·TMV 顶 ead589d80（约 20min）——非②态静默形态·网络通——W99 戒备线照挂——零动作 |
+
+| 巡检·18711 退役知悉 | 2026-12-21T03:16:10Z+08 | 14 席全 idle·TMV 顶 5696593d9（COS-LEDGER 1716 COO 自查拍·15min 内）sg 验顶同——**知悉：§835=18711 sg 注册退役·legS 改 TOS 8711 权威口直挂（CEO 口裁·v8 三腿=legR 借道+legS 直挂+legD RDP·零 sg 中转一跳直达）**——零动作 |
+
+| 巡检·RDP 腿通知悉 | 2026-12-21T03:36:09Z+08 | bod busy 余 13 席 idle·TMV 顶 19d492b45（BOD §836·15min 内）sg 验顶同——**知悉：公网 RDP 隧道形验证成功（CEO 实测·保存凭据错配根因修·NLA 未动）**——legD RDP 腿通·v8 三腿全谱候终验——零动作 |
+
+| 巡检 | 2026-12-21T03:56:11Z+08 | bod busy（在办）余 13 席 idle·TMV 顶 19d492b45（约 20min）——非②态静默形态·网络通——零动作 |
+
+| COS 兜底拍（12-21 午拍·COO 驱动） | 2026-12-21T04:03:26Z+08 | batch-reports.jsonl 全仓零命中如实注（per-charter 形路径零命中=批收口四件未走完·与 COO 预勘一致）——TOS 状态根=远程机面（39.108.232.105·本机无本地克隆·未动远程）——**拍记=零批「无事」**——有事分级触发面零命中（批超时/PRE-PIPELINE/挂出率均无对象）——读数失败=零（零命中非读数失败）·不升 BOD——拍记回 COO 采录 |
+
+| 巡检·r-cos 拉起链知悉 | 2026-12-21T04:16:08Z+08 | 14 席全 idle·TMV 顶 be01cc2b6（BOD §837·15min 内）sg 验顶同——**知悉：r-cos 拉起链四层修毕候终验（sshd 守护挂成+seat 形态全通+模型链四层修 GLM 键/DS 真键三跳/providers 防御 422 真凶×3/dist 重构建·daemon 间歇活性候稳定窗）**——兜底拍采录闭环（1718）承悉——零动作 |
+
+| 巡检 | 2026-12-21T04:36:06Z+08 | bod busy（在办）余 13 席 idle·TMV 顶 be01cc2b6（约 20min）——非②态静默形态·网络通——零动作 |
+
+| 巡检 | 2026-12-21T04:56:05Z+08 | bod busy（在办）余 13 席 idle·TMV 顶 be01cc2b6（约 40min）——非②态静默形态·网络通——零动作 |
+
+| r-cos 挂账 CTO 三件转办 | 2026-12-21T05:01:14Z+08 | BOD 转达（CEO 令随批·§838·3d46bb585）：r-cos 拉起链收口——BOD 深勘 3.5h 修毕四层（GLM 键/DS 真键三跳/providers 防御/dist 重构建）+嵌套遮蔽实锚（agent-core/node_modules/trimodel 嵌套拷贝遮蔽修面）+req-dump 真形实锚——**终卡=DS anthropic 兼容面 openai 形 tool_calls+string content 组合 serde 拒（trimodel DS 兼容面缺 tool_calls→anthropic blocks 形转换·架构适配缺陷）**——基础设施全通·r-cos 活性候 CTO 修毕即达——**挂账 CTO 三件**：①DS 兼容面 tool_calls→blocks 适配（deepseek-anthropic.js·最高优）②GLM 正门 401（dist 陈旧·重构建/部署对齐）③agent-core loop.ts fail 轮 content 保形（MISSING 行→resume 污染——上游正修）——环境面齐（trimodel 全包换+dist 新+防御行×3+dump 探针）现环境直验——转 CTO 执行中 |
