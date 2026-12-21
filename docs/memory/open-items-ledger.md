@@ -3722,3 +3722,5 @@ metadata:
 | 巡检 | 2026-12-21T13:36:04Z+08 | bod busy 余 13 席 idle·TMV 顶 f130a6a4b（BOD §866）sg 验顶同——非②态（bod busy）·网络通——零动作 |
 
 | 巡检·DEM-055 增补知悉 | 2026-12-21T14:02:51Z+08 | cto busy+bod busy 余 12 席 idle·TMV 顶 8bd93c060（BOD §868·15min 内）sg 验顶同——**知悉：CEO 21:47 口谕·DEM-055 增补=R 面 14 席常驻子进程「新配置热吃」两小改路入池候选（key-cache 更新停空闲席重拉／deliver 信封带 model·7abe0cf9f）**——零动作 |
+
+| BOD 22:04 催办回执+自纠 | 2026-12-21T14:04:52Z+08 | BOD 催办（22:04·22:02 行未提交）：已提交推 sg（5316082b4）——**自纠：后续巡检行落账即 commit 推 sg 不再留未提交态**——22:02 拍读数=cto busy+bod busy 余 12 席 idle·TMV 顶 8bd93c060·DEM-055 增补知悉 |
