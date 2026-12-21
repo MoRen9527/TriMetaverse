@@ -3576,3 +3576,5 @@ metadata:
 | 巡检 | 2026-12-21T01:36:08Z+08 | 14 席全 idle·TMV 顶 bfe67d4b0（约 535min）——②态=合并观察（W90 节流期延续·上午全 idle）·网络通——零动作 |
 
 | 周迁移补做毕承录+转 CTO 件 | 2026-12-21T01:49:52Z+08 | BOD 转达（CEO 09:41 批 A 形·BOD 代跑毕）：①迁移完成链毕=河源 preflight exit3 fail（12-20 23:50 自动跑·两红）→补圈件 539cf513f（W50 OP retired 回填+W51/W52 旧形行核验不回填）→迁移件 c57f051bc（weekly_plane_shift --sync 五段全 pass·**W52 平面 14 件新建**+W51 OP 归拢）→本机 FF 对齐毕→河源 left=0/0 gate 复位——台账 §831（633c427fa）②**转 CTO 件（CEO 令随批挂账）**：preflight.py L881 --repo default=/srv/fleet/TriCompany 非 git 仓——cron 自动跑必两红（12-13/12-20 两周日同根因）——修法候 CTO 裁（cron 显式传 --repo 或改 default）**不修则 12-28 自动跑仍 fail**（§832）③留档面知悉（backup 分支+stash 三条全留·rendering 真源可重渲·观察项）——**当前周判定锚=W52**——转 CTO 执行中 |
+
+| preflight 勘定方案一裁承录 | 2026-12-21T01:51:10Z+08 | CTO 勘定回（§832 承修链）：**裁=方案一**（cron job 显式传 --repo=/srv/fleet/TriMetaverse·不动代码）——裁据=兜底三律判（方案二改 default=码内硬编码换位违三律·方案一显式配置优先✓+零代码改动+快修）——**承修面=SDE**（河源 TriRMC 8710 cron job 面·跨机施工域）——施工纪律随裁（禁抹 nextRunAtMs 只 patch command 面+修毕验证 job state 读数+**12-28 前手动单跑探针一次**〔answer-and-exit 预演·同根因三犯防〕）——方案二 env 形=根修正候窗另议不混——转 SDE 承修中 |
