@@ -22,7 +22,8 @@
 - path 含 `/anthropic` → `'anthropic'`（优先于 `/v1`——复合路径 `…/anthropic/v1` 取 anthropic）
 - host 含 `anthropic`（如 `api.anthropic.com`）→ `'anthropic'`（见 TD-2 呈审形注）
 - host/path 含 `openai` 或 path 含 `/chat/completions` → `'openai'`（「openai 形」）
-- path 含 `/v1` 段（`/v1` 结尾或 `/v1/…`）→ `'openai'`（`/v1beta` 不命中）
+- path 含 `/v1` 段（`/v1` 结尾或 `/v1/…`）→ `'openai'`（`/v1beta` 不命中·**仅非 loopback 主机**——见下条）
+- **loopback guard（CTO 审形裁 2026-12-21·TD-1 回炉）**：host 为 `localhost` / `127.0.0.0/8` / `::1` 时 `/v1`→openai heuristic 不触发（回落 provider 缺省）；`/anthropic` 具体路径信号照推断
 - 无地址信号 → `undefined`（调用方回落 provider 内置缺省）
 
 ### 1.2 三级优先级（`resolveWireProtocol`）
@@ -83,7 +84,7 @@ export function inferWireProtocol(endpointUrl: string | null | undefined): WireP
   if (path.includes('/anthropic')) return 'anthropic';
   if (host.includes('anthropic')) return 'anthropic';
   if (host.includes('openai') || path.includes('openai') || path.includes('/chat/completions')) return 'openai';
-  if (/(?:^|\/)v1(?:\/|$)/.test(path)) return 'openai';
+  if (!isLoopbackHost(host) && /(?:^|\/)v1(?:\/|$)/.test(path)) return 'openai';   // TD-1 回炉：loopback guard
   return undefined;
 }
 
@@ -137,7 +138,7 @@ private auditWireProtocols(): void {
 
 ## 四、技术债务标记
 
-- **TD-1（观察面·呈 CTO 裁）**：默认 `readConfig` 的 trimetaverse 端点 `http://127.0.0.1:8008/v1`（`/v1` 尾）推断 `openai` ≠ 内置 `anthropic` → 每次启动 1 条 warn（观察形即生效·实锚见 §三）。未改默认（非本件授权）。消音法=`TRIMODEL_TRIMETAVERSE_PROTOCOL=anthropic`（显式字段覆写）；或候 CTO 裁是否改默认 baseUrl / 规则。
+- **TD-1（已按 CTO 审形裁回炉——见 §六）**：默认 `readConfig` 的 trimetaverse 端点 `http://127.0.0.1:8008/v1`（`/v1` 尾）曾推断 `openai` ≠ 内置 `anthropic` → 启动 1 条误报 warn。CTO 裁=回炉 loopback guard（inferWireProtocol 对 loopback host 的 `/v1` 不推断 → 回落 provider 缺省）——回炉后默认 readConfig 零 mismatch warn。
 - **TD-2（呈审形注）**：`inferWireProtocol` 增 host 命中（`api.anthropic.com`→anthropic、`api.openai.com`→openai）——与 CEO 令 HTML 表「api.anthropic.com / api.openai.com 推不出→provider 缺省」的 `source` 标注差（**终值同**：anthropic/openai）；若 CTO 严格按字面 `/anthropic` 路径规则，可删 host 两行（无行为影响·仅 source 标注 inferred vs provider-default）。
 - **TD-3**：显式 protocol 字段当前只进判定/告警·**不驱动路由**（约束②明文「不改现役路由」）；长期消费接口已导出（index.ts）。
 - **TD-4**：`npm run lint` 在 TriModel 无 `eslint.config.*`（ESLint v9 报 could not find config）——预存环境缺口·本件未以 lint 为门（以 `tsc --noEmit` 为类型门）。
@@ -151,3 +152,14 @@ private auditWireProtocols(): void {
 - ①件毕承录 c15ea9b35（并行零撞面：未触 `providers/deepseek-anthropic.ts`）
 - CEO 令 HTML 6d677c50f（`docs/workflow/operating-records/2026-W52/trees/20261221-trimodel-wire-routing-after/trimodel-wire-routing-after.html`）
 - TriModel 实读：`src/config.ts` / `src/client.ts` / `src/index.ts` / `src/providers/*.ts`
+
+## 六、审形回炉记录（CTO 审形裁 2026-12-21·TD-1）
+
+- CTO 审形裁（COS 转办 720bd07da）：**过（TD-1 一笔回炉后放行）**；TD-2 裁=host 命中保留（地址一部分·无行为影响）。
+- **TD-1 回炉落码**（`src/wire-protocol.ts`）：`isLoopbackHost(host)`（localhost / 127.0.0.0/8 / ::1·URL.hostname IPv6 去方括号）为真时 `/v1`→openai heuristic 不触发 → 回落 provider 缺省（`/anthropic` 具体路径信号照推断）。trimetaverse 默认 `http://127.0.0.1:8008/v1` → infer undefined → resolve provider-default anthropic → 无 mismatch warn（误报消）。
+- 测试更新：`test/wire-protocol.test.ts` 21 → **24 用例**（+loopback infer/resolve/audit 三向断言；trimetaverse 误报案改「loopback 零 warn + 非 loopback /v1 仍 warn」双向断言）。
+- 回炉后读数（落笔时刻现查 2026-12-21T11:19:59Z / 19:19:59+08）：
+  - `npm run check` RC=0
+  - 新测：tests 24 · suites 5 · pass 24 · fail 0
+  - 全量：**429 tests / 399 pass / 14 fail / 16 skip**（回炉前 426/396/14/16 → Δpass=+3 恰=新增 loopback 断言全过；fail 14 同数既有族）
+  - dist rebuild：`npm run build` RC=0；src/wire-protocol.ts 19:15:14 → dist/src/wire-protocol.js 19:16:46（dist>src）；dist 冒烟：loopback 127/localhost/::1 → `undefined`·非 loopback `/v1` → openai·loopback `/anthropic` → anthropic·resolve loopback → `{"protocol":"anthropic","source":"provider-default"}`；dist 默认 readConfig 冒烟 **零 wire-protocol mismatch warn**
