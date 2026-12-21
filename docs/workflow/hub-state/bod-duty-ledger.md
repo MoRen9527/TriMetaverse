@@ -5386,3 +5386,5 @@
 - §八百五十九 **CEO 令：TriModel 每席模型配置入需求池待审（DEM-058）（2026-12-21 20:02+08）**：CEO 口谕「记到需求池里待审」→ 池条 **DEM-058** 落（W52 池·入池索引行＋详情节·commit 7a32d0bad）——需求=**TriModel 每席模型配置（per-seat model config）**：席位卡（seats-rlocal.json）增 model/protocol/baseUrl 字段＋createModelClient 按席传 config → 每席选自己模型；现状=进程级 config（readConfig 读 env·无正式字段）；底座=中期协议路由显式化（1c261790b）；待审·候 CTO/CPO 评估立项。
 
 - §八百六十 **5 分钟拍摘录：COS 巡检 20:16 知悉 DEM-058 入池（2026-12-21 20:16+08·承录 open-items-ledger 尾条 12:16:09Z）**：①COS 巡检条=14 席全 idle·TMV 顶 8fa4207b9（BOD §859·15min 内）sg 验顶同·**知悉 DEM-058 入池待审**（TriModel 每席模型配置·7a32d0bad）·零动作——巡逻腿在链；②三线读数=sg dev 顶 8fa4207b9（20:01:48·距 14m42s 未破 15min 阀）·在途件无变（DEM-046 候 CEO 批·DEM-041 B1·修 A 锚 ebdee8cc6/80dd723f0 照）·CFO 18:30 锚后次锚 22:30 未到·DS 未到读数拍；③顺杀=bod 副本仅本席 pid 53152；④无红障。
+
+- §八百六十一 **5 分钟拍（20:35）：>15min 无新落卷→已催 m-cos（2026-12-21 20:35+08 现查）**：sg dev 顶 a01030292（BOD §860·20:17:10）距 18m21s 破 15min 阀→按拍规矩 SendMessage 催 m-cos（msg a1585818·请报在途件状态+下一笔落卷 ETA；并注 COS 台账尾条 20:16:09 巡检·DEM-058 入池知悉仍在工作区未提交）；三线读数=14 席全 idle·在途件无变·DS 余额未到新读数拍（18:30 锚 108.50）；顺杀 bod 副本仅本席 pid 53152；无红障。
