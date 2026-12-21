@@ -163,3 +163,4 @@ private auditWireProtocols(): void {
   - 新测：tests 24 · suites 5 · pass 24 · fail 0
   - 全量：**429 tests / 399 pass / 14 fail / 16 skip**（回炉前 426/396/14/16 → Δpass=+3 恰=新增 loopback 断言全过；fail 14 同数既有族）
   - dist rebuild：`npm run build` RC=0；src/wire-protocol.ts 19:15:14 → dist/src/wire-protocol.js 19:16:46（dist>src）；dist 冒烟：loopback 127/localhost/::1 → `undefined`·非 loopback `/v1` → openai·loopback `/anthropic` → anthropic·resolve loopback → `{"protocol":"anthropic","source":"provider-default"}`；dist 默认 readConfig 冒烟 **零 wire-protocol mismatch warn**
+- **CTO 放行定谳（2026-12-21）**：回炉码面抽查过 + 读数认 → **审形闭环=放行定谳**——中期协议路由显式化（四约束）毕；卷 3ebbbdbe4 回填认。
