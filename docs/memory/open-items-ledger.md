@@ -3688,3 +3688,5 @@ metadata:
 | 巡检 | 2026-12-21T10:56:03Z+08 | bod busy（在办）余 13 席 idle·TMV 顶 c19023e01（约 20min）——非②态（bod busy）·网络通——零动作 |
 
 | CEO 口裁·选中期协议路由显式化 | 2026-12-21T11:00:32Z+08 | BOD 转达 CEO 口裁（19:00+08）：「**选中期，走协议路由显式化**」——TriModel wire 评估卷三阶段建议取**中期形**=config 增「按 endpoint 推断 wire 形」逻辑（地址含 /anthropic→anthropic 形）或显式 protocol 字段——TriModel 内 provider 名择形→协议择形的配置面精化（不搬层·低成本收 CEO 原则）——**转 CTO 承修/排程** +知会 FSD（短期 r-cos ①件在转换层内修形照旧·长期 THC 直发不立项）——BOD 台账 §851（d0b7fd870）——转办执行中 |
+
+| 中期协议路由承修裁·转 FSD | 2026-12-21T11:01:06Z+08 | CTO 承修裁（d3472ab23 转办链）：**裁=FSD 主执+CTO 审形**（TriModel 仓 config 面精化·小件半日级·与①件同仓不同文件可并行零撞面）——**修形四约束**：①协议判定函数化 inferWireProtocol(endpointUrl):'anthropic'|'openai'（'/anthropic'→anthropic·'/v1'/openai 形→openai·默认 provider 缺省）+显式 protocol 字段覆写（显式字段>地址推断>provider 缺省·双形并存）②注册期断言（infer 与 provider 内置 wire 不一致→启动 log warn·先 warn 观察形·不改现役路由）③接口预留（协议判定函数导出供长期消费·不搬层）④测试+dist（selftest 三形断言+dist rebuild 部署对齐·陈旧陷阱族照役）——审形窗=修毕呈审形（diff+测试读数）·时机=无硬时限·COO 排工窗照走——转 FSD 派工中 |
