@@ -53,7 +53,7 @@
 |---|---|---:|---|---|
 | 批 1 | TriCompany/docs/training 全量 | 99 | 2026-12-21 18:00 起·当晚 | 同目录同名 .html 伴生（md 保留=编辑面） |
 | 批 2 | TriMetaverse/docs/training | 22 | 候窗（批 1 毕后次批） | 同上 |
-| 批 3 | TriMMC 1 + TriTraining 14 | 15 | 候窗 | 同上 |
+| 批 3 | TriMMC 2（1 教程 + 1 README）+ TriTraining 14 | 16 | 候窗 | 同上 |
 | 桩 | 16 模块 README 索引桩 | 16 | 随模块教程立项 | 不另做 |
 
 ## 三、形族（教程 HTML 层）
@@ -66,6 +66,6 @@
 
 - 批 1（18:03 起）：TriCompany 仓 commit `77d3fa88f9f5d5589bf25a8a5100b277655c3735`（101 files·30,979 insertions：99 html + README 维护注 + `_tools/tutorial_html.py`）·origin + sg-server 双推·ls-remote 顶 hash 同值。
 - 批 2（18:05 起）：TriMetaverse 仓 commit `1ceb126754176c3a263b7987742d685e166acbfa`（23 files·4,634 insertions：22 html + README 维护注）·origin + sg-server 双推·ls-remote 顶 hash 同值。
-- 批 3（TriMMC 1 + TriTraining 14）候窗（未做）。
+- 批 3（TriMMC 2 + TriTraining 14 = 16 篇）候窗（未做；TriTraining 本地与 origin 有旧分歧·批 3 开工前先核仓向）。
 
 —— RDT 小吴（m-rdt）
