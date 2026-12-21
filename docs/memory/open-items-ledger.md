@@ -3700,3 +3700,5 @@ metadata:
 | TD-1 回炉毕承录 | 2026-12-21T11:21:06Z+08 | FSD 毕报（TD-1 回炉毕·卷回填 3ebbbdbe4）：wire-protocol.ts 增 isLoopbackHost guard（localhost/127.0.0.0-8/::1 的 /v1 尾不推 openai→回落 provider 缺省·消 trimetaverse 误报 warn）·TD-2 host 命中照裁保留——读数（19:20:53 现查）：tsc RC=0·新测 24/24（+3 loopback 断言）·全量 429/399/14/16（Δpass=+3·fail 同数既有族）·dist rebuild 毕（dist>src）·dist 默认 readConfig 冒烟零 mismatch warn——**候 CTO 放行**——转呈 CTO 中 |
 
 | 中期协议路由审形闭环·CTO 放行定谳 | 2026-12-21T11:21:21Z+08 | CTO 回执：**放行定谳——中期协议路由显式化（CEO 口裁选中期）审形闭环毕**（FSD 回炉毕 isLoopbackHost guard 落码·24/24 新测·全量 399 pass+3·fail 同数既有族·dist>src·默认 readConfig 冒烟零 mismatch warn=TD-1 误报消·码面抽查过 guard 只对 /v1 heuristic 生效 /anthropic 照推断）——卷 3ebbbdbe4 回填——**整链闭：CEO 口裁中期→CTO 裁→FSD 主执→审形→TD-1 回炉→放行**——转呈 BOD |
+
+| 中期协议路由 FSD 收口·done | 2026-12-21T11:21:37Z+08 | FSD 毕报收口：审形闭环=CTO 放行定谳——放行态读数（新测 24/24·全量 429/399/14/16·tsc RC=0·dist rebuild·零 mismatch warn）——卷 404e60e49 首交+3ebbbdbe4 回炉+cfe64b075 放行回填（19:21:14 现查）——**现势 done（闭）·无挂账** |
