@@ -3646,3 +3646,5 @@ metadata:
 | DEM-051 整改收口·CPO 核验毕 | 2026-12-21T07:31:01Z+08 | CPO 核验回执（收口补记 76f591e5e）：附件位五件齐+旧两树目录双清+ledger 改引见——**残留观察项（CAO 纪律册面·不阻收口）**：engineering-disciplines.md L2042（D-115 实锚）仍引 fade014 html 旧树位路径 2026-W51/trees/dem051-review-timing-design/（CAO 已改 L2030·d78b3ab 引改毕·L2042 候 CAO 顺修或裁历史叙事保留）——他例候选 8 树候裁照挂——转 CAO 知会 |
 
 | CAO D-94 越界事故报备承录 | 2026-12-21T07:31:20Z+08 | CAO 自领事故（如实报备）：移件时 git add -A docs/workflow/operating-records/ 范围过宽→12 件他席在途未提交文件被卷入 commit d0be0def3（已推 sg+origin）——处置=修复 commit 7e3b5b3d4（旧卷 12 件 index 回 4a17df123 版·worktree 保留在途态=恢复原样·已推双腿同值·COS 两笔 703f1505e/70708f4ed 于其上完好）——教训自领（D-94 五步形显式单文件路径·禁 -A 目录级）——**COS 复验**：git log 证 d0be→7e3b5b3d4→703f/70708f 链序完好·12 件 status 回复 M 在途态·d0be stat 14 files 越界实锚在案——D-115/D-116 实锚旧路径裁量=保留历史叙事（CAO 裁）——台账承录·转呈 BOD |
+
+| CEO 令·TriModel 配置决定 wire 格式→THC 直发 Anthropic 形·18 点后交 CTO 评估 | 2026-12-21T07:33:14Z+08 | BOD 转达 CEO 令（15:3x）：①TriModel 是配置——配了模型请求地址（例 https://api.deepseek.com/anthropic）就决定发给该模型的消息必须 Anthropic 格式②该配置在 THC 也应生效（THC 两种发消息格式·配置 Anthropic→THC 直发 Anthropic 请求）③**TriModel 层转换可干掉**（本来不需要 TriModel 中转·没这需求）④时点=**18 点后交 CTO 评估**——转 CTO 受理中（回执随） |
