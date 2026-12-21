@@ -22,10 +22,11 @@
 | 1 | dem051-mapping-assessment-20261219.md | dem051-prepipeline-dem-review-20261219/ | demand-pool-attachments/DEM-051/ | CPO 已移（本轮） |
 | 2 | dem051-mapping-assessment-v2-20261219.md | dem051-prepipeline-dem-review-20261219/ | demand-pool-attachments/DEM-051/ | CPO 已移（本轮） |
 | 3 | fade014-timing-sequence.html | dem051-review-timing-design/ | demand-pool-attachments/DEM-051/ | CPO 已移（本轮·随池条落位） |
-| 4 | cos-cpo-mechanism-design-20261220.md | dem051-review-timing-design/ | demand-pool-attachments/DEM-051/（定落） | COS 自移+改引（候） |
-| 5 | cao-visual-review-rules-20261220.md | dem051-review-timing-design/ | demand-pool-attachments/DEM-051/（定落） | CAO 面（候） |
+| 4 | cos-cpo-mechanism-design-20261220.md | dem051-review-timing-design/ | demand-pool-attachments/DEM-051/ | COS 自移+改引（已毕·703f1505e 新位+70708f4ed 旧树位删除半边补·ledger 3444 行改引） |
+| 5 | cao-visual-review-rules-20261220.md | dem051-review-timing-design/ | demand-pool-attachments/DEM-051/ | CAO 移入（已毕·d0be0def3·卷内 sourceOfTruth 改引） |
 
 - 纯 git mv 零改稿（评估卷/设计卷属主与内容不动）；移件后 `dem051-prepipeline-dem-review-20261219/` 已空目录已删，`dem051-review-timing-design/` 余 2 件候属主自移（清空即目录消失）。
+- **收口补记（2026-12-21）**：COS 自移毕 + CAO 移入毕 → 附件位五件齐（两评估卷+fade014 html+design 卷+视觉规则卷），旧两树目录（磁盘+树面）双清。残留观察项：`TriCompany/docs/workflow/engineering-disciplines.md` L2030（D-114 经验卷指针）/L2042 仍引旧树位路径（CAO 纪律册面·候 CAO 顺修或裁历史叙事保留）。
 
 ## 三、他例清点（W51 trees·池管侧供参·定性候裁）
 
@@ -53,8 +54,8 @@
 
 ## 四、候办
 
-- COS：自移 cos-cpo-mechanism-design-20261220.md 入位 + 改引（ledger「051 机制设计卷出形」行引用）。
-- CAO：自移 cao-visual-review-rules-20261220.md 入位 + 改引（D-114 条款引 `…/trees/dem051-review-timing-design/cao-visual-review-rules-20261220.md`）。
+- ~~COS：自移 cos-cpo-mechanism-design-20261220.md 入位 + 改引~~ → 已毕（703f1505e / 70708f4ed）。
+- ~~CAO：自移 cao-visual-review-rules-20261220.md 入位 + 改引~~ → 已毕（d0be0def3）；TriCompany 纪律册 D-114 指针旧路径残留候 CAO 顺修。
 - 他例候选定性：候 CAO/CEO 裁。
 
 —— CPO 小乔（m-cpo·池管主）·写前现查 2026-12-21T15:24:34+0800（date 现查原值）
