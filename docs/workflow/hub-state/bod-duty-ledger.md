@@ -5382,3 +5382,5 @@
 - §八百五十七 **中期协议路由显式化·审形闭环 CTO 放行定谳（2026-12-21 19:22+08·COS 转呈·承录 1c261790b）**：CTO 回执=**放行定谳·审形闭环毕**——FSD 回炉毕（isLoopbackHost guard 落码·24/24 新测·全量 429/399/14/16·dist rebuild dist>src·默认 readConfig 冒烟零 mismatch warn=TD-1 误报消）·码面抽查过（guard 只对 /v1 heuristic 生效·/anthropic 信号照推断）——卷 3ebbbdbe4 回填＋cfe64b075 放行回填——**整链闭：CEO 口裁选中期→CTO 承修裁→FSD 落码→审形→TD-1 回炉→放行；现势 done 无挂账**。HTML 同步（7da796cc7）＝TD-1 guard 修（trimetaverse 行·loopback /v1 不推断·footer 放行锚·24 用例）。
 
 - §八百五十八 **COS ②态巡检报：全 idle 15min+ 零落卷（2026-12-21 19:56+08·承录 46ee328e4）**：14 席全 idle·TMV 顶 4635df57c（19:22 落·约 34min）零新落卷——网络诊断=sg fetch+ls-remote 通（顶实达）·TriRLC/TriCompany 无新笔·河源 RHY 本拍未探（避高频连触限 IP·上拍 fetch 正常）——静默成因=19:00 段密流（中期协议路由闭环+D-117 批 1/2）后消化周期·候 CEO 裁/新令——巡检腿在链·静默形态维持节拍。
+
+- §八百五十九 **CEO 令：TriModel 每席模型配置入需求池待审（DEM-058）（2026-12-21 20:02+08）**：CEO 口谕「记到需求池里待审」→ 池条 **DEM-058** 落（W52 池·入池索引行＋详情节·commit 7a32d0bad）——需求=**TriModel 每席模型配置（per-seat model config）**：席位卡（seats-rlocal.json）增 model/protocol/baseUrl 字段＋createModelClient 按席传 config → 每席选自己模型；现状=进程级 config（readConfig 读 env·无正式字段）；底座=中期协议路由显式化（1c261790b）；待审·候 CTO/CPO 评估立项。
