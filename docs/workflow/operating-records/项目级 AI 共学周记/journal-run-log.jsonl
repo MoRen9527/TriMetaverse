@@ -32,4 +32,3 @@
 {"runId":"1f00f7cc","ts":"2026-12-16T11:33:37.189Z","action":"append","subtype":"revision","verdict":"REVISED","week":"2026-W51","entryNo":2,"title":"Windows junction 穿透删除：一次仓库被清空事故的排障思路与三层防复发","path":"D:\\Code\\ai\\TriMetaverse\\docs\\workflow\\operating-records\\2026-W51\\project-ai-community-weekly-2026-W51.md"}
 {"runId":"1f00f7cc","ts":"2026-12-16T11:33:37.365Z","action":"score","verdict":"PASS","week":"2026-W51","subtotal_s":80,"total":null,"omission":false}
 {"runId":"1f00f7cc","ts":"2026-12-16T11:33:37.676Z","action":"close","verdict":"ESCALATED","week":"2026-W51","agentVerdict":"approved","note":"CEO 令修订·时间线补全·run 链 REVISED+score PASS·脱敏口径不变"}
-{"runId":"1f00f7cc","ts":"2026-12-16T11:33:45.200Z","action":"close","verdict":"APPROVED","week":"2026-W51","agentVerdict":"approved","note":"C4 补提交毕·CEO 令时间线修订·REVISED+score PASS"}
