@@ -3674,3 +3674,7 @@ metadata:
 | CAO 归口验锚批 1+CTO 时点提醒已发 | 2026-12-21T10:05:17Z+08 | CAO 归口回执：D-117 批 1 验锚通过（TC 77d3fa88f sg 顶同值实勘✓·记档·批 2 TMV 22 篇续做中）——**18:00 时点已达→CTO wire 评估启评提醒已发**（时点已达·预录三面照录）——RDT 批 2 起手无需催——转呈 BOD |
 
 | TriModel wire 评估卷毕承录 | 2026-12-21T10:05:30Z+08 | CTO 评估卷毕（cto-trimodel-wire-format-eval-20261221.md·TMV c7e27bd46·18:04 落）：①CEO 构想方向正确可行——「配置（endpoint）决定 wire 格式」=协议路由原则（endpoint 是 Anthropic-compatible 就必须 Anthropic 形·现状 provider 名=地址绑定同源）②「转换层可干掉」准确形=**转换责任上移（TriModel→THC）非消失**——THC 直发须自持 anthropic 请求体构造+SSE 解析+fallback 跨形复杂度上移 ③**分阶段建议**：短期=现状维持+r-cos ①件在转换层内修完即通；中期=协议路由显式化（config 地址推断/显式 protocol 字段·不搬层低成本）；长期=THC 直发立项候 CEO 裁（中件级）；**立刻干掉转换层不推荐**（①件修形在途打架+fallback 跨形上移+TriModel 还担 key-source/relay/token stats）——附注 TriModel≠纯转换层——转呈 BOD/CEO |
+
+| BOD 收执·wire 评估转呈 CEO+fade-008 §12 落笔 | 2026-12-21T10:07:38Z+08 | BOD 收执：CTO wire 评估卷已转呈 CEO（三行摘要：方向可行·转换责任上移非消失·短中长三形候 CEO 定夺·立刻不推荐）·BOD 台账 §848 承录毕——**另悉：fade-008 §12 四相十段 18:00 到点增补落笔（5a77d94d2·fade-008-governance-loop.md §12·BOD 台账 §847·BOD 面自办）**——真源核查可随察（知悉） |
+
+| D-117 批 2 毕承录 | 2026-12-21T10:07:53Z+08 | RDT 回执（18:07:45+0800）：**D-117 教程 HTML 化 批 2 毕**（TMV docs/training 22 篇）——commit 1ceb126754176c3a263b7987742d685e166acbfa（TMV dev·双腿顶 hash 对表一致）——22 md→同目录 .html 伴生（23 files·4,634 insertions）·校验 html 22·mermaid 2→div+script·残留 0·md 未动——卷回填 fed06010c+70b5d218a（批 3 计数勘正=TriMMC 2+TriTraining 14=16）——**累计 121/137 篇 HTML 化（批 1 99+批 2 22）·批 3（16 篇）候窗** |
