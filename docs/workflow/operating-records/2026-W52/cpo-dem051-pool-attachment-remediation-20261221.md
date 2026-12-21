@@ -26,7 +26,7 @@
 | 5 | cao-visual-review-rules-20261220.md | dem051-review-timing-design/ | demand-pool-attachments/DEM-051/ | CAO 移入（已毕·d0be0def3·卷内 sourceOfTruth 改引） |
 
 - 纯 git mv 零改稿（评估卷/设计卷属主与内容不动）；移件后 `dem051-prepipeline-dem-review-20261219/` 已空目录已删，`dem051-review-timing-design/` 余 2 件候属主自移（清空即目录消失）。
-- **收口补记（2026-12-21）**：COS 自移毕 + CAO 移入毕 → 附件位五件齐（两评估卷+fade014 html+design 卷+视觉规则卷），旧两树目录（磁盘+树面）双清。残留观察项：`TriCompany/docs/workflow/engineering-disciplines.md` L2030（D-114 经验卷指针）/L2042 仍引旧树位路径（CAO 纪律册面·候 CAO 顺修或裁历史叙事保留）。
+- **收口补记（2026-12-21）**：COS 自移毕 + CAO 移入毕 → 附件位五件齐（两评估卷+fade014 html+design 卷+视觉规则卷），旧两树目录（磁盘+树面）双清。残留观察项已销：CAO d78b3ab 已改 TriCompany 纪律册 D-114 经验卷指针（L2030→demand-pool-attachments/DEM-051/）；D-115/D-116 实锚段旧树路径文字 CAO 裁「历史叙事冻结·保留不改」。另记：CAO 自领 d0be0def3 越界卷笔事故→7e3b5b3d4 回滚 12 件他席在途文件，与本轮池管件无涉（本席核验我面文件零受触）。
 
 ## 三、他例清点（W51 trees·池管侧供参·定性候裁）
 
