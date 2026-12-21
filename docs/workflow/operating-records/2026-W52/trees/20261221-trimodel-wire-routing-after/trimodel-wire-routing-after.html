@@ -133,7 +133,7 @@ sequenceDiagram
   <table>
     <thead><tr><th>优先级</th><th>依据</th><th>规则</th><th>例</th></tr></thead>
     <tbody>
-      <tr><td class="k">1</td><td>显式 protocol 字段（覆写）</td><td>配了就照它，不看地址</td><td><code>protocol: "anthropic"</code></td></tr>
+      <tr><td class="k">1</td><td>显式 protocol 字段（覆写）</td><td>配了就照它，不看地址</td><td><code>TRIMODEL_DEEPSEEK_ANTHROPIC_PROTOCOL=anthropic</code></td></tr>
       <tr><td class="k">2</td><td>endpoint 地址推断 · <code>inferWireProtocol(endpointUrl)</code></td><td>地址含 <code>/anthropic</code> → anthropic；<code>/v1</code> 等 openai 形 → openai</td><td><code>…/anthropic</code> → anthropic<br/><code>…/v1</code> → openai</td></tr>
       <tr><td class="k">3</td><td>provider 缺省</td><td>地址推不出的，用该 provider 原本内置的 wire 形</td><td><code>api.anthropic.com</code> 根地址 → anthropic</td></tr>
     </tbody>
@@ -148,8 +148,9 @@ sequenceDiagram
       <tr><td class="k">deepseek-anthropic</td><td><code>DEEPSEEK_ANTHROPIC_BASE_URL</code> = https://api.deepseek.com/anthropic</td><td><span class="chip anthropic">anthropic</span></td></tr>
       <tr><td class="k">deepseek</td><td><code>DEEPSEEK_BASE_URL</code> = https://api.deepseek.com/v1</td><td><span class="chip openai">openai</span></td></tr>
       <tr><td class="k">glm-anthropic</td><td><code>GLM_ANTHROPIC_BASE_URL</code> = https://open.bigmodel.cn/api/anthropic</td><td><span class="chip anthropic">anthropic</span></td></tr>
-      <tr><td class="k">anthropic</td><td><code>ANTHROPIC_BASE_URL</code> = https://api.anthropic.com</td><td>推不出 → provider 缺省 <span class="chip anthropic">anthropic</span></td></tr>
-      <tr><td class="k">openai</td><td><code>OPENAI_BASE_URL</code> = https://api.openai.com</td><td>推不出 → provider 缺省 <span class="chip openai">openai</span></td></tr>
+      <tr><td class="k">anthropic</td><td><code>ANTHROPIC_BASE_URL</code> = https://api.anthropic.com</td><td>host 含 anthropic → <span class="chip anthropic">anthropic</span></td></tr>
+      <tr><td class="k">openai</td><td><code>OPENAI_BASE_URL</code> = https://api.openai.com</td><td>host 含 openai → <span class="chip openai">openai</span></td></tr>
+      <tr><td class="k">trimetaverse</td><td><code>TRIMODEL_TRISTACISS_BASE_URL</code> = http://127.0.0.1:8008/v1</td><td>path 含 /v1 → <span class="chip openai">openai</span> ≠ 内置 anthropic → 启动 warn（TD-1·消音=TRIMODEL_TRIMETAVERSE_PROTOCOL=anthropic）</td></tr>
     </tbody>
   </table>
   </div>
@@ -158,9 +159,14 @@ sequenceDiagram
 DEEPSEEK_ANTHROPIC_BASE_URL=https://api.deepseek.com/anthropic   # 含 /anthropic → anthropic 形
 DEEPSEEK_BASE_URL=https://api.deepseek.com/v1                    # 含 /v1        → openai 形
 
-# 显式覆写（示例；字段名/落形以 FSD 呈审形为准）
-protocol: anthropic                                              # 强制 anthropic 形（不看地址）</pre>
-  <p class="note">显式字段 ＞ 地址推断 ＞ provider 缺省——三者并存，越靠前越优先。</p>
+# 显式覆写 → 6 个 env 键（一 provider 一个 · FSD 落码 404e60e49 实际名）
+TRIMODEL_DEEPSEEK_ANTHROPIC_PROTOCOL=anthropic                   # 强制 anthropic 形（不看地址）
+TRIMODEL_DEEPSEEK_PROTOCOL=openai
+TRIMODEL_ANTHROPIC_PROTOCOL=anthropic
+TRIMODEL_GLM_ANTHROPIC_PROTOCOL=anthropic
+TRIMODEL_OPENAI_PROTOCOL=openai
+TRIMODEL_TRIMETAVERSE_PROTOCOL=anthropic                         # TD-1 消音法</pre>
+  <p class="note">显式字段 ＞ 地址推断 ＞ provider 缺省——三者并存，越靠前越优先。字段名按 FSD 落码（404e60e49·候 CTO 审形）。</p>
 </section>
 
 <section>
@@ -176,18 +182,22 @@ GLM_ANTHROPIC_BASE_URL      = https://open.bigmodel.cn/api/anthropic</pre>
 
     <li>
       <div class="step-head"><span class="step-no">02</span><span class="step-what">判 wire 形 <small>inferWireProtocol(endpointUrl) → 'anthropic' | 'openai'</small></span><span class="chip wire">新函数</span></div>
-<pre>inferWireProtocol(url):
-  含 "/anthropic"            → 'anthropic'
-  /v1 或 openai 形           → 'openai'
-  推不出                     → provider 缺省（provider 原本内置的 wire）
-优先级：显式 protocol 字段 ＞ 地址推断 ＞ provider 缺省</pre>
+<pre>inferWireProtocol(endpointUrl) → 'anthropic' | 'openai' | undefined
+  path 含 /anthropic                  → 'anthropic'（优先于 /v1）
+  host 含 anthropic                   → 'anthropic'
+  host/path 含 openai 或 path 含 /chat/completions → 'openai'
+  path 含 /v1 段（/v1 或 /v1/…）      → 'openai'（/v1beta 不命中）
+  无信号                              → undefined（回落 provider 缺省）
+
+resolveWireProtocol → { protocol, source }   source ∈ explicit | inferred | provider-default</pre>
     </li>
 
     <li>
       <div class="step-head"><span class="step-no">03</span><span class="step-what">注册期 assert <small>推断形 vs provider 内置 wire</small></span><span class="chip wire">启动期</span></div>
-<pre>对每个已注册 provider：
-  inferred = inferWireProtocol(该 provider 的 baseUrl)
-  if inferred ≠ provider 内置 wire  → 启动 log warn（观察形·不改现役路由）</pre>
+<pre>ModelClient 构造（provider 注册后·buildRegistry 前）→ this.auditWireProtocols()
+  对每个已注册 provider：resolveWireProtocol(...) 对表 PROVIDER_BUILTIN_WIRE[provider]
+  不一致 → console.warn('[trimodel] wire-protocol mismatch (observe-only·不改路由):
+            provider=… resolved=… source=… builtin=… endpoint=…')</pre>
       <p class="note">先 warn 观察，不动现役路由（CTO 承修裁约束②）。</p>
     </li>
 
@@ -240,14 +250,14 @@ openai 形  ：choices[].delta / [DONE] →
 <section>
   <h2><span class="n">E</span>四约束（CTO 承修裁 609ffa9df · FSD 主执 + CTO 审形）</h2>
   <ul class="limits">
-    <li><b>① 协议判定函数化</b>：<code>inferWireProtocol(endpointUrl): 'anthropic' | 'openai'</code>（/anthropic→anthropic · /v1 等→openai · 推不出→provider 缺省）＋ 显式 protocol 字段覆写（显式 ＞ 地址推断 ＞ provider 缺省，双形并存）。</li>
-    <li><b>② 注册期断言</b>：infer 与 provider 内置 wire 不一致 → 启动 log warn（先 warn 观察形，不改现役路由）。</li>
-    <li><b>③ 接口预留</b>：协议判定函数导出，供长期 THC 直发消费（不搬层）。</li>
-    <li><b>④ 测试＋dist</b>：selftest 三形断言 ＋ dist rebuild 部署对齐（陈旧陷阱族照役）。</li>
+    <li><b>① 协议判定函数化</b>：<code>src/wire-protocol.ts</code> — <code>inferWireProtocol(endpointUrl)</code> ／ <code>resolveWireProtocol({protocol, endpointUrl, providerDefault})</code> ＋ config 6 个可选 protocol 字段（<code>TRIMODEL_&lt;PROVIDER&gt;_PROTOCOL</code>·显式 ＞ 地址推断 ＞ provider 缺省·双形并存）。</li>
+    <li><b>② 注册期断言</b>：<code>client.ts</code> 构造期 <code>auditWireProtocols()</code> → 与 <code>PROVIDER_BUILTIN_WIRE</code> 不一致 → <code>console.warn</code>（observe-only·不改现役路由）。</li>
+    <li><b>③ 接口预留</b>：<code>index.ts</code> 导出 inferWireProtocol / resolveWireProtocol / parseWireProtocol / auditWireProtocol / PROVIDER_BUILTIN_WIRE（供长期消费·不搬层）。</li>
+    <li><b>④ 测试＋dist</b>：<code>test/wire-protocol.test.ts</code> 21 用例全过 ＋ dist rebuild 对齐（陈旧陷阱族照役）。</li>
   </ul>
 </section>
 
-<footer>source: CTO 评估卷 cto-trimodel-wire-format-eval-20261221.md（c7e27bd46）· CTO 承修裁（609ffa9df·COS 承录）· TriModel src/config.ts + src/client.ts 实读（buildRegistry / providers）· CEO 口裁 2026-12-21 19:00（BOD §851）· 改前对照页=rcos-message-format-journey.html</footer>
+<footer>source: CTO 评估卷 cto-trimodel-wire-format-eval-20261221.md（c7e27bd46）· CTO 承修裁（609ffa9df·COS 承录）· FSD 落码 404e60e49（wire-protocol.ts·config 6 字段·test 21 用例·READY_FOR_REVIEW 候 CTO 审形）· TriModel src/config.ts + src/client.ts 实读（buildRegistry / providers）· CEO 口裁 2026-12-21 19:00（BOD §851）· 改前对照页=rcos-message-format-journey.html</footer>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.9.1/mermaid.min.js"></script>
 <script>
