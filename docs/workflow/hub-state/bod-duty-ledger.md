@@ -5384,3 +5384,5 @@
 - §八百五十八 **COS ②态巡检报：全 idle 15min+ 零落卷（2026-12-21 19:56+08·承录 46ee328e4）**：14 席全 idle·TMV 顶 4635df57c（19:22 落·约 34min）零新落卷——网络诊断=sg fetch+ls-remote 通（顶实达）·TriRLC/TriCompany 无新笔·河源 RHY 本拍未探（避高频连触限 IP·上拍 fetch 正常）——静默成因=19:00 段密流（中期协议路由闭环+D-117 批 1/2）后消化周期·候 CEO 裁/新令——巡检腿在链·静默形态维持节拍。
 
 - §八百五十九 **CEO 令：TriModel 每席模型配置入需求池待审（DEM-058）（2026-12-21 20:02+08）**：CEO 口谕「记到需求池里待审」→ 池条 **DEM-058** 落（W52 池·入池索引行＋详情节·commit 7a32d0bad）——需求=**TriModel 每席模型配置（per-seat model config）**：席位卡（seats-rlocal.json）增 model/protocol/baseUrl 字段＋createModelClient 按席传 config → 每席选自己模型；现状=进程级 config（readConfig 读 env·无正式字段）；底座=中期协议路由显式化（1c261790b）；待审·候 CTO/CPO 评估立项。
+
+- §八百六十 **5 分钟拍摘录：COS 巡检 20:16 知悉 DEM-058 入池（2026-12-21 20:16+08·承录 open-items-ledger 尾条 12:16:09Z）**：①COS 巡检条=14 席全 idle·TMV 顶 8fa4207b9（BOD §859·15min 内）sg 验顶同·**知悉 DEM-058 入池待审**（TriModel 每席模型配置·7a32d0bad）·零动作——巡逻腿在链；②三线读数=sg dev 顶 8fa4207b9（20:01:48·距 14m42s 未破 15min 阀）·在途件无变（DEM-046 候 CEO 批·DEM-041 B1·修 A 锚 ebdee8cc6/80dd723f0 照）·CFO 18:30 锚后次锚 22:30 未到·DS 未到读数拍；③顺杀=bod 副本仅本席 pid 53152；④无红障。
