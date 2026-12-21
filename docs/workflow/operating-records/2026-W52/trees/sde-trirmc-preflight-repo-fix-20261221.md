@@ -27,6 +27,19 @@
 - **今晨 CEO manual rerun 已迁毕**（c57f051bc commit 注记实锚：manual rerun 09:46·CEO 批 A 形补圈一气呵成·left=1 交圈欠账清）——12-20 晚拍两红的实际影响已由 CEO 通道清·本修形=防 12-28 三犯+自动链回归正形。
 - **方法自捕（dubious ownership 假阴性一例）**：首勘 TriMetaverse「目录不在或非 git 仓」=误报（ssh 用户非属主→rev-parse 拒）·fleet 属主形+safe.directory 豁免正勘=仓在（仓列表反证）——勘「仓不在」断言前先排 ownership 拒形。
 
+## 四、安全预演补跑毕（COS 径裁授权面·c5bcbe556 承录后执）
+
+**入口勘定**：preflight main=**纯检查面实锚**（readings 全检查器零 git 写面·退出码纯 verdict 3/5/4/2/0——真迁移=payload.command 脚本后段）→预演=单跑 preflight 行（零迁移风险）·授权面即执。
+
+**预演读数（两形三跑）**：
+- jedih 会话形（首跑）：git 族红×2（dubious ownership）=**预演环境伪影**（ssh 用户≠fleet）——但 **修形达锚实锤**：git 报错对象已从「TriCompany 非 git 仓」变「TriMetaverse 属主拒」=--repo 真消费实证·原根因红消形
+- **fleet 形复验（在役同形·RC=2）**：git_hygiene=**True**·diverge=**True**（`left=0 right=5 verdict=behind`——非分叉面·c57f051bc 已推 remote 实锚）·healthz=True·ceo_ruling=True state=continue（shift-W50 ruling carry_over 在役读回）——**唯余 week_math 红=预期内**（预演日周一非周日·结构防线·12-28 拍自然绿）
+- model_supply=skip-no-token（CLI 面·在役面=daemon env 带token 真跑·下拍自然验）
+
+**定谳**：修形全链达锚（fleet 形在役同形下 git 族全绿）·唯余红=week_math 结构性预期·F-3/纪律四款照役毕。
+
+**自捕二笔**：①管道 tail 吃 RC 假读数一例（`cmd|tail` 的 $?=tail RC——真 RC 落文件直取正形）②preflight 输出结构=assertions 键（非 readings 假设——盲解析 None 假读数——结构先勘后解析）。
+
 ## 使用依据
 
 - COS 派工信（CTO 方案一裁·四款施工纪律+F-3 三查+探针令）
