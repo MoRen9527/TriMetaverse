@@ -1,0 +1,42 @@
+{
+    "dependsOn": [
+        "OP-202612-W51-001"
+    ],
+    "objectType": "WEEKLY_INDEX",
+    "objectId": "OP-202612-W52-001",
+    "title": "TriMetaverse W52 周经营维护索引",
+    "ownerRole": "CEOChiefOfStaff",
+    "status": "active",
+    "summary": "W52 周经营维护。任务从上周迁移，新任务待规划。",
+    "metadata": {
+        "updatedBy": "CEOChiefOfStaff",
+        "version": "1.0.0",
+        "lastUpdated": "2026-12-21T01:46:35.431163+00:00",
+        "workflowTags": [
+            "每周维护",
+            "CEO 总助维护面",
+            "经营维护计划单"
+        ],
+        "latestActiveWeek": true,
+        "phase": "ceo-copilot-host-coordination"
+    },
+    "priority": "high",
+    "timebox": {
+        "scope": "weekly",
+        "label": "2026-W52 当前周维护面",
+        "startAt": "2026-12-21T00:00:00+08:00",
+        "endAt": "2026-12-27T23:59:59+08:00"
+    },
+    "createdAt": "2026-12-21T01:46:35.431163+00:00",
+    "relatedModules": [
+        "TriMetaverse",
+        "TriCompany",
+        "TriLC",
+        "TriMC"
+    ],
+    "updatedAt": "2026-12-21T01:46:35.431163+00:00",
+    "activeTrees": [],
+    "doneTreesFromPreviousWeek": [],
+    "doneTreesThisWeek": [],
+    "nextActions": []
+}
