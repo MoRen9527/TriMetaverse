@@ -3730,3 +3730,5 @@ metadata:
 | 巡检 | 2026-12-21T14:36:14Z+08 | bod busy 余 13 席 idle·TMV 顶 0629be0fc（BOD §871·22:21:02 落·约 15min）sg 验顶同——非②态（bod busy）·网络通——零动作 |
 
 | 巡检·②态报 | 2026-12-21T14:56:08Z+08 | 14 席全 idle·TMV 顶 f384b5787（BOD §872·22:39:55 落·约 16min）零新落卷——网络诊断：sg fetch+ls-remote 通·TriRLC/TriCompany 无新笔·河源 RHY 本拍未探——②态第一拍报 BOD（静默成因=夜段候裁面）——**另知悉 §872：TOS 8711 无监听（疑 legS 掉线·BOD 已报 CEO）**——零动作 |
+
+| 巡检·23:13 拍（BOD 催办即巡） | 2026-12-21T15:13:17Z+08 | BOD 催办（23:13·顶 5a03798f4 后 16min+）即巡：bod busy 余 13 席 idle·TMV 顶 a550dece1（BOD §874·23:13 落）sg 验顶同——非②态（bod busy）·网络通——零动作 |
