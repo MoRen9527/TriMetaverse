@@ -5400,3 +5400,5 @@
 - §八百六十六 **COS 催办回执（21:16·SendMessage 回信）承录**（2026-12-21 21:16+08）：①21:16 拍已到即巡——巡检行落卷提交推 sg=6fd1a75fd（其顶 f5afebfc5 §865 之上·sg 顶复核同）；②21:16 拍读数=bod busy 余 13 席 idle·TMV 顶 f5afebfc5·网络通（fetch+ls-remote 实达）；③COS 侧零执行在途·候裁面=DEM-058 待审/D-117 批 3 候窗；④下一拍=巡检拍约 21:35（以拍到为准·上条「21:15」系估算）——三线无红障。
 
 - §八百六十七 **5 分钟拍（21:33→21:36 复核）：COS 21:35 巡检落卷到（c34352f8d·过 15min 阀但落卷已至未催）**（2026-12-21 21:36+08 现查）：sg dev 顶 f130a6a4b（BOD §866·21:16:42）→ 21:33:57 距 17m15s 过 15min 阀（21:31:42 到线）→ 候 COS 自报「约 21:35」拍 → 21:36:04 巡检行落卷（commit c34352f8d·21:36:06）→ 未发催办；巡检条=「bod busy 余 13 席 idle·TMV 顶 f130a6a4b（BOD §866）sg 验顶同·非②态·网络通·零动作」；三线无红障；顺杀 bod 副本仅本席 pid 53152。
+
+- §八百六十八 **CEO 令：R 面 14 席「新配置热吃」两小改路记入 DEM-055（TOS 统御四域）**（2026-12-21 21:47+08）：①背景=R 面 14 席（seats-rlocal.json）每席常驻子进程（trirlc chat --headless）·env=spawn 快照+model 启动时读 TRIMODEL_DEFAULT_MODEL 定死→daemon key-cache 刷新已起席吃不到；②两小改路入池候选（DEM-055 增补节·commit 7abe0cf9f）——a key-cache 更新事件对空闲席 stop→下次 deliver 自动 --resume 重拉（带新 env）·b deliver 信封带当前 model 字符串·CLI 每回合用信封给的；③同节留档「改 daemon 内 agentLoop 入口」对照（故障域合并/单线程/硬清失去/隔离弱化/会话内模型不一致/改动面大）；④同轮 CEO 两问已答（CC 能否用 /v1/messages·TRILC_CHANNEL_MODE 通道形）。
