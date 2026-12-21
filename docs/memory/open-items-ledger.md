@@ -3614,3 +3614,13 @@ metadata:
 | 巡检 | 2026-12-21T05:16:23Z+08 | fsd busy（件① DS 兼容面适配施工中）余 13 席 idle·TMV 顶 f04ae786e（我承录·2min）sg 验顶同——r-cos 三件现势=①施工②毕候键③候上游——零动作 |
 
 | r-cos 件① DS 兼容面适配毕承录 | 2026-12-21T05:16:54Z+08 | FSD 毕报（最高优时效守·催办销）：**适配面落码毕**（TriModel src/providers/deepseek-anthropic.ts·chat+stream 双段同构）——①assistant tool_calls→tool_use blocks 投影（safeParse+text 块随行——string content+tool_calls 组合拒面修）②tool(role)→user tool_result blocks 投影（tool_use_id 回指形——openai role:'tool' serde 拒面修）③普通 string content 零触——纪律三面照走（serde 对照+build RC=0+dist 投影冒烟 tool_result 4/tool_use 7 全命中）——TriModel 零仓面如实注（零 .git·dist 面=运行真身已新形）——**r-cos 三件现势：①毕②毕候键③候上游——r-cos 活性=件①②齐候 CEO 活性键发放** |
+
+| 巡检 | 2026-12-21T05:36:08Z+08 | 14 席全 idle·TMV 顶 c15ea9b35（我承录·20min）——②态=候键面形态（r-cos ①②毕·活性唯一候 CEO 键·③候上游）——网络通——零动作 |
+
+| 巡检 | 2026-12-21T05:56:08Z+08 | 14 席全 idle·TMV 顶 c15ea9b35（约 40min）——②态第二拍=合并观察（候键面形态·r-cos 活性候 CEO 键）——网络通——零动作 |
+
+| 巡检 | 2026-12-21T06:16:07Z+08 | 14 席全 idle·TMV 顶 c15ea9b35（约 60min）——②态第三拍=合并观察（候键面形态）·网络通——零动作 |
+
+| 巡检·全席回切DS+r-cos 活了知悉 | 2026-12-21T06:36:09Z+08 | **全席重启换代会（新 refs 12min 前·本席模型=deepseek-flash〔位面二翻全席回切 DS·CFO 1719=GLM 96% 烧止·W99 不触发·通道C免发〕）**——14 席新代会全 idle·bod busy——TMV 顶 5e310e974（BOD §839·15min 内）sg 验顶同——**重大知悉：r-cos 活了·deepseek-flash 实测通（FSD 修面 TriModel/dist 同步目标机两位→ping HTTP200·STREAM depth=0）**——r-cos 三件链（①DS 适配②GLM dist ③候上游）+活性达面成·候 BOD/CEO 终验读数——零动作 |
+
+| 巡检 | 2026-12-21T06:56:04Z+08 | 14 席全 idle（新代会 32min）·TMV 顶 5e310e974（约 30min）——②态观察（全席换代重启后首静默·候 CEO 终验读数）·网络通——零动作 |
