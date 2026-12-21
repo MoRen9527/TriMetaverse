@@ -99,3 +99,9 @@ WantedBy=multi-user.target
 
 - COS：① 上机取证协调 CEO 通道（RDP 会话执行命令块或授权通道）→ 取证读数回台账。
 - CTO：审形（TOS unit 变更：tcos-tunnel-dev 停 / relay 新建 / socat-8711 清 · dev keeper.cmd 改 · 验收读数复核）。
+
+## CTO 审形回执（2026-12-22 02:34:42 CST · CTO 卷 b323ae199）
+
+- **②③ 验收过（APPROVE）· ① BLOCKED 认可**；CTO 独立复验读数（TOS relay/ss/curl 三面 + dev keeper.cmd 347 字节/ssh 59912/Startup/HKCU Run/任务/archive 六件）与本卷一致。
+- 审形注记：① ExitOnForwardFailure=yes 未生效实证照单收（勘正入册·原卷选形理由之一被削弱·选型结论不变）；② **衍生挂账（候窗·不阻本轮）**：keeper.cmd 现仅 -R 18713 一条转发——若 TOS 18713 被占，ssh 可能存活但静默无转发（进程存在探活看不出）→ 后窗加真链路探活（与腿半开探活同族）；③ ::1:8713 不再监听接受（route 127.0.0.1 字面量无影响）；④ ① 命令块审阅可用，候 CEO 通道读数回 → CTO 复核。
+- SDE 承接：衍生挂账随后窗推进（本轮不动）；① 候 CEO 通道读数回 → 读数回 CTO 复核。
