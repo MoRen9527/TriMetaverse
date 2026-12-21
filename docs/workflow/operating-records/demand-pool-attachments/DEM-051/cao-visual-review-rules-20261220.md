@@ -1,10 +1,10 @@
 # 审阅与机读文档双形规则·经验总结卷（CEO 15:59 令·fade014 立制素材·CAO 归口）
 
-- sourceOfTruth: TriMetaverse/docs/workflow/operating-records/2026-W51/trees/dem051-review-timing-design/cao-visual-review-rules-20261220.md
+- sourceOfTruth: TriMetaverse/docs/workflow/operating-records/demand-pool-attachments/DEM-051/cao-visual-review-rules-20261220.md
 - syncMode: source-only
 - lastSyncedAt: 2026-12-20T16:00:10+08:00
 - 对象件：C:\RecoveryUSB\artifacts\fade014-timing-sequence.html（9761B·DEM-051 FADE 十段时序图页）
-- 对照件：trees/dem051-review-timing-design/cos-cpo-mechanism-design-20261220.md（md 源卷）
+- 对照件：demand-pool-attachments/DEM-051/cos-cpo-mechanism-design-20261220.md（md 源卷）
 - 落册随行：D-114 可视化审阅件与机读文档双形纪律（纪律册·本卷=立制素材卷）
 
 ---
