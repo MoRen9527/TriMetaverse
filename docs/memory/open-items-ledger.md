@@ -3780,3 +3780,5 @@ metadata:
 | CTO TOS 三件审形毕承录 | 2026-12-21T18:34:54Z+08 | CTO 卷 b323ae199（2026-W51 trees/20261219-tos-dispatch-latency/cto-tos-outage-three-item-acceptance-20261222.md）——**②③验收过（CTO 独立复验）**：TOS tcos-tunnel-dev disabled/inactive·tcos-relay-8713 active（socat 127.0.0.1:8713→127.0.0.1:18713）·curl 8713/healthz=200 trimlc·18711 监听消失·8711/8712 照旧 200；dev keeper.cmd 347B（-L 18708 + -R 18713）·ssh 59912·Startup 仅余 tcos-tunnel.vbs·HKCU Run 删·任务 Disabled·归档六件——**①阻塞属实**（dev→172.16.221.78 不可达·TOS 不可达私网·无 sshd 转发腿）→走 CEO 通道协调正确·**请转呈 SDE 卷 §① 所附「CEO 可直接执行命令块」（Event Log 四查+powercfg 三读+电源策略修）**——CEO 执行后读数回台账→CTO 复核——候窗挂账（已列卷）：18713 真链路探活/腿半开探活（同族）——转呈 BOD 中 |
 
 | CTO 审形毕转呈+回执 | 2026-12-21T18:35:21Z+08 | 转呈 BOD（请转 CEO 执行 SDE 卷 §① 命令块）已发·CTO 收悉回执已发（承录 2f01ab46d）——候 CEO 执行读数回台账 |
+
+| 巡检 | 2026-12-21T18:36:08Z+08 | 14 席全 idle·TMV 顶 1c9071761（BOD §923·02:35:32 落·约 1min）sg 验顶同——网络通——零动作 |
