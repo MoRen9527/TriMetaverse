@@ -3648,3 +3648,25 @@ metadata:
 | CAO D-94 越界事故报备承录 | 2026-12-21T07:31:20Z+08 | CAO 自领事故（如实报备）：移件时 git add -A docs/workflow/operating-records/ 范围过宽→12 件他席在途未提交文件被卷入 commit d0be0def3（已推 sg+origin）——处置=修复 commit 7e3b5b3d4（旧卷 12 件 index 回 4a17df123 版·worktree 保留在途态=恢复原样·已推双腿同值·COS 两笔 703f1505e/70708f4ed 于其上完好）——教训自领（D-94 五步形显式单文件路径·禁 -A 目录级）——**COS 复验**：git log 证 d0be→7e3b5b3d4→703f/70708f 链序完好·12 件 status 回复 M 在途态·d0be stat 14 files 越界实锚在案——D-115/D-116 实锚旧路径裁量=保留历史叙事（CAO 裁）——台账承录·转呈 BOD |
 
 | CEO 令·TriModel 配置决定 wire 格式→THC 直发 Anthropic 形·18 点后交 CTO 评估 | 2026-12-21T07:33:14Z+08 | BOD 转达 CEO 令（15:3x）：①TriModel 是配置——配了模型请求地址（例 https://api.deepseek.com/anthropic）就决定发给该模型的消息必须 Anthropic 格式②该配置在 THC 也应生效（THC 两种发消息格式·配置 Anthropic→THC 直发 Anthropic 请求）③**TriModel 层转换可干掉**（本来不需要 TriModel 中转·没这需求）④时点=**18 点后交 CTO 评估**——转 CTO 受理中（回执随） |
+
+| CTO 受理回执·TriModel wire 评估 | 2026-12-21T07:33:39Z+08 | CTO 受理回执（承录 c232d5865）：受理评估·**时点照令=18:00 后首拍启评估**（18:00 前不占时）——评估面预录三面=THC 直发 Anthropic 形可行性（THC 两形面勘定）+TriModel 转换层剥离面（deepseek-anthropic.js 等 provider serde 面·含 r-cos ①件 DS 适配在途面关联）+纯配置决定 wire 格式架构形（配置→协议路由面·Provider/Model 统一配置层边界对表）——候 18:00 后评估卷落 |
+
+| D-117 存量全扫清单收卷承录 | 2026-12-21T07:35:37Z+08 | CAO 归口收卷：RDT 出卷《D-117 存量全扫清单+整改排期》（rd-trainer/workbench/d117-tutorial-html-inventory-and-plan-20261221.md）——读数=137 md 教程体（TriCompany 99/TMV 22/TriMMC 1/TriTraining 14）·既有 html 1 件保留·**排期批 1=99 篇今晚 18:00 起（D-117 时点）**→批 2/3 候窗·形族照 D-114+落位 D-115 合规✓——批 1 毕回执锚候 RDT |
+
+| 巡检 | 2026-12-21T07:36:04Z+08 | bod busy 余 13 席 idle·TMV 顶 60d43f922（BOD §843·15min 内）sg 验顶同——TriRLC 无新笔·TriCompany 顶 d78b3ab——零动作 |
+
+| 巡检 | 2026-12-21T07:56:01Z+08 | 14 席全 idle·TMV 顶 60d43f922（约 15min）——②态观察（18:00 时点前候启面：CTO 评估 18:00 后/RDT 批 1 18:00 起）·网络通——零动作 |
+
+| 巡检 | 2026-12-21T08:16:33Z+08 | bod busy 余 13 席 idle·TMV 顶 fb5ad1304（BOD §844·15min 内）sg 验顶同——**知悉：RDP 剪贴板不通排查→换非回环地址口 172.16.199.72:13390 测试（服务端全绿·候 CEO 实测）**——零动作 |
+
+| 巡检 | 2026-12-21T08:36:01Z+08 | 14 席全 idle·TMV 顶 185f52c68（BOD §845·15min 内）sg 验顶同——**知悉：RDP 剪贴板根因定位（TUI 复制不过/微信浏览器可过=Claude Code Windows 剪贴板双写族 上游 #106239/#107168/#87205·13390 测试口撤）**——零动作 |
+
+| 巡检 | 2026-12-21T08:56:02Z+08 | bod busy 余 13 席 idle·TMV 顶 ec23d697b（BOD §846·5 分钟拍摘录·15min 内）sg 验顶同——候 18:00 时点（CTO wire 评估+RDT 批 1）——零动作 |
+
+| 巡检 | 2026-12-21T09:16:03Z+08 | 14 席全 idle·TMV 顶 ec23d697b（约 20min）——②态观察·网络通——**候 18:00 时点（约 45min）：下拍过 18:00 即发 18:00 时点提醒给 CTO（wire 评估启评）+RDT（批 1 启做）**——零动作 |
+
+| 巡检 | 2026-12-21T09:36:07Z+08 | 14 席全 idle·TMV 顶 ec23d697b（约 40min）——②态观察·网络通——候 18:00 时点（约 24min 后）——零动作 |
+
+| 巡检 | 2026-12-21T09:56:03Z+08 | 14 席全 idle·TMV 顶 ec23d697b（约 60min）——②态观察·网络通——**现查 17:56 距 18:00 差 4min 未到点不抢跑**·下拍（>18:00）即发 CTO/RDT 时点提醒——零动作 |
+
+| D-117 批 1 毕承录 | 2026-12-21T10:04:52Z+08 | RDT 回执（18:04:42+0800）：**D-117 教程 HTML 化承制批 1 毕**——commit 77d3fa88f9f5d5589bf25a8a5100b277655c3735（TC dev·双腿顶 hash 对表一致）——内容=TriCompany/docs/training 99 篇 md→同目录 .html 伴生（101 files·30,979 insertions·含 README 维护注+生成器 _tools/tutorial_html.py）——校验=html 计 100（99 新+1 既有）·mermaid 3 处→div.mermaid+script·残留码栅 0·md 99 篇未动——形族照 D-114·**下一步=批 2 TMV docs/training 22 篇起手**——**18:00 时点已过（18:04）→发 CTO wire 评估时点提醒** |
