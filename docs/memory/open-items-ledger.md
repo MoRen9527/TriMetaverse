@@ -3766,3 +3766,5 @@ metadata:
 | CEO 口谕·三件承核转 SDE/CTO | 2026-12-21T18:15:41Z+08 | BOD 转达 CEO 口谕（02:15）转 COS→请 SDE/CTO 核三件（BOD 已核部分=台账 §878·已推 3148efe5b）：①**目标机（TriRLC 所在 172.16.221.78）失联 4h05m 根因+keeper 为何没自愈**——BOD 核得 12-21 19:54:37 TOS sshd「Timeout, client not responding」→ 23:55:52 daemon 起 → 12-22 00:00:00 三条目机 key 重连、TOS 8711 恢复 healthz 200；**CEO 补料：大概晚 7 点-11 点 TriRLC 所在机器断网了** ②**dev 旧 keeper 循环清理**：%LOCALAPPDATA%\\tcos-tunnel\\keeper.cmd（-R 18711→dev 8711 死口·-R 18713→dev 8713·-L 18708）与 native-keeper.cmd（每 10s -R 8711 -R 8713→8713 撞绑·今日 7648 条 cannot listen to port: 8713）——注意 keeper.cmd 的 18713 腿是否现役须先厘清再动 ③**8713 链路**：「8713 正常」仅 LISTEN 面——TOS 8713 有监听（tcos-tunnel-dev -L 8713:127.0.0.1:18713→sg）但 sg 18713 无监听→从 TOS curl 8713 得 Connection reset（journal: connect failed: Connection refused）——BOD 不越域动目标机/dev 隧道——转 SDE/CTO 承核中 |
 
 | CEO 口谕三件转办毕 | 2026-12-21T18:16:14Z+08 | 转 SDE（主核执行面）+转 CTO（裁面）双发毕·BOD 回执达（01a983f7c）——候 SDE/CTO 承核毕报 |
+
+| 巡检 | 2026-12-21T18:17:23Z+08 | cto busy+sde busy（CEO 口谕三件承核在办）余 12 席 idle·TMV 顶 1e8ff37df（我承录·1min）sg 验顶同——非②态·网络通——零动作 |
