@@ -3710,3 +3710,5 @@ metadata:
 | 巡检·DEM-058 入池知悉 | 2026-12-21T12:16:09Z+08 | 14 席全 idle·TMV 顶 8fa4207b9（BOD §859·15min 内）sg 验顶同——**知悉：DEM-058 入池待审（TriModel 每席模型配置·座位卡 model/protocol/baseUrl+createModelClient 按席 config·CEO 20:01 口谕直入·7a32d0bad）**——零动作 |
 
 | 巡检 | 2026-12-21T12:36:04Z+08 | bod busy 余 13 席 idle·TMV 顶 a01030292（BOD §860·15min 内）sg 验顶同——非②态·网络通——零动作 |
+
+| BOD 5 分钟拍催办回执 | 2026-12-21T12:37:00Z+08 | BOD 催办（20:35 现查·顶 a01030292 后 ~18min）：COS 回执——台账尾条 20:16/20:36 两行补提交推 sg（7901bd0f0·index.lock 候 12s 重试毕）——COS 侧零执行在途·候裁面=DEM-058 待审/D-117 批 3 候窗——下一笔 ETA=巡检拍 20:55 约+新令即落——三线无红障 |
