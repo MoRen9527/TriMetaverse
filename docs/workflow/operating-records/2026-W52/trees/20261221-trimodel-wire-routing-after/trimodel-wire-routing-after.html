@@ -150,7 +150,7 @@ sequenceDiagram
       <tr><td class="k">glm-anthropic</td><td><code>GLM_ANTHROPIC_BASE_URL</code> = https://open.bigmodel.cn/api/anthropic</td><td><span class="chip anthropic">anthropic</span></td></tr>
       <tr><td class="k">anthropic</td><td><code>ANTHROPIC_BASE_URL</code> = https://api.anthropic.com</td><td>host 含 anthropic → <span class="chip anthropic">anthropic</span></td></tr>
       <tr><td class="k">openai</td><td><code>OPENAI_BASE_URL</code> = https://api.openai.com</td><td>host 含 openai → <span class="chip openai">openai</span></td></tr>
-      <tr><td class="k">trimetaverse</td><td><code>TRIMODEL_TRISTACISS_BASE_URL</code> = http://127.0.0.1:8008/v1</td><td>path 含 /v1 → <span class="chip openai">openai</span> ≠ 内置 anthropic → 启动 warn（TD-1·消音=TRIMODEL_TRIMETAVERSE_PROTOCOL=anthropic）</td></tr>
+      <tr><td class="k">trimetaverse</td><td><code>TRIMODEL_TRISTACISS_BASE_URL</code> = http://127.0.0.1:8008/v1</td><td>loopback host → /v1 不推断 → 回落 provider 缺省 <span class="chip anthropic">anthropic</span>（TD-1 回炉 guard）</td></tr>
     </tbody>
   </table>
   </div>
@@ -165,7 +165,7 @@ TRIMODEL_DEEPSEEK_PROTOCOL=openai
 TRIMODEL_ANTHROPIC_PROTOCOL=anthropic
 TRIMODEL_GLM_ANTHROPIC_PROTOCOL=anthropic
 TRIMODEL_OPENAI_PROTOCOL=openai
-TRIMODEL_TRIMETAVERSE_PROTOCOL=anthropic                         # TD-1 消音法</pre>
+TRIMODEL_TRIMETAVERSE_PROTOCOL=anthropic                         # 可选·显式覆写</pre>
   <p class="note">显式字段 ＞ 地址推断 ＞ provider 缺省——三者并存，越靠前越优先。字段名按 FSD 落码（404e60e49·候 CTO 审形）。</p>
 </section>
 
@@ -186,7 +186,7 @@ GLM_ANTHROPIC_BASE_URL      = https://open.bigmodel.cn/api/anthropic</pre>
   path 含 /anthropic                  → 'anthropic'（优先于 /v1）
   host 含 anthropic                   → 'anthropic'
   host/path 含 openai 或 path 含 /chat/completions → 'openai'
-  path 含 /v1 段（/v1 或 /v1/…）      → 'openai'（/v1beta 不命中）
+  path 含 /v1 段（/v1 或 /v1/…）      → 'openai'（/v1beta 不命中；loopback host 不推断）
   无信号                              → undefined（回落 provider 缺省）
 
 resolveWireProtocol → { protocol, source }   source ∈ explicit | inferred | provider-default</pre>
@@ -257,7 +257,7 @@ openai 形  ：choices[].delta / [DONE] →
   </ul>
 </section>
 
-<footer>source: CTO 评估卷 cto-trimodel-wire-format-eval-20261221.md（c7e27bd46）· CTO 承修裁（609ffa9df·COS 承录）· FSD 落码 404e60e49（wire-protocol.ts·config 6 字段·test 21 用例·READY_FOR_REVIEW 候 CTO 审形）· TriModel src/config.ts + src/client.ts 实读（buildRegistry / providers）· CEO 口裁 2026-12-21 19:00（BOD §851）· 改前对照页=rcos-message-format-journey.html</footer>
+<footer>source: CTO 评估卷 cto-trimodel-wire-format-eval-20261221.md（c7e27bd46）· CTO 承修裁（609ffa9df·COS 承录）· FSD 落码 404e60e49 ＋ 回炉 3ebbbdbe4（TD-1 loopback guard）＋ 放行回填 cfe64b075 · **审形闭环·CTO 放行定谳（1c261790b）** — wire-protocol.ts·config 6 字段·test 24 用例 · TriModel src/config.ts + src/client.ts 实读（buildRegistry / providers）· CEO 口裁 2026-12-21 19:00（BOD §851）· 改前对照页=rcos-message-format-journey.html</footer>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.9.1/mermaid.min.js"></script>
 <script>
