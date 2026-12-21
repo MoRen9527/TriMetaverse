@@ -3624,3 +3624,5 @@ metadata:
 | 巡检·全席回切DS+r-cos 活了知悉 | 2026-12-21T06:36:09Z+08 | **全席重启换代会（新 refs 12min 前·本席模型=deepseek-flash〔位面二翻全席回切 DS·CFO 1719=GLM 96% 烧止·W99 不触发·通道C免发〕）**——14 席新代会全 idle·bod busy——TMV 顶 5e310e974（BOD §839·15min 内）sg 验顶同——**重大知悉：r-cos 活了·deepseek-flash 实测通（FSD 修面 TriModel/dist 同步目标机两位→ping HTTP200·STREAM depth=0）**——r-cos 三件链（①DS 适配②GLM dist ③候上游）+活性达面成·候 BOD/CEO 终验读数——零动作 |
 
 | 巡检 | 2026-12-21T06:56:04Z+08 | 14 席全 idle（新代会 32min）·TMV 顶 5e310e974（约 30min）——②态观察（全席换代重启后首静默·候 CEO 终验读数）·网络通——零动作 |
+
+| CEO 令·内部资料不落仓外→转 CAO 立纪律 | 2026-12-21T06:59:13Z+08 | BOD 转达 CEO 令「不要让他们把公司的内部资料写到仓库外去」：①事实=两件内部资料 HTML 曾落仓外 C:\\RecoveryUSB\\artifacts\\（fade014-timing-sequence.html/rcos-message-format-journey.html）——②已办=BOD 代搬回仓（commit ee9351dc7+台账 §840 545a81e8a·仓外原件已删目录清空）——落位=W51 dem051 树+W52 20261221-rcos-message-format-journey 树——③**请 CAO 入册纪律方向**：公司内部资料（文档/审阅件/图/台账/证据）一律落仓库内 operating-records 树·不得写仓外（个人盘/临时目录）——疑与 D-114 审阅件形族衔接·条号措辞候 CAO 裁——④回执确认转达 CAO——转办执行中 |
