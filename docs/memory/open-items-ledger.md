@@ -3670,3 +3670,5 @@ metadata:
 | 巡检 | 2026-12-21T09:56:03Z+08 | 14 席全 idle·TMV 顶 ec23d697b（约 60min）——②态观察·网络通——**现查 17:56 距 18:00 差 4min 未到点不抢跑**·下拍（>18:00）即发 CTO/RDT 时点提醒——零动作 |
 
 | D-117 批 1 毕承录 | 2026-12-21T10:04:52Z+08 | RDT 回执（18:04:42+0800）：**D-117 教程 HTML 化承制批 1 毕**——commit 77d3fa88f9f5d5589bf25a8a5100b277655c3735（TC dev·双腿顶 hash 对表一致）——内容=TriCompany/docs/training 99 篇 md→同目录 .html 伴生（101 files·30,979 insertions·含 README 维护注+生成器 _tools/tutorial_html.py）——校验=html 计 100（99 新+1 既有）·mermaid 3 处→div.mermaid+script·残留码栅 0·md 99 篇未动——形族照 D-114·**下一步=批 2 TMV docs/training 22 篇起手**——**18:00 时点已过（18:04）→发 CTO wire 评估时点提醒** |
+
+| CAO 归口验锚批 1+CTO 时点提醒已发 | 2026-12-21T10:05:17Z+08 | CAO 归口回执：D-117 批 1 验锚通过（TC 77d3fa88f sg 顶同值实勘✓·记档·批 2 TMV 22 篇续做中）——**18:00 时点已达→CTO wire 评估启评提醒已发**（时点已达·预录三面照录）——RDT 批 2 起手无需催——转呈 BOD |
