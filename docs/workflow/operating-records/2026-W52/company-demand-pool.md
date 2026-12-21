@@ -71,6 +71,7 @@
 | DEM-052 | 需求 | 培训学院小游戏培训——参考项目 game-anything+papercraft | BOD（CEO 2026-12-19 02:41 口谕直入·BOD 转达链） | 2026-12-19 | **待审**（候评审·051 时序化流程若立走评审窗）；详情节见卷尾 |
 | DEM-053 | 需求 | 开源数字人实时直播——senseNova realita 研究入库 | BOD（CEO 2026-12-19 02:47 口谕直入·BOD 转达链） | 2026-12-19 | **待审**（研究活·资料盘/能力面摸底非施工）；详情节见卷尾 |
 | DEM-054 | 需求 | TOS 侧 14 席 dsh acp 部署（minimal 最快·周日窗前·支撑 051/039 首用）+TOS BOD 重启 acp 接入增补 | BOD（CEO 2026-12-19 10:58 口谕立·BOD 转达链） | 2026-12-19 | **已裁行·minimal 直接施工**（免评审·COO 排工·CTO/FSD/SDE 执）；详情节见卷尾 |
+| DEM-058 | 需求 | **TriModel 每席模型配置**（per-seat model config：席位卡增 model/protocol/baseUrl 字段＋createModelClient 按席传 config → 每席选自己模型） | BOD（CEO 2026-12-21 口谕直入·BOD 转达链） | 2026-12-21 | **待审**（产品化需求·候 CTO/CPO 评估立项·批前零动工）；详情节见卷尾 |
 
 ## 教训区（教训条目一览·CEO 扫描面）
 
@@ -886,3 +887,13 @@
 
 - **增补**: DEM-049（IPD case 自动建会议·每 IPD 编号一会议室·CEO 12-18 研究令）**放 056 挂靠**——IPD 执行面场景化应用（056=IPD 内容确认令同裁）·候批定性照守（039 底座完工再裁启用）。挂靠件现=030-IPD+049。
 - **增补**: 2026-12-20T15:26+0800（CEO 口谕·BOD 转达链）。
+
+### DEM-058 · TriModel 每席模型配置（per-seat model config）（CEO 2026-12-21 20:01 口谕·待审）
+
+- **原始需求**: CEO 问「未来可以在 TriModel 支持每席接自己配置的模型么？」——答可行 → CEO 令「记到需求池里待审」。
+- **需求内容**: 每席可配自己的模型——席位卡（seats-rlocal.json 席条目·现已有 writeAllowlist / allowedTools 字段形）增 model / protocol / baseUrl 字段；createModelClient 按席传 config → 每席选自己模型（端点 / 协议形）。
+- **现状**: config 为进程级（readConfig() 读 env）；每席独立进程（粗粒度 per-process env：TRIMODEL_DEFAULT_MODEL / baseUrl）但无正式字段。
+- **底座（中期已铺）**: 协议路由显式化（2026-12-21 中期形·CTO 放行定谳 1c261790b）——endpoint＋协议判定（地址推断 / 显式 protocol 字段 6 键 env）已能接任意 Anthropic-compat / OpenAI-compat 端点 → 每席配不同端点不同形。
+- **活性定性**: 待审候选·产品化需求——候 CTO/CPO 评估立项（批前零动工）。
+- **关联**: 中期协议路由显式化（1c261790b·c7e27bd46·wire-protocol.ts）/ TriModel config.ts+client.ts / 席位卡 seats-rlocal.json。
+- **入池**: 2026-12-21T20:01+0800（CEO 口谕直入·BOD 转达链·候 CPO 池管确认）。
