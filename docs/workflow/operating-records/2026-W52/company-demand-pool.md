@@ -905,3 +905,12 @@
 - **对照留档（未采纳形）**: 把 14 席改成 daemon 内 agentLoop 入口（heartbeat/task 同类·每回合读新 env）——坏处：故障域合并（14 席同进程连坐）/单进程单线程（一席重活卡其它席）/硬清能力失去（超时只能 AbortController·kill 连坐 daemon）/席级隔离弱化（进程级 env 策略变每次传参）/会话内模型一致性被打断（prompt cache 失效等）/改动面大（stdin/stdout stream-json+单飞闸+超时梯+attach 事件流+懒重拉全要重做）。
 - **关联**: DEM-058（TriModel 每席模型配置·per-seat model）/ DEM-037（14 席自动压缩+/clear·会话管理面）/ TriRLC seat-sessions.ts + chat-headless.ts + config/key-cache.ts。
 - **增补**: 2026-12-21T21:47+0800（CEO 口谕直入·BOD 转达链）。
+
+### DEM-055 增补二 · R 面各席「daemon 内会话表」形（方案 A·每回合现读配置）·候审（CEO 2026-12-22 02:15 口谕「这个记入 DEM-055 待审」）
+
+- **增补（提议形·方案 A）**: daemon 内会话表——sessionName → { sessionId, transcript 文件, 上次活跃 }；每条来信按名字找会话 → 从 sessionStore 读回历史 messages → 调 agentLoop 跑这一轮 → 把新消息追加回 transcript。**无子进程、无 env 快照**：配置每轮现读（key-cache 更新下一回合即吃到；「每回合吃新配置」自然满足）；并发靠每会话一把单飞锁（seat-sessions 现有单飞闸思路沿用）。
+- **对照**: 与 2026-12-21 增补「对照留档（未采纳形）·daemon 内 agentLoop 入口」同形式的正面候选——该留档坏处清单（故障域合并/单进程并发/硬清/席级隔离/会话内模型一致性）候审时一并评估。
+- **CEO 随问两点（留档）**: ①与 Claude Code「读 transcript 最近压缩+增量上下文」有什么区别——同形（transcript 落盘+上下文装配+压缩摘要），差别在宿主：Claude Code 每会话一进程·本形会话表在 daemon 内（可跨调用方按名寻址·无常驻 CLI 进程）。②env 每轮刷新「中途换模型」是否出问题——键/端点每轮刷安全；**模型中途换有风险**（历史消息形与协议/供应商耦合·上下文长度/成本/能力差·prompt cache）→ 需门（默认会话级钉模型·显式切才换；或切=新会话）。
+- **状态**: 入池待审·候审（批前零动工）。
+- **关联**: DEM-055 增补（2026-12-21 21:47 两小改路）/ DEM-058（每席模型配置）/ DEM-037（会话管理）/ TriRLC seat-sessions.ts + chat-headless.ts、agent-core loop.ts、sessionStore。
+- **增补**: 2026-12-22T02:15+0800（CEO 口谕直入·BOD 转达链）。
