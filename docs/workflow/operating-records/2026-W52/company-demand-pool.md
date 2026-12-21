@@ -897,3 +897,11 @@
 - **活性定性**: 待审候选·产品化需求——候 CTO/CPO 评估立项（批前零动工）。
 - **关联**: 中期协议路由显式化（1c261790b·c7e27bd46·wire-protocol.ts）/ TriModel config.ts+client.ts / 席位卡 seats-rlocal.json。
 - **入池**: 2026-12-21T20:01+0800（CEO 口谕直入·BOD 转达链·候 CPO 池管确认）。
+
+### DEM-055 增补 · 14 席常驻子进程「新配置热吃」两小改路（CEO 2026-12-21 21:47 口谕）
+
+- **增补（背景·R 面 14 席配置吃不到）**: R 面 14 席（seats-rlocal.json·r-cos+13 席）每席=一个常驻子进程（trirlc chat --headless·seat-sessions.ts）；其 env 是 daemon spawn 时快照（spawnSeat: childEnv={...process.env,...}），且模型名在 CLI 启动时读 process.env.TRIMODEL_DEFAULT_MODEL 定死（chat-headless.ts:126）→ daemon 的 key-cache 定时刷新只改 daemon 自己的 process.env——已起的席吃不到新模型/key，要重启席进程才吃到。
+- **增补（两小改路·CEO 令入池候选）**: 若只为「吃到新配置」，动得小的两条路——① **保留常驻子进程，在 daemon 的 key-cache 更新事件里对空闲席触发 stop → 下次 deliver 自动 --resume 重拉（带新 env）**；② **deliver 信封里把当前 model 字符串带上，CLI 每回合用信封给的**（不用动进程环境）。
+- **对照留档（未采纳形）**: 把 14 席改成 daemon 内 agentLoop 入口（heartbeat/task 同类·每回合读新 env）——坏处：故障域合并（14 席同进程连坐）/单进程单线程（一席重活卡其它席）/硬清能力失去（超时只能 AbortController·kill 连坐 daemon）/席级隔离弱化（进程级 env 策略变每次传参）/会话内模型一致性被打断（prompt cache 失效等）/改动面大（stdin/stdout stream-json+单飞闸+超时梯+attach 事件流+懒重拉全要重做）。
+- **关联**: DEM-058（TriModel 每席模型配置·per-seat model）/ DEM-037（14 席自动压缩+/clear·会话管理面）/ TriRLC seat-sessions.ts + chat-headless.ts + config/key-cache.ts。
+- **增补**: 2026-12-21T21:47+0800（CEO 口谕直入·BOD 转达链）。
