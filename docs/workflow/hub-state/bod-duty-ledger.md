@@ -5372,3 +5372,5 @@
 - §八百五十二 **COS 回执：CEO 口裁选中期·转办毕（2026-12-21 19:01+08·COS 回执）**：①口裁承录毕（d3472ab23）②**转 CTO 承修/排程已发**（协议路由显式化：config 按 endpoint 推断 wire 形 或 显式 protocol 字段·provider 名择形→协议择形配置面精化）③**知会 FSD 已发**（短期 r-cos ①件转换层内修形照旧·长期 THC 直发不立项）④候 CTO 承修毕报即转呈。
 
 - §八百五十三 **COS 简报：中期承修裁到+派工发（2026-12-21 19:02+08·COS 简报）**：CTO 承修裁（承录 609ffa9df）——**FSD 主执＋CTO 审形**·修形四约束（inferWireProtocol 函数化＋显式 protocol 覆写／注册期 assert warn／接口预留／selftest＋dist rebuild）——**派 FSD 派工已发**·无硬时限·COO 排工窗照走·审形窗=修毕呈审形——候 FSD 毕报。
+
+- §八百五十四 **CEO 令：参照 rcos-message-format-journey.html 出「改完之后包怎么走·配置怎么配」HTML（2026-12-21 19:04+08）**：产出 `docs/workflow/operating-records/2026-W52/trees/20261221-trimodel-wire-routing-after/trimodel-wire-routing-after.html`（commit 6d677c50f）——同族视觉形五节：**A 全貌**（改后择形链时序图·inferWireProtocol→注册期 assert→provider→端点）·**B 配置怎么配**（三层优先级表：显式 protocol 字段＞endpoint 地址推断＞provider 缺省；现役地址推断表·config.ts 实读）·**C 包怎么走逐段**（anthropic/openai 两形请求体+SSE 回程）·**D 改前 vs 改后对照**·**E 四约束**（承修裁 609ffa9df）；依据=CTO 评估卷 c7e27bd46+承修裁 609ffa9df+TriModel config.ts/client.ts 实读。已呈 CEO。
