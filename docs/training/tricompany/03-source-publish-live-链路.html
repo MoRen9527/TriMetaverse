@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>source -&gt; publish -&gt; live 链路 · RDT 教程</title>
+<meta name="claude:search" content="source -&gt; publish -&gt; live 链路——RDT 技术培训教程（讲解面·非真源）。源 md：tricompany/03-source-publish-live-链路.md。sourceOfTruth: TriMetaverse/docs/training/tricompany/03 source publish live 链路.md syncMode: source only lastSyncedAt: 2026 06 04 CTO review 的核心意见很简单： ">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#f4f5f7; --fg:#1a2330; --muted:#5b6878; --accent:#0f6fde; --amber:#b06f14;
+  --panel:#ffffff; --panel-line:#d7dde5;
+  --chip:#e9eff7; --line:#dde2e9;
+  --code-bg:#eef1f6; --code-fg:#1c2a3a;
+  --face:'IBM Plex Sans',system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#12161c; --fg:#e8eaf0; --muted:#9aa5b5; --accent:#6aa8ff; --amber:#e2a54f;
+  --panel:#171d26; --panel-line:#2b3644;
+  --chip:#1f2836; --line:#2b3644;
+  --code-bg:#0e1319; --code-fg:#dbe4ef; color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#12161c; --fg:#e8eaf0; --muted:#9aa5b5; --accent:#6aa8ff; --amber:#e2a54f;
+  --panel:#171d26; --panel-line:#2b3644;
+  --chip:#1f2836; --line:#2b3644;
+  --code-bg:#0e1319; --code-fg:#dbe4ef; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--face);
+  font-size:15.5px;line-height:1.7;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0 calc(48px + env(safe-area-inset-bottom,0px));}
+.wrap{max-width:880px;margin:0 auto;}
+header.doc-head{padding-block:36px 8px;}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:500;}
+h1{font-size:30px;font-weight:700;line-height:1.2;margin:10px 0 8px;text-wrap:balance;letter-spacing:-.01em;}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+.meta span{font-family:var(--mono);font-size:12px;color:var(--muted);background:var(--chip);border:1px solid var(--line);border-radius:4px;padding:3px 9px;}
+nav.toc{background:var(--panel);border:1px solid var(--panel-line);border-radius:8px;padding:12px 18px 14px;margin-top:18px;}
+nav.toc .toc-title{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+nav.toc ul{list-style:none;margin:6px 0 0;padding-left:0;}
+nav.toc ul ul{padding-left:16px;}
+nav.toc li{margin:3px 0;}
+nav.toc a{color:var(--fg);text-decoration:none;font-size:14px;}
+nav.toc a:hover{color:var(--accent);text-decoration:underline;}
+article{margin-top:8px;}
+h2{font-size:20px;font-weight:600;margin:36px 0 8px;padding-top:10px;border-top:1px solid var(--line);text-wrap:balance;}
+h3{font-size:17px;font-weight:600;margin:26px 0 6px;}
+h4{font-size:15.5px;font-weight:600;margin:20px 0 4px;}
+p{margin:9px 0;max-width:74ch;}
+a{color:var(--accent);}
+ul,ol{padding-left:22px;}
+li{margin:4px 0;}
+pre{background:var(--code-bg);color:var(--code-fg);border:1px solid var(--line);border-radius:6px;
+  padding:12px 14px;overflow-x:auto;font-family:var(--mono);font-size:13px;line-height:1.55;}
+code{font-family:var(--mono);font-size:.92em;}
+:not(pre)>code{background:var(--chip);border-radius:3px;padding:1px 4px;}
+.table-wrap{overflow-x:auto;margin:12px 0;}
+table{width:100%;border-collapse:collapse;font-size:13.5px;}
+th{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:var(--muted);text-align:left;padding:7px 10px;border-bottom:2px solid var(--line);font-weight:500;}
+td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top;}
+blockquote{margin:12px 0;padding:2px 16px;border-left:3px solid var(--amber);background:var(--panel);border-radius:0 6px 6px 0;}
+blockquote p{margin:6px 0;}
+hr{border:0;border-top:1px solid var(--line);margin:24px 0;}
+img{max-width:100%;}
+details{margin:10px 0;}
+summary{cursor:pointer;}
+.diagram-panel{background:var(--panel);border:1px solid var(--panel-line);border-radius:8px;padding:16px 12px 8px;margin:14px 0;overflow-x:auto;}
+.mermaid{display:flex;justify-content:center;}
+footer{margin-top:40px;font-family:var(--mono);font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;line-height:1.8;}
+footer a{color:var(--accent);}
+@media (max-width:640px){h1{font-size:24px} h2{font-size:18px} table{font-size:12.5px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="doc-head">
+  <div class="eyebrow">RDT 技术培训 · tricompany</div>
+  <h1>source -&gt; publish -&gt; live 链路</h1>
+  <div class="meta"><span>讲解面 · 非真源</span><span>HTML 形族 · D-117 / D-114</span></div>
+</header>
+<nav class="toc" aria-label="目录"><div class="toc-title">目录</div><ul><li><a href="#文档同步元信息">文档同步元信息</a></li><li><a href="#1-为什么这条链必须被讲清楚">1. 为什么这条链必须被讲清楚</a></li><li><a href="#2-source-层规则必须先回到-tricompany">2. Source 层：规则必须先回到 TriCompany</a></li><li><a href="#3-publish-层为什么要有-support-bundle">3. Publish 层：为什么要有 support bundle</a></li><li><a href="#4-live-层入口不是全部但入口必须唯一">4. Live 层：入口不是全部，但入口必须唯一</a></li><li><a href="#5-central-summary-层为什么中央-docs-只做摘要">5. Central Summary 层：为什么中央 docs 只做摘要</a></li><li><a href="#6-syncmode四种同步状态怎么理解">6. syncMode：四种同步状态怎么理解</a></li><li><a href="#7-当前态与目标态">7. 当前态与目标态</a><ul><li><a href="#当前态">当前态</a></li><li><a href="#目标态">目标态</a></li></ul></li><li><a href="#8-本章小结">8. 本章小结</a></li></ul></nav>
+<article>
+<h2 id="文档同步元信息">文档同步元信息</h2>
+<ul>
+<li>sourceOfTruth: TriMetaverse/docs/training/tricompany/03-source-publish-live-链路.md</li>
+<li>syncMode: source-only</li>
+<li>lastSyncedAt: 2026-06-04</li>
+</ul>
+<h2 id="1-为什么这条链必须被讲清楚">1. 为什么这条链必须被讲清楚</h2>
+<p>CTO review 的核心意见很简单：<strong>如果 training 只讲理念，不讲链路，新人会以为 TriCompany 只是几篇文档和几个 agent；只有把 source -&gt; publish -&gt; live 讲清楚，大家才会知道到底该改哪里、发到哪里、谁是当前有效入口。</strong></p>
+<p>TriCompany 当前至少有四层承载面：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>层</th>
+<th>位置</th>
+<th>角色</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>source truth</td>
+<td><code>TriCompany/</code></td>
+<td>模块源侧真源，维护规则、代码、workflow、source-agents、binding 生成逻辑</td>
+</tr>
+<tr>
+<td>support bundle</td>
+<td><code>TriMetaverse/TriCompany-host-assets/</code></td>
+<td>当前 Copilot-host 使用的支撑包、发布副本、对象载荷与部分证据</td>
+</tr>
+<tr>
+<td>live entry</td>
+<td><code>TriMetaverse/.github/</code></td>
+<td>当前宿主实际可发现、可调用的 live 入口</td>
+</tr>
+<tr>
+<td>central summary</td>
+<td><code>TriMetaverse/docs/</code></td>
+<td>中央层边界、协议、治理与 operating record 摘要</td>
+</tr>
+</tbody>
+</table></div>
+<p>如果不强制四层分工，最容易出现三种灾难：</p>
+<ol>
+<li>support bundle 演化成第二真源；</li>
+<li>live <code>.github</code> 被误当成长期设计面；</li>
+<li>中央 <code>docs</code> 被迫承担模块实现正文。</li>
+</ol>
+<h2 id="2-source-层规则必须先回到-tricompany">2. Source 层：规则必须先回到 TriCompany</h2>
+<p><code>docs/workflow/tricompany-copilot-host-assets-governance.md</code> 已经明确：<code>TriCompany/</code> 是模块真源仓。<br />
+这里维护的是：</p>
+<ul>
+<li><code>.github/source-agents/</code> 下的源侧五件套；</li>
+<li><code>runtime/cognition/</code> 下的规则实现；</li>
+<li><code>docs/product</code>、<code>docs/engineering</code>、<code>docs/workflow</code>、<code>docs/registry</code>、<code>docs/training</code> 等六层真源；</li>
+<li>manifest、binding 生成逻辑与 workflow 规则。</li>
+</ul>
+<p>也就是说，若你要定义“员工是什么”“host object 怎么生成”“wiki 编译规则是什么”“哪些路径算 runtime-state”，这些都应先改 source，而不是直接改 support bundle。</p>
+<h2 id="3-publish-层为什么要有-support-bundle">3. Publish 层：为什么要有 support bundle</h2>
+<p>很多新人第一次看到 <code>TriCompany-host-assets/</code> 会问：既然 source 才是真源，为什么还要跟踪这个目录？</p>
+<p>答案是：<strong>因为当前宿主确实需要一个可消费的 support root。</strong><br />
+这个目录不是纯临时垃圾桶，也不是完整镜像，而是当前阶段的：</p>
+<ul>
+<li>published-copy；</li>
+<li>support-object-set；</li>
+<li>宿主验证与 evidence；</li>
+<li>当前 host 直接消费的知识对象目录。</li>
+</ul>
+<p>治理文档已经明确这个目录可以被 git 跟踪，但前提是：</p>
+<ul>
+<li>不能把它当成第二真源；</li>
+<li><code>.env</code>、<code>.tricompany-cognition/</code>、cache 等运行态或个人环境数据必须忽略；</li>
+<li>真正规则变更应回到 source；</li>
+<li>这里只追踪当前宿主需要长期保留的支撑对象与证据。</li>
+</ul>
+<h2 id="4-live-层入口不是全部但入口必须唯一">4. Live 层：入口不是全部，但入口必须唯一</h2>
+<p><code>TriMetaverse/.github/</code> 当前承担 live 宿主入口角色。<br />
+对员工来说，live entry 的职责很单纯：<strong>告诉宿主当前应该调用哪个入口文件。</strong></p>
+<p>这层最容易被误用。常见错误是：</p>
+<ol>
+<li>把 source 五件套又复制一遍到 live 入口旁边；</li>
+<li>把 support payload 路径、运行态记忆和人格细节都堆进 live agent；</li>
+<li>一次迁移里创建两个 discoverable live entry，导致宿主不知道谁才是准入口。</li>
+</ol>
+<p>TriCompany 的当前纪律是：</p>
+<ul>
+<li>源侧五件套留在 <code>TriCompany/.github/source-agents/</code>。</li>
+<li>当前真正 discoverable 的 live 入口只放在相应 <code>.github/agents/</code>。</li>
+<li>如果像 <code>CEOChiefOfStaff</code> 这样已有现役入口，则优先复用现有 live entry，而不是再发第二个。</li>
+</ul>
+<h2 id="5-central-summary-层为什么中央-docs-只做摘要">5. Central Summary 层：为什么中央 docs 只做摘要</h2>
+<p><code>TriMetaverse/docs/</code> 的角色不是替代 <code>TriCompany/docs/</code>，而是记录：</p>
+<ul>
+<li>项目级架构与模块边界；</li>
+<li>中央 workflow 协议；</li>
+<li>handoff schema；</li>
+<li>registry 索引与 operating record；</li>
+<li>模块之间共享的治理判断。</li>
+</ul>
+<p>因此 training 文档在引用中央 docs 时，要把它理解成“中央边界与协议层”，而不是“模块全部实现都在这里”。</p>
+<h2 id="6-syncmode四种同步状态怎么理解">6. syncMode：四种同步状态怎么理解</h2>
+<p>治理文档要求相关文档显式声明同步元信息，核心字段之一就是 <code>syncMode</code>。当前四个模式的意义可以用 training 的语言理解成：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>syncMode</th>
+<th>含义</th>
+<th>训练时怎么理解</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>source-only</code></td>
+<td>只在 source 侧维护</td>
+<td>真源就在那里，support 只在需要时追平</td>
+</tr>
+<tr>
+<td><code>published-copy</code></td>
+<td>source 的发布副本</td>
+<td>允许宿主就近读取，但不能反向当真源改</td>
+</tr>
+<tr>
+<td><code>central-summary</code></td>
+<td>中央摘要层</td>
+<td>只写边界、结论、协议，不写模块实现正文</td>
+</tr>
+<tr>
+<td><code>audit-record</code></td>
+<td>审计或证据记录</td>
+<td>记录某次运行、发布、整理、验证结果，不承载长期规则</td>
+</tr>
+</tbody>
+</table></div>
+<p>这四种模式一起工作，才避免“所有文件看起来都像真源”的混乱。</p>
+<h2 id="7-当前态与目标态">7. 当前态与目标态</h2>
+<h3 id="当前态">当前态</h3>
+<ul>
+<li><code>Copilot-host</code> 是当前 live 承载面。</li>
+<li><code>TriCompany-host-assets</code> 是当前实际需要的 support root。</li>
+<li>source 到 support 到 live 的链已经存在，但仍需严格按 source-first 纪律维护。</li>
+<li>部分岗位已进入统一员工体系，但授权矩阵、成熟签字与更多自动化仍未补齐。</li>
+</ul>
+<h3 id="目标态">目标态</h3>
+<ul>
+<li><code>TriMC</code> 自身完成 <code>source -&gt; shadow test -&gt; 正式接管</code>。</li>
+<li><code>TriModel</code> 承接 Provider/Model 统一配置与切换。</li>
+<li>support bundle 更接近单向发布产物，而不是 source + evidence 的混合体。</li>
+<li>更多岗位进入统一发布链，更多 handoff / validation / runtime audit 自动化。</li>
+</ul>
+<h2 id="8-本章小结">8. 本章小结</h2>
+<p>source -&gt; publish -&gt; live 这条链，是 TriCompany 能不能从“会聊天的组织概念”长成“可运行、可维护、可切换、可审计的 AI 治理公司”的关键。对研发同学来说，它回答“代码和规则该改哪儿”；对产品同学来说，它回答“功能和岗位如何稳定上线”；对治理同学来说，它回答“谁是当前有效事实，谁只是运行结果”。这也是 CTO 强调必须把这条链讲清楚的根本原因。</p>
+</article>
+<footer>
+  <p>教程真源文本（编辑面）：<a href="03-source-publish-live-链路.md">03-source-publish-live-链路.md</a> · 本页=教程 HTML 呈现层（讲解面·非真源·回链照旧）</p>
+  <p>形族：D-117（RDT 教程用 HTML 纪律）· D-114（html 形族=文档面+结构面）· 由 _tools/tutorial_html.py 自 md 生成 · 2026-12-21 18:05 +08</p>
+</footer>
+</div>
+</body>
+</html>

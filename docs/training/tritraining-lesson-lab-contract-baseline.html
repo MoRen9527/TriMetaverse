@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TriTraining Lesson / Lab Contract 基线 · RDT 教程</title>
+<meta name="claude:search" content="TriTraining Lesson / Lab Contract 基线——RDT 技术培训教程（讲解面·非真源）。源 md：tritraining-lesson-lab-contract-baseline.md。sourceOfTruth: TriTraining/docs/training/tritraining lesson lab contract baseline.md syncMode: published copy lastSyncedAt: 2026 06 14 版本：1.0.0 日期：202">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#f4f5f7; --fg:#1a2330; --muted:#5b6878; --accent:#0f6fde; --amber:#b06f14;
+  --panel:#ffffff; --panel-line:#d7dde5;
+  --chip:#e9eff7; --line:#dde2e9;
+  --code-bg:#eef1f6; --code-fg:#1c2a3a;
+  --face:'IBM Plex Sans',system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#12161c; --fg:#e8eaf0; --muted:#9aa5b5; --accent:#6aa8ff; --amber:#e2a54f;
+  --panel:#171d26; --panel-line:#2b3644;
+  --chip:#1f2836; --line:#2b3644;
+  --code-bg:#0e1319; --code-fg:#dbe4ef; color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#12161c; --fg:#e8eaf0; --muted:#9aa5b5; --accent:#6aa8ff; --amber:#e2a54f;
+  --panel:#171d26; --panel-line:#2b3644;
+  --chip:#1f2836; --line:#2b3644;
+  --code-bg:#0e1319; --code-fg:#dbe4ef; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--face);
+  font-size:15.5px;line-height:1.7;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0 calc(48px + env(safe-area-inset-bottom,0px));}
+.wrap{max-width:880px;margin:0 auto;}
+header.doc-head{padding-block:36px 8px;}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:500;}
+h1{font-size:30px;font-weight:700;line-height:1.2;margin:10px 0 8px;text-wrap:balance;letter-spacing:-.01em;}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+.meta span{font-family:var(--mono);font-size:12px;color:var(--muted);background:var(--chip);border:1px solid var(--line);border-radius:4px;padding:3px 9px;}
+nav.toc{background:var(--panel);border:1px solid var(--panel-line);border-radius:8px;padding:12px 18px 14px;margin-top:18px;}
+nav.toc .toc-title{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+nav.toc ul{list-style:none;margin:6px 0 0;padding-left:0;}
+nav.toc ul ul{padding-left:16px;}
+nav.toc li{margin:3px 0;}
+nav.toc a{color:var(--fg);text-decoration:none;font-size:14px;}
+nav.toc a:hover{color:var(--accent);text-decoration:underline;}
+article{margin-top:8px;}
+h2{font-size:20px;font-weight:600;margin:36px 0 8px;padding-top:10px;border-top:1px solid var(--line);text-wrap:balance;}
+h3{font-size:17px;font-weight:600;margin:26px 0 6px;}
+h4{font-size:15.5px;font-weight:600;margin:20px 0 4px;}
+p{margin:9px 0;max-width:74ch;}
+a{color:var(--accent);}
+ul,ol{padding-left:22px;}
+li{margin:4px 0;}
+pre{background:var(--code-bg);color:var(--code-fg);border:1px solid var(--line);border-radius:6px;
+  padding:12px 14px;overflow-x:auto;font-family:var(--mono);font-size:13px;line-height:1.55;}
+code{font-family:var(--mono);font-size:.92em;}
+:not(pre)>code{background:var(--chip);border-radius:3px;padding:1px 4px;}
+.table-wrap{overflow-x:auto;margin:12px 0;}
+table{width:100%;border-collapse:collapse;font-size:13.5px;}
+th{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:var(--muted);text-align:left;padding:7px 10px;border-bottom:2px solid var(--line);font-weight:500;}
+td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top;}
+blockquote{margin:12px 0;padding:2px 16px;border-left:3px solid var(--amber);background:var(--panel);border-radius:0 6px 6px 0;}
+blockquote p{margin:6px 0;}
+hr{border:0;border-top:1px solid var(--line);margin:24px 0;}
+img{max-width:100%;}
+details{margin:10px 0;}
+summary{cursor:pointer;}
+.diagram-panel{background:var(--panel);border:1px solid var(--panel-line);border-radius:8px;padding:16px 12px 8px;margin:14px 0;overflow-x:auto;}
+.mermaid{display:flex;justify-content:center;}
+footer{margin-top:40px;font-family:var(--mono);font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;line-height:1.8;}
+footer a{color:var(--accent);}
+@media (max-width:640px){h1{font-size:24px} h2{font-size:18px} table{font-size:12.5px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="doc-head">
+  <div class="eyebrow">RDT 技术培训 · 总目录</div>
+  <h1>TriTraining Lesson / Lab Contract 基线</h1>
+  <div class="meta"><span>版本 1.0.0</span><span>日期 2026-06-14</span><span>状态 TriTraining 中央聚合 contract 基线副本</span><span>讲解面 · 非真源</span><span>HTML 形族 · D-117 / D-114</span></div>
+</header>
+<nav class="toc" aria-label="目录"><div class="toc-title">目录</div><ul><li><a href="#文档同步元信息">文档同步元信息</a></li><li><a href="#1-文档定位">1. 文档定位</a></li><li><a href="#2-当前边界">2. 当前边界</a></li><li><a href="#3-lesson-contract-最小字段">3. Lesson Contract 最小字段</a></li><li><a href="#4-lesson-contract-含义说明">4. Lesson Contract 含义说明</a><ul><li><a href="#41-面向-triavatar-的前端页字段">4.1 面向 TriAvatar 的前端页字段</a></li><li><a href="#42-面向-tristaciss-的后端字段">4.2 面向 TriStaciss 的后端字段</a></li></ul></li><li><a href="#5-lab-contract-最小字段">5. Lab Contract 最小字段</a></li><li><a href="#6-lab-contract-含义说明">6. Lab Contract 含义说明</a><ul><li><a href="#61-面向-triavatar-的实验页字段">6.1 面向 TriAvatar 的实验页字段</a></li><li><a href="#62-面向-tristaciss-的实验接口字段">6.2 面向 TriStaciss 的实验接口字段</a></li></ul></li><li><a href="#7-当前执行模式">7. 当前执行模式</a></li><li><a href="#8-codegraph-规则">8. CodeGraph 规则</a></li><li><a href="#9-第一批推荐对象">9. 第一批推荐对象</a></li></ul></nav>
+<article>
+<h2 id="文档同步元信息">文档同步元信息</h2>
+<ul>
+<li>sourceOfTruth: TriTraining/docs/training/tritraining-lesson-lab-contract-baseline.md</li>
+<li>syncMode: published-copy</li>
+<li>lastSyncedAt: 2026-06-14</li>
+</ul>
+<p>版本：1.0.0
+日期：2026-06-14
+状态：TriTraining 中央聚合 contract 基线副本</p>
+<h2 id="1-文档定位">1. 文档定位</h2>
+<p>本文用于定义 <code>TriTraining</code> 在当前 Web 优先 Phase A 中的最小课程 contract 基线。</p>
+<p>目标不是现在就写成已实现的 API、页面或数据库，而是先把培训学院需要的课程对象结构钉住，让：</p>
+<ol>
+<li><code>TriCompany</code> 的 trainer/source-side 课程产出可被抽出。</li>
+<li><code>TriAvatar</code> 有稳定的前端页面组织字段可用。</li>
+<li><code>TriStaciss</code> 有稳定的课程 API / lab submission / result contract 可对接。</li>
+</ol>
+<h2 id="2-当前边界">2. 当前边界</h2>
+<p>当前默认边界是：</p>
+<ol>
+<li><code>TriTraining/docs/training/</code>：维护培训学院模块自己的课程、contract、实验手册与课程图谱真源。</li>
+<li><code>TriMetaverse/docs/training/tritraining/</code>：维护中央聚合面下的模块 training 包入口与已发布聚合内容。</li>
+<li><code>TriAvatar</code>：承接课程页、实验页、进度页和结果页。</li>
+<li><code>TriStaciss</code>：承接课程内容 API、实验提交 API、结果回写接口和后续沙箱接口。</li>
+</ol>
+<p>当前仍不得把这条 contract 直接写成“平台前后端已实现”。</p>
+<h2 id="3-lesson-contract-最小字段">3. Lesson Contract 最小字段</h2>
+<p>每一门可发布课程，至少应具备以下字段：</p>
+<ol>
+<li><code>contractType</code></li>
+<li><code>courseId</code></li>
+<li><code>lessonId</code></li>
+<li><code>title</code></li>
+<li><code>summary</code></li>
+<li><code>audience</code></li>
+<li><code>difficulty</code></li>
+<li><code>estimatedMinutes</code></li>
+<li><code>prerequisites</code></li>
+<li><code>learningObjectives</code></li>
+<li><code>contentBlocks</code></li>
+<li><code>sourceRefs</code></li>
+<li><code>codegraphHints</code></li>
+<li><code>completionSignals</code></li>
+<li><code>nextLessonRefs</code></li>
+<li><code>labRefs</code></li>
+</ol>
+<h2 id="4-lesson-contract-含义说明">4. Lesson Contract 含义说明</h2>
+<h3 id="41-面向-triavatar-的前端页字段">4.1 面向 <code>TriAvatar</code> 的前端页字段</h3>
+<p><code>TriAvatar</code> 当前优先关心：</p>
+<ol>
+<li>课程标题与摘要</li>
+<li>目标用户与难度</li>
+<li>学习目标</li>
+<li>内容块顺序</li>
+<li>页面内 checkpoint</li>
+<li>跳转到 lab 的 CTA</li>
+<li>课后进度与完成信号</li>
+</ol>
+<p>因此 <code>contentBlocks</code> 至少应支持：</p>
+<ol>
+<li><code>overview</code></li>
+<li><code>theory</code></li>
+<li><code>mvp</code></li>
+<li><code>call-chain</code></li>
+<li><code>workflow</code></li>
+<li><code>production-consideration</code></li>
+<li><code>reflection</code></li>
+</ol>
+<h3 id="42-面向-tristaciss-的后端字段">4.2 面向 <code>TriStaciss</code> 的后端字段</h3>
+<p><code>TriStaciss</code> 当前优先关心：</p>
+<ol>
+<li>lesson 标识</li>
+<li>可返回的内容块数组</li>
+<li>lesson 版本</li>
+<li>sourceRefs</li>
+<li>completion signal</li>
+<li>lab 关联关系</li>
+</ol>
+<p>也就是说，后端当前更像是“结构化课程内容服务”，而不是一次性把全部页面逻辑塞进去。</p>
+<h2 id="5-lab-contract-最小字段">5. Lab Contract 最小字段</h2>
+<p>每一个实验页或练习页，至少应具备以下字段：</p>
+<ol>
+<li><code>contractType</code></li>
+<li><code>courseId</code></li>
+<li><code>labId</code></li>
+<li><code>title</code></li>
+<li><code>objective</code></li>
+<li><code>executionMode</code></li>
+<li><code>estimatedMinutes</code></li>
+<li><code>prerequisites</code></li>
+<li><code>stepContracts</code></li>
+<li><code>submissionEnvelope</code></li>
+<li><code>reviewRubric</code></li>
+<li><code>sourceRefs</code></li>
+<li><code>codegraphTargets</code></li>
+<li><code>frontendViewNeeds</code></li>
+<li><code>backendApiNeeds</code></li>
+</ol>
+<h2 id="6-lab-contract-含义说明">6. Lab Contract 含义说明</h2>
+<h3 id="61-面向-triavatar-的实验页字段">6.1 面向 <code>TriAvatar</code> 的实验页字段</h3>
+<p><code>TriAvatar</code> 当前优先关心：</p>
+<ol>
+<li>step 卡片顺序</li>
+<li>每步目标</li>
+<li>需要执行的命令或动作</li>
+<li>预期输出</li>
+<li>复盘题</li>
+<li>当前完成状态</li>
+</ol>
+<h3 id="62-面向-tristaciss-的实验接口字段">6.2 面向 <code>TriStaciss</code> 的实验接口字段</h3>
+<p><code>TriStaciss</code> 当前优先关心：</p>
+<ol>
+<li>实验标识与 step 标识</li>
+<li>学员提交内容</li>
+<li>观察到的输出</li>
+<li>退出码或结果状态</li>
+<li>反思题答案</li>
+<li>助教判定结果</li>
+</ol>
+<h2 id="7-当前执行模式">7. 当前执行模式</h2>
+<p>当前 Web 优先 Phase A 先采用两段式：</p>
+<ol>
+<li><code>guided-local</code>：学员在本地或现有宿主执行命令，平台记录步骤与结果。</li>
+<li><code>manual-capture</code>：学员手工提交输出与反思题，后端只承接结构化结果。</li>
+</ol>
+<p><code>remote-sandbox</code>、<code>project-run</code>、自动评分和受控工作区重置，属于后续可扩展模式，不应写成已完成事实。</p>
+<h2 id="8-codegraph-规则">8. CodeGraph 规则</h2>
+<p>在 lesson 和 lab 中，只要目标模块已有可用 <code>CodeGraph</code>，默认先提供：</p>
+<ol>
+<li>入口定位</li>
+<li>调用链定位</li>
+<li>关键对象定位</li>
+<li>依赖关系定位</li>
+</ol>
+<p>然后再让学习者进入源码细读。</p>
+<p>如果模块没有可用 <code>CodeGraph</code>，contract 必须显式写出缺口，不允许静默跳过。</p>
+<h2 id="9-第一批推荐对象">9. 第一批推荐对象</h2>
+<p>当前第一批推荐先从 CLI / workflow 课切入，因为它天然适合拆成：</p>
+<ol>
+<li>课程页</li>
+<li>实验页</li>
+<li>结果页</li>
+<li>review 页</li>
+</ol>
+<p>当前首个实例就是：</p>
+<ol>
+<li><code>employee-source-kit-cli-lesson-contract.md</code></li>
+<li><code>employee-source-kit-cli-lab-contract.md</code></li>
+</ol>
+<p>当前首个对接样板就是：</p>
+<ol>
+<li><code>employee-source-kit-cli-triavatar-lesson-page.example.json</code></li>
+<li><code>employee-source-kit-cli-tristaciss-lab-submission.example.json</code></li>
+</ol>
+</article>
+<footer>
+  <p>教程真源文本（编辑面）：<a href="tritraining-lesson-lab-contract-baseline.md">tritraining-lesson-lab-contract-baseline.md</a> · 本页=教程 HTML 呈现层（讲解面·非真源·回链照旧）</p>
+  <p>形族：D-117（RDT 教程用 HTML 纪律）· D-114（html 形族=文档面+结构面）· 由 _tools/tutorial_html.py 自 md 生成 · 2026-12-21 18:05 +08</p>
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>四 daemon 角色矩阵导读（TriMMC / TriMLC / TriRMC / TriRLC） · RDT 教程</title>
+<meta name="claude:search" content="四 daemon 角色矩阵导读（TriMMC / TriMLC / TriRMC / TriRLC）——RDT 技术培训教程（讲解面·非真源）。源 md：four-daemon-matrix-guide.md。sourceOfTruth: TriMetaverse/docs/training/four daemon matrix guide.md syncMode: source only 事实基线时点（D 28）：2026 09 18——CEO 四 daemon 矩阵定谳 + 命名语源勘正（白皮书修订 ">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#f4f5f7; --fg:#1a2330; --muted:#5b6878; --accent:#0f6fde; --amber:#b06f14;
+  --panel:#ffffff; --panel-line:#d7dde5;
+  --chip:#e9eff7; --line:#dde2e9;
+  --code-bg:#eef1f6; --code-fg:#1c2a3a;
+  --face:'IBM Plex Sans',system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#12161c; --fg:#e8eaf0; --muted:#9aa5b5; --accent:#6aa8ff; --amber:#e2a54f;
+  --panel:#171d26; --panel-line:#2b3644;
+  --chip:#1f2836; --line:#2b3644;
+  --code-bg:#0e1319; --code-fg:#dbe4ef; color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#12161c; --fg:#e8eaf0; --muted:#9aa5b5; --accent:#6aa8ff; --amber:#e2a54f;
+  --panel:#171d26; --panel-line:#2b3644;
+  --chip:#1f2836; --line:#2b3644;
+  --code-bg:#0e1319; --code-fg:#dbe4ef; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--face);
+  font-size:15.5px;line-height:1.7;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0 calc(48px + env(safe-area-inset-bottom,0px));}
+.wrap{max-width:880px;margin:0 auto;}
+header.doc-head{padding-block:36px 8px;}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:500;}
+h1{font-size:30px;font-weight:700;line-height:1.2;margin:10px 0 8px;text-wrap:balance;letter-spacing:-.01em;}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+.meta span{font-family:var(--mono);font-size:12px;color:var(--muted);background:var(--chip);border:1px solid var(--line);border-radius:4px;padding:3px 9px;}
+nav.toc{background:var(--panel);border:1px solid var(--panel-line);border-radius:8px;padding:12px 18px 14px;margin-top:18px;}
+nav.toc .toc-title{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+nav.toc ul{list-style:none;margin:6px 0 0;padding-left:0;}
+nav.toc ul ul{padding-left:16px;}
+nav.toc li{margin:3px 0;}
+nav.toc a{color:var(--fg);text-decoration:none;font-size:14px;}
+nav.toc a:hover{color:var(--accent);text-decoration:underline;}
+article{margin-top:8px;}
+h2{font-size:20px;font-weight:600;margin:36px 0 8px;padding-top:10px;border-top:1px solid var(--line);text-wrap:balance;}
+h3{font-size:17px;font-weight:600;margin:26px 0 6px;}
+h4{font-size:15.5px;font-weight:600;margin:20px 0 4px;}
+p{margin:9px 0;max-width:74ch;}
+a{color:var(--accent);}
+ul,ol{padding-left:22px;}
+li{margin:4px 0;}
+pre{background:var(--code-bg);color:var(--code-fg);border:1px solid var(--line);border-radius:6px;
+  padding:12px 14px;overflow-x:auto;font-family:var(--mono);font-size:13px;line-height:1.55;}
+code{font-family:var(--mono);font-size:.92em;}
+:not(pre)>code{background:var(--chip);border-radius:3px;padding:1px 4px;}
+.table-wrap{overflow-x:auto;margin:12px 0;}
+table{width:100%;border-collapse:collapse;font-size:13.5px;}
+th{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:var(--muted);text-align:left;padding:7px 10px;border-bottom:2px solid var(--line);font-weight:500;}
+td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top;}
+blockquote{margin:12px 0;padding:2px 16px;border-left:3px solid var(--amber);background:var(--panel);border-radius:0 6px 6px 0;}
+blockquote p{margin:6px 0;}
+hr{border:0;border-top:1px solid var(--line);margin:24px 0;}
+img{max-width:100%;}
+details{margin:10px 0;}
+summary{cursor:pointer;}
+.diagram-panel{background:var(--panel);border:1px solid var(--panel-line);border-radius:8px;padding:16px 12px 8px;margin:14px 0;overflow-x:auto;}
+.mermaid{display:flex;justify-content:center;}
+footer{margin-top:40px;font-family:var(--mono);font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;line-height:1.8;}
+footer a{color:var(--accent);}
+@media (max-width:640px){h1{font-size:24px} h2{font-size:18px} table{font-size:12.5px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="doc-head">
+  <div class="eyebrow">RDT 技术培训 · 总目录</div>
+  <h1>四 daemon 角色矩阵导读（TriMMC / TriMLC / TriRMC / TriRLC）</h1>
+  <div class="meta"><span>讲解面 · 非真源</span><span>HTML 形族 · D-117 / D-114</span></div>
+</header>
+<nav class="toc" aria-label="目录"><div class="toc-title">目录</div><ul><li><a href="#文档同步元信息">文档同步元信息</a></li><li><a href="#一先看大结果一张四格表-三句话">一、先看大结果：一张四格表 + 三句话</a></li><li><a href="#二命名语源名字本身就是说明书">二、命名语源：名字本身就是说明书</a></li><li><a href="#三五分钟自证最小-mvp">三、五分钟自证：最小 MVP</a></li><li><a href="#四逐格职责两对系统两种内核策略">四、逐格职责：两对系统，两种内核策略</a><ul><li><a href="#m-面对子trimmc-trimlc元虚拟系统最小实现">M 面对子：TriMMC + TriMLC（元虚拟系统最小实现）</a></li><li><a href="#r-面对子trirmc-trirlc元现实系统最小实现">R 面对子：TriRMC + TriRLC（元现实系统最小实现）</a></li><li><a href="#第三格关系元认知仓">第三格关系：元认知仓</a></li></ul></li><li><a href="#五部署拓扑端口git-星型与保活">五、部署拓扑：端口、git 星型与保活</a></li><li><a href="#六常见误区本教程核心价值">六、常见误区（本教程核心价值）</a></li><li><a href="#七历史演进三波一分钟版">七、历史演进三波（一分钟版）</a></li><li><a href="#八学习路径与真源回链">八、学习路径与真源回链</a></li></ul></nav>
+<article>
+<h2 id="文档同步元信息">文档同步元信息</h2>
+<ul>
+<li>sourceOfTruth: TriMetaverse/docs/training/four-daemon-matrix-guide.md</li>
+<li>syncMode: source-only</li>
+<li>事实基线时点（D-28）：2026-09-18——CEO 四 daemon 矩阵定谳 + 命名语源勘正（白皮书修订 1e 口径）</li>
+<li>lastSyncedAt: 2026-09-25（落笔当日活体复验：8711/8713 healthz 双绿，见 §三）</li>
+<li>维护：RAndDTrainer（小吴）</li>
+</ul>
+<blockquote>
+<p>真源顺位：本教程是导读，不是裁决。冲突时以 <code>docs/三元宇宙架构与模块说明.md</code>（§4 模块表 / §5 命名治理 / 端口部署表）与 <code>docs/tmv-whitepaper.md</code>（§3.1 三层模型 + 附录 B 修订 1d/1e 块）为准。</p>
+</blockquote>
+<hr />
+<h2 id="一先看大结果一张四格表-三句话">一、先看大结果：一张四格表 + 三句话</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>四格</th>
+<th>面</th>
+<th>域</th>
+<th>核心机器</th>
+<th>端口</th>
+<th>CLI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>TriMMC</strong></td>
+<td>M 面</td>
+<td>服务域（sg）</td>
+<td>M-SG-47.245.122.61</td>
+<td>8710</td>
+<td>trimmc chat</td>
+</tr>
+<tr>
+<td><strong>TriMLC</strong></td>
+<td>M 面</td>
+<td>本地域（本机）</td>
+<td>TABLET-0BGCRCP5</td>
+<td>8713</td>
+<td>trimlc chat</td>
+</tr>
+<tr>
+<td><strong>TriRMC</strong></td>
+<td>R 面</td>
+<td>服务域（河源 R-HY）</td>
+<td>R-HY-8.155.54.79</td>
+<td>8710/8711/8712</td>
+<td>trirmc chat（待建）</td>
+</tr>
+<tr>
+<td><strong>TriRLC</strong></td>
+<td>R 面</td>
+<td>本地域（本机）</td>
+<td>TABLET-0BGCRCP5</td>
+<td>8711</td>
+<td>trirlc chat</td>
+</tr>
+</tbody>
+</table></div>
+<p>三句话记住全图：</p>
+<ol>
+<li><strong>四名四角色，非新旧版本、无退役一说</strong>——四个名字同时活着，各占一格。</li>
+<li><strong>面 × 域绑定写死</strong>（CEO 定谳）：M/R 是面（元虚拟/现实），服务域/本地域是域；每个 daemon 的格子不可挪。</li>
+<li><strong>三对主控对承载全部跨机通信</strong>：TriMMC↔TriMLC（M 面）、TriRMC↔TriRLC（R 面）、TriMMC↔TriRMC（服务域跨面）——对内 healthz 可验（§三）。</li>
+</ol>
+<hr />
+<h2 id="二命名语源名字本身就是说明书">二、命名语源：名字本身就是说明书</h2>
+<p>拆开读，每个字母位都有确指（CEO 2026-09-18 语源定谳）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>字母位</th>
+<th>含义</th>
+<th>取值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tri</td>
+<td>TriMetaverse 前缀</td>
+<td>四名共用</td>
+</tr>
+<tr>
+<td>第 1 位 M / R</td>
+<td><strong>M</strong>eta-Virtual（元虚拟面）/ meta-<strong>R</strong>eality（现实面）</td>
+<td>定「面」</td>
+</tr>
+<tr>
+<td>第 2 位（MC 中）M</td>
+<td><strong>M</strong>ain（主控）</td>
+<td>与第 1 位 M 不同义！</td>
+</tr>
+<tr>
+<td>C</td>
+<td><strong>C</strong>ontroller</td>
+<td>MC = 主控</td>
+</tr>
+<tr>
+<td>L</td>
+<td><strong>L</strong>ocal</td>
+<td>LC = 本地控制器</td>
+</tr>
+</tbody>
+</table></div>
+<p>所以：</p>
+<ul>
+<li><strong>TriMMC</strong> = 元虚拟面·主控（第二个 M 是 Main）</li>
+<li><strong>TriMLC</strong> = 元虚拟面·本地控制器</li>
+<li><strong>TriRMC</strong> = 现实面·主控</li>
+<li><strong>TriRLC</strong> = 现实面·本地控制器</li>
+</ul>
+<p><strong>易混点</strong>：MMC 里的 M 与 M 面的 M 不是同一个 M——前者是 Main，后者是 Meta-Virtual。历史上曾把第二字母位误读成「M=Machine（服务域机器）」，已被 CEO 勘正（白皮书修订 1e，2026-09-18）：第二位 M=Main、C=Controller，与机器无关。</p>
+<hr />
+<h2 id="三五分钟自证最小-mvp">三、五分钟自证：最小 MVP</h2>
+<p>新人不用信任何文档，两条命令当场验证（本机执行）：</p>
+<pre><code class="language-powershell"># 1. 看两个本地 daemon 端口在听
+netstat -ano | findstr &quot;8711 8713&quot;    # 应各有一条 127.0.0.1 LISTENING
+
+# 2. 问两个 daemon 各自是谁、对端是谁
+curl http://127.0.0.1:8713/healthz
+curl http://127.0.0.1:8711/healthz
+</code></pre>
+<p>期望读数（2026-09-25 08:29 实测样例，关键字段摘录）：</p>
+<pre><code class="language-json">// 8713 → service:&quot;trimlc&quot;, mc_peer:&quot;trimmc&quot;, mc_link:&quot;connected&quot;
+// 8711 → service:&quot;trirlc&quot;, mc_peer:&quot;trirmc&quot;, mc_link:&quot;connected&quot;
+</code></pre>
+<p><code>mc_peer</code> 就是主控对绑定：8713 认 TriMMC、8711 认 TriRMC，与 §一 四格表逐格对上——面×域绑定写死不是纸面话，是活体可验的运行事实。</p>
+<hr />
+<h2 id="四逐格职责两对系统两种内核策略">四、逐格职责：两对系统，两种内核策略</h2>
+<p>四格不是四个同质 replica，是<strong>两对策略相反的系统对</strong>（白皮书 §3.1 三层模型）：</p>
+<h3 id="m-面对子trimmc-trimlc元虚拟系统最小实现">M 面对子：TriMMC + TriMLC（元虚拟系统最小实现）</h3>
+<ul>
+<li>定位：<strong>宿主可整体替换的成熟虚拟研发环境</strong>——当前宿主为 claude code，未来可整体切到 codex 等而不改系统定义。</li>
+<li>内核策略：<strong>不自建会话管理与执行内核</strong>。会话、loop、上下文直接用宿主原生能力；元虚拟只做两件事——①把员工定义（合同/五件套）经 FADE 发布线灌入宿主；②把实验成果落盘到元认知仓。</li>
+<li>TriMLC 现役职能：本地宿主激活 + <strong>本地周平面回流自动化宿主＝8713 TriMLC cron</strong>（勘正：周平面回流宿主是 8713，不是 8711——历史误派已废止）。</li>
+<li>TriMMC 演进注：其早期自研运营资产（cron 周平面/五维同步/observability）规划双跑迁入 TriRMC，迁移后收窄为宿主桥主控（架构说明 §4）。</li>
+</ul>
+<h3 id="r-面对子trirmc-trirlc元现实系统最小实现">R 面对子：TriRMC + TriRLC（元现实系统最小实现）</h3>
+<ul>
+<li>定位：<strong>必须自持的生产面</strong>——稳定执行、无人值守、权限审计、跨节点协同。</li>
+<li>内核策略：与 M 面相反——<strong>共用自研内核 agent-core</strong>，会话、调度、权限、cron、进程监督、审计全在自研代码里，不依赖任何单一宿主。</li>
+<li>TriRLC：本地人机协作的本域主入口（原 TriLC，本机 8711）；TriRMC：现实面主控（河源，CLI 待建）。</li>
+</ul>
+<h3 id="第三格关系元认知仓">第三格关系：元认知仓</h3>
+<p>项目代码仓（本仓及其兄弟仓）是三层中<strong>唯一没有运行时的承重底座</strong>：元虚拟的成果落仓、元现实以 worktree 方式消费仓，双向螺旋每一跳都以仓为唯一中转，留下可审计的 git 痕迹。</p>
+<p>一句话串起螺旋链：<strong>元现实（数据与规则）→ 元认知（创新与建模）→ 元虚拟（仿真与试验）→ 回灌元现实（验证与升级）</strong>。</p>
+<hr />
+<h2 id="五部署拓扑端口git-星型与保活">五、部署拓扑：端口、git 星型与保活</h2>
+<ul>
+<li><strong>端口</strong>见 §一 四格表。本机同机承载双本地核心（8713 M 面 + 8711 R 面）——<strong>两套并行是机制设计（不同面各一套），不是冗余、不是新旧过渡</strong>（白皮书附录 B 修订 1c）。</li>
+<li><strong>git 星型拓扑</strong>：GitHub ↔ M-SG（唯一中枢）↔ {本机、R-HY、未来任何新机}——所有 git 远端一律指向 M-SG bare，不经直连 GitHub（真源：<code>docs/github-repo-governance.md</code>）。</li>
+<li><strong>服务器正名</strong>：sg＝M 面新加坡机 47.245.122.61；河源＝R 面 cn-heyuan 机 8.155.54.79——说河源=R 面、说 sg=M 面。</li>
+<li><strong>保活现状</strong>：8713 由 TriMLC-Watchdog 保活；8711 R 面保活机制候建，建成前异常走晨检+人工兜底。</li>
+<li><strong>k8s 扩展性</strong>：主控对抽象使服务域侧控制器未来可入 k8s 集群（daemon 对模型不变、宿主形态变）；本地域侧随桌面宿主，通信经主控对抽象与算力宿主解耦。</li>
+</ul>
+<hr />
+<h2 id="六常见误区本教程核心价值">六、常见误区（本教程核心价值）</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>误区</th>
+<th>正解</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TriMLC/TriRLC 是 TriMC/TriLC 的「新版本」，老的会退役</td>
+<td>四名四角色，非新旧版本、无退役一说（CEO 定谳）。「TriLC 改名 TriRLC」只是同一个 R 面本地控制器的更名</td>
+</tr>
+<tr>
+<td>TriMMC 是「TriMC 的新版服务器 runtime」</td>
+<td>TriMMC 由 TriMC 更名而来（同一模块），且定性是元虚拟主控（FADE 灌宿主+落盘），不是自建编排内核</td>
+</tr>
+<tr>
+<td>本机 8711+8713 双 daemon 是冗余或过渡期双跑</td>
+<td>不同面各一套：8713=M 面本地控制器，8711=R 面本地控制器，并行是机制设计非冗余</td>
+</tr>
+<tr>
+<td>周平面回流跑在 8711</td>
+<td>本地周平面回流自动化宿主＝8713 TriMLC cron（误派 8711 已废止）</td>
+</tr>
+<tr>
+<td>MMC 的 M=Machine（服务域机器）</td>
+<td>第 1 位字母定面（M=Meta-Virtual/R=Reality），第 2 位 M=Main——机器含义已被 1e 勘正废除</td>
+</tr>
+<tr>
+<td><code>../TriLC/</code>、<code>../TriMC/</code> 目录不存在＝模块没了</td>
+<td>物理目录已随仓改名：TriLC→TriRLC（2026-08-31）、TriMC→TriMMC（2026-09）；兼容路径名保留，CLI bin（如 <code>trilc</code>）等兼容面改名随发布分批执行</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="七历史演进三波一分钟版">七、历史演进三波（一分钟版）</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>时点</th>
+<th>事件</th>
+<th>对新人的意义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-08-21</td>
+<td>三元宇宙重定义：TriMC→TriMMC、TriLC→TriRLC 更名，新增 TriMLC/TriRMC 两模块（架构说明 V0.5）</td>
+<td>读到 8 月旧文档时按 §5 别名治理换算</td>
+</tr>
+<tr>
+<td>2026-09-17</td>
+<td>CEO 双控制器定性随录：8713/8711 端口对照+各面独立保活入册（白皮书修订 1c）——两套并行属机制设计非冗余</td>
+<td>别再把双 daemon 当过渡态</td>
+</tr>
+<tr>
+<td>2026-09-18</td>
+<td>CEO 四 daemon 角色矩阵定谳通报+命名语源勘正（修订 1d/1e）：四名四角色、面×域绑定写死、三主控对、k8s 注</td>
+<td>本文的事实基线时点</td>
+</tr>
+</tbody>
+</table></div>
+<p>alias 治理细则（历史名如何换算、哪些路径保留）：<code>docs/三元宇宙架构与模块说明.md</code> §5。</p>
+<hr />
+<h2 id="八学习路径与真源回链">八、学习路径与真源回链</h2>
+<p><strong>先读什么、后读什么</strong>：</p>
+<ol>
+<li>本文（四格大图 + 自证）→ 2. <code>docs/三元宇宙架构与模块说明.md</code> §4/§5 + 端口部署表（模块职责与命名治理正身）→ 3. <code>docs/tmv-whitepaper.md</code> §3.1（三层模型与两对系统策略）→ 4. 想看循环怎么转 → <a href="trimc-trilc-devrepo-triangle-loop.md">三角优化循环教程</a>（dev 仓 × TriRLC × TriMMC 动态循环）→ 5. 想看 git/发布面 → <code>docs/github-repo-governance.md</code>。</li>
+</ol>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>真源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>四格表/端口表/主控对/命名语源</td>
+<td><code>docs/三元宇宙架构与模块说明.md</code> §4、§5、端口部署表（:119 起）</td>
+</tr>
+<tr>
+<td>三层模型与两对系统策略</td>
+<td><code>docs/tmv-whitepaper.md</code> §3.1 + 附录 B 修订 1c/1d/1e</td>
+</tr>
+<tr>
+<td>git 星型拓扑</td>
+<td><code>docs/github-repo-governance.md</code></td>
+</tr>
+<tr>
+<td>四 daemon 仓源码</td>
+<td><code>../TriMMC/</code>、<code>../TriRLC/</code>（README 均在）；<code>../TriRMC/</code></td>
+</tr>
+<tr>
+<td>历史名换算</td>
+<td>架构说明 §5 命名与别名治理</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<blockquote>
+<p>本教程维护：RAndDTrainer（小吴）。更新触发：四 daemon 矩阵、端口、保活或命名治理有新定谳时，由 CEOChiefOfStaff 同步后更新。</p>
+</blockquote>
+</article>
+<footer>
+  <p>教程真源文本（编辑面）：<a href="four-daemon-matrix-guide.md">four-daemon-matrix-guide.md</a> · 本页=教程 HTML 呈现层（讲解面·非真源·回链照旧）</p>
+  <p>形族：D-117（RDT 教程用 HTML 纪律）· D-114（html 形族=文档面+结构面）· 由 _tools/tutorial_html.py 自 md 生成 · 2026-12-21 18:05 +08</p>
+</footer>
+</div>
+</body>
+</html>

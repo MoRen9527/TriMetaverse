@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TriTraining AI 课程图谱 · RDT 教程</title>
+<meta name="claude:search" content="TriTraining AI 课程图谱——RDT 技术培训教程（讲解面·非真源）。源 md：tritraining-ai-course-graph.md。sourceOfTruth: TriTraining/docs/training/tritraining ai course graph.md syncMode: published copy lastSyncedAt: 2026 06 14 版本：1.0.0 日期：2026 06 14 状态：Tr">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#f4f5f7; --fg:#1a2330; --muted:#5b6878; --accent:#0f6fde; --amber:#b06f14;
+  --panel:#ffffff; --panel-line:#d7dde5;
+  --chip:#e9eff7; --line:#dde2e9;
+  --code-bg:#eef1f6; --code-fg:#1c2a3a;
+  --face:'IBM Plex Sans',system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#12161c; --fg:#e8eaf0; --muted:#9aa5b5; --accent:#6aa8ff; --amber:#e2a54f;
+  --panel:#171d26; --panel-line:#2b3644;
+  --chip:#1f2836; --line:#2b3644;
+  --code-bg:#0e1319; --code-fg:#dbe4ef; color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#12161c; --fg:#e8eaf0; --muted:#9aa5b5; --accent:#6aa8ff; --amber:#e2a54f;
+  --panel:#171d26; --panel-line:#2b3644;
+  --chip:#1f2836; --line:#2b3644;
+  --code-bg:#0e1319; --code-fg:#dbe4ef; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--face);
+  font-size:15.5px;line-height:1.7;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0 calc(48px + env(safe-area-inset-bottom,0px));}
+.wrap{max-width:880px;margin:0 auto;}
+header.doc-head{padding-block:36px 8px;}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:500;}
+h1{font-size:30px;font-weight:700;line-height:1.2;margin:10px 0 8px;text-wrap:balance;letter-spacing:-.01em;}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+.meta span{font-family:var(--mono);font-size:12px;color:var(--muted);background:var(--chip);border:1px solid var(--line);border-radius:4px;padding:3px 9px;}
+nav.toc{background:var(--panel);border:1px solid var(--panel-line);border-radius:8px;padding:12px 18px 14px;margin-top:18px;}
+nav.toc .toc-title{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+nav.toc ul{list-style:none;margin:6px 0 0;padding-left:0;}
+nav.toc ul ul{padding-left:16px;}
+nav.toc li{margin:3px 0;}
+nav.toc a{color:var(--fg);text-decoration:none;font-size:14px;}
+nav.toc a:hover{color:var(--accent);text-decoration:underline;}
+article{margin-top:8px;}
+h2{font-size:20px;font-weight:600;margin:36px 0 8px;padding-top:10px;border-top:1px solid var(--line);text-wrap:balance;}
+h3{font-size:17px;font-weight:600;margin:26px 0 6px;}
+h4{font-size:15.5px;font-weight:600;margin:20px 0 4px;}
+p{margin:9px 0;max-width:74ch;}
+a{color:var(--accent);}
+ul,ol{padding-left:22px;}
+li{margin:4px 0;}
+pre{background:var(--code-bg);color:var(--code-fg);border:1px solid var(--line);border-radius:6px;
+  padding:12px 14px;overflow-x:auto;font-family:var(--mono);font-size:13px;line-height:1.55;}
+code{font-family:var(--mono);font-size:.92em;}
+:not(pre)>code{background:var(--chip);border-radius:3px;padding:1px 4px;}
+.table-wrap{overflow-x:auto;margin:12px 0;}
+table{width:100%;border-collapse:collapse;font-size:13.5px;}
+th{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:var(--muted);text-align:left;padding:7px 10px;border-bottom:2px solid var(--line);font-weight:500;}
+td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top;}
+blockquote{margin:12px 0;padding:2px 16px;border-left:3px solid var(--amber);background:var(--panel);border-radius:0 6px 6px 0;}
+blockquote p{margin:6px 0;}
+hr{border:0;border-top:1px solid var(--line);margin:24px 0;}
+img{max-width:100%;}
+details{margin:10px 0;}
+summary{cursor:pointer;}
+.diagram-panel{background:var(--panel);border:1px solid var(--panel-line);border-radius:8px;padding:16px 12px 8px;margin:14px 0;overflow-x:auto;}
+.mermaid{display:flex;justify-content:center;}
+footer{margin-top:40px;font-family:var(--mono);font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;line-height:1.8;}
+footer a{color:var(--accent);}
+@media (max-width:640px){h1{font-size:24px} h2{font-size:18px} table{font-size:12.5px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="doc-head">
+  <div class="eyebrow">RDT 技术培训 · 总目录</div>
+  <h1>TriTraining AI 课程图谱</h1>
+  <div class="meta"><span>版本 1.0.0</span><span>日期 2026-06-14</span><span>状态 TriTraining 中央聚合课程图谱副本</span><span>讲解面 · 非真源</span><span>HTML 形族 · D-117 / D-114</span></div>
+</header>
+<nav class="toc" aria-label="目录"><div class="toc-title">目录</div><ul><li><a href="#文档同步元信息">文档同步元信息</a></li><li><a href="#1-文档定位">1. 文档定位</a></li><li><a href="#2-总体判断">2. 总体判断</a></li><li><a href="#3-课程图谱总图">3. 课程图谱（总图）</a></li><li><a href="#4-起始节点必备基础">4. 起始节点：必备基础</a></li><li><a href="#5-第二层ai-专业课程">5. 第二层：AI 专业课程</a></li><li><a href="#6-方向课程簇动态可扩展">6. 方向课程簇（动态可扩展）</a><ul><li><a href="#61-ai-agentic-engineering">6.1 AI Agentic Engineering</a></li><li><a href="#62-ai-视频短剧">6.2 AI 视频短剧</a></li><li><a href="#63-ai-自媒体">6.3 AI 自媒体</a></li><li><a href="#64-ai-自动化">6.4 AI 自动化</a></li><li><a href="#65-ai-智能硬件">6.5 AI 智能硬件</a></li><li><a href="#66-ai-龙虾-hermes-族">6.6 AI 龙虾 &amp; Hermes 族</a></li><li><a href="#67-ai-混合现实">6.7 AI 混合现实</a></li><li><a href="#68-ai-web3">6.8 AI &amp; Web3</a></li><li><a href="#69-trimetaverse-专题">6.9 TriMetaverse 专题</a></li></ul></li><li><a href="#7-trimetaverse-专题课程体系架构">7. TriMetaverse 专题课程体系架构</a></li><li><a href="#8-当前小课程如何接入体系">8. 当前小课程如何接入体系</a><ul><li><a href="#81-主挂接">8.1 主挂接</a></li><li><a href="#82-交叉挂接">8.2 交叉挂接</a></li></ul></li><li><a href="#9-后续渐进式构建规则">9. 后续渐进式构建规则</a></li><li><a href="#10-当前下一步">10. 当前下一步</a></li></ul></nav>
+<article>
+<h2 id="文档同步元信息">文档同步元信息</h2>
+<ul>
+<li>sourceOfTruth: TriTraining/docs/training/tritraining-ai-course-graph.md</li>
+<li>syncMode: published-copy</li>
+<li>lastSyncedAt: 2026-06-14</li>
+</ul>
+<p>版本：1.0.0
+日期：2026-06-14
+状态：TriTraining 中央聚合课程图谱副本</p>
+<h2 id="1-文档定位">1. 文档定位</h2>
+<p>本文用于定义 <code>TriTraining</code> 当前阶段的 AI 课程总图谱。</p>
+<p>目标不是今天就把所有方向全部做完，而是先把课程体系画成一张可持续扩展的图：</p>
+<ol>
+<li>从哪里开始学。</li>
+<li>学完基础后如何进入专业课程。</li>
+<li>专业课程之后如何分流到不同方向。</li>
+<li>每个方向内部自己的课程体系应该怎么长。</li>
+<li>当前已经做的零散课程该挂到哪里。</li>
+</ol>
+<h2 id="2-总体判断">2. 总体判断</h2>
+<p>当前最稳妥的课程图谱，不应从“模块清单”直接开始，而应从学习者视角开始。</p>
+<p>因此，顶层采用三段式：</p>
+<ol>
+<li><code>必备基础</code></li>
+<li><code>AI 专业课程</code></li>
+<li><code>方向课程簇</code></li>
+</ol>
+<p>其中：</p>
+<ul>
+<li><code>必备基础</code> 解决“所有人都应该先具备什么”。</li>
+<li><code>AI 专业课程</code> 解决“进入任何专业方向前共同需要的工程与方法能力”。</li>
+<li><code>方向课程簇</code> 解决“进入具体方向后，课程如何继续扩展”。</li>
+</ul>
+<h2 id="3-课程图谱总图">3. 课程图谱（总图）</h2>
+<div class="diagram-panel"><div class="mermaid">
+graph TD
+    A[必备基础] --> B[AI 专业课程]
+    B --> C1[AI Agentic Engineering]
+    B --> C2[AI 视频短剧]
+    B --> C3[AI 自媒体]
+    B --> C4[AI 自动化]
+    B --> C5[AI 智能硬件]
+    B --> C6[AI 龙虾 &amp; Hermes 族]
+    B --> C7[AI 混合现实]
+    B --> C8[AI &amp; Web3]
+    B --> C9[TriMetaverse 专题]
+
+    C9 --> D1[项目总览]
+    C9 --> D2[AI x Web3 x 元宇宙三主轴]
+    C9 --> D3[模块专题]
+    C9 --> D4[工作流与 project-run]
+</div></div>
+<h2 id="4-起始节点必备基础">4. 起始节点：必备基础</h2>
+<p><code>必备基础</code> 是整个图谱的统一起点，当前建议至少包含 6 条主线：</p>
+<ol>
+<li>计算机与网络最小常识</li>
+<li>Python / JavaScript / 命令行基础</li>
+<li>API、JSON、文件、路径与配置基础</li>
+<li>Git / 文档 / 版本 / 结构化记录基础</li>
+<li>AI 基础概念：模型、prompt、上下文、工具、agent、workflow</li>
+<li>Web3 与元宇宙最小概念：身份、钱包、链上 / 链下、数字世界语义</li>
+</ol>
+<p>这一层不追求专业深度，目标是让学习者拥有进入后续任何方向的最小共同语言。</p>
+<h2 id="5-第二层ai-专业课程">5. 第二层：AI 专业课程</h2>
+<p><code>AI 专业课程</code> 是所有方向共享的“专业共同层”，建议先分成 6 个课程簇：</p>
+<ol>
+<li>AI 工程基础：环境、依赖、配置、接口、部署基础</li>
+<li>AI 产品与项目基础：需求、MVP、验证、迭代、项目约束</li>
+<li>AI 数据与内容流基础：输入、输出、处理、评估、回写</li>
+<li>Agent / Workflow 基础：agent、tool、memory、planner、state machine</li>
+<li>代码阅读与系统拆解：入口、调用链、关键对象、配置流、状态流</li>
+<li>评估与交付基础：测试、验证、回归、风险、发布、运行边界</li>
+</ol>
+<p>当前已经完成的两门课程，最适合挂在这里的：</p>
+<ul>
+<li><code>AI 专业课程 -&gt; Agent / Workflow 基础 -&gt; CLI / source-publish-live-runtime 链路</code></li>
+<li>其中 <code>Employee Source Kit CLI</code> 负责 source scaffold / validate 的上游入口</li>
+<li><code>Employee Host Publish 发布链</code> 负责 source -&gt; support -&gt; binding profile 的下游发布链</li>
+</ul>
+<h2 id="6-方向课程簇动态可扩展">6. 方向课程簇（动态可扩展）</h2>
+<h3 id="61-ai-agentic-engineering">6.1 AI Agentic Engineering</h3>
+<p>这是当前最适合率先做深的主方向之一。</p>
+<p>建议课程架构：</p>
+<ol>
+<li>基础层：agent、tool、memory、workflow、state、contract</li>
+<li>工程层：CLI、API、scheduler、runtime、sandbox、evaluation</li>
+<li>系统层：多 agent 协作、project-run、phase engine、proof/evidence</li>
+<li>实战层：以真实项目和真实代码链路做 project-run</li>
+</ol>
+<p>当前已落课程：</p>
+<ol>
+<li><code>Employee Source Kit CLI</code> 课程</li>
+<li><code>Employee Source Kit CLI</code> 实验手册</li>
+<li><code>Employee Host Publish 发布链</code> 课程</li>
+<li><code>Employee Host Publish 发布链</code> 实验手册</li>
+</ol>
+<h3 id="62-ai-视频短剧">6.2 AI 视频短剧</h3>
+<p>建议课程架构：</p>
+<ol>
+<li>内容表达基础：剧情、分镜、角色、镜头节奏</li>
+<li>生产链路：文案 -&gt; 配音 -&gt; 画面 -&gt; 剪辑 -&gt; 发布</li>
+<li>工具链：脚本生成、口播、图像 / 视频生成、后期工具</li>
+<li>商业链：内容定位、转化路径、投放与回收</li>
+</ol>
+<h3 id="63-ai-自媒体">6.3 AI 自媒体</h3>
+<p>建议课程架构：</p>
+<ol>
+<li>账号定位与内容主题</li>
+<li>爆款结构、选题与节奏</li>
+<li>多平台分发与内容工厂</li>
+<li>数据复盘、商业化和自动化增长</li>
+</ol>
+<h3 id="64-ai-自动化">6.4 AI 自动化</h3>
+<p>建议课程架构：</p>
+<ol>
+<li>自动化基础：表单、脚本、API、RPA、任务编排</li>
+<li>工作流自动化：办公、报税、运营、销售、客服</li>
+<li>智能自动化：agent + workflow + human-in-the-loop</li>
+<li>企业化：权限、审计、回滚、成本与稳定性</li>
+</ol>
+<h3 id="65-ai-智能硬件">6.5 AI 智能硬件</h3>
+<p>建议课程架构：</p>
+<ol>
+<li>硬件与传感器基础</li>
+<li>AI 控制与边缘执行</li>
+<li>机器人 / 无人机 / 设备自动化场景</li>
+<li>云边协同与真实部署</li>
+</ol>
+<h3 id="66-ai-龙虾-hermes-族">6.6 AI 龙虾 &amp; Hermes 族</h3>
+<p>这是方法论、项目吸收链和系统演进方向。</p>
+<p>建议课程架构：</p>
+<ol>
+<li>OpenClaw / Hermes / Super-dev 等方法与骨架解读</li>
+<li>吸收链：reference -&gt; vendor -&gt; real implementation</li>
+<li>host / runtime / memory / workflow 的系统演进</li>
+<li>TriCompany / TriDev / TriMMC 里的真实吸收案例</li>
+</ol>
+<h3 id="67-ai-混合现实">6.7 AI 混合现实</h3>
+<p>建议课程架构：</p>
+<ol>
+<li>XR / MR 基础概念与产品形态</li>
+<li>AI 与 3D / 空间交互的结合</li>
+<li>数字分身、数字空间、实时交互</li>
+<li>与元宇宙平台和训练空间的结合</li>
+</ol>
+<h3 id="68-ai-web3">6.8 AI &amp; Web3</h3>
+<p>建议课程架构：</p>
+<ol>
+<li>Web3 基础：钱包、身份、链上 / 链下</li>
+<li>AI 与 Web3 的身份、凭证、治理与收益回路</li>
+<li>合规边界、公益基金会边界与当前不做项</li>
+<li>真实项目中的链上协作与训练平台扩展面</li>
+</ol>
+<h3 id="69-trimetaverse-专题">6.9 TriMetaverse 专题</h3>
+<p><code>TriMetaverse</code> 应单独作为一条旗舰课程主线，而不是被分散吞进其他方向里。</p>
+<p>原因是它本身既是：</p>
+<ol>
+<li>一个项目</li>
+<li>一套模块群</li>
+<li>一条 AI / Web3 / 元宇宙交叉实践主线</li>
+<li>一套真实课程素材来源</li>
+</ol>
+<h2 id="7-trimetaverse-专题课程体系架构">7. TriMetaverse 专题课程体系架构</h2>
+<p>当前判断：<code>TriMetaverse</code> 课程体系不应只按模块，也不应只按 <code>AI + Web3 + 元宇宙</code> 三个概念域来组织；最稳妥的是“混合式架构”。</p>
+<p>推荐分成 4 层：</p>
+<ol>
+<li>项目总览层：世界观、目标、边界、主线与当前阶段</li>
+<li>三主轴理解层：AI、AI &amp; Web3、AI &amp; 元宇宙</li>
+<li>模块专题层：TriCompany、TriAvatar、TriStaciss、TriMMC、TriMLC、TriRMC、TriRLC、TriPilot、TriDev 等</li>
+<li>工作流实战层：source -&gt; publish -&gt; live -&gt; runtime、project-run、IPD、phase engine</li>
+</ol>
+<p>这意味着：</p>
+<ul>
+<li>学习者先知道这个项目是什么。</li>
+<li>再知道它为什么是 AI / Web3 / 元宇宙交叉项目。</li>
+<li>再进入模块专题。</li>
+<li>最后进入真实工作流与 project-run。</li>
+</ul>
+<h2 id="8-当前小课程如何接入体系">8. 当前小课程如何接入体系</h2>
+<p><code>Employee Source Kit CLI</code> 与 <code>Employee Host Publish 发布链</code> 这两门小课当前都应该双挂接：</p>
+<h3 id="81-主挂接">8.1 主挂接</h3>
+<ul>
+<li><code>必备基础 -&gt; AI 专业课程 -&gt; AI Agentic Engineering -&gt; CLI / source-publish-live-runtime</code></li>
+</ul>
+<h3 id="82-交叉挂接">8.2 交叉挂接</h3>
+<ul>
+<li><code>TriMetaverse 专题 -&gt; 模块专题 -&gt; TriCompany / source-publish-live-runtime</code></li>
+</ul>
+<p>其中：</p>
+<ul>
+<li><code>Employee Source Kit CLI</code> 负责 source scaffold / validate 的第一跳</li>
+<li><code>Employee Host Publish 发布链</code> 负责 support payload、manifest 和 binding profile 的第二跳</li>
+</ul>
+<p>这样它们既是专业工程课，又是 <code>TriMetaverse</code> 真实案例课。</p>
+<h2 id="9-后续渐进式构建规则">9. 后续渐进式构建规则</h2>
+<p>后续所有零散课程，统一按以下方式接入：</p>
+<ol>
+<li>先判断它属于 <code>必备基础</code>、<code>AI 专业课程</code> 还是某个方向簇。</li>
+<li>若它同时是 <code>TriMetaverse</code> 的真实案例，再给它一条 <code>TriMetaverse 专题</code> 交叉挂接。</li>
+<li>每门课至少要有：课程稿、实验手册、lesson contract、lab contract。</li>
+<li>所有涉及现役代码模块的课程，默认先用 <code>CodeGraph</code> 组织入口和调用链，再写课程。</li>
+</ol>
+<h2 id="10-当前下一步">10. 当前下一步</h2>
+<p>当前最自然的继续动作是：</p>
+<ol>
+<li>继续补第三门 <code>source -&gt; publish -&gt; live -&gt; runtime</code> 总览课。</li>
+<li>沿 <code>TriMetaverse 专题</code> 的四层架构继续补模块专题和 project-run 课。</li>
+<li>为其他方向逐步补第一批课程，不急于一次写满。</li>
+</ol>
+</article>
+<footer>
+  <p>教程真源文本（编辑面）：<a href="tritraining-ai-course-graph.md">tritraining-ai-course-graph.md</a> · 本页=教程 HTML 呈现层（讲解面·非真源·回链照旧）</p>
+  <p>形族：D-117（RDT 教程用 HTML 纪律）· D-114（html 形族=文档面+结构面）· 由 _tools/tutorial_html.py 自 md 生成 · 2026-12-21 18:05 +08</p>
+</footer>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.9.1/mermaid.min.js"></script>
+<script>
+mermaid.initialize({startOnLoad:true,theme:'base',themeVariables:{
+  primaryColor:'#e9eff7',primaryTextColor:'#1a2330',primaryBorderColor:'#7d94b5',
+  lineColor:'#7d94b5',actorBkg:'#1a2330',actorTextColor:'#ffffff',actorBorder:'#1a2330',
+  signalTextColor:'#3d4c60',noteBkgColor:'#f5f0e4',noteTextColor:'#4a3d20',noteBorderColor:'#d9cf9e',
+  sequenceNumberColor:'#ffffff',fontSize:'13px'},flowchart:{useMaxWidth:true},sequence:{useMaxWidth:true,mirrorActors:false}});
+</script>
+
+</body>
+</html>
