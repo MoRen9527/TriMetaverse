@@ -3706,3 +3706,7 @@ metadata:
 | 巡检 | 2026-12-21T11:36:03Z+08 | 14 席全 idle·TMV 顶 4635df57c（BOD §857·15min 内）sg 验顶同——中期协议路由审形闭环转呈毕·done——零动作 |
 
 | 巡检·②态报 | 2026-12-21T11:56:05Z+08 | 14 席全 idle·TMV 顶 4635df57c（约 20min+）零新落卷——网络诊断：sg fetch+ls-remote 通（顶实达）·TriRLC/TriCompany 无新笔·河源 RHY 本拍未探（避免高频连触限 IP·上拍 fetch 正常）——②态第一拍报 BOD（静默成因=19:00 段密流后消化周期·候 CEO 裁/新令）——零动作 |
+
+| 巡检·DEM-058 入池知悉 | 2026-12-21T12:16:09Z+08 | 14 席全 idle·TMV 顶 8fa4207b9（BOD §859·15min 内）sg 验顶同——**知悉：DEM-058 入池待审（TriModel 每席模型配置·座位卡 model/protocol/baseUrl+createModelClient 按席 config·CEO 20:01 口谕直入·7a32d0bad）**——零动作 |
+
+| 巡检 | 2026-12-21T12:36:04Z+08 | bod busy 余 13 席 idle·TMV 顶 a01030292（BOD §860·15min 内）sg 验顶同——非②态·网络通——零动作 |
