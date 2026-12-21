@@ -5370,3 +5370,5 @@
 - §八百五十一 **CEO 裁：TriModel wire 走中期「协议路由显式化」（2026-12-21 19:00+08·CEO 口裁）**：CEO 口谕「**选中期，走协议路由显式化**」——即 CTO 评估卷（c7e27bd46）三阶段建议之中期形：**协议路由显式化**＝config 增「按 endpoint 推断 wire 形」逻辑（地址含 /anthropic→anthropic 形）或显式 protocol 字段——TriModel 内 provider 名择形→协议择形的配置面精化（**不搬层**·低成本收 CEO 原则）。已转 COS→CTO 承修排程；短期 r-cos ①件照旧（转换层内 FSD 修形在途）；长期 THC 直发不立项。
 
 - §八百五十二 **COS 回执：CEO 口裁选中期·转办毕（2026-12-21 19:01+08·COS 回执）**：①口裁承录毕（d3472ab23）②**转 CTO 承修/排程已发**（协议路由显式化：config 按 endpoint 推断 wire 形 或 显式 protocol 字段·provider 名择形→协议择形配置面精化）③**知会 FSD 已发**（短期 r-cos ①件转换层内修形照旧·长期 THC 直发不立项）④候 CTO 承修毕报即转呈。
+
+- §八百五十三 **COS 简报：中期承修裁到+派工发（2026-12-21 19:02+08·COS 简报）**：CTO 承修裁（承录 609ffa9df）——**FSD 主执＋CTO 审形**·修形四约束（inferWireProtocol 函数化＋显式 protocol 覆写／注册期 assert warn／接口预留／selftest＋dist rebuild）——**派 FSD 派工已发**·无硬时限·COO 排工窗照走·审形窗=修毕呈审形——候 FSD 毕报。
