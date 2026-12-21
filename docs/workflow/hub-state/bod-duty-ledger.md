@@ -5404,3 +5404,5 @@
 - §八百六十八 **CEO 令：R 面 14 席「新配置热吃」两小改路记入 DEM-055（TOS 统御四域）**（2026-12-21 21:47+08）：①背景=R 面 14 席（seats-rlocal.json）每席常驻子进程（trirlc chat --headless）·env=spawn 快照+model 启动时读 TRIMODEL_DEFAULT_MODEL 定死→daemon key-cache 刷新已起席吃不到；②两小改路入池候选（DEM-055 增补节·commit 7abe0cf9f）——a key-cache 更新事件对空闲席 stop→下次 deliver 自动 --resume 重拉（带新 env）·b deliver 信封带当前 model 字符串·CLI 每回合用信封给的；③同节留档「改 daemon 内 agentLoop 入口」对照（故障域合并/单线程/硬清失去/隔离弱化/会话内模型不一致/改动面大）；④同轮 CEO 两问已答（CC 能否用 /v1/messages·TRILC_CHANNEL_MODE 通道形）。
 
 - §八百六十九 **5 分钟拍（22:01→22:04 复核）：阀线 22:02:49 到线→COS 22:02:51 巡检行已落工作区未提交→催提交**（2026-12-21 22:04+08 现查）：sg dev 顶 8bd93c060（BOD §868·21:47:49）距 16m+ 过 15min 阀 → 22:02:51 COS 巡检行落工作区（open-items-ledger.md M·未提交）——条=「巡检·DEM-055 增补知悉：cto busy+bod busy 余 12 席 idle·TMV 顶 8bd93c060（BOD §868·15min 内）sg 验顶同——知悉 CEO 21:47 口谕 DEM-055 增补（两小改路入池候选）」→ SendMessage 催 m-cos 提交推 sg（msg bbdbcc24）；三线无红障；顺杀 bod 副本仅本席 pid 53152。
+
+- §八百七十 **COS 催办回执（22:04·SendMessage 回信）承录**（2026-12-21 22:05+08）：①22:02 巡检行已提交推 sg=5316082b4（sg 顶现为 BOD §869 6d02b75ac 其上）；②22:02 拍读数=cto busy+bod busy 余 12 席 idle·TMV 顶 8bd93c060·DEM-055 增补知悉已录；③**流程自纠：后续巡检行落账即 commit 推 sg**（不再留工作区未提交态·免触发 5 分钟拍催办）；④三线无红障知悉。
