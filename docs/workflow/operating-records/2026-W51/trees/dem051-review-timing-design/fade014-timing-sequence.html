@@ -1,0 +1,152 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>评审流水 FADE 时序图</title>
+<meta name="claude:search" content="TriCompany DEM 评审流程时序化 FADE 实例 demand-review-timing（候号 fade-014）按 FADE 协议十段生命周期正身绘制的时序图页：触发登记→Qualify→Plan Skill→DCE 流水→Verify/Score 双评分→Close 收口→终态，每段标注 051 实例落形与载体，附 FADE 组件映射表与 057 样本回环。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#f4f5f7; --fg:#1a2330; --muted:#5b6878; --accent:#0f6fde; --amber:#b06f14;
+  --panel:#ffffff; --panel-line:#d7dde5;
+  --chip:#e9eff7; --line:#dde2e9;
+  --face:'IBM Plex Sans',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#12161c; --fg:#e8eaf0; --muted:#9aa5b5; --accent:#6aa8ff; --amber:#e2a54f;
+  --panel:#171d26; --panel-line:#2b3644; --chip:#1f2836; --line:#2b3644; color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#12161c; --fg:#e8eaf0; --muted:#9aa5b5; --accent:#6aa8ff; --amber:#e2a54f;
+  --panel:#171d26; --panel-line:#2b3644; --chip:#1f2836; --line:#2b3644; color-scheme:dark;
+}
+/* 布局：单列文档流·图纸面板承载时序图·十段映射表 */
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--face);
+  font-size:15.5px;line-height:1.65;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0 calc(48px + env(safe-area-inset-bottom,0px));}
+.wrap{max-width:760px;margin:0 auto;}
+header{padding-block:36px 8px;}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:500;}
+h1{font-size:30px;font-weight:700;line-height:1.15;margin:10px 0 6px;text-wrap:balance;letter-spacing:-.01em;}
+.sub{color:var(--muted);font-size:15px;margin:0 0 18px;max-width:60ch;}
+.meta{display:flex;flex-wrap:wrap;gap:8px;}
+.meta span{font-family:var(--mono);font-size:12px;color:var(--muted);background:var(--chip);border:1px solid var(--line);border-radius:4px;padding:3px 9px;}
+h2{font-size:17px;font-weight:600;margin:34px 0 6px;text-wrap:balance;}
+h2 .n{font-family:var(--mono);color:var(--accent);font-weight:500;margin-right:8px;}
+p{margin:8px 0;max-width:62ch;}
+.lede{font-size:16px;margin-top:14px;}
+section{margin-top:10px;}
+.diagram-panel{background:var(--panel);border:1px solid var(--panel-line);border-radius:8px;padding:18px 14px 10px;margin-top:14px;overflow-x:auto;}
+.diagram-caption{font-family:var(--mono);font-size:11.5px;color:var(--muted);letter-spacing:.08em;margin:6px 4px 0;}
+.mermaid{display:flex;justify-content:center;}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:13.5px;}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:left;padding:7px 10px;border-bottom:2px solid var(--line);font-weight:500;}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top;}
+td.seg{font-family:var(--mono);font-size:12.5px;color:var(--accent);white-space:nowrap;}
+td form-note, .fn{color:var(--muted);font-size:12.5px;}
+.loop{border-left:3px solid var(--amber);background:var(--panel);border-radius:0 8px 8px 0;padding:14px 18px;margin-top:16px;}
+.loop b{color:var(--amber);}
+.loop p{margin:4px 0;font-size:14px;}
+footer{margin-top:36px;font-family:var(--mono);font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;}
+</style>
+<div class="wrap">
+<header>
+  <div class="eyebrow">FADE 协议十段生命周期 · 实例 demand-review-timing · 候号 fade-014</div>
+  <h1>评审流水 FADE 时序图</h1>
+  <p class="sub">DEM-051 评审时序化按 FADE 协议正身（fade-protocol-spec.md v2.0.0 十段）套壳绘制——每段标注本实例落形与实现载体。</p>
+  <div class="meta">
+    <span>协议正身 fade-protocol-spec v2.0.0</span><span>实例名 demand-review-timing</span>
+    <span>登记候号 fade-014</span><span>验证窗 052/053</span>
+  </div>
+</header>
+
+<section>
+<h2><span class="n">①</span>FADE 十段时序（本实例落形标注）</h2>
+<p class="lede">智能发现 → 确定性执行 → 智能审核 → CLI 收口——四相十段，实例间 Plan Skill 各异，本例评审流水=DCE 段。</p>
+<div class="diagram-panel">
+<div class="mermaid">
+sequenceDiagram
+  autonumber
+  participant SRC as PM·触发源<br/>需求池提取待审 DEM
+  participant RT as 程序登记<br/>COS 追踪位·runId
+  participant Q as Qualify<br/>机械准入门
+  participant PL as Plan Skill<br/>评审映射方案
+  participant DCE as DCE 确定性执行<br/>PM/BOD/CEO 流水
+  participant VF as Verify CLI<br/>对照面核验
+  participant SC as Score CLI+Skill<br/>覆盖+语义双评分
+  participant CL as Close Skill+CLI<br/>评审卷+登记册
+
+  note over SRC,CL: FADE 协议十段生命周期 × demand-review-timing 实例落形
+  rect rgb(233,239,247)
+    note over SRC,RT: 前置=任务说明书：CEO 评审令启动会·PM 从需求池提取待审 DEM 逐条呈批<br/>①事件触发·程序登记·去重·运行标识锚定
+    SRC->>RT: PM 逐条提取呈批（发条=投送）
+    RT->>RT: 登记 DEM 编号+三时戳=runId 形
+  end
+  rect rgb(255,244,230)
+    note over Q: ②Qualify 机械准入门<br/>条目标准形齐=合格（索引行六栏+详情五要素）
+    RT->>Q: 条目送审
+    Q-->>RT: 标准形齐=入流水
+  end
+  rect rgb(235,255,235)
+    note over PL: ③Plan Skill=实例化点<br/>设计卷 cos-cpo-mechanism-design-20261220 已卷封<br/>试卷=裁果三件套标准+摩擦点判据三条=及格线
+    PL->>DCE: 执行计划·卷封原材料（池/对照面）
+  end
+  rect rgb(255,240,235)
+    note over DCE: ④DCE=评审流水逐条执行<br/>发条→呈条→口裁→回笔（一条一信·禁批量）<br/>checkpoint=发/呈/裁三时戳·节点收口报告=裁果三件套
+    loop 每条 DEM（052…053…）
+      DCE->>DCE: 发条·呈条·口裁·回笔·落池注
+    end
+  end
+  rect rgb(245,245,255)
+    note over VF: ⑤Verify CLI 对照面机械核<br/>裁果三件套齐/三时戳齐/落池注在=确定性检查
+    DCE->>VF: 流水产物送核
+    VF-->>SC: 机械核过→评分
+  end
+  rect rgb(255,235,245)
+    note over SC: ⑥Score CLI 覆盖检查：摩擦点判据三条读数齐否<br/>⑦Score Skill 语义评分：时序化质量（节奏/省神/自动化度）
+    SC->>CL: 评分 JSON（双门槛）
+  end
+  rect rgb(240,255,240)
+    note over CL: ⑧Close Skill 语义裁决：12 条流水齐+读数回 057<br/>⑨Close CLI 校验持久化：评审卷落+登记册登记 fade-014<br/>⑩终态：APPROVED（机制转正）｜RETRY（设计修）
+    CL->>CL: 评审卷+FADE 登记册
+  end
+</div>
+<div class="diagram-caption">demand-review-timing · FADE 十段时序 · 协议正身 fade-protocol-spec.md v2.0.0 §生命周期</div>
+</div>
+</section>
+
+<section>
+<h2><span class="n">②</span>十段×本实例落形映射表</h2>
+<table>
+<tr><th>FADE 段</th><th>demand-review-timing 落形</th><th>实现载体</th></tr>
+<tr><td class="seg">前置·说明书</td><td>CEO 评审令启动+PM 从需求池提取待审 DEM 逐条呈批（触发源=PM）</td><td>评审令卷+需求池 W51</td></tr>
+<tr><td class="seg">①事件·登记</td><td>PM 发条=事件·DEM 编号+三时戳=运行标识</td><td>COS 追踪位（追踪节点）</td></tr>
+<tr><td class="seg">②Qualify</td><td>条目标准形齐=机械准入门</td><td>索引行六栏+详情五要素判读</td></tr>
+<tr><td class="seg">③Plan Skill</td><td>评审映射方案+试卷声明</td><td>设计卷 0c0572a0a（卷封毕）</td></tr>
+<tr><td class="seg">④DCE</td><td>流水逐条：发条→呈条→口裁→回笔</td><td>PM/BOD/CEO（BOD=中继）</td></tr>
+<tr><td class="seg">⑤Verify CLI</td><td>对照面机械核（三件套/时戳/落池注齐性）</td><td>对照点 a/b/c</td></tr>
+<tr><td class="seg">⑥Score CLI</td><td>摩擦点判据三条覆盖检查</td><td>判据 1/2/3 读数</td></tr>
+<tr><td class="seg">⑦Score Skill</td><td>时序化质量语义评分</td><td>节奏/省神/自动化度评定</td></tr>
+<tr><td class="seg">⑧Close Skill</td><td>评审卷汇总语义裁决</td><td>W51 评审卷（12 条流水）</td></tr>
+<tr><td class="seg">⑨⑩Close·终态</td><td>登记 fade-014·APPROVED/RETRY</td><td>FADE 登记册+评审卷持久化</td></tr>
+</table>
+</section>
+
+<section>
+<div class="loop">
+<p><b>与协议的正身关系：</b>协议层只约束每段职责不变量与产物合同；实现载体由实例声明（段-实现映射表）——本表即 §2.8 段-实现映射的 051 落形。</p>
+<p><b>057 样本回环：</b>本实例=DEM-057（统一规划 FADE 实例）首个实战样本——Score/Close 读数回 057 评审素材。</p>
+</div>
+</section>
+
+<footer>source: fade-protocol-spec.md v2.0.0 十段正身 × cos-cpo-mechanism-design-20261220.md 0c0572a0a · 绘 2026-12-20 BOD</footer>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.9.1/mermaid.min.js"></script>
+<script>
+mermaid.initialize({startOnLoad:true,theme:'base',themeVariables:{
+  primaryColor:'#e9eff7',primaryTextColor:'#1a2330',primaryBorderColor:'#7d94b5',
+  lineColor:'#7d94b5',actorBkg:'#1a2330',actorTextColor:'#ffffff',actorBorder:'#1a2330',
+  signalTextColor:'#3d4c60',noteBkgColor:'#f5f0e4',noteTextColor:'#4a3d20',noteBorderColor:'#d9cf9e',
+  sequenceNumberColor:'#ffffff',fontSize:'13px'},sequence:{useMaxWidth:true,mirrorActors:false}});
+</script>

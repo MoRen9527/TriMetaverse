@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>r-cos 消息格式之旅</title>
+<meta name="claude:search" content="一张技术时序与格式对照图：一条消息从 TriRLC 的 r-cos TUI 输入框出发，经 daemon、seat 子进程、agent-core loop、trimodel provider 到 DeepSeek 的 Anthropic 兼容端点，再回到 TUI。图中标注每一步的 JSON 形态，以及内部 OpenAI 形与 Anthropic blocks 在 provider 边界的一次翻转与回程。">
+<style>
+/* 设计：单列技术说明页；冷灰青底、双色方言 chip（内部 OpenAI 形=青 / Anthropic blocks=琥珀）；
+   Space Grotesk 标题 + Inter 正文 + IBM Plex Mono 数据；时序图是一张固定的「图纸」浅底 */
+:root{
+  --bg:#eef3f2; --panel:#ffffff; --ink:#14201f; --ink-2:#4d6060;
+  --line:#cbd9d8; --chip:#e3eeed;
+  --accent:#0b6e62; --accent-soft:#d9efec;
+  --amber:#8a4d08; --amber-soft:#f8e9cf;
+  --code-bg:#e9f0ef; --code-ink:#16302d; --code-line:#d3e0de;
+  --paper:#f7fbfa; --paper-ink:#1c2b2a;
+  --f-display:"Space Grotesk","Noto Sans SC",system-ui,sans-serif;
+  --f-body:"Inter","Noto Sans SC",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#0d1516; --panel:#131c1d; --ink:#e4edec; --ink-2:#94a7a6;
+  --line:#26383a; --chip:#1b2c2e;
+  --accent:#4fd1bf; --accent-soft:#153434;
+  --amber:#e8b46a; --amber-soft:#3a2b16;
+  --code-bg:#0a1819; --code-ink:#cde6e2; --code-line:#1f3436;
+  color-scheme: dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#0d1516; --panel:#131c1d; --ink:#e4edec; --ink-2:#94a7a6;
+  --line:#26383a; --chip:#1b2c2e;
+  --accent:#4fd1bf; --accent-soft:#153434;
+  --amber:#e8b46a; --amber-soft:#3a2b16;
+  --code-bg:#0a1819; --code-ink:#cde6e2; --code-line:#1f3436;
+  color-scheme: dark;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:var(--f-body); font-size:15.5px; line-height:1.65;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));
+  padding-right:max(16px, env(safe-area-inset-right, 0px));
+  padding-block:0 calc(44px + env(safe-area-inset-bottom, 0px));
+}
+.wrap{max-width:860px; margin:0 auto;}
+header{padding-block:34px 4px;}
+.eyebrow{font-family:var(--f-mono); font-size:11.5px; letter-spacing:.13em; text-transform:uppercase; color:var(--accent); margin:0;}
+h1{font-family:var(--f-display); font-size:32px; font-weight:600; line-height:1.15; margin:8px 0 8px; letter-spacing:-.01em; text-wrap:balance;}
+.lede{font-size:16px; margin:10px 0 0; max-width:66ch;}
+.lede strong{font-weight:600;}
+code{font-family:var(--f-mono); font-size:.9em; background:var(--chip); border-radius:3px; padding:1px 5px;}
+h2{font-family:var(--f-display); font-size:18px; font-weight:600; margin:38px 0 8px; letter-spacing:-.005em;}
+h2 .n{font-family:var(--f-mono); font-weight:500; color:var(--accent); margin-right:8px; font-size:.85em;}
+p{margin:8px 0; max-width:66ch;}
+.chip{display:inline-block; font-family:var(--f-mono); font-size:11px; font-weight:500; letter-spacing:.04em; border-radius:3px; padding:1px 7px; vertical-align:1px; white-space:nowrap;}
+.chip.openai{color:var(--accent); background:var(--accent-soft);}
+.chip.anthropic{color:var(--amber); background:var(--amber-soft);}
+.chip.wire{color:var(--ink-2); background:var(--chip);}
+.diagram-panel{background:var(--paper); color:var(--paper-ink); border:1px solid var(--line); border-radius:8px; padding:16px 10px 8px; margin-top:12px; overflow-x:auto;}
+.diagram-panel .mermaid{display:flex; justify-content:center; margin:0; font-family:var(--f-body);}
+.diagram-caption{font-family:var(--f-mono); font-size:11.5px; color:var(--ink-2); margin:8px 4px 0; letter-spacing:.03em;}
+.fmt-legend{display:flex; flex-wrap:wrap; gap:6px 18px; margin-top:10px; font-size:13px; color:var(--ink-2);}
+ol.steps{list-style:none; padding:0; margin:14px 0 0; display:flex; flex-direction:column; gap:14px;}
+ol.steps li{background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:14px 16px 12px;}
+.step-head{display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 10px;}
+.step-no{font-family:var(--f-mono); font-size:12px; font-weight:500; color:var(--accent);}
+.step-what{font-weight:600;}
+.step-what small{font-weight:400; color:var(--ink-2); font-size:13px;}
+pre{margin:10px 0 0; background:var(--code-bg); color:var(--code-ink); border:1px solid var(--code-line); border-radius:6px; padding:10px 12px; font-family:var(--f-mono); font-size:12.5px; line-height:1.55; overflow-x:auto; white-space:pre;}
+.note{margin:8px 0 0; font-size:13.5px; color:var(--ink-2);}
+.tablewrap{overflow-x:auto; margin-top:12px;}
+table{width:100%; border-collapse:collapse; font-size:13.5px; min-width:640px;}
+th{font-family:var(--f-mono); font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-2); text-align:left; padding:6px 10px; border-bottom:2px solid var(--line); font-weight:500;}
+td{padding:9px 10px; border-bottom:1px solid var(--line); vertical-align:top;}
+td.k{font-family:var(--f-mono); font-size:12.5px; color:var(--accent); white-space:nowrap;}
+td code{white-space:nowrap;}
+.mono{font-family:var(--f-mono); font-size:12.5px;}
+.callout{border-left:3px solid var(--amber); background:var(--panel); border-radius:0 8px 8px 0; padding:10px 16px; margin-top:16px; font-size:14px;}
+.callout b{color:var(--amber);}
+footer{margin-top:38px; border-top:1px solid var(--line); padding-top:12px; font-family:var(--f-mono); font-size:11.5px; color:var(--ink-2);}
+@media (max-width:520px){ h1{font-size:26px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <p class="eyebrow">TriRLC · r-cos · TriModel provider 边界</p>
+  <h1>一条消息的格式之旅</h1>
+  <p class="lede">在 r-cos 的 TUI 输入框敲一句 <code>ping</code>，到 DeepSeek 收到它、再回到 TUI 显示——每一步的 JSON 长什么样。结论先说：<strong>内部一路是 OpenAI 形</strong>（<code>tool_calls</code>、<code>role:"tool"</code>），<strong>只在 trimodel 的 provider 边界翻成 Anthropic blocks</strong>（<code>tool_use</code>、<code>tool_result</code>），回程再翻回来。</p>
+  <div class="fmt-legend">
+    <span><span class="chip openai">内部 OpenAI 形</span> loop / 会话档 / 进程间</span>
+    <span><span class="chip anthropic">Anthropic blocks</span> DeepSeek 端点线上（wire）</span>
+    <span><span class="chip wire">传输形</span> HTTP / stdin / stdout</span>
+  </div>
+</header>
+
+<section>
+  <h2><span class="n">A</span>全貌：一次往返</h2>
+  <div class="diagram-panel">
+<pre class="mermaid">
+sequenceDiagram
+  autonumber
+  participant T as TUI 输入框
+  participant D as TriRLC daemon :8711
+  participant S as seat 子进程 chat-headless (r-cos)
+  participant L as agent-core loop
+  participant P as trimodel · deepseek-anthropic
+  participant DS as DeepSeek /anthropic/messages
+
+  T->>D: POST /internal/v1/seats/r-cos/deliver {message:"ping"}
+  D->>S: stdin 一行 envelope {type:"user", message:{role:"user", content:"ping"}}
+  S->>S: 落会话档 jsonl（OpenAI 形）· 前置域认知重声明
+  S->>L: agentLoop(messages: [system … user])
+  L->>P: stream("deepseek-flash", messages) — 内部 OpenAI 形
+  P->>DS: POST /anthropic/messages — Anthropic blocks（system / tool_use / tool_result）
+  DS-->>P: SSE content_block_* → text / tool_use
+  P-->>L: 回到内部形 {text, tool_calls}
+  L->>L: 落档 assistant → 执行工具 → 落档 role:"tool" → 下一轮再翻
+  L-->>S: loop_end reason=done
+  S-->>D: stdout {type:"result", result:"…reply…"}
+  D-->>T: HTTP 200 {ok:true, reply:"…"}
+</pre>
+  </div>
+  <p class="diagram-caption">fig. 1 — 一跳一行；只有 P→DS 这一段的 JSON 是 Anthropic 形，其余全部 OpenAI 形。</p>
+</section>
+
+<section>
+  <h2><span class="n">B</span>逐步看格式</h2>
+  <ol class="steps">
+
+    <li>
+      <div class="step-head"><span class="step-no">01</span><span class="step-what">TUI 输入框 → daemon <small>POST deliver（HTTP JSON）</small></span><span class="chip wire">HTTP</span></div>
+<pre>POST /internal/v1/seats/r-cos/deliver
+x-internal-token: &lt;TRILC_INTERNAL_TOKEN&gt;
+{"message":"ping","timeoutMs":300000}</pre>
+      <p class="note">r-ink-tui 经 daemon-attach 发现 seat=r-cos 后，向这个地址投递。<code>timeoutMs</code> 钳在 30s–600s。</p>
+    </li>
+
+    <li>
+      <div class="step-head"><span class="step-no">02</span><span class="step-what">daemon → seat 子进程 stdin <small>一行 JSON envelope</small></span><span class="chip wire">stdin</span></div>
+<pre>{"type":"user","message":{"role":"user","content":"ping"},"session_id":"0554a880-…","parent_tool_use_id":null}</pre>
+      <p class="note"><code>seatManager.deliver()</code> 组 envelope 写子进程 stdin；单飞闸在途时回 409 <code>seat_busy</code>。</p>
+    </li>
+
+    <li>
+      <div class="step-head"><span class="step-no">03</span><span class="step-what">chat-headless：落档 + 拼模型输入</span><span class="chip openai">内部 OpenAI 形</span></div>
+<pre>会话档 jsonl 行：
+{"role":"user","content":"ping"}
+
+模型输入 = 域认知重声明（TD-023，只进模型、不落盘）+ "---" + 原文：
+"【域认知重声明…】你是 r-cos（R 面本地域…）\n\n---\n\nping"</pre>
+    </li>
+
+    <li>
+      <div class="step-head"><span class="step-no">04</span><span class="step-what">agent-core loop：内部消息数组</span><span class="chip openai">内部 OpenAI 形</span></div>
+<pre>[
+  {"role":"system","content":"&lt;systemPrompt&gt;"},
+  {"role":"user","content":"【域认知重声明…】\n\n---\n\nping"}
+]
+tools: [{type:"function",function:{name:"shell_exec",description:"…",parameters:{…}}}]</pre>
+      <p class="note"><code>modelClient.stream("deepseek-flash", messages, opts)</code> —— 走到这里仍是 OpenAI 形。</p>
+    </li>
+
+    <li>
+      <div class="step-head"><span class="step-no">05</span><span class="step-what">trimodel · deepseek-anthropic：方言翻转</span><span class="chip anthropic">Anthropic blocks</span></div>
+<pre>system 消息 → 顶层 body.system（不进 messages）
+assistant + tool_calls → assistant {content:[{type:"tool_use", id, name, input}]}
+role:"tool" → user {content:[{type:"tool_result", tool_use_id, content:[{type:"text", text}]}]}
+tools → [{name, description, input_schema}]
+
+POST https://api.deepseek.com/anthropic/messages
+x-api-key: &lt;DEEPSEEK_API_KEY&gt;   anthropic-version: 2023-06-01
+{
+  "model":"deepseek-flash",
+  "system":"&lt;systemPrompt&gt;",
+  "messages":[{"role":"user","content":"【域认知重声明…】\n\n---\n\nping"}],
+  "tools":[{"name":"shell_exec","description":"…","input_schema":{…}}],
+  "stream":true,
+  "max_tokens":8192
+}</pre>
+      <p class="note">翻转只发生在 provider（<code>deepseek-anthropic.js</code> / <code>anthropic.js</code>）；<code>openai.js</code> 面原样直出。</p>
+    </li>
+
+    <li>
+      <div class="step-head"><span class="step-no">06</span><span class="step-what">DeepSeek 回程：SSE → 内部形</span><span class="chip anthropic">Anthropic blocks</span></div>
+<pre>SSE: content_block_start → content_block_delta → content_block_stop → message_stop
+content_block: {"type":"text","text":"…"} | {"type":"tool_use","id":"…","name":"…","input":{…}}
+
+parseAnthropicSSE → 回内部形：
+{text:"…", tool_calls:[{id:"call_00_…", type:"function", function:{name:"shell_exec", arguments:"{…}"}}]}</pre>
+    </li>
+
+    <li>
+      <div class="step-head"><span class="step-no">07</span><span class="step-what">工具轮（若有 tool_calls）再翻一次</span><span class="chip openai">内部 OpenAI 形</span></div>
+<pre>assistant 落档：{"role":"assistant","content":null,"tool_calls":[{"id":"call_00_…","type":"function","function":{"name":"shell_exec","arguments":"{\"command\":\"…\"}"}}]}
+→ 执行工具（权限门：writeAllowlist fail-closed → seat_write_denied）
+→ 落档：{"role":"tool","tool_call_id":"call_00_…","content":"{…}"}
+→ 回到 05 再翻成 tool_result blocks 发 DS → … → 直到没有 tool_calls 的纯文本</pre>
+    </li>
+
+    <li>
+      <div class="step-head"><span class="step-no">08</span><span class="step-what">chat-headless → daemon：stdout 协议行</span><span class="chip wire">stdout</span></div>
+<pre>{"type":"result","subtype":"success","result":"&lt;reply 文本&gt;","session_id":"0554a880-…"}</pre>
+    </li>
+
+    <li>
+      <div class="step-head"><span class="step-no">09</span><span class="step-what">daemon → TUI：HTTP 200（+ WS attach 推送）</span><span class="chip wire">HTTP</span></div>
+<pre>{"ok":true,"reply":"&lt;reply 文本&gt;","seat":"r-cos","sessionId":"0554a880-…"}</pre>
+      <p class="note">TUI 收到 reply 显示在输入框上方；同一回合的中间事件走 WS <code>/internal/v1/seats/r-cos/attach</code>。</p>
+    </li>
+
+  </ol>
+</section>
+
+<section>
+  <h2><span class="n">C</span>两种方言对照</h2>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>东西</th><th><span class="chip openai">内部 OpenAI 形</span></th><th><span class="chip anthropic">Anthropic blocks</span>（DS 端点收到的）</th></tr></thead>
+    <tbody>
+      <tr><td class="k">用户消息</td><td><code>{role:"user", content:"…"}</code></td><td><code>{role:"user", content:"…"}</code>（同形）</td></tr>
+      <tr><td class="k">系统提示</td><td><code>{role:"system", content:"…"}</code>（消息数组首条）</td><td>顶层 <code>body.system</code>（不进 messages）</td></tr>
+      <tr><td class="k">工具清单</td><td><code>tools:[{type:"function",function:{name,description,parameters}}]</code></td><td><code>tools:[{name, description, input_schema}]</code></td></tr>
+      <tr><td class="k">模型要调工具</td><td><code>assistant {content:null, tool_calls:[{id,type:"function",function:{name,arguments}}]}</code></td><td><code>assistant {content:[{type:"tool_use", id, name, input}]}</code></td></tr>
+      <tr><td class="k">工具结果</td><td><code>{role:"tool", tool_call_id, content:"…"}</code></td><td><code>{role:"user", content:[{type:"tool_result", tool_use_id, content:[{type:"text",text}]}]}</code></td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<div class="callout"><b>为什么中间不换形</b>：会话档、resume 续档、上下文压缩、换模型（GLM ↔ DS）都吃同一个内部形；两种 wire schema 结构不同，翻译只能挪位置、消不掉——现在是挪在 provider 适配层这一点上。</div>
+
+<footer>source: TriRLC src/orchestration/seat-sessions.ts · src/cli/chat-headless.ts · TriCompany packages/agent-core/src/loop.ts · TriModel dist/src/providers/deepseek-anthropic.js · 实锚 2026-12-21 r-cos 首投 HTTP 200 · STREAM model=deepseek-flash depth=0</footer>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.9.1/mermaid.min.js"></script>
+<script>
+if (window.mermaid) {
+  mermaid.initialize({startOnLoad:true,theme:'base',themeVariables:{
+    primaryColor:'#dcefed',primaryTextColor:'#14201f',primaryBorderColor:'#6f9d97',
+    lineColor:'#6f9d97',actorBkg:'#14201f',actorTextColor:'#ffffff',actorBorder:'#14201f',
+    signalTextColor:'#33494a',noteBkgColor:'#f8e9cf',noteTextColor:'#4a3a1c',noteBorderColor:'#d9c08a',
+    sequenceNumberColor:'#ffffff',fontSize:'12.5px'},sequence:{useMaxWidth:true,mirrorActors:false}});
+}
+</script>
+</body>
+</html>
