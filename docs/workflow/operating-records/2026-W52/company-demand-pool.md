@@ -17,6 +17,7 @@
 - 迁移注记: **本池=W45 活表承续平移而来**（2026-11-12 W46 补课批·CPO 池管理权面）——平移链勘定如实：W45→W46 翻周窗迁移器 carry-over 未含池系（a+ 族候裁项已知缺口·W43→W44 同款断档·W45 补课批先例照施）；本批=池管理权面补课平移恢复挂周，承续源=W45 活表（其自身=W43 承续+DEM-007/008 增量后的最新态）；DEM-005~008 终裁/候审在役态全文平移（原号随入），**新需求自 DEM-009 续号**；W45 件自兹留史只读（原周归档语义）。
 - 拆分挂接注（2026-11-12·FADE-001 拆分联审产品真源首次收口）: FADE-001 拆分（四席一致·汇总卷 d7e176ca7）后维护域独立成 **FADE-012**（BOD 编号裁决·CTO 占号实证：011 实质被 TriMLC ew-run 形态占号三面在役）——维护域后续扩充需求走 FADE-012 独立入池，**FADE-001 范围封闭于迁移域，隐性扩维通道关闭**（2026-08-28 型扩维不再可能；范围变更须走本池+周日评审=显性程序）。
 - 边界: 只记需求不实施；实施技审归 CTO 域（D-15 联审门）。
+- 池条附件位注（2026-12-21·CPO 池管权面·D-116 未批不开树配套）: 待审期 DEM 的评估卷/设计卷/审阅件不入周 trees 树位——统一挂**池条附件位** `docs/workflow/operating-records/demand-pool-attachments/DEM-<NNN>/`（不分周·不随周漂移）；挂法=该 DEM 详情节「附件位」行列目录+文件名；批后照 D-116 走需求任务书批准+COS+COO 联署拆树派工方入树。正身规范=`docs/workflow/operating-records/demand-pool-attachments/README.md`。首例=DEM-051（2026-12-21 自 W51 trees 两目录移出）；清点卷=`2026-W52/cpo-dem051-pool-attachment-remediation-20261221.md`。
 
 ## 入池索引
 
@@ -770,6 +771,7 @@
 - **活性定性**: 准备活（评估+立制）——候五席/征询面裁；【12-20 15:32 CEO 定形裁·CPO 录】**051=FADE 实例形**（设计卷 0c0572a0a 按 FADE 实例重构毕：实例名=demand-review-timing·流水五步=节点链五节点·三时戳=checkpoint·裁果三件套=节点收口报告形·条目标准形=段合同·§4=实例验收段）——**051 评审工作流 FADE 实例=057 统一规划盘首个实战实例样本**（样本读数回 057 评审素材）；关联面增：DEM-057（FADE 实例统合·样本对接）。
 - **关联**: 1.0.21 PRE-PIPELINE 机制（03415cb）+DEM-048 方案卷（DEM 评审窗 12-21）正好首用场景。
 - **入池**: 2026-12-19T02:12+0800（CEO 令直入·BOD 转达链·候 CPO 池管确认）。
+- **附件位**（池条附件·D-116·不分周不随周漂移）: `docs/workflow/operating-records/demand-pool-attachments/DEM-051/` —— 在册=dem051-mapping-assessment-20261219.md｜dem051-mapping-assessment-v2-20261219.md｜fade014-timing-sequence.html｜cos-cpo-mechanism-design-20261220.md｜cao-visual-review-rules-20261220.md——2026-12-21 提前开树整改（CEO 批评「过早拆树」·D-116）：自 W51 trees 两目录移出挂回本池条。
 
 ### DEM-051 增补 · CEO 完整构想 v2（2026-12-19 02:31:51 口谕·评审全流程+命令化+自动定时+跨域调动+雷达线闭环）
 
