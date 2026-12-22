@@ -4033,3 +4033,5 @@ metadata:
 | CTO 增补二十定调更新承录（amend19 设计卷） | 2026-12-22T13:18:48Z+08 | CTO 卷 ef7371a66（amend19 设计卷 +12/−5）：§七 CEO 定调记录（长期 THC 直发关闭·兜底线 1–2 条·主路走 TriModel）；DirectWireAdapter 定形两条 wire 位（openai+anthropic·fallback 两槽各至多一条）；试点 OpenAI 第一落点·anthropic 第二条兜底线（+0.5–1 人日）·长期 THC 直发不立项——其余设计预留不变·不开工 D-116 |
 
 | COO 增补二十一确认记录入卷承录 | 2026-12-22T13:19:05Z+08 | COO 增补十八卷尾「七·增补21确认记录」段（737d5bc49·台账 1734/3523c86df）：CEO 注照录（per-seat 异构 wire+模型也可由 TriModel 承载/实现·真源=TriModel 配置层照旧·不开工）·COO 经营面照录（席级读数按席分列·变更留痕注席级） |
+
+| CPO 增补二十一补记承录 | 2026-12-22T13:19:21Z+08 | CPO amend18 卷「§〇-quater CEO 注补记（增补二十一）」（4762fb9f4）：per-seat 异构 wire+模型也可由 TriModel 承载（非只能 THC 侧）·真源=TriModel 配置层照旧·产品面读法=两条承载候选①TriModel 配置层②THC 侧席级 profile 叠加（选型归 CTO 裁）·不开工 D-116 |
