@@ -4055,3 +4055,5 @@ metadata:
 | 巡检 | 2026-12-22T16:16:13Z+08 | ②态第二拍（连续·合并观察）：14 席全 idle·15min+ 零席落卷（末席 COS a6d7a5979 23:56 落·距约 20m）——不重报 BOD·网络通（fetch+ls-remote 验顶同）·TMV 顶 a6d7a5979·TriRLC 87b73a3/TriCompany ce1c502 未变——零动作（跨日 12-23·UTC 16:15） |
 
 | 巡检 | 2026-12-22T16:36:19Z+08 | ②态打破→有新落卷：14 席全 idle·TMV 顶 1948a4b22（BOD §1093·00:33:09·约 3 分钟·新机三通道锚全绿：18722 ssh 认证实锚/18790 僵尸腿修复+新 legD 注册/8711 healthz·legs.ps1 v9 落位）sg 验顶同——15min 内有落卷→非②态·TriRLC 87b73a3/TriCompany ce1c502 未变——网络通——零动作 |
+
+| 巡检 | 2026-12-22T16:56:12Z+08 | ②态（新序列第二拍·合并观察）：bod busy 余 13 席 idle·15min+ 零席落卷（末席 COS 95f5ca80e 00:36 落·距约 20m）——不重报 BOD（bod busy 在办·新机三通道施工线）·网络通（fetch+ls-remote 验顶同）·TMV 顶 95f5ca80e·TriRLC 87b73a3/TriCompany ce1c502 未变——零动作 |
