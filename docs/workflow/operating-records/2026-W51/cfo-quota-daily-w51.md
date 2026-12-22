@@ -2352,3 +2352,10 @@
 - **CFO 收执+口径修订一提**（19:4x 回 m-cto·0a6e4d27）：收执三分归属无异议；**修订提**=cost 字段集缺 **cacheWriteTokens（cache 创建）**——token-metering-protocol 四分为 in/out/cacheR/cacheC（cfo-model-burn 实测 cache_create 列常非零）→若 usageSummary 有该字段请增列·无则注「无此列」；**请明晰 totalTokens 定义**（=prompt+completion+cacheRead(+cacheWrite)?）；试点期以 transcript usage 汇总对表核·差异>5% 提修订。COS 台账知会候 CTO 裁后。
 
 〔落款 2026-12-22T19:39:43+0800 现查·闸代填〕
+
+## 2026-12-22（周二）19:42+ DEM-055 增补十五 口径修订 r1 裁定（CTO·卷 §五·commit 236a1475e）
+- **CTO r1 裁定**：①**cacheWriteTokens 不增列**→「无此列」口径——实查 TriModel TokenUsage={prompt_tokens,completion_tokens,total_tokens,reasoning_tokens?}·usage 映射未解析 cache 字段；**cacheReadTokens 亦删**→cost 收紧 `{calls, promptTokens, completionTokens, totalTokens, reasoningTokens?, partial}`；②totalTokens=**provider usage.total_tokens 原值不重算**（现状不含 cache 读写 token）；③对表面=promptTokens/completionTokens 两列对齐·**cache 列不入 5% 判据**（候 TriModel 增列后再入）·差异>5% 提修订；④partial 布尔（usage 零填注记）→metrics cost 面自带。
+- **CFO 回执（a5764627）**：r1 全收执；**候补需求强度=提**（按 CTO「需求强度由你面提」）——TriModel provider 映射层补 cache_read_input_tokens / cache_creation_input_tokens（≈0.5 人日·非试点必须·建议挂账候排）。**理由**：实测 cacheR 为大头（12-18 段 cacheR≈1041M vs in 数十M·~90%+）；无 cache 列则 CFO 计价折算**系统性低估**且无法与 token-metering-protocol 四分口径对表。**cache 列补前**：CFO 计价面以 promptTokens/completionTokens 折算仅作**下限（underestimate）标注**·不入实际成本账。
+- **卷位**：demand-pool-attachments/DEM-055/cto-dem055-amend15-domain-metrics-caliber-verdict-20261222.md §五（r1·236a1475e·已推 sg）·CTO 已知会 COS 台账。
+
+〔落款 2026-12-22T19:42:46+0800 现查·闸代填〕
