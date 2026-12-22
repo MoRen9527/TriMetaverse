@@ -72,6 +72,7 @@
 | DEM-053 | 需求 | 开源数字人实时直播——senseNova realita 研究入库 | BOD（CEO 2026-12-19 02:47 口谕直入·BOD 转达链） | 2026-12-19 | **待审**（研究活·资料盘/能力面摸底非施工）；详情节见卷尾 |
 | DEM-054 | 需求 | TOS 侧 14 席 dsh acp 部署（minimal 最快·周日窗前·支撑 051/039 首用）+TOS BOD 重启 acp 接入增补 | BOD（CEO 2026-12-19 10:58 口谕立·BOD 转达链） | 2026-12-19 | **已裁行·minimal 直接施工**（免评审·COO 排工·CTO/FSD/SDE 执）；详情节见卷尾 |
 | DEM-058 | 需求 | **TriModel 每席模型配置**（per-seat model config：席位卡增 model/protocol/baseUrl 字段＋createModelClient 按席传 config → 每席选自己模型） | BOD（CEO 2026-12-21 口谕直入·BOD 转达链） | 2026-12-21 | **待审**（产品化需求·候 CTO/CPO 评估立项·批前零动工）；详情节见卷尾 |
+| DEM-059 | 需求 | **TOS 用户提交任务入口**（用户面接口：纯需求提交→系统自动解析/计划/实施 + 付费/储值对接） | BOD（CEO 2026-12-22 口谕直入·BOD 转达链） | 2026-12-22 | **待审**（独立 DEM·候评审·批前零动工）；详情节见卷尾 |
 
 ## 教训区（教训条目一览·CEO 扫描面）
 
@@ -967,3 +968,36 @@
 - **状态**: 入池待审（候 CTO 评估）。
 - **关联**: TriRLC app.ts 3163-3260 / TriMMC app.ts 614（同名路由）。
 - **入池**: 2026-12-22T16:09+0800（CEO 口谕直入·BOD 转达链）。
+
+### DEM-059 · TOS 用户提交任务入口（用户面接口 + 付费/储值对接）（CEO 2026-12-22 口谕立·待审）
+
+- **原始需求**: CEO 问 tasks/submit「白皮书里任何用户都可以提交任务的玩法，提交到系统，由AI系统自动完成任务解析、计划和实施落地，对这个任务付费需要结合储值」→ 令「这考虑在TOS的接口对接用户，放在一个单独的dem里，待审」。
+- **需求内容**: 在 TOS 侧建面向用户的提交任务入口（用户面 API/界面）：用户只提交纯需求（message），系统自动解析、计划、实施落地；付费结合储值（计费/充值对接）。
+- **现状**: 用户面入口/付费面未建；TriRLC /internal/v1/tasks/submit 现为内部 API（X-Internal-Token），其 body 形态（纯需求·不指定工具）符合该玩法。
+- **状态**: 入池待审（独立 DEM·候评审·批前零动工）。
+- **关联**: DEM-055（统一 TOS 调度四域）/ TriRLC /internal/v1/tasks/submit / TOS 8708。
+- **入池**: 2026-12-22T18:40+0800（CEO 口谕直入·BOD 转达链）。
+
+### DEM-055 增补十 · tasks/submit 是否作为「调用域干活」的方案（CEO 2026-12-22 口谕）
+
+- **增补**: tasks/submit 鉴权门=daemon X-Internal-Token + Host 白名单（fail-closed）+ 可选 ownerRoleId 在岗门；谁持 token 谁可调、无 per-caller 区分（TriMMC 现役主调用方·同一 helper 亦在 TriCompany orchestration-kit）→ 在 DEM-055 里考虑是否作为「调用域干活」的方案（跨域派工接口形）。
+- **状态**: 入池待审。
+- **入池**: 2026-12-22T18:40+0800（CEO 口谕直入·BOD 转达链）。
+
+### DEM-055 增补十一 · SendMessage 全内部消息在 THC 内实现（评估·前提=14 席独立进程非子进程·完全仿 Claude Code+daemon 能力）（CEO 2026-12-22 口谕）
+
+- **背景事实**: TriRLC SendMessage 现为进程内桩（src/tools/send-message.ts·messageInbox Map·from 硬编码 agent·无跨进程/无持久化/无消费方）；现役席间投递走 notify/seat-wake。
+- **增补（候评估）**: 在 THC 内实现全部内部消息（真投递）；前提=14 席独立进程（非子进程）·完全仿 Claude Code 并多 daemon 能力。
+- **状态**: 入池待审（候评估）。
+- **关联**: DEM-055 增补十二（统一 THC 形态）/ TriRLC src/tools/send-message.ts。
+- **入池**: 2026-12-22T18:40+0800（CEO 口谕直入·BOD 转达链）。
+
+### DEM-055 增补十二（第一优先级）· 统一 THC 形态：14 席命名独立 CLI 进程 + 域级 daemon（五身份可选：TriRLC/TriRMC/TriMMC/TriMLC/TOS）· TOS+TriRLC 试点 · CPO/COS/COO/CTO 联合评估出方案（CEO 2026-12-22 口谕）
+
+- **增补（形态）**: 统一 THC 形态——类 14 席 Claude Code + daemon 能力：**14 个 CLI 命名的独立进程启动且 daemon 级常驻 + 一个域级 daemon**（五个身份可选：TriRLC、TriRMC、TriMMC、TriMLC、TOS，根据部署位置启用；特色=使用自研 CLI-THC，也可不启用 THC、就只启用域 daemon，类似现在的 TriMMC、TriMLC、TriRMC）；THC 同 Claude Code 一样可建超过 14 席（按 TriCompany source-agents 定）；**席间采用 SendMessage 进程通信**；**notify+seat-wake 机制是域兜底机制**。
+- **试点**: 以 **TOS 和 TriRLC** 为试点。
+- **优先级**: **DEM-055 第一优先级**。
+- **评估**: **CPO、COS、COO、CTO 联合评估，出方案**。
+- **状态**: 入池待审（第一优先级·候四方联合评估）。
+- **关联**: DEM-055 增补二（daemon 内会话表形·方案 A）/ 增补十一（SendMessage 内部消息）/ DEM-054（TOS 侧 dsh acp 部署）/ TriRLC seat-sessions.ts + chat-headless.ts。
+- **入池**: 2026-12-22T18:40+0800（CEO 口谕直入·BOD 转达链）。
