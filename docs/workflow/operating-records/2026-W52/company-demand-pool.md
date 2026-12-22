@@ -1012,3 +1012,17 @@
 - **状态**: 入池（增补十二方案按 CEO 裁修订）。
 - **关联**: DEM-055 增补十二（四方合流卷 d16db97b6）/ 增补二（方案 A 退位）/ DEM-054（TOS dsh acp）/ DEM-059。
 - **入池**: 2026-12-22T19:01+0800（CEO 口谕直入·BOD 转达链）。
+
+### DEM-055 增补十四 · CEO 对合流 v2 五点的确认 + THC 命令族新定（含 -c 引擎切换）（CEO 2026-12-22 19:35 口谕）
+
+- **① 短旗定谳**: `-n <seat>` 席名=与 claude code 一样的独立进程 CLI；`-n <seat>` 席位 + `-p`=以前的 headless 有席位名的拉起式；**不加 -n 就不是常驻，不加 --daemon 就不是守候进程**；只启用与可以用 THC 域名（比如 TOS、TriMMC、TriMLC、TriRMC、TriRLC）。
+  - 完整开启一个 TOS 域和 14 席常驻示例：`thc tos`（开启 tos 域·默认开总编排·域自动带 daemon 属性·不用 --daemon 参数）；`thc -n t-cos --daemon ...`（开 daemon 属性独占进程的命名常驻会话）……
+  - 完整开启一个 TriRMC 域示例：`thc trirmc`（开启 TriRMC 域·默认无总编排）；`thc -n t-cos -p ...`（开 headless 懒拉起持续会话）。
+- **② 试点常驻档**: tos 域常驻（未来变更·现在就用 dsh acp）；TriRMC 先 dsh headless，然后转 thc headless，最后 thc 常驻可选变更；TriRLC 域直接 14 席常驻+域（共 15 个单独进程）。
+- **③ 总编排**: TOS 总调度编排（总编排物理归属=TOS）。
+- **④ DEM-056 承载面**: 「总编排」归口——是。
+- **⑤ CFO/CHO 会签域信息面口径**: 未答（候）。
+- **增补·THC 命令族**: 学习 claude code cli 工具，实现 thc 的命令行安装，以及对其他 cli 的统御命令行格式——如 TriMMC 的 cli 是 claude code：`thc trimmc`（启用一个单独 daemon 承载域）；`thc -n m-duty-cos --daemon -c claude-code`（-c 自动关闭使用 thc cli·没用 -p 说明不是 headless 方式·这条命令=用 watchdog 方式拉起 claude code -n 会话）；针对 dsh 类似——**让 CTO 裁**。
+- **状态**: 入池（增补十二/十三 方案按 CEO 确认修订）。
+- **关联**: DEM-055 增补十三（9feb55882）/ 合流 v2（23b806ac1）/ DEM-054（TOS dsh acp）/ DEM-056。
+- **入池**: 2026-12-22T19:35+0800（CEO 口谕直入·BOD 转达链）。
