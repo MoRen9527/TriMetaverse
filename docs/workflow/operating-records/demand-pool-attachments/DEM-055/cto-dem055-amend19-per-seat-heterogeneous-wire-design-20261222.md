@@ -6,6 +6,7 @@
 - 依据: CEO 2026-12-22 晚口谕 增补十九 412632663（BOD §1084 fd3574c0e·转 COS 0da28566）——裁 3 条「同意四席建议·进 055·不开工」+ 设计要求「别忘了我们最终要支持每席不同 wire 型模型的哈，设计上要考虑未来」
 - 域界: 技术面设计预留（per-seat 异构 wire 形·全四件设计接点·不开工）
 - 前置: 增补十六/十七（model-config 读面·温档）· 增补十八评估卷 373749fd0 · 中期协议路由显式化 1c261790b（wire-protocol.ts）· DEM-058（每席模型配置·待审）
+- 增补二十 修订: CEO 定调（增补二十 07dd0e8c2·BOD §1087）——长期 THC 直发关闭（不立项）· 兜底线=1–2 条（Anthropic wire + OpenAI wire 各一）· 不触发兜底主路照走 TriModel（见 §七）
 
 ## 〇 · 一句话
 
@@ -44,8 +45,8 @@ seatModelProfile = {
 
 ### 3.2 直连兜底（增补十八 §1.2·已裁试点期即落）
 
-- fallback 配置结构加 `wire` 字段（缺省 `openai`——试点只实现 OpenAI-wire adapter·照 CEO 原话「OpenAI 型 + 模型 key」）。
-- 留 adapter 位：`DirectWireAdapter = { wire, chatStream(request) → AsyncGenerator<StreamEvent> }`；试点注册 `openai` 一个；`anthropic` adapter 留空候后（messages 翻译 + anthropic SSE 解析→StreamEvent）。
+- fallback 配置结构按 **两条 wire 兜底槽**定形（增补二十）：`fallback: { openai?: {enabled, baseUrl, model, keyRef, timeoutMs}, anthropic?: {enabled, baseUrl, model, keyRef, timeoutMs} }`——**wire 兜底各至多一条（1–2 条足矣）**；缺省 wire=openai（增补十八原话「OpenAI 型 + 模型 key」）；**长期 THC 直发选项关闭（不立项）**。
+- `DirectWireAdapter = { wire, chatStream(request) → AsyncGenerator<StreamEvent> }`——**两条 wire 位**：`openai`（OpenAI 型直调）+ `anthropic`（anthropic Messages 形翻译 + anthropic SSE 解析→StreamEvent）·两者=兜底线（增补二十定调）。
 - **席级 fallback**：fallback 块可放席级 profile（每席自己的兜底端点/模型/键）；无席级→域级默认；未配→不兜（fail-closed）。
 - **允许异构 wire 兜底**（例：主路 anthropic-wire 挂 → 兜底走 openai-wire 直连）——这是「每席异构 wire」要顾的未来形。
 
@@ -62,8 +63,8 @@ seatModelProfile = {
 
 ## 四 · 试点范围（不开工·落码时只做这些）
 
-- 试点只落 **openai-wire** 路（增补十八①）；per-seat profile 仅预留 schema + `?seat=` 参数（域级默认下 14 席同值·不改行为）。
-- anthropic-wire adapter 列 Phase 2；DEM-058 每席字段校验/落位=待审（不预裁·只留位）。
+- 兜底线=1–2 条（增补二十）：OpenAI wire 兜底 + Anthropic wire 兜底各至多一条；增补十八① 的 OpenAI 型线照旧为第一落点（≈0.5–1 人日）；anthropic-wire adapter 为第二条兜底线（+≈0.5–1 人日·落码窗候批后按树）；**长期 THC 直发不立项**。
+- per-seat profile 仅预留 schema + `?seat=` 参数（域级默认下 14 席同值·不改行为）；DEM-058 每席字段校验/落位=待审（不预裁·只留位）。
 
 ## 五 · 风险（R32–R34）
 
@@ -77,9 +78,15 @@ seatModelProfile = {
 - 增补十八 评估卷 373749fd0 §1.2 的 fallback schema 加 `wire` 字段（照本卷 §3.2 为准）。
 - 与 DEM-058 边界：DEM-058 每席字段落位/校验 = 待审（不预裁）——本卷仅预留接口形。
 
+## 七 · CEO 定调记录（增补二十 07dd0e8c2·2026-12-22T13:17:39Z 现查落记）
+
+- CEO 原话：「长期THC直发已经没必要了，有1-2两条（一个Anthropic+一个openai wire兜底）足矣，不触发兜底就用TriModel很方便。」（增补二十 07dd0e8c2·BOD §1087 ca2b759c9）
+- 三点对表：① **长期 THC 直发选项关闭**（无必要·不立项）；② **兜底线=1–2 条**：Anthropic wire 兜底一条 + OpenAI wire 兜底一条（DirectWireAdapter 两条 wire 位·§3.2）；③ **不触发兜底时主路照走 TriModel**。
+- 与增补十八① / 增补十九 对表：兜底直发线=anthropic + openai 两条（wire 兜底各一）；其余设计预留不变；**不开工（D-116 不变）**。
+
 ## 使用依据
 
-- CEO 2026-12-22 晚口谕 增补十九 412632663（BOD §1084 fd3574c0e·转 COS 0da28566）
+- CEO 2026-12-22 晚口谕 增补二十 07dd0e8c2（BOD §1087 ca2b759c9）· 增补十九 412632663（BOD §1084 fd3574c0e·转 COS 0da28566）
 - 增补十八 dd68c9c8e／汇合卷 541149353／CTO 评估卷 373749fd0
 - 增补十六 449b86132／汇合卷 7b7927feb／增补十七 708a8155f
 - 代码实锚：TriModel src/wire-protocol.ts:15/28/111（WireProtocol / PROVIDER_BUILTIN_WIRE / resolveWireProtocol）· src/config.ts（envWireProtocol 6 枚显式 protocol env）· src/index.ts:42（createModelClient partial）· src/types.ts（Message OpenAI 形）· agent-core src/loop.ts:18/319
