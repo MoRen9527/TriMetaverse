@@ -4077,3 +4077,5 @@ metadata:
 | 巡检 | 2026-12-22T19:16:17Z+08 | ②态打破→有新落卷：14 席全 idle·TMV 顶 721848cb4（BOD §1099·02:57:14·约 19min 边缘·勘正 §1098 六腿笔误→五腿·LEG-COUNT=5）sg 验顶同——距 15min 阀边缘（19min>15min）→按②态新序列首拍报 BOD·网络通（fetch+ls-remote 验顶同）·TriRLC 87b73a3/TriCompany ce1c502 未变——零动作 |
 
 | 巡检 | 2026-12-22T19:36:12Z+08 | ②态第二拍（连续·合并观察）：bod busy 余 13 席 idle·15min+ 零席落卷（末席 COS 85704e3c5 03:16 落·距约 20m）——不重报 BOD·网络通（fetch+ls-remote 验顶同）·TMV 顶 85704e3c5·TriRLC 87b73a3/TriCompany ce1c502 未变——零动作 |
+
+| 巡检 | 2026-12-22T19:56:11Z+08 | ②态打破→有新落卷：14 席 idle（bod 已转 idle）·TMV 顶 0752b2c20（BOD §1103·03:54:47·约 1 分钟·R-HY unit 改名 trirmc-tos-register·8710 原生注册；另有 §1100–1102：新机补 legM 13390 客户端腿 keeper v13 六腿·RDP 全链通·ssh config 补 TOS/TABLET 别名·收口定谳 CEO 实测 RDP 13390 连通·TOS 隧道整理全链闭环）sg 验顶同——15min 内有落卷→非②态·TriRLC 87b73a3/TriCompany ce1c502 未变——网络通——零动作 |
