@@ -7,6 +7,7 @@
 - 域界: 技术面（同步机制·接口形·与 seat contract/增补四 per-turn config 关系）
 - 同批他席卷: COS 卷（cos-dem055-amend16-model-info-sync-opinion-20261222.md）· COO 卷（coo-dem055-amend16-trimodel-config-sync-opinion-20261222.md）
 - 前置: 增补四（吃新配置两段）· 增补二（每回合现读配置）· 增补十二/十三/十四/十五 · 合流 v3 5f8e45e20（批暂缓）· CTO v1 §五（seat token/SendMessage）· v2 §4.2（per-turn config read 条款）· DEM-058（每席模型配置·待审）
+- 确认状态: **CEO 2026-12-22 20:35 口谕「确认」（增补十七 708a8155f·BOD §1078）**——增补十六 四方汇合卷 §四 候确认 4 点全确认（本卷 §八）
 
 ## 〇 · 结论先行（三句）
 
@@ -93,6 +94,17 @@ TriModel 配置面（真源）→ 域 daemon key-cache（本机缓存/读面·�
 1. 接口命名：`GET /internal/v1/domain/model-config` · `.../status`（loopback + seat token）。
 2. 温档放宽（增补四② 在 thc 席形）候 CEO 定——技术面意见：可行·条件=轮界快照。
 3. 协议维入同步面的载契：走卡面 `local_config.items`（现成字段）或 TriModel pull 载荷加 protocol 字段（小改·候窗）。
+
+> 以上 3 点已于 2026-12-22 20:35 经 CEO「确认」（增补十七 708a8155f）——见 §八。
+
+## 八 · CEO 确认记录（增补十七 708a8155f·2026-12-22T12:36:35Z 现查落记）
+
+- CEO 2026-12-22 20:35 口谕「确认」（增补十七 708a8155f·BOD §1078·转 COS ef81030c）——增补十六 四方意见汇合卷 §四 候确认 4 点全确认，本卷逐点落定：
+  1. **温档放宽**（thc daemon 席模型默认值下一轮丝滑切·条件=轮界快照）→ 确认：§三 表「模型默认值·温档」生效·条件照 §2.3 S2（轮界快照·同轮不混两模型）。
+  2. **接口命名** `GET /internal/v1/domain/model-config`（+`/status`）→ **定谳**·照 §2.2 D3/D5。
+  3. **协议维入载**（卡 `local_config.items` 或 TriModel pull 载荷补字段·小改候窗）→ 确认·照 §七-3。
+  4. COO 风险候裁点四条照卷（双源硬约束 / 温档轮界 / 常规窗避让锚点候 CFO 锚形 / 增补四② 放宽照确认）。
+- 状态：本卷技术面提案（§二~§六）经 CEO 确认定形为「已确认口径」；**D-116 批前零动工不变**——批后试点实施窗按此落码。
 
 ## 使用依据
 
