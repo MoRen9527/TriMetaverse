@@ -4023,3 +4023,5 @@ metadata:
 | CTO per-seat 异构 wire 设计预留卷承录 + 增补十九定形收口卷落卷 | 2026-12-22T13:06:36Z+08 | CTO 卷 cto-dem055-amend19-per-seat-heterogeneous-wire-design-20261222.md（4fd0b80c0·86 行·+amend18 §1.2 fallback wire 字段）：席级 profile 叠加（{model,wire,baseUrl,keyRef,fallback}）·四件预留点（model-config ?seat=·fallback wire 字段+DirectWireAdapter·wire-protocol 席级层·网关 Phase2）·优先级（席级>域级>推断>缺省）·数据载位 seats-rlocal.json·风险 R32–R34——四方定形齐；收口卷 dem055-amend19-per-seat-heterogeneous-wire-joint-closeout-20261222.md 落卷——呈 BOD 承录 |
 
 | 巡检 | 2026-12-22T13:16:05Z+08 | 14 席全 idle·TMV 顶 4b8b2e2ee（BOD §1086·21:07:22·约 8.6min）sg 验顶同·15min 内有落卷（本席收口卷 52f194f04 21:06）→非②态·TriRLC 87b73a3/TriCompany ce1c502 未变——网络通——零动作 |
+
+| CEO 定调 长期 THC 直发不立项 + 兜底 1–2 条足矣承录（DEM-055 增补二十 07dd0e8c2） | 2026-12-22T13:17:26Z+08 | BOD 转办：CEO 原话「长期THC直发已经没必要了，有1-2两条（一个Anthropic+一个openai wire兜底）足矣，不触发兜底就用TriModel很方便。」——①长期 THC 直发选项关闭（不立项）②兜底线=1–2 条（一条 Anthropic wire 兜底 + 一条 OpenAI wire 兜底）③不触发兜底主路照走 TriModel——对表增补十八①/增补十九 DirectWireAdapter（试点只落 openai·anthropic 留 adapter 位）·不开工 D-116——已流转四方 |
