@@ -3962,3 +3962,6 @@ metadata:
 
 | CEO 增补十五承录（会签口径由 CTO 决定·令四方修订） | 2026-12-22T11:37:23Z+08 | BOD §1070（225701395·6eb67b989·19:36 口谕）：⑤ CFO/CHO 会签域信息面口径**由 CTO 决定**；令 CPO/COS/COO/CTO 四方按增补十四（五点确认+THC 命令族）+增补十五修订合流 v2——COS 面卷 2.3 已补注改记「候 CTO 裁口径」·已流转四方（CTO 定口径后知会 CFO/CHO 执行面） |
 | COO 更新卷 v3 落卷承录（DEM-055 增补十四） | 2026-12-22T11:37:23Z+08 | coo-dem055-amend14-revision-20261222.md（281bfce59·90 行·台账 1726/6e28075e1·时限内）：①三域常驻档（TOS 域常驻·TriRMC 三段演进·TriRLC 直接 14 席常驻+域=15 单独进程）②命令族档位运营口径（--daemon 常驻形=值守席 30min 判据）③总编排=TOS·056 候疑销 ④验收锚增进程账对表（15 进程 ps 双证）·风险四条——已代推 sg·候 CPO/CTO 更新卷 |
+
+| CPO/CTO 更新卷 v3 落卷承录（DEM-055 增补十四/十五·四更新卷齐） | 2026-12-22T11:39:54Z+08 | CPO v3 cpo-dem055-amend14-revision-20261222.md（b59b047cf·命令行契约 v3·三域常驻档·验收锚 v3 八条）；CTO v3 cto-dem055-amend14-thc-command-family-tech-v3-20261222.md（0dde95d4e·THC 命令族二模式四旗·-c 引擎 thc|claude-code|dsh|dsh-acp·三域常驻档·工作量 6–11 人日）+ CTO 会签口径定谳 cto-dem055-amend15-domain-metrics-caliber-verdict-20261222.md（a5fd6a380·不设 CFO/CHO 事前会签门·运行事实=域 daemon 真源·计价=CFO 面·estCny 移除·在岗判据=CHO 面·名册=source-agents 只读·已知会 m-cfo/m-cho）——四更新卷齐 |
+| DEM-055 增补十四/十五 四方合流修订版 v3（定稿）落卷·呈 BOD | 2026-12-22T11:39:54Z+08 | dem055-amend14-four-party-joint-proposal-v3-20261222.md——THC 命令族定形·三域常驻档（TriRLC 15 进程）·总编排=TOS·⑤ CTO 定谳·验收锚 v3（CPO 八条）·工作量 6–11 人日·无新增候裁点·呈 CEO 批 |
