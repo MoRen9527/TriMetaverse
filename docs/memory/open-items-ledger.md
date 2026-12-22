@@ -3942,3 +3942,5 @@ metadata:
 | DEM-055 增补十二 四方合流方案卷落卷·呈 BOD | 2026-12-22T10:45:59Z+08 | 合流卷 demand-pool-attachments/DEM-055/dem055-amend12-four-party-joint-proposal-20261222.md——四方一致 APPROVE·统一形=席位即进程域即 daemon·MVP 三件·Out 边界·试点 TOS+TriRLC·验收锚合流·四候 CEO 裁点（分档常驻／dsh 池回滚锚／增补二退位／CFO 读数）——已呈 BOD 承录转呈 CEO |
 
 | 巡检 | 2026-12-22T10:56:03Z+08 | 14 席全 idle·TMV 顶 f1ebffe41（BOD §1065·18:46:30·约 9.4min）sg 验顶同·15min 内有落卷（本席合流卷 d16db97b6 18:46）→非②态·TriRLC 87b73a3/TriCompany 77d3fa8 未变——网络通——零动作 |
+
+| CEO 四裁点之裁承录·DEM-055 增补十三·流转四方修订 | 2026-12-22T11:02:07Z+08 | BOD §1066（bdfd4ebeb·9feb55882）：裁点1 命令行分档（-n=启动即 14 席常驻／--headless/-p=冷席按需／--daemon=守候属性／--disable thc=只有域）；裁点2 总编排新定（internal/v1/agent·tasks/submit 等归总编排调度总流程·IPD/FADE 未来都总编排·daemon 负责本域管理）+ 试点三域 TOS（总编排开·域 daemon 开·THC 关）+dsh acp／TriRMC 保持（总编排关·域 daemon 开·THC 关）+dsh headless／TriRLC（总编排关·域 daemon 开·THC 开）自研域+CLI；裁点3 方案 A 退位·提有用设计（如拆模块）；裁点4 域 daemon 给 CFO/CHO 提供各域成本/人力信息——已流转四方按裁修订（各面修订卷 21:00 前·COS 合流 v2 21:30 前呈 BOD） |
