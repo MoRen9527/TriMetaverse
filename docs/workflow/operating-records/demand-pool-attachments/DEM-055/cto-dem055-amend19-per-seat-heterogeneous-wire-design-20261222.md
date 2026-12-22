@@ -7,6 +7,7 @@
 - 域界: 技术面设计预留（per-seat 异构 wire 形·全四件设计接点·不开工）
 - 前置: 增补十六/十七（model-config 读面·温档）· 增补十八评估卷 373749fd0 · 中期协议路由显式化 1c261790b（wire-protocol.ts）· DEM-058（每席模型配置·待审）
 - 增补二十 修订: CEO 定调（增补二十 07dd0e8c2·BOD §1087）——长期 THC 直发关闭（不立项）· 兜底线=1–2 条（Anthropic wire + OpenAI wire 各一）· 不触发兜底主路照走 TriModel（见 §七）
+- 增补二十一 修订: CEO 注（增补二十一 d75534afc）——各席异构 wire+模型也可以由 TriModel 来做（承载方可选·真源不变·见 §八）
 
 ## 〇 · 一句话
 
@@ -84,9 +85,20 @@ seatModelProfile = {
 - 三点对表：① **长期 THC 直发选项关闭**（无必要·不立项）；② **兜底线=1–2 条**：Anthropic wire 兜底一条 + OpenAI wire 兜底一条（DirectWireAdapter 两条 wire 位·§3.2）；③ **不触发兜底时主路照走 TriModel**。
 - 与增补十八① / 增补十九 对表：兜底直发线=anthropic + openai 两条（wire 兜底各一）；其余设计预留不变；**不开工（D-116 不变）**。
 
+## 八 · TriModel 侧承载 per-seat 异构 wire+模型（增补二十一 d75534afc·2026-12-22T13:18:58Z 现查落记）
+
+- CEO 注：「各席异构wire+模型也可以有TriModel来做，记入055」——per-seat 异构 wire+模型**也可以由 TriModel 承载/实现**（非只能 THC 侧）；真源=TriModel 配置层（增补十六 单一真源）照旧。
+- 技术面预留（**承载方可选·真源单点不变**）：
+  1. **TriModel 配置层（真源）·席级 profile 承载位**（两候选取一·候窗定）：a) 卡 v4 增新实体 `seat_profiles: { <seat>: { model?, wire?, base_url?, entry_id?, fallback? } }`（schema 增量）；b) 现成 `local_config.items`（Record<string,string>）约定键形（如 `seat.<seat>.model` / `seat.<seat>.wire`）——零 schema 变动。
+  2. **TriModel 解析面**：`GET /v1/config/seat-profile?face=<face>&seat=<seat>`（或 cards pull 载荷加 `seat_profiles` 字段）→ 该席 effective profile（model·wire·baseUrl·entryId/keyRef）；解析优先级：**席级 profile > 域级卡策略（strategy/default_model）> env 缺省**。
+  3. **TriModel 库按席 resolve**：`createModelClient({ seat })`（或 `createModelClientForSeat(seat)`）——库内把席级 profile 折进 partialConfig（含 protocol 显式键·wire-protocol resolveWireProtocol 的席级层）→ 席进程内零自造。
+  4. **与域 daemon model-config 读面（增补十六）关系**：读面 `?seat=` 的 effective 快照 = 直读 TriModel 解析面结果（域 daemon 透传/缓存·**不自造席级语义**）——两家共用一份解析·**不双源**；configVersion 同源哈希。
+  5. **网关服务（Phase 2 候）**：request 带 seat → TriModel 侧按 seat profile 解析 wire adapter 路由（与 §3.4 一致）。
+- 边界：§二「席级 profile 叠加」数据形不变——承载位可变（THC 域 daemon 读面 / TriModel 侧）；统一优先级不变（席级显式 > 域级显式 > 地址推断 > provider 缺省）；DEM-058 待审不预裁；**不开工（D-116）**。
+
 ## 使用依据
 
-- CEO 2026-12-22 晚口谕 增补二十 07dd0e8c2（BOD §1087 ca2b759c9）· 增补十九 412632663（BOD §1084 fd3574c0e·转 COS 0da28566）
+- CEO 2026-12-22 晚口谕 增补二十一 d75534afc · 增补二十 07dd0e8c2（BOD §1087 ca2b759c9）· 增补十九 412632663（BOD §1084 fd3574c0e·转 COS 0da28566）
 - 增补十八 dd68c9c8e／汇合卷 541149353／CTO 评估卷 373749fd0
 - 增补十六 449b86132／汇合卷 7b7927feb／增补十七 708a8155f
 - 代码实锚：TriModel src/wire-protocol.ts:15/28/111（WireProtocol / PROVIDER_BUILTIN_WIRE / resolveWireProtocol）· src/config.ts（envWireProtocol 6 枚显式 protocol env）· src/index.ts:42（createModelClient partial）· src/types.ts（Message OpenAI 形）· agent-core src/loop.ts:18/319
