@@ -3954,3 +3954,6 @@ metadata:
 | DEM-055 增补十三 四方合流修订版 v2 落卷·呈 BOD | 2026-12-22T11:04:31Z+08 | dem055-amend13-four-party-joint-proposal-v2-20261222.md——按 CEO 四裁修订：三域三配置矩阵·命令行四档·总编排↔域 daemon 边界·方案 A 退位+6 提取件·域信息面（metrics/domain）·验收锚 v2·工作量 5–9 人日·候 CEO 确认 5 点（短旗消歧／缺省常驻档／总编排物理归属／DEM-056 归口疑点／CFO-CHO 会签）——已呈 BOD 承录转呈 CEO |
 
 | 巡检 | 2026-12-22T11:16:02Z+08 | 14 席全 idle·TMV 顶 807500450（BOD §1068·19:04:59·约 11min）sg 验顶同·15min 内有落卷（本席合流 v2 23b806ac1 19:04）→非②态·TriRLC 87b73a3/TriCompany 77d3fa8 未变——网络通——零动作 |
+
+| 巡检 | 2026-12-22T11:36:14Z+08 | bod busy 余 13 席 idle·TMV 顶 105752764（BOD §1069·19:36:06·<1min）·本地未推 105752764/d8fcd9f8c（增补十四）→随本拍代推·15min 内有新落卷→非②态·TriRLC 87b73a3/TriCompany 77d3fa8 未变——网络通——零动作 |
+| CEO 合流v2 五点确认承录（DEM-055 增补十四·流转四方更新） | 2026-12-22T11:36:14Z+08 | BOD §1069（105752764·d8fcd9f8c）：①短旗定谳=-n <seat> 席名（同 claude code 独立进程 CLI）·-n <seat> + -p=headless 有席位名拉起式·不加 -n 非常驻·不加 --daemon 非守候·THC 域名=TOS/TriMMC/TriMLC/TriRMC/TriRLC（thc tos 开域默认开总编排·域自动带 daemon 属性；thc -n t-cos --daemon…）②试点常驻档：tos 域常驻（现在 dsh acp·未来变更）·TriRMC dsh headless→thc headless→thc 常驻可选·TriRLC 直接 14 席常驻+域=15 进程 ③总编排=TOS 总调度编排 ④DEM-056 归「总编排」是 ⑤CFO/CHO 会签未答（候）·增补·THC 命令族（学习 claude code cli·thc 安装+统御其他 CLI 格式·-c 切引擎·无 -p 非 headless=watchdog 拉起·dsh 类似让 CTO 裁）——已流转四方按此更新方案/推进 |
