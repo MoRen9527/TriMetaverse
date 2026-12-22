@@ -3885,3 +3885,5 @@ metadata:
 | COS 兜底拍（12-22 午拍·第三拍·COO 驱动） | 2026-12-22T04:04:34Z+08 | batch-reports.jsonl 全仓零命中如实注（per-charter 形零命中=批收口四件未走完·与 COO 预勘一致·非读数失败）——**TOS 状态根本拍读数取得**（前两拍「本机未动远程」连注解除）：ssh TOS 通·TCOS_FADE008_ROOT=/var/lib/tri/tricompany/fade008·charters CH-20261215-TOSORCH-001（state-ledger 4 行·末 event echoed·weeks/2026-W51 node-status 1 行·charter-registry·tree-op 1 树）·TOS 状态根内 batch-reports.jsonl find 亦零命中——**拍记=零批「无事」**——四触发面零对象（批超时/PRE-PIPELINE 48h/挂出率/读数失败）→不升 BOD——拍记回 COO 采录 |
 
 | COO 兜底拍采录闭环回执 | 2026-12-22T04:05:01Z+08 | COO 回执：12-22 午拍拍记采录毕（1722 落卷 de89a456e）——TOS 状态根第三拍读数取得·1718 留意记兑现·消费面断形不成立·零批无事·拍面全链闭环 |
+
+| 巡检 | 2026-12-22T04:15:59Z+08 | 14 席全 idle·TMV 顶 899c662a2（BOD §1056·12:05:21·约 10.5min）sg 验顶同·末席落卷 COS f623c6223（12:05:04）·TriRLC 87b73a3/TriCompany 77d3fa8 未变——网络通——零动作 |
