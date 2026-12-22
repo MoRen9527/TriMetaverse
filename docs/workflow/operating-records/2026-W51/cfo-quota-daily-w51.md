@@ -2307,3 +2307,5 @@
 - **处置**：非新恶化→不启 W99 链（W99 距 3pt 冻结·GLM 零耗）；回报 BOD 查 watch state 复位因（watch 面=BOD 域）；GLM 若保持零耗至 12-23 01:41:32 自然复位则 W99 不触发。
 
 〔落款 2026-12-22T09:13:10+0800 现查·闸代填〕
+
+- **BOD 查复（09:1x·§一千零一十八·已呈 CEO）**：复位因=**脚本兜底路径**——state 读 `try{Get-Content -Raw|ConvertFrom-Json}catch{}` 静默吞错→默认 `@{weekly=0;fiveh=0}`→pw=0→96 对 0 双越线（**W80+W90 双级=从 0 起跳指纹**）；catch 无留痕·诱因不可回溯。已排除睡眠必复位/并发重入/第二写入方。结论=**非新烧·误报·watch 面缺陷**；修法建议=fail-closed（state 缺失/读失败只记 WARN 并发基线·不发越线）+原子写（tmp→Move）+catch 留痕——BOD 自面脚本·候令。
