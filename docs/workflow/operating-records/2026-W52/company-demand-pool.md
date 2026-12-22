@@ -829,6 +829,7 @@
 - **活性定性**: 待审候选·统合需求评——候评审（评审流水恢复后按新序入流水或专题评·候 CEO 定评法）。
 - **关联**: DEM-028（挂靠·连带解决）/DEM-032（挂靠·连带解决）/DEM-031（前置随 028 走）/TOS 调度四域（调度链一盘棋）/DEM-054（TOS 侧 acp 部署·TOS 调度承载前置件）。
 - **入池**: 2026-12-20T14:51+0800（CEO 口谕直入·BOD 转达链·候 CPO 池管确认）。
+- **附件位**（池条附件·D-116·不分周不随周漂移）: `docs/workflow/operating-records/demand-pool-attachments/DEM-055/` —— 在册（待审期评估卷·四方联合评估）=cos-dem055-amend12-unified-thc-perspective-20261222.md｜cpo-dem055-amend12-unified-thc-product-perspective-20261222.md（续落）——2026-12-22 DEM-055 增补十二 四方联合评估挂卷。
 
 ### DEM-055 增补 · 033 挂靠（CEO 2026-12-20 14:56:44 口谕）
 
