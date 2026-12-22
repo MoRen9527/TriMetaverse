@@ -62,6 +62,8 @@ Anthropic 形 = input_tokens + output_tokens；OpenAI/DeepSeek 形 = 上游 tota
 
 **附 · partial 位**：usageSummary.partial=true 表示有调用 usage 零填（provider 未回读数）→ 域 daemon usage journal 记 partial 位，metrics cost 面带 partial（真=读数不完整注记）。
 
+**r1 收执（CFO 回执·2026-12-22T11:42:46Z）**：CFO 面 r1 无异议。候补需求强度=CFO 面已提 → **挂账**（TriModel usage 映射补 cache_read_input_tokens / cache_creation_input_tokens·≈0.5 人日·非阻塞试点·排期归 CTO 面候窗指派）。cache 列补前，CFO 面以 promptTokens/completionTokens 折算只作**下限（underestimate）标注**·不作实际成本入账（CFO 面口径·理由：cacheR 占比 ~90%+·单价异·无法与四分口径对表）。
+
 ## 六 · CHO 消费面注记（采纳）
 
 seats.active 计数与 states（running|stopped|stale）、ondutySecondsToday 均为**运行事实读数**，消费面不得等同「在岗」定性——「在岗」判定归 CHO 面口径（CHO 回执 m-cho 注记·CTO 采纳·字段注记照此引）。
