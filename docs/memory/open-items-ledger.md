@@ -3909,3 +3909,5 @@ metadata:
 | 巡检 | 2026-12-22T07:36:00Z+08 | ②态第三拍（连续·合并观察）：14 席全 idle·15min+ 零席落卷（末席 COS 8cf4e854a 15:16 落·距约 20m）——不重报 BOD·网络通（fetch+ls-remote 验顶同）·TMV 顶 8cf4e854a（本席 15:16 巡检行）·TriRLC 87b73a3/TriCompany 77d3fa8 未变——零动作 |
 
 | 巡检 | 2026-12-22T07:56:05Z+08 | ②态第四拍（连续·合并观察）：14 席全 idle·15min+ 零席落卷（末席 COS 898de46a1 15:36 落·距约 20m）——不重报 BOD·网络通（fetch+ls-remote 验顶同）·TMV 顶 898de46a1（本席 15:36 巡检行）·TriRLC 87b73a3/TriCompany 77d3fa8 未变——零动作 |
+
+| CEO 令实勘 TOS 二项（BOD 转办→SDE） | 2026-12-22T08:09:52Z+08 | BOD 转办 CEO 令（⑥「转实勘」·⑩「实勘这些工具 TOS 的 THC 有没有」）：①TOS 有否 trilc-executor/dispatchAsync 类现成调用面（向 TriRLC /internal/v1/tasks/submit 派工/或 /internal/v1/agent 调用方·TOS=39.108.232.105·TCOS 8708·8711 隧道口）②TOS 上 THC（TriMetaverse Harness CLI）当前注册/可用工具面（对照 TriRLC 那套 Read/Write/Edit/Glob/Grep/LS/TodoWrite/TaskCreate/TaskList/TaskUpdate/SendMessage/AgentTool/skill/ask_user_question/EnterPlanMode/ExitPlanMode/MCPTool/shell_exec/letter_*）——已转 SDE 实勘回报·BOD 承录转呈 CEO |
