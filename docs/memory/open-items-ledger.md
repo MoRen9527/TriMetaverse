@@ -3931,3 +3931,5 @@ metadata:
 | 巡检 | 2026-12-22T10:36:06Z+08 | 14 席全 idle·TMV 顶 eaf45ef5c（CFO 18:30 锚·18:30:18·约 5.6min）sg 验顶同·15min 内有落卷→非②态·TriRLC 87b73a3/TriCompany 77d3fa8 未变——网络通——零动作 |
 
 | CEO 4条承录+DEM-055增补十二四方联评启动（BOD §1063） | 2026-12-22T10:41:27Z+08 | BOD 转办（msg 5ee9ffd7·§1063·167b891cf）CEO 2026-12-22 口谕：DEM-059 新立待审（TOS 用户提交任务入口·用户面+付费/储值）·DEM-055 增补十（tasks/submit 是否作「调用域干活」方案）·增补十一（SendMessage 内部消息 THC 内实现·前提 14 席独立进程）·**增补十二（第一优先级）=统一 THC 形态**：14 CLI 命名独立进程（daemon 级常驻）+ 域级 daemon（五身份可选 TriRLC/TriRMC/TriMMC/TriMLC/TOS·按部署启用·可不用 THC 只启域 daemon）·THC 可建 >14 席（按 source-agents 定）·席间 SendMessage 进程通信·notify+seat-wake 域兜底·试点=TOS+TriRLC·**CPO/COS/COO/CTO 四方联合评估出方案**——COS 组织：四方征询已发（各面卷 21:00 前回·COS 合流卷 21:30 前呈 BOD）·附件位 demand-pool-attachments/DEM-055/ |
+
+| COS 面卷落卷·四方联评征询已发 | 2026-12-22T10:42:26Z+08 | 征询三席已发（CPO 08277c9e/COO e2ab2519/CTO b06c4949）；COS 面卷落卷 demand-pool-attachments/DEM-055/cos-dem055-amend12-unified-thc-perspective-20261222.md（治理/机制面四项：名册真源 source-agents·SendMessage 主通道+notify+seat-wake 域兜底·审计台账连续·试点三锚）——各面卷 21:00 前回·COS 21:30 合流呈 BOD |
