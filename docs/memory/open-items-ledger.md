@@ -4063,3 +4063,5 @@ metadata:
 | 巡检 | 2026-12-22T17:36:10Z+08 | ②态（新序列首拍）：14 席全 idle·15min+ 零席落卷（末席 COS 229196aee 01:16 落·距约 20m）→报 BOD（深夜静默期）·网络通（fetch+ls-remote 验顶同）·TMV 顶 229196aee·TriRLC 87b73a3/TriCompany ce1c502 未变——零动作 |
 
 | CEO 照办令②承录·COS 巡检新增「TOS 端口注册表审计」节（BOD 转办） | 2026-12-22T17:53:39Z+08 | BOD 转办 CEO 01:52 令「照办，两件都做」之②：巡检序列新增 TOS 端口注册表审计——七口对表（ss 实查：8708/8710/8711/8712/8713+13389/18722）·前 5 口 healthz curl 实读（8710 trirmc/8711 trirlc/8712 trimmc/8713 trimlc/8708 TCOS）·13389/18722 TCP 在位探（禁 RDP 合成探针·§1092）·断口/多口/陌口即报红线·例行同拍落卷——本席已并入巡检序列照办 |
+
+| TOS 端口注册表审计·首拍（巡检新增节·七口对表） | 2026-12-22T17:54:29Z+08 | TOS ss 实查七口全在位零陌口：8708 TCOS（healthz ok·tri-company-os·routes_loaded）／8710 TriRMC（ok·trirmc·cron 7 jobs）／8711 TriRLC（ok·trirlc·mc_link connected→trirmc）／8712 TriMMC（ok·trimc·cron 17 jobs）／8713 TriMLC（ok·trimlc·mc_link connected→trimmc）+13389 RDP 腿 tcp-ok+18722 sshd 腿 tcp-ok——表外另有 18714/18715 两口 tcp-ok（BOD §1094/1095 链上别名口 18790 已退役；18714/18715 未见七口表内·非陌口红线判据前先问 BOD 对表·观察项）——断口零·红线零 |
