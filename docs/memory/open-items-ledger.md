@@ -4019,3 +4019,5 @@ metadata:
 | COO 增补十九确认记录入卷承录（代推） | 2026-12-22T13:05:17Z+08 | COO 增补十八卷尾「五·增补十九确认记录」段（8029abd7c·台账 1732/bc9328263）：裁 3 条照录 + CEO 设计要求（每席不同 wire 型模型）→ COO 经营面注三条（三档生效/变更排程按席级粒度·经营读数按席分列·变更留痕注席级）·不开工 D-116 不变——已代推 sg（含 BOD §1085 c09006325） |
 
 | CPO 增补十九定形入卷承录 | 2026-12-22T13:05:39Z+08 | CPO amend18 卷增「§〇-bis 定形补记（增补十九）」+ amend16 卷补记2（9688a3885）：裁 3 条照录 + per-seat 异构 wire 型=设计一等维度（产品面四条预留：坐席卡 wire 字段+model-config/status 按席可读·兜底按席配置 wire 感知·服务化按席支持·验收样例）·不开工照守 |
+
+| CTO per-seat 异构 wire 设计预留卷承录 + 增补十九定形收口卷落卷 | 2026-12-22T13:06:36Z+08 | CTO 卷 cto-dem055-amend19-per-seat-heterogeneous-wire-design-20261222.md（4fd0b80c0·86 行·+amend18 §1.2 fallback wire 字段）：席级 profile 叠加（{model,wire,baseUrl,keyRef,fallback}）·四件预留点（model-config ?seat=·fallback wire 字段+DirectWireAdapter·wire-protocol 席级层·网关 Phase2）·优先级（席级>域级>推断>缺省）·数据载位 seats-rlocal.json·风险 R32–R34——四方定形齐；收口卷 dem055-amend19-per-seat-heterogeneous-wire-joint-closeout-20261222.md 落卷——呈 BOD 承录 |
