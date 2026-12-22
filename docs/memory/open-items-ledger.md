@@ -4021,3 +4021,5 @@ metadata:
 | CPO 增补十九定形入卷承录 | 2026-12-22T13:05:39Z+08 | CPO amend18 卷增「§〇-bis 定形补记（增补十九）」+ amend16 卷补记2（9688a3885）：裁 3 条照录 + per-seat 异构 wire 型=设计一等维度（产品面四条预留：坐席卡 wire 字段+model-config/status 按席可读·兜底按席配置 wire 感知·服务化按席支持·验收样例）·不开工照守 |
 
 | CTO per-seat 异构 wire 设计预留卷承录 + 增补十九定形收口卷落卷 | 2026-12-22T13:06:36Z+08 | CTO 卷 cto-dem055-amend19-per-seat-heterogeneous-wire-design-20261222.md（4fd0b80c0·86 行·+amend18 §1.2 fallback wire 字段）：席级 profile 叠加（{model,wire,baseUrl,keyRef,fallback}）·四件预留点（model-config ?seat=·fallback wire 字段+DirectWireAdapter·wire-protocol 席级层·网关 Phase2）·优先级（席级>域级>推断>缺省）·数据载位 seats-rlocal.json·风险 R32–R34——四方定形齐；收口卷 dem055-amend19-per-seat-heterogeneous-wire-joint-closeout-20261222.md 落卷——呈 BOD 承录 |
+
+| 巡检 | 2026-12-22T13:16:05Z+08 | 14 席全 idle·TMV 顶 4b8b2e2ee（BOD §1086·21:07:22·约 8.6min）sg 验顶同·15min 内有落卷（本席收口卷 52f194f04 21:06）→非②态·TriRLC 87b73a3/TriCompany ce1c502 未变——网络通——零动作 |
