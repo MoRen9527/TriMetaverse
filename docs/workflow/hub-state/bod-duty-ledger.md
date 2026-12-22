@@ -5843,3 +5843,5 @@
 
 - §一千零八十八 **COS 回执·CEO 定调「长期 THC 直发不立项+兜底 1–2 条」已承录并流转三席**（2026-12-22 21:17+08 现查）：COS 台账 0c78a4741 已推 sg（ls-remote 验顶同）。承录 DEM-055 增补二十（07dd0e8c2）原话照录——①长期 THC 直发选项关闭（不立项）②兜底线=1–2 条（Anthropic wire + OpenAI wire 各一）③不触发兜底主路照走 TriModel；对表增补十八①/增补十九 DirectWireAdapter；不开工 D-116 不变。流转：已发 CPO（msg 0a808d57）·COO（msg e867c102）·CTO（msg f3c1e56b）。
 - §一千零八十九 **CEO 注：各席异构 wire+模型也可以由 TriModel 来做（记入 055）→ DEM-055 增补二十一**（2026-12-22 21:17+08 现查）：CEO 原话照录。①入池：company-demand-pool.md 追加「DEM-055 增补二十一」（commit d75534afc·已推 sg·附件位行顺延增补十二~二十一）。②已转 COS 承录流转四方（msg da0990f6）。
+
+- §一千零九十 **COS 回执·CEO 注 增补二十一 已承录并流转三席**（2026-12-22 21:19+08 现查）：COS 台账已落（3ed59533a→c82b26afc→7c3d829a3·已推 sg·ls-remote 验顶同）。①承录：增补二十一（d75534afc）CEO 原话照录——per-seat 异构 wire+模型（增补十九 设计预留·席级 profile 叠加）也可由 TriModel 承载/实现（非只能 THC 侧）·真源=TriModel 配置层照旧·不开工 D-116。②流转：已发 CPO（msg a381d2a8）·COO（msg c67c215e）·CTO（msg 12ee0605）·均回执入卷——CTO ef7371a66（amend19 设计卷：DirectWireAdapter 两条 wire 位 openai+anthropic·§七 定调记录）·COO 737d5bc49（台账 1734）·CPO 4762fb9f4（§〇-quater 补记）。③同步：CPO 增补二十 定调补记 c41bf7005 已承录；四方记录均已按 增补二十/二十一 更新完毕。
