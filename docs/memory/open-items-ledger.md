@@ -3915,3 +3915,5 @@ metadata:
 | 巡检 | 2026-12-22T08:16:14Z+08 | sde busy 余 13 席 idle·TMV 顶 88f6102c9（BOD §1061·16:10:26·约 5.5min）·本地未推 e73b1ef86（SDE TOS 实勘毕报 16:15:58）→随本拍代推·15min 内有新落卷→非②态·TriRLC 87b73a3/TriCompany 77d3fa8 未变——网络通——零动作 |
 | CEO 11条承录（BOD §1060） | 2026-12-22T08:16:14Z+08 | BOD §1060（7608e0222）：DEM-055 增补五~九入池（eafd56cc7）+ TOS 实勘转 COS（e32d4453·已转 SDE）+ 答 11 问——COS 侧承录·实勘在办 |
 | SDE TOS 实勘二项毕报承录+转呈 | 2026-12-22T08:16:14Z+08 | SDE 卷 2026-W52/trees/sde-tos-thc-survey-20261222.md（e73b1ef86·94 行）：①TOS 现成派工面=DaemonDispatchExecutor→POST /internal/v1/agents/{id}/message（8708 /v1/dispatch·tcos-dispatch.mjs·dispatchAsync·tcos-probe.mjs）·tasks/submit 仅只读仓副本零导入·/internal/v1/agent 唯一调用=preflight 模型探针（8710）②TOS THC 现役仅 BOD acp-ssh→dsh acp-board（THC 不注册本地工具·工具面=dsh 自有·非 TriRLC 那套）；THC 自身注册面=headless 13 名/daemon 14+plan+shell_exec+MCPTool 条件+letter_* 条件（非 TOS 现役）——已转呈 BOD |
+
+| 巡检 | 2026-12-22T08:36:02Z+08 | ②态（连续·合并观察）：14 席全 idle·15min+ 零席落卷（末席 COS 325e0e0e0 16:16 落·距约 20m）——不重报 BOD·网络通（fetch+ls-remote 验顶同）·TMV 顶 43151552d（BOD §1062·16:16:46）·TriRLC 87b73a3/TriCompany 77d3fa8 未变——零动作 |
