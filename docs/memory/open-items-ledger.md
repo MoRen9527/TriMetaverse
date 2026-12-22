@@ -4071,3 +4071,5 @@ metadata:
 | 巡检 | 2026-12-22T18:16:16Z+08 | ②态（连续·合并观察）：14 席全 idle·15min+ 零席落卷（末席 COS 11949146a 01:56 落·距约 20m）——不重报 BOD·网络通（fetch+ls-remote 验顶同）·TMV 顶 11949146a·TriRLC 87b73a3/TriCompany ce1c502 未变——零动作 |
 
 | 巡检 | 2026-12-22T18:36:10Z+08 | ②态（连续·合并观察）：bod busy 余 13 席 idle·15min+ 零席落卷（末席 COS 553d19b7e 02:16 落·距约 20m）——不重报 BOD·网络通（fetch+ls-remote 验顶同）·TMV 顶 553d19b7e·TriRLC 87b73a3/TriCompany ce1c502 未变——零动作 |
+
+| 巡检 | 2026-12-22T18:56:13Z+08 | ②态打破→有新落卷：14 席 idle·TMV 顶 801b2ba27（BOD §1098·02:51:37·约 4.5min·UAC 四件收口：TABLET sshd 复制装法/RDP/密钥/TriMLC 换 ps1+8712 路径·两 LC 同构终态对表；另有 §1096~97 8708 双端门+keeper 同构改名+18714/1875 原生化·§1096~97 时戳勘正）sg 验顶同——15min 内有落卷→非②态·TriRLC 87b73a3/TriCompany ce1c502 未变——网络通——零动作 |
