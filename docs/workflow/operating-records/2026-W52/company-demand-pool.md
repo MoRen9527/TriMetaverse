@@ -930,3 +930,40 @@
 - **状态**: 入池待审（批前零动工）。
 - **关联**: DEM-055 增补二（daemon 内会话表形·每回合现读配置）/ DEM-058（每席模型配置）/ TriRLC key-cache.ts + TriModel config.ts。
 - **入池**: 2026-12-22T11:24+0800（CEO 口谕直入·BOD 转达链）。
+
+### DEM-055 增补五 · agent-core session-history 钩子接 daemon 会话表路径（CEO 2026-12-22 口谕）
+
+- **增补**: agent-core session-history JSONL 增量追加钩子（options.history）现只接 chat-headless（14 席）与 seat-sessions resume；daemon 的 tasks/submit、/v1/messages 路径未接（走 sessions.db saveMessages 全量 flush + DEM-041 B1 session-jsonl 事件流 append·env 缺省 off）。**若不执行 A 方案，接线也得接**——把 history 钩子接到 daemon（tasks/submit、/v1/messages）路径上。
+- **状态**: 入池待审（批前零动工）。
+- **关联**: DEM-055 增补二（daemon 内会话表形·方案 A）/ DEM-041（session-jsonl B1）/ agent-core session-history（loop.ts options.history）/ TriRLC app.ts tasks/submit 3880+、/v1/messages 2904+。
+- **入池**: 2026-12-22T16:09+0800（CEO 口谕直入·BOD 转达链）。
+
+### DEM-055 增补六 · channel 组长制（lead agent）对 TOS 统御四域协作的参考/改进价值（CEO 2026-12-22 口谕·待 CTO/COO 评估）
+
+- **增补（事实底）**: 组长=in-process agentLoop·tier heartbeat·eventDriven（入件 requestHeartbeatNow 即醒·无定时）·maxTurns 6；五件 letter_list_pending / letter_deliver / letter_escalate / send_letter / ledger_read·minTier:'heartbeat' 声明注册（main tier 不可见）·无 shell 无文件工具·投递执行为组长专属 actor；TRILC_CHANNEL_MODE=1 才注册（现役未开·14 席走 seat-sessions 子进程 + notify/seat-wake）。
+- **候评估**: 组长制对 TOS 统御四域协作有无参考或改进价值；letter_* 五件价值（队列能力 vs 给模型调的工具）。
+- **状态**: 入池待审（候 CTO/COO 评估）。
+- **关联**: DEM-035（TOS 统一中转·四域直连面收敛）/ TriRLC src/letter-store/lead-tools.ts + app.ts 5198。
+- **入池**: 2026-12-22T16:09+0800（CEO 口谕直入·BOD 转达链）。
+
+### DEM-055 增补七 · cron agent 型 / command 型（CEO 2026-12-22 口谕·重点看对 TOS 的定时补充作用）
+
+- **增补（事实底）**: cron 两类——command 型=执行固定命令（现役 channel cron 全是此型）；agent 型=无 command 有 systemPrompt 名 → runHeartbeatAgent(agentId cron-<id>·model tmv-deepseek-v4-flash·maxTurns 10·userMessage「Cron job "<name>" triggered. Execute your task.」)→ agentLoop tier heartbeat；tier 过滤按工具名查 TOOL_TIER_ALLOWLIST（表内旧名 read_file 等与注册名 Read 等对不上→落回 main 被滤）→实际可见工具仅声明 minTier:'heartbeat' 的；agent 型现役未跑过。
+- **候评估**: 重点看对 TOS 的定时补充作用。
+- **状态**: 入池待审。
+- **关联**: DEM-055 增补六（组长制）/ TriRLC src/cron/timer.ts + src/heartbeat/agent-runner.ts。
+- **入池**: 2026-12-22T16:09+0800（CEO 口谕直入·BOD 转达链）。
+
+### DEM-055 增补八 · 客户端 tools 同名覆盖 daemon 全局注册表（观察项·候 CTO 评估）（CEO 2026-12-22 口谕「记入 DEM-055，CTO 评估」）
+
+- **观察项**: /v1/messages 与 /chat/completions 把客户端随请求带的 tools 转内部定义后 register——同名覆盖全局注册表（占位 handler 返回 _trilc_note·进程级全局注册表·请求毕不恢复）→ 可能影响同进程其他请求（如 /internal/v1/agent、tasks/submit 的 main tier 工具面）。
+- **状态**: 入池待审（候 CTO 评估）。
+- **关联**: TriRLC app.ts 2945/3365（registerTool 占位）/ agent-core tools.ts register（同名覆盖）。
+- **入池**: 2026-12-22T16:09+0800（CEO 口谕直入·BOD 转达链）。
+
+### DEM-055 增补九 · /internal/v1/agent 先代转 TriMMC 再本地 fallback 的绕法（观察项·候 CTO 评估）（CEO 2026-12-22 口谕「这个绕法好像功能做偏了」）
+
+- **观察项**: TriRLC /internal/v1/agent 处理次序=connMgr connected→原样代转 TriMMC /internal/v1/agent；失败→本地 agentLoop fallback。疑为早期 mc→lc 设计遗留（R 面上交 M 面主控）——现本地已有 agentLoop 能力，是否改为直接本地 agentLoop 处理候 CTO 评估。
+- **状态**: 入池待审（候 CTO 评估）。
+- **关联**: TriRLC app.ts 3163-3260 / TriMMC app.ts 614（同名路由）。
+- **入池**: 2026-12-22T16:09+0800（CEO 口谕直入·BOD 转达链）。
