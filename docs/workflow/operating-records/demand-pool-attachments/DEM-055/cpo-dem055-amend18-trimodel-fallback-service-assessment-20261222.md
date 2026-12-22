@@ -3,11 +3,13 @@
 > sourceOfTruth: TriMetaverse/docs/workflow/operating-records/demand-pool-attachments/DEM-055/cpo-dem055-amend18-trimodel-fallback-service-assessment-20261222.md
 > syncMode: 待审期评估卷（池条附件位·D-116·批前零动工）
 > lastSyncedAt: 2026-12-22T20:52:55+0800（date 现查原值）
-> 依据: CEO 2026-12-22 晚口谕·DEM-055 增补十八（commit dd68c9c8e·BOD §1080）；DEM-055 增补十九（CEO 裁 3 条 + 设计要求·412632663·BOD §1084）；COS 流转（四席评估）
+> 依据: CEO 2026-12-22 晚口谕·DEM-055 增补十八（commit dd68c9c8e·BOD §1080）；DEM-055 增补十九（CEO 裁 3 条 + 设计要求·412632663·BOD §1084）；DEM-055 增补二十（CEO 定调·07dd0e8c2·BOD 转办）；COS 流转（四席评估）
 > 域界: CPO 面=产品面评估意见（价值/体验/边界/验收锚）；技术形（兜底触发判据、服务化架构、资源实测）归 CTO 裁 · 排程归 COO · 治理归 COS
 > 前置: 增补十二（统一 THC 形态·15 进程）· 增补十六/十七（模型信息同步·热/温/冷三档·`GET /internal/v1/domain/model-config`）· DEM-058（每席模型配置·待审）
 
 > 补记（2026-12-22T21:04:58+0800）: 按 DEM-055 增补十九 定形——CEO 裁 3 条（①兜底试点期即落 ②库→服务试点期不做·Phase 2 门槛三再评 ③COO 候裁点照卷；同意四席建议·进 055·不开工）+ CEO 设计要求 per-seat 异构 wire 型模型；见 §〇-bis
+
+> 补记2（2026-12-22T21:17:36+0800）: 按 DEM-055 增补二十 CEO 定调——长期 THC 直发关闭（不立项）·兜底线 1–2 条（Anthropic wire + OpenAI wire 各一）·不触发兜底主路照走 TriModel；见 §〇-ter
 
 ## 〇 · 结论先行
 
@@ -33,6 +35,17 @@ CEO 口谕：「…别忘了我们最终要支持每席不同wire型模型的哈
 - **验收预留（候试点·非本轮）**：留一条 per-seat 异构 wire 形验收样例（两席两 wire 型并存·可读可调）。
 - **设计原则**：**per-seat 异构 wire 型 = 一等配置维度**（不是特例）；一切后续产品面设计须顾及。
 - **D-116 批前零动工不变**（以上均为设计预留要求，不开工）。
+
+## 〇-ter · 定调补记（DEM-055 增补二十·CEO 定调·07dd0e8c2·BOD 转办）
+
+CEO 原话：「长期THC直发已经没必要了，有1-2两条（一个Anthropic+一个openai wire兜底）足矣，不触发兜底就用TriModel很方便。」
+
+- ① **长期 THC 直发选项关闭**（无必要·不立项）。
+- ② **兜底线 = 1–2 条**：一条 **Anthropic wire** 兜底 + 一条 **OpenAI wire** 兜底（wire 兜底各一）——增补十八①「OpenAI 型直连兜底」按此定形为两条 wire 兜底线；增补十九 per-seat 异构 wire 设计预留照旧（DirectWireAdapter·试点只落 openai·anthropic 留 adapter 位）。
+- ③ **不触发兜底时主路照走 TriModel**（主路不变）。
+- 其余设计预留不变；**不开工（D-116）不变**。
+
+**产品面读数**：兜底产品承诺定形为「**断 TriModel 时，按席 wire 型取其一至二条 wire 兜底**」（Anthropic / OpenAI 各一）——不再扩更多直发线；验收锚照 §2.5（断供→兜底 ≥1 实锚 + 可见 + 回主路），wire 覆盖以这两条为准。
 
 ## 一 · 承令（CEO 原话照录）
 
