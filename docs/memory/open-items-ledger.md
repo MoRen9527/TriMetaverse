@@ -3984,3 +3984,5 @@ metadata:
 | 巡检 | 2026-12-22T12:16:05Z+08 | ②态（连续·合并观察）：14 席全 idle·15min+ 零席落卷（末席 COS 3f25032dc 19:56 落·距约 20m）——不重报 BOD·网络通（fetch+ls-remote 验顶同）·TMV 顶 3f25032dc（本席 19:56 巡检行）·TriRLC 87b73a3/TriCompany 77d3fa8 未变——零动作 |
 
 | CEO 令 DEM-055 增补十六承录（附加收益+模型信息同步四席待考虑） | 2026-12-22T12:20:49Z+08 | BOD 转办（449b86132·BOD §1075 3b3ee3368）：①附加收益记入 055——thc -n xx --daemon 下 TriModel 模型切换直接打到 daemon 内·一进程=一会话=一 daemon·下一轮即丝滑切模型（无需回复）②四席待考虑=thc trirlc 域管理进程 与 14 席 thc -n xx --daemon 之间如何同步 TriModel 模型信息（模型/协议/端点/key/策略等）——已流转 CPO/COO/CTO（各席意见 21:00 前→COS 汇合 21:30 前呈 BOD）·COS 同出意见 |
+
+| COS 增补十六意见卷落卷（模型信息同步·制度流转面） | 2026-12-22T12:21:35Z+08 | cos-dem055-amend16-model-info-sync-opinion-20261222.md——五条：单一真源 TriModel（域 daemon/席皆消费方）·两段分类照增补四（keys/端点每轮吃·模型默认值新会话生效·逐字段三态候 CTO）·同步可审计三性（可审计/可回滚/可探·不选型）·变更归口 CTO+DEM-058 待审+值面 D-46·风险——候 CPO/COO/CTO 意见 21:00 前→COS 汇合 21:30 前呈 BOD |
