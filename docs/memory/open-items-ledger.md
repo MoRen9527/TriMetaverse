@@ -3982,3 +3982,5 @@ metadata:
 | 巡检 | 2026-12-22T11:56:00Z+08 | 14 席全 idle·TMV 顶 ed196a764（BOD §1074·19:51:14·约 4.7min）sg 验顶同·15min 内有落卷（本席合卷 f9104f52c 19:50）→非②态·TriRLC 87b73a3/TriCompany 77d3fa8 未变——网络通——零动作 |
 
 | 巡检 | 2026-12-22T12:16:05Z+08 | ②态（连续·合并观察）：14 席全 idle·15min+ 零席落卷（末席 COS 3f25032dc 19:56 落·距约 20m）——不重报 BOD·网络通（fetch+ls-remote 验顶同）·TMV 顶 3f25032dc（本席 19:56 巡检行）·TriRLC 87b73a3/TriCompany 77d3fa8 未变——零动作 |
+
+| CEO 令 DEM-055 增补十六承录（附加收益+模型信息同步四席待考虑） | 2026-12-22T12:20:49Z+08 | BOD 转办（449b86132·BOD §1075 3b3ee3368）：①附加收益记入 055——thc -n xx --daemon 下 TriModel 模型切换直接打到 daemon 内·一进程=一会话=一 daemon·下一轮即丝滑切模型（无需回复）②四席待考虑=thc trirlc 域管理进程 与 14 席 thc -n xx --daemon 之间如何同步 TriModel 模型信息（模型/协议/端点/key/策略等）——已流转 CPO/COO/CTO（各席意见 21:00 前→COS 汇合 21:30 前呈 BOD）·COS 同出意见 |
