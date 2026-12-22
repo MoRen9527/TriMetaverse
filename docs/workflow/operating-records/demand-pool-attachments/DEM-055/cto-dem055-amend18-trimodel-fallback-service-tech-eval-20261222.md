@@ -28,7 +28,7 @@
   2. **错误分类**：网络/超时/5xx/连接拒绝/鉴权（401/403）等**通道级**错 → 可兜；**400 参数错 / 上下文超长 / 工具 schema 错 → 不兜**（宁失败勿掩盖）。
   3. **单次**：每轮只兜一次·不循环·不递归。
 - **配置（兜底三律：配置化·显式配置优先·可探）**：
-  - 优先走增补十六 model-config 快照可选块 `fallback{enabled, baseUrl, apiKey, model, timeoutMs}`（同源·域 daemon 读面）；env 作 tier3（键名候定·如 `TRILC_DIRECT_FALLBACK_*`）。
+  - 优先走增补十六 model-config 快照可选块 `fallback{enabled, wire, baseUrl, apiKey, model, timeoutMs}`（同源·域 daemon 读面）；env 作 tier3（键名候定·如 `TRILC_DIRECT_FALLBACK_*`）。**（增补十九 预留：`wire` 缺省 openai·席级 fallback 可异构 wire——见 amend19 卷 §3.2 为准）**
   - **未配 → 不兜**（fail-closed·不硬编码 key/URL）·**D-46**：key 只在快照/内存·零日志零卷。
   - fallback 的 model = **provider 原生名**（如 deepseek-chat 类·非内部目录别名）。
 - **协议实现（薄）**：`POST {baseUrl}/chat/completions`，body `{model, messages, tools, stream:true, temperature, max_tokens}`；解析 SSE `data: {...}` → `delta.content`→`StreamEvent.delta`；`delta.tool_calls`→`tool_calls`；`finish_reason`；`usage{prompt_tokens,completion_tokens,total_tokens}`；AbortSignal 超时；非流式不需要（YAGNI）。
