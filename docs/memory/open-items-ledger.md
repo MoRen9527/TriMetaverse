@@ -3889,3 +3889,5 @@ metadata:
 | 巡检 | 2026-12-22T04:15:59Z+08 | 14 席全 idle·TMV 顶 899c662a2（BOD §1056·12:05:21·约 10.5min）sg 验顶同·末席落卷 COS f623c6223（12:05:04）·TriRLC 87b73a3/TriCompany 77d3fa8 未变——网络通——零动作 |
 
 | 巡检 | 2026-12-22T04:36:07Z+08 | ②态：14 席全 idle·15min+ 零席落卷（末席 COS 09a041b57 12:16 落·距约 20m）→报 BOD（网络诊断：sg fleet ssh sg-ok / RHY 经 sg rhy-ok·fetch+ls-remote 验顶同）·TMV 顶 09a041b57（本席 12:16 巡检行）·TriRLC 87b73a3/TriCompany 77d3fa8 未变——零动作 |
+
+| 巡检 | 2026-12-22T04:56:01Z+08 | ②态第二拍（连续）：14 席全 idle·15min+ 零席落卷（末席 COS 3d33bc2a9 12:36 落·距约 20m）——合并观察不重报 BOD·网络通（fetch+ls-remote 验顶同）·TMV 顶 47036ea56（BOD §1057·12:36:27）·TriRLC 87b73a3/TriCompany 77d3fa8 未变——零动作 |
