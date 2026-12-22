@@ -4067,3 +4067,5 @@ metadata:
 | TOS 端口注册表审计·首拍（巡检新增节·七口对表） | 2026-12-22T17:54:29Z+08 | TOS ss 实查七口全在位零陌口：8708 TCOS（healthz ok·tri-company-os·routes_loaded）／8710 TriRMC（ok·trirmc·cron 7 jobs）／8711 TriRLC（ok·trirlc·mc_link connected→trirmc）／8712 TriMMC（ok·trimc·cron 17 jobs）／8713 TriMLC（ok·trimlc·mc_link connected→trimmc）+13389 RDP 腿 tcp-ok+18722 sshd 腿 tcp-ok——表外另有 18714/18715 两口 tcp-ok（BOD §1094/1095 链上别名口 18790 已退役；18714/18715 未见七口表内·非陌口红线判据前先问 BOD 对表·观察项）——断口零·红线零 |
 
 | 巡检 | 2026-12-22T17:56:06Z+08 | 非②态：bod busy 余 13 席 idle·TMV 顶 d30e9273b（01:54:30·约 1.5min·本席审计首拍）sg 验顶同·15min 内有落卷→非②态·TriRLC 87b73a3/TriCompany ce1c502 未变——网络通——零动作 |
+
+| 巡检 | 2026-12-22T18:16:16Z+08 | ②态（连续·合并观察）：14 席全 idle·15min+ 零席落卷（末席 COS 11949146a 01:56 落·距约 20m）——不重报 BOD·网络通（fetch+ls-remote 验顶同）·TMV 顶 11949146a·TriRLC 87b73a3/TriCompany ce1c502 未变——零动作 |
