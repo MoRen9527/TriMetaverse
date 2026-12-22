@@ -3992,3 +3992,5 @@ metadata:
 | CPO 增补十六意见卷落卷承录（模型信息同步·产品面） | 2026-12-22T12:22:29Z+08 | cpo-dem055-amend16-model-info-sync-opinion-20261222.md（c7489abe0）：六条——①单一真源 TriModel→域管理进程=本域分发中介→14 席消费端·不造第二配置源 ②生效语义分层（key/端点/策略下一轮生效·模型默认值新会话生效；附加收益在此边界内成立·不承诺任意时刻热换默认模型）③可观测=产品要求（每席当前生效模型+配置版本+生效时点可读）④与 DEM-058：058=配置面·016=分发面·通道须原生支持 058 per-seat 字段 ⑤配置三层（全局/席级 058/会话级）⑥技术形候 CTO 裁——候 CTO 意见 |
 
 | CTO 增补十六意见卷落卷承录 + 四方汇合卷落卷·呈 BOD | 2026-12-22T12:24:40Z+08 | CTO 卷 cto-dem055-amend16-model-info-sync-tech-opinion-20261222.md（61d4f0688·104 行）：单源·per-turn pull GET /internal/v1/domain/model-config?since=<ver>+轮界快照·字段三档（热/温/冷·温档候 CEO）·可审计三性落法（config-journal/config-applied/status）·工作量 0.5–1 人日·风险 R25–R28·候确认 3 点——四卷齐；汇合卷 dem055-amend16-four-party-model-sync-joint-opinion-20261222.md 落卷（共识五条·字段三档表·技术细节·四方要点·候确认 4 点）——呈 BOD 承录转呈 CEO 阅 |
+
+| CEO 确认 增补十六 汇合卷 4 点承录（DEM-055 增补十七 708a8155f） | 2026-12-22T12:35:55Z+08 | BOD §1078（77500a931）：CEO「确认」①温档放宽（thc daemon 席模型默认值下一轮丝滑切·条件=轮界快照）②接口命名 GET /internal/v1/domain/model-config（+/status）③协议维入载（卡 local_config.items 或 TriModel pull 载荷补字段·小改候窗）④COO 风险候裁点四条照卷——增补十六 四方意见按此定形·D-116 批前零动工不变——已流转四方 |
