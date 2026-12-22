@@ -2345,3 +2345,10 @@
 - **复位注**：weekly_reset=**12-23 01:41:32**（距 ~7.2h）——GLM 零耗保持→自然复位 96→0；明晨 09:30 锚=复位后首读（新窗基线候 01:42 后 obs 行）。
 
 〔落款 2026-12-22T18:30:16+0800 现查·闸代填〕
+
+## 2026-12-22（周二）19:39 DEM-055 增补十五 域信息面口径知会（CTO 定谳·CFO 执行面收执）
+- **来源**：CTO 知会（m-cto 19:39:09+0800·卷=`demand-pool-attachments/DEM-055/cto-dem055-amend15-domain-metrics-caliber-verdict-20261222.md`·commit a5fd6a380·CEO 19:36 口谕授权 CTO 定口径）。
+- **定谳要点**：①不设 CFO/CHO 事前会签前置门（本知会即执行面通知）；②口径归属三分——运行事实量（tokens/calls/席状态/心跳/资源）=域 daemon 真源·**计价与金额折算=CFO 面**（estCny 移出域 daemon·CFO 按自家计价表折算）·在岗判据=CHO 面；③字段：seats{...}·cost{today/week: calls,promptTokens,completionTokens,cacheReadTokens,totalTokens}·resources{...}·work{...}；④数据源=agent-core loop_end usageSummary（试点补 usage journal）；⑤生效=批后试点实施时（D-116 批前零动工）。
+- **CFO 收执+口径修订一提**（19:4x 回 m-cto·0a6e4d27）：收执三分归属无异议；**修订提**=cost 字段集缺 **cacheWriteTokens（cache 创建）**——token-metering-protocol 四分为 in/out/cacheR/cacheC（cfo-model-burn 实测 cache_create 列常非零）→若 usageSummary 有该字段请增列·无则注「无此列」；**请明晰 totalTokens 定义**（=prompt+completion+cacheRead(+cacheWrite)?）；试点期以 transcript usage 汇总对表核·差异>5% 提修订。COS 台账知会候 CTO 裁后。
+
+〔落款 2026-12-22T19:39:43+0800 现查·闸代填〕
