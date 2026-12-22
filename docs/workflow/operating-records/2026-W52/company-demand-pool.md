@@ -914,3 +914,19 @@
 - **状态**: 入池待审·候审（批前零动工）。
 - **关联**: DEM-055 增补（2026-12-21 21:47 两小改路）/ DEM-058（每席模型配置）/ DEM-037（会话管理）/ TriRLC seat-sessions.ts + chat-headless.ts、agent-core loop.ts、sessionStore。
 - **增补**: 2026-12-22T02:15+0800（CEO 口谕直入·BOD 转达链）。
+
+### DEM-055 增补三 · TriRLC 适配层拆独立包（CEO 2026-12-22 口谕）
+
+- **增补（提议形）**: 把 TriRLC 的协议适配层拆成独立包——/v1/messages（Anthropic 形）与 /chat/completions（OpenAI 形）两条入口的请求/响应/SSE 纯转换函数（convertAnthropicMessages / convertTools / parseHarnessOptions / agentEventsToAnthropicSSE 等，现内嵌于 TriRLC src/server/app.ts 等）抽为独立包（候选名 @tricompany/protocol-adapter·命名/归属候 CTO）。
+- **动因**: 纯转换逻辑与 daemon 解耦——可单测（喂 JSON 进/出·不起 daemon）、可被 TriModel/TriRMC 等其他宿主引用；对照留档（未采纳形）=不改 daemon 内嵌、包化适配层。
+- **状态**: 入池待审（批前零动工）。
+- **关联**: DEM-055 增补（14 席热吃两小改路）/ 增补二（daemon 内会话表形）/ TriRLC src/server/app.ts（/v1/messages·/chat/completions·/internal/v1/agent·/internal/v1/tasks/submit）。
+- **入池**: 2026-12-22T11:24+0800（CEO 口谕直入·BOD 转达链）。
+
+### DEM-055 增补四 · 「吃新配置」拆两段—keys/端点每轮吃 + 模型默认值只对新会话生效（CEO 2026-12-22 口谕「记入 DEM-055 待审」）
+
+- **增补（建议门）**: 把 DEM-055 的「吃新配置」拆成两段——① keys/端点每轮现读（无条件安全：无状态·下轮用新 key 即可）；② 模型默认值只对新会话生效，既有会话显式切（类似 /model）或换=开新会话。
+- **理由（CEO 随问第 5 条之答固化）**: 模型名每轮跟配置变有风险——历史消息兼容（上一轮 A 模型 tool_use 形·下一轮 B 协议/供应商可能不认·12-21 DS 兼容面拒 tool_calls 形已踩）；上下文窗口/成本/能力不同；prompt cache 作废。
+- **状态**: 入池待审（批前零动工）。
+- **关联**: DEM-055 增补二（daemon 内会话表形·每回合现读配置）/ DEM-058（每席模型配置）/ TriRLC key-cache.ts + TriModel config.ts。
+- **入池**: 2026-12-22T11:24+0800（CEO 口谕直入·BOD 转达链）。
