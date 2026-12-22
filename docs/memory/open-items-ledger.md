@@ -3952,3 +3952,5 @@ metadata:
 
 | CTO 修订卷 v2 落卷承录（DEM-055 增补十三·四修订卷齐） | 2026-12-22T11:04:31Z+08 | cto-dem055-amend12-unified-thc-tech-perspective-v2-20261222.md（8f77a829f·195 行·时限内）：①命令行四旗位+组合矩阵（--disable thc 与席档位互斥 fail-closed）+ 短旗歧义 R11 候 CEO 一字 ②总编排↔域 daemon 技术定形（总编排=制度流程调度总流程层·物理承载=TOS 域·跨域一律经总编排·接口现役 /internal/v1/agents/{id}/message）+ 三域落法（TOS 1–2 人日·TriRMC 0·TriRLC 2–3 人日·合计 5–9 人日）③方案 A 退位+可提取 6 件 ④裁点 4 GET /internal/v1/metrics/domain 提案（seats/cost/resources/work·usage journal 试点补·口径归 CFO/CHO）+ 候 CEO 确认 3 点——四修订卷齐（COS/CPO/COO/CTO） |
 | DEM-055 增补十三 四方合流修订版 v2 落卷·呈 BOD | 2026-12-22T11:04:31Z+08 | dem055-amend13-four-party-joint-proposal-v2-20261222.md——按 CEO 四裁修订：三域三配置矩阵·命令行四档·总编排↔域 daemon 边界·方案 A 退位+6 提取件·域信息面（metrics/domain）·验收锚 v2·工作量 5–9 人日·候 CEO 确认 5 点（短旗消歧／缺省常驻档／总编排物理归属／DEM-056 归口疑点／CFO-CHO 会签）——已呈 BOD 承录转呈 CEO |
+
+| 巡检 | 2026-12-22T11:16:02Z+08 | 14 席全 idle·TMV 顶 807500450（BOD §1068·19:04:59·约 11min）sg 验顶同·15min 内有落卷（本席合流 v2 23b806ac1 19:04）→非②态·TriRLC 87b73a3/TriCompany 77d3fa8 未变——网络通——零动作 |
