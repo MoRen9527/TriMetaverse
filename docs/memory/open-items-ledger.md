@@ -4037,3 +4037,5 @@ metadata:
 | CPO 增补二十一补记承录 | 2026-12-22T13:19:21Z+08 | CPO amend18 卷「§〇-quater CEO 注补记（增补二十一）」（4762fb9f4）：per-seat 异构 wire+模型也可由 TriModel 承载（非只能 THC 侧）·真源=TriModel 配置层照旧·产品面读法=两条承载候选①TriModel 配置层②THC 侧席级 profile 叠加（选型归 CTO 裁）·不开工 D-116 |
 
 | CTO 增补二十一设计更新承录（amend19 卷 §八） | 2026-12-22T13:19:33Z+08 | CTO 卷 28312947e（amend19 设计卷 +13/−1·新增 §八）：TriModel 侧承载 per-seat 异构 wire+模型 设计预留——承载方可选·真源单点不变；席级 profile 承载位两候选（卡 v4 seat_profiles / local_config.items 约定键形·取一候窗）；TriModel 解析面 GET /v1/config/seat-profile?face&seat（或 pull 载荷 seat_profiles）·优先级 席级>域级>env；createModelClient({seat})；与域 daemon model-config ?seat= 共用一份解析不双源；网关 Phase2 一致·不开工 D-116 |
+
+| 巡检 | 2026-12-22T13:36:29Z+08 | ②态（连续·合并观察）：14 席全 idle（13 席 2-3min 前重启·新 refs=全席换代重启窗·L97 层会话续）·15min+ 零席落卷（末席 COS 7da665b9f 21:19 落·距约 17m）——不重报 BOD·网络通（fetch+ls-remote 验顶同）·TMV 顶 7da665b9f·TriRLC 87b73a3/TriCompany ce1c502 未变——零动作 |
