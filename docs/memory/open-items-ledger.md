@@ -4027,3 +4027,5 @@ metadata:
 | CEO 定调 长期 THC 直发不立项 + 兜底 1–2 条足矣承录（DEM-055 增补二十 07dd0e8c2） | 2026-12-22T13:17:26Z+08 | BOD 转办：CEO 原话「长期THC直发已经没必要了，有1-2两条（一个Anthropic+一个openai wire兜底）足矣，不触发兜底就用TriModel很方便。」——①长期 THC 直发选项关闭（不立项）②兜底线=1–2 条（一条 Anthropic wire 兜底 + 一条 OpenAI wire 兜底）③不触发兜底主路照走 TriModel——对表增补十八①/增补十九 DirectWireAdapter（试点只落 openai·anthropic 留 adapter 位）·不开工 D-116——已流转四方 |
 
 | COO 增补二十确认记录入卷承录 | 2026-12-22T13:18:05Z+08 | COO 增补十八卷尾「六·增补二十确认记录」段（9e4c342ac·台账 1733/c684c15e5）：CEO 定调三点照录（长期 THC 直发关闭·兜底 1–2 条·不触发用 TriModel）+ 对表增补十八①/增补十九 DirectWireAdapter + COO 经营面照承（两线预算护栏/key 限权·兜底启用留痕告警）·不开工 D-116 不变 |
+
+| CPO 增补二十定调补记承录 + CEO 注 增补二十一承录（各席异构 wire+模型亦可由 TriModel 做） | 2026-12-22T13:18:29Z+08 | CPO amend18 卷「§〇-ter 定调补记（增补二十）」（c41bf7005）：长期 THC 直发关闭·兜底线 1–2 条（Anthropic+OpenAI wire 各一）·不触发走 TriModel·产品承诺定形「断 TriModel 时按席 wire 型取其一至二条 wire 兜底」；**增补二十一（d75534afc）**：CEO 原话「各席异构wire+模型也可以有TriModel来做，记入055」——per-seat 异构 wire+模型（增补十九 设计预留·席级 profile 叠加）也可以由 TriModel 来承载/实现（非只能 THC 侧）·真源=TriModel 配置层照旧——已流转四方 |
