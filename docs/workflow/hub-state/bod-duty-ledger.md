@@ -5901,3 +5901,12 @@
 - **CTO 11:56 现探升级（COS 转知会）**：新机腿回归非「候 tick 慢」——①trirlc-legs 计划任务面在新机**不存在**（未注册/被改名·tick 不会来）②TriRLC daemon 本体死（TriRLC Daemon 任务三天未跑 LastTaskResult=1·Watchdog Disabled·8711 死口）。§1108「候 trirlc-legs tick 重拉」判读勘正=**无人拉起**。r-* 席派工断窗持续（routes r-→8711 死口·8710 归 RMC 不受影响）。
 - **处置**：COS 已转 SDE（daemon 复起→腿回归→零残留终断言+自愈演练+healthz 复验·msg d991b591）·CTO 候毕报复核·台账 b32ad3523。
 - **BOD 协调供给**：①**CEO 本人 11:50 起在新机 shell 现场（RDP）**——CEO 曾代跑 schtasks /Run trirlc-legs（命令面跑了·任务不存在故无效）——SDE 缺通道时 CEO shell=现场执行窗（可代跑命令块）②CEO 面知情=BOD 直同步（其正在现场参与·已同步 daemon 死+任务缺失+SDE 接手三事实）③BOD 候 SDE 毕报与 CTO 复核后做收尾协同（§1108 三断言项不销·顺延 SDE 完成后联检）。
+## §一千一百一十一·A 收口：新机 v14 修复链+自愈实锚+TOS 11 口全绿（2026-12-23 12:46–12:58）
+
+- **接管**：CEO 现场授权（TABLET 公钥入新机 administrators_authorized_keys）→BOD 经 TOS:18722 以 administrator 直连新机（jedih 账户不存在=首连 denied 勘误·administrator+钥过）——BOD 自远程施工，CEO 手工段即止。
+- **根因三层（CEO 前台四条输出+接管读数定谳）**：①v13 keeper=**单轮形无循环**（自愈全赖 schtasks 触发·任务三天未跑+触发疏=「≤60s 重拉」从未成立——§1108 候 tick 判读勘正的深因）②任务账户=**SYSTEM**（CEO /V 输出实锚）读不到 C:\Users\Administrator\.ssh\config→'tos' 解析失败 spawn 即死（.out 0 字节实锚）③修文件不修进程：keeper 循环 pid3116 改前启动·内存 $cfg 残留旧值——sysfix 改 keeper.ps1 后 spawn 仍走旧 config 读默认钥（Administrator\.ssh\id_ed25519「too open」）——**改循环守护进程文件必须 End+Run 重启**（本轮 70min 排查主坑）。
+- **v14 修复链（全落）**：keeper.ps1 v14=while($true) 60s 拍（TABLET keeper 行为级同构）+显式 -F；SYSTEM 上下文解耦=专属 config C:\ProgramData\ssh\keeper-config+专属钥 trirlc-legs-key（owner=setowner SYSTEM·ACL=SYSTEM(+Administrators 组)——OpenSSH Windows 私钥检查=owner 须=当前用户·Administrators 组 ACE 未算「others」即可过）；任务 End+Run 重启→新循环 pid232。
+- **自愈演练实锚**：杀 legM(pid6704)→keeper 232 下一拍→**pid600 重拉成功·legM.err 空**——SYSTEM spawn 链自愈闭环。
+- **终态断言（12:58）**：**TOS 11 口全 UP**（8708/8710/8711/8712/8713/8714/8715/13389/13390/18722/18723）·新机 keeper IP-left=0·四机（TABLET/R-HY/sg/新机）零硬 IP 残留全过·TriRLC healthz mc_link=**connected**（daemon pid9136 已复=CTO/SDE 在办毕·BOD 接管后验真）+TriMLC connected（上午锚）。
+- **A 判定：完成**。观察项移交：①trirlc-legs 任务触发器现况未查（v14 循环使触发器只作冷启动用·疏触发无害化）②旧临时脚本（check14/fix14/sysfix 等 7 件）留 D:\TriRLC 未清（删除面人工）③v13 备份 keeper-v13.bak-20261223.ps1 在位④TOS 18722:8713 旧会话杀清（§1103 期）后未复查——cos 审计会盯。
+- 教训入库候选（CAO 纪律册候窗）：循环守护进程改文件必重启（内存/磁盘两态）；OpenSSH Windows SYSTEM 私钥=owner+ACL 双检查；单轮脚本+疏触发=假自愈（文档「≤60s 重拉」描述与实现不符自 v13 起）。
