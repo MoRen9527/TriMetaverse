@@ -5961,3 +5961,8 @@
 - **dist 部署**：新机非全量仓（无 tsconfig·npm run build TS5058）→改 TABLET 本机构建→dist 全目录 scp -r 推（38 件·cli.js 20:17 新鲜）→daemon 重启（任务真名 **trirlc-daemon-target**——「TriRLC Daemon」名错两次勘正）→healthz ok·mc_link connected。
 - **修形②毕**：curl-deliver.ps1 v1 备份（curl-deliver-v1.bak-20261223.ps1）→v2 部署（UTF8.GetBytes 字节形+charset=utf-8+响应 UTF-8 显式解）→**新机原版全文回传 FSD**（token 值面 D-46 遮蔽形）。
 - **实测拍（20:22）**：send-rcos-utf8 字节形发「你好（UTF-8 字节形重发验证）」→**HTTP=200**·r-cos 回执干净中文（域认知自报+「在，等指令」）——**候 CEO TUI 显示面确认**。观察注记：daemon 响应 task.description 字段仍呈「浣犲ソ」读回形（API 响应面·非 TUI 对话面——对话/回执干净）——读回面残点候 CTO 复核定谳（修形①落盘显式化已部署·读回面在 TD-1 候裁域）。
+## §一千一百二十一·§1120 残点判读承录+读侧一行修（2026-12-23 20:24·CTO 判读随动）
+
+- **CTO 判读承录**：API 响应 task.description「浣犲ソ」残点=**读取链族在 BOD 巡检读取工具面的表现**（非新错位非 daemon 错位——盘上/库内干净已证）——「非阻塞项·不修 daemon·用户可见面（TUI 对话/回执）已修毕」。
+- **读侧一行修毕（BOD 自有巡检脚本）**：send-rcos-utf8.ps1 头加 `[Console]::OutputEncoding=UTF8`（PS5.1 stdout 默认 GBK——「curl 输出管道经 GBK 码页」族·CTO 判读三点 3 对位）——本地+新机双落。
+- **收线判据候**：①CEO TUI 显示面确认（候中）②巡检面读回同净（脚本修毕·下次实测自然验）——若 TUI 确认干净，双点修全线收线闭环（残点转读取工具面独立小项·已修）。
