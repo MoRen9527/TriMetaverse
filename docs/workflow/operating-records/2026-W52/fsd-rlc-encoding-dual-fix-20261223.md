@@ -121,3 +121,11 @@ node -e "console.log(Buffer.from(process.argv[1],'utf8').toString('hex'))" "你�
 - 附三条件：①合并去向候 CEO/流程窗（dem054-tui-ssh-entry 含 TUI 先行件·CTO 不代裁合并时序）②新机同步走 BOD 代同步（11 件清单照用·Get-FileHash 对表+encoding-hygiene 4/4 落位断言回读数）③实测前先跑 §5.2 只读命令块定谳载体（采纳）。
 - 修形②：候 BOD 回传新机 curl-deliver.ps1 原版全文 → FSD 落仓定稿（真源化收口·UTF8.GetBytes+charset=utf-8 两处替换形）。
 - 现势：候 BOD 两件回传（原版全文 / 同步+验证读数）→ FSD 定稿 curl-deliver.ps1 → 实测拍 → 闭环。
+
+## 九、修形②定稿记录（curl-deliver.ps1 真源化·2026-12-23）
+
+- BOD 回传新机 `D:\TriRLC\curl-deliver.ps1` 原版全文（24 行·token 行 D-46 遮蔽回传）→ FSD 落仓定稿：TriRLC `scripts/ops/curl-deliver.ps1`（commit **4233951**·26 行·sha256 前 16=**4b3df7ed475b590e**）。
+- 最小 diff 两处（与 BOD 新机已执行形一致）：`$bytes = [Text.Encoding]::UTF8.GetBytes($b)` + `-ContentType 'application/json; charset=utf-8'`（`-Body $bytes`）。
+- 定稿三护栏：D-46 token 变量读取形原样保持（不内联不打印）；**全 ASCII 注释**（零中文字符——PS5.1 无 BOM 按 ANSI 读中文即乱码陷阱，注释英文化彻底免疫）；行尾 CRLF 归一（CR=LF=26 对表）。
+- 自测：PS5.1 `PSParser::Tokenize` PARSE OK；字节形对照 `[Text.Encoding]::UTF8.GetBytes('你好')` = `e4bda0e5a5bd` 与 node utf8 字节一致（ENC-BYTES OK）。
+- 同步注：新机施工面已先行执行同形替换（BOD 侧）——本定稿=真源化收口，后续以仓为权威（新机拷贝与仓 hash 对表即可验一致）。
