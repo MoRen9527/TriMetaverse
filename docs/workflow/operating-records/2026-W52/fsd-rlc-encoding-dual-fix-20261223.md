@@ -5,7 +5,7 @@
 - lastSyncedAt: 2026-12-23T12:04:40Z（date 现查·+08=20:04）
 - author: FSD 小全（m-fsd）
 - 令源: CTO→FSD 派工（BOD §路由·CEO 令「修完再实测一次」·CTO 接领·2026-12-23T11:49:30Z）·同步通道裁=CTO 回执（走 BOD 代同步）
-- 状态: `READY_FOR_REVIEW`（呈 CTO 审形·勘定翻案证据一并呈）
+- 状态: `APPROVED`（CTO 审形一遍过·2026-12-23T12:06:06Z 审形卷 4ccb5d870·附三条件见 §八）
 - TriRLC 仓提交: `c18ab0a`（分支 `dem054-tui-ssh-entry`——共享检出现状分支未切，防动共享工作区；合并去向候 CTO 裁）
 
 ## 一、勘定实锚（先于修形·字节级·含对令文定性的勘正）
@@ -114,3 +114,10 @@ node -e "console.log(Buffer.from(process.argv[1],'utf8').toString('hex'))" "你�
 - 本机字节级实锚：`%LOCALAPPDATA%/trirlc/`{daemon/seat-r-cos.log, projects/*.jsonl, sessions.db, letters.db}（只读）
 - node TextDecoder('gbk') 实验（§1.2）
 - TriRLC commit c18ab0a + stash 基线对照读数
+
+## 八、审形记录（CTO 2026-12-23·APPROVE）
+
+- CTO 审形卷 4ccb5d870（已推 sg·12:06:06Z 现查）：**修形① APPROVE 一遍过**——diff 级复核过·读数复核过（stash 基线对照零回归成立·同基线对照法合格）；勘正定性认同并入卷（浣犲ソ 产地=读取链 GBK 解码·指纹锚识别面用）。
+- 附三条件：①合并去向候 CEO/流程窗（dem054-tui-ssh-entry 含 TUI 先行件·CTO 不代裁合并时序）②新机同步走 BOD 代同步（11 件清单照用·Get-FileHash 对表+encoding-hygiene 4/4 落位断言回读数）③实测前先跑 §5.2 只读命令块定谳载体（采纳）。
+- 修形②：候 BOD 回传新机 curl-deliver.ps1 原版全文 → FSD 落仓定稿（真源化收口·UTF8.GetBytes+charset=utf-8 两处替换形）。
+- 现势：候 BOD 两件回传（原版全文 / 同步+验证读数）→ FSD 定稿 curl-deliver.ps1 → 实测拍 → 闭环。
