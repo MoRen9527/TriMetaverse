@@ -2383,3 +2383,7 @@
 - **卫生注呼应**：挂死机理=ConnectTimeout 只管连接段·无外层 timeout+无 BatchMode→远端命令挂死即永久滞留；正形=外层 timeout+BatchMode+用毕即收（本席形参照）。腿处置归 COS/BOD（非本席进程不越权杀）。
 
 〔落款 2026-12-23T14:05:20+0800 现查·闸代填〕
+
+- **定谳闭环（COS 转知·§1113①·台账 62468517f）**：**我否认成立·零嫌疑清白在账**——挂死正身=TCOS-Liveness-Probes 任务链脚本 `.fade/os-probes/liveness-probes.ps1`（非席面·12 父进程同一脚本）·140 行 DS 余额探针（服务端读键值面零出机设计正确·**唯缺外层 timeout**）+LP-02 J 腿 healthz 探针；机理与我注一致。我正形（外层 timeout+BatchMode+用毕即收）录入处置建议呈 BOD 裁。
+
+〔落款 2026-12-23T14:06:48+0800 现查·闸代填〕
