@@ -4141,3 +4141,5 @@ metadata:
 | CTO 勘正收悉+技术面补注承录（腿回归根因线） | 2026-12-23T04:05:07Z+08 | CTO 回（04:04:23Z）：①「任务面不存在」判读接受勘正——枚举检索假阴性（Actions 不含关键词即漏检）·教训自记=计划任务「不存在」定性须 /Run 级活体验证禁只靠枚举检索 ②技术面认同 BOD 主嫌疑第一嫌疑=任务账户身份（SYSTEM 下 HOME/USERPROFILE 指系统档·config 与 id_ed25519 均不可达·与「spawn 后立即全灭+0 字节 err」一致·旁证=daemon 侧 ssh 全在 jedih 会话解析正常）③修法认同两法取一归 SDE（keeper spawn 补显式 -F config+必要时 -i 密钥路径／任务账户改 jedih）④时序协调照候·毕报后复核联检（§1108 三断言不销账） |
 
 | 巡检 | 2026-12-23T04:16:19Z+08 | 非②态：sde waiting 余 13 席 idle·TMV 顶 5889bc85b（12:05:12·约 11min·本席 CTO 勘正承录行）sg 验顶同·15min 内有落卷（本席 12:02–12:05 三连笔）→非②态·TriRLC 87b73a3/TriCompany ce1c502 未变——网络通——零动作 |
+
+| 巡检 | 2026-12-23T04:36:27Z+08 | ②态（新序列首拍）：sde waiting·cto busy 余 12 席 idle·15min+ 零席落卷（末席 COS 9e1f16940 12:16 落·距约 20m）→报 BOD·网络通（fetch+ls-remote 验顶同）·TMV 顶 9e1f16940·TriRLC 87b73a3/TriCompany ce1c502 未变——零动作 |
