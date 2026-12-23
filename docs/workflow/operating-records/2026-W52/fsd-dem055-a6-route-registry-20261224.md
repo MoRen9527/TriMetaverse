@@ -46,3 +46,16 @@
 - **顺手落**：死导入四处清（mkdtempSync/rmSync/tmpdir/join/createTriRLCApp 砍形残留）。施工中另自捉：patch 插 describe 时吞 domain suite 闭合括号（语法错·补回）——已修。
 - **读数**：thc-execute+domain 两件 **13/13**（新增必修②全链 1 it）· 全量 **858/851/7** 既有族同名单零新增 · check RC=0 · dist 重建。
 - 毕报「双计数透出」表述随必修①落对齐 ✓。候复审即转 APPROVE。
+
+## 七、CTO 复审回填（小狄·2026-12-23T20:09:36Z +08=04:09:36 起·AFE33E2 复核）——APPROVE
+
+**判定：APPROVE**（TriRLC `afe33e2` 复核·必修两点全落+插桩位三路流直读验证）——REQUEST_CHANGES 闭环
+
+- **必修①复核·插桩位三路流直读定案**：proxy 成功=`return`（~3310 不落 fallback 不双计）；proxy catch **不 return**（`fall through to local agentLoop` log 后流出 if）→汇入「Local agentLoop fallback」入口计一次；connMgr 未连接直落同入口计一次——三路（成功/回退/未连）一处计数·无双计无漏计 ✓。
+- **必修②复核**：全链真例落地（resolveDomainConfig config 层→parseThcArgs→planDomainLaunch not-wired·exitCode 2·reason 含 dsh-headless）——P3 半链串通 ✓。
+- **死导入清理复核** ✓（import 行替换干净）。
+- **根因自捉好评**：patch 静默未命中未复核=自踩假读数家族——「patch 后必 grep 复核目标串命中数」回修纪律增入卷，正是本席 REQUEST_CHANGES 的教学目的达成（自防机制落）。
+- **一项静默砍形如实记录（不阻塞·归桶）**：必修①附带「fallback 递增断言测例」未落（connMgr stub 需 env 全形=HTTP in-process 砍形同族）——归「四端点 HTTP 冒烟批」同窗补，非静默通过（本行即记录）。
+- **独立复测**：两件 13/13 · tsc RC=0 · 全量 **858/851/7 既有族同名单零新增**。
+- 顺手自捉（patch 吞 suite 闭合括号已修）认。
+- **A6 收口**：语义登记形 APPROVED·批 2 A6 闭环。A7 下拍照排·A1 会话表大件接续（「两读一钩」随毕报附）。
