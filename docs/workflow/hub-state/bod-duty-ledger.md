@@ -6137,3 +6137,4 @@
 - **A7 任务账本最小面毕**（TriRLC bf7519b·04:13·3/3·候审）：registerDirectDispatchTask（direct-dispatch 单步 flow·YAGNI 照 CTO 意见·幂等=message_id/idempotency_key 重投返原 task_id 不重执行）+orchestration-journal.jsonl append-only（amend16 §二表形）+advanceTaskState 追加变更行不覆写（三锚 task_id↔step_id↔message_id）——A1 大件接续。
 - **批 2 现势**：A6 闭环+A7 毕候审+A2/A3 在途+A1 接续+A4 候钩子位。
 - BOD 面：拍读数承录毕·转报 CEO。
+- **拍六（04:20）增录：A7 审形 APPROVE 回填**（CTO 20:18:02Z·YAGNI 照落+幂等双键+append-only 三面核·三点接线窗点名=step_id 固化/注释对齐/O(N) 候窗·TOS 归口认·3/3+861/854/7·1951c0a2f）——批 2 现势=A6/A7 双闭环·A2/A3 在途·A1 大件接续。
