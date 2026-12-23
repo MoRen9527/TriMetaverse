@@ -1,8 +1,8 @@
 {
   "$schema": "tos-port-registry/v1",
   "sourceOfTruth": "docs/workflow/operating-records/demand-pool-attachments/DEM-055/tos-port-registry.json",
-  "version": "1.0.0",
-  "lastSyncedAt": "2026-12-23T03:16:42Z",
+  "version": "1.0.1",
+  "lastSyncedAt": "2026-12-23T05:06:42Z",
   "syncMode": "manual-on-change",
   "maintainer": "BOD（施工形·CEO 2026-12-23 11:15 批 B）",
   "change_protocol": "改端口三步：①改机器实现面（keeper.ps1 / systemd unit / sshd）→ ②改本文件（唯一真源）→ ③派生面刷新（tunnel-panorama HTML 重出+台账只落一行指针「端口变更见真源 vN」）。COS 端口审计以本文件 audit.expect_listen 为核对基准，不再各维护一份口径。",
@@ -46,11 +46,11 @@
   "audit": {
     "consumer": "COS 巡检「TOS 端口注册表审计」节——以本节为核对基准（替代巡检自维护口径·2026-12-23 B 批随件）",
     "expect_listen_tos_side": [8708, 8710, 8711, 8712, 8713, 8714, 8715, 13389, 13390, 18722, 18723],
-    "notes": "①8711/13389/18722 现处回归在途（新机 keeper 切换·§1108 挂账）——审计对表时以活体为准非本清单静态判死；②expect 口全 loopback 绑定（ss -tln 应见 127.0.0.1:x）——见 0.0.0.0 绑定即报红线；③陌口（监听不在本清单）即报；④断口（清单有监听缺）即报并对照 restarter 字段判自愈预期",
+    "notes": "①expect 口全 loopback 绑定（ss -tln 应见 127.0.0.1:x）——见 0.0.0.0 绑定即报红线；②陌口（监听不在本清单）即报；③断口（清单有监听缺）即报并对照 restarter 字段判自愈预期（新机 keeper v14=60s 循环拍·§1111 自愈实锚；R-HY/sg=systemd 秒级）",
     "fail_closed": "审计对表遇本文件不可读/版本缺 lastSyncedAt——报「真源不可读」不静默放行"
   },
   "derived": [
-    { "artifact": "tunnel-panorama-20261223.html", "relation": "视图·从本文件派生（图+明细表）——数据以真源为准，改端口先改本文件再重出图", "version_aligned": "1.0.0" },
+    { "artifact": "tunnel-panorama-20261223.html", "relation": "视图·从本文件派生（图+明细表）——数据以真源为准，改端口先改本文件再重出图", "version_aligned": "1.0.1" },
     { "artifact": "bod-duty-ledger §1091–§1108", "relation": "历史叙事锚（沿革冻结）——现行端口态以本文件为准，台账后续只落指针行" }
   ]
 }

@@ -5910,3 +5910,6 @@
 - **终态断言（12:58）**：**TOS 11 口全 UP**（8708/8710/8711/8712/8713/8714/8715/13389/13390/18722/18723）·新机 keeper IP-left=0·四机（TABLET/R-HY/sg/新机）零硬 IP 残留全过·TriRLC healthz mc_link=**connected**（daemon pid9136 已复=CTO/SDE 在办毕·BOD 接管后验真）+TriMLC connected（上午锚）。
 - **A 判定：完成**。观察项移交：①trirlc-legs 任务触发器现况未查（v14 循环使触发器只作冷启动用·疏触发无害化）②旧临时脚本（check14/fix14/sysfix 等 7 件）留 D:\TriRLC 未清（删除面人工）③v13 备份 keeper-v13.bak-20261223.ps1 在位④TOS 18722:8713 旧会话杀清（§1103 期）后未复查——cos 审计会盯。
 - 教训入库候选（CAO 纪律册候窗）：循环守护进程改文件必重启（内存/磁盘两态）；OpenSSH Windows SYSTEM 私钥=owner+ACL 双检查；单轮脚本+疏触发=假自愈（文档「≤60s 重拉」描述与实现不符自 v13 起）。
+## §一千一百一十二·真源 v1.0.1 随摘过时注（2026-12-23 13:06·指针行）
+
+- tos-port-registry.json v1.0.0→**v1.0.1**（lastSyncedAt 13:06）：摘 audit.notes「8711/13389/18722 回归在途」过时注（§1111 实锚 11 口全 UP 后自然过时）·restarter 判据补新机 v14 形（60s 循环拍）；derived version_aligned 1.0.1·全景图 HTML meta 同步 v1.0.1。端口态零变化·纯注记刷新。
