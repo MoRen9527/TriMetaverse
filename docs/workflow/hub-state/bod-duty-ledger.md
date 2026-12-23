@@ -5954,3 +5954,10 @@
 
 - **CEO 裁果（20:06）**：DEM-053（开源数字人实时直播·senseNova realita 研究入库）=**继续待审**（「明白了，批」/「挂起」两选不选·PM 挂起建议未采）——12/12 末条承录此裁果。
 - **W51 流水走毕**：11/12（052 继续待审·§1118）+12/12（053 继续待审·本条）双裁果齐——PM 终态化五项随动（11/12+12/12 承录/卷终态化/055 评法/051 验证窗回填/排程输入）——候 PM 毕报。
+## §一千一百二十·编码修线部署+实测拍（2026-12-23 20:10–20:22·CTO APPROVE 链随动）
+
+- **§5.2 载体定谳（TD-2 收线·CTO 确认）**：新机三域（.trirlc/AppData\Local\trirlc/D:\TriRLC）+sessions.db 全表 LIKE 双形=零盘上载体——r-cos 会话态=daemon/CLI 进程内存态（headless --resume 0554a880 无盘档·daemon(pid9716)→cli(pid3904) 活体在役）——**「浣犲ソ」唯一产地=读取链 GBK 解码定性坐实**。
+- **11 件同步毕（BOD 代同步）**：git archive 树 hash 先核（blob 形≠Get-FileHash 形教训——改 certutil 工作区形 11/11 对表）→scp -P 大写逐件推（首次 -p 小写全 FAIL 勘正）→新机 Get-FileHash 断言 **11/11 全过**+encoding-hygiene **4/4 pass**（node --experimental-strip-types 形——裸 node --test 不认 .ts）。
+- **dist 部署**：新机非全量仓（无 tsconfig·npm run build TS5058）→改 TABLET 本机构建→dist 全目录 scp -r 推（38 件·cli.js 20:17 新鲜）→daemon 重启（任务真名 **trirlc-daemon-target**——「TriRLC Daemon」名错两次勘正）→healthz ok·mc_link connected。
+- **修形②毕**：curl-deliver.ps1 v1 备份（curl-deliver-v1.bak-20261223.ps1）→v2 部署（UTF8.GetBytes 字节形+charset=utf-8+响应 UTF-8 显式解）→**新机原版全文回传 FSD**（token 值面 D-46 遮蔽形）。
+- **实测拍（20:22）**：send-rcos-utf8 字节形发「你好（UTF-8 字节形重发验证）」→**HTTP=200**·r-cos 回执干净中文（域认知自报+「在，等指令」）——**候 CEO TUI 显示面确认**。观察注记：daemon 响应 task.description 字段仍呈「浣犲ソ」读回形（API 响应面·非 TUI 对话面——对话/回执干净）——读回面残点候 CTO 复核定谳（修形①落盘显式化已部署·读回面在 TD-1 候裁域）。
