@@ -130,3 +130,11 @@ node -e "console.log(Buffer.from(process.argv[1],'utf8').toString('hex'))" "你�
 - 自测：PS5.1 `PSParser::Tokenize` PARSE OK；字节形对照 `[Text.Encoding]::UTF8.GetBytes('你好')` = `e4bda0e5a5bd` 与 node utf8 字节一致（ENC-BYTES OK）。
 - 同步注：新机施工面已先行执行同形替换（BOD 侧）——本定稿=真源化收口，后续以仓为权威（新机拷贝与仓 hash 对表即可验一致）。
 - **CTO 快核 APPROVE（12:21:16Z）**：修形② diff 直读过——三护栏+自测全过；对表形照办（差=行尾/注释差以仓为准回同步）。双点修全线=①APPROVED + ②APPROVED（快核）——**只差实测拍读数（候 BOD 对表毕报）入全线闭环**。
+
+## 十、BOD 对表毕报+实测拍（全线闭环前最后执行面·2026-12-23）
+
+- **修形②对表毕**：仓版 4233951 CRLF 工作区形 hash=`4b3df7ed475b590e` **精确对表**→推新机覆盖→新机 Get-FileHash 复验 **match=True**——真源对齐毕。
+- 工程注记（BOD 提·入卷备查）：git blob（LF 形）与工作区（CRLF 形）两形 hash 分野——定稿 hash=CRLF 工作区形，部署对表以 CRLF 文件同形算法为准。
+- **修形①同步毕**：11 件 scp+Get-FileHash **11/11 对表**+`encoding-hygiene` **4/4 pass**（新机 strip-types 形）+dist 全目录重建推送+daemon 重启（trirlc-daemon-target）。
+- **实测拍已发 HTTP=200**（BOD §1120·52adb02fd）——毕报 §5.1/§5.2 对应执行面完成。
+- 全线现势：**①②毕+同步毕+实测拍 200——候 CEO TUI 中文确认+CTO 终审形即闭环**。
