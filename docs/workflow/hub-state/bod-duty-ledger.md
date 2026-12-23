@@ -6026,3 +6026,8 @@
 - **②400 messages.1=resume 半档族维持（非组装层 bug）**：CTO 源码核——agent-core toolResults 以 role:'tool' 入 messages（loop.ts:701）·deepseek-anthropic 翻译层完整投影（tool role→user tool_result blocks·deepseek-anthropic.ts:43-66·成对投影在案）——BOD「组装层以 system role 发送 tool_result」疑点源码面**不成立**（无 system role 发送路径）——BOD 无 400 请求体字节面实锚·**疑点撤·维持半档族判**（§1131 同族·如后续出实锚与源码矛盾再深勘）——处置同前案（清 seat→fresh）·根防=清杀避开流中途+装配守卫候窗。
 - **③渲染三新形照录素材线**：散开字符行=TUI 宽度/换行处理·双 tofu+裸 JSON=错误帧格式化面——**并入增补二十五三处同窗修形清单**（055 增补二十六勘正注随录）。
 - **④跨域 SendMessage 再实证=试点前预期内**（非回归）——增补十二主验目标+shell 全拒（①fail-closed 正确）·r-cos 现能力面干不了跨域派活=架构未实现面在案。
+## §一千一百三十三·CEO IPD minimal 开工令承录+055 抽件流转（2026-12-24 00:26）
+
+- **CEO 双令**：①read 白名单修形**批**进窗（增补二十六读数①·CTO 给形=allowlist 增 read 类或 read 默认放行）②055 的 TriRLC 功能项+THC CLI 相关命令抽出**走 IPD minimal** 快速开发修复——目标=THC 命令行安装部署（快速修复、安装、测试）。
+- **BOD 动作**：055 增补二十七落池（令文规范表述+范围 A=TriRLC 功能项九条/范围 B=THC CLI 五条+边界待分诊两项标注）·转 COS 真源核查+任务书路由（拆树派工=COO 面·分工照定位九条）。
+- **在案状态**：增补十二方案卷已在案（合流 v3+晚令细化卷·增补十三~十七已裁）——本令=候批面转**开工实施**态；增补十八①兜底直调增补二十三已更新=不用开发（COS 核查闭态）。

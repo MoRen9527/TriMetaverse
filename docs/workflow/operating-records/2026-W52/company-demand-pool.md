@@ -1118,3 +1118,15 @@
 - **读数② 400 tool_use 配对（组装层疑点已勘撤·半档族维持——CTO 源码勘 2026-12-24 00:14）**：拒绝帧（seat_write_denied）在 TUI 显示为「Seat·system」帧——**anthropic strict 校验拒 messages.1「tool_use 无 tool_result」**——曾疑 TriRLC 组装层以 system role 发送 tool_result 帧；CTO 源码勘=**不成立**（agent-core loop.ts:701 role:'tool' 入 messages·deepseek-anthropic.ts:43-66 完整投影 tool→user tool_result blocks·无 system role 发送路径）——BOD 无 400 请求体字节面实锚·**疑点撤**——400 真因=resume 半档族维持（档尾 assistant tool_use 无随对 tool_result→上游 strict 拒）——处置=清 seat→fresh·根防=装配守卫候窗。
 - **读数③ 渲染三新形（增补二十五③ □tofu 之外新录）**：a) 用户输入行下「— e d . t o .」散开字符行（加载动画渲染乱候选）；b) 拒绝帧「□□{"error"...}」双 tofu 图标；c) 错误显示裸 English JSON（未本地化未美化）——**CTO 归窗（00:14）：并入增补二十五三处同窗修形清单**（散开字符=TUI 宽度/换行处理·双 tofu+裸 JSON=错误帧格式化面）。
 - **跨域消息再实证**：本测试即「r-cos→TriMLC bod 跨域发消息」——SendMessage 跨域=架构面未实现（增补十二主验目标·候批）+shell 全拒——**r-cos 现能力面干不了此活**（对话/分析/Task 系可用）——增补二十四教训②（业务面/控制面分离）再实证。
+
+### DEM-055 增补二十七 · CEO IPD minimal 开工令：055 抽件快速开发修复（read 白名单批+THC CLI 安装部署目标）（CEO 2026-12-24 00:26 口谕）
+
+- **令文① read 白名单修形批进窗**：r-cos writeAllowlist 增「read」类或 read 默认放行（增补二十六读数①候窗修候选·CTO 给形·**CEO 批进窗**）。
+- **令文② 055 抽件走 IPD minimal 快速开发修复**（CEO 原话「修TriRLC的功能项的，还有THC CLI相关命令都从055拿出来，走IPD的minimal，快速开发和修复，让THC可以命令行安装部署，快速修复、安装、测试」）：
+  - **范围 A=TriRLC 功能项**：增补二（daemon 内会话表·方案 A 每回合现读配置）/三（适配层拆独立包）/四（吃新配置拆两段）/五（session-history 钩子接会话表）/八（tools 同名覆盖观察项·候 CTO 评估）/九（agent 先代转 TriMMC 再本地 fallback「功能做偏」）/十（tasks/submit 调用域干活）/二十五（TUI 渲染三处+加载语义）/二十六（400 半档族装配守卫·read 白名单随本令①进窗）。
+  - **范围 B=THC CLI 相关命令**：增补十二（统一 THC 形态·第一优先级·**方案卷已在案=合流 v3+晚令细化卷·本令=开工实施态**）/十三（试点三域分工·TriRLC=域 daemon+启用 THC·域+CLI 都用自研测试改进）/十四（THC 命令族 `-n/-p/--daemon/-c`+thc 命令行安装+统御命令行格式·dsh 类让 CTO 裁）/十六（模型信息同步·域 daemon 读面）/十八①（TriModel 坏掉兜底直调——**增补二十三已更新=不用开发·配置级已实证·COS 核查确认闭态**）。
+  - **目标**：THC 命令行安装部署能力——快速修复、安装、测试。
+  - **路径**：IPD minimal 级流程（fade-008 机械闸 minimal 级·非十段全程）。
+  - **边界待 COS 分诊**：增补二十四教训②（业务面/控制面分离=方案设计面·令文未点名）/增补二十二③（ssh tos 抽象层·COO+CTO 评估线）。
+  - **流转**：COS 真源核查+任务书形成路由·COO 拆树派工排期·CTO 技术方案与验收门。
+- **流转状态**：BOD 规范表述毕·已转 COS（台账 §1133 随录）。
