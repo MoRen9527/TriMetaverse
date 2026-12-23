@@ -5987,3 +5987,8 @@
 - **登记锚送达**：BOM 版脚本（本地写+BOM+scp 字节级路·避 ssh 命令行中文坑）发登记指令→description 干净（「请按编号登记…D-120…」全中文无 mojibake——**读侧终验再过一拍**）。
 - **r-cos 模型面故障**：HTTP 502——「All fallback models exhausted for deepseek-flash」——task failed——**登记动作未完成**（模型面挂·非修线问题）——**登记候模型面恢复后补**（锚已在会话流·r-cos 复活即见）——不重试轰炸（per error 提示）。
 - **路由**：r-cos 上游模型面（deepseek-flash fallback 耗尽）观察项→COS 知会·归 CTO 域（模型路由/fallback 链）候裁。
+## §一千一百二十六·deepseek 键面实测勘正（2026-12-23 21:10·CEO 质疑随验）
+
+- **CEO 质疑**：「deepseek 有余额怎么 fallback 耗尽」——**实测证成**：新机 daemon env DEEPSEEK_API_KEY 机内实测（值零出机）——/user/balance=**71.57 CNY·is_available=true**+chat 真实调用 **CHAT-OK**（id 29fb15ff）——**键面/余额完全正常**。
+- **§1125 CTO 判读精化**：502 成因=TriModel 未起（3333 refused）+**RLC fallback 链成员全配在 TriModel 名下**（TriModel 挂→全链穷尽）——**deepseek 直连腿不在 fallback 链**（key 在 env 躺着·链上没接）——「耗尽」耗的是绕不开 TriModel 的腿。
+- **增补十八①需求实证案例**：本故障=「TriModel 坏→直连 OpenAI 兼容端点兜底」设计的原型事故（批「进 055 不开工」）——**候裁参考**：①TriModel server 起不起（CTO 候窗裁·起了 r-cos 即活）②增补十八①直连兜底是否提前（CEO 裁）。
