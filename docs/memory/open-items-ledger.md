@@ -4177,3 +4177,4 @@ metadata:
 | 17:55 拍巡检(候窗候裁合并观察) | 2026-12-23T09:55:59Z+08 | sde waiting(候窗态)·bod idle·余12 idle；15min+零新卷(末卷9eb914d88 17:36本席·距20min·TriCompany/TriRMC未变)·sg顶对表✅；复积十二点全0(近3h窗)·两线候态合并观察零动作 |
 | 18:15 拍巡检(候窗候裁合并观察) | 2026-12-23T10:15:56Z+08 | sde waiting(候窗态5h+)·bod idle·余12 idle；15min+零新卷(末卷b726b22f4 17:56本席·距20min·TriCompany/TriRMC未变)·sg顶对表✅；复积十三点全0·两线候态合并观察零动作 |
 | 18:35 拍巡检 | 2026-12-23T10:35:56Z+08 | sde waiting(候窗态)·bod idle·余12 idle；15min内有卷=TMV 5bd480b54 18:31 CFO W51 18:30锚(**电源恢复兑现93%**·22%→93%·weekly=7新窗0.5pt/h回落稳带·当日无停工令·14:30锚低位风险销)·TriCompany/TriRMC未变·sg顶对表✅；复积十四点全0·正常态零动作 |
+| 18:55 拍巡检(候窗候裁合并观察) | 2026-12-23T10:55:55Z+08 | sde waiting(候窗态)·bod idle·余12 idle；15min+零新卷(末卷d73f7c430 18:36本席·距20min·TriCompany/TriRMC未变)·sg顶对表✅；复积十五点全0·两线候态合并观察零动作 |
