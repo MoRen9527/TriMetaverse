@@ -4180,3 +4180,4 @@ metadata:
 | 18:55 拍巡检(候窗候裁合并观察) | 2026-12-23T10:55:55Z+08 | sde waiting(候窗态)·bod idle·余12 idle；15min+零新卷(末卷d73f7c430 18:36本席·距20min·TriCompany/TriRMC未变)·sg顶对表✅；复积十五点全0·两线候态合并观察零动作 |
 | 19:15 拍巡检(候窗候裁合并观察) | 2026-12-23T11:15:56Z+08 | sde waiting(候窗态)·bod idle·余12 idle；15min+零新卷(末卷8b768de3b 18:56本席·距20min·TriCompany/TriRMC未变)·sg顶对表✅；复积十六点全0·两线候态合并观察零动作 |
 | 19:35 拍巡检(候窗候裁合并观察) | 2026-12-23T11:35:56Z+08 | sde waiting(候窗态)·bod idle·余12 idle；15min+零新卷(末卷c62066209 19:16本席·距20min·TriCompany/TriRMC未变)·sg顶对表✅；复积十七点全0·两线候态合并观察零动作 |
+| 19:55 拍巡检 | 2026-12-23T11:55:56Z+08 | fsd busy(转busy在办)·sde waiting(候窗态)·bod idle·余11 idle；15min+零新卷(末卷efea1cbb5 19:36本席·距20min·TriCompany/TriRMC未变)·sg顶对表✅；非②态(fsd在办)·复积十八点全0·零动作 |
