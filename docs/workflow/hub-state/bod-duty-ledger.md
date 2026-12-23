@@ -5889,3 +5889,10 @@
 - **观察项**：①TABLET legR/legC 系手动起（监听在→keeper tick 不会重复 spawn；缺 ServerAlive 参数=断线僵尸风险·keeper 管理态腿回归后可杀手动腿重归管理）②新机腿回归后须补：零残留终断言+自愈演练实锚（抽杀一腿→重拉）+TriRLC healthz 复验③trirlc-legs 任务 tick 间隔确认（候新机通道）。
 - **A 收口判定**：三侧（TABLET/R-HY/sg）别名形落地+零残留+链路绿=**A 主体完成**；新机腿回归为收尾断言面（文件态已切换毕·仅进程面候 tick）。
 
+## §一千一百零九·B 端口注册表真源落地 v1.0.0（2026-12-23 11:15–11:18·CEO 批「批，做」随落）
+
+- **真源文件**：`docs/workflow/operating-records/demand-pool-attachments/DEM-055/tos-port-registry.json`（v1.0.0·与全景图同窗）——16 条 port 记录（本体口 3+注册 4+门 4+feed/客户端门 5）·expect_listen 11 口；字段族=port/kind(native-service|reverse-register|feed|door|client-gate)/mech/business/impact_down/restarter/health+abstraction（别名口退役清单）+change_protocol（改端口三步：实现→真源→派生刷新）。
+- **audit 节（COS 审计消费基准·随件切换）**：expect_listen_tos_side=11 口清单+loopback 绑定校验（0.0.0.0 即红线）+陌口/断口判据+fail-closed（真源不可读=报「真源不可读」不静默放行）——COS 巡检端口审计自本件起以真源为准，不再各维护一份口径（知会在途）。
+- **派生面刷新**：全景图 HTML meta 已标「数据真源=tos-port-registry.json v1.0.0·本图=派生视图·改端口先改真源再重出图」（lastSyncedAt 11:17）；台账历史锚（§1091–§1103 沿革）冻结不动——**现行端口态以真源为准，台账后续只落指针行**。
+- 注记：①8711/13389/18722 回归在途（§1108 新机候 tick·真源 audit.notes 已注明活体优先非静态判死）②真源文件初落名笔误 hos→tos 已 mv 勘正（落 commit 前修正·JSON 内 sourceOfTruth 指针自始正确）。
+
