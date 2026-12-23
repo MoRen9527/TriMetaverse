@@ -4170,3 +4170,4 @@ metadata:
 | 15:55 拍巡检(候窗续观) | 2026-12-23T07:55:56Z+08 | sde waiting(BOD补轻催后仍waiting·候窗协议执行中不干预)·bod idle·余12 idle；15min+零新卷(末卷3c0081b33 15:37本席·距19min·TriCompany/TriRMC未变)·sg顶对表✅；复积六点全0(1h40min窗零挂死)·候窗态零动作 |
 | 16:15 拍巡检 | 2026-12-23T08:15:57Z+08 | sde waiting(候窗态持续)·bod idle·余12 idle；15min内有卷=TMV f78edecf0 16:10 BOD §1116 r-cos发信勘正补录(实宿TriRLC 8711·三面token分族·R面双席表勘正锚·BOD自落卷无COS转办·知情注)·TriCompany/TriRMC未变·sg顶对表✅；复积七点全0(2h窗零挂死)·正常态零动作 |
 | 16:35 拍巡检(候窗合并观察) | 2026-12-23T08:35:58Z+08 | sde waiting(候窗协议执行中·滞留事项已升级已判定不重复报)·bod idle·余12 idle；15min+零新卷(末卷b91e14af8 16:16本席·距20min·TriCompany/TriRMC未变)·sg顶对表✅；复积八点全0(2h20min窗)·候窗态零动作 |
+| 16:55 拍巡检(候窗合并观察) | 2026-12-23T08:55:55Z+08 | sde waiting(候窗态)·bod idle·余12 idle；15min+零新卷(末卷93a0f9baa 16:36本席·距20min·TriCompany/TriRMC未变)·sg顶对表✅；复积九点全0(2h40min窗)·候窗态零动作 |
