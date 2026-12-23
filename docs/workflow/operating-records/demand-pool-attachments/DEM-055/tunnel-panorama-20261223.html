@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TOS 隧道全景图·DEM-055 参考资料</title>
+<style>
+  :root {
+    --bg: #f7f7f5; --surface: #ffffff; --ink: #1c1c1c; --muted: #6b6b6b;
+    --line: #d9d9d4; --accent: #0b62d6; --good: #1a7f4e; --warn: #b35c00; --door: #7a3db8;
+    --hub: #123a6b;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #141518; --surface: #1d1f23; --ink: #e8e8e4; --muted: #9a9a94;
+      --line: #34363c; --accent: #6aa9ef; --good: #5cc08c; --warn: #e39a55; --door: #b08ae0; --hub: #7fb0e8;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #141518; --surface: #1d1f23; --ink: #e8e8e4; --muted: #9a9a94;
+    --line: #34363c; --accent: #6aa9ef; --good: #5cc08c; --warn: #e39a55; --door: #b08ae0; --hub: #7fb0e8;
+    color-scheme: dark;
+  }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 14px/1.65 "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+    padding: max(20px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-left)) max(24px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-right));
+  }
+  main { max-width: 1080px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 4px; letter-spacing: .01em; }
+  h2 { font-size: 16px; margin: 28px 0 10px; padding-left: 10px; border-left: 3px solid var(--accent); }
+  .meta { color: var(--muted); font-size: 12.5px; margin-bottom: 18px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+  svg { width: 100%; height: auto; display: block; }
+  text { fill: var(--ink); font: 12px "Segoe UI","Microsoft YaHei",sans-serif; }
+  text.lbl { fill: var(--muted); font-size: 11px; }
+  text.hub-t { fill: var(--hub); font-weight: 600; }
+  .mach { fill: var(--surface); stroke: var(--line); }
+  .mach-t { font-weight: 600; }
+  .port-t { font-size: 11px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 10px; font-size: 12.5px; color: var(--muted); }
+  .legend b { color: var(--ink); font-weight: 600; }
+  .sw { display: inline-block; width: 18px; height: 0; border-top: 3px solid; vertical-align: middle; margin-right: 6px; }
+  table { width: 100%; border-collapse: collapse; background: var(--surface); font-size: 13px; }
+  th, td { border: 1px solid var(--line); padding: 7px 9px; text-align: left; vertical-align: top; }
+  th { background: var(--surface); color: var(--muted); font-weight: 600; font-size: 12.5px; }
+  td code, .mono { font-family: Consolas, monospace; font-size: 12px; }
+  .tag { display: inline-block; padding: 1px 7px; border-radius: 999px; font-size: 11.5px; border: 1px solid var(--line); white-space: nowrap; }
+  .t-reg { border-color: var(--good); color: var(--good); }
+  .t-feed { border-color: var(--accent); color: var(--accent); }
+  .t-rdp { border-color: var(--warn); color: var(--warn); }
+  .t-ssh { border-color: var(--door); color: var(--door); }
+  .t-door { border-color: var(--muted); color: var(--muted); }
+  .note { font-size: 12.5px; color: var(--muted); margin-top: 8px; }
+  .wrap { overflow-x: auto; }
+  ul { margin: 6px 0; padding-left: 20px; }
+  li { margin: 3px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>TOS 隧道全景图 · DEM-055 参考资料</h1>
+  <div class="meta">增补二十二②产出令 · 底稿=BOD 台账 §1091–§1103（2026-12-23 收口终态） · 别名口已清零 · 全原生注册形 · lastSyncedAt 2026-12-23T10:11+08</div>
+
+  <h2>〇 · 一张图（TOS 注册中枢 + 四域 + 两台 LC）</h2>
+  <div class="card">
+  <svg viewBox="0 0 1060 560" role="img" aria-label="TOS 隧道全景：四域 daemon 原生注册 + 两台 LC 的六类腿 + 两扇 RDP/sshd 门">
+    <!-- TOS hub -->
+    <rect x="400" y="215" width="260" height="150" rx="10" fill="none" stroke="var(--hub)" stroke-width="2"/>
+    <text x="530" y="243" text-anchor="middle" class="hub-t" font-size="15">TOS（注册中枢·TriCompany OS）</text>
+    <text x="530" y="266" text-anchor="middle" class="port-t">8708 TCOS dispatch（本体）</text>
+    <text x="530" y="284" text-anchor="middle" class="port-t">8710 RMC ｜ 8711 RLC ｜ 8712 MMC ｜ 8713 MLC</text>
+    <text x="530" y="302" text-anchor="middle" class="port-t">8714 bod-relay ｜ 8715 trimem（本体服务）</text>
+    <text x="530" y="320" text-anchor="middle" class="port-t">13389/13390 RDP 门 ｜ 18722/18723 sshd 门</text>
+    <text x="530" y="344" text-anchor="middle" class="lbl">全部 loopback 绑定 · 别名口清零 · sshd ClientAlive 30/3</text>
+
+    <!-- TABLET (left-bottom) -->
+    <rect x="40" y="420" width="200" height="106" rx="8" class="mach"/>
+    <text x="140" y="443" text-anchor="middle" class="mach-t">TABLET（TriMLC·8713）</text>
+    <text x="140" y="462" text-anchor="middle" class="port-t">keeper.ps1 五腿（pwsh 循环）</text>
+    <text x="140" y="480" text-anchor="middle" class="port-t">legS -R 8713 ｜ legR -L 8712</text>
+    <text x="140" y="498" text-anchor="middle" class="port-t">legD -R 13390 ｜ legX -R 18723</text>
+    <text x="140" y="516" text-anchor="middle" class="port-t">legC -L 8708（TCOS 门）</text>
+
+    <!-- 新机 (left-top) -->
+    <rect x="40" y="40" width="200" height="118" rx="8" class="mach"/>
+    <text x="140" y="62" text-anchor="middle" class="mach-t">新机 WIN-2026…（TriRLC·8711）</text>
+    <text x="140" y="80" text-anchor="middle" class="port-t">keeper.ps1 六腿（schtasks）</text>
+    <text x="140" y="98" text-anchor="middle" class="port-t">legS -R 8711 ｜ legR -L 8710</text>
+    <text x="140" y="116" text-anchor="middle" class="port-t">legD -R 13389 ｜ legX -R 18722</text>
+    <text x="140" y="134" text-anchor="middle" class="port-t">legC -L 8708 ｜ legM -L 13390</text>
+
+    <!-- sg (right-top) -->
+    <rect x="820" y="60" width="200" height="86" rx="8" class="mach"/>
+    <text x="920" y="82" text-anchor="middle" class="mach-t">sg（TriMMC·8712）</text>
+    <text x="920" y="100" text-anchor="middle" class="port-t">trimmc-tos-register.service</text>
+    <text x="920" y="118" text-anchor="middle" class="port-t">-R 8712（原生注册）</text>
+    <text x="920" y="136" text-anchor="middle" class="port-t">18708=sg 侧进 TOS 8708 的门</text>
+
+    <!-- R-HY (right-bottom) -->
+    <rect x="820" y="420" width="200" height="86" rx="8" class="mach"/>
+    <text x="920" y="442" text-anchor="middle" class="mach-t">R-HY（TriRMC·8710）</text>
+    <text x="920" y="460" text-anchor="middle" class="port-t">trirmc-tos-register.service</text>
+    <text x="920" y="478" text-anchor="middle" class="port-t">-R 8710（原生注册）</text>
+    <text x="920" y="496" text-anchor="middle" class="port-t">relay3 18790/dsh web 8791（另族）</text>
+
+    <!-- 注册腿 lines: machine -> TOS (green) -->
+    <line x1="240" y1="90" x2="400" y2="240" stroke="var(--good)" stroke-width="2.5"/>
+    <text x="318" y="150" class="port-t" fill="var(--good)">-R 8711 注册</text>
+    <line x1="820" y1="110" x2="660" y2="240" stroke="var(--good)" stroke-width="2.5"/>
+    <text x="740" y="170" class="port-t" fill="var(--good)">-R 8712 注册</text>
+    <line x1="820" y1="450" x2="660" y2="330" stroke="var(--good)" stroke-width="2.5"/>
+    <text x="742" y="400" class="port-t" fill="var(--good)">-R 8710 注册</text>
+    <line x1="240" y1="455" x2="400" y2="330" stroke="var(--good)" stroke-width="2.5"/>
+    <text x="300" y="404" class="port-t" fill="var(--good)">-R 8713 注册</text>
+
+    <!-- feed lines: LC -> TOS port (accent) -->
+    <line x1="240" y1="120" x2="400" y2="262" stroke="var(--accent)" stroke-width="2" stroke-dasharray="7 4"/>
+    <text x="322" y="180" class="port-t" fill="var(--accent)">-L 8710 feed（TriRLC 上游→TriRMC）</text>
+    <line x1="240" y1="470" x2="400" y2="290" stroke="var(--accent)" stroke-width="2" stroke-dasharray="7 4"/>
+    <text x="296" y="376" class="port-t" fill="var(--accent)">-L 8712 feed（TriMLC 上游→TriMMC）</text>
+
+    <!-- RDP/sshd doors (warn/door) -->
+    <line x1="240" y1="145" x2="400" y2="316" stroke="var(--warn)" stroke-width="2"/>
+    <text x="330" y="222" class="port-t" fill="var(--warn)">-R 13389（新机 RDP 门）</text>
+    <line x1="240" y1="500" x2="400" y2="350" stroke="var(--warn)" stroke-width="2"/>
+    <text x="284" y="436" class="port-t" fill="var(--warn)">-R 13390（TABLET RDP 门）</text>
+    <line x1="240" y1="100" x2="400" y2="248" stroke="var(--door)" stroke-width="1.6"/>
+    <text x="336" y="166" class="port-t" fill="var(--door)">-R 18722（新机 sshd 门）</text>
+    <line x1="240" y1="485" x2="400" y2="334" stroke="var(--door)" stroke-width="1.6"/>
+    <text x="292" y="420" class="port-t" fill="var(--door)">-R 18723（TABLET sshd 门）</text>
+
+    <!-- client legs annotation (from TABLET to 新机 RDP + door 8708) -->
+    <path d="M 140 158 C 140 190, 300 90, 396 60" fill="none" stroke="var(--muted)" stroke-width="1.4" stroke-dasharray="3 4"/>
+    <text x="150" y="212" class="lbl">TABLET:13389 -L（新机 RDP 客户端腿）→ TOS:13389 → 新机:3389</text>
+    <path d="M 140 415 C 200 380, 330 380, 396 356" fill="none" stroke="var(--muted)" stroke-width="1.4" stroke-dasharray="3 4"/>
+    <text x="150" y="404" class="lbl">新机:13390 -L（TABLET RDP 客户端腿）→ TOS:13390 → TABLET:3389</text>
+  </svg>
+  <div class="legend">
+    <span><b class="sw" style="border-color:var(--good)"></b>注册腿 -R（TOS sshd 监听·机器侧拨号进服务）</span>
+    <span><b class="sw" style="border-color:var(--accent)"></b>feed 腿 -L（本机监听·TOS 拨号到目标域）</span>
+    <span><b class="sw" style="border-color:var(--warn)"></b>RDP 门</span>
+    <span><b class="sw" style="border-color:var(--door)"></b>sshd 门</span>
+    <span><b class="sw" style="border-color:var(--muted)"></b>客户端门（-L 虚线）</span>
+  </div>
+  </div>
+  <p class="note">口诀：<b>-L＝门开在我家、去你家办事；-R＝门开在你家、回我家办事</b>。隧道本体永远是「机器 → TOS:22」这一条出站 SSH 连接；两条腿只是门开的方向不同。</p>
+
+  <h2>一 · 逐条隧道明细（注册面终态·12 条在役）</h2>
+  <div class="wrap">
+  <table>
+    <tr><th>类型</th><th>发起机（keeper）</th><th>参数</th><th>TOS 监听</th><th>承载业务</th><th>断了影响什么</th><th>谁会拉起</th></tr>
+    <tr><td><span class="tag t-reg">注册</span></td><td>R-HY（trirmc-tos-register.service）</td><td class="mono">-R 8710:127.0.0.1:8710</td><td class="mono">8710</td><td>TriRMC daemon 全量面（dispatch r-duty- 路由／preflight 供给探针／TriRLC 的上游目标）</td><td>r-duty-* 派工断、TriRLC 上游 mc_link 断</td><td>systemd Restart=on-failure（秒级）</td></tr>
+    <tr><td><span class="tag t-reg">注册</span></td><td>新机（keeper.ps1 legS）</td><td class="mono">-R 8711:127.0.0.1:8711</td><td class="mono">8711</td><td>TriRLC daemon 全量面（dispatch r- 路由 → /internal/v1/agents/{id}/message）</td><td>r-* 席派工断（R 面席组失联）</td><td>keeper.ps1 每拍探活重拉（≤60s）</td></tr>
+    <tr><td><span class="tag t-reg">注册</span></td><td>sg（trimmc-tos-register.service）</td><td class="mono">-R 8712:127.0.0.1:8712</td><td class="mono">8712</td><td>TriMMC daemon 全量面（dispatch m-duty- 路由）</td><td>m-duty-* 派工断（M 面席组失联）</td><td>systemd Restart=always（5s）</td></tr>
+    <tr><td><span class="tag t-reg">注册</span></td><td>TABLET（keeper.ps1 legS）</td><td class="mono">-R 8713:127.0.0.1:8713</td><td class="mono">8713</td><td>TriMLC daemon 全量面（dispatch m- 路由）</td><td>m-* 席派工断</td><td>keeper.ps1 每拍探活重拉（≤60s）</td></tr>
+    <tr><td><span class="tag t-feed">feed</span></td><td>新机（keeper.ps1 legR）</td><td class="mono">-L 8710:127.0.0.1:8710</td><td>（新机本地）</td><td>TriRLC daemon 上游（TRIMC_BASE_URL=127.0.0.1:8710 → TriRMC）——R 面「借 TOS 找 RMC」</td><td>TriRLC mc_link 断（调度上游断，daemon 本体不死）</td><td>keeper.ps1（≤60s）</td></tr>
+    <tr><td><span class="tag t-feed">feed</span></td><td>TABLET（keeper.ps1 legR）</td><td class="mono">-L 8712:127.0.0.1:8712</td><td>（TABLET 本地）</td><td>TriMLC daemon 上游（TRIMC_BASE_URL=127.0.0.1:8712 → TriMMC）——M 面「借 TOS 找 MMC」</td><td>TriMLC mc_link 断（daemon 本体不死）</td><td>keeper.ps1（≤60s）</td></tr>
+    <tr><td><span class="tag t-rdp">RDP 门</span></td><td>新机（keeper.ps1 legD）</td><td class="mono">-R 13389:127.0.0.1:3389</td><td class="mono">13389</td><td>新机远程桌面（最坏情况重部署双通道之一）</td><td>仅失去 RDP 门（ssh 门仍在）</td><td>keeper.ps1（≤60s）</td></tr>
+    <tr><td><span class="tag t-rdp">RDP 门</span></td><td>TABLET（keeper.ps1 legD）</td><td class="mono">-R 13390:127.0.0.1:3389</td><td class="mono">13390</td><td>TABLET 远程桌面（同上·已验收=CEO 03:48 实测连通）</td><td>仅失去 RDP 门</td><td>keeper.ps1（≤60s）</td></tr>
+    <tr><td><span class="tag t-ssh">sshd 门</span></td><td>新机（keeper.ps1 legX）</td><td class="mono">-R 18722:127.0.0.1:22</td><td class="mono">18722</td><td>ssh 进新机（jedih/administrator·公钥）——重部署主通道</td><td>仅失去 ssh 门（RDP 门仍在）</td><td>keeper.ps1（≤60s）</td></tr>
+    <tr><td><span class="tag t-ssh">sshd 门</span></td><td>TABLET（keeper.ps1 legX）</td><td class="mono">-R 18723:127.0.0.1:22</td><td class="mono">18723</td><td>ssh 进 TABLET（jedih·新机钥）——已实测 TABLET-SSH-OK</td><td>仅失去 ssh 门</td><td>keeper.ps1（≤60s）</td></tr>
+    <tr><td><span class="tag t-door">客户端门</span></td><td>TABLET（tmp-rdp-tunnel-13389 任务）</td><td class="mono">-L 13389:127.0.0.1:13389</td><td>（TABLET 本地）</td><td>TABLET 上的人连 <b>13389</b> → 新机 RDP（新机 RDP 门的客户端腿）</td><td>人从 TABLET 连新机 RDP 断</td><td>schtasks（Run）</td></tr>
+    <tr><td><span class="tag t-door">客户端门</span></td><td>新机（keeper.ps1 legM）</td><td class="mono">-L 13390:127.0.0.1:13390</td><td>（新机本地）</td><td>新机上的人连 <b>13390</b> → TABLET RDP（TABLET RDP 门的客户端腿·已验收）</td><td>人从新机连 TABLET RDP 断</td><td>keeper.ps1（≤60s）</td></tr>
+    <tr><td><span class="tag t-door">TCOS 门</span></td><td>TABLET（legC）／新机（legC）／sg（TOS→sg 会话）</td><td class="mono">-L 8708:127.0.0.1:8708</td><td>（各自本地）</td><td>各机以<b>原生号 8708</b> 找 TOS 的 TCOS dispatch（统一接入面·ssh tos 同族思想）</td><td>该机调 TCOS 断（仅本机）</td><td>keeper.ps1／systemd（≤60s）</td></tr>
+  </table>
+  </div>
+
+  <h2>二 · 本体服务口（非隧道·TOS 本机直挂）</h2>
+  <ul>
+    <li><b>8708</b> TCOS dispatch（node·TOS 域本体）——「找 TOS 域」的标准口；另两域 dispatch 口同族（8710-8713 由各域原生注册，本体在域机上）。</li>
+    <li><b>8714</b> bod-relay（BOD relay·BOD_RELAY_PORT=8714·loopback only）。</li>
+    <li><b>8715</b> trimem（TriMem 记忆模块 daemon·PORT=8715）。</li>
+  </ul>
+
+  <h2>三 · 稳定性机制（为何多隧道仍可控）</h2>
+  <ul>
+    <li><b>每腿三件套</b>：ServerAliveInterval=30（90 秒判死）＋ ExitOnForwardFailure（注册失败即退）＋ keeper 自动重拉（systemd 5s／keeper.ps1 ≤60s）。</li>
+    <li><b>TOS 服务端自清</b>：sshd ClientAliveInterval 30／CountMax 3——僵尸监听 ~90 秒自动释放（§1091 僵尸 legD 教训的对症加固）。</li>
+    <li><b>监控面</b>：COS 巡检「TOS 端口注册表审计」节——七口+门逐拍对表（断口/多口/陌口即报红线）。</li>
+    <li><b>故障半径</b>：单腿故障只哑自己承载的那一路（dispatch 自带重试）；唯一汇聚点=TOS sshd（设计上的注册中枢）——它重启=全体 keeper 自动重连（30–90s 恢复），且<b>域内自治不依赖 TOS</b>（域 daemon 照常干活）。</li>
+    <li><b>最坏情况重部署</b>：任一台 LC 机器即使 TriMLC/TriRLC 被删——ssh（18722/18723）+ RDP（13389/13390）双通道已实测验收（CEO 03:48 RDP 实测连通）。</li>
+  </ul>
+
+  <h2>四 · 未来 k8s/物理承接变化（增补二十二③·COO+CTO 评估中）</h2>
+  <div class="card">
+    <p style="margin:0 0 6px">CEO 提问：未来 k8s 部署后，是否仍然「ssh tos」即可——不管物理是哪台机器承接，现有隧道与业务不受影响？</p>
+    <p style="margin:0">当前形已具备一半基础：所有接入都以 <b>TOS 名义</b>（域名/别名）而非裸 IP——keeper 参数、tcos.env 路由、探针 URL 全部指向 TOS 名下端口。物理承接变化时需要的是「TOS 名下解析与注册的连续性」（谁持 871x 监听、keeper 目标改写还是 DNS/负载均衡承接）——<b>评估中：COO（运营维护角度）+ CTO（技术面）</b>，结论出后补本图。</p>
+  </div>
+
+  <h2>五 · 沿革与锚</h2>
+  <div class="note">
+    整理链：§1091–§1103（2026-12-22 23:05 → 12-23 03:55·BOD 台账）；关键定谳：全原生注册（§1095/§1102）·别名口清零（18708/18710/18713/18790 退·18714/18715 改 8714/8715）·R-HY unit 改名 trirmc-tos-register（§1103）·两 LC keeper.ps1 同构（§1096）·RDP 双门实测（§1102）。勘正留痕：§1092 RDP 探针 artifact／§1094 R-HY unit 名实错位／§1099 五腿笔误。增补二十二①定谳：长期 THC 直发废弃，复杂度解耦到 TriModel。
+  </div>
+</main>
+</body>
+</html>
