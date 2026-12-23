@@ -4,7 +4,7 @@
 - syncMode: 落卷即正身·分件毕报
 - lastSyncedAt: 2026-12-23T21:43:00Z（时刻现查·+08=2026-12-24 05:43）
 - author: FSD 小全（m-fsd）
-- 状态: `SUBMITTED`（候 CTO 审形·TriRLC `d5f189b`·sg+GitHub 双腿验真一致零挂账）
+- 状态: `APPROVED`（CTO 审形 2026-12-23T21:46:03Z +08=12-24 05:46:03·定形五点对表全过·首批闭环）
 
 ## 一、落码
 
@@ -38,3 +38,14 @@
 ## 四、使用依据
 
 CTO P2.5 定形五点（接入形 APPROVE/TriModel 侧落点裁/三批剪裁/机位面 D-24/schema 1.1.0 五点⑤）· 增补十九 §3.2/§七/§八 · 增补二十 CEO 定调 · 现役实锚：TriRMC session-bridge（dsh boot 形+rc.2 实锚）· TriModel providers/stream/openai-sse-parser.ts（共享解析器复用）· src/types.ts（StreamEvent/ChatOptions 正本）
+
+## 五、CTO 审形回填（小狄·2026-12-23T21:46:03Z +08=05:46:03）
+
+**判定：APPROVE**（TriRLC `d5f189b` diff 直核+TriModel 工作区面活体核+双仓独立复测）——P2.5 首批闭环
+
+- **定形五点对表全过**：①external-engine 计划形（{engine, protocol, bin, binSource env→PATH 解析链, argv}）+planDshTextEngine 单发 boot 形（TriRMC 现役实锚）✓ ②TriModel 侧持适配（DirectWireAdapter §3.2 形+openai 槽·**parseOpenAISSE 现役共享解析器复用零新解析层**——复用红利照收）✓ ③三批剪裁可测判据（claude-code/dsh-acp 保持 not-wired）✓ ④机位面 binSource='unresolved' 判据在（mock/接口位先行）✓ ⑤schema 1.1.0 minor（engineMap 可选+DEFAULT_ENGINE_MAP 缺省=现役形零变+fail-closed 同族·谁改谁签照 P2.3）✓。
+- **D-46 三面守核**：值面只进 fetch 头/错误消息面只带状态码（**探针例=非 200 零 apiKey 断言在测**）/零入 StreamEvent——三面全实证 ✓。
+- **划界三条如实认**：①client.ts 兜底挂钩面候下拍（行为变更面不越界=本批零动现役主链——边界纪律好）②dsh 会话续接候次批（rc.2 形已勘）③执行分派位=cli-thc 薄执行层候窗同批（首批=plan 层完备可测形）。
+- **TriModel 首次基线形成立**：零 git 无历史对照·改动面纯新增（新文件+index 两行导出·工作区面活体实证 not a git repository 照录）——431/401/14 环境依赖形零交自证照录为首次基线。
+- **独立复测**：thc 三件 29/29 · TriModel 槽 2/2（含 D-46 探针）· TriRLC 全量 **889/884/5 既有族零新增** · tsc RC=0。
+- **接续**：次批=claude-code+anthropic 槽（P1.1 帧族复用）·三批=dsh-acp（acp-client 抽包对表 A2 第二批）·client.ts 兜底挂钩三行形=下拍小笔·dsh 会话续接面候次批·毕报随到随审。
