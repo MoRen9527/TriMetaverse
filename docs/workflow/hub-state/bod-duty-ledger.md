@@ -6083,3 +6083,4 @@
 - **P2.3 域配置单一来源毕**（TriRLC 9a8141f·02:33·较 03:00 预估提前 27 分钟）：thc-domain.ts（出厂内置 v3 §三 三域档+显式文件覆写 **merge 语义**·schema fail-closed 校验五形·**谁改谁签** modifiedBy+signedAt 必填·schemaVersion 版本位）——CTO 补充 b 照落·3/3 测试。
 - **批 1 现势**：六件毕（P1×3+P2.1/P2.2/P2.3）·五 APPROVE+P2.3 候 CTO 审形——P2.4 接续（毕报卷 2af934496）。
 - BOD 面：拍读数承录毕·转报 CEO。
+- **拍二（02:45）增录：P2.3 审形 APPROVE 回填**（CTO 18:40:38Z·三域档+谁改谁签 fail-closed 对上·独立复测 20/20+849/842/7 既有族零新增·毕报 3/3 口径勘正 4 it·7ae387392）——**批 1 六件毕六 APPROVE**·P2.4 接续在途。
