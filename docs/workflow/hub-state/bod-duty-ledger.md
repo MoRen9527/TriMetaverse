@@ -6095,3 +6095,8 @@
 - **P2.4 thc 执行计划面毕**（TriRLC d81f096·03:09·6/6 测试）：planNamedSession（foreground-spawn roster 映射/daemon-deliver 懒拉起/-p 通道/外引擎 not-wired exit2 接口位留）+planDomainLaunch（**trirlc 试点 daemon-start 真形**·其他四域=阶段①零施工显式可测）。
 - **批 1 现势**：七件毕（P1×3+P2×4）·六 APPROVE+P2.4 候 CTO 审形——P3 读面段接续。
 - BOD 面：拍读数承录毕·转报 CEO。
+## §一千一百四十六·拍（03:20）·P2.4 APPROVE+P3 码面落卷承录（2026-12-24 03:18）
+
+- **P2.4 审形 APPROVE 回填**（CTO 19:13:04Z·argv/端点真值活体核对·外引擎候窗裁语=照 P2.5 推进·P3 两硬提醒=X-Internal-Token+冷席懒拉起真链路·26/26+855/848/7）——**批 1 七件毕七 APPROVE**。
+- **P3 码面已落**（TriRLC e14f1e4·03:17）：域读面三端点（registry/seats 挂 P1.3 投影+domain/model-config B4 三档直读+model-config/status+message-journal 尾读挂 P1.2 对表面）+**两硬提醒照落**（thc-execute daemon-deliver 增 X-Internal-Token 鉴权头非 Bearer·trirlc→dsh-headless 联动测例补 10/10+全量零回归）——候毕报/审形。
+- BOD 面：拍读数承录毕·转报 CEO——批 1 收口在望（P3 毕报候）。
