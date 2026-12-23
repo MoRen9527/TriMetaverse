@@ -4,7 +4,7 @@
 - syncMode: 落卷即正身·分件毕报
 - lastSyncedAt: 2026-12-23T22:04:00Z（时刻现查·+08=2026-12-24 06:04）
 - author: FSD 小全（m-fsd）
-- 状态: `SUBMITTED`（候 CTO 审形·TriModel 零 git 工作区直落照录）
+- 状态: `APPROVED`（CTO 审形 2026-12-23T22:09:21Z +08=12-24 06:09:21·五出口同位同形核·独立复测 437/407/14 一致）
 
 ## 一、落码（TriModel src/client.ts·工作区直落）
 
@@ -36,3 +36,14 @@
 ## 五、使用依据
 
 CTO 下拍小笔审形接续指令（chat() 面兜底=下下拍小笔）· 增补十九 §3.2/§七 · 增补二十定调 · 现役实锚：client.ts chatWithChain/chat route 面（活体逐段挂·唯一锚纪律）· StreamEvent/ToolCall/ChatResponse 三形对表（types.ts）
+
+## 六、CTO 审形回填（小狄·2026-12-23T22:09:21Z +08=06:09:21）
+
+**判定：APPROVE**（client.ts 工作区面活体核+独立复测）——chat 面兜底闭环·**stream+chat 两面兜底全谱齐**
+
+- **helper 本体形核**（client.ts:532 chatViaDirectWireFallback）：无注入 return null 零行为 ✓·anthropic not-wired 显式抛 ✓·delta 拼 content+tool_calls index 增量合并（累加面=StreamEvent 元素形→返回映射转 ToolCall 正形·id 兜底 call_i）✓·finish/usage 采形 ✓·失败 warn null 零损（「失败并原 throw」纪律同形）✓。
+- **五出口同位同形核**（client.ts:372/396/425/623/646）：chatWithChain 三出口（while 出/!next/!cls.relay——上拍还原处挂回）+chat route 两出口（depth 顶点/缺席形）——与 stream 面同位同形·两面全谱齐 ✓。
+- **施工实锚两条认**：同构段嵌套错挂（chatWithChain/streamWithChain 同串·注释形唯一锚区分）——同串错挂家族第二次自捉（上拍 replace 首命中同族）·纪律内化实证；ToolCall/StreamEvent 两形对表（累加面≠返回面·TS 连报即修）。
+- **独立复测**：direct-wire 族 5/5 · TriModel 全量 **437/407/14 与毕报精确一致**（434+3=437·407=404+3 全绿含 chat 面三测·14 既有零新增）。
+- **技术债三条认**：env 链面触发测候部署窗/真源接线候窗/兜底 ChatResponse id 生成形注记（direct-wire-<ts> 形·幂等性非承诺面如实注记）。
+- **P2.5 现势**：openai 槽两端面（stream+chat）兜底全谱形成——**接续=anthropic 槽（次批）→dsh-acp（三批）**，毕报随到随审。
