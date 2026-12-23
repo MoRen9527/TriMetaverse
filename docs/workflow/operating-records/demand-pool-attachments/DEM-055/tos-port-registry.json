@@ -1,8 +1,8 @@
 {
   "$schema": "tos-port-registry/v1",
   "sourceOfTruth": "docs/workflow/operating-records/demand-pool-attachments/DEM-055/tos-port-registry.json",
-  "version": "1.0.3",
-  "lastSyncedAt": "2026-12-23T06:20:31Z",
+  "version": "1.0.4",
+  "lastSyncedAt": "2026-12-23T13:34:30Z",
   "syncMode": "manual-on-change",
   "maintainer": "BOD（施工形·CEO 2026-12-23 11:15 批 B）",
   "change_protocol": "改端口三步：①改机器实现面（keeper.ps1 / systemd unit / sshd）→ ②改本文件（唯一真源）→ ③派生面刷新（tunnel-panorama HTML 重出+台账只落一行指针「端口变更见真源 vN」）。COS 端口审计以本文件 audit.expect_listen 为核对基准，不再各维护一份口径。",
@@ -22,7 +22,8 @@
       "18713",
       "18790",
       "18714→8714",
-      "18715→8715"
+      "18715→8715",
+      "TriRMC:3333/3334（TriModel 旧部署位·2026-12-23 退役·挪 TOS）"
     ]
   },
   "port_kind_legend": {
@@ -214,6 +215,26 @@
       "impact_down": "人从新机连 TABLET RDP 断",
       "restarter": "keeper.ps1 ≤60s",
       "health": "tcp connect（新机本地 13390）"
+    },
+    {
+      "port": 3333,
+      "kind": "native-service",
+      "service": "TriModel server（模型配置中枢·卡面供卡）",
+      "owner": "TOS 本体（TriRMC→TOS 挪位·CEO 2026-12-23 21:17/21:33 终裁·CTO 施工中）",
+      "business": "各域 daemon 经 TOS:3333 拉卡/模型配置（增补十六中枢·增补十九每席异构配置面）",
+      "impact_down": "各域模型调用 fallback 耗尽（§1127 实锚：腿定义指 3333 者全灭）",
+      "restarter": "systemd trimodel-server.service（Restart=always·loopback）",
+      "health": "GET /healthz（TOS 侧 127.0.0.1:3333）"
+    },
+    {
+      "port": 3334,
+      "kind": "native-service",
+      "service": "TriModel 副口（卡面/派生·CTO 施工定谳随注）",
+      "owner": "TOS 本体（随 TriModel server 挪位·CEO 细化令）",
+      "business": "TriModel 副口面",
+      "impact_down": "副口功能断",
+      "restarter": "systemd 同上",
+      "health": "tcp loopback probe"
     }
   ],
   "audit": {
@@ -229,7 +250,9 @@
       13389,
       13390,
       18722,
-      18723
+      18723,
+      3333,
+      3334
     ],
     "notes": "①expect 口全 loopback 绑定（ss -tln 应见 127.0.0.1:x）——见 0.0.0.0 绑定即报红线；②陌口（监听不在本清单）即报；③断口（清单有监听缺）即报并对照 restarter 字段判自愈预期（两 LC keeper v5 统一引擎=常驻 60s 拍+mutex（§1115 实锚·自愈+互斥双锚）；R-HY/sg=systemd 秒级）",
     "fail_closed": "审计对表遇本文件不可读/版本缺 lastSyncedAt——报「真源不可读」不静默放行"
@@ -238,7 +261,7 @@
     {
       "artifact": "tunnel-panorama-20261223.html",
       "relation": "视图·从本文件派生（图+明细表）——数据以真源为准，改端口先改本文件再重出图",
-      "version_aligned": "1.0.3"
+      "version_aligned": "1.0.4"
     },
     {
       "artifact": "bod-duty-ledger §1091–§1108",
