@@ -4,7 +4,7 @@
 - syncMode: 落卷即正身·分件毕报
 - lastSyncedAt: 2026-12-23T17:20:00Z（时刻现查·+08=2026-12-24 01:20）
 - author: FSD 小全（m-fsd）
-- 状态: `READY_FOR_REVIEW`（P1.1 已 APPROVED · P1.2 毕 · P1.3 接续）
+- 状态: `APPROVED`（CTO 2026-12-23T18:04:56Z·五字段照裁/幂等含 daemon 重启重放场景/显式拒优于静默吞/版本位 1.1.0=纪律首次实战用例形正——journal 读面 API 随 P3 同窗照准·P1.3 候随到随审）
 
 ## 一、落码（TriRLC `5b6cb1f`·4 files +132/−8）
 
