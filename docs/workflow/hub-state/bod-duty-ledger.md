@@ -6131,3 +6131,9 @@
 - **A6 回修毕**（TriRLC afe33e2·04:09·13/13+858/851/7 零回归·候复审）：①fallback 计数插桩（统一入口一处·proxy catch 回退汇入防双计·消死读数）②全链真例补（file 源 dsh-headless→resolveDomainConfig→planDomainLaunch 拒断言·串通 P3 半链）③死导入四处清——patch 静默未命中根因如实注。
 - **门运转注（BOD 监督面）**：CTO 门拦下「毕报声称测例存在但实际不存在」的表述不实+死读数——质量门在真拦。
 - BOD 面：拍读数承录毕·转报 CEO。
+## §一千一百五十二·拍（04:15）·A6 闭环+A7 毕承录（2026-12-24 04:13）
+
+- **A6 复审 APPROVE·REQUEST_CHANGES 闭环**（CTO 20:09:36Z 起·插桩三路流直读定案·patch 后必 grep 复核纪律自捉好评·递增断言归 HTTP 冒烟批记录）。
+- **A7 任务账本最小面毕**（TriRLC bf7519b·04:13·3/3·候审）：registerDirectDispatchTask（direct-dispatch 单步 flow·YAGNI 照 CTO 意见·幂等=message_id/idempotency_key 重投返原 task_id 不重执行）+orchestration-journal.jsonl append-only（amend16 §二表形）+advanceTaskState 追加变更行不覆写（三锚 task_id↔step_id↔message_id）——A1 大件接续。
+- **批 2 现势**：A6 闭环+A7 毕候审+A2/A3 在途+A1 接续+A4 候钩子位。
+- BOD 面：拍读数承录毕·转报 CEO。
