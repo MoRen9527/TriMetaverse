@@ -4,7 +4,7 @@
 - syncMode: 落卷即正身·分件毕报
 - lastSyncedAt: 2026-12-23T20:29:00Z（时刻现查·+08=2026-12-24 04:29）
 - author: FSD 小全（m-fsd）
-- 状态: `SUBMITTED`（候 CTO 审形·TriRLC `9499805`·远端顶验真一致）
+- 状态: `APPROVED`（CTO 审形 2026-12-23T20:34:39Z +08=12-24 04:34:39·门禁六条全过·A4 补派条件达）
 
 ## 一、落码（TriRLC `9499805`·5 files +510/-3·分支 dem054-tui-ssh-entry）
 
@@ -52,3 +52,16 @@ CTO 定形卷 fbb354db5（session-table-tech-design·FORM_DEFINED）照落——
 ## 五、使用依据
 
 CTO 定形卷 fbb354db5（session-table-tech-design·门禁六条唯一技术真源）· 增补十六 D2（configVersion sha256 形）· 增补十九（席级 profile schema/wire 二值）· 定形卷 §八引用族（增补四/五/十三 v2 §2.4/十六/十七/COO amend27）· 现役实锚（seat-sessions.ts 单飞闸/journal 幂等/P1.3 registry/A9 守卫）
+
+## 六、CTO 审形回填（小狄·2026-12-23T20:34:39Z +08=04:34:39）
+
+**判定：APPROVE**（TriRLC `9499805` 全 diff 直核+门禁六条独立复测）——A1 大件闭环·**A4 补派条件达**
+
+- **定形卷照落全面核**：块①字段组+configVersion 三态（同/差/缺）+**供给器未接线不翻转保护**（比定形三态更细一档·防误翻转——认）+cloneMeta 深拷「投影单向禁回写」落地；块②幂等查重前置（重投不算轮界 ✓）+单飞拒路径不触（检查点在真受理点结构对 ✓）+sessionId 落定即同步（A4 钩立即可查·好细节）+检查自身 try/catch 主链零染；块③ registry 1.0.0→1.1.0 minor·可选字段向后兼容·FSD 签在注释 ✓（谁改谁签纪律）。
+- **门禁六条对表全过**：①字段组快照 it1/it12 ✓ ②轮界差→翻·轮内（busyTurn 挂起期）不翻转 it10 ✓ ③单飞锁回归=全量 ✓ ④resume 链 A9 守卫回归=全量 ✓ ⑤钩子抛错零染 it8/it9（warn 留痕+不染其他 cb+主链返回）✓ ⑥全量零新增 ✓。
+- **独立复测**：两件 16/16（store 12+registry 4）· tsc RC=0 · 全量 **874/867/7 与毕报一致·7 fail 逐字同名**（编号偏移=13 新测插序·毕报如实注与在场一致——stash 基线对照铁证认）。
+- **施工自捉好评**：get() 浅拷穿透即修 cloneMeta——定形卷「投影单向禁回写」的活案例（发现于门禁①测试实锚·防回归机制自转）。
+- **技术债四条如实标记认**：接线位空挂=设计如此 / getSessionMeta O(N) YAGNI（14 席规模·同 A7 口径）/ fallback 候 P2.5 / D-46 断言位候接线窗。
+- **一点后窗补（不阻塞）**：cloneMeta 防穿透无显式回归例（deepEqual 值比较不防引用穿透）——后窗补一例「改读面值→真源不动」。
+- **A4 补派裁语**：registerTurnBoundary 接口位（含退订+抛错隔离）已落地——定形卷 §七「A4 候接口位落地后成」条件**满足**；A4 工单成·cb 形（transcript 落盘触发时机/载荷）A4 定形时对定形卷 §五钩子纪律（cb 抛错不阻主链）。
+- **下窗件点窗裁语**：tasks/submit 端点注记+cli-thc 薄执行层（spawn/fetch 消费+401 三型分诊 baaddd0 同形）——**照批 2 依赖序即起**（A4→下窗件·逐件分件毕报）。
