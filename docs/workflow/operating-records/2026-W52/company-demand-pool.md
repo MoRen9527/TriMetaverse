@@ -1112,3 +1112,9 @@
 - **③符号 tofu**：`▯`（dotenvx tip 处·encrypted .env 提示行）控制台字体缺字形——双层：环境面（换 Cascadia 族字体可修·CEO 侧）+库输出侧候选（dotenvx tip 符号降级 ASCII 候定）。
 - **「加载历史失败」语义澄清（非 bug）**：清档 fresh 效应（§1129 半档归档后 daemon 内存 fresh）——历史档在 projects\D--TriRLC\archived-20261223\——回挂候「装配守卫」修形（§1131·resume 装配截断到最近完整轮）落地。
 - 关联：attach 形（daemon 持有·WS 预检通过）——渲染瑕疵全为显示面·不影响功能（模型/工具/回执全通·r-cos 在役）。
+### DEM-055 增补二十六 · TriMLC bod→r-cos 派活测试三读数（CEO 2026-12-24 00:12 TUI 实显截图实锚）
+
+- **读数① seat_write_denied（fail-closed 安全设计 ✓）**：r-cos 接「给TriMLC的bod发个你好」派活→调 shell_exec（ls/env 探索）→**受控拒绝**：「本席写面白名单未配置（fail-closed）。shell_exec 可经命令间接写入任意路径，写面未配置时一并受控拒绝。配置面：seats-rlocal.json 席条目 writeAllowlist」——r-cos 复活后 writeAllowlist 未配置=shell 全拒（含只读 ls）——**派活前需配置写面白名单**（范围裁=CEO/CTO 域）。
+- **读数② 400 tool_use 配对（组装层 role/块形疑点·候 CTO）**：拒绝帧（seat_write_denied）在 TUI 显示为「Seat·system」帧——**anthropic strict 校验拒 messages.1「tool_use 无 tool_result」**——疑点=TriRLC 组装层把 tool_result 帧以 system role/非标准块形发送（anthropic 形 tool_result 必须在 user 帧内）——候 CTO 组装层源码勘。
+- **读数③ 渲染三新形（增补二十五③ □tofu 之外新录）**：a) 用户输入行下「— e d . t o .」散开字符行（加载动画渲染乱候选）；b) 拒绝帧「□□{"error"...}」双 tofu 图标；c) 错误显示裸 English JSON（未本地化未美化）。
+- **跨域消息再实证**：本测试即「r-cos→TriMLC bod 跨域发消息」——SendMessage 跨域=架构面未实现（增补十二主验目标·候批）+shell 全拒——**r-cos 现能力面干不了此活**（对话/分析/Task 系可用）——增补二十四教训②（业务面/控制面分离）再实证。
