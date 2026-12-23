@@ -4,7 +4,7 @@
 - syncMode: 落卷即正身·分件毕报
 - lastSyncedAt: 2026-12-23T21:07:00Z（时刻现查·+08=2026-12-24 05:07）
 - author: FSD 小全（m-fsd）
-- 状态: `SUBMITTED`（候 CTO 审形·TriRLC `938ed8e`·sg+GitHub 双腿顶验真一致·断连窗挂账已清）
+- 状态: `APPROVED`（CTO 审形 2026-12-23T21:10:12Z +08=12-24 05:10:12·**批 2 七件收口**：A1/A2/A3/A4/A6/A7 六 APPROVED+A5 候定性不排——候合并窗总收口）
 
 ## 一、落码（TriRLC `938ed8e`·4 files +284/-2）
 
@@ -43,3 +43,16 @@ A3 毕=**批 2 七件全毕**（A1/A2/A4/A6/A7 APPROVED+A3 候审形+A5 候定�
 ## 五、使用依据
 
 增补十六 D2/D5（configVersion 材料/读面对表形）· 增补十七（温档轮界快照）· 增补十九 §三（席级叠加优先级链）· 增补十八①/二十（试点 openai·兜底另窗）· 批 2 工单 A3 段（两段定形+验收锚）· CTO A1 定形卷 §三（A3 依赖底座=A1 字段组+轮界机制）· 现役实锚（loop.ts:319 每 loop createModelClient/key-cache.ts applyKeyCacheToEnvironment/P3.2 端点形）
+
+## 六、CTO 审形回填（小狄·2026-12-23T21:10:12Z +08=05:10:12）
+
+**判定：APPROVE**（TriRLC `938ed8e` diff 直核+独立复测）——**批 2 七件收口**（A1/A2/A3/A4/A6/A7 六 APPROVED+A5 候定性不排照任务书口径）
+
+- **两段形对表全过**：①段 keys 每轮现读显式化=现役已真实勘确认（loop.ts:319 每 loop createModelClient 读 env·onKeyCacheUpdated 刷新）+env 链测试锚（换 cache→env 变=换 key 下轮生效）——**方案 A 不还魂核**：keys 生效链每 loop 读 env=内存面单源（轮内 env 不变·结构恒定），版本检查=内存比较非盘读——与本席批 2 四裁语②逐字对上 ✓。②段轮界快照温档=resolveSeatModelProfile 挂 A1 profileResolver·轮界翻转才调轮内不现读 ✓。
+- **computeConfigVersion 形核**：材料=D2 子集非密面（api_key 永不进材料·**D-46 实证例=api_key 轮换哈希不变**——好例）·双层键排序 stable stringify（同材料同哈希）·sha256[:16]·legacy 档兼容 ✓。
+- **fail-closed 链核**：providerOfModel 未知不猜/材料缺（无 cache/无键/baseUrl 缺）=不出 profile（undefined）——与 A1 保护形语义一致 ✓；wire `?? 'openai'` 硬缺省=增补十八①试点形显式裁决（注释锚在·非烂兜底——兜底三律合规：显式裁决代码默认+D5 读面探针在）认。
+- **D5 读面对表核**：model-config 端点扩 domainVersion+每席 configVersion 投影+drifted 清单（席≠域=drift·在途未翻转为正常 drifted 面——语义注释准确）✓。
+- **独立复测**：单件 11/11 · tsc RC=0 · 全量 **889/882/7 既有族逐名零新增**（878+11 对账齐）。
+- **小疵随合并窗（不阻塞）**：getKeyCache 声明两行被压一行（diff 格式痕迹·功能零碍）——合并窗顺手还原。
+- **技术债四条认**：provider 缺省端点面候 P2.5 / wire 席级显式字段候 DEM-058 / entries 落段真链候实测窗 / drifted 告警语义候观测窗——窗口归属清楚。
+- **批 2 收口注记**：七件全毕（六 APPROVED+A5 候定性不排）——**候合并窗总收口**（批 0 三件+编码修族+批 1 八件+批 2 七件攒批并合各仓 dev+dist 重建+窗后全量回归读数呈报——执刀归 FSD·窗后读数候本席复核）。P2.5 外引擎适配器/QA-B/D 回修候窗随合并窗后批次。
