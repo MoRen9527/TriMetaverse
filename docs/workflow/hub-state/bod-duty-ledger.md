@@ -5896,3 +5896,8 @@
 - **派生面刷新**：全景图 HTML meta 已标「数据真源=tos-port-registry.json v1.0.0·本图=派生视图·改端口先改真源再重出图」（lastSyncedAt 11:17）；台账历史锚（§1091–§1103 沿革）冻结不动——**现行端口态以真源为准，台账后续只落指针行**。
 - 注记：①8711/13389/18722 回归在途（§1108 新机候 tick·真源 audit.notes 已注明活体优先非静态判死）②真源文件初落名笔误 hos→tos 已 mv 勘正（落 commit 前修正·JSON 内 sourceOfTruth 指针自始正确）。
 
+## §一千一百一十·新机腿回归观察升级承录+现场执行窗供给（2026-12-23 11:57–11:59）
+
+- **CTO 11:56 现探升级（COS 转知会）**：新机腿回归非「候 tick 慢」——①trirlc-legs 计划任务面在新机**不存在**（未注册/被改名·tick 不会来）②TriRLC daemon 本体死（TriRLC Daemon 任务三天未跑 LastTaskResult=1·Watchdog Disabled·8711 死口）。§1108「候 trirlc-legs tick 重拉」判读勘正=**无人拉起**。r-* 席派工断窗持续（routes r-→8711 死口·8710 归 RMC 不受影响）。
+- **处置**：COS 已转 SDE（daemon 复起→腿回归→零残留终断言+自愈演练+healthz 复验·msg d991b591）·CTO 候毕报复核·台账 b32ad3523。
+- **BOD 协调供给**：①**CEO 本人 11:50 起在新机 shell 现场（RDP）**——CEO 曾代跑 schtasks /Run trirlc-legs（命令面跑了·任务不存在故无效）——SDE 缺通道时 CEO shell=现场执行窗（可代跑命令块）②CEO 面知情=BOD 直同步（其正在现场参与·已同步 daemon 死+任务缺失+SDE 接手三事实）③BOD 候 SDE 毕报与 CTO 复核后做收尾协同（§1108 三断言项不销·顺延 SDE 完成后联检）。
