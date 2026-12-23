@@ -1,8 +1,8 @@
 {
   "$schema": "tos-port-registry/v1",
   "sourceOfTruth": "docs/workflow/operating-records/demand-pool-attachments/DEM-055/tos-port-registry.json",
-  "version": "1.0.4",
-  "lastSyncedAt": "2026-12-23T13:34:30Z",
+  "version": "1.0.5",
+  "lastSyncedAt": "2026-12-23T13:50:30Z",
   "syncMode": "manual-on-change",
   "maintainer": "BOD（施工形·CEO 2026-12-23 11:15 批 B）",
   "change_protocol": "改端口三步：①改机器实现面（keeper.ps1 / systemd unit / sshd）→ ②改本文件（唯一真源）→ ③派生面刷新（tunnel-panorama HTML 重出+台账只落一行指针「端口变更见真源 vN」）。COS 端口审计以本文件 audit.expect_listen 为核对基准，不再各维护一份口径。",
@@ -220,21 +220,21 @@
       "port": 3333,
       "kind": "native-service",
       "service": "TriModel server（模型配置中枢·卡面供卡）",
-      "owner": "TOS 本体（TriRMC→TOS 挪位·CEO 2026-12-23 21:17/21:33 终裁·CTO 施工中）",
+      "owner": "TOS 本体（trimodel-server.service·TriRMC→TOS 挪位·CEO 2026-12-23 终裁·CTO 施工毕 21:49 在役）",
       "business": "各域 daemon 经 TOS:3333 拉卡/模型配置（增补十六中枢·增补十九每席异构配置面）",
       "impact_down": "各域模型调用 fallback 耗尽（§1127 实锚：腿定义指 3333 者全灭）",
-      "restarter": "systemd trimodel-server.service（Restart=always·loopback）",
-      "health": "GET /healthz（TOS 侧 127.0.0.1:3333）"
+      "restarter": "systemd trimodel-server.service（Restart=always·loopback bind）",
+      "health": "GET /health → {\"ok\":true,\"service\":\"trimodel\"}（TOS 侧 127.0.0.1:3333·21:49 实锚 LISTEN）"
     },
     {
       "port": 3334,
       "kind": "native-service",
-      "service": "TriModel 副口（卡面/派生·CTO 施工定谳随注）",
-      "owner": "TOS 本体（随 TriModel server 挪位·CEO 细化令）",
+      "service": "TriModel proxy（Anthropic 改写代理·src/proxy-server.ts）",
+      "owner": "TOS 本体（trimodel-proxy.service·随挪位·CTO 终知名 21:49）",
       "business": "TriModel 副口面",
       "impact_down": "副口功能断",
-      "restarter": "systemd 同上",
-      "health": "tcp loopback probe"
+      "restarter": "systemd trimodel-proxy.service（Restart=always·loopback bind）",
+      "health": "tcp loopback probe（21:49 实锚 LISTEN）"
     }
   ],
   "audit": {
