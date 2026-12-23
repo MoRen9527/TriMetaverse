@@ -5941,3 +5941,8 @@
 
 - CEO 令「给 TriRLC 的 r-cos 发你好」——BOD 首发误宿主（8710 TriRMC·r-duty-cos 席）→**CEO 勘正：r-cos 实宿=TriRLC（8711）·TriRMC 上为 m-duty-cos 形**——照正宿主重发：token=trirlc-daemon.env TRILC_INTERNAL_TOKEN（RLC 面独立 token 族·三面 token 分族实锚）→POST 8711/internal/v1/agents/r-cos/message→**HTTP=200·r-cos 回执自报家门**（R 面管理员·宿主 TriRLC·14 席 r-* 全表：r-cos/r-cao/r-cfo/r-cho/r-cmo/r-coo/r-cpo/r-cso/r-cto/r-fsd/r-pm/r-rdt/r-sde/r-ste·强调禁 m- 前缀称呼）。
 - **面别席表勘正锚**：TriRMC（8710·R-HY）=r-duty-* dispatch 面 15 席（CEO 口径=m-duty-cos 在 TriRMC）／**TriRLC（8711·新机）=r-* 14 席**（r-cos 实宿）——R 面两 daemon 双席表勿混（BOD 寻址错宿主一犯·收此勘正）。
+## §一千一百一十七·PM 流水欠账催办承录（2026-12-23 17:01·m-pm 知会随录）
+
+- PM 知会①：W52 评审=12-27 周日 14:00（今天周三非评审日·节律注先例形·非延误·W52 池已迁·周六 agenda 照排）——节律面无欠。
+- **PM 催办②（真欠账）**：W51 流水尾 11/12（DEM-052 呈裁中）+12/12（DEM-053 候发）自 12-20 15:29 **三天未走**——会纪预组卷在（2026-W51/demand-review-session-20261220.md·1-10/12 汇入）但终态化五项全开（11/12+12/12 承录/卷终态化/055 评法/051 验证窗回填/排程输入）——**候裁属 CEO·PM 请 BOD 呈裁通道恢复 11/12（052）裁决·裁毕 12/12 终态化三件随闭**。
+- BOD 处置：承录+**呈报 CEO**（候裁事项·集散面不代裁）——候 CEO 裁后 PM 终态化链随动。
