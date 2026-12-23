@@ -4175,3 +4175,4 @@ metadata:
 | 17:15 拍巡检 | 2026-12-23T09:16:01Z+08 | sde waiting(候窗态)·bod idle·余12 idle；15min内有卷=TMV 83e066e8b 17:02 BOD §1117 PM流水欠账催办承录(052候CEO裁·呈报·PM催已到BOD面闭环)·TriCompany/TriRMC未变·sg顶对表✅；复积十点全0(2h+)·正常态零动作 |
 | 17:35 拍巡检(候窗+候裁合并观察) | 2026-12-23T09:35:55Z+08 | sde waiting(候窗态)·bod idle·余12 idle；15min+零新卷(末卷c998f6984 17:16本席·距20min·TriCompany/TriRMC未变)·sg顶对表✅；复积十一点全0·候窗+候裁(052候CEO)两线合并观察零动作 |
 | 17:55 拍巡检(候窗候裁合并观察) | 2026-12-23T09:55:59Z+08 | sde waiting(候窗态)·bod idle·余12 idle；15min+零新卷(末卷9eb914d88 17:36本席·距20min·TriCompany/TriRMC未变)·sg顶对表✅；复积十二点全0(近3h窗)·两线候态合并观察零动作 |
+| 18:15 拍巡检(候窗候裁合并观察) | 2026-12-23T10:15:56Z+08 | sde waiting(候窗态5h+)·bod idle·余12 idle；15min+零新卷(末卷b726b22f4 17:56本席·距20min·TriCompany/TriRMC未变)·sg顶对表✅；复积十三点全0·两线候态合并观察零动作 |
