@@ -6010,3 +6010,8 @@
 - **终杀招**：resume 半档归档（0554a880.jsonl 39KB+b9839c4d.jsonl 2.9KB→projects\D--TriRLC\archived-20261223\·CTO 定谳「B4 硬清残档×Anthropic strict 校验张力」）+clear-rcos-seat 再清+fresh 无 resume 复测——**HTTP=200**·r-cos 回执完整正常中文（域认知自报+验证拍语义问询·模型正常工作）·task completed·新会话 2cfe99a2。
 - **TriModel TOS 挪位全线闭环**（施工序 A–H 全毕）：①server/proxy 双 unit TOS 在役（systemd 守护）②河源旧部署退役③两机八腿门④daemon env 接入⑤key 链双层修（tier2 污染缓存删+卡 7cdb 重加密）⑥链直连腿配置（TRIMODEL_FALLBACK_CHAIN）⑦resume 半档归档——**r-cos 200**。
 - **教训族沉淀候选（候 CTO 055 素材线）**：①B4 硬清×端点 strict 校验张力（半档 resume）②tier2 缓存跨期污染（applyKeyCacheToEnvironment 无条件覆盖）③无守护家族 TriModel 变体（D-119 并谱）④库 stream 挂 vs 直连 200 双形实证（增补十八①②素材）。
+## §一千一百三十·CTO 终审通过·TriModel TOS 挪位线闭案（2026-12-23 22:33）
+
+- **CTO 终审判定：全线闭环通过**（A–H 八步验真·resume 半档定谳链闭合）——**守护形答项录**：旧形态挂点=TABLET 3333 log mtime 11-21 09:32（三周未活·无守护家族·今晚 502=延迟暴露）；新形态=TOS systemd 双 unit（Restart=always·RestartSec=5·enabled·开机自启）+COS 审计面 13 口活体对表（守护监视面即成）。
+- **教训四条归档形**（候 055 素材线·CTO 归档形照录）：B4 硬清×strict 校验张力 / tier2 跨期污染（apply 空键守卫候窗一行修）/ 无守护 TriModel 变体 / 库 stream 挂 vs 直连 200 双形——+增补二十三遗留小项合流评估候窗。
+- **r-cos 复活·双向 200**（§1129）·r-* 面席组恢复派工能力。
