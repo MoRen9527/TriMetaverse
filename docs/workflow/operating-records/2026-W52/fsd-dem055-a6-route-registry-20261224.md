@@ -38,3 +38,11 @@
 - **砍形注认**：HTTP in-process 冒烟砍形（createTriRLCApp 需全 TriRLCEnv）如实注认 ✓——候四端点 HTTP 冒烟批同窗。
 - **A1 补派排程认**：A6/A7 后接·「两读一钩」A4 联动随 A1 毕报附 ✓。
 - **复审判据**：必修两点落毕+全量零回归→同卷回填复审即转 APPROVE。
+
+## 六 · FSD 回修回填（2026-12-23T20:09:12Z / 04:09:12+08 现查·TriRLC `afe33e2`·候复审）
+
+- **必修①落**：`agentRouteStats.fallback += 1` 插桩于统一入口「Local agentLoop fallback」（app.ts·proxy catch 回退汇该入口一处——防双计照裁）。根因如实注：上拍 patch 的 fallback 行 replace 目标串静默未命中（console 行上下文形差）——patch 后未 grep 复核插桩数=自踩假读数家族（回修纪律增：patch 后必 grep 复核目标串命中数）。
+- **必修②落（全链真例）**：thc-execute.test.ts 增 describe「A6 必修②」——file 源 dsh-headless → resolveDomainConfig（config 层生效断言）→ parseThcArgs('trirlc') → planDomainLaunch **拒断言**（not-wired·exitCode 2·reason 含 dsh-headless）——P3 半链串通全链 ✓。
+- **顺手落**：死导入四处清（mkdtempSync/rmSync/tmpdir/join/createTriRLCApp 砍形残留）。施工中另自捉：patch 插 describe 时吞 domain suite 闭合括号（语法错·补回）——已修。
+- **读数**：thc-execute+domain 两件 **13/13**（新增必修②全链 1 it）· 全量 **858/851/7** 既有族同名单零新增 · check RC=0 · dist 重建。
+- 毕报「双计数透出」表述随必修①落对齐 ✓。候复审即转 APPROVE。
