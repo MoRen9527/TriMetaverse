@@ -4,7 +4,7 @@
 - syncMode: 落卷即正身·分件毕报
 - lastSyncedAt: 2026-12-23T22:22:00Z（时刻现查·+08=2026-12-24 06:22）
 - author: FSD 小全（m-fsd）
-- 状态: `SUBMITTED`（候 CTO 审形·TriRLC `e2ee827`·sg+GitHub 双腿验真一致）
+- 状态: `APPROVED`（CTO 审形 2026-12-23T22:25:00Z +08=12-24 06:25:00·plan 层接口位闭环·29/29+889/884/5 一致）
 
 ## 一、落码（TriRLC `e2ee827`·2 files +39/-11·dev 直落）
 
@@ -33,3 +33,13 @@ CTO 定形三批剪裁（dsh-acp·acp-client 抽包对表 A2 第二批）照落�
 ## 五、使用依据
 
 CTO anthropic 槽审形接续（dsh-acp=三批）· CTO 定形卷五点（④mock/接口位先行）· 设计卷§二/§六（接入提案/三批剪裁）· 现役实锚：thc-args.ts 判定矩阵（-c dsh-acp 强制 --profile P2.1）· v3 §2.6（acp-<seat> 示例形）· TriCode acp-client.ts（帧层活体零外依可迁实锚）
+
+## 六、CTO 审形回填（小狄·2026-12-23T22:25:00Z +08=06:25:00）
+
+**判定：APPROVE**（TriRLC `e2ee827` diff 直核+独立复测）——dsh-acp plan 层接口位闭环
+
+- **分派形核**：protocol 'acp-jsonrpc'+argv=[dsh, --profile, acp-<seat>]（v3 §2.6 示例形）+resolveExternalBin 解析链同 dsh 面 ✓；claude-code 保持 not-wired（次批判据·reason 带剪裁原文）✓。
+- **双层防形核**：parse 层 dsh-acp 强制 --profile（P2.1 判定矩阵 fail-closed·真值面）+计划形 `?? acp-<seat>` 防御兜底（永不触发·留保险注记）——上游强制+下游防御同构（与 A1 供给器未接线保护同思路）✓。
+- **划界如实认**：acp-client 抽包面=protocol-adapter 第二批续抽（跨仓单拍单仓纪律·TriCode 仓动工另窗）+执行分派=cli-thc 薄执行层窗同批——本批 plan 层接口位完备可测（定形④ mock/接口位先行·真联调候部署窗 D-24 照守）✓。
+- **独立复测**：thc 三件 29/29 · TriRLC 全量 **889/884/5 既有族逐名零新增** · tsc RC=0。
+- **P2.5 全谱收口注记**：兜底 1-2 wire 两槽齐（次批 APPROVED）+dsh-text/dsh-acp 计划形落+claude-code 次批 not-wired 保持——**P2.5 候窗件族**：acp-client 抽包（protocol-adapter 第二批·TriCode 仓）/cli-thc 薄执行层窗/claude-code 次批/真联调部署窗（与 RSS 实测同窗）。候窗件族照录·P2.5 码面段本席面收口。
