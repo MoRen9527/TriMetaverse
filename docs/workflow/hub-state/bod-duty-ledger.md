@@ -5937,3 +5937,7 @@
 - **双实锚（TABLET）**：自愈=杀 legN→65s 重拉回归；互斥=第二实例 rc=0 即退。新机 -R 三腿 TOS 侧 UP 复验。
 - **终态（14:20）**：TOS 11 口全 UP·两机腿全绿·无窗·TriMLC/TriRLC healthz 前锚持续。真源 v1.0.3（restarter 两机统一形描述）。
 - **观察项**：①TABLET v5 长驻 30min 稳定观察（曾卡死环境·watchdog 兜底在位）②TABLET SYSTEM 形未上（ProgramData 写权限拒=jedih 非提权）——若 v5 再卡死则 CEO UAC 一次上 SYSTEM 形③HKCU Run 键=登录自启（注销即停·登录自复·watchdog 补拍）。
+## §一千一百一十六·r-cos 发信勘正补录（2026-12-23 16:08–16:12·CEO 令）
+
+- CEO 令「给 TriRLC 的 r-cos 发你好」——BOD 首发误宿主（8710 TriRMC·r-duty-cos 席）→**CEO 勘正：r-cos 实宿=TriRLC（8711）·TriRMC 上为 m-duty-cos 形**——照正宿主重发：token=trirlc-daemon.env TRILC_INTERNAL_TOKEN（RLC 面独立 token 族·三面 token 分族实锚）→POST 8711/internal/v1/agents/r-cos/message→**HTTP=200·r-cos 回执自报家门**（R 面管理员·宿主 TriRLC·14 席 r-* 全表：r-cos/r-cao/r-cfo/r-cho/r-cmo/r-coo/r-cpo/r-cso/r-cto/r-fsd/r-pm/r-rdt/r-sde/r-ste·强调禁 m- 前缀称呼）。
+- **面别席表勘正锚**：TriRMC（8710·R-HY）=r-duty-* dispatch 面 15 席（CEO 口径=m-duty-cos 在 TriRMC）／**TriRLC（8711·新机）=r-* 14 席**（r-cos 实宿）——R 面两 daemon 双席表勿混（BOD 寻址错宿主一犯·收此勘正）。
