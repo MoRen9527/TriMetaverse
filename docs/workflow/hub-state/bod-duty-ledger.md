@@ -5878,3 +5878,14 @@
 - §一千零一百零六 **BOD 产出·隧道全景图落 DEM-055 附件位（增补二十二②产出令）**（2026-12-23 10:12+08 现查）：卷=demand-pool-attachments/DEM-055/tunnel-panorama-20261223.html（199 行·commit 03b81789c·已推 sg 验顶同·D-47 时戳闸修正一轮后入库）：〇一张图（SVG·TOS 注册中枢+四域+两 LC·注册腿/feed 腿/RDP 门/sshd 门/客户端门五色图例+-L/-R 口诀）；一逐条隧道明细表（12 条在役·每条=发起机(keeper)/参数/TOS 监听/承载业务/断了影响什么/谁拉起）；二本体服务口（8708/8714/8715）；三稳定性机制（每腿三件套+TOS ClientAlive 自清+COS 端口审计+故障半径+最坏情况双通道）；四 k8s/物理承接变化注（增补二十二③·COO+CTO 评估中·结论出后补图）；五沿革与锚（§1091-1103+三条勘正+增补二十二①定谳）——COS 回执（②BOD 面产出中）已核。
 
 - §一千零一百零七 **COS 转呈·增补二十二③「ssh tos × k8s」COO+CTO 双评合卷承录·呈 CEO 裁**（2026-12-23 10:14+08 现查）：卷=demand-pool-attachments/DEM-055/dem055-amend22-ssh-tos-k8s-joint-eval-closeout-20261223.md（9bfd0b7c6·已推 sg·双评齐=COO f5b8d0c16/CTO 185ee8aa6）。**双评总判（一致）**：「一样 ssh tos」成立（可行性高）·「隧道和业务不受影响」成立但有前提——①别名层不受影响（解析点唯一 ~/.ssh/config Host tos·换物理机=改 HostName 一行·使用方零变·CTO 活体验证）②隧道层会断须迁移：三侧 systemd unit/keeper.ps1/known_hosts 的 IP 字面量散布=唯一断裂点→**别名化一次到位**（unit 加 -F config·keeper 改 ssh -N tos）收口 config 一处③业务层基本零感（TCOS_DAEMON_ROUTES 全 loopback 端口语义·k8s 时 routes 换 Service DNS·业务代码零改）。**硬锚随迁三处（COO）**：keeper/脚本硬 IP 别名化｜cron ALLOWLIST 白名单追加+重启窗｜业务 env 端点锚 env 化。**k8s 三原则（CTO）**：消费者只认稳定名+稳定端口/先别名化后容器化/隧道层有状态业务层无状态；多副本约束（COO）：tmux 值席/长跑 job 不适合多副本；迁移序草案 A→B→C1→C2→C3。验收锚=别名切换演练（漂移模拟→全链自愈实锚+零硬 IP 残留断言）。工作量：A 别名收口 ≈0.5 人日｜B 端口注册表真源 ≈0.5–1 人日（随②全景图）｜C k8s 立项时评（不预排）。顺带实锚（R38 候 SDE 清理窗·不入主体）：tcos-relay-8713 failed+tcos-tunnel-dev/sg inactive disabled。①定谳照承（CPO 知会：产品面零变动·候试点收口随卷带兜底「退役/转正式」裁决钩子）——**候 CEO 裁**。
+## §一千一百零八·A 别名收口三侧完成态+新机候回归（2026-12-23 10:57–11:02 落）
+
+**A（ssh tos 抽象层收口·CEO 10:07「A直接开工」）执行账**：
+
+- **TABLET 侧✅**：keeper.ps1 已切 TOS 别名形（IP-left=0 实锚·grep 39.108 零命中）+daemon-channel.ps1 零残留；五腿全起：legR(-L 8712)/legC(-L 8708) 手动补拉成功（监听各=2·19744 TriMLC daemon 换引擎在役）→**三链路 healthz 全绿**：TriMLC 8713 mc_link=**connected**（legR 归位后 connected·此前 degraded 消解）/TriMMC 经 8712 ok/TCOS 经 8708 ok。
+- **R-HY 侧✅**：trirmc-tos-register.service unit grep 39.108=0·config=1 行（HostName 合法位）·is-active=active·TOS:8710 UP·healthz ok·TriRLC mc_link connected（§1107 已锚）。
+- **sg 侧✅**：trimmc-tos-register.service unit=0·config=2 行（HostName 合法位）·active·TOS:8712 UP·healthz ok。
+- **新机（TriRLC 宿主）⏳**：keeper.ps1 v13 文件已切 tos 形（IP-LEFT=0·LEG-SPAWNS=6 已锚§1107）+config 规范化毕——但六腿进程切换未完成：A 切换杀旧腿误伤 legX 断自家通道（10:29 前段·脚本中止于 schtasks /Run 前）→候 trirlc-legs 任务周期 tick 重拉；**10:29–11:02 约 33min 三腿（TOS 8711/13389/18722）未回归**（轮询 14+ 拍）——任务 tick 间隔>30min 或任务态异常，现无通道验证（18722/13389 均属待回归集·够不着新机）。
+- **观察项**：①TABLET legR/legC 系手动起（监听在→keeper tick 不会重复 spawn；缺 ServerAlive 参数=断线僵尸风险·keeper 管理态腿回归后可杀手动腿重归管理）②新机腿回归后须补：零残留终断言+自愈演练实锚（抽杀一腿→重拉）+TriRLC healthz 复验③trirlc-legs 任务 tick 间隔确认（候新机通道）。
+- **A 收口判定**：三侧（TABLET/R-HY/sg）别名形落地+零残留+链路绿=**A 主体完成**；新机腿回归为收尾断言面（文件态已切换毕·仅进程面候 tick）。
+
