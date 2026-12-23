@@ -5922,3 +5922,9 @@
 - **终态（14:02）**：TABLET 六腿全绿（本地 -L 8712/8708/13389 单腿+TOS 侧 -R 8713/13390/18723 UP）·**13389 CONNECT-OK（CEO RDP 已可连·已报）**·TriMLC mc_link connected+TCOS 门 ok（healthz 复验）；顺手清 12-13 老僵尸 ssh 181 条（M-SG 探针挂死族·CIM 枚举拖慢元凶）。
 - **真源 v1.0.2**：TABLET restarter 全改任务拍形+13389 client-gate owner 改 keeper legN+audit.notes 双机形并注——COS 审计基准随件。
 - **移交观察**：①R-HY DS 键探针挂死 ssh 持续累积（并行席进程卫生·非 BOD 域·知会 COS 转当事席）②TABLET 长驻 pwsh 卡死根因未深挖（候选 CTO 判读·不影响 v4 在役）③keeper.cmd/vbs 保留作手动兜底（v2 冷启动壳）④新机 D:\TriRLC 临时脚本清理项不变。
+## §一千一百一十四·DS 探针源定谳承录+清理窗执行+修法路由（2026-12-23 14:06–14:09）
+
+- **COS 定谳照录**：挂死 ssh 源=本机 `.fade/os-probes/liveness-probes.ps1`（TCOS-Liveness-Probes 计划任务链·非席面行为·CTO/CFO 两否认成立）——挂死机理=ConnectTimeout 只管连接段·远端命令挂死即 ssh 永滞→脚本实例阻塞→调度再 spawn→堆积（12 挂死最长 10 天+实例堆积）。
+- **清理窗执行（BOD 定窗）**：杀 R-HY 形/os-probes 形挂死及堆积 ssh **75 条**——total ssh 143→39（六腿+正常面）——治标窗毕。
+- **修法路由（集散·不代裁）**：源头修法（R-HY ssh 探针外层 timeout 包装+BatchMode+用毕即收+脚本实例互斥锁）归 os-probes 层 owner 域——**路由 COS→SDE 承办·CTO 域裁**（修法细节 BOD 不裁）。
+- 观察：源头修法落地前 TCOS-Liveness-Probes 调度仍会再挂死（治标窗非根治·SDE 修法毕自然消解）。
