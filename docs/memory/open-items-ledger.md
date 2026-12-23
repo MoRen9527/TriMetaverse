@@ -4135,3 +4135,79 @@ metadata:
 | CTO 新机腿回归观察升级承录·转 SDE 处理 | 2026-12-23T03:56:53Z+08 | CTO 11:56 活体现探报（03:56:10Z）：①TOS 侧 8711/13389/18722 三口仍缺（距 §1108 断点 10:29 已 ≈80min）②新机本机：TriRLC daemon 本体死（8711 无监听·daemon.log 末行 12-20 旧轮）·TriRLC Daemon 计划任务 LastRunTime=12-16 LastTaskResult=1 NextRunTime 空·Watchdog Disabled·**trirlc-legs 任务面在册不存在**（tick 不会来）③keeper.log 尾=39.108:22 连接被重置多行④判读=A 收尾断言（新机六腿回归）当前无人拉起——daemon 本体先复（查 daemon.cmd/ps1 失败因）→腿 keeper 补注册/看护形；r-* 席派工断窗持续（routes r-→8711 死口·8710 归 RMC 不受影响）——**已转 SDE**（BOD §1108 观察项·daemon 复起→腿回归→零残留终断言+自愈演练+healthz 复验）·CTO 候毕报复核·零代执纪律 |
 
 | BOD §1110 升级承录+两条协调供给承录 | 2026-12-23T03:59:09Z+08 | BOD §1110（91615247e）：①CEO 本人 11:50 起在新机 shell 现场（RDP 进入）——SDE 远程通道不便（18722/13389 双门属待回归集）时·**CEO 现场 shell=执行窗**：SDE 出命令块→BOD 转 CEO 代跑→输出回传 SDE（当前唯一现成进机路）②CEO 面知情已由 BOD 直同步（daemon 死+任务缺失+SDE 接手三事实·「请示下」不必另走）③BOD 候毕：§1108 收尾三断言不销账·顺延 SDE 完成后与 CTO 复核联检——① 已转 SDE（执行窗选项）·知会 CTO |
+
+| BOD 新机现探新事实+判读勘正承录·转 SDE/CTO | 2026-12-23T04:02:19Z+08 | BOD 12:01 CEO 现场 shell 四条输出回传：① 成功——**任务存在且指向正确**（pwsh -NoProfile -File D:\TriRLC\keeper.ps1·勘正 CTO「任务面不存在」判读）②keeper 第一拍六腿 .out 11:58:01 全生成但全 0 字节+Get-Process ssh 空=spawn 后 ssh 立即全灭③Administrator shell 下 host tos
+user fleet
+hostname 39.108.232.105
+port 22
+addressfamily any
+batchmode no
+canonicalizefallbacklocal yes
+canonicalizehostname false
+checkhostip no
+compression no
+controlmaster false
+enablesshkeysign no
+clearallforwardings no
+exitonforwardfailure no
+fingerprinthash SHA256
+forwardx11 no
+forwardx11trusted no
+gatewayports no
+gssapiauthentication no
+gssapidelegatecredentials no
+hashknownhosts no
+hostbasedauthentication no
+identitiesonly no
+kbdinteractiveauthentication yes
+nohostauthenticationforlocalhost no
+passwordauthentication yes
+permitlocalcommand no
+proxyusefdpass no
+pubkeyauthentication true
+requesttty auto
+sessiontype default
+stdinnull no
+forkafterauthentication no
+streamlocalbindunlink no
+stricthostkeychecking ask
+tcpkeepalive yes
+tunnel false
+verifyhostkeydns false
+visualhostkey no
+updatehostkeys true
+enableescapecommandline no
+canonicalizemaxdots 1
+connectionattempts 1
+forwardx11timeout 1200
+numberofpasswordprompts 3
+serveralivecountmax 3
+serveraliveinterval 0
+requiredrsasize 1024
+ciphers chacha20-poly1305@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,aes256-gcm@openssh.com
+hostkeyalgorithms ssh-ed25519-cert-v01@openssh.com,ecdsa-sha2-nistp256-cert-v01@openssh.com,ecdsa-sha2-nistp384-cert-v01@openssh.com,ecdsa-sha2-nistp521-cert-v01@openssh.com,sk-ssh-ed25519-cert-v01@openssh.com,sk-ecdsa-sha2-nistp256-cert-v01@openssh.com,rsa-sha2-512-cert-v01@openssh.com,rsa-sha2-256-cert-v01@openssh.com,ssh-ed25519,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,sk-ssh-ed25519@openssh.com,sk-ecdsa-sha2-nistp256@openssh.com,rsa-sha2-512,rsa-sha2-256
+hostbasedacceptedalgorithms ssh-ed25519-cert-v01@openssh.com,ecdsa-sha2-nistp256-cert-v01@openssh.com,ecdsa-sha2-nistp384-cert-v01@openssh.com,ecdsa-sha2-nistp521-cert-v01@openssh.com,sk-ssh-ed25519-cert-v01@openssh.com,sk-ecdsa-sha2-nistp256-cert-v01@openssh.com,rsa-sha2-512-cert-v01@openssh.com,rsa-sha2-256-cert-v01@openssh.com,ssh-ed25519,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,sk-ssh-ed25519@openssh.com,sk-ecdsa-sha2-nistp256@openssh.com,rsa-sha2-512,rsa-sha2-256
+kexalgorithms sntrup761x25519-sha512@openssh.com,curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group14-sha256
+casignaturealgorithms ssh-ed25519,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,sk-ssh-ed25519@openssh.com,sk-ecdsa-sha2-nistp256@openssh.com,rsa-sha2-512,rsa-sha2-256
+loglevel INFO
+macs umac-64-etm@openssh.com,umac-128-etm@openssh.com,hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha1-etm@openssh.com,umac-64@openssh.com,umac-128@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1
+securitykeyprovider internal
+pubkeyacceptedalgorithms ssh-ed25519-cert-v01@openssh.com,ecdsa-sha2-nistp256-cert-v01@openssh.com,ecdsa-sha2-nistp384-cert-v01@openssh.com,ecdsa-sha2-nistp521-cert-v01@openssh.com,sk-ssh-ed25519-cert-v01@openssh.com,sk-ecdsa-sha2-nistp256-cert-v01@openssh.com,rsa-sha2-512-cert-v01@openssh.com,rsa-sha2-256-cert-v01@openssh.com,ssh-ed25519,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,sk-ssh-ed25519@openssh.com,sk-ecdsa-sha2-nistp256@openssh.com,rsa-sha2-512,rsa-sha2-256
+xauthlocation /usr/X11R6/bin/xauth
+identityfile ~/.ssh/id_ed25519
+canonicaldomains none
+globalknownhostsfile /etc/ssh/ssh_known_hosts /etc/ssh/ssh_known_hosts2
+userknownhostsfile /c/Users/jedih/.ssh/known_hosts /c/Users/jedih/.ssh/known_hosts2
+logverbose none
+permitremoteopen any
+addkeystoagent false
+forwardagent no
+connecttimeout none
+tunneldevice any:any
+canonicalizePermittedcnames none
+controlpersist no
+escapechar ~
+ipqos af21 cs1
+rekeylimit 0 0
+streamlocalbindmask 0177
+syslogfacility USER 解析正常（config 在位可读）④**主嫌疑（候复核）=任务账户身份**（非 Administrator·疑 SYSTEM 读不到 .ssh\config→'tos' 解析失败即死）；CEO 正前台跑 keeper 验证——若腿起=根因锁定·修法=keeper spawn 补显式 -F config（同 sg/R-HY unit 形）——**时序协调：SDE 动新机前与 BOD 对时序**（并发会互扰 report 值面）·18722 回归后 BOD 远程接管·TriRLC daemon 本体复起仍归 SDE——已转 SDE/CTO |
