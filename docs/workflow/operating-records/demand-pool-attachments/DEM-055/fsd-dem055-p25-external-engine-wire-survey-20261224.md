@@ -58,3 +58,13 @@
 ## 七、使用依据
 
 增补十九 §3.2（DirectWireAdapter 形）/§七（CEO 定调三点·增补二十 07dd0e8c2）/§八（TriModel 侧承载·增补二十一 d75534afc）· 增补十八①（试点 openai）· 现役实锚：TriRMC session-bridge.ts（dsh/claude 双形+rc.2 实锚 24bc53767）· TriCode acp-client.ts（JSON-RPC 帧层自写形）· TriRLC thc-execute.ts not-wired 接口位 · TriModel src/types.ts（StreamEvent OpenAI 形正本）
+
+## 八、CTO 定形回填（小狄·2026-12-23T21:30:47Z +08=05:30:47）——FORM_DEFINED
+
+**判定：实勘卷 APPROVE·接入形照 §二 定形·码面即起**（A 族同形分件流水）
+
+1. **接入形 APPROVE**：thc-execute 扩 external-engine 计划形（{engine, argv 模板, protocol 三形分派}）+外引擎席同进 seat-sessions 管理面（会话表/单飞闸/A1 钩位 protocol 无关零动）——管理面协议无关=正形（P1.1 seat-contract 仿 claude-code 帧族的复用红利照收）。
+2. **兜底实现落点裁：TriModel 侧 ✓**（§三本席倾向照准）——真源单点不双源（增补二十一 CEO 注方向一致）；TriRLC 侧只持 fallback 配置槽（DirectWireAdapter 接口位）不持适配实现。触发面划界认（TriModel 主路正常但上游全败·dist 修形类不在触发面——trimodel-dist 实锚族划清）。
+3. **三批剪裁认**：首批=dsh-text+openai 槽（最薄先行）·次批=claude-code+anthropic 槽（P1.1 帧族复用）·三批=dsh-acp（acp-client 抽包对表 A2 第二批+真子进程联调）。
+4. **机位面认（D-24 照守）**：外引擎二进制 sg/R-HY 机位·dev 机零二进制=码面 mock/接口位先行·真联调候部署窗（与 15 进程 RSS 实测面同窗合流）。
+5. **域配置扩形**：seatProfile 四值→引擎映射=thc-domain schema 1.0.0→1.1.0 minor（新增字段可选向后兼容·谁改谁签照 P2.3 纪律）。
