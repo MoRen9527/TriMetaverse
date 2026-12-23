@@ -5998,3 +5998,10 @@
 - **derr4.log 每腿归因**：三腿全「fetch failed」——tmv-deepseek-v4-flash(d0)→tmv-deepseek-chat(d1)→deepseek-flash(d2)——**连接层失败非 401**。
 - **判别实验**：新机 node fetch api.deepseek.com=**OK(401)**（连接成功·网络通）——**三腿 baseUrl 非官方=TriModel 系（3333 refused）**——**deepseek 直连腿不在 fallback 链定义**（key 有效+网络通+进程 env 有·链上没这条腿）。
 - **终形态**：key 回落有·**腿定义无直连**——修法①起 TriModel server（短平快·r-cos 即活）②fallback 链定义补直连腿（增补十八①原型·架构面）——CTO 意见=不提前①·候 CEO 裁。
+## §一千一百二十八·TriModel TOS 挪位施工三拍+key 链深水交棒（2026-12-23 21:47–22:15）
+
+- **施工 A–F 毕（CTO/BOD 分工）**：A 卡/env 落位·B 双 unit（trimodel-server/proxy·Restart=always）·C 起活（3333/3334 LISTEN·healthz ok·21:49）·D 河源退役毕（先探后退·消费面零耦合·旧 unit 留置）·E 注册表对上（真源 v1.0.5）·**F 两机八腿毕（BOD 域）**：TABLET/新机 keeper legT1/legT2 加腿·3333/3334 四门 LISTEN·新机 v15.1 顺手勘正（恢复 v14 的 -F keeper-config·SYSTEM 解析依赖）。
+- **G 步毕（BOD 代施工）**：trirlc-daemon.env 两键（TRIMODEL_API_TOKEN=TOS 同值替换+TRILC_TRIMODEL_API_URL=3333·stdin 管道形值零打印）→daemon 重启→healthz green——**H 仍 502**。
+- **深水第一层（CTO 定谳）**：三腿 baseUrl=8008 系（TriStaciss 缺省址）+key-cache 形——非 3333；a 步（default_model=deepseek-flash 现值已对）无效。
+- **深水第二层（BOD 实锚）**：第三腿 401 真因=「DeepSeek Anthropic API 401·key ****6863 invalid」——**键两把**：env 尾 7cdb（有效·CHAT-OK）≠调用用 6863——**provider 吃卡/解析链旧 key**。
+- **卡修毕**：TOS trimlc-card.json entry-deepseek-flash api_key_encrypted 重加密 7cdb（key-encryptor encrypt·TOS 机内指纹域·值 stdin 管道零打印·updated_at=14:18:18·密文 63b）——**refresh 触发形未出读数+复测仍 502**——key 链深水（6863 来源/缓存周期/refresh 端点形）交棒 CTO 源码级第三轮。
