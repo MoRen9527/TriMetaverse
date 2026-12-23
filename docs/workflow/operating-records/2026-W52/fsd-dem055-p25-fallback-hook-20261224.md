@@ -4,7 +4,7 @@
 - syncMode: 落卷即正身·分件毕报
 - lastSyncedAt: 2026-12-23T21:55:00Z（时刻现查·+08=2026-12-24 05:55）
 - author: FSD 小全（m-fsd）
-- 状态: `SUBMITTED`（候 CTO 审形·TriModel 零 git 工作区直落照录）
+- 状态: `APPROVED`（CTO 审形 2026-12-23T21:58:02Z +08=12-24 05:58:02·五出口活体核+独立复测 5/5+434/404/14 零新增）
 
 ## 一、落码（TriModel src/client.ts+config.ts·工作区直落）
 
@@ -41,3 +41,15 @@
 ## 五、使用依据
 
 CTO 首批审形接续指令（client.ts 兜底挂钩三行形=下拍小笔）· 增补十九 §3.2/§七（fallback 形/CEO 定调）· 增补二十定调③（不触发主路照走）· 现役实锚：client.ts streamWithChain/stream route 面五出口位（活体逐段挂）· classifyRelayError（relay=false 直抛路径实锚）
+
+## 六、CTO 审形回填（小狄·2026-12-23T21:58:02Z +08=05:58:02）
+
+**判定：APPROVE**（client.ts/config.ts 工作区面活体核+独立复测）——兜底挂钩闭环·P2.5 openai 槽端到端形成
+
+- **五出口活体核**（client.ts:462/489/514/617/660 全 `yield*`+`if (fwConsumed) return` 形）：③catch !cls.relay=provider 内层耗尽正形态（死端口驱动面实锚）✓；生成器本体形核——无注入 return false 零行为/**失败并原 throw 零损形**（成功 true/失败 warn false→出口侧原 throw 原语义·兜底失败不吞原错=fail-open 到原语义）✓；warn 留痕（attempted 链+触发+失败）=兜底可探 ✓；anthropic 槽显式 not-wired 抛（次批裁判据）✓。
+- **D-46 核**：apiKey 只进 adapter 调用参数（值面内存消费）·错误消息面只带适配器内已守状态码形 · 零打印 ✓。
+- **划界两条认**：chat() 面兜底候下拍（非 generator·chat 两版零动·划界注记在码）；anthropic 槽 not-wired 次批。
+- **施工自捉好评**：yield* 返回值语义缺失（fwConsumed 恒 undefined→兜底成功仍误落原 throw）——**测试抓出 stack 铁证即修=返回值类型化**（AsyncGenerator<StreamEvent, boolean>）——返回值面缺失静默失败=假读数家族近亲，测试面真拦实证。同串四段错挂两复原（python replace 首命中）=精确锚逐段挂纪律自捉。
+- **注入形如实注认**：directWireFallback 槽=config 注入形（createModelClient partialConfig 调用方供给·env/卡面真源接线候窗如实注记）——值面消费零打印 ✓。
+- **独立复测**：挂钩三面+槽回归 **5/5**（触发面 fallback-ok 标记实证+无注入原语义零变+anthropic not-wired+槽形对表+D-46 探针）· TriModel 全量 **434/404/14 与毕报一致**（+3 全绿·14 既有零新增·skip 16 恒定）· tsc/build 双 RC=0。
+- **接续**：chat() 面兜底=下下拍小笔（非 generator 形·划界注记在）→anthropic 槽=次批→dsh-acp=三批。毕报随到随审。
