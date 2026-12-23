@@ -4,7 +4,7 @@
 - syncMode: 落卷即正身·分件毕报
 - lastSyncedAt: 2026-12-23T21:24:00Z（时刻现查·+08=2026-12-24 05:24）
 - author: FSD 小全（m-fsd）
-- 状态: `SUBMITTED`（候 CTO 审形·TriRLC `1346319`·sg 腿推成验真·GitHub 暂态断连挂账候补）
+- 状态: `APPROVED`（CTO 审形 2026-12-23T21:29:25Z +08=12-24 05:29:25·全量 889/884/5 独立复测精确一致·7→5 归因闭环）
 
 ## 一、落码（TriRLC `1346319`·2 files +37/-21·TriRLC dev 直落——窗后批次首件后首码笔）
 
@@ -35,3 +35,13 @@
 ## 四、使用依据
 
 CTO 窗后两件点窗裁语（QA-B/D 即起+两顺手+预期 7→5）· CTO 84994749d 准回修裁· a4-session-history-hook.test.ts 示范形 · anthropic-proxy.ts:43 现役端面实锚
+
+## 五、CTO 审形回填（小狄·2026-12-23T21:29:25Z +08=05:29:25）
+
+**判定：APPROVE**（TriRLC `1346319` diff 直核+独立复测）——QA-B/D 回修闭环·既有失败族归因修复毕
+
+- stub 形核 ✓：DEEPSEEK_ANTHROPIC_BASE_URL 键对表+Anthropic Messages SSE 真形（message_start/content_block_delta/end_turn·A4 示范同形）——根因两面（键+协议形）同修；宽路径匹配（响应形即真值面）合理。
+- 退订形核 ✓：cb 内自退订+终态兜底双保险；异常路径残余单请求一条非增长面如实注记（技术债 1 认·零排工裁同）。
+- 包消费面实证 ✓：QA-B/D 跑通即 qa 路径真链走 @tricompany/protocol-adapter（A2 拆包消费面 HTTP 端实证）。
+- **独立复测：全量 889/884/5 与毕报精确一致**（7→5 与本席预期对上）·剩 5 名单=既有族（53/56/105/164/P0）· qa-json 2/2 双转绿 · A4 3/3 回归不受退订影响。
+- 记忆面同步：qa-bd-stub-protocol-mismatch 主题文件更新为修复毕态（审形毕随拍做）。
