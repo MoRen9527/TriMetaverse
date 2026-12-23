@@ -1,8 +1,8 @@
 {
   "$schema": "tos-port-registry/v1",
   "sourceOfTruth": "docs/workflow/operating-records/demand-pool-attachments/DEM-055/tos-port-registry.json",
-  "version": "1.0.2",
-  "lastSyncedAt": "2026-12-23T06:01:43Z",
+  "version": "1.0.3",
+  "lastSyncedAt": "2026-12-23T06:20:31Z",
   "syncMode": "manual-on-change",
   "maintainer": "BOD（施工形·CEO 2026-12-23 11:15 批 B）",
   "change_protocol": "改端口三步：①改机器实现面（keeper.ps1 / systemd unit / sshd）→ ②改本文件（唯一真源）→ ③派生面刷新（tunnel-panorama HTML 重出+台账只落一行指针「端口变更见真源 vN」）。COS 端口审计以本文件 audit.expect_listen 为核对基准，不再各维护一份口径。",
@@ -82,7 +82,7 @@
       "mech": "keeper.ps1 legS（D:\\TriRLC\\keeper.ps1·schtasks trirlc-legs 周期·≤60s 重拉）",
       "business": "TriRLC daemon 全量面（dispatch r- 路由 → /internal/v1/agents/{id}/message）",
       "impact_down": "r-* 席派工断（R 面席组失联）",
-      "restarter": "keeper.ps1 ≤60s",
+      "restarter": "keeper.ps1 v5 统一引擎（常驻 60s 拍+Global mutex 单实例）+Boot/Watchdog 任务对（30min 重触发·mutex 防重）——两机产品级同构形（CEO 2026-12-23 14:13 三条批评令）",
       "health": "GET /healthz → trirlc ok"
     },
     {
@@ -104,7 +104,7 @@
       "mech": "keeper.ps1 legS（C:\\Users\\jedih\\AppData\\Local\\tcos-tunnel\\keeper.ps1·pwsh 循环 ≤60s）",
       "business": "TriMLC daemon 全量面（dispatch m- 路由）",
       "impact_down": "m-* 席派工断",
-      "restarter": "TriMLC-Tunnel-Keeper 任务每分钟拍（TABLET keeper.ps1 v4 单轮短命·schtasks /SC MINUTE·2026-12-23 定稿形——长驻循环形本机卡死实证弃用）",
+      "restarter": "keeper.ps1 v5 统一引擎（常驻 60s 拍+Global mutex 单实例）+Boot/Watchdog 任务对（30min 重触发·mutex 防重）——两机产品级同构形（CEO 2026-12-23 14:13 三条批评令）",
       "health": "GET /healthz → trimlc ok + mc_link"
     },
     {
@@ -196,7 +196,7 @@
       "listen_side": "TABLET 本地",
       "kind": "client-gate",
       "service": "新机 RDP 客户端腿",
-      "owner": "TABLET keeper.ps1 legN（原 tmp-rdp-tunnel-13389 裸任务 13:1x 退役入 keeper）",
+      "owner": "TABLET keeper.ps1 legN（统一引擎 legN 表项）",
       "mech": "-L 127.0.0.1:13389:127.0.0.1:13389 tos",
       "business": "TABLET 上的人连 13389→新机 RDP",
       "impact_down": "人从 TABLET 连新机 RDP 断",
@@ -231,14 +231,14 @@
       18722,
       18723
     ],
-    "notes": "①expect 口全 loopback 绑定（ss -tln 应见 127.0.0.1:x）——见 0.0.0.0 绑定即报红线；②陌口（监听不在本清单）即报；③断口（清单有监听缺）即报并对照 restarter 字段判自愈预期（新机 keeper v14=60s ps1 内循环拍（§1111 实锚）；TABLET keeper v4=TriMLC-Tunnel-Keeper 任务每分钟拍（§1113 实锚）；R-HY/sg=systemd 秒级）",
+    "notes": "①expect 口全 loopback 绑定（ss -tln 应见 127.0.0.1:x）——见 0.0.0.0 绑定即报红线；②陌口（监听不在本清单）即报；③断口（清单有监听缺）即报并对照 restarter 字段判自愈预期（两 LC keeper v5 统一引擎=常驻 60s 拍+mutex（§1115 实锚·自愈+互斥双锚）；R-HY/sg=systemd 秒级）",
     "fail_closed": "审计对表遇本文件不可读/版本缺 lastSyncedAt——报「真源不可读」不静默放行"
   },
   "derived": [
     {
       "artifact": "tunnel-panorama-20261223.html",
       "relation": "视图·从本文件派生（图+明细表）——数据以真源为准，改端口先改本文件再重出图",
-      "version_aligned": "1.0.2"
+      "version_aligned": "1.0.3"
     },
     {
       "artifact": "bod-duty-ledger §1091–§1108",

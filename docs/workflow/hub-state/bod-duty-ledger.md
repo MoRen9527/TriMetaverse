@@ -5928,3 +5928,12 @@
 - **清理窗执行（BOD 定窗）**：杀 R-HY 形/os-probes 形挂死及堆积 ssh **75 条**——total ssh 143→39（六腿+正常面）——治标窗毕。
 - **修法路由（集散·不代裁）**：源头修法（R-HY ssh 探针外层 timeout 包装+BatchMode+用毕即收+脚本实例互斥锁）归 os-probes 层 owner 域——**路由 COS→SDE 承办·CTO 域裁**（修法细节 BOD 不裁）。
 - 观察：源头修法落地前 TCOS-Liveness-Probes 调度仍会再挂死（治标窗非根治·SDE 修法毕自然消解）。
+## §一千一百一十五·keeper 产品级同构重构（CEO 三条批评令·2026-12-23 14:13–14:21）
+
+- **CEO 三条批评（14:13）**：①LC 同构不符（TABLET 每分钟一启 vs 新机常驻）②无跨平台通用性=临时修补非产品级③每分钟黑框弹窗体验灾难——**全成立·即照产品级重做**。
+- **根因再勘**：§1113 长驻卡死实为 cmd/wscript 父链锅（vbs→cmd→pwsh 链）非长驻形本身——新机 schtasks SYSTEM 直拉长驻一直健康=对照实锚。
+- **统一引擎+机位腿表（v5/v15）**：两机 keeper.ps1 除 $legs 表/$err 日志位/机名注释外**逐字相同**——引擎=常驻 while 60s 拍+probe 统一 CIM bind 全串匹配（-L/-R 一形通吃·§1113② 坑的结构性消除）+**Global mutex 单实例**（重触发/误跑即退）+spawn 统一 'tos' 别名。
+- **运行形两机一致（Boot+Watchdog 任务对）**：新机=trirlc-legs（SYSTEM·Boot）+trirlc-keeper-watchdog（30min·SYSTEM 新建）/TABLET=HKCU Run 键 TOS-LC-Keeper（vbs 登录自启）+TriMLC-keeper-watchdog（30min 新建·vbs 隐藏）——**黑框源（每分钟任务 TriMLC-Tunnel-Keeper）已删**；TABLET 旧 cmd 壳退役→vbs v2 直拉 pwsh（无 cmd 层）。
+- **双实锚（TABLET）**：自愈=杀 legN→65s 重拉回归；互斥=第二实例 rc=0 即退。新机 -R 三腿 TOS 侧 UP 复验。
+- **终态（14:20）**：TOS 11 口全 UP·两机腿全绿·无窗·TriMLC/TriRLC healthz 前锚持续。真源 v1.0.3（restarter 两机统一形描述）。
+- **观察项**：①TABLET v5 长驻 30min 稳定观察（曾卡死环境·watchdog 兜底在位）②TABLET SYSTEM 形未上（ProgramData 写权限拒=jedih 非提权）——若 v5 再卡死则 CEO UAC 一次上 SYSTEM 形③HKCU Run 键=登录自启（注销即停·登录自复·watchdog 补拍）。
