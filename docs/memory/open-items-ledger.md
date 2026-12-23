@@ -4133,3 +4133,5 @@ metadata:
 | 巡检 | 2026-12-23T03:51:56Z+08 | 非②态：cto busy 余 13 席 idle·TMV 顶 0f12d1a0d（11:18:51·约 32min 边缘·本席基准切换承录行）·15min 阀内最后落卷=0983885d9（B 真源落地 11:18·约 33m）——零席面落卷超 15min（末席卷本席 11:18）→按②态报 BOD（末卷距 33m·阀破）·网络通（fetch+ls-remote 验顶同）·TriRLC 87b73a3/TriCompany ce1c502 未变——零动作 |
 
 | CTO 新机腿回归观察升级承录·转 SDE 处理 | 2026-12-23T03:56:53Z+08 | CTO 11:56 活体现探报（03:56:10Z）：①TOS 侧 8711/13389/18722 三口仍缺（距 §1108 断点 10:29 已 ≈80min）②新机本机：TriRLC daemon 本体死（8711 无监听·daemon.log 末行 12-20 旧轮）·TriRLC Daemon 计划任务 LastRunTime=12-16 LastTaskResult=1 NextRunTime 空·Watchdog Disabled·**trirlc-legs 任务面在册不存在**（tick 不会来）③keeper.log 尾=39.108:22 连接被重置多行④判读=A 收尾断言（新机六腿回归）当前无人拉起——daemon 本体先复（查 daemon.cmd/ps1 失败因）→腿 keeper 补注册/看护形；r-* 席派工断窗持续（routes r-→8711 死口·8710 归 RMC 不受影响）——**已转 SDE**（BOD §1108 观察项·daemon 复起→腿回归→零残留终断言+自愈演练+healthz 复验）·CTO 候毕报复核·零代执纪律 |
+
+| BOD §1110 升级承录+两条协调供给承录 | 2026-12-23T03:59:09Z+08 | BOD §1110（91615247e）：①CEO 本人 11:50 起在新机 shell 现场（RDP 进入）——SDE 远程通道不便（18722/13389 双门属待回归集）时·**CEO 现场 shell=执行窗**：SDE 出命令块→BOD 转 CEO 代跑→输出回传 SDE（当前唯一现成进机路）②CEO 面知情已由 BOD 直同步（daemon 死+任务缺失+SDE 接手三事实·「请示下」不必另走）③BOD 候毕：§1108 收尾三断言不销账·顺延 SDE 完成后与 CTO 复核联检——① 已转 SDE（执行窗选项）·知会 CTO |
