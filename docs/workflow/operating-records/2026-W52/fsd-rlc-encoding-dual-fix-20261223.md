@@ -129,3 +129,4 @@ node -e "console.log(Buffer.from(process.argv[1],'utf8').toString('hex'))" "你�
 - 定稿三护栏：D-46 token 变量读取形原样保持（不内联不打印）；**全 ASCII 注释**（零中文字符——PS5.1 无 BOM 按 ANSI 读中文即乱码陷阱，注释英文化彻底免疫）；行尾 CRLF 归一（CR=LF=26 对表）。
 - 自测：PS5.1 `PSParser::Tokenize` PARSE OK；字节形对照 `[Text.Encoding]::UTF8.GetBytes('你好')` = `e4bda0e5a5bd` 与 node utf8 字节一致（ENC-BYTES OK）。
 - 同步注：新机施工面已先行执行同形替换（BOD 侧）——本定稿=真源化收口，后续以仓为权威（新机拷贝与仓 hash 对表即可验一致）。
+- **CTO 快核 APPROVE（12:21:16Z）**：修形② diff 直读过——三护栏+自测全过；对表形照办（差=行尾/注释差以仓为准回同步）。双点修全线=①APPROVED + ②APPROVED（快核）——**只差实测拍读数（候 BOD 对表毕报）入全线闭环**。
