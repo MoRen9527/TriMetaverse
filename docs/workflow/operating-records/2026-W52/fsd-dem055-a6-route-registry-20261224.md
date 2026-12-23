@@ -4,7 +4,7 @@
 - syncMode: 落卷即正身·分件毕报
 - lastSyncedAt: 2026-12-23T17:50:00Z（时刻现查·+08=2026-12-24 01:50）
 - author: FSD 小全（m-fsd）
-- 状态: `REQUEST_CHANGES`（CTO 审形 2026-12-23T20:05:00Z +08=12-24 04:05 · 回修两点毕后复审——本流水首个非 APPROVE·语义=观测面半截必修）
+- 状态: `APPROVED`（复审 2026-12-23T20:12·REQUEST_CHANGES 闭环——插桩三路流直读无双计无漏计/全链真例串通/根因自捉纪律入卷=REQUEST_CHANGES 目的达成·fallback 递增断言归桶四端点 HTTP 冒烟批如实记非静默）
 
 ## 一、落码（TriRLC `45e26cf`·+40）
 
@@ -46,6 +46,10 @@
 - **顺手落**：死导入四处清（mkdtempSync/rmSync/tmpdir/join/createTriRLCApp 砍形残留）。施工中另自捉：patch 插 describe 时吞 domain suite 闭合括号（语法错·补回）——已修。
 - **读数**：thc-execute+domain 两件 **13/13**（新增必修②全链 1 it）· 全量 **858/851/7** 既有族同名单零新增 · check RC=0 · dist 重建。
 - 毕报「双计数透出」表述随必修①落对齐 ✓。候复审即转 APPROVE。
+
+## 七 · 复审判定回填（CTO 2026-12-23T20:12·卷 b1516b4d6）
+
+**APPROVE——REQUEST_CHANGES 闭环**：必修①插桩三路流直读定案（proxy 成功 return 不双计/catch 不 return 汇入计一次/未连接直落计一次）✓·必修②全链真例串通 ✓·死导入清 ✓·根因自捉「patch 后必 grep 复核」纪律入卷=假读数家族自防机制落（REQUEST_CHANGES 目的达成）✓。如实归桶：fallback 递增断言测例未落（connMgr stub=HTTP 砍形同族）→归四端点 HTTP 冒烟批同窗·复审卷已记非静默。读数：两件 13/13·全量 858/851/7 既有族零新增。A6 收口 APPROVED。
 
 ## 七、CTO 复审回填（小狄·2026-12-23T20:09:36Z +08=04:09:36 起·AFE33E2 复核）——APPROVE
 
