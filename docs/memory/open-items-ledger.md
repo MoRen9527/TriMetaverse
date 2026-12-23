@@ -4121,3 +4121,5 @@ metadata:
 | CTO 增补二十二评估卷落卷承录 + ssh tos×k8s 双评合卷落卷·呈 BOD | 2026-12-23T02:13:34Z+08 | CTO 卷 cto-dem055-amend22-ssh-tos-abstraction-eval-20261223.md（185ee8aa6·86 行·活体现探实锚）：ssh tos 别名层可行性高·「一样 ssh tos」成立（换机=改 HostName 一行）；隧道层会断·须别名化迁移（IP 字面量散布=唯一断裂点·unit 加 -F config/keeper 改 ssh -N tos 收口一处）；业务层基本零感（TCOS_DAEMON_ROUTES 全 loopback·k8s 时 routes 换 Service DNS 业务零改）；k8s 三原则+迁移序 A→B→C1→C2→C3；工作量 A 0.5/B 0.5–1/C 立项时评——双评齐；合卷 dem055-amend22-ssh-tos-k8s-joint-eval-closeout-20261223.md 落卷（三层判表+三硬锚+k8s 原则/多副本约束+别名切换演练锚）——呈 BOD 承录转呈 CEO 裁 |
 
 | 巡检 | 2026-12-23T02:16:05Z+08 | 非②态：14 席全 idle·TMV 顶 ba5c695df（BOD §1107·10:14:30·约 1.5min·增补二十二③ 双评合卷承录呈 CEO 裁）sg 验顶同·15min 内有落卷（含 §1106 隧道全景图 03b81789c·tunnel-panorama-20261223.html）→非②态·TriRLC 87b73a3/TriCompany ce1c502 未变——网络通——零动作 |
+
+| 巡检 | 2026-12-23T02:36:17Z+08 | ②态（新序列首拍）：bod busy 余 13 席 idle·15min+ 零席落卷（末席 COS 48775ea4b 10:16 落·距约 20m）→报 BOD·网络通（fetch+ls-remote 验顶同）·TMV 顶 48775ea4b·TriRLC 87b73a3/TriCompany ce1c502 未变——零动作 |
