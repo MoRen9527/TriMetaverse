@@ -6005,3 +6005,8 @@
 - **深水第一层（CTO 定谳）**：三腿 baseUrl=8008 系（TriStaciss 缺省址）+key-cache 形——非 3333；a 步（default_model=deepseek-flash 现值已对）无效。
 - **深水第二层（BOD 实锚）**：第三腿 401 真因=「DeepSeek Anthropic API 401·key ****6863 invalid」——**键两把**：env 尾 7cdb（有效·CHAT-OK）≠调用用 6863——**provider 吃卡/解析链旧 key**。
 - **卡修毕**：TOS trimlc-card.json entry-deepseek-flash api_key_encrypted 重加密 7cdb（key-encryptor encrypt·TOS 机内指纹域·值 stdin 管道零打印·updated_at=14:18:18·密文 63b）——**refresh 触发形未出读数+复测仍 502**——key 链深水（6863 来源/缓存周期/refresh 端点形）交棒 CTO 源码级第三轮。
+## §一千一百二十九·r-cos 复活·TriModel TOS 挪位全线闭环（2026-12-23 22:33·H 判据 200 达成）
+
+- **终杀招**：resume 半档归档（0554a880.jsonl 39KB+b9839c4d.jsonl 2.9KB→projects\D--TriRLC\archived-20261223\·CTO 定谳「B4 硬清残档×Anthropic strict 校验张力」）+clear-rcos-seat 再清+fresh 无 resume 复测——**HTTP=200**·r-cos 回执完整正常中文（域认知自报+验证拍语义问询·模型正常工作）·task completed·新会话 2cfe99a2。
+- **TriModel TOS 挪位全线闭环**（施工序 A–H 全毕）：①server/proxy 双 unit TOS 在役（systemd 守护）②河源旧部署退役③两机八腿门④daemon env 接入⑤key 链双层修（tier2 污染缓存删+卡 7cdb 重加密）⑥链直连腿配置（TRIMODEL_FALLBACK_CHAIN）⑦resume 半档归档——**r-cos 200**。
+- **教训族沉淀候选（候 CTO 055 素材线）**：①B4 硬清×端点 strict 校验张力（半档 resume）②tier2 缓存跨期污染（applyKeyCacheToEnvironment 无条件覆盖）③无守护家族 TriModel 变体（D-119 并谱）④库 stream 挂 vs 直连 200 双形实证（增补十八①②素材）。
