@@ -5913,3 +5913,12 @@
 ## §一千一百一十二·真源 v1.0.1 随摘过时注（2026-12-23 13:06·指针行）
 
 - tos-port-registry.json v1.0.0→**v1.0.1**（lastSyncedAt 13:06）：摘 audit.notes「8711/13389/18722 回归在途」过时注（§1111 实锚 11 口全 UP 后自然过时）·restarter 判据补新机 v14 形（60s 循环拍）；derived version_aligned 1.0.1·全景图 HTML meta 同步 v1.0.1。端口态零变化·纯注记刷新。
+## §一千一百一十三·TABLET legN 入 keeper+形态定稿 v4+自愈实锚（2026-12-23 13:13–14:02·CEO 报「本机连 TriRLC 远程桌面不通」随起）
+
+- **起因**：TABLET 13389 新机 RDP 客户端腿死——裸任务 tmp-rdp-tunnel-13389（schtasks Run·无守护）累积消亡；TOS:13389 门（新机 legD）全程 UP 非其责。处置=legN（-L 13389）入 TABLET keeper 六腿形+tmp 任务 DISABLE。
+- **事故四连坑（处置途中连环爆·全实证）**：①cmd 壳 timeout /t 60 无 stdin（wscript 拉起）立即返回=高频循环→probe/spawn 竞态堆积 15 条 13389 腿（CEO 质询「同构后怎么还有 keeper.cmd」正中要害——**同构只统一了腿定义文件名·循环位置两机不同**）②legN probe 形 bug：-L 腿误用 -R 形 CIM 匹配（'*:13389:…' 不匹配「-L 13389:…」）→每拍假判缺堆积③长驻 while 循环 pwsh 两链均僵死（72124/59120——链活不干活·CIM/Start-Process 疑句柄竞态·本机环境）④schtasks /Create 引号坑产空 action 壳任务（Result=0 假绿·keeper 未被调）。
+- **定稿形（keeper v4+TriMLC-Tunnel-Keeper 任务）**：keeper.ps1 单轮短命（probe 六腿+spawn 缺腿即退）+任务每分钟拍（/SC MINUTE·全路径批件形创建绕引号坑）——**本机长驻循环形卡死实证后的环境适配**。自愈实锚：三 -L 腿全清→75s 任务拍单腿回归（8712/8708/13389 各 1 腿双栈）。
+- **同构终答（CEO 提问收形）**：腿定义两机同构（六腿同表·参数同形）；运行形按机适配——新机=ps1 内循环长驻（SYSTEM 任务冷启·v14·§1111 实锚）/TABLET=任务每分钟拍单轮短命（v4·§1113 实锚）——D-118③「循环拍+实锚验证」原则不变·实现载体分机定形。
+- **终态（14:02）**：TABLET 六腿全绿（本地 -L 8712/8708/13389 单腿+TOS 侧 -R 8713/13390/18723 UP）·**13389 CONNECT-OK（CEO RDP 已可连·已报）**·TriMLC mc_link connected+TCOS 门 ok（healthz 复验）；顺手清 12-13 老僵尸 ssh 181 条（M-SG 探针挂死族·CIM 枚举拖慢元凶）。
+- **真源 v1.0.2**：TABLET restarter 全改任务拍形+13389 client-gate owner 改 keeper legN+audit.notes 双机形并注——COS 审计基准随件。
+- **移交观察**：①R-HY DS 键探针挂死 ssh 持续累积（并行席进程卫生·非 BOD 域·知会 COS 转当事席）②TABLET 长驻 pwsh 卡死根因未深挖（候选 CTO 判读·不影响 v4 在役）③keeper.cmd/vbs 保留作手动兜底（v2 冷启动壳）④新机 D:\TriRLC 临时脚本清理项不变。
