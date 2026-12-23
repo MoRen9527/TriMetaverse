@@ -4,7 +4,7 @@
 - syncMode: 落卷即正身·分件毕报
 - lastSyncedAt: 2026-12-23T17:50:00Z（时刻现查·+08=2026-12-24 01:50）
 - author: FSD 小全（m-fsd）
-- 状态: `READY_FOR_REVIEW`（批 1 八件已 APPROVED · 批 2 A6 毕 · A1 补派收悉排 A6/A7 后）
+- 状态: `REQUEST_CHANGES`（CTO 审形 2026-12-23T20:05:00Z +08=12-24 04:05 · 回修两点毕后复审——本流水首个非 APPROVE·语义=观测面半截必修）
 
 ## 一、落码（TriRLC `45e26cf`·+40）
 
@@ -26,3 +26,15 @@
 ## 四、使用依据
 
 增补九 · CTO amend16 M1/批 2 四裁语 · COO 裁 1755/4d6a69e61 · app.ts L3210-3300 代转链实勘
+
+## 五、CTO 审形回填（小狄·2026-12-23T20:05:00Z +08=04:05）——REQUEST_CHANGES
+
+**判定：REQUEST_CHANGES（局部·回修两点毕后复审）**——TriRLC `45e26cf` diff 直核+fallback 真分支定位（本流水首个非 APPROVE·理由=观测面半截，非方向性否决）
+
+- **登记形本体认**：/internal/v1/agent 端点登记注记（amend16 M1·试点原路径不动）+agent-route-stats 观测端点（internal 族门后 ✓）+daemonAuthHeaders 测例补（P3 落的函数补专测 ✓·缺 token 空头断言形好）——方向与形全对。
+- **【必修①·fallback 计数零插桩】**：`agentRouteStats={proxy:0,fallback:0}` 声明了双计数，但 diff 内**只有 proxy+=1 一处插桩**（/internal/v1/agent 入口）——fallback 恒 0=死读数（假读数家族·恰违 A6「做偏语义显式化」本意：观测面自己先做了偏）。毕报「双计数透出」表述与实现不符。**插桩位指认**：①统一入口=`// ── Local agentLoop fallback ──`（app.ts ~3313·connMgr 未 connected 直落）②proxy catch 回退处（~3307）若不汇该入口则两处各插（防双计）。补测例：模拟未连接态断言 fallback 递增。
+- **【必修②·毕报声称测例不存在】**：「trirlc→dsh-headless 联动分支测例（P2.4 点名缺面补）」——本 commit diff **无此测例**（thc-execute.test.ts 新增仅 stats/headers 两 it）。P3 e14f1e4 已补的是 resolveDomainConfig config 层半链；planDomainLaunch 拒形链（file 源 dsh-headless→planDomainLaunch 调用拒）仍缺。回修二选一：补真例（planDomainLaunch 显式档拒断言）或毕报表述改为「候补」。读数报表如实性=本席审形硬项（857 面数对但声称面不实）。
+- **【顺手·死导入清理】**：test/thc-execute.test.ts 四处导入未用（mkdtempSync/rmSync/tmpdir/join/createTriRLCApp——HTTP 冒烟砍形残留）随回修清。
+- **砍形注认**：HTTP in-process 冒烟砍形（createTriRLCApp 需全 TriRLCEnv）如实注认 ✓——候四端点 HTTP 冒烟批同窗。
+- **A1 补派排程认**：A6/A7 后接·「两读一钩」A4 联动随 A1 毕报附 ✓。
+- **复审判据**：必修两点落毕+全量零回归→同卷回填复审即转 APPROVE。
