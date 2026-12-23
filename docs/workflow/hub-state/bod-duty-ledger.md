@@ -6020,3 +6020,9 @@
 - **CTO 三症定谳照录**：①SendMessage 跨域死信=**已知设计态**（未实现面·增补十二统一 THC 形态主验目标·已有卷候批开工即解·非缺陷）②悬空 tool_use=**resume 半档同族**（agent-core 回帧链 loop.ts:693/723 成对入档源码完整·BOD「与 B4 不同层」判读**不成立**——清 seat 杀在流中途即产半档·与 B4 张力同族）——修形=装配守卫（resume 装配校验尾部完整轮·截断到完整轮·候窗）③TUI 渲染候 CEO 样本。
 - **短期处置毕**：2cfe99a2 半档 jsonl 归档（archived-20261223）+clear-rcos-seat 再清——fresh 会话即净。
 - **根防纪律（r-cos 运维形）**：清 seat 前先等在途 turn 归零（清杀时点避开流中途）——候窗随半档守卫条。
+## §一千一百三十二·CTO 增补二十六读数源码勘承录（2026-12-24 00:14·判读照录+BOD 疑点撤）
+
+- **①seat_write_denied=fail-closed 正确态确认**——候窗修候选（CTO 给形）：allowlist 增「read」类或 read 默认放行——白名单粒度=写面而非读写分类·含只读 ls 全拒=席连探针都做不了·派活面基本不可用——**范围裁 CEO 面**。
+- **②400 messages.1=resume 半档族维持（非组装层 bug）**：CTO 源码核——agent-core toolResults 以 role:'tool' 入 messages（loop.ts:701）·deepseek-anthropic 翻译层完整投影（tool role→user tool_result blocks·deepseek-anthropic.ts:43-66·成对投影在案）——BOD「组装层以 system role 发送 tool_result」疑点源码面**不成立**（无 system role 发送路径）——BOD 无 400 请求体字节面实锚·**疑点撤·维持半档族判**（§1131 同族·如后续出实锚与源码矛盾再深勘）——处置同前案（清 seat→fresh）·根防=清杀避开流中途+装配守卫候窗。
+- **③渲染三新形照录素材线**：散开字符行=TUI 宽度/换行处理·双 tofu+裸 JSON=错误帧格式化面——**并入增补二十五三处同窗修形清单**（055 增补二十六勘正注随录）。
+- **④跨域 SendMessage 再实证=试点前预期内**（非回归）——增补十二主验目标+shell 全拒（①fail-closed 正确）·r-cos 现能力面干不了跨域派活=架构未实现面在案。

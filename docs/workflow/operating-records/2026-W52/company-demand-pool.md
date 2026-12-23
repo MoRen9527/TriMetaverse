@@ -1114,7 +1114,7 @@
 - 关联：attach 形（daemon 持有·WS 预检通过）——渲染瑕疵全为显示面·不影响功能（模型/工具/回执全通·r-cos 在役）。
 ### DEM-055 增补二十六 · TriMLC bod→r-cos 派活测试三读数（CEO 2026-12-24 00:12 TUI 实显截图实锚）
 
-- **读数① seat_write_denied（fail-closed 安全设计 ✓）**：r-cos 接「给TriMLC的bod发个你好」派活→调 shell_exec（ls/env 探索）→**受控拒绝**：「本席写面白名单未配置（fail-closed）。shell_exec 可经命令间接写入任意路径，写面未配置时一并受控拒绝。配置面：seats-rlocal.json 席条目 writeAllowlist」——r-cos 复活后 writeAllowlist 未配置=shell 全拒（含只读 ls）——**派活前需配置写面白名单**（范围裁=CEO/CTO 域）。
-- **读数② 400 tool_use 配对（组装层 role/块形疑点·候 CTO）**：拒绝帧（seat_write_denied）在 TUI 显示为「Seat·system」帧——**anthropic strict 校验拒 messages.1「tool_use 无 tool_result」**——疑点=TriRLC 组装层把 tool_result 帧以 system role/非标准块形发送（anthropic 形 tool_result 必须在 user 帧内）——候 CTO 组装层源码勘。
-- **读数③ 渲染三新形（增补二十五③ □tofu 之外新录）**：a) 用户输入行下「— e d . t o .」散开字符行（加载动画渲染乱候选）；b) 拒绝帧「□□{"error"...}」双 tofu 图标；c) 错误显示裸 English JSON（未本地化未美化）。
+- **读数① seat_write_denied（fail-closed 安全设计 ✓）**：r-cos 接「给TriMLC的bod发个你好」派活→调 shell_exec（ls/env 探索）→**受控拒绝**：「本席写面白名单未配置（fail-closed）。shell_exec 可经命令间接写入任意路径，写面未配置时一并受控拒绝。配置面：seats-rlocal.json 席条目 writeAllowlist」——r-cos 复活后 writeAllowlist 未配置=shell 全拒（含只读 ls）——**派活前需配置写面白名单**（范围裁=CEO/CTO 域）——**CTO 勘毕（00:14）确认 fail-closed 正确态**·候窗修候选=allowlist 增「read」类或 read 默认放行（白名单粒度=写面非读写分类·含只读 ls 全拒=席连探针都做不了·派活面基本不可用）。
+- **读数② 400 tool_use 配对（组装层疑点已勘撤·半档族维持——CTO 源码勘 2026-12-24 00:14）**：拒绝帧（seat_write_denied）在 TUI 显示为「Seat·system」帧——**anthropic strict 校验拒 messages.1「tool_use 无 tool_result」**——曾疑 TriRLC 组装层以 system role 发送 tool_result 帧；CTO 源码勘=**不成立**（agent-core loop.ts:701 role:'tool' 入 messages·deepseek-anthropic.ts:43-66 完整投影 tool→user tool_result blocks·无 system role 发送路径）——BOD 无 400 请求体字节面实锚·**疑点撤**——400 真因=resume 半档族维持（档尾 assistant tool_use 无随对 tool_result→上游 strict 拒）——处置=清 seat→fresh·根防=装配守卫候窗。
+- **读数③ 渲染三新形（增补二十五③ □tofu 之外新录）**：a) 用户输入行下「— e d . t o .」散开字符行（加载动画渲染乱候选）；b) 拒绝帧「□□{"error"...}」双 tofu 图标；c) 错误显示裸 English JSON（未本地化未美化）——**CTO 归窗（00:14）：并入增补二十五三处同窗修形清单**（散开字符=TUI 宽度/换行处理·双 tofu+裸 JSON=错误帧格式化面）。
 - **跨域消息再实证**：本测试即「r-cos→TriMLC bod 跨域发消息」——SendMessage 跨域=架构面未实现（增补十二主验目标·候批）+shell 全拒——**r-cos 现能力面干不了此活**（对话/分析/Task 系可用）——增补二十四教训②（业务面/控制面分离）再实证。
