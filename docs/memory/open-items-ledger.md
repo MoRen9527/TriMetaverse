@@ -4125,3 +4125,5 @@ metadata:
 | 巡检 | 2026-12-23T02:36:17Z+08 | ②态（新序列首拍）：bod busy 余 13 席 idle·15min+ 零席落卷（末席 COS 48775ea4b 10:16 落·距约 20m）→报 BOD·网络通（fetch+ls-remote 验顶同）·TMV 顶 48775ea4b·TriRLC 87b73a3/TriCompany ce1c502 未变——零动作 |
 
 | 巡检 | 2026-12-23T02:56:10Z+08 | ②态第二拍（连续·合并观察）：bod busy 余 13 席 idle·15min+ 零席落卷（末席 COS 6e487ca7a 10:36 落·距约 20m）——不重报 BOD·网络通（fetch+ls-remote 验顶同）·TMV 顶 6e487ca7a·TriRLC 87b73a3/TriCompany ce1c502 未变——零动作 |
+
+| 巡检 | 2026-12-23T03:16:12Z+08 | ②态打破→有新落卷：cto/bod busy 余 12 席 idle·TMV 顶 883fc303a（COO 1737 自查拍·11:03:18·约 13 分钟）·sg 顶 6e817c3f4（BOD §1108·A 别名收口三侧完成态·TABLET/R-HY/sg 零残留+链路绿）→本地 883fc303a 漏推随本拍代推·15min 内有落卷（BOD §1108 11:02）→非②态·TriRLC 87b73a3/TriCompany ce1c502 未变——网络通——零动作 |
