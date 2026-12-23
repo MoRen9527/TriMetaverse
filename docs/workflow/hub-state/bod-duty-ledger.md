@@ -5992,3 +5992,9 @@
 - **CEO 质疑**：「deepseek 有余额怎么 fallback 耗尽」——**实测证成**：新机 daemon env DEEPSEEK_API_KEY 机内实测（值零出机）——/user/balance=**71.57 CNY·is_available=true**+chat 真实调用 **CHAT-OK**（id 29fb15ff）——**键面/余额完全正常**。
 - **§1125 CTO 判读精化**：502 成因=TriModel 未起（3333 refused）+**RLC fallback 链成员全配在 TriModel 名下**（TriModel 挂→全链穷尽）——**deepseek 直连腿不在 fallback 链**（key 在 env 躺着·链上没接）——「耗尽」耗的是绕不开 TriModel 的腿。
 - **增补十八①需求实证案例**：本故障=「TriModel 坏→直连 OpenAI 兼容端点兜底」设计的原型事故（批「进 055 不开工」）——**候裁参考**：①TriModel server 起不起（CTO 候窗裁·起了 r-cos 即活）②增补十八①直连兜底是否提前（CEO 裁）。
+## §一千一百二十七·502 每腿归因收口（2026-12-23 21:15·CTO 精化+载入链实锚）
+
+- **载入链实锚**：daemon.ps1 第 1 行 TRILC_ENV_FILE=trirlc-daemon.env（显式指路 ✓）+env.ts:99 loadEnvFileFallback 模块顶层调用（dist 兜底载入 ✓）→**daemon 进程 env 有 DEEPSEEK_API_KEY**（键在+载入在）。
+- **derr4.log 每腿归因**：三腿全「fetch failed」——tmv-deepseek-v4-flash(d0)→tmv-deepseek-chat(d1)→deepseek-flash(d2)——**连接层失败非 401**。
+- **判别实验**：新机 node fetch api.deepseek.com=**OK(401)**（连接成功·网络通）——**三腿 baseUrl 非官方=TriModel 系（3333 refused）**——**deepseek 直连腿不在 fallback 链定义**（key 有效+网络通+进程 env 有·链上没这条腿）。
+- **终形态**：key 回落有·**腿定义无直连**——修法①起 TriModel server（短平快·r-cos 即活）②fallback 链定义补直连腿（增补十八①原型·架构面）——CTO 意见=不提前①·候 CEO 裁。
