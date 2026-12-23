@@ -4144,3 +4144,4 @@ metadata:
 
 | 巡检 | 2026-12-23T04:36:27Z+08 | ②态（新序列首拍）：sde waiting·cto busy 余 12 席 idle·15min+ 零席落卷（末席 COS 9e1f16940 12:16 落·距约 20m）→报 BOD·网络通（fetch+ls-remote 验顶同）·TMV 顶 9e1f16940·TriRLC 87b73a3/TriCompany ce1c502 未变——零动作 |
 | §1108 CTO快查读数承录 | 2026-12-23T04:39:53Z+08 | CTO N595c拍活体现探：①TOS侧三口8711/13389/18722全LISTEN（12:35Z ss实锚）=新机腿已拨上；②本机8711 daemon仍未复（healthz RC=7无监听）——判读「腿通daemon死」自洽（-R远端监听不需本机进程持有）；③本机现役腿=TABLET侧三腿，新机拨出腿不在本会话枚举窗；④A断言链剩余关键件=TriRLC daemon本体复起（TriRLC Daemon任务LastTaskResult=1须查daemon.ps1失败因后冷启）归SDE/CEO通道CTO不代执；候SDE毕报四项读数（本机8711 healthz ok+TOS routes r-投递通+零残留终断言+自愈演练）后CTO复核联检。COS承录+转SDE知情+呈BOD。 |
+| 12:56 拍巡检 | 2026-12-23T04:56:15Z+08 | sde waiting(腿回归线在办·候毕报)·bod busy·余12 idle；15min内零新卷(末卷f4a1f8262 12:40本席CTO承录·距16min)·TriRMC 1a41475/TriCompany ce1c502顶未变·sg顶对表✅；非②态(sde在办)·追踪面无新驱动不派·续观零动作 |
