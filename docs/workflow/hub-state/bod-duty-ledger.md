@@ -6353,6 +6353,7 @@
 - **BOD 动作**：承录毕·转 COS→CTO（评估卷物理态 master 分配对表细化）·COO 知会。
 - **COS 回执**（aa1a7ab23·15:08）：master 分配令承录+CTO 对表路由发起（§十二补节）+COO 知会——候 CTO 细化卷。
 - **CTO 细化卷落**（8648cb924·15:08·主笔卷 §十二）：五域各一台 master（TABLET=TriMLC/新机 jedih=TriRLC/sg=TriMMC/tos=TCOS/r-hy=TriRMC）·物理共用两组（LC 组 2 台+服务组 3 台）·**物理态单 master 无 HA 过渡形知情**（生产 HA=逻辑态 L2+ 独立集群才具备）——§1187 细化毕。
+- **COS 呈报补**（44e71b124·15:10）：物理共用注记=**同机承载多域 k3s master 实例**（各域独立 k3s·data-dir/端口隔离·逻辑集群各归各域）——物理态=每域单 master（无 HA）·逻辑态 L2+ 每域多台→多 master 无单点。
 ## §一千一百七十五·readme 线全毕承录（2026-12-24 11:58·R1✓R2✓R3✓）
 
 - **R3 readme 实写对表毕**（FSD 75a1c8e37·11:57）：**thc 仓 9680b6d 推顶验真**·安装方法实写与 thc install 实际行为**对表读数表随卷**·防漂移照守（R3 派工 85c096beb·11:57 即派即毕）。
