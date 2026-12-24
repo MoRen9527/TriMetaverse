@@ -32,6 +32,7 @@
 - docs/training/: 岗位、模块、代码和流程培训材料
 - vendor/reference/: Hermes 冻结参考副本
 - runtime/cognition/: 元认知 contracts、kernel、providers，以及 chief-of-staff workflow / schedule source 回迁入口
+- TCOS 仓（github MoRen9527/TCOS·PRIVATE·§1176 立仓 root-commit 2c91c7d）：TOS 域专仓真源位——立仓段零代码迁移·模块级 Code Registry=TCOS/docs/registry/code-state.md（owner=CTO 面·§1174 §六 T4 定形 2026-12-24·T3 迁移路线 TCOS/docs/migration-route.md）
 
 ## Current Code Health
 
