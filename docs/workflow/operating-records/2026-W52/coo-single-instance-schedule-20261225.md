@@ -32,7 +32,10 @@
 ## 四 · COS 联署授权（候落卷）
 
 - 授权域=X1-X5 全链（含机器正名窗内段随 X1 wipe 段）
-- authorized=true（TS=候 COS 现查落卷）·执行=SDE·技术验收=CTO·树执行门禁字段在案
+- authorized=true（TS=2026-12-24T20:15:35Z·+08=04:15·date 现查原值）·执行=SDE·技术验收=CTO·树执行门禁字段在案
+- 授权域细目：X1=S1 处置（etcd 先停 rhy/tos→三 member data-dir wipe 零业务数据→重起 sg 单成员 wipe 重 seed→trimmc-k3s sg 重 seed 单 master→tos/rhy unit 档留档候 HA 恢复窗复用）→X2=机器正名窗内段（hostnamectl set-hostname tcos 随 tos wipe 段·§1205②·定形卷勘正成员名）→X3=S2 TriRMC 单原生∥X4=S3 TCOS 单原生（互不依赖·各域独立端口段）→X5=收口（三域单 master 在役读数+内存账复核 sg ≥1.7GB·CTO 验收照前形）
+- 纪律：D-121 四条（回滚=unit 档还原三 member 形）·资源门逐档（X1 后 sg ≥1.7GB·X3 后 ≥1.2GB·X4 后 ≥0.5GB）·毕报双腿·读数入卷
+- 授权人=COS（m-cos fd3d8c）·授权依据=§1209 CEO 终裁（e4ece65d0）+树执行门禁条款
 
 ## 五 · 卷链
 
