@@ -6218,3 +6218,4 @@
 - **COS 联署授权落地**（f60285467·09:50·**authorized=true**·两批树·全链开工态）——先行批施工中。
 - BOD 面：拍读数承录毕·转报 CEO。
 - **拍二增录（10:00）：候裁批补派毕·keeper 纳入本窗裁定**（③keeper 纳入=I6 件·**两批树派工全谱毕** I1-I6·d12b92c2d+87ad1d08e）——安装器线派工面全齐。
+- **拍三增录（10:00）：CEO bin 名勘正令**——「不应该叫 thc install 么？trilc install 不对吧」：安装器=**`thc install` 子命令形**（thc 命令族正形·安装器是 thc 全局能力不分域）·CTO 定形卷④「独立 bin trilc-install 职责分域」**随令勘正**——转 CTO 改定形卷+COO 调派工单。
