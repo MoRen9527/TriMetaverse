@@ -46,7 +46,7 @@
 
 - 写面：schtasks `\thc-keeper`（/SC MINUTE /MO 5 /TR "cmd /c echo keeper-heartbeat"）。
 - 任务实测定义（Get-ScheduledTask）：State=Ready·Action cmd /c echo keeper-heartbeat·Trigger TimeTrigger Repetition=PT5M Enabled=True·Principal jedih·LogonType Interactive·RunLevel Limited·Hidden=False·DisallowStartIfOnBatteries=True·MultipleInstances IgnoreNew。
-- 首跑：NextRunTime=创建后首个 5 分钟整点（创建 ≈20:09 → 约 +5min）；首跑读数候复核补记（§六）。
+- 首跑复核（20:14:16 +08 读）：LastRunTime=12/24/2026 20:14:01 · LastTaskResult=0 · State=Ready —— 注册后首跑成功（NextRunTime 顺延下一 5min 整点）。
 - **观察项（D-29 同族·候 CTO 裁）**：I6 Windows 形 TR=cmd（console 程序·Interactive·Hidden=False）→ 每 5 分钟交互式跑 cmd 有 conhost 闪窗风险（D-29 根因同族）；且现形=占位 heartbeat（`echo keeper-heartbeat`·FSD 技术债「keeper 骨架形」已记）。**候 CTO 裁：保留 / 改 VBS 包装无窗形 / 撤任务**；本席未擅改任务形。
 
 ## 三 · 观察项 / 待裁（4 条）
@@ -68,6 +68,7 @@
 - TriRLC src/cli/cli-install.ts（313 行实读）· src/cli/cli-thc.ts（install 分派）
 - 实测：本卷 §一/§二 命令 stdout·Get-ScheduledTask·Get-FileHash 前后对表·ssh tos 只读探
 
-## 六 · 补记（首跑复核）
+## 六 · 补记（首跑复核·2026-12-24T12:14:20Z 现查）
 
-- [候首跑后补记 Get-ScheduledTaskInfo LastRunTime/LastTaskResult]
+- Get-ScheduledTaskInfo（20:14:16 +08 读）：LastRunTime=12/24/2026 20:14:01 · LastTaskResult=0 · State=Ready · 首跑成功（cmd /c echo keeper-heartbeat 退出 0）· NextRunTime 顺延下一 5min 整点。
+- 首跑时刻现场 cmd keeper-heartbeat 进程数=0（瞬时进程已退）。
