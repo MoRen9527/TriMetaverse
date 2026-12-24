@@ -1640,3 +1640,4 @@ metadata:
 | §1192 S2/S3再裁 呈报/回执/知会毕 | 2026-12-24T11:54:14Z+08 | BOD呈报转CEO知情(01130764)·CTO回执(292e4795)·COO知会(9d51e95a)。候CEO云SG放行→S1 TriMMC开布；S2/S3候另窗。 |
 | §1192 COO回执：运营面排程随裁调整(§十三 6ae54c089·通知SDE 4384030b) | 2026-12-24T11:54:30Z+08 | 本窗任务范围缩为S1 TriMMC 3-master+切换四门验收收口；S2/S3本窗停·照D-116不预排；台账1843-1844(ed04f96bd·1e2ce03fa)。S1不启照守(候CEO云SG通道)。 |
 | 巡检 19:55 拍（m-sde busy·S1候云SG·B2部署批空档在办） | 2026-12-24T11:56:04Z+08 | m-sde busy(窗口空档B2部署批·云SG到→S1优先)·余idle→非全idle。sg顶1dbe69cd8(19:54)·本地无领先·15min内有落卷→不报BOD。候CEO云SG放行。复积0。 |
+| DEM-055 B2部署批首步卷(30901ebbd·B2_RECON_DONE)承录 | 2026-12-24T11:56:28Z+08 | 卷=docs/workflow/operating-records/2026-W52/sde-dem055-b2-recon-plan-20261224.md（SDE小布·未施工）。三域现况核对：TOS 8708健康·TriRMC 8710健康保持·TriRLC 8711停待起15进程；回滚预案先写；R17基线（本机 Available 1158MB 紧）；**3阻滞点候口径**：①thc exec 未接线 ②TOS 总编排落点 ③R17 单席实测（拟先起1席chat-headless测RSS→测算14席总账→过则全起/超则降档呈报·候确认）。已同文报COO/CTO。COS承录+回执SDE+呈报BOD。 |
