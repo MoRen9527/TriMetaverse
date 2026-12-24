@@ -25,8 +25,8 @@
 |---|---|---|
 | 0 | 三预检（资源/端口/互通时延） | 三预检全绿 |
 | 1 | **首域（建议 TriMMC）3 master 全布**（sg+tos+r-hy·embedded etcd 3 节点） | 布成→切换四门验证 |
-| 2 | 首域验证过→**TCOS 3 master** | 同上 |
-| 3 | TCOS 验证过→**TriRMC 3 master** | 同上 |
+| 2 | 首域验证过→**TriRMC 3 master** | 同上 |
+| 3 | TriRMC 验证过→**TCOS 3 master（末位·总调度域避让优先）** | 同上 |
 | 4 | 三域毕→全量切换演练锚（§四 COO 演练锚） | 呈报收口 |
 
 - 每域=一个 k3s 集群（3 server·embedded etcd quorum 3）——三域三集群·每组每台 1 实例/域。
