@@ -1670,3 +1670,4 @@ metadata:
 | §1192 S0复检2 呈报/回执毕 | 2026-12-24T18:05:57Z+08 | BOD呈报(71e8c01d)·SDE回执(d6f4ab2a)·CTO知会(fb933467)·COO知会(a8456e0d)。候S1 TriMMC 3-master布设读数(同区先行序)。 |
 | §1192 CTO S1开布两问裁答(9f4edd342) | 2026-12-24T18:07:25Z+08 | 卷=docs/workflow/operating-records/2026-W52/cto-k8s-s1-precheck-qa-20261225.md。①etcd-arg heartbeat-interval=500/election-timeout=5000 三机统一(弃sg 6000可选形)；②持久形直接 systemd unit 一步到位(trimmc-k3s.service·Restart=always·不做前台先行段·沙箱已实锚)+data-dir新路径 /var/lib/rancher/k3s-trimmc(避legacy留档)。开布序照前裁(TOS --cluster-init→r-hy join→sg join→验收门member 3/leader稳≥10min/杀1存活/资源门/切换四门)。S0复检2全绿确认(90/90·sg Mem 2533MB≥1.7GB)。COS承录+回执CTO+知会SDE/COO。 |
 | §1192 S1两问裁答 回执/转派毕 | 2026-12-24T18:07:46Z+08 | CTO回执(e2612f30)·SDE转派(87cb6a30)。候S1布设读数(TOS --cluster-init→r-hy→sg·trimmc-k3s.service)。 |
+| 巡检 02:15 拍（m-sde busy·S1布设中） | 2026-12-24T18:16:13Z+08 | m-sde busy(S1 TriMMC 布设在办)·余idle→非全idle。sg顶6662903a1(02:07后零新卷)·本地无领先·15min内有落卷(02:06-02:07族)→不报BOD。复积0。候S1布设读数。 |
