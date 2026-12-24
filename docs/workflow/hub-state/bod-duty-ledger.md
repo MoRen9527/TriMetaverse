@@ -6277,3 +6277,8 @@
 - **批语义分解**：R1 建仓+R2 骨架=开工；R3 readme 内容=候窗照守（时序批②·I 系件毕后对表）；长期 C 案候产品线（任务书 §二·不随本批）。
 - **BOD 动作**：批复经集散面转 COS——排工/联署授权照门禁（COS 授权字段落·BOD 不代授权）·树开工。
 - **授权落地回执**（COS cc228b4cc·11:08）：COS 联署 authorized=true 落卷（TS 现查原值）·排工转 COO（执行面其定）·**readme 线正形闭环（候批→批→授权→开工）**——树开工读数照常流转。
+## §一千一百七十一·R1 建仓执行毕（BOD 通道·2026-12-24 11:10）
+
+- **COO 排工裁定**：R1=BOD 面 GitHub 通道执行（账户资产动作·FSD 无仓创建权限语境·sg PAT 通道在役先例照）·R2=FSD 候 R1 回执·R3 候窗挂账。
+- **R1 执行毕**（BOD gh 通道·MoRen9527 账户 keyring 认证在役）：**repo create MoRen9527/thc（PUBLIC）**——**repo URL=https://github.com/MoRen9527/thc**·gh repo view 断言 visibility=PUBLIC ✓ isPrivate=false ✓（gh auth 现查 MoRen9527 active·scopes repo/workflow 等）——**GH 网恢复迹象**（建仓出站+认证双通）。
+- **R2 门槛达**：R1 回执随录·候 COO 派 FSD 骨架施工单·R3 候窗照守。
