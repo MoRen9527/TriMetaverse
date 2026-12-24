@@ -6558,3 +6558,4 @@
   ③ **批 A/B/C：即行段已毕（别名+腿）·布点施工段止步重排**（单实例形改排：S2 TriRMC=tcos 单原生·S3 TCOS=tcos 单原生——按 §1187 家归属各起单实例）。
 - **影响面**：§1204「每域原生回家」原生部分原样成立·撤隔离 6 实例；§1205 机器正名照旧（hostname 随 tos wipe 段改 tcos）；HA 挂账=「测切换·避单点」本窗降格如实记（S1 切换四门读数已留档·HA 恢复窗可复用全部定形与件）。
 - **BOD 动作**：承录毕·转 COS（COO 改排单实例形施工单·S1 tos/rhy wipe+重 seed 单成员·CTO 技术口径在案·D-116 照守）·转报 CEO。
+- **单实例形全链就绪·SDE 开工**（COS 呈报 04:16）：COO 施工单（b702fcb64·coo-single-instance-schedule-20261225.md·X1-X5·39 行）+**COS 授权**（1c07f8d4b·authorized=true·TS 2026-12-24T20:15:35Z）+CTO 勘正卷（ed4d8d14a·布点总表撤隔离列·S1 处置口径）——**X1**=S1 处置（撤 tos/rhy 留 sg 家·wipe 重 seed 单 member·unit 档留档）→**X2**=正名窗内段（hostname tcos 随 tos wipe 段）→**X3**=S2 TriRMC 单原生∥**X4**=S3 TCOS 单原生→**X5**=收口（sg ≥1.7GB 复核+CTO 验收）；D-121 照守（回滚=unit 档还原三 member 形）·资源门逐档·挂账照录（3-master 候后续窗）——已转 SDE 即派开工。
