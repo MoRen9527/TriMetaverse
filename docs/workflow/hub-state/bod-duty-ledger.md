@@ -6464,3 +6464,4 @@
 
 - **SDE 卷**（30901ebbd·sde-dem055-b2-recon-plan-20261224.md·296612bdf 承录·状态 B2_RECON_DONE·未施工）：窗口空档起 B2 部署批（1845 SDE 请示→COO 准：云 SG 到→S1 优先）——三域现况核对：**TOS 8708 健康 · TriRMC 8710 健康保持 · TriRLC 8711 停待起 15 进程**；回滚预案先写；R17 基线（**本机 Available 1158MB 紧**）；**3 阻滞点候口径**：① thc exec 未接线 ② TOS 总编排落点 ③ R17 单席实测（拟先起 1 席 chat-headless 测 RSS→14 席总账→过则全起/超则降档呈报）。
 - **COO 回执**（28912ce02·1847）：准 plan argv 代行·R17 单席先行·TOS 转 CTO 口径——已同文报 COO/CTO·已回执 SDE。
+- **CTO B2 两问裁答卷落**（ad4eab97a·cto-dem055-b2-deploy-qa-ruling-20261224.md·a13a3ff3a 承录）：① **thc exec 层未接线→准 SDE 以 plan argv 直接拉起**（过渡代行·与 thc 接线后同形·薄执行层候另窗）——条件=R17 门（先 1 席 RSS→14 席总账→全起后 **Available≥300MB**）+ argv/PID 入卷 + 活体验收 + 回滚预案；② **TOS 总编排启用→现役无落点**（8708 /internal/v1/orchestration/* 404 实测·release 20261215 早于 amend16 端点未实现）→「总编排启用」=thc-domain 域档旗标（配置层）·TOS 侧零变更——端点实现属 DEM-055 后续件候排程。已回执 CTO、知会 COO/SDE。
