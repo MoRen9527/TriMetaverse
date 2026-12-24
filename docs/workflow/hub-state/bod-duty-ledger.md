@@ -6414,3 +6414,8 @@
 - **CEO 令**：「停了5分钟拍」——5 分拍值守侦拍（cron ddd12bcc·02:29 令·02:35 起·session-only）**止**。
 - **BOD 动作**：CronDelete ddd12bcc → Cancelled ✓ · CronList 空——自本拍起停探（15:56 起至停拍无新增量·在途链无断链信号）。
 - **候窗照旧**：18:00 TCOS 独立仓施工窗（T1-T4·055-059）候 CEO 令启；k8s 评估线候后续令——无拍面自探·来件照承录。
+## §一千一百九十二·CEO k8s 开工裁答令承录+新机 WSL 探针读数（2026-12-24 16:17）
+
+- **CEO 裁答原话**：「18点以后3台服务器可以先开始开工，pc等第三台」——k8s 多 master 布点方案开工裁答：**服务组 3 台（sg/tos/r-hy）18:00 后可先开工**（TCOS/TriMMC/TriRMC 三域 3 master 真 HA 布点·§1189 合流版布点形）·**LC 域 PC 候第 3 台 PC 加入再排**。
+- **BOD 动作**：承录毕·转 COS 链（COS 承录+CTO/COO 排工照 D-116 门禁）·WSL 探针读数随附。
+- **新机 WSL 探针读数**（TriRLC 新机 WIN-20261220BIR·经 TOS:18722 administrator·16:17 现查·活体直探）：①Windows 10 专业版 Build 19045.7291（22H2）②**无 WSL**：where wsl 找不到·C:\Windows\System32\wsl.exe 无·C:\Program Files\WSL\ 无·HKCU\Software\Microsoft\Windows\CurrentVersion\Lxss 注册表键无 ③**DISM 功能清单（49 项）无 Microsoft-Windows-Subsystem-Linux / VirtualMachinePlatform / Hyper-V 条目**（=镜像未带这些可选功能·精简形）④VirtualizationFirmwareEnabled=True·HypervisorPresent=False ⑤**结论：新机现态没有 WSL**——WSL2 内 k3s 候选路径现不成立（要 WSL 需补组件或换 Linux 原生 PC·第 3 台 PC 选型参考）。
