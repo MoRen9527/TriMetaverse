@@ -6517,3 +6517,4 @@
 - **CEO 令**：「那排个窗把S2/S3的容器隔离沙箱做了」——**S2/S3 前置的容器/命名空间隔离形（候选甲）沙箱验证正式排窗开工**（CEO 令=开工令·本令即窗）。
 - **范围**（照 0eb8926d7 候选甲+COS/COO 既有排程参照）：同宿主多 k3s 实例隔离形沙箱——容器/独立 netns+mountns 形在 sg（或合适机）验证：① 隔离形 k3s server 起得来且与在役 TriMMC k3s 并存互不干扰 ② flannel.1/cni0、/run/k3s、stream 口三共享面全隔离实证 ③ external etcd 数据面照 d06040750 形 ④ 沙箱清场纪律（探针目录·不进生产位）——**过→S2 TriRMC 布点照排；不过→停刀回 CTO 再裁（乙串行轮域候选）**。
 - **BOD 动作**：承录毕·转 COS（排工路由 COO→SDE·CTO 技术口径在案·D-116 门禁+树执行门禁照守·COS 联署授权落卷后方开工）。
+- **COO 排工单+COS 授权落卷**（0ed9e79a0 排工单 36 行·092a77a9d 授权·COS 呈报 03:26）：**authorized=true**（TS=2026-12-24T19:26:04Z 现查原值）——授权域=**W0 隔离方案定形**（systemd PrivateNetwork/NetworkNamespacePath+BindPaths·非容器运行时依赖优先）→ **W2 三共享面隔离** → **W1 与在役 TriMMC 并存（零触碰）** → **W3 external etcd 照 S1 形** → **W4 沙箱清场**；分支=过→停刀呈报候 S2 TriRMC 照排（另令）·不过→停刀回 CTO 再裁（乙候选在案）；已回执 COO、转 SDE 窗后开工（本令即窗）。
