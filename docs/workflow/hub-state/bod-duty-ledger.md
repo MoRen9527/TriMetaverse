@@ -6485,3 +6485,9 @@
 - **脚本动作**：① fDenyTSConnections=0 ② TermService 置自动+启动 ③ 防火墙放行「远程桌面」规则组 + 兜底入站规则 TCP 3389（RDP-ENABLE-SCRIPT-TCP3389）④ 复核三项（开关/服务/3389 监听）；非管理员自动 RunAs 提权（UAC 点「是」）；结束 Read-Host 停窗。回滚注：fDenyTSConnections=1 + 删规则。
 - **本机现态**（脚本前活体）：fDenyTSConnections=0·TermService=Running·3389 监听=True（本机 RDP 已开·脚本为幂等形）——未实跑（本席非提权·UAC 需人工点）。
 - **TriRLC 新机实测通过**（2026-12-25 00:48·CEO 令「在TriRLC上试下」·经 TOS:18722 administrator）：scp 传两件到 `C:\Users\Administrator\Desktop\`（md5 双机同值 c51ba90b…/29e820a3…）→ 跑 `enable-rdp.ps1`（SSH 会话 admin=True·自动提权段不触发·无需 UAC）→ 四步全 OK·复核 fDenyTSConnections=0·TermService=Running·3389 监听=True·RC=0 → 事后验：规则 RDP-ENABLE-SCRIPT-TCP3389 Enabled=True·远程桌面组 3 条 Enabled——前态同（RDP 本已开·幂等无副作用）·SSH 通道无损（同连接验完）。
+## §一千二百·CEO「127.0.0.1:13389 连不上」诊断（2026-12-25 00:54）
+
+- **CEO 报**：「我从本机127.0.0.1:13389连不上了」。
+- **BOD 活体诊断**（00:50–00:54）：链路三段全在=① TABLET:13389 LISTEN（ssh -L 13389:TOS:13389·pid 29704·00:41:03 建）② TOS:13389 LISTEN（sshd pid 223626·ESTAB peer 36.143.223.78=新机 · legD 进程 10188·00:49:49 建）③ 新机 3389 LISTEN（fDenyTS=0·TermService Running）——TABLET→127.0.0.1:13389 TCP connect OK 且 1.5s 保持（read 超时=服务端等客户端 RDP 握手·正常）。
+- **撞窗推断**：新机全部 ssh 腿创建于 00:49:49–00:50:50（keeper 发现腿失后重建·keeper pid 7296 12-24 10:42 起在）、TABLET 侧腿 00:40:50–00:43:39 重建；同窗 18722 实测一次 Connection refused——**腿重建窗口内 13389 断约 1 分钟→撞窗即连不上**；与 RDP 脚本无关（脚本 00:47–00:48 跑·TABLET 腿 00:40 已在先；keeper.log 尾部多次 Connection reset by 39.108.232.105 port 22）。
+- **现态**：腿齐（新机 8 条：4568/4984/10188/5612/3796/10024/5616/10600·TABLET 8 条）·链路通——**请 CEO 重试 127.0.0.1:13389**。
