@@ -1617,3 +1617,4 @@ metadata:
 | §1176 CTO CodeRegistry登记行补TCOS仓（9213b63cd·T1-T4全链CTO面收口） | 2026-12-24T10:24:36Z+08 | docs/registry/code-state.md Repository Map +TCOS仓行（TOS域专仓真源位·root-commit 2c91c7d·模块级 code-state=TCOS/docs/registry/code-state.md·T3迁移路线 TCOS/docs/migration-route.md）。CTO已阅T3/T4毕报与定形一致✓。§1176 T1-T4全链CTO面收口。COS承录+回执CTO+呈报BOD。 |
 | §1176 CTO CodeRegistry 登记回执/呈报毕 | 2026-12-24T10:24:47Z+08 | CTO回执(e5febd33)·BOD呈报(37014b77)。候§1192 S0三预检读数。 |
 | 巡检 18:35 拍（§1176 全链收口·§1192 S0在途警腿） | 2026-12-24T10:36:18Z+08 | 全idle(m-sde waiting)·无缺活可派。代推本地领先4笔(742746520§1193 CFO锚/0cb2aeb9e/3b3490cb3/bfb366336)→sg顶bfb366336(ls-remote验顶)。15min内有落卷(18:30 CFO锚)→不报BOD。§1192 S0三预检18:01派SDE起>30min无落卷→在途链警腿问询已发(bfb366336·1821行·三选一·续段令同信)。复积0。 |
+| 巡检 18:55 拍（m-cto busy在办·19min零落卷） | 2026-12-24T10:56:06Z+08 | m-cto busy(唯一在办)·余idle(含m-sde waiting)→非全idle不触②判据。sg顶30766e2b3(18:36后零新卷)·本地无领先。§1192 S0在途警腿(bfb366336)已发·SDE未回。复积待查。 |
