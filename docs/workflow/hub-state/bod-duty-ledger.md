@@ -6520,3 +6520,8 @@
 - **COO 排工单+COS 授权落卷**（0ed9e79a0 排工单 36 行·092a77a9d 授权·COS 呈报 03:26）：**authorized=true**（TS=2026-12-24T19:26:04Z 现查原值）——授权域=**W0 隔离方案定形**（systemd PrivateNetwork/NetworkNamespacePath+BindPaths·非容器运行时依赖优先）→ **W2 三共享面隔离** → **W1 与在役 TriMMC 并存（零触碰）** → **W3 external etcd 照 S1 形** → **W4 沙箱清场**；分支=过→停刀呈报候 S2 TriRMC 照排（另令）·不过→停刀回 CTO 再裁（乙候选在案）；已回执 COO、转 SDE 窗后开工（本令即窗）。
 - **候选甲沙箱验证四项全绿【过】**（SDE 卷 ffd601c6f·**SANDBOX_W0W4_GREEN**·90e438ee1 承录·03:38·候 CTO 技术验收）：W0 定形=**netns+PrivateMounts+BindPaths 双隔离**（零容器运行时依赖·同端口段 ns 内天然重号共存 6443/9345/10250/10010·S2/S3 照抄要点在卷）；W2 三共享面隔离实证 ✓+**第四面新知**=默认 kubeconfig 路径 /etc/rancher/k3s（k3s 必写·--write-kubeconfig 不豁免）——两起 kubeconfig 事件如实记卷 §四（已修复·**TriMMC 集群态全程无损**）；W1 并存 ✓=TriMMC 3/3 Ready+etcd 3/3 零触碰·沙箱独立 API 读写；W3 数据面 ✓=独立 external etcd member 一致照 S1 形；W4 清场 ✓=零残留（8 路径/unit/netns/veth 清点毕）——**分支=过 → S2 TriRMC 布点候照排（另令）**。
 - **CTO 验收 ACCEPTED·§1203 沙箱窗收口**（80d6c0bd0·03:39·77e8fd3cf 承录）：独立复核（03:38 只读）=TriMMC 三节点全 Ready（沙箱全程在役）·kubeconfig 真身在位 ✓·W0-W4 五项全过——**S2 TriRMC/S3 TCOS 布点形技术面就绪**（照 W0 定形+external etcd 照 S1 形）·候排程令（另令·D-116 照守·排程取舍归 COO）·SDE standby。
+## §一千二百零四·CEO 布点形新案·每域原生回家（2026-12-25 03:46·候 CTO 定形）
+
+- **CEO 方案**（原话语义）：**TriMMC=sg 原生+TriRMC/TCOS 上隔离；TriRMC=r-hy 原生+TriMMC/TCOS 上隔离；TCOS=tos 原生+TriRMC/TriMMC 上隔离**——每域一台原生「家」+两台隔离，**回归 §1187 机位归属**（sg=TriMMC 家/tos=TCOS 家/r-hy=TriRMC 家）。
+- **BOD 初判（转 CTO 定形候裁）**：① 实例总数不变（三台 × 3 k3s+3 etcd·原生 3/隔离 6 与现行裁相同）② HA 不降（每域 3 master 仍跨三机·quorum 不变）③ 每域有原生家=运维面更清晰 ④ **代价=TriMMC 现役 tos/r-hy 两个原生实例搬进隔离形**（集群零业务数据·重建成本低·sg 原生家不动）⑤ **新增检查点=隔离形 etcd/k3s 跨机可达**（宿主需将 2579/2580/2779/2780 等口转发进 ns·沙箱 W3 为本机验证·跨机进 ns 实证归 S2 施工）⑥ 资源=sg 终态 3 实例 ~1.1-1.3GB 余量（贴 S3 门 0.5GB 以上）·tos/r-hy 6.4GB+ 充裕。
+- **BOD 动作**：承录毕·转 COS（CTO 出技术定形卷候裁→COO 排工·D-116 照守）——候 CEO 确认后随令生效。
