@@ -39,4 +39,7 @@
 ## 五 · COS 联署授权（候落卷）
 
 - 授权域=即行段+批 A+批 B+批 C 全链（含 §1205 机器正名随 TOS 停+wipe 段）
-- authorized=true（TS=候 COS 现查落卷）·执行=SDE·技术验收=CTO·树执行门禁字段在案
+- authorized=true（TS=2026-12-24T19:56:10Z·+08=03:56·date 现查原值）·执行=SDE·技术验收=CTO·树执行门禁字段在案
+- 授权域细目：即行段（§1205① ssh config tcos 别名+两 LC keeper legs·零中断·即刻起）∥批 A=S2 TriRMC（r-hy 原生家+sg/tos ns-trirmc）∥批 B=TriMMC 搬迁（tos/r-hy 进 ns·etcd 重建·sg 家不动·hostname 正名随 TOS 停+wipe 段）∥批 C=S3 TCOS（候 A/B 验收过同形直落）
+- 施工首步=跨机进 ns 探针（批 A/B 共同前置门·不过即停刀候 CTO 裁）；检查点五条+资源门逐档（B 后 sg ≥1.7GB／A 后 ≥1.2GB／C 后 ≥0.5GB）+回滚预案先于施工+现役 TriMMC 批 A/即行段零触碰
+- 授权人=COS（m-cos fd3d8c）·授权依据=§1207 CEO 确认令（6d78de400）+树执行门禁条款
