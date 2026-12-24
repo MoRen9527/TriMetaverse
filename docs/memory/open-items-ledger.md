@@ -1615,3 +1615,4 @@ metadata:
 | §1176 T3/T4 定形+毕报 回执/呈报毕 | 2026-12-24T10:06:23Z+08 | CTO定形回执(2b63ad24)·BOD呈报(d74bd91e·a7bfe081)·FSD毕报回执(5dce21c8)。§1176 四段全毕·候§1192 S0读数。 |
 | 巡检 18:15 拍（窗开后首拍·§1176四段全毕·候§1192 S0） | 2026-12-24T10:16:15Z+08 | 全idle(m-sde waiting)·无缺活可派。sg顶5d32c3cac(代推BOD补五·本地领先1笔已推·ls-remote验顶)·15min内有落卷(18:06族)→不报BOD。窗开后读数：§1176 TCOS 四段T1-T4全毕(18:01-18:05)·§1192 S0三预检已派SDE(18:01·msg 4a27d52f)·候SDE读数。复积0。 |
 | §1176 CTO CodeRegistry登记行补TCOS仓（9213b63cd·T1-T4全链CTO面收口） | 2026-12-24T10:24:36Z+08 | docs/registry/code-state.md Repository Map +TCOS仓行（TOS域专仓真源位·root-commit 2c91c7d·模块级 code-state=TCOS/docs/registry/code-state.md·T3迁移路线 TCOS/docs/migration-route.md）。CTO已阅T3/T4毕报与定形一致✓。§1176 T1-T4全链CTO面收口。COS承录+回执CTO+呈报BOD。 |
+| §1176 CTO CodeRegistry 登记回执/呈报毕 | 2026-12-24T10:24:47Z+08 | CTO回执(e5febd33)·BOD呈报(37014b77)。候§1192 S0三预检读数。 |
