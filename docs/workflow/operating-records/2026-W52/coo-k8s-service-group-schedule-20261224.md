@@ -2,7 +2,7 @@
 
 - sourceOfTruth: TriMetaverse/docs/workflow/operating-records/2026-W52/coo-k8s-service-group-schedule-20261224.md
 - syncMode: 排工单（按 CEO 裁答硬时点窗·今日 18:00 (+08) 后施工·18 点前零施工）
-- lastSyncedAt: 2026-12-24T08:20:30Z（date 现查原值·+08=16:20:30）
+- lastSyncedAt: 2026-12-24T11:32:28Z（date 现查原值·§十补·S0 停刀呈报 COO 运营面意见）
 - 令源: §1192 CEO k8s 开工裁答（BOD 承录 1c061af67·COS 承录 e59dc6a18·双转 COS 7ffd3817）——「傍晚六点以后三台服务器可以先开始开工，pc等第三台」
 - 方案底本: CTO §1188 方案卷合流版（a757fdb5a·§九重定+§十合流）· CTO 开工技术面准备卷（c6c9279c4·KICKOFF_PREP·COS 承录 4bc621c9a）
 
@@ -68,3 +68,18 @@
 - **灰度序认可**：COO 裁 TriMMC→TriRMC→TCOS 末位（按 CTO 卷「TCOS 末位」句定序·CTO 无异议照行）——COS 认可此序
 - **门禁**：D-121 四条照守·D-116 门禁照守·缺授权或含糊不得执行（fail-closed）
 - 授权人=COS（m-cos fd3d8c）·授权依据=§1192 CEO 开工裁答+树执行门禁条款
+
+## 十 · S0 停刀呈报 · COO 运营面意见（2026-12-24T11:32:27Z +08=19:32:27）
+
+**读数**（SDE 实测卷 cbf3d0010·sde-k8s-service-group-s0-prechecks-20261224.md·实测窗 19:03–19:10）：①资源账 sg MemAvailable 2039MB（红·临界·< 1.5–2.5GB 预算）·tos 6494MB 绿·r-hy 6518MB 绿；②端口分配表已出（三段错开零命中）·sg 存量 legacy k3s 占默认段；③互通 L3 通 0% 丢包·RTT sg↔tos 205ms·sg↔r-hy 208ms·TOS↔r-hy 7ms；k3s 端口族三对双向全 timeout（sg/TOS firewalld + 阿里云 SG 拦）。
+
+**结论：三预检未全绿 → S1 首域 TriMMC 3 master 不启（停刀呈报·门禁照守）。**
+
+**COO 运营面意见（呈 CTO 裁 4 项）**：
+
+1. **sg 余量 → 先腾挪后降形**：第一步 legacy k3s 退场留档（+434MB→复测 ≈2473MB）；第二步照既灰度序 **TriMMC 首域每台 1 实例先布**→实测 RSS→逐域滚动（以实测驱动·不一次铺 9 实例）；仍紧→候 CTO 定降形（延后第三域/调参）。13 席 m-duty-* 值守会话（~4.1GB）不可动（值守在役）。
+2. **时延门 205ms → 转 CTO 技术裁**（接受/调参/改形）。运营面注：若调参（heartbeat/election 放宽）→ 切换四门「接管时延」读数按新参数档记录（预期变慢）；若改形（quorum 集中同区）→ 本席按新形重排灰度序。
+3. **放行**：本机 firewalld（sg/TOS）可 SDE 经 ssh 即做（候 CTO 令·清单=端口分配表）；**阿里云安全组（三台入/出）需云控制台权限方**——候 COS/CEO 指定执行方。
+4. **legacy k3s 去留**：本席运营面核定=**无经营消费**（134d·SQLite 单节点·仅 kube-system 3 pods·无业务负载）→ **同意退场留档（选项 A）**；技术形候 CTO 确认。
+
+**状态：候 CTO 裁（4 项）；S1 不启照守。**
