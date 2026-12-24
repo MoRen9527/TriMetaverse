@@ -50,3 +50,31 @@
 ## 五·使用依据
 
 §1174 CEO 方向批（ba003c5e8 草案·现在建 charter 触发启用）· §1164 评估卷（a92b7c0bc+c9f4648a0·§二 charter 要点/四接口点③正身裁/TriOrchKit 终态）· 增补十六（TOS 总编排定形）· 抽包族范式（迁移纪律）· D-116 正形（CEO 正式批后 COO 排工）
+
+## 六·§1176 T3/T4 扩围定形（T1/T2 已毕后补·2026-12-24T10:03:49Z +08=18:03:49）
+
+**T1/T2 已毕**：TCOS 仓建（MoRen9527/TCOS PRIVATE）+ 骨架 root-commit 2c91c7d（README+charter+四预留位·零搬迁·FSD 毕报 dabdb426d）。
+
+### T3 内容迁移/落码路线（055-059 扩围·五 DEM 归属裁）
+
+**总原则**：按域职责切——**总编排/TOS 域面落 TCOS 仓；各域执行体/控制器面不迁（§1174 不迁清单照旧）**。
+
+| DEM | 需求 | TCOS 仓件（落码 TCOS 仓） | 不迁（在别处） |
+|---|---|---|---|
+| **055 族** | 统一 THC/抽件/总编排 | 总编排面=触发窗段 4 件清单照旧（os 面 40+/orchestration-kit/A7 账本/TriOrchKit 活件） | thc 命令族/安装器（TriRLC 控制器域·§1174 不迁清单） |
+| **056** | 收 IPD 进 TOS 调四域执行 | **IPD 调度面代码**（TOS 调四域执行调度/流程状态机·orchestration 目录） | 四域执行体（各域 daemon 本体）·IPD 流程定义文档（治理面） |
+| **057** | 统一规划 FADE 实例 | **FADE 实例执行/调度代码面**（属总编排调度面） | FADE 规范/治理文档（TriCompany 治理面） |
+| **058** | TriModel 每席模型配置 | **TCOS 消费端**（TCOS 读取每席模型配置的消费代码）·配置真源单源=TriModel 配置层 | TriModel 本体（TriModel 仓）·席位卡真源（TriRLC 席档区） |
+| **059** | TOS 用户提交任务入口 | **用户面接口**（提交入口/自动解析/计划/实施编排）+付费储值对接消费端 | 支付/储值账本面（财务面） |
+
+- **落码时点**：各 DEM 自身立项批后按定形落码 TCOS 仓（不预排·D-116）——T3 产出=本路线清单。
+- **落码形**：orchestration/ 目录承接 056/057 调度面；flow-registry/ task-ledger/ domain-routing/ 照 charter 四预留位；「消费端」（058/059）=TCOS 仓 interface 层代码。
+
+### T4 真源管理职能落位
+
+- **TCOS 仓=TOS 域真源管理位**（域代码+域文档）：
+  1. **模块级 Code Registry**：`TCOS/docs/registry/code-state.md`（各模块 code-state 同族形）归 **CTO 面 owner**（本席 CodeRegistry 经营 owner 照兼）。
+  2. **域文档（charter/README/域协议）**：TCOS 仓内（已立）。
+  3. **公司级/中央真源不动**：TriCompany docs/engineering + TriMetaverse docs（公司级技术真源/经营记录）——**分层**：公司级=TriCompany/TriMetaverse；模块级=TOS 域→TCOS 仓。
+- **变更流程**：TCOS 仓真源变更=同抽包族流水（分件毕报→审形→落卷推验）·分支/PR 形照 github-repo-governance。
+- **T4 落地形**：TCOS 仓补 docs/registry/code-state.md 骨架（T4 首件·候 FSD 随单）·CodeRegistry 登记行随（本席面）。
