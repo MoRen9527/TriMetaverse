@@ -2,7 +2,7 @@
 
 - sourceOfTruth: TriMetaverse/docs/workflow/operating-records/2026-W52/coo-k8s-service-group-schedule-20261224.md
 - syncMode: 排工单（按 CEO 裁答硬时点窗·今日 18:00 (+08) 后施工·18 点前零施工）
-- lastSyncedAt: 2026-12-24T11:47:18Z（date 现查原值·§十二补·复检裁定收+接续派工）
+- lastSyncedAt: 2026-12-24T11:53:53Z（date 现查原值·§十三补·S2/S3 降形停·本窗落点 TriMMC 一域）
 - 令源: §1192 CEO k8s 开工裁答（BOD 承录 1c061af67·COS 承录 e59dc6a18·双转 COS 7ffd3817）——「傍晚六点以后三台服务器可以先开始开工，pc等第三台」
 - 方案底本: CTO §1188 方案卷合流版（a757fdb5a·§九重定+§十合流）· CTO 开工技术面准备卷（c6c9279c4·KICKOFF_PREP·COS 承录 4bc621c9a）
 
@@ -95,3 +95,11 @@
 - **CTO 复检裁定**（cto-k8s-service-group-s0-recheck-ruling-20261224.md·e08bd6bea）：**裁 A=先推 S1 TriMMC**（默认段 2379/2380·每台 1 实例·唯一外候=云 SG 到位→复检 2 探针 rc=0→S1 开布）；**裁 B=S2/S3 改形 external etcd 形**（每域 3 成员 etcd 集群 2579/2580·2779/2780 + 3 k3s server --datastore-endpoint 三端点+cafile/certfile/keyfile·同参 500/5000·TLS·systemd 6 unit·快照 cron S2 收口前补；TriMMC 维持 embedded；不取 DNAT/共集群/降格）；执行序=S1 期间可并行 sg 沙箱预演 external etcd 形→S1 验收过→S2 照形→S3·沙箱不通→停刀回 CTO 再裁；资源门照旧（S1≥1.7GB·S2≥1.2GB·S3≥0.5GB）。
 - **SDE 接续派工**（msg 9224bbca·19:47:11）：裁 A 候云 SG 到位即复检 2 探针重跑→全绿→S1 开布；**窗口期先在 sg 沙箱做 external etcd 形预演**（三成员 etcd→k3s 3 server→member 一致→Ready·测后清零）；读数入卷报 COO/CTO。
 - 状态：S1 不启照守（候 CEO 云 SG 通道）。
+
+## 十三 · S2/S3 布点形再裁收（CTO 0eb8926d7）→ COO 排程调整：本窗降形落点=TriMMC 一域 3-master 真 HA（2026-12-24T11:53:47Z +08=19:53:47）
+
+- **CTO 再裁**（cto-k8s-service-group-s2s3-blocker-ruling-20261224.md·0eb8926d7）：①**S1 照裁 A 不变**（候云 SG 到位→复检 2 探针 rc=0→TriMMC 3-master 开布·验收门不变）；②**S2 TriRMC / S3 TCOS 本窗不布（停）**——两道硬阻实锤（embedded etcd 端点固定 127.0.0.1:2379；同宿主共享面 flannel.1/cni0 + /run/k3s/containerd + stream 10010）→ 每台 2–3 实例裸机不可低成本达成→**本窗落点 = TriMMC 一域 3-master 真 HA + 切换四门验收**（达成 CEO「测切换·避单点」核心意图）；③S2/S3 后续形候选（另窗）：甲（推荐）容器/命名空间隔离形（独立 netns+mountns·先沙箱 1 宿主 2 隔离实例 Ready 再排）；乙 串行轮域；不取三域共集群/DNAT/2 实例 quorum。
+- **COO 排程调整（照裁落地）**：本排工单任务范围**本窗缩为 S1+验收收口**（原 S1–S5 序的 S2/S3 本窗停·S4/S5 随迁另窗）：
+  - 本窗在途：**S1 TriMMC 3 master**（候云 SG→探针 rc=0→开布·同区先行序 TOS --cluster-init→r-hy→sg·500/5000·--disable 三件·10.42/10.43·VLAN 8472）→ S1 内验证门（member list 3 一致／leader 一致稳≥10min／杀 1 台存活可回群）→ 切换四门（§1188 §四）→ 资源门 S1 后 ≥1.7GB → **收口呈报**。
+  - **S2/S3 照 D-116 不预排**（候另窗定形·候选甲需先沙箱实测 1 宿主 2 隔离实例 Ready 才排）。
+- 状态：本窗落点=TriMMC 一域 3-master 真 HA；**S1 不启照守（候 CEO 云 SG 通道）**。
