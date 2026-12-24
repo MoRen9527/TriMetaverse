@@ -6500,3 +6500,8 @@
 - **r-hy 安全组配毕**（sg-f8z9iqwukcuyw6i47j6h·河源）：同形 2 条规则=TCP 24 行+UDP 6 行=30 组合行；源=sg 47.245.122.61/32 + TOS 39.108.232.105/32。
 - **实测验证**：sg→TOS:6443 Connection refused（秒拒=云 SG+host FW 开·仅 k3s 未监听）·r-hy→TOS:6443 同·TOS→r-hy:6443 同·sg→r-hy:6443 同——**TOS+r-hy 两台云 SG 全通**；sg 待其所属账号放行（源=TOS+r-hy·同 15 端口）后 S0 复检探针可全绿 → S1 TriMMC 开布。
 - **sg（新加坡国际站）配毕·三台全齐**（2026-12-25 01:57·CEO 令「打开阿里云国际版·我登录」→ CEO 在自动化窗口登录国际站账号）：安全组 **sg-t4n57getqq0lhylferyw**（ap-southeast-1·vpc-t4nci387brm2jzids2ncl）——同形 **2 条规则=TCP（2 源×12 端口·24 行）+UDP（2 源×3 端口·6 行）=30 组合**；源=TOS 39.108.232.105/32 + r-hy 8.155.54.79/32；实测 **TOS→sg:6443 秒拒 ✓·r-hy→sg:6443 秒拒 ✓**——**三台云 SG 全部生效**（90 条清单语义等价落成 6 条规则·每台 2 条）；CTO 独立复探核可 TOS+r-hy（01:55 只读·四向秒拒一致）；**候 SDE 重跑复检 2 探针（期望 rc=0）→ S0 复检全绿 → S1 TriMMC 开布**（同区先行序 TOS→r-hy→sg·裁 477cc16a8+e08bd6bea）。
+## §一千二百零二·S0 复检 2 全绿·S1 TriMMC 开布门过（2026-12-25 02:05）
+
+- **SDE 复检卷**（3e9ba6058·状态 **S0_RECHECK2_GREEN**·cac796543 承录）：**TCP rc=0 六向 72/72**（sg↔TOS·sg↔rhy·TOS↔rhy 各 12/12）·**UDP 收稿 18/18**（标签+源 IP 双对表）——对照昨日 19:47 全 rc=11 → 今全通=云 SG 生效实证·探针监听器已清场。
+- **S1 前置门**：sg MemAvailable 2533MB ≥ 1.7GB ✓（02:04 现查）·TOS 6474·rhy 6490；技术债注记（不阻 S1·卷 §三）：9345 supervisor 口不在 90 条清单——跨机闭时本地上游仍可用·S1 验收遇异常再呈裁补规则。
+- **→ S1 TriMMC 3-master 开布**（SDE 按 COS 令续行）：**同区先行序 TOS --cluster-init → rhy join → sg join**（裁 477cc16a8+e08bd6bea 照行·验收门照 COO §十三）——BOD 承录·转报 CEO·施工读数随录。
