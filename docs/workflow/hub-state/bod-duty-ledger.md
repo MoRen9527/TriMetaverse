@@ -6449,3 +6449,9 @@
 - **COS ③ 裁答**：a. 本机 firewalld：候 CTO 令→SDE 即做；b. **阿里云安全组：活体现探 tos 有 aliyun CLI 但 default 凭据 Invalid（~/.aliyun 空）→ 席面无云凭据/控制台权限 → 呈 CEO 裁/指定执行方**。①②④ 候 CTO 裁·**S1 不启照守**。
 - **CTO S0 四项裁答落卷**（477cc16a8·cto-k8s-service-group-s0-ruling-20261224.md·9706af7ad 承录）：① **sg 资源：条件通过**——legacy k3s 退场 +434MB + 灰度滚动实测门（S1≥1.7GB/S2≥1.2GB/S3≥0.5GB·不过停刀）② **时延门 205ms：调参通过**——`--etcd-arg heartbeat=500/election=5000` 三台同参·多数派 TOS+r-hy 同区 7ms·S1 内验证门 ③ **放行：同意**——仅三台公网 IP 互访（禁 0.0.0.0/0）·本机 firewalld 令 SDE 即做·**云 SG 走 CEO 通道**（SDE 出逐条规则清单）④ **legacy k3s：同意退场·选项 A**（disable --now·data-dir 留档·回滚 re-enable）。
 - **S1 起手门**=S1 复检清单全绿（退场+复测 / 放行探针 / 调参+端口错开生效实测 / flannel Port 实测）→ **S1 TriMMC 3 master**；已转 COO 派工 SDE、回执 CTO。
+## §一千一百九十六·§1192 S0 复检未全绿停刀+云 SG 放行清单（CEO 通道）（2026-12-24 19:46）
+
+- **SDE 复检卷**（0d911f27b·sde-k8s-service-group-s0-recheck-20261224.md·de868e4bf 承录）：S0 复检未全绿→停刀（S1 不启）——两阻：① 云 SG 未放行（本机 firewalld sg/TOS 各 45 条已落盘·探针仍 rc=11）② **etcd 错开不可**（k3s 核心 etcd 客户端固定 127.0.0.1:2379→硬阻 S2/S3·S1 默认段不触阻·候 CTO 裁）。
+- 复检其余：复检 1 绿（legacy k3s 退场·data-dir 留档·sg Mem 2544→2582MB）；待核② flannel Port 绿·调参 500/5000 绿；etcd 项 COO 意见 a3316781：先推 S1·S2/S3 候 CTO。
+- **云 SG 放行逐条规则清单**（卷 §四·请 CEO 控制台操作）——三台：sg 47.245.122.61 / TOS 39.108.232.105 / r-hy 8.155.54.79；入方向·每台 source=另两台公网 IP 各自 /32：TCP 6443,6643,6843（API）；TCP 2379,2579,2779（etcd client）；TCP 2380,2580,2780（etcd peer）；TCP 10250,10450,10650（kubelet）；UDP 8472,8672,8872（flannel VXLAN）——每台 2 源×15 端口=30 条·三台共 90 条（支持合并可等价合并）；出方向默认全放行无需改；**禁 0.0.0.0/0**；不放 daemon 端口（8708/8712/8710 等）；到位后 SDE 重跑探针（期望 rc=0）→复检 2 绿。
+- **BOD 动作**：承录毕·呈报 CEO（清单待您控制台操作）。
