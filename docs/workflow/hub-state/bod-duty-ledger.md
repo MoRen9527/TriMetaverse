@@ -6478,3 +6478,9 @@
   - 回滚预案卷 §四
 - **CTO 三问裁答卷落**（3ee3abb1f·cto-thc-installer-writeface-ruling-20261224.md·2ab56487e 承录）：① **I2 hosts：本机非必需**（EPERM=环境权限边界·ssh config 已通·fresh 机一次通门验）·设计双写口径不改；② **I4 公钥录 TOS authorized_keys：准 SDE 代录**（留档+精准追加+新钥直连实证+回滚删行）；③ **I6：本机占位 thc-keeper 任务撤**（D-29 闪窗+占位无实义）·I6 机制过记档·候窗 FSD 改 VBS 无窗实形+真心跳——已回执 CTO、知会 SDE/COO。
 - **THC 安装器写面部署窗（TABLET）CTO 技术验收 WRITEFACE_ACCEPTED**（50f33c775·cto-thc-installer-writeface-acceptance-20261224.md·8f520341d 承录）：独立复核（20:16 只读）=新钥直连 TOS 通（whoami=fleet·iZwz9erami2mbz90ajxz2vZ）·thc-keeper 任务已撤 absent ✓——验收门：效果锚门 ✓·幂等门 ✓·留痕门 ✓·一次通门=部分达（fresh 机候验）——**写面窗收口**·候窗件四条：fresh 机一次通门 / I6 实形 FSD / hosts 提权窗非阻塞 / contract agent_id。
+## §一千一百九十九·CEO 令·桌面 RDP 开启脚本（2026-12-25 00:45）
+
+- **CEO 令**：「搞一个在本地双击运行完，就能打开windows10系统远程桌面端口的ps脚本，存在桌面」。
+- **交付**（`C:\Users\jedih\Desktop\`）：`enable-rdp.ps1`（3107B·UTF-8 BOM·CRLF·Parser 0 错）+ `enable-rdp.cmd`（双击入口：`powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0enable-rdp.ps1"`）。
+- **脚本动作**：① fDenyTSConnections=0 ② TermService 置自动+启动 ③ 防火墙放行「远程桌面」规则组 + 兜底入站规则 TCP 3389（RDP-ENABLE-SCRIPT-TCP3389）④ 复核三项（开关/服务/3389 监听）；非管理员自动 RunAs 提权（UAC 点「是」）；结束 Read-Host 停窗。回滚注：fDenyTSConnections=1 + 删规则。
+- **本机现态**（脚本前活体）：fDenyTSConnections=0·TermService=Running·3389 监听=True（本机 RDP 已开·脚本为幂等形）——未实跑（本席非提权·UAC 需人工点）。
