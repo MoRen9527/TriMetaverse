@@ -6542,3 +6542,4 @@
 - **CEO 令**：「确认，照此开工」——**§1204/§1206 布点形新案正式开工批**（D-116 开工批）：TriMMC 搬迁（tos/r-hy 进 ns·sg 家不动）+ S2 TriRMC 布点 + S3 TCOS 布点照 CTO 定形卷 6701386b1 全量排工；**机器正名 tos→tcos 随 TOS 停+wipe 段一并**（§1205 并入本批）。
 - **BOD 动作**：承录毕·转 COS（COO 排工 SDE·树执行门禁+D-116 照守·COS 联署授权落卷后动工·检查点五条照守·跨机进 ns 探针=施工首步不过停刀）。
 - **COO 排工单+COS 授权落卷·SDE 开工**（a0ecc611d 排工单 42 行·0c87455c9 授权·COS 呈报 03:56）：**authorized=true**（TS=2026-12-24T19:56:10Z 现查原值）——授权域=即行段+批 A+批 B+批 C 全链（含 §1205 机器正名随 TOS 停+wipe 段）：**即行段**（零中断即刻起）=ssh config tcos 别名+两 LC keeper legs；**批 A**=S2 TriRMC（r-hy 原生家+sg/tos ns-trirmc）∥**批 B**=TriMMC 搬迁（并行窗）→**批 C**=S3 TCOS（候 A/B 验收过）；**施工首步=跨机进 ns 探针**（共同前置门·不过即停刀候 CTO 裁）；资源门逐档（B≥1.7/A≥1.2/C≥0.5GB）；现役 TriMMC 批 A/即行段零触碰——已回执 COO、转 SDE 开工（即行段即刻·批 A/B 探针过即起）。
+- **CEO 问三机规格**（03:58 活体现探）：**三台均 4 核 8G**——tcos 4vCPU/7456MB（可用 6028MB·Xeon Platinum 8269CY 2.5GHz·控制台 ecs.c6.xlarge）·sg 4vCPU/7748MB（可用 2095MB·TriMMC+etcd 在役占大头·Xeon 8163）·r-hy 4vCPU/7270MB（可用 6123MB·Xeon Platinum）。
