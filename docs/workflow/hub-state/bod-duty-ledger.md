@@ -6537,3 +6537,7 @@
 - **CTO 定形卷 FORM_DEFINED**（6701386b1·cto-k8s-native-home-shape-20261225.md·80c9f45da 承录）：**总判=技术可行且更优**——每域 3 master 仍跨三机（HA 不降·quorum 2/3）·实例总数不变（原生 3/隔离 6）·运维面更清晰（回归 §1187 归属）·与候选甲沙箱定形（W0-W4 ACCEPTED）同构兼容。
 - **四项定形**：①**布点总表**=sg 原生 TriMMC+两隔离·r-hy 原生 TriRMC·tos 原生 TCOS·端口同号复用 netns·零新增云 SG；②**TriMMC 搬迁形**=etcd 三 member 一并重建不迁 DB（零业务数据）·**搬迁序=TOS 停+wipe→建 ns-trirmc→r-hy 同→成群→k3s 重 join（sg 不动）**·回滚=unit 档还原零数据风险；③**S2/S3 照新案直落**（原生家先立+隔离两实例·S2 与搬迁可并行）；④**检查点五条**=跨机进 ns 探针（施工首步·不过即停刀候裁）+bind-shadow+host 自管 kubeconfig+资源门逐档+双 ns 互不可达复查。
 - **候 CEO 确认**→COO 排工照 D-116（机器正名 tos→tcos 时点候随 TOS 停+wipe 段一并·§1205）。
+## §一千二百零七·CEO 确认·「每域原生回家」开工令（2026-12-25 03:52）
+
+- **CEO 令**：「确认，照此开工」——**§1204/§1206 布点形新案正式开工批**（D-116 开工批）：TriMMC 搬迁（tos/r-hy 进 ns·sg 家不动）+ S2 TriRMC 布点 + S3 TCOS 布点照 CTO 定形卷 6701386b1 全量排工；**机器正名 tos→tcos 随 TOS 停+wipe 段一并**（§1205 并入本批）。
+- **BOD 动作**：承录毕·转 COS（COO 排工 SDE·树执行门禁+D-116 照守·COS 联署授权落卷后动工·检查点五条照守·跨机进 ns 探针=施工首步不过停刀）。
