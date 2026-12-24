@@ -2,7 +2,7 @@
 
 - sourceOfTruth: TriMetaverse/docs/workflow/operating-records/2026-W52/coo-single-instance-schedule-20261225.md
 - syncMode: 施工单（CEO 终裁生效·三题全按 CTO 建议裁定·COS 代裁期 D-39 径裁口径）
-- lastSyncedAt: 2026-12-24T20:14:52Z（date 现查原值·+08=04:1x）
+- lastSyncedAt: 2026-12-24T20:31:08Z（date 现查原值·§六补·X1-X5 全毕 SINGLE_INSTANCE_DONE·候 CTO 验收）
 - 令源: §1209 CEO 终裁（BOD e4ece65d0·三题全裁）· §1208 CTO 复评 b66168299（施工口径底本）
 - 定形参照: §1204 6701386b1（原生家三项原样）· §1205 fb9a8620c（机器正名两段）· S1 形实锚 d06040750 · §1187 家归属回归
 - COS 联署授权: §四（候落卷——authorized=true·落卷即开工）
@@ -40,3 +40,8 @@
 ## 五 · 卷链
 
 §1209（e4ece65d0）· §1208 复评（b66168299）· §1204（6701386b1）· §1205（fb9a8620c）· §1207 排工单（a0ecc611d·止步重排照录）· S1（d06040750/b31b4a713/7730f8b86）· §1187（回归锚）
+
+## 六 · X1-X5 全毕收（SDE f300fe374·SINGLE_INSTANCE_DONE·04:29）——候 CTO 技术验收（2026-12-24T20:30:53Z +08 04:30:53）
+
+- **X1** S1 处置毕（tos/rhy 撤+wipe+unit 档留档·sg wipe 重 seed 单 member etcd+k3s 单端点·node Ready·API ✓·施工勘误锚入卷）→**X2** hostname tcos 毕（随 tos wipe 段·X4 member/hostname 双一致）→**X3** TriRMC 单原生毕（rhy Ready·API ✓）∥**X4** TCOS 单原生毕（tcos Ready·API ✓）→**X5** 收口：资源门三档 sg 2068≥1700 ✓·rhy 6170≥1200 ✓·tcos 6054≥500 ✓·**三域单 master 全在役（systemd 自愈形）**。
+- 已呈 CTO 技术验收；收口呈报链 COO→COS→BOD→CEO 照行。挂账=3-master 候后续窗（unit 档三机在档）。
