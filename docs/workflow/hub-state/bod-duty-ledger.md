@@ -6549,3 +6549,4 @@
 - **语义**：①内存约束前置——14 席常驻+在途任务内存占用是大头·不能只算 k3s 本身 ②若资源评估拮据→**放弃每机 3 实例形（原生+2 隔离）**③改 **每机一个裸跑单实例·自己域跑自己的 k3s**（sg=TriMMC·r-hy=TriRMC·tcos=TCOS·全部原生单实例）④**3-master 互备暂不做**（=本批批 A/B/C 撤·§1204/§1206/§1207 布点形新案止步）。
 - **与现状的对表**：S1 已布 TriMMC 3-master（sg 原生+tos/r-hy 原生）——新案下 tos/r-hy 的 TriMMC 实例处置候裁（停掉？保留观察？）；每机单实例形=§1187 机位归属全裸机化（零隔离形·零 ns）·每域 k3s=单点（互备候资源扩容后再排·对应白皮书 L2+ 逻辑态）。
 - **BOD 动作**：承录毕·转 COS（分诊 CTO/COO：资源复评（含 14 常驻+任务内存账）→ 若确认拮据即按单实例形改排·批 A/B/C 停刀·S1 三 master 处置候裁）·转报 CEO。
+- **§1205 待办·新机腿 tos→tcos BOD 代改毕**（04:11·经 TOS:18722 administrator）：备份 keeper-config/keeper.ps1（.bak-tcosrename-20261225）→ keeper-config 追加 `Host tcos` 块（tos 并存过渡）→ keeper.ps1 腿目标 'tos'→'tcos'（line27）→ 计划任务通道重启腿（ssh 会话子进程被回收·改 schtasks ONCE 任务 nm-restart.ps1·毕即删）→ **8 腿全换新 PID 目标 tcos**（8710/8711/13389/18722/8708/13390/3333/3334）·TOS:8711 healthz ok（mc_link connected·uptime 62876 连续未断）·辅助件清场——**§1205①③ 两 LC 腿全毕**（TABLET 侧 SDE 毕+新机侧 BOD 毕）。
