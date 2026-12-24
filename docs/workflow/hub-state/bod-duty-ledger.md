@@ -6484,3 +6484,4 @@
 - **交付**（`C:\Users\jedih\Desktop\`）：`enable-rdp.ps1`（3107B·UTF-8 BOM·CRLF·Parser 0 错）+ `enable-rdp.cmd`（双击入口：`powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0enable-rdp.ps1"`）。
 - **脚本动作**：① fDenyTSConnections=0 ② TermService 置自动+启动 ③ 防火墙放行「远程桌面」规则组 + 兜底入站规则 TCP 3389（RDP-ENABLE-SCRIPT-TCP3389）④ 复核三项（开关/服务/3389 监听）；非管理员自动 RunAs 提权（UAC 点「是」）；结束 Read-Host 停窗。回滚注：fDenyTSConnections=1 + 删规则。
 - **本机现态**（脚本前活体）：fDenyTSConnections=0·TermService=Running·3389 监听=True（本机 RDP 已开·脚本为幂等形）——未实跑（本席非提权·UAC 需人工点）。
+- **TriRLC 新机实测通过**（2026-12-25 00:48·CEO 令「在TriRLC上试下」·经 TOS:18722 administrator）：scp 传两件到 `C:\Users\Administrator\Desktop\`（md5 双机同值 c51ba90b…/29e820a3…）→ 跑 `enable-rdp.ps1`（SSH 会话 admin=True·自动提权段不触发·无需 UAC）→ 四步全 OK·复核 fDenyTSConnections=0·TermService=Running·3389 监听=True·RC=0 → 事后验：规则 RDP-ENABLE-SCRIPT-TCP3389 Enabled=True·远程桌面组 3 条 Enabled——前态同（RDP 本已开·幂等无副作用）·SSH 通道无损（同连接验完）。
