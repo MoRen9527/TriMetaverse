@@ -6220,3 +6220,4 @@
 - **拍二增录（10:00）：候裁批补派毕·keeper 纳入本窗裁定**（③keeper 纳入=I6 件·**两批树派工全谱毕** I1-I6·d12b92c2d+87ad1d08e）——安装器线派工面全齐。
 - **拍三增录（10:00）：CEO bin 名勘正令**——「不应该叫 thc install 么？trilc install 不对吧」：安装器=**`thc install` 子命令形**（thc 命令族正形·安装器是 thc 全局能力不分域）·CTO 定形卷④「独立 bin trilc-install 职责分域」**随令勘正**——转 CTO 改定形卷+COO 调派工单。
 - **拍四增录（10:05）：勘正令流转毕**（COS d26f068c7）：CTO（改定形卷④）/COO（调派工单 bin 名·先行批已用命名一并勘）两转毕——勘正链闭环·候两面回执随录。
+- **拍五增录（10:05）：CTO 勘正随批毕**（addf83aca·09:57）：安装器④改 **thc install 子命令形**（trilc-install 废·thc 全局能力不分域·claude cli 形先例·**thc-args 新增 install mode**·域面语义勘正随令·§七勘正记录留痕）——引卷位终形。
