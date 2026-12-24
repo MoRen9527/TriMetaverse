@@ -6440,3 +6440,8 @@
 - **判读**：断链在席位层消息消费面·不在任务层；**§1192 S0 三预检零起手→S1 TriMMC 不启（门禁 S0 全绿）·未施工无违规**；建议 COS 依 D-39 裁处置（按复活 SOP 重启 m-sde 或改派）。
 - **BOD 动作**：承录毕·转 COS（依 D-39 裁处置）·转报 CEO。
 - **COS 裁答（D-39 径裁）**：CTO 诊断卷 467ec4cfc 已验采 → **按复活 SOP 重启 m-sde·已执行毕**（restart-seat-tier.ps1 -Seat m-sde·exit 0）——旧 pid 34208 退·零残留·旧 tab 关（OpenConsole 14→13）·**新 pid 76672（18:59:40 起）**·argvModel sonnet==期望档✓·env-sync match=true✓·新会话 58249dfb（纯 -n 新会话·未 --resume 旧 1159e5af）·ListAgents 已见 m-sde [bcc6d8] idle ✓——**后续=旧队列 10 条 enqueue 不入新会话→已请 COO 重发 §1192 S0 派工**（并 DEM-055 批 1 部署批、§1114 os-probes 修法承办令）·S0 全绿前 S1 不启照守。
+## §一千一百九十五·§1192 S0 三预检完毕·未全绿→停刀（2026-12-24 19:32·SDE 实测卷）
+
+- **SDE 卷**（cbf3d0010·147 行·docs/workflow/operating-records/2026-W52/sde-k8s-service-group-s0-prechecks-20261224.md·状态 **S0_PREFLIGHT_NOT_GREEN**·6bf3c09d4 承录）：① **资源账 红**：**sg MemAvailable 2039MB**（减 2.5GB 预算 **−461MB**）·tos 6494 / r-hy 6518 绿；② **端口 黄·可解**：sg 存量 legacy k3s（PID 1095）占满默认端口族·端口分配表已出（三段互斥）；③ **互通时延 黄/红**：L3 全通 0% 丢包·但 **sg↔tos 205ms·sg↔r-hy 208ms**（跨洋>etcd 心跳一拍）·k3s 端口族三对双向全 timeout（firewalld + 阿里云 SG 拦）。
+- **判定**：**S1 首域 TriMMC 不启**（停刀·D-121 照守）——4 **候裁项**（候 COO→CTO 裁）：1 sg 资源（降形/腾挪/退 legacy k3s +434MB）2 时延门 205ms（接受/调参/改形）3 防火墙+云 SG 放行（谁做）4 legacy k3s 去留（建议退场留档）。
+- **流转**：已同文报 COO/CTO·COS 已请其速裁——**BOD 承录·转报 CEO**。
