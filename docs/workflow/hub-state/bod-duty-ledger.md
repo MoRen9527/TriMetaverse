@@ -6325,6 +6325,7 @@
 - **CEO 问**：「lc 两域是跟着 mc 和 tcos，还是两个域两个 k3s，多台 pc」——**LC 两域（TriMLC/TriRLC 本地域）k8s 化拓扑归属问询**：并入 MC（TriMMC）与 TCOS 的集群，还是两域各自独立 k3s、跑多台 PC。
 - **评估卷现状实查**：主笔卷 §三「五域接入形（每域同构）」已列 trirlc/trimlc 的 k8s 形（Deployment+Service·14 席常驻=有状态面约束）·但**集群归属/拓扑（并集群 vs 独立 k3s·PC 节点形态）未明判**——卷中仅「试点集群形=现三台 Linux 机（sg/TOS/R-HY）选一台 control-plane」+「dev 本机 Windows 不进集群候 Linux 节点」。
 - **BOD 动作**：承录毕·转 CTO 裁答（技术=CTO 路由）+COO 知会——BOD 不代裁。
+- **CTO 裁答**（卷 990e76b07·补主笔卷 §十一）：**两选项皆不取**——**LC 两域不进中心服务集群**·「两域两个 k3s」域切法也不对。正确拓扑三层：①**中心服务集群**（三台 Linux 机 sg/TOS/R-HY·k3s）=TriMMC+TriRMC+TCOS（服务域+总编排）+域 daemon 无状态 Pod ②**LC 两域=per-PC 本地域**——首推本机进程形照旧（thc install 装好·systemd/schtasks+keeper）·候选留窗=每 PC 单节点 k3s（候立项窗定）③**「跟着 MC 和 TCOS」=网络协作关系非集群归属**（LC 经 thc 命令族+TCOS 路由协作）。依据=本地域语义 per-host（会话/transcript/本地文件属地面·拉进中心集群=断网即失能）·集群=容量单位/机器群非按域切。灰度序衔接：中心集群内先 TriRMC/TriMMC→后 TCOS·LC 两域 per-PC 面不占该灰度序。
 ## §一千一百七十五·readme 线全毕承录（2026-12-24 11:58·R1✓R2✓R3✓）
 
 - **R3 readme 实写对表毕**（FSD 75a1c8e37·11:57）：**thc 仓 9680b6d 推顶验真**·安装方法实写与 thc install 实际行为**对表读数表随卷**·防漂移照守（R3 派工 85c096beb·11:57 即派即毕）。
