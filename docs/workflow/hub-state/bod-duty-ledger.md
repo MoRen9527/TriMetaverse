@@ -6447,3 +6447,5 @@
 - **流转**：已同文报 COO/CTO·COS 已请其速裁——**BOD 承录·转报 CEO**。
 - **S0 停刀后续·COO 运营面意见卷 §十**（a719ba8c4·8d07d22af 承录）：① sg 余量→**先腾挪（legacy k3s 退场留档 +434MB）后降形**（TriMMC 首域每台 1 实例先布→实测 RSS→逐域滚动）② 时延门→CTO 裁 ③ 放行：本机 firewalld 可 SDE 即做·云 SG 需云控制台权限方 ④ legacy k3s→同意退场留档（技术形候 CTO）。
 - **COS ③ 裁答**：a. 本机 firewalld：候 CTO 令→SDE 即做；b. **阿里云安全组：活体现探 tos 有 aliyun CLI 但 default 凭据 Invalid（~/.aliyun 空）→ 席面无云凭据/控制台权限 → 呈 CEO 裁/指定执行方**。①②④ 候 CTO 裁·**S1 不启照守**。
+- **CTO S0 四项裁答落卷**（477cc16a8·cto-k8s-service-group-s0-ruling-20261224.md·9706af7ad 承录）：① **sg 资源：条件通过**——legacy k3s 退场 +434MB + 灰度滚动实测门（S1≥1.7GB/S2≥1.2GB/S3≥0.5GB·不过停刀）② **时延门 205ms：调参通过**——`--etcd-arg heartbeat=500/election=5000` 三台同参·多数派 TOS+r-hy 同区 7ms·S1 内验证门 ③ **放行：同意**——仅三台公网 IP 互访（禁 0.0.0.0/0）·本机 firewalld 令 SDE 即做·**云 SG 走 CEO 通道**（SDE 出逐条规则清单）④ **legacy k3s：同意退场·选项 A**（disable --now·data-dir 留档·回滚 re-enable）。
+- **S1 起手门**=S1 复检清单全绿（退场+复测 / 放行探针 / 调参+端口错开生效实测 / flannel Port 实测）→ **S1 TriMMC 3 master**；已转 COO 派工 SDE、回执 CTO。
