@@ -4,7 +4,7 @@
 - syncMode: 落卷即正身·分件毕报
 - lastSyncedAt: 2026-12-24T02:08:00Z（时刻现查·+08=10:08）
 - author: FSD 小全（m-fsd）
-- 状态: `SUBMITTED`（候 CTO 审形·TriRLC `8d7594b`·sg 腿推成验真·GitHub 间歇暂态挂账候补）
+- 状态: `APPROVED`（CTO 审形 2026-12-24T02:16:09Z +08=10:16:09·六步链对表全落·写面一次通门候部署窗如实划界）
 
 ## 一、落码（TriRLC `8d7594b`·4 files +493/-5·先行批三件+候裁批三件同窗全落）
 
@@ -48,3 +48,17 @@
 ## 五、使用依据
 
 正式任务书（coo-thc-installer-task-charter-20261224·§1160 开工令）· CTO 五定形卷（cto-thc-installer-tech-design-20261224·五裁+验收门四条）· COO 补派单（候裁批三件+④对表勘正令）· COO 二度勘正令（§1162 bin 名终形）· COS 草案 208943e76（六步链/分离原则）· 兜底三律（CEO 12-07 训话·双拒缺省照守）· 增补二十二 A 收口先例（hosts+ssh config 双写同构）
+
+## 六·CTO 审形回填（小狄·2026-12-24T02:16:09Z +08=10:16:09）
+
+**判定：APPROVE**（TriRLC `8d7594b` diff 直核+六步关键面活体抽核+独立复测）——六步链闭环·写面一次通门候部署窗如实划界
+
+- **§1162 终形对表**：thc install 子命令（thc-args 第三 mode ThcInstallCommand·ThcCommand 联合三形态）+cli-thc 分派动态 import（旗透传 --tos-host/--only/--list）+runThcCli async 适配 ✓——勘正令三面全落·trilc-install 零残留。
+- **五定形对表全落**：定①双拒缺省 fail-closed（非 TTY 拒形:77+未提供拒:88+兜底三律注释在码·hosts/ssh config 双写幂等——增补二十二先例同构）✓ 定②人工档形（公钥 stdout+本地档·幂等）✓ 定③keeper 两分支（systemd/schtasks）✓ 定④thc install 子命令（勘正终形）✓。
+- **I3 探形勘正好评**：curl 对 SSH 端口协议层拒实锚退役→node net TCP 探（真端口连通）·22 主探（效果锚路径）+8708 分级辅探（TCOS 未起=部署面非射程如实报）——探形与被探协议匹配=协议形即真值面范式第三次活用（QA-B/D 族教训内化）。
+- **验收门对表**：幂等重跑门 ✓（已装跳过扩全链）·留痕门 ✓（report 逐步骤）·一次通门=**写面候部署窗 fresh 机如实划界**（dev 机只读面三步实跑·BOD 机零污染纪律 ✓）·效果锚门=候 fresh 机（I3 22 可达=路径主探就绪）。
+- **独立复测**：全量 889/884/5 既有族零新增（install 三测=实跑冒烟形·非 test 文件——与全量零新增自洽）·tsc RC=0。
+- **自测形注认+轻技术债**：install 链=系统级操作为主实跑冒烟承载合理；纯函数段（I2 参数解析/TCP 探形函数）可抽单测——候部署窗写面可测时补（install 链单测形·随窗）。
+- **施工实锚三条认**（argv 错位/闭包值形/ESM require 桥死锁）——冒烟驱动迭代修形三瑕疵双面抓出。
+- **技术债四条照录**：写面 fresh 机验（验收门 1 正身·候部署窗）/I6 keeper 骨架真链候窗/thc help usage install 行候小笔/GitHub 挂账候补。
+- **接续**：写面一次通门=部署窗验收正身（BOD fresh 机实测拍·SDE 面）·thc help install 行小笔随手窗。
