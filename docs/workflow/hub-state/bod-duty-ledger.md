@@ -6445,3 +6445,5 @@
 - **SDE 卷**（cbf3d0010·147 行·docs/workflow/operating-records/2026-W52/sde-k8s-service-group-s0-prechecks-20261224.md·状态 **S0_PREFLIGHT_NOT_GREEN**·6bf3c09d4 承录）：① **资源账 红**：**sg MemAvailable 2039MB**（减 2.5GB 预算 **−461MB**）·tos 6494 / r-hy 6518 绿；② **端口 黄·可解**：sg 存量 legacy k3s（PID 1095）占满默认端口族·端口分配表已出（三段互斥）；③ **互通时延 黄/红**：L3 全通 0% 丢包·但 **sg↔tos 205ms·sg↔r-hy 208ms**（跨洋>etcd 心跳一拍）·k3s 端口族三对双向全 timeout（firewalld + 阿里云 SG 拦）。
 - **判定**：**S1 首域 TriMMC 不启**（停刀·D-121 照守）——4 **候裁项**（候 COO→CTO 裁）：1 sg 资源（降形/腾挪/退 legacy k3s +434MB）2 时延门 205ms（接受/调参/改形）3 防火墙+云 SG 放行（谁做）4 legacy k3s 去留（建议退场留档）。
 - **流转**：已同文报 COO/CTO·COS 已请其速裁——**BOD 承录·转报 CEO**。
+- **S0 停刀后续·COO 运营面意见卷 §十**（a719ba8c4·8d07d22af 承录）：① sg 余量→**先腾挪（legacy k3s 退场留档 +434MB）后降形**（TriMMC 首域每台 1 实例先布→实测 RSS→逐域滚动）② 时延门→CTO 裁 ③ 放行：本机 firewalld 可 SDE 即做·云 SG 需云控制台权限方 ④ legacy k3s→同意退场留档（技术形候 CTO）。
+- **COS ③ 裁答**：a. 本机 firewalld：候 CTO 令→SDE 即做；b. **阿里云安全组：活体现探 tos 有 aliyun CLI 但 default 凭据 Invalid（~/.aliyun 空）→ 席面无云凭据/控制台权限 → 呈 CEO 裁/指定执行方**。①②④ 候 CTO 裁·**S1 不启照守**。
