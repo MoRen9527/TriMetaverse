@@ -6351,6 +6351,7 @@
 - **CEO 原话**：「TABLET TriMLC 的 k3s master，TriMLC 和 TriRLC 物理共用。新机 jedih TriRLC 的 k3s master，TriMLC 和 TriRLC 物理共用。sg，TriMMC 的 k3s master，tos，tcos 域的 k3s master，r-hy，TriRMC 的 k3s 的 master，这三台 TCOS、TriMMC、TriRMC 物理共用。」
 - **语义表录**：**TABLET=TriMLC 的 k3s master**（TriMLC+TriRLC 物理共用）／**新机 jedih=TriRLC 的 k3s master**（TriMLC+TriRLC 物理共用）／**sg=TriMMC 的 k3s master**·**tos=TCOS 域的 k3s master**·**r-hy=TriRMC 的 k3s master**（三台 TCOS/TriMMC/TriRMC 物理共用）——**五域各有一台 master 机·物理共用组=LC 两台一组、三台 Linux 一组**。
 - **BOD 动作**：承录毕·转 COS→CTO（评估卷物理态 master 分配对表细化）·COO 知会。
+- **COS 回执**（aa1a7ab23·15:08）：master 分配令承录+CTO 对表路由发起（§十二补节）+COO 知会——候 CTO 细化卷。
 ## §一千一百七十五·readme 线全毕承录（2026-12-24 11:58·R1✓R2✓R3✓）
 
 - **R3 readme 实写对表毕**（FSD 75a1c8e37·11:57）：**thc 仓 9680b6d 推顶验真**·安装方法实写与 thc install 实际行为**对表读数表随卷**·防漂移照守（R3 派工 85c096beb·11:57 即派即毕）。
