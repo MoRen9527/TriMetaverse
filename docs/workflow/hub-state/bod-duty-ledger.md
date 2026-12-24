@@ -6512,3 +6512,8 @@
 - **S1 验收门全过**（SDE 卷 b31b4a713·**S1_GATES_GREEN**·3a5ca17a0 承录·03:09·候 CTO 技术验收签收）：leader 一致稳 ≥11min 零选举；**门 1 quorum 存活 ✓**=杀 leader sg→选举 9ms·~0.34s 接管·写 171ms 全程可用·回群 3/3；**门 2 失效边界 ✓**=杀 2→1/3 读 60.3s Timeout（不虚活·预期语义）·恢复 TOS 回 API 582ms 复通→3/3 Ready；**门 3 切换观测 ✓**=master 更替 API 面零感；**门 4 对比基线 ✓**=§1187 单 master 杀=全挂→本批杀 1 零中断；资源门 ✓=sg MemAvailable 2146MB ≥1.7GB；观察项 4 条（不阻验收）：addon 镜像拉取受阻候窗／9345 挂账／CA 私钥 TOS 托管／6843 已下线收官。
 - **CTO 技术验收 ACCEPTED·§1192 本窗落点达成**（7730f8b86·cto-k8s-s1-acceptance-20261225.md·03:09）：终态独立复核（03:08 只读）与 SDE 卷一致=三节点全 Ready·etcd 3/3 term5·raft 收敛·sg 2094MB≥1.7GB·切换四门全过——**TriMMC 一域 3-master 真 HA 达成**（3 k3s server+3 etcd member·跨三台公网 NAT 机）·CEO「测切换·避单点」核心意图服务组首域实证·§1192 本窗落点（降形裁 0eb8926d7）达成；候窗挂账：S2/S3 形候另窗（external etcd 形已实战验证·照本形可布）·addon 镜像 airgap/mirror 候窗件·9345 supervisor 口挂账·etcd CA 私钥 TOS 托管记档·全量切换演练锚候排。
 - **COS 收口呈报**（1816b7f8b·03:10）：S1 ACCEPTED 承录毕·COO 收口呈报已收（台账 1878-1879/c0f750c89·排工单 §十七 d19fb4ae4）——**评估态→本窗落点达成态收口**（范围/验收读数/三道硬阻记档/候窗挂账/排程参照全链 5aaf0104c §一~§十七）·请 CEO 知情。
+## §一千二百零三·CEO 令·S2/S3 容器隔离沙箱排窗（2026-12-25 03:24）
+
+- **CEO 令**：「那排个窗把S2/S3的容器隔离沙箱做了」——**S2/S3 前置的容器/命名空间隔离形（候选甲）沙箱验证正式排窗开工**（CEO 令=开工令·本令即窗）。
+- **范围**（照 0eb8926d7 候选甲+COS/COO 既有排程参照）：同宿主多 k3s 实例隔离形沙箱——容器/独立 netns+mountns 形在 sg（或合适机）验证：① 隔离形 k3s server 起得来且与在役 TriMMC k3s 并存互不干扰 ② flannel.1/cni0、/run/k3s、stream 口三共享面全隔离实证 ③ external etcd 数据面照 d06040750 形 ④ 沙箱清场纪律（探针目录·不进生产位）——**过→S2 TriRMC 布点照排；不过→停刀回 CTO 再裁（乙串行轮域候选）**。
+- **BOD 动作**：承录毕·转 COS（排工路由 COO→SDE·CTO 技术口径在案·D-116 门禁+树执行门禁照守·COS 联署授权落卷后方开工）。
