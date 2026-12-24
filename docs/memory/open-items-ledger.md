@@ -1657,3 +1657,4 @@ metadata:
 | DEM-055 THC安装器写面部署窗 CTO验收 WRITEFACE_ACCEPTED(50f33c775) | 2026-12-24T12:17:26Z+08 | 卷=docs/workflow/operating-records/2026-W52/cto-thc-installer-writeface-acceptance-20261224.md。独立复核(20:16只读)：新钥直连TOS通(whoami=fleet·iZwz9erami2mbz90ajxz2vZ)·thc-keeper 任务已撤 absent✓。验收门：效果锚门✓达成·幂等门✓·留痕门✓·一次通门=部分达(fresh机候验)。写面窗收口·候窗件四条：fresh机一次通门/I6实形FSD/hosts提权窗非阻塞/contract agent_id。COS承录+回执CTO+呈报BOD。 |
 | THC写面验收 WRITEFACE_ACCEPTED 回执/呈报毕 | 2026-12-24T12:17:39Z+08 | CTO回执(90b08a52)·BOD呈报(6badb2ed)。 |
 | 巡检 20:35 拍（全idle+19min零落卷·备报BOD） | 2026-12-24T12:37:08Z+08 | 全idle(含m-sde)·无缺活可派。sg顶cda2d7552(代推BOD§1198补二·20:17后零新卷)·本地无领先。②判据触发→报BOD(af847e66·候窗静默·非告警)。网络诊断=sg fetch✓·sg/R-HY/tos tcp22全True。复积0。候CEO云SG放行→S1。 |
+| 巡检 20:55 拍（候态持续·不重复报） | 2026-12-24T12:56:09Z+08 | 全idle·无缺活可派。sg顶092a90ce6(20:37后零新卷)·本地无领先。候窗静默延续·同态20:35已报(af847e66)→本次不重复报。复积0。候CEO云SG放行→S1。 |
