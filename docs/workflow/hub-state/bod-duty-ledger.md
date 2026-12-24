@@ -6531,3 +6531,9 @@
 - **波及面盘点（候分诊）**：①机内 hostname（现=iZwz9erami2mbz90ajxz2vZ 阿里云默认名·改 tcos）②本机 ssh config `Host TOS star-city-fleet new-server-39.108.232.105` 别名 ③两 LC keeper legs 目标别名 `tos`（TABLET/新机 keeper-config `Host tos`）④TriMMC/TriRMC 侧访问别名 ⑤etcd initial-cluster 成员名（TriMMC etcd advertise 用 IP·成员名候查）⑥文档面（端口注册表/排工单/台账惯例小写 tos）。**注意 TriMMC 3-master 在役**（etcd 成员跑在 tcos 机上）——hostname 变更是否影响 etcd member 名/k3s node 名候 CTO 定形。
 - **BOD 动作**：承录毕·转 COS 分诊（CTO 定形改名单+波及面·COO 排工·D-116 照守）——机器名变更属业务面平滑过渡（真源/别名优先·hostname 窗内改）。
 - **COS §1204 回执**（babbb2923·03:47）：CEO「每域原生回家」新案已承录·已路由 CTO 出技术定形卷（候裁→呈 CEO→COO 排工照 D-116）。
+- **COS §1205 回执**（cba231130·03:50）：机器正名令已承录·分诊路由 CTO 定形（波及面六项含 §1204 定形卷一并考虑改名时点）→COO 排工·D-116 照守。
+## §一千二百零六·CTO「每域原生回家」定形卷落·候 CEO 确认（2026-12-25 03:51）
+
+- **CTO 定形卷 FORM_DEFINED**（6701386b1·cto-k8s-native-home-shape-20261225.md·80c9f45da 承录）：**总判=技术可行且更优**——每域 3 master 仍跨三机（HA 不降·quorum 2/3）·实例总数不变（原生 3/隔离 6）·运维面更清晰（回归 §1187 归属）·与候选甲沙箱定形（W0-W4 ACCEPTED）同构兼容。
+- **四项定形**：①**布点总表**=sg 原生 TriMMC+两隔离·r-hy 原生 TriRMC·tos 原生 TCOS·端口同号复用 netns·零新增云 SG；②**TriMMC 搬迁形**=etcd 三 member 一并重建不迁 DB（零业务数据）·**搬迁序=TOS 停+wipe→建 ns-trirmc→r-hy 同→成群→k3s 重 join（sg 不动）**·回滚=unit 档还原零数据风险；③**S2/S3 照新案直落**（原生家先立+隔离两实例·S2 与搬迁可并行）；④**检查点五条**=跨机进 ns 探针（施工首步·不过即停刀候裁）+bind-shadow+host 自管 kubeconfig+资源门逐档+双 ns 互不可达复查。
+- **候 CEO 确认**→COO 排工照 D-116（机器正名 tos→tcos 时点候随 TOS 停+wipe 段一并·§1205）。
