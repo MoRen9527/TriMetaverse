@@ -6550,3 +6550,11 @@
 - **与现状的对表**：S1 已布 TriMMC 3-master（sg 原生+tos/r-hy 原生）——新案下 tos/r-hy 的 TriMMC 实例处置候裁（停掉？保留观察？）；每机单实例形=§1187 机位归属全裸机化（零隔离形·零 ns）·每域 k3s=单点（互备候资源扩容后再排·对应白皮书 L2+ 逻辑态）。
 - **BOD 动作**：承录毕·转 COS（分诊 CTO/COO：资源复评（含 14 常驻+任务内存账）→ 若确认拮据即按单实例形改排·批 A/B/C 停刀·S1 三 master 处置候裁）·转报 CEO。
 - **§1205 待办·新机腿 tos→tcos BOD 代改毕**（04:11·经 TOS:18722 administrator）：备份 keeper-config/keeper.ps1（.bak-tcosrename-20261225）→ keeper-config 追加 `Host tcos` 块（tos 并存过渡）→ keeper.ps1 腿目标 'tos'→'tcos'（line27）→ 计划任务通道重启腿（ssh 会话子进程被回收·改 schtasks ONCE 任务 nm-restart.ps1·毕即删）→ **8 腿全换新 PID 目标 tcos**（8710/8711/13389/18722/8708/13390/3333/3334）·TOS:8711 healthz ok（mc_link connected·uptime 62876 连续未断）·辅助件清场——**§1205①③ 两 LC 腿全毕**（TABLET 侧 SDE 毕+新机侧 BOD 毕）。
+## §一千二百零九·CEO 终裁三题·单实例形定谳（2026-12-25 04:13）
+
+- **CEO 令**：「三题都按建议的办」——CTO 资源复评卷（b66168299）三题全按建议裁定：
+  ① **采单实例形**（sg=TriMMC/r-hy=TriRMC/tcos=TCOS·全原生零隔离）·**3-master 互备挂账候后续窗**（届时优先 sg 升内存或减席·不硬挤）；
+  ② **S1 三 master 处置=撤 tos/rhy 留 sg 家**（sg 家零动作·tos/rhy wipe 零业务数据·重 seed 单成员最干净·unit 档留档候 HA 恢复窗复用）；
+  ③ **批 A/B/C：即行段已毕（别名+腿）·布点施工段止步重排**（单实例形改排：S2 TriRMC=tcos 单原生·S3 TCOS=tcos 单原生——按 §1187 家归属各起单实例）。
+- **影响面**：§1204「每域原生回家」原生部分原样成立·撤隔离 6 实例；§1205 机器正名照旧（hostname 随 tos wipe 段改 tcos）；HA 挂账=「测切换·避单点」本窗降格如实记（S1 切换四门读数已留档·HA 恢复窗可复用全部定形与件）。
+- **BOD 动作**：承录毕·转 COS（COO 改排单实例形施工单·S1 tos/rhy wipe+重 seed 单成员·CTO 技术口径在案·D-116 照守）·转报 CEO。
