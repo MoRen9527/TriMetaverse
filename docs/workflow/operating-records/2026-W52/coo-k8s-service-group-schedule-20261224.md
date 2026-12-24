@@ -2,7 +2,7 @@
 
 - sourceOfTruth: TriMetaverse/docs/workflow/operating-records/2026-W52/coo-k8s-service-group-schedule-20261224.md
 - syncMode: 排工单（按 CEO 裁答硬时点窗·今日 18:00 (+08) 后施工·18 点前零施工）
-- lastSyncedAt: 2026-12-24T11:34:44Z（date 现查原值·§十一补·S0 裁答收+复检派工）
+- lastSyncedAt: 2026-12-24T11:47:18Z（date 现查原值·§十二补·复检裁定收+接续派工）
 - 令源: §1192 CEO k8s 开工裁答（BOD 承录 1c061af67·COS 承录 e59dc6a18·双转 COS 7ffd3817）——「傍晚六点以后三台服务器可以先开始开工，pc等第三台」
 - 方案底本: CTO §1188 方案卷合流版（a757fdb5a·§九重定+§十合流）· CTO 开工技术面准备卷（c6c9279c4·KICKOFF_PREP·COS 承录 4bc621c9a）
 
@@ -89,3 +89,9 @@
 - **CTO 裁答**（cto-k8s-service-group-s0-ruling-20261224.md·477cc16a8）：①资源账=条件通过（legacy k3s 退场+灰度滚动实测门：S1 后 sg ≥1.7GB·S2 后 ≥1.2GB·S3 后 ≥0.5GB·不过停刀）②时延门=调参通过（`--etcd-arg heartbeat-interval=500 election-timeout=5000` 三台同参·TOS+r-hy 同区 7ms=多数派 2/3·S1 内验证门 leader 稳定≥10min/杀一存活；调参无效→停刀）③放行=同意（仅三台公网 IP 互访·禁 0.0.0.0/0；本机 firewalld 令 SDE 即做·云 SG 走 CEO 通道·SDE 出逐条规则清单）④legacy k3s=同意退场留档（`systemctl disable --now k3s`·data-dir 887MB 不删·回滚 re-enable）。另照准端口分配表三段/网段 10.42-10.47 四分/节点公网 IP。
 - **S0 复检派工已发 SDE**（msg 4c4d6b5a·19:34:34）：复检 1 legacy k3s 退场+复测 sg 余量／复检 2 本机 firewalld 放行+端口探针／复检 3 云 SG 逐条规则清单（交 COS/CEO 通道）／复检 4 起手前待核两项实测（`--etcd-arg` listen-url 覆盖·`--flannel-conf` Port·不可错开→停刀）。
 - **S1 起手门**：复检全绿即开（TriMMC 3 master·启动序 TOS --cluster-init → r-hy → sg·三台同参·S1 验证门+资源门照 CTO 裁）。
+
+## 十二 · S0 复检裁定收（CTO e08bd6bea）→ SDE 接续派工（2026-12-24T11:47:11Z +08=19:47:11）
+
+- **CTO 复检裁定**（cto-k8s-service-group-s0-recheck-ruling-20261224.md·e08bd6bea）：**裁 A=先推 S1 TriMMC**（默认段 2379/2380·每台 1 实例·唯一外候=云 SG 到位→复检 2 探针 rc=0→S1 开布）；**裁 B=S2/S3 改形 external etcd 形**（每域 3 成员 etcd 集群 2579/2580·2779/2780 + 3 k3s server --datastore-endpoint 三端点+cafile/certfile/keyfile·同参 500/5000·TLS·systemd 6 unit·快照 cron S2 收口前补；TriMMC 维持 embedded；不取 DNAT/共集群/降格）；执行序=S1 期间可并行 sg 沙箱预演 external etcd 形→S1 验收过→S2 照形→S3·沙箱不通→停刀回 CTO 再裁；资源门照旧（S1≥1.7GB·S2≥1.2GB·S3≥0.5GB）。
+- **SDE 接续派工**（msg 9224bbca·19:47:11）：裁 A 候云 SG 到位即复检 2 探针重跑→全绿→S1 开布；**窗口期先在 sg 沙箱做 external etcd 形预演**（三成员 etcd→k3s 3 server→member 一致→Ready·测后清零）；读数入卷报 COO/CTO。
+- 状态：S1 不启照守（候 CEO 云 SG 通道）。
