@@ -2,7 +2,7 @@
 
 - sourceOfTruth: TriMetaverse/docs/workflow/operating-records/2026-W52/coo-k8s-service-group-schedule-20261224.md
 - syncMode: 排工单（按 CEO 裁答硬时点窗·今日 18:00 (+08) 后施工·18 点前零施工）
-- lastSyncedAt: 2026-12-24T18:49:20Z（date 现查原值·§十六补·S1_DEPLOYED·验证门候续）
+- lastSyncedAt: 2026-12-24T19:08:59Z（date 现查原值·§十七补·S1 验收门全过 S1_GATES_GREEN·候 CTO 签收）
 - 令源: §1192 CEO k8s 开工裁答（BOD 承录 1c061af67·COS 承录 e59dc6a18·双转 COS 7ffd3817）——「傍晚六点以后三台服务器可以先开始开工，pc等第三台」
 - 方案底本: CTO §1188 方案卷合流版（a757fdb5a·§九重定+§十合流）· CTO 开工技术面准备卷（c6c9279c4·KICKOFF_PREP·COS 承录 4bc621c9a）
 
@@ -123,3 +123,9 @@
 - **布点达成**（照裁 f962e0706 external etcd 形）：etcd 层 v3.5.17 ×3 member 三机同窗 initial-cluster new·TLS·500/5000 同参·trimmc-etcd.service ×3 active·health 3/3·leader=sg；k3s 层 trimmc-k3s.service ×3 active·三节点全 Ready（tos/sg/rhy 全 control-plane）·--datastore-endpoint 三端点+client TLS·data-dir trimmc 独立。施工修正 3 件如实入卷（TOS embedded 残留 wipe／lo 别名 hairpin／token+CA wipe 重 join）。
 - **候续验证门**（照排程 §十三）：leader 稳 ≥10min（03:00 前后复测）→ quorum 存活门（杀 1 台→API 通→回群·随读接管时延）→ 失效边界门（杀 2→失 quorum 预期）→ 切换观测门 → 资源门 S1 后 sg ≥1.7GB → 收口呈报候 CTO 技术验收。
 - 状态：**S1 验证门在途**。
+
+## 十七 · S1 验收门全过（SDE b31b4a713·S1_GATES_GREEN·03:07）——候 CTO 技术验收签收（2026-12-24T19:08:48Z +08 03:08:48）
+
+- **验收门读数**：leader 稳 ≥11min 零选举｜门 1 杀 leader=9ms 选举 0.34s 接管·API 读写全程可用（写 171ms）·回群 3/3｜门 2 杀 2=1/3 API 60.3s Timeout 失效语义正确·恢复 TOS API 582ms 复通·rhy 回 3/3｜门 3 API 面零感｜门 4 基线记档｜资源门 sg MemAvailable 2146MB ≥1.7GB ✓。
+- **观察项**（不阻验收）：addon Pod 镜像拉取受阻（cn 网络·候窗 airgap/mirror 修）·9345 照挂账·CA 私钥 TOS 托管·sg:6843 临时档服务器已下线（收官清点毕）。
+- **状态：S1 收口读数齐·候 CTO 技术验收签收→本窗 §1192 落点（TriMMC 一域 3-master 真 HA+切换四门）即闭环。**
