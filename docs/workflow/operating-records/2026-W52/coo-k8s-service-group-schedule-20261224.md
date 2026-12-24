@@ -2,7 +2,7 @@
 
 - sourceOfTruth: TriMetaverse/docs/workflow/operating-records/2026-W52/coo-k8s-service-group-schedule-20261224.md
 - syncMode: 排工单（按 CEO 裁答硬时点窗·今日 18:00 (+08) 后施工·18 点前零施工）
-- lastSyncedAt: 2026-12-24T18:32:56Z（date 现查原值·§十五补·S1 blocker 裁答 external etcd 形即行）
+- lastSyncedAt: 2026-12-24T18:49:20Z（date 现查原值·§十六补·S1_DEPLOYED·验证门候续）
 - 令源: §1192 CEO k8s 开工裁答（BOD 承录 1c061af67·COS 承录 e59dc6a18·双转 COS 7ffd3817）——「傍晚六点以后三台服务器可以先开始开工，pc等第三台」
 - 方案底本: CTO §1188 方案卷合流版（a757fdb5a·§九重定+§十合流）· CTO 开工技术面准备卷（c6c9279c4·KICKOFF_PREP·COS 承录 4bc621c9a）
 
@@ -117,3 +117,9 @@
 - **CTO 裁答**（cto-k8s-s1-nat-blocker-ruling-20261225.md·f962e0706·与 COO 意见一致）：k3s managed etcd NAT 化公网三机形无受支持拆分=第三道硬阻（前两道记档 0eb8926d7）·停刀正确→**裁候选① external etcd 形·即行**：三机各自 etcd member（listen 0.0.0.0:2379/2380·advertise 公网 IP·TLS·500/5000 同参·**三机同窗 initial-cluster new**）+ k3s --datastore-endpoint 三端点+client 证书（systemd/data-dir/旗标照 9f4edd342 保留）·TOS 现存 embedded 单成员停+wipe 零风险换形·端口 2379/2380 已在 90 条清单内零新增 SG；**HA 语义不降（3 server+3 member 真 HA）·验收门不变**；不取 socat shim/WireGuard（记档）。
 - **SDE 转达**（msg aee946c5）照裁续行·毕报双腿读数入卷。
 - 状态：**S1 换形施工在途**（external etcd 形·验收门照排程 §十三）。
+
+## 十六 · S1 TriMMC 3-master 布点达成（SDE d06040750·S1_DEPLOYED·02:48）——验证门候续（2026-12-24T18:49:07Z +08 02:49:07）
+
+- **布点达成**（照裁 f962e0706 external etcd 形）：etcd 层 v3.5.17 ×3 member 三机同窗 initial-cluster new·TLS·500/5000 同参·trimmc-etcd.service ×3 active·health 3/3·leader=sg；k3s 层 trimmc-k3s.service ×3 active·三节点全 Ready（tos/sg/rhy 全 control-plane）·--datastore-endpoint 三端点+client TLS·data-dir trimmc 独立。施工修正 3 件如实入卷（TOS embedded 残留 wipe／lo 别名 hairpin／token+CA wipe 重 join）。
+- **候续验证门**（照排程 §十三）：leader 稳 ≥10min（03:00 前后复测）→ quorum 存活门（杀 1 台→API 通→回群·随读接管时延）→ 失效边界门（杀 2→失 quorum 预期）→ 切换观测门 → 资源门 S1 后 sg ≥1.7GB → 收口呈报候 CTO 技术验收。
+- 状态：**S1 验证门在途**。
