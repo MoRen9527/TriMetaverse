@@ -6409,3 +6409,8 @@
 - **COO 排工裁定**：R1=BOD 面 GitHub 通道执行（账户资产动作·FSD 无仓创建权限语境·sg PAT 通道在役先例照）·R2=FSD 候 R1 回执·R3 候窗挂账。
 - **R1 执行毕**（BOD gh 通道·MoRen9527 账户 keyring 认证在役）：**repo create MoRen9527/thc（PUBLIC）**——**repo URL=https://github.com/MoRen9527/thc**·gh repo view 断言 visibility=PUBLIC ✓ isPrivate=false ✓（gh auth 现查 MoRen9527 active·scopes repo/workflow 等）——**GH 网恢复迹象**（建仓出站+认证双通）。
 - **R2 门槛达**：R1 回执随录·候 COO 派 FSD 骨架施工单·R3 候窗照守。
+## §一千一百九十一·CEO 停 5 分拍令承录（2026-12-24 16:12）
+
+- **CEO 令**：「停了5分钟拍」——5 分拍值守侦拍（cron ddd12bcc·02:29 令·02:35 起·session-only）**止**。
+- **BOD 动作**：CronDelete ddd12bcc → Cancelled ✓ · CronList 空——自本拍起停探（15:56 起至停拍无新增量·在途链无断链信号）。
+- **候窗照旧**：18:00 TCOS 独立仓施工窗（T1-T4·055-059）候 CEO 令启；k8s 评估线候后续令——无拍面自探·来件照承录。
