@@ -162,3 +162,19 @@
 - **工程注记（技术约束·承接 CEO 语义）**：kubelet 单集群原则——一个节点同期只注册一个集群（k3s 双 data-dir 多注册不标准·不推荐）——「加入对方 k3s 做 pod」=该节点物理态选择（过渡期加入对方集群承载 pod·该时点主属切换）·非同时双属。L2+ 物理扩容后回归「域集群各归各节点」。
 - **对 §十二 物理态句细化**：原「dev 本机 + 三台 Linux 共用」→ 按本表分列（dev=TABLET→TriMLC 逻辑·TriRLC 新机 jedih→TriRLC 逻辑·三台 Linux=服务域物理共用）。
 - **与 A1 会话表/席位面关系**：席在哪个域=逻辑归属（席属域）·pod 跑在哪台机=物理态可交叉（调度层）——两分·互不束缚。
+
+### §1187 物理态 k3s master 分配（CEO 15:05 澄清·2026-12-24T07:08:43Z +08=15:08:43）
+
+**CEO 原话（§1187·aa1a7ab23）**：「TABLET TriMLC 的 k3s master，TriMLC 和 TriRLC 物理共用。新机 jedih TriRLC 的 k3s master，TriMLC 和 TriRLC 物理共用。sg，TriMMC 的 k3s master，tos，tcos 域的 k3s master，r-hy，TriRMC 的 k3s 的 master，这三台 TCOS、TriMMC、TriRMC 物理共用」
+
+| master 机 | 域 master 身份 | 物理共用组 |
+|---|---|---|
+| **TABLET**（dev 本机） | **TriMLC 的 k3s master** | TriMLC+TriRLC 物理共用组（2 台） |
+| **新机 jedih** | **TriRLC 的 k3s master** | TriMLC+TriRLC 物理共用组（2 台） |
+| **sg** | **TriMMC 的 k3s master** | TCOS+TriMMC+TriRMC 物理共用组（3 台） |
+| **tos**（TOS 机） | **TCOS 域的 k3s master** | 同上（3 台） |
+| **r-hy**（河源） | **TriRMC 的 k3s master** | 同上（3 台） |
+
+- **五域各一台 master 机·物理共用两组**（LC 组=2 台·服务组=3 台）——与 §1186 机位归属一致承接：TABLET 逻辑属 TriMLC（+master）·jedih 新机逻辑属 TriRLC（+master）。
+- **物理共用注记**：同机承载多域 k3s master 实例（各域独立 k3s·data-dir/端口隔离）——「物理共用」=机位复用·逻辑集群仍各归各域。
+- **物理态=每域单 master（无 HA·条件所限过渡形）**：逻辑态 L2+ 每域多台→多 master 高可用无单点（§1185 逻辑态承接）；物理态单 master 单点=过渡态知情接受。
