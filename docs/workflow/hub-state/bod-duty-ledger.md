@@ -6530,3 +6530,4 @@
 - **CEO 令**：「TCOS的机器名tos改成tcos」——39.108.232.105（TCOS 域主机）机器名正名 **tos→tcos**（随 TCOS 正名 12-24·机器名与域名对齐）。
 - **波及面盘点（候分诊）**：①机内 hostname（现=iZwz9erami2mbz90ajxz2vZ 阿里云默认名·改 tcos）②本机 ssh config `Host TOS star-city-fleet new-server-39.108.232.105` 别名 ③两 LC keeper legs 目标别名 `tos`（TABLET/新机 keeper-config `Host tos`）④TriMMC/TriRMC 侧访问别名 ⑤etcd initial-cluster 成员名（TriMMC etcd advertise 用 IP·成员名候查）⑥文档面（端口注册表/排工单/台账惯例小写 tos）。**注意 TriMMC 3-master 在役**（etcd 成员跑在 tcos 机上）——hostname 变更是否影响 etcd member 名/k3s node 名候 CTO 定形。
 - **BOD 动作**：承录毕·转 COS 分诊（CTO 定形改名单+波及面·COO 排工·D-116 照守）——机器名变更属业务面平滑过渡（真源/别名优先·hostname 窗内改）。
+- **COS §1204 回执**（babbb2923·03:47）：CEO「每域原生回家」新案已承录·已路由 CTO 出技术定形卷（候裁→呈 CEO→COO 排工照 D-116）。
