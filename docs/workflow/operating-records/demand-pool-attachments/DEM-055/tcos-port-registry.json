@@ -1,0 +1,272 @@
+{
+  "$schema": "tcos-port-registry/v1",
+  "sourceOfTruth": "docs/workflow/operating-records/demand-pool-attachments/DEM-055/tcos-port-registry.json",
+  "version": "1.0.6（§1169 名面勘正版·TOS→TCOS·条目面随 BOD 改版线）",
+  "lastSyncedAt": "2026-12-24T02:32:32Z（§1169 名面勘正版）",
+  "syncMode": "manual-on-change",
+  "maintainer": "BOD（施工形·CEO 2026-12-23 11:15 批 B）",
+  "change_protocol": "改端口三步：①改机器实现面（keeper.ps1 / systemd unit / sshd）→ ②改本文件（唯一真源）→ ③派生面刷新（tunnel-panorama HTML 重出+台账只落一行指针「端口变更见真源 vN」）。COS 端口审计以本文件 audit.expect_listen 为核对基准，不再各维护一份口径。",
+  "host": {
+    "name": "TCOS",
+    "role": "TriCompany OS 注册中枢（CEO 2026-12-11 正名·TCOS 8708 统一调度位）",
+    "ip": "39.108.232.105",
+    "ssh": "ssh tos（别名层·Host tos 块四机同构）",
+    "loopback_only": true,
+    "sshd_keepalive": "ClientAliveInterval 30 / ClientAliveCountMax 3（60-keepalive.conf·僵尸自清 ~90s）"
+  },
+  "renaming_note": "§1169 TOS→TCOS 名面勘正（2026-12-24·CEO mid-turn 令）：大写名即改 TCOS·ssh tos 小写别名层=业务面渐改（波 2 部署窗·四机 ssh config Host 块随窗）",
+  "abstraction": {
+    "principle": "全部接入以 TCOS 名义（ssh tos / TCOS 名下端口），禁裸 IP——keeper 参数、daemon BASE_URL、探针 URL 全部别名/端口化（增补二十二③·A 收口 2026-12-23：四机 keeper/unit IP 字面量清零，仅 ssh config HostName 合法位保留）",
+    "retired_alias_ports": [
+      "18708",
+      "18710",
+      "18713",
+      "18790",
+      "18714→8714",
+      "18715→8715",
+      "TriRMC:3333/3334（TriModel 旧部署位·2026-12-23 退役·挪 TCOS）"
+    ]
+  },
+  "port_kind_legend": {
+    "native-service": "TCOS 本机直挂服务（非隧道）",
+    "reverse-register": "-R 反向注册：域机→TCOS sshd 监听，TCOS 侧拨到域机 daemon——TCOS 名下找各域的标准口",
+    "feed": "-L 本地门（上游 feed）：域机本地监听→TCOS 拨到对域 daemon——域机「借 TCOS 找上游」",
+    "door": "-R 应急门（RDP/sshd）：最坏情况重部署双通道",
+    "client-gate": "-L 客户端门：域机上的人连本地口→经 TCOS 门→对机桌面/终端"
+  },
+  "ports": [
+    {
+      "port": 8708,
+      "kind": "native-service",
+      "service": "TCOS dispatch",
+      "owner": "TCOS 本体（node·TriCompany OS）",
+      "business": "「找 TCOS 域」统一接入面·TCOS 统一调度位",
+      "impact_down": "TCOS 域调度断（非隧道·TCOS 本机故障面）",
+      "restarter": "TCOS 本机 supervisor（30s sweep）",
+      "health": "GET /healthz → tri-company-os ok"
+    },
+    {
+      "port": 8714,
+      "kind": "native-service",
+      "service": "bod-relay",
+      "owner": "TCOS 本体（BOD_RELAY_PORT=8714·bod-secret.env）",
+      "business": "BOD relay 面",
+      "impact_down": "BOD relay 断",
+      "restarter": "TCOS 本机",
+      "health": "tcp loopback probe"
+    },
+    {
+      "port": 8715,
+      "kind": "native-service",
+      "service": "trimem",
+      "owner": "TCOS 本体（~/.config/tri/trimem.env PORT=8715）",
+      "business": "TriMem 记忆 daemon",
+      "impact_down": "记忆服务断",
+      "restarter": "TCOS 本机",
+      "health": "tcp loopback probe"
+    },
+    {
+      "port": 8710,
+      "kind": "reverse-register",
+      "service": "TriRMC",
+      "owner": "R-HY",
+      "mech": "trirmc-tos-register.service（systemd Restart=on-failure 秒级·ExecStart ssh -N -F ~/.ssh/config -R 127.0.0.1:8710:127.0.0.1:8710 tos）",
+      "business": "TriRMC daemon 全量面（dispatch r-duty- 路由／preflight 供给探针／TriRLC 上游目标）",
+      "impact_down": "r-duty-* 派工断、TriRLC 上游 mc_link 断",
+      "restarter": "systemd（秒级）",
+      "health": "GET /healthz → trirmc ok（TCOS 侧 127.0.0.1:8710）"
+    },
+    {
+      "port": 8711,
+      "kind": "reverse-register",
+      "service": "TriRLC",
+      "owner": "新机 WIN-20261220BIR",
+      "mech": "keeper.ps1 legS（D:\\TriRLC\\keeper.ps1·schtasks trirlc-legs 周期·≤60s 重拉）",
+      "business": "TriRLC daemon 全量面（dispatch r- 路由 → /internal/v1/agents/{id}/message）",
+      "impact_down": "r-* 席派工断（R 面席组失联）",
+      "restarter": "keeper.ps1 v5 统一引擎（常驻 60s 拍+Global mutex 单实例）+Boot/Watchdog 任务对（30min 重触发·mutex 防重）——两机产品级同构形（CEO 2026-12-23 14:13 三条批评令）",
+      "health": "GET /healthz → trirlc ok"
+    },
+    {
+      "port": 8712,
+      "kind": "reverse-register",
+      "service": "TriMMC",
+      "owner": "sg",
+      "mech": "trimmc-tos-register.service（systemd Restart=always 5s）",
+      "business": "TriMMC daemon 全量面（dispatch m-duty- 路由）",
+      "impact_down": "m-duty-* 派工断（M 面席组失联）",
+      "restarter": "systemd 5s",
+      "health": "GET /healthz → trimc ok"
+    },
+    {
+      "port": 8713,
+      "kind": "reverse-register",
+      "service": "TriMLC",
+      "owner": "TABLET",
+      "mech": "keeper.ps1 legS（C:\\Users\\jedih\\AppData\\Local\\tcos-tunnel\\keeper.ps1·pwsh 循环 ≤60s）",
+      "business": "TriMLC daemon 全量面（dispatch m- 路由）",
+      "impact_down": "m-* 席派工断",
+      "restarter": "keeper.ps1 v5 统一引擎（常驻 60s 拍+Global mutex 单实例）+Boot/Watchdog 任务对（30min 重触发·mutex 防重）——两机产品级同构形（CEO 2026-12-23 14:13 三条批评令）",
+      "health": "GET /healthz → trimlc ok + mc_link"
+    },
+    {
+      "port": 13389,
+      "kind": "door",
+      "door_type": "rdp",
+      "service": "新机 RDP 门",
+      "owner": "新机 keeper.ps1 legD",
+      "mech": "-R 127.0.0.1:13389:127.0.0.1:3389",
+      "business": "新机远程桌面（最坏情况重部署双通道之一·RDP 验证以真客户端为准——合成探针 artifact 教训 §1092）",
+      "impact_down": "仅失去 RDP 门（ssh 门仍在）",
+      "restarter": "keeper.ps1 ≤60s",
+      "health": "tcp connect probe（终端态以真客户端为准）"
+    },
+    {
+      "port": 13390,
+      "kind": "door",
+      "door_type": "rdp",
+      "service": "TABLET RDP 门",
+      "owner": "TABLET keeper.ps1 legD",
+      "mech": "-R 127.0.0.1:13390:127.0.0.1:3389",
+      "business": "TABLET 远程桌面（已验收=CEO 实测连通 2026-12-23）",
+      "impact_down": "仅失去 RDP 门",
+      "restarter": "keeper.ps1 ≤60s",
+      "health": "tcp connect probe（真客户端为准）"
+    },
+    {
+      "port": 18722,
+      "kind": "door",
+      "door_type": "sshd",
+      "service": "新机 sshd 门",
+      "owner": "新机 keeper.ps1 legX",
+      "mech": "-R 127.0.0.1:18722:127.0.0.1:22",
+      "business": "ssh 进新机（jedih/administrator 公钥）——重部署主通道",
+      "impact_down": "仅失去 ssh 门（RDP 门仍在）",
+      "restarter": "keeper.ps1 ≤60s",
+      "health": "ssh -p 18722 jedih@127.0.0.1（经 tos）"
+    },
+    {
+      "port": 18723,
+      "kind": "door",
+      "door_type": "sshd",
+      "service": "TABLET sshd 门",
+      "owner": "TABLET keeper.ps1 legX",
+      "mech": "-R 127.0.0.1:18723:127.0.0.1:22",
+      "business": "ssh 进 TABLET（jedih·新机钥）——已实测 TABLET-SSH-OK",
+      "impact_down": "仅失去 ssh 门",
+      "restarter": "keeper.ps1 ≤60s",
+      "health": "ssh -J tos -p 18723 jedih@127.0.0.1"
+    },
+    {
+      "port": 8710,
+      "listen_side": "新机本地",
+      "kind": "feed",
+      "service": "TriRLC→TriRMC 上游门",
+      "owner": "新机 keeper.ps1 legR",
+      "mech": "-L 127.0.0.1:8710:127.0.0.1:8710 tos",
+      "business": "TriRLC daemon 上游（TRIMC_BASE_URL=127.0.0.1:8710→TriRMC）——R 面借 TCOS 找 RMC",
+      "impact_down": "TriRLC mc_link 断（调度上游断·daemon 本体不死）",
+      "restarter": "keeper.ps1 ≤60s",
+      "health": "GET http://127.0.0.1:8710/healthz（新机本地）"
+    },
+    {
+      "port": 8712,
+      "listen_side": "TABLET 本地",
+      "kind": "feed",
+      "service": "TriMLC→TriMMC 上游门",
+      "owner": "TABLET keeper.ps1 legR",
+      "mech": "-L 127.0.0.1:8712:127.0.0.1:8712 tos",
+      "business": "TriMLC daemon 上游（TRIMC_BASE_URL=127.0.0.1:8712→TriMMC）——M 面借 TCOS 找 MMC",
+      "impact_down": "TriMLC mc_link 断（daemon 本体不死）",
+      "restarter": "keeper.ps1 ≤60s",
+      "health": "GET http://127.0.0.1:8712/healthz（TABLET 本地）"
+    },
+    {
+      "port": 8708,
+      "listen_side": "各域机本地",
+      "kind": "feed",
+      "service": "TCOS 门",
+      "owner": "TABLET legC／新机 legC／sg（TCOS→sg 会话形）——TABLET legC 形=TriMLC-Tunnel-Keeper 任务拍",
+      "mech": "-L 127.0.0.1:8708:127.0.0.1:8708 tos",
+      "business": "各机以原生号 8708 找 TCOS dispatch（统一接入面）",
+      "impact_down": "该机调 TCOS 断（仅本机）",
+      "restarter": "keeper.ps1／systemd ≤60s",
+      "health": "GET http://127.0.0.1:8708/healthz（各机本地）"
+    },
+    {
+      "port": 13389,
+      "listen_side": "TABLET 本地",
+      "kind": "client-gate",
+      "service": "新机 RDP 客户端腿",
+      "owner": "TABLET keeper.ps1 legN（统一引擎 legN 表项）",
+      "mech": "-L 127.0.0.1:13389:127.0.0.1:13389 tos",
+      "business": "TABLET 上的人连 13389→新机 RDP",
+      "impact_down": "人从 TABLET 连新机 RDP 断",
+      "restarter": "TriMLC-Tunnel-Keeper 任务每分钟拍（TABLET keeper.ps1 v4 单轮短命·schtasks /SC MINUTE·2026-12-23 定稿形——长驻循环形本机卡死实证弃用）",
+      "health": "tcp connect（TABLET 本地 13389）"
+    },
+    {
+      "port": 13390,
+      "listen_side": "新机本地",
+      "kind": "client-gate",
+      "service": "TABLET RDP 客户端腿",
+      "owner": "新机 keeper.ps1 legM",
+      "mech": "-L 127.0.0.1:13390:127.0.0.1:13390 tos",
+      "business": "新机上的人连 13390→TABLET RDP（已验收）",
+      "impact_down": "人从新机连 TABLET RDP 断",
+      "restarter": "keeper.ps1 ≤60s",
+      "health": "tcp connect（新机本地 13390）"
+    },
+    {
+      "port": 3333,
+      "kind": "native-service",
+      "service": "TriModel server（模型配置中枢·卡面供卡）",
+      "owner": "TCOS 本体（trimodel-server.service·TriRMC→TCOS 挪位·CEO 2026-12-23 终裁·CTO 施工毕 21:49 在役）",
+      "business": "各域 daemon 经 TCOS:3333 拉卡/模型配置（增补十六中枢·增补十九每席异构配置面）",
+      "impact_down": "各域模型调用 fallback 耗尽（§1127 实锚：腿定义指 3333 者全灭）",
+      "restarter": "systemd trimodel-server.service（Restart=always·loopback bind）",
+      "health": "GET /health → {\"ok\":true,\"service\":\"trimodel\"}（TCOS 侧 127.0.0.1:3333·21:49 实锚 LISTEN）"
+    },
+    {
+      "port": 3334,
+      "kind": "native-service",
+      "service": "TriModel proxy（Anthropic 改写代理·src/proxy-server.ts）",
+      "owner": "TCOS 本体（trimodel-proxy.service·随挪位·CTO 终知名 21:49）",
+      "business": "TriModel 副口面",
+      "impact_down": "副口功能断",
+      "restarter": "systemd trimodel-proxy.service（Restart=always·loopback bind）",
+      "health": "tcp loopback probe（21:49 实锚 LISTEN）"
+    }
+  ],
+  "audit": {
+    "consumer": "COS 巡检「TCOS 端口注册表审计」节——以本节为核对基准（替代巡检自维护口径·2026-12-23 B 批随件）",
+    "expect_listen_tos_side": [
+      8708,
+      8710,
+      8711,
+      8712,
+      8713,
+      8714,
+      8715,
+      13389,
+      13390,
+      18722,
+      18723,
+      3333,
+      3334
+    ],
+    "notes": "①expect 口全 loopback 绑定（ss -tln 应见 127.0.0.1:x）——见 0.0.0.0 绑定即报红线；②陌口（监听不在本清单）即报；③断口（清单有监听缺）即报并对照 restarter 字段判自愈预期（两 LC keeper v5 统一引擎=常驻 60s 拍+mutex（§1115 实锚·自愈+互斥双锚）；R-HY/sg=systemd 秒级）",
+    "fail_closed": "审计对表遇本文件不可读/版本缺 lastSyncedAt——报「真源不可读」不静默放行"
+  },
+  "derived": [
+    {
+      "artifact": "tunnel-panorama-20261223.html",
+      "relation": "视图·从本文件派生（图+明细表）——数据以真源为准，改端口先改本文件再重出图",
+      "version_aligned": "1.0.4"
+    },
+    {
+      "artifact": "bod-duty-ledger §1091–§1108",
+      "relation": "历史叙事锚（沿革冻结）——现行端口态以本文件为准，台账后续只落指针行"
+    }
+  ]
+}
