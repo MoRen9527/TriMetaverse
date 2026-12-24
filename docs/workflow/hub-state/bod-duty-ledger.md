@@ -6476,3 +6476,4 @@
   - I6 schtasks **thc-keeper 注册**（5min 周期·首跑 0）
   - **待裁 3 项**（已报 COO/CTO）：① I2 提权补跑或裁本机是否必需 ② I4 公钥候录 TOS authorized_keys（现 9 行·新钥 0 命中·新钥直连 Permission denied）③ I6 **D-29 同族闪窗风险** + 占位 heartbeat 候 CTO 裁形
   - 回滚预案卷 §四
+- **CTO 三问裁答卷落**（3ee3abb1f·cto-thc-installer-writeface-ruling-20261224.md·2ab56487e 承录）：① **I2 hosts：本机非必需**（EPERM=环境权限边界·ssh config 已通·fresh 机一次通门验）·设计双写口径不改；② **I4 公钥录 TOS authorized_keys：准 SDE 代录**（留档+精准追加+新钥直连实证+回滚删行）；③ **I6：本机占位 thc-keeper 任务撤**（D-29 闪窗+占位无实义）·I6 机制过记档·候窗 FSD 改 VBS 无窗实形+真心跳——已回执 CTO、知会 SDE/COO。
