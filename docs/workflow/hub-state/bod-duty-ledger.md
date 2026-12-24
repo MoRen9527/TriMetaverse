@@ -6477,3 +6477,4 @@
   - **待裁 3 项**（已报 COO/CTO）：① I2 提权补跑或裁本机是否必需 ② I4 公钥候录 TOS authorized_keys（现 9 行·新钥 0 命中·新钥直连 Permission denied）③ I6 **D-29 同族闪窗风险** + 占位 heartbeat 候 CTO 裁形
   - 回滚预案卷 §四
 - **CTO 三问裁答卷落**（3ee3abb1f·cto-thc-installer-writeface-ruling-20261224.md·2ab56487e 承录）：① **I2 hosts：本机非必需**（EPERM=环境权限边界·ssh config 已通·fresh 机一次通门验）·设计双写口径不改；② **I4 公钥录 TOS authorized_keys：准 SDE 代录**（留档+精准追加+新钥直连实证+回滚删行）；③ **I6：本机占位 thc-keeper 任务撤**（D-29 闪窗+占位无实义）·I6 机制过记档·候窗 FSD 改 VBS 无窗实形+真心跳——已回执 CTO、知会 SDE/COO。
+- **THC 安装器写面部署窗（TABLET）CTO 技术验收 WRITEFACE_ACCEPTED**（50f33c775·cto-thc-installer-writeface-acceptance-20261224.md·8f520341d 承录）：独立复核（20:16 只读）=新钥直连 TOS 通（whoami=fleet·iZwz9erami2mbz90ajxz2vZ）·thc-keeper 任务已撤 absent ✓——验收门：效果锚门 ✓·幂等门 ✓·留痕门 ✓·一次通门=部分达（fresh 机候验）——**写面窗收口**·候窗件四条：fresh 机一次通门 / I6 实形 FSD / hosts 提权窗非阻塞 / contract agent_id。
