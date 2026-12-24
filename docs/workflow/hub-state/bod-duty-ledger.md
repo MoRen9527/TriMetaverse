@@ -6505,3 +6505,5 @@
 - **SDE 复检卷**（3e9ba6058·状态 **S0_RECHECK2_GREEN**·cac796543 承录）：**TCP rc=0 六向 72/72**（sg↔TOS·sg↔rhy·TOS↔rhy 各 12/12）·**UDP 收稿 18/18**（标签+源 IP 双对表）——对照昨日 19:47 全 rc=11 → 今全通=云 SG 生效实证·探针监听器已清场。
 - **S1 前置门**：sg MemAvailable 2533MB ≥ 1.7GB ✓（02:04 现查）·TOS 6474·rhy 6490；技术债注记（不阻 S1·卷 §三）：9345 supervisor 口不在 90 条清单——跨机闭时本地上游仍可用·S1 验收遇异常再呈裁补规则。
 - **→ S1 TriMMC 3-master 开布**（SDE 按 COS 令续行）：**同区先行序 TOS --cluster-init → rhy join → sg join**（裁 477cc16a8+e08bd6bea 照行·验收门照 COO §十三）——BOD 承录·转报 CEO·施工读数随录。
+- **S1 布设中段·r-hy join 遇 blocker 停刀候 CTO 裁**（SDE 卷 07f820906·a043171f7 承录·02:32）：**TOS cluster-init 起成**（node Ready·trimmc-k3s.service·NRestarts=0）；**blocker 实证**=Aliyun 公网 IP 是 NAT 映射（入向 dst=私网 ≠ lo 绑定公网）→ rhy→TOS 2379/2380 rc=1 快拒（6443 rc=0 对照）→ **etcd MemberAdd 反复超时**；k3s 黑名单静默过滤 listen/advertise 族 etcd-arg（无受支持拆分）。达成面：binary 三机 sha 一致·token 三机一致（值面零入卷）。
+- **候裁候选形**（已呈 CTO）：① **S1 改 external etcd**（SDE 推荐·e08bd6bea 先例·沙箱实证·零新增云 SG·HA 不降）② socat 私网→lo 中继 ③ WireGuard overlay mesh（需新增云 SG·工程量最大）——现势：TOS 单成员 healthy·r-hy 停·sg unit 备好未启·回滚随时可落（**零业务数据风险**·D-121 照守）。
