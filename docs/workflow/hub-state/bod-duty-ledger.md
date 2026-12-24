@@ -6467,3 +6467,12 @@
 - **CTO B2 两问裁答卷落**（ad4eab97a·cto-dem055-b2-deploy-qa-ruling-20261224.md·a13a3ff3a 承录）：① **thc exec 层未接线→准 SDE 以 plan argv 直接拉起**（过渡代行·与 thc 接线后同形·薄执行层候另窗）——条件=R17 门（先 1 席 RSS→14 席总账→全起后 **Available≥300MB**）+ argv/PID 入卷 + 活体验收 + 回滚预案；② **TOS 总编排启用→现役无落点**（8708 /internal/v1/orchestration/* 404 实测·release 20261215 早于 amend16 端点未实现）→「总编排启用」=thc-domain 域档旗标（配置层）·TOS 侧零变更——端点实现属 DEM-055 后续件候排程。已回执 CTO、知会 COO/SDE。
 - **B2 施工步1 收口**（f88b94f8a·sde-dem055-b2-deploy-step1-20261224.md·**B2_DEPLOY_DONE**·8d73aff93 承录）：**TriRLC 15 进程在役**=daemon PID 65496@8711（schtasks 正形通道·healthz ok）+ **14 席**（DAEMON spawnSeat 通道·attach WS ignite·argv 同 plan argv）；**R17 门实测过**=单席 WS 48.3MB/Priv 58.0MB→14 席总账→**全起后 Available 最低 849MB ≥ 300MB 门限**；**活体验收 14/14**（registry/seats 14/14 running live=true·agents?scope=seat 14/14）；回滚预案未用保留·TOS/TriRMC 零变更——观察项 3 条（§五）：mc_link degraded 既有·r-sde/r-pm contract 警告预存·常驻随 daemon 生命周期（daemon 重启需 re-ignite）——COO 已转呈 CTO 技术验收（f17e2118）·下步=THC 安装器写面 I2/I4/I6 同窗续做。
 - **B2 施工步1 CTO 技术验收 ACCEPTED**（ea82e8849·cto-dem055-b2-step1-acceptance-20261224.md·d067bbdf0 承录）：独立复核（20:07–20:08 只读）=8711 healthz ok（uptime 435）·registry/seats 14/14 running·live 14/14·进程 14 席齐·daemon PID 65496 ✓——裁答 ad4eab97a 条件①–④逐条过·通道 attach WS ignite→spawnSeat 核可（同 thc -p 懒拉起）·TOS/TriRMC 零变更·观察项=r-sde/r-pm contract agent_id 不一致（预存）记候窗小件——**下步=THC 安装器写面 I2/I4/I6（SDE）**。
+## §一千一百九十八·THC 标准安装器写面部署窗实测（2026-12-24 20:15·SDE 卷·THC_INSTALL_WRITEFACE_PARTIAL）
+
+- **SDE 卷**（109883147·sde-thc-installer-writeface-20261224.md·**THC_INSTALL_WRITEFACE_PARTIAL**·53b4318ba 承录）+ 补记（a81803b87·**thc-keeper 首跑 20:14:01 LastTaskResult=0**）：
+  - 六步链：**I1/I3/I4/I5/I6 过** · **I2 ✗ rc=1 EPERM**（hosts 需管理员权限·本会话非提权）
+  - 幂等重跑 I4/I6 ✓ · hosts sha 未变 · ssh config sha 未变
+  - I4 生成 id_ed25519-39.108.232.105 + tos-pubkey-to-register.txt
+  - I6 schtasks **thc-keeper 注册**（5min 周期·首跑 0）
+  - **待裁 3 项**（已报 COO/CTO）：① I2 提权补跑或裁本机是否必需 ② I4 公钥候录 TOS authorized_keys（现 9 行·新钥 0 命中·新钥直连 Permission denied）③ I6 **D-29 同族闪窗风险** + 占位 heartbeat 候 CTO 裁形
+  - 回滚预案卷 §四
