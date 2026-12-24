@@ -6525,3 +6525,8 @@
 - **CEO 方案**（原话语义）：**TriMMC=sg 原生+TriRMC/TCOS 上隔离；TriRMC=r-hy 原生+TriMMC/TCOS 上隔离；TCOS=tos 原生+TriRMC/TriMMC 上隔离**——每域一台原生「家」+两台隔离，**回归 §1187 机位归属**（sg=TriMMC 家/tos=TCOS 家/r-hy=TriRMC 家）。
 - **BOD 初判（转 CTO 定形候裁）**：① 实例总数不变（三台 × 3 k3s+3 etcd·原生 3/隔离 6 与现行裁相同）② HA 不降（每域 3 master 仍跨三机·quorum 不变）③ 每域有原生家=运维面更清晰 ④ **代价=TriMMC 现役 tos/r-hy 两个原生实例搬进隔离形**（集群零业务数据·重建成本低·sg 原生家不动）⑤ **新增检查点=隔离形 etcd/k3s 跨机可达**（宿主需将 2579/2580/2779/2780 等口转发进 ns·沙箱 W3 为本机验证·跨机进 ns 实证归 S2 施工）⑥ 资源=sg 终态 3 实例 ~1.1-1.3GB 余量（贴 S3 门 0.5GB 以上）·tos/r-hy 6.4GB+ 充裕。
 - **BOD 动作**：承录毕·转 COS（CTO 出技术定形卷候裁→COO 排工·D-116 照守）——候 CEO 确认后随令生效。
+## §一千二百零五·CEO 令·TCOS 机器正名 tos→tcos（2026-12-25 03:49）
+
+- **CEO 令**：「TCOS的机器名tos改成tcos」——39.108.232.105（TCOS 域主机）机器名正名 **tos→tcos**（随 TCOS 正名 12-24·机器名与域名对齐）。
+- **波及面盘点（候分诊）**：①机内 hostname（现=iZwz9erami2mbz90ajxz2vZ 阿里云默认名·改 tcos）②本机 ssh config `Host TOS star-city-fleet new-server-39.108.232.105` 别名 ③两 LC keeper legs 目标别名 `tos`（TABLET/新机 keeper-config `Host tos`）④TriMMC/TriRMC 侧访问别名 ⑤etcd initial-cluster 成员名（TriMMC etcd advertise 用 IP·成员名候查）⑥文档面（端口注册表/排工单/台账惯例小写 tos）。**注意 TriMMC 3-master 在役**（etcd 成员跑在 tcos 机上）——hostname 变更是否影响 etcd member 名/k3s node 名候 CTO 定形。
+- **BOD 动作**：承录毕·转 COS 分诊（CTO 定形改名单+波及面·COO 排工·D-116 照守）——机器名变更属业务面平滑过渡（真源/别名优先·hostname 窗内改）。
