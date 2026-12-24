@@ -58,3 +58,11 @@
 ## 五·使用依据
 
 活体盘点（四仓 src 顶层结构 2026-12-24 现探+TriCode 件面 grep+r-ink-tui 消费方实锚）· §1164 重审令（e956ab7eb）· A2/acp-frame 抽包范式（迁移纪律族）· 增补十六（TOS 总编排定形）· 增补二十二（TOS 机位正名 M-SG/R-HY/TOS）· memory 双控制器端口定性（8712/8713 并行机制位）
+
+## 六·CPO 半边四接口点回执（2026-12-24 10:14 拍·台账 a0f229ec7——合流前对表）
+
+- **①8.2 TOS 触发判据口径收窄修正**：原「orchestration 面 ts>30」缺计件口径——修=**两线齐触发**：文件数线（TriCompany/src/os 现勘 40+ **已达**）+**接口签名稳定线**（编排件族双活正身收敛〔=③第二行〕后可验）——基线照录（os 40+·TriRMC/src/os 11 件子集·本机活体复核）。
+- **②8.4 TriModel 依赖方向红线=采 CPO 准绳** ✓（TriModel 仓内优先·增补二十二同向）：TriCode 退役后 trimodel-cli **归 TriModel 仓内不迁 TriRLC**（模型层不依赖 controller 壳仓）；窗 A checklist 补两项目录（TOS dispatch-bridge repoint+CORE_VERSION 门资产随迁）。
+- **③8.5 合流总形补两行**：**TriOrchKit 仓终态**（本卷 §〇 底账漏盘点勘正——CPO 勘正实证·本机活体复核仓实存）=活件按职责并 controller-kit/TOS 域·死件 archive 退役（细勘归并清单候窗 A 前勘）+**编排件族双活正身收敛=TriCompany/src/os 为正身**（TOS 域归所·增补十六定形）·TriRMC/src/os 11 件=R 面 platform 消费子集（**主从关系**·子集随主形同步非独立演进）。
+- **④8.3 charter 先行=章程内容已备·文件候触发窗**：本卷 §二即 charter 要点（触发条件+仓形+三件迁清单）——独立 charter 文件候独立仓窗触发时立（CEO 求最简·零搬迁零前置文件·两不误）。
+- **盘点疏漏勘正留痕**：§〇 底账漏 TriOrchKit 仓——CPO 半边勘正实证·本卷随批补录（评估底账以 CPO+CTO 双面并集为准）。
