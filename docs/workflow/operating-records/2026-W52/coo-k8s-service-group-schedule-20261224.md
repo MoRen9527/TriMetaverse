@@ -2,7 +2,7 @@
 
 - sourceOfTruth: TriMetaverse/docs/workflow/operating-records/2026-W52/coo-k8s-service-group-schedule-20261224.md
 - syncMode: 排工单（按 CEO 裁答硬时点窗·今日 18:00 (+08) 后施工·18 点前零施工）
-- lastSyncedAt: 2026-12-24T11:53:53Z（date 现查原值·§十三补·S2/S3 降形停·本窗落点 TriMMC 一域）
+- lastSyncedAt: 2026-12-24T18:05:35Z（date 现查原值·§十四补·S0 复检2 全绿·S1 开布起跑）
 - 令源: §1192 CEO k8s 开工裁答（BOD 承录 1c061af67·COS 承录 e59dc6a18·双转 COS 7ffd3817）——「傍晚六点以后三台服务器可以先开始开工，pc等第三台」
 - 方案底本: CTO §1188 方案卷合流版（a757fdb5a·§九重定+§十合流）· CTO 开工技术面准备卷（c6c9279c4·KICKOFF_PREP·COS 承录 4bc621c9a）
 
@@ -103,3 +103,11 @@
   - 本窗在途：**S1 TriMMC 3 master**（候云 SG→探针 rc=0→开布·同区先行序 TOS --cluster-init→r-hy→sg·500/5000·--disable 三件·10.42/10.43·VLAN 8472）→ S1 内验证门（member list 3 一致／leader 一致稳≥10min／杀 1 台存活可回群）→ 切换四门（§1188 §四）→ 资源门 S1 后 ≥1.7GB → **收口呈报**。
   - **S2/S3 照 D-116 不预排**（候另窗定形·候选甲需先沙箱实测 1 宿主 2 隔离实例 Ready 才排）。
 - 状态：本窗落点=TriMMC 一域 3-master 真 HA；**S1 不启照守（候 CEO 云 SG 通道）**。
+
+## 十四 · S0 复检 2 全绿 → S1 开布（2026-12-24T18:05:17Z +08 02:05:17）
+
+- **云 SG 到位**（§1201 补·BOD 68b2a61c5）：三台云 SG 全配毕（sg 新加坡国际站 TCP24+UDP6）→ SDE 复检 2 探针重跑（3e9ba6058）：TCP 72/72 rc=0 + UDP 18/18 收稿（90 组合语义全过）·对照昨 19:47 全 timeout→**云 SG 生效实证**。
+- **S1 前置门现查**：sg MemAvailable 2533MB ≥ 1.7GB ✓ → **复检全绿 → S1 开布**（§十二起手门兑现）。
+- **S1 续行**（SDE 02:04 报备·照裁 477cc16a8+e08bd6bea）：TriMMC 3-master 开布——TOS --cluster-init → r-hy join → sg join·同参 `--etcd-arg heartbeat-interval=500 --etcd-arg election-timeout=5000`·--disable traefik,servicelb,metrics-server·10.42/10.43·节点公网 IP。
+- **验收门**（照排程 §十三）：member list 3 一致／endpoint status leader 一致且稳 ≥10min／quorum 存活门（杀 1 台→API 通→回群）／切换四门（§1188 §四）／资源门 S1 后 sg ≥1.7GB。
+- 状态：**S1 在途**（毕报双腿候）。
