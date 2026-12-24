@@ -5,7 +5,7 @@
 - lastSyncedAt: 2026-12-24T12:09:54Z（时刻现查·+08=20:09:54）
 - author: SDE 小布（m-sde bcc6d8）
 - 令源: COO B2 派工 7ef1143a「THC 安装器六步链写面 I2/I4/I6 同窗做」· CTO THC 安装器技术方案卷（cto-thc-installer-tech-design-20261224·五裁+验收门四条）· FSD 六步链毕报（fsd-thc-installer-six-step-chain-20261224·TriRLC 8d7594b·CTO 审形 APPROVE）· COO 正式任务书（§1160 开工令·COS authorized=true）
-- 状态: `THC_INSTALL_WRITEFACE_PARTIAL`（I1/I3/I4/I5/I6 过·I2 hosts 面 EPERM 需提权·效果锚候公钥录 TOS）
+- 状态: `THC_INSTALL_WRITEFACE_RULED`（原 `THC_INSTALL_WRITEFACE_PARTIAL`·CTO 裁答 3ee3abb1f 执行毕——见 §七：I4 公钥已录 TOS+新钥实证·I6 占位任务已撤·I2 本机非必需）
 
 ## 一 · 六步链实测（2026-12-24 20:08–20:09 +08·本机 TABLET）
 
@@ -72,3 +72,14 @@
 
 - Get-ScheduledTaskInfo（20:14:16 +08 读）：LastRunTime=12/24/2026 20:14:01 · LastTaskResult=0 · State=Ready · 首跑成功（cmd /c echo keeper-heartbeat 退出 0）· NextRunTime 顺延下一 5min 整点。
 - 首跑时刻现场 cmd keeper-heartbeat 进程数=0（瞬时进程已退）。
+
+## 七 · CTO 裁答 3ee3abb1f 执行回执（2026-12-24T12:16:07Z 现查·+08=20:16:07）
+
+- **裁① I2 hosts**：本机非必需·不补跑·设计口径不改（ssh config Host tos 通·I3/I4 以 --tos-host 直给 IP）。TABLET 记「I2 部分达（ssh config 面 ✓·hosts 面 EPERM 环境边界·如实报告）」。本席零动作（hosts 仍 68E1EAD97EF350C8·ssh config 仍 EA7ED48E15DEFE43）。
+- **裁② I4 公钥代录 TOS authorized_keys（准 SDE 代录）——已完成**：
+  - 录前：~fleet/.ssh/authorized_keys 9 行·sha256 fd3d0382f254c873b0cfb9524564acd532dfce3ab8973a9d2e5840e323b54656·len 939·尾字节=换行(10)；留档副本 `~/.ssh/authorized_keys.bak-20261224-pre-thc`（sha256 同前·939B·-rw-------）。
+  - 追加：`printf '%s\n' '<pubkey>' >> ~/.ssh/authorized_keys` 精确一行（ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEdXjn3Cy6dndMYYq5d5b0fbwDwJ6/64N05SQEYKv4r2 thc-install@39.108.232.105）。
+  - 录后：lines=10·sha256 2c2a7b8475a71694a779e7ff19ef2deb398d9a8e492fe81081b8461ad6a68ad0·head -9 sha256=fd3d0382…（原 9 行未动）·newkey_hits=1。
+  - **效果锚实证**：`ssh -i ~/.ssh/id_ed25519-39.108.232.105 -o IdentitiesOnly=yes fleet@39.108.232.105` → whoami=fleet·hostname=iZwz9erami2mbz90ajxz2vZ·SSH_CONNECTION 源 101.30.16.117·rc=0 → 「TOS 可见此机」路径实证 ✓。
+  - 回滚：TOS 删该行（或还原 backup 档）→ 回 9 行 sha fd3d0382…。
+- **裁③ I6 占位任务撤——已撤**：`schtasks /Delete /TN thc-keeper /F` → SUCCESS rc=0 → Get-ScheduledTask 已无 thc-keeper（撤前 LastRunTime 20:14:01·LastTaskResult=0·LastTask 机制验证记录在 §二/§六）。I6 步判「机制过·实形候窗」（FSD 候窗件：VBS 包装无窗+真心跳语义；Linux systemd 占位 loop 同批换实形）。
