@@ -6586,3 +6586,9 @@
 - **addon 前置释义随呈**（CEO 问「addon前置啥意思」）：k8s 系统插件（CoreDNS/flannel/kube-proxy 等）需从境外仓库（registry.k8s.io/docker.io）拉镜像——国内机（tcos/rhy 阿里云 cn）拉取常被阻（k3s 时代已实证挂账=「addon 镜像拉取受阻候窗」）；**前置=把镜像 airgap/mirror 先备好再跑 kubeadm init**，避免 init 完 CoreDNS/flannel 卡 ImagePullBackOff 卡验收——CTO+COO 一致建议并入本窗一次过（技术面小裁·随令生效）。
 - **排程形**：批 1=TCOS 窗（addon 前置+kubeadm 重建+验收）→批 2=TriMMC（sg·同形·资源门重估 sg 1990MB−增量≈1.8GB 贴 1.7GB 门候 CTO 复核）→批 3=TriRMC（rhy 充裕）——逐批过验收才下一批。
 - **BOD 动作**：承录毕·转 COS（COO 排工批 1（addon 前置并入）·CTO 资源门复核 sg 席位·D-116 照守·批 2/3 候批 1 验收）。
+## §一千二百一十四·CEO 两点补充·镜像源=sg+净增量口径（2026-12-25 10:20）
+
+- **CEO 原话**：「M-SG在新加坡，可以拿它当镜像。sg 1990MB−增量≈1.8GB，贴着 1.7GB 门---干掉k3s就把空间腾出来了吧」。
+- **语义①镜像源**：**sg=新加坡·国际仓库直连无阻——拿它当 addon/k8s 镜像源**（国内机 tcos/rhy 经 sg 取镜像·解 cn 拉取受阻）——形候 CTO 定（pull-through mirror 需新增 SG 规则 vs airgap scp 走现役 22 口零新增·SDE 施工定形）。
+- **语义②净增量口径确认**：升级是**替换不是叠加**——干掉 k3s（trimmc-k3s+trimmc-etcd）腾出的内存被 k8s 控制面吃掉·CTO 的 ~190MB 系**净增量**（k8s 面−k3s 面）·sg 终态 ≈1.8GB 已含腾出空间——贴门风险比「叠算」口径乐观·CTO 批 2 复核按净增量核。
+- **BOD 动作**：承录毕·转 COS（CTO：镜像源定形+批 2 资源门按净增量复核·COO 排工批 1·D-116 照守）。
