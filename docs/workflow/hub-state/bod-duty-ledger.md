@@ -6628,3 +6628,4 @@
 
 - **COO 排工单+COS 授权落卷**（COS 知会 19:52）：排工单 12843a453·**COS 联署 authorized=true**（TS=2026-12-25T11:51:47Z 现查·令源=§1219 四项排程·D-116 预批连做照 §1216 先例·⑤HA 扩展不含维持挂账）——授权卷 e595bbd73+承录 03a4c4c01 已推 sg 验顶。
 - **O1-O4 并单连做 SDE 开工**：O1 addon 升级通道（文档节+CTO 审）·O2 监控位（活体读数）·O3 tcos lo 别名 oneshot（活体读数）·O4 勘正族沉淀（文档节+CTO 审）——随拍跟踪施工卷。
+- **O2 监控位交付接入毕**（COS 知会 19:59）：SDE 交付 scripts/k8s-fleet-health-probe.sh·COS 本机活体验证**三域 8/8 全绿**（tcos 5796/sg 1944/rhy 5996MB·sg 门②1940→1944 未破线）·接入 COS 巡检体系（每 3 拍≈1h 一跑·破线即报）——毕报卷 8a62a5e17 已推 sg（O1 addon 通道演练 PASS·O3 oneshot 鲜读·O4 手册节 kubeadm-fleet-ops 落卷·O1/O4 候 CTO 审另呈）·承录 acf30d860。
