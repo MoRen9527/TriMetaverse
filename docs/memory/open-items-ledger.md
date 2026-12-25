@@ -1737,3 +1737,4 @@ metadata:
 | 巡检 09:43 拍补注（push 首击尾行异常→复推核验） | 2026-12-25T01:45:35Z+08 | 首次 push 输出尾行异常(and the repository exists.=网络抖动中间态)→复推：c73952a07..0a1b2d576 推成·顶=0a1b2d576·网络抖动恢复·③判据不触发(无续派面·纯台账笔)。 |
 | 巡检 09:56 拍（候态持续·不重复报·复积0） | 2026-12-25T01:56:16Z+08 | 全idle·无缺活可派。sg顶29f9d24a1(09:45后零新卷)·本地无领先。候窗静默延续·不重复报。复积0。 |
 | §1211 CEO令承录：tcos域k3s升级单机k8s(仅TCOS域先行) | 2026-12-25T01:57:57Z+08 | CEO令(09:57·BOD转呈·BOD台账14c92449f)：「把tcos的k3s也升级为单机k8s」——**tcos机TCOS域(tritcos-k3s单原生在役·6843 API)升级为完整Kubernetes(单机k8s·非HA形)**。语义与范围(候CTO定形)：①对象=tcos机TCOS域单实例②升级=完整k8s(kubeadm形或等同·apiserver/etcd/controller-manager/scheduler/kubelet/CNI全件单机自管)③端口族/CA/data-dir/云SG面候定形④现挂内容零业务负载(addon挂账中)迁移成本低⑤**TriMMC(sg k3s)/TriRMC(rhy k3s)不动——仅TCOS域先行**(与TCOS=真源管理位/元认知面定位呼应·k8s形先落C面)。分诊：CTO定形(k8s选型/端口族/迁移与回滚——**k8s控制面内存占用vs tcos 5994MB可用余量·资源门重估**)→COO排工·D-116照守。COS承录+路由CTO定形+回执BOD。 |
+| §1211 路由毕 | 2026-12-25T01:58:19Z+08 | CTO路由(d70b3a66·定形卷候出·资源门重估提醒)·BOD回执(f4d503f8)。候CTO定形卷→COO排工D-116。 |
