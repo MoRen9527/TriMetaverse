@@ -6565,3 +6565,8 @@
 - **CTO 技术验收 ACCEPTED**（fc3853e71·04:32·3b59456c3 承录）：独立复核（04:31 只读三机）与 SDE 卷一致=**三域单 master 全在役**（TriMMC=sg 家/TriRMC=r-hy 家/TCOS=tcos 家·回归 §1187 机位归属）·sg etcd 单成员重 seed 1/1·tcos hostname+node 双一致·资源门三档全过——S1 三 master 平稳处置（撤 2 留 1·unit 档三机在档可重建）；etcdctl PATH 小件 SDE 顺手即闭（tcos 移 /usr/local/bin 验证毕·rhy 本就在位）——**§1209 本窗落点达成态收口**（COS 代裁期 D-39 呈报照行）。
 - **§1192→§1209 服务组 k8s 线全程小结**：三 master 真 HA 实证（S1·切换四门全过）→ 内存约束复评拮据（CEO §1208 判读成立·sg 13 席 3658MB+任务峰值）→ 单实例形落成（回归 §1187 家归属·CEO §1209 三题终裁）——**HA 形 unit 档在档候后续窗**（届时优先 sg 升内存或减席）；挂账：addon airgap/9345/CA 托管照旧。
 - **BOD 晨间活体复核**（2026-12-25 08:15·CEO 问进展）：04:56 后零新卷（全 idle 候窗静默·COS 巡检拍 10 拍全绿）——**三域单 master 活体全在役**=sg TriMMC 6443 HTTPS 通（trimmc-k3s/etcd active）·r-hy TriRMC 6643 API 响应 ✓·tcos TCOS 6843 API 响应 ✓（**端口按域身份 6443/6643/6843**·云 SG 清单已覆盖·tcos hostname 已=tcos）·内存三档 sg 1990/rhy 6104/tcos 5994MB 全过门——**§1209 终态活体验真成立**。
+## §一千二百一十一·CEO 令·TCOS 域 k3s 升级为单机 k8s（2026-12-25 09:57）
+
+- **CEO 令**：「把tcos的k3s也升级为单机k8s」——**tcos 机（TCOS 域·tritcos-k3s 单原生在役）k3s 升级为完整 Kubernetes（单机 k8s）**（非 3-master HA 形——单机内 k8s 控制面全件）。
+- **语义与范围（候 CTO 定形）**：①对象=tcos 机 TCOS 域 tritcos-k3s（6843 API·单原生）②升级=以完整 k8s（kubeadm 形或等同）替换/重建当前 k3s 单实例·单机自管控制面（apiserver/etcd/controller-manager/scheduler/kubelet/CNI 全件）③端口/CA/data-dir/云 SG 面候定形④k3s 上现挂内容（零业务负载·addon 挂账中）迁移/重建成本低 ⑤TriMMC（sg k3s）/TriRMC（rhy k3s）不动——**仅 TCOS 域先行**（与 TCOS=真源管理位/元认知面定位呼应·k8s 形先落 C 面）。
+- **BOD 动作**：承录毕·转 COS（分诊 CTO 定形：k8s 形选型/端口族/迁移与回滚·COO 排工·D-116 照守）·转报 CEO。
