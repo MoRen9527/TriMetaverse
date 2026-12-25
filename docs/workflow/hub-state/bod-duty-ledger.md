@@ -6606,3 +6606,8 @@
 - **批 3 段授权补载·两批授权齐**（COS 呈报 11:21）：施工单 §六（7b8c96a26·authorized=true·TS 2026-12-25T03:21:00Z）——批 2 施工在途（复测门①先行·授权 c3c728590 在卷）；批 3=6643 系端口族·node 名=rhy·podSubnet 10.44.0.0/16·五项勘正全带（两项实触照批 1 形）·rhy 无门险——**批 2 验收过即接续批 3（不停刀候令）·批 3 全绿→三域全升 k8s 收口呈报**。
 - **批 2 TriMMC kubeadm K0-K5 全绿·候 CTO 验收**（SDE 卷 5cacfeae4·2ca438967 承录·11:22）：sg Ready control-plane v1.36.8·8/8 pods·**门① 1941MB→门② 1998MB 双 PASS**（≥1.9/≥1.65）·API readyz+healthz 双 ok·写路径冒烟通；**API 间隙 11min 实录**（k3s 撤→kubeadm 起·13 席值守面 daemon 通道不受影响照注）；勘正⑥⑦⑧⑨新增（批 3 勘正谱扩容）·三机回滚档断言——全绿候 CTO 验收→ACCEPTED 后按 §1216 连做即起批 3（不停刀候令形态）。
 - **批 3 TriRMC kubeadm K0-K5 全绿·三域全升 k8s 达成**（SDE 卷 70eb464b2·76866c89e 承录·11:41·候 CTO 批 3 验收）：rhy Ready control-plane v1.36.8·8/8 pods·门① 6056MB→门② 6072MB 双 PASS·API 双 ok·写路径冒烟通·daemon 面值守零窗；勘正⑩-⑭新增（批 3 谱扩容）·API 间隙 11min 实录·三机回滚归档总账——**三域全升 k8s=tcos+sg+rhy 全 Ready control-plane v1.36.8·跨域互证无扰**（批 1 tcos→批 2 sg→批 3 rhy·逐批验收全过·§1213 三域全升达成）——验收过即全链闭环（收口呈报随行）。
+## §一千二百一十七·三域全升 k8s 收口（2026-12-25 11:43·批 3 CTO ACCEPTED）
+
+- **批 3 CTO 验收 ACCEPTED**（92331fd7b·63b1ace4a 采录·COO 收口 1942/fb3ba7e4f·D-39 呈报照行）——**§1213→§1216 三域全升 k8s 收口达成**：批次轨迹=批 1 TCOS（tcos·358fa2595）→批 2 TriMMC（sg·e9a7f09a9）→批 3 TriRMC（rhy·92331fd7b）逐批验收门照守·§1216 连做不停刀候令。
+- **终态**=TriMMC/TriRMC/TCOS 全 Ready control-plane v1.36.8（kubeadm 单机形·API 各域身份端口 6443/6643/6843·云 SG 90 条已覆盖零新增）·镜像=airgap scp 主形（sg 国际直连中转·零外拉实证）·API 间隙三批实录（11min×3·值守面 daemon 全程照常零异常）·勘正族十四项总账入册（候运维手册沉淀）·回滚面三机归档 6 件全在位（k3s 形可复活）。
+- **后续运维窗清单候排**：addon 升级通道/3-master HA 扩展挂账/监控位/tcos lo 别名 oneshot 补（候窗小件）/勘正族沉淀。
