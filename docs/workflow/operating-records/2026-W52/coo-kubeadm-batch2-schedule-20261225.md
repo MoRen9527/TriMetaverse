@@ -41,3 +41,9 @@
 ## 五 · 卷链
 
 §1215（8416c33d1）· 7b385cd51（三条件）· 358fa2595/71b1c26a0（批 1+五项勘正）· de04754e2（镜像 sg 中转）· §1213 排工单 fcb7cc68f（批次总览）
+
+## 六 · §1216 批 3 预批·两批连做增补（CEO 令 749a0685f·TS 2026-12-25T03:20:26Z +08）
+
+- **批 3 TriRMC（rhy）kubeadm 形**——批 2 验收过**即接续施工·不停刀候令**·**逐批验收门照守（批 2 过才起批 3）**：
+  - K0 镜像 sg 中转同款（复用批 1/2 已拉镜像对表）；K1 撤 trirmc 双件（wipe+unit 档留档·rhy 资源充裕 6104MB 无门险照 CTO 预核 7b385cd51）；K2 装 v1.36.8+containerd；K3 init——**端口族 TriRMC 段 6643/2579/2580/10450/10457/10459·node 名=rhy·advertise 8.155.54.79·podSubnet 10.44.0.0/16·五项勘正全带（非默认端口族→initial-cluster 覆写+probe sed 两项实触·照批 1 形）**；K4 flannel 8672；K5 验收（node rhy Ready+组件 Running+API 探针+回滚档断言）→全绿→**三域全升 k8s 收口呈报（COO→COS→BOD→CEO）**。
+  - 授权：批 2 段=c3c728590 在卷；**批 3 段候 COS 补载（authorized=true·§六增补随录）**。
