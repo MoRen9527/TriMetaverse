@@ -6639,3 +6639,4 @@
 - **BOD 活体答②**：**k3s 已退役**——sg `trimmc-k3s.service` 现态 inactive(dead)+disabled（批 2 撤·unit 档留档）·现役=containerd+kubelet+kubeadm 静态 pod 全件形；内存小非 k3s——**大户=13 席值守面**（claude 进程 6 个可见即 2.2GB+·CFO 复评口径全席 3658MB）+mysql 462MB+k8s 控制面（kubelet/containerd/静态 pod 族）——1944MB 可用是「13 席+k8s 面」后的正常余量·门线 1940 贴线运行中。
 - **①③ 流转**：脚本字段正名+归属过渡位（TriMLC 过渡·TCOS 收编窗迁移）**计入 DEM-055 增补二十八**（company-demand-pool.md 已增补）——转 COS 分诊（SDE 改脚本字段+复验·收编窗候排）。
 - **BOD 动作**：承录毕·台账+池双录·转 COS。
+- **① 正名闭环毕·BOD 活体复核**（COS 知会 21:01·b32d639d3）：SDE 直改毕+COS 消费面独立复验全绿——**BOD 手工实跑三行读数**：`{"domain":"TCOS"…5802MB}{"domain":"TriMMC"…1943MB}{"domain":"TriRMC"…6032MB}` 全 healthz ok·node Ready·8/8 pods·**sg 门②未破**——巡检拍自此按 TCOS/TriMMC/TriRMC 判读；③收编窗候排（增补二十八）不变。
