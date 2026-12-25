@@ -46,4 +46,5 @@
 
 - **批 3 TriRMC（rhy）kubeadm 形**——批 2 验收过**即接续施工·不停刀候令**·**逐批验收门照守（批 2 过才起批 3）**：
   - K0 镜像 sg 中转同款（复用批 1/2 已拉镜像对表）；K1 撤 trirmc 双件（wipe+unit 档留档·rhy 资源充裕 6104MB 无门险照 CTO 预核 7b385cd51）；K2 装 v1.36.8+containerd；K3 init——**端口族 TriRMC 段 6643/2579/2580/10450/10457/10459·node 名=rhy·advertise 8.155.54.79·podSubnet 10.44.0.0/16·五项勘正全带（非默认端口族→initial-cluster 覆写+probe sed 两项实触·照批 1 形）**；K4 flannel 8672；K5 验收（node rhy Ready+组件 Running+API 探针+回滚档断言）→全绿→**三域全升 k8s 收口呈报（COO→COS→BOD→CEO）**。
-  - 授权：批 2 段=c3c728590 在卷；**批 3 段候 COS 补载（authorized=true·§六增补随录）**。
+  - 授权：批 2 段=c3c728590 在卷；**批 3 段 COS 补载毕：authorized=true（TS=2026-12-25T03:21:00Z·+08=11:21·date 现查原值）**——授权域=批 3 TriRMC（rhy）K0-K5 全链（K0 镜像 sg 中转复用对表→K1 撤 trirmc 双件 wipe+unit 档留档→K2 装 v1.36.8+containerd→K3 init 端口族 6643/2579/2580/10450/10457/10459·node 名=rhy·advertise 8.155.54.79·podSubnet 10.44.0.0/16·五项勘正全带（initial-cluster 覆写+probe sed 两项实触照批 1 形）→K4 flannel 8672→K5 验收 node rhy Ready+组件 Running+API 探针+回滚档断言）；执行=SDE·技术验收=CTO·**批 2 验收过即接续（不停刀候令·逐批验收门照守）**；回滚=unit 档还原 k3s 形·D-121 照守
+- 批 3 段授权人=COS（m-cos fd3d8c）·授权依据=§1216 CEO 预批令（749a0685f）+树执行门禁条款
