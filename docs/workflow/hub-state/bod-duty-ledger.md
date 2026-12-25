@@ -6633,3 +6633,9 @@
 
 - **链序证据四卷齐**：COO 排工单 12843a453（19:50）→COS 授权 e595bbd73（TS 11:51:47Z）→SDE 毕报 8a62a5e17→**CTO 验收 0db91ed7b（19:58 ACCEPTED·手册 kubeadm-fleet-ops 转正）**——收口销账行 cbd241049（推 sg 验顶·树销账附卷链指针）。
 - **消费面现势**：三域探针入 COS 巡检拍每 3 拍·破线即报 BOD；O1 通道手册常设；O3 unit 在役；⑤3-master HA 维持挂账候资源窗（续拍跟踪）——**§1219 运维窗全链闭环·挂账四项现势已录**。
+## §一千二百二十二·CEO 三点·探针正名/sg k3s 退役确认/脚本归属计 055（2026-12-25 20:58）
+
+- **CEO 三点**：①探针 JSON 的 domain 字段「sg/rhy/tcos」是机器名——转用 TriMMC/TriRMC/TCOS 域名 ②问「TriMMC 上 sg 的 k3s 没退役么？怎么可用内存那么小」③探针脚本正确位置=tcos 的 COS 巡检（尚未收编）·暂放 TriMLC 过渡·计入 055。
+- **BOD 活体答②**：**k3s 已退役**——sg `trimmc-k3s.service` 现态 inactive(dead)+disabled（批 2 撤·unit 档留档）·现役=containerd+kubelet+kubeadm 静态 pod 全件形；内存小非 k3s——**大户=13 席值守面**（claude 进程 6 个可见即 2.2GB+·CFO 复评口径全席 3658MB）+mysql 462MB+k8s 控制面（kubelet/containerd/静态 pod 族）——1944MB 可用是「13 席+k8s 面」后的正常余量·门线 1940 贴线运行中。
+- **①③ 流转**：脚本字段正名+归属过渡位（TriMLC 过渡·TCOS 收编窗迁移）**计入 DEM-055 增补二十八**（company-demand-pool.md 已增补）——转 COS 分诊（SDE 改脚本字段+复验·收编窗候排）。
+- **BOD 动作**：承录毕·台账+池双录·转 COS。
