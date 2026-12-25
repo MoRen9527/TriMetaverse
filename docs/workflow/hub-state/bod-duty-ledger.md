@@ -6580,3 +6580,9 @@
   - **⑤addon 镜像 cn 拉取受阻在 kubeadm 形同样在**——CTO 建议 airgap/mirror 挂账**前置本窗一并解**·COO 附议（避免 init 后 ImagePullBackOff 卡验收·一次窗毕）——候 CEO 确认时一并裁；
   - **⑥TriMMC/TriRMC k3s 形不动**·TCOS=k8s 形先落 C 面 ✓。
 - **候 CEO 确认**（含 addon 前置裁）→COO 排工（五步拆列·COS 联署随卷照 §1209 先例）。
+## §一千二百一十三·CEO 确认+扩围·三域全升 k8s（2026-12-25 10:16）
+
+- **CEO 确认**：「才多占不到200兆，可以，没啥问题，TCOS路趟通了，其他TriMMC和TriRMC也升级k8s」——①kubeadm 形确认（内存增量 ~190MB 无碍）②**扩围=TCOS 路趟通后 TriMMC（sg）/TriRMC（rhy）同形升级 k8s**（k3s 全退役方向·候 TCOS 验收过即排后两批）。
+- **addon 前置释义随呈**（CEO 问「addon前置啥意思」）：k8s 系统插件（CoreDNS/flannel/kube-proxy 等）需从境外仓库（registry.k8s.io/docker.io）拉镜像——国内机（tcos/rhy 阿里云 cn）拉取常被阻（k3s 时代已实证挂账=「addon 镜像拉取受阻候窗」）；**前置=把镜像 airgap/mirror 先备好再跑 kubeadm init**，避免 init 完 CoreDNS/flannel 卡 ImagePullBackOff 卡验收——CTO+COO 一致建议并入本窗一次过（技术面小裁·随令生效）。
+- **排程形**：批 1=TCOS 窗（addon 前置+kubeadm 重建+验收）→批 2=TriMMC（sg·同形·资源门重估 sg 1990MB−增量≈1.8GB 贴 1.7GB 门候 CTO 复核）→批 3=TriRMC（rhy 充裕）——逐批过验收才下一批。
+- **BOD 动作**：承录毕·转 COS（COO 排工批 1（addon 前置并入）·CTO 资源门复核 sg 席位·D-116 照守·批 2/3 候批 1 验收）。
