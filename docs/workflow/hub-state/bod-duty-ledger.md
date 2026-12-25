@@ -6570,3 +6570,13 @@
 - **CEO 令**：「把tcos的k3s也升级为单机k8s」——**tcos 机（TCOS 域·tritcos-k3s 单原生在役）k3s 升级为完整 Kubernetes（单机 k8s）**（非 3-master HA 形——单机内 k8s 控制面全件）。
 - **语义与范围（候 CTO 定形）**：①对象=tcos 机 TCOS 域 tritcos-k3s（6843 API·单原生）②升级=以完整 k8s（kubeadm 形或等同）替换/重建当前 k3s 单实例·单机自管控制面（apiserver/etcd/controller-manager/scheduler/kubelet/CNI 全件）③端口/CA/data-dir/云 SG 面候定形④k3s 上现挂内容（零业务负载·addon 挂账中）迁移/重建成本低 ⑤TriMMC（sg k3s）/TriRMC（rhy k3s）不动——**仅 TCOS 域先行**（与 TCOS=真源管理位/元认知面定位呼应·k8s 形先落 C 面）。
 - **BOD 动作**：承录毕·转 COS（分诊 CTO 定形：k8s 形选型/端口族/迁移与回滚·COO 排工·D-116 照守）·转报 CEO。
+## §一千二百一十二·CTO tcos-kubeadm 定形卷落·候 CEO 确认（2026-12-25 10:00）
+
+- **CTO 定形卷 FORM_DEFINED**（2c7403495·cto-tcos-kubeadm-shape-20261225.md·5600dae39 承录）＋COO 运营面意见随呈：
+  - **①选型**=kubeadm 形（完整 k8s 全件自管·v1.36.x 与三域 k3s 同代）·CNI=flannel（同族）·etcd=kubeadm 内置静态 pod 单 member；
+  - **②端口**=复用现役 TCOS 段（6843/2779/2780/10650/10657/10659/8872）·云 SG 90 条已放行·零新增；
+  - **③资源账**=tcos 5973MB 现势·换形增量 ~190MB→终态余裕 +5.2GB ✓（tcos 非 sg·§1208 教训不触）；
+  - **④重建即迁移**=tritcos 双件撤+wipe+unit 档留档（回滚=kubeadm reset+unit 还原回 k3s 形·零数据风险）→kubeadm init（定制端口/node 名=tcos）→flannel→验收；
+  - **⑤addon 镜像 cn 拉取受阻在 kubeadm 形同样在**——CTO 建议 airgap/mirror 挂账**前置本窗一并解**·COO 附议（避免 init 后 ImagePullBackOff 卡验收·一次窗毕）——候 CEO 确认时一并裁；
+  - **⑥TriMMC/TriRMC k3s 形不动**·TCOS=k8s 形先落 C 面 ✓。
+- **候 CEO 确认**（含 addon 前置裁）→COO 排工（五步拆列·COS 联署随卷照 §1209 先例）。
