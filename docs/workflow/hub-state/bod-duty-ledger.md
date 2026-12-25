@@ -6663,3 +6663,15 @@
 - **CEO 六问**（21:18）：①每域 systemd 自愈释义 ②标准化运维手册节释义 ③加节点=复制一台机器释义 ④3-master unit 档恢复 vs「k3s 互备做不到」矛盾释义 ⑤控制面/业务面分离做到了么·如何做 ⑥THC 未测试部署各域·现役非标准 thc 命令行形确认。
 - **BOD 答呈要点**：① systemd Restart=on-failure 自动拉起+静态 pod 由 kubelet 守护（组件崩=秒级自动重建·零人工）；② O4 把 14 项勘正+部署步骤沉淀成 ops 手册 kubeadm-fleet-ops 节（照单施工不重新踩坑）；③ 加节点=新机照手册节走 kubeadm init/join+镜像 sg 中转+flannel（标准化复制）；④ **k3s 跨机 3-master external etcd 形其实做成了**（S1 切换四门全绿）——做不到的是「同宿主多实例」+embedded etcd NAT 拆分；降形是内存约束非技术不可能·unit 档 6 件在档·kubeadm 后 HA 更标准（原生 multi-control-plane join）·资源够随时重建；⑤ **分离已具备管理面条件**=keeper 隧道腿+TOS 端口注册表+O2 探针（每小时体检破线即报）+unit/回滚档·业务断从控制面修的通路在——**但业务负载尚未上 k8s**（三域现=空集群+系统组件·THC/业务上 k8s 是下一步）；⑥ **如实确认**=三域现役是 SDE 手工 kubeadm+手册节标准化形·**非 thc 命令行部署形**（sg 无 thc 在位·thc install 管的是 thc 本体+域选择非 k8s 控制面）——「kubeadm 部署收编进 thc 命令行」候选入池候排。
 - **BOD 动作**：承录毕·台账录·⑥候排项候 CEO 令（入池 or 候 055 增补）。
+## §一千二百二十七·CEO 架构新想·单集群+域逻辑归属评估令（2026-12-25 22:31·CPO/CTO 评估线·讨论先行）
+
+- **CEO 新想原话语义**（CEO 自注「k8s 小白刚看架构产生的想法·先讨论·cpo/cto 评估·评估完再讨论入池·候 THC 部署各域时一并补」）：**一个 k8s 集群可能就够了，不需要 5 域 5 个 k8s 实例**——
+  ① **不同 node 逻辑上划归具体的域（可多重归属）**——域=node 逻辑归属标签·非独立集群；
+  ② **pod 对应域控制器 daemon**（也可=未来域上运行的具体业务）；
+  ③ **TCOS 与 kube-scheduler 配合**把合适业务（pod）分给所属域（node）运行；
+  ④ **cloud-controller-manager**=TCOS 云服务与其配合的位置；
+  ⑤ **kube-proxy 与域中 ssh 隧道/远程桌面的关联待评估**（含 sg 镜像库业务是否入集群）；
+  ⑥ **DaemonSet/Deployment 等插件是否使用待评估**；集群 DNS/web 仪表盘/容器资源监控/集群日志/网络插件是否使用待评估；
+  ⑦ **thc=跑在 container 中的软件（pod 内）**——`thc tcos` 命令行=调度时表现 tcos 域归属（node 亲和）。
+- **对表现势**（评估输入·BOD 如实附）：现役=三域各一 kubeadm 单机集群（§1217 终态·tcos 6843/sg 6443/rhy 6643·podSubnet 各异）·§1185 曾定「域=集群」逻辑态——**本新想与 §1185 的分野=集群边界从域界改单集群+标签**·批 1-3 勘正 14 项+回滚档 6 件均在其位。
+- **BOD 动作**：承录毕·转 COS 路由 **CPO+CTO 双席评估**（单集群 vs 现役三集群·域=node 标签/亲和·TCOS×scheduler·CCM·kube-proxy×隧道·sg 镜像库入群·插件/DNS/仪表盘/监控/日志/CNI 取舍·THC pod 化——评估产出候讨论·讨论毕再议入池·与 THC 部署各域一并补）——**评估态零动工**。
