@@ -2,13 +2,13 @@
 
 > sourceOfTruth: docs/workflow/operating-records/2026-W52/coo-seat-recycle-pilot-schedule-20261225.md
 > syncMode: manual
-> lastSyncedAt: 2026-12-25T13:14:34Z
+> lastSyncedAt: 2026-12-25T13:16:36Z
 
 ## §一 令源与授权
 
 - 令源：§1225 CEO 终裁四项全批生效（21:13 +08·未裁不动工解除）·COS 排工指令流转（COS 承录 c776571dd）。
 - 合同面：联合案卷 coo-cto-seat-recycle-joint-plan-20261225.md（现行版 f75f08b73·CTO 复核 a9ce069dc 双向核认闭环）+本席初判 c22ba58f3。
-- 授权段（D-116）：**候 COS 联署**——本单落卷后 COS 联署授权随卷走·联署回执到达前零动工。
+- 授权段（D-116）：**COS 已联署**——authorized=true·TS=2026-12-25T13:15:34Z·联署卷 3ee7d2713（COS 台账承录 52da67f25）·判据版本差核认照准（60/80 主判·−50MB 并存观察线）；§1223 回核消解定谳（90f8be4cb·两席两机两代探面错位）并入：**P2 pid 真值检查点升级三断言形=机器面+进程名形+启动时戳**（SDE 回核升级形）。零动工解除。
 - 合法时点定性：今晚 sg 低峰窗 04:00-06:00（+08·12-26）=§1225 CEO 终裁拍定窗（硬时钟类合法时点）。
 
 ## §二 任务列（依赖即门槛·窗内紧前连做）
