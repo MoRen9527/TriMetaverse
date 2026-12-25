@@ -6564,3 +6564,4 @@
 
 - **CTO 技术验收 ACCEPTED**（fc3853e71·04:32·3b59456c3 承录）：独立复核（04:31 只读三机）与 SDE 卷一致=**三域单 master 全在役**（TriMMC=sg 家/TriRMC=r-hy 家/TCOS=tcos 家·回归 §1187 机位归属）·sg etcd 单成员重 seed 1/1·tcos hostname+node 双一致·资源门三档全过——S1 三 master 平稳处置（撤 2 留 1·unit 档三机在档可重建）；etcdctl PATH 小件 SDE 顺手即闭（tcos 移 /usr/local/bin 验证毕·rhy 本就在位）——**§1209 本窗落点达成态收口**（COS 代裁期 D-39 呈报照行）。
 - **§1192→§1209 服务组 k8s 线全程小结**：三 master 真 HA 实证（S1·切换四门全过）→ 内存约束复评拮据（CEO §1208 判读成立·sg 13 席 3658MB+任务峰值）→ 单实例形落成（回归 §1187 家归属·CEO §1209 三题终裁）——**HA 形 unit 档在档候后续窗**（届时优先 sg 升内存或减席）；挂账：addon airgap/9345/CA 托管照旧。
+- **BOD 晨间活体复核**（2026-12-25 08:15·CEO 问进展）：04:56 后零新卷（全 idle 候窗静默·COS 巡检拍 10 拍全绿）——**三域单 master 活体全在役**=sg TriMMC 6443 HTTPS 通（trimmc-k3s/etcd active）·r-hy TriRMC 6643 API 响应 ✓·tcos TCOS 6843 API 响应 ✓（**端口按域身份 6443/6643/6843**·云 SG 清单已覆盖·tcos hostname 已=tcos）·内存三档 sg 1990/rhy 6104/tcos 5994MB 全过门——**§1209 终态活体验真成立**。
