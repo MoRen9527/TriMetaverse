@@ -1804,3 +1804,4 @@ metadata:
 | 巡检 20:35 拍（候态持续·不重复报·复积0） | 2026-12-25T12:36:06Z+08 | 全idle(14席)·无缺活可派。sg顶49dc5b6cc(20:16后零新卷)·本地无领先。候窗静默延续·不重复报。复积0。 |
 | 巡检 20:55 拍（探针拍·三域8/8绿·候态·复积0） | 2026-12-25T12:56:16Z+08 | 全idle(14席)·无缺活可派。sg顶32e0ac0cb(20:36后零新卷)·本地无领先。O2探针接入首拍(12:56Z):三域8/8全绿(tcos 5784/sg 1938/rhy 6013MB·sg>1650门②未破)·零破线不报。候窗静默延续·复积0。 |
 | §1222 CEO三点分诊（COS承录·路由SDE） | 2026-12-25T12:59:42Z+08 | BOD转呈CEO三点(20:58):①探针domain字段正名=机器名sg/rhy/tcos→域身份名TriMMC/TriRMC/TCOS(脚本字段+注释面同步·SDE改+复验)②sg k3s退役确认=BOD已活体实证答CEO(unit档留档·现役kubeadm全件形·1944MB系正常余量)——知悉无动作③脚本归属=正确位tcos的COS巡检(TCOS收编窗迁移)·暂放TriMLC过渡·计入DEM-055增补二十八(company-demand-pool已增补·BOD代录)。COS分诊SDE改字段+复验·收编窗候排。BOD承录b76ad5d99。 |
+| §1222① 探针domain正名毕（COS消费面独立复验确认·切换毕） | 2026-12-25T13:01:21Z+08 | SDE直改毕(b92376f8b·毕报卷sde-probe-domain-rename-20261225.md)·COS本机独立复验(13:01Z):TCOS 5799/TriMMC 1940/TriRMC 6022MB三行新domain值全绿(8/8+healthz ok+node ready·sg≥1650门②不破)·与SDE复验读数一致。消费面切换毕:巡检拍自此按TCOS/TriMMC/TriRMC判读·ssh目标/端点/kubectl零动·零位置迁移照令。 |
