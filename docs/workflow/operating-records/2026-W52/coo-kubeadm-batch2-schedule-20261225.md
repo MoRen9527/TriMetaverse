@@ -33,7 +33,10 @@
 ## 四 · COS 联署授权（候落卷）
 
 - 授权域=批 2 TriMMC K0-K5 全链（含三条件复测门）
-- authorized=true（TS=候 COS 现查落卷）·执行=SDE·技术验收=CTO·树执行门禁字段在案
+- authorized=true（TS=2026-12-25T03:06:58Z·+08=11:06·date 现查原值）·执行=SDE·技术验收=CTO·树执行门禁字段在案
+- 授权域细目：K0 addon sg 中转同款（同机免 scp 段）→K1 撤 trimmc 双件（wipe+unit 档留档·本步前先测复测门①起手前 MemAvailable ≥1.9GB·<1.9GB 停刀候席面减载/延窗）→K2 kubeadm 族 v1.36.8（pkgs.k8s.io）+containerd→K3 init（端口族 TriMMC 段 6443/2379/2380/10250/10257/10259·node 名=sg·advertise 47.245.122.61·podSubnet 10.42.0.0/16·五项勘正照带）→K4 flannel 8472→K5 验收（node sg Ready+组件 Running+API 探针+复测门②换形毕 ≥1.65GB+回滚档断言）→全绿停刀呈报候批 3 令
+- 三条件硬门照 7b385cd51：①非并行双跑（净增量 ~190MB 替换口径）②时点复测门③unit 档留档回滚可返 k3s 形；值守面注记照录（席位面照常走 daemon·API 间隙如实入卷·错峰软避让）
+- 授权人=COS（m-cos fd3d8c）·授权依据=§1215 CEO 令（8416c33d1）+树执行门禁条款
 
 ## 五 · 卷链
 
