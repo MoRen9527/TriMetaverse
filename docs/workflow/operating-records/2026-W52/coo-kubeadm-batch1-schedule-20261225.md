@@ -37,7 +37,10 @@
 ## 四 · COS 联署授权（候落卷）
 
 - 授权域=批 1 TCOS K0-K5 全链
-- authorized=true（TS=候 COS 现查落卷）·执行=SDE·技术验收=CTO·树执行门禁字段在案
+- authorized=true（TS=2026-12-25T02:18:45Z·+08=10:18·date 现查原值）·执行=SDE·技术验收=CTO·树执行门禁字段在案
+- 授权域细目：K0 addon 前置（coredns/kube-proxy/flannel 镜像 airgap/mirror 先备·三镜像在位断言）→K1 撤 tritcos 双件（wipe+unit 档留档）→K2 装 kubeadm/kubelet/kubectl v1.36.x（阿里云源）+独立 containerd→K3 kubeadm init（端口 6843/2779/2780/10650/10657/10659·node 名=tcos·advertise 39.108.232.105）→K4 flannel daemonset 8872→K5 验收（node Ready+组件 pod 全 Running+API 探针+资源 ≤6.5GB 门+回滚档在档断言）
+- 回滚=kubeadm reset→unit 档还原 k3s 形复活（零数据风险）；D-121 四条照守；毕报双腿·CTO 技术验收照前形
+- 授权人=COS（m-cos fd3d8c）·授权依据=§1213 CEO 确认+扩围令（6e38bab35）+树执行门禁条款
 
 ## 五 · 卷链
 
