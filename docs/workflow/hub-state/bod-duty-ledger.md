@@ -6594,3 +6594,7 @@
 - **BOD 动作**：承录毕·转 COS（CTO：镜像源定形+批 2 资源门按净增量复核·COO 排工批 1·D-116 照守）。
 - **批 1 TCOS kubeadm K0-K5 全绿**（SDE 卷 71b1c26a0·**KUBEADM_BATCH1_GREEN**·b20d0e8bf 承录·10:55·候 CTO 技术验收）：**K0**=airgap 9 镜像在位（**sg 拉齐→tar→6843 中转→tcos import**·§1214 镜像源落地）；**K1**=撤 tritcos 双件（unit 档留档）；**K2**=kubeadm v1.36.8+containerd 1.7.34；**K3**=init 成（定制端口族 6843/2779/2780/10650/10657/10659·node 名=tcos）；**K4**=flannel Running；**K5 全绿**=node tcos Ready·8/8 pod Running·API ✓·资源 5809MB≤6500·回滚档在档——五起施工实锚如实入卷 §三/§四（initial-cluster 端口覆写/healthz 勿 patch/probe sed 联动/CNI 插件补装/cni0 旧址清理）=**S2/S3 kubeadm 形勘正输入五项**（批 2/3 必带）；分支=全绿→停刀候批 2 令（TriMMC·CTO 三条件=非并行双跑/起手前 ≥1.9GB/换形毕 ≥1.65GB）。
 - **批 1 收口·CTO ACCEPTED**（358fa2595·7aeb288b9 采录·COO 收口 1925/644517e73·10:57）：验收=node tcos Ready·组件 8/8 Running·healthz ok·API ✓·资源 5802MB≤6500·回滚档在档——**TCOS=真源管理位 C 面 k8s 形落地**（k3s→kubeadm 全件形 v1.36.8·TriMMC/TriRMC 不动）；勘正五项收录（批 2/3 必带）——**后续=批 2 TriMMC（sg）施工单候令出（照三条件+五项勘正）→批 3 TriRMC 随后（逐批过验收才下一批）**。
+## §一千二百一十五·CEO 令·批 2 开工（2026-12-25 11:05）
+
+- **CEO 令**：「批2开」——**批 2 TriMMC（sg）k3s→kubeadm 升级正式开工**（D-116 开工批）：照 CTO 三条件（非并行双跑/起手前 ≥1.9GB/换形毕 ≥1.65GB）+批 1 五项勘正+镜像 sg 中转形（K0 同款）——TriMMC 是 13 席值守面所在机·施工窗内席位面照常（k3s 撤→kubeadm 起的间隙 TriMMC API 短暂不可用如实入卷·席位面不受影响=席位走 daemon 不走 k8s API）。
+- **BOD 动作**：承录毕·转 COS（COO 排工批 2·SDE 施工·COS 联署授权随卷·D-116 照守·过验收才批 3）。
