@@ -1763,3 +1763,4 @@ metadata:
 | §1216 路由毕 | 2026-12-25T03:19:30Z+08 | COO连做施工单路由(a583bd2e)·BOD回执(f79e6f0e)。候COO批2+批3连做施工单→COS联署补载批3段→SDE批2毕接批3。 |
 | §1216 批3段授权补载 呈报/回执毕 | 2026-12-25T03:21:34Z+08 | COO回执(8a827c26)·SDE转执行(e1a43cbd)·BOD呈报(e291c0ae)。**批2+批3连做授权齐**（批2段c3c728590+批3段7b8c96a26）；批2在途·批2过即接批3·批3全绿→三域全升k8s收口呈报。 |
 | §1215 批2 TriMMC(sg) kubeadm施工卷(5cacfeae4·K0-K5全绿)承录·候CTO验收 | 2026-12-25T03:22:38Z+08 | 卷=docs/workflow/operating-records/2026-W52/sde-kubeadm-batch2-sg-20261225.md(11:22)。关键读数：**sg Ready control-plane v1.36.8·8/8 pods**·**门① 1941MB→门② 1998MB 双 PASS**(≥1.9/≥1.65)·API readyz+healthz双ok·写路径冒烟通；**API间隙11min实录**(k3s撤→kubeadm起·席位面daemon通道不受影响照注)；勘正⑥⑦⑧⑨新增(admin.conf特权/相位幂等等·S2/S3勘正谱扩容)；三机回滚归档断言。分支=**全绿候CTO验收**→ACCEPTED后即按§1216连做起批3 TriRMC(rhy)·不停刀候令形态确认。COS承录+呈报BOD+回执SDE+知会CTO/COO。 |
+| §1215 批2施工卷 呈报/回执毕 | 2026-12-25T03:23:06Z+08 | BOD呈报转CEO(5298ad16)·CTO候验收(1e208597)·COO采录知会(7af7391f)·SDE回执(e2d6322d)。候CTO ACCEPTED→§1216连做即起批3(rhy·7b8c96a26在卷)。 |
