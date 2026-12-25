@@ -138,3 +138,4 @@
 - [fade-001自演化必须回TriRMC](ceo-fade001-self-evolution-on-trirmc.md) — CEO 21:39:loop内自挂任务书自改代码·禁他域代劳常态·dsh+OS沙箱=第一步
 > - [fork 派生标题污染→席位重启断链](fork-title-pollution-seat-resume.md) — fork 继承 customTitle 累积同名候选→重启去歧义走 -n 零档→桥 resume 全败；正形=派生钉 -n <seat>-fork-<taskId>+存量归档+带档复活（活体册≠盘档册）…→主题文件
 > - [TriModel dist 陈旧陷阱+GLM 键权威源](trimodel-dist-staleness-glm-face.md) — 同 env 异果首选查 dist vs src 构建时差（运行真身=dist·GLM 正门 src 已修 dist 未构建→403 打错门）；三态速查 known=false/403/401…→主题文件
+> - [QA-B/D stub 协议不匹配家族](qa-bd-stub-protocol-mismatch.md) — stub 测试协议形必对现役 wire 实勘（deepseek 走 Anthropic 兼容端点·OpenAI 形 stub 穿透打真 API 401=7 fail 族两名额真因·A4 实证·准回修候窗）…→主题文件

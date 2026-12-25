@@ -1,14 +1,14 @@
 ---
 name: m-sg-r-hy-server-naming
-description: CEO 立规（2026-09-13）——服务器正名 M-SG-ip / R-HY-ip；2026-12-11 增补 TOS（39.108.232.105=TriCompany OS 机）：sg=M面 47.245.122.61，河源=R面 8.155.54.79，TOS=TriCompany OS 机 39.108.232.105，三台独立机器
+description: CEO 立规（2026-09-13）——服务器正名 M-SG-ip / R-HY-ip；2026-12-11 增补 TOS（39.108.232.105=TriCompany OS 机）；2026-12-24 精化 TOS→TCOS（TriCompany Cognition OS·C 面元认知面·真源管理归 TCOS·三元落层）：sg=M面 47.245.122.61，河源=R面 8.155.54.79，TCOS=39.108.232.105，三台独立机器
 metadata: 
   node_type: memory
   type: project
   originSessionId: a5ed9f38-bd2c-4cfe-abb3-38fd5a72abdd
-  modified: 2026-12-11T03:22:35.620Z
+  modified: 2026-12-24T02:31:05.670Z
 ---
 
-CEO 2026-09-13 定谳（推翻 BOD「同机双域名」误判）：**sg 与河源是两台独立机器**。**2026-12-11 CEO 正名增补：39 机=TOS**（TriCompany OS 机，原 star-city 39.108.232.105·阿里云 cn-beijing·Alibaba Cloud Linux 4·12-11 重装）。
+CEO 2026-09-13 定谳（推翻 BOD「同机双域名」误判）：**sg 与河源是两台独立机器**。**2026-12-11 CEO 正名增补：39 机=TOS**（TriCompany OS 机，原 star-city 39.108.232.105·阿里云 cn-beijing·Alibaba Cloud Linux 4·12-11 重装）。**2026-12-24 CEO 正名精化：TOS→TCOS（TriCompany Cognition OS）**——承载元认知层面（赛博公司管理流程/数字资产沉淀/产品文档代码库规则等）·**正式成为 C 面（元认知面 meta-cognition）与 M 面（元虚拟）/R 面（元现实）构成三元**（「从今天起三元正式落到产品和代码层面」）；**真源管理归 TCOS**（真源唯一权威管理位）；改名策略=真源层面立即改·业务层面逐步平滑过渡（新件新名存量渐改）。
 
 - **M-SG-47.245.122.61**（别名 sg-ecs-server）：M 面，TriMMC(8712·现行端口矩阵；本行旧稿 8710 已勘)，阿里云 ap-southeast-1 新加坡。13 席值班 CC 宿主实测 2.1.266。
 - **R-HY-8.155.54.79**：R 面，TriRMC（/srv/fleet/ 部署，fleet 属主，SSH 私钥名「河源-key.pem」），阿里云 **cn-heyuan** 地区（河源=阿里云正经地域，广东）。实测监听 8710/8711/8712（用途清点候 CTO）。周平面迁移执行点 cron 在此机。
