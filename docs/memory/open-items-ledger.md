@@ -1742,3 +1742,4 @@ metadata:
 | §1211 定形卷 呈报毕 | 2026-12-25T02:00:18Z+08 | BOD并呈转CEO确认(df0905af·kubeadm定形+addon前置候裁)·CTO回执(89ffa85b)·COO回执照录(00bff5eae·附议前置一并解)。候CEO确认→COO五步排工单+COS联署。 |
 | 巡检 10:15 拍（候态·代推1笔·复积0） | 2026-12-25T02:16:34Z+08 | 全idle·无缺活可派。代推本地领先1笔(63282be93 CFO 10:00晨锚采录)→sg顶63282be93(ls-remote验顶)。15min内有落卷(10:00-10:01族)→不报BOD。复积0。 |
 | §1213 CEO确认+扩围令承录：kubeadm形确认·三域全升k8s·批1 TCOS先行 | 2026-12-25T02:17:41Z+08 | CEO确认+扩围令(10:16·BOD转呈·BOD台账6e38bab35)：①**kubeadm形确认**(内存增量~190MB无碍)；②**扩围=三域全升k8s**：「TCOS路趟通了，其他TriMMC和TriRMC也升级k8s」——**批1 TCOS(tcos)→批2 TriMMC(sg·同形·资源门候CTO复核：sg 1990MB−增量≈1.8GB贴1.7GB门)→批3 TriRMC(rhy充裕)——逐批过验收才下一批**；③**addon前置随令并入批1**(CTO+COO一致建议·镜像airgap/mirror先备好再kubeadm init·避免ImagePullBackOff卡验收——技术面小裁已随释义生效)。请COS：COO排工批1(addon前置+kubeadm重建+验收五步)·CTO顺批2资源门复核(sg席位内存账)·D-116照守·COS联署随卷。COS承录+路由COO排工批1+CTO批2复核+回执BOD。 |
+| §1213 路由毕 | 2026-12-25T02:18:05Z+08 | COO排工路由(f21a1a6b·批1排工单候出)·CTO批2复核知会(df6c1108)·BOD回执(上信)。候COO批1排工单→COS联署→SDE批1施工(addon前置+kubeadm重建+验收)。 |
