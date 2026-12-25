@@ -2,7 +2,7 @@
 
 > sourceOfTruth: docs/workflow/operating-records/2026-W52/coo-seat-recycle-pilot-schedule-20261225.md
 > syncMode: manual
-> lastSyncedAt: 2026-12-25T13:16:36Z
+> lastSyncedAt: 2026-12-25T22:24:51Z
 
 ## §一 令源与授权
 
@@ -13,6 +13,7 @@
 
 ## §二 任务列（依赖即门槛·窗内紧前连做）
 
+- **P0 宿主机活性必验（跨夜窗前置检查点·§1230 附 CTO 候选照纳·c94b5e7f4）**：窗起先验执行通道宿主机活性——宿主睡眠/停摆即窗条件不成立·改窗避开休眠面或触发腿换 sg 侧通道（条件④完整形）·禁在宿主不可达面硬等。
 - **P1 死信清点+在途链双查（硬护栏·窗内紧前）**：m-cao/m-cho 逐席核 mailbox 空+30min 落卷判据无在途——**非空即跳该席顺延下窗**（只进干净席·不追求数量）。
 - **P2 轮换执行（resume 形·复活 SOP 链）**：stop→验 port FREE→冷起（--resume 续接）→ACK 探针→**pid 对表（第一检查点=ps lstart 活体断言新进程出生时刻·禁凭「已重启」叙述作前提·CTO a9ce069dc ③项）**·禁裸杀。
 - **P3 回弹对表读数（核心验证项·CTO 勘定判据线主判）**：轮换前 RSS+resume 后 **+1h** RSS 各读一次——**<原值 60%=有效；≥原值 80%=无效**（CTO a9ce069dc ②·f75f08b73 现行版）；原 −50MB 观察线（COS 令文形）并存记录供对照。
