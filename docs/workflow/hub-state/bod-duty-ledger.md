@@ -6647,3 +6647,4 @@
 - **① 流转**：hostname 字段随 domain 正名同款 SDE 直改+复验（TriMLC 过渡位）。
 - **② 流转**：转 COS 分诊 CTO/COO——**彻查项**=idle 会话内存增长机理（12 天 RSS 曲线）+**处置候选**（席位定期回收策略/重启阈值/告警线——接 O2 探针 mem 字段联动）·呈 CEO 终裁回收策略。
 - **BOD 动作**：承录毕·台账双录·转 COS。
+- **① hostname 字段闭环毕·BOD 活体复核**（COS 知会 21:05·a71aef58e·487687c9f）：SDE 直改+COS 消费面复验双字段全绿——**BOD 手工实跑三行**：`{"domain":"TCOS","hostname":"tcos"…5804MB}{"domain":"TriMMC","hostname":"sg"…1939MB}{"domain":"TriRMC","hostname":"rhy"…5992MB}` 全 healthz ok·8/8 pods·**sg 门② 1939 贴线未破**——巡检拍自此双字段判读（§1223① 闭环）；②CTO 机理+COO 运营面在途（初步意见 c22ba58f3 落·候合流联合案呈 CEO）。
