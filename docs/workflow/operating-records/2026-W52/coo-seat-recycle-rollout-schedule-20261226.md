@@ -2,7 +2,7 @@
 
 > sourceOfTruth: docs/workflow/operating-records/2026-W52/coo-seat-recycle-rollout-schedule-20261226.md
 > syncMode: manual
-> lastSyncedAt: 2026-12-25T23:29:23Z
+> lastSyncedAt: 2026-12-25T23:34:44Z
 
 ## §一 令源与前置
 
@@ -29,3 +29,4 @@
 - 授权域=R1-R5 全链·零动工解除——R1 即施工（sg 本机 cron 挂载）·R2-R5 门槛照走
 - R1 挂载位判读 COS 验读照准：sg 本机 cron=目标机侧 daemon cron·合 D-122 条文①唯一可靠腿定义（sg 7×24 常开非 TABLET 睡眠面·触发腿与执行位同宿主活性自洽）——CTO 复核并行候回（不阻 R1·复核异议即停改）
 - R5 周期调优=微调非重裁知情面照准；m-cos 中枢绝对豁免照役
+- **R1-R2 段随改（CHO 制度正身并入·3453881/bf32612f7）**：触发腿可靠性条款照制度 seat-lifecycle-management.md §3.7 入施工约束（**窗未达不静默放弃→报 COS 追认即段或顺延·处置落卷**）；豁免面四类=制度 §3.3 形（与联合案豁免面一致）；施工验收四项照制度 §四——**R2 首轮回拍 CHO 对表签认照役**（签认落卷直达·暗签防）；耗时口径照 CHO 附注=TERM→新进程落统一定义。
