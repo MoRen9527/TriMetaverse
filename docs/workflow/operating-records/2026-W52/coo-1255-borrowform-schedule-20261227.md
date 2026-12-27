@@ -2,7 +2,7 @@
 
 > sourceOfTruth: docs/workflow/operating-records/2026-W52/coo-1255-borrowform-schedule-20261227.md
 > syncMode: manual
-> lastSyncedAt: 2026-12-27T02:49:13Z
+> lastSyncedAt: 2026-12-27T02:50:31Z
 > 线形：D-116 任务书线——本席拆解（本卷）→呈批→CEO 批→COS/COO 联署→开工；施工形=fade008 三型章程 type=minimal 单锚档（COS 终裁④·ceeaefc57）
 
 ## §一 令源与三件拆解（终裁②）
@@ -28,3 +28,9 @@
 ## §五 验收锚（type=minimal 单锚档）
 
 - 单锚=三件定形卷+轻脚本活体探针一次验收收口：件 A=状态机钩子拒收探针·件 B=CFO 锚闸化探针·件 C=对账差异表活体产出拍。
+
+## §六 引用位补录（CTO 供料卷 4fa93a67f·随补·COS 知会形）
+
+- 件 A 引用①：现役 IPD minimal=fade-008 机械闸 minimal 级（非十段全程）——与 M1 定形件4 闸校验腿同族闸定位呼应（cto-s1255-three-answers-20261227.md·4fa93a67f）。
+- ② W99 源头勘正照录：W99=CFO 评估卷 §三1（非 CTO 集卷）——引用时以 CFO 卷为源。
+- 件 B 引用位候定稿：cost-preauth 原义主答=CFO（补答在途·COS 10:52 已转请）——件 B（CFO 软层硬化）引用位候 CFO 补答卷到再定稿·本卷其余部分不受阻。
