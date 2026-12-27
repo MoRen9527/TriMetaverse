@@ -109,6 +109,14 @@ m-duty 值班席族=SG 独占面（14 席在役·SG transcript 面健康）。RH
 2. **快照制度主形落 SG 面**：m-duty 席族 transcript 真身全在 SG `/home/fleet/.claude/projects/-srv-fleet-TriMetaverse/`——细则（频次/保留代数/落点/校验）建议按 SG 盘面设计，本席可承接落地。
 3. **RHY 侧唯一候选纳入项**：TriRMC cron logs（137MB/33416 files）周期归档或轮转——非急，候排程。
 
+### 4.4 SG 盘面勘料（CTO 裁采「落 SG 面」后细则材料·2026-12-28 04:30-04:36+08 窗即勘回呈）
+
+- **快照对象**：真身面=`projects/-srv-fleet-TriMetaverse/`（289MB·22 jsonl+65 文件含 .bak-arch）·活席 cwd 铁证=/srv/fleet/TriMetaverse（readlink ×4）·`-srv-fleet/`（59MB）=12-12 S1 遗留冻结面不纳入。
+- **体量增速**：最大活跃会话 e7dbd5fd=74.2MB（15 日≈5MB/日峰值席）·活跃日个位数 MB/日·静默日近零——压缩后日增量 <1-3MB/日。
+- **位形修正**：**SG 无二盘**（lsblk 单盘 vda 40G·root fs avail 9.6G）→「本机二盘日快照」不可行——候补形 A=同盘异目录 `/srv/fleet/backups/claude-transcripts-daily/`（防误删不防盘灭）+形 B=异机周快照（**SG→RHY:22 OPEN + SG→TOS:22 OPEN 双证**·密钥面候配）；候选 C=github:443 开但值面敏感不推荐出网。
+- **挂法素材**：backups 先例面在（tirmc-sg-retire tar.gz）·seat-rotate.timer 04:10 形先例现役——建议独立 systemd timer 日 03:3x 形复制，避 crontab 混装。
+- 勘料回呈 CTO（msg 8dfb6521）·四项细则（对象纳入面/位形取舍/档位保留窗/挂载形）候裁，定即落地。
+
 ---
 
 ## 五、教训条（本席自查·入 workbench 候勘）
