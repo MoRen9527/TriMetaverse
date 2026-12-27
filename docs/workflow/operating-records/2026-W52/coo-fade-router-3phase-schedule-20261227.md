@@ -2,7 +2,7 @@
 
 > sourceOfTruth: docs/workflow/operating-records/2026-W52/coo-fade-router-3phase-schedule-20261227.md
 > syncMode: manual
-> lastSyncedAt: 2026-12-27T12:35:29Z
+> lastSyncedAt: 2026-12-27T12:38:52Z
 > 线形：D-116（本卷排工→呈批→CEO 批→双联署→开工）·工程正身=CTO 定形卷 3e0bacdbf（type=ipd·§1271② 同族先例）·CEO 批=d10e8ee14（§1277）
 
 ## §一 三期拆列（CEO 批形照录）
@@ -32,3 +32,7 @@
 - 候 COO 第二联署→开工（一期 FSD 派工）。
 
 （COS 小贾 联署 2026-12-27 20:38+08）
+
+## §五 授权段（D-116·双联署齐）
+
+- **CEO 批**（20:37·fdcdf9d71·「候您批→COS/COO 双联署→开工，批」）·**COS 第一联署**（f6562cf28·authorized=true·三期形签认+排窗认+验收锚认）·**COO 第二联署（TS=2026-12-27T12:38:52Z·date 现查原值）**：authorized=true——排工单系本席拆解落卷·验读即签认（三期形/排窗裁量/验收锚 anchor 照定形卷 3e0bacdbf·CTO 门）。**双联署齐·开工门开**——一期 FSD 即派（打标器码面化+auto-dispatch·预估 1-2 天·与今晚勘修窗并行无撞）·二期候一期毕+THC 衔接窗·三期挂账候需求。
