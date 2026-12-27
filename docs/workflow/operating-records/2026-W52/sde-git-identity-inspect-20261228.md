@@ -27,3 +27,13 @@ order: COO 随窗顺带只读检视令（rhy fleet git identity·周迁移 quali
 
 - rhy 只读检视（git config 三层/log 两仓/qualify.py 110-140 行源读）——零变更零触。
 - 关联卷：sde-r2-beat-fail-fix-20261227.md §五（周迁移面初探）·勘修单 1bee652aa（C 案链）。
+
+## 四、执行尝试与形态升级（01:59 授权达·02:00 执行·停刀回报）
+
+- 执行令（COS 4bc43b5d2·两键）落地即撞形态墙：**/srv/fleet/TriCompany 非 git 目录**（.git 不存在——root 侧实证·裸工作副本 Dec 11/Nov 8 形：node_modules/packages/runtime 三件·TriMetaverse 对照 .git 在位 fleet 属主）→两键 config **fatal 落空零残留**。
+- 昨夜「log 空=无提交史」读数勘正：实为「非 git 目录」fatal（非 fresh-clone 未提交形态）。
+- 修复三形（候 COO/COS 再裁）：
+  - **(i) git init+两键（推荐·最小形）**：目录就地 git init+补两键——qualify 门过+chain commit 需求覆盖·30 秒可逆零 daemon 触；
+  - (ii) 正形 clone 换目录：真 git 化（远程拉取替换目录）——动 runtime/cognition 在役树·面大候窗；
+  - (iii) qualify 显式 --repo=TriMetaverse：动 job payload（rhy cron 面）——面更大。
+- 授权值面注记：裁值 email=MoRen9527@users.noreply.github.com（无 81227665+ 前缀·与 TriMetaverse 面 author 惯例微差）——照裁逐字执行态·再裁时请定稿值形。
