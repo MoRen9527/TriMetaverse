@@ -21,6 +21,8 @@ trap 'rc=$?; note "$rc" 0 0 "fail-fast line=$LINENO"; exit $rc' ERR
 # 源面存在性断言（对象面变更 fail-fast）
 test -d "$SRC"
 mkdir -p "$DST"
+# cwd 前置基座化（manual sudo -u fleet 自 /root 起时 find 恢复初目录败→非零退·cd 后两种执行语境皆稳）
+cd "$BASE"
 
 # 日全镜像（dated 目录·--delete 对齐拍点切面·--timeout 网络面挂死防护）
 rsync -a --delete --timeout=300 "$SRC" "$DST/"
@@ -28,8 +30,7 @@ rsync -a --delete --timeout=300 "$SRC" "$DST/"
 FILES=$(find "$DST" -type f | wc -l)
 BYTES=$(du -sb "$DST" | cut -f1)
 
-# rotate 保留 7 份（新→旧序第 8 起删）
-cd "$BASE"
+# rotate 保留 7 份（新→旧序第 8 起删·cwd 已前置 $BASE）
 ls -1d 20[0-9][0-9]-[0-9][0-9]-[0-9][0-9] 2>/dev/null | sort -r | tail -n +8 | xargs -r rm -rf
 
 note 0 "$FILES" "$BYTES" "ok"
