@@ -18,6 +18,7 @@
 ## 二·施工单任务列（依赖即门槛·候联署后执行）
 
 - **P1 密钥生成（三席）**：照件1 定形——`ssh-keygen -t ed25519 -f ~/.ssh/seat_<seat>@tablet_m1 -C "<seat>@tablet m1" -N ""`·权限 600·三席各生成（TABLET 本机·同机三副）。
+- **P1b CEO 钥离线试点（§1253 四项采纳随修增行·CEO 面）**：CEO 钥特殊保管形（口令保护起步/硬件 key 升级候）——令文签发 shadow 一次（人工介入流程验证+验签链对人工钥兼容·custody 字段=passphrase/hardware 形）——**候 CEO 参与意愿确认**：CEO 暂不参与则此行移 M3 铺开窗（不影响三席试点主体）。
 - **P2 名录初录（流程一·CAO §三）**：anchor 段填 CEO 批语（§1240 批令原件路径）→三席行录入（schema 照件2·chain_address=null）→**签名 commit**（m-cto key 代签初录 commit·初录者即试点席——鸡生蛋点：初录 commit 无既有名录可验·接受为信任锚起点·批语即锚）→推 sg 验顶。
 - **P3 关键件双写（三席 shadow 窗·建议 3 天）**：三席各自关键件产出 commit 显式 -S 签名（件3 命令形）·同时编号/台账承录照旧（双写=语义面不变+签名层并行）——shadow 判据=双轨各自完整。
 - **P4 验签工具链试跑**：`scripts/verify-seat-sig.sh`（件4b 规格·M2 施工实现）对 P3 全部签名 commit 跑三断言·输出 JSON 全绿。

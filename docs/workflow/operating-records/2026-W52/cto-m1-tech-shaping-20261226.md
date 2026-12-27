@@ -13,6 +13,7 @@
 - **存放位**：各席实例宿主 `~/.ssh/seat_<seat>@<host>_m1`（私钥）+ `.pub`（公钥）——**实例粒度登记**（同名席位跨机=不同实例分立·m-sde 探面错位教训制度化）：TABLET 交互席私钥在 TABLET·sg 值班席私钥在 sg·名录行=`<seat>@<host>`。
 - **备份形**：公钥入名录（仓内·双 remote 推达）；**私钥不备份不外传不托管**（丢失=CAO 流程三撤销+重录·威胁模型一致）。
 - **销毁形**：撤销流程毕私钥文件删除（shred 形）+名录撤销行。
+- **保管分层条款（§1253 四项采纳随修增·威胁模型边界精确化承接）**：签名层真实价值=防信道冒充+防事后抵赖（宿主 shell 行事不在此防线内）；保管按**签发频率×权限**分层——**L-高（人工介入形）**=CEO 钥等低频高权签发（口令保护 `-N <passphrase>` 起步/硬件 key 形升级候——宿主被入侵时行为可冒充但签名不可伪造=第二因子）；**L-中（候扩 M4 评估）**=COO/COS 转签类中频面；**L-常（宿主 file 形）**=13 席值守高频签发（15 席全人工持钥不可行·量化否决在案）——名录 schema `custody` 字段承载分层（件2）。
 - 对 CAO 接口①：名录 schema 见件2。
 
 ## 件2 · 公钥名录定形件（对 CAO 接口①）
@@ -30,6 +31,7 @@
       "role": "SDE",
       "pubkey": "ssh-ed25519 AAAA... <comment>",
       "key_id": "m1-<yyyymmdd>",
+      "custody": "host-file",
       "chain_address": null,
       "status": "active",
       "added_at": "<TS>",
@@ -39,7 +41,8 @@
 }
 ```
 
-- **字段定形**：`chain_address` 预留位 v1 恒 null（CAO §一·锚定融合期启用·预留≠承诺）；`status` 枚举=active/revoked（撤销行保留·不删行——append-only 语义在行级）；变更 commit 签名者必须∈CHO+CAO 联签集（CAO 流程二技术承接）。
+- **字段定形**：`chain_address` 预留位 v1 恒 null（CAO §一·锚定融合期启用·预留≠承诺）；**`custody` 枚举（§1253 随修增）**=host-file/passphrase/hardware/tos-hosted（L-常/L-高起步/L-高升级/TOS 托管过渡形·CEO 行 custody≠host-file·闸对人工介入形豁免自动签预期）；`status` 枚举=active/revoked（撤销行保留·不删行——append-only 语义在行级）；变更 commit 签名者必须∈CHO+CAO 联签集（CAO 流程二技术承接）。
+- **§1253 四项采纳对位注记（随修增）**：威胁模型边界精确化（签名=第二因子·防信道冒充+抵赖）已入件1 分层条款；**CEO 否权条款**=CAO 制度面条款（技术面接口=否权动作的签名注销形·候 CAO 定形后件3 对表）；**multisig**=第三段候选形（§1252 定位·本卷 L3 抽象接口三要素兼容其未来落位·v1 不涉）。
 - **初始锚**：CEO 批语原件随名录归档（anchor.archive_ref 指向）。
 
 ## 件3 · 签名 commit 定形件（对 CAO 接口②）
