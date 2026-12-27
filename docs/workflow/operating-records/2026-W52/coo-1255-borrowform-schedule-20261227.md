@@ -2,7 +2,7 @@
 
 > sourceOfTruth: docs/workflow/operating-records/2026-W52/coo-1255-borrowform-schedule-20261227.md
 > syncMode: manual
-> lastSyncedAt: 2026-12-27T02:50:31Z
+> lastSyncedAt: 2026-12-27T02:51:39Z
 > 线形：D-116 任务书线——本席拆解（本卷）→呈批→CEO 批→COS/COO 联署→开工；施工形=fade008 三型章程 type=minimal 单锚档（COS 终裁④·ceeaefc57）
 
 ## §一 令源与三件拆解（终裁②）
@@ -34,3 +34,4 @@
 - 件 A 引用①：现役 IPD minimal=fade-008 机械闸 minimal 级（非十段全程）——与 M1 定形件4 闸校验腿同族闸定位呼应（cto-s1255-three-answers-20261227.md·4fa93a67f）。
 - ② W99 源头勘正照录：W99=CFO 评估卷 §三1（非 CTO 集卷）——引用时以 CFO 卷为源。
 - 件 B 引用位候定稿：cost-preauth 原义主答=CFO（补答在途·COS 10:52 已转请）——件 B（CFO 软层硬化）引用位候 CFO 补答卷到再定稿·本卷其余部分不受阻。
+- 件 B 引用位定稿（CFO 补答卷 637dd092d·W51 §1254）：引用三段=三要素各防什么/边界逻辑/**「候选验证轨（旁路沙箱）」定位语随引**（沙箱系旁路验证轨候选非串联护栏层·验证毕或转正或丢弃·不动现役三层栈）+W99 两轮精确化——件 B 硬化设计以此定位语为准·不越层。
