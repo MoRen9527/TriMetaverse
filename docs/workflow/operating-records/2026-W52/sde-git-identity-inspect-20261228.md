@@ -37,3 +37,11 @@ order: COO 随窗顺带只读检视令（rhy fleet git identity·周迁移 quali
   - (ii) 正形 clone 换目录：真 git 化（远程拉取替换目录）——动 runtime/cognition 在役树·面大候窗；
   - (iii) qualify 显式 --repo=TriMetaverse：动 job payload（rhy cron 面）——面更大。
 - 授权值面注记：裁值 email=MoRen9527@users.noreply.github.com（无 81227665+ 前缀·与 TriMetaverse 面 author 惯例微差）——照裁逐字执行态·再裁时请定稿值形。
+
+## 五、再裁执行毕（7421b1f23·02:02:40 +08·自排空档注记=宿主睡眠风险前置消除）
+
+- `git init`：Initialized empty Git repository in /srv/fleet/TriCompany/.git/（fleet 属主）
+- 两键落定（**email 定稿=81227665+MoRen9527@users.noreply.github.com** 仓作者行逐字形·name=MoRen）：
+  - config --local 回读：user.name=MoRen·user.email=81227665+MoRen9527@users.noreply.github.com ✓
+  - status --porcelain=3 行（既有工作副本文件转 untracked·git 化正常态）
+- **qualify 门等效断言**：check_git_identity 同法模拟=identity-OK（name/email 双 nonempty）→ 下轮周日 01-03 迁移 qualify_exit 0+consecutiveErrors 归零=自验锚（照 COO 口径）。
