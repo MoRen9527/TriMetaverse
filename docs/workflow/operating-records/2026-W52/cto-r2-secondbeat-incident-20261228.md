@@ -30,3 +30,9 @@
 - 本席 04:12 活体三探（ssh sg ps/systemctl/journalctl/log jsonl）· cto-r2-firstbeat-miss-20261227.md（首拍异常同形对照）· sde-r2-beat-fail-fix-20261227.md（argv 修复卷·回核对照）
 
 （卷成：CTO 小狄 2026-12-27T20:12:53Z 现查·席灭态事故·速报已发·监控续）
+
+## 五·复活段（04:44 独立验·全绿）
+
+- **六席全活实证**（04:44:06Z 现查·活体 ps 复探）：coo 142811/cpo 142946/cso 143062/cto 143187/fsd 143408/pm 143757——**新 PID+新 lstart=12-28 04:15:03-06 CST（12-28 代）**——换代复活✓（04:10 灭→04:15 拉起毕≈**5min 中断窗**·与 COS 报数一致）。
+- **service 真终态**：ExecMainExitTimestamp=04:14:34 CST 落定+Status=0+ActiveState=inactive（04:12 探时挂跑态已收·真终态核✓）。
+- 终闭环锚=v4 rotate 12-29 04:10 自然拍实轮验证（照录）·TERM 判读回核窗报候 SDE。
