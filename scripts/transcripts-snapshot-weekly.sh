@@ -27,19 +27,21 @@ test -f "$KEY"
 mkdir -p "$BASE"
 
 SSH="ssh -i $KEY -o BatchMode=yes -o StrictHostKeyChecking=yes -o ConnectTimeout=30"
+# SSRUN=exec 调用专用（-n=stdin /dev/null）：manual heredoc 语境下内层 ssh 会吞脚本 stdin 致外层截断（嵌套 ssh 吞 stdin 陷）·rsync -e 通道走自身管道不受此陷·禁加 -n
+SSHRUN="ssh -n -i $KEY -o BatchMode=yes -o StrictHostKeyChecking=yes -o ConnectTimeout=30"
 
 # 0 收端目录就绪
-$SSH "$RHOST" "test -d $RDST || mkdir -p $RDST"
+$SSHRUN "$RHOST" "test -d $RDST || mkdir -p $RDST"
 
 # 1 周全量推（rsync -az over ssh·jsonl 压缩率高·--timeout 挂死防护）
 rsync -az --delete --timeout=600 -e "$SSH" "$SRC" "$RHOST:$RDST/$DAY/"
 
 # 2 rotate 保留 4 份（rhy 侧·新→旧序第 5 起删）
-$SSH "$RHOST" "cd $RDST && ls -1d 20[0-9][0-9]-* 2>/dev/null | sort -r | tail -n +5 | xargs -r rm -rf"
+$SSHRUN "$RHOST" "cd $RDST && ls -1d 20[0-9][0-9]-* 2>/dev/null | sort -r | tail -n +5 | xargs -r rm -rf"
 
 # 3 对账读数（rhy 侧实读）
-RF=$($SSH "$RHOST" "find $RDST/$DAY -type f | wc -l")
-RB=$($SSH "$RHOST" "du -sb $RDST/$DAY | cut -f1")
+RF=$($SSHRUN "$RHOST" "find $RDST/$DAY -type f | wc -l")
+RB=$($SSHRUN "$RHOST" "du -sb $RDST/$DAY | cut -f1")
 
 note 0 "$RF" "$RB" "ok rhy"
 echo "B-leg ok day=$DAY rhy_files=$RF rhy_bytes=$RB"
