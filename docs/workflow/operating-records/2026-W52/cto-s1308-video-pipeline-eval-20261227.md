@@ -49,6 +49,18 @@
 
 - §1308 CEO 增令（1671da9c7）· HyperFrames/Remotion 2026 对比评测（Motionflare/hyperframes.net/devmotion.app/iart.ai/fluos.io/vibeknow.ai/wireflow.ai/growthcab.com 八源网搜·2026-12-27 核）· §1254 四需求横切（oracle 面·广播/交互拆分同构）· §1301 技术承载段（资源窗框架）
 
+## 五·④互动场参考形对照段（§1310 补注 22:28 承接·dafeiyu-ai-vtuber 参考形）
+
+**GPL-3.0 传染性判定（法务面关键·技术面勘形）**：GPL-3.0 约束**分发**不约束内部自用——参考形按「**独立进程部署+管道级集成+内部自用不分发**」形=GPL 传染不触发·**零污染自研管线**（HyperFrames/Three.js 管线与 dafeiyu 隔离部署·弹幕事件流经 webhook/jsonl 管道交换=「mere aggregation」独立程序边界）。**红线=代码零混**：禁复制 dafeiyu 代码进自研仓（代码引用=衍生作品触发传染）——参考形=架构参考+独立部署·不抄代码。
+
+**弹幕监听链复用价值（省 4b 最大未知项）**：dafeiyu 链（弹幕监听→LLM→TTS→场景驱动→OBS→抖音直播伴侣·268 star 实战验证）把④场最大技术未知=**抖音弹幕接入**踩平（弹幕接口非官方开放·平台对抗坑已踩）——复用形=dafeiyu 独立进程跑（LLM=glm-4.7-flash 现役同栈零迁移·TTS Fish Audio/edge-tts 免费退路）·我方定制=场景皮肤+prompt+品牌面——**4b 未知件的真实未知（弹幕接入+实时驱动）由此大幅收窄**。
+
+**Live2D vs 程序化渲染成本对照（④场路线定形）**：程序化渲染=预渲染**无实时能力**——④互动场（弹幕实时响应）程序化**不适用**（§1308 §二④ 交互型定性落地）；Live2D 形=实时驱动原生（弹幕→口型/动作）·形象成本=Live2D 模型授权/制作·算力=单机实时+OBS 虚拟摄像头标准直播栈·**零 license**。**④路线定形建议=参考形部署（dafeiyu GPL 自用·Live2D 实时链）**——B 档弹幕轻件=参考形内轻量变体（弹幕+LLM+TTS 无 Live2D·纯语音字幕起步形）·混合形可行（dafeiyu 实时链+程序化预渲染垫片插播）。
+
+**两线并存终形**：①②③广播型=程序化预渲染线（HyperFrames/Three.js）·④互动型=dafeiyu Live2D 实时链（GPL 自用管道集成）——**各归各路线非互斥**·共享=LLM（glm-4.7-flash 现役）+TTS 供应商评估+发布运营面。
+
+（对照段：CTO 小狄 2026-12-27T22:28 +08·随 §1309 会诊卷并轨候呈）
+
 （卷成：CTO 小狄 2026-12-27T21:18 前后 +08·评估态零动工·随一期规划候批卷并轨或单列候裁随分诊）
 
 **Sources**（选型事实网搜核）: [Motionflare 对比](https://motionflare.ai/compare/hyperframes-vs-remotion) · [hyperframes.net 对比](https://hyperframes.net/blog/hyperframes-vs-remotion) · [devmotion.app](https://devmotion.app/blog/hyperframes-vs-remotion) · [iart.ai 32 runs](https://www.iart.ai/blog/hyperframes-vs-remotion) · [fluos.io](https://www.fluos.io/blog/hyperframes-vs-remotion) · [vibeknow.ai](https://vibeknow.ai/vs/hyperframes-vs-remotion) · [wireflow.ai](https://www.wireflow.ai/blog/hyperframes-vs-remotion) · [growthcab.com](https://www.growthcab.com/hyperframes-vs-remotion)
