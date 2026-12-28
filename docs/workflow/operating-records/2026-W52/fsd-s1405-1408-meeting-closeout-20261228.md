@@ -38,6 +38,7 @@
 
 ## §1416 别名全摘改铸随铸（2026-12-28 21:2x·窗内余力形）
 
+- **门裁终态**：CTO **ACCEPTED✓**（2026-12-28 21:30·轻验活体别名四路拒通全谱=三路 REJECT 教学拒形+supreme OPEN·919/914/5 恒态零新增）——别名表全摘终态落地·教学拒形落地✓收档
 - **改铸**：MEETING_JOIN_FLAGS 唯 `--supreme`；tophigh/hightop/summit 输入=**教学拒**（「未知会型 <词>·正形=thc --meeting --supreme」·错误消息即教学 CPO 建议裁纳）——顶层首参/parseMeetingArgs 流经面/域模式 rest 三路教学拒齐（exit 1 无效词面·非专属门 2）
 - **退役面**：deprecated 降级提示面全撤（MeetingCommand/MeetingParseOk joinDeprecated 字段+cli-thc 提示面）；kind:tophigh 标注=值面经 --type 照通不涉（词面与值域两分断言 MT-J4）
 - **交付锚**：TriRLC dev `fd71011`（fd7101188433866e9c920c3417c4d68b277984f8·base=ef13029·4 文件 +63/−63·已推 sg-server ls-remote 顶验 ✓）
