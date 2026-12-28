@@ -47,6 +47,7 @@
 
 ## §1426 件①发信回执渲染修+@席名并入（2026-12-28 21:5x·CEO 复测判语「这渲染有问题吧」）
 
+- **门裁终态**：CTO **ACCEPTED✓**（2026-12-28 21:59·轻验活体构成全同+921/916/5 恒态+msg_id 正键 tui 面 2 处实锚）——SDE 代补追认双向闭环（跨域代补机制完成档）·假 io 族两则教训候窗沉淀（mock 注入缝验链不验门+自造键名掩盖接口差）
 - **视图化**：四动作回执出 raw JSON——send=一行卡片「已发送→to·kind·state·HH:MM·#msg_id」/ruling·state 同形/list=会议信箱 renderMessages 计数视图/rejected=拒行；debug 开关（THC_MEETING_DEBUG·deps 显式恒覆盖·缺省 off）=raw 仅 debug 段进面
 - **@席名 MVP 单 @**（CPO 核形裁纳并入）：--to @剥前缀+自然语 `@<seat> <余文>` 点名承办+错名教学拒含名册（MEETING_ROSTER 静态教学表·权威校验在服务端 SEAT_RE·名册候成员端点窗）·房间可见零动
 - **真雷随修（假 io 族实锚）**：服务端行主键=msg_id 非 id——TUI seen diff 自造 id 键=真实数据恒 undefined（TT 自造数据掩盖键名差）→renderMessages/seen 键修 msg_id（id 过渡兜底）·renderMessages 移居 thc-meeting 基元防环
