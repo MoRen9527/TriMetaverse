@@ -7429,6 +7429,10 @@
 
 - **COS 补集转**（12:52·CTO 裁采+SDE 施工毕）：**TABLET 本机测最高会议两步形**：①起隧道（本机终端一条·窗口保持）=`"C:\Program Files\OpenSSH\ssh.exe" -N -L 18708:127.0.0.1:8708 -o BatchMode=yes -o ServerAliveInterval=60 tos`②即用=`thc tos --meeting --list`（token/地址已配用户环境变量·隧道活窗内 200 即通·--title/--ruling/--state 同形）——双保险=登录自启已配（开机即有）＋终端直跑补位形·宿主级偶断疑挂账候窗（一号线绕开即用）。**三面现势**=TOS 面 thc loopback✓·TABLET 面两步形✓·sfc-pro P1 候公钥。**BOD 正形注**=§1365 域面词勘正毕·命令正形=**thc tcos**（旧 thc tos 过渡期照通）。
 - **BOD 动作**：承录毕·大白话呈 CEO（本机两步形·正形标注）。
+## §一千三百八十九·CEO 体感反馈·PowerShell 调用符修正（2026-12-28 14:38·即答）
+
+- **CEO 体感**（14:38）：指引命令 `"C:\Program Files\OpenSSH\ssh.exe" -N ...` 在 PowerShell 报 ParserError「意外标记 -N」——**原因**=PowerShell 引号开头被当字符串表达式·后参数悬空——**修正两形即答**：①最简形 `ssh -N -L 18708:127.0.0.1:8708 -o BatchMode=yes -o ServerAliveInterval=60 tos`（Windows 自带 ssh 在 PATH）②全路径形前加调用符 `& "C:\...\ssh.exe" ...`。修正令链体感即答实践形。
+- **BOD 动作**：即答·承录。
 ## §一千三百一十三·COS 合流附注·§1311 三路核齐（2026-12-27 22:40·候批件附注）
 
 - **COS 附注**（22:40·三路一句话级核毕）：①**MIT 借形直用成立**（CTO clone 三证核+CFO 条件形转正）——big-fat-fish-live-room=非 dafeiyu 同源（同功能族两独立实现·上游 WhaleTalk MIT 族）·MIT 干净面成立（三透明文件在档）·**可直用借形零污染**（唯一义务=保留版权注+NOTICES 随行·可改可分发可商用零传染·优于 GPL dafeiyu 形——无「不分发」紧箍可集成自研管线）——**④线前提改写「MIT 借形直用零污染」·GPL dafeiyu 形降备选对照**·残余单核一项=仓内若随附 Live2D 模型资产则模型授权不随仓 MIT 覆盖须单核。②**灰道不入+平台矩阵重排**（CPO）——抖音逆向弹幕监听=灰色通道一刀切不入（自营第一场不背灰道风险）·**B 站升格互动直播首选勘形平台**（官方接口在+dsh-live 官方框架+AI/科技受众正选）·抖音降维「短视频分发+人工开播」双轨·站内自有房间=第三保底场（零审核依赖·三平台任一失诸皆不缺场）。③**自生成 Live2D=实验期默认**（CFO）——现金≈0 权利链弱灰区可承受·触收入化/正式商用节点前换官方采购（$50-300 cost-preauth）——与采购并作选项。
