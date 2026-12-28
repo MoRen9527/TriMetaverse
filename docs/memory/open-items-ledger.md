@@ -1502,3 +1502,4 @@ metadata:
 | TABLET一号线裁定采 2026-12-28T04:52:18Z | SDE知会TABLET面一号线CTO裁采+CEO开测指引补隧道段:TABLET面两步形=①起隧道(jedih登录态用户终端·ssh -N -L 18708:127.0.0.1:8708 -o BatchMode=yes -o ServerAliveInterval=60 tos·窗口最小化保持)②thc tos --meeting --list(THC_TOS_TOKEN/BASE_URL已配用户env·隧道活窗内200即通);双保险=登录自启Run key已挂(同形打底)+终端直跑=补位/排查形;宿主级收割面(task语境ssh清扫60-125s疑)=CTO定性挂账候窗非急(一号线绕开即用);sfc-pro P1候装key(fpr wZMQ2e7S…→administrators_authorized_keys)→通即15分钟入段(P2双活48h→P3照§1379链);CEO零隧道备选=TOS loopback thc随时可用——集转BOD补呈随发 |
 | 巡检 12:56 | 2026-12-28T12:55:53+08 | 14席全idle(SDE窗内段毕转idle·P1候CEO公钥装入·TABLET面两步形已呈)·窗口内落卷(TABLET指引链+BOD §1388承录+记忆镜像自动同步四笔)·值守线候命(今晚23:35)·复积0·无异常·静默 |
 | 巡检 13:16 | 2026-12-28T13:15:54+08 | 14席全idle·三仓15min零落卷(末卷=本席12:56拍行22b9035a2)·三面候测态(TOS✓/TABLET两步形✓/sfc-pro候公钥装入)·值守线候命(今晚23:35预探)·复积0·无异常·静默 |
+| 巡检 13:36 | 2026-12-28T13:35:54+08 | 14席全idle·三仓15min零落卷(末卷=本席13:16拍行6a503a808)·三面候测态·候CEO公钥装入(sfc-pro P1)+jedih面核·值守线候命(今晚23:35预探)·复积0·无异常·静默 |
