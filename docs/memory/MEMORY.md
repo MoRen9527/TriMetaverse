@@ -100,6 +100,7 @@
 - [落卷段文禁 markdown 反引号](seg-backtick-shell-substitution.md) — python -c 双引号段内反引号被 bash 命令替换吞成空串静默丢文（275 实锚·赋值形静默/路径形报错）——行内代码用「」；stderr bash 报错=必有吞段 commit 前核段文
 - [trimc cron 日志 token 嵌 header](trimc-cron-log-token-in-header.md) — cron logs header 嵌明文 token，tail 前必 grep -vE "^command:|^runAs" 滤；root git 操作后必清点归还属主（**12-10 再犯实锚：rebase/reset 检出全域重写=清点必 find 全域禁子集·sg git 操作一律 sudo -u fleet 禁裸 sudo**）；bare 仓 root 残留雷=unable to migrate objects；「归零」断言必全仓扫禁单仓自查
 - [拓扑断言禁由恢复源推定](topology-assertion-from-recovery-source-trap.md) — 机位断言必活体现探禁推定；候 P1 钉死前拓扑断言一律标注
+- [探面断言·触发层面两分](probe-plane-assertion-trigger-face.md) — 查「已挂 cron/已触发」先断言触发层面（daemon job 表/session cron/notify 腿/手动=四异面·探错面=零命中假阴性·12-25 §1225 触发信实锚）…→主题文件
 - [resume-by-title 跨项目目录同名歧义](resume-title-cross-project-ambiguity.md) — title 匹配面=全部项目目录含 worktree，残留同名 customTitle=弹选择器根因；判活用 mtime 勿单信 tail 时戳；修复=备份+归档改名禁删文件
 - [截断伪影=假读数家族](truncation-artifact-false-reading.md) — 假读数家族十三向并档（正谱权威=主题文件）；共同根式=中间层隐式变形+静默失败；识别信号=单点伤/双宿主分叉/读数与旁证矛盾…→主题文件
 - [硬门签认必落卷直达](hard-gate-signs-land-in-tree.md) — 已发≠在链：门消费面读树不读会话，会话中继签=暗签；正形=签认席自己落卷+commit 直达通知；「已发」后追问「消费面读得到吗」
