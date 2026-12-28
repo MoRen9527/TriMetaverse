@@ -7404,6 +7404,11 @@
 
 - **CEO 补令**（11:50:03）：「sfc-pro上账号是administrator，如果不方便，可以创建fleet用户。tablet上本机也是同理。」——两 Windows 机账号面定：①sfc-pro=**administrator 现成**（ssh 18722/18723·fleet 试连被拒解）——席位操作不便则**创建 fleet 用户**②TABLET 同理（administrator 或创建 fleet）。部署窗（P1 sfc-pro thc+TABLET thc TriMLC）凭据/key 配置随此口径。
 - **BOD 动作**：承录毕·转 COS（账号面随 P1 部署形下发 SDE/CTO——administrator 优先现成·fleet 用户候建）。
+## §一千三百八十三·账号口径定稿＋可达面信息差纠偏（2026-12-28 11:51）
+
+- **COS 补集转**（11:51·CTO 技术裁+SDE 记领双达）：**sfc-pro=administrator 现成优先**（不建 fleet——Windows 机 administrator 权限足）·ssh 经 c-sz-1 中转 18722/18723；**TABLET=沿现役 jedih 用户**（本机主用户·8711/8713 daemon 属主——零新账号零属主迁移·daemon 零动）·凭据/key 部署窗内一并落·值面零进纸面照守。**顺手发现**=TABLET 本机主用户名恰是 jedih——CEO 问的「trir 新机 jedih」很可能即指本机用户（易混点坐实）——面核确认=误记机名则 jedih 线闭。
+- **BOD 信息差纠偏**：COS/CTO 卷仍标「部署触发候 sfc-pro 可达面交付（现 DNS 零解析）」——**可达面 CEO 已交付且 BOD 实锚（§1380/§1381：本机 13389 TCP True＋c-sz-1 18722/18723 双口 Windows OpenSSH banner 通）**——DNS 名字面零解析≠通道不通（c-sz-1 中转形·探面错位）——**P1 部署触发条件已满足·勿再候**。
+- **BOD 动作**：承录毕·纠偏回 COS＋大白话呈 CEO。
 ## §一千三百一十三·COS 合流附注·§1311 三路核齐（2026-12-27 22:40·候批件附注）
 
 - **COS 附注**（22:40·三路一句话级核毕）：①**MIT 借形直用成立**（CTO clone 三证核+CFO 条件形转正）——big-fat-fish-live-room=非 dafeiyu 同源（同功能族两独立实现·上游 WhaleTalk MIT 族）·MIT 干净面成立（三透明文件在档）·**可直用借形零污染**（唯一义务=保留版权注+NOTICES 随行·可改可分发可商用零传染·优于 GPL dafeiyu 形——无「不分发」紧箍可集成自研管线）——**④线前提改写「MIT 借形直用零污染」·GPL dafeiyu 形降备选对照**·残余单核一项=仓内若随附 Live2D 模型资产则模型授权不随仓 MIT 覆盖须单核。②**灰道不入+平台矩阵重排**（CPO）——抖音逆向弹幕监听=灰色通道一刀切不入（自营第一场不背灰道风险）·**B 站升格互动直播首选勘形平台**（官方接口在+dsh-live 官方框架+AI/科技受众正选）·抖音降维「短视频分发+人工开播」双轨·站内自有房间=第三保底场（零审核依赖·三平台任一失诸皆不缺场）。③**自生成 Live2D=实验期默认**（CFO）——现金≈0 权利链弱灰区可承受·触收入化/正式商用节点前换官方采购（$50-300 cost-preauth）——与采购并作选项。
