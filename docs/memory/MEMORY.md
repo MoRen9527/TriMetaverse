@@ -146,3 +146,4 @@
 > - [探面错位·名字面零解析≠通道面不通](name-face-dns-zero-not-channel-face.md) — DNS/ssh-config 名字面零≠机器不可达（经中转口 -R 反向转发可活·sfc-pro 实证 BOD 纠偏）；「不可达」定性前枚举通道形态全集+对表台账活体锚…→主题文件
 > - [msys 包装 pid 误导](msys-pid-wrapper-mislead.md) — Git Bash $!/kill 打在包装层（「DEAD」时真身 ssh.exe 仍握端口 200 活证）；真身断言=netstat -ano/Get-CimInstance 按 CommandLine…→主题文件
 > - [sshd 生效配置必 sshd -T 实锚](sshd-effective-config-sshd-t.md) — sshd_config.d Include 先位=drop-in 首值胜覆写主文件（TOS ClientAlive 15/30/300 三读数异象真源）；行为断言/变更验收必 sshd -T 生效值实锚…→主题文件
+> - [a 形 ProxyCommand 坑谱四则](domain-mesh-proxycommand-pitfalls.md) — 环内 exec 继承 awk 管道 EOF=carrier 瞬闭（exec 必环外）/目标块 IdentitiesOnly 压默认 key（target 用别名形）/验身内层探针偷食传输 fd（</dev/null 全隔离）；fd0/fd1=传输管道神圣铁律（0c0130534 v4 实锚）…→主题文件
