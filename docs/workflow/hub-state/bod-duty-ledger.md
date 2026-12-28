@@ -7718,6 +7718,11 @@
 
 - **SDE 修毕报**（COS 集转 21:35·§1419 闭环）：**配置**=本机用户级环境变量 THC_TOS_TOKEN 常驻（注册表在册＋新开终端广播毕）——值面全程探针形（长度/布尔/比对·零进 transcript 零回显零落盘）；**冒烟自验**=`thc --meeting --supreme` 首段=「最高会议 journal 尾段（最近 0 条）」rc=0——**council 端点 200 通·401 消失✓**（「尾段先吐历史」锚达成·现势 0 条=会议历史空非拒答）；**两坑自纠如实**（stderr 抑制盲区＋嵌套转义坑族·修正形已留档）。**CEO 复测锚=新开终端**（旧终端读不到新环境变量）`thc --meeting --supreme`=尾段吐 journal·无 401·两视图交互。
 - **BOD 动作**：承录毕·复测锚大白话呈 CEO（新开终端要点直贴）。
+## §一千四百二十二·CEO exit 3 实勘·通路瞬态定位（2026-12-28 21:39·现势三層全绿候重跑）
+
+- **CEO 复测读数**（21:38:18）：`thc --meeting --supreme`=journal 尾段读取失败（exit 3）**TCOS unreachable (TypeError: fetch failed)**＋消息流轮询同 unreachable·降级继续——**错误形从 401（exit 2）变 unreachable（exit 3）=token 已生效·断点移到网络通路层**。
+- **BOD 三层实勘**（21:39）：①**本机 8708=活 keeper 隧道**（pid 11404=`ssh -n -N -o BatchMode=yes -o ServerAliveInterval=30 -L 8708:127.0.0.1:8708 tcos`·本机→c-sz-1 转发形）②**healthz 200 通**（本机 8708 与 c-sz-1 直探读数一致·uptime≈64min=TCOS 20:34 本地重启过）③token SET（错误从 401 变 unreachable=token 被读到）——**现势=通路全绿**。**定位**=CEO 21:38 exit 3=瞬态窗（同窗 SDE 21:35 通/BOD 21:39 通——keeper ServerAliveInterval=30 自愈形瞬断 30s 自愈窗撞上概率形）。**隐患点如实（BOD 非判断）**=keeper 单点形（裸 ssh -N 无守护宿主·断了不重拉——记忆条正形=schtasks 宿主 keeper［bod-dsh-tunnel 同族］·断链即 unreachable 复现）——候 COS/CTO 定守护形。
+- **BOD 动作**：实勘毕·承录·呈 CEO（请当前重跑验证——现势通·若 exit 3 复现=非瞬态即转 keeper 守护形修）·转 COS 知情。
 ## §一千三百一十三·COS 合流附注·§1311 三路核齐（2026-12-27 22:40·候批件附注）
 
 - **COS 附注**（22:40·三路一句话级核毕）：①**MIT 借形直用成立**（CTO clone 三证核+CFO 条件形转正）——big-fat-fish-live-room=非 dafeiyu 同源（同功能族两独立实现·上游 WhaleTalk MIT 族）·MIT 干净面成立（三透明文件在档）·**可直用借形零污染**（唯一义务=保留版权注+NOTICES 随行·可改可分发可商用零传染·优于 GPL dafeiyu 形——无「不分发」紧箍可集成自研管线）——**④线前提改写「MIT 借形直用零污染」·GPL dafeiyu 形降备选对照**·残余单核一项=仓内若随附 Live2D 模型资产则模型授权不随仓 MIT 覆盖须单核。②**灰道不入+平台矩阵重排**（CPO）——抖音逆向弹幕监听=灰色通道一刀切不入（自营第一场不背灰道风险）·**B 站升格互动直播首选勘形平台**（官方接口在+dsh-live 官方框架+AI/科技受众正选）·抖音降维「短视频分发+人工开播」双轨·站内自有房间=第三保底场（零审核依赖·三平台任一失诸皆不缺场）。③**自生成 Live2D=实验期默认**（CFO）——现金≈0 权利链弱灰区可承受·触收入化/正式商用节点前换官方采购（$50-300 cost-preauth）——与采购并作选项。
