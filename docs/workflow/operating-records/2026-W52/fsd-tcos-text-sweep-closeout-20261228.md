@@ -1,5 +1,6 @@
 # FSD 毕报卷·tos→tcos 文本面全扫急改令（CEO 20:32 训话·CTO 令·今日内件）
 
+- **门裁终态**：CTO 速门 **ACCEPTED✓**（2026-12-28 21:00·轻验活体 grep 三处=B 机器解析层照守面非 A 域词残留·三分类判读认采·全量 904/899/5 零新增认）——急改令今日内达成✓·CEO 回执面随 COS 集转
 - **时刻锚**：开工段 2026-12-28 午后窗（承 fsd-thc-opt-closeout 同日）·毕读数现查=2026-12-28T12:58Z（20:58 北京）
 - **令源**：CEO 训话 2026-12-28 20:32:55「别特么用 tos 了」→ CTO 急改令：thc 全部 tos 词元文本面立改 tcos（①help 输出 ②域模式清单注释/示例 ③域配置示例 ④文档面全扫 TriRLC README/注释+TMV 现役文档面）·边界=过渡别名可留（机器解析层 parser 容错照守·10:38 昨勘正承载不动）·毕读数=tos 文本面残留计数（0 残留=毕）+改面清单
 - **交付锚**：TriRLC dev `c4b307d`（已推 sg-server·ls-remote 顶验 c4b307debf6 对表 ✓）+ TMV dev `48ec98546`（已在 origin/dev 链上·随 COS 并行件 b04b84ebd 同波推送·ls-remote 验 contained ✓）
