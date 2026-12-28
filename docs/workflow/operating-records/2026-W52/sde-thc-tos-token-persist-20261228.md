@@ -37,3 +37,12 @@
 ## 六、回滚态
 
 - 回滚=删 HKCU\Environment\THC_TOS_TOKEN 键（注册表单键删除·零其他面触碰）；值面全程未落本机任何文件
+
+## 七、续段·§1423 BASE_URL 错口一键修（同链第二步）
+
+- **令源**: COS 一键修令（BOD 四层吻合判读 §1423：唯一错点=注册表 THC_TOS_BASE_URL=http://127.0.0.1:18708（SDE 前配历史口）——在役 keeper 口=8708（pid 11404）·18708 无监听→新终端 thc exit 3 unreachable）
+- **修形**: [Environment]::SetEnvironmentVariable User 级改写 THC_TOS_BASE_URL → http://127.0.0.1:8708（WM_SETTINGCHANGE 随写广播）
+- **双探针读数**: ①新进程读值=http://127.0.0.1:8708 ✓；②注册表 token+新口直打 council=HTTP 200，body={"ok":true,"log":[]}（与 thc 冒烟一致）✓
+- **中段弯路如实**: 首直打 Authorization: Bearer 形 401——非链错，系模拟头形与 thc 实际不符；实勘 thc dist 认证头=X-TOS-Caller-Token（X-Internal-Token=daemon 内部端点面）换形即 200。判定锚=8708 对 401 亦有响应（unreachable 已消除）
+- **18708 死亡归档**: 与 TABLET 隧道 60-125s 死亡挂账案（宿主级收割候窗）时间线吻合——keeper 8708 口=现役稳定面；§1422 keeper 单点隐患候窗不变
+- **回滚态**: 改回 18708 即回滚（单键改写）；无其他面触碰
