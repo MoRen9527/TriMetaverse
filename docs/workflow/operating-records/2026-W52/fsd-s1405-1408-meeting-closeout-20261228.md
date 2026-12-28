@@ -1,0 +1,47 @@
+# FSD 毕报卷·§1405/§1408/§1409 meeting 入会面三令并铸（CEO 增补令线·双审核毕下发）
+
+- **时刻锚**：2026-12-28 21:0x-21:3x 北京窗（接令回执 91e10b84/3dc65c0e/b2d014c0 在案）
+- **令链**：CEO 定形令（fcfdc7c84 §1406 流转毕）→ CTO §1405 派工（三语义形）→ CTO 补派（三点增量：顶层化/reserve 机制保留/别名挂清）→ CTO 追加 §1408（TUI 壳+轮询 MVP·两审齐增两件=ws 两态+系统消息四类）→ CTO §1409 并线改铸（词面终定 supreme·别名表终态四枚）→ CTO §1412 勘误调形（TUI=复用现役交互面扩形·非新写·视图轻件收敛）
+- **交付锚**：TriRLC dev `ef13029`（ef13029885cdae5b1692ba3e2e48145b09def412·base=c4b307d·已推 sg-server·ls-remote 顶验对表 ✓）
+
+## 五要素包（DEM-024）
+
+| 要素 | 读数 |
+|---|---|
+| 分支 | TriRLC dev |
+| tip | ef13029885cdae5b1692ba3e2e48145b09def412 |
+| base | c4b307d（tos→tcos 文本面急改锚） |
+| diffstat | 区间口径 c4b307d..ef13029=6 文件 +537/−64（thc-args/thc-meeting/cli-thc/thc-meeting-tui 新/测试×2）；随波件单列=无（纯本席六件） |
+| selftest | 全量 919 面（顶层 776+子目录 143）=914 pass/5 fail **零新增红**（+15 新案全绿·既有 5=LOCALAPPDATA env×2/postHeartbeat obs①/init-sync/P0 真 HTTP 族恒态·与改面零交集） |
+| journal | 本卷+会话面回执链（91e10b84/3dc65c0e/b2d014c0） |
+
+## 施工形落卷
+
+### §1405 三语义+补令三点
+1. **--meeting 顶层化第五模式**（与 domain/named/version/help 并列）：`thc --meeting` 直入域词元零需·隐含 tcos 正形；域显式形 `thc tcos --meeting` 与旧形 tos 别名照守；非 tcos 域 meeting 族旗专属拒 exit 2 照守扩入会旗族。
+2. **接入即恢复缺省内建**：入会=先吐 journal 尾段（GET /v1/council/log 现役端点直挂零后端码·tail 20 缺省边界 CLI 侧切片）+继续交互（组合形时序断言：先 log 后动作·尾段失败不阻动作降级态如实注）；**--resume 用户旗不暴露**（机制保留形）。
+3. **别名表终态四枚**（§1409 并线改铸）：`--supreme` canonical／`--summit` 同义级永久／`--hightop`·`--tophigh` deprecated 容错（照通+〔提示〕降级语）——帮助文本只写 supreme 零别名词面出正；终定正形卡=`thc --meeting --supreme`。词面收编随改：--tophigh 旧 send 标注语义退役·kind:tophigh 标注走 `--type tophigh` 等价通路（refs.tophigh 附带面退役·服务端 refs 原样存零消费零涟漪·如实注）。
+
+### §1408+§1412 调形（meeting 视图层轻件）
+- 复用 node:readline 现役交互原语（非新写壳·§1412 勘误形）——`thc --supreme` join-only+交互 TTY=入交互面（journal 尾段先吐→消息流+成员两视图轮询→readline 输入发信）；管道/测试面照役零扰动。
+- 两视图：`renderMessages`（seen diff [新] 标注·到达≠已读）+`renderMembers`（消息流同流推导在场面·零第二事实源·权威名册候成员端点窗）。
+- 轮询过渡：5s 起步（env THC_MEETING_POLL_MS·显式恒覆盖·非法落缺省·下限 1s=兜底三律）；ws 端点二期候窗（服务端 TCOS ws 改造窗·独立窗候排）。
+- 语义约束照守：六面板六视图红线禁入（两视图+输入面即止）；双模一体（自然语发信+快捷动作 /list·/quit 同 journal 无第二事实源）。
+- 候窗不施工（如实标）：ws 两态+last-read 补投（复用 resume 链读史即补投语义已留注）/系统消息四类（成员变更/派单状态/门禁结果/散会·服务端回流面）/c-duty-* 接入（token 组织窗照守）/已读回执。
+
+## 测试案族
+
+- MT-A2 随词面收编改（kind 标注 --type 承载断言）；MT-J1..J11 扩案：顶层化域省略/supreme join-only/终态四枚全谱（降级面逐枚断言）/尾段 tail 20 边界切除断言/组合时序（先 log 后 messages）/尾段失败不阻/域显式照通+专属拒 exit2/named 零动透传/帮助只写 supreme（THC_USAGE+MEETING_USAGE 零别名词面断言）/终定正形卡。
+- TT-A1..A4 视图白盒：renderMessages 空面/格式/[新] diff·renderMembers 推导排序/空面·pollMessages 端点+双头鉴权+rows 透传+降级态·resolvePollMs 兜底三律。
+- **手测档如实标**：readline 交互壳零自动化（薄壳）——候 CEO 手测=验收主线照 T1 先例（UI 交付渲染验证门=非作者手测）。
+
+## 技术债务标记
+
+1. `THC_TOS_TOKEN`/`x-tos-caller` 协议面词与 supreme 命名线无联动改造（机器契约面·改名候 CTO 出形）。
+2. renderMembers=消息流推导轻面（非权威名册）——成员端点窗候挂；成员变更/踢席断链=服务端面二期窗。
+3. 交互壳首绘/轮询异常路径=降级态如实注输出（无自动重试退避——MVP 轮询过渡形·ws 二期替换面）。
+4. MT-J9 named 透传语义=--supreme 作引擎附加旗进 named 会话（THC 不解释透传面·零动照守——若 CEO 在 named 语境期望入会=另一道语义令）。
+
+## 使用依据
+
+CEO 定形令（§1401/§1405/§1406 线）·CTO §1405/补派/§1408/两审增/§1409/§1412 令文链·CPO 双审核卷 0e3e17040（词面三段过渡形+两句话建议章程化候）·TCOS council 端点现役形（server.ts L751/L793·supreme-council listMessages DESC LIMIT 200）·DEM-024 五要素包·UI 交付渲染验证门纪律。
