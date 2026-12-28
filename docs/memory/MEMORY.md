@@ -140,3 +140,5 @@
 > - [fork 派生标题污染→席位重启断链](fork-title-pollution-seat-resume.md) — fork 继承 customTitle 累积同名候选→重启去歧义走 -n 零档→桥 resume 全败；正形=派生钉 -n <seat>-fork-<taskId>+存量归档+带档复活（活体册≠盘档册）…→主题文件
 > - [TriModel dist 陈旧陷阱+GLM 键权威源](trimodel-dist-staleness-glm-face.md) — 同 env 异果首选查 dist vs src 构建时差（运行真身=dist·GLM 正门 src 已修 dist 未构建→403 打错门）；三态速查 known=false/403/401…→主题文件
 > - [QA-B/D stub 协议不匹配家族](qa-bd-stub-protocol-mismatch.md) — stub 测试协议形必对现役 wire 实勘（deepseek 走 Anthropic 兼容端点·OpenAI 形 stub 穿透打真 API 401=7 fail 族两名额真因·A4 实证·准回修候窗）…→主题文件
+> - [机位断言锚·命令目标行禁锚输出内容](machine-assertion-anchor-command-target-line.md) — D-24 增补（CTO 认采 2026-12-28）：机位归属只从 ssh 目标行逐字取·禁从输出推断；记录层机位错写比探勘错误更毒（假前提→误复活 14 席实证·父 mtime 物理锁=强佐证形态·716ae5986）…→主题文件
+> - [嵌套 ssh 吞 stdin 陷](nested-ssh-stdin-devour-trap.md) — heredoc 语境内层 ssh 继承外层 stdin fd 吃掉脚本剩余文本→外层 EOF 静默截断（截断点恒=首个内层 ssh 后·重跑同点复现）；正形=exec 调用补 -n·rsync -e 通道禁加（06e983c25 实锚·毒级）…→主题文件
