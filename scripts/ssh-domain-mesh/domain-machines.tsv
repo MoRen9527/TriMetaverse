@@ -1,0 +1,11 @@
+# domain-machines.tsv — a 形 ssh 域名接活制域机器表（§1393 CTO 出形·一份表 thc/ssh 两形消费）
+# 五词元钉板（CEO §1397 追认）：tcos/trimmc/trimlc/trirlc/trirmc（trlc→trirlc·河源域→trirmc 勘定）
+# 格式：domain<TAB>order<TAB>ssh-target<TAB>expected-hostname-regex<TAB>jump<TAB>whost(-W 终点 host·空=target@host 部分)
+# 表序=探活序（连接时现探首活接·失败退下一候选·§1393 轮法）·新机上架加行/下架删行（CAO 命名纪律承接）
+# rhy 面：直连=阿里云限 IP（-J sg 必走）·fleet publickey 系统性拒（preauth 闭·根因候深勘）→行走 R-HY 别名 root 形（专用 key 已证活链）
+tcos	fleet@39.108.232.105	^tcos$
+trimmc	fleet@47.245.122.61	^iZt4n2ppusbxaxtj2qse7dZ$
+trirlc	jedih@127.0.0.1	^TABLET-0BGCRCP5$
+trirlc	fleet@jedih	^TBD-unprovisioned$
+trimlc	jedih@127.0.0.1	^TABLET-0BGCRCP5$
+trirmc	R-HY-8.155.54.79	^iZf8ziw57ydktu77fsld9yZ$	M-SG-47.245.122.61	8.155.54.79
