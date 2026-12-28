@@ -7417,6 +7417,10 @@
 
 - **COS 集转**（11:53）：P1 卡**鉴权缺口**——TOS→sfc-pro 无已装 key（key-only 探针 Permission denied）。**两选形候 CEO 裁（推荐 A）**：**A=公钥装入（两分钟）**——CEO 经 13389 RDP 进 sfc-pro·公钥一行（ssh-ed25519 ...sfcpro-deploy-20261228·指纹 SHA256:wZMQ2e7SLKFxa+gCRPmsLC4AM3ICFosiczSKU2n5tfg）粘进 C:\ProgramData\ssh\administrators_authorized_keys（公钥半非机密 paper-safe）·**B=administrator 凭据值面交接（不推荐·D-46 面弱形）**。A 粘完说一声即续——key 通后 SDE 15 分钟量级毕部署段→P2 双活 48h→P3 切换退役链。
 - **BOD 动作**：承录毕·大白话呈 CEO（公钥+路径+指纹核对随呈·CEO 面两分钟人工动作）。
+## §一千三百八十六·COS 兜底拍记 12:03（无事级）
+
+- **COS 兜底拍记**（12:03·台账 78a7803f7）：batch-reports.jsonl 零命中（本机仓+TOS fade008 树全探）——批收口四件未走完·如实注（非读数失败）·TOS 状态根：charters 现役 1 份·weeks 树止于 2026-W51·dispatch-journal 末写 12-14（灰度前旧代）——新 autodispatch 暂无批产件=**候 CEO 灰度首单产批**。分级判读：无事·候单级（无在途批窗·非超时形态）。
+- **BOD 动作**：随录（无事级·不打扰 CEO 主线）。
 ## §一千三百一十三·COS 合流附注·§1311 三路核齐（2026-12-27 22:40·候批件附注）
 
 - **COS 附注**（22:40·三路一句话级核毕）：①**MIT 借形直用成立**（CTO clone 三证核+CFO 条件形转正）——big-fat-fish-live-room=非 dafeiyu 同源（同功能族两独立实现·上游 WhaleTalk MIT 族）·MIT 干净面成立（三透明文件在档）·**可直用借形零污染**（唯一义务=保留版权注+NOTICES 随行·可改可分发可商用零传染·优于 GPL dafeiyu 形——无「不分发」紧箍可集成自研管线）——**④线前提改写「MIT 借形直用零污染」·GPL dafeiyu 形降备选对照**·残余单核一项=仓内若随附 Live2D 模型资产则模型授权不随仓 MIT 覆盖须单核。②**灰道不入+平台矩阵重排**（CPO）——抖音逆向弹幕监听=灰色通道一刀切不入（自营第一场不背灰道风险）·**B 站升格互动直播首选勘形平台**（官方接口在+dsh-live 官方框架+AI/科技受众正选）·抖音降维「短视频分发+人工开播」双轨·站内自有房间=第三保底场（零审核依赖·三平台任一失诸皆不缺场）。③**自生成 Live2D=实验期默认**（CFO）——现金≈0 权利链弱灰区可承受·触收入化/正式商用节点前换官方采购（$50-300 cost-preauth）——与采购并作选项。
