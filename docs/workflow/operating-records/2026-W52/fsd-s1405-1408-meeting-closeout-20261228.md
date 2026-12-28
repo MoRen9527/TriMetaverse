@@ -36,6 +36,14 @@
 - TT-A1..A4 视图白盒：renderMessages 空面/格式/[新] diff·renderMembers 推导排序/空面·pollMessages 端点+双头鉴权+rows 透传+降级态·resolvePollMs 兜底三律。
 - **手测档如实标**：readline 交互壳零自动化（薄壳）——候 CEO 手测=验收主线照 T1 先例（UI 交付渲染验证门=非作者手测）。
 
+## §1416 别名全摘改铸随铸（2026-12-28 21:2x·窗内余力形）
+
+- **改铸**：MEETING_JOIN_FLAGS 唯 `--supreme`；tophigh/hightop/summit 输入=**教学拒**（「未知会型 <词>·正形=thc --meeting --supreme」·错误消息即教学 CPO 建议裁纳）——顶层首参/parseMeetingArgs 流经面/域模式 rest 三路教学拒齐（exit 1 无效词面·非专属门 2）
+- **退役面**：deprecated 降级提示面全撤（MeetingCommand/MeetingParseOk joinDeprecated 字段+cli-thc 提示面）；kind:tophigh 标注=值面经 --type 照通不涉（词面与值域两分断言 MT-J4）
+- **交付锚**：TriRLC dev `fd71011`（fd7101188433866e9c920c3417c4d68b277984f8·base=ef13029·4 文件 +63/−63·已推 sg-server ls-remote 顶验 ✓）
+- **selftest**：全量 919 面=914 pass/5 fail 恒态零新增红（fail 同名单复核：LOCALAPPDATA×2/postHeartbeat obs①/init-sync/P0 真 HTTP）；MT-J3/J4/J8/J11 随铸（教学拒语+退出码+终态全谱 supreme 通·三别名两形全拒）
+- **验收锚对表**：令文三锚=别名输入报错✓（非开门）/supreme 正形通✓/帮助只写 supreme✓（§1409 一致向零动）
+
 ## 技术债务标记
 
 1. `THC_TOS_TOKEN`/`x-tos-caller` 协议面词与 supreme 命名线无联动改造（机器契约面·改名候 CTO 出形）。
