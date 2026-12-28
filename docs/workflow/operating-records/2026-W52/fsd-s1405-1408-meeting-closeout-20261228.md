@@ -45,6 +45,15 @@
 - **selftest**：全量 919 面=914 pass/5 fail 恒态零新增红（fail 同名单复核：LOCALAPPDATA×2/postHeartbeat obs①/init-sync/P0 真 HTTP）；MT-J3/J4/J8/J11 随铸（教学拒语+退出码+终态全谱 supreme 通·三别名两形全拒）
 - **验收锚对表**：令文三锚=别名输入报错✓（非开门）/supreme 正形通✓/帮助只写 supreme✓（§1409 一致向零动）
 
+## §1426 件①发信回执渲染修+@席名并入（2026-12-28 21:5x·CEO 复测判语「这渲染有问题吧」）
+
+- **视图化**：四动作回执出 raw JSON——send=一行卡片「已发送→to·kind·state·HH:MM·#msg_id」/ruling·state 同形/list=会议信箱 renderMessages 计数视图/rejected=拒行；debug 开关（THC_MEETING_DEBUG·deps 显式恒覆盖·缺省 off）=raw 仅 debug 段进面
+- **@席名 MVP 单 @**（CPO 核形裁纳并入）：--to @剥前缀+自然语 `@<seat> <余文>` 点名承办+错名教学拒含名册（MEETING_ROSTER 静态教学表·权威校验在服务端 SEAT_RE·名册候成员端点窗）·房间可见零动
+- **真雷随修（假 io 族实锚）**：服务端行主键=msg_id 非 id——TUI seen diff 自造 id 键=真实数据恒 undefined（TT 自造数据掩盖键名差）→renderMessages/seen 键修 msg_id（id 过渡兜底）·renderMessages 移居 thc-meeting 基元防环
+- **交付锚**：TriRLC dev `147921a`（147921a7543af639d7aad114e56714128d681d63·base=fd71011·3 文件 +159/−28·已推 sg-server 顶验 ✓）
+- **selftest**：全量 921 面=916 pass/5 fail 恒态零新增红；MT-H1 卡片断言+MT-H4 debug 三态+MT-AT1 @族四案
+- **SDE 跨域代补复认**（同窗）：createSgNotifyLeg X-Internal-Token 门头补丁（9d9c5d3 @sde）**逐行追认 PASS**——opts notifyToken 键+legHeaders 两拍共享（POST+回查全覆）+server.ts 调用侧 env COUNCIL_NOTIFY_TOKEN 条件注入（缺省 off·显式恒覆盖·零硬编码）+值面零打印+投递/回查/verdict 语义零触；盲区根因认领=我 V1 骨架「配置注入即通」判定系 mock 注入缝（零真 POST 未暴露门头缺）——教训「mock 注入缝验链路不验门·真 POST 门头断言=真通道 smoke 面」候窗沉淀；beta-leg 案族补门头断言=一行级候窗轻件
+
 ## 技术债务标记
 
 1. `THC_TOS_TOKEN`/`x-tos-caller` 协议面词与 supreme 命名线无联动改造（机器契约面·改名候 CTO 出形）。
