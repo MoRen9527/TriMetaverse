@@ -7603,6 +7603,10 @@
 - **②成员名录实锚**：**council API 无「自动加入」机制——token 名录即成员**（每席以自己 caller token+from_seat 发信即在座）。**TCOS_CALLER_TOKENS 键清单（值零出机）=trimmc/dev/trirlc/ceo/m-duty-cos/r-duty-cos/r-cos/m-cos 八键——无 c-duty-cos·无 c-duty-coo**——两席不在座（token 键未建·无法发信）。**候裁**：径裁成员集 COS+COO（§1410）的实例对应（COS→c-duty-cos？COO→键亦缺——c 面管理席 token 键补建＋acp 侧持 token 发信=两步在座）。
 - **附带修正**：thc help 实显 **-n <seat> 命名会话/‑p headless/--daemon/-c 引擎切换/--profile 池席**——thc 有会话管理雏形——§1423 CTO 评估卷「无席位 spawn」修注=有 -n 会话形·缺域化 spawn 命令（评估卷勘正随转）。
 - **BOD 动作**：实勘毕·承录·大白话呈 CEO（域词元两处待修＋成员两步在座方案＋thc 会话雏形修正）。
+## §一千三百六十八·CEO 训话·token 维度混乱＋会议室成员定谳＋tos 急改令（2026-12-28 20:32）
+
+- **CEO 训话**（20:32:55）三点：①**token 名录维度混乱问责**——「ceo／m-cos／m-duty-cos／r-cos／r-duty-cos／trimmc／trirlc／dev，什么乱七八糟的维度，又是人又是值席又是域又是不知什么鬼的 dev——**cpo 滚出来解释**」（caller token 键四维混装：人/值席/域/不明物——CPO 问责解释令）；②**会议室成员定谳**——「会议室不需要那些乱七八糟的，**会议室只需 ceo、cos、coo**，因为会议室只在 tcos 可用，作为 cognition 面 tcos 上的值席命令，**cos 就是 c-duty-cos，coo 就是 c-duty-coo，14 席其他类似**」（cognition 面 tcos 值席命名=c-duty-<seat> 形定谳）；③**派工≠会议室辨析**——「驱动其他域干活，是通过派工，不是加入会议室」（会议室=tcos 域内管理面机制·跨域驱动=派工通道）；④**急改令**——「tcos赶紧给我改过来，别特么用tos了」（thc 全部 tos 词元=help/域模式清单/指引/文档**立即改 tcos**——非挂账是急改）。
+- **BOD 动作**：承录训话·急转 COS（①CPO 问责②成员定谳落地=c-duty 两键补建③tos→tcos 急改令全face）。
 ## §一千三百一十三·COS 合流附注·§1311 三路核齐（2026-12-27 22:40·候批件附注）
 
 - **COS 附注**（22:40·三路一句话级核毕）：①**MIT 借形直用成立**（CTO clone 三证核+CFO 条件形转正）——big-fat-fish-live-room=非 dafeiyu 同源（同功能族两独立实现·上游 WhaleTalk MIT 族）·MIT 干净面成立（三透明文件在档）·**可直用借形零污染**（唯一义务=保留版权注+NOTICES 随行·可改可分发可商用零传染·优于 GPL dafeiyu 形——无「不分发」紧箍可集成自研管线）——**④线前提改写「MIT 借形直用零污染」·GPL dafeiyu 形降备选对照**·残余单核一项=仓内若随附 Live2D 模型资产则模型授权不随仓 MIT 覆盖须单核。②**灰道不入+平台矩阵重排**（CPO）——抖音逆向弹幕监听=灰色通道一刀切不入（自营第一场不背灰道风险）·**B 站升格互动直播首选勘形平台**（官方接口在+dsh-live 官方框架+AI/科技受众正选）·抖音降维「短视频分发+人工开播」双轨·站内自有房间=第三保底场（零审核依赖·三平台任一失诸皆不缺场）。③**自生成 Live2D=实验期默认**（CFO）——现金≈0 权利链弱灰区可承受·触收入化/正式商用节点前换官方采购（$50-300 cost-preauth）——与采购并作选项。
