@@ -7400,6 +7400,10 @@
 
 - **CEO 问**（11:45:38）：「到sfc-pro还有一条ssh可用是18722还是多少，你看下，在tcos上有端口」——BOD 活体探：**c-sz-1 上 127.0.0.1:18722＋127.0.0.1:18723 双口 LISTEN**——双口 banner 实测=**SSH-2.0-OpenSSH_for_Windows_10.4**（Windows OpenSSH=后端即 sfc-pro）——18722 ssh 客户端探=host key 加载通（ED25519）·**fleet 账号 Permission denied**（publickey/password 未配——协议隧道通·认证面候配 key 或 CEO 指定账号）。**sfc-pro ssh 中转口径**：18722/18723 两口均通（18723 未试登录）——SDE P1 部署 thc 时认证面候定（key 配置或 CEO 侧账号）。
 - **BOD 动作**：承录毕·实锚呈 CEO（认证面候定随 P1 部署窗）。
+## §一千三百八十二·CEO 补令·sfc-pro/TABLET 账号面（2026-12-28 11:50）
+
+- **CEO 补令**（11:50:03）：「sfc-pro上账号是administrator，如果不方便，可以创建fleet用户。tablet上本机也是同理。」——两 Windows 机账号面定：①sfc-pro=**administrator 现成**（ssh 18722/18723·fleet 试连被拒解）——席位操作不便则**创建 fleet 用户**②TABLET 同理（administrator 或创建 fleet）。部署窗（P1 sfc-pro thc+TABLET thc TriMLC）凭据/key 配置随此口径。
+- **BOD 动作**：承录毕·转 COS（账号面随 P1 部署形下发 SDE/CTO——administrator 优先现成·fleet 用户候建）。
 ## §一千三百一十三·COS 合流附注·§1311 三路核齐（2026-12-27 22:40·候批件附注）
 
 - **COS 附注**（22:40·三路一句话级核毕）：①**MIT 借形直用成立**（CTO clone 三证核+CFO 条件形转正）——big-fat-fish-live-room=非 dafeiyu 同源（同功能族两独立实现·上游 WhaleTalk MIT 族）·MIT 干净面成立（三透明文件在档）·**可直用借形零污染**（唯一义务=保留版权注+NOTICES 随行·可改可分发可商用零传染·优于 GPL dafeiyu 形——无「不分发」紧箍可集成自研管线）——**④线前提改写「MIT 借形直用零污染」·GPL dafeiyu 形降备选对照**·残余单核一项=仓内若随附 Live2D 模型资产则模型授权不随仓 MIT 覆盖须单核。②**灰道不入+平台矩阵重排**（CPO）——抖音逆向弹幕监听=灰色通道一刀切不入（自营第一场不背灰道风险）·**B 站升格互动直播首选勘形平台**（官方接口在+dsh-live 官方框架+AI/科技受众正选）·抖音降维「短视频分发+人工开播」双轨·站内自有房间=第三保底场（零审核依赖·三平台任一失诸皆不缺场）。③**自生成 Live2D=实验期默认**（CFO）——现金≈0 权利链弱灰区可承受·触收入化/正式商用节点前换官方采购（$50-300 cost-preauth）——与采购并作选项。
