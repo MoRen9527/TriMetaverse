@@ -7376,6 +7376,10 @@
 
 - **CTO 合流补注**（双席实证齐·主答 9822f35f7+补注）：**①jedih 定谳**=活体四面零实证（DNS/节点表/ssh/IP 全零）——**规划卷里的纸面机**（§1188 LC 组第 2 台·TriRLC 域候选承载·**还没上架**）——若 CEO 指它：上架后再裁融入形·thc 上架后装即用；若口语指本机（TABLET 用户名恰=jedih·易混点）：即 TABLET 现形（裸机 daemon·thc 一发即用）——**候 CEO 指认哪台随判定入案**。**②TriMMC 三主控（S1）定读**=3-master **验收毕停役候窗形**（非拆非故障）——验收后未转常役·常役化候 sg 升内存资源窗（挂账照役）·现役由单点 k3s 承着——故三集群现役各一节点 Ready。
 - **BOD 动作**：承录毕·补呈 CEO（两定谳）。
+## §一千三百七十七·CEO 机位勘正三件（2026-12-28 11:28·D-24 矩阵大勘正）
+
+- **CEO 三件**（11:28:10）：①**sg k3s 疑问**：「不是说M-SG、R-HY、c-sz-1都是k8s单独的实例么？怎么sg又是k3s在役？k3s不早就让卸载掉清内存么？」——sg 集群现势与卸载令历史矛盾点·候 CTO/SDE 活体核答。②**TABLET 定位勘正**：「本机叫tablet（属TriMLC域），还没有做thc的正式部署，是以前daemon，需要thc启用TriMLC，cli使用现在的claude code」——TABLET=TriMLC 域·thc 未正式部署（现役旧 daemon）·要做=thc 启用 TriMLC·CLI 交互宿主=现在的 claude code。③**另一台 PC 正名 sfc-pro＋启用令**：「另一台pc，以后叫他sfc-pro吧，我们通过远程桌面127.0.01:13389连接,ssh隧道接他8711端口可通daemon，他还是旧的cli，可以部署thc启用trirlc，退役旧的cli」——sfc-pro=新机名（CEO 命名·连接形=RDP 127.0.0.1:13389+ssh 隧道 8711 可通 daemon）·部署 thc 启用 TriRLC·退役旧 CLI——**机位勘正含义：TriRLC 8711 宿主=sfc-pro（非 TABLET）·TABLET=TriMLC 域**（与 D-24 旧矩阵「TriRLC=本机 8711/TriMLC=本机 8713」冲突——矩阵勘正候 CTO 活体核定谳）。
+- **BOD 动作**：承录毕·转 COS（①CTO/SDE sg k3s 现势与卸载令历史活体核答②③CTO/SDE TABLET thc 启用 TriMLC 形+sfc-pro 正名入案+thc 启用 TriRLC 退役旧 CLI 形·D-24 矩阵勘正随行·jedih-sfc-pro 关系候 CEO 后续面核不推定）。
 ## §一千三百一十三·COS 合流附注·§1311 三路核齐（2026-12-27 22:40·候批件附注）
 
 - **COS 附注**（22:40·三路一句话级核毕）：①**MIT 借形直用成立**（CTO clone 三证核+CFO 条件形转正）——big-fat-fish-live-room=非 dafeiyu 同源（同功能族两独立实现·上游 WhaleTalk MIT 族）·MIT 干净面成立（三透明文件在档）·**可直用借形零污染**（唯一义务=保留版权注+NOTICES 随行·可改可分发可商用零传染·优于 GPL dafeiyu 形——无「不分发」紧箍可集成自研管线）——**④线前提改写「MIT 借形直用零污染」·GPL dafeiyu 形降备选对照**·残余单核一项=仓内若随附 Live2D 模型资产则模型授权不随仓 MIT 覆盖须单核。②**灰道不入+平台矩阵重排**（CPO）——抖音逆向弹幕监听=灰色通道一刀切不入（自营第一场不背灰道风险）·**B 站升格互动直播首选勘形平台**（官方接口在+dsh-live 官方框架+AI/科技受众正选）·抖音降维「短视频分发+人工开播」双轨·站内自有房间=第三保底场（零审核依赖·三平台任一失诸皆不缺场）。③**自生成 Live2D=实验期默认**（CFO）——现金≈0 权利链弱灰区可承受·触收入化/正式商用节点前换官方采购（$50-300 cost-preauth）——与采购并作选项。
