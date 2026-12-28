@@ -7507,6 +7507,10 @@
 
 - **CEO 问**（18:53:24）：「你应该是有sfc-pro的ssh公钥的啊，要啥密码。1385那行公钥在哪里」——BOD 活体实锚：**c-sz-1 上 /home/fleet/.ssh/id_ed25519_sfcpro 密钥对**（Dec 28 11:53 SDE 生成·私钥 419B+公钥 104B）——公钥全文与 §1385 呈报行**逐字一致**（ssh-ed25519 AAAA...sfcpro-deploy-20261228）·指纹 SHA256:wZMQ2e7SLKFxa+gCRPmsLC4AM3ICFosiczSKU2n5tfg 对上。**概念分野答**：公钥（锁）早就有——缺的动作=把锁装到 sfc-pro 门上（写 administrators_authorized_keys）——写 sfc-pro 文件需先进 sfc-pro=鸡生蛋仍在·密码是开写文件通道用的非拿公钥用的。
 - **BOD 动作**：实锚呈 CEO（公钥位置+粘用行直呈）。
+## §一千三百四十六·key 通验证毕·P1 即启（2026-12-28 19:14）
+
+- **CEO 粘毕**（19:14:32「粘完了」）——BOD 即刻活体验证：**c-sz-1→sfc-pro ssh 通**（ssh -i id_ed25519_sfcpro -p 18722 administrator@127.0.0.1 → KEY-OK＋hostname=**WIN-20261220BIR**＋whoami=administrator）——**鉴权缺口清·P1 触发条件全满足**（§1385 公钥落地生效·hostname 实锚顺带坐实=§1393 候正名机 WIN-20261220BIR 即 sfc-pro 当前机名）。
+- **BOD 动作**：验证毕·知会 COS/SDE P1 即启（15 分钟部署段·ssh 通道=ssh c-sz-1→127.0.0.1:18722 administrator·私钥 fleet@~/.ssh/id_ed25519_sfcpro 在位）——P1→P2 双活 48h→P3 退役窗链启动·毕报随呈。
 ## §一千三百一十三·COS 合流附注·§1311 三路核齐（2026-12-27 22:40·候批件附注）
 
 - **COS 附注**（22:40·三路一句话级核毕）：①**MIT 借形直用成立**（CTO clone 三证核+CFO 条件形转正）——big-fat-fish-live-room=非 dafeiyu 同源（同功能族两独立实现·上游 WhaleTalk MIT 族）·MIT 干净面成立（三透明文件在档）·**可直用借形零污染**（唯一义务=保留版权注+NOTICES 随行·可改可分发可商用零传染·优于 GPL dafeiyu 形——无「不分发」紧箍可集成自研管线）——**④线前提改写「MIT 借形直用零污染」·GPL dafeiyu 形降备选对照**·残余单核一项=仓内若随附 Live2D 模型资产则模型授权不随仓 MIT 覆盖须单核。②**灰道不入+平台矩阵重排**（CPO）——抖音逆向弹幕监听=灰色通道一刀切不入（自营第一场不背灰道风险）·**B 站升格互动直播首选勘形平台**（官方接口在+dsh-live 官方框架+AI/科技受众正选）·抖音降维「短视频分发+人工开播」双轨·站内自有房间=第三保底场（零审核依赖·三平台任一失诸皆不缺场）。③**自生成 Live2D=实验期默认**（CFO）——现金≈0 权利链弱灰区可承受·触收入化/正式商用节点前换官方采购（$50-300 cost-preauth）——与采购并作选项。
