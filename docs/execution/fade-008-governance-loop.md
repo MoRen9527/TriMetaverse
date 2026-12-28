@@ -210,7 +210,7 @@ R1 零巡检原则（判定一律 daemon 确定性代码，严禁定时唤醒 LL
 | 7 | Score CLI | 确定性执行 | 有没有分 | **未建**（评分卷未建·fade-registry FADE-008 补齐项②） | — | score_cli | **未建** |
 | 8 | Score Skill | 智能审核 | 怎么评 | **未建**（同上） | — | score_rubric（score_skill 演进面） | **未建** |
 | 9 | Close Skill | 智能审核 | 复盘收口 | COS 验收销账终裁（销账唯 COS＋回声双锚：树毕报落执行域树＋台账销账必附执行域树指针·§4） | E | close_skill | 现役（治理面） |
-| 10 | Close CLI | CLI 收口 | 有终点吗 | 终态落卷：charter 状态→echoed＋台账入账（TOS 状态账 planned→attached→commissioned→echoed·fade008-workflow.ts） | E | close_cli | 现役（状态账） |
+| 10 | Close CLI | CLI 收口 | 有终点吗 | 终态落卷：charter 状态→echoed＋台账入账（TCOS 状态账 planned→attached→commissioned→echoed·fade008-workflow.ts） | E | close_cli | 现役（状态账） |
 | — | 终态门 | CLI 收口 | 终态 | 终态词表 APPROVED/FROZEN/ESCALATED/RETRY 对位（G2 熔断转域呼应·销账唯 COS） | — | notify_done（回声） | — |
 
 **如实注（三条）**：
