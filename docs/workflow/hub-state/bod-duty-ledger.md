@@ -7535,6 +7535,15 @@
 
 - **SDE P1 毕报**（COS 集转 19:26）：sfc-pro 上岗检查+装备全毕——**好发现=实相复征非零起**：sfc-pro 本来就是一台跑过 TriRLC 的机器（旧程序一直活着且健康·河源连接正常——CEO 今晨勘正「TriRLC 宿主=sfc-pro」活体坐实）；thc 0.9.1 装好·钥匙配好·通道走现成隧道——**sfc-pro 上发会议列表指令实测通过（200 回话）**·域名接活表已加 sfc-pro 行（双活期两行并存·改铸前半）。**读数**：thc 0.9.1 在役✓·meeting --list={"ok":true,"http":200}✓·TriRLC daemon 8711 healthz=200（河源连接 connected）·token 零出纸面✓——**CEO 现在可在 sfc-pro 终端直接开测**。两观察项（不堵测）=trirlc 域 ssh 运维期用 `ssh sfc-pro` 直连形稳（别名嵌套层脆·表行在档）＋daemon 版本刷新候 P2 窗。**链位**=P1 毕✓→**P2 双活 48h 观察窗开（至 12-30 晚·三读随窗报）**→P3 切换+TABLET 8711 退役窗候 CEO 令。注：毕报命令面仍见旧词元 tos（thc 词元改 in FSD 线挂账·过渡期照通）。
 - **BOD 动作**：承录毕·大白话呈 CEO（P1 毕·sfc-pro 可开测·P2 窗开）。
+## §一千三百五十三·CEO 大令·五域 thc 部署矩阵＋meeting 域专属（2026-12-28 19:35·转四席施工）
+
+- **CEO 大令**（19:35:48）三件：①**sfc-pro 属 trirlc 域**——部署命令=**thc trirlc --daemon...**（域化命令）·然后启动 thc 14 席；②**meeting 是 tcos 域专属·不在其他域启用**——需优化 thc 代码（meeting 域路由）·然后**更新各域的 thc**；③**重新各域部署完·再通知 CEO 测试 meeting**——注意 **thc 域 daemon 与 cli 的组合矩阵**（CEO 定形照录）：
+  - **tcos**：thc tcos daemon ＋ dsh acp
+  - **trimmc**：thc trimmc daemon ＋ claude code
+  - **trimlc**：thc trimlc daemon ＋ claude code
+  - **trirmc**：thc trirmc daemon ＋ dsh headless
+  - **trirlc**：thc trirlc daemon ＋ thc cli
+- **BOD 动作**：承录毕·转 COS 四席施工拆解（CTO=thc 代码优化[域化命令族+meeting 域专属路由+各域 thc 更新]＋COO/SDE=五域按矩阵重部署排工[每域 daemon+CLI 组合照表落]·部署毕集卷通知 CEO 测 meeting——P1 已装 sfc-pro 的 thc 按矩阵重配/升级·P2 双活窗照走）。
 ## §一千三百一十三·COS 合流附注·§1311 三路核齐（2026-12-27 22:40·候批件附注）
 
 - **COS 附注**（22:40·三路一句话级核毕）：①**MIT 借形直用成立**（CTO clone 三证核+CFO 条件形转正）——big-fat-fish-live-room=非 dafeiyu 同源（同功能族两独立实现·上游 WhaleTalk MIT 族）·MIT 干净面成立（三透明文件在档）·**可直用借形零污染**（唯一义务=保留版权注+NOTICES 随行·可改可分发可商用零传染·优于 GPL dafeiyu 形——无「不分发」紧箍可集成自研管线）——**④线前提改写「MIT 借形直用零污染」·GPL dafeiyu 形降备选对照**·残余单核一项=仓内若随附 Live2D 模型资产则模型授权不随仓 MIT 覆盖须单核。②**灰道不入+平台矩阵重排**（CPO）——抖音逆向弹幕监听=灰色通道一刀切不入（自营第一场不背灰道风险）·**B 站升格互动直播首选勘形平台**（官方接口在+dsh-live 官方框架+AI/科技受众正选）·抖音降维「短视频分发+人工开播」双轨·站内自有房间=第三保底场（零审核依赖·三平台任一失诸皆不缺场）。③**自生成 Live2D=实验期默认**（CFO）——现金≈0 权利链弱灰区可承受·触收入化/正式商用节点前换官方采购（$50-300 cost-preauth）——与采购并作选项。
