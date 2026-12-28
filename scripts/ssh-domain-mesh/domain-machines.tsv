@@ -3,10 +3,10 @@
 # 格式：domain<TAB>order<TAB>ssh-target<TAB>expected-hostname-regex<TAB>jump<TAB>whost(-W 终点 host·空=target@host 部分)
 # 表序=探活序（连接时现探首活接·失败退下一候选·§1393 轮法）·新机上架加行/下架删行（CAO 命名纪律承接）
 # rhy 面：直连=阿里云限 IP（-J sg 必走）·fleet publickey 系统性拒（preauth 闭·根因候深勘）→行走 R-HY 别名 root 形（专用 key 已证活链）
-tcos	fleet@39.108.232.105	^tcos$
-trimmc	fleet@47.245.122.61	^iZt4n2ppusbxaxtj2qse7dZ$
-trirlc	jedih@127.0.0.1	^TABLET-0BGCRCP5$
-trirlc	fleet@jedih	^TBD-unprovisioned$
-trimlc	jedih@127.0.0.1	^TABLET-0BGCRCP5$
-trirmc	R-HY-8.155.54.79	^iZf8ziw57ydktu77fsld9yZ$	M-SG-47.245.122.61	8.155.54.79
-trirlc	administrator@sfc-pro	^WIN-20261220BIR$		127.0.0.1
+# 格式 v2：domain<TAB>target<TAB>expect<TAB>jump<TAB>whost<TAB>daemon-url<TAB>token-env（0.9.2 thc --daemon 契约列·值面零进表）
+tcos	fleet@39.108.232.105	^tcos$				http://127.0.0.1:8708	THC_TOS_TOKEN
+trimmc	fleet@47.245.122.61	^iZt4n2ppusbxaxtj2qse7dZ$				http://127.0.0.1:8712	THC_TRIMMC_TOKEN
+trimlc	jedih@127.0.0.1	^TABLET-0BGCRCP5$				http://127.0.0.1:8713	THC_TRIMLC_TOKEN
+trirmc	R-HY-8.155.54.79	^iZf8ziw57ydktu77fsld9yZ$	M-SG-47.245.122.61	8.155.54.79		http://127.0.0.1:8710	THC_TRIRMC_TOKEN
+tos	fleet@39.108.232.105	^tcos$				http://127.0.0.1:8708	THC_TOS_TOKEN
+trirlc	administrator@sfc-pro	^WIN-20261220BIR$		127.0.0.1	http://127.0.0.1:8711	THC_TRIRLC_TOKEN
