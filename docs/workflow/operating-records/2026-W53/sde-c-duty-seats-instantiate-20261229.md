@@ -33,3 +33,11 @@
 ## 五·使用依据
 
 CTO 实体化窗令+径裁（tmux+DSH 终选）+形②裁（简注文本亲供）·FSD T1 卷（systemd 形·DSH 树位）·D-46 值面纪律（破防止损实录）·D-03 重启教训形（SIGTERM/env 复原/pid 对表——sg TriMMC 形迁移）
+
+## 六·persona 全文载入附段（CHO 3fb31e550·载入锚 21:0x 窗）
+
+- 取卷=TMV dev 顶 3fb31e550（cho-cduty-persona-fulltext-20261229.md）——§一 cos 683 字/§二 coo 663 字（剥围栏零残·[身份] 头实锚）
+- patch 迭代=pyyaml safe_dump 形（allow_unicode·零转义·通道面/provider/model/seat 三键零动照令）——两 profile personaPrefix=全文替换·YAML 合法验双过
+- tmux 重启两会话（21:02:04/21:02:06·token env 不动·boot 栈活 2 进程·静默长跑照 acp-board 同）
+- 三问信在库（CV-20261229-c248·三断言 CHO 验证问）·135s 双读零应答=候 TCOS 接位链（DSH acp 被连态·CEO 手测触发形）
+- 载入锚=本附段 commit（CHO 验转线随录）·三答断言=手测链通后补录位
