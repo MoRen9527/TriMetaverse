@@ -59,6 +59,12 @@
 - FSD 首批 3 处毕（TriRLC dev 2c649e5·fork map L3693+compact filter/map L4509/4511·SessionMessageRecord 显式注·已推 sg 顶验·selftest 921 面 916 pass/5 fail 恒态零新增红）。
 - 余 10 处候 SDE 面一行清单（npx tsc --noEmit grep TS7006 13 行贴卷）——清单到转 FSD 补注（不盲修照守·FSD 本机 3 处系单文件 strict 探读·若与 SDE 清单不重叠以 SDE 清单为准）。
 
+## 拍间续办三件（09:57-09:59 补段）
+
+- **TS7006 十处清单到转 FSD**：SDE fresh-install 实锚 10 处全 app.ts（L411/412/413/415/431/434/521/629 'it'×8+L3027 eventType/data 双参）与 FSD 3 处合 13 ✓ 依赖漂移互证——转 FSD 定形（先读行文勘真型·真型可锚即注·模糊处 unknown+收窄守卫·不盲修）——FSD 接令回执照 D-15 收讫（09:59）·毕报三件照旧。
+- **§1446 成员推导疑实勘+勘正形（CEO 复测质疑·与挪 tcos 卷并卷）**：推导源错位属实——现役=TUI 消息流 from/to 去重推导（thc-meeting-tui.ts:27-35·注释明标「权威名册候成员端点窗」过渡形态）·名录真源（authorized-seats.json 三席·CEO 批生效）有真源零暴露面（server V 线五端点无 members 端点）。勘正形=server 补 GET /v1/council/members（名录驱动·零第二事实源）+TUI 改名录驱动（消息流推导退役为降级兜底如实标注）+c-duty 两席两维显示建议（在册/在线两维·形态候 CPO）——候窗小件随 0.9.x（与尾段渲染轻件/迁移表勘正同窗·**三件并发清单已成型**）。补勘判据一条：GET messages 返回含不含 closed（若含·members 小件配套 status 过滤默认滤 closed 作验收判据——否则归档后 smoke-deadseat 仍进降级兜底推导集）。
+- **GitHub 腿断连挂账**：值守毕报 821fed5c7 推 GitHub 两式均败（443 Connection reset/Failed to connect）——sg-server 腿顶验 ✓（f04bbed8）·GitHub 补推候窗（网络恢复窗·攒批节奏照守非急件）。
+
 ## 值守线续排与本拍后手
 
 - 本日挂账：SDE TS7006 清单候出转 FSD；候 CEO 手测终验（新开终端 TUI 两视图+渲染修一行卡片形）；候 P3 归一窗令（12-30 晚窗后·cron 418f4a82 重挂 12-30 19:35）；候 jedih/sfc-pro 关系 CEO 面核；TCOS_TOKEN 轮换候窗；候实勘三项候排。
