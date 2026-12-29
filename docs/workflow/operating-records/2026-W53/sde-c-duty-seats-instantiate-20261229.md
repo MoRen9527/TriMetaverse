@@ -41,3 +41,10 @@ CTO 实体化窗令+径裁（tmux+DSH 终选）+形②裁（简注文本亲供�
 - tmux 重启两会话（21:02:04/21:02:06·token env 不动·boot 栈活 2 进程·静默长跑照 acp-board 同）
 - 三问信在库（CV-20261229-c248·三断言 CHO 验证问）·135s 双读零应答=候 TCOS 接位链（DSH acp 被连态·CEO 手测触发形）
 - 载入锚=本附段 commit（CHO 验转线随录）·三答断言=手测链通后补录位
+
+## 九·连接面三勘定谳附段（§1498 族二犯勘·红即停候裁）
+
+- 勘点①：c-board 客户端=零实体（TCOS 侧零 acp 客户端进程/服务——触发条件不适用）
+- 勘点②：acp stdio=断头管道（fd0/1 pipe 2124213/14 对端零持有者实锚·Dec19 launcher 死——fd12/13 自环 pipe 零外连·零 socket fd——acp-board 12 天=断管孤转态）
+- 勘点③：席侧收信零路径（probe 试连=无客户端可发）——连接面重建=涉 TCOS server/client 改造域=红即停候裁
+- 裁面三形候选：①客户端重建（FSD 工程面）②承载形换（notify 轮询形·席侧改造）③TABLET 会议室面连席形（跨机 acp 通道）——候 CTO 判·双席 tmux 在役保留（persona 全文不动）
