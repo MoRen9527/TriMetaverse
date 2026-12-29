@@ -39,3 +39,8 @@ ceo 腿 failed 真因=**扇出腿 target_daemon 硬码 trimmc**（未照名册 p
 ## 六·使用依据
 
 CTO 判⑤两断层裁+残点裁（0.9.8 per-seat 形）+0.9.7 发版令·TriMMC outbox.ts 名册实勘（L42 形+m-duty/m-cos daemon 分面）·D-03 trilc daemon restart 教训形适配（SIGTERM/env 复原/pid 对表）·bod-sg-dispatch-mailbox 教训（POST accepted≠落箱·回查在箱正形）
+
+## 七·0.9.8 残点销证附段（b3865c17·19:2x 窗）
+
+- TriCompany b3865c17 ff（BUILD_RC=0·active）·tcos 单域照令
+- **残点销证三腿全绿**（room 复测 CV-20261229-f25d）：c-duty-coo（trimmc）/c-duty-cos（trimmc）/**ceo（trimlc 命中）**——全 sent·delivered 正形·target_daemon 三值照名册 per-seat 逐位一致——0.9.8 小件销证位达成·判⑤全链销
