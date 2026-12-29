@@ -66,3 +66,15 @@
 
 - **精确=10 处全 src/server/app.ts**（npx tsc --noEmit·probe-thc-build-147921a worktree fresh install 语境·主仓旧 lock 语境零错=依赖漂移定性互证）：L411/412/413/415/431/434/521/629（Parameter 'it' ×8）+L3027（'eventType'+'data' 双参）——与 FSD 已修 3 处（2c649e5）合计 13 ✓ 对上
 - 语境注：修复形=标注参数类型（it: unknown / eventType: string 等·不盲修照守候 FSD）
+
+## 七·§1444 补拍窗谱（12:16 窗内·30min 窗·2026-12-29）
+
+| 段 | 读数 |
+|---|---|
+| ①预探双读 | TriRMC healthz ok=True（degraded=true consecutiveFailures=16=已知归因照录）；门检三 job enabled=True ✓（lg099-pre/post-gate+dem009） |
+| ②qualify 预演 | **verdict=pass·exit_code=0** ✓——git_identity {ok:true, has_name:true, has_email:true}=**修复生效活体验证达成**（12-27 同检查拒→今绿）；identity/alert_credentials/disk_free(20G)/run_dir 全 ok；临时 run dir /tmp/qualify-pretest 零污染正式 runs/——**01-03 真窗锚提前验绿**（真窗主链面=preflight/plan/dce 候真窗·qualify 门检面已绿如实注） |
+| ③复燃判据 | weekly-plane-shift consecErr=16·lastStatus=error（12-27 后零新跑=状态未变）——**非复燃** ✓；门检三 job enabled ✓ |
+| 参数面勘误如实 | 首跑预演误带 preflight 参数（--from-week 系非 qualify 形）=argparse exit 2——正形=qualify 只收 --run-dir（照迁移 job 命令 qualify 段 1:1）——重跑即绿 |
+| 晨读对照 | 09:4x 晨读同源（§一/二）——双时点一致零漂移 ✓ |
+
+**补拍谱三段齐绿**——值守线闭环补全·毕报双腿随达 COO 复核签认。
