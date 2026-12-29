@@ -64,6 +64,8 @@
 ## §1458 渲染三件毕报（2026-12-29 窗·BOD 520f95c7f CEO 10:21 裁候窗形解除·即开干）
 
 - **门裁终态**：CTO **ACCEPTED✓**（2026-12-29 10:38·三轴独立验全过：构成逐位/活体抽面 27+27+14 全绿/全量铁证独立复跑逐位一致）——两真雷随修认收（DESC 序坑=截断伪影×自造数据复合实锚·mock 自造家族 §1426 三犯谱+1 候窗沉淀·注释闭合炸）·**0.9.3 发版令已出**（SDE bump 1154195+两域推装 tcos+TABLET 即动·本席发版链零动作）·本线收口
+- **0.9.3 上机毕**（SDE 知会 10:43）：TABLET 卡片/摘要混合形实锚+tcos members 200/closed 滤在场+cli 0.9.3——三件全验锚·**CEO 复测面开**
+- **候窗沉淀卷注（SDE 坑转）**：fresh worktree 语境 @tricompany/protocol-adapter（file:packages 子包）需**子包 build 先行再主 build**（主仓语境无感·装端零影响——TS7006 定形时 dist d.ts 实勘的 protocol-adapter 依赖链同源）
 - **件 a（TriRLC `8cb786b`）尾段接渲染层**：renderJournalEvent 四型一行摘要（[收件]/[裁决] CV-xxx→decision/[流转]→state/[投递] status·未知型 raw 如实注·event 值域=council_log 写入位勘定）+fetchJournalTail 方案 Z 两拍（log 尾段+messages 一拍拉全——消息型=renderMessages 卡片 subject 全文面·非消息型=摘要·messages 拉败降级全摘要不阻）；TUI 成员视图改调（pollMembers+renderRoster 在册单维·推导形降降级态·两维候 CPO）
 - **件 b（TriCompany `57598ec`）members 名录端点**：listCouncilMembers（authorized-seats.json 名录真源·seat+role 投影白名单 pubkey/指纹零投影·缺文件/解析败降级空集如实注）+GET /v1/council/members 挂载（requireCaller 双头鉴权·councilSeatsPath=companyRoot 同族+TCOS_AUTHORIZED_SEATS env 恒覆盖）——CLI 侧 MEETING_ROSTER 静态表退役（零第二事实源·resolveAtSeat 形状轻校+教学指向）
 - **件 c（同锚）默认滤 closed**：listMessages 无 state→`state != 'closed'`（归档不进活跃流·显式 state 照查含归档回溯·log 端点全量面零动=审计保留·include_closed 开关本期不做）
