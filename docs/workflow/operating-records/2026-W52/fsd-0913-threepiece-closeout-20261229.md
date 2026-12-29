@@ -37,7 +37,7 @@
 ## 五、技术债务标记
 
 - **knownSeats=缺省名录正形+caller 键名面**（council-members.json 端点直读仍候 CPO 注入窗·零漂移如实注）
-- **SDE main.ts 薄壳=零 commit 现态**（河源 src/dist 双侧铸·SDE 补笔推 sg 后本卷随改——复认 PASS 卷在）
+- **SDE main.ts 薄壳=已毕**（勘正 2026-12-29T14:38:15Z·TriRLC 3d8416e 薄壳铸+推齐顶对表绿——本席 7093a0b push 输出 3d8416e..7093a0b 自证链直通零 rebase 面·复认 PASS 卷在）
 - **TriCompany M1 案**（projection 计数分立）=零触面既有形态·候 SDE 清单对照定谳（零新增如实注）
 - **既有族 5 fail（TriRLC）照录**·TriCompany M1 单案照录
 
