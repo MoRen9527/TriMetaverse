@@ -1,0 +1,35 @@
+# SDE 部署卷十三·c-duty 双席实体化（§1514 实体化窗·tmux+DSH profile 形）
+
+- **sourceOfTruth**: docs/workflow/operating-records/2026-W53/sde-c-duty-seats-instantiate-20261229.md
+- **syncMode**: 落卷即真源（本文件）
+- **lastSyncedAt**: 2026-12-29T12:58:05Z（date 现查）
+- **执行席**: m-sde（小布）
+- **令源**: CTO 复检绿令+实体化窗令（§1514 自排线·20:46-20:52 窗）+径裁（tmux+DSH profile 独立会话形终选）+形②简注先行裁（简注文本 CTO 亲供）
+
+## 一·前置件毕
+
+- tmux 3.3a 安装毕（yum 形·版本读数随报）
+- acp-board 活体实勘：DSH（DeepSeek Harness）profile boot 形（pid 163714·Dec19 起 12 天无 tty 长跑）·profiles 谱=13 席 acp-profile 全族+acp-board·patch 形=persona 全文内嵌（cordis.patch.yml=system-prompt 段+acp 段 provider/model）
+- 四口定谳=k8s 栈（kube-controller/scheduler/containerd/etcd·DSH 疑点清）
+
+## 二·红即停两停两报
+
+1. **persona 红线停**：patch.yml=persona 全文内嵌形——c-duty 值席 persona=§1452「非 persona 设立」域（内容面自造触 CHO 设岗红线）——停铸回询→CTO 形②简注先行裁（简注文本 CTO 亲供照铸零改动）
+2. **值面破防停**：首挂 inline 形（tmux 命令串内嵌 token） 展开链失控=token 值面经 ps+transcript 双面泄露（c-duty-cos 键值）——**止损毕**：会话杀+进程清（pkill -f 自杀坑 ssh 断自纠重连）+token 轮换（tcos.env c-duty-cos server-side 重生成·TCOS restart 旧值失效实锚）+/tmp 文件重写 600+泄露面清验全零
+
+## 三·拉起链终态
+
+- **双 profile 铸毕**：c-duty-cos/c-duty-coo=cp acp-board+patch 简注（CTO 亲供文本·coo=m-coo 镜像）+provider/model 照抄+YAML 合法验
+- **双席 tmux 在役**：c-duty-cos（20:56:53）+c-duty-coo（20:57:26）·boot 器+app 栈活·DSH acp stdio 待连形（零网口=ACP 被连态照 acp-board 同形）
+- **token env-file 正形**（600·/tmp/c-duty-{cos,coo}.env+launch 脚本形）——**exec|tee 语法病 SIGPIPE 死实锚自纠**（launch 修正=重定向形）
+- persona 全文=CHO 线补全挂账（随 COS 集转·简注先行零阻通道）
+
+## 四·候验与扰面
+
+- @cos 应答第一环=CEO 会议室手测触发形（双席在役待连·TCOS 连接面触发·链通读数随达）
+- 扰面：probe/room 测试信族候归档窗（四 smoke 件+名册三 probe+room 三复测信）
+- 知会链：CFO 键发面（轮换知情 cf9e3ae6）·BOD 呈报（名册扩 b7a638d3 照守在案）
+
+## 五·使用依据
+
+CTO 实体化窗令+径裁（tmux+DSH 终选）+形②裁（简注文本亲供）·FSD T1 卷（systemd 形·DSH 树位）·D-46 值面纪律（破防止损实录）·D-03 重启教训形（SIGTERM/env 复原/pid 对表——sg TriMMC 形迁移）
