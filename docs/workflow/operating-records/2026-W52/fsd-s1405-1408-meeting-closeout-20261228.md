@@ -61,6 +61,16 @@
 - **根因定性互证**：protocol-adapter 依赖树新版 TaskPlan.items 型漂移（fresh-install 报出/主仓旧 lock 强型不报=两席读数差实锚）
 - **门裁终态**：CTO **ACCEPTED✓**（2026-12-29 10:02·抽验一轴构成对表逐位合账·纯注形定性·逻辑体零动·定形质量认）——**TS7006×13 债销账**·随 0.9.x 下一发版窗构件清单纳发（SDE/COO 节拍面批次）·本线收口；`!!it` 冗余守卫清理零债记账·随函数面重写顺手
 
+## §1458 渲染三件毕报（2026-12-29 窗·BOD 520f95c7f CEO 10:21 裁候窗形解除·即开干）
+
+- **件 a（TriRLC `8cb786b`）尾段接渲染层**：renderJournalEvent 四型一行摘要（[收件]/[裁决] CV-xxx→decision/[流转]→state/[投递] status·未知型 raw 如实注·event 值域=council_log 写入位勘定）+fetchJournalTail 方案 Z 两拍（log 尾段+messages 一拍拉全——消息型=renderMessages 卡片 subject 全文面·非消息型=摘要·messages 拉败降级全摘要不阻）；TUI 成员视图改调（pollMembers+renderRoster 在册单维·推导形降降级态·两维候 CPO）
+- **件 b（TriCompany `57598ec`）members 名录端点**：listCouncilMembers（authorized-seats.json 名录真源·seat+role 投影白名单 pubkey/指纹零投影·缺文件/解析败降级空集如实注）+GET /v1/council/members 挂载（requireCaller 双头鉴权·councilSeatsPath=companyRoot 同族+TCOS_AUTHORIZED_SEATS env 恒覆盖）——CLI 侧 MEETING_ROSTER 静态表退役（零第二事实源·resolveAtSeat 形状轻校+教学指向）
+- **件 c（同锚）默认滤 closed**：listMessages 无 state→`state != 'closed'`（归档不进活跃流·显式 state 照查含归档回溯·log 端点全量面零动=审计保留·include_closed 开关本期不做）
+- **两真雷随修（假 io 族再实锚）**：①listLog=DESC 序（最新在前）·原 fetchJournalTail slice(-tail) 在 DESC 下取**最旧** 20 条=尾段假读数（MT-J5 自造 ASC 数据掩盖切片向）——修 slice(0,tail)+mock 改 DESC 照真实 wire ②尾段渲染注释 `advance:*/notify_leg` 词面 `*/` 提前闭合块注释=transform 炸（三连文件级红暴露）
+- **selftest**：TriRLC 921 面=916 pass/5 fail 恒态零新增红（meeting 族 48/48·MT-J5/J6 DESC wire mock+三拍时序+MT-AT1/TT-A2 随改+renderJournalEvent/renderRoster/pollMembers 白盒）；TriCompany supreme-council.test.mjs **14/14 绿**（members 投影/缺文件降级/401 门反例=现役门形无头 401 实锚/closed 滤四态链——reported 步 brief 必填现役形照守）
+- **发版节拍**：三件毕→候 CTO 验收毕→0.9.3 patch 即刻发不等攒批（§1459·TS7006 a469689 已随批 dev 零重复工）
+- **现役门形如实注**：members 无鉴权头反例=401（令文 403 面 vs 现役 requireCaller 实锚 401——照现役形如实注非新定门行为）
+
 ## 技术债务标记
 
 1. `THC_TOS_TOKEN`/`x-tos-caller` 协议面词与 supreme 命名线无联动改造（机器契约面·改名候 CTO 出形）。
