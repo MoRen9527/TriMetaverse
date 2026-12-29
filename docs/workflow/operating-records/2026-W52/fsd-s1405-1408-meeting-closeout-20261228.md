@@ -68,7 +68,7 @@
 - **件 c（同锚）默认滤 closed**：listMessages 无 state→`state != 'closed'`（归档不进活跃流·显式 state 照查含归档回溯·log 端点全量面零动=审计保留·include_closed 开关本期不做）
 - **两真雷随修（假 io 族再实锚）**：①listLog=DESC 序（最新在前）·原 fetchJournalTail slice(-tail) 在 DESC 下取**最旧** 20 条=尾段假读数（MT-J5 自造 ASC 数据掩盖切片向）——修 slice(0,tail)+mock 改 DESC 照真实 wire ②尾段渲染注释 `advance:*/notify_leg` 词面 `*/` 提前闭合块注释=transform 炸（三连文件级红暴露）
 - **selftest**：TriRLC 921 面=916 pass/5 fail 恒态零新增红（meeting 族 48/48·MT-J5/J6 DESC wire mock+三拍时序+MT-AT1/TT-A2 随改+renderJournalEvent/renderRoster/pollMembers 白盒）；TriCompany supreme-council.test.mjs **14/14 绿**（members 投影/缺文件降级/401 门反例=现役门形无头 401 实锚/closed 滤四态链——reported 步 brief 必填现役形照守）
-- **发版节拍**：三件毕→候 CTO 验收毕→0.9.3 patch 即刻发不等攒批（§1459·TS7006 a469689 已随批 dev 零重复工）
+- **发版节拍**：三件毕→候 CTO 验收毕→0.9.3 patch 即刻发不等攒批（§1459·TS7006 a469689 已随批 dev 零重复工）——**推装面认知对齐（§1461 勘正随达·COS 回执）**：两域先行（tcos+TABLET·三域暂停候窗）·毕报信「五域推装」系旧认知复述已勘正·本席不在推装链零动作
 - **现役门形如实注**：members 无鉴权头反例=401（令文 403 面 vs 现役 requireCaller 实锚 401——照现役形如实注非新定门行为）
 
 ## 技术债务标记
