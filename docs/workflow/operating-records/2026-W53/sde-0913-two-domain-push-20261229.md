@@ -42,6 +42,29 @@
 - 判读：件一 callerSeatNames 注入面=TCOS_CALLER_TOKENS env 键**配套必需**（CTO CEO 复测锚=m-cos 通路·零 env 键=锚零成）——「env 不动」=既有七键零动面读（零关杂面），TCOS_CALLER_TOKENS 增=件一部署组成件。
 - 真值形=D-46 照守：600 fleet+server-side 管道直转（TOS 读→sg 600 暂驻→R-HY 写）+值面零经本机 transcript+sg/R-HY 双面暂驻用毕即清——若 CTO 裁面有异（回滚=env 双件去 TCOS_CALLER_TOKENS 行+daemon restart 即撤），知会随毕报。
 
-## 五·使用依据
+## 五·卷随改修正注记（CTO 三裁+FSD 勘定·2026-12-29T15:00:25Z 补笔）
+
+1. **env 真值形认收**（CTO 裁）：勘误处置正确·「env 不动」令面歧义 CTO 自领——回滚锚在卷 ✓。**清验读数**（CTO 候随毕报）：sg /tmp/tcaller.tmp=零残 ✓+R-HY /tmp/tcaller.tmp=零残 ✓（No such file 双面实锚·2026-12-29 14:59 UTC 窗面读·落卷 2026-12-29T15:00:25Z）——损面零残判据成；R-HY /tmp/main.ts.rhy-orig-bak=TS 零密留档面（前段河源铸早形备份·3d8416e 正身在链·零密零害留候 FSD 复认毕后处置）。
+2. **TriCompany bump 形=零补笔**（CTO 裁判读认收）：package.json 0.1.0 静态零跟史形照守——server 面零版本读数消费面（版本线跳齐=TriRLC CLI thc --version 面特有）·commit 标注线（7d00b66 载 0.9.13）=版本真值面现役形——sde-099 先例形不适用面勘锚。
+3. **河源 TS2307×16 债录**（CTO 转录 FSD·FSD 活体复勘毕）：**定性=环境差面非码面缺陷零码动**（河源零 workspace link——dist 产物推装+prod deps 裁形·三 workspace 包族）·council-acp 面 0 处零涉 ✓·本机 build 零红互证。**16 处行面全量清单**（对照不盲修面）：
+
+```
+cli/daemon-attach.ts(70,50)|@trimetaverse/tricode/r-ink-tui/daemon-attach-client.js
+cli.ts(810,39)|@trimetaverse/tricode/r-ink-tui/render.js
+server/app.ts(47,58)(48,86)(49,117)|@tricompany/protocol-adapter ×3
+services/compact/compact.ts(4,15)|@tricompany/local-runtime/compact
+services/compact/grouping.ts(4,15)(6,54)|×2
+services/compact/index.ts(4,15)(6,54)|×2
+services/compact/prompt.ts(4,15)|×1        ← compact 族 6
+session-store/index.ts(3,15)|local-runtime/session-store ×1
+sync/sync-engine.ts(4,15)(5,52)|local-runtime/sync ×2
+task-runtime/runtime.ts(5,15)|local-runtime/task-runtime ×1
+toolbus/bus.ts(5,15)|local-runtime/toolbus ×1
+```
+（子族计数对表勘：local-runtime/* 11 处+protocol-adapter 3+tricode r-ink-tui 2=16——FSD 回执面「local-runtime 12」系计数+1 误·总数 16 两面对表 ✓）
+
+4. **部署清单注记一行级**（FSD 处置建议收）：河源侧 build 校验面=council-acp **定向 tsc 形**替全仓（`npx tsc --noEmit` 定向 src/council-acp/ 三件）——全仓 tsc=dev 机门禁面照役不迁——后续河源部署面照此形。
+
+## 六·使用依据
 
 CTO 发版令（三件并批 ACCEPTED）·TriRLC 4baf6a0/7093a0b/3d8416e+TriCompany 7d00b66·parseCallerSeatNames dist 实读（L16-24）·filterFeedView/knownSeats dist 实读（L41/L80）·河源 journalctl 四轮拍读数·TOS council messages 面（f405/5350/refs_json 实读）·sde-098 卷（前段部署基线）。
