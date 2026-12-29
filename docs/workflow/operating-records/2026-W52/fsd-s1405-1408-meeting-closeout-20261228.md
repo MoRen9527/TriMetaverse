@@ -55,6 +55,12 @@
 - **selftest**：全量 921 面=916 pass/5 fail 恒态零新增红；MT-H1 卡片断言+MT-H4 debug 三态+MT-AT1 @族四案
 - **SDE 跨域代补复认**（同窗）：createSgNotifyLeg X-Internal-Token 门头补丁（9d9c5d3 @sde）**逐行追认 PASS**——opts notifyToken 键+legHeaders 两拍共享（POST+回查全覆）+server.ts 调用侧 env COUNCIL_NOTIFY_TOKEN 条件注入（缺省 off·显式恒覆盖·零硬编码）+值面零打印+投递/回查/verdict 语义零触；盲区根因认领=我 V1 骨架「配置注入即通」判定系 mock 注入缝（零真 POST 未暴露门头缺）——教训「mock 注入缝验链路不验门·真 POST 门头断言=真通道 smoke 面」候窗沉淀；beta-leg 案族补门头断言=一行级候窗轻件
 
+## TS7006×13 债修销账（2026-12-29 窗·SDE 清单实锚线）
+
+- **债修两锚**：`2c649e5`（首批 3 处·本机实锚位 SessionMessageRecord 真型注）+`a469689`（余 10 处·SDE 清单 it×9 TaskPlanItem 真型+onSSE 包接口真型 `(eventType: string, data: object)`·protocol-adapter dist d.ts 实勘）——**全真型零 unknown 兜底**；均已推 sg-server 顶验 ✓
+- **根因定性互证**：protocol-adapter 依赖树新版 TaskPlan.items 型漂移（fresh-install 报出/主仓旧 lock 强型不报=两席读数差实锚）
+- **门裁终态**：CTO **ACCEPTED✓**（2026-12-29 10:02·抽验一轴构成对表逐位合账·纯注形定性·逻辑体零动·定形质量认）——**TS7006×13 债销账**·随 0.9.x 下一发版窗构件清单纳发（SDE/COO 节拍面批次）·本线收口；`!!it` 冗余守卫清理零债记账·随函数面重写顺手
+
 ## 技术债务标记
 
 1. `THC_TOS_TOKEN`/`x-tos-caller` 协议面词与 supreme 命名线无联动改造（机器契约面·改名候 CTO 出形）。
