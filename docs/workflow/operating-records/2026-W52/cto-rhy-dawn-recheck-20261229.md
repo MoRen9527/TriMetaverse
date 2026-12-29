@@ -65,6 +65,16 @@
 - **§1446 成员推导疑实勘+勘正形（CEO 复测质疑·与挪 tcos 卷并卷）**：推导源错位属实——现役=TUI 消息流 from/to 去重推导（thc-meeting-tui.ts:27-35·注释明标「权威名册候成员端点窗」过渡形态）·名录真源（authorized-seats.json 三席·CEO 批生效）有真源零暴露面（server V 线五端点无 members 端点）。勘正形=server 补 GET /v1/council/members（名录驱动·零第二事实源）+TUI 改名录驱动（消息流推导退役为降级兜底如实标注）+c-duty 两席两维显示建议（在册/在线两维·形态候 CPO）——候窗小件随 0.9.x（与尾段渲染轻件/迁移表勘正同窗·**三件并发清单已成型**）。补勘判据一条：GET messages 返回含不含 closed（若含·members 小件配套 status 过滤默认滤 closed 作验收判据——否则归档后 smoke-deadseat 仍进降级兜底推导集）。
 - **GitHub 腿断连挂账**：值守毕报 821fed5c7 推 GitHub 两式均败（443 Connection reset/Failed to connect）——sg-server 腿顶验 ✓（f04bbed8）·GitHub 补推候窗（网络恢复窗·攒批节奏照守非急件）。
 
+## §1452 承载形实勘+径裁（10:04 CEO 裁·D-39 域内径裁·裁毕入账事后呈报）
+
+- **实勘读数**（02:00-02:05Z 现勘）：
+  - TC 源码 cron 面：src/os/cron-adapter.ts 在役形态存在（cron-unified.contract.json=cron B 档统一契约·DEM-030 N4a 本席主笔·统一下单协议不统一执行引擎·联通≠收编）——server.ts 挂载接线态零实证候施工窗勘（二期接线非零起·契约底座现成）。
+  - tcos 活体（fleet）：~/.dsh 五子目录在（数据面已初始化）·dsh 命令 not in PATH（命令面缺）·**tmux 未装**（承载形缺口）·18722/18723 中转口在监听（sfc-pro 同族形态）·10248/10249/10657 系=k8s 节点口在役。
+  - 安全现势轻探：auditd+firewalld+crond+bod-relay(loopback only·B10 W2) 在役——12-10 清杀后基础防护面健康读数；深度复检窗独立线照守（复检毕前实体化不动工）。
+- **径裁：承载形=tmux+独立会话形采·acp 衔接形不作首选**（tcos tmux 缺+dsh 命令面缺·两形差异小不值得先铺 dsh 面零前置必要）——c-duty 值席接入=治理面身份 TCOS_CALLER_TOKENS 双键（在役）·上游 LLM 通道候准入勘（直连 or sg 8460 同款代理复制·施工窗实勘定）。
+- **值守拍触发器两期**：一期=tcos 系统 crond 直挂值守拍脚本（crond 在役零新增组件·影子拍形态先落——只写卷不动作零会话拉起不算实体化·与复检并行不互斥）；二期=TCOS cron-adapter 接线（B 档契约 API 治理面正形·随 0.9.x·候窗批第四件候记）。
+- **施工排程建议（供 COO·施工全归 SDE 零代执）**：前置小件（tmux+LLM 通道准入勘·半天窗）→安全复检窗（独立线）→c-duty 实体化（复检毕·半天窗）→值守拍一期 crond 影子拍双跑（前置毕即开）→绿 N 拍→TABLET 拍退役零硬切→二期 cron-adapter 随 0.9.x。
+
 ## 值守线续排与本拍后手
 
 - 本日挂账：SDE TS7006 清单候出转 FSD；候 CEO 手测终验（新开终端 TUI 两视图+渲染修一行卡片形）；候 P3 归一窗令（12-30 晚窗后·cron 418f4a82 重挂 12-30 19:35）；候 jedih/sfc-pro 关系 CEO 面核；TCOS_TOKEN 轮换候窗；候实勘三项候排。
