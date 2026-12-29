@@ -44,3 +44,9 @@ CTO 判⑤两断层裁+残点裁（0.9.8 per-seat 形）+0.9.7 发版令·TriMMC
 
 - TriCompany b3865c17 ff（BUILD_RC=0·active）·tcos 单域照令
 - **残点销证三腿全绿**（room 复测 CV-20261229-f25d）：c-duty-coo（trimmc）/c-duty-cos（trimmc）/**ceo（trimlc 命中）**——全 sent·delivered 正形·target_daemon 三值照名册 per-seat 逐位一致——0.9.8 小件销证位达成·判⑤全链销
+
+## 八·§1498 勘验附段（非断链定谳·域标注候补形）
+
+- BOD 双探「本机 thc=0.9.6」勘验=**照令终态非断链**：0.9.7/0.9.8=TriCompany server 单仓件（CTO 两令域判读原文在案·TABLET 零涉照守）——TriRLC origin/dev 顶=1682d1d（0.9.6 bump 终）零 0.9.7/0.9.8 改动
+- **全域状态同步表**（候补条款形）：TABLET thc=0.9.6（cli 终态）/ tcos server=b3865c17（0.9.8 在位·healthz 200）/ tcos thc=0.9.6（fleet login 单路径）——全域 cli=0.9.6 一致·server=0.9.8
+- 候补条款：单域修毕报附全域状态同步行（各域 cli/server 版本终态一行表）——教训随卷候窗沉淀
