@@ -25,3 +25,10 @@ TABLET CLI/TUI=0.9.5 ✓（渲染事件流形照役）；tcos server=c624e749（
 ## 四·使用依据
 
 CTO 判②双轨裁（0.9.5 即发节拍 §1459）·CTO 发版令（小件 ACCEPTED·全量 922）·0.9.3/0.9.4 链形先例（bump→worktree 子包 build→pack→TABLET 冒烟→TOS 双面→毕报）
+
+## 五·勘验修正附段（§1483·多实例命中差实锚）
+
+- **BOD 双探矛盾根因**：fleet login PATH 首位=/home/fleet/.npm-global/bin（旧时代 npm prefix shim 残层·0.9.2 形）先于 /opt/node22/bin（0.9.5 位·root 形三连同位）——毕报验锚形=sudo env PATH=/opt/node22（施工语境 PATH 注入）≠CEO/BOD 使用路径（fleet login 语境）——**「构建绿≠运行时通」家族新变体认领**
+- **修正**：.npm-global 残层 mv 退役（thc.bak-retired-092-20261229 形可回滚）→ fleet PATH 次位 /opt/node22/bin 命中——BOD 形复验=0.9.5 ✓
+- **判据⑤复验（CTO 预写 login 语境双读探针）**：type -a=单路径（多实例清毕零并存）+version=0.9.5+supreme 形 2 ✓——login 语境命中绿断言达成
+- **教训沉淀**（候窗）：推装毕验锚=消费面实际调用形探针（login 语境 type -a+版本双读）自此为标准形——施工语境 PATH 注入读数=如实标注「施工语境」非消费面
