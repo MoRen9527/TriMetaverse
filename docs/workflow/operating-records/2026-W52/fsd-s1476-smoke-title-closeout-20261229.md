@@ -1,5 +1,6 @@
 # FSD 毕报卷·0.9.5 判②过渡形滤面扩标题扫描（小件·CTO 派工 16:35）
 
+- **门裁终态**：CTO **ACCEPTED✓**（2026-12-29 16:41·三轴快验毕：构成逐位/isSmokeTitle 抽勘纯函数核心词/全量铁证独立复跑逐位一致 922-917-5）·两注记认收——**0.9.5 发版令出**（SDE bump 0.9.4→0.9.5·构件=ef55433+c624e74·两域推装 tcos+TABLET·D-30 照守·TriMLC 零触）——部署毕判据②复验=smoke 信用户面零出现（标题滤+kind 滤双面）·**CEO 复测锚=0.9.5 终态视觉面（候此上机）**·本线收口
 - **交付锚**：TriRLC dev `ef55433`（2 文件 +41/−3·base=90651ad SDE 0.9.4 bump 链上）+TriCompany dev `c624e74`（SQL 面 2 行·base=acd4e59）——各推 sg 顶验 ✓
 - **件形落卷**：①CLI isSmokeTitle 纯函数（核心词面 includes 'SMOKE TEST'——存量形【SMOKE TEST 候清】非闭词括注零【】依赖）+renderMessages 流面滤+fetchJournalTail 尾段卡片路径滤（空串行守卫）②TriCompany listMessages SQL 面并存 `subject NOT LIKE '%【SMOKE TEST】%'`——kind 滤并存零冲突·log 全量面零动
 - **注记两条随卷**：①过渡形定性=存量 closed 归档后自然退化（kind 缺失存量的立即消面形——用户面即时零现）②字面护栏=治理信标题面不携 SMOKE 字样（误报面低如实注——白盒「正常信零误伤」断言在）
