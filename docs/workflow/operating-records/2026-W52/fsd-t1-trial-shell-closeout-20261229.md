@@ -35,7 +35,15 @@
 
 **selftest**：trial 白盒 **7/7 绿**（四锚+薄边界+DS 零备援+纯函数边界族）·supreme-council 双件合跑 **21/21 零交叉破坏**。
 
-## 部署面（SDE 窗随卷·systemd 形）
+## SDE 部署窗代补复认锚（2026-12-29 11:48·台账 §2116）
+
+- **根因认领（FSD 设计疏漏如实）**：trial 五件=纯工厂库零 main 启动面——本卷 systemd 形 ExecStart 直跑 trial-server.js=加载即静默 exit 0（五轮单变量排查定谳）——工厂/入口分离疏漏·design intent=工厂库+启动薄壳分离（bin 面 CLI 同形先例）
+- **代补追认 PASS**（87cfbd1 @sde）：main.ts 9 行薄壳=工厂实例化+listen 常驻（**listen 带回调正形**——本席测试面踩过的裸 listen hang 坑 SDE 面直写对形）·零业务逻辑零第二事实源·零侵入工厂件——ExecStart 改指 main.js ✓
+- **build 链 cp 归位（归属=FSD 卷领）**：public/ 不进 tsc 产物——build 链补 cp 一手（dist/src/trial/public 生成→工厂 staticDir 缺省分支命中·构建配套注记归本卷·构建前置段随勘：tsc 毕后 `cp -r src/trial/public dist/src/trial/public`）
+- **毕报 systemd 形随勘正**：ExecStart=dist/src/trial/main.js（非 trial-server.js——本卷原形作废照 SDE 改形）
+- **CTO 抽验双认+部署窗毕**（11:48 知会）：87cfbd1 本席复认 PASS 与 CTO 抽验零侵入成立双认✓——**部署判据①全绿**（首启链 healthz/quota/chat fail-closed 四点）·判据②键卡点候键（键到即真勘·cache wire 销证位候）
+- **构建前置注名面勘正（STE 勘·随卷改）**：TriCompany 语境正形=**agent-core build 先行**（file:packages/agent-core 树内子包）——protocol-adapter=外部 npm 依赖非树内子包（「子包 build 先行」系 TriRLC 语境 0.9.3 坑注错嫁本卷·如实勘正）——本卷部署面构建前置=agent-core build 先行+tsc+public cp 一手
+- **键裁随录**：TRIAL_LLM_API_KEY=CFO 专项键（公网面爆炸半径隔离+独立吊销·值面零经卷 CFO 直发 SDE 配 env——债①销证候键到）
 
 ```ini
 # /etc/systemd/system/trial.service（tcos·形照 trimodel-server.service 同族）
