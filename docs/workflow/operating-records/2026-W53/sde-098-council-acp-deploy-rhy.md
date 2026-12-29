@@ -54,9 +54,9 @@
 
 ## 五、部署余项（候后续）
 
-- main.ts 薄壳（河源侧铸·候 FSD 复认+commit 推 sg-server——D-30 先源后部补笔）。
-- TriRLC local-runtime 族 TS2307 ×3（daemon 零涉·债候 FSD）。
-- 缺陷①②码面修正候 FSD 排程（本席零码权照守）。
+- ~~main.ts 薄壳（河源侧铸·候 FSD 复认+commit 推 sg-server——D-30 先源后部补笔）~~ **已销（CTO 2026-12-29 裁认·修正注记）**：CTO 三裁收讫（终验通认收+缺陷①②采=0.9.13 并件+main.ts 代补认照 87cfbd1 先例形）——SDE 补笔毕：本机 TriRLC 树铸 src/council-acp/main.ts（仓探零红冒烟过）→ commit 3d8416e → 推 sg-server 顶对表绿（edc3a79..3d8416e）。FSD 复认候照守。
+- TriRLC local-runtime 族 TS2307（daemon 零涉·债候 FSD）。
+- 缺陷①②码面修正=FSD 两件施工形（CTO 派工随发·0.9.13 线）——SDE 面复验位=发版后真链路读数（m-cos 形信喂入读数+refs 关联面读数）。
 
 ## 使用依据
 
