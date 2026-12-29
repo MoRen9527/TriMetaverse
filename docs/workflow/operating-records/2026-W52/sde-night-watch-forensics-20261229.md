@@ -52,5 +52,17 @@
 
 - **01-03 23:50 修复后首跑验证窗**（值守线主挂账·qualify 归零锚）+窗前 16 连败谱全同因补勘
 - §2072 排班错位勘正知会（值守窗=周日·排班面周一日历对表候 COS 线勘）
-- council 四件清理候裁（§三）
+- council 四件清理=**第三形裁毕（CTO 09:54）**：pending 零动（「未裁决」=测试数据诚实语义·零危害）——0.9.x 随发两小件（GET kind 过滤参数+thc meeting 视图默认滤 kind=smoke）候令
 - R2 真轮换验证=12-30 04:10 拍（rotated≥2 预期·队列序消费读数）
+
+## 五·件 C 首拍定谳+修复实锚（22:33→09:55）
+
+- 22:33 首拍 LastTaskResult=2 **零产出**：真因=旧 Action `Execute=python`（相对名）任务语境 PATH 解析失败（CreateProcess ERROR_FILE_NOT_FOUND=2·System32 脏落点排除实探 no-dirty-dir ✓）
+- **修复**（09:5x 落）：Action 改绝对路径 `C:\Python312\python.exe` + `-I` + **WorkingDirectory=D:\Code\ai\TriMetaverse**（out 相对路径正位保障）
+- **复跑验证实锚**（09:55 手动触发）：工件正位产出 `W53/ledger-recon/20261229-0955-diff.md` ✓ + LastTaskResult=2=**设计信号码**（`sys.exit(2 if diffs else 0)`·有差异非故障）——差异 2 组=段号 dup[1395,2026]+hash 无效 224 笔——**→COS 分诊**（接口②·diff 工件为原料）
+- 教训如实：本席 09:53 首次手动验「MANUAL_RC=0」=**管道吞码假读**（`| tail` 的码非脚本码）——同坑族三犯实锚（recon 复跑自纠）
+
+## 六·TS7006 债清单（fresh-install 语境·候 FSD 转录）
+
+- **精确=10 处全 src/server/app.ts**（npx tsc --noEmit·probe-thc-build-147921a worktree fresh install 语境·主仓旧 lock 语境零错=依赖漂移定性互证）：L411/412/413/415/431/434/521/629（Parameter 'it' ×8）+L3027（'eventType'+'data' 双参）——与 FSD 已修 3 处（2c649e5）合计 13 ✓ 对上
+- 语境注：修复形=标注参数类型（it: unknown / eventType: string 等·不盲修照守候 FSD）
