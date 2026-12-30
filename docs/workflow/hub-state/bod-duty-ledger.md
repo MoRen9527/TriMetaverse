@@ -8634,6 +8634,7 @@
 - **⚠️事故如实**：nvm use 22.24.0 **半程失败**（删旧 symlink 成功·建新 symlink 静默失败→假成功输出→thc 面短暂中断态）——急修＝**junction 形（mklink /J 零 admin）复通**——现役切槽形态自此＝junction·**nvm use 禁用注记已入卷**；中断窗≈升级施工中态未越令面。**回滚档验绿**：旧槽 v22.21.1 完整（node 22.21.1+trirlc 0.9.19+thc.cmd）·回滚规程＝手动 mklink /J（nvm use 此机禁用）。
 - **窗令一·0.9.20 毕**：bump commit 0e3029f（TriRLC dev）·tgz md5 71b10dcc·TABLET 新槽推装毕（**thc 0.9.20＝推装验锚**）·sg-server 推腿实锚（ls-remote=0e3029f）·GitHub 腿网络断窗候补（HTTP/1.1 仍 reset·与 TM 同款断窗）。
 - **BOD 活体复读验锚（第二读数·00:55）**：node **v22.24.0**＋解析位 **/c/nvm4w/nodejs/node**＋**thc 0.9.20**——与 SDE 毕报全符全绿。
+- **CTO 独立双读交叉一致（第三读数·00:55 转呈）**：SDE/BOD/CTO 三方读数全符——**运行位现态＝修复版全达**（node 22.24.0 含 backport 0bb1814·thc 0.9.20 sg 验真绿）——收口判据候 CEO 双锚手测不变。
 - **终锚候 CEO 手测**（TUI 非作者手测家训不代测）：①断网→恢复提示行（0.9.20 锚）②IME 行首补 @cos（node 升级锚）——双绿＝窗令二收口；IME 仍复现→#60624 open 实锤→b 预案（sg:18708 备援）指引。
 - **卷**：2026-W53/sde-0923-node22-upgrade-20261231.md（49fb6a043）。
 - **BOD 动作**：承录＋复读验锚＋呈 CEO（两锚上机毕·候您手测）。
