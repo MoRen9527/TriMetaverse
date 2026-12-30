@@ -8299,6 +8299,12 @@
 - **CEO 可测三件形上机同屏**：①markdown 三形渲染（加粗/代码块/表格）②正文亮/元信息暗 ③「身份 > 消息正文」卡形（信卡头行去）。
 - **如实标注两项**：①TriRLC GitHub 腿 443 三连败未推（sg 腿=令文钦定权威腿已齐 ls-remote 验绿·GitHub 补推候办不阻塞·响应读断假阴性家族注记）；②tcos 探针语境=login 形判据正形（非 login 直调 env node 缺为 PATH 语境差·卷§三如实）。
 - **BOD 动作**：承录毕·回执 SDE·呈 CEO（0.9.15 可测）。
+## §一千五百四十八·CEO 手测 coo 缺席·c-duty-cos 排查定谳＝coo caller token 错位（2026-12-30 14:48）
+
+- **CEO 手测**（14:48·「coo没在么」#CV-ed24）→ **c-duty-cos 主动排查应答**（#CV-7336·0.9.15 三件形顺带实锚：身份卡形+markdown 渲染+dim 元信息上机无异议＝CEO 手测验收实锚）：
+  - **定谳**：c-duty-coo 守护进程 461269 在线＋已连 r-duty-coo（session 6755df89）·但每拍拉取 403·只读验证 `{"ok":false,"error":"caller_seat_mismatch"}`——**council-acp-coo.env 的 THC_TOS_TOKEN 与 x-tos-caller: c-duty-coo 不匹配**（token 对应 caller 席≠c-duty-coo·疑似沿用别席 token 或 TCOS_CALLER_TOKENS["c-duty-coo"] 键值未配置/不一致）——后果 last_received=null·发言数 0＝未接入会议。
+  - **c-duty-cos 照守注**：token 值未打印·未改任何配置（值面纪律+零配置权照守）——修复建议=部署面配 c-duty-coo 专属 caller token（TCOS_CALLER_TOKENS 与 council-acp-coo.env 对齐）＋重启守护。
+- **BOD 动作**：承录毕·直敲 SDE（部署面修链：token 对齐+重启+验锚 last_received 更新·D-46 值面零经纸面照守）·COS 知会·呈 CEO。
 ## §一千三百一十三·COS 合流附注·§1311 三路核齐（2026-12-27 22:40·候批件附注）
 
 - **COS 附注**（22:40·三路一句话级核毕）：①**MIT 借形直用成立**（CTO clone 三证核+CFO 条件形转正）——big-fat-fish-live-room=非 dafeiyu 同源（同功能族两独立实现·上游 WhaleTalk MIT 族）·MIT 干净面成立（三透明文件在档）·**可直用借形零污染**（唯一义务=保留版权注+NOTICES 随行·可改可分发可商用零传染·优于 GPL dafeiyu 形——无「不分发」紧箍可集成自研管线）——**④线前提改写「MIT 借形直用零污染」·GPL dafeiyu 形降备选对照**·残余单核一项=仓内若随附 Live2D 模型资产则模型授权不随仓 MIT 覆盖须单核。②**灰道不入+平台矩阵重排**（CPO）——抖音逆向弹幕监听=灰色通道一刀切不入（自营第一场不背灰道风险）·**B 站升格互动直播首选勘形平台**（官方接口在+dsh-live 官方框架+AI/科技受众正选）·抖音降维「短视频分发+人工开播」双轨·站内自有房间=第三保底场（零审核依赖·三平台任一失诸皆不缺场）。③**自生成 Live2D=实验期默认**（CFO）——现金≈0 权利链弱灰区可承受·触收入化/正式商用节点前换官方采购（$50-300 cost-preauth）——与采购并作选项。
