@@ -47,6 +47,10 @@
 2. **TriRMC 河源 cron degraded=true（连续失败 16）**→ 转 CTO 排程面（观测转呈·本席零动作）。
 3. 0.9.15 三件挂账：TriRLC 顶=0.9.14 零 bump=构件未成·发版令未达我面·我面零动作（清单归 CTO/FSD 面·COS 催办信已如实回）。
 
+## 七·自然拍补验读数（15:01 补笔·候办①销）
+
+- **15:00 自然拍双机全绿**：tcos 拍头=`shadow-patrol-tcos 2026-12-30T15:00:01+0800`（healthz ok:true·uptime_s=16419 演进值·活读数）；河源拍落卷（healthz ok:true·degraded=true consecutiveFailures=16 持续如实未恶化）——**影子拍全链闭环**（挂载毕+自然拍验·crond 自然触发实锚）。
+
 ## 使用依据
 
 COS 催办信（14:16）·commit c28db8133/3680491a8（源侧铸+卷位勘定）·sde-0914 卷§四（验收三判据定形）·两机活体探针读数（本卷§一§二§三）·D-30 先源后部（源侧在先·部署随后）·D-24 机位断言（hostname/ssh 目标行随行照守）。
