@@ -11,13 +11,13 @@
 
 ## 十一态×六相对齐表（§1564 状态机·CPO 语义照守零变更）
 
-| 六相 | §1564 状态机段 | 智能形态注 |
+| 六相（终名 §1572 追注 29866a3e7） | §1564 状态机段 | 智能形态注 |
 |---|---|---|
-| 智能发现 | captured→tabled→deliberating（议题门·coo 初筛·证据四元组准入） | 智能发现 |
-| 智能备料 | deliberating→approved（立项批·三人形·判据前置锚定） | 智能备料 |
+| 智能触发 | captured→tabled→deliberating（议题门·coo 初筛·证据四元组准入） | 智能触发（原「智能发现」更名） |
+| 机械+智能备料 | deliberating→approved（立项批·三人形·判据前置锚定） | 机械+智能备料（终名更） |
 | 智能规划 | approved→researching→proposed→pilot-approved（研究圈 14 席方案·判据前置照守） | 智能规划 |
 | 确定性执行 | piloting（M 面试点·试点单自带回收判据·下发通道=§1550 桥阶 2 载重） | 确定性执行 |
-| 智能复盘 | reviewing（经验回收·两栏义务条款化·读数对照判据） | 机械评分+智能复盘（CEO 原段·两态合相注） |
+| 机械+智能复盘 | reviewing（经验回收·两栏义务条款化·读数对照判据） | 机械+智能复盘（终名更·机械评分+智能复盘两态合相） |
 | CLI+智能收口 | finalized（CEO 批·无条件）→promoted（CAO 备案·终态） | CLI 收口+智能收口 |
 
 - **回炉分支腿**：proposed/reviewing→researching（缺陷报回=迭代输入·令文「优势/缺陷」缺陷腿）——archived=废弃终态（问题重开或关单）——分支腿归智能规划相复入。
