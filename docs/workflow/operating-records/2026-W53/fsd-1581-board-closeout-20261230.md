@@ -51,3 +51,8 @@
 ## 六、候令面
 
 - CTO 门审（①②构件+门禁三款读数如上）·③TUI 第三屏施工窗=候 CPO keys 定形卷（缺项补问已呈）·④真链路活体冒烟（server 部署后 CLI 读写上机读数·候 SDE 部署窗随令）
+
+## 七、门审后补注（CTO 三轴独立验·2026-12-30 21:5x）
+
+- **①②=ACCEPTED**（三轴：构成对表/活体复跑 29/29 交叉一致/sg 腿验真放行·GitHub 断连挂账照守）——③TUI 第三屏=派工卷③段授权已在·CPO keys 料达面即施工零再候令
+- **全量跑法注记（候归一口径·CTO 注记入卷）**：本席全量跑法=`node --import tsx --test "test/**/*.test.mjs"`（test runner glob 展开·252 面口径）——TriCompany package.json 无 test script（CTO 定向跑注记同源）——归一候选=补 test script 使 npm test 同口径（候裁·一分钟面随窗）
