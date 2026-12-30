@@ -8305,6 +8305,7 @@
   - **定谳**：c-duty-coo 守护进程 461269 在线＋已连 r-duty-coo（session 6755df89）·但每拍拉取 403·只读验证 `{"ok":false,"error":"caller_seat_mismatch"}`——**council-acp-coo.env 的 THC_TOS_TOKEN 与 x-tos-caller: c-duty-coo 不匹配**（token 对应 caller 席≠c-duty-coo·疑似沿用别席 token 或 TCOS_CALLER_TOKENS["c-duty-coo"] 键值未配置/不一致）——后果 last_received=null·发言数 0＝未接入会议。
   - **c-duty-cos 照守注**：token 值未打印·未改任何配置（值面纪律+零配置权照守）——修复建议=部署面配 c-duty-coo 专属 caller token（TCOS_CALLER_TOKENS 与 council-acp-coo.env 对齐）＋重启守护。
 - **BOD 动作**：承录毕·直敲 SDE（部署面修链：token 对齐+重启+验锚 last_received 更新·D-46 值面零经纸面照守）·COS 知会·呈 CEO。
+- **SDE 承接回执**（14:51:19·即动）：四步修链——①双侧值面 server-side 指纹/管道布尔比对定谳（值面零经纸面·D-46 照守）②定改向→原位对齐（sed 变量形值不进命令行）③coo unit 单腿重启（cos 腿零涉不动·SIGTERM 形）④验锚=拍读数 403→200＋喂/回活＋last_received 更新——毕报随达。
 ## §一千三百一十三·COS 合流附注·§1311 三路核齐（2026-12-27 22:40·候批件附注）
 
 - **COS 附注**（22:40·三路一句话级核毕）：①**MIT 借形直用成立**（CTO clone 三证核+CFO 条件形转正）——big-fat-fish-live-room=非 dafeiyu 同源（同功能族两独立实现·上游 WhaleTalk MIT 族）·MIT 干净面成立（三透明文件在档）·**可直用借形零污染**（唯一义务=保留版权注+NOTICES 随行·可改可分发可商用零传染·优于 GPL dafeiyu 形——无「不分发」紧箍可集成自研管线）——**④线前提改写「MIT 借形直用零污染」·GPL dafeiyu 形降备选对照**·残余单核一项=仓内若随附 Live2D 模型资产则模型授权不随仓 MIT 覆盖须单核。②**灰道不入+平台矩阵重排**（CPO）——抖音逆向弹幕监听=灰色通道一刀切不入（自营第一场不背灰道风险）·**B 站升格互动直播首选勘形平台**（官方接口在+dsh-live 官方框架+AI/科技受众正选）·抖音降维「短视频分发+人工开播」双轨·站内自有房间=第三保底场（零审核依赖·三平台任一失诸皆不缺场）。③**自生成 Live2D=实验期默认**（CFO）——现金≈0 权利链弱灰区可承受·触收入化/正式商用节点前换官方采购（$50-300 cost-preauth）——与采购并作选项。
