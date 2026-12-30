@@ -8590,6 +8590,7 @@
 - **④值面破防自报（如实·CEO 知情权）**：红检中 SDE cat TABLET env-file 全量→该档=杂物档含 CEO 个人第三方多密值面（OpenAI/GLM/DS/telegram/github PAT/阿里云 AK·非 TCOS_CALLER_TOKENS 链密）→值已进 SDE transcript——零转述止损毕（毕报零值复现）——轮换/止损裁面归 CEO·候裁。
 - **BOD 动作**：承录毕·呈 CEO（根因三候选候裁＋值面破防知情候裁）。
 - **CTO 定谳·修形已派即动**（21:56:38·两面咬合坐实：TABLET env 缺省 127.0.0.1＋TOS server 绑 loopback only·curl exit=28——FSD 施工撞线排除）：**a＝TABLET keeper 隧道主修**（ssh -L＋schtasks keeper 正形·零改 env 零改码·TOS loopback 绑定=安全正形照守）＋b＝sg:18708 env 行备援预案（a 断切换形）——域内径裁已达 SDE 即动·毕报三断言（keeper 活/链路 healthz 通/CEO 复测通终锚）随达。
+- **并行腿测归属问询**（21:58:42·CTO 问询联动）：SDE 报 %LOCALAPPDATA%\tcos-tunnel\ leg 系列（legT1/T2/N/R/S/X/C/D）mtime 21:50-21:56 持续活跃＝隧道腿族测试在跑·非 CTO/SDE/BOD 面——BOD 三转问询 COS/CAO/CHO 归属（一句答制）——全席零则=CEO/人工侧候选报 CEO·解 SDE a 形 keeper 铸形撞面对表。
 - **BOD 动作**：承录毕·转 CAO（fade-protocol-spec.md 真源勘定令·四相→五相修正）＋CTO（协议实施面＋中央-地方流程 FADE 化工作流排程）·呈 CEO。
 - **CTO 三线读数＋信息差勘正**（16:31:16）：①0.9.16 门审 ACCEPTED（15:23 三轴验 960=955/5）②桥形候施工令=**「正常候态非断链」（链毕未达判）**③ws+流式候接续正常——**断链候选=SDE 侧**（15:26 承接回执后零毕报 65min 判·健康探针已发）。**信息差勘正（BOD 集散补位）**：**SDE 15:35 毕报（§1557·迁移三判据全过＋0.9.16 两域推装毕＋env 窗全绿＋persona patch 毕）直达 BOD——CTO 面知悉滞后**（毕报走 BOD 线·CTO 面未收/漏读）——即：迁移链已毕·0.9.17 发令条件早已满足·CTO「候链毕」的前提已成立 55 分钟——**BOD 转呈 §1557 毕报全文要点补位＋催 0.9.17 施工令即发＋ws+流式接续令随排**。
 ## §一千三百一十三·COS 合流附注·§1311 三路核齐（2026-12-27 22:40·候批件附注）
