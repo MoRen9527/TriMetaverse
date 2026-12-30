@@ -4,9 +4,9 @@
 # 溯源：D-30 先源后部——源侧位=TriMetaverse/scripts/ops-local/（window-reminder-patrol.mjs 先例同位）
 # 部署位=/srv/fleet/shadow-patrol-tcos.sh（fleet 工作区·零 /tmp 散落）·crond 挂载=每小时整点
 # 读数位（tcos 本地）：TCOS 8708 healthz（零鉴权零值面）
-# 卷位：/srv/fleet/backups/shadow-patrol/ 日卷形（YYYY-MM-DD.log append 形·两机同形）
+# 卷位：/srv/fleet/shadow-patrol/ 日卷形（YYYY-MM-DD.log append 形·两机同形）
 set -u
-PATROL_DIR=/srv/fleet/backups/shadow-patrol
+PATROL_DIR=/srv/fleet/shadow-patrol
 DAY=$(date +%Y-%m-%d)
 TS=$(date '+%Y-%m-%dT%H:%M:%S%z')
 LOG="$PATROL_DIR/$DAY.log"
