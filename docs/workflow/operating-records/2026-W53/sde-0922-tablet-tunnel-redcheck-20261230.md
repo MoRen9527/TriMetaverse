@@ -44,6 +44,13 @@
 3. keeper 归属实名=board 构件施工席（候 BOD 并行面对表）
 4. GitHub TM 补推候窗
 
+## 七·实名定谳补笔（BOD 对表答承接·22:05 补笔）
+
+- **keeper 实名=TOS-LC tunnel keeper（TriMLC 域设施）**——keeper.ps1 头注逐字：「unified engine v5·2026-12-23 CEO 产品级同构令·宿主 TABLET（TriMLC·8713 注册）」——腿表 8 条含 **legC=8708/-L**（TABLET 8708 LISTENING=keeper legC 腿）——触发链=TriMLC-keeper-watchdog 任务→tcos-tunnel.vbs→keeper.cmd→pwsh（17:20:02 触发窗）。
+- **我面「board 构件施工形」判读勘正自领**：17:20 触发窗误读施工在途——实为 watchdog 常态触发+keeper 60s 拍探活 respawn 常态运转（「leg 21:50-56 活跃」=常态非施工）——撞面预警系**假阳性**（撞面即停谨慎执行 ✓·定性翻案如实）——实名歧义（BOD「非 BOD 铸形」✓/我面 board 形 ✗）以 keeper.ps1 头注逐字实锚解。
+- domain-pick.sh（tcos 腿 ProxyCommand）=12-28 本席施工件（§1393 CTO 出形·头注逐字）在役选活。
+- b 备援注记合流（CTO）：sg 18708 loopback 在役但 TABLET 侧双层未通=条件备援非推荐；**a 形自愈语义=在役实锚**（v5 while(true) 60s 探活+死腿 respawn+mutex 单实例+watchdog 三层）——候补注记零缺。
+
 ## 使用依据
 
 BOD 红检 §1592+CTO 修形裁（a/b/c）·thc-meeting-tui.ts L101 码面·tcos-tunnel 目录活体指纹（CommandLine 断言·msys pid 教训照守）·keeper.ps1 在役读数·healthz 双读数（TOS 直+TABLET 过隧道）·D-124/D-24/D-29 照守。
