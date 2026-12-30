@@ -8250,6 +8250,11 @@
 - **CEO 手测**（10:49:27）：「本机还是 0.9.12」——vs SDE §1539 毕报「TABLET thc 0.9.14 ✓（判据⑤双域探针绿）」**读数矛盾**。
 - **BOD 第二探针实锚**（10:49 活体·与 CEO 同机）：`type -a thc`=**单路径**（/c/nvm4w/nodejs/thc·零 shim 残层零多路径）·`where.exe`=C:\nvm4w\nodejs\thc(+.cmd) 两形同位·`thc --version`=**0.9.12**——**本机消费位实锤 0.9.12**。矛盾指向=SDE 判据⑤探针面错位（探到非消费安装位）或推装腿未落 nvm4w 消费位——§1483 npm prefix 残层同族候选·BOD 不定谳勘定归 SDE。
 - **BOD 动作**：承录毕·直敲 SDE（矛盾转勘·消费面探针双读教训在案）·呈 CEO 矛盾证实。
+## §一千五百四十一·CEO 双令·m-sde clear 冷起毕＋输出超限 API 错误释疑（2026-12-30 11:10）
+
+- **CEO 令一（m-sde clear）**：m-sde 多次压缩致上下文混乱——CEO 令 clear。BOD 执行链：探进程（claude.exe pid 76672·12-24 起 6 天老会话·独立进程可唯一定位+正牌启动器 launch-seat.ps1）→kill 76672＋启动器 pwsh 57812→**同参冷起**（launch-seat.ps1 -Name m-sde -Agent SeniorDeploymentEngineer -Manual senior-deployment-engineer·env 清 CLAUDE_CODE_CHILD_SESSION 遗传+FORCE_SESSION_PERSISTENCE=1）→**新进程活探**（claude.exe pid 3288·11:12:41 起）→接续指令已发（读台账 §1538-§1540 接续 TABLET 矛盾修链＋落卷纪律重申）。
+- **CEO 问二（输出太大 API 错误释疑）**：即模型单次回复输出量超 API 输出 token 上限——m-sde 6 天老会话多次压缩后上下文新旧混杂、行为退化（把大段全文塞单次回复输出）→一超上限 API 即拒。**处置=clear（已毕）**；**预防=落卷纪律**（大内容写文件落盘·回复只报路径+行数指针·全文禁进单次回复）——接续指令已随件下发新会话。
+- **BOD 动作**：执行毕·承录毕·呈 CEO（clear 闭环+释疑）。
 ## §一千三百一十三·COS 合流附注·§1311 三路核齐（2026-12-27 22:40·候批件附注）
 
 - **COS 附注**（22:40·三路一句话级核毕）：①**MIT 借形直用成立**（CTO clone 三证核+CFO 条件形转正）——big-fat-fish-live-room=非 dafeiyu 同源（同功能族两独立实现·上游 WhaleTalk MIT 族）·MIT 干净面成立（三透明文件在档）·**可直用借形零污染**（唯一义务=保留版权注+NOTICES 随行·可改可分发可商用零传染·优于 GPL dafeiyu 形——无「不分发」紧箍可集成自研管线）——**④线前提改写「MIT 借形直用零污染」·GPL dafeiyu 形降备选对照**·残余单核一项=仓内若随附 Live2D 模型资产则模型授权不随仓 MIT 覆盖须单核。②**灰道不入+平台矩阵重排**（CPO）——抖音逆向弹幕监听=灰色通道一刀切不入（自营第一场不背灰道风险）·**B 站升格互动直播首选勘形平台**（官方接口在+dsh-live 官方框架+AI/科技受众正选）·抖音降维「短视频分发+人工开播」双轨·站内自有房间=第三保底场（零审核依赖·三平台任一失诸皆不缺场）。③**自生成 Live2D=实验期默认**（CFO）——现金≈0 权利链弱灰区可承受·触收入化/正式商用节点前换官方采购（$50-300 cost-preauth）——与采购并作选项。
