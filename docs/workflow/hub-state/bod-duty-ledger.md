@@ -8590,6 +8590,8 @@
 ## §一千五百九十七·CEO 再报·腿掉实锚·BOD 活体自探（2026-12-30 22:24）
 
 - **CEO 再报**（22:24:42）：「又是这个错误」——多行轮询失败 exit 3 刷屏复现——**BOD 活体自探**（TABLET 本机·curl+netstat+tasklist 5 秒三探）：**127.0.0.1:8708 healthz 空回＋8708 零 LISTEN**（22:00 SDE 探时 pid 21988 LISTENING 在——**keeper legC 腿已掉·respawn 疑失效**）——ssh 进程数个在但 8708 无监听——腿掉实锚·红检二轮转 SDE（keeper respawn 链勘定）。
+- **根因定谳·CEO 补充澄清**（22:25:23）：「我刚刚断网了，但是不影响最高会议吧」——**腿掉根因＝CEO TABLET 断网**（TABLET 侧 ssh 腿全断·含 keeper legC——非 keeper respawn 失效）——**BOD 再探实锚（22:25）**：8708 **LISTENING 回归**（新 pid 69224＝keeper respawn 重建）＋**healthz ok:true 全链通**（uptime_s=8100+·board ok）——**最高会议本体零影响**（TOS 云上照常·council 库/席/记录全在）·断网仅影响 CEO 本机视图——网络恢复→keeper respawn 自动重建→现全通——CEO 重开 supreme 即恢复。
+- **CEO 追问·连网无恢复提示**（22:25:53）：「连上网也没有恢复提示啊」——**TUI 恢复 UX 缺口实锚**：断网恢复后 TUI 不自动重连/无「已恢复」提示行（poll 失败态滞留·须手动重开）——转 CTO 小件（断网恢复自动重连＋「〔消息流〕连接已恢复」提示行）——现役过渡＝手动重开 supreme 即恢复。
 ## §一千五百九十六·CEO 问·反向同步机制·council→BOD 摘要链立（2026-12-30 22:15）
 
 - **CEO 问**（22:15:48）：「我准备去最高会议安排活去了，那边怎么同步你，写 bod-duty-ledger.md 么？」——**答（BOD 台账 owner 语义）**：不用您写也不用会议侧写 BOD 台账——台账单写者纪律＝BOD 独占写。双向机制：
