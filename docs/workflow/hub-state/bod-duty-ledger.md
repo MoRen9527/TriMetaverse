@@ -8584,6 +8584,11 @@
 
 - **CEO 手测报错**（21:54:07）：最高会议多行「〔消息流〕轮询失败（exit 3）·TCOS unreachable (TypeError)——轮询降级态·继续（ws 二期候窗）」刷屏——TUI→TOS 连接失败（exit 3·TypeError）——**根因候选**：①board 构件施工窗 server 重启/部署撞手测（FSD server 码面先行在途）②ws/poll 切换 TypeError（0.9.19 新码）③隧道断——快勘归 CTO/SDE。
 - **BOD 动作**：承录毕·双敲 CTO＋SDE 红检（TOS server 活体＋TUI TypeError 根因）·呈 CEO（快勘在途）。
+## §一千五百九十三·SDE 红检读数·根因坐实 TABLET 通道层缺失＋值面破防自报（2026-12-30 21:55）
+
+- **SDE 红检读数直达**（21:55:41）：①**server 面全绿零涉**（tcos active·NRestarts=0·healthz ok·8708 LISTEN·council.db 385KB 写入活·board 构件窗零撞手测）。②**根因坐实＝TABLET 侧部署通道层缺失**：TABLET env-file 零 THC_TOS_BASE_URL→TUI base 缺省 127.0.0.1:8708→TABLET 本机零 server→poll fail exit 3 TypeError——此前 CEO 手测通=TOS 侧语境（tcos CLI 本机）——**TABLET→TOS 部署通道层从铸形起缺·今晚首测暴露**。③**修形三候选候裁**（拓扑连接面变更涉 D-17 邻域·候裁不擅动）：a=TABLET 本地 keeper 隧道形（ssh -L·schtasks keeper 家训正形·零改 env）b=env 一行 THC_TOS_BASE_URL→sg:18708（reverse 隧道已在役·最轻）c=TOS server 绑面改（重）。
+- **④值面破防自报（如实·CEO 知情权）**：红检中 SDE cat TABLET env-file 全量→该档=杂物档含 CEO 个人第三方多密值面（OpenAI/GLM/DS/telegram/github PAT/阿里云 AK·非 TCOS_CALLER_TOKENS 链密）→值已进 SDE transcript——零转述止损毕（毕报零值复现）——轮换/止损裁面归 CEO·候裁。
+- **BOD 动作**：承录毕·呈 CEO（根因三候选候裁＋值面破防知情候裁）。
 - **BOD 动作**：承录毕·转 CAO（fade-protocol-spec.md 真源勘定令·四相→五相修正）＋CTO（协议实施面＋中央-地方流程 FADE 化工作流排程）·呈 CEO。
 - **CTO 三线读数＋信息差勘正**（16:31:16）：①0.9.16 门审 ACCEPTED（15:23 三轴验 960=955/5）②桥形候施工令=**「正常候态非断链」（链毕未达判）**③ws+流式候接续正常——**断链候选=SDE 侧**（15:26 承接回执后零毕报 65min 判·健康探针已发）。**信息差勘正（BOD 集散补位）**：**SDE 15:35 毕报（§1557·迁移三判据全过＋0.9.16 两域推装毕＋env 窗全绿＋persona patch 毕）直达 BOD——CTO 面知悉滞后**（毕报走 BOD 线·CTO 面未收/漏读）——即：迁移链已毕·0.9.17 发令条件早已满足·CTO「候链毕」的前提已成立 55 分钟——**BOD 转呈 §1557 毕报全文要点补位＋催 0.9.17 施工令即发＋ws+流式接续令随排**。
 ## §一千三百一十三·COS 合流附注·§1311 三路核齐（2026-12-27 22:40·候批件附注）
