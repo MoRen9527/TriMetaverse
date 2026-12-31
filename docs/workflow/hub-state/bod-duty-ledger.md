@@ -9019,6 +9019,14 @@
 - **定谳**：**TUI 0.9.28 原生腿生效（pong 达+零踢）＋daemon 0.9.29 换形生效（ua=node·pong 达）——双病全治·ws 推送腿全通**——「ws 会话断开」循环止。
 - **候 CEO 屏幕确认**：supreme 窗内零新「会话断开」行=全线收口终锚。
 - **BOD 动作**：承录毕·呈 CEO（候屏幕终锚）·CTO 知会。
+## §一千六百五十六·CEO 终测 code=1006·根因反转=keeper ssh 底层重置循环·TCOS keeper 重启（2026-12-31 21:42）
+
+- **CEO 屏幕证据（21:38 贴文）**：`TUI ws onclose——code=1006·wasClean=false`×4 循环——**1006=TCP 层异常断**（非 server close 帧）——三读③直证断的触发源=连接层死亡非服务器踹。
+- **server 侧矛盾闭合**：21:31 后 server 零踢零 close·pong 双行稳定（daemon×2·0.9.29 换形腿）——**TUI 重连连接零 accept=根本没到达 server**（首连接 21:30:28 到过·21:31:16 socket close 死·重连全堵在 TABLET 侧 keeper 口）。
+- **根因现形（keeper.log 实锚）**：`client_loop: send disconnect: Connection reset`＋`ssh: connect to host 39.108.232.105 port 22: Unknown error`＋`Connection to 39.108.232.105 closed by remote host` 循环——**TCOS keeper（31960）的 ssh 底层连接被反复重置**——keeper 隧道底座不稳→ws 全断循环——**此前客户端/服务器修复均真实有效但底座不稳全被掩盖**（值席 daemon 有 poll 兜底功能不受影响·病被隐蔽）。
+- **处置**：**重启 TCOS keeper**（杀 31960→keeper.ps1 自愈循环 respawn→新 ssh 51588 零窗在位）——8708 监听恢复＋两条 ESTAB 立即挂入（TUI 重连 TCP 到达 keeper）——通道全重置。
+- **候验**：TUI 下轮重连（60s 退避内）应 accept 到达 server＋CEO 屏幕断行停——若仍断=TABLET→TCOS ssh 底层质量（reset 发起方）最后一线追挖。
+- **BOD 动作**：承录毕·呈 CEO（候 CEO 屏幕观察+录像双验）。
 ## §一千五百九十六·CEO 问·反向同步机制·council→BOD 摘要链立（2026-12-30 22:15）
 
 - **CEO 问**（22:15:48）：「我准备去最高会议安排活去了，那边怎么同步你，写 bod-duty-ledger.md 么？」——**答（BOD 台账 owner 语义）**：不用您写也不用会议侧写 BOD 台账——台账单写者纪律＝BOD 独占写。双向机制：
