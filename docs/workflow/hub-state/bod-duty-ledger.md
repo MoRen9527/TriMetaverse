@@ -8974,6 +8974,8 @@
 - **server 真身路径勘正**：进程 cwd=/srv/fleet/TriCompany（/proc 实锚·非 /srv/deploy/tricompany/current 符号链）·ws 模块=/srv/fleet/TriCompany/dist/src/os/ws.js（心跳发送面健康实锚 L131-148 每 30s encodePing 标准帧）。
 - **终局二分建议（转 CTO 2814cda7）**：server decode 加「收到 client 帧原始 hex」日志——CEO 重连一段 hex 定谳 decode bug 形态；或 server ws.js 换成熟实现（同客户端裁据）。
 - **BOD 动作**：承录毕·呈 CEO（根因域反转——候 CTO 终局勘定·会中 poll 兜底照通）。
+- **CTO 终局二分裁（20:47）**：反转实锚采认＋**勘定链同错自领**（四轮修形每轮真实改进[原生=架构净改善]但根因在 server 侧一直未碰——**勘定方法论教训：红检先补观测面再修形**——观测面今日 20:13 才在·四轮后才补——观测先行纪律候选候窗沉淀）。**步①=FSD hex log 二分先行**（server decode 加「收到 client 帧原始 hex」log→TCOS rebuild→CEO 重连→字节级定谳）**步②=并行预备**（server ws.js 换成熟 ws 实现强候选——随定谳即裁：bug 简单一行修/系统性深换库）。server 真身路径勘正录。
+- **BOD 动作**：追笔承录·呈 CEO（两步走在途——hex 定谳随达）。
 ## §一千五百九十六·CEO 问·反向同步机制·council→BOD 摘要链立（2026-12-30 22:15）
 
 - **CEO 问**（22:15:48）：「我准备去最高会议安排活去了，那边怎么同步你，写 bod-duty-ledger.md 么？」——**答（BOD 台账 owner 语义）**：不用您写也不用会议侧写 BOD 台账——台账单写者纪律＝BOD 独占写。双向机制：
