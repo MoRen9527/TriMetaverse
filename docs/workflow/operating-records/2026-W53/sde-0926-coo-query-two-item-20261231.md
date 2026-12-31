@@ -28,3 +28,12 @@
 
 - 候 COO 指 R2 真源后即勘（②）
 - 381a1886 job 定性候补勘（同族 patrol 候定）
+
+## ②追笔·R2 真源勘毕（COO 指认收讫·2026-12-31T03:05Z 窗）
+
+- **勘位勘正照录**：R2 真轮换拍真源=**sg 面 seat-rotate systemd timer**（非河源 cron——我三处勘=R 面机位·COO 指认勘正）——真源线：12-26 扩面施工单 fc1eb7ffb·席位回收 R1-R5·CHO seat-lifecycle §3.7
+- **sg 活体实锚**：seat-rotate.timer=active waiting（日 04:10 CST sg-local low-peak）·**今晨拍已跑**（Thu 2026-12-31 04:10:01 CST·6h ago·§1225 R1·2 seats/beat·whitelist-guarded）
+- **今晨拍读数：`beat-done rotated=0`**——预期≥2 未达·机理=**fresh 守卫形态正**：全 13 席 fresh:23h（12-30 拍轮换席仍在 24h 窗内）+m-duty-cos exempt——whitelist-guarded 免重复轮换=守卫形态照役
+- **席 14/14 点名全谱活**（skipped 全谱 14 席零缺）：cos(exempt)+cto/coo/cpo/cso/fsd/pm/ste/cmo/rdt/cfo/sde/cao/cho(fresh:23h)
+- 附如实注：脚本 line 22 十二条 /proc cmdline 竞态噪音（读已死 pid·非致命·beat-done 照出）——脚本勘修候（非本问询面）
+- 候裁如实：若 COO 面预期=须今晨轮换 cto+coo（≥2），则 fresh 阈值窗（24h）与拍点时差（12-30 04:10→12-31 04:10=整 24h 显 23h=窗内）判据面候 COO/CHO 裁勘——本席读数如实呈
