@@ -8881,6 +8881,9 @@
 - **BOD 活体复现（14:13·值零打印）**：①新进程读 HKCU `THC_TCOS_TOKEN` sha8=ef168cf7 ✓（P0 值·P1 新键名在位）②`/v1/council/messages?limit=1` **六种头形全 401**（x-tos-caller/x-tcos-caller/裸 Bearer/x-internal-token 各组合）③healthz 通（routes_loaded:true·auth 段在）——**隧道与 server 活·断点坐实 caller token 鉴权链**。
 - **时间线对照（关键）**：SDE 11:55 P0 毕报同值调用=**200**（当时键名旧名）——12:11 P1 换键名后**同值同调用 401**——断点=P1 键名族变更后环节（候选：server 名册读取键名未随改=「改半边」第二处／名册档解析／caller 头错位）。
 - **红检单转 CTO**（af0ace26）：含 ws 免鉴权安全观察项。**BOD 动作**：承录毕·转红检·呈 CEO（现场定位在途·速回随报）。
+- **CTO 红检毕报（14:14）根因坐实**：**TCOS server 校验源 TCOS_CALLER_TOKENS=空串**（server 进程 environ sha8=e3b0c442=空串 sha256·/proc/environ 活体实锚）——名册空=任何 caller token 恒 401。env 档键在但值面空/解析空——**P0 名册写回值面丢失候选**（systemd EnvironmentFile 零 shell 语义·引号形解析坑——P0 前科再现族）。暴露窗=0.9.24 部署 tcos restart 重读 env 档时点。排除面：协议头零错位（L415/L236 码面双侧实锚）·TABLET HKCU 值对 ✓·ws 通分野=ws 升级面零 caller token（loopback 隔离既有设计·安全观察项挂账照役非新病）。
+- **修形（SDE 急修令随达）**：名册值回写正形（systemd EnvironmentFile 正形=**零引号裸值形**[单引号坑族正解]·D-46 值面零出机照守）→tcos restart→poll 200 复验终锚（六头形全验）。同构注：与 0.9.24「改半边」不同构（本案=值面丢失非键名错位）——systemd env 单引号坑族=新教训候窗。
+- **BOD 动作**：承录毕·呈 CEO（根因坐实·SDE 急修在途·修毕 poll 200 复验随报）。
 ## §一千五百九十六·CEO 问·反向同步机制·council→BOD 摘要链立（2026-12-30 22:15）
 
 - **CEO 问**（22:15:48）：「我准备去最高会议安排活去了，那边怎么同步你，写 bod-duty-ledger.md 么？」——**答（BOD 台账 owner 语义）**：不用您写也不用会议侧写 BOD 台账——台账单写者纪律＝BOD 独占写。双向机制：
