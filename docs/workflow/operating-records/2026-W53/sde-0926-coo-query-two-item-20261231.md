@@ -37,3 +37,13 @@
 - **席 14/14 点名全谱活**（skipped 全谱 14 席零缺）：cos(exempt)+cto/coo/cpo/cso/fsd/pm/ste/cmo/rdt/cfo/sde/cao/cho(fresh:23h)
 - 附如实注：脚本 line 22 十二条 /proc cmdline 竞态噪音（读已死 pid·非致命·beat-done 照出）——脚本勘修候（非本问询面）
 - 候裁如实：若 COO 面预期=须今晨轮换 cto+coo（≥2），则 fresh 阈值窗（24h）与拍点时差（12-30 04:10→12-31 04:10=整 24h 显 23h=窗内）判据面候 COO/CHO 裁勘——本席读数如实呈
+
+## 追笔二·星城官网 title 增补重部署毕（BOD 令·2026-12-31T03:07Z 窗·BOD 指名落本卷）
+
+- 令面：备案专项核查「标签页标题须与备案网站名称一致」——稿 title 已修正（9f13245c8·单行 diff 零他改）——本席重部署 TCOS
+- 部署：scp 覆盖 /var/www/starcity/index.html（root:root 644·4876B·11:07）
+- **三锚全绿**：
+  1. 机内 title：`curl -H "Host: star-city.top" localhost/` = 新 title 命中 ✓——**读形勘正如实**：BOD 验证式 `curl -s localhost/`（Host=localhost）落 nginx 主文件内嵌默认 block（server_name _·欢迎页）非 starcity block——真验形须带星域名 Host（server_name 路由对表·nginx -T 实锚双 block 形）
+  2. 公网 title：`curl http://star-city.top | grep -o "<title>…</title>"` = `北京星球城市数链科技有限公司 - 三元宇宙 TriMetaverse 官网` ✓
+  3. md5 对表：本地稿=fb10f4733ef948f7d09e2e94aac7920b=TOS 侧全等 ✓
+- 备案复查前置件（①标签页标题）现势合规——②首页显著位置（页脚©全名·前卷已在）——两判据齐
