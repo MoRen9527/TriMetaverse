@@ -8984,6 +8984,13 @@
 - **三读定谳清单（转 CTO 9e728c13）**：①server ws.js 入集/heartbeat 启动条件②「在集」踢轮次连接真身（值席 daemon or TUI·加来源标识一行 log）③TUI onclose 触发源（server close or TCP idle 断·ssh ServerAlive 候选）。
 - **BOD 动作**：承录毕·呈 CEO（矩阵终态·三读定谳在途·poll 兜底照通）。
 - **CTO 转呈（20:58）**：三读勘令已达 FSD（①server 入集/heartbeat 启动条件实勘②踢轮次连接身份标识 log〔caller/路径/UA 三分〕③TUI onclose 触发源 log〔close code+reason 直证〕）——观测面 log 族同窗 rebuild（零 bump）——三读齐=根因定谳·修形随裁。
+## §一千六百五十一·CEO 问 keeper 窗与 14 席·keeper 无窗形态实证（2026-12-31 21:05）
+
+- **CEO 问**（21:01）：①看下现在开着的 14 席②另外一个终端是 keeper 腿么·若是设成不可见。
+- **keeper 形态实证**：现役 keeper=后台 pwsh 47204（keeper.ps1）＋ssh 31960——**两者 MainWindowHandle=0=无可见窗**（程序化实证）——**已是不可见形态在役**·隧道健康·无需处理；HKCU Run 项（tcos-thc-tunnel 18708 形）与 schtasks（bod-tcos-tunnel-dev Disabled/tcos-thc-tunnel Ready/rhy-trimc-tunnel Running）皆无窗直启形——重启后零弹窗。
+- **可见终端窗清点**：桌面唯一终端窗=WindowsTerminal 42288「✳ m-cto」（CEO 会话窗·非 keeper）——**CEO 所见「另外一个终端」非 keeper**（keeper 后台完全无窗）。
+- **14 席**：本机桌面零席位窗口——14 席（m-duty-* 名册）会话托管 sg 机 daemon 后台·不在 CEO 桌面开窗；本机席位相关后台=TriMLC seat-resident-keeper（30964）＋dsh（10996）。sg 侧 14 席在线读数候 CEO 需要时转值席出数。
+- **BOD 动作**：承录毕·呈 CEO（如实——keeper 已无窗·所见终端=会话窗·14 席待 CEO 澄清口径）。
 ## §一千五百九十六·CEO 问·反向同步机制·council→BOD 摘要链立（2026-12-30 22:15）
 
 - **CEO 问**（22:15:48）：「我准备去最高会议安排活去了，那边怎么同步你，写 bod-duty-ledger.md 么？」——**答（BOD 台账 owner 语义）**：不用您写也不用会议侧写 BOD 台账——台账单写者纪律＝BOD 独占写。双向机制：
