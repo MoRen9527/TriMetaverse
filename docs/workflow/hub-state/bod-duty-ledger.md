@@ -9005,6 +9005,13 @@
 - **影响与复活**：keeper 死→18712 河源隧道腿断（schtasks 定时重拉排明晨 2:48——**立即手动拉起**）——**VBS 隐窗正形**（run-keeper-hidden.vbs·D-29 正形·零窗）拉起 keeper 65660——**18712 healthz=200 ✓ 隧道复活**（keeper 自愈循环 60s 内 respawn ssh）。
 - **附带修复**：此 keeper 此前以可见 conhost 窗形态在役（CEO 所见「python 味终端」即它）——VBS 隐窗化后**永不再显窗**——CEO「设成不可见」令达成。
 - **BOD 动作**：承录毕·呈 CEO（真身=河源 keeper·已隐窗复活 200·TCOS keeper 47204 未受影响）。
+## §一千六百五十四·三读②首拍·ua 身份分野·双病候选·入集条件代答（2026-12-31 21:26）
+
+- **三读②上线首拍**（accept 行 21:16 起）：**ua=node accept=BOD 探针——pong 收到每 30s 准时×3·100s alive 零踢**（undici 自动 pong 与 server 心跳链完全兼容实证）·**ua=(零) accept 每 ~92s 一轮被踢循环**——ua=(零)=值席 daemon（council-acp daemon.js 自研 ws·无 UA）强候选。
+- **双病候选**：①**daemon 连接循环被踢**（值席功能不受影响·poll 兜底在——但 ws 推送腿对值席从未工作过）——修形=daemon.js 补 pong/换原生（与 TUI 0.9.26 同病同药）②**TUI 0.9.28 真实表现无 clean read**（20:44 时段 accept 行未上线·21:16 后 CEO 未开窗）——**候 CEO 再开一次 supreme**：accept ua=node 出现吗＋pong 跟不跟——一次实测定谳。
+- **三读①BOD 码面代答**：**握手即无条件入集**（server.js L1303-1308 实锚·零注册条件）——**「探针假阴性」结论反转再勘正**：19:30 时 pong log 行未上线（20:02 部署）·探针未被踢=探针 pong 实际到达（undici 正常）——假阴性判断本身作废。
+- **server 出帧格式审查**：encodePing=[0x89,0x00] 标准 ✓——出帧编码 bug 排除（BOD 码面审）。
+- **BOD 动作**：承录毕·呈 CEO（请再开窗实测一次·观测四点位全齐一开即定谳）。
 ## §一千五百九十六·CEO 问·反向同步机制·council→BOD 摘要链立（2026-12-30 22:15）
 
 - **CEO 问**（22:15:48）：「我准备去最高会议安排活去了，那边怎么同步你，写 bod-duty-ledger.md 么？」——**答（BOD 台账 owner 语义）**：不用您写也不用会议侧写 BOD 台账——台账单写者纪律＝BOD 独占写。双向机制：
