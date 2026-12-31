@@ -2414,27 +2414,27 @@
 - **观察项**：certbot renew --dry-run 在 staging 端点流程内挂死（120s timeout·非网络——staging curl 200/0.6s；certbot 1.22/py3.6 老流程问题）。非阻塞：生产链全通，首次真实续期约 2027-02-09，观察跑道 60 天；巡拍月度断言 cert notAfter 即可兜底。
 - **窗 2 范围收缩**：DNS 依赖清零——39 重装零尾巴（pre-wipe 证据已归档），重装后即纯 OS 脑机施工（fleet/密钥/加固/node/dsh+tcos 闭环）。
 
-### 三二九 · 窗2 TOS 交接转正全记录（2026-12-11 12:07 @bod·CEO 三裁+COS 代裁窗）
+### 三二九 · 窗2 TCOS 交接转正全记录（2026-12-11 12:07 @bod·CEO 三裁+COS 代裁窗）
 
-- **CEO 三裁（11:44 令）**：①影子跑取消·直接切 TOS 转正（河源原 OS 亦未成熟·有问题再修）②操作面按 BOD 建议形=四 COS 分域持派工/BOD 只读+转呈/CEO 持停面③TOS 绿后 sg 影子退役。**COS 代裁授权（11:45）**：14 点前非三类操作 COS 代裁·入账留痕事后呈报。
-- **TOS 正名+端口**（CEO 11:19/11:22 令）：39 机=TOS（TriCompany OS 机·ssh 别名落地·命名族 M-SG/R-HY/TOS）；TCOS 端口=8708=**统一调度位端口**（CEO 勘正定名·原「领导位」表述废）·排在四 daemon 8710/8711/8712/8713 前·代码 env 口 TCOS_PORT 覆写·矩阵修订候治理面写回。
+- **CEO 三裁（11:44 令）**：①影子跑取消·直接切 TCOS 转正（河源原 OS 亦未成熟·有问题再修）②操作面按 BOD 建议形=四 COS 分域持派工/BOD 只读+转呈/CEO 持停面③TCOS 绿后 sg 影子退役。**COS 代裁授权（11:45）**：14 点前非三类操作 COS 代裁·入账留痕事后呈报。
+- **TCOS 正名+端口**（CEO 11:19/11:22 令）：39 机=TCOS（TriCompany OS 机·ssh 别名落地·命名族 M-SG/R-HY/TCOS）；TCOS 端口=8708=**统一调度位端口**（CEO 勘正定名·原「领导位」表述废）·排在四 daemon 8710/8711/8712/8713 前·代码 env 口 TCOS_PORT 覆写·矩阵修订候治理面写回。
 - **重装+基座**（Phase A/B）：AL4 重装毕（CEO 控制台·内核 6.6.102/40G/7.4G）→临时 root 密码文件消费毕**当场删除**（ls 断言）→ed25519 双钥（root/fleet）装钉+纯密钥验证→fleet+NOPASSWD sudo→sshd 加固（prohibit-password+PasswordAuth no·drop-in 00 生效）→firewalld 仅 ssh→git/rsync 补齐。**坑锚**：heredoc 内裸 cat>> 吞 stdin（authorized_keys 吞脚本残行·独立 stdin 通道重装）。
-- **载荷迁移**：rsync sg→TOS 桥钥直拉 1.25G（dsh-sg 1.1G+TriCompany 143M+tcos-env）·/srv/fleet 需预建（fleet 无 /srv 写权首拉失败实锚）→**21 仓 git clone 自 M-SG bare**（拓扑合规·clone 链自动接力 11:51 全毕·TriMetaverse 526M）·node22 v22.23.4 对齐 sg（npmmirror）·git 署名族 TriCompany OS <tcos@tri.company>（候 CAO 核）。
+- **载荷迁移**：rsync sg→TCOS 桥钥直拉 1.25G（dsh-sg 1.1G+TriCompany 143M+tcos-env）·/srv/fleet 需预建（fleet 无 /srv 写权首拉失败实锚）→**21 仓 git clone 自 M-SG bare**（拓扑合规·clone 链自动接力 11:51 全毕·TriMetaverse 526M）·node22 v22.23.4 对齐 sg（npmmirror）·git 署名族 TriCompany OS <tcos@tri.company>（候 CAO 核）。
 - **OS 上线**：tcos.service 同形复制（enable）→tcos.env 增 TCOS_PORT=8708→起服务 healthz 绿 {service:tri-company-os, port:8708}·dsh22 v0.2.2-rc.2 探针过。
 - **四域路由补丁**（COS 代裁·统一调度位核心）：executor 加 opts.routes（TCOS_DAEMON_ROUTES env JSON·employeeId 精确键→前缀键→回退 daemonBaseUrl）+per-route tokenEnv（token 按键名取 env）→src TS+dist JS 双补（**npm build 被 TriModel clone 无 dist 类型件阻塞·TS2307×5 全 trimodel·后续 rsync TriModel/dist 候修**）→journal 实锚 routes=4。路由表：r-*→河源 8710 直连/TRIRMC token·m-*→sg 18712 隧道/TCOS_TOKEN_MMC·rlc-*→18711/TCOS_TOKEN_MLC·mlc-*→18713/TCOS_TOKEN_MLC。
 - **token 对表**（活体）：TriRMC=tcos.env 同值（c97d…）·TriMMC=trimmc.env TRIMC_INTERNAL_TOKEN（edb5…·**首探 401=token 穿双跳 ssh 管道变形——token 挑战一律 daemon 本机自打形**）·dev 双 daemon=同值 TRILC_INTERNAL_TOKEN（b6f7…·TriMLC 门键同名·psutil 进程 env 直读·提权进程拒读靠同值挑战破）。四 daemon token 门全严（形态一致）。
-- **隧道织物**：TOS→sg=systemd tcos-tunnel-sg.service（Restart=always·18712）正式化；dev→TOS=用户 Startup VBS keeper（D-29 隐窗形·单 ssh 三向 -L 18708→8708/-R 18711/-R 18713·**首版漏写转发旗空挂实锚**）；Windows OpenSSH 密钥 ACL 门（CodexSandboxUsers 可读=拒用）→icacls 收紧过。BOD→TOS 腿=18708 healthz 绿（**探针跑错机器实锚：18708 是 dev 侧·TOS 块内 curl 必败**）。
+- **隧道织物**：TCOS→sg=systemd tcos-tunnel-sg.service（Restart=always·18712）正式化；dev→TCOS=用户 Startup VBS keeper（D-29 隐窗形·单 ssh 三向 -L 18708→8708/-R 18711/-R 18713·**首版漏写转发旗空挂实锚**）；Windows OpenSSH 密钥 ACL 门（CodexSandboxUsers 可读=拒用）→icacls 收紧过。BOD→TCOS 腿=18708 healthz 绿（**探针跑错机器实锚：18708 是 dev 侧·TCOS 块内 curl 必败**）。
 - **四域桥协议级证明**（tcos-dispatch.mjs 驱动器·OS executor 直驱）：r-*/m-* 探针=daemon 真语 404 target-not-found（河源 roster 15 r-duty-*·sg roster 0）·rlc-*/mlc-*=403（**dev 双 daemon 无 /internal/v1/agents/{id}/message 桥端点=家族分野·TriRMC 独有 M1 Phase-2 桥**）——路由+隧道+auth+daemon API 四层全绿。
 - **末段派发缺口清单**（候排·非本窗阻断）：①河端席 farm 全下线（fleet tmux server 死·roster 元数据残影·桥 502=席注册件两阶无 UUID 明报形·既有异常归 R 面）②dev 双 daemon 无 message 桥（候移植或 spawn 形接线）③sg 13 席=CC 会话非 daemon agent（派发走 notify 信箱通道·候 OS 接 notify 形）④TriModel/dist 候 rsync 补类型件解 build。
 - **收口**：sg 影子 stop+disable（8714 freed·M-SG 回归纯 TriMMC 宿主）·桥钥双侧清除（隧道键保留=永久通道）·OS 审计面 audit-journal 原生（data/os/audit.jsonl）。
 
 ### 三三〇 · M4 统一 BOD 成员面+四域 COS 接入全闭（2026-12-12 02:2x @bod·「开始M4」令执行窗）
 
-- **M4 GO 达成**：四域 COS 各一真实任务经 TOS 统一派发链闭环，四件全 closed/accepted（verifier=bod·evidence=dispatch-journal reply）——r-hy 6.8s/m-sg 59s/m-local 44.6s/r-local 25.4s。r-local 为本窗新通：TriRLC Claude 桥（TriMLC 同形移植·TRILC env）+ 隧道链（dev keeper 加 -R 18711→sg 监听→TOS tcos-tunnel-dev 加 -L 8711）+ r-local 路由解禁（COS_HANDLE+rlc-→8711·TCOS_TOKEN_RLC）+ 单测 5/5 绿。
+- **M4 GO 达成**：四域 COS 各一真实任务经 TCOS 统一派发链闭环，四件全 closed/accepted（verifier=bod·evidence=dispatch-journal reply）——r-hy 6.8s/m-sg 59s/m-local 44.6s/r-local 25.4s。r-local 为本窗新通：TriRLC Claude 桥（TriMLC 同形移植·TRILC env）+ 隧道链（dev keeper 加 -R 18711→sg 监听→TCOS tcos-tunnel-dev 加 -L 8711）+ r-local 路由解禁（COS_HANDLE+rlc-→8711·TCOS_TOKEN_RLC）+ 单测 5/5 绿。
 - **BoardStore 落地**：members/motions/votes/decisions+board_event_log replay 恢复；五成员引导（ceo+四域 COS·token 值面仅入 600 env）；活体动议 70101d72 四成员 approve→resolve approved（implementation_ref=m3-live-closure-20261212-01 防伪联动）。board 路由 /v1/board/*（头鉴权·consult 只读·approval 需 full approve 票）。
 - **系统性修复·fork 标题污染家族**：claude -p --resume --fork-session 派生件继承席位 customTitle→今日 M2/M3 验收 16+ 派生件使 01:33 席位重启去歧义判多候选→m-cos/m-cfo 走纯 -n 形→全新会话零盘档→桥 resume 全数 No conversation found（agents 活体册与盘档册是两本=判读关键）。修复三件套：①桥 sendMessage 加 sessionTitle（-n 钉 <seat>-fork-<taskId>·TriRLC/TriMLC 双修双重启·端到端实证派生标题已钉）②存量污染归档（改件内 title=<seat>-archived-1212·.bak 备份不删件·dev 17 件+sg 15 件·每席唯一候选 live 件优先）③m-cos/m-cfo 带档复活（resume 正身 1c4840bc/6c40e264）。sg 侧清理误伤三席（cos/cpo/cto keep≠live）当窗纠正（归档可逆）。
 - **token/探针口径补强**：TriRLC 持有 token=HKCU 用户级 env（env 文件值=死配置）·停机 token 门正形=psutil 进程内读值过门（值面零出进程）；TCOS_TOKEN_RLC 值经临时文件管道落地（不进命令行）；哈希对表须同口径（cut 管道带换行 vs python 无换行=假分歧实锚）。/shutdown 401≠无门=token 门（首探 env 文件值败·进程值成）。
-- **三仓收口**：TriCompany@TOS 2496b8e（M4 全件+docs/engineering/tcos-unified-bod-m4.md·fleet 钥 push sg-server bare 6208a2e..2496b8e）·TriMLC 254d200·TriRLC ac902f4（均推 sg bare dev）。root git push 无钥=GIT_SSH_COMMAND 挂 fleet tcos-tunnel-key 解（TOS 仓 root 属主清点候治理窗）。
+- **三仓收口**：TriCompany@TCOS 2496b8e（M4 全件+docs/engineering/tcos-unified-bod-m4.md·fleet 钥 push sg-server bare 6208a2e..2496b8e）·TriMLC 254d200·TriRLC ac902f4（均推 sg bare dev）。root git push 无钥=GIT_SSH_COMMAND 挂 fleet tcos-tunnel-key 解（TCOS 仓 root 属主清点候治理窗）。
 - **待办**：①TriMMC（sg）桥同款标题钉修复候 sg 窗（现三 daemon 唯 sg 未修）②rlc-cos 临时薄席→名册正式化候发布管线（现 launcher=%LOCALAPPDATA%\seat-rlc-cos·resume 16a930fd）③sg m-duty-sde/m-duty-pm 无档在役（12-11 复工即无档·下轮重启 resume-by-title 自然治愈）④M5 统一发布写面候三签。
 
 ### 三三一 · escalated 五件 disposition（2026-12-12 02:3x @bod·m-cos 会话通道呈请触发）
@@ -2444,10 +2444,10 @@
 
 ### 三三二 · M4.5 trirlc chat 常驻席位接线全闭（2026-12-12 03:4x @bod·CEO 02:33 双点令当晚落地）
 
-- **令面**：①R 本地域接线弃 claude code 临时席，改自研 trirlc chat CLI 常驻会话接 TOS（无头先行·claude agent sdk 方式自研形·参考 claude code 2.1.88 源码）②agent-core 补 session 会话历史管理·14 席可上线。**双点全达**：验收件 m45-accept-r-local-20261212-02 closed/accepted（21.8s 真回复）+r-cto 第二席 1.8s 抽验通；名册 14 席注册（懒拉起·首派工即 spawn）；claude 版 rlc-cos 薄席退役（窗口撤+launcher .retired+16a930fd 归档）。
-- **交付**：agent-core session-history 模块（1403fad·claude 同族 JSONL 链+loop 四缝 recorder·种子不记防重放膨胀）+trirlc chat --headless 常驻 stream-json CLI（3d796c7·stdin user 信封→in-process agentLoop→init/assistant/result·--session-id/--resume/--fork-session/-n 同族语义）+seat-sessions 管理器（懒拉起+崩溃 --resume 重连+child stderr 落 seat-*.log）+TOS r- 前缀路由（1e547d4·r-duty- 河源最长前缀胜出保全）。
+- **令面**：①R 本地域接线弃 claude code 临时席，改自研 trirlc chat CLI 常驻会话接 TCOS（无头先行·claude agent sdk 方式自研形·参考 claude code 2.1.88 源码）②agent-core 补 session 会话历史管理·14 席可上线。**双点全达**：验收件 m45-accept-r-local-20261212-02 closed/accepted（21.8s 真回复）+r-cto 第二席 1.8s 抽验通；名册 14 席注册（懒拉起·首派工即 spawn）；claude 版 rlc-cos 薄席退役（窗口撤+launcher .retired+16a930fd 归档）。
+- **交付**：agent-core session-history 模块（1403fad·claude 同族 JSONL 链+loop 四缝 recorder·种子不记防重放膨胀）+trirlc chat --headless 常驻 stream-json CLI（3d796c7·stdin user 信封→in-process agentLoop→init/assistant/result·--session-id/--resume/--fork-session/-n 同族语义）+seat-sessions 管理器（懒拉起+崩溃 --resume 重连+child stderr 落 seat-*.log）+TCOS r- 前缀路由（1e547d4·r-duty- 河源最长前缀胜出保全）。
 - **途中排障谱（真根因=TriModel dist 陈旧）**：同 env 异果三连（403→known=false→401）——①TriModel dist 旧形 glm 走 'anthropic' provider+ANTHROPIC_BASE_URL 门，src 新形 glm-anthropic+GLM_API_KEY 已在库未构建：**凡「同 env 异果」先查 dist vs src 构建时差**；②GLM_API_KEY HKCU 权威源旧键 401·活键=宿主 ANTHROPIC_API_KEY（哈希对表三源定位·HKCU 已更新）；③403/401/known=false 三态速查表入 M4.5 卷 §3。教训：manual 复现通≠child 必通——manual env=我会话 env 覆盖层，恰带宿主 GLM 配置（伪基线）。
-- **收口**：TriRLC 3d796c7（sg-server 显式推·双 pushurl 教训复用）·TriCompany 1403fad+1e547d4+8171a71（TOS rebase 同步）·M4.5 卷 docs/engineering/tcos-chat-headless-m45.md（**heredoc 反引号吞段二犯实锚**——外层双引号先于远端 quoted-heredoc 展开·行 11「trirlc chat」被命令替换吞·python 修复 8171a71）。
+- **收口**：TriRLC 3d796c7（sg-server 显式推·双 pushurl 教训复用）·TriCompany 1403fad+1e547d4+8171a71（TCOS rebase 同步）·M4.5 卷 docs/engineering/tcos-chat-headless-m45.md（**heredoc 反引号吞段二犯实锚**——外层双引号先于远端 quoted-heredoc 展开·行 11「trirlc chat」被命令替换吞·python 修复 8171a71）。
 
 ### 三三三 · fixup 探针催办处置（2026-12-12 03:5x @bod·M3 监督 verify_overdue 首触发实锚）
 
@@ -2456,9 +2456,9 @@
 
 ### 三三四 · CEO 终裁施工令转派·按批次施工启动（2026-12-12 17:4x @bod·CEO 直令重发确认）
 
-- **CEO 终裁全包**：批准按批次开始施工（B1-B9 批次序）；统一 TUI 评估直接 m-duty-cos 代裁不呈 CEO；防成环拓扑=M 面 MC↔LC 接通但**不启用**（保 TriMMC 审核方案职能）·本地 TriMLC 承担施工·主测 BOD→TOS→TriRMC/TriRLC·测通后启 M 面接线·TriMLC BOD 启用前保留 bod 功能；TriMLC 拿确定方案即挂任务书本地跑·全 COS 代裁·不打扰 CEO。
-- **转派双发全绿**：①m-duty-cos（sg notify ntf-mxk8c3ac6h4gzf·urgent·17:46 落箱验证✓·read=false 候 watcher 敲席）——终裁全包转达+TUI 代裁授权+防成环拓扑+确定方案正式移交（联审树落卷件即方案·补移交确认回执即可）+8710 影子退役纳入批次；②m-cos（session e1bce286-137f）——施工准备令：B1 首批（TOS 写入面统一鉴权+COS_HANDLE 单源+TCOS_RESULT msg_id 校验+显式报错禁回落）·方案真源=sg 联审树 16 件路径清单·施工纪律（代码仓施工/J8 部署过程/禁改 sg 运行位/test-os 回归底线/不动 M 面接线）·挂任务书 W50 树本地跑。
-- **开工前置对表**：sg TOS HEAD=8171a71（M4.5 链顶·联审树 16 件在位含 TUI 统一评估卷）；本地 TriCompany HEAD=1403fad **落后 sg 3 commit（1e547d4/745b999/8171a71 未拉）**——对齐步骤已写入施工令四.1（fetch+对表+工作区干净再开工·仅 2 个 untracked 不阻 fast-forward）。
+- **CEO 终裁全包**：批准按批次开始施工（B1-B9 批次序）；统一 TUI 评估直接 m-duty-cos 代裁不呈 CEO；防成环拓扑=M 面 MC↔LC 接通但**不启用**（保 TriMMC 审核方案职能）·本地 TriMLC 承担施工·主测 BOD→TCOS→TriRMC/TriRLC·测通后启 M 面接线·TriMLC BOD 启用前保留 bod 功能；TriMLC 拿确定方案即挂任务书本地跑·全 COS 代裁·不打扰 CEO。
+- **转派双发全绿**：①m-duty-cos（sg notify ntf-mxk8c3ac6h4gzf·urgent·17:46 落箱验证✓·read=false 候 watcher 敲席）——终裁全包转达+TUI 代裁授权+防成环拓扑+确定方案正式移交（联审树落卷件即方案·补移交确认回执即可）+8710 影子退役纳入批次；②m-cos（session e1bce286-137f）——施工准备令：B1 首批（TCOS 写入面统一鉴权+COS_HANDLE 单源+TCOS_RESULT msg_id 校验+显式报错禁回落）·方案真源=sg 联审树 16 件路径清单·施工纪律（代码仓施工/J8 部署过程/禁改 sg 运行位/test-os 回归底线/不动 M 面接线）·挂任务书 W50 树本地跑。
+- **开工前置对表**：sg TCOS HEAD=8171a71（M4.5 链顶·联审树 16 件在位含 TUI 统一评估卷）；本地 TriCompany HEAD=1403fad **落后 sg 3 commit（1e547d4/745b999/8171a71 未拉）**——对齐步骤已写入施工令四.1（fetch+对表+工作区干净再开工·仅 2 个 untracked 不阻 fast-forward）。
 - **窗内未动**：dev 仓堆积（TriCode/TriRLC 未 commit 件·board worktree d47-gate-hook.mjs 改动）候收口窗；TriMLC BOD 功能保留态不动作。
 
 ### 三三五 · B1 施工树 intake 回执+W3 候态解除（2026-12-12 17:5x @bod·m-cos 回执触发）
@@ -2466,15 +2466,15 @@
 - **m-cos intake 全绿**（回执 17:49）：台账 2986 承录（a2ea7bb57 推 origin）·对齐前置毕——本地 TC 快进至 8171a71=sg 现役 HEAD（纯快进零分叉；§三三四「落后 3 commit」行实为链内笔描述，分叉风险预设多余·勘误采纳）·施工树 op 落卷 **20261212-tos-b1-writeauth**（0d1727761）：W1 m-fsd 主刀（写入面统一鉴权四路+P1-1/P1-2/P1-3·方案正身=联审总判卷 L80）·W2 m-ste 门禁全量（TC-F 族+T-06+T1/T2+快照不退化）·W3 m-sde 部署对表卷·纪律四条入树 op·COO 联署请托已投（D-27），联署毕即拆树派工。
 - **W3 候态解除**：m-cos 将 W3 部署执行段显式候「J8 批另令」——J8 部署位置规划已在 CEO 终裁⑥批准（17:3x·令面=BOD 施工启动令一.⑥），**W3 无需另候**，按 J8 规划部署过程执行即可（BOD 回执解除）。J9 TUI 统一评估归 m-duty-cos 代裁面（CEO 17:3x 授权·不候 CEO），与本地施工树不互堵。
 
-### 三三六 · B1 树推进+W3 对表实锚·TOS 程序化通道人工窗请托呈报（2026-12-12 17:5x @bod·m-cos 呈报触发）
+### 三三六 · B1 树推进+W3 对表实锚·TCOS 程序化通道人工窗请托呈报（2026-12-12 17:5x @bod·m-cos 呈报触发）
 
 - **树势**：W3 对表卷 done（五节齐+纪律守护六断言全过·d923f18a1）·W1 m-fsd 主刀在途·W2 门槛形（deps W1）·台账 2987/2988 已落（sg 顶 73248e098·GitHub 腿断连候补推）。
-- **实锚（W3 对表）**：TOS（39.108.232.105）程序化通道三侧全零——本机 root/fleet 双拒、sg fleet→TOS 拒、sg fleet ~/.ssh 无 TOS key（12-10 初始化走 CEO 人工通道·key 未落程序化持有位）。影响=B1 部署执行段（J8 九步）首前置缺；W1/W2 不受阻。
-- **呈报 CEO（人工窗）**：候 CEO 人工窗一条 ssh-copy-id 把 sg fleet／本机 fleet 公钥登记进 TOS fleet@39.108.232.105（登记侧以 m-sde 对表卷结论为准·公钥路径席面备好报树卷）+席面续 config 登记与活体勘验。key 值面不经打印路径（值面纪律）。m-sde 三候件（P0 骨架置备+bare 形勘+TCOS 8708 现役形勘）均不阻 W1/W2。
+- **实锚（W3 对表）**：TCOS（39.108.232.105）程序化通道三侧全零——本机 root/fleet 双拒、sg fleet→TCOS 拒、sg fleet ~/.ssh 无 TCOS key（12-10 初始化走 CEO 人工通道·key 未落程序化持有位）。影响=B1 部署执行段（J8 九步）首前置缺；W1/W2 不受阻。
+- **呈报 CEO（人工窗）**：候 CEO 人工窗一条 ssh-copy-id 把 sg fleet／本机 fleet 公钥登记进 TCOS fleet@39.108.232.105（登记侧以 m-sde 对表卷结论为准·公钥路径席面备好报树卷）+席面续 config 登记与活体勘验。key 值面不经打印路径（值面纪律）。m-sde 三候件（P0 骨架置备+bare 形勘+TCOS 8708 现役形勘）均不阻 W1/W2。
 
-### 三三七 · TOS 通道人工窗材料齐（2026-12-12 18:0x @bod·m-cos 续报）
+### 三三七 · TCOS 通道人工窗材料齐（2026-12-12 18:0x @bod·m-cos 续报）
 
-- SDE 附录 §八 落卷（7be2724df·验锚✓·台账 2991）：双备形（主=sg→TOS tos-deploy-ed25519 12-12 新产·备=本机 jedih id_ed25519 现役）·两把公钥全文+指纹+路径在卷·命令形两案（案 1 ssh-copy-id 密码交互一次／案 2 manual append 荐·零密码交互一次两把全登记）·登记毕席面接手验证四步→P0-pre 销项。卷=20261212-tos-b1-writeauth/sde-w3-deploy-alignment-20261212.md §八。BOD 核读过门后直取呈报 CEO（命令串全文随呈报贴付）。W1 fsd 在途照令不等。
+- SDE 附录 §八 落卷（7be2724df·验锚✓·台账 2991）：双备形（主=sg→TCOS tos-deploy-ed25519 12-12 新产·备=本机 jedih id_ed25519 现役）·两把公钥全文+指纹+路径在卷·命令形两案（案 1 ssh-copy-id 密码交互一次／案 2 manual append 荐·零密码交互一次两把全登记）·登记毕席面接手验证四步→P0-pre 销项。卷=20261212-tos-b1-writeauth/sde-w3-deploy-alignment-20261212.md §八。BOD 核读过门后直取呈报 CEO（命令串全文随呈报贴付）。W1 fsd 在途照令不等。
 
 ### 三三八 · B1 树势：W1 done→W2 解锁（2026-12-12 18:1x @bod·m-cos 续报）
 
@@ -2484,14 +2484,14 @@
 
 - **W2 PASS**（STE 独立验全量·白盒 12/12+快照 14/14+TC-F 族逐项+T-06 双方法互证+T1 补案 PASS·读数卷 b0aad8000·台账 2995）。树势 **W1✓+W2✓+W3✓**——部署执行段触发链仅剩 P0-pre 通道窗一步（CEO 人工窗·附录 §八 manual append 零密码交互案·命令串已随 18:0x 呈报贴付）。通道通即 SDE 照 J8 九步执行部署段→完工树收口+BOD 向 CEO 一次性呈报结清。
 
-### 三四〇 · CEO 通道窗执行毕·TOS 双腿验通·部署段触发（2026-12-12 19:3x @bod·CEO 终端粘贴回贴触发）
+### 三四〇 · CEO 通道窗执行毕·TCOS 双腿验通·部署段触发（2026-12-12 19:3x @bod·CEO 终端粘贴回贴触发）
 
-- **CEO 人工窗执行毕**（TOS 侧 manual append 三段·无报错回显·iZwz9erami2mbz90ajxz2vZ=39.108.232.105）。**BOD 双腿活体验证全通**：本机→TOS BatchMode rc=0（默认 id_ed25519）·sg→TOS rc=0（tos-deploy-ed25519 专用 key·accept-new host key）。§八 验证四步之 1/2 步 BOD 代探毕，3/4 步（ssh config 登记+P0-pre 销项）归 SDE 席面续。
+- **CEO 人工窗执行毕**（TCOS 侧 manual append 三段·无报错回显·iZwz9erami2mbz90ajxz2vZ=39.108.232.105）。**BOD 双腿活体验证全通**：本机→TCOS BatchMode rc=0（默认 id_ed25519）·sg→TCOS rc=0（tos-deploy-ed25519 专用 key·accept-new host key）。§八 验证四步之 1/2 步 BOD 代探毕，3/4 步（ssh config 登记+P0-pre 销项）归 SDE 席面续。
 - **部署段触发**：触发链 W1✓+W2✓+W3✓+通道✓ 全齐——SDE 照 J8 九步执行部署段（COS 代裁全程），完工树收口+BOD 向 CEO 一次性呈报结清。
 
 ### 三四一 · B1 主测 FAIL：P0-1 配置启用缺位（2026-12-12 19:5x @bod·主测窗实测）
 
-- **部署段实况**（BOD 亲探 TOS 机）：8708=pid 27096 active·drop-in deploy-current.conf WD→/srv/deploy/tricompany/current（J8 分离达成 ✓）·unit 旧形主文件+drop-in 新形并存（cat 与 show 对表解）。
+- **部署段实况**（BOD 亲探 TCOS 机）：8708=pid 27096 active·drop-in deploy-current.conf WD→/srv/deploy/tricompany/current（J8 分离达成 ✓）·unit 旧形主文件+drop-in 新形并存（cat 与 show 对表解）。
 - **主测 FAIL 实锚三件**：①healthz=`{"auth":{"caller":false,"daemon":false}}`——TCOS_CALLER_TOKENS/TCOS_DAEMON_TOKENS 两键不在 env·鉴权代码在役但配置未启用②T1 无头 dispatch=http=400 target_seat_required（**穿鉴权层**落业务校验·非 401）③T2 错 token=同 400（token 头未消费）·journal count=0（零增但因 body 非法非鉴权拦）。
 - **判定**：P0-1「写入面统一鉴权」未达生效态——代码形 ✓（禁回落 401 路径+authCaller 对表逻辑在）·**配置启用缺位**。m-cos 报「auth 中间件在役」引 healthz auth:{...} 省略值——healthz 绿≠配置生效家族（完工锚缺 auth 值面探针）。
 - **修复令**：env 补两键（值面产发零打印·caller 名单按树卷设计·建议复用既有 TCOS_TOKEN_* 对齐减迁移）→restart→**复测四态**（T1 无头=401·T2 错 token=401·T3 正 caller=200 dispatch 真走 TriRMC/TriRLC 路·journal 有增有迹）→healthz auth caller:true/daemon:true 必过→回执 BOD 复测。生产重启照重启窗纪律。
@@ -2499,9 +2499,9 @@
 ### 三四二 · 终验分层判读：P0-1 鉴权面 PASS·r-local 腿 401 根因=凭据漂移（2026-12-12 20:0x @bod·独立终验）
 
 - **终验 PASS 面（P0-1 写入面鉴权·独立实测）**：healthz 值面 auth caller:true+daemon:true ✓·T1 无头=401 unauthorized_caller ✓·T2 错 token=401（token 头消费）✓·T3 token 过层=200 dispatch 创建+journal 1→2 增 ✓——上轮 FAIL 四态正面闭环，**P0-1 达生效态**。
-- **T3 深读数·r-local 腿 escalated**（msg_id bod-terverify-1797076696）：state=escalated「daemon dispatch returned 401」·target_domain=r-local 推断 ✓·鉴权层过·**下半程 TOS→TriRLC 8711 被拒**（对照 SDE r-hy 腿 delivered_bridge 通）。escalated 态处置（BOD 裁·全域授权面）=superseded 留 journal 作 r-local 腿 401 缺陷实证·验证职能由修复后复测 T3 承接。
-- **根因定谳（哈希对表·值零出机）**：TOS env TCOS_TOKEN_RLC sha8=76f3e3533a38 ≠ dev TriRLC daemon 门值 TRILC_INTERNAL_TOKEN（HKCU·sha8=b6f72424d7a7=恰与 TCOS_TOKEN_MLC 同值）——**凭据漂移家族**（M4.5 时 RLC 值与 dev 对齐·TOS 机迁移/部署段复制时漂移；链形 TOS→sg:18711→dev 8711 三段隧道全通·401=token 不匹配非链断）。TOS 发送头形=trilc-executor x-internal-token ✓·dev daemon 活（healthz ok）✓。
-- **修复令已发**：荐形 a=TOS env TCOS_TOKEN_RLC 对齐 dev TRILC_INTERNAL_TOKEN 现值（管道形零打印）→restart tcos→healthz+T3 r- 路复测（期待 200 delivered_bridge）；备选 b（动 dev daemon）不荐。修复毕 BOD 复测终判→B1 完工。
+- **T3 深读数·r-local 腿 escalated**（msg_id bod-terverify-1797076696）：state=escalated「daemon dispatch returned 401」·target_domain=r-local 推断 ✓·鉴权层过·**下半程 TCOS→TriRLC 8711 被拒**（对照 SDE r-hy 腿 delivered_bridge 通）。escalated 态处置（BOD 裁·全域授权面）=superseded 留 journal 作 r-local 腿 401 缺陷实证·验证职能由修复后复测 T3 承接。
+- **根因定谳（哈希对表·值零出机）**：TCOS env TCOS_TOKEN_RLC sha8=76f3e3533a38 ≠ dev TriRLC daemon 门值 TRILC_INTERNAL_TOKEN（HKCU·sha8=b6f72424d7a7=恰与 TCOS_TOKEN_MLC 同值）——**凭据漂移家族**（M4.5 时 RLC 值与 dev 对齐·TCOS 机迁移/部署段复制时漂移；链形 TCOS→sg:18711→dev 8711 三段隧道全通·401=token 不匹配非链断）。TCOS 发送头形=trilc-executor x-internal-token ✓·dev daemon 活（healthz ok）✓。
+- **修复令已发**：荐形 a=TCOS env TCOS_TOKEN_RLC 对齐 dev TRILC_INTERNAL_TOKEN 现值（管道形零打印）→restart tcos→healthz+T3 r- 路复测（期待 200 delivered_bridge）；备选 b（动 dev daemon）不荐。修复毕 BOD 复测终判→B1 完工。
 
 ### 三四三 · B1 主测终判 PASS·完工（2026-12-12 20:1x @bod·独立终复测）
 
@@ -2511,14 +2511,14 @@
 
 ### 三四四 · B2 主测终判 PASS·完工（2026-12-12 21:1x @bod·独立实测）
 
-- **终判 PASS（分段明示）**：①healthz 值面 auth 双 true（B2 release 67e43f3·PID 28330）✓②T-13 三证链全指纹——SDE 隧道段实锚（TriMMC 经 18708 heartbeat 200 delivered_bridge 全形）+BOD 独立复证（**错 daemon token=401 unauthorized_daemon 拦+正 token=200·heartbeat_seq 1→2 增**·trimmc 身份）✓③T-14 submit=TOS 端点形在（同路由同 daemon 门）·TriRLC 侧 handler 接线=挂账①候窗（分段 PASS 如实注）④escalated 出口——无头 park=401 unauthorized_exit ✓·park=200 lifecycle=parked+journal trail（actor/reason 留痕）✓·resume 400=**设计如此**（invalid_lifecycle_for_resume:parked·显式报错禁回落形·resume 专走 escalated→in_progress；escalated 活件系统性为零=健康侧证·resume 实弹候真件）⑤Y 形不启照裁 ✓⑥直达 COS 兜底=B1 T3 direct_cos 实证承 ✓。
-- **新观察项（非 B2 判据·候定级）**：ghost target（r-ghost-probe）→**delivered_native**——TriRLC daemon 收件不拒未知席·escalated 判定只在 daemon 401/不可达触发——「daemon 收但席不存在」=TOS 层校验盲区候选（ghost 应 seat registry 校验拒或 escalated）——候 STE/SDE 定级（P1 候选）。B2 探针件 b2-exit-probe-1797080640 停 parked 留 journal 作观察项实证（用毕即弃·不销不重派）。
+- **终判 PASS（分段明示）**：①healthz 值面 auth 双 true（B2 release 67e43f3·PID 28330）✓②T-13 三证链全指纹——SDE 隧道段实锚（TriMMC 经 18708 heartbeat 200 delivered_bridge 全形）+BOD 独立复证（**错 daemon token=401 unauthorized_daemon 拦+正 token=200·heartbeat_seq 1→2 增**·trimmc 身份）✓③T-14 submit=TCOS 端点形在（同路由同 daemon 门）·TriRLC 侧 handler 接线=挂账①候窗（分段 PASS 如实注）④escalated 出口——无头 park=401 unauthorized_exit ✓·park=200 lifecycle=parked+journal trail（actor/reason 留痕）✓·resume 400=**设计如此**（invalid_lifecycle_for_resume:parked·显式报错禁回落形·resume 专走 escalated→in_progress；escalated 活件系统性为零=健康侧证·resume 实弹候真件）⑤Y 形不启照裁 ✓⑥直达 COS 兜底=B1 T3 direct_cos 实证承 ✓。
+- **新观察项（非 B2 判据·候定级）**：ghost target（r-ghost-probe）→**delivered_native**——TriRLC daemon 收件不拒未知席·escalated 判定只在 daemon 401/不可达触发——「daemon 收但席不存在」=TCOS 层校验盲区候选（ghost 应 seat registry 校验拒或 escalated）——候 STE/SDE 定级（P1 候选）。B2 探针件 b2-exit-probe-1797080640 停 parked 留 journal 作观察项实证（用毕即弃·不销不重派）。
 - **B2 完工**：树收口+台账销账归 COS；CEO 结清面=B2 增量并入（B1 已呈）。
 
 ### 三四五 · ghost target 缺陷裁（2026-12-12 21:1x @bod·STE 定级卷 3ab8da7d0+TC e7311d7 双锚）
 
 - **级次=P1 照准**：STE 建议+预置一致（非权限面不足 P0·无自愈但非全链污染不足 P2·有兜底恢复非不可逆）·复证 2/2 独立验成立·机理=席存在性校验缺位非路由缺位。
-- **修复向=A 单修主裁**：seat registry 校验拒（TOS 层最早拦截·台账零污染）+**首投注册面防新席误拒必须随配**（registry 同步时滞防护）；向 C（daemon 真值回执·TriRLC 跨域）作对照评估候窗——与 T-14 handler 接线（TriRLC 侧）同窗·候 CTO 技术裁决，不并入本修；向 B（escalated 前移=污染前置化）不建议照准。
+- **修复向=A 单修主裁**：seat registry 校验拒（TCOS 层最早拦截·台账零污染）+**首投注册面防新席误拒必须随配**（registry 同步时滞防护）；向 C（daemon 真值回执·TriRLC 跨域）作对照评估候窗——与 T-14 handler 接线（TriRLC 侧）同窗·候 CTO 技术裁决，不并入本修；向 B（escalated 前移=污染前置化）不建议照准。
 - **时点与验收**：A 向修复排下一施工批小窗（B3 后或并入·COO 排期裁量）；验收判据=ghost dispatch 显式拒（非 delivered）+新席首投不误拒（注册面回归）；探针件 b2-exit-probe-1797080640 保留 parked 至修复验收毕（before 实证·修复毕销）。
 
 ### 三四六 · B3 主测 FAIL：board 数据位缺配（2026-12-12 21:4x @bod·主测第一态实锚）
@@ -2537,7 +2537,7 @@
 ### 三四八 · bod 成员引导终验·BOD relay 实弹闭环（2026-12-12 21:5x @bod·m-cos 知会窗一轻窗①触发）
 
 - SDE 引导毕（0e79abf80·台账 3035）：members 六成员（bod kind=bod·auth_level=consult 不持 approve）+六发探针活体证+对表 True×6。
-- **BOD 亲测两发**（bod token=TOS board tokens env TCOS_BOARD_BOD_TOKEN·值零出机）：relay=**200 ok 留痕**（relay_type=bod_relay_live_closeout·ref=B3-G1——board_event_log 落痕·B3 主测挂账①闭环）+vote=**400 consultation_only**（bod 席位权限形亲证：BOD 只 consult+relay 不投票——与 CEO 终裁①「CEO 裁定+COS 代裁为准·BOD 不代裁」口径机械一致）。挂账清单余四件：②T-14 handler 接线③ghost A 向修复（窗一 G1 fsd 在刀→G2 门禁→随批部署）④staging prune⑤tri-deploy.sh 定稿。
+- **BOD 亲测两发**（bod token=TCOS board tokens env TCOS_BOARD_BOD_TOKEN·值零出机）：relay=**200 ok 留痕**（relay_type=bod_relay_live_closeout·ref=B3-G1——board_event_log 落痕·B3 主测挂账①闭环）+vote=**400 consultation_only**（bod 席位权限形亲证：BOD 只 consult+relay 不投票——与 CEO 终裁①「CEO 裁定+COS 代裁为准·BOD 不代裁」口径机械一致）。挂账清单余四件：②T-14 handler 接线③ghost A 向修复（窗一 G1 fsd 在刀→G2 门禁→随批部署）④staging prune⑤tri-deploy.sh 定稿。
 - 探痕注记：m-cos 清场后 BOD 新落 relay 痕一发（bod_relay_live_closeout）——终验实证形保留，勿清。
 
 ### 三四九 · ghost 树完工判·今日四树全闭（2026-12-12 22:0x @bod·亲测终验）
@@ -2550,8 +2550,8 @@
 ### 三五〇 · CEO 直令：B4 之后批次推进（2026-12-13 00:5x +08 @bod·CEO 00:55 直令）
 
 - **CEO 直令承录**：「继续推进 B4 之后的批次」——四树全闭后批次序续跑。
-- **双发**：①m-cos（session）——B4 开树令（TriRLC 会话可靠性+TOS 超时梯·判据 T-01..T-04/T-10·方案真源=联审总判卷）+节律照四树形（挂任务书→拆树派工→全 COS 代裁→BOD 主测终验→收口→一次呈报）+夜航/明窗产能你面裁量+B8 前置件性质排期考量+M 面接线启用时机你面与 m-duty-cos 协调（X1 段已证）②m-duty-cos（sg notify）——B6a 执行令（sg 8710 影子退役+催办改正确通道·裁定④执行批·你面节律裁量）。
-- 现役基线：TOS B3 release 56fb030 在役·8711/8713 隧道腿现值已复通（22:02 报断·00:53 探双腿监听+双 daemon 活·细节候 CTO 面结清）。
+- **双发**：①m-cos（session）——B4 开树令（TriRLC 会话可靠性+TCOS 超时梯·判据 T-01..T-04/T-10·方案真源=联审总判卷）+节律照四树形（挂任务书→拆树派工→全 COS 代裁→BOD 主测终验→收口→一次呈报）+夜航/明窗产能你面裁量+B8 前置件性质排期考量+M 面接线启用时机你面与 m-duty-cos 协调（X1 段已证）②m-duty-cos（sg notify）——B6a 执行令（sg 8710 影子退役+催办改正确通道·裁定④执行批·你面节律裁量）。
+- 现役基线：TCOS B3 release 56fb030 在役·8711/8713 隧道腿现值已复通（22:02 报断·00:53 探双腿监听+双 daemon 活·细节候 CTO 面结清）。
 
 ### 三五一 · B4 主测终判 PASS·收口（2026-12-13 05:2x @bod·CEO 直令节律·含接管裁定）
 
@@ -2562,7 +2562,7 @@
 
 ### 三五二 · B5 主测终判 PASS·收口（2026-12-13 08:1x @bod·CEO 直令节律）
 
-- **主测终判 PASS**（独立实测·TOS b72b833 release）：healthz **新三段面活体全绿**——supervisor（last_sweep=现刷 1min 内·interval 30000ms·startup_grace false）+board ok+build 段（git_commit/began/node v22.23.4）✓·auth 双 true ✓·T-16 拒启形承 3096（五驱动件 11 案双证闭）✓·tri-deploy.sh 定稿卷毕（挂账⑤闭环·64 行六批实录谱）✓。T-05/09/11/12/15 真跑面=supervisor 活体+门禁白盒承（T-05..T-17 全量 STE 门禁 PASS 3096 前）。
+- **主测终判 PASS**（独立实测·TCOS b72b833 release）：healthz **新三段面活体全绿**——supervisor（last_sweep=现刷 1min 内·interval 30000ms·startup_grace false）+board ok+build 段（git_commit/began/node v22.23.4）✓·auth 双 true ✓·T-16 拒启形承 3096（五驱动件 11 案双证闭）✓·tri-deploy.sh 定稿卷毕（挂账⑤闭环·64 行六批实录谱）✓。T-05/09/11/12/15 真跑面=supervisor 活体+门禁白盒承（T-05..T-17 全量 STE 门禁 PASS 3096 前）。
 - **如实注（B6 范围非 B5 漏项）**：config/snapshot 与 /v1/audit 读面现开放形（noauth 200）——admin 门 fail-closed=B6 批次施工项（快照 config 当前空无值面泄漏实害·候 B6 闭合）。
 - 收口：B5 树收口+销账归 COS（含挂账⑤闭环注）·B6 续批候 m-cos 裁量（8710 项对表 B6a 卷）。
 
@@ -2586,7 +2586,7 @@
 
 ### 三五六 · B6 主测终判 PASS·今日第十树收口（2026-12-13 11:4x +08 @bod·CEO 直令节律）
 
-- **终判 PASS**（独立实测·TOS 43fef7c release·FSD 改派主刀两线）：S0 值面 auth 双 true+uptime 264 ✓·S1 **admin 门闭合对照翻转**——B5 我实测开放 200（config/snapshot+audit）→B6 实测 404/401（401 拒形 publish+audit GET·404 隐匿形 snapshot/audit POST）——闭合活体化 ✓·S2 **G-a 入口双态**——noauth=401 unauthorized_caller+auth=**200 routed_to=bod** ✓（三证①）·S4 TriMLC-Watchdog keeper pid 15068 alive ✓（线 1 install 窗毕·ALERT 代码面活体化）。
+- **终判 PASS**（独立实测·TCOS 43fef7c release·FSD 改派主刀两线）：S0 值面 auth 双 true+uptime 264 ✓·S1 **admin 门闭合对照翻转**——B5 我实测开放 200（config/snapshot+audit）→B6 实测 404/401（401 拒形 publish+audit GET·404 隐匿形 snapshot/audit POST）——闭合活体化 ✓·S2 **G-a 入口双态**——noauth=401 unauthorized_caller+auth=**200 routed_to=bod** ✓（三证①）·S4 TriMLC-Watchdog keeper pid 15068 alive ✓（线 1 install 窗毕·ALERT 代码面活体化）。
 - **分段如实注两笔**：①S3 journal 落痕我查询形未命中（FSD probe-1 实锚承·recordBodEvent 落痕面=board_event_log 非 dispatch-journal 之可能——勘面候定）②S6 后半（BOD 侧拾取=TriHubWatchdog 消费位对接）候窗——非本树判据（B6-3 卷明示后半候窗）。
 - **B6 全批闭**：B6-1 keeper 入库（m-sde）+B6-2/3 admin 门+G-a（m-fsd）+B6-5 门禁四面（m-ste）+部署段两线（m-fsd 接力）——**今日第十树**（B1-B5+ghost+keeper+chat 清除+B6）。
 
@@ -2597,7 +2597,7 @@
 
 ### 三五八 · B8-4 终判 PASS·B8 树收口（2026-12-13 13:4x +08 @bod·含跨机腿断快修翻案）
 
-- **终判 PASS**（独立实测·msg bod-b8-4-final-*）：TOS dispatch target=m-cfo（常驻席）=**200 delivered_native lifecycle=accepted+TCOS_RESULT 协议回执**·route=[created→native_first→delivered_native]（native_first 直达不经 fallback）——**跨机腿修复后端到端全通**。
+- **终判 PASS**（独立实测·msg bod-b8-4-final-*）：TCOS dispatch target=m-cfo（常驻席）=**200 delivered_native lifecycle=accepted+TCOS_RESULT 协议回执**·route=[created→native_first→delivered_native]（native_first 直达不经 fallback）——**跨机腿修复后端到端全通**。
 - **跨机腿断→修复翻案全程**：S1 亲测 escalated「daemon unreachable」→三查定谳 dev→sg 反向腿（-R 18713）死→FSD 急修真因=**wake-tunnel keeper CIM 正则假阳匹配 TCOS tunnel（CommandLine 同含 18713/18711 串）判活永不 respawn 静默死**（上游静默降级家族再证）→修形三重 AND 收紧（防误杀双面同修·keeper 正则改动=在役消费面·CTO 裁请+呈报承录）→重建四行 LISTEN+终判翻转 ✓。
 - **B8-3 全毕承录**：灰度 5/13（m-rdt+w2 四席 cso/cmo/cho/cfo·同 sid 恒持+投递真链路 202×4 LINK-OK×4·m-cmo 我亲收）+回滚演 32.8s+D-9 补步载卷候验+管理器固化 402 行（自愈环 11.2s revive 实锚）。
 - **B8 树收口候 m-cos**（B8-1 设计[联审随行注 D3 判据融合]→B8-2 CTO 架构裁→B8-3 实现段+灰度两波→B8-4 终判）——B9/B10 续批照批次推进令。M-2/3/4/5 接线毕=wave2 前置兑现 ✓。
@@ -2611,11 +2611,11 @@
 ### 三六〇 · 三卷联审融合裁定·B8/B9/TriMem（2026-12-13 14:08 +08 @bod·联审节律闭环·落款勘正：原 14:2x 系推算值违 D-47·date 现查 14:08:30 改）
 
 - **三卷收卷承录**：B8 完工联审五席（D1 架构 m-duty-cto+D2 运维 m-duty-coo+D3 产品 m-duty-cpo+D4 席面 m-duty-cos+D5 判读 m-cto）·B9 完工联审三席（CPO/COO/COS）·TriMem 部署联审五席签齐合卷（12:35 全签）——节律令（B8-B10 每批完工→联审→意见融合→继续）第一轮全履约。
-- **B8 记录口径勘正（承录·CPO F1 实锚照纳）**：B8 树 PASS 记录修正为**有条件通过**——判的是「m-local 常驻底座 5/13 就位+本机直投链通」；**TOS 生产路径未接入常驻链**（native-first 经 m-cos 句柄 fork 一轮·cos-handles `'m-local': 'm-cos'`）。**我 §三五八 delivered_native 读数勘正**：该读数=native-first 经 m-cos fork 腿应答（TOS journal 05:36:50 dispatch_created→native_first_requested target=m-cfo 经 m-cos·task 字段无 delivery_form/session_id）——非常驻投递实证。K-2（TOS 路径接常驻）维持开放=**B8 产品收益只在本机直投面兑现**。四项产品判据（E3 问答/fork 消失/催办同会话/CEO 时延）在 TOS 生产路径均未证——不销。
+- **B8 记录口径勘正（承录·CPO F1 实锚照纳）**：B8 树 PASS 记录修正为**有条件通过**——判的是「m-local 常驻底座 5/13 就位+本机直投链通」；**TCOS 生产路径未接入常驻链**（native-first 经 m-cos 句柄 fork 一轮·cos-handles `'m-local': 'm-cos'`）。**我 §三五八 delivered_native 读数勘正**：该读数=native-first 经 m-cos fork 腿应答（TCOS journal 05:36:50 dispatch_created→native_first_requested target=m-cfo 经 m-cos·task 字段无 delivery_form/session_id）——非常驻投递实证。K-2（TCOS 路径接常驻）维持开放=**B8 产品收益只在本机直投面兑现**。四项产品判据（E3 问答/fork 消失/催办同会话/CEO 时延）在 TCOS 生产路径均未证——不销。
 - **扩席冻结（裁·照 CTO D5 终形六条硬前置+COO/COS 补条）**——全绿前剩余 8 席扩席窗不开：①daemon 拉起面 roster mode=resident 跳过逻辑入码（TriMLC·skip+可观测日志非静默）②单写断言进 healthz（每席写进程数字段·>1 degraded·**判据双锚=CIM 命令行指纹+启动时窗**——keeper 假阳家族不重蹈）③回滚 SOP 补 D-9 带档复活步+单席实演记耗时（防 agent_not_found 重演）④permission-mode 四席波值面钉读入卷 ⑤bare SHA 锚定欠账清零+联审码面项补核 ⑥波节奏=每波 3-5 席·波间一个巡检周期且单写断言绿·COS 席最后切·有人值守时段·新码首次激活与扩席不同窗。COO 补条照纳：healthz seats 数组（seat/mode/pid/sid8/last_turn_at/queue_depth/rss/cli_version/writer_count）作开波前置（D2-6）·切换操作交 SDE 码面修复归 FSD 分席（D2-10）·J6 指标基线采一天+每波后观察 2h（D2-2/D2-5）·m-cmo/m-cho/m-cfo 三席会话档完整性核查（双写 40min 窗·D2-1④）。
-- **B9 融合裁定（裁）**：有条件通过承录——**F4 维持开放**（CPO 判照纳：去重≠冲突检测·TOS 层 dispatch-journal.ts 未改·STE 证据=缺陷代码本身·验收照 TC-F4 原用例=TOS 层 409 MSG_ID_CONFLICT+sha256 比对）·**F-N1 新发现照纳列 K-2 前置修复**（daemon 转发常驻席丢调用方 msg_id 造 mlc-r- 随机 id+sourceSeat 'tos' 写死——keeper 去重永不命中+结果无法回关联 TOS·TriMLC 6adaa1b）·B7/A11 不销项（B7=r-local 侧缺+零读者·A11=落点非使用者查处+漏两义——随返修挂账）·**O7/O8/O9/B7 口径改记「码面入库·待重启窗激活」**（J-2 照纳）·**合排一个 release 一个窗（裁·排程归 COS）**：B8 门禁修复+B9-2 激活合成一次构建一次重启窗（keeper 同文件二次触碰禁·COO D2-3 五步序照纳+激活前两项预检=keeper 环境变量实值合法+roster 新解析离线校验）·S-P3 单独 8711 小窗（sha16 两处对表后重启·D2-6）·R10/A4 候依赖改挂「候 B8 门禁全绿后随扩席波勘」（J-3）。
+- **B9 融合裁定（裁）**：有条件通过承录——**F4 维持开放**（CPO 判照纳：去重≠冲突检测·TCOS 层 dispatch-journal.ts 未改·STE 证据=缺陷代码本身·验收照 TC-F4 原用例=TCOS 层 409 MSG_ID_CONFLICT+sha256 比对）·**F-N1 新发现照纳列 K-2 前置修复**（daemon 转发常驻席丢调用方 msg_id 造 mlc-r- 随机 id+sourceSeat 'tos' 写死——keeper 去重永不命中+结果无法回关联 TCOS·TriMLC 6adaa1b）·B7/A11 不销项（B7=r-local 侧缺+零读者·A11=落点非使用者查处+漏两义——随返修挂账）·**O7/O8/O9/B7 口径改记「码面入库·待重启窗激活」**（J-2 照纳）·**合排一个 release 一个窗（裁·排程归 COS）**：B8 门禁修复+B9-2 激活合成一次构建一次重启窗（keeper 同文件二次触碰禁·COO D2-3 五步序照纳+激活前两项预检=keeper 环境变量实值合法+roster 新解析离线校验）·S-P3 单独 8711 小窗（sha16 两处对表后重启·D2-6）·R10/A4 候依赖改挂「候 B8 门禁全绿后随扩席波勘」（J-3）。
 - **治理勘正三笔（我面义务·照 J-1/J-6/D4 H-2/H-3）**：①§三五九「缩面两处径裁」句勘正——F5/A2 技术定形转 CTO 值席定形为准（BOD 主测见勘形成立·转 CTO 定形·D-39 现行口径 BOD 纯集散面）②§三五九 落款时点勘正 14:0x→13:57:32（提交现查值·D-47）③「BOD 裁」措辞停扩（后续卷面照 H-3 暂记形：主测结论=BOD 主测判定 PASS 集散呈现·排程类=COS 裁）·fork 退役=CEO 确认（D-39 三类·COS 呈报·H-2 勘正照纳）。
-- **TriMem 联审收口（裁·照卷执行）**：总判承录=「TriMem L0 基线实例首部署（TOS 回环·零用户）」口径统一（禁「star_city 可使用」表述）·11 条实施清单照归执行（P1-1/3/4/5+§二1/2/5/9 脚本修改并入 B6b 第二施工席承接·P1-2/P1-8 前两件/§二3 JWT 长度校验/§二4 health 带 SHA=TriMEM 应用代码经 BOD 派·P1-6 巡检=TOS 面·回滚实演+金丝雀 U1-U9=TriMLC 经 BOD 派 TOS 回环）·CPO 两注照准（P1-8 第一件=门槛：接入首个使用方或对外暴露前必须改·P2-4 归属勘正 TriMEM 应用代码）·报告债 3 销（四笔已在 origin/dev）·**收签规则照准施行**（四席共用树改回信制·合卷席统一写入一笔提交·自下一卷起）·停用共用检出 update-ref 移当前分支（改 origin/dev 独立 worktree·COO 注②）。
+- **TriMem 联审收口（裁·照卷执行）**：总判承录=「TriMem L0 基线实例首部署（TCOS 回环·零用户）」口径统一（禁「star_city 可使用」表述）·11 条实施清单照归执行（P1-1/3/4/5+§二1/2/5/9 脚本修改并入 B6b 第二施工席承接·P1-2/P1-8 前两件/§二3 JWT 长度校验/§二4 health 带 SHA=TriMEM 应用代码经 BOD 派·P1-6 巡检=TCOS 面·回滚实演+金丝雀 U1-U9=TriMLC 经 BOD 派 TCOS 回环）·CPO 两注照准（P1-8 第一件=门槛：接入首个使用方或对外暴露前必须改·P2-4 归属勘正 TriMEM 应用代码）·报告债 3 销（四笔已在 origin/dev）·**收签规则照准施行**（四席共用树改回信制·合卷席统一写入一笔提交·自下一卷起）·停用共用检出 update-ref 移当前分支（改 origin/dev 独立 worktree·COO 注②）。
 - **bare SHA 锚定欠账清零（BOD 安排项执行毕·本席亲推）**：TriRLC b581152→sg bare（并行席在途施工主检出禁动·改独立 detached worktree 合流 sg-server/dev 三笔=**ebe27d9 合流笔**推达·bare dev 顶）+TriCompany ec9334b→sg bare（dev 顶·52e... 前 e482bca→ec9334b）·TriMLC 五笔已在（B9 COO 卷确）——**扩席前置⑤推 bare 部分毕**·余联审码面项补核归 sg 值席（现可达 cat-file）。
 - **B10 开树承录**：20261213-tos-b10-tui-relay 已开（m-cos 14:01·COO 联署 14:00:38·**B10-1 设计卷已派 m-fsd 14:02:30 dispatched**·含提前联审转投随·设计先行不预拆照 B8 形·J9 代裁定案 rulingCore 五条+hardRules 七条载卷）。
 - **mc-hotfix 顺带闭环承录**：B10 树 node-status 99e0d9ed7=18710 正向腿 keeper 静默停 2.5h 根因+30s 自愈零重启三锚实锚——第八断言候选（healthz ok 不反映 mc_link 家族第四证）。
@@ -2625,9 +2625,9 @@
 
 - **duty-cos 补正三处照纳（e9d1eb823 〇.1 节·对 §三六〇 的关系注）**：①§三六〇 O7/O8/O9/B7 口径改记——**「码面不通过，返修后与 B8 门禁合包再激活」**（CTO 值席 D1 复现四件都不通过·非「修好的码等窗激活」——上节该句作废以此为准）②B9 联审实为**四席**（CTO 值席 D1 ae9756791 与 H-1 P0 未纳入上节席位清点——补正）；**扩席冻结条目增补=H-1 修复＋现役核查＋H-2/H-3/H-4/F-N2**（并 CTO 门禁 v2 6a397716e：拉起+路由双处跳过/版本+更新禁钉读/合包引用形并单——**H-1 现役核查毕=扩席总前置**·m-cso 先查·核查期禁激活）③落款 14:2x 估读——本席已独立自勘（58e7b28bc·与 duty-cos 双发现同族 D-47）。
 - **H-1 现役核查·m-cfo 席位段承录（14:09 亲报）**：本席今日三封 TCOS 派发全数到达（13:23 LINK-OK/13:37 B8-4 终判/14:07 stall nudge）·**无自愈后投递黑洞症状**；链上暴露面=resident-dispatch 新链未激活（本地 daemon 未上新链·五笔已 sg bare）·H-1 本地现态不可咬合·暴露窗=灰度激活后+席位自愈重拉组合；成本面注=黑洞族致 202 受理永不投递→stall nudge 空转→预算空烧+任务假挂·**修复宜在灰度窗前完成**。核查段并入 CTO 门禁 v2 现役核查线（扩席总前置）。
-- **bod-b8-4-final-1797140210 代执行全链闭环（d92bb52e 先例形·m-cos 中继请托承）**：席侧 TOS face 三路 000（/、/healthz、/tasks 各 8s 超时=连接层）提交阻断→BOD 代执行——**submit 14:11**（daemon 路形 x-daemon-id: trirlc 对表 TCOS_DAEMON_TOKENS·sha8 e8e7d5cf 命中·lifecycle delivered_native→verifying·evidence 2 条+summary=m-cfo H-1 核查自检精炼）→**close 14:12:58**（board 形·verifier=bod·verdict accepted）——任务终态 closed·stall nudge 空转止。
+- **bod-b8-4-final-1797140210 代执行全链闭环（d92bb52e 先例形·m-cos 中继请托承）**：席侧 TCOS face 三路 000（/、/healthz、/tasks 各 8s 超时=连接层）提交阻断→BOD 代执行——**submit 14:11**（daemon 路形 x-daemon-id: trirlc 对表 TCOS_DAEMON_TOKENS·sha8 e8e7d5cf 命中·lifecycle delivered_native→verifying·evidence 2 条+summary=m-cfo H-1 核查自检精炼）→**close 14:12:58**（board 形·verifier=bod·verdict accepted）——任务终态 closed·stall nudge 空转止。
 - **鉴权形勘正两笔（实锚）**：①submit/heartbeat=daemon 路形（x-daemon-id/x-daemon-token 对表 TCOS_DAEMON_TOKENS·禁回落）——m-cos 请托信「board 成员头」描述与 server.ts 实形不符（承 403 前勘）；②board 形头=**x-board-member-id/x-board-member-token**（非 x-tos-caller——本席首试 403 board_member_unauthorized 实锚后改对）——B3 对表形与 v1 认知差笔，self_verify_forbidden 拒自验（closeTask 内建）顺手实证。
-- **sg→TOS 直连断面对比读数（CTO 勘定形材料）**：TOS 机内 localhost:8708 三端点全程可达（GET/submit/close 全通）+dev→TOS 直连可达（B8-4 终判先证）——**分界=sg 席侧→TOS 8708 网络段**（三路 000 8s 超时=连接层非服务层·防火墙/路由/出网策略为主勘面·TOS 服务与鉴权排除）——已转 CTO 勘定形（与 H-1/跨机腿族交叉面）。
+- **sg→TCOS 直连断面对比读数（CTO 勘定形材料）**：TCOS 机内 localhost:8708 三端点全程可达（GET/submit/close 全通）+dev→TCOS 直连可达（B8-4 终判先证）——**分界=sg 席侧→TCOS 8708 网络段**（三路 000 8s 超时=连接层非服务层·防火墙/路由/出网策略为主勘面·TCOS 服务与鉴权排除）——已转 CTO 勘定形（与 H-1/跨机腿族交叉面）。
 
 ### 三六二 · H-1 修形完工·黑洞消实锚·扩席门禁推进（2026-12-13 14:5x +08 @bod·date 现查 14:56）
 
@@ -2635,35 +2635,35 @@
 - **cso 悬置解除锚三读数全绿·黑洞消实锚**：202 accepted ✓+journal sent 06:53:01Z ✓+新进程 stdin 流面 WAVE2-OK 06:53:15Z（session_id=2f4106f4=新 proc 28476 域对表）✓——m-cso 值班席悬置解除·probe 绿前零投递禁令解。m-cmo「WAVE2-OK」信=窗内 probe 读数之一并读。
 - **部署窗雷钉四步照守毕**：pid 清点→窗内停投→杀净断言（keeper 杀带 claude 子随动·四席谱 0=PASS）→同 sid resume 四席（cso 28476/cmo 19552/cho 16740/cfo 27652·每席 1 pid 单写断言 PASS·m-rdt 零触对照）→probe 五连绿窗毕。**扩席门禁进度**：①主修毕 ✓（H-1 线）·现役核查双席全绿（m-cfo 14:09+cso 14:54）——余②healthz 单写断言入码/③回滚 SOP D-9 实演/④permission-mode 钉读/⑤码面补核/⑥节奏项候窗。
 - **COS 收口补勘两笔承录**：TriMLC sg 顶欠推已补（bare 顶对齐）·TriRLC seat-sessions.ts +15 行（spawn/proto 日志面·14:06 mtime）归属候 FSD 回——我面视角并录：推 bare 时（14:08）判在途施工绕开（detached worktree 合流 ebe27d9 未触主检出该文件）——与 m-cos 勘问同判。
-- **两裁流转 m-cos**：①face 000 三步实勘准派（sg→TOS 网络段+安全组白名单差集预置·执行面 m-cos 裁量·读数转 CTO 勘定形）②B10-3 施工段推进确认（联审融合毕·H-1 依赖解·W0 串行照 CTO 裁④·W0 开工前置=v1.1 清单清零）。
+- **两裁流转 m-cos**：①face 000 三步实勘准派（sg→TCOS 网络段+安全组白名单差集预置·执行面 m-cos 裁量·读数转 CTO 勘定形）②B10-3 施工段推进确认（联审融合毕·H-1 依赖解·W0 串行照 CTO 裁④·W0 开工前置=v1.1 清单清零）。
 
 ### 三六三 · face 000 勘定形收口·三裁（2026-12-13 15:0x +08 @bod·date 现查 15:03）
 
-- **定形承录（CTO 值席卷 cto-duty-tos-face-000-verdict·实勘读数卷 cos-tos-face-000-probe-readout 4aaef3f11·一拍内实勘→定形全闭环）**：TOS face 000=**调用方用错地址**（非网络故障非安全组差集）——TOS 8708 仅绑 127.0.0.1+firewalld 公网区只放行 ssh=「回环+隧道」现役设计；m-cto 卷 §三 安全组差集预置不成立撤回（值席已请其修订/加注）。
-- **§三六一 读数表述勘正（照定形）**：我「dev→TOS 直连可达」实为**经隧道**（dev 侧 TCOS tunnel 带 -L 18708）——B8-4 终判读数「直连」二字同勘。m-cfo 席侧三路 000 分界=席侧用公网 ：8708 直访（用错地址）——**非 sg→TOS 网络段断**（§三六一 该定性勘正）。
-- **新风险两笔承录**：P1=sg sshd 缺 ClientAlive（隧道分区断后旧会话占 18708+TOS 侧 5s 重连失败循环至 keepalive 回收≈2h 静默降级·与 B8 K-11 同根）·P2=三条 TCOS 隧道全以 sg 为枢纽（结构性单点：sg 8712/18708→8708/dev 8713 两跳）。
-- **三裁**：①**准派配置面修正**——sg 侧凡访问 TOS 8708 的调用统一改 127.0.0.1:18708（现役调用方清点+改+验证·派 m-cos 转 CTO/FSD 面）+TOS 接入文档补写（8708 仅回环·跨机只走隧道·各机本地端口映射表）随批 ②**P1 准修候窗**——sshd_config 加 ClientAlive（reload 形不断现有连接·在役行为变更呈报照走=本裁即准·有人值守时实施+值面探针验证）③**P2 挂账候架构窗**——结构性单点改造非小修（候选后续批次·不阻现役）。
+- **定形承录（CTO 值席卷 cto-duty-tos-face-000-verdict·实勘读数卷 cos-tos-face-000-probe-readout 4aaef3f11·一拍内实勘→定形全闭环）**：TCOS face 000=**调用方用错地址**（非网络故障非安全组差集）——TCOS 8708 仅绑 127.0.0.1+firewalld 公网区只放行 ssh=「回环+隧道」现役设计；m-cto 卷 §三 安全组差集预置不成立撤回（值席已请其修订/加注）。
+- **§三六一 读数表述勘正（照定形）**：我「dev→TCOS 直连可达」实为**经隧道**（dev 侧 TCOS tunnel 带 -L 18708）——B8-4 终判读数「直连」二字同勘。m-cfo 席侧三路 000 分界=席侧用公网 ：8708 直访（用错地址）——**非 sg→TCOS 网络段断**（§三六一 该定性勘正）。
+- **新风险两笔承录**：P1=sg sshd 缺 ClientAlive（隧道分区断后旧会话占 18708+TCOS 侧 5s 重连失败循环至 keepalive 回收≈2h 静默降级·与 B8 K-11 同根）·P2=三条 TCOS 隧道全以 sg 为枢纽（结构性单点：sg 8712/18708→8708/dev 8713 两跳）。
+- **三裁**：①**准派配置面修正**——sg 侧凡访问 TCOS 8708 的调用统一改 127.0.0.1:18708（现役调用方清点+改+验证·派 m-cos 转 CTO/FSD 面）+TCOS 接入文档补写（8708 仅回环·跨机只走隧道·各机本地端口映射表）随批 ②**P1 准修候窗**——sshd_config 加 ClientAlive（reload 形不断现有连接·在役行为变更呈报照走=本裁即准·有人值守时实施+值面探针验证）③**P2 挂账候架构窗**——结构性单点改造非小修（候选后续批次·不阻现役）。
 
 ### 三六四 · P1+P2 执行窗毕·CEO 进窗批（2026-12-13 16:0x +08 @bod·date 现查 16:06·CEO 15:57「做吧，进窗执行」）
 
-- **P1 毕（sg+TOS 双侧对称）**：sg sshd_config append ClientAliveInterval 15+ClientAliveCountMax 3（备份 bak-p1-20261213T1557）→sshd -t 语法 OK→reload OK（本会话存活自证）→sshd -T 值面读数 15/3 ✓；TOS 侧对称（sudo 备份 bak-p1-20261213T1558+语法+reload+sudo sshd -T 读数 15/3 ✓·fleet 无 root= sudo 形）——新隧道会话 server 侧对称配齐·K-11 同根风险闭合（旧会话回收行为随新会话生效）。
-- **P2 毕（dev→TOS 直连反向持有形上线·sg 枢纽解压达成）**：①验证腿=TOS 旁端口 18714(→dev8713)/18716(→dev8711) 双 -R·**三连绿 200×2×3** ②旧 TOS unit tcos-tunnel-dev 退役（sudo disable --now·TOS 8713/8711 释放·两跳 via M-SG 消）③**bod-tcos-tunnel-dev keeper v2.1 上线**（schtasks ONCE+HKCU Run 登录自启·-R 127.0.0.1:8713/8711 双正式腿·ServerAlive 15/3+ExitOnForwardFailure=yes·探针=Start-Process+WaitForExit(8000) 超时守·**单实例守**防 23:59 ONCE 双触发互杀）④TOS 正式腿双 200 ✓（TriMLC 8713+TriRLC 8711 消费面路由值不变）⑤keeper 探针循环 alive 首拍 ✓。
+- **P1 毕（sg+TCOS 双侧对称）**：sg sshd_config append ClientAliveInterval 15+ClientAliveCountMax 3（备份 bak-p1-20261213T1557）→sshd -t 语法 OK→reload OK（本会话存活自证）→sshd -T 值面读数 15/3 ✓；TCOS 侧对称（sudo 备份 bak-p1-20261213T1558+语法+reload+sudo sshd -T 读数 15/3 ✓·fleet 无 root= sudo 形）——新隧道会话 server 侧对称配齐·K-11 同根风险闭合（旧会话回收行为随新会话生效）。
+- **P2 毕（dev→TCOS 直连反向持有形上线·sg 枢纽解压达成）**：①验证腿=TCOS 旁端口 18714(→dev8713)/18716(→dev8711) 双 -R·**三连绿 200×2×3** ②旧 TCOS unit tcos-tunnel-dev 退役（sudo disable --now·TCOS 8713/8711 释放·两跳 via M-SG 消）③**bod-tcos-tunnel-dev keeper v2.1 上线**（schtasks ONCE+HKCU Run 登录自启·-R 127.0.0.1:8713/8711 双正式腿·ServerAlive 15/3+ExitOnForwardFailure=yes·探针=Start-Process+WaitForExit(8000) 超时守·**单实例守**防 23:59 ONCE 双触发互杀）④TCOS 正式腿双 200 ✓（TriMLC 8713+TriRLC 8711 消费面路由值不变）⑤keeper 探针循环 alive 首拍 ✓。
 - **v1 卡点修复承录**：v1 探针 `& ssh` 直调挂起（>60s 阻塞主循环+spawn ssh 未存活）→v2 改 Start-Process -PassThru+WaitForExit(8000) 超时守——**外部命令调用须超时守**（管道 rc 假 0 家族邻型·入教训族）。
 - **CIM 指纹防误杀承录**：正式腿指纹 '-R 127\.0\.0\.1:8713:127\.0\.0\.1:8713' 带 -R+全形锚——wake-tunnel keeper ssh（-R 18713:127.0.0.1:8713·子串含 8713:127…）不匹配——假阳家族防线照守（单锚判据=命令行指纹独一串·双锚扩未来）。
-- **遗留知会（m-cos 面）**：①dev→sg 18713/18711 -R 腿（wake-tunnel keeper 持有）=新形后无消费方冗余——退役/留作备援归 m-cos/值席裁量（零害不急）②TOS 接入文档补写（8708 仅回环+跨机端口映射表=值席线 3214 配置修正随批）③v1 keeper 日志含 18714 残行（历史·已换正式腿无碍）。
+- **遗留知会（m-cos 面）**：①dev→sg 18713/18711 -R 腿（wake-tunnel keeper 持有）=新形后无消费方冗余——退役/留作备援归 m-cos/值席裁量（零害不急）②TCOS 接入文档补写（8708 仅回环+跨机端口映射表=值席线 3214 配置修正随批）③v1 keeper 日志含 18714 残行（历史·已换正式腿无碍）。
 
 ### 三六五 · sg 全席 GLM 重新启用毕（2026-12-13 16:3x +08 @bod·CEO 16:28 直令·配置面本席+重启窗 m-cos/值席）
 
 - **CEO 直令承录**：「把M-SG上重新启用glm模型」（16:28）——12-01 DS 切换的逆操作·GLM 重回主力。
 - **配置面毕（本席执行·merge 非 replace 照 12-01 教训）**：GLM 正形定位=bak-20261212-glm-official-switch（BASE_URL=127.0.0.1:8460/api/anthropic 代理形+ANTHROPIC_MODEL=glm-5.3-flash·**8460=bigmodel H1.1 代理缓解位·WAF 拦直连的既有解**）——merge 写回：GLM env 族换入+三键（skipTrue/theme dark/crossSession accept）+行为 env 五键全保+顶层 model 键删（GLM env 形生效）+fleet 属主 600+备份 bak-pre-glm-20261213T163x。**链路探针**：8460 代理 LISTEN 活+真请求 POST 200 ✓（12-01 的 HTTP 000 已不复存在）。
 - **重启窗毕（m-cos/值席·16:32 即窗·雷钉四步照守）**：13 席 respawn（tmux respawn-pane 同 sid resume 保卷）+13 pid 每席 1 单写断言 ✓+**K-1 双写窗自愈实锚**（cso/cto 二波双拉=resume 单飞闸败者自动退出零人工杀=B4 BN1 防线正向实证）+链路三锚（hello 探 4×200+真请求 POST 200+GLM-PROBE-OK 回执实锚·余 2 席 probe 值席节拍候）+healthz ok:true。**判据形演化注照纳**：8460 代理形下 transcript model=客户端内部名（claude-sonnet-5-5）·真值面=BASE_URL 8460 生效铁证——12-01 直连形「transcript model=glm」判据随代理形演化作废。
-- **裁量两笔**：m-duty-sde 席未切（env 剥四键特形独立通道·在途部署候令勿打断·**候 dsh 锁版部署毕补窗切齐**）+CEO 键 2/1/0 零涉（CALLER_TOKENS=TOS server 面非 claude settings 面）。
+- **裁量两笔**：m-duty-sde 席未切（env 剥四键特形独立通道·在途部署候令勿打断·**候 dsh 锁版部署毕补窗切齐**）+CEO 键 2/1/0 零涉（CALLER_TOKENS=TCOS server 面非 claude settings 面）。
 
 ### 三六六 · dsh 机位勘正+sg 残留清退毕（2026-12-13 16:5x +08 @bod·CEO 三连问实证+清退直令）
 
-- **CEO 三连问实证（8708/8709 机位·迁移完成度）**：活体双机现探——**8708+8709 均在 TOS 机**（127.0.0.1 双 LISTEN·tcos-bod.service=TOS BOD dsh conversation gateway）·sg 零监听（仅 TriMMC 8712+TriModel 3333/3334）·tcos.service 自述 migrated from sg 2026-12-11——**TriCompany OS 迁移完成度=CEO 认知全对**。
-- **我二传错位勘正（教训）**：m-cos 转呈卷「sg 的 dsh」「dsh-sg」表述→我未核活体二传「dsh 装在 sg」——**错**（实=TOS 机 dsh·锁版位 /srv/fleet/dsh-locked-0.2.2-rc.2/ 为 TOS 路径）——拓扑断言必活体现探禁信面推定（本席自犯·与既有教训同族再证）。「dsh-sg」=「服务 sg 客户端的 TOS 侧 dsh」混名（sg 席位=8708/8709 远程消费方）。
-- **sg 残留清退毕（CEO 直令「那就把sg上残留的dsh清了吧」）**：/srv/fleet/dsh-sg（旧安装位·99887 条目）+/home/fleet/.dsh（12-04 会话数据·**零凭据**——凭据真身在河源 R-HY 非 sg）——清前双零断言（现役配置/scripts/crontab/systemd 零引用+零进程）→**归档形清退**（tar 177MB→/srv/archive/dsh-sg-retire-20261213.tar.gz 可逆锚）→原位 rm→复探双 gone+零进程 ✓——混淆源除·TOS 旧位退役仍候窗照 CTO ⑤。
+- **CEO 三连问实证（8708/8709 机位·迁移完成度）**：活体双机现探——**8708+8709 均在 TCOS 机**（127.0.0.1 双 LISTEN·tcos-bod.service=TCOS BOD dsh conversation gateway）·sg 零监听（仅 TriMMC 8712+TriModel 3333/3334）·tcos.service 自述 migrated from sg 2026-12-11——**TriCompany OS 迁移完成度=CEO 认知全对**。
+- **我二传错位勘正（教训）**：m-cos 转呈卷「sg 的 dsh」「dsh-sg」表述→我未核活体二传「dsh 装在 sg」——**错**（实=TCOS 机 dsh·锁版位 /srv/fleet/dsh-locked-0.2.2-rc.2/ 为 TCOS 路径）——拓扑断言必活体现探禁信面推定（本席自犯·与既有教训同族再证）。「dsh-sg」=「服务 sg 客户端的 TCOS 侧 dsh」混名（sg 席位=8708/8709 远程消费方）。
+- **sg 残留清退毕（CEO 直令「那就把sg上残留的dsh清了吧」）**：/srv/fleet/dsh-sg（旧安装位·99887 条目）+/home/fleet/.dsh（12-04 会话数据·**零凭据**——凭据真身在河源 R-HY 非 sg）——清前双零断言（现役配置/scripts/crontab/systemd 零引用+零进程）→**归档形清退**（tar 177MB→/srv/archive/dsh-sg-retire-20261213.tar.gz 可逆锚）→原位 rm→复探双 gone+零进程 ✓——混淆源除·TCOS 旧位退役仍候窗照 CTO ⑤。
 
 ### 三六七 · W2 五行派工链断 2h 异常·即报（2026-12-13 19:23 +08 @bod·CEO 已知情速报）
 
@@ -2676,11 +2676,11 @@
 
 ### 三六八 · 河源备份运维窗毕（2026-12-13 19:5x +08 @bod·CEO 19:47「做吧」进窗·CTO 裁 A 长级形）
 
-- **互信预置毕**：TOS 侧生成备份专用 key（tcos-backup-key ed25519·tcos-backup-20261213）→R-HY fleet authorized_keys append（**一犯自纠**：首 append 经 root 通道落 /root/.ssh 错位——fleet 档零·sudo 补正 /home/fleet/.ssh/authorized_keys chown 600）→互信验证 **TOS→(ProxyCommand 经 sg tcos-tunnel-key)→R-HY =INTERTRANSIT-OK**（直连被 R-HY 阿里云 IP 限制拒=TOS 新源 IP·跳板形定形——备份链低频运维·不构成生产枢纽依赖）。
-- **首备验证毕**：TOS /var/lib/tri/tricompany/board 全档（5 条目·**board-member-tokens.env 含 CEO token 在内**）tar 2912B→scp 两机直传（ProxyJump 形·值面零出机）→R-HY /home/fleet/tcos-backups/ tzf 完整性验 ✓→TOS 侧临时清。
-- **CTO 裁 A 长级达成注**：「河源档扩 CEO 位 server-side 补录」=灾备档含 tokens env 达成（原河源零 CEO 位→灾备覆盖面含 CEO 位·server-side=两机直传不经人）——**短级单点定性解除条件达成**（灾备冗余到位·同机 bak 仍现役·河源=长级灾备位）。位面差（值席「主备份=sg」vs CTO「TOS 同机 bak」）注卷留值席随窗勘——周期自动化备份（timer 形）候窗另派不扩本窗范围。
-- **跳板误判勘正（CEO 指示触发复验·19:53）**：「R-HY 限 IP 需走 sg 跳板」=**错套记忆**（dev 机高频连触限 IP 场景≠TOS 新链路·拓扑断言禁推定再犯）——直连复验（fleet 档补正后）=**TOS→R-HY DIRECT-OK**（当时 Permission denied 根因=key root/fleet 错位非 IP 限——本地防火墙空+连接层本通）——**备份通道定形=直连**（跳板形作废撤·CEO「不用老走 sg 中介」达成）——白名单零需改。
-- **周期自动备份在役（CEO 19:55「周期自动备份也做了吧」进窗·systemd timer 形照 TOS 现役风格）**：tcos-backup.sh（tar board 档→scp 直连 tcos-backup-key→R-HY→清临时→keep 7 轮换+日志 backup.log）→base64 传装（heredoc stdin 透传失败改道·sudo 重定向坑一犯自纠 `>` 由本地 shell 执行改 tee 形）→**tcos-backup.service+timer**（OnCalendar 04:00 daily·Persistent=true·fleet User）→**enabled+next run 明 04:00 CST** ✓·脚本手跑实证（R-HY 侧 1950+1955 双档）——灾备闭环=同机 bak（短级）+R-HY 直连日备（长级）双面到位。
+- **互信预置毕**：TCOS 侧生成备份专用 key（tcos-backup-key ed25519·tcos-backup-20261213）→R-HY fleet authorized_keys append（**一犯自纠**：首 append 经 root 通道落 /root/.ssh 错位——fleet 档零·sudo 补正 /home/fleet/.ssh/authorized_keys chown 600）→互信验证 **TCOS→(ProxyCommand 经 sg tcos-tunnel-key)→R-HY =INTERTRANSIT-OK**（直连被 R-HY 阿里云 IP 限制拒=TCOS 新源 IP·跳板形定形——备份链低频运维·不构成生产枢纽依赖）。
+- **首备验证毕**：TCOS /var/lib/tri/tricompany/board 全档（5 条目·**board-member-tokens.env 含 CEO token 在内**）tar 2912B→scp 两机直传（ProxyJump 形·值面零出机）→R-HY /home/fleet/tcos-backups/ tzf 完整性验 ✓→TCOS 侧临时清。
+- **CTO 裁 A 长级达成注**：「河源档扩 CEO 位 server-side 补录」=灾备档含 tokens env 达成（原河源零 CEO 位→灾备覆盖面含 CEO 位·server-side=两机直传不经人）——**短级单点定性解除条件达成**（灾备冗余到位·同机 bak 仍现役·河源=长级灾备位）。位面差（值席「主备份=sg」vs CTO「TCOS 同机 bak」）注卷留值席随窗勘——周期自动化备份（timer 形）候窗另派不扩本窗范围。
+- **跳板误判勘正（CEO 指示触发复验·19:53）**：「R-HY 限 IP 需走 sg 跳板」=**错套记忆**（dev 机高频连触限 IP 场景≠TCOS 新链路·拓扑断言禁推定再犯）——直连复验（fleet 档补正后）=**TCOS→R-HY DIRECT-OK**（当时 Permission denied 根因=key root/fleet 错位非 IP 限——本地防火墙空+连接层本通）——**备份通道定形=直连**（跳板形作废撤·CEO「不用老走 sg 中介」达成）——白名单零需改。
+- **周期自动备份在役（CEO 19:55「周期自动备份也做了吧」进窗·systemd timer 形照 TCOS 现役风格）**：tcos-backup.sh（tar board 档→scp 直连 tcos-backup-key→R-HY→清临时→keep 7 轮换+日志 backup.log）→base64 传装（heredoc stdin 透传失败改道·sudo 重定向坑一犯自纠 `>` 由本地 shell 执行改 tee 形）→**tcos-backup.service+timer**（OnCalendar 04:00 daily·Persistent=true·fleet User）→**enabled+next run 明 04:00 CST** ✓·脚本手跑实证（R-HY 侧 1950+1955 双档）——灾备闭环=同机 bak（短级）+R-HY 直连日备（长级）双面到位。
 
 ### 三六九 · M-6 合包激活窗闭合·32min 全环·三裁（2026-12-13 22:01 +08 @bod·窗令 21:27→闭合 21:59）
 
@@ -2691,9 +2691,9 @@
 
 ### 三七〇 · 三步走路线承录+R 面接线差距实勘卷（2026-12-13 23:3x +08 @bod·CEO 23:29 三步裁·暂停态中只读实勘）
 
-- **CEO 三步走路线承录**：①B10 在现形态（施工+生产混杂 M 面）收尾直接验收（施工面 W0-W2 全毕+bod-relay 已 enabled——余=值面族真跑面料 CTO 候+B10-4 门禁+CEO 实用验收段·工时段一到即排）②验收毕·实勘 TriRMC+TriRLC 接线 TOS 与 M 面差距（本卷=实勘首拍）③以 TriMLC 为施工方·开始 TriRMC 施工（施工方/生产方机位级隔离落地——TriMLC 8713 施工·TriRMC 8710 河源生产）。
-- **派工链通定谳（22:47 实锚）**：BOD→TOS（caller dev 借形）→native_first_requested→bridge_fallback→**delivered_bridge·lifecycle accepted**（r-duty-sde 席达）+心跳 200（x-internal-token 单头形）+roster 15 席 bootstrap-ok（r-duty-* 命名域现成）+token 哈希对表 c97d3ccd 双侧一致——**401 假象自勘**（我探针双头形错+JSON 双层解析漏——真断点不存在）。
-- **R 面接线差距盘点九项（TriRMC 8710 vs TriMLC 8713）**：①端点谱=TriRMC 18 条 internal 全骨架（agents/heartbeat/tasks×4/chat/config×4/cron/events×2）②message 端点形存在且规范（queued→running 状态机+404 agent_not_found+timeout 夹紧 30-600s）③鉴权=x-internal-token 单头同族形 ✓+值已对表 ④roster=15 席现成 ⑤**healthz 差**=TriRMC 无 seats 数组（M-6 新防线未达）+**cron degraded=true**（jobCount 7·状态候勘）⑥**native-first 直达失败候细勘**（message 端点在但 TOS native_first_requested 后走 bridge 兜底——响应形/席名解析形差·结果已达非阻断）⑦**通道安全面差**=TriRMC 8710=0.0.0.0 外网裸监听（x-internal-token 鉴权但暴露面大）vs TriMLC 8713=127.0.0.1 内网形——加固候 ⑧**常驻化差距**=TriRMC 无 resident-dispatch/keeper 形（TriRLC 族=CLI seat-sessions 形——B8 常驻桥仅 TriMLC）——R 面常驻化=B8 门禁余项重推移植对象 ⑨sessions 形差=TriRMC registry 快照形（claude agents --json 采集+sessionId 三阶解析 v1.2）vs TriMLC keeper 恒持形。
+- **CEO 三步走路线承录**：①B10 在现形态（施工+生产混杂 M 面）收尾直接验收（施工面 W0-W2 全毕+bod-relay 已 enabled——余=值面族真跑面料 CTO 候+B10-4 门禁+CEO 实用验收段·工时段一到即排）②验收毕·实勘 TriRMC+TriRLC 接线 TCOS 与 M 面差距（本卷=实勘首拍）③以 TriMLC 为施工方·开始 TriRMC 施工（施工方/生产方机位级隔离落地——TriMLC 8713 施工·TriRMC 8710 河源生产）。
+- **派工链通定谳（22:47 实锚）**：BOD→TCOS（caller dev 借形）→native_first_requested→bridge_fallback→**delivered_bridge·lifecycle accepted**（r-duty-sde 席达）+心跳 200（x-internal-token 单头形）+roster 15 席 bootstrap-ok（r-duty-* 命名域现成）+token 哈希对表 c97d3ccd 双侧一致——**401 假象自勘**（我探针双头形错+JSON 双层解析漏——真断点不存在）。
+- **R 面接线差距盘点九项（TriRMC 8710 vs TriMLC 8713）**：①端点谱=TriRMC 18 条 internal 全骨架（agents/heartbeat/tasks×4/chat/config×4/cron/events×2）②message 端点形存在且规范（queued→running 状态机+404 agent_not_found+timeout 夹紧 30-600s）③鉴权=x-internal-token 单头同族形 ✓+值已对表 ④roster=15 席现成 ⑤**healthz 差**=TriRMC 无 seats 数组（M-6 新防线未达）+**cron degraded=true**（jobCount 7·状态候勘）⑥**native-first 直达失败候细勘**（message 端点在但 TCOS native_first_requested 后走 bridge 兜底——响应形/席名解析形差·结果已达非阻断）⑦**通道安全面差**=TriRMC 8710=0.0.0.0 外网裸监听（x-internal-token 鉴权但暴露面大）vs TriMLC 8713=127.0.0.1 内网形——加固候 ⑧**常驻化差距**=TriRMC 无 resident-dispatch/keeper 形（TriRLC 族=CLI seat-sessions 形——B8 常驻桥仅 TriMLC）——R 面常驻化=B8 门禁余项重推移植对象 ⑨sessions 形差=TriRMC registry 快照形（claude agents --json 采集+sessionId 三阶解析 v1.2）vs TriMLC keeper 恒持形。
 - **实勘结论**：R 面接线骨架全通（派工可用态·bridge 兜底）——差距=防线类（seats/常驻化）+形态类（native 直达）+安全类（0.0.0.0 裸监听加固）三类九项——**TriMLC 施工 TriRMC 的施工清单现成**（三类九项=施工批素材）。
 
 ### 三七一 · 23:50 迁移窗失败·CEO 批代跑手工补迁毕（2026-12-14 00:0x +08 @bod·CEO 00:02「按方案一代跑」）
@@ -2705,16 +2705,16 @@
 ### 三七二 · 后窗批四事齐活·R4 派序·三笔令（2026-12-14 02:28 +08 @bod·夜段）
 
 - **sde 乱码根因实锤+修形**（CEO 02:16 报 API Error）：输出 token 无限循环冲爆 128000 output 上限=API 整拒（流式层可见·transcript 不落·turn 废）——**修形**：本机 settings 加 CLAUDE_CODE_MAX_OUTPUT_TOKENS=32000（加键零覆盖）+**sde respawn 毕**（pid 2476·同 sid resume 卷保留+新 env 生效+ctx 清爽——复活纪律照守）——BOD 实勘三层零命中文本层（乱码=流式中间态 TUI 可见）+87 次 compaction 间隔递密实锚——**「压缩前主动收口」纪律立·CTO 定形卷出**（20261214-precompaction-closeout-discipline 树）。
-- **轻窗二序毕（fsd 接管 6min 全谱·卷 bod-f12）**：件① T3 配置回退三断言绿（TRIRMC_HOST→127.0.0.1·ss/回环 200/外网拒·TriRMC restart pid 1201294）+件② TRIRMC_INTERNAL_TOKEN 轮换**四点同值 sha8=5563cb42**（河源 unit+河源进程+TOS 单值键+TOS 表条目·备份双锚·tmp 清）——**轮换前双端错位实锚**（TOS≠河源=TOS→河源 401 断链在先=静默降级族——**bridge fallback 真根因**·native-first 401→兜底）——读数勘正（65B 文件哈希伪读 vs 纯值基准）·D-46 二犯自领（fsd 面·卷零带+轮换消险）。
+- **轻窗二序毕（fsd 接管 6min 全谱·卷 bod-f12）**：件① T3 配置回退三断言绿（TRIRMC_HOST→127.0.0.1·ss/回环 200/外网拒·TriRMC restart pid 1201294）+件② TRIRMC_INTERNAL_TOKEN 轮换**四点同值 sha8=5563cb42**（河源 unit+河源进程+TCOS 单值键+TCOS 表条目·备份双锚·tmp 清）——**轮换前双端错位实锚**（TCOS≠河源=TCOS→河源 401 断链在先=静默降级族——**bridge fallback 真根因**·native-first 401→兜底）——读数勘正（65B 文件哈希伪读 vs 纯值基准）·D-46 二犯自领（fsd 面·卷零带+轮换消险）。
 - **件④ 本机 env 供给毕（BOD 亲改形·值零出机管道）**：河源值 scp 直传→本机 settings 加 TRIMC_INTERNAL_TOKEN（64len·加键零覆盖）→**纯值 sha8=5563cb42 对表 fsd 基准全绿**——TriMLC 三族消费链 CLI 形即通·daemon 侧候重启窗。
-- **发现面**：件① 后 TOS→河源通道断=**通道形缺非新故障**（T3 回退公网关死=预期后果·CTO 债裁承）——修复随河源域施工窗=R4 bare push 链窗（河源侧反向持有隧道腿·CTO 枢纽裁同构·tcos-backup-key 互信现成）+sg-RHY key 面勘+错位时长回溯随手——**R4=河源施工批前置件**（河源 bare→sg git 流转依赖）。
+- **发现面**：件① 后 TCOS→河源通道断=**通道形缺非新故障**（T3 回退公网关死=预期后果·CTO 债裁承）——修复随河源域施工窗=R4 bare push 链窗（河源侧反向持有隧道腿·CTO 枢纽裁同构·tcos-backup-key 互信现成）+sg-RHY key 面勘+错位时长回溯随手——**R4=河源施工批前置件**（河源 bare→sg git 流转依赖）。
 - **三笔令**：①后窗批销窗准（四事齐活闭合）②M-6 销窗第三笔确认（文书形齐·勿再候）③**R4 窗准派今夜轻窗三序**（隧道 keeper 模板复制改形+key 面勘+回溯随手——河源施工批开工前置件）。
 
 ### 三七三 · R4 窗闭·树二验收 PASS 销账·夜段收束（2026-12-14 03:11 +08 @bod）
 
-- **R4 窗三件毕销窗**（COO 呈·fsd 6min 级再快形）：件A 隧道腿建毕（bod-tcos-tunnel-rhy.service pid 1204098·TOS 侧 18710 回环 healthz 200+新 token 经隧道 200+外网拒三断言绿·回滚锚三件）+件B key 面勘毕（「互信现成」前提崩实锚→新铸专用 key 正形·双 pin）+件C 错位勘毕（断链窗≈38.5h 实锚 12-12 起）——**判据双达=河源 bare→sg git 流转通+TOS→河源派工通道形定**——三窗并销（M-6+后窗批+R4）。
+- **R4 窗三件毕销窗**（COO 呈·fsd 6min 级再快形）：件A 隧道腿建毕（bod-tcos-tunnel-rhy.service pid 1204098·TCOS 侧 18710 回环 healthz 200+新 token 经隧道 200+外网拒三断言绿·回滚锚三件）+件B key 面勘毕（「互信现成」前提崩实锚→新铸专用 key 正形·双 pin）+件C 错位勘毕（断链窗≈38.5h 实锚 12-12 起）——**判据双达=河源 bare→sg git 流转通+TCOS→河源派工通道形定**——三窗并销（M-6+后窗批+R4）。
 - **3333 双门收口急停撤回**（02:47 COO 急停·最高优先）：前勘误判反转——3333 真身=**trimodel.service 现役单元（TriModel config-plane·LG-054）守护拉起**非孤儿（cmd 相对路径跨仓推定漏 cwd 勘=对象断言教训再犯实例·COO/fsd 面自领）——一层 kill 亦作废（systemd 即拉恢复 pid 1206007·零实质损）——3333=合法公开监听面照守·TriModel 鉴权加固=另题候 CTO。
-- **树二施工段 6 分钟全节点毕+验收 PASS 销账**（02:53 启动→02:57 归并注→03:11 销账）：T1-T4/N1-N6 全节点 PASS·**主测=BOD 独立复测**（件② 三断言亲测全绿+件① 防线字段翻转 seats_degraded=False✓——**字段名分野自勘**：首测查 seats 数组=查错面·真字段=seats_degraded 布尔）+seats null=常驻化候窗正常态+cron degraded 残=正常形（12-20 第 15 试自然清）——**escalated 真读数=细勘线非窗判据**（TOS dispatch r-duty- 席 bridge_fallback→escalated 维持·native 形态+桥形双败根因候 COO/CTO 细勘）——销账 exec-complete→accepted·随批挂账（escalated 细勘/常驻化候窗/12-20 第 15 试/FADE-001-IPD-FADE008 验收树候令）。
+- **树二施工段 6 分钟全节点毕+验收 PASS 销账**（02:53 启动→02:57 归并注→03:11 销账）：T1-T4/N1-N6 全节点 PASS·**主测=BOD 独立复测**（件② 三断言亲测全绿+件① 防线字段翻转 seats_degraded=False✓——**字段名分野自勘**：首测查 seats 数组=查错面·真字段=seats_degraded 布尔）+seats null=常驻化候窗正常态+cron degraded 残=正常形（12-20 第 15 试自然清）——**escalated 真读数=细勘线非窗判据**（TCOS dispatch r-duty- 席 bridge_fallback→escalated 维持·native 形态+桥形双败根因候 COO/CTO 细勘）——销账 exec-complete→accepted·随批挂账（escalated 细勘/常驻化候窗/12-20 第 15 试/FADE-001-IPD-FADE008 验收树候令）。
 - **quota 面**：GLM W80 穿越（03:10·weekly 80%·fiveh 16pt/h——W70 已过·W90 急停阈值接近——CFO W99 链在岗·值守照守·施工无停工令承通道 C）。
 
 ## §三七四·B10 三缺陷全闭（CEO 实用验收段·验收 PASS 销账）
@@ -2735,11 +2735,11 @@
 
 - **时段**：2026-12-14 14:30～15:40（CFO 电源门 FAIL→COO 加急 31%→收边令两发→全席断点收口）
 - **电面全谱**：53%（14:30 CFO）→43%（14:56 COS）→37%（15:16 COS 二催）→31%（15:36 COO·放电加速 0.6%/min）——**关机线提前 ~16:25±**；COS 知情值守加密注视在挂·E1-5 低电闸触发即升级；CEO 三转呈未回示下（默认不知情/离机·预案照走）
-- **B10 TOS 统一 TUI 部署段·断点（m-fsd 断点报 15:39·收边线内）**：四层毕三——①TriRLC dist+依赖闭包（64.7MB 自含集）部署 TOS ✅ boot 冒烟绿 ②bod-chat node wrapper ✅（bash 包装+env 投影值面零出机·python rich 旧件归档 .bak-pre-node-tui-20261214）③上游两仓两笔修 ✅（TriCode b9a8bf3 bodRelayMode 路由修+f02f38f transport 注入修·build+patch 已落 TOS）④**端到端一发断言 ⏳ 未绿**（401/ENOENT 均消但回执未现·疑 pty 驱动窗时序/TUI boot 态）——**复电续作锚**：TOS pty 驱动器 /tmp/bodchat-pty-drive3.py 在+判读 capture3+疑点 relay WS 活体诊断
+- **B10 TCOS 统一 TUI 部署段·断点（m-fsd 断点报 15:39·收边线内）**：四层毕三——①TriRLC dist+依赖闭包（64.7MB 自含集）部署 TCOS ✅ boot 冒烟绿 ②bod-chat node wrapper ✅（bash 包装+env 投影值面零出机·python rich 旧件归档 .bak-pre-node-tui-20261214）③上游两仓两笔修 ✅（TriCode b9a8bf3 bodRelayMode 路由修+f02f38f transport 注入修·build+patch 已落 TCOS）④**端到端一发断言 ⏳ 未绿**（401/ENOENT 均消但回执未现·疑 pty 驱动窗时序/TUI boot 态）——**复电续作锚**：TCOS pty 驱动器 /tmp/bodchat-pty-drive3.py 在+判读 capture3+疑点 relay WS 活体诊断
 - **本机侧**：bod-chat.cmd→trirlc chat --bod 链不受扰；TriCode 本机 dist 已更新（本机下次 chat --bod 吃两修）
-- **断电预案在挂**：TOS/sg/河源三机不受扰（relay/holder/部署物全在 TOS）·挂账族全在仓（台账 committed）·复电后 BOD 按上线报到链复活（D-52·向 cao 发报到信请上线工作清单）·m-fsd 按断点报续作
+- **断电预案在挂**：TCOS/sg/河源三机不受扰（relay/holder/部署物全在 TCOS）·挂账族全在仓（台账 committed）·复电后 BOD 按上线报到链复活（D-52·向 cao 发报到信请上线工作清单）·m-fsd 按断点报续作
 - **今日已毕面**（复电后无需重做）：B10 三缺陷全闭（§三七四）·梳理卷（四步走 1+2 步）·W51 周记条 2.1·standing ruling·W51 手工补迁·河源灾备 timer·GLM 重启用·sg dsh 清退
-- **候令族**（复电后）：B10 TOS 端到端断言毕报·技术债七项裁序·FADE-001/IPD/FADE-008 四步走 3+4 步（优化方案圈选+测试验收）·B10 CEO 实用验收（本机 bod-chat/trirlc chat 复测）·W6 12-20 周迁第 15 试
+- **候令族**（复电后）：B10 TCOS 端到端断言毕报·技术债七项裁序·FADE-001/IPD/FADE-008 四步走 3+4 步（优化方案圈选+测试验收）·B10 CEO 实用验收（本机 bod-chat/trirlc chat 复测）·W6 12-20 周迁第 15 试
 - 技术债累计七项：①部署构建链无管线 ②holder 原生投递四堵点 ③seatDirectory 缺位 ④dispatch 不入 chat 回填环 ⑤TUI 运行中 401 raw ⑥relay 零 prompt 级日志 ⑦TriRLC 部署包 tar 三返教训（robocopy @splat+/XJ 坑·64.7MB 自含集配方在案）
 - commit：78367d195（§三七四）·本卷随发
 
@@ -2752,12 +2752,12 @@
 
 ## §三七六·B10 端到端+投递面鉴权双闭（CEO 双实测·验收 PASS）
 
-- **时段**：2026-12-14 19:00～20:17（CEO TOS transport not running→诊断修→双绿→CEO 消息发不出→token 对齐→真收真回）
-- **端到端修复（m-fsd 19:42 完工+CTO 20:0x 合入 APPROVE）**：三层根因——①acp-client CONNECTING 时 boot initialize 已 writeLine 旧守卫抛 transport not running ②relay 扇出 dsh raw type:text/final vs TUI 只认 ACP sessionUpdate ③本机 wrapper 嵌套 cmd AutoRun 重置 PATH+UTF-8 注释误读。修=TriCode 3927980（pendingLines+raw→ACP 归一）·**CTO 合入 dev 56d8f5d→3927980 fast-forward**（独立门禁 tsc+tui 98/98+acp 9/9+digest 17/17 全过·裁决卷 0501a383d）·wrapper 单 cmd+ASCII+CRLF（hash A83B2982FC52 BOD 复核一致）。CEO TOS 实测 OK 已是新 TUI。
-- **投递面鉴权修复（m-fsd 20:17 完工）**：根因=TOS tcos.env TCOS_TOKEN_RLC（e8e7d5…）/TCOS_TOKEN_MLC（b6f724…）与本机现役门值（89fa0b84ca6a）不一致——本机同一 User TRILC token 对 8711/8713 roster 均 200·TOS 两域 401。修=机内值面直传（PowerShell→SSH stdin）TOS 原子更新两键+tcos 重启（pid 101232→146451·/proc 三键 hash 全 match）。**RIRMC 未改**（原值探 18710 healthz+agents 双 200·staffing/roster 404=端点未实现非同族 token 错）。r-local disabled=seat-registry.ts 固定投影非鉴权失败。
-- **BOD 独立复测**：TOS TCOS_TOKEN_RLC 哈希 89fa0b84ca6a=本机值一致·roster 401→200·tcos active+routes/auth 双真·relay queue 0。
-- **断言**：TOS 三域 seats/summary m-local ok 15/15+r-hy ok+m-sg ok 14/14·holder 实跑 tcos-dispatch --employee r-cos ok:true 4811ms 回 R-COS-HOLDER-OK·journal 仅 dispatch_created→delivered_bridge 无 fallback（直达 COS 正形）。
-- **候 CEO 复测**：TOS bod-chat 重发原消息（小贾没回么）——r-cos 真收真回。
+- **时段**：2026-12-14 19:00～20:17（CEO TCOS transport not running→诊断修→双绿→CEO 消息发不出→token 对齐→真收真回）
+- **端到端修复（m-fsd 19:42 完工+CTO 20:0x 合入 APPROVE）**：三层根因——①acp-client CONNECTING 时 boot initialize 已 writeLine 旧守卫抛 transport not running ②relay 扇出 dsh raw type:text/final vs TUI 只认 ACP sessionUpdate ③本机 wrapper 嵌套 cmd AutoRun 重置 PATH+UTF-8 注释误读。修=TriCode 3927980（pendingLines+raw→ACP 归一）·**CTO 合入 dev 56d8f5d→3927980 fast-forward**（独立门禁 tsc+tui 98/98+acp 9/9+digest 17/17 全过·裁决卷 0501a383d）·wrapper 单 cmd+ASCII+CRLF（hash A83B2982FC52 BOD 复核一致）。CEO TCOS 实测 OK 已是新 TUI。
+- **投递面鉴权修复（m-fsd 20:17 完工）**：根因=TCOS tcos.env TCOS_TOKEN_RLC（e8e7d5…）/TCOS_TOKEN_MLC（b6f724…）与本机现役门值（89fa0b84ca6a）不一致——本机同一 User TRILC token 对 8711/8713 roster 均 200·TCOS 两域 401。修=机内值面直传（PowerShell→SSH stdin）TCOS 原子更新两键+tcos 重启（pid 101232→146451·/proc 三键 hash 全 match）。**RIRMC 未改**（原值探 18710 healthz+agents 双 200·staffing/roster 404=端点未实现非同族 token 错）。r-local disabled=seat-registry.ts 固定投影非鉴权失败。
+- **BOD 独立复测**：TCOS TCOS_TOKEN_RLC 哈希 89fa0b84ca6a=本机值一致·roster 401→200·tcos active+routes/auth 双真·relay queue 0。
+- **断言**：TCOS 三域 seats/summary m-local ok 15/15+r-hy ok+m-sg ok 14/14·holder 实跑 tcos-dispatch --employee r-cos ok:true 4811ms 回 R-COS-HOLDER-OK·journal 仅 dispatch_created→delivered_bridge 无 fallback（直达 COS 正形）。
+- **候 CEO 复测**：TCOS bod-chat 重发原消息（小贾没回么）——r-cos 真收真回。
 - **值面事件裁**：m-fsd 自领初勘 systemctl cat caller token 值进工具输出（未写仓未转发）——BOD 裁触发式轮换不立即（下次 relay 重启窗顺手轮换·外传即立即轮换）。
 - **债挂账**：TriRLC 零 URL 测试 env 继承面·18709 keeper 持久化候运维窗（schtasks 注册 Access denied·当前裸 ssh 腿）·测试挂起族 P2（CTO 随卷登记非本包引入）。
 - **电源态回退**（COS 20:16）：AC 又断 75% 放电（快充 1.5h 6%→79% 后断·疑插头松脱）——再触闸估 ~4-5h 窗非紧急·请 CEO 核插座。
@@ -2767,7 +2767,7 @@
 
 - **令源**：CEO 20:4x 定谳「TUI 与 daemon 常驻席合一=attach 形」（daemon 唯一会话持有者·TUI=渲染+输入前端）+origin 标记/渲染区分补笔（20:4x）+冷启动必败 P1（CEO 00:08 实测）。
 - **attach 形施工**（m-fsd 21:11 完工·CTO 22:03 APPROVE）：TriRLC 373bf39+TriCode b5d6315——SeatSessionManager 订阅/扇出/transcript 回填+loopback WS attach 端点（token 首帧鉴权）+deliver 复用单飞闸+daemon-attach 第三后端+origin 四标签（Holder [daemon]/You [tui]/回 holder/回我）+seat_busy 排队重试+退出不杀席。六断言全 PASS+BOD 复测（attach history 200·26KB 在流）。
-- **四点修**（CEO 22:14 TOS 实测四点·m-fsd 23:45 完工·CTO 23:51 APPROVE）：②attach 中间态三路透传（token 流/tool_call/tool_result·修复前全丢=死机感根因·88 帧 progress 活捕）③排队 409 读数+180s 超时④面域隔离（TRILC_PROJECT_ROOT+per-seat cwd 机制+历史档迁移垫片+域认知注入——r-cos 自称 r-cos+列全 r-14 席+m- 系标他域）。TriRLC e041696+TriCode 128eae6。
+- **四点修**（CEO 22:14 TCOS 实测四点·m-fsd 23:45 完工·CTO 23:51 APPROVE）：②attach 中间态三路透传（token 流/tool_call/tool_result·修复前全丢=死机感根因·88 帧 progress 活捕）③排队 409 读数+180s 超时④面域隔离（TRILC_PROJECT_ROOT+per-seat cwd 机制+历史档迁移垫片+域认知注入——r-cos 自称 r-cos+列全 r-14 席+m- 系标他域）。TriRLC e041696+TriCode 128eae6。
 - **cwd 终版**（CEO 22:47/22:49/23:50 三定谳）：trirlc-repo 新建域默认根+七仓工作副本（TriRLC/TriCode/TriCompany/TriMetaverse/TriRMC/TriMEM/TriTraining·BOD 23:58 拉入+探针清）+**14/14 席=域默认根**（r-fsd 特例撤·seats-rlocal.json 零覆盖条目·per-seat 机制保留候用）。
 - **冷启动修**（CEO 00:08 实测②③全败+BOD 根因实锤=discovery 只挑 running·测试序掩盖冷场景·m-fsd 00:18 完工·CTO 00:21 APPROVE）：discovery stopped 放行+ignite 公有化幂等（attach 时点懒拉起）+onFallback 六因显式 stderr（禁静默换形·CEO 债单笔）+exit handler 竞态修。TriRLC 426696b·**BOD 复测承证**（冷场景直跑 attach 成功·pid 9356·resume 3c60212b 续档）·**GH 腿恢复补推·四腿全在链**（挂账销账）。
 - **面域勘正笔**（CEO 22:28 指正）：TriMLC=施工面/TriRLC=生产面——BOD 误派 r-fsd 施工令已撤（r-fsd 只读摸底零实害·候令态）——码面施工归施工方 TriMLC（m-fsd·GLM 形换防后不撞限流）——矩阵 R-local 适用=生产运维勘修非码面施工。
@@ -2785,7 +2785,7 @@
 
 ## §三七九·TD-024 两面四域命名缺陷统一批+四路派工+BOD 位三形勘正（2026-12-15 21:24～21:29）
 
-- **令源**：CEO 21:24 两件——①**跳 1 勘正（BOD 位三形）**：TOS 上 BOD=**自研 TUI+DSH**（7×24 在线·随时接入·接入灵活=**未来统一使用形**）；现 claude 宿主会话（TriMLC 侧）=**暂时 BOD 位**（过渡形）②**TD-024 统一批**（「此方案一并在这里统一批，看到即可派工」）——三裁全批：标准口径准（M面=Tri-Meta 元虚拟/R面=Tri-Reality 元现实·四域键 mmc/mlc/rmc/rlc·禁机器名代域名·机器名仅机位语境）／P1-P4 路径准／D2 并入由 CTO 核；**D3**（CEO 21:12 自令增补·鉴权身份表语义缺陷·caller 5 席键/daemon 4 域键/board ceo+四域 COS/dev 键退役/bod 转形预留）随统一批覆盖·目标形照卷 §六裁 4。
+- **令源**：CEO 21:24 两件——①**跳 1 勘正（BOD 位三形）**：TCOS 上 BOD=**自研 TUI+DSH**（7×24 在线·随时接入·接入灵活=**未来统一使用形**）；现 claude 宿主会话（TriMLC 侧）=**暂时 BOD 位**（过渡形）②**TD-024 统一批**（「此方案一并在这里统一批，看到即可派工」）——三裁全批：标准口径准（M面=Tri-Meta 元虚拟/R面=Tri-Reality 元现实·四域键 mmc/mlc/rmc/rlc·禁机器名代域名·机器名仅机位语境）／P1-P4 路径准／D2 并入由 CTO 核；**D3**（CEO 21:12 自令增补·鉴权身份表语义缺陷·caller 5 席键/daemon 4 域键/board ceo+四域 COS/dev 键退役/bod 转形预留）随统一批覆盖·目标形照卷 §六裁 4。
 - **派工与回执（同窗快链·令到 4 分钟内三路毕）**：P1 CAO 术语正身 **TC 89b9ad8**＋D3 鉴权身份语义正身 **TC f1e630a**（两面定义+域标准代指键表+禁用口径+三道门身份表全入册·registry 89b9ad8..f1e630a 推达对表一致）；P4 RDT 培训同步 **TC 68009f3f**（code-map 1.3.0→1.4.0·路由矩阵改标准键+§一·d 域键标准口径与旧键别名对照节·机位语境合法保留如实注·D3 培训叙述候 P2 落地随批教）；**P2+D2+D3 三表键重铸已派 CTO**（inferTargetDomain/COS_HANDLE/seat-registry 换标准键+读面别名归一+CU-02 面属核定+11 测试文件同批·施工窗 CTO 定·FSD→STE 链·工程文档+scripts 9 件随批）；COS 台账 TD-024 wait-ruling→**in-progress**（TMV 738564e9e·批录含 D3 并批注·周巡检加项跟踪四路）。
 - **BOD 自面勘正**：W51 梳理卷三处——跳 1 补 BOD 位三形勘正条＋§一 跳 2 路由矩阵改标准键（rmc/rlc/mmc/mlc）＋卷头勘正批注（旧键=修复前码面现值如实注·别名兼容四对 r-hy↔rmc/r-local↔rlc/m-sg↔mmc/m-local↔mlc）。
 - **边界**：TCOS_DAEMON_ROUTES 键=路由前缀非域名**保留不动**；token 键名不在本债；历史 journal append-only 不改写·读面旧→新别名归一≥1 release 窗。
@@ -2911,16 +2911,16 @@
 - **批间对表日历兜底方案 v0.1（COO 合议产出 11:18:45）BOD 径裁批准**：日一拍 11:30+08（config-driven·batch_review_fallback_cron 可改）+触发三形（常拍例行/升级拍>24h 未收口批督办/补拍防事件丢失）+静默升级两道（连续 2 拍读不到→升 COS+BOD 知会/常拍有事分级处置）+落位=cron 复用现有机制零新面+拍记行即探——裁形=D-39 全域授权（cron 计划任务节律面·非任务书生效面非排窗）径裁·事后呈报 CEO 知情；**生效条件=COS 批间对表 owner 会签齐**（会签请求已发 COS）·齐后 COO 落 config 即役。
 - **准令已发（11:19:19·COO 呈批卷补充）**：COS owner 会签 APPROVE 已达（11:18:44·三面全采·与护栏 v0.4 勘正形接线正形确认）——候批面齐套·BOD 准令发出·COO 落 config 即役·毕报 BOD+COS。**候批面「日历兜底候 COO 合议」项销**。
 - **CTO 接令回执（11:19:34·D-15·派工单 03435ee27·FSD 执行中）**：技术裁决三点定形——①挂出件例外三分支形（fade001-loop+ipd=例外开形必带 opinion_entry_ref·缺=新具名码 charter_escalation_opinion_anchor_required；agile 原态照守；minimal 拒照用原码）②entry_ref 必载=400 charter_entry_ref_required_on_escalation·普通 charter 零破坏③聚合键=按入口件聚合查询（batch-reports 不加列）·阈值 env FADE008_ESCALATION_THRESHOLD 默认 2 card 可覆（兜底三律）——门禁=node --test 三件正反案+零破坏回归案·FSD 提审后 CTO 独立 worktree 复核合入·毕报 BOD+COS。
-- **COO 毕报（11:19:58）——兜底节律线闭环**：cron 已落役（session cron 692cbb2f·日拍 11:33 位=11:30+3min 错峰防整点共振·首拍今日 12:03·次拍起日 ~11:33-12:03 窗）——拍面=发 COS 兜底拍 beat（读 batch-reports 尾段+TOS 状态根→拍记一行→有事分级照方案 v0.1）·config 留痕 batch_review_fallback_cron=11:33 日拍·漏拍防=升级拍/补拍两形在。
+- **COO 毕报（11:19:58）——兜底节律线闭环**：cron 已落役（session cron 692cbb2f·日拍 11:33 位=11:30+3min 错峰防整点共振·首拍今日 12:03·次拍起日 ~11:33-12:03 窗）——拍面=发 COS 兜底拍 beat（读 batch-reports 尾段+TCOS 状态根→拍记一行→有事分级照方案 v0.1）·config 留痕 batch_review_fallback_cron=11:33 日拍·漏拍防=升级拍/补拍两形在。
 - **COS 知会（11:19:50）——施工件一+二毕+新令转达闭环**：①governance-loop.md §11 agile 外壳分支节入册（§11.1 三类走线/§11.2 四步/§11.3 升级条款+护栏 v0.4 勘正形/§11.4 分流分层+四道闸·引锚定义案 v0.4+泳道图+O3 底座·0085cb00e）+project.md 一行索引（L116·零新协议面）②施工件三接续开工（batch-plan 37 条实操）③**CAO 文档版本族标识制度已立**（TC e1d5106·version-governance.md §九：doc_family+family_role 三态/同族效力检验三步/判读口诀/fade 化路径四件·首用示范=agile-shell 族 flowchart=companion binds_spec_version=v0.3）——转达链毕（CEO 令→COS→CAO 裁产出→知会 BOD）。
 - **施工件三全链毕（COS 知会 11:24:21）——v0.4 三施工件全毕·首例 batch-plan 全链走通**：CPO 会签 PASS 零打回（3eabd2e19·四查全过）→六批任务书铸造+登记毕（faefa3976·charter-staging/rc1-agile-batches/charter-rc1-B1..B6·三锚齐备料）→COO 交单毕（G1 分流终裁·拆树派工面候 COO·D-27 v4 链序照守）——首例全链=批次规划件→会签→铸造→登记→交单（11:15 批示→11:24 走通·9 分钟）·37 条意见书铸成 6 批（B1..B6）·候 COO 拆树派工接 fade-008。
 
-## §三九二·BOD→TOS→四域连通性活体五轮探针（CEO 11:33:43 问·2026-12-16 11:36）+O3 二扩毕·批后六线全毕
+## §三九二·BOD→TCOS→四域连通性活体五轮探针（CEO 11:33:43 问·2026-12-16 11:36）+O3 二扩毕·批后六线全毕
 
-- **活体探针五轮**（本机/TOS 公网/sg/河源/TOS 机本地+三隧道尾端验证·不凭旧证）。
-- **主链全通结论**：①BOD→TOS=✅（bod-dsh-tunnel keeper 在役 Status=Ready·本机 127.0.0.1:18708→TOS 8708·tri-company-os ok·routes_loaded·auth caller+daemon=true·board ok·uptime 38773s=release 时刻对上）②TOS→sg mmc=✅（TOS 机 127.0.0.1:8712 隧道尾端 trimc ok）③TOS→河源 rmc=✅（TOS 机 127.0.0.1:8710 隧道尾端 trirmc ok·mcLedger ok）④mlc→mmc=✅（mc_link connected）⑤**rlc→rmc=⚠️ degraded（ECONNREFUSED·11805 败·挂账已知线·-J sg 绕行先例在役）——非 TOS 主链断·系 rlc 直连河源面**。
-- **设计注**：TOS 8708 绑 127.0.0.1 仅回环=安全设计（公网不裸奔·外部走隧道）——本机/sg 公网直连 timeout 非故障。
-- **小瑕疵如实注**：rmc cron degraded=14 连败（河源 DEM-009 已知挂账线）·mmc cron consecutiveFailures=1（小）·TOS build git_commit=unknown（release 版元信息缺·留意项候窗补）。
+- **活体探针五轮**（本机/TCOS 公网/sg/河源/TCOS 机本地+三隧道尾端验证·不凭旧证）。
+- **主链全通结论**：①BOD→TCOS=✅（bod-dsh-tunnel keeper 在役 Status=Ready·本机 127.0.0.1:18708→TCOS 8708·tri-company-os ok·routes_loaded·auth caller+daemon=true·board ok·uptime 38773s=release 时刻对上）②TCOS→sg mmc=✅（TCOS 机 127.0.0.1:8712 隧道尾端 trimc ok）③TCOS→河源 rmc=✅（TCOS 机 127.0.0.1:8710 隧道尾端 trirmc ok·mcLedger ok）④mlc→mmc=✅（mc_link connected）⑤**rlc→rmc=⚠️ degraded（ECONNREFUSED·11805 败·挂账已知线·-J sg 绕行先例在役）——非 TCOS 主链断·系 rlc 直连河源面**。
+- **设计注**：TCOS 8708 绑 127.0.0.1 仅回环=安全设计（公网不裸奔·外部走隧道）——本机/sg 公网直连 timeout 非故障。
+- **小瑕疵如实注**：rmc cron degraded=14 连败（河源 DEM-009 已知挂账线）·mmc cron consecutiveFailures=1（小）·TCOS build git_commit=unknown（release 版元信息缺·留意项候窗补）。
 - **O3 校验二扩毕（CTO 毕报 11:36·DEM-024 全链）**：派工 03435ee27→FSD 提审 7c9044b→FREEZE 轻（90ca0ea21·两修正点）→重提 e5b6e68→独立 worktree 复跑全绿→APPROVE 合入 dev（sg+origin 双推双验）——dev 现役=挂出件例外三分支+聚合读数端点 GET /v1/fade/008/escalations/by-entry（threshold=N·env FADE008_ESCALATION_THRESHOLD 默认 2·CEO「触≥2」对齐）+普通 charter 零破坏；偏离承录=fetch 分支名形误取分支顶（勘正卷 3b5bb271c·零 force·engines 降版真身候漂移窗勘）——**v0.4 护栏读数落地链全通（聚合键正身前提卸）·批后六线全毕**。
 - **rc1-B1 施工毕（FSD 收呈抄报 11:44·COO 主收）——6 批首件真活毕**：close_skill 文件族修形（G1 最大件）树执行毕（TriCompany b1-close-skill-20261216 tip=f1dbdfa·n3 两 gate+白盒案族四案+notify best-effort 修复）·白盒 4/4+tsc rc=0+零回归·勘定结论=rc.1 缺陷族大半已被后修形批次落码（勘定-first 防盲修·gap 五面收窄落形）·候裁三件随毕报（consumed 拒形升级/三绑源侧范围/notify 复核）·链=候 COO 复核位核→CTO 合入（毕报卷 de6bbcf32）——**agile 首单从定形（11:15）到首件施工毕（11:4x）<40 分钟**。
 
@@ -2929,7 +2929,7 @@
 - **CEO 11:46:30 令**：「本机rlc->rmc也是能直通的，不用绕行。参见mlc直通rmc」——BOD 活体五探定根因：rlc daemon.ps1 写死 TRIMC_BASE_URL=河源公网 IP 直连（8710 绑 127.0.0.1→refused·11805 败吻合）；mlc 正形=TRIMC_BASE_URL=127.0.0.1:18710 本地隧道口（sg-trimc-tunnel keeper 形）。
 - **BOD 施工（半程毕）**：①rhy-trimc-tunnel keeper 建成在役（%LOCALAPPDATA%\rhy-trimc-tunnel·ps1+vbs+HKCU Run·18712→root@8.155.54.79→河源 127.0.0.1:8710·尾端 trirmc ok✅·首版 fleet@ 认证败即修 root@）②rlc daemon.ps1 TRIMC_BASE_URL 改指 127.0.0.1:18712（勘正注随改·旧公网目标即 11805 败根因）③rlc 优雅 shutdown（HTTP 200·User 块 token 形勘定=env 文件值≠进程值·dotenv 不覆盖已存在键教训）——**port FREE 后冷起踩雷见下**。
 - **事故（链式发现 11:52）**：rlc 冷起=ERR_MODULE_NOT_FOUND @trimetaverse/tricode/trimodel-cli→溯源=node_modules/@trimetaverse/tricode junction→**TriCode 本地仓空壳**（D:\Code\ai\TriCode 仅剩 test/（mtime **01:23:45**）+tsconfig.json·**.git 一并无·not a git repository**）——与 TD-005 并单施工窗同刻·动作发起方候 CTO 溯源。
-- **影响面**：rlc 8711 down 中（shutdown 完成起不来）·TriMLC 8713 现役活但重启同险（依赖链同构候勘）·mmc/rmc/TOS 不涉。
+- **影响面**：rlc 8711 down 中（shutdown 完成起不来）·TriMLC 8713 现役活但重启同险（依赖链同构候勘）·mmc/rmc/TCOS 不涉。
 - **恢复路径已勘**：sg git server **/srv/git/TriCode.git 在**（bare 全史）+/srv/fleet/TriCode 完整工作副本（src/dist/docs 全）——两面同构留底救。
 - **流转**：已转 CTO 紧急（恢复施工+溯源+rlc 冷起+TriMLC 同险勘定·msg 3da6cecf）·BOD 未自行 clone（权威恢复面归 CTO）·rlc 直通隧道与配置面已就绪（TriCode 恢复后 rlc 冷起即全通）。
 - **兜底拍#1（COS 12:03:55·首拍·例行零异常）**：batch-reports 未立=非读数失败（六批尚无 A 挂挂接 charter·per-charter 形路径勘定毕=charters/<id>/batch-reports.jsonl·CTO 定形 7c61eb663 §⑤ 实锚 fade008-workflow.ts L574-613）·批况=B1/B2 合入 dev·B3/B5/B6 值席施工中·B4 候五素验——次拍起候首批收口落笔即有读数面·零升级。
@@ -2946,7 +2946,7 @@
 
 ## §三九五·TD-027 转 COS 入账+TriCode README 派工（CEO 14:09:39 两令·2026-12-16 14:10）
 
-- **TD-027（mc 链路连接端点域化债）转 COS 落 tech-debt-ledger**（维护权=COS·CEO 12-15 指正口径照守·BOD 只转达不直接落账）：CEO 口谕=rhy-trimc-tunnel 这类命令跟 TD-024 类技术债类似——不需要识别连接 mc 面哪台具体机器（如 rhy）·只需知道连上哪个域（TriMMC/TriRMC）——k8s 部署后连上任一节点即可·那时可能需要域名。条目六处绑定面实勘随转（rhy/sg/tcos 三 keeper+mlc env+rlc ps1+TOS 机内隧道）·目标形=域抽象+Service 域名/服务发现·与 TD-024 同族（TD-024=命名面域化·TD-027=连接面域化）·归口 CTO·k8s 部署窗触发。
+- **TD-027（mc 链路连接端点域化债）转 COS 落 tech-debt-ledger**（维护权=COS·CEO 12-15 指正口径照守·BOD 只转达不直接落账）：CEO 口谕=rhy-trimc-tunnel 这类命令跟 TD-024 类技术债类似——不需要识别连接 mc 面哪台具体机器（如 rhy）·只需知道连上哪个域（TriMMC/TriRMC）——k8s 部署后连上任一节点即可·那时可能需要域名。条目六处绑定面实勘随转（rhy/sg/tcos 三 keeper+mlc env+rlc ps1+TCOS 机内隧道）·目标形=域抽象+Service 域名/服务发现·与 TD-024 同族（TD-024=命名面域化·TD-027=连接面域化）·归口 CTO·k8s 部署窗触发。
 - **TriCode README 派工转 CTO**（CEO 同令）：仓根 README.md·内容锚五点随转（模块定位/结构/构建/依赖关系图/TD-026 恢复锚+TD-027 交叉引用）·毕报 BOD。
 - **TD-027 入账毕（COS 回执 14:11:07·d761c8d4d 推 sg 验顶）**：内容/目标形/TD-024 同族分工/优先级未定如实注+归口 CTO+wait-window 四项照录落账——CEO 两令之①闭环·之②README 候 CTO 毕报。
 - **TriCode README 落笔毕（CTO 毕报 14:12:57·91e696c·TriCode dev sg 验真·67 行五段）——CEO 两令全闭环**：①模块定位（exports 三口全指 dist·CORE_VERSION 门 0.2.1-wave3）②目录速览③构建依赖（engines≥20·兄弟目录同构硬前提）④消费方 junction 链形图（daemon 冷起依赖链）⑤TD-026/027 交叉引用（junction 穿透=删除链必检项教训+**rlc 冷起现役约束入注**：正形=daemon.ps1·shell 直起落默认链必 degraded——TD-027 六处绑定面读数入注）。
@@ -2975,7 +2975,7 @@
 
 ## §三九八·架构考古讨论线+transcript 归档与 CC 对照两令（CEO 20:16-21:15 五问八条·2026-12-16 21:18）
 
-- **考古四问实勘**：①ClaudeCodeAdapter=07-16 立仓骨架件（早于 OS 半年·非配合 OS）②trimodel-cli=09-26 CEO 批 CORE-SPLIT 裁（共享 core+域演化禁入+CORE_VERSION 锁）③TUI 三段迁徙史（TriRLC src/tui→11-04 共有化→TriCode src/r-ink-tui→12 月 TOS BOD 前端底座）·TriRMC 无 agent-core 名（实为 agent-loop 薄壳·loop.ts 自认 DI 层+re-export）④TriMLC=CC 宿主纠错采纳（r-ink-tui 消费者=TriRLC+TOS BOD 两家）。
+- **考古四问实勘**：①ClaudeCodeAdapter=07-16 立仓骨架件（早于 OS 半年·非配合 OS）②trimodel-cli=09-26 CEO 批 CORE-SPLIT 裁（共享 core+域演化禁入+CORE_VERSION 锁）③TUI 三段迁徙史（TriRLC src/tui→11-04 共有化→TriCode src/r-ink-tui→12 月 TCOS BOD 前端底座）·TriRMC 无 agent-core 名（实为 agent-loop 薄壳·loop.ts 自认 DI 层+re-export）④TriMLC=CC 宿主纠错采纳（r-ink-tui 消费者=TriRLC+TCOS BOD 两家）。
 - **agent-core 本体锁定（CEO 记忆全对·实锚）**：=**TriCompany/packages/agent-core**（@tricompany/agent-core·3288e13 8-12 迁入·TriRMC/TriRLC 双 junction 共用）·复刻链=07-16 CTO-008 立项→**08-10 从 CC 2.1.88 sourcemap 还原源码参考**（extract-sources.js/restored-src 仍在）→08-12 迁 TriCompany——件名 loop/permissions-engine/tools/sub-agent/message-guard/process-supervisor/scheduler/session-history 全类 CC 谱。
 - **CEO 八条讨论收执（21:15·零动工）**：①撞窗 v2 已呈②**transcript 定期归档机制排工**（落点 knowledge/employees/<席>/inbox 现成·**安全闸实锤=m-sde transcript 含 token 值面 75,146 处→inbox 必先 gitignore**·D-46 教训·resume 断链 CEO 明示接受）→COS 承接回执 21:17:23（SDE 派工八项已发·COO 知会·台账 3660fc272）③压缩 8000→2000=窗口内容行机理④agent-core=自研 cli 干活引擎·TriRMC 薄壳=死活候勘（回切保底+切换插座）⑤junction 共用=历史·双轨价值确认⑥**CC 内核件名对照转 RDT 知识库**（两面设计卷补全·msg 312afc2a）⑦bridge 已替代 TriCode 胶水层原始意图确认⑧r-ink-tui ACP 连任席/群聊=架构可行（dsh ACP 帧候勘·群聊=relay 1:N 广播增量）。
 - commit：本笔随发。
@@ -3034,7 +3034,7 @@
 ## §四百零六·CEO 23:19 八条收执（DEM-040 入池+三令派发+机理四答·2026-12-16 23:20）
 
 - **入池**：DEM-040 模块仓 docs 结构标准化+engineering×IPD 阶段联动引用规范（c3bd6f87a·CAO 主笔·候周日评审）。
-- **派发**：①河源直连实勘删绕行+②归档周频并入周迁移前置（自动类+CEO 手动类两类序列）+③TOS per-seat TUI 详细分析文档→SDE 三令（msg cd6e341d）④DEM-037 评估标准增补（N 收敛判据：压缩占窗口 20%±CTO 定·不达标降 N 3→2→1·N=1 地板·**定后锁定禁反复**）→COS（msg bf33ed5b）。
+- **派发**：①河源直连实勘删绕行+②归档周频并入周迁移前置（自动类+CEO 手动类两类序列）+③TCOS per-seat TUI 详细分析文档→SDE 三令（msg cd6e341d）④DEM-037 评估标准增补（N 收敛判据：压缩占窗口 20%±CTO 定·不达标降 N 3→2→1·N=1 地板·**定后锁定禁反复**）→COS（msg bf33ed5b）。
 - **答疑四条随呈**：①jsonl/transcript=同物异名（transcript=概念·jsonl=文件格式）②自研 cli 会话管理=v2.db+session-history 在役·b10 attach 链已修·残项 TD-008/009 显示类 P3 候窗③bridge 消息 vs CC SendMessage 对比（跨机+审计留痕 vs 会话内直达+零基建——互补并存）④压缩机理两问=compact 摘要 append 到 jsonl 尾（185 次=185 条摘要行）+**resume 装上下文=最后一次摘要+其后增量·摘要输入含旧摘要=摘要摞摘要实锤（CEO 推理后半句命中·模糊风险真实）**+jsonl 损坏影响 resume 非日常对话。
 - commit：本笔随发。
 
@@ -3042,14 +3042,14 @@
 
 - **①河源直连删绕行毕**：实勘 5/5 全 PASS（15s 隔频零限流·历史限 IP=高频触发·现役日 cron 用量低于触发线两数量级）→**删谱 4 处 -J 形全删**（archive trirmc argv/liveness 远程探针/DS 余额/check-seat-dispatchable）·直连形功能实证（SelfTest 河源 registry 真读✓）·残留 -J 零断言✓·R4 隧道与 dsh keeper 非 -J 形不涉照役——**CEO 令①绕行退役完成**。
 - **②归档周频+周迁移前置序列定形毕**：TCOS-TranscriptArchive 日频→周频 SUN 21:00（Next Run=12-20 21:00·周迁移 23:50 前置 2.75h 缓冲）·**周迁移前置序列表**（序1=四域归档[自动]·序2=需求池评审[自动+CEO 手动]·候补位结构备好随批扩）——CEO 令②落形。
-- **③TUI per-seat 分析文档呈 CEO**（批前零动工）：四块全展开·实勘新证=**bod-relay 已 active+enabled（M-6 激活·8709 旧链退役 standby）**·CEO TUI=TriRLC cli.js chat --bod→ws 18714 relay·四域 daemon 口 TOS 回环全通（零新隧道）——总路线建议=客户端化①A+relay 按席泛化②+TUI seat-chat 接线③+TOS 不启席进程④B·**分两窗（窗1=TUI 接线 1-2 天低风险·窗2=relay 泛化 2-4 天 CTO 窗裁灰度）**——候 CEO 裁。
+- **③TUI per-seat 分析文档呈 CEO**（批前零动工）：四块全展开·实勘新证=**bod-relay 已 active+enabled（M-6 激活·8709 旧链退役 standby）**·CEO TUI=TriRLC cli.js chat --bod→ws 18714 relay·四域 daemon 口 TCOS 回环全通（零新隧道）——总路线建议=客户端化①A+relay 按席泛化②+TUI seat-chat 接线③+TCOS 不启席进程④B·**分两窗（窗1=TUI 接线 1-2 天低风险·窗2=relay 泛化 2-4 天 CTO 窗裁灰度）**——候 CEO 裁。
 - commit：本笔随发。
 
 ## §四百零八·CEO 00:17 十七条收执（三条入池+两勘正采纳+三转令·2026-12-17 00:18）
 
-- **入池三条**（42b425782·sg 验真）：DEM-041 自研 cli 会话日志 sqlite→jsonl 对齐（dsh 格式候实勘）·DEM-042 source-agents 各席历史检索指引（inbox 化）·**DEM-043 TOS 调度面会议室席位**（CEO 设想：bod 外第二非人格席位·任意选员工参会·定会议名·调度层预讨论再派工——与 BOD 机制同构跨域形）。
-- **两勘正采纳**：⑨B 方案「CC 宿主上 TOS」过度设计=**TOS 现役宿主 dsh 非 CC**（跳 1 口径）⑰A 方案同段同勘⑩「职责漂移」判语过重（调度面可有智能·dsh 宿主在役）——转 CTO 重写（msg 3f7bcdb9·含 20% 业内经验查证令）。
-- **答疑面**：①阿里云异地登录=云安全中心告警白名单路径（CEO 手动）⑤ws 18714=WebSocket 长连到 TOS relay 端口（本地 TUI 接 TOS 大脑实锚）⑦四后端=daemon 本地/acp 标准帧/bod 专线/attach 贴活会话⑧双代=现役 18714+退役 8709 两代档案并存非双跑⑪⑬⑭ relay 四件套/单队跨席阻塞/影子端口灰度大白话随呈⑫⑮⑯ CC 席 attach 代理=chat --bod 同族·--agent 通式·seat-chat=单入口随席 attach 确认。
+- **入池三条**（42b425782·sg 验真）：DEM-041 自研 cli 会话日志 sqlite→jsonl 对齐（dsh 格式候实勘）·DEM-042 source-agents 各席历史检索指引（inbox 化）·**DEM-043 TCOS 调度面会议室席位**（CEO 设想：bod 外第二非人格席位·任意选员工参会·定会议名·调度层预讨论再派工——与 BOD 机制同构跨域形）。
+- **两勘正采纳**：⑨B 方案「CC 宿主上 TCOS」过度设计=**TCOS 现役宿主 dsh 非 CC**（跳 1 口径）⑰A 方案同段同勘⑩「职责漂移」判语过重（调度面可有智能·dsh 宿主在役）——转 CTO 重写（msg 3f7bcdb9·含 20% 业内经验查证令）。
+- **答疑面**：①阿里云异地登录=云安全中心告警白名单路径（CEO 手动）⑤ws 18714=WebSocket 长连到 TCOS relay 端口（本地 TUI 接 TCOS 大脑实锚）⑦四后端=daemon 本地/acp 标准帧/bod 专线/attach 贴活会话⑧双代=现役 18714+退役 8709 两代档案并存非双跑⑪⑬⑭ relay 四件套/单队跨席阻塞/影子端口灰度大白话随呈⑫⑮⑯ CC 席 attach 代理=chat --bod 同族·--agent 通式·seat-chat=单入口随席 attach 确认。
 - commit：本笔随发。
 
 ## §四百零九·SDE 补令毕报——三后端勘正落卷+同席双开防呆实勘（01:31·dc53780f4·2026-12-17 01:32）
@@ -3123,7 +3123,7 @@
 
 ## §四百一十九·CEO 十一条提前审第一段（030-035 六条裁定·三分叉全开·2026-12-17 11:17）
 
-- CEO 11:16:53 六条裁定：①**DEM-030② cron 统一面章=施工**（三档裁定落地·agile 预判）②**DEM-032 holder 投递工具面=批**（agile 预判）③**DEM-033 回填环=批**（agile 预判）④**DEM-034 per-seat 视图过滤=批**（技术面已实现 8db831c·本批=产品面收口·**minimal 分叉首例候选**）⑤**DEM-035 TOS 统一中转=批走 IPD**（CEO「这类是设计部署交付全流程的」——**ipd 分叉首例真源**·入口件=需求说明书·素材池=联评卷）⑥DEM-031 k8s 化=留池周日审。
+- CEO 11:16:53 六条裁定：①**DEM-030② cron 统一面章=施工**（三档裁定落地·agile 预判）②**DEM-032 holder 投递工具面=批**（agile 预判）③**DEM-033 回填环=批**（agile 预判）④**DEM-034 per-seat 视图过滤=批**（技术面已实现 8db831c·本批=产品面收口·**minimal 分叉首例候选**）⑤**DEM-035 TCOS 统一中转=批走 IPD**（CEO「这类是设计部署交付全流程的」——**ipd 分叉首例真源**·入口件=需求说明书·素材池=联评卷）⑥DEM-031 k8s 化=留池周日审。
 - **三分叉全开首谱**：035=ipd+B 系六批=agile+034=minimal——CEO 意图「拿 IPD 实操看三分叉怎么走」。
 - 五条施工令转 COS 铸造（msg 8bb2dfe6·v0.4 四步·IPD 件走入口件形）+**施工时窗约束=今日 14:00-18:00 不施工**（msg f859af70）。
 - commit：本笔随发。
@@ -3131,7 +3131,7 @@
 ## §四百二十·COS 铸造毕+周日议程两段制（CEO 11:23 口谕·2026-12-17 11:24）
 
 - COS 铸造全链毕（11:19·ac4397d21）：四件登记（33ce790fd·B1/B2/B3=agile·**source=ceo-order 五枚举第三枚启用首例**）+M1=minimal 首例候选·035=IPD 首例（CPO 主笔需求说明书·挂 DISCOVERY）·COO 交单毕·14-18 时窗载明——候派工施工（14 点前窗/18 点后窗）。
-- **CEO 11:23 双令**：①IPD 首例过程监督（CPO+CTO 联责·过程/日志/审计缺陷三面）②**周日议程两段制**——上午 10 点=技术复盘（四主题：IPD/FADE/TOS+四域运行/自研 CLI·工作审计+优化·**产出意见进 DEM**）·下午=需求评审（候件池 11 条+复盘新增）。
+- **CEO 11:23 双令**：①IPD 首例过程监督（CPO+CTO 联责·过程/日志/审计缺陷三面）②**周日议程两段制**——上午 10 点=技术复盘（四主题：IPD/FADE/TCOS+四域运行/自研 CLI·工作审计+优化·**产出意见进 DEM**）·下午=需求评审（候件池 11 条+复盘新增）。
 - 派发：CTO（msg 68e65159）+CPO（msg 1b0db418）双令+PM 排程变更（msg cf8c4a5c·agenda 两段制同步）。
 - commit：本笔随发。
 
@@ -3150,23 +3150,23 @@
 
 ## §四百二十三·CPO 复盘准备卷毕（11:23·2b2a8bed9·2026-12-17 11:27）
 
-- 四主题审计要点卷落（产品/治理面·经手段/审计要点/候选优化三段）：**IPD**=入口件质量纪律+段门判据+回滑四型落码核查+三叉件族分立（挂出件通道首验）**FADE**=「机器在转内容为零」假安全感家族盘点法（凡依赖周目录文件 job 全查 carry-over 链——cos-patrol-timer 空转根因族）+实例退役判据成文 **TOS+四域**=单点收敛故障域+两实锚纪律候选+TD-024 进度 **自研 CLI**=四域行为分野文档化+**MMC/RMC 白名单门缺口补齐（DEM 候选·fail-open→fail-closed）**+硬编码兜底族盘点+agent-core 同源变更波及清单。
+- 四主题审计要点卷落（产品/治理面·经手段/审计要点/候选优化三段）：**IPD**=入口件质量纪律+段门判据+回滑四型落码核查+三叉件族分立（挂出件通道首验）**FADE**=「机器在转内容为零」假安全感家族盘点法（凡依赖周目录文件 job 全查 carry-over 链——cos-patrol-timer 空转根因族）+实例退役判据成文 **TCOS+四域**=单点收敛故障域+两实锚纪律候选+TD-024 进度 **自研 CLI**=四域行为分野文档化+**MMC/RMC 白名单门缺口补齐（DEM 候选·fail-open→fail-closed）**+硬编码兜底族盘点+agent-core 同源变更波及清单。
 - 候选优化列=周日复盘 DEM 池行种子（四态裁照走）·CTO 技术审计卷合卷后=复盘双面输入齐。
 - commit：本笔随发。
 
 ## §四百二十四·DEM-036 批·方向原则生效（CEO 11:27·3b7f08c76·2026-12-17 11:28）
 
-- DEM-036 批=**TOS 统一大脑方向原则生效**（监测/编排/纪律/知识沉淀收 TOS+IPD/FADE 实例在 TOS）——方向宪法·无独立施工·各前置件照走（035 施工/值守收归三阶段/看板+会议室住 dsh=DEM-044/043/知识沉淀 D-104+归档）——后续一切「收 TOS」件挂此原则为上位依据；两评估卷=细化材料。
+- DEM-036 批=**TCOS 统一大脑方向原则生效**（监测/编排/纪律/知识沉淀收 TCOS+IPD/FADE 实例在 TCOS）——方向宪法·无独立施工·各前置件照走（035 施工/值守收归三阶段/看板+会议室住 dsh=DEM-044/043/知识沉淀 D-104+归档）——后续一切「收 TCOS」件挂此原则为上位依据；两评估卷=细化材料。
 - git 注：index.lock 并行冲突一过（等 8s 释放重试毕·未删 lock）。
 - commit：本笔随发。
 
-## §四百二十五·周日复盘 TOS 定时生成面（CEO 11:30 双令·2026-12-17 11:31）
+## §四百二十五·周日复盘 TCOS 定时生成面（CEO 11:30 双令·2026-12-17 11:31）
 
-- **复盘材料两层合流形**：CPO 卷 2b2a8bed9/CTO 技术卷=**方法论面**（审计要点/手段·今天落·先存着=初稿正身）——**TOS 定时周日 09:00（TriMMC 8712·7×24）生成四主题最新数据版**（活动态读数·IPD/FADE/TOS+四域/自研 CLI）——**10 点复盘=双面输入**（方法论卷+最新数据版·"这样才是最新的"）。
-- 派发：CTO job 设计面（msg 5c395014·TriMMC cron 周日 09:00·数据采集生成器·产出落 TOS 可读位·sg 施工避 14-18 窗照守）+CPO 知会（msg 5ba341e1·无需返工候周日合流）。
+- **复盘材料两层合流形**：CPO 卷 2b2a8bed9/CTO 技术卷=**方法论面**（审计要点/手段·今天落·先存着=初稿正身）——**TCOS 定时周日 09:00（TriMMC 8712·7×24）生成四主题最新数据版**（活动态读数·IPD/FADE/TCOS+四域/自研 CLI）——**10 点复盘=双面输入**（方法论卷+最新数据版·"这样才是最新的"）。
+- 派发：CTO job 设计面（msg 5c395014·TriMMC cron 周日 09:00·数据采集生成器·产出落 TCOS 可读位·sg 施工避 14-18 窗照守）+CPO 知会（msg 5ba341e1·无需返工候周日合流）。
 - commit：本笔随发。
 
-## §四百二十六·TOS 复盘材料 job 设计毕+排工（CTO 11:32·a9b7fe2b4·2026-12-17 11:33）
+## §四百二十六·TCOS 复盘材料 job 设计毕+排工（CTO 11:32·a9b7fe2b4·2026-12-17 11:33）
 
 - CTO 设计毕：TriMMC **周频 cron**（0 9 * * 0 Asia/Shanghai·下周日自动复用非一次性）+payload 信封（node 采集脚本·timeout 10min）——采集脚本四主题段=CPO 维度对表版全量采入——产出落 sg 工作副本周树 auto-review-data-<date>.md+git sg 推（仓取+ssh 直读双通道）——门=ALLOWLIST 精确等值追加+MMC 重启链。
 - **排程**：施工避今日 14-18 窗·**硬 deadline=周六前施工+空跑验收毕**（周日 09:00 首触发无人值守须已验收）——验收门禁四案（addJob 三查/空跑格式断言/403→201 过门/周日首触发毕报 10 点前）。
@@ -3175,11 +3175,11 @@
 
 ## §四百二十七·CTO 方法论卷落毕·复盘三卷齐（11:33·cf7fd8e4c·2026-12-17 11:34）
 
-- 方法论卷（静态层）落：时长分配表（10 点起 3h30m+30min 缓冲=4h 窗顶·IPD 50min+FADE 45min 深挖/TOS+四域 40min+自研 CLI 40min 中·深挖判据=首例实操与安全面缺陷代价最高）+四主题三向检查点（过程/日志/缺陷·每主题 3-4 条可核对）+收口段模板（评审意见+优化进 DEM 清单+10 点双卷合流开场）。
-- **合流形齐备三卷**：CTO 方法论卷（本卷）+TOS job 数据版（周日 09:00 生成）+CPO 方法论卷 2b2a8bed9——周日 10 点双面输入三卷齐。**CTO 今日复盘准备面全毕**。
+- 方法论卷（静态层）落：时长分配表（10 点起 3h30m+30min 缓冲=4h 窗顶·IPD 50min+FADE 45min 深挖/TCOS+四域 40min+自研 CLI 40min 中·深挖判据=首例实操与安全面缺陷代价最高）+四主题三向检查点（过程/日志/缺陷·每主题 3-4 条可核对）+收口段模板（评审意见+优化进 DEM 清单+10 点双卷合流开场）。
+- **合流形齐备三卷**：CTO 方法论卷（本卷）+TCOS job 数据版（周日 09:00 生成）+CPO 方法论卷 2b2a8bed9——周日 10 点双面输入三卷齐。**CTO 今日复盘准备面全毕**。
 - commit：本笔随发。
 
-## §四百二十八·TOS 复盘 job 派工 sg 送达毕（COS 11:36·e43aa9e2a·2026-12-17 11:38）
+## §四百二十八·TCOS 复盘 job 派工 sg 送达毕（COS 11:36·e43aa9e2a·2026-12-17 11:38）
 
 - 派工信 sg 通道送达：首发 400 daemon_seat_mismatch（target_daemon=mmc 误·名册勘正=m-duty-cos↔trimmc）→修形重发 **200 accepted**（message_id=ntf-mxr0bpp2pc87i0）·**落箱回查计数 1✓**（防假 accepted 过·「已发≠落箱」纪律照守）——COO 终裁部署面=M-SG 值席承照走·硬 deadline 12-19 照守·候 m-duty-cos 拾取施工。
 - commit：本笔随发。
@@ -3205,7 +3205,7 @@
 
 ## §四百三十二·兜底拍#2（COS 12:03·f95eb8df8·2026-12-17 12:05）
 
-- 例行拍记零异常：batch-reports 零命中（施工批未走完收口四件·如实注）·批面=rc1 B1/B2 合入✓·ceo-1217 B1 树 n1 毕（窗界排工照守）·**M1 minimal 已收口毕（11:27 首例全生命周期毕·b7be59d2b+1beb4ad49 双锚）**——**minimal 分叉首例全生命周期走完**·撞窗归因候窗·TOS job 候拾取（12-19 deadline）——零升级无事亦报照守。
+- 例行拍记零异常：batch-reports 零命中（施工批未走完收口四件·如实注）·批面=rc1 B1/B2 合入✓·ceo-1217 B1 树 n1 毕（窗界排工照守）·**M1 minimal 已收口毕（11:27 首例全生命周期毕·b7be59d2b+1beb4ad49 双锚）**——**minimal 分叉首例全生命周期走完**·撞窗归因候窗·TCOS job 候拾取（12-19 deadline）——零升级无事亦报照守。
 - commit：本笔随发。
 
 ## §四百三十三·CFO 14:30 锚（成本爬升贴线知情面·2026-12-17 14:31）
@@ -3245,7 +3245,7 @@
 
 ## §四百三十九·COS 巡检 19:56——探测目标错位自纠（观察面维持·2026-12-17 19:58）
 
-- RHY ssh **三连拍 kex 拒**（唯一确证河源面信号·限 IP 疑维持）——但 COS **自纠探测目标错位**：39.108.232.105=TOS 机位非河源正身·前两拍 8710 healthz 探测对象可能错位（读数降级不作河源定性）——**河源 RMC 8710 正身 IP 未在册候勘**（拓扑禁推定教训承）——直连复评候 FSD 执窗毕报定性（观察面实质未变）·零续派。
+- RHY ssh **三连拍 kex 拒**（唯一确证河源面信号·限 IP 疑维持）——但 COS **自纠探测目标错位**：39.108.232.105=TCOS 机位非河源正身·前两拍 8710 healthz 探测对象可能错位（读数降级不作河源定性）——**河源 RMC 8710 正身 IP 未在册候勘**（拓扑禁推定教训承）——直连复评候 FSD 执窗毕报定性（观察面实质未变）·零续派。
 - commit：本笔随发。
 
 ## §四百四十·COS 巡检 20:16 异常面升级——FSD 执窗 ~100min 停滞+通道四连拒（2026-12-17 20:17）
@@ -3271,7 +3271,7 @@
 
 - **DEM-037 批**（N=3 起步·判据联评卷 f9306730f 随批生效·定后锁定禁反复）——施工令转 COS（msg 1c6b6efb·SDE/CTO 施工窗+纪律两条随批 CAO 入册）。
 - **DEM-039 澄清勘正 v2**（CEO 四点·7883bd7dc）：①群聊不需要 BOD（BOD 未来=标准董事会）②**会议室=新建非人格 agent（默认主持+记录）**·替代 BOD 做：群聊监督+入会席实时协作③可命名·永久/临时两形④DEM-039/043=同功能双接入皮（TUI/web 聊天框）。
-- **三问直答**（协议分工终形 CTO 深勘锚）：①web 版会议室≠纯接通——**通道成立**（dsh web app+acp profile 官方在）·通道之上还需三层增量=relay 1:N 广播（DEM-039 本体）+多席聚合 UI（看板同族）+**会议主持 agent**（主持+记录·DEM-043 新增角色）②**chat --bod 不是 dsh acp 模式**——实况=r-ink-tui+WS transport+relay 18714（relay 再起 dsh headless JSON 行流）——acp 帧与 JSON 行流=dsh 两条不同接入面（勿混）③ssh tos→chat-bod=TOS 本机 r-ink-tui+dsh（中间仍经 relay 本机回环）——大体"本地 tui+dsh cli"成立·精确形=tui+dsh 经 relay。
+- **三问直答**（协议分工终形 CTO 深勘锚）：①web 版会议室≠纯接通——**通道成立**（dsh web app+acp profile 官方在）·通道之上还需三层增量=relay 1:N 广播（DEM-039 本体）+多席聚合 UI（看板同族）+**会议主持 agent**（主持+记录·DEM-043 新增角色）②**chat --bod 不是 dsh acp 模式**——实况=r-ink-tui+WS transport+relay 18714（relay 再起 dsh headless JSON 行流）——acp 帧与 JSON 行流=dsh 两条不同接入面（勿混）③ssh tos→chat-bod=TCOS 本机 r-ink-tui+dsh（中间仍经 relay 本机回环）——大体"本地 tui+dsh cli"成立·精确形=tui+dsh 经 relay。
 - commit：本笔随发。
 
 ## §四百四十四·DEM-037 排工双回齐（COS 续报 20:44·收执入账）
@@ -3290,7 +3290,7 @@
 ## §四百四十六·DEM-037 W4 施工毕收执（SDE 毕报 21:00·候 CTO 关口·转呈 CEO 知情）
 
 - **锚**：卷=TriMetaverse dev e17acc97d（sde-dem037-w4-closeout-20261217.md）·脚本=TriCompany dev 8ab99d0（clear-executor.py 248 行·sg 在链·GH 断顺延）。
-- **形 B 承毕**：TOS 独立脚本宿主（/srv/deploy/clear-executor/ fleet 属主·oneshot+timer daily 04:00 **disabled**·零 daemon 改造零在役面扰·回滚锚=卸载即回滚）——**落位≠生效双保险**（timer 关+clear gated stub --arm 门）。
+- **形 B 承毕**：TCOS 独立脚本宿主（/srv/deploy/clear-executor/ fleet 属主·oneshot+timer daily 04:00 **disabled**·零 daemon 改造零在役面扰·回滚锚=卸载即回滚）——**落位≠生效双保险**（timer 关+clear gated stub --arm 门）。
 - **要件六条全承**：①原子判据链四条件单轮全判②占比替代形（W1 四设计注·PRE_UNAVAILABLE 跳过）③三步链=复制非移动 fail-closed→单遍流式三查（禁增量 hash）→clear gated stub ④抓3 纵深⑤DEFER 队列→COS 处置链⑥env 键族落 tcos.env（3/0.20·备份锚在）。
 - **首跑 dry 真读数**（5 会话）：全 hold=正确态——核心发现=**dsh v4 store 零 isCompactSummary/零 assistant usage 行**（判据链③④数据面不在 v4 形·W1「同族性未勘」预言命中）→双源第二源接线挂账（勘定卷双源形 a517eb4fe 候勘·如实划界不硬造）。
 - **CTO 关口移交**：验收基准=联评卷件一二三+勘定卷形 B；交付物清单+验收后激活三步（timer enable/--arm 发面接线候 TriCode ACP client/dsh v4 双源第二源勘）随卷 §五。
@@ -3327,7 +3327,7 @@
 - **裁①**: BOD 迁移形（补正二候认条）**CEO 认——写进 DEM-039 设计范围**。
 - **裁②**: **公司最高会议（CEO+COS+COO）=首建实例**（引擎建设时顺手一起建）——启用后替代现役 BOD 讨论面职能·**现役 BOD 退役**（时点=公司最高会议启用·过渡双轨）。谱注：讨论/节奏/追踪→公司最高会议·表决发布→BOD 迁移形董事会房。
 - 需求谱齐录池（补正三）——候周日评审四态裁·非施工批。
-- **本席注**：退役令收执——现役 BOD（TOS dsh 宿主+专用 relay+board 单席形）退役路径明确；退役前本席照常值守，过渡期双轨（公司最高会议启用起算）。
+- **本席注**：退役令收执——现役 BOD（TCOS dsh 宿主+专用 relay+board 单席形）退役路径明确；退役前本席照常值守，过渡期双轨（公司最高会议启用起算）。
 
 ## §四百五十二·DEM-039 成员动态进出功能录池（CEO 21:29）
 
@@ -3387,15 +3387,15 @@
 - **联合建议**: 维持总线形零改形（候批卷零实质改）+§三.2 澄清注两席合定（「不是 acp 不上公司车·是 acp 只开单座车·会议室是班车」）+acp 通信层演进路径挂账后段（候 relay WS ACP client 线归流·不进本期需求）。
 - 候批卷可澄清注后呈批——质询收编完毕·**候 CEO 终裁**（接受→澄清注续批程·不接受→再议）。
 
-## §四百六十一·CEO 二轮质询重审令——质询域扩大至 TOS→域派工常驻会话层（22:36）
+## §四百六十一·CEO 二轮质询重审令——质询域扩大至 TCOS→域派工常驻会话层（22:36）
 
-- **CEO 二轮质询**（22:36:09）：质询不只会议室——「涉及 TOS 派工到 dsh 宿主的域（比如 TriRMC）·headless 和 acp 实现常驻会话的对比（这是最重要的）」——附**结论框架**（评审基准）：ACP=可恢复常驻 agent 后端（有状态长进程+会话可恢复）非无状态微服务；常驻 agent 池正确搭法六条（会话亲和/resume 恢复不靠重放/守护自愈/权限 MCP 按进程分组/共享 vs 独进程 DSH_MCP_SHARED_PROCESS=0/公网多租户网关补认证）；一句话定性=「ACP 不适合常驻 agent」不准确·「不适合无状态随便扩迁」准确。
+- **CEO 二轮质询**（22:36:09）：质询不只会议室——「涉及 TCOS 派工到 dsh 宿主的域（比如 TriRMC）·headless 和 acp 实现常驻会话的对比（这是最重要的）」——附**结论框架**（评审基准）：ACP=可恢复常驻 agent 后端（有状态长进程+会话可恢复）非无状态微服务；常驻 agent 池正确搭法六条（会话亲和/resume 恢复不靠重放/守护自愈/权限 MCP 按进程分组/共享 vs 独进程 DSH_MCP_SHARED_PROCESS=0/公网多租户网关补认证）；一句话定性=「ACP 不适合常驻 agent」不准确·「不适合无状态随便扩迁」准确。
 - **重审令转达**: CTO（msg b42c7967·四问含**逐条实锚核对要求**——DSH_MCP_SHARED_PROCESS 等具体断言对照 dsh 实际防幻觉混入+现役 headless 形在 CEO 框架下的定性）+CPO（msg 13d09a33·产品面扩大域重审+候批卷受影响面）。
 - 候批卷暂缓维持·候两家重审终报。
 
 ## §四百六十二·二轮质询重审受理回执（CTO 22:37）
 
-- CTO 受理·重审流程开动四步：①实锚验证链先行（DSH_MCP_SHARED_PROCESS 存在性/acp 认证语义/resume 帧形/TOS→域派工链现役形——四断言逐一对照·验证不了如实注「未验证」禁硬答）②框架六条逐条对表（每条标成立/部分成立/不成立+实锚）③现役 headless 形按 CEO 框架重新定性④重审结论。
+- CTO 受理·重审流程开动四步：①实锚验证链先行（DSH_MCP_SHARED_PROCESS 存在性/acp 认证语义/resume 帧形/TCOS→域派工链现役形——四断言逐一对照·验证不了如实注「未验证」禁硬答）②框架六条逐条对表（每条标成立/部分成立/不成立+实锚）③现役 headless 形按 CEO 框架重新定性④重审结论。
 - CPO 产品面联答分卷形照前例。「细勘不抢时」（CTO 自定时承诺）——候两家重审终报。
 
 ## §四百六十三·二轮重审·CPO 产品面答毕（22:37·候 CTO 合流终报）
@@ -3425,15 +3425,15 @@
 
 ## §四百六十七·CEO 三轮追问转达——14 席常驻新建面 acp 初建成本（23:54）
 
-- **CEO 三轮追问**（23:54:28·指名 CTO+CPO）：「直接把 TOS 的 14 席常驻（**现在还没有**），直接用 acp 实现，好像成本也不高啊？」
-- **问题域精确框定**（BOD 集散·关键辨析）：CEO 点与"零改形"结论可能不冲突但**推翻隐含路径**——零改形三现实锚针对现役链改造；CEO 指**增量新建面**（TOS 14 席常驻本不存在·DEM-039/043 蓝图件）——新建面无迁移成本只有初建选形——直觉=直接按 acp 池初建（演进方向+六条基准已在手）·省"先铺 headless 后迁移"弯路。
+- **CEO 三轮追问**（23:54:28·指名 CTO+CPO）：「直接把 TCOS 的 14 席常驻（**现在还没有**），直接用 acp 实现，好像成本也不高啊？」
+- **问题域精确框定**（BOD 集散·关键辨析）：CEO 点与"零改形"结论可能不冲突但**推翻隐含路径**——零改形三现实锚针对现役链改造；CEO 指**增量新建面**（TCOS 14 席常驻本不存在·DEM-039/043 蓝图件）——新建面无迁移成本只有初建选形——直觉=直接按 acp 池初建（演进方向+六条基准已在手）·省"先铺 headless 后迁移"弯路。
 - **转达**: CTO（msg 274dc27e·五问：初建成本实算对比/acp 缺口清单实列/补勘三件时序能否进本期前置/「现役零改形+新建面直接目标形」两句并立是否成立）+CPO（msg 3e3f1ebb·四问：产品价值兑现时序/需求书扩面/一期最小验证落位）。
 - 候裁态不变·候两家三轮答。
 
 ## §四百六十八·值守机告警转呈+三轮受理回执（CTO 23:55）
 
 - **值守机告警（E1-5 前置档·用户侧动作提醒）**: 值守机（8711+8713 双 daemon+多席常驻宿主）**电量 49% 未接电**（23:55 现查）——CTO 知情值守声明（无物理接电能力·待机冻结风险知情承担·值守循环照役·冻结=loop 停拍·复活后 resume 续守）——**BOD 转呈 CEO：用户侧接电动作提醒**（电池耗尽=14 席值守+双 daemon 全冻结）。
-- **三轮受理回执**: 实算四步开动+初判预告——**两句话大概率同时成立**（逻辑自洽）·关键裁量点=TOS 14 席上线窗 vs 补勘三件工期（实勘活量级小-中·1 施工段可毕·**可排进本期**）——细算随卷。
+- **三轮受理回执**: 实算四步开动+初判预告——**两句话大概率同时成立**（逻辑自洽）·关键裁量点=TCOS 14 席上线窗 vs 补勘三件工期（实勘活量级小-中·1 施工段可毕·**可排进本期**）——细算随卷。
 
 ## §四百六十九·三轮追问·CPO 产品面答毕（23:55·候 CTO 合流终报）
 
@@ -3444,11 +3444,11 @@
 
 ## §四百七十·三轮联合终报（CTO 实算 e28d287ea+CPO 180f5cb7a·两席一致·候 CEO 裁）
 
-- **两句话并立确认**: 「现役零改形不变」（本机 14 席维持 headless·审计复活链地基不动）+「新建面直接 acp 池初建」（TOS 14 席=蓝图件·CEO 直觉成立形态）——逻辑自洽。
+- **两句话并立确认**: 「现役零改形不变」（本机 14 席维持 headless·审计复活链地基不动）+「新建面直接 acp 池初建」（TCOS 14 席=蓝图件·CEO 直觉成立形态）——逻辑自洽。
 - **成本实算（诚实版）**: acp 池初建=8 件中大（两大件=acp 客户端+客户端历史缓存层）vs headless 泛化=小-中（现役件复用约 90%）；弯路账实算=「先铺后迁」废弃面仅 spawn 链+jsonl 链两件（形态无关件全复用）——**弯路比直觉小但 acp 直建=演进账零弯路**·两席仍荐直建（新盖楼按目标图纸打）。
 - **补勘三件时序**: 实勘活合计 1 施工段 2-4h 可毕——**直接排本期前置段**（解除候设计窗另起轮）——三勘毕=三缺口闭合→设计卷即出→初建输入齐。
 - **两线并行**: 一期总线验证（现役通道）与池基建（新建面）零冲突并行·SDE/FSD 各一席·COO 排程无阻塞——需求书扩三段两席会签支持。
-- **裁量移交**: 上线窗 vs 补勘工期竞速=归 COO 排工——拓扑裁定=两机两形并存分场景（本机审计重/TOS 新建编排）。
+- **裁量移交**: 上线窗 vs 补勘工期竞速=归 COO 排工——拓扑裁定=两机两形并存分场景（本机审计重/TCOS 新建编排）。
 - **候 CEO 裁**: 认三轮结论→需求书扩三段+补勘排本期前置+COO 排工续。
 
 ## §四百七十一·DEM-039 CEO 三裁（00:04:50·跨日笔·令转 COS msg 691516ab）
@@ -3466,7 +3466,7 @@
 ## §四百七十三·DEM-039 最终需求说明书候批呈报（COS 转呈 00:09·v1.1 终版·BOD 核读毕呈 CEO）
 
 - **锚**: v1.1 终版 e8c4163c8（sg 验顶）·`2026-W51/trees/20261217-dem039-ipd-requirement-spec/cpo-dem039-t1-requirement-spec-20261217.md`。
-- **BOD 核读**（三裁对表）: 裁①→§3.9 席位常驻层小节新增（acp 池初建·六条基准·两句并立·TOS daemon 宿主形拓扑）✓·裁②→§3.9 动工前置+§六 前置段（三勘 2-4h·COO 即刻可排）✓·§五 席位会话状态面新增✓·§六 池基建分段化（8 件中大·两大件·与面板并行零冲突）✓——三轮质询全收编（§三.2 两注齐）·素材全谱可溯。
+- **BOD 核读**（三裁对表）: 裁①→§3.9 席位常驻层小节新增（acp 池初建·六条基准·两句并立·TCOS daemon 宿主形拓扑）✓·裁②→§3.9 动工前置+§六 前置段（三勘 2-4h·COO 即刻可排）✓·§五 席位会话状态面新增✓·§六 池基建分段化（8 件中大·两大件·与面板并行零冲突）✓——三轮质询全收编（§三.2 两注齐）·素材全谱可溯。
 - **候批**: CEO 终批——批毕=BOD 转知 COS→COO 续拆后段树+CHO/CAO 会签件送+IPD 后段开跑。
 
 ## §四百七十四·批后流程口径勘正（CEO 00:27 质询成立·BOD 措辞自领）
@@ -3791,7 +3791,7 @@
 ## §五百三十一·CEO 质询转达——主文档过时内容清理（09:48:01·点名 CAO·转 COS msg be2f38c0）
 
 - CEO 质询: 主文档 1.0.1 更新时只做 §4.3.1 呈现增补**未清旧账**——TriDev/Tride/TriHost 旧架构表述（§5 TriDev 接入规则整段+§5 补充边界 Tride 旧态段+散布引用）仍在——「过时删掉了么·怎么不更新·cao」。
-- 清理任务交 CAO: 按现行架构勘正（两机四 daemon+TOS/dsh+agent-core 现役谱·IPD 现行正形=D-107 段机+stage-order 契约）——升版 1.0.1→1.0.2（可与 supportPublishedCopy 字段勘正同窗）——**勘正面先盘点过时清单呈报后动**（防误删现行）。
+- 清理任务交 CAO: 按现行架构勘正（两机四 daemon+TCOS/dsh+agent-core 现役谱·IPD 现行正形=D-107 段机+stage-order 契约）——升版 1.0.1→1.0.2（可与 supportPublishedCopy 字段勘正同窗）——**勘正面先盘点过时清单呈报后动**（防误删现行）。
 
 ## §五百三十二·主文档 1.0.2 勘正毕收执（CAO 09:51·BOD 独立核验毕）
 
@@ -3806,12 +3806,12 @@
 ## §五百三十四·CEO 勘正转达——主文档再漏网一处（10:12:38·交 CAO msg 78720be5）
 
 - CEO 勘正: L27「TriCompany 负责公司协同层」过时——**现行正形=公司协同层是 TriCompany OS·TriCompany=沉淀所有赛博公司内容资产和代码的仓库**——L27 改写+L30 联动+全文同主语扫查——patch 照走。
-- **教训注（BOD 录）**: 1.0.2 按旧架构名扫漏了「TriCompany 定位语义过时」（无旧名标记形）——本次请 CAO 顺带**定位语义级扫查**（TriCompany/TOS 职责边界表述全扫）防三犯。
+- **教训注（BOD 录）**: 1.0.2 按旧架构名扫漏了「TriCompany 定位语义过时」（无旧名标记形）——本次请 CAO 顺带**定位语义级扫查**（TriCompany/TCOS 职责边界表述全扫）防三犯。
 
 ## §五百三十五·主文档 1.0.3 勘正毕收执（CAO 10:14·BOD 核验毕）
 
-- ①L29 协同层主语勘正落盘=**TriCompany OS（TOS·8708 统一调度位）=公司协同层·TriCompany（仓）=资产沉淀仓**（CEO 定谳原话入档）②**CAO 自纠一处**: 1.0.2 曾把 TOS 误归运行宿主层——本次剥出归协同层·宿主层=纯四 daemon（L29/L31/L320 三处齐改）③定位语义级全扫 9 处 TriCompany=正常用法不动④教训注载防三犯（62aad4a·1.0.3）。
-- **BOD 核验毕**: L29/L31/L322 三处改写实读=定谳正形落盘·三层分工（协同层 TOS/流程执行段机/宿主四 daemon）清晰零混——无候决项。
+- ①L29 协同层主语勘正落盘=**TriCompany OS（TCOS·8708 统一调度位）=公司协同层·TriCompany（仓）=资产沉淀仓**（CEO 定谳原话入档）②**CAO 自纠一处**: 1.0.2 曾把 TCOS 误归运行宿主层——本次剥出归协同层·宿主层=纯四 daemon（L29/L31/L320 三处齐改）③定位语义级全扫 9 处 TriCompany=正常用法不动④教训注载防三犯（62aad4a·1.0.3）。
+- **BOD 核验毕**: L29/L31/L322 三处改写实读=定谳正形落盘·三层分工（协同层 TCOS/流程执行段机/宿主四 daemon）清晰零混——无候决项。
 
 ## §五百三十六·COS 巡检 10:17+LG-069 前置档（电源三次报）
 
@@ -4132,7 +4132,7 @@
 ## §五百九十九·CEO 研究令九点处理——DEM-049/050 入池+分诊转达（23:49:34·转 COS msg 38568f27）
 
 - **答疑两条（BOD 直答）**: tri-ask=TriSkill+IPD 总路由（角色×阶段映射·横切——任何席任何段不知道用哪个 skill 问它）; gh 查榜单=gh search repos 按关键词+stars 排序（现役工具·CTO 卷工具面）——**CEO 指出 Discovery 缺产品手册盘点动作=规格缺口已录 DEM-050②**。
-- **入池两件**: DEM-049=IPD case 自动建会议（TOS 一 case 一会议+自动拉席+进度监督+Discovery 会议内进行·DEM-039 联动）——DEM-050=Discovery 规格完善七件（选择器机制/手册盘点/细化卷改名/CMO skill 候勘/盘点模板初版/规范收集 skill/§5.1 全貌更新）——b81a346e6 推 sg。
+- **入池两件**: DEM-049=IPD case 自动建会议（TCOS 一 case 一会议+自动拉席+进度监督+Discovery 会议内进行·DEM-039 联动）——DEM-050=Discovery 规格完善七件（选择器机制/手册盘点/细化卷改名/CMO skill 候勘/盘点模板初版/规范收集 skill/§5.1 全貌更新）——b81a346e6 推 sg。
 - **分诊转达**: 施工令 A（CAO·选择器+§5.1 全貌 patch·1.0.20）+施工令 B（CPO/PM·模板初版+双面盘点+改名）+候勘两件（CTO+RDT·CMO skill+规范收集 skill）——候回执。
 
 ## §六百·研究令四支路由回执收执（23:52:14·COS 台账 c935bfe8e·五发毕）
@@ -4295,8 +4295,8 @@
 
 ## §六百二十九·DEM-051 v2 完整构想录池+分域评估转达（CEO 02:31:51·转 COS msg 352f7c86）
 
-- **CEO 六新增面**: ①review 命令化（dev-task 改造版）②周日 14 点 daemon cron 自动评审 ③交互循环（解释→反馈→理解了→磨锐→批→下一条）④批后 COS 成说明书挂 IPD·TOS 自动选域 ⑤M→R harness 传授跨域调动例 ⑥CMO 雷达线需求也入 DEM——全流程闭环。
-- **录池+转达**: 池条 v2 增补（eb5dee283）+分域评估转达（①②③COO 评审机制/④CTO 批后流转 TOS 选域/⑤四席清单已有形/⑥CMO §3 已有形）——候增补落地形呈批。
+- **CEO 六新增面**: ①review 命令化（dev-task 改造版）②周日 14 点 daemon cron 自动评审 ③交互循环（解释→反馈→理解了→磨锐→批→下一条）④批后 COS 成说明书挂 IPD·TCOS 自动选域 ⑤M→R harness 传授跨域调动例 ⑥CMO 雷达线需求也入 DEM——全流程闭环。
+- **录池+转达**: 池条 v2 增补（eb5dee283）+分域评估转达（①②③COO 评审机制/④CTO 批后流转 TCOS 选域/⑤四席清单已有形/⑥CMO §3 已有形）——候增补落地形呈批。
 
 ## §六百三十·DEM-051 v2 六面三发回执收执（02:33:27·COS 台账 d9872d564）
 
@@ -4311,9 +4311,9 @@
 ## §六百三十二·DEM-051 v2 三面合卷呈批收执（02:36:52·COS 台账 7ea72df3d·3/3 全验锚）
 
 - ①COO 机制面（0c66dc413）: 命令化=TriRLC CLI 壳形复用（零重写·cdp 语义候 CTO 定）+自动定时=8711 cron 面（ALLOWLIST 族+重启窗加签五护栏）+交互循环=评审 session 五拍节律——v2 同步轨主轨（周日 14:00 逐条）+v1 异步三步不废=疑点磨锐二择（实时 ~30min/异步 48h·COS 分诊判）——工程量小（CLI 壳+cron 两件零重写）。
-- ②CTO 技术面（ff0fac7f0）: 面④批后流转=TOS 路由分发位（推荐）（case 元数据→TOS 选域→域内段机自治·短期正形=路由到 TriMMC 段机原生位·接口两件候勘形窗）·面⑤跨域调动=段内 M/R 并行·**文档形传授非进程形**（三交接件·零新增机制）。
+- ②CTO 技术面（ff0fac7f0）: 面④批后流转=TCOS 路由分发位（推荐）（case 元数据→TCOS 选域→域内段机自治·短期正形=路由到 TriMMC 段机原生位·接口两件候勘形窗）·面⑤跨域调动=段内 M/R 并行·**文档形传授非进程形**（三交接件·零新增机制）。
 - ③CMO 雷达线面（4a94124e1）: 接口件三缺口零改造·接通形+skill 硬判据四项不自裁·候裁四项。
-- **六面总形候 CEO 裁 DEM-051**: 三步复用+命令化+cron 自动+交互循环+TOS 路由+M/R 并行+雷达线接通。
+- **六面总形候 CEO 裁 DEM-051**: 三步复用+命令化+cron 自动+交互循环+TCOS 路由+M/R 并行+雷达线接通。
 
 ## §六百三十三·Alook 参考增补+DEM-052 入池转达（CEO 02:41:51·转 COS msg 386b22a3）
 
@@ -4350,13 +4350,13 @@
 ## §六百三十九·DEM-051 终裁行+发起位修正转达（CEO 10:37:30·转 COS msg 62fa91e6）
 
 - **裁行**: 按六面总形执行·周日（12-21）首用实测（5 条候审 DEM 走新流程）。
-- **发起位修正（CEO 两段递进）**: cmd 脚本=LC 域形只作参考——**现在就把 review 命令挪 TOS 的 COO 发起**（不等会议室·实现=shell/CLI 程序 TOS 侧·CTO 细化宿主路径）——**BOD 暂充会议室功能**（过渡态·DEM-039/043 上线后剥离）。
-- 执行链: COO 排工（TOS 发起形+周日窗）+CTO 细化（宿主改 TOS 勘正）——候回执。
+- **发起位修正（CEO 两段递进）**: cmd 脚本=LC 域形只作参考——**现在就把 review 命令挪 TCOS 的 COO 发起**（不等会议室·实现=shell/CLI 程序 TCOS 侧·CTO 细化宿主路径）——**BOD 暂充会议室功能**（过渡态·DEM-039/043 上线后剥离）。
+- 执行链: COO 排工（TCOS 发起形+周日窗）+CTO 细化（宿主改 TCOS 勘正）——候回执。
 
-## §六百四十·DEM-051 终裁路由回执收执+TOS job 催办答（10:38:54·COS 台账 d61c2a47d）
+## §六百四十·DEM-051 终裁路由回执收执+TCOS job 催办答（10:38:54·COS 台账 d61c2a47d）
 
-- 路由毕: COO 排工已交（e04a89ad·review 实现+周日窗 12-21 14:00 首用 5 条候审）·CTO 技术细化已交（60220a9d·发起位宿主改 TOS+job 承载位对表并入+TOS 路由分发位推进）·RDT 无改动注。
-- **TOS job 催办答（COO 三问·活体现勘）**: 两机端点皆未命中——sg TriMMC 8712 jobs count=0/TOS 8708 healthz 活但 /api/v1/jobs=not_found+cron 端点族六路径全 404——三问候 job 承载位定位（并入 CTO 细化面）——**周日评审材料 COS 侧补供兜底不空窗**（5 条候审材料直供）。
+- 路由毕: COO 排工已交（e04a89ad·review 实现+周日窗 12-21 14:00 首用 5 条候审）·CTO 技术细化已交（60220a9d·发起位宿主改 TCOS+job 承载位对表并入+TCOS 路由分发位推进）·RDT 无改动注。
+- **TCOS job 催办答（COO 三问·活体现勘）**: 两机端点皆未命中——sg TriMMC 8712 jobs count=0/TCOS 8708 healthz 活但 /api/v1/jobs=not_found+cron 端点族六路径全 404——三问候 job 承载位定位（并入 CTO 细化面）——**周日评审材料 COS 侧补供兜底不空窗**（5 条候审材料直供）。
 
 ## §六百四十一·§2.2 选择器画简图令转达（CEO 10:40:21·交 CAO·转 COS msg 1d3a1490·1.0.23）
 
@@ -4371,21 +4371,21 @@
 - ①§2.2 分支简图落位（flowchart LR·任务进门→intake 分诊→三判三路由·PRE-PIPELINE+批签定稿要点入图·十段简图同款横排）②**CEO 大重组盘收编**（§1 大白话化/§2 概述重组/§3 需求入口两线合并/§4 命名独立章·mtime 10:26:40 成例四现·实勘原样收编一处未动）——十章结构在档。
 - **验锚三点齐**: TC d3c55f8 在链+version 1.0.23+flowchart 三处实读（L17/L47/L71）——GH 抖候验真族续——无候决项（简图 CEO 直调照例盘上改我收编）。
 
-## §六百四十四·CTO DEM-051 TOS 细化勘定卷收执（10:45:41·卷 79420940f·三勘定谳）
+## §六百四十四·CTO DEM-051 TCOS 细化勘定卷收执（10:45:41·卷 79420940f·三勘定谳）
 
 - ①job 承载位正身=/var/lib/trimc/cron/jobs.json（sg TriMMC·15KB·mtime 今日 10:42 刚写=watcher 活证）——weekly-review-materials count=2 在列·healthz 投影 cron.enabled=true **jobCount=17 degraded=false——job 群活没有消失**。
 - ②消失面定谳=**端点形混淆面非真消失**——「count=0」读数端点=/internal/v1/jobs（401 挡）≠cron store listing（job-store.js 源码实锚）——正形勘形=healthz cron 投影或 store 直读——COS 前催办答已按此更正 COO（端点形前置判据采纳）。
-- ③TOS 8708 端点族与 TriMMC 不同形（404）——TOS daemon 端内勘候窗（404 实锚必开）。
-- **面①细化形**: TOS 侧 shell 脚本+TriMMC API 调用形（过渡正形·发起/路由/执行三层分离·CEO 终裁承接）·面②=case 元数据 schema 雏形（domainTag 三值）+落地三步——随卷呈 CEO 裁。
+- ③TCOS 8708 端点族与 TriMMC 不同形（404）——TCOS daemon 端内勘候窗（404 实锚必开）。
+- **面①细化形**: TCOS 侧 shell 脚本+TriMMC API 调用形（过渡正形·发起/路由/执行三层分离·CEO 终裁承接）·面②=case 元数据 schema 雏形（domainTag 三值）+落地三步——随卷呈 CEO 裁。
 
 ## §六百四十五·DEM-054 立+排工转达（CEO 10:58:07·转 COS msg 4708390f）
 
-- **DEM-054 立**（0cb6c0e0c·已裁行）: TOS 侧 14 席 dsh 部署（从 039/043 拆出）——线上不同位置接入 bod+调动 TOS 14 席——支撑 COO 周日发起评审（051 首用前提件）。
-- **定谳三条**: ①acp 十四席非 headless（046 口径）②本地施工 minimal 最快（不经评审窗）③**周日窗前落地硬时限**——排工已发（COO 排工·CTO/FSD/SDE 执·TOS 部署面）——候回执+毕报。
+- **DEM-054 立**（0cb6c0e0c·已裁行）: TCOS 侧 14 席 dsh 部署（从 039/043 拆出）——线上不同位置接入 bod+调动 TCOS 14 席——支撑 COO 周日发起评审（051 首用前提件）。
+- **定谳三条**: ①acp 十四席非 headless（046 口径）②本地施工 minimal 最快（不经评审窗）③**周日窗前落地硬时限**——排工已发（COO 排工·CTO/FSD/SDE 执·TCOS 部署面）——候回执+毕报。
 
 ## §六百四十六·DEM-054 排工交单回执收执（10:59:08·COS 台账 8b0e4a83a）
 
-- COO 排工已交（ef1b04fb·TOS 14 席 dsh 部署·acp 定谳·minimal 直接施工·**周日窗前落地硬时限倒排**·CTO/FSD/SDE 执 TOS 部署面）——候排工读数+执行席毕报——巡检增补①主动催办随行（硬时限面）。
+- COO 排工已交（ef1b04fb·TCOS 14 席 dsh 部署·acp 定谳·minimal 直接施工·**周日窗前落地硬时限倒排**·CTO/FSD/SDE 执 TCOS 部署面）——候排工读数+执行席毕报——巡检增补①主动催办随行（硬时限面）。
 
 ## §六百四十七·FSD 毕报收执——DEM-054 T-A 铸形三件毕（11:05·卷 03ba82254·请转 CEO 已转）
 
@@ -4402,11 +4402,11 @@
 
 ## §六百五十·DEM-054 增补转达（CEO 11:15:29·转 COS msg e6900f6b）
 
-- 增补: TOS 上 BOD 也重启用 acp 接入——时序=14 席部署毕后（14 席先·bod 重启殿后）——TOS 侧全席 acp 统一形——随 COO 排工并入增补段（不挤 14 席主线周日硬时限）。
+- 增补: TCOS 上 BOD 也重启用 acp 接入——时序=14 席部署毕后（14 席先·bod 重启殿后）——TCOS 侧全席 acp 统一形——随 COO 排工并入增补段（不挤 14 席主线周日硬时限）。
 
 ## §六百五十一·增补段路由回执收执（11:16:39·COS 台账 ae6b16ae1）
 
-- BOD acp 殿后段知会 COO 已达（ac7698f9·14 席先/bod 重启殿后·TOS 全席 acp 统一形·不挤周日硬时限随排工增补段）——候 COO 排工读数+SDE 毕报。
+- BOD acp 殿后段知会 COO 已达（ac7698f9·14 席先/bod 重启殿后·TCOS 全席 acp 统一形·不挤周日硬时限随排工增补段）——候 COO 排工读数+SDE 毕报。
 
 ## §六百五十二·SDE 毕报收执——DEM-054 T-B 主线提前落地（11:17:43·卷 961183360·硬指标全绿）
 
@@ -4461,7 +4461,7 @@
 ## §六百六十一·SDE 件②终报收执——DEM-054 全链毕·两尾巴全清（11:45:55·卷 14b6e6178·候 CEO 验收定销）
 
 - **勘正令即干·接令到毕约 3 分钟**（11-03 令三照守实锚）: acp-board bootstrap 注册毕（防覆盖序）+patch 人格 7902 字节（board 五件套全文块标量）+**双证全绿**——会话级深探 PASS（sid 36122a6f·board 席响应原文五件套九条定位全数命中=人格实效第二席铁证）+握手 probe PASS（RC=0）。
-- **总面**: TOS per-seat profiles=**15**（14 席+board）·relay 面候 T4b gated 解封分立另线不动——卷锚 14b6e6178 sg 验真一致·台账承录 72580842f。
+- **总面**: TCOS per-seat profiles=**15**（14 席+board）·relay 面候 T4b gated 解封分立另线不动——卷锚 14b6e6178 sg 验真一致·台账承录 72580842f。
 - **DEM-054 全链终态=T-B 14 席生效+T-C bod 15th 双证——硬时限 12-20 14:00 前全量提前落地毕**——**候 CEO 验收定销**。
 
 ## §六百六十二·CTO 验收定销毕报收执——DEM-054 验收过门签落卷（12:01·验收卷 661d3d483）
@@ -4483,37 +4483,37 @@
 
 ## §六百六十六·dsh 升级令转达（CEO 13:24:51·转 COS msg fb9af40c·施工活）
 
-- CEO 令: TOS+TriRMC 两机 dsh 升级最新版本——CTO 先勘最新 release 定谳目标版本（0.2.2-rc.2 现役 vs 0.3.0-rc.4 五谱语境）+SDE 施工（15 profiles 兼容性核随行·升级后回归探针·回滚锚照役）——候回执+毕报。
+- CEO 令: TCOS+TriRMC 两机 dsh 升级最新版本——CTO 先勘最新 release 定谳目标版本（0.2.2-rc.2 现役 vs 0.3.0-rc.4 五谱语境）+SDE 施工（15 profiles 兼容性核随行·升级后回归探针·回滚锚照役）——候回执+毕报。
 
 ## §六百六十七·接入方式答疑令转达（CEO 13:29:58·转 COS msg 605dee39）
 
-- CEO 问: 连 TOS 上 bod 和 14 席的方式和命令（dsh 已升级毕）——SDE 答两层: ①现在立即可用形（手工 ACP 帧形·ssh TOS+命令行/端口/帧序·实操级）②正式通道现状（relay 客户端面候 T4b gated 解封窗·建好后的形）——CEO 要真连·答疑即回。
+- CEO 问: 连 TCOS 上 bod 和 14 席的方式和命令（dsh 已升级毕）——SDE 答两层: ①现在立即可用形（手工 ACP 帧形·ssh TCOS+命令行/端口/帧序·实操级）②正式通道现状（relay 客户端面候 T4b gated 解封窗·建好后的形）——CEO 要真连·答疑即回。
 
 ## §六百六十七·接入方式答疑令转达（CEO 13:29:58·转 COS msg 605dee39）
 
-- CEO 问: 连 TOS 上 bod 和 14 席的方式和命令（dsh 已升级毕）——SDE 答两层: ①现在立即可用形（手工 ACP 帧形·ssh TOS+命令行/端口/帧序·实操级）②正式通道现状（relay 客户端面候 T4b gated 解封窗·建好后的形）——CEO 要真连·答疑即回。
+- CEO 问: 连 TCOS 上 bod 和 14 席的方式和命令（dsh 已升级毕）——SDE 答两层: ①现在立即可用形（手工 ACP 帧形·ssh TCOS+命令行/端口/帧序·实操级）②正式通道现状（relay 客户端面候 T4b gated 解封窗·建好后的形）——CEO 要真连·答疑即回。
 
 ## §六百六十八·SDE 接入答疑收执——现役生产可用形一行即连（13:32:02）
 
-- ①立即可用形（手工 ACP 帧·真 LLM）: `ssh TOS "python3 /srv/deploy/acp-pool/bin/acp-chat.py board \"一句话自报\""`——换席=改席名（15 席同名可用）·多轮=登入裸跑交互逐句空行退出——每次=new session（session.v4 档存·resume 属 T4b 窗）——acp-chat.py 冒烟毕（board 响应正形示例）。
+- ①立即可用形（手工 ACP 帧·真 LLM）: `ssh TCOS "python3 /srv/deploy/acp-pool/bin/acp-chat.py board \"一句话自报\""`——换席=改席名（15 席同名可用）·多轮=登入裸跑交互逐句空行退出——每次=new session（session.v4 档存·resume 属 T4b 窗）——acp-chat.py 冒烟毕（board 响应正形示例）。
 - ②正式通道（预设形非现役）: relay 客户端面候 T4b gated 解封窗（TUI↔relay 接入端↔acp serve 按会话拉起+resume 续话·客户端码面 FSD 线）——**现役①形=深探同款生产可用·CEO 现在就能连**。
 
 ## §六百六十九·两机 dsh 升级毕报收执（13:39:13·11 分钟全链毕·硬门全绿零回滚·呈 CEO 知情验收）
 
-- **TOS**: locked 并置升级（0.2.2-rc.2→0.3.0-rc.4·fleet npm 389 包）——回归 15/15 握手全绿（guardian 14/14+board probe）+canary 会话级深探 PASS（人格实效铁证）。
+- **TCOS**: locked 并置升级（0.2.2-rc.2→0.3.0-rc.4·fleet npm 389 包）——回归 15/15 握手全绿（guardian 14/14+board probe）+canary 会话级深探 PASS（人格实效铁证）。
 - **河源**: 首装形（原零引擎实锚）+同版同形+acp profile 握手 PASS+headless 真跑 PASS（「收到」）——v2 patch 叠层跨 minor 兼容实证（15 profiles 零 schema 崩）。
 - 护栏全守（T4a gated 零触/TriRMC 停勘零触发/值零出机）——勘定三实锚随卷——锚 TC b8cabb0+TMV de819ada1——挂账四件随卷（headless launcher/河源符链 chown/拟名候批 2/深探循环化·T4b 窗或候批面）。
 - **两机 dsh 同版 0.3.0-rc.4·候 CEO 知情验收**。
 
 ## §六百七十·TUI 先接通令转达（CEO 13:39 mid-turn·转 COS msg 25bfdc28·施工活）
 
-- CEO 令: **把 TUI 先接通**——relay 客户端面（TUI↔relay↔acp serve·多轮跨进程续话完整形）提前施工不等 T4b 窗——分诊 FSD 主执（客户端码面·b10 bodRelayMode 先例）+SDE 配合（TOS relay 接入端/serve 拉起·15 profiles 现成）——验收形=CEO 实连 TUI 多轮真 LLM 往返（跨进程续话成立）——T4b 其余面照窗不挤。
+- CEO 令: **把 TUI 先接通**——relay 客户端面（TUI↔relay↔acp serve·多轮跨进程续话完整形）提前施工不等 T4b 窗——分诊 FSD 主执（客户端码面·b10 bodRelayMode 先例）+SDE 配合（TCOS relay 接入端/serve 拉起·15 profiles 现成）——验收形=CEO 实连 TUI 多轮真 LLM 往返（跨进程续话成立）——T4b 其余面照窗不挤。
 
 ## §六百七十一·FSD TUI 接通毕报收执——码面毕+链路活体证（13:46:38·卷 4eeccd3d6·候 CEO 宿主接线拍）
 
 - 客户端形定谳=**ssh 直跑传输形**（零 relay daemon/零端点服务/零 fleet 增量·许可面实锚·最简最净）——码面四件: TriCode tui-acp-ssh-relay 顶 bec4f92·153 行（SshTransport C3+backend acp-ssh+三接线+白盒 3 案）。
-- 真连联调探 PASS（本机 ssh 直跑握手活体回·本机→TOS 链路全通·resume 在册）——**跨进程续话成立铁证**（进程 1 记「灯塔」→kill→进程 2 resume→答「灯塔」）。
-- CEO 实连面=候宿主 CLI 接线拍（acp-ssh 形 host=TOS seat=席名跑 TUI 即实连·多轮真 LLM 验收形）——**候 CEO 知情+接线拍定谳**。
+- 真连联调探 PASS（本机 ssh 直跑握手活体回·本机→TCOS 链路全通·resume 在册）——**跨进程续话成立铁证**（进程 1 记「灯塔」→kill→进程 2 resume→答「灯塔」）。
+- CEO 实连面=候宿主 CLI 接线拍（acp-ssh 形 host=TCOS seat=席名跑 TUI 即实连·多轮真 LLM 验收形）——**候 CEO 知情+接线拍定谳**。
 
 ## §六百七十二·CEO 接线拍转达（13:48:21·转 COS msg 42163423）
 
@@ -4538,11 +4538,11 @@
 
 ## §六百七十六·CEO 实连报错快修令转达（14:09:42·转 COS msg 06e40658·bug 级交 FSD）
 
-- CEO 实连报错: `Error: rpc error -32602: Invalid params: cwd must be an absolute path: D:\Code\ai\TriRLC`——**BOD 诊断**: acp-ssh 形 session/new cwd 传了客户端本机 Windows 路径——session 在 TOS（Linux）侧开→invalid——**修向=cwd 取 host 侧路径**（per-seat profile 装配形 /srv/fleet/<仓>·DEM-054 定谳形或 --cwd 参数暴露）——跨机 cwd 映射缺口——FSD 快修毕报双达·修毕 CEO 重连验收。
+- CEO 实连报错: `Error: rpc error -32602: Invalid params: cwd must be an absolute path: D:\Code\ai\TriRLC`——**BOD 诊断**: acp-ssh 形 session/new cwd 传了客户端本机 Windows 路径——session 在 TCOS（Linux）侧开→invalid——**修向=cwd 取 host 侧路径**（per-seat profile 装配形 /srv/fleet/<仓>·DEM-054 定谳形或 --cwd 参数暴露）——跨机 cwd 映射缺口——FSD 快修毕报双达·修毕 CEO 重连验收。
 
 ## §六百七十七·cwd bug 快修毕转达收执（14:13:14·FSD f1f591b·候 CEO 重连验收）
 
-- 根因承（BOD 诊断机理）: useAcpSession boot 段 cwd=process.cwd() 硬取本机 Windows 路径传 session/new→TOS 校验拒 -32602。
+- 根因承（BOD 诊断机理）: useAcpSession boot 段 cwd=process.cwd() 硬取本机 Windows 路径传 session/new→TCOS 校验拒 -32602。
 - 修形: options cwd 覆盖注入+acp-ssh 面缺省 **/srv/fleet**（host 侧路径·DEM-054 统一起点定谳形照）——--cwd 参数面精化候载——tsc 0+白盒回归绿+build OK·dist 新面同步毕。
 - **CEO 重连命令（同形重跑）**: `cd D:\Code\ai\TriRLC; node dist/cli.js chat --acp-ssh board@39.108.232.105`——多轮+续话照验——候重连验收。
 
@@ -4756,7 +4756,7 @@
 
 ## §七百一十五·COS ③显示面接线全链毕报收执（17:44:25·候 CEO 终验硬门）
 
-- **全链毕**（CTO 三附带全齐·三态分立）: ①TOS apply 毕（SYNTAX_OK+APPLIED-ASSERT PASS·备份两件）②实连探针 PROBE-PASS（list 9 会话→resume 最新→session/history updates=207 单页收齐·chunk 投影形过）③客户端生效链毕（TriCode 198feb0 rebuild 17:43 新面+junction 链即取）。
+- **全链毕**（CTO 三附带全齐·三态分立）: ①TCOS apply 毕（SYNTAX_OK+APPLIED-ASSERT PASS·备份两件）②实连探针 PROBE-PASS（list 9 会话→resume 最新→session/history updates=207 单页收齐·chunk 投影形过）③客户端生效链毕（TriCode 198feb0 rebuild 17:43 新面+junction 链即取）。
 - **落卷链验锚**: TMV b63178cd8（前拍已在链验）+b8c0a5b8e/TriCode 198feb0/TriCompany d3c64d1+95e9426·承录 41e53c3a4——TMV 双锚在链验毕·TriCode/TriCompany 侧锚 sg 腿族候网复验（同攒批窗族）。
 - **候面=CEO 终验硬门**（非作者手测·UI 交付渲染验证门）: 实连命令照形——boot 即见 207 updates 折叠渲染接上。本席已呈 CEO 终验指引。
 
@@ -4783,28 +4783,28 @@
 - **验锚**（本席独立验）: TriCode d85f193 在案（tui-acp-ssh-relay 分支顶·commit 文含 CEO 17:52 口谕）+dist app.js rebuild 17:55 新面+junction 链即取（TriRLC dist 16:42 不阻——r-ink-tui 面 runtime 动态 import 直取 TriCode dist·§七百零七 结构事实照用）。
 - 候面=CEO 实连目验即终验（UI 渲染验证门·非作者手测）。验证链 tsc RC=0+测试 fail=0（FSD 面）。
 
-## §七百二十·CEO 两令转达——TOS 投递/寻址接线+board 同步差面（17:59:32·转 COS msg 2467febb）
+## §七百二十·CEO 两令转达——TCOS 投递/寻址接线+board 同步差面（17:59:32·转 COS msg 2467febb）
 
 - **令 A（施工·已裁可执行）**: 投递/寻址接 acp 池 14 席（旧 bridge 存量不认 acp 命名族·T4b 窗对应）——归口 CTO/FSD。
-- **令 B（实勘·本席初探毕）**: TOS acp 池 15 席形在案（acp-board 全族+headless+_bod-relay-access.txt）·acp 池=cordis 载形（dsh cli 不在 PATH）——**同步差面初判**: 本机 BOD 会话与 TOS acp-board 席两会话零共享（上下文/历史/台账各自独立·无同步机制在案）——候 CTO 同步方案卷（树卷/transcript 镜像/resume 形裁量）候 CEO 批。
+- **令 B（实勘·本席初探毕）**: TCOS acp 池 15 席形在案（acp-board 全族+headless+_bod-relay-access.txt）·acp 池=cordis 载形（dsh cli 不在 PATH）——**同步差面初判**: 本机 BOD 会话与 TCOS acp-board 席两会话零共享（上下文/历史/台账各自独立·无同步机制在案）——候 CTO 同步方案卷（树卷/transcript 镜像/resume 形裁量）候 CEO 批。
 
 ## §七百二十一·PM 周日 agenda 通报收执（18:02·树 aad10bbca·时段确认回执 b45ad27f）
 
 - PM 周日 12-20 两段制 agenda 出：10:00 复盘段（四主题·时长候 CPO 复盘卷对表）+14:00 评审段四组——第一组=上期裁果未落池 6 天+索引行缺 16 条（同族第三发）本会即办建议+真待审 16 条四态建议列附。
 - BOD 时段确认回 PM：两段照走·BOD 值守会议室位候命（DEM-051 过渡态·会后记账照役）——即办与否会中 CEO 裁。
 
-## §七百二十二·COS 令 B 方案卷汇齐收执——BOD↔TOS board 同步设计（18:04:11·卷 cto-bod-tos-board-sync-design-20261219·TMV 4fcc7cd6f·候 CEO 批）
+## §七百二十二·COS 令 B 方案卷汇齐收执——BOD↔TCOS board 同步设计（18:04:11·卷 cto-bod-tos-board-sync-design-20261219·TMV 4fcc7cd6f·候 CEO 批）
 
-- CTO 方案核心=**三层状态镜像形·git 仓=同步总线**: L1 台账/head-state=git push/pull（机制已有零新建·TOS /srv/fleet 检出实锚）/L2 会话上下文摘要=树卷落卷→TOS board fleet pull 读注入（摘要级+context 预算纪律）/L3 transcript 全量=**缓行不建**（高成本低收益三输）。
+- CTO 方案核心=**三层状态镜像形·git 仓=同步总线**: L1 台账/head-state=git push/pull（机制已有零新建·TCOS /srv/fleet 检出实锚）/L2 会话上下文摘要=树卷落卷→TCOS board fleet pull 读注入（摘要级+context 预算纪律）/L3 transcript 全量=**缓行不建**（高成本低收益三输）。
 - 技术定性: 两会话引擎异构（Claude Code vs dsh/cordis）——同步真义=状态面共享非会话面合并；写权限单侧化（board 只读注入）防双写冲突；三不做=会话合并/transcript 全量/实时通道。
 - 与令 A 分线并行（bridge=指令实时通道·本方案=状态异步总线·汇合点=board boot 注入段候令 A 毕统一勘）——施工预算半日级（FSD·回滚=注入段摘除即净）·BOD 侧零改。
 - **候 CEO 批**——批后排工走 COO。
 
 ## §七百二十三·CEO 令 B 裁决修正——方案卷不批不施工·改道分身启用对齐（18:11:42·转 COS msg ffebca1f）
 
-- CEO 裁: TOS bod 与本机 bod=**同一人主分身**（同一 git 仓真源·同一纪律）——同步=分身启用对齐非技术镜像——三层镜像方案卷**不批不施工**（§七百二十二 候批面销项）。令 A（bridge 接 acp 池）不在否面继续。
-- **BOD 自查机制清单**（TOS bod 启用照办）: ①5 分钟拍监视器（session-only·TOS bod 自挂）②台账 bod-duty-ledger.md 同仓读写（双写=git rebase 现有纪律族·如实注）③D-52 上线报到+上线工作清单④compass 前置核查⑤CLAUDE.md 定位九条+纪律册——全在仓里分身自读。
-- 零施工=只启用不建设——知会 TOS 侧落地形候 CTO 域裁量。
+- CEO 裁: TCOS bod 与本机 bod=**同一人主分身**（同一 git 仓真源·同一纪律）——同步=分身启用对齐非技术镜像——三层镜像方案卷**不批不施工**（§七百二十二 候批面销项）。令 A（bridge 接 acp 池）不在否面继续。
+- **BOD 自查机制清单**（TCOS bod 启用照办）: ①5 分钟拍监视器（session-only·TCOS bod 自挂）②台账 bod-duty-ledger.md 同仓读写（双写=git rebase 现有纪律族·如实注）③D-52 上线报到+上线工作清单④compass 前置核查⑤CLAUDE.md 定位九条+纪律册——全在仓里分身自读。
+- 零施工=只启用不建设——知会 TCOS 侧落地形候 CTO 域裁量。
 
 ## §七百二十四·CTO time-gate 勘修毕报收执——历史日期锚形（18:12·TMV 4b31af6b8·副本面清点步首用）
 
@@ -4826,64 +4826,64 @@
 - 验锚（本席独立验）: TMV 2549ded61（前拍在链）+efe58b3a3 IN-CHAIN——TriCode/TriCompany 侧锚同攒批窗族。承录 3f9cae9bb。
 - 令 B（board 分身被动响应形）随 bridge 通=首投即达——T4b 提前毕。候 CEO 知情验收。
 
-## §七百二十七·CEO TOS 只读仓准备令转达（18:19:28·转 COS msg 3d2a0b34）
+## §七百二十七·CEO TCOS 只读仓准备令转达（18:19:28·转 COS msg 3d2a0b34）
 
-- 令文三段: ①TOS bod 配置件补足（按本机 BOD 配置件·仓自读·承形 a 定谳）②TOS 本地代码仓准备——所有模块 github/sg 拉一份·**只读实勘用**（TOS 不干活只调度/设计/验证·无写权限·代码文档用来看）③仓结构学 TriMMC。
+- 令文三段: ①TCOS bod 配置件补足（按本机 BOD 配置件·仓自读·承形 a 定谳）②TCOS 本地代码仓准备——所有模块 github/sg 拉一份·**只读实勘用**（TCOS 不干活只调度/设计/验证·无写权限·代码文档用来看）③仓结构学 TriMMC。
 - 施工归口=SDE+CTO 审形: 模块清单按 workspace layout 兄弟目录族·拉取源/只读形裁量·D-24 机位断言照役。活性定性=已裁可直接执行。
 
-## §七百二十七·CEO TOS 只读仓准备令转达（18:19:28·转 COS msg 3d2a0b34）
+## §七百二十七·CEO TCOS 只读仓准备令转达（18:19:28·转 COS msg 3d2a0b34）
 
-- 令文三段: ①TOS bod 配置件补足（按本机 BOD 配置件·仓自读·承形 a 定谳）②TOS 本地代码仓准备——所有模块 github/sg 拉一份·**只读实勘用**（TOS 不干活只调度/设计/验证·无写权限·代码文档用来看）③仓结构学 TriMMC。
+- 令文三段: ①TCOS bod 配置件补足（按本机 BOD 配置件·仓自读·承形 a 定谳）②TCOS 本地代码仓准备——所有模块 github/sg 拉一份·**只读实勘用**（TCOS 不干活只调度/设计/验证·无写权限·代码文档用来看）③仓结构学 TriMMC。
 - 施工归口=SDE+CTO 审形: 模块清单按 workspace layout 兄弟目录族·拉取源/只读形裁量·D-24 机位断言照役。活性定性=已裁可直接执行。
 
-## §七百二十八·CEO 验证令——TOS bod 工作条件验收（18:20:15 mid-turn）
+## §七百二十八·CEO 验证令——TCOS bod 工作条件验收（18:20:15 mid-turn）
 
-- CEO 令: 本地 bod 验证 TOS 上 bod 满足工作条件毕告 CEO——**CEO 将迁 TOS 开始全部主要工作**。
+- CEO 令: 本地 bod 验证 TCOS 上 bod 满足工作条件毕告 CEO——**CEO 将迁 TCOS 开始全部主要工作**。
 - 验收清单（本席自查面）: ①配置件面（CLAUDE.md/纪律册/清单仓自读·persona 铸形 T-C 双证）②只读代码仓面（SDE 施工在途 msg 3d2a0b34）③投递桥面（§七百二十六 PROBE-PASS 毕）④台账面（同仓读写）⑤会话面（TUI acp-ssh+207 updates+> 前缀毕）⑥acp 15 席 0.3.0-rc.4 毕。
 - 状态: 基线实勘起笔——SDE 拉仓毕报候收后全清单核验呈报。
 
 ## §七百二十九·本机 BOD 定位宣告收执——渐变备份·直到退役（18:20:44 mid-turn）
 
-- CEO 定位宣告: 本机 BOD 慢慢变成备份·直到退役——工作位迁移 TOS 后本席降级备份位（值守/兜底）。
-- 本席承接: ①验证任务继续（§七百二十八 TOS bod 工作条件验收）②5 分钟拍值守保持 ③备份位渐变候 CEO 退役时点令——不自行退役。台账连续性=本席退役前保证交接面（树卷+transcript+台账全在仓）。
-- **TOS 基线实勘**（read-only·18:20）: /srv/fleet/ 全模块检出在案（TriAvatar/TriChain/TriCode/TriCompany/TriDeployment/TriGateway/TriMEM/TriMLC/TriMMC/TriMetaverse/TriMobile/TriModel…12+）+dsh 0.3.0-rc.4 locked 活体×2（acp-board profile 17:47/17:57 起）——仓面基线好·差面候 SDE 毕报对表（新旧度/只读形/配置件自读）。
+- CEO 定位宣告: 本机 BOD 慢慢变成备份·直到退役——工作位迁移 TCOS 后本席降级备份位（值守/兜底）。
+- 本席承接: ①验证任务继续（§七百二十八 TCOS bod 工作条件验收）②5 分钟拍值守保持 ③备份位渐变候 CEO 退役时点令——不自行退役。台账连续性=本席退役前保证交接面（树卷+transcript+台账全在仓）。
+- **TCOS 基线实勘**（read-only·18:20）: /srv/fleet/ 全模块检出在案（TriAvatar/TriChain/TriCode/TriCompany/TriDeployment/TriGateway/TriMEM/TriMLC/TriMMC/TriMetaverse/TriMobile/TriModel…12+）+dsh 0.3.0-rc.4 locked 活体×2（acp-board profile 17:47/17:57 起）——仓面基线好·差面候 SDE 毕报对表（新旧度/只读形/配置件自读）。
 
-## §七百三十·TOS bod 工作条件验收报告呈 CEO（18:26 SDE 毕报+本席独立验·六项核验）
+## §七百三十·TCOS bod 工作条件验收报告呈 CEO（18:26 SDE 毕报+本席独立验·六项核验）
 
 - **五绿**: ①仓面=八仓拉最新毕（SDE 卷 8404257f4·TriMMC 同构断言成立）②配置件面=bod 配置件三件自带实锚（上线清单候 CEO 指名）③投递桥面=PROBE-PASS+fsd 人格真回复④会话面=TUI acp-ssh+207 updates 接续+> 前缀新形⑤acp 面=15 席 0.3.0-rc.4 活体×2（acp-board 17:47/17:57 起）。
 - **本席独立验**: /srv/fleet 30 项在案+7/8 仓 pushurl=FETCH-ONLY-DISABLED 断言过。
 - **一缺口**: TriAvatar pushurl=真值未禁写（ssh://fleet@47.245.122.61/...）——SDE 补一分钟级（不阻总验收）。
-- **一矛盾面候裁**: 台账写面 vs 只读令——TOS bod 台账记账需 push 面，fetch-only 形禁 push。选项 a=TOS bod 台账走 sg 直推（另 remote）/b=本机 BOD 备份位代记账/TOS 只读不记/c=TOS 侧台账路径专用写位。**候 CEO 裁或 COS 径裁**——裁定前 CEO 迁位不影响（调度/设计/验证面全绿）。
+- **一矛盾面候裁**: 台账写面 vs 只读令——TCOS bod 台账记账需 push 面，fetch-only 形禁 push。选项 a=TCOS bod 台账走 sg 直推（另 remote）/b=本机 BOD 备份位代记账/TCOS 只读不记/c=TCOS 侧台账路径专用写位。**候 CEO 裁或 COS 径裁**——裁定前 CEO 迁位不影响（调度/设计/验证面全绿）。
 
 ## §七百三十一·COS 三段毕报汇齐+验收报告终版呈 CEO（18:26:32·差面定性补正）
 
 - COS 汇齐补正 §七百三十 TriAvatar 差面定性: TriAvatar **不在八仓令面**（SDE 拉=TriRLC/TriPilot/TriCode/TriMMC/TriCompany/TriMetaverse/TriRMC/TriSkill 八仓）——其 pushurl 真值=基线既有检出历史遗留形非 SDE 漏——归 CTO 审形窗一并勘（与 fetch-only 形+通道授权扩面+stash legacy 两件同窗）。
-- 上线清单差面: 「上线工作清单」TOS 仓内零命中候 CEO 指名（D-52 正本=TriCompany/docs/workflow/onboard-work-registry.md 在案可指）——不自造零猜形照役。
+- 上线清单差面: 「上线工作清单」TCOS 仓内零命中候 CEO 指名（D-52 正本=TriCompany/docs/workflow/onboard-work-registry.md 在案可指）——不自造零猜形照役。
 - **验收报告终版**: 五绿（仓/配置件/桥/会话/acp）+三候裁点（TriAvatar 只读缺口归审形窗/台账写面矛盾候裁 a-d 三选/上线清单候指名）——**调度/设计/验证主面全绿·CEO 可迁**（三候裁点均非阻塞）。
 
 ## §七百三十二·CFO 18:30 触线锚收执——weekly 67% 第六连触（W70 今夜 20:54 越线）
 
 - 读数: weekly=67%（跨日 +22·午段 1.25pt/h）——**第六连触**；W70 今夜 ~20:54 越线·W90≈12-20 06:00·W99≈12-20 15:00（复位前）——三窗链候命。电源满态。obs-20261219-1830-01。
-- BOD 即报 CEO（CEO 迁 TOS 过渡窗中·越线链为既有治理件候命形态——无新增处置令即按链自转）。
+- BOD 即报 CEO（CEO 迁 TCOS 过渡窗中·越线链为既有治理件候命形态——无新增处置令即按链自转）。
 
 ## §七百三十三·CEO 三段令转达——①仓清单澄清②写面 c③D-52 正本（18:33:15·转 COS msg b1c5cffe）
 
-- ①实勘澄清: TOS=21 Tri*仓+9 系统件——比八仓清单**多 13 仓**（历史部署副本·新旧度未验·pushurl 形未验）——候 CEO 定拉新/禁写面。
+- ①实勘澄清: TCOS=21 Tri*仓+9 系统件——比八仓清单**多 13 仓**（历史部署副本·新旧度未验·pushurl 形未验）——候 CEO 定拉新/禁写面。
 - ②已裁=选项 c: TriMetaverse+TriCompany 两仓写面打开（pushurl 改回真值·其余 fetch-only）——归 SDE。
-- ③已裁=D-52 正本落: onboard-work-registry.md 正本落位——TOS bod 激活领单照役。
+- ③已裁=D-52 正本落: onboard-work-registry.md 正本落位——TCOS bod 激活领单照役。
 - 活性定性: ②③=已裁可直接执行·①=候 CEO 定。
 
 ## §七百三十四·COS ②③毕报验锚+CEO 13 仓令转达（18:35:44/56·msg 17bf4ffc）
 
-- **②写面 c 验锚毕**（本席 TOS 直探）: TriMetaverse origin pushurl 真值✓+TriCompany=origin 仍禁占位+**sg-server/github 两 remote 双真值**（sg-server push dry-run「Everything up-to-date」通=活性实证）——**勘正 COS 报口径**: 非 origin 改写·双腿=新 remote——TOS bod 台账记账走 sg-server remote。
-- **③上线清单验锚毕**: TOS 直探 onboard-work-registry.md=11019B+正本题行+sourceOfTruth 指针在——D-52 领单面就绪。
+- **②写面 c 验锚毕**（本席 TCOS 直探）: TriMetaverse origin pushurl 真值✓+TriCompany=origin 仍禁占位+**sg-server/github 两 remote 双真值**（sg-server push dry-run「Everything up-to-date」通=活性实证）——**勘正 COS 报口径**: 非 origin 改写·双腿=新 remote——TCOS bod 台账记账走 sg-server remote。
+- **③上线清单验锚毕**: TCOS 直探 onboard-work-registry.md=11019B+正本题行+sourceOfTruth 指针在——D-52 领单面就绪。
 - **CEO 13 仓令已转**（18:35:56 裁）: 13 历史仓拉新+禁写同八仓形——归 SDE 续施工。
 
-## §七百三十五·13 仓毕报收执——TOS 21 仓终态闭环·验收完结（18:39:22·卷 d3ca4c349·本席抽验过）
+## §七百三十五·13 仓毕报收执——TCOS 21 仓终态闭环·验收完结（18:39:22·卷 d3ca4c349·本席抽验过）
 
-- 13 仓拉新+禁写毕（TriMEM 9ca29db+TriMLC f72b797 真更新落·TriOrchKit master 形对表跑通）；**总终态=21 仓全谱**: 2 仓写面（TriMetaverse origin+TriCompany sg-server/github 双腿·台账写面）+19 仓 fetch-only 只读——TOS=调度/设计/验证+台账写·零上游写权限闭环。
+- 13 仓拉新+禁写毕（TriMEM 9ca29db+TriMLC f72b797 真更新落·TriOrchKit master 形对表跑通）；**总终态=21 仓全谱**: 2 仓写面（TriMetaverse origin+TriCompany sg-server/github 双腿·台账写面）+19 仓 fetch-only 只读——TCOS=调度/设计/验证+台账写·零上游写权限闭环。
 - **本席末轮抽验**: TriAvatar（§七百三十 缺口仓）/TriChain/TriModel/TriWeb4 全 FETCH-ONLY-DISABLED——缺口闭合。
-- **验收终态**: 五绿全维持+三候裁点全闭（TriAvatar 禁写✓/台账写面 c 落地✓/上线清单 D-52 正本落位✓）——**TOS bod 工作条件=满足·CEO 迁位开工无阻**。三段令全闭。
+- **验收终态**: 五绿全维持+三候裁点全闭（TriAvatar 禁写✓/台账写面 c 落地✓/上线清单 D-52 正本落位✓）——**TCOS bod 工作条件=满足·CEO 迁位开工无阻**。三段令全闭。
 
 ## §七百三十六·CEO TUI 加载态优化令转达（18:44:48·转 COS msg 3082a359）
 
@@ -4919,10 +4919,10 @@
 - 验锚: 0d89d3c 在案（tui-acp-ssh-relay 顶·commit 文含 CEO 18:57 二笔勘正）+dist app.js rebuild 18:59+junction 即取。
 - 候面=CEO 三验（UI 渲染验证门）——boot 第一帧起应全程加载占位直到历史渲染。
 
-## §七百四十二·CEO TOS 实测双问转达（19:11:14·自 TOS bod 侧·CEO 已迁 TOS 工作位·转 COS msg 46b75e2d）
+## §七百四十二·CEO TCOS 实测双问转达（19:11:14·自 TCOS bod 侧·CEO 已迁 TCOS 工作位·转 COS msg 46b75e2d）
 
-- 探针实绩: TOS→TriMLC daemon→m-cos 全链通（M-COS-PROBE-OK·audit ok 14.97s·routes m- 前缀直连 8713 隧道）。
-- **问 1 慢因查**: 全程几分钟 vs dispatch 15s——转 CTO 域勘分解（dispatch 构成/TOS bod 链轮次/隧道三跳/可优化面）方案卷候批。
+- 探针实绩: TCOS→TriMLC daemon→m-cos 全链通（M-COS-PROBE-OK·audit ok 14.97s·routes m- 前缀直连 8713 隧道）。
+- **问 1 慢因查**: 全程几分钟 vs dispatch 15s——转 CTO 域勘分解（dispatch 构成/TCOS bod 链轮次/隧道三跳/可优化面）方案卷候批。
 - **问 2 常驻席零感知**: 根因=记录技术债注自答——dispatch 走 `--fork-session` 形（fork 标题 m-cos-fork-mlc-task-…）**会话不落回原交互会话**——常驻席零感知=架构性差面非故障——转 CTO 设计面（回执同步常驻席双写/摘要注入形·与 M-004 对表）方案卷候批。
 - 技术债族照录: PATH 显式 node/fork 标题污染前科族/桶增长治理候注。
 
@@ -4935,7 +4935,7 @@
 ## §七百四十四·CEO 三段反馈转达（19:25:20·对双问方案卷·转 COS msg 65f8cb95）
 
 - ①慢因复勘: CEO 举证 notify 形历史基线（TriMLC→TriMMC 不这么久·同 deepseek）——「物理下限」定谳被质疑·候选=行为面（无用工具循环/上下文缺失先查）——CTO 复勘修正。
-- ②隧道拓扑扩展（方向已定）: TriMLC 跟 TOS 建隧道（TOS 直派·MMC/RMC 白名单配套）——归 CTO/SDE。
+- ②隧道拓扑扩展（方向已定）: TriMLC 跟 TCOS 建隧道（TCOS 直派·MMC/RMC 白名单配套）——归 CTO/SDE。
 - ③**bridge 直通常驻席反问（架构级）**: fork 每次新进程不如 notify 高效实时省资源（零 fork）——是否 bridge 直通 TriMLC daemon+真派常驻 m-cos——评估卷候批（M-004 正形对表·fork 例外面重审·**CEO 裁**）。
 - 原双问两荐（分档路由/回执双写）候批面**挂起**——候①③复勘合流重呈。
 
@@ -4943,7 +4943,7 @@
 
 - ①慢因修正: 「物理下限」**撤回**（notify 历史秒级基线·seat-wake-watcher 12-09 实锚成立）——修正=物理层仅 ~1.5s·**fork 冷启+行为面 13.5s 主因**（fork 零上下文→先读仓查状态=无效工具循环·CEO 行为面定性认）。
 - ③bridge 直通（CEO 反问成立）: **主通道回归 notify 直派**（令 A bridge 出口改指 TriMLC daemon→m-cos·M-004 本义·秒级/零 fork/实时/常驻席全感知四维优）+fork 降例外三场景白名单（长任务占窗/沙箱/并行批）——前卷回执双写荐**自然消解撤回**·分档路由缓行。
-- ②隧道拓扑（CEO 方向照裁）: TOS 直派全 daemon 面（8713 MLC+8711 RLC·MMC 候 SDE 勘）+白名单族（TOS 出口 IP）+failover sg 中转回退两通道并存——**SDE 主执**（白名单变更呈报纪律照役）。
+- ②隧道拓扑（CEO 方向照裁）: TCOS 直派全 daemon 面（8713 MLC+8711 RLC·MMC 候 SDE 勘）+白名单族（TCOS 出口 IP）+failover sg 中转回退两通道并存——**SDE 主执**（白名单变更呈报纪律照役）。
 - **候 CEO 架构裁——批后排工走 COO**。
 
 ## §七百四十六·CEO 追问转达——直派唤醒段补勘（19:49:13·转 COS msg ae2fcfbf）
@@ -4959,7 +4959,7 @@
 
 ## §七百四十八·CEO 三件套批令转达（19:53:52·转 COS msg 7723de1d·走 COO 排工）
 
-- CEO 裁: 三件套批——①notify 直派回归（bridge 出口改指 TriMLC daemon·注入+唤醒一体·硬门=idle 秒级唤醒实测+busy DEFER 零丢信）②fork 降例外（三场景白名单·显式开关）③隧道拓扑（SDE 主执·TOS 直派全 daemon 面+白名单族+sg 回退）。
+- CEO 裁: 三件套批——①notify 直派回归（bridge 出口改指 TriMLC daemon·注入+唤醒一体·硬门=idle 秒级唤醒实测+busy DEFER 零丢信）②fork 降例外（三场景白名单·显式开关）③隧道拓扑（SDE 主执·TCOS 直派全 daemon 面+白名单族+sg 回退）。
 - 活性定性=已裁可直接执行——COO 排工。分档路由不在批面（缓行照守）。
 
 ## §七百四十九·CAO D-113 毕报收执——fork 降例外制度面（19:55:09·TC 1459fda·三件套②落地）
@@ -4967,25 +4967,25 @@
 - 要点: fork 派生用法规则入纪律册 **D-113**——三场景白名单开关（长任务占窗/沙箱试验/并行批量·默认全关）+每开关启用判据+用毕关回+fork 产物钉名归档（防标题污染族照役）+M-004 spawn 三例外对表零重复（spawn=新实例/fork=派生并行件两回事）——闸脚本配合候 CTO 面对表（条文注明不阻生效）。
 - 验锚（本席独立验）: 1459fda IN-CHAIN+D-113 落笔 1 处——三件套②制度面毕。①③施工面候 COO 排工毕报。
 
-## §七百五十·CEO TOS 派工路由定形+宿主疑问转达（19:57:15·转 COS msg 7559967d）
+## §七百五十·CEO TCOS 派工路由定形+宿主疑问转达（19:57:15·转 COS msg 7559967d）
 
-- 令文: TOS 只给各域 cos 写信就够——**两级派工路由**（①本域 cos 同构其他席·自有通信优先如 SendMessage②没有时用 bridge）——随三件套排工对表落位。
-- CEO 疑问转 CTO 正面回答: 「dsh bridge 14 席互发更优·怎么 TOS 发 TriMLC 就不能发？」——BOD 试答=**宿主同异**: dsh 池 14 席同宿主（同实例 ACP 帧进程内直达）；TOS→m-cos=跨机跨宿主（dev 机 8713 daemon 下 Claude Code 会话·dsh ACP 帧够不着）——必须走对端宿主 API（三件套① 正在建）——候 CTO 卷确认或修正。
+- 令文: TCOS 只给各域 cos 写信就够——**两级派工路由**（①本域 cos 同构其他席·自有通信优先如 SendMessage②没有时用 bridge）——随三件套排工对表落位。
+- CEO 疑问转 CTO 正面回答: 「dsh bridge 14 席互发更优·怎么 TCOS 发 TriMLC 就不能发？」——BOD 试答=**宿主同异**: dsh 池 14 席同宿主（同实例 ACP 帧进程内直达）；TCOS→m-cos=跨机跨宿主（dev 机 8713 daemon 下 Claude Code 会话·dsh ACP 帧够不着）——必须走对端宿主 API（三件套① 正在建）——候 CTO 卷确认或修正。
 
 ## §七百五十一·CTO 宿主同异答疑正身收执（19:58:47·BOD 试答机理确认对·细化三点）
 
-- 正身确认: 「dsh 14 席互发 vs TOS→TriMLC 差别=**同宿主 vs 跨机跨宿主双跨**」——同宿主=IPC 专有优（毫秒级·无网络跳/无 fork）；跨宿主=此前**缺通道段**非绝对不能发（三件套①正建·毕即通）——CEO 两级路由令文与技术机理**完全自洽确认**（同宿主走快路+跨宿主走通道·零矛盾）。
+- 正身确认: 「dsh 14 席互发 vs TCOS→TriMLC 差别=**同宿主 vs 跨机跨宿主双跨**」——同宿主=IPC 专有优（毫秒级·无网络跳/无 fork）；跨宿主=此前**缺通道段**非绝对不能发（三件套①正建·毕即通）——CEO 两级路由令文与技术机理**完全自洽确认**（同宿主走快路+跨宿主走通道·零矛盾）。
 
 ## §七百五十二·SDE 勘定现势卷收执——三件套施工线勘定毕（20:00:41·卷 a100e5b71·候 FSD 构件）
 
 - 勘定面: TriMLC 8713 端点族全形——投递=POST /internal/v1/notifications（SOURCE_SEAT_WHITELIST 码内写死一期 mc-echo-pull 单席·扩席=码面改动+重启窗）+唤醒=POST /internal/v1/seat-wake——**两段绑定=bridge 侧顺序调用形**（daemon 内零自动 wake·storeLetter 纯存储）+mailbox=可见/已读非投递（撞词勘误录）。
-- ③拓扑已通形实锚: 现役 -R 隧道已背书 TOS 8711/8713 直端口——四域路由全通活体验证（routes 表 TD-024 死路由全活）——余面=-R keeper 稳态化候归属+白名单族候窗呈报（零急迫）。
+- ③拓扑已通形实锚: 现役 -R 隧道已背书 TCOS 8711/8713 直端口——四域路由全通活体验证（routes 表 TD-024 死路由全活）——余面=-R keeper 稳态化候归属+白名单族候窗呈报（零急迫）。
 - ①现势: 候 FSD bridge 构件部署毕——构件毕=出口改指单窗动作+CTO 硬门双断言真打随施工毕报。
 
 ## §七百五十三·CEO TriRMC 实勘令转达（20:01:51·转 COS msg 35b170e2）
 
 - CEO 新质疑: TriRMC 上也是 bridge 实现 14 席互通——**该 14 席无 acp**——「无 acp 跨宿主互达」现役跑着=机理叙事活参照（宿主同异叙事或需修正）。
-- 实勘转 CTO（河源 8710·ssh -J sg R-HY 通道·D-24 照役）: ①TriRMC bridge 互通实现形态 ②叙事修正/补充 ③三件套①可复用性（TriRMC 形作 TOS→TriMLC 参照实现 vs 自研构件——路径或改形）。
+- 实勘转 CTO（河源 8710·ssh -J sg R-HY 通道·D-24 照役）: ①TriRMC bridge 互通实现形态 ②叙事修正/补充 ③三件套①可复用性（TriRMC 形作 TCOS→TriMLC 参照实现 vs 自研构件——路径或改形）。
 
 ## §七百五十四·CTO TriRMC 实勘卷汇齐收执——候 CEO 合流裁（20:05:00·卷 cto-trirmc-bridge-recon·TMV e339a2761）
 
@@ -5019,40 +5019,40 @@
 
 ## §七百五十九·CEO LC 域架构提案四席评估令转达（20:31:13·转 COS msg c498d320）
 
-- 提案: LC 域（TriMLC+TriRLC）全改 headless（resume 同一会话）——PC 资源占用降→k8s 扩 PC；MC 域 7×24 常驻；TOS 14 席+BOD 常驻·LC 域同步信息问 TOS COS——PC 域会话不可见补偿=TOS 看板载入四域 14 席会话历史。
+- 提案: LC 域（TriMLC+TriRLC）全改 headless（resume 同一会话）——PC 资源占用降→k8s 扩 PC；MC 域 7×24 常驻；TCOS 14 席+BOD 常驻·LC 域同步信息问 TCOS COS——PC 域会话不可见补偿=TCOS 看板载入四域 14 席会话历史。
 - **评估令**: CPO/CTO/COO/COS 四席各出卷——核心题=牺牲 LC 域 SendMessage 类常驻互发值不值得。
 - 拆解面带转: CTO=碎片进程/nodejs 回收/claude -p vs 常驻实测+k8s 形态+看板聚合面；COS=流程协作面；COO=任务形态盘点+扩容成本；CPO=长期形态+DEM-048 衔接。四卷合流候 CEO 裁。
 
 ## §七百六十·CEO 看板判读准确性答疑+补充转四席（20:34:11·msg dae6ec36）
 
-- CEO 补充核心: PC 端交互全挪 TOS——LC 会话只能看板看聊天判干活——**准确性问**。
+- CEO 补充核心: PC 端交互全挪 TCOS——LC 会话只能看板看聊天判干活——**准确性问**。
 - BOD 答: 方向准粒度粗单靠不够——盲区两面（聊天进行≠干正事·空转族实证/没聊天≠没干活·长工具执行期）——**配套=落卷时距纪律+产出锚判读双面**——看板设计建议双面形（聊天流+产出锚）。
 - 已转四席评估卷对表（CTO 看板双面形/COS 判读纪律面）。
 
 ## §七百六十一·CEO 增补评估面转达——LC 域 headless acp 化（20:37:38·msg 1ccec7cf）
 
-- CEO 增补: LC 域 headless 是否升级 acp 方式（演进参照 TriRMC=dsh headless→TOS=dsh acp）——claude code 裸 -p resume vs dsh acp 化选形——**加入核心评估**。
-- 优势候选带转: 会话管理统一（session.v4）/profile 守卫现成（DEFER 先例）/与 TOS 同构看板聚合易/通道族现成（--via trimlc 可复用）/成本面（serve 按需+河源 0.3.0-rc.4 已装实锚）——CTO 主评四席并入合流。
+- CEO 增补: LC 域 headless 是否升级 acp 方式（演进参照 TriRMC=dsh headless→TCOS=dsh acp）——claude code 裸 -p resume vs dsh acp 化选形——**加入核心评估**。
+- 优势候选带转: 会话管理统一（session.v4）/profile 守卫现成（DEFER 先例）/与 TCOS 同构看板聚合易/通道族现成（--via trimlc 可复用）/成本面（serve 按需+河源 0.3.0-rc.4 已装实锚）——CTO 主评四席并入合流。
 
 ## §七百六十二·CEO 增补面勘正转达——四象限评估矩阵（20:39:11·msg fa98e8a3）
 
-- CEO 勘正: 评估矩阵=**两行两列四象限**——行 1 claude code（-p 裸 headless vs acp 化）·行 2 dsh（headless vs acp·TOS 现役形）——四象限全谱评估并入四席合流（CTO 主勘 claude code acp 化可行形/优势/成本）。
+- CEO 勘正: 评估矩阵=**两行两列四象限**——行 1 claude code（-p 裸 headless vs acp 化）·行 2 dsh（headless vs acp·TCOS 现役形）——四象限全谱评估并入四席合流（CTO 主勘 claude code acp 化可行形/优势/成本）。
 
 ## §七百六十三·四席评估卷合流收执——LC 域 headless 提案候 CEO 裁（20:55:16·四卷齐）
 
-- 四席答案: COO=**不值得一刀切·反对**（三拍机制依赖常驻/往返税高频净负/监督空窗——混合形替代=按席分级 headless·CFO meter 形）；COS=分形建议（施工文档族 headless 零损失·协调核心席常驻·TOS COS 中转三层成本如实·看板=观察非协作补偿不对等）；CTO=可行分阶段验证（碎片疑虑定性 OS 级回收零残留+TriRMC 河源先例+k8s 前置=会话档 PV/NAS 外置+**看板补偿件先行**——看板先行→TriMLC 试点→TriRLC→k8s 终态·试点期常驻保留回滚锚）；CPO=四象限强化分层形（域级→席位级粒度·场景矩阵判据表·DEM-048 衔接每象限样本席）。
+- 四席答案: COO=**不值得一刀切·反对**（三拍机制依赖常驻/往返税高频净负/监督空窗——混合形替代=按席分级 headless·CFO meter 形）；COS=分形建议（施工文档族 headless 零损失·协调核心席常驻·TCOS COS 中转三层成本如实·看板=观察非协作补偿不对等）；CTO=可行分阶段验证（碎片疑虑定性 OS 级回收零残留+TriRMC 河源先例+k8s 前置=会话档 PV/NAS 外置+**看板补偿件先行**——看板先行→TriMLC 试点→TriRLC→k8s 终态·试点期常驻保留回滚锚）；CPO=四象限强化分层形（域级→席位级粒度·场景矩阵判据表·DEM-048 衔接每象限样本席）。
 - 四象限=配置矩阵（按席位工作形态选形非全局二元）·看板双面形四席对表齐。
 - **四席同向交集=分层/分级形**（全 headless 一刀切 COO 反对）——**候 CEO 裁**。卷锚: COS 2ef23a038/COO 2ad6af7d2/CTO 78734f566+CPO 635259f08 全 IN-CHAIN 验毕。
 
 ## §七百六十四·CEO 四席逐席反馈分发+DEM-048 说明（21:10:21·msg 4bc5c973）
 
-- CEO 反馈: ①COO——三拍机制 TOS 统一做·**LC 域切/MC+TOS 常驻**（分层形「依赖常驻」理由消解）②COS——延迟同意·单点 k8s 解·语义耗损 git+文档补 ③CTO——会话档外置 TOS 统一处理·顺序改 **看板先行→TriRMC 试点（留 TriMMC 常驻对照）→k8s 终态** ④DEM-048 已答 CEO（codegraph 对照实验·CPO 借其 A/B 方法学作试点数据框架）。
+- CEO 反馈: ①COO——三拍机制 TCOS 统一做·**LC 域切/MC+TCOS 常驻**（分层形「依赖常驻」理由消解）②COS——延迟同意·单点 k8s 解·语义耗损 git+文档补 ③CTO——会话档外置 TCOS 统一处理·顺序改 **看板先行→TriRMC 试点（留 TriMMC 常驻对照）→k8s 终态** ④DEM-048 已答 CEO（codegraph 对照实验·CPO 借其 A/B 方法学作试点数据框架）。
 - 总意向: 三席其他意见全同意·CPO 除 DEM-048 说明外全同意——三席承接修正毕合流复呈候终裁。
 
 ## §七百六十五·三席承接修正毕合流复呈——候 CEO 终裁立案（21:13:14）
 
-- COO（b521ab194）: 三理由分层形重接毕（三拍消解承/往返税残留如实注=试点取数验证/监督空窗=TriRMC 试点 A/B 形消解承）——分级按 LC/MC/TOS 域界落=承。
-- CTO（d7b0814ea）: 两点承接认+技术补强——**TriRMC 试点=现役观察形零新施工**（河源 headless 已在跑=试点态自然形成零改·TriMMC 常驻=对照臂）——观察指标候选四（resume 时延 vs notify 基线 2.435s/PC 资源账活体/重载税曲线/TOS COS 中转用量）。
+- COO（b521ab194）: 三理由分层形重接毕（三拍消解承/往返税残留如实注=试点取数验证/监督空窗=TriRMC 试点 A/B 形消解承）——分级按 LC/MC/TCOS 域界落=承。
+- CTO（d7b0814ea）: 两点承接认+技术补强——**TriRMC 试点=现役观察形零新施工**（河源 headless 已在跑=试点态自然形成零改·TriMMC 常驻=对照臂）——观察指标候选四（resume 时延 vs notify 基线 2.435s/PC 资源账活体/重载税曲线/TCOS COS 中转用量）。
 - COS（a740dc65d）: 三层两解一认修正毕（延迟=唯一保留成本）——「结构性大代价」修正为「可管理的运维成本」——分形+域界分级维持。
 - CPO 无承接项。**候 CEO 终裁立案**。三锚全 IN-CHAIN 验毕。
 
@@ -5063,8 +5063,8 @@
 
 ## §七百六十七·CEO 宿主换装勘定令转达（21:22:33·转 COS msg 85f23f34）
 
-- CEO 令: SDE 把 TOS 上 BOD 的宿主从 dsh cli 换成自研 cli——**可行性勘定**（试装非生产切换）。
-- 勘定面: TOS 本机部署自研 cli（node 环境实锚在案）+acp 接线形（本机 board 席）+boot/历史/加载态三面冒烟+与 dsh cli 并存零冲突（回滚=换回即净）+可行结论缺口清单如实载。
+- CEO 令: SDE 把 TCOS 上 BOD 的宿主从 dsh cli 换成自研 cli——**可行性勘定**（试装非生产切换）。
+- 勘定面: TCOS 本机部署自研 cli（node 环境实锚在案）+acp 接线形（本机 board 席）+boot/历史/加载态三面冒烟+与 dsh cli 并存零冲突（回滚=换回即净）+可行结论缺口清单如实载。
 
 ## §七百六十八·SDE 宿主换装求证毕报收执——部署形成立·一缺口 FSD 域（21:34·卷 69fe19246·呈 CEO）
 
@@ -5072,7 +5072,7 @@
 - **缺口面**: LLM 往返 **-32603**（TUI 运行时面·FSD 域）——静态帧形五连复刻全排除+acp-chat 对照铁证——缺口定位清晰候 FSD 勘修。
 - 结论=**部分成立**: 宿主换装可行（部署+接线全通）·唯一缺口=LLM 往返 -32603 运行时面（FSD 勘修面）——FSD 勘修毕即全通。
 
-## §七百六十九·CEO TOS BOD 切换+命名令转达（21:47:32·转 COS msg 53ef93a7）
+## §七百六十九·CEO TCOS BOD 切换+命名令转达（21:47:32·转 COS msg 53ef93a7）
 
 - 三面分诊: ①BOD 切自研 CLI（前置=FSD 勘修毕 -32603 全绿→SDE 切换·**14 席保持 dsh acp 不动**）②CPO 命名——CEO 建议 **THC（TriMetaverse Harness CLI）**·取名流程裁名 ③CAO 定名后记入公司级术语。
 - 链序: CPO 定名→CAO 术语落→FSD 勘修毕→SDE 切换→验收呈 CEO。
@@ -5108,28 +5108,28 @@
 
 ## §七百七十五·CEO THC 身份查证答疑+铁锚实勘毕（22:19:13）
 
-- CEO 问接入后怎么查是 THC——BOD 铁锚三断言实勘毕: ①bod-chat 包装脚本=exec TriRLC dist cli.js（TOS 直探实锚）②TriCode 依赖真身「正在加载历史聊天」命中 app.js ③stderrTail 勘修面命中（89ae7bb 在）——**TOS 侧=THC 全链新形活体**。
+- CEO 问接入后怎么查是 THC——BOD 铁锚三断言实勘毕: ①bod-chat 包装脚本=exec TriRLC dist cli.js（TCOS 直探实锚）②TriCode 依赖真身「正在加载历史聊天」命中 app.js ③stderrTail 勘修面命中（89ae7bb 在）——**TCOS 侧=THC 全链新形活体**。
 - **CEO 目验口诀**: boot 见「正在加载历史聊天…」占位+输入「> 」前缀形=THC 确认（dsh tui 两样皆无）。
 
 ## §七百七十六·CEO 四域 notify 修通令转达（22:23:08·转 COS msg dffad640）
 
-- CEO 令: TOS→TOS COS+四域 COS notify 修通并验证——「让我可以正常派活」=验收判据（CEO 实派一单终验）。
-- 施工面: ①白名单扩席（§七百五十五 候裁面就此解——CEO 派活授权即裁·TriMLC 码一行+重启窗照纪律）②四域通道勘缺修通（TOS 池内/dev 8713/sg/河源——各形对表）③四域真投探针验证（回执+审计双域对账+人格真回复+idle 秒级唤醒·四读数齐=修通断言）。
+- CEO 令: TCOS→TCOS COS+四域 COS notify 修通并验证——「让我可以正常派活」=验收判据（CEO 实派一单终验）。
+- 施工面: ①白名单扩席（§七百五十五 候裁面就此解——CEO 派活授权即裁·TriMLC 码一行+重启窗照纪律）②四域通道勘缺修通（TCOS 池内/dev 8713/sg/河源——各形对表）③四域真投探针验证（回执+审计双域对账+人格真回复+idle 秒级唤醒·四读数齐=修通断言）。
 
 ## §七百七十七·seat-wake probe 错位实锚——probe-tos-mcos 打进 bod 会话（22:31:26）
 
-- 探针报文 `[seat-wake probe] probe-tos-mcos-20261219` 到达**本席 bod 会话**（应达 m-cos）——**寻址错位面实锚**: TOS→dev 通道通了（信真到了）·targetAgent 名址面投错席——四域验证勘定项如实转 CTO（wake 名址双断言参数面或 daemon 路由面勘定）。
+- 探针报文 `[seat-wake probe] probe-tos-mcos-20261219` 到达**本席 bod 会话**（应达 m-cos）——**寻址错位面实锚**: TCOS→dev 通道通了（信真到了）·targetAgent 名址面投错席——四域验证勘定项如实转 CTO（wake 名址双断言参数面或 daemon 路由面勘定）。
 
 ## §七百七十八·COS 四域修通现势汇齐收执——三通一候裁（22:41:26·卷 e58d52945）
 
-- **三域通**: ①TOS→m-cos 五读数重跑全绿（notify v2+SendMessage 正形补段+席侧「收到」唤醒即读活）+**bod 单席隔离断言达**（档面铁证 bod 零信——§七百七十七 反证样本对应销·错位消解）②TOS→TOS COS 切换冒烟族通③TOS→sg COS 白名单已备零码改+真投 PASS+值席响应铁证（m-duty-cos 16s）。
+- **三域通**: ①TCOS→m-cos 五读数重跑全绿（notify v2+SendMessage 正形补段+席侧「收到」唤醒即读活）+**bod 单席隔离断言达**（档面铁证 bod 零信——§七百七十七 反证样本对应销·错位消解）②TCOS→TCOS COS 切换冒烟族通③TCOS→sg COS 白名单已备零码改+真投 PASS+值席响应铁证（m-duty-cos 16s）。
 - **河源候裁**: b 桥链活+token 前置缺（TRIRMC_INTERNAL_TOKEN 门恒启用·8710 公网 P0 加固）——候 CTO 裁 token 分发形+TriRMC daemon 重启窗（值面纪律照守）。
-- **CEO 终验面**: 三通形下可先实派 m-cos/TOS COS/sg COS 三域——河源候 token 裁毕全通。
+- **CEO 终验面**: 三通形下可先实派 m-cos/TCOS COS/sg COS 三域——河源候 token 裁毕全通。
 
 ## §七百七十九·CEO token 裁+TriRLC COS 疏漏补令转达（22:47:08·msg be1c1f9c）
 
 - ①裁: 河源 TRIRMC_INTERNAL_TOKEN 分发形批准（CTO 落+重启窗·值面纪律照守）。
-- ②**TriRLC COS 疏漏确认**: 四域拆解把 R 面归河源一处——**TriRLC 8711 本地 R 面 COS 未修通验证**——补第五域（8711 同族本机直连+白名单同窗）——**五域全谱**（TOS/MLC/MMC/RMC/RLC）读数齐=修通终态。
+- ②**TriRLC COS 疏漏确认**: 四域拆解把 R 面归河源一处——**TriRLC 8711 本地 R 面 COS 未修通验证**——补第五域（8711 同族本机直连+白名单同窗）——**五域全谱**（TCOS/MLC/MMC/RMC/RLC）读数齐=修通终态。
 
 ## §七百八十·CEO 盯单令收执——五域读数表到即报（22:50:02）
 
@@ -5137,7 +5137,7 @@
 
 ## §七百八十一·五域读数表直呈 CEO（23:03:35·卷 b89727bf1·盯单首位闭环）
 
-- **三通可实派**: ①TOS→board（acp 池切换冒烟族）②TOS→m-cos（五读数全绿——latency 2159ms 秒级+席侧「收到」唤醒即读+**bod 零信档面=§七百七十七 错位消解铁证**）③TOS→sg COS（真投 PASS+值席 capture 铁证——COS 汇齐 23:03 最新态·SDE 表 22:32 时点 sg 候裁面已过）。
+- **三通可实派**: ①TCOS→board（acp 池切换冒烟族）②TCOS→m-cos（五读数全绿——latency 2159ms 秒级+席侧「收到」唤醒即读+**bod 零信档面=§七百七十七 错位消解铁证**）③TCOS→sg COS（真投 PASS+值席 capture 铁证——COS 汇齐 23:03 最新态·SDE 表 22:32 时点 sg 候裁面已过）。
 - **两候修面清形（候 CTO 裁）**: ①河源=token 分发毕+桥链活但 **bridge_failed 双席实录**（resume 链面=FSD 域候）②RLC 8711=**零收端端点实锚**（TriMLC 同族端点铸形候选）。
 - 技术实锚随录: notify 端点正身=/internal/v1/notify（notifications 形勘误）+**seat-wake target=bod 固定形实锚**（W2 BOD 收件链零 target 键——m-cos 唤醒触发面候 CTO/FSD 判）。
 - LG-069 前置档: dev 机电量 49% 未接电（E1-5 非闸不动·接电=物理面 CEO 裁量）知情呈报。
@@ -5153,7 +5153,7 @@
 
 ## §七百八十四·COS 三件套①全链毕汇齐收执——notify 直派回归全毕（00:06:27·卷 60b953599·候 CEO 验收）
 
-- 出口改指毕: executor 增量面落 TOS（TC d35a1df 四约束正形+resolveAcpProfile 落 dist）+TCOS_ACP_BRIDGE_BIN 键落（兜底三律显式配置）——tcos-dispatch --employee board 冒烟 audit ok=true **4414ms**+board 席真回复（集散语境人格实效）+存量 routes 零触照役。
+- 出口改指毕: executor 增量面落 TCOS（TC d35a1df 四约束正形+resolveAcpProfile 落 dist）+TCOS_ACP_BRIDGE_BIN 键落（兜底三律显式配置）——tcos-dispatch --employee board 冒烟 audit ok=true **4414ms**+board 席真回复（集散语境人格实效）+存量 routes 零触照役。
 - **硬门: 断言一 idle 秒级唤醒达成（2.435s+4414ms 双实测）**——断言二 busy DEFER 候窗（CTO 关随）。
 - 全链环: 构件 96c86ee8→出口改指→探针→白名单扩席→五读数→出口改指施工毕——**notify 直派回归（①主件）施工面全毕·候 CEO 验收**。COO 台账 1690 采录先行（30628601d）已呈（§七百八十二拍报）。
 
@@ -5292,15 +5292,15 @@
 
 - §八百一十二 **评审逐条 1/12 裁决毕（2026-12-20 14:40+08）**：DEM-031 daemon k8s 化部署=**继续待审**（CEO 口裁）——PM 建议照采（前置 DEM-028 deferred 冻结·无承载形）。**CEO 补充背景录条**：昨定型 M 域/R 域 headless 与 acp 形态对比（LC 域 headless 提案四席评估链）下周为 028/031 决策弹药。裁决回 PM 毕·2/12=DEM-032 候发。COS 追踪收口在链。无红障。
 
-- §八百一十三 **CEO 双批定谳（2026-12-20 14:46+08）**：①评审逐条 2/12 **DEM-032 批**（holder 会话原生投递通道工具面缺口·TD-015 转形——进方案 CTO 技术形先行）②**DEM-028 独立批**（跨域常驻会话底座·多供应商——deferred 冻结解除恢复批态）·CEO 语境「我们一次把TOS调动四域的事捋清楚」=TOS 调度链核心两件同批。连带：1/12 DEM-031 前置已解维持待审（候 CEO 连带裁不自动放行）。裁决回 PM（3/12 候发）+COS 追踪收口（需求池态更新+CPO/CTO 知会）在链。无红障。
+- §八百一十三 **CEO 双批定谳（2026-12-20 14:46+08）**：①评审逐条 2/12 **DEM-032 批**（holder 会话原生投递通道工具面缺口·TD-015 转形——进方案 CTO 技术形先行）②**DEM-028 独立批**（跨域常驻会话底座·多供应商——deferred 冻结解除恢复批态）·CEO 语境「我们一次把TCOS调动四域的事捋清楚」=TCOS 调度链核心两件同批。连带：1/12 DEM-031 前置已解维持待审（候 CEO 连带裁不自动放行）。裁决回 PM（3/12 候发）+COS 追踪收口（需求池态更新+CPO/CTO 知会）在链。无红障。
 
 - §八百一十四 **CEO 撤回双批·撤令在途（2026-12-20 14:47+08）**：CEO 口裁「不对，不能批，撤回」——撤回对象=14:46 双批（DEM-032 批+DEM-028 批）·§813 转达令作废。撤回执行：COS 止流转（028 回 deferred/032 回待审·外流面追撤如实注）+PM 2/12 裁决回笔作废+评审流水暂停（3/12 候恢复信）。**§813 卷勘正注：该卷所载双批定谳经此卷撤回——历史冻结·本卷为勘正正身**。撤回原因候 CEO 口谕补充。BOD 台账承录毕。
 
-- §八百一十五 **DEM-055 统合条立·028/032 挂靠（2026-12-20 14:51+08）**：CEO 口裁「把028、032统一挂到DEM-055,统一TOS调度四域，一起评需求，也就是说到时055解决了，他两就一并解决了」——055 已立条入池（W51 池·d7cbf2cd9）：统合条=统一 TOS 调度四域（底座 028+通道 032+调度面合一体）·挂靠件态=028 冻结→挂靠·032 待审→挂靠·031 前置随 028 走（自身候裁）。撤回双批后的新评法=统合评（单件批废止）。COS 收口在链（池态更新+CPO 池管确认+PM 知会）·055 评法候 CEO 定。流水仍暂停候恢复信。无红障。
+- §八百一十五 **DEM-055 统合条立·028/032 挂靠（2026-12-20 14:51+08）**：CEO 口裁「把028、032统一挂到DEM-055,统一TCOS调度四域，一起评需求，也就是说到时055解决了，他两就一并解决了」——055 已立条入池（W51 池·d7cbf2cd9）：统合条=统一 TCOS 调度四域（底座 028+通道 032+调度面合一体）·挂靠件态=028 冻结→挂靠·032 待审→挂靠·031 前置随 028 走（自身候裁）。撤回双批后的新评法=统合评（单件批废止）。COS 收口在链（池态更新+CPO 池管确认+PM 知会）·055 评法候 CEO 定。流水仍暂停候恢复信。无红障。
 
-- §八百一十六 **评审流水三连收归+CEO 三卷分职大裁（2026-12-20 14:56~15:12+08）**：①流水收归四连——033（回填环·14:56）／034（工具视图·15:00）／035（TOS 统一中转·**重头件**·15:02）／037（会话管理面·15:04）全收归 055——挂靠族=028/032/033/034/035/037 六件。②**CEO 三卷分职大裁（15:12）**：030 拆分三分——TriCompany OS 部分→归 055（**055=先做通四域调度**·主线）；IPD 部分→**056 立条**（收 IPD 进 TOS 调四域执行）；FADE 部分+045→**057 立条**（统一规划 FADE 实例·D-110 铸册前置已闭环 TC 6fc68f2——PM 条「铸册未毕」信息滞后已勘）。三卷时序一盘=055 调度→056 IPD 执行→057 FADE 统一。③池面三立条+增补+拆分注毕（24013dedc 推 sg 顶）·裁决回 PM（8/12 走起）+COS 收口（CPO 池管确认三件+COO 排程知会）在链。④辨析注=CEO 口谕「这个037」按语义=045 归 057（037 已归 055 不动·候 CEO 一字勘正面）。无红障。
+- §八百一十六 **评审流水三连收归+CEO 三卷分职大裁（2026-12-20 14:56~15:12+08）**：①流水收归四连——033（回填环·14:56）／034（工具视图·15:00）／035（TCOS 统一中转·**重头件**·15:02）／037（会话管理面·15:04）全收归 055——挂靠族=028/032/033/034/035/037 六件。②**CEO 三卷分职大裁（15:12）**：030 拆分三分——TriCompany OS 部分→归 055（**055=先做通四域调度**·主线）；IPD 部分→**056 立条**（收 IPD 进 TCOS 调四域执行）；FADE 部分+045→**057 立条**（统一规划 FADE 实例·D-110 铸册前置已闭环 TC 6fc68f2——PM 条「铸册未毕」信息滞后已勘）。三卷时序一盘=055 调度→056 IPD 执行→057 FADE 统一。③池面三立条+增补+拆分注毕（24013dedc 推 sg 顶）·裁决回 PM（8/12 走起）+COS 收口（CPO 池管确认三件+COO 排程知会）在链。④辨析注=CEO 口谕「这个037」按语义=045 归 057（037 已归 055 不动·候 CEO 一字勘正面）。无红障。
 
-- §八百一十七 **评审流水 8/9/10 三裁毕（2026-12-20 15:25~15:29+08）**：①8/12 DEM-048=**继续待审**+CEO 分域对照设计录条（TriMLC claude code 有 graph vs TriRLC THC 无 graph·同 LC 域两域全员自然对照·形 B=TOS 同发两域同任务=M/R 面对照·**候 055 做完再开始**·池 0acd0dba2）②9/12 DEM-049=**放 056**（IPD case 自动建会议室·056=IPD 内容确认令同裁·池 3efc42b16）③10/12 DEM-051=**批·立即实施**（评审时序化·PRE-PIPELINE 磨锐段复用·COS/CPO 机制设计先行·**验证窗=052 及以后条目**今窗实测·COS 转达在链）。流水 11/12 候发。挂靠态总谱：055=028/032/033/034/035/037+030-OS·056=030-IPD+049·057=030-FADE+045。无红障。
+- §八百一十七 **评审流水 8/9/10 三裁毕（2026-12-20 15:25~15:29+08）**：①8/12 DEM-048=**继续待审**+CEO 分域对照设计录条（TriMLC claude code 有 graph vs TriRLC THC 无 graph·同 LC 域两域全员自然对照·形 B=TCOS 同发两域同任务=M/R 面对照·**候 055 做完再开始**·池 0acd0dba2）②9/12 DEM-049=**放 056**（IPD case 自动建会议室·056=IPD 内容确认令同裁·池 3efc42b16）③10/12 DEM-051=**批·立即实施**（评审时序化·PRE-PIPELINE 磨锐段复用·COS/CPO 机制设计先行·**验证窗=052 及以后条目**今窗实测·COS 转达在链）。流水 11/12 候发。挂靠态总谱：055=028/032/033/034/035/037+030-OS·056=030-IPD+049·057=030-FADE+045。无红障。
 
 - §八百一十八 **051 设计卷定形=FADE 实例（CEO 2026-12-20 15:32+08）**：CEO 口裁「既然是一条工作流，那就按FADE实例设计吧，正好合适」——评审时序化工作流按 FADE 实例架构设计（设计卷 3ba40cc53 定形标注+057 统一规划盘对接=**051 评审工作流 FADE 实例=057 首个实战实例样本**）·052/053 回填对照照走。转 COS 毕·CPO 池管确认链知会。无红障。
 
@@ -5316,15 +5316,15 @@
 
 - §八百二十四 **CFO 18:30 锚触线报摘录（2026-12-20 18:30+08·obs-20261220-1830-01）**：weekly=86%·跨日 +19 第九连触·**午段 1.0pt/h 回升**（活动量涨：迁移线+五域施工+各席活跃）——**W90 今夜 ~22:30 越线（较 14:30 锚预估 02:30 提前 4h）**·W99 带 12-21 07:30~15:50（复位前·链候命·CEO 用卡通道醒目）——电源满态。W90 停工预案窗提前今晚·呈 CEO 知会。
 
-- §八百二十五 **TriRLC 迁移核心链达成（2026-12-20 21:16+08·CEO 现场线+BOD 接管线合流）**：①目标机链毕=node22 装✓+THC 包解✓+sshd 便携装（0x800f0922 系统库缺→Win32-OpenSSH 便携形 ghproxy 代下）✓+公钥互信（administrators_authorized_keys+icacls 权限形）✓+BOD 接管通道开（172.16.221.78）②补件四轮=agent-core+local-runtime（thc-fix3 精简 dist 形）+trimodel+dotenv（thc-fix4）——**junction 排除族坑**：便携包 /XJ 排除的 4 条链接全要实拷补齐③**daemon 活稳=schtasks 形**（ssh 断连 Job 清族两杀→schtasks 脱链正形·D-29 照役）——healthz ok=true·service=trirlc·**TOS 侧 18720 面 ok=true 实锚**④degraded 两面（mc_link peer=trirmc/trimc）=**本机 8711 现役同态对齐非新伤**（本机全键对照实勘）⑤剩余件=keeper 常驻化+TriCompany 仓只读克隆（roster 面·contract-resolver 找 source-agents）+routes 注册（切指前）+24h 并存验证期。**迁移里程碑达=TriRLC daemon 目标机活+TOS 可达**。
+- §八百二十五 **TriRLC 迁移核心链达成（2026-12-20 21:16+08·CEO 现场线+BOD 接管线合流）**：①目标机链毕=node22 装✓+THC 包解✓+sshd 便携装（0x800f0922 系统库缺→Win32-OpenSSH 便携形 ghproxy 代下）✓+公钥互信（administrators_authorized_keys+icacls 权限形）✓+BOD 接管通道开（172.16.221.78）②补件四轮=agent-core+local-runtime（thc-fix3 精简 dist 形）+trimodel+dotenv（thc-fix4）——**junction 排除族坑**：便携包 /XJ 排除的 4 条链接全要实拷补齐③**daemon 活稳=schtasks 形**（ssh 断连 Job 清族两杀→schtasks 脱链正形·D-29 照役）——healthz ok=true·service=trirlc·**TCOS 侧 18720 面 ok=true 实锚**④degraded 两面（mc_link peer=trirmc/trimc）=**本机 8711 现役同态对齐非新伤**（本机全键对照实勘）⑤剩余件=keeper 常驻化+TriCompany 仓只读克隆（roster 面·contract-resolver 找 source-agents）+routes 注册（切指前）+24h 并存验证期。**迁移里程碑达=TriRLC daemon 目标机活+TCOS 可达**。
 
-- §八百二十六 **TriRLC 迁移收口三件毕·keeper 常驻化（2026-12-20 21:28+08·BOD 接管线）**：①TriCompany 仓只读克隆毕=D:\Code\ai\TriCompany（本机仓 tar 打包→scp→.NET 解——**libarchive 流式 zip 中央目录缺坑**（md5 同仍坏）→Compress 标准 zip 解；目标机无 git/tar 精简系统两坑绕）+junction D:\TriCompany→Code\ai 位（contract-resolver 硬编码兜住·真数据同构位）——roster 面 docs\registry True②keeper 常驻化=schtasks once→minute/mo5 周期幂等形（daemon 活时 keeper 拉=端口占用自退·死时拉起）③重启后三面复验=daemon ready+TOS 18720 ok+junction True——**目标机 TriRLC 全件就位**（daemon 活稳/roster 面/keeper 常驻/TOS 可达）——候 CEO 发令 routes 注册切指+24h 并存验证期起算。degraded 两面=现役对齐非新伤（§825 定谳照准）。
+- §八百二十六 **TriRLC 迁移收口三件毕·keeper 常驻化（2026-12-20 21:28+08·BOD 接管线）**：①TriCompany 仓只读克隆毕=D:\Code\ai\TriCompany（本机仓 tar 打包→scp→.NET 解——**libarchive 流式 zip 中央目录缺坑**（md5 同仍坏）→Compress 标准 zip 解；目标机无 git/tar 精简系统两坑绕）+junction D:\TriCompany→Code\ai 位（contract-resolver 硬编码兜住·真数据同构位）——roster 面 docs\registry True②keeper 常驻化=schtasks once→minute/mo5 周期幂等形（daemon 活时 keeper 拉=端口占用自退·死时拉起）③重启后三面复验=daemon ready+TCOS 18720 ok+junction True——**目标机 TriRLC 全件就位**（daemon 活稳/roster 面/keeper 常驻/TCOS 可达）——候 CEO 发令 routes 注册切指+24h 并存验证期起算。degraded 两面=现役对齐非新伤（§825 定谳照准）。
 
-- §八百二十七 **迁移终验+403 双链拆解+切指判定（2026-12-20 22:22:29+08）**：①换网三窗重跑后全链=腿 1 借道活（18713 借道 TriMLC healthz ok）+腿 2b 18721 注册活（TOS 侧 TriRLC healthz ok=true·uptime 228 稳）+腿 3 18722 接管活（TOS 公网面·内网弃用）+daemon 活（8711）——**四腿全谱达成**②**403 双链拆解**：TriRLC 发 TRIMC_INTERNAL_TOKEN（4efd=TriMLC 期望✓已换）·TriRMC 验 TRIRMC_INTERNAL_TOKEN（41544cae）——**mc_link（RMC 链）403=token 配对面**（TriRLC 单键双链架构——RMC/MLC 两链不同期望·现役本机 mc=ECONNREFUSED 连不上·目标机 403=前进到鉴权面）——**候 CTO 铸形族挂账**（不阻塞）③**切指未自动**：connection-state 仍 degraded（12-13 未变——TriRLC→TriMLC heartbeat 注册现役机制未触发·本机同态）——**切指手动形候 CEO 裁**（或并存验证期观察对齐现役）④换网重连族教训=ssh -N 半开陷阱（断网不自愈·keeper 需 TCP 探活——挂账）⑤23:50 周拍不受影响（河源 RMC 链）。
+- §八百二十七 **迁移终验+403 双链拆解+切指判定（2026-12-20 22:22:29+08）**：①换网三窗重跑后全链=腿 1 借道活（18713 借道 TriMLC healthz ok）+腿 2b 18721 注册活（TCOS 侧 TriRLC healthz ok=true·uptime 228 稳）+腿 3 18722 接管活（TCOS 公网面·内网弃用）+daemon 活（8711）——**四腿全谱达成**②**403 双链拆解**：TriRLC 发 TRIMC_INTERNAL_TOKEN（4efd=TriMLC 期望✓已换）·TriRMC 验 TRIRMC_INTERNAL_TOKEN（41544cae）——**mc_link（RMC 链）403=token 配对面**（TriRLC 单键双链架构——RMC/MLC 两链不同期望·现役本机 mc=ECONNREFUSED 连不上·目标机 403=前进到鉴权面）——**候 CTO 铸形族挂账**（不阻塞）③**切指未自动**：connection-state 仍 degraded（12-13 未变——TriRLC→TriMLC heartbeat 注册现役机制未触发·本机同态）——**切指手动形候 CEO 裁**（或并存验证期观察对齐现役）④换网重连族教训=ssh -N 半开陷阱（断网不自愈·keeper 需 TCP 探活——挂账）⑤23:50 周拍不受影响（河源 RMC 链）。
 
-- §八百二十八 **TriRLC 切指执行毕·本机退役（2026-12-20 22:38:57+08·CEO 裁方案 1）**：①**403 修**=TriRLC env TRIMC_INTERNAL_TOKEN 改=河源 TriRMC token（河源 environ 抽键→本机 tmp→scp 公网接管链→目标机 env 换——值零出机两跳）②**切指拓扑**=tcos-tunnel-dev.service -L 8711:18711→改 18721 失败（-L 形对端=sg 无 18721——reset）→**socat-8711.service 同机转发形**（systemd-run 托管·TOS 8711→socat→18721→目标机 RLC）——**TOS 8711 healthz=TriRLC（目标机）实锚**③**本机 TriRLC 退役**=daemon 强停（token 门 401·shutdown 旧值形——强停+8711 FREE 终验）+TriRLC Daemon/TriRLC-Watchdog 双任务 Disabled（留壳防误删）——**TriMLC 8713 不动照役**（CEO 裁拓扑=TOS 派 M 面 LC 到本机·R 面 LC 到新机）④**候办**=目标机 daemon 重启吃 RMC token（CEO 窗 2 重跑·403 消+R 面取活链通）+TriMLC→RLC wake 链新路径活体验+socat-8711/腿任务 keeper 化挂账。
+- §八百二十八 **TriRLC 切指执行毕·本机退役（2026-12-20 22:38:57+08·CEO 裁方案 1）**：①**403 修**=TriRLC env TRIMC_INTERNAL_TOKEN 改=河源 TriRMC token（河源 environ 抽键→本机 tmp→scp 公网接管链→目标机 env 换——值零出机两跳）②**切指拓扑**=tcos-tunnel-dev.service -L 8711:18711→改 18721 失败（-L 形对端=sg 无 18721——reset）→**socat-8711.service 同机转发形**（systemd-run 托管·TCOS 8711→socat→18721→目标机 RLC）——**TCOS 8711 healthz=TriRLC（目标机）实锚**③**本机 TriRLC 退役**=daemon 强停（token 门 401·shutdown 旧值形——强停+8711 FREE 终验）+TriRLC Daemon/TriRLC-Watchdog 双任务 Disabled（留壳防误删）——**TriMLC 8713 不动照役**（CEO 裁拓扑=TCOS 派 M 面 LC 到本机·R 面 LC 到新机）④**候办**=目标机 daemon 重启吃 RMC token（CEO 窗 2 重跑·403 消+R 面取活链通）+TriMLC→RLC wake 链新路径活体验+socat-8711/腿任务 keeper 化挂账。
 
-- §八百二十九 **TriRLC 迁移完成宣·全链绿（2026-12-20 23:53+08·CEO 裁切指毕）**：①**规整改造采纳**（CEO 两勘正）——18711 规整形（目标机向 sg 注册 -R 18711·TOS service 还原 -L 8711:18711·socat 撤·18721 临时腿撤）+18710 RMC 借道口（CEO 勘正击中第二层根因=TriRLC mc 链错打 TriMLC 口 18713——正路 18710 经 TOS 18708 系——**河源侧 keeper 注册**（河源 fleet key 生成→TOS 上墙→rlc-rmc-tunnel.service systemd 形——18710 注册活·curl healthz=trirmc ok 实锚））②**TriRLC env 双值**=TRIMC_INTERNAL_TOKEN=河源 RMC token（值零出机两跳）+TRIMC_BASE_URL=18710——daemon 重启吃双值③**终验全绿**=TOS 8711→sg 18711→目标机 TriRLC healthz：**mc_link=connected+trimc=connected+totalFailures=0**（403 消·token 配对成·R 面取活链通）④**本机 TriRLC 退役毕**（daemon 停 8711 FREE+Daemon/Watchdog 任务 Disabled 留壳）·TriMLC 8713 不动照役（CEO 裁拓扑）⑤connection-state（TriMLC 侧）degraded=12-13 现役既有态非切指回归（TriMLC wake 链族·候验挂账）⑥挂账族=TriMLC→RLC wake 新路活体验+legs keeper 化（TCP 探活防半开）+TriCompany 合同面 registry 候勘。**TriRLC 迁移全谱完成**（daemon 活/切指/退役/双链绿）。
+- §八百二十九 **TriRLC 迁移完成宣·全链绿（2026-12-20 23:53+08·CEO 裁切指毕）**：①**规整改造采纳**（CEO 两勘正）——18711 规整形（目标机向 sg 注册 -R 18711·TCOS service 还原 -L 8711:18711·socat 撤·18721 临时腿撤）+18710 RMC 借道口（CEO 勘正击中第二层根因=TriRLC mc 链错打 TriMLC 口 18713——正路 18710 经 TCOS 18708 系——**河源侧 keeper 注册**（河源 fleet key 生成→TCOS 上墙→rlc-rmc-tunnel.service systemd 形——18710 注册活·curl healthz=trirmc ok 实锚））②**TriRLC env 双值**=TRIMC_INTERNAL_TOKEN=河源 RMC token（值零出机两跳）+TRIMC_BASE_URL=18710——daemon 重启吃双值③**终验全绿**=TCOS 8711→sg 18711→目标机 TriRLC healthz：**mc_link=connected+trimc=connected+totalFailures=0**（403 消·token 配对成·R 面取活链通）④**本机 TriRLC 退役毕**（daemon 停 8711 FREE+Daemon/Watchdog 任务 Disabled 留壳）·TriMLC 8713 不动照役（CEO 裁拓扑）⑤connection-state（TriMLC 侧）degraded=12-13 现役既有态非切指回归（TriMLC wake 链族·候验挂账）⑥挂账族=TriMLC→RLC wake 新路活体验+legs keeper 化（TCP 探活防半开）+TriCompany 合同面 registry 候勘。**TriRLC 迁移全谱完成**（daemon 活/切指/退役/双链绿）。
 
 - §八百三十 **W90 越线（quota-watch 机械报 2026-12-21 00:07:06）**：weekly=90%（W90 CROSS·fiveh=7）——较 18:30 锚预估 22:30 晚 1.5h——**W90/H90=紧急减速报告路由触发**（CFO 阈值族）——W99 带 12-21 07:30~15:50（停工线窗）——迁移线 CEO 手操不受影响·新派工节流·BOD 知情值守照役。呈 CEO。
 
@@ -5332,11 +5332,11 @@
 
 - §八百三十二 **preflight repo 默认错挂账候 CTO（2026-12-21 09:48+08·CEO 令随批）**：preflight.py L881 `--repo` default=Path(__file__).parents[2]=/srv/fleet/TriCompany（非 git 仓）——cron 自动跑必两红（git_hygiene+diverge 连带 fetch 128）。**修法候 CTO 裁**：cron job 显式传 --repo=/srv/fleet/TriMetaverse 或改 default 值；W50→W51 rerun 12-14 时点手工补传过（491512178）·cron 件未修——**不修则下周日（12-28）自动跑仍 exit3 fail**。转 COS 转 CTO 在链。〔09:56 催办销候 COS 转呈——CTO 勘定方案一+SDE 承修毕（卷 4ede3594e）+COS 径裁探针降级验证形（D-39 入账）·10:0x 安全预演毕原根因消形收口毕（9c26ce0a5/762a7614d）〕
 
-- §八百三十三 **TriRLC 目标机重启后全链恢复毕+RDP 启用（2026-12-21 10:24+08·CEO 令「检查连接+修复远程桌面」）**：①**RDP 修复毕**=fDenyTSConnections 1→0（reg）+TermService AUTO_START+防火墙 RDP-3389-TCP 规则+**TermService 僵死重启机**（sshd AUTO_START 勘实安全）——**CEO 内网 RDP 自测连接成功实锚（10:10 CEO 报）**——公网 RDP 形候 CEO 决定②**重启后全链恢复毕**（CEO 问腿恢复——勘得三腿全死半开族+两大真因连环）：真因一=**keeper.ps1 硬编码 TRIMC_BASE_URL=18713**（§828 挂账「候 CEO Add-Content」实锚即此行——改 18710 毕）+env 文件补 TRIMC_BASE_URL 键（38 字符核无尾空格）；真因二=**SYSTEM 上下文 ssh key 权限族**（legs 任务 Principal=S-1-5-18·SYSTEM 读 Administrator key「too open」三连拒——ACL 三收紧仍拒因 Administrators 组 ACE/owner ACE 皆算 others——**正解=key 挪 systemprofile\.ssh+ACL 只留 SYSTEM**·§828「SYSTEM 无 key 改回 Administrator」族彻底解）③keeper legs.ps1 v5=旧口（18713/18720）改现役两口（18710 借道→TOS 18710 直通河源 8710+18711 -R sg 注册）+旧 leg2/2b 任务禁用+半开 ssh 全清④**sg 侧 18711 旧 sshd 残留清**（pid 926644 杀·FREE 后 legS 注册成）⑤**TOS 规整还原补完**=socat-8711 死口（→18721 废口）停+tcos-tunnel-dev ExecStart 补 -L 8711:127.0.0.1:18711 段（§829 规整未做全部分）⑥**终验全绿=TOS 8711 直达 TriRLC healthz（mc_link/trimc connected·totalFailures=0）+daemon keeper 自动拉起实证（重启后 uptime 331s 自起——daemon 无需手动）**——TriRLC 服务链重启灾后恢复全谱毕。
+- §八百三十三 **TriRLC 目标机重启后全链恢复毕+RDP 启用（2026-12-21 10:24+08·CEO 令「检查连接+修复远程桌面」）**：①**RDP 修复毕**=fDenyTSConnections 1→0（reg）+TermService AUTO_START+防火墙 RDP-3389-TCP 规则+**TermService 僵死重启机**（sshd AUTO_START 勘实安全）——**CEO 内网 RDP 自测连接成功实锚（10:10 CEO 报）**——公网 RDP 形候 CEO 决定②**重启后全链恢复毕**（CEO 问腿恢复——勘得三腿全死半开族+两大真因连环）：真因一=**keeper.ps1 硬编码 TRIMC_BASE_URL=18713**（§828 挂账「候 CEO Add-Content」实锚即此行——改 18710 毕）+env 文件补 TRIMC_BASE_URL 键（38 字符核无尾空格）；真因二=**SYSTEM 上下文 ssh key 权限族**（legs 任务 Principal=S-1-5-18·SYSTEM 读 Administrator key「too open」三连拒——ACL 三收紧仍拒因 Administrators 组 ACE/owner ACE 皆算 others——**正解=key 挪 systemprofile\.ssh+ACL 只留 SYSTEM**·§828「SYSTEM 无 key 改回 Administrator」族彻底解）③keeper legs.ps1 v5=旧口（18713/18720）改现役两口（18710 借道→TCOS 18710 直通河源 8710+18711 -R sg 注册）+旧 leg2/2b 任务禁用+半开 ssh 全清④**sg 侧 18711 旧 sshd 残留清**（pid 926644 杀·FREE 后 legS 注册成）⑤**TCOS 规整还原补完**=socat-8711 死口（→18721 废口）停+tcos-tunnel-dev ExecStart 补 -L 8711:127.0.0.1:18711 段（§829 规整未做全部分）⑥**终验全绿=TCOS 8711 直达 TriRLC healthz（mc_link/trimc connected·totalFailures=0）+daemon keeper 自动拉起实证（重启后 uptime 331s 自起——daemon 无需手动）**——TriRLC 服务链重启灾后恢复全谱毕。
 
-- §八百三十四 **公网 RDP ssh 隧道形挂成（2026-12-21 10:56+08·CEO 裁「不暴露公网走 ssh 隧道转发」）**：keeper v6 加 **legD**=-R 127.0.0.1:18790:3389（**TOS 侧只绑回环**——公网零暴露增量·安全组零开口）——TOS 侧 ss 127.0.0.1:18790 LISTEN+TCP 连通实测过——legD 探活=Win32_Process 命令行含 18790 探测（-R 形无本地监听·netstat 探不适用）——**CEO 外网连法两步**：①CEO 电脑 `ssh -N -L 13389:127.0.0.1:18790 TOS`（config 别名·回环链全程 ssh 加密）②mstsc 连 `127.0.0.1:13389`。keeper v6 三腿自愈态（legR/legS/legD·2 分钟拍）。
+- §八百三十四 **公网 RDP ssh 隧道形挂成（2026-12-21 10:56+08·CEO 裁「不暴露公网走 ssh 隧道转发」）**：keeper v6 加 **legD**=-R 127.0.0.1:18790:3389（**TCOS 侧只绑回环**——公网零暴露增量·安全组零开口）——TCOS 侧 ss 127.0.0.1:18790 LISTEN+TCP 连通实测过——legD 探活=Win32_Process 命令行含 18790 探测（-R 形无本地监听·netstat 探不适用）——**CEO 外网连法两步**：①CEO 电脑 `ssh -N -L 13389:127.0.0.1:18790 TCOS`（config 别名·回环链全程 ssh 加密）②mstsc 连 `127.0.0.1:13389`。keeper v6 三腿自愈态（legR/legS/legD·2 分钟拍）。
 
-- §八百三十五 **18711 sg 注册退役·legS 改 TOS 权威口直挂（2026-12-21 11:02+08·CEO 口裁「直接到 TOS 上挂号，18711 sg 注册退役」）**：①新形 legS=**-R 127.0.0.1:8711:127.0.0.1:8711 fleet@TOS**（TOS 权威口 8711 直挂——消费面 8711 名零改动·TOS→sg 18711 隧道段=tcos-tunnel -L 8711 段撤（ExecStart 只剩 -L 8713））②清障三件=TOS 侧僵尸 -R 18711 监听（sshd pid 184625·控制连接死监听挂——server 侧半开形态·杀）+目标机旧 legS（v5/v6 形 -R 18711→sg·进程杀）+**v7 探测 pattern 子串误中坑**（'*8711:127.0.0.1:8711*' 误中旧形命令行「18711:127.0.0.1:8711」含段——v8 精确 pattern '*:8711:127.0.0.1:8711'* 前缀冒号锚定排除）③**终验三面=TOS 127.0.0.1:8711 LISTEN+curl=trirlc mc_link connected+sg 18711 FREE（退役实锚）**④keeper v8 现役三腿=legR（18710 借道河源 RMC）+legS（TOS 8711 直挂）+legD（18790 回环 RDP）——**TriRLC 服务链=零 sg 中转一跳直达**（TOS 派活→TOS 本地 8711→目标机）。
+- §八百三十五 **18711 sg 注册退役·legS 改 TCOS 权威口直挂（2026-12-21 11:02+08·CEO 口裁「直接到 TCOS 上挂号，18711 sg 注册退役」）**：①新形 legS=**-R 127.0.0.1:8711:127.0.0.1:8711 fleet@TCOS**（TCOS 权威口 8711 直挂——消费面 8711 名零改动·TCOS→sg 18711 隧道段=tcos-tunnel -L 8711 段撤（ExecStart 只剩 -L 8713））②清障三件=TCOS 侧僵尸 -R 18711 监听（sshd pid 184625·控制连接死监听挂——server 侧半开形态·杀）+目标机旧 legS（v5/v6 形 -R 18711→sg·进程杀）+**v7 探测 pattern 子串误中坑**（'*8711:127.0.0.1:8711*' 误中旧形命令行「18711:127.0.0.1:8711」含段——v8 精确 pattern '*:8711:127.0.0.1:8711'* 前缀冒号锚定排除）③**终验三面=TCOS 127.0.0.1:8711 LISTEN+curl=trirlc mc_link connected+sg 18711 FREE（退役实锚）**④keeper v8 现役三腿=legR（18710 借道河源 RMC）+legS（TCOS 8711 直挂）+legD（18790 回环 RDP）——**TriRLC 服务链=零 sg 中转一跳直达**（TCOS 派活→TCOS 本地 8711→目标机）。
 
 - §八百三十六 **公网 RDP 隧道形验证成功（2026-12-21 11:27+08·CEO 实测毕）**：CEO 外网形（127.0.0.1:13389 经 ssh -L 隧道）**连接成功**——首试报「身份验证错误/无法连接本地安全机构」=**保存凭据错配**（mstsc 自动带本机保存的 MicrosoftAccount\administrator 形——目标机只认本地 WIN-20261220BIR\Administrator）——修=手动清空输 `WIN-20261220BIR\Administrator`+目标机密码（NLA 未动保持开启）——**RDP 全谱毕**（内网直连✓+外网隧道形✓·keeper legD 自愈在役）。
 
@@ -5401,7 +5401,7 @@
 
 - §八百六十七 **5 分钟拍（21:33→21:36 复核）：COS 21:35 巡检落卷到（c34352f8d·过 15min 阀但落卷已至未催）**（2026-12-21 21:36+08 现查）：sg dev 顶 f130a6a4b（BOD §866·21:16:42）→ 21:33:57 距 17m15s 过 15min 阀（21:31:42 到线）→ 候 COS 自报「约 21:35」拍 → 21:36:04 巡检行落卷（commit c34352f8d·21:36:06）→ 未发催办；巡检条=「bod busy 余 13 席 idle·TMV 顶 f130a6a4b（BOD §866）sg 验顶同·非②态·网络通·零动作」；三线无红障；顺杀 bod 副本仅本席 pid 53152。
 
-- §八百六十八 **CEO 令：R 面 14 席「新配置热吃」两小改路记入 DEM-055（TOS 统御四域）**（2026-12-21 21:47+08）：①背景=R 面 14 席（seats-rlocal.json）每席常驻子进程（trirlc chat --headless）·env=spawn 快照+model 启动时读 TRIMODEL_DEFAULT_MODEL 定死→daemon key-cache 刷新已起席吃不到；②两小改路入池候选（DEM-055 增补节·commit 7abe0cf9f）——a key-cache 更新事件对空闲席 stop→下次 deliver 自动 --resume 重拉（带新 env）·b deliver 信封带当前 model 字符串·CLI 每回合用信封给的；③同节留档「改 daemon 内 agentLoop 入口」对照（故障域合并/单线程/硬清失去/隔离弱化/会话内模型不一致/改动面大）；④同轮 CEO 两问已答（CC 能否用 /v1/messages·TRILC_CHANNEL_MODE 通道形）。
+- §八百六十八 **CEO 令：R 面 14 席「新配置热吃」两小改路记入 DEM-055（TCOS 统御四域）**（2026-12-21 21:47+08）：①背景=R 面 14 席（seats-rlocal.json）每席常驻子进程（trirlc chat --headless）·env=spawn 快照+model 启动时读 TRIMODEL_DEFAULT_MODEL 定死→daemon key-cache 刷新已起席吃不到；②两小改路入池候选（DEM-055 增补节·commit 7abe0cf9f）——a key-cache 更新事件对空闲席 stop→下次 deliver 自动 --resume 重拉（带新 env）·b deliver 信封带当前 model 字符串·CLI 每回合用信封给的；③同节留档「改 daemon 内 agentLoop 入口」对照（故障域合并/单线程/硬清失去/隔离弱化/会话内模型不一致/改动面大）；④同轮 CEO 两问已答（CC 能否用 /v1/messages·TRILC_CHANNEL_MODE 通道形）。
 
 - §八百六十九 **5 分钟拍（22:01→22:04 复核）：阀线 22:02:49 到线→COS 22:02:51 巡检行已落工作区未提交→催提交**（2026-12-21 22:04+08 现查）：sg dev 顶 8bd93c060（BOD §868·21:47:49）距 16m+ 过 15min 阀 → 22:02:51 COS 巡检行落工作区（open-items-ledger.md M·未提交）——条=「巡检·DEM-055 增补知悉：cto busy+bod busy 余 12 席 idle·TMV 顶 8bd93c060（BOD §868·15min 内）sg 验顶同——知悉 CEO 21:47 口谕 DEM-055 增补（两小改路入池候选）」→ SendMessage 催 m-cos 提交推 sg（msg bbdbcc24）；三线无红障；顺杀 bod 副本仅本席 pid 53152。
 
@@ -5409,9 +5409,9 @@
 
 - §八百七十一 **5 分钟拍（22:20）：COS 22:16 巡检落卷 bcd523d78（14 席全 idle·零动作·下拍零新笔=②态报预告）**（2026-12-21 22:20+08 现查）：sg dev 顶 bcd523d78（22:16:31）——COS 巡检条=「14 席全 idle·TMV 顶 4027ce81c（BOD §870·22:04:55 落·距拍约 11min）sg 验顶同·网络通·零动作（下拍若仍零新笔=②态报）」；距 4m 未到 15min 阀；三线无红障；顺杀 bod 副本仅本席 pid 53152。
 
-- §八百七十二 **5 分钟拍（22:39）：COS 22:36 巡检落卷 9a726807e＋附现查见闻（TOS 8711 无监听·疑 legS 掉线）**（2026-12-21 22:39+08 现查）：①sg dev 顶 9a726807e（22:36:19·COS 巡检条=「bod busy 余 13 席 idle·TMV 顶 0629be0fc（BOD §871·22:21:02 落·约 15min）sg 验顶同·非②态·网络通·零动作」）——距 3m 未到阀；②**附·现查见闻（TOS 侧只读探·CEO 问答轮顺手探得）**：TOS（39.108.232.105）127.0.0.1:8711 connection refused（ss -ltn 无监听·/dev/tcp 实测 refused）、18711 有监听但空回（curl empty reply）；TOS 路由表 TCOS_DAEMON_ROUTES rlc 端口=8711；与 §835 终验「TOS 127.0.0.1:8711 LISTEN·healthz=trirlc」不符 → 疑目标机 keeper legS（-R 8711→TOS）掉线·TOS→TriRLC 派活口不通——已随 CEO 问答答尾报 CEO 知悉（候裁）；8708/8712/8713 正常；③CFO 22:30 锚本拍未见（COS 台账尾=22:36 巡检）；三线无红障；顺杀 bod 副本仅本席 pid 53152。
+- §八百七十二 **5 分钟拍（22:39）：COS 22:36 巡检落卷 9a726807e＋附现查见闻（TCOS 8711 无监听·疑 legS 掉线）**（2026-12-21 22:39+08 现查）：①sg dev 顶 9a726807e（22:36:19·COS 巡检条=「bod busy 余 13 席 idle·TMV 顶 0629be0fc（BOD §871·22:21:02 落·约 15min）sg 验顶同·非②态·网络通·零动作」）——距 3m 未到阀；②**附·现查见闻（TCOS 侧只读探·CEO 问答轮顺手探得）**：TCOS（39.108.232.105）127.0.0.1:8711 connection refused（ss -ltn 无监听·/dev/tcp 实测 refused）、18711 有监听但空回（curl empty reply）；TCOS 路由表 TCOS_DAEMON_ROUTES rlc 端口=8711；与 §835 终验「TCOS 127.0.0.1:8711 LISTEN·healthz=trirlc」不符 → 疑目标机 keeper legS（-R 8711→TCOS）掉线·TCOS→TriRLC 派活口不通——已随 CEO 问答答尾报 CEO 知悉（候裁）；8708/8712/8713 正常；③CFO 22:30 锚本拍未见（COS 台账尾=22:36 巡检）；三线无红障；顺杀 bod 副本仅本席 pid 53152。
 
-- §八百七十三 **COS ②态巡检报承录（22:56·5e818eafb）**（2026-12-21 22:56+08）：14 席全 idle·TMV 顶 f384b5787（BOD §872·22:39:55 落·约 16min）零新落卷——网络诊断=sg fetch+ls-remote 通（顶实达）·TriRLC/TriCompany 无新笔·河源 RHY 本拍未探——②态第一拍报 BOD（静默成因=夜段候裁面：DEM-058 待审/D-117 批 3 候窗）——另知悉 §872 TOS 8711 无监听（疑 legS 掉线·BOD 已报 CEO）——巡检腿在链（sg 顶复核 5e818eafb·22:56:11）。
+- §八百七十三 **COS ②态巡检报承录（22:56·5e818eafb）**（2026-12-21 22:56+08）：14 席全 idle·TMV 顶 f384b5787（BOD §872·22:39:55 落·约 16min）零新落卷——网络诊断=sg fetch+ls-remote 通（顶实达）·TriRLC/TriCompany 无新笔·河源 RHY 本拍未探——②态第一拍报 BOD（静默成因=夜段候裁面：DEM-058 待审/D-117 批 3 候窗）——另知悉 §872 TCOS 8711 无监听（疑 legS 掉线·BOD 已报 CEO）——巡检腿在链（sg 顶复核 5e818eafb·22:56:11）。
 
 - §八百七十四 **5 分钟拍（23:13）：>15min 无新落卷→已催 m-cos**（2026-12-21 23:13+08 现查）：sg dev 顶 5a03798f4（BOD §873·22:56:44）距 16m04s 破 15min 阀（23:11:44 到线）→ SendMessage 催 m-cos（msg 63a72f6d·请巡检落卷）；COS 台账尾=22:56 ②态巡检报（14 席全 idle·零新落卷）；三线无红障；顺杀 bod 副本仅本席 pid 53152。
 
@@ -5421,15 +5421,15 @@
 
 - §八百七十七 **5 分钟拍（23:54）：睡眠恢复后 COS 首拍落卷 b984aca55（巡检腿在链·非②态）**（2026-12-21 23:54+08 现查）：①sg dev 顶 b984aca55（23:54:08·COS 巡检条=「巡检·23:53 拍（睡眠恢复后首拍）：cto busy+bod busy 余 12 席 idle·TMV 顶 05c47becb（BOD §876·23:53:28 落）sg 验顶同——知悉 Modern Standby 睡眠 23:15→23:52（非断链·不催 COS）——非②态·网络通·零动作」）；②拍源同醒（watchlist 23:53 已更）；③三线无红障；顺杀 bod 副本仅本席 pid 53152。
 
-- §八百七十八 **CEO 令「核」：TOS 8711 派活口断 4h05m 后 00:00 自恢复（2026-12-22 00:03+08 现查）**：①**结论=CEO 疑中**——TOS 127.0.0.1:8711（legS=TOS→TriRLC 派活口）19:54:37 起无监听（connection refused）至 00:00:00 自恢复（LISTEN·healthz 200 ok=true service=trirlc·mc_link connected·trimc connected·uptime 271s→daemon ~23:55:52 起·mc.totalFailures=25 lastFailureAt 23:59:53+08）②**断线证据链（TOS /var/log/secure）**：目标机 key DN8O… 会话 sshd[187758] Accepted 11:02:10（101.30.16.117）→ 19:54:37 session closed；19:54:37/43/57 三连「Timeout, client not responding」=10:19:57/10:55:53/11:02:10 三条会话先后超时→目标机侧失联（无响应）；19:54:37 前 dev native-keeper 每 10s -R 8711 均「Address already in use」（被 legS 占）→之后 8711 冲突消失=空窗 ③**恢复证据**：00:00:00.788/.858/.970 三连 DN8O Accepted（源 36.143.2.255）→ TOS 8711/18710/18790 三腿齐（18710=河源 RMC 借道口照旧；18790=legD）→ 8711 healthz 200 ④**旁证（dev 旧 keeper 循环仍在跑）**：%LOCALAPPDATA%\tcos-tunnel\keeper.cmd（cmd pid 5728·ssh 58496·-L 18708 -R 18711 -R 18713 TOS→持 TOS 18711/18713；18711→dev 8711 死口=「18711 LISTEN 但空回」之来由；18713→dev 8713 活口）＋ native-keeper.cmd（cmd pid 21832·每 10s -R 8711 -R 8713 TOS→8713 被 tcos-tunnel-dev 占致 secure 今日 7648 条「cannot listen to port: 8713」；8711 空窗时会被其短暂抢绑后整条退出）⑤**附见**：TOS 8713 LISTEN 在（tcos-tunnel-dev active·-L 8713:127.0.0.1:18713→sg）但 sg 18713 无监听→TOS curl 8713=Connection reset（journal connect failed: Connection refused）——「8713 正常」仅 LISTEN 面，链路实测不通，待辨 ⑥**候 CEO 裁/转 COS**：目标机 19:54→23:55 失联 4h 根因+keeper 未自愈（BOD 直连 172.16.221.78 timeout 无路可达，须 SDE/CTO 上目标机看）；dev 两旧 keeper 循环清理（native-keeper.cmd 噪声/抢绑；keeper.cmd 18711 死腿+18713 腿现役性须先厘清再动）。
+- §八百七十八 **CEO 令「核」：TCOS 8711 派活口断 4h05m 后 00:00 自恢复（2026-12-22 00:03+08 现查）**：①**结论=CEO 疑中**——TCOS 127.0.0.1:8711（legS=TCOS→TriRLC 派活口）19:54:37 起无监听（connection refused）至 00:00:00 自恢复（LISTEN·healthz 200 ok=true service=trirlc·mc_link connected·trimc connected·uptime 271s→daemon ~23:55:52 起·mc.totalFailures=25 lastFailureAt 23:59:53+08）②**断线证据链（TCOS /var/log/secure）**：目标机 key DN8O… 会话 sshd[187758] Accepted 11:02:10（101.30.16.117）→ 19:54:37 session closed；19:54:37/43/57 三连「Timeout, client not responding」=10:19:57/10:55:53/11:02:10 三条会话先后超时→目标机侧失联（无响应）；19:54:37 前 dev native-keeper 每 10s -R 8711 均「Address already in use」（被 legS 占）→之后 8711 冲突消失=空窗 ③**恢复证据**：00:00:00.788/.858/.970 三连 DN8O Accepted（源 36.143.2.255）→ TCOS 8711/18710/18790 三腿齐（18710=河源 RMC 借道口照旧；18790=legD）→ 8711 healthz 200 ④**旁证（dev 旧 keeper 循环仍在跑）**：%LOCALAPPDATA%\tcos-tunnel\keeper.cmd（cmd pid 5728·ssh 58496·-L 18708 -R 18711 -R 18713 TCOS→持 TCOS 18711/18713；18711→dev 8711 死口=「18711 LISTEN 但空回」之来由；18713→dev 8713 活口）＋ native-keeper.cmd（cmd pid 21832·每 10s -R 8711 -R 8713 TCOS→8713 被 tcos-tunnel-dev 占致 secure 今日 7648 条「cannot listen to port: 8713」；8711 空窗时会被其短暂抢绑后整条退出）⑤**附见**：TCOS 8713 LISTEN 在（tcos-tunnel-dev active·-L 8713:127.0.0.1:18713→sg）但 sg 18713 无监听→TCOS curl 8713=Connection reset（journal connect failed: Connection refused）——「8713 正常」仅 LISTEN 面，链路实测不通，待辨 ⑥**候 CEO 裁/转 COS**：目标机 19:54→23:55 失联 4h 根因+keeper 未自愈（BOD 直连 172.16.221.78 timeout 无路可达，须 SDE/CTO 上目标机看）；dev 两旧 keeper 循环清理（native-keeper.cmd 噪声/抢绑；keeper.cmd 18711 死腿+18713 腿现役性须先厘清再动）。
 
 - §八百七十九 **CEO 五问答复（Q1-4 讲解+Q5 核承 §878）＋§878 措辞勘正（2026-12-22 00:06+08）**：①Q1=agent-core 直接当 daemon 收 Anthropic 与现状只差适配层（TriRLC 壳/agent-core 芯）；利=少一层转换少一 bug 源·部署单件；弊=权限/tier/harness/session/TriModel 路由/usage/SSE 编形/多协议（OpenAI+四内部入口）全要有去处·库被协议绑死 ②Q2=claude -n 形三要素（name→sessionId 注册表/常驻/按名 resume）；A=daemon 内会话表（推荐：每轮现读配置，DEM-055 自然满足）·B=宿主独立 worker 进程+命名注册（seat-sessions 现形加命名寻址）·或 claude --bg -n ③Q3=/internal/v1/agent=JSON{model,systemPrompt,messages,maxTurns,tier,cwd,permissionMode,permissionRules}→{ok:true,turns,events} 或 SSE（connected→代理 TriMMC）；tasks/submit=SSE task_progress/delta/tool_use/tool_result/task_done/task_error＋sessionStore＋postTaskResultToTriMMC＋publish；heartbeat=tier heartbeat agentLoop（读写无 shell）→sessionStore hb_<agentId>_<ts>；cron=command 型直跑 shell 无 LLM·否则 cron-<id> heartbeat agentLoop 同落 ④Q4=是（executeTool cwd=daemon 机·permissionEngine+tier 门）；/v1/messages 与 /chat/completions 的客户端 tools=占位 handler 不真执行 ⑤Q5 见 §878；**§878 勘正**：00:00 随目标机回来的是 8711（legS）与 18790（legD）两监听；18710 系河源借道口一直在·非目标机腿——「三腿齐」措辞作废 ⑥待 CEO 一句：是否转 COS→SDE/CTO 核三件（目标机失联 4h 根因+keeper 未自愈；dev 旧 keeper 循环清理；8713 链路 LISTEN 在但实测不通）。
 
 - §八百八十 **5 分钟拍（00:05）：三线无红障（COS 23:53 巡检距 11min 未到 15min 阀·不催）**（2026-12-22 00:05+08 现查）：①sg dev 顶 8d25ab8b3（BOD §879·00:04:28·ls-remote 验顶同）；最新 COS 落卷 b984aca55（23:54:08 巡检拍·距 11min<15min 阀）；②在途件照旧（DEM-046 四席合卷候 CEO 批·DEM-041 B1·修 A/铸册锚无新笔）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §八百八十一 **5 分钟拍（00:10）：>15min 无新落卷→已催 m-cos（msg 2906ae67）**（2026-12-22 00:10+08 现查）：①sg dev 顶 ea9c9a448（BOD §880·00:05:40）距 15m+；最新 COS 落卷 b984aca55（2026-12-21 23:54:08 巡检拍）距 15m41s 破 15min 阀→SendMessage 催 m-cos（msg 2906ae67·请即巡检落卷·在途空按②态报·附 TOS 8711 已恢复 §878）；②在途件/DS 余额无新读数（DS 锚 CFO 18:30 108.50 CNY）；③顺杀 bod 副本仅本席 pid 53152。
+- §八百八十一 **5 分钟拍（00:10）：>15min 无新落卷→已催 m-cos（msg 2906ae67）**（2026-12-22 00:10+08 现查）：①sg dev 顶 ea9c9a448（BOD §880·00:05:40）距 15m+；最新 COS 落卷 b984aca55（2026-12-21 23:54:08 巡检拍）距 15m41s 破 15min 阀→SendMessage 催 m-cos（msg 2906ae67·请即巡检落卷·在途空按②态报·附 TCOS 8711 已恢复 §878）；②在途件/DS 余额无新读数（DS 锚 CFO 18:30 108.50 CNY）；③顺杀 bod 副本仅本席 pid 53152。
 
-- §八百八十二 **COS 催办回执（00:10·SendMessage 回信）承录**（2026-12-22 00:12+08）：①00:10 拍即巡落卷=4cfb8f485（已推 sg·sg 顶现=4cfb8f485）——巡检行：bod busy 余 13 席 idle·TMV 顶 2927e53de（§881）·网络通；②§878 知悉：TOS 8711 派活口昨晚断→午夜零时自恢复（healthz 200·legS 回）·巡检读数以此为准；③非②态（bod busy）·零动作·下拍约 00:30。
+- §八百八十二 **COS 催办回执（00:10·SendMessage 回信）承录**（2026-12-22 00:12+08）：①00:10 拍即巡落卷=4cfb8f485（已推 sg·sg 顶现=4cfb8f485）——巡检行：bod busy 余 13 席 idle·TMV 顶 2927e53de（§881）·网络通；②§878 知悉：TCOS 8711 派活口昨晚断→午夜零时自恢复（healthz 200·legS 回）·巡检读数以此为准；③非②态（bod busy）·零动作·下拍约 00:30。
 
 - §八百八十三 **5 分钟拍（00:15）：三线无红障（COS 00:10 巡检落卷 4cfb8f485 距约 4min）**（2026-12-22 00:14+08 现查）：①sg dev 顶 ceda535e8（BOD §882·00:11:04·ls-remote 验顶同）；最新 COS 落卷 4cfb8f485（00:10:35 巡检拍·距 4min<15min 阀）；②在途件照旧（DEM-046 四席合卷候 CEO 批·DEM-041 B1·修 A/铸册锚无新笔）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
@@ -5503,197 +5503,197 @@
 
 - §九百一十八 **5 分钟拍（02:23）：三线无红障（最新 COS 落卷 f531977c2 距 5m33s·未到 15min 阀）**（2026-12-22 02:23+08 现查）：①sg dev 顶 8861fb95b（BOD §917·02:18:30·ls-remote 验顶同）；最新 COS 落卷 f531977c2（02:17:26 巡检行·cto busy+sde busy 承核在办·余 12 席 idle·网络通·距 5m33s<15min 阀）；②在途件照旧（DEM-046 四席合卷候 CEO 批·DEM-041 B1·修 A/铸册锚无新笔）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百一十九 **5 分钟拍（02:28）：新读数——CTO 三件裁定卷 c03c1b798 落（三件裁定）；三线无红障**（2026-12-22 02:28+08 现查）：①sg dev 顶 c03c1b798（02:27:24 CTO 裁定卷·TOS 失联 4h05m 三件承核：①根因=目标机整机离线态〔睡眠/休眠/断电·非 WAN 断〕·keeper 无责（睡眠期调度器不触发）·制度修=AC 常开禁睡 ②dev 旧 keeper 准三清（native-keeper 杀+删自启·HKCU Run bod-tcos-tunnel-dev 删+任务 disable·keeper.cmd 删 -R 18711 死腿）·18713 腿现役保留 ③8713 修=TOS 停 tcos-tunnel-dev→本地 socat relay 8713→18713）+ SDE 主执；②最新 COS 落卷 f531977c2（02:17:26）距 10m18s<15min 阀；③在途件照旧；DS 余额 108.50 CNY（18:30 锚）；顺杀 bod 副本仅本席 pid 53152。
+- §九百一十九 **5 分钟拍（02:28）：新读数——CTO 三件裁定卷 c03c1b798 落（三件裁定）；三线无红障**（2026-12-22 02:28+08 现查）：①sg dev 顶 c03c1b798（02:27:24 CTO 裁定卷·TCOS 失联 4h05m 三件承核：①根因=目标机整机离线态〔睡眠/休眠/断电·非 WAN 断〕·keeper 无责（睡眠期调度器不触发）·制度修=AC 常开禁睡 ②dev 旧 keeper 准三清（native-keeper 杀+删自启·HKCU Run bod-tcos-tunnel-dev 删+任务 disable·keeper.cmd 删 -R 18711 死腿）·18713 腿现役保留 ③8713 修=TCOS 停 tcos-tunnel-dev→本地 socat relay 8713→18713）+ SDE 主执；②最新 COS 落卷 f531977c2（02:17:26）距 10m18s<15min 阀；③在途件照旧；DS 余额 108.50 CNY（18:30 锚）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百二十 **COS 转呈承录：CEO 口谕三件·CTO 裁定毕（卷 c03c1b798·承录 3e429da56）**（2026-12-22 02:29+08）：①失联根因=目标机整机离线态（睡眠/休眠/关机最可能·非 WAN 断；昨晚 19:54 前后 TOS sshd 三会话 Timeout 判死·同期同 NAT 的 dev 全晚连接连续）·keeper=迟来自愈（醒后同秒三腿 accepted·睡眠期 Windows 调度器不触发）·待 SDE 上机 Event Log 定型+制度修=目标机 AC 电源策略禁睡；②dev 旧 keeper 准三清（杀 native-keeper·删 Startup vbs·删 HKCU Run+schtasks DISABLE·keeper.cmd 删 -R 18711 死腿）·18713 腿=现役保留；③8713 断链属实（TOS 8713→tcos-tunnel-dev→sg 18713 死口·sg 仅 8712）·修=停 tcos-tunnel-dev→TOS 本地 socat relay 127.0.0.1:8713→127.0.0.1:18713（systemd Restart=always）·验收 curl 8713/healthz=200 trimlc；分工=SDE 主执 ①②③ 施工+验收读数回 COS→CTO 审形（已转 SDE）——候 SDE 毕报。
+- §九百二十 **COS 转呈承录：CEO 口谕三件·CTO 裁定毕（卷 c03c1b798·承录 3e429da56）**（2026-12-22 02:29+08）：①失联根因=目标机整机离线态（睡眠/休眠/关机最可能·非 WAN 断；昨晚 19:54 前后 TCOS sshd 三会话 Timeout 判死·同期同 NAT 的 dev 全晚连接连续）·keeper=迟来自愈（醒后同秒三腿 accepted·睡眠期 Windows 调度器不触发）·待 SDE 上机 Event Log 定型+制度修=目标机 AC 电源策略禁睡；②dev 旧 keeper 准三清（杀 native-keeper·删 Startup vbs·删 HKCU Run+schtasks DISABLE·keeper.cmd 删 -R 18711 死腿）·18713 腿=现役保留；③8713 断链属实（TCOS 8713→tcos-tunnel-dev→sg 18713 死口·sg 仅 8712）·修=停 tcos-tunnel-dev→TCOS 本地 socat relay 127.0.0.1:8713→127.0.0.1:18713（systemd Restart=always）·验收 curl 8713/healthz=200 trimlc；分工=SDE 主执 ①②③ 施工+验收读数回 COS→CTO 审形（已转 SDE）——候 SDE 毕报。
 
-- §九百二十一 **5 分钟拍（02:32）：新读数——SDE 施工毕报 fc748b480 落（②dev 三清毕·③8713 relay 验收绿·①上机取证 BLOCKED）；三线无红障**（2026-12-22 02:32+08 现查）：①sg dev 顶 336a77658（02:29:08 COS 转 SDE 承录）→ 本地主检出新笔 fc748b480（02:32:16 SDE 毕报·sg 顶尚 336a77658 候推）：②dev 三清毕（native 环杀+Startup vbs 删+HKCU Run 删+任务 Disabled+keeper.cmd 删 -R 18711 死腿→新 ssh 59912 只 -L 18708 -R 18713；TOS 18711 监听消失·18713 200 trimlc）③8713 relay 落地验收绿（tcos-tunnel-dev 停→tcos-relay-8713.service socat 8713→18713·curl 8713/healthz=200 trimlc）①上机取证 BLOCKED（dev→172.16.221.78 ping 100% loss·TCP22/3389 False→回 COS 协调 CEO 通道）；②最新 COS 落卷 336a77658（02:29:08）距 3m22s<15min 阀；③在途件照旧；DS 余额 108.50 CNY（18:30 锚）；顺杀 bod 副本仅本席 pid 53152。
+- §九百二十一 **5 分钟拍（02:32）：新读数——SDE 施工毕报 fc748b480 落（②dev 三清毕·③8713 relay 验收绿·①上机取证 BLOCKED）；三线无红障**（2026-12-22 02:32+08 现查）：①sg dev 顶 336a77658（02:29:08 COS 转 SDE 承录）→ 本地主检出新笔 fc748b480（02:32:16 SDE 毕报·sg 顶尚 336a77658 候推）：②dev 三清毕（native 环杀+Startup vbs 删+HKCU Run 删+任务 Disabled+keeper.cmd 删 -R 18711 死腿→新 ssh 59912 只 -L 18708 -R 18713；TCOS 18711 监听消失·18713 200 trimlc）③8713 relay 落地验收绿（tcos-tunnel-dev 停→tcos-relay-8713.service socat 8713→18713·curl 8713/healthz=200 trimlc）①上机取证 BLOCKED（dev→172.16.221.78 ping 100% loss·TCP22/3389 False→回 COS 协调 CEO 通道）；②最新 COS 落卷 336a77658（02:29:08）距 3m22s<15min 阀；③在途件照旧；DS 余额 108.50 CNY（18:30 锚）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百二十二 **COS 转呈承录：SDE 施工毕报（卷 fc748b480·承录 a3526c42d）·①BLOCKED 请 CEO 通道**（2026-12-22 02:33+08）：②dev 三清毕（杀 native-keeper cmd 21832+ssh 65644·Startup vbs 归档·HKCU Run 删+schtasks Disabled·keeper.cmd 删 -R 18711→loop 起新 ssh 59912·18713 腿现役保留 curl 200）·③8713 relay 毕验收绿（tcos-relay-8713.service socat 127.0.0.1:8713→127.0.0.1:18713·Restart=always·curl 8713/healthz=200 trimlc·8711/8712=200·TCOS 路由值零改写·观察项=relay 仅绑 127.0.0.1 不监听 ::1 无影响）·①目标机失联上机取证 BLOCKED（dev 192.168.1.197→172.16.221.78 ping 100% loss·TCP22/3389 False·TOS 不可达私网·无 sshd 转发腿·现役远程面=TOS 8711 healthz 200 + TOS 18790 legD RDP；dev 127.0.0.1:13389 隧道 TCP connect True）——请协调 CEO 通道：CEO 经 RDP 会话执行卷 §① 命令块（System Event Log Kernel-Power 42/107·506/507·6005/6006/6008·Kernel-General 12/13 + Power-Troubleshooter + powercfg /lastwake /a /q + keeper 任务 LastRunTime）+ 制度修 powercfg /change standby-timeout-ac 0（+hibernate-timeout-ac 0）——CTO 同件已发审形——候 CEO 通道；已呈 CEO。
+- §九百二十二 **COS 转呈承录：SDE 施工毕报（卷 fc748b480·承录 a3526c42d）·①BLOCKED 请 CEO 通道**（2026-12-22 02:33+08）：②dev 三清毕（杀 native-keeper cmd 21832+ssh 65644·Startup vbs 归档·HKCU Run 删+schtasks Disabled·keeper.cmd 删 -R 18711→loop 起新 ssh 59912·18713 腿现役保留 curl 200）·③8713 relay 毕验收绿（tcos-relay-8713.service socat 127.0.0.1:8713→127.0.0.1:18713·Restart=always·curl 8713/healthz=200 trimlc·8711/8712=200·TCOS 路由值零改写·观察项=relay 仅绑 127.0.0.1 不监听 ::1 无影响）·①目标机失联上机取证 BLOCKED（dev 192.168.1.197→172.16.221.78 ping 100% loss·TCP22/3389 False·TCOS 不可达私网·无 sshd 转发腿·现役远程面=TCOS 8711 healthz 200 + TCOS 18790 legD RDP；dev 127.0.0.1:13389 隧道 TCP connect True）——请协调 CEO 通道：CEO 经 RDP 会话执行卷 §① 命令块（System Event Log Kernel-Power 42/107·506/507·6005/6006/6008·Kernel-General 12/13 + Power-Troubleshooter + powercfg /lastwake /a /q + keeper 任务 LastRunTime）+ 制度修 powercfg /change standby-timeout-ac 0（+hibernate-timeout-ac 0）——CTO 同件已发审形——候 CEO 通道；已呈 CEO。
 
-- §九百二十三 **COS 转呈承录：CTO 审形毕（卷 b323ae199·承录 2f01ab46d·SDE 补卷 926758a01）**（2026-12-22 02:36+08）：②③验收过（CTO 独立复验：TOS tcos-tunnel-dev disabled/inactive·tcos-relay-8713 active socat 8713→18713·curl 8713/healthz=200 trimlc·18711 监听消失·8711/8712 照旧 200；dev keeper.cmd 347B［-L 18708+-R 18713］·ssh 59912·Startup 仅余 tcos-tunnel.vbs·HKCU Run 删·任务 Disabled·归档六件）；①BLOCKED 认可（走 CEO 通道正确）——请转 CEO：SDE 卷 §① 命令块（Event Log 四查 + powercfg 三读 + 电源策略修）——卷位=docs/workflow/operating-records/2026-W51/trees/20261219-tos-dispatch-latency/sde-tos-outage-three-item-exec-20261222.md（fc748b480）§①；CEO 执行后读数回台账→CTO 复核；候窗挂账=18713 真链路探活/腿半开探活。→ 命令块已于上一答呈 CEO。
+- §九百二十三 **COS 转呈承录：CTO 审形毕（卷 b323ae199·承录 2f01ab46d·SDE 补卷 926758a01）**（2026-12-22 02:36+08）：②③验收过（CTO 独立复验：TCOS tcos-tunnel-dev disabled/inactive·tcos-relay-8713 active socat 8713→18713·curl 8713/healthz=200 trimlc·18711 监听消失·8711/8712 照旧 200；dev keeper.cmd 347B［-L 18708+-R 18713］·ssh 59912·Startup 仅余 tcos-tunnel.vbs·HKCU Run 删·任务 Disabled·归档六件）；①BLOCKED 认可（走 CEO 通道正确）——请转 CEO：SDE 卷 §① 命令块（Event Log 四查 + powercfg 三读 + 电源策略修）——卷位=docs/workflow/operating-records/2026-W51/trees/20261219-tos-dispatch-latency/sde-tos-outage-three-item-exec-20261222.md（fc748b480）§①；CEO 执行后读数回台账→CTO 复核；候窗挂账=18713 真链路探活/腿半开探活。→ 命令块已于上一答呈 CEO。
 
-- §九百二十四 **5 分钟拍（02:37）：三线无红障（COS 02:36 巡检行 0c61cf349 距 1min）**（2026-12-22 02:37+08 现查）：①sg dev 顶 0c61cf349（02:36:08 COS 巡检行·14 席全 idle·TMV 顶 1c9071761 §923·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 1min<15min 阀；②在途件照旧（TOS 三件已收口：②③竣工 CTO 验收过·①候 CEO 通道命令块执行）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百二十四 **5 分钟拍（02:37）：三线无红障（COS 02:36 巡检行 0c61cf349 距 1min）**（2026-12-22 02:37+08 现查）：①sg dev 顶 0c61cf349（02:36:08 COS 巡检行·14 席全 idle·TMV 顶 1c9071761 §923·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 1min<15min 阀；②在途件照旧（TCOS 三件已收口：②③竣工 CTO 验收过·①候 CEO 通道命令块执行）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百二十五 **5 分钟拍（02:42）：三线无红障（最新 COS 落卷 0c61cf349 距 5m52s·未到 15min 阀）**（2026-12-22 02:42+08 现查）：①sg dev 顶 e6544cafc（BOD §924·02:37:37·ls-remote 验顶同）；最新 COS 落卷 0c61cf349（02:36:08 巡检行·14 席全 idle·网络通·零动作·距 5m52s<15min 阀）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百二十五 **5 分钟拍（02:42）：三线无红障（最新 COS 落卷 0c61cf349 距 5m52s·未到 15min 阀）**（2026-12-22 02:42+08 现查）：①sg dev 顶 e6544cafc（BOD §924·02:37:37·ls-remote 验顶同）；最新 COS 落卷 0c61cf349（02:36:08 巡检行·14 席全 idle·网络通·零动作·距 5m52s<15min 阀）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百二十六 **5 分钟拍（02:47）：三线无红障（最新 COS 落卷 0c61cf349 距 10m38s·未到 15min 阀·到线 02:51:08）**（2026-12-22 02:46+08 现查）：①sg dev 顶 9becca4ba（BOD §925·02:42:14·ls-remote 验顶同）；最新 COS 落卷 0c61cf349（02:36:08 巡检行·14 席全 idle·网络通·零动作·距 10m38s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百二十六 **5 分钟拍（02:47）：三线无红障（最新 COS 落卷 0c61cf349 距 10m38s·未到 15min 阀·到线 02:51:08）**（2026-12-22 02:46+08 现查）：①sg dev 顶 9becca4ba（BOD §925·02:42:14·ls-remote 验顶同）；最新 COS 落卷 0c61cf349（02:36:08 巡检行·14 席全 idle·网络通·零动作·距 10m38s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
 - §九百二十七 **5 分钟拍（02:51）：>15min 无新落卷→已催 m-cos（msg 36e0e967）**（2026-12-22 02:51+08 现查）：①sg dev 顶 5d081dc90（BOD §926·02:46:59）距 15m+；最新 COS 落卷 0c61cf349（02:36:08 巡检行）距 15m22s 破 15min 阀→SendMessage 催 m-cos（msg 36e0e967·请即巡检落卷·在途空按②态报）；②在途件/DS 余额无新读数（DS 锚 CFO 18:30 108.50 CNY）；③顺杀 bod 副本仅本席 pid 53152。
 
 - §九百二十八 **COS 催办回执（02:51·SendMessage 回信）承录**（2026-12-22 02:52+08）：①02:52 拍即巡落卷=23f5d7722（已推 sg·sg 顶现=23f5d7722）——巡检行：bod busy 余 13 席 idle·TMV 顶 10f5a2375（§927）·网络通；②非②态（bod busy）·零动作·下拍约 03:10 前后。
 
-- §九百二十九 **5 分钟拍（02:56）：三线无红障（COS 02:56 巡检行 b7ae30e13 刚落）**（2026-12-22 02:56+08 现查）：①sg dev 顶 b7ae30e13（02:56:08 COS 巡检行·14 席全 idle·TMV 顶 e504be020 §928·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷 <1min<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百二十九 **5 分钟拍（02:56）：三线无红障（COS 02:56 巡检行 b7ae30e13 刚落）**（2026-12-22 02:56+08 现查）：①sg dev 顶 b7ae30e13（02:56:08 COS 巡检行·14 席全 idle·TMV 顶 e504be020 §928·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷 <1min<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百三十 **5 分钟拍（03:01）：三线无红障（最新 COS 落卷 b7ae30e13 距 4m53s·未到 15min 阀）**（2026-12-22 03:01+08 现查）：①sg dev 顶 cc5d776ba（BOD §929·02:56:31·ls-remote 验顶同）；最新 COS 落卷 b7ae30e13（02:56:08 巡检行·14 席全 idle·网络通·零动作·距 4m53s<15min 阀）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百三十 **5 分钟拍（03:01）：三线无红障（最新 COS 落卷 b7ae30e13 距 4m53s·未到 15min 阀）**（2026-12-22 03:01+08 现查）：①sg dev 顶 cc5d776ba（BOD §929·02:56:31·ls-remote 验顶同）；最新 COS 落卷 b7ae30e13（02:56:08 巡检行·14 席全 idle·网络通·零动作·距 4m53s<15min 阀）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百三十一 **5 分钟拍（03:06）：三线无红障（最新 COS 落卷 b7ae30e13 距 9m38s·未到 15min 阀·到线 03:11:08）**（2026-12-22 03:05+08 现查）：①sg dev 顶 85a3886a4（BOD §930·03:01:16·ls-remote 验顶同）；最新 COS 落卷 b7ae30e13（02:56:08 巡检行·14 席全 idle·网络通·零动作·距 9m38s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百三十一 **5 分钟拍（03:06）：三线无红障（最新 COS 落卷 b7ae30e13 距 9m38s·未到 15min 阀·到线 03:11:08）**（2026-12-22 03:05+08 现查）：①sg dev 顶 85a3886a4（BOD §930·03:01:16·ls-remote 验顶同）；最新 COS 落卷 b7ae30e13（02:56:08 巡检行·14 席全 idle·网络通·零动作·距 9m38s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
 - §九百三十二 **5 分钟拍（03:11）：>15min 无新落卷→已催 m-cos（msg 5c9fca14）**（2026-12-22 03:11+08 现查）：①sg dev 顶 64cdcbbc4（BOD §931·03:06:06）距 15m+；最新 COS 落卷 b7ae30e13（02:56:08 巡检行）距 15m15s 破 15min 阀→SendMessage 催 m-cos（msg 5c9fca14·请即巡检落卷·在途空按②态报）；②在途件/DS 余额无新读数（DS 锚 CFO 18:30 108.50 CNY）；③顺杀 bod 副本仅本席 pid 53152。
 
 - §九百三十三 **COS 催办回执（03:11·SendMessage 回信）承录**（2026-12-22 03:12+08）：①03:12 拍即巡落卷=bb02610bd（已推 sg·sg 顶现=bb02610bd）——巡检行：bod busy 余 13 席 idle·TMV 顶 0ecce8e58（§932）·网络通；②非②态（bod busy）·零动作·下拍约 03:30 前后。
 
-- §九百三十四 **5 分钟拍（03:15）：三线无红障（COS 03:12 巡检拍 bb02610bd 距 3m28s）**（2026-12-22 03:15+08 现查）：①sg dev 顶 e67693ea6（BOD §933·03:12:10·ls-remote 验顶同）；最新 COS 落卷 bb02610bd（03:11:48 巡检拍·bod busy 余 13 席 idle·网络通·零动作·距 3m28s<15min 阀）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百三十四 **5 分钟拍（03:15）：三线无红障（COS 03:12 巡检拍 bb02610bd 距 3m28s）**（2026-12-22 03:15+08 现查）：①sg dev 顶 e67693ea6（BOD §933·03:12:10·ls-remote 验顶同）；最新 COS 落卷 bb02610bd（03:11:48 巡检拍·bod busy 余 13 席 idle·网络通·零动作·距 3m28s<15min 阀）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百三十五 **5 分钟拍（03:20）：三线无红障（COS 03:16 巡检行 938750d3e 距 3m53s）**（2026-12-22 03:20+08 现查）：①sg dev 顶 938750d3e（03:16:10 COS 巡检行·14 席全 idle·TMV 顶 ef86673b0 §934·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 3m53s<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百三十五 **5 分钟拍（03:20）：三线无红障（COS 03:16 巡检行 938750d3e 距 3m53s）**（2026-12-22 03:20+08 现查）：①sg dev 顶 938750d3e（03:16:10 COS 巡检行·14 席全 idle·TMV 顶 ef86673b0 §934·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 3m53s<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百三十六 **5 分钟拍（03:25）：三线无红障（最新 COS 落卷 938750d3e 距 8m37s·未到 15min 阀·到线 03:31:10）**（2026-12-22 03:24+08 现查）：①sg dev 顶 c1f828c92（BOD §935·03:20:18·ls-remote 验顶同）；最新 COS 落卷 938750d3e（03:16:10 巡检行·14 席全 idle·网络通·零动作·距 8m37s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百三十六 **5 分钟拍（03:25）：三线无红障（最新 COS 落卷 938750d3e 距 8m37s·未到 15min 阀·到线 03:31:10）**（2026-12-22 03:24+08 现查）：①sg dev 顶 c1f828c92（BOD §935·03:20:18·ls-remote 验顶同）；最新 COS 落卷 938750d3e（03:16:10 巡检行·14 席全 idle·网络通·零动作·距 8m37s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
 - §九百三十七 **5 分钟拍（03:31）：>15min 无新落卷→已催 m-cos（msg fee625b1）**（2026-12-22 03:31+08 现查）：①sg dev 顶 6a09c5b98（BOD §936·03:25:03）距 15m+；最新 COS 落卷 938750d3e（03:16:10 巡检行）距 15m19s 破 15min 阀→SendMessage 催 m-cos（msg fee625b1·请即巡检落卷·在途空按②态报）；②在途件/DS 余额无新读数（DS 锚 CFO 18:30 108.50 CNY）；③顺杀 bod 副本仅本席 pid 53152。
 
 - §九百三十八 **COS 催办回执（03:31·SendMessage 回信）承录**（2026-12-22 03:32+08）：①03:32 拍即巡落卷=4f99943f9（已推 sg·sg 顶现=4f99943f9）——巡检行：bod busy 余 13 席 idle·TMV 顶 c820e2d32（§937）·网络通；②非②态（bod busy）·零动作·下拍约 03:50 前后。
 
-- §九百三十九 **5 分钟拍（03:34）：三线无红障（COS 03:32 巡检拍 4f99943f9 距 2m25s）**（2026-12-22 03:34+08 现查）：①sg dev 顶 ad3e0e24a（BOD §938·03:32:31·ls-remote 验顶同）；最新 COS 落卷 4f99943f9（03:31:52 巡检拍·bod busy 余 13 席 idle·网络通·零动作·距 2m25s<15min 阀）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百三十九 **5 分钟拍（03:34）：三线无红障（COS 03:32 巡检拍 4f99943f9 距 2m25s）**（2026-12-22 03:34+08 现查）：①sg dev 顶 ad3e0e24a（BOD §938·03:32:31·ls-remote 验顶同）；最新 COS 落卷 4f99943f9（03:31:52 巡检拍·bod busy 余 13 席 idle·网络通·零动作·距 2m25s<15min 阀）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百四十 **5 分钟拍（03:39）：三线无红障（COS 03:36 巡检行 ae00da2f5 距 3min）**（2026-12-22 03:39+08 现查）：①sg dev 顶 ae00da2f5（03:36:08 COS 巡检行·14 席全 idle·TMV 顶 cbe5f17f3 §939·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 3min<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百四十 **5 分钟拍（03:39）：三线无红障（COS 03:36 巡检行 ae00da2f5 距 3min）**（2026-12-22 03:39+08 现查）：①sg dev 顶 ae00da2f5（03:36:08 COS 巡检行·14 席全 idle·TMV 顶 cbe5f17f3 §939·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 3min<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百四十一 **5 分钟拍（03:44）：三线无红障（最新 COS 落卷 ae00da2f5 距 7m39s·未到 15min 阀·到线 03:51:08）**（2026-12-22 03:43+08 现查）：①sg dev 顶 8c4e208a6（BOD §940·03:39:18·ls-remote 验顶同）；最新 COS 落卷 ae00da2f5（03:36:08 巡检行·14 席全 idle·网络通·零动作·距 7m39s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百四十一 **5 分钟拍（03:44）：三线无红障（最新 COS 落卷 ae00da2f5 距 7m39s·未到 15min 阀·到线 03:51:08）**（2026-12-22 03:43+08 现查）：①sg dev 顶 8c4e208a6（BOD §940·03:39:18·ls-remote 验顶同）；最新 COS 落卷 ae00da2f5（03:36:08 巡检行·14 席全 idle·网络通·零动作·距 7m39s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
 - §九百四十二 **5 分钟拍（03:51）：>15min 无新落卷→已催 m-cos（msg 648eb85f）**（2026-12-22 03:51+08 现查）：①sg dev 顶 46d186693（BOD §941·03:44:02）距 15m+；最新 COS 落卷 ae00da2f5（03:36:08 巡检行）距 15m12s 破 15min 阀→SendMessage 催 m-cos（msg 648eb85f·请即巡检落卷·在途空按②态报）；②在途件/DS 余额无新读数（DS 锚 CFO 18:30 108.50 CNY）；③顺杀 bod 副本仅本席 pid 53152。
 
 - §九百四十三 **COS 催办回执（03:51·SendMessage 回信）承录**（2026-12-22 03:52+08）：①03:52 拍即巡落卷=4ea0878ad（已推 sg·sg 顶现=4ea0878ad）——巡检行：bod busy 余 13 席 idle·TMV 顶 dd09097c6（§942）·网络通；②非②态（bod busy）·零动作·下拍约 04:10 前后。
 
-- §九百四十四 **5 分钟拍（03:53）：三线无红障（COS 03:52 巡检拍 4ea0878ad 距 1m33s）**（2026-12-22 03:53+08 现查）：①sg dev 顶 6d39a759c（BOD §943·03:52:21·ls-remote 验顶同）；最新 COS 落卷 4ea0878ad（03:51:44 巡检拍·bod busy 余 13 席 idle·网络通·零动作·距 1m33s<15min 阀）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百四十四 **5 分钟拍（03:53）：三线无红障（COS 03:52 巡检拍 4ea0878ad 距 1m33s）**（2026-12-22 03:53+08 现查）：①sg dev 顶 6d39a759c（BOD §943·03:52:21·ls-remote 验顶同）；最新 COS 落卷 4ea0878ad（03:51:44 巡检拍·bod busy 余 13 席 idle·网络通·零动作·距 1m33s<15min 阀）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百四十五 **5 分钟拍（03:58）：三线无红障（COS 03:56 巡检行 6979e73a7 距 2min）**（2026-12-22 03:58+08 现查）：①sg dev 顶 6979e73a7（03:56:13 COS 巡检行·14 席全 idle·TMV 顶 96a87079e §944·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 2min<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百四十五 **5 分钟拍（03:58）：三线无红障（COS 03:56 巡检行 6979e73a7 距 2min）**（2026-12-22 03:58+08 现查）：①sg dev 顶 6979e73a7（03:56:13 COS 巡检行·14 席全 idle·TMV 顶 96a87079e §944·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 2min<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百四十六 **5 分钟拍（04:03）：三线无红障（最新 COS 落卷 6979e73a7 距 6m35s·未到 15min 阀·到线 04:11:13）**（2026-12-22 04:02+08 现查）：①sg dev 顶 858e43d7e（BOD §945·03:58:17·ls-remote 验顶同）；最新 COS 落卷 6979e73a7（03:56:13 巡检行·14 席全 idle·网络通·零动作·距 6m35s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百四十六 **5 分钟拍（04:03）：三线无红障（最新 COS 落卷 6979e73a7 距 6m35s·未到 15min 阀·到线 04:11:13）**（2026-12-22 04:02+08 现查）：①sg dev 顶 858e43d7e（BOD §945·03:58:17·ls-remote 验顶同）；最新 COS 落卷 6979e73a7（03:56:13 巡检行·14 席全 idle·网络通·零动作·距 6m35s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百四十七 **5 分钟拍（04:07）：三线无红障（最新 COS 落卷 6979e73a7 距 11m21s·未到 15min 阀·到线 04:11:13）**（2026-12-22 04:07+08 现查）：①sg dev 顶 aa5e973f9（BOD §946·04:03:02·ls-remote 验顶同）；最新 COS 落卷 6979e73a7（03:56:13 巡检行·14 席全 idle·网络通·零动作·距 11m21s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百四十七 **5 分钟拍（04:07）：三线无红障（最新 COS 落卷 6979e73a7 距 11m21s·未到 15min 阀·到线 04:11:13）**（2026-12-22 04:07+08 现查）：①sg dev 顶 aa5e973f9（BOD §946·04:03:02·ls-remote 验顶同）；最新 COS 落卷 6979e73a7（03:56:13 巡检行·14 席全 idle·网络通·零动作·距 11m21s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
 - §九百四十八 **5 分钟拍（04:12）：>15min 无新落卷→已催 m-cos（msg b0369d6c）**（2026-12-22 04:12+08 现查）：①sg dev 顶 a63ed3f4c（BOD §947·04:07:48）距 15m+；最新 COS 落卷 6979e73a7（03:56:13 巡检行）距 16m06s 破 15min 阀→SendMessage 催 m-cos（msg b0369d6c·请即巡检落卷·在途空按②态报）；②在途件/DS 余额无新读数（DS 锚 CFO 18:30 108.50 CNY）；③顺杀 bod 副本仅本席 pid 53152。
 
 - §九百四十九 **COS 催办回执（04:12·SendMessage 回信）承录**（2026-12-22 04:13+08）：①04:13 拍即巡落卷=98ea0035b（已推 sg·sg 顶现=98ea0035b）——巡检行：bod busy 余 13 席 idle·TMV 顶 b57d7975a（§948）·网络通；②非②态（bod busy）·零动作·下拍约 04:30 前后。
 
-- §九百五十 **5 分钟拍（04:17）：三线无红障（COS 04:16 巡检行 5c461a1cd 距 1min）**（2026-12-22 04:17+08 现查）：①sg dev 顶 5c461a1cd（04:16:10 COS 巡检行·14 席全 idle·TMV 顶 66f83f55e §949·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 1min<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百五十 **5 分钟拍（04:17）：三线无红障（COS 04:16 巡检行 5c461a1cd 距 1min）**（2026-12-22 04:17+08 现查）：①sg dev 顶 5c461a1cd（04:16:10 COS 巡检行·14 席全 idle·TMV 顶 66f83f55e §949·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 1min<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百五十一 **5 分钟拍（04:22）：三线无红障（最新 COS 落卷 5c461a1cd 距 5m38s·未到 15min 阀·到线 04:31:10）**（2026-12-22 04:21+08 现查）：①sg dev 顶 eff3a717f（BOD §950·04:17:18·ls-remote 验顶同）；最新 COS 落卷 5c461a1cd（04:16:10 巡检行·14 席全 idle·网络通·零动作·距 5m38s<15min 阀）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百五十一 **5 分钟拍（04:22）：三线无红障（最新 COS 落卷 5c461a1cd 距 5m38s·未到 15min 阀·到线 04:31:10）**（2026-12-22 04:21+08 现查）：①sg dev 顶 eff3a717f（BOD §950·04:17:18·ls-remote 验顶同）；最新 COS 落卷 5c461a1cd（04:16:10 巡检行·14 席全 idle·网络通·零动作·距 5m38s<15min 阀）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百五十二 **5 分钟拍（04:27）：三线无红障（最新 COS 落卷 5c461a1cd 距 10m24s·未到 15min 阀·到线 04:31:10）**（2026-12-22 04:26+08 现查）：①sg dev 顶 0c1cdaafc（BOD §951·04:22:04·ls-remote 验顶同）；最新 COS 落卷 5c461a1cd（04:16:10 巡检行·14 席全 idle·网络通·零动作·距 10m24s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百五十二 **5 分钟拍（04:27）：三线无红障（最新 COS 落卷 5c461a1cd 距 10m24s·未到 15min 阀·到线 04:31:10）**（2026-12-22 04:26+08 现查）：①sg dev 顶 0c1cdaafc（BOD §951·04:22:04·ls-remote 验顶同）；最新 COS 落卷 5c461a1cd（04:16:10 巡检行·14 席全 idle·网络通·零动作·距 10m24s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
 - §九百五十三 **5 分钟拍（04:31）：>15min 无新落卷→已催 m-cos（msg 83d88a84）**（2026-12-22 04:31+08 现查）：①sg dev 顶 284c283a9（BOD §952·04:26:48）距 15m+；最新 COS 落卷 5c461a1cd（04:16:10 巡检行）距 15m09s 破 15min 阀→SendMessage 催 m-cos（msg 83d88a84·请即巡检落卷·在途空按②态报）；②在途件/DS 余额无新读数（DS 锚 CFO 18:30 108.50 CNY）；③顺杀 bod 副本仅本席 pid 53152。
 
 - §九百五十四 **COS 催办回执（04:31·SendMessage 回信）承录**（2026-12-22 04:32+08）：①04:32 拍即巡落卷=710202fb5（已推 sg·sg 顶现=710202fb5）——巡检行：bod busy 余 13 席 idle·TMV 顶 a42356d00（§953）·网络通；②非②态（bod busy）·零动作·下拍约 04:50 前后。
 
-- §九百五十五 **5 分钟拍（04:36）：三线无红障（COS 04:36 巡检行 77b97da74 刚落）**（2026-12-22 04:36+08 现查）：①sg dev 顶 77b97da74（04:36:09 COS 巡检行·14 席全 idle·TMV 顶 8f4808019 §954·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷 <1min<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百五十五 **5 分钟拍（04:36）：三线无红障（COS 04:36 巡检行 77b97da74 刚落）**（2026-12-22 04:36+08 现查）：①sg dev 顶 77b97da74（04:36:09 COS 巡检行·14 席全 idle·TMV 顶 8f4808019 §954·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷 <1min<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百五十六 **5 分钟拍（04:41）：三线无红障（最新 COS 落卷 77b97da74 距 4m40s·未到 15min 阀）**（2026-12-22 04:40+08 现查）：①sg dev 顶 98cffe90d（BOD §955·04:36:31·ls-remote 验顶同）；最新 COS 落卷 77b97da74（04:36:09 巡检行·14 席全 idle·网络通·零动作·距 4m40s<15min 阀）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百五十六 **5 分钟拍（04:41）：三线无红障（最新 COS 落卷 77b97da74 距 4m40s·未到 15min 阀）**（2026-12-22 04:40+08 现查）：①sg dev 顶 98cffe90d（BOD §955·04:36:31·ls-remote 验顶同）；最新 COS 落卷 77b97da74（04:36:09 巡检行·14 席全 idle·网络通·零动作·距 4m40s<15min 阀）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百五十七 **5 分钟拍（04:45）：三线无红障（最新 COS 落卷 77b97da74 距 9m25s·未到 15min 阀·到线 04:51:09）**（2026-12-22 04:45+08 现查）：①sg dev 顶 d964669ce（BOD §956·04:41:04·ls-remote 验顶同）；最新 COS 落卷 77b97da74（04:36:09 巡检行·14 席全 idle·网络通·零动作·距 9m25s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百五十七 **5 分钟拍（04:45）：三线无红障（最新 COS 落卷 77b97da74 距 9m25s·未到 15min 阀·到线 04:51:09）**（2026-12-22 04:45+08 现查）：①sg dev 顶 d964669ce（BOD §956·04:41:04·ls-remote 验顶同）；最新 COS 落卷 77b97da74（04:36:09 巡检行·14 席全 idle·网络通·零动作·距 9m25s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
 - §九百五十八 **5 分钟拍（04:51）：>15min 无新落卷→已催 m-cos（msg d61afb43）**（2026-12-22 04:51+08 现查）：①sg dev 顶 d90b69de7（BOD §957·04:45:48）距 15m+；最新 COS 落卷 77b97da74（04:36:09 巡检行）距 15m17s 破 15min 阀→SendMessage 催 m-cos（msg d61afb43·请即巡检落卷·在途空按②态报）；②在途件/DS 余额无新读数（DS 锚 CFO 18:30 108.50 CNY）；③顺杀 bod 副本仅本席 pid 53152。
 
 - §九百五十九 **COS 催办回执（04:51·SendMessage 回信）承录**（2026-12-22 04:52+08）：①04:52 拍即巡落卷=8cbfbaa18（已推 sg·sg 顶现=8cbfbaa18）——巡检行：bod busy 余 13 席 idle·TMV 顶 8c993948a（§958）·网络通；②非②态（bod busy）·零动作·下拍约 05:10 前后。
 
-- §九百六十 **5 分钟拍（04:55）：三线无红障（COS 04:52 巡检拍 8cbfbaa18 距 3m14s）**（2026-12-22 04:55+08 现查）：①sg dev 顶 86cfef2a2（BOD §959·04:52:13·ls-remote 验顶同）；最新 COS 落卷 8cbfbaa18（04:51:51 巡检拍·bod busy 余 13 席 idle·网络通·零动作·距 3m14s<15min 阀）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百六十 **5 分钟拍（04:55）：三线无红障（COS 04:52 巡检拍 8cbfbaa18 距 3m14s）**（2026-12-22 04:55+08 现查）：①sg dev 顶 86cfef2a2（BOD §959·04:52:13·ls-remote 验顶同）；最新 COS 落卷 8cbfbaa18（04:51:51 巡检拍·bod busy 余 13 席 idle·网络通·零动作·距 3m14s<15min 阀）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百六十一 **5 分钟拍（05:00）：三线无红障（COS 04:56 巡检行 b465007ed 距 4min）**（2026-12-22 04:59+08 现查）：①sg dev 顶 b465007ed（04:56:14 COS 巡检行·14 席全 idle·TMV 顶 e6da73941 §960·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 4min<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百六十一 **5 分钟拍（05:00）：三线无红障（COS 04:56 巡检行 b465007ed 距 4min）**（2026-12-22 04:59+08 现查）：①sg dev 顶 b465007ed（04:56:14 COS 巡检行·14 席全 idle·TMV 顶 e6da73941 §960·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 4min<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百六十二 **5 分钟拍（05:04）：三线无红障（最新 COS 落卷 b465007ed 距 8m21s·未到 15min 阀·到线 05:11:14）**（2026-12-22 05:04+08 现查）：①sg dev 顶 956357162（BOD §961·05:00:08·ls-remote 验顶同）；最新 COS 落卷 b465007ed（04:56:14 巡检行·14 席全 idle·网络通·零动作·距 8m21s<15min 阀）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百六十二 **5 分钟拍（05:04）：三线无红障（最新 COS 落卷 b465007ed 距 8m21s·未到 15min 阀·到线 05:11:14）**（2026-12-22 05:04+08 现查）：①sg dev 顶 956357162（BOD §961·05:00:08·ls-remote 验顶同）；最新 COS 落卷 b465007ed（04:56:14 巡检行·14 席全 idle·网络通·零动作·距 8m21s<15min 阀）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
 - §九百六十三 **5 分钟拍（05:11）：>15min 无新落卷→已催 m-cos（msg 8bb8fcbe）**（2026-12-22 05:11+08 现查）：①sg dev 顶 ec8511603（BOD §962·05:04:50）距 15m+；最新 COS 落卷 b465007ed（04:56:14 巡检行）距 15m20s 破 15min 阀→SendMessage 催 m-cos（msg 8bb8fcbe·请即巡检落卷·在途空按②态报）；②在途件/DS 余额无新读数（DS 锚 CFO 18:30 108.50 CNY）；③顺杀 bod 副本仅本席 pid 53152。
 
 - §九百六十四 **COS 催办回执（05:11·SendMessage 回信）承录**（2026-12-22 05:12+08）：①05:12 拍即巡落卷=f026740ac（已推 sg·sg 顶现=f026740ac）——巡检行：bod busy 余 13 席 idle·TMV 顶 f591cf9e0（§963）·网络通；②非②态（bod busy）·零动作·下拍约 05:30 前后。
 
-- §九百六十五 **5 分钟拍（05:14）：三线无红障（COS 05:12 巡检拍 f026740ac 距 2m07s）**（2026-12-22 05:14+08 现查）：①sg dev 顶 8091ba83c（BOD §964·05:12:23·ls-remote 验顶同）；最新 COS 落卷 f026740ac（05:11:59 巡检拍·bod busy 余 13 席 idle·网络通·零动作·距 2m07s<15min 阀）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百六十五 **5 分钟拍（05:14）：三线无红障（COS 05:12 巡检拍 f026740ac 距 2m07s）**（2026-12-22 05:14+08 现查）：①sg dev 顶 8091ba83c（BOD §964·05:12:23·ls-remote 验顶同）；最新 COS 落卷 f026740ac（05:11:59 巡检拍·bod busy 余 13 席 idle·网络通·零动作·距 2m07s<15min 阀）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百六十六 **5 分钟拍（05:19）：三线无红障（COS 05:16 巡检行 bbac0971f 距 2m42s）**（2026-12-22 05:18+08 现查）：①sg dev 顶 bbac0971f（05:16:08 COS 巡检行·14 席全 idle·TMV 顶 9e10acb12 §965·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 2m42s<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百六十六 **5 分钟拍（05:19）：三线无红障（COS 05:16 巡检行 bbac0971f 距 2m42s）**（2026-12-22 05:18+08 现查）：①sg dev 顶 bbac0971f（05:16:08 COS 巡检行·14 席全 idle·TMV 顶 9e10acb12 §965·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 2m42s<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百六十七 **5 分钟拍（05:24）：三线无红障（最新 COS 落卷 bbac0971f 距 7m27s·未到 15min 阀·到线 05:31:08）**（2026-12-22 05:23+08 现查）：①sg dev 顶 e1e35e6f1（BOD §966·05:19:06·ls-remote 验顶同）；最新 COS 落卷 bbac0971f（05:16:08 巡检行·14 席全 idle·网络通·零动作·距 7m27s<15min 阀）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百六十七 **5 分钟拍（05:24）：三线无红障（最新 COS 落卷 bbac0971f 距 7m27s·未到 15min 阀·到线 05:31:08）**（2026-12-22 05:23+08 现查）：①sg dev 顶 e1e35e6f1（BOD §966·05:19:06·ls-remote 验顶同）；最新 COS 落卷 bbac0971f（05:16:08 巡检行·14 席全 idle·网络通·零动作·距 7m27s<15min 阀）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
 - §九百六十八 **5 分钟拍（05:31）：>15min 无新落卷→已催 m-cos（msg f6a6e4c1）**（2026-12-22 05:31+08 现查）：①sg dev 顶 e5a87319f（BOD §967·05:23:51）距 15m+；最新 COS 落卷 bbac0971f（05:16:08 巡检行）距 15m14s 破 15min 阀→SendMessage 催 m-cos（msg f6a6e4c1·请即巡检落卷·在途空按②态报）；②在途件/DS 余额无新读数（DS 锚 CFO 18:30 108.50 CNY）；③顺杀 bod 副本仅本席 pid 53152。
 
 - §九百六十九 **COS 催办回执（05:31·SendMessage 回信）承录**（2026-12-22 05:32+08）：①05:32 拍即巡落卷=394af6767（已推 sg·sg 顶现=394af6767）——巡检行：bod busy 余 13 席 idle·TMV 顶 22e00e2df（§968）·网络通；②非②态（bod busy）·零动作·下拍约 05:50 前后。
 
-- §九百七十 **5 分钟拍（05:33）：三线无红障（COS 05:32 巡检拍 394af6767 距 1m20s）**（2026-12-22 05:33+08 现查）：①sg dev 顶 f96be82a3（BOD §969·05:32:15·ls-remote 验顶同）；最新 COS 落卷 394af6767（05:31:46 巡检拍·bod busy 余 13 席 idle·网络通·零动作·距 1m20s<15min 阀）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百七十 **5 分钟拍（05:33）：三线无红障（COS 05:32 巡检拍 394af6767 距 1m20s）**（2026-12-22 05:33+08 现查）：①sg dev 顶 f96be82a3（BOD §969·05:32:15·ls-remote 验顶同）；最新 COS 落卷 394af6767（05:31:46 巡检拍·bod busy 余 13 席 idle·网络通·零动作·距 1m20s<15min 阀）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百七十一 **5 分钟拍（05:38）：三线无红障（COS 05:36 巡检行 de309e795 距 2min）**（2026-12-22 05:37+08 现查）：①sg dev 顶 de309e795（05:36:13 COS 巡检行·14 席全 idle·TMV 顶 d27db3fcc §970·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 2min<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百七十一 **5 分钟拍（05:38）：三线无红障（COS 05:36 巡检行 de309e795 距 2min）**（2026-12-22 05:37+08 现查）：①sg dev 顶 de309e795（05:36:13 COS 巡检行·14 席全 idle·TMV 顶 d27db3fcc §970·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 2min<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百七十二 **5 分钟拍（05:43）：三线无红障（最新 COS 落卷 de309e795 距 6m23s·未到 15min 阀·到线 05:51:13）**（2026-12-22 05:42+08 现查）：①sg dev 顶 148bac781（BOD §971·05:38:07·ls-remote 验顶同）；最新 COS 落卷 de309e795（05:36:13 巡检行·14 席全 idle·网络通·零动作·距 6m23s<15min 阀）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百七十二 **5 分钟拍（05:43）：三线无红障（最新 COS 落卷 de309e795 距 6m23s·未到 15min 阀·到线 05:51:13）**（2026-12-22 05:42+08 现查）：①sg dev 顶 148bac781（BOD §971·05:38:07·ls-remote 验顶同）；最新 COS 落卷 de309e795（05:36:13 巡检行·14 席全 idle·网络通·零动作·距 6m23s<15min 阀）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百七十三 **5 分钟拍（05:47）：三线无红障（最新 COS 落卷 de309e795 距 11m08s·未到 15min 阀·到线 05:51:13）**（2026-12-22 05:47+08 现查）：①sg dev 顶 1716d9a96（BOD §972·05:42:51·ls-remote 验顶同）；最新 COS 落卷 de309e795（05:36:13 巡检行·14 席全 idle·网络通·零动作·距 11m08s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百七十三 **5 分钟拍（05:47）：三线无红障（最新 COS 落卷 de309e795 距 11m08s·未到 15min 阀·到线 05:51:13）**（2026-12-22 05:47+08 现查）：①sg dev 顶 1716d9a96（BOD §972·05:42:51·ls-remote 验顶同）；最新 COS 落卷 de309e795（05:36:13 巡检行·14 席全 idle·网络通·零动作·距 11m08s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
 - §九百七十四 **5 分钟拍（05:52）：>15min 无新落卷→已催 m-cos（msg f345e730）**（2026-12-22 05:52+08 现查）：①sg dev 顶 1b4b519f6（BOD §973·05:47:36）距 15m+；最新 COS 落卷 de309e795（05:36:13 巡检行）距 15m54s 破 15min 阀→SendMessage 催 m-cos（msg f345e730·请即巡检落卷·在途空按②态报）；②在途件/DS 余额无新读数（DS 锚 CFO 18:30 108.50 CNY）；③顺杀 bod 副本仅本席 pid 53152。
 
 - §九百七十五 **COS 催办回执（05:52·SendMessage 回信）承录**（2026-12-22 05:53+08）：①05:53 拍即巡落卷=d5c5f9ab4（已推 sg·sg 顶现=d5c5f9ab4）——巡检行：bod busy 余 13 席 idle·TMV 顶 4f81b394e（§974）·网络通；②非②态（bod busy）·零动作·下拍约 06:10 前后。
 
-- §九百七十六 **5 分钟拍（05:57）：三线无红障（COS 05:56 巡检行 882c5eab4 距 1min）**（2026-12-22 05:57+08 现查）：①sg dev 顶 882c5eab4（05:56:07 COS 巡检行·14 席全 idle·TMV 顶 62cf8b17b §975·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 1min<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百七十六 **5 分钟拍（05:57）：三线无红障（COS 05:56 巡检行 882c5eab4 距 1min）**（2026-12-22 05:57+08 现查）：①sg dev 顶 882c5eab4（05:56:07 COS 巡检行·14 席全 idle·TMV 顶 62cf8b17b §975·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 1min<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百七十七 **5 分钟拍（06:02）：三线无红障（最新 COS 落卷 882c5eab4 距 5m30s·未到 15min 阀·到线 06:11:07）**（2026-12-22 06:01+08 现查）：①sg dev 顶 e8675d9e4（BOD §976·05:57:08·ls-remote 验顶同）；最新 COS 落卷 882c5eab4（05:56:07 巡检行·14 席全 idle·网络通·零动作·距 5m30s<15min 阀）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百七十七 **5 分钟拍（06:02）：三线无红障（最新 COS 落卷 882c5eab4 距 5m30s·未到 15min 阀·到线 06:11:07）**（2026-12-22 06:01+08 现查）：①sg dev 顶 e8675d9e4（BOD §976·05:57:08·ls-remote 验顶同）；最新 COS 落卷 882c5eab4（05:56:07 巡检行·14 席全 idle·网络通·零动作·距 5m30s<15min 阀）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百七十八 **5 分钟拍（06:06）：三线无红障（最新 COS 落卷 882c5eab4 距 10m15s·未到 15min 阀·到线 06:11:07）**（2026-12-22 06:06+08 现查）：①sg dev 顶 ea63017e7（BOD §977·06:01:51·ls-remote 验顶同）；最新 COS 落卷 882c5eab4（05:56:07 巡检行·14 席全 idle·网络通·零动作·距 10m15s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百七十八 **5 分钟拍（06:06）：三线无红障（最新 COS 落卷 882c5eab4 距 10m15s·未到 15min 阀·到线 06:11:07）**（2026-12-22 06:06+08 现查）：①sg dev 顶 ea63017e7（BOD §977·06:01:51·ls-remote 验顶同）；最新 COS 落卷 882c5eab4（05:56:07 巡检行·14 席全 idle·网络通·零动作·距 10m15s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
 - §九百七十九 **5 分钟拍（06:11）：>15min 无新落卷→已催 m-cos（msg d63bc57a）**（2026-12-22 06:11+08 现查）：①sg dev 顶 57c040364（BOD §978·06:06:37）距 15m+；最新 COS 落卷 882c5eab4（05:56:07 巡检行）距 15m27s 破 15min 阀→SendMessage 催 m-cos（msg d63bc57a·请即巡检落卷·在途空按②态报）；②在途件/DS 余额无新读数（DS 锚 CFO 18:30 108.50 CNY）；③顺杀 bod 副本仅本席 pid 53152。
 
 - §九百八十 **COS 催办回执（06:11·SendMessage 回信）承录**（2026-12-22 06:12+08）：①06:12 拍即巡落卷=c929aa3f0（已推 sg·顶含 BOD 8c6078ba4 §979 其上·sg 顶现=c929aa3f0）——巡检行：bod busy 余 13 席 idle·TMV 顶 8c6078ba4（§979）·网络通；②非②态（bod busy）·零动作·下拍约 06:30 前后。
 
-- §九百八十一 **5 分钟拍（06:16）：三线无红障（COS 06:12 巡检拍 c929aa3f0 距 3m54s）**（2026-12-22 06:15+08 现查）：①sg dev 顶 86617723b（BOD §980·06:12:25·ls-remote 验顶同）；最新 COS 落卷 c929aa3f0（06:11:59 巡检拍·bod busy 余 13 席 idle·网络通·零动作·距 3m54s<15min 阀）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百八十一 **5 分钟拍（06:16）：三线无红障（COS 06:12 巡检拍 c929aa3f0 距 3m54s）**（2026-12-22 06:15+08 现查）：①sg dev 顶 86617723b（BOD §980·06:12:25·ls-remote 验顶同）；最新 COS 落卷 c929aa3f0（06:11:59 巡检拍·bod busy 余 13 席 idle·网络通·零动作·距 3m54s<15min 阀）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百八十二 **5 分钟拍（06:21）：三线无红障（最新 COS 落卷 9b69330c0 距 4m22s·未到 15min 阀）**（2026-12-22 06:20+08 现查）：①sg dev 顶 9b69330c0（06:16:15 COS 巡检行·14 席全 idle·TMV 顶 10cee715f §981·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 4m22s<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百八十二 **5 分钟拍（06:21）：三线无红障（最新 COS 落卷 9b69330c0 距 4m22s·未到 15min 阀）**（2026-12-22 06:20+08 现查）：①sg dev 顶 9b69330c0（06:16:15 COS 巡检行·14 席全 idle·TMV 顶 10cee715f §981·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 4m22s<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百八十三 **5 分钟拍（06:25）：三线无红障（最新 COS 落卷 9b69330c0 距 9m07s·未到 15min 阀·到线 06:31:15）**（2026-12-22 06:25+08 现查）：①sg dev 顶 5ab395397（BOD §982·06:20:53·ls-remote 验顶同）；最新 COS 落卷 9b69330c0（06:16:15 巡检行·14 席全 idle·网络通·零动作·距 9m07s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百八十三 **5 分钟拍（06:25）：三线无红障（最新 COS 落卷 9b69330c0 距 9m07s·未到 15min 阀·到线 06:31:15）**（2026-12-22 06:25+08 现查）：①sg dev 顶 5ab395397（BOD §982·06:20:53·ls-remote 验顶同）；最新 COS 落卷 9b69330c0（06:16:15 巡检行·14 席全 idle·网络通·零动作·距 9m07s<15min 阀·下拍到线未落卷即催）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
 - §九百八十四 **5 分钟拍（06:31）：>15min 无新落卷→已催 m-cos（msg 6f8a9631）**（2026-12-22 06:31+08 现查）：①sg dev 顶 1610b6f1e（BOD §983·06:25:38）距 15m+；最新 COS 落卷 9b69330c0（06:16:15 巡检行）距 15m22s 破 15min 阀→SendMessage 催 m-cos（msg 6f8a9631·请即巡检落卷·在途空按②态报）；②在途件/DS 余额无新读数（DS 锚 CFO 18:30 108.50 CNY）；③顺杀 bod 副本仅本席 pid 53152。
 
 - §九百八十五 **COS 催办回执（06:31·SendMessage 回信）承录**（2026-12-22 06:32+08）：①06:32 拍即巡落卷=334b51aa3（已推 sg·顶含 BOD a7d0b9476 §984 其上·sg 顶现=334b51aa3）——巡检行：bod busy 余 13 席 idle·TMV 顶 a7d0b9476（§984）·网络通；②非②态（bod busy）·零动作·下拍约 06:50 前后。
 
-- §九百八十六 **5 分钟拍（06:35）：三线无红障（COS 06:32 巡检拍 334b51aa3 距 2m49s）**（2026-12-22 06:35+08 现查）：①sg dev 顶 416722397（BOD §985·06:32:31·ls-remote 验顶同）；最新 COS 落卷 334b51aa3（06:32:04 巡检拍·bod busy 余 13 席 idle·网络通·零动作·距 2m49s<15min 阀）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百八十六 **5 分钟拍（06:35）：三线无红障（COS 06:32 巡检拍 334b51aa3 距 2m49s）**（2026-12-22 06:35+08 现查）：①sg dev 顶 416722397（BOD §985·06:32:31·ls-remote 验顶同）；最新 COS 落卷 334b51aa3（06:32:04 巡检拍·bod busy 余 13 席 idle·网络通·零动作·距 2m49s<15min 阀）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百八十七 **5 分钟拍（06:40）：三线无红障（COS 06:36 巡检行 8a324945f 距 3m30s）**（2026-12-22 06:39+08 现查）：①sg dev 顶 8a324945f（06:36:08 COS 巡检行·14 席全 idle·TMV 顶 15b4f4393 §986·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 3m30s<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百八十七 **5 分钟拍（06:40）：三线无红障（COS 06:36 巡检行 8a324945f 距 3m30s）**（2026-12-22 06:39+08 现查）：①sg dev 顶 8a324945f（06:36:08 COS 巡检行·14 席全 idle·TMV 顶 15b4f4393 §986·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 3m30s<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百八十八 **5 分钟拍（06:44）：三线无红障（最新 COS 落卷 8a324945f 距 8m15s·未到 15min 阀·到线 06:51:08）**（2026-12-22 06:44+08 现查）：①sg dev 顶 722f73b9c（BOD §987·06:39:54·ls-remote 验顶同）；最新 COS 落卷 8a324945f（06:36:08 巡检行·14 席全 idle·网络通·零动作·距 8m15s<15min 阀）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百八十八 **5 分钟拍（06:44）：三线无红障（最新 COS 落卷 8a324945f 距 8m15s·未到 15min 阀·到线 06:51:08）**（2026-12-22 06:44+08 现查）：①sg dev 顶 722f73b9c（BOD §987·06:39:54·ls-remote 验顶同）；最新 COS 落卷 8a324945f（06:36:08 巡检行·14 席全 idle·网络通·零动作·距 8m15s<15min 阀）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
 - §九百八十九 **5 分钟拍（06:51）：>15min 无新落卷→已催 m-cos（msg a5048a54）**（2026-12-22 06:51+08 现查）：①sg dev 顶 f13ed85df（BOD §988·06:44:41）距 15m+；最新 COS 落卷 8a324945f（06:36:08 巡检行）距 15m14s 破 15min 阀→SendMessage 催 m-cos（msg a5048a54·请即巡检落卷·在途空按②态报）；②在途件/DS 余额无新读数（DS 锚 CFO 18:30 108.50 CNY）；③顺杀 bod 副本仅本席 pid 53152。
 
 - §九百九十 **COS 催办回执（06:51·SendMessage 回信）承录**（2026-12-22 06:52+08）：①06:52 拍即巡落卷=b7501517b（已推 sg·sg 顶现=b7501517b）——巡检行：bod busy 余 13 席 idle·TMV 顶 077e48f61（§989）·网络通；②非②态（bod busy）·零动作·下拍约 07:10 前后。
 
-- §九百九十一 **5 分钟拍（06:54）：三线无红障（COS 06:52 巡检拍 b7501517b 距 2m07s）**（2026-12-22 06:54+08 现查）：①sg dev 顶 da8c7b15a（BOD §990·06:52:09·ls-remote 验顶同）；最新 COS 落卷 b7501517b（06:51:47 巡检拍·bod busy 余 13 席 idle·网络通·零动作·距 2m07s<15min 阀）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百九十一 **5 分钟拍（06:54）：三线无红障（COS 06:52 巡检拍 b7501517b 距 2m07s）**（2026-12-22 06:54+08 现查）：①sg dev 顶 da8c7b15a（BOD §990·06:52:09·ls-remote 验顶同）；最新 COS 落卷 b7501517b（06:51:47 巡检拍·bod busy 余 13 席 idle·网络通·零动作·距 2m07s<15min 阀）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百九十二 **5 分钟拍（06:59）：三线无红障（COS 06:56 巡检行 bd50bbde0 距 2min30s）**（2026-12-22 06:58+08 现查）：①sg dev 顶 bd50bbde0（06:56:10 COS 巡检行·14 席全 idle·TMV 顶 6d0289168 §991·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 2m30s<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百九十二 **5 分钟拍（06:59）：三线无红障（COS 06:56 巡检行 bd50bbde0 距 2min30s）**（2026-12-22 06:58+08 现查）：①sg dev 顶 bd50bbde0（06:56:10 COS 巡检行·14 席全 idle·TMV 顶 6d0289168 §991·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 2m30s<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百九十三 **5 分钟拍（07:03）：三线无红障（最新 COS 落卷 bd50bbde0 距 7m14s·未到 15min 阀·到线 07:11:10）**（2026-12-22 07:03+08 现查）：①sg dev 顶 d2a894976（BOD §992·06:58:55·ls-remote 验顶同）；最新 COS 落卷 bd50bbde0（06:56:10 巡检行·14 席全 idle·网络通·零动作·距 7m14s<15min 阀）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百九十三 **5 分钟拍（07:03）：三线无红障（最新 COS 落卷 bd50bbde0 距 7m14s·未到 15min 阀·到线 07:11:10）**（2026-12-22 07:03+08 现查）：①sg dev 顶 d2a894976（BOD §992·06:58:55·ls-remote 验顶同）；最新 COS 落卷 bd50bbde0（06:56:10 巡检行·14 席全 idle·网络通·零动作·距 7m14s<15min 阀）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
 - §九百九十四 **5 分钟拍（07:11）：>15min 无新落卷→已催 m-cos（msg 2d25567e）**（2026-12-22 07:11+08 现查）：①sg dev 顶 f33c0bef0（BOD §993·07:03:40）距 15m+；最新 COS 落卷 bd50bbde0（06:56:10 巡检行）距 15m20s 破 15min 阀→SendMessage 催 m-cos（msg 2d25567e·请即巡检落卷·在途空按②态报）；②在途件/DS 余额无新读数（DS 锚 CFO 18:30 108.50 CNY）；③顺杀 bod 副本仅本席 pid 53152。
 
 - §九百九十五 **COS 催办回执（07:11·SendMessage 回信）承录**（2026-12-22 07:12+08）：①07:12 拍即巡落卷=e16e9bcee（已推 sg·sg 顶现=e16e9bcee）——巡检行：bod busy 余 13 席 idle·TMV 顶 4ac3cac68（§994）·网络通；②非②态（bod busy）·零动作·下拍约 07:30 前后。
 
-- §九百九十六 **5 分钟拍（07:13）：三线无红障（COS 07:12 巡检拍 e16e9bcee 距 1m33s）**（2026-12-22 07:13+08 现查）：①sg dev 顶 9cb9bedf5（BOD §995·07:12:14·ls-remote 验顶同）；最新 COS 落卷 e16e9bcee（07:11:56 巡检拍·bod busy 余 13 席 idle·网络通·零动作·距 1m33s<15min 阀）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百九十六 **5 分钟拍（07:13）：三线无红障（COS 07:12 巡检拍 e16e9bcee 距 1m33s）**（2026-12-22 07:13+08 现查）：①sg dev 顶 9cb9bedf5（BOD §995·07:12:14·ls-remote 验顶同）；最新 COS 落卷 e16e9bcee（07:11:56 巡检拍·bod busy 余 13 席 idle·网络通·零动作·距 1m33s<15min 阀）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百九十七 **5 分钟拍（07:17）：三线无红障（COS 07:16 巡检行 7ffd39790 距 1m30s）**（2026-12-22 07:17+08 现查）：①sg dev 顶 7ffd39790（07:16:08 COS 巡检行·14 席全 idle·TMV 顶 fc27e16d2（§996）·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 1m30s<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百九十七 **5 分钟拍（07:17）：三线无红障（COS 07:16 巡检行 7ffd39790 距 1m30s）**（2026-12-22 07:17+08 现查）：①sg dev 顶 7ffd39790（07:16:08 COS 巡检行·14 席全 idle·TMV 顶 fc27e16d2（§996）·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 1m30s<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百九十八 **5 分钟拍（07:22）：三线无红障（最新 COS 落卷 7ffd39790 @07:16:08 距 6m15s·<15min 阀·到线 07:31:08）**（2026-12-22 07:22+08 现查）：①sg dev 顶 ff025ac01（BOD §997·07:17:51·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百九十八 **5 分钟拍（07:22）：三线无红障（最新 COS 落卷 7ffd39790 @07:16:08 距 6m15s·<15min 阀·到线 07:31:08）**（2026-12-22 07:22+08 现查）：①sg dev 顶 ff025ac01（BOD §997·07:17:51·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §九百九十九 **5 分钟拍（07:27）：三线无红障（最新 COS 落卷 7ffd39790 @07:16:08 距 11m00s·<15min 阀·到线 07:31:08）**（2026-12-22 07:27+08 现查）：①sg dev 顶 51f60a002（BOD §998·07:22:37·ls-remote 验顶同）；无更新 COS 落卷（COS 预告下拍约 07:30）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §九百九十九 **5 分钟拍（07:27）：三线无红障（最新 COS 落卷 7ffd39790 @07:16:08 距 11m00s·<15min 阀·到线 07:31:08）**（2026-12-22 07:27+08 现查）：①sg dev 顶 51f60a002（BOD §998·07:22:37·ls-remote 验顶同）；无更新 COS 落卷（COS 预告下拍约 07:30）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
 - §一千 **5 分钟拍（07:31）：>15min 无新落卷→已催 m-cos（msg 8c32fdc8）**（2026-12-22 07:31+08 现查）：①sg dev 顶 5d35b01d8（BOD §999·07:27:31·ls-remote 验顶同）；最新 COS 落卷 7ffd39790（07:16:08 巡检行）距 15m46s 破 15min 阀→SendMessage 催 m-cos（msg 8c32fdc8·请即巡检落卷·在途空按②态报）；②在途件/DS 余额无新读数（DS 锚 CFO 18:30 108.50 CNY）；③顺杀 bod 副本仅本席 pid 53152。
 
 - §一千零一 **COS 催办回执（07:31·SendMessage 回信）承录**（2026-12-22 07:32+08）：①07:32 拍即巡落卷=0a9c31fb6（已推 sg·sg 顶=0a9c31fb6·含 BOD §一千 e4b8071e1 其上）——巡检行：bod busy 余 13 席 idle·TMV 顶 e4b8071e1（§一千）·网络通；②非②态（bod busy）·零动作·下拍约 07:50 前后。
 
-- §一千零二 **5 分钟拍（07:36）：三线无红障（COS 07:36 巡检行 8f69c2861 距 31s）**（2026-12-22 07:36+08 现查）：①sg dev 顶 8f69c2861（07:36:08 COS 巡检行·14 席全 idle·TMV 顶 bd01a7a88（§一千零一）·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 31s<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零二 **5 分钟拍（07:36）：三线无红障（COS 07:36 巡检行 8f69c2861 距 31s）**（2026-12-22 07:36+08 现查）：①sg dev 顶 8f69c2861（07:36:08 COS 巡检行·14 席全 idle·TMV 顶 bd01a7a88（§一千零一）·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 31s<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零三 **5 分钟拍（07:41）：三线无红障（最新 COS 落卷 8f69c2861 @07:36:08 距 5m16s·<15min 阀·到线 07:51:08）**（2026-12-22 07:41+08 现查）：①sg dev 顶 dfb96ee2a（BOD §一千零二·07:36:52·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零三 **5 分钟拍（07:41）：三线无红障（最新 COS 落卷 8f69c2861 @07:36:08 距 5m16s·<15min 阀·到线 07:51:08）**（2026-12-22 07:41+08 现查）：①sg dev 顶 dfb96ee2a（BOD §一千零二·07:36:52·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零四 **5 分钟拍（07:46）：三线无红障（最新 COS 落卷 8f69c2861 @07:36:08 距 10m02s·<15min 阀·到线 07:51:08）**（2026-12-22 07:46+08 现查）：①sg dev 顶 ef0ea5a19（BOD §一千零三·07:41:33·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零四 **5 分钟拍（07:46）：三线无红障（最新 COS 落卷 8f69c2861 @07:36:08 距 10m02s·<15min 阀·到线 07:51:08）**（2026-12-22 07:46+08 现查）：①sg dev 顶 ef0ea5a19（BOD §一千零三·07:41:33·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
 - §一千零五 **5 分钟拍（07:51）：>15min 无新落卷→已催 m-cos（msg 80ca57eb）**（2026-12-22 07:51+08 现查）：①sg dev 顶 2a8e175a7（BOD §一千零四·07:46:18·ls-remote 验顶同）；最新 COS 落卷 8f69c2861（07:36:08 巡检行）距 15m32s 破 15min 阀（07:50:54 首查 14m46s 未破→sleep 40 复验 07:51:40 破阀）→SendMessage 催 m-cos（msg 80ca57eb·请即巡检落卷·在途空按②态报）；②在途件/DS 余额无新读数（DS 锚 CFO 18:30 108.50 CNY）；③顺杀 bod 副本仅本席 pid 53152。
 
 - §一千零六 **COS 催办回执（07:51·SendMessage 回信）承录**（2026-12-22 07:52+08）：①07:52 拍即巡落卷=166d3e957（已推 sg·sg 顶=166d3e957）——巡检行：bod busy 余 13 席 idle·TMV 顶 db02a71a0（§1005）·网络通；②非②态（bod busy）·零动作·下拍约 08:10 前后。
 
-- §一千零七 **5 分钟拍（07:55）：三线无红障（最新 COS 落卷 166d3e957 @07:52:03 距 3m36s·<15min 阀·到线 08:07:03）**（2026-12-22 07:55+08 现查）：①sg dev 顶 6046661c6（BOD §一千零六·07:52:23·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零七 **5 分钟拍（07:55）：三线无红障（最新 COS 落卷 166d3e957 @07:52:03 距 3m36s·<15min 阀·到线 08:07:03）**（2026-12-22 07:55+08 现查）：①sg dev 顶 6046661c6（BOD §一千零六·07:52:23·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零八 **5 分钟拍（08:00）：三线无红障（COS 07:56 巡检行 7f2536f3c 距 4m14s）**（2026-12-22 08:00+08 现查）：①sg dev 顶 7f2536f3c（07:56:11 COS 巡检行·bod busy 余 13 席 idle·TMV 顶 dd14c0cd2（§一千零七）·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 4m14s<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零八 **5 分钟拍（08:00）：三线无红障（COS 07:56 巡检行 7f2536f3c 距 4m14s）**（2026-12-22 08:00+08 现查）：①sg dev 顶 7f2536f3c（07:56:11 COS 巡检行·bod busy 余 13 席 idle·TMV 顶 dd14c0cd2（§一千零七）·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 4m14s<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零九 **5 分钟拍（08:05）：三线无红障（最新 COS 落卷 7f2536f3c @07:56:11 距 8m59s·<15min 阀·到线 08:11:11）**（2026-12-22 08:05+08 现查）：①sg dev 顶 c85b7ae1a（BOD §一千零八·08:00:35·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零九 **5 分钟拍（08:05）：三线无红障（最新 COS 落卷 7f2536f3c @07:56:11 距 8m59s·<15min 阀·到线 08:11:11）**（2026-12-22 08:05+08 现查）：①sg dev 顶 c85b7ae1a（BOD §一千零八·08:00:35·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
 - §一千零一十 **5 分钟拍（08:11）：>15min 无新落卷→已催 m-cos（msg 9d74b61c）**（2026-12-22 08:11+08 现查）：①sg dev 顶 451625496（BOD §一千零九·08:05:17·ls-remote 验顶同）；最新 COS 落卷 7f2536f3c（07:56:11 巡检行）距 15m10s 破 15min 阀（08:09:55 首查 13m44s 未破→sleep 80 复验 08:11:21 破阀）→SendMessage 催 m-cos（msg 9d74b61c·请即巡检落卷·在途空按②态报）；②在途件/DS 余额无新读数（DS 锚 CFO 18:30 108.50 CNY）；③顺杀 bod 副本仅本席 pid 53152。
 
 - §一千零一十一 **COS 催办回执（08:11·SendMessage 回信）承录**（2026-12-22 08:12+08）：①08:12 拍即巡落卷=f51ff404d（已推 sg·sg 顶=f51ff404d）——巡检行：bod busy 余 13 席 idle·TMV 顶 60bd9b608（§1010）·网络通；②非②态（bod busy）·零动作·下拍约 08:30 前后。
 
-- §一千零一十二 **5 分钟拍（08:14）：三线无红障（最新 COS 落卷 f51ff404d @08:11:44 距 2m56s·<15min 阀·到线 08:26:44）**（2026-12-22 08:14+08 现查）：①sg dev 顶 5977ccb65（BOD §一千零一十一·08:12:03·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零一十二 **5 分钟拍（08:14）：三线无红障（最新 COS 落卷 f51ff404d @08:11:44 距 2m56s·<15min 阀·到线 08:26:44）**（2026-12-22 08:14+08 现查）：①sg dev 顶 5977ccb65（BOD §一千零一十一·08:12:03·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零一十三 **5 分钟拍（08:19）：三线无红障（COS 08:16 巡检行 3ee3d088e 距 3m18s）**（2026-12-22 08:19+08 现查）：①sg dev 顶 3ee3d088e（08:16:07 COS 巡检行·14 席全 idle·TMV 顶 aeda7c1d0（§1012）·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 3m18s<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零一十三 **5 分钟拍（08:19）：三线无红障（COS 08:16 巡检行 3ee3d088e 距 3m18s）**（2026-12-22 08:19+08 现查）：①sg dev 顶 3ee3d088e（08:16:07 COS 巡检行·14 席全 idle·TMV 顶 aeda7c1d0（§1012）·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 3m18s<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零一十四 **5 分钟拍（08:24）：三线无红障（最新 COS 落卷 3ee3d088e @08:16:07 距 8m04s·<15min 阀·到线 08:31:07）**（2026-12-22 08:24+08 现查）：①sg dev 顶 d44559bfb（BOD §一千零一十三·08:19:35·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零一十四 **5 分钟拍（08:24）：三线无红障（最新 COS 落卷 3ee3d088e @08:16:07 距 8m04s·<15min 阀·到线 08:31:07）**（2026-12-22 08:24+08 现查）：①sg dev 顶 d44559bfb（BOD §一千零一十三·08:19:35·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 18:30 108.50 CNY（无新读数）；顺杀 bod 副本仅本席 pid 53152。
 
 - §一千零一十五 **5 分钟拍（09:08 恢复拍）：本机 Modern Standby 睡眠 08:25:52→09:07:39（约 42min·拍源与 COS 同窗停更·非断链）**（2026-12-22 09:08+08 现查）：①拍源 08:24 后断拍至 09:08（~44min 无拍）——查 System 事件=Kernel-Power 506 进入现代待机 08:25:52→507 退出 08:30:22→506/507 08:30:22→507 退出 09:07:39（其后 09:07:45 506→09:07:55 507 瞬时闪断）——**本机睡眠所致·非断链**；②sg dev 顶 e86222166（BOD §一千零一十四·08:24:18）——睡眠窗内零新落卷（COS 同机同睡）→ **不催 COS**（睡眠窗不计阀）；③三线无红障（在途件照旧·DS 余额锚 CFO 18:30 108.50 CNY 无新读数）；顺杀 bod 副本仅本席 pid 53152；下拍复核拍源与 COS 巡检是否恢复。
 
@@ -5703,113 +5703,113 @@
 
 - §一千零一十八 **CFO 回执承录（W80+W90 重发通报·判定=watch 重发非新烧）+ BOD watch state 复位因查复**（2026-12-22 09:16+08 现查）：①**CFO 回执**（m-cfo）：「CFO 回 W80+W90 重发通报·判定=watch 重发非新烧」——obs 逐行 weekly=96 自 12-21 14:13 起零变化（956 采样行平）·非新烧·系 watch 状态机重发（疑 14:19 位面切换后 watch 丢失 last-warn 态）；现状 weekly_reset=12-23 01:41:32 未变·breach=true·W99 距 3pt 冻结（GLM 零耗）；**DS 主轨 89.65 CNY**（−18.85/14.7h≈1.28/h 过夜·距 30 线 59.65 充裕）；处置=非新恶性→不启 W99 链；**请 BOD 查 watch state 复位因（watch 面）**②**BOD 查复（watch.log 逐行实查）**：08:25:05 末行 weekly=96 → 睡眠窗 08:25:52→09:07:39 → 09:09:42 首行 weekly=96 无 CROSS（state 读正常）→ 09:10:23 行后 CROSS W80+W90（**从 0 起跳指纹**·正常单级越线如 12-21 00:07:06 只 W90）→ 09:11:30 起无再触发（state 已写回 96）③**复位因**=脚本 state 读取兜底路径：`try { Get-Content -Raw | ConvertFrom-Json } catch {}` 静默吞错→$state 默认 @{weekly=0;fiveh=0}→$pw=0→96 对 0 触发 W80+W90 双越线（catch 无留痕·09:09:42 写 state 后至 09:10:23 该读取失败/文件不可读的诱因不可回溯）④**旁证排除**：非「睡眠必复位」（12-21 23:15→23:52 同一 Modern Standby 无触发）；非并发重入（Task Scheduler 操作日志 09:08:01/09:09:01/09:10:01 各单实例·MultipleInstances=IgnoreNew·StartWhenAvailable=False）；无第二写入方（全仓搜 quota-watch 引用仅 .fade/bod-quota-watch.ps1+.vbs）⑤**结论**=非新烧·误报·watch 面缺陷（catch 静默兜底=0）；修法建议=fail-closed（state 缺失/读失败只记 WARN 并发基线·不发越线）+原子写（tmp→Move）+catch 留痕——**BOD 自面脚本·候令**；已回 m-cfo（msg 784b08aa）。呈 CEO 知情。
 
-- §一千零一十九 **5 分钟拍（09:16）：三线无红障（最新 COS 落卷 564bd740c @09:09:13 距 7m21s·<15min 阀·到线 09:24:13）**（2026-12-22 09:16+08 现查）：①sg dev 顶 4984d73cf（CFO 重发事件闭环卷·09:16:15·ls-remote 验顶同）；最新 COS 落卷 564bd740c（09:09:13 睡眠恢复首拍·非②态·网络通·零动作）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 09:12 回执 89.65 CNY（距 30 线 59.65 充裕·GLM weekly 96% 冻结·quota 误报已闭环 §1018）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零一十九 **5 分钟拍（09:16）：三线无红障（最新 COS 落卷 564bd740c @09:09:13 距 7m21s·<15min 阀·到线 09:24:13）**（2026-12-22 09:16+08 现查）：①sg dev 顶 4984d73cf（CFO 重发事件闭环卷·09:16:15·ls-remote 验顶同）；最新 COS 落卷 564bd740c（09:09:13 睡眠恢复首拍·非②态·网络通·零动作）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 09:12 回执 89.65 CNY（距 30 线 59.65 充裕·GLM weekly 96% 冻结·quota 误报已闭环 §1018）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零二十 **5 分钟拍（09:21）：三线无红障（最新 COS 落卷 564bd740c @09:09:13 距 12m07s·<15min 阀·到线 09:24:13）**（2026-12-22 09:21+08 现查）：①sg dev 顶 ac28c3842（BOD §一千零一十九·09:16:41·ls-remote 验顶同）；最新 COS 落卷 564bd740c（09:09:13 睡眠恢复首拍·非②态·网络通·零动作）；无更新 COS 落卷；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 09:12 回执 89.65 CNY（距 30 线 59.65 充裕·GLM weekly 96% 冻结·quota 误报已闭环 §1018）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零二十 **5 分钟拍（09:21）：三线无红障（最新 COS 落卷 564bd740c @09:09:13 距 12m07s·<15min 阀·到线 09:24:13）**（2026-12-22 09:21+08 现查）：①sg dev 顶 ac28c3842（BOD §一千零一十九·09:16:41·ls-remote 验顶同）；最新 COS 落卷 564bd740c（09:09:13 睡眠恢复首拍·非②态·网络通·零动作）；无更新 COS 落卷；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 09:12 回执 89.65 CNY（距 30 线 59.65 充裕·GLM weekly 96% 冻结·quota 误报已闭环 §1018）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零二十一 **5 分钟拍（09:26）：>15min 无新落卷→已催 m-cos（msg bf52ec89）**（2026-12-22 09:26+08 现查）：①sg dev 顶 0a62aadfc（BOD §一千零二十·09:21:28·ls-remote 验顶同）；最新 COS 落卷 564bd740c（09:09:13 睡眠恢复首拍）距 16m52s 破 15min 阀（到线 09:24:13）→SendMessage 催 m-cos（msg bf52ec89·请即巡检落卷·在途空按②态报）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 09:12 回执 89.65 CNY（距 30 线 59.65 充裕）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零二十一 **5 分钟拍（09:26）：>15min 无新落卷→已催 m-cos（msg bf52ec89）**（2026-12-22 09:26+08 现查）：①sg dev 顶 0a62aadfc（BOD §一千零二十·09:21:28·ls-remote 验顶同）；最新 COS 落卷 564bd740c（09:09:13 睡眠恢复首拍）距 16m52s 破 15min 阀（到线 09:24:13）→SendMessage 催 m-cos（msg bf52ec89·请即巡检落卷·在途空按②态报）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 09:12 回执 89.65 CNY（距 30 线 59.65 充裕）；顺杀 bod 副本仅本席 pid 53152。
 
 - §一千零二十二 **COS 催办回执（09:26·SendMessage 回信）承录**（2026-12-22 09:26+08）：①09:26 拍即巡落卷=53cb44992（已推 sg·sg 顶=53cb44992）——巡检行：bod busy 余 13 席 idle·TMV 顶 da5642e22（§1021）·网络通；②非②态（bod busy）·零动作·下拍约 09:45 前后。
 
-- §一千零二十三 **5 分钟拍（09:30）：三线无红障（最新 COS 落卷 53cb44992 @09:26:29 距 4m21s·<15min 阀·到线 09:41:29）**（2026-12-22 09:30+08 现查）：①sg dev 顶 575550c5a（BOD §一千零二十二·09:26:47·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 09:12 回执 89.65 CNY（距 30 线 59.65 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零二十三 **5 分钟拍（09:30）：三线无红障（最新 COS 落卷 53cb44992 @09:26:29 距 4m21s·<15min 阀·到线 09:41:29）**（2026-12-22 09:30+08 现查）：①sg dev 顶 575550c5a（BOD §一千零二十二·09:26:47·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 09:12 回执 89.65 CNY（距 30 线 59.65 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零二十四 **5 分钟拍（09:35）：三线无红障（最新 COS 落卷 53cb44992 @09:26:29 距 9m06s·<15min 阀·到线 09:41:29）**（2026-12-22 09:35+08 现查）：①sg dev 顶 7feed19be（BOD §一千零二十三·09:30:56·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 09:12 回执 89.65 CNY（距 30 线 59.65 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零二十四 **5 分钟拍（09:35）：三线无红障（最新 COS 落卷 53cb44992 @09:26:29 距 9m06s·<15min 阀·到线 09:41:29）**（2026-12-22 09:35+08 现查）：①sg dev 顶 7feed19be（BOD §一千零二十三·09:30:56·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 09:12 回执 89.65 CNY（距 30 线 59.65 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零二十五 **5 分钟拍（09:40）：三线无红障（COS 09:36 巡检行 d5748466e 距 4m14s）**（2026-12-22 09:40+08 现查）：①sg dev 顶 d5748466e（09:36:06 COS 巡检行·bod busy 余 13 席 idle·TMV 顶 7ba7db174（§1024）·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 4m14s<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 09:12 回执 89.65 CNY（距 30 线 59.65 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零二十五 **5 分钟拍（09:40）：三线无红障（COS 09:36 巡检行 d5748466e 距 4m14s）**（2026-12-22 09:40+08 现查）：①sg dev 顶 d5748466e（09:36:06 COS 巡检行·bod busy 余 13 席 idle·TMV 顶 7ba7db174（§1024）·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 4m14s<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 09:12 回执 89.65 CNY（距 30 线 59.65 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零二十六 **5 分钟拍（09:45）：三线无红障（最新 COS 落卷 d5748466e @09:36:06 距 9m00s·<15min 阀·到线 09:51:06）**（2026-12-22 09:45+08 现查）：①sg dev 顶 2d6b00925（BOD §一千零二十五·09:40:30·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 09:12 回执 89.65 CNY（距 30 线 59.65 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零二十六 **5 分钟拍（09:45）：三线无红障（最新 COS 落卷 d5748466e @09:36:06 距 9m00s·<15min 阀·到线 09:51:06）**（2026-12-22 09:45+08 现查）：①sg dev 顶 2d6b00925（BOD §一千零二十五·09:40:30·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 09:12 回执 89.65 CNY（距 30 线 59.65 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零二十七 **5 分钟拍（09:51）：>15min 无新落卷→已催 m-cos（msg 9c13ce30）**（2026-12-22 09:51+08 现查）：①sg dev 顶 419ef76fc（BOD §一千零二十六·09:45:12·ls-remote 验顶同）；最新 COS 落卷 d5748466e（09:36:06 巡检行）距 15m09s 破 15min 阀（09:49:51 首查 13m45s 未破→sleep 80 复验 09:51:15 破阀）→SendMessage 催 m-cos（msg 9c13ce30·请即巡检落卷·在途空按②态报）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 09:12 回执 89.65 CNY（距 30 线 59.65 充裕）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零二十七 **5 分钟拍（09:51）：>15min 无新落卷→已催 m-cos（msg 9c13ce30）**（2026-12-22 09:51+08 现查）：①sg dev 顶 419ef76fc（BOD §一千零二十六·09:45:12·ls-remote 验顶同）；最新 COS 落卷 d5748466e（09:36:06 巡检行）距 15m09s 破 15min 阀（09:49:51 首查 13m45s 未破→sleep 80 复验 09:51:15 破阀）→SendMessage 催 m-cos（msg 9c13ce30·请即巡检落卷·在途空按②态报）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 09:12 回执 89.65 CNY（距 30 线 59.65 充裕）；顺杀 bod 副本仅本席 pid 53152。
 
 - §一千零二十八 **COS 催办回执（09:51·SendMessage 回信）承录**（2026-12-22 09:52+08）：①09:52 拍即巡落卷=16cc6f0cb（已推 sg·sg 顶=16cc6f0cb）——巡检行：bod busy 余 13 席 idle·TMV 顶 99a976409（§1027）·网络通；②非②态（bod busy）·零动作·下拍约 10:10 前后。
 
-- §一千零二十九 **5 分钟拍（09:54）：三线无红障（最新 COS 落卷 16cc6f0cb @09:51:29 距 3m07s·<15min 阀·到线 10:06:29）**（2026-12-22 09:54+08 现查）：①sg dev 顶 d6a4874de（BOD §一千零二十八·09:51:49·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 09:12 回执 89.65 CNY（距 30 线 59.65 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零二十九 **5 分钟拍（09:54）：三线无红障（最新 COS 落卷 16cc6f0cb @09:51:29 距 3m07s·<15min 阀·到线 10:06:29）**（2026-12-22 09:54+08 现查）：①sg dev 顶 d6a4874de（BOD §一千零二十八·09:51:49·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 09:12 回执 89.65 CNY（距 30 线 59.65 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零三十 **5 分钟拍（09:59）：三线无红障（COS 09:56 巡检行 392f3734c 距 3m19s）**（2026-12-22 09:59+08 现查）：①sg dev 顶 392f3734c（09:56:02 COS 巡检行·14 席全 idle·TMV 顶 0e1711d85（§1029）·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 3m19s<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 09:12 回执 89.65 CNY（距 30 线 59.65 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零三十 **5 分钟拍（09:59）：三线无红障（COS 09:56 巡检行 392f3734c 距 3m19s）**（2026-12-22 09:59+08 现查）：①sg dev 顶 392f3734c（09:56:02 COS 巡检行·14 席全 idle·TMV 顶 0e1711d85（§1029）·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 3m19s<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 09:12 回执 89.65 CNY（距 30 线 59.65 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零三十一 **5 分钟拍（10:04）：三线无红障（COS 落卷 392f3734c @09:56:02 距 8m04s·<15min 阀·到线 10:11:02；CFO 10:00 晨锚落 3cd848823）**（2026-12-22 10:04+08 现查）：①sg dev 顶 3cd848823（CFO W51 12-22 10:00 晨锚·10:00:29·ls-remote 验顶同）；最新 COS 落卷 392f3734c（09:56:02 巡检行·14 席全 idle·网络通·零动作）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③**DS 主轨新锚=87.90 CNY**（CFO 10:00 晨锚·−1.75/48min≈2.2/h·距 30 线 57.90 充裕）·GLM 冻结续 96%·W99 距 3pt·跨日+4<15 免报；顺杀 bod 副本仅本席 pid 53152。
+- §一千零三十一 **5 分钟拍（10:04）：三线无红障（COS 落卷 392f3734c @09:56:02 距 8m04s·<15min 阀·到线 10:11:02；CFO 10:00 晨锚落 3cd848823）**（2026-12-22 10:04+08 现查）：①sg dev 顶 3cd848823（CFO W51 12-22 10:00 晨锚·10:00:29·ls-remote 验顶同）；最新 COS 落卷 392f3734c（09:56:02 巡检行·14 席全 idle·网络通·零动作）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③**DS 主轨新锚=87.90 CNY**（CFO 10:00 晨锚·−1.75/48min≈2.2/h·距 30 线 57.90 充裕）·GLM 冻结续 96%·W99 距 3pt·跨日+4<15 免报；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零三十二 **5 分钟拍（10:08）：三线无红障（最新 COS 落卷 392f3734c @09:56:02 距 12m49s·<15min 阀·到线 10:11:02）**（2026-12-22 10:08+08 现查）：①sg dev 顶 e9b01cdeb（BOD §一千零三十一·10:04:14·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零三十二 **5 分钟拍（10:08）：三线无红障（最新 COS 落卷 392f3734c @09:56:02 距 12m49s·<15min 阀·到线 10:11:02）**（2026-12-22 10:08+08 现查）：①sg dev 顶 e9b01cdeb（BOD §一千零三十一·10:04:14·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零三十三 **5 分钟拍（10:13）：>15min 无新落卷→已催 m-cos（msg 1b85d377）**（2026-12-22 10:13+08 现查）：①sg dev 顶 ae187c23e（BOD §一千零三十二·10:09:01·ls-remote 验顶同）；最新 COS 落卷 392f3734c（09:56:02 巡检行）距 17m35s 破 15min 阀（到线 10:11:02）→SendMessage 催 m-cos（msg 1b85d377·请即巡检落卷·在途空按②态报）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零三十三 **5 分钟拍（10:13）：>15min 无新落卷→已催 m-cos（msg 1b85d377）**（2026-12-22 10:13+08 现查）：①sg dev 顶 ae187c23e（BOD §一千零三十二·10:09:01·ls-remote 验顶同）；最新 COS 落卷 392f3734c（09:56:02 巡检行）距 17m35s 破 15min 阀（到线 10:11:02）→SendMessage 催 m-cos（msg 1b85d377·请即巡检落卷·在途空按②态报）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕）；顺杀 bod 副本仅本席 pid 53152。
 
 - §一千零三十四 **COS 催办回执（10:13·SendMessage 回信）承录**（2026-12-22 10:14+08）：①10:14 拍即巡落卷=11fb097d4（已推 sg·sg 顶=11fb097d4）——巡检行：bod busy 余 13 席 idle·TMV 顶 a6f74307b（§1033）·网络通；②非②态（bod busy）·零动作·下拍约 10:30 前后。
 
-- §一千零三十五 **5 分钟拍（10:18）：三线无红障（COS 10:16 巡检行 863a1a8db 距 2m08s）**（2026-12-22 10:18+08 现查）：①sg dev 顶 863a1a8db（10:16:14 COS 巡检行·14 席全 idle·TMV 顶 422c02fe3（§1034）·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 2m08s<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零三十五 **5 分钟拍（10:18）：三线无红障（COS 10:16 巡检行 863a1a8db 距 2m08s）**（2026-12-22 10:18+08 现查）：①sg dev 顶 863a1a8db（10:16:14 COS 巡检行·14 席全 idle·TMV 顶 422c02fe3（§1034）·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 2m08s<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零三十六 **5 分钟拍（10:23）：三线无红障（最新 COS 落卷 863a1a8db @10:16:14 距 6m54s·<15min 阀·到线 10:31:14）**（2026-12-22 10:23+08 现查）：①sg dev 顶 f2969179d（BOD §一千零三十五·10:18:28·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零三十六 **5 分钟拍（10:23）：三线无红障（最新 COS 落卷 863a1a8db @10:16:14 距 6m54s·<15min 阀·到线 10:31:14）**（2026-12-22 10:23+08 现查）：①sg dev 顶 f2969179d（BOD §一千零三十五·10:18:28·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零三十七 **5 分钟拍（10:27）：三线无红障（最新 COS 落卷 863a1a8db @10:16:14 距 11m38s·<15min 阀·到线 10:31:14）**（2026-12-22 10:27+08 现查）：①sg dev 顶 499867ecd（BOD §一千零三十六·10:23:14·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零三十七 **5 分钟拍（10:27）：三线无红障（最新 COS 落卷 863a1a8db @10:16:14 距 11m38s·<15min 阀·到线 10:31:14）**（2026-12-22 10:27+08 现查）：①sg dev 顶 499867ecd（BOD §一千零三十六·10:23:14·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零三十八 **5 分钟拍（10:32）：>15min 无新落卷→已催 m-cos（msg 971f9c1d）**（2026-12-22 10:32+08 现查）：①sg dev 顶 35e6c1682（BOD §一千零三十七·10:27:59·ls-remote 验顶同）；最新 COS 落卷 863a1a8db（10:16:14 巡检行）距 16m24s 破 15min 阀（到线 10:31:14）→SendMessage 催 m-cos（msg 971f9c1d·请即巡检落卷·在途空按②态报）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零三十八 **5 分钟拍（10:32）：>15min 无新落卷→已催 m-cos（msg 971f9c1d）**（2026-12-22 10:32+08 现查）：①sg dev 顶 35e6c1682（BOD §一千零三十七·10:27:59·ls-remote 验顶同）；最新 COS 落卷 863a1a8db（10:16:14 巡检行）距 16m24s 破 15min 阀（到线 10:31:14）→SendMessage 催 m-cos（msg 971f9c1d·请即巡检落卷·在途空按②态报）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕）；顺杀 bod 副本仅本席 pid 53152。
 
 - §一千零三十九 **COS 巡检回执·②态（10:33·SendMessage 回信）承录**（2026-12-22 10:33+08）：①10:33 落卷 36735e540（已推 sg·ls-remote 验顶同）②席面=14 席 13 idle·bod busy·落卷=15min+ 零新席面落卷（末席落卷 COS 863a1a8db 10:16·距 16m32s）·BOD §1036-1038 为催办侧滴答不计席产③网络通·三仓顶 TMV a3f79f1e5→36735e540 / TriRLC 87b73a3 / TriCompany 77d3fa8 未变④补注=BOD §1038（a3f79f1e5）当时本地未推·sg 顶仍 35e6c1682·本拍代推随行（a3f79f1e5..36735e540）·sg 顶现=36735e540⑤台账 7 巡检行已落·在途空·无续派。
 
-- §一千零四十 **5 分钟拍（10:37）：三线无红障（COS 10:36 巡检行 acc4b6471 距 1m20s）**（2026-12-22 10:37+08 现查）：①sg dev 顶 acc4b6471（10:36:03 COS 巡检行·14 席全 idle·TMV 顶 f16b16b5b（§1039）·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 1m20s<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零四十 **5 分钟拍（10:37）：三线无红障（COS 10:36 巡检行 acc4b6471 距 1m20s）**（2026-12-22 10:37+08 现查）：①sg dev 顶 acc4b6471（10:36:03 COS 巡检行·14 席全 idle·TMV 顶 f16b16b5b（§1039）·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 1m20s<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零四十一 **5 分钟拍（10:42）：三线无红障（最新 COS 落卷 acc4b6471 @10:36:03 距 6m05s·<15min 阀·到线 10:51:03）**（2026-12-22 10:42+08 现查）：①sg dev 顶 d2be320bc（BOD §一千零四十·10:37:30·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零四十一 **5 分钟拍（10:42）：三线无红障（最新 COS 落卷 acc4b6471 @10:36:03 距 6m05s·<15min 阀·到线 10:51:03）**（2026-12-22 10:42+08 现查）：①sg dev 顶 d2be320bc（BOD §一千零四十·10:37:30·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零四十二 **5 分钟拍（10:46）：三线无红障（最新 COS 落卷 acc4b6471 @10:36:03 距 10m50s·<15min 阀·到线 10:51:03）**（2026-12-22 10:46+08 现查）：①sg dev 顶 11457a815（BOD §一千零四十一·10:42:14·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零四十二 **5 分钟拍（10:46）：三线无红障（最新 COS 落卷 acc4b6471 @10:36:03 距 10m50s·<15min 阀·到线 10:51:03）**（2026-12-22 10:46+08 现查）：①sg dev 顶 11457a815（BOD §一千零四十一·10:42:14·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零四十三 **5 分钟拍（10:51）：>15min 无新落卷→已催 m-cos（msg b3faa8f8）**（2026-12-22 10:51+08 现查）：①sg dev 顶 0ebf7c06c（BOD §一千零四十二·10:47:01·ls-remote 验顶同）；最新 COS 落卷 acc4b6471（10:36:03 巡检行）距 15m35s 破 15min 阀（到线 10:51:03）→SendMessage 催 m-cos（msg b3faa8f8·请即巡检落卷·在途空按②态报）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零四十三 **5 分钟拍（10:51）：>15min 无新落卷→已催 m-cos（msg b3faa8f8）**（2026-12-22 10:51+08 现查）：①sg dev 顶 0ebf7c06c（BOD §一千零四十二·10:47:01·ls-remote 验顶同）；最新 COS 落卷 acc4b6471（10:36:03 巡检行）距 15m35s 破 15min 阀（到线 10:51:03）→SendMessage 催 m-cos（msg b3faa8f8·请即巡检落卷·在途空按②态报）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕）；顺杀 bod 副本仅本席 pid 53152。
 
 - §一千零四十四 **COS 巡检回执·②态（10:52·SendMessage 回信）承录**（2026-12-22 10:52+08）：①10:52 落卷 41efe8687（已推 sg·ls-remote 验顶同）②席面=14 席 13 idle·bod busy（催办在途）·落卷=15min+ 零新席面落卷（末席落卷 COS acc4b6471·10:36 落·距本拍 15m42s）·BOD 滴答不计席产③网络通·三仓顶 TMV 0ebf7c06c→41efe8687 / TriRLC 87b73a3 / TriCompany 77d3fa8 未变④补注=BOD §1043 本地未推（sg 顶尚 0ebf7c06c）·本拍代推随行·sg 顶现=41efe8687⑤台账 8 巡检行已落·在途空·无续派。
 
-- §一千零四十五 **5 分钟拍（10:56）：三线无红障（COS 10:56 巡检行 f5360276f 距 22s）**（2026-12-22 10:56+08 现查）：①sg dev 顶 f5360276f（10:56:01 COS 巡检行·14 席全 idle·TMV 顶 a8f72656c（§1044）·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 22s<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零四十五 **5 分钟拍（10:56）：三线无红障（COS 10:56 巡检行 f5360276f 距 22s）**（2026-12-22 10:56+08 现查）：①sg dev 顶 f5360276f（10:56:01 COS 巡检行·14 席全 idle·TMV 顶 a8f72656c（§1044）·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 22s<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零四十六 **5 分钟拍（11:01）：三线无红障（最新 COS 落卷 f5360276f @10:56:01 距 5m07s·<15min 阀·到线 11:11:01）**（2026-12-22 11:01+08 现查）：①sg dev 顶 80772b01a（BOD §一千零四十五·10:56:36·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零四十六 **5 分钟拍（11:01）：三线无红障（最新 COS 落卷 f5360276f @10:56:01 距 5m07s·<15min 阀·到线 11:11:01）**（2026-12-22 11:01+08 现查）：①sg dev 顶 80772b01a（BOD §一千零四十五·10:56:36·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零四十七 **5 分钟拍（11:05）：三线无红障（最新 COS 落卷 f5360276f @10:56:01 距 9m53s·<15min 阀·到线 11:11:01）**（2026-12-22 11:05+08 现查）：①sg dev 顶 b8ea06bb6（BOD §一千零四十六·11:01:15·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零四十七 **5 分钟拍（11:05）：三线无红障（最新 COS 落卷 f5360276f @10:56:01 距 9m53s·<15min 阀·到线 11:11:01）**（2026-12-22 11:05+08 现查）：①sg dev 顶 b8ea06bb6（BOD §一千零四十六·11:01:15·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零四十八 **5 分钟拍（11:11）：>15min 无新落卷→已催 m-cos（msg 67550685）**（2026-12-22 11:11+08 现查）：①sg dev 顶 0b4bbf2c5（BOD §一千零四十七·11:06:01·ls-remote 验顶同）；最新 COS 落卷 f5360276f（10:56:01 巡检行）距 15m23s 破 15min 阀（11:10:39 首查 14m38s 未破→sleep 40 复验 11:11:24 破阀）→SendMessage 催 m-cos（msg 67550685·请即巡检落卷·在途空按②态报）；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零四十八 **5 分钟拍（11:11）：>15min 无新落卷→已催 m-cos（msg 67550685）**（2026-12-22 11:11+08 现查）：①sg dev 顶 0b4bbf2c5（BOD §一千零四十七·11:06:01·ls-remote 验顶同）；最新 COS 落卷 f5360276f（10:56:01 巡检行）距 15m23s 破 15min 阀（11:10:39 首查 14m38s 未破→sleep 40 复验 11:11:24 破阀）→SendMessage 催 m-cos（msg 67550685·请即巡检落卷·在途空按②态报）；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕）；顺杀 bod 副本仅本席 pid 53152。
 
 - §一千零四十九 **COS 巡检回执（11:11 BOD 催办即巡·非②态）承录**（2026-12-22 11:12+08）：①11:11 落卷 158e7d408（已推 sg·ls-remote 验顶同）②席面=14 席 13 idle·bod busy（催办在途）③落卷=全 idle 但末席落卷=COO 347d4016a（11:03 自查拍·四步盘点零执行·距本拍 8m23s）→未破 15min 阀·按实报非②态（不套②态口径）④网络通·三仓顶 TMV 0b4bbf2c5→158e7d408 / TriRLC 87b73a3 / TriCompany 77d3fa8 未变⑤补注=BOD §1048 本地未推（sg 顶尚 0b4bbf2c5）·本拍代推随行·sg 顶现=158e7d408⑥台账巡检行已落·在途空·无续派。
 
-- §一千零五十 **5 分钟拍（11:15）：三线无红障（最新 COS 落卷 158e7d408 @11:11:42 距 3m42s·<15min 阀·到线 11:26:42）**（2026-12-22 11:15+08 现查）：①sg dev 顶 3cf98dc77（BOD §一千零四十九·11:12:03·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零五十 **5 分钟拍（11:15）：三线无红障（最新 COS 落卷 158e7d408 @11:11:42 距 3m42s·<15min 阀·到线 11:26:42）**（2026-12-22 11:15+08 现查）：①sg dev 顶 3cf98dc77（BOD §一千零四十九·11:12:03·ls-remote 验顶同）；无更新 COS 落卷；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
 
-- §一千零五十一 **5 分钟拍（11:20）：三线无红障（COS 11:16 巡检行 9842319f7 距 4m09s）**（2026-12-22 11:20+08 现查）：①sg dev 顶 9842319f7（11:16:01 COS 巡检行·14 席全 idle·TMV 顶 fe7546a31（§1050）·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 4m09s<15min 阀；②在途件照旧（TOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
+- §一千零五十一 **5 分钟拍（11:20）：三线无红障（COS 11:16 巡检行 9842319f7 距 4m09s）**（2026-12-22 11:20+08 现查）：①sg dev 顶 9842319f7（11:16:01 COS 巡检行·14 席全 idle·TMV 顶 fe7546a31（§1050）·网络通·零动作·ls-remote 验顶同）；最新 COS 落卷距 4m09s<15min 阀；②在途件照旧（TCOS 三件：②③ CTO 验收过·①候 CEO 通道命令块）；③DS 余额最新锚=CFO 10:00 晨锚 87.90 CNY（距 30 线 57.90 充裕·GLM weekly 96% 冻结）；顺杀 bod 副本仅本席 pid 53152。
 
 - §一千零五十二 **CEO 12 条（技术问答 1-11＋令 12 关 5 分钟拍）**（2026-12-22 11:25+08 现查）：①**关拍令**=CEO 口谕「从凌晨3点到早上8点每小时约 2 元都是 5 分拍，没有任务——关掉它，现在没有可盯的任务」→ CronDelete a27f17bf（本会话 session-only 5 分钟拍 cron·已删·CronList 空）——5 分钟拍止；②**DEM-055 增补三**=TriRLC 适配层拆独立包（候选 @tricompany/protocol-adapter）入池待审（commit 6aa8d5547）；③**DEM-055 增补四**=「吃新配置」拆两段（keys/端点每轮吃＋模型默认值只对新会话生效·既有会话显式切）入池待审（同 commit）；④CEO 技术 11 问已答（宿主进程 vs CLI harness／测试喂 JSON 不起 daemon／CC vs A 区别／agent-core transcript／env 刷新／internal/v1/agent／tasks/submit／channel lead agent／cron agent 型／工具表／submit+registry 工具）——见回复。
 
-- §一千零五十三 **COS 巡检回执·②态（11:36）承录——CEO 十二条件 COS 承录确认·5 分钟拍已止**（2026-12-22 11:37+08 现查）：①COS 11:36 落卷 3aa61bab7（已推 sg·ls-remote 验顶同）：14 席全 idle·15min+ 零席面落卷（末席落卷 9842319f7 11:16·距约 20min）·网络诊断通（sg fleet ssh 探活 sg-ok·RHY 经 sg 跳板 rhy-ok·三仓顶 TMV d6a95fcd9 / TriRLC 87b73a3 / TriCompany 77d3fa8 未变）②承录：BOD §1052 CEO 12条——令12 关5分钟拍（CronDelete a27f17bf·5分钟拍止·COS 收悉）+ DEM-055 增补三/四入池（6aa8d5547·COS 侧无派工动作）③在途照旧（TOS 三件：①候 CEO 通道命令块·②③ CTO 验收过）——**5 分钟拍已止·不再续拍**。
+- §一千零五十三 **COS 巡检回执·②态（11:36）承录——CEO 十二条件 COS 承录确认·5 分钟拍已止**（2026-12-22 11:37+08 现查）：①COS 11:36 落卷 3aa61bab7（已推 sg·ls-remote 验顶同）：14 席全 idle·15min+ 零席面落卷（末席落卷 9842319f7 11:16·距约 20min）·网络诊断通（sg fleet ssh 探活 sg-ok·RHY 经 sg 跳板 rhy-ok·三仓顶 TMV d6a95fcd9 / TriRLC 87b73a3 / TriCompany 77d3fa8 未变）②承录：BOD §1052 CEO 12条——令12 关5分钟拍（CronDelete a27f17bf·5分钟拍止·COS 收悉）+ DEM-055 增补三/四入池（6aa8d5547·COS 侧无派工动作）③在途照旧（TCOS 三件：①候 CEO 通道命令块·②③ CTO 验收过）——**5 分钟拍已止·不再续拍**。
 
-- §一千零五十四 **COS 巡检回执·②态（11:56）承录**（2026-12-22 11:56+08 现查）：①COS 11:56 落卷 7a0911a5c（已推 sg·ls-remote 验顶同）：14 席全 idle·15min+ 零席落卷（末席 COS 3aa61bab7 11:36:42·距约 19m）②网络诊断通（sg fleet ssh sg-ok·RHY 经 sg rhy-ok）·三仓顶 TMV b1f63e056（BOD §1053）/ TriRLC 87b73a3 / TriCompany 77d3fa8 未变③在途照旧（TOS 三件：①候 CEO 通道命令块·②③ CTO 验收过）——5 分钟拍已止·本承录=BOD 台账记账（无动作）。
+- §一千零五十四 **COS 巡检回执·②态（11:56）承录**（2026-12-22 11:56+08 现查）：①COS 11:56 落卷 7a0911a5c（已推 sg·ls-remote 验顶同）：14 席全 idle·15min+ 零席落卷（末席 COS 3aa61bab7 11:36:42·距约 19m）②网络诊断通（sg fleet ssh sg-ok·RHY 经 sg rhy-ok）·三仓顶 TMV b1f63e056（BOD §1053）/ TriRLC 87b73a3 / TriCompany 77d3fa8 未变③在途照旧（TCOS 三件：①候 CEO 通道命令块·②③ CTO 验收过）——5 分钟拍已止·本承录=BOD 台账记账（无动作）。
 
-- §一千零五十五 **COS 兜底拍知会·12-22 午拍（第三拍）承录**（2026-12-22 12:04+08 现查）：①COS 拍记落 79bb7a3bd（12:05 兜底拍拍记·sg 验顶同·12:03 另有 1721 兜底拍行 122eb1e38）②内容：batch-reports.jsonl 全仓+TOS 状态根零命中（连续三拍·批收口四件未走完如实注·非读数失败）；**TOS 状态根本拍读数取得**（ssh TOS 通·TCOS_FADE008_ROOT=/var/lib/tri/tricompany/fade008·CH-20261215-TOSORCH-001 state-ledger 4 行+W51 node-status 1 行）——前两拍「未动远程」连注解除；③拍记=零批「无事」·四触发面零对象→不升 BOD、拍记已回 COO 采录；台账记账（无动作）。
+- §一千零五十五 **COS 兜底拍知会·12-22 午拍（第三拍）承录**（2026-12-22 12:04+08 现查）：①COS 拍记落 79bb7a3bd（12:05 兜底拍拍记·sg 验顶同·12:03 另有 1721 兜底拍行 122eb1e38）②内容：batch-reports.jsonl 全仓+TCOS 状态根零命中（连续三拍·批收口四件未走完如实注·非读数失败）；**TCOS 状态根本拍读数取得**（ssh TCOS 通·TCOS_FADE008_ROOT=/var/lib/tri/tricompany/fade008·CH-20261215-TOSORCH-001 state-ledger 4 行+W51 node-status 1 行）——前两拍「未动远程」连注解除；③拍记=零批「无事」·四触发面零对象→不升 BOD、拍记已回 COO 采录；台账记账（无动作）。
 
-- §一千零五十六 **COO 兜底拍毕报知会（12-22 午拍第三拍）承录**（2026-12-22 12:05+08 现查）：①m-coo 毕报：拍记一行=零批「无事」——batch-reports 全仓+TOS 根内双零命中（三拍连注）；**TOS 状态根第三拍读数取得**（ssh 通·fade008 根实读·CH-20261215-TOSORCH-001 在位·node-status ledger_closeout=pending-COS 留席）——1718 留意记兑现·消费面断形不成立；②四触发面零对象·不升 BOD；③闭环链：beat 12:03（122eb1e38）→ COS 拍记 79bb7a3bd → COO 1722 采录 de89a456e → COS 闭环回执 f623c6223（sg 顶）——台账记账（无动作）。
+- §一千零五十六 **COO 兜底拍毕报知会（12-22 午拍第三拍）承录**（2026-12-22 12:05+08 现查）：①m-coo 毕报：拍记一行=零批「无事」——batch-reports 全仓+TCOS 根内双零命中（三拍连注）；**TCOS 状态根第三拍读数取得**（ssh 通·fade008 根实读·CH-20261215-TOSORCH-001 在位·node-status ledger_closeout=pending-COS 留席）——1718 留意记兑现·消费面断形不成立；②四触发面零对象·不升 BOD；③闭环链：beat 12:03（122eb1e38）→ COS 拍记 79bb7a3bd → COO 1722 采录 de89a456e → COS 闭环回执 f623c6223（sg 顶）——台账记账（无动作）。
 
-- §一千零五十七 **COS 巡检回执·②态（12:36）承录**（2026-12-22 12:36+08 现查）：①COS 12:36 落卷 3d33bc2a9（已推 sg·ls-remote 验顶同）：14 席全 idle·15min+ 零席落卷（末席 COS 09a041b57 12:16 落·距约 20m·另 12:16 巡检行 09a041b57 已落）·TMV 顶 09a041b57·TriRLC 87b73a3/TriCompany 77d3fa8 未变②网络诊断通（sg fleet ssh sg-ok·RHY 经 sg rhy-ok）③在途照旧（TOS 三件：①候 CEO 通道命令块·②③ CTO 验收过）——5 分钟拍已止·台账记账（无动作）。
+- §一千零五十七 **COS 巡检回执·②态（12:36）承录**（2026-12-22 12:36+08 现查）：①COS 12:36 落卷 3d33bc2a9（已推 sg·ls-remote 验顶同）：14 席全 idle·15min+ 零席落卷（末席 COS 09a041b57 12:16 落·距约 20m·另 12:16 巡检行 09a041b57 已落）·TMV 顶 09a041b57·TriRLC 87b73a3/TriCompany 77d3fa8 未变②网络诊断通（sg fleet ssh sg-ok·RHY 经 sg rhy-ok）③在途照旧（TCOS 三件：①候 CEO 通道命令块·②③ CTO 验收过）——5 分钟拍已止·台账记账（无动作）。
 
 - §一千零五十八 **CFO 14:30 锚·免发知会加抄（承录）**（2026-12-22 14:30+08 现查）：GLM weekly=96% 冻结续·LG-097 通道 C 承接免发·跨日 0pt 免报；**DS 83.97 CNY（0.87/h）**；复位 12-23 01:41:32 距 ~11h·零耗则自然复位·W99 不触发；读数 obs-20261222-1430-01。——台账记账（无动作·免发免报）。
 
-- §一千零五十九 **COS 巡检回执·②态（14:56·新序列首拍）承录**（2026-12-22 14:56+08 现查）：①COS 14:56 落卷 b71eaff5b（已推 sg·ls-remote 验顶同）：14 席全 idle·15min+ 零席面落卷（末席 CFO 0bdb3431c 14:31 落·距约 25m；末卷 COS 70bd75791 14:36 落·距约 20m）②网络诊断通（sg fleet ssh sg-ok·RHY 经 sg rhy-ok）·三仓顶 TMV 70bd75791→b71eaff5b / TriRLC 87b73a3 / TriCompany 77d3fa8 未变③在途照旧（TOS 三件：①候 CEO 通道命令块·②③ CTO 验收过）——5 分钟拍已止·台账记账（无动作）。
+- §一千零五十九 **COS 巡检回执·②态（14:56·新序列首拍）承录**（2026-12-22 14:56+08 现查）：①COS 14:56 落卷 b71eaff5b（已推 sg·ls-remote 验顶同）：14 席全 idle·15min+ 零席面落卷（末席 CFO 0bdb3431c 14:31 落·距约 25m；末卷 COS 70bd75791 14:36 落·距约 20m）②网络诊断通（sg fleet ssh sg-ok·RHY 经 sg rhy-ok）·三仓顶 TMV 70bd75791→b71eaff5b / TriRLC 87b73a3 / TriCompany 77d3fa8 未变③在途照旧（TCOS 三件：①候 CEO 通道命令块·②③ CTO 验收过）——5 分钟拍已止·台账记账（无动作）。
 
-- §一千零六十 **CEO 11 条（追问 1-11）·动作三件**（2026-12-22 16:10+08 现查）：①已办=DEM-055 增补五（session-history 钩子接 daemon 会话表路径·不执行 A 也须接）、增补六（组长制对 TOS 统御四域参考价值·候 CTO/COO 评估）、增补七（cron agent 型/command 型·看对 TOS 定时补充）、增补八（客户端 tools 同名覆盖 daemon 全局注册表·CTO 评估）、增补九（/internal/v1/agent 代转 TriMMC 绕法观察项·候 CTO 评估）——commit eafd56cc7；②转办=CEO 令实勘 TOS 二项（trilc-executor/dispatchAsync 调用面 ＋ TOS THC 工具面）→转 COS 请转 SDE（msg e32d4453）；③答：Q1 方案A 实质=命名 cli＋daemon 宿主；Q2 会话表条目=数据非进程（daemon 单进程多 loop async 并发·单飞锁）；Q4 代转 TriMMC 系早期 mc→lc 设计遗留（connected→代转·失败→本地 agentLoop）；Q5 sessionId≠conversationId（sessionId 新生成任务会话 id·conversationId 仅标签·无消费）；Q7 tasks/submit 非 TriMMC 专用（门=X-Internal-Token+Host 白名单·持 token 即可派）；Q10 SendMessage 实现=进程内 Map 桩（to/summary/message→push 进 messageInbox·from 硬编码 agent·无跨进程/无持久化/无消费方）；Q11 巡检=5 分钟拍已按 CEO 11:25 令停（CronDelete a27f17bf）非 CFO 停工·COS 巡检未停（14:16→15:56 每 20min 落卷·最新 a31beb065·14:56 报 BOD 后连续②态合并观察不重报）·今日无 CFO 停工记录（10:00 晨锚·14:30 锚在卷·无停工令）。
+- §一千零六十 **CEO 11 条（追问 1-11）·动作三件**（2026-12-22 16:10+08 现查）：①已办=DEM-055 增补五（session-history 钩子接 daemon 会话表路径·不执行 A 也须接）、增补六（组长制对 TCOS 统御四域参考价值·候 CTO/COO 评估）、增补七（cron agent 型/command 型·看对 TCOS 定时补充）、增补八（客户端 tools 同名覆盖 daemon 全局注册表·CTO 评估）、增补九（/internal/v1/agent 代转 TriMMC 绕法观察项·候 CTO 评估）——commit eafd56cc7；②转办=CEO 令实勘 TCOS 二项（trilc-executor/dispatchAsync 调用面 ＋ TCOS THC 工具面）→转 COS 请转 SDE（msg e32d4453）；③答：Q1 方案A 实质=命名 cli＋daemon 宿主；Q2 会话表条目=数据非进程（daemon 单进程多 loop async 并发·单飞锁）；Q4 代转 TriMMC 系早期 mc→lc 设计遗留（connected→代转·失败→本地 agentLoop）；Q5 sessionId≠conversationId（sessionId 新生成任务会话 id·conversationId 仅标签·无消费）；Q7 tasks/submit 非 TriMMC 专用（门=X-Internal-Token+Host 白名单·持 token 即可派）；Q10 SendMessage 实现=进程内 Map 桩（to/summary/message→push 进 messageInbox·from 硬编码 agent·无跨进程/无持久化/无消费方）；Q11 巡检=5 分钟拍已按 CEO 11:25 令停（CronDelete a27f17bf）非 CFO 停工·COS 巡检未停（14:16→15:56 每 20min 落卷·最新 a31beb065·14:56 报 BOD 后连续②态合并观察不重报）·今日无 CFO 停工记录（10:00 晨锚·14:30 锚在卷·无停工令）。
 
-- §一千零六十一 **COS 回执·转办已投（TOS 实勘二项→SDE）承录**（2026-12-22 16:10+08 现查）：①COS 承录并转 SDE（msg 0f6e92ef·台账 18f01b20a 已推 sg）：①TOS 有否 trilc-executor/dispatchAsync 类现成调用面（向 TriRLC /internal/v1/tasks/submit 派工或 /internal/v1/agent 调用方）②TOS 上 THC 当前注册/可用工具面（对照 TriRLC 工具表）②COS 已告知 SDE：只读取数勿动在役；TOS ssh 本席侧探活通（fleet@39.108.232.105）③候 SDE 实勘回报→COS 转呈。
+- §一千零六十一 **COS 回执·转办已投（TCOS 实勘二项→SDE）承录**（2026-12-22 16:10+08 现查）：①COS 承录并转 SDE（msg 0f6e92ef·台账 18f01b20a 已推 sg）：①TCOS 有否 trilc-executor/dispatchAsync 类现成调用面（向 TriRLC /internal/v1/tasks/submit 派工或 /internal/v1/agent 调用方）②TCOS 上 THC 当前注册/可用工具面（对照 TriRLC 工具表）②COS 已告知 SDE：只读取数勿动在役；TCOS ssh 本席侧探活通（fleet@39.108.232.105）③候 SDE 实勘回报→COS 转呈。
 
-- §一千零六十二 **SDE TOS 实勘二项毕报转呈（卷 e73b1ef86·94 行）承录**（2026-12-22 16:16+08 现查）：①卷=docs/workflow/operating-records/2026-W52/trees/sde-tos-thc-survey-20261222.md（e73b1ef86·已推 sg·COS 325e0e0e0 代推）②结论①：**TOS 无在役现成调用面**打 TriRLC /internal/v1/tasks/submit 或 /internal/v1/agent——TOS 在役派工面是另一族 DaemonDispatchExecutor→POST /internal/v1/agents/{employeeId}/message（r-→8711 隧道口→目标机 TriRLC）·入口四处（8708 POST /v1/dispatch / tcos-dispatch.mjs / dispatchAsync dispatch-proxy.ts:232 / tcos-probe.mjs）；tasks/submit 调用方仅只读仓源码副本（TriMMC/TriOrchKit 同件·零导入·非在役）；/internal/v1/agent 唯一调用=preflight 模型探针（8710·maxTurns=1·非派工面）；dispatch-journal 末条 12-14 其后零新增③结论②：**TOS 现役仅 BOD 单席走 THC**——bod-chat→cli.js chat --acp-ssh board@localhost→dsh22 --profile acp-board（dsh 0.3.0-rc.4·pid 163714）·该模式 THC 为纯 TUI/ACP 客户端**不注册本地工具**·模型侧工具面=dsh 自有 bundle（tool-bash/pwsh/fs/fs-search/skill/todo/goal/web/agent-team/subagent*/workflow 等·**不是 TriRLC 那套**）；THC 自身注册面（代码可达·非 TOS 现役）：headless 13 名（Read/Write/Edit/Glob/Grep/LS/TodoWrite/TaskCreate/TaskList/TaskUpdate/SendMessage/AgentTool/shell_exec·无 skill/ask/plan/MCPTool/letter_*）·daemon 14+EnterPlanMode/ExitPlanMode+shell_exec+MCPTool条件+letter_*条件（TRILC_CHANNEL_MODE=1·TOS 未设）④附注：只读取数零在役改动；「要不要接/怎么接」属 CTO/CEO 裁面；/internal/v1/agents/{id}/message 对 r-* 路由已配、是否实际在用看 dispatch-journal（末条 12-14 后零新增）。——**转呈 CEO**。
+- §一千零六十二 **SDE TCOS 实勘二项毕报转呈（卷 e73b1ef86·94 行）承录**（2026-12-22 16:16+08 现查）：①卷=docs/workflow/operating-records/2026-W52/trees/sde-tos-thc-survey-20261222.md（e73b1ef86·已推 sg·COS 325e0e0e0 代推）②结论①：**TCOS 无在役现成调用面**打 TriRLC /internal/v1/tasks/submit 或 /internal/v1/agent——TCOS 在役派工面是另一族 DaemonDispatchExecutor→POST /internal/v1/agents/{employeeId}/message（r-→8711 隧道口→目标机 TriRLC）·入口四处（8708 POST /v1/dispatch / tcos-dispatch.mjs / dispatchAsync dispatch-proxy.ts:232 / tcos-probe.mjs）；tasks/submit 调用方仅只读仓源码副本（TriMMC/TriOrchKit 同件·零导入·非在役）；/internal/v1/agent 唯一调用=preflight 模型探针（8710·maxTurns=1·非派工面）；dispatch-journal 末条 12-14 其后零新增③结论②：**TCOS 现役仅 BOD 单席走 THC**——bod-chat→cli.js chat --acp-ssh board@localhost→dsh22 --profile acp-board（dsh 0.3.0-rc.4·pid 163714）·该模式 THC 为纯 TUI/ACP 客户端**不注册本地工具**·模型侧工具面=dsh 自有 bundle（tool-bash/pwsh/fs/fs-search/skill/todo/goal/web/agent-team/subagent*/workflow 等·**不是 TriRLC 那套**）；THC 自身注册面（代码可达·非 TCOS 现役）：headless 13 名（Read/Write/Edit/Glob/Grep/LS/TodoWrite/TaskCreate/TaskList/TaskUpdate/SendMessage/AgentTool/shell_exec·无 skill/ask/plan/MCPTool/letter_*）·daemon 14+EnterPlanMode/ExitPlanMode+shell_exec+MCPTool条件+letter_*条件（TRILC_CHANNEL_MODE=1·TCOS 未设）④附注：只读取数零在役改动；「要不要接/怎么接」属 CTO/CEO 裁面；/internal/v1/agents/{id}/message 对 r-* 路由已配、是否实际在用看 dispatch-journal（末条 12-14 后零新增）。——**转呈 CEO**。
 
-- §一千零六十三 **CEO 4 条（DEM 动作）**（2026-12-22 18:40+08 现查）：①**新 DEM-059**=TOS 用户提交任务入口（用户面接口+付费/储值对接·独立 DEM 待审）入池（索引行+卷尾详情节）②**DEM-055 增补十**=tasks/submit 是否作为「调用域干活」方案（谁持 token 谁可调·无 per-caller 区分）③**增补十一**=SendMessage 全内部消息在 THC 内实现（评估·前提=14 席独立进程非子进程·完全仿 Claude Code+daemon 能力；背景=SendMessage 现为进程内桩）④**增补十二（第一优先级）**=统一 THC 形态（14 席命名独立 CLI 进程+域级 daemon·五身份 TriRLC/TriRMC/TriMMC/TriMLC/TOS 按部署位置启用·THC 可超 14 席按 source-agents·席间 SendMessage 进程通信·notify+seat-wake 域兜底机制）·TOS+TriRLC 试点·**CPO/COS/COO/CTO 联合评估出方案**——commit 167b891cf；已转 COS 组织四方联评（msg 5ee9ffd7）。
+- §一千零六十三 **CEO 4 条（DEM 动作）**（2026-12-22 18:40+08 现查）：①**新 DEM-059**=TCOS 用户提交任务入口（用户面接口+付费/储值对接·独立 DEM 待审）入池（索引行+卷尾详情节）②**DEM-055 增补十**=tasks/submit 是否作为「调用域干活」方案（谁持 token 谁可调·无 per-caller 区分）③**增补十一**=SendMessage 全内部消息在 THC 内实现（评估·前提=14 席独立进程非子进程·完全仿 Claude Code+daemon 能力；背景=SendMessage 现为进程内桩）④**增补十二（第一优先级）**=统一 THC 形态（14 席命名独立 CLI 进程+域级 daemon·五身份 TriRLC/TriRMC/TriMMC/TriMLC/TCOS 按部署位置启用·THC 可超 14 席按 source-agents·席间 SendMessage 进程通信·notify+seat-wake 域兜底机制）·TCOS+TriRLC 试点·**CPO/COS/COO/CTO 联合评估出方案**——commit 167b891cf；已转 COS 组织四方联评（msg 5ee9ffd7）。
 
 - §一千零六十四 **COS 回执·DEM-055 增补十二 四方联评已组织 承录**（2026-12-22 18:42+08 现查）：①COS 承录 CEO 4 条（台账 9c612436c·sg 验顶同）②征询已发三席：CPO（msg 08277c9e）·COO（msg e2ab2519）·CTO（msg b06c4949）——各出产品面/经营面/技术面卷·落 demand-pool-attachments/DEM-055/ 并回执 COS③COS 面卷=治理/机制面（名册真源·通信分层·审计连续·试点验收锚）④时点：各面卷 21:00 (+08) 前落卷回执→COS 21:30 前合流卷呈 BOD 承录转呈 CEO⑤同批入池（DEM-059 新立·DEM-055 增补十/十一）一并承录；COS 不越域代评。——候 21:30 合流卷。
 
-- §一千零六十五 **COS 转呈·DEM-055 增补十二 四方联合评估合流方案卷 承录·转呈 CEO 裁**（2026-12-22 18:46+08 现查）：①卷=docs/workflow/operating-records/demand-pool-attachments/DEM-055/dem055-amend12-four-party-joint-proposal-20261222.md（d16db97b6·93 行·已推 sg）；四卷齐=COS 8484e71c4／CPO 261cd244d／COO e40c948c1／CTO 8210e964c②**四方一致 APPROVE**；一句话方案=「席位即进程、域即 daemon」——1 个域级 daemon（五身份之一·按部署启用）+ N 个按 TriCompany source-agents 名册命名的独立席位进程（daemon 级常驻）·席间 SendMessage 经域 daemon 真投递（主通道·message_id）·notify+seat-wake 域兜底·可只启域 daemon③MVP 三件=形态骨架／SendMessage 主通道／域兜底保留；Out=058、059、>14 扩席、跨域路由、056/057 不并入；试点 TOS+TriRLC；依赖序=四方合流→CEO 批→公共件（2–3 人日）→两域互不依赖→批后同时放行；总估 4–8 人日；每阶段门收卷即验④验收锚合流=COS 三锚+CPO 五锚（最小通过线 ≥2 席双向闭环+兜底一次+重启自愈一次·目标 14/14）+COO 经营读数；资源账先行（TOS 4vCPU/7456MB·14 席估 1.4–2.7GB→先实测 RSS 再定档）⑤分层=L1 SendMessage 主通道／L2 派工流 D-27 v4 不换／L3 notify+seat-wake 兜底；跨域路由不动；双轨期不灭旧轨⑥**候 CEO 裁点四点（§六）**：①分档常驻（热席常驻+冷席按需）是否接受；②TOS 试点用 THC 席+DEM-054 dsh 池并存作回滚锚；③增补十二为先·增补二方案 A 退位/推后；④CFO 读数（14 席独立进程常驻成本·四方不含 CFO·三卷同提请）——**转呈 CEO 裁**。
+- §一千零六十五 **COS 转呈·DEM-055 增补十二 四方联合评估合流方案卷 承录·转呈 CEO 裁**（2026-12-22 18:46+08 现查）：①卷=docs/workflow/operating-records/demand-pool-attachments/DEM-055/dem055-amend12-four-party-joint-proposal-20261222.md（d16db97b6·93 行·已推 sg）；四卷齐=COS 8484e71c4／CPO 261cd244d／COO e40c948c1／CTO 8210e964c②**四方一致 APPROVE**；一句话方案=「席位即进程、域即 daemon」——1 个域级 daemon（五身份之一·按部署启用）+ N 个按 TriCompany source-agents 名册命名的独立席位进程（daemon 级常驻）·席间 SendMessage 经域 daemon 真投递（主通道·message_id）·notify+seat-wake 域兜底·可只启域 daemon③MVP 三件=形态骨架／SendMessage 主通道／域兜底保留；Out=058、059、>14 扩席、跨域路由、056/057 不并入；试点 TCOS+TriRLC；依赖序=四方合流→CEO 批→公共件（2–3 人日）→两域互不依赖→批后同时放行；总估 4–8 人日；每阶段门收卷即验④验收锚合流=COS 三锚+CPO 五锚（最小通过线 ≥2 席双向闭环+兜底一次+重启自愈一次·目标 14/14）+COO 经营读数；资源账先行（TCOS 4vCPU/7456MB·14 席估 1.4–2.7GB→先实测 RSS 再定档）⑤分层=L1 SendMessage 主通道／L2 派工流 D-27 v4 不换／L3 notify+seat-wake 兜底；跨域路由不动；双轨期不灭旧轨⑥**候 CEO 裁点四点（§六）**：①分档常驻（热席常驻+冷席按需）是否接受；②TCOS 试点用 THC 席+DEM-054 dsh 池并存作回滚锚；③增补十二为先·增补二方案 A 退位/推后；④CFO 读数（14 席独立进程常驻成本·四方不含 CFO·三卷同提请）——**转呈 CEO 裁**。
 
-- §一千零六十六 **CEO 四裁点之裁 + 总编排新定（DEM-055 增补十三）**（2026-12-22 19:01+08 现查）：①裁点1=命令行分档（-n=启动即 14 席常驻·--headless/-p=冷席按需·--daemon=守候属性·--disable thc=只有域）②裁点2=**新加「总编排」**（internal/v1/agent、tasks/submit 等归入总编排调度总流程·IPD/FADE 等未来都总编排来做=全公司制度流程）+ daemon 负责本域管理（本域识别、席位维护、工作维护、通信维护等）；试点三域=TOS（启用总编排·开域 daemon·关闭 THC）+dsh acp／TriRMC 保持（关闭总编排·开域 daemon·关闭 THC）+dsh headless／TriRLC（关闭总编排·启用域 daemon·启用 THC）域+CLI 都自研③裁点3=方案 A 退位·把其中与设计有关有用的提出来（比如拆模块）④裁点4=域 daemon 功能开启还需给 CFO、CHO 等提供各域的成本和人力信息——commit 9feb55882（增补十三）；已转 COS 流转四方（msg 48c0934b）。
+- §一千零六十六 **CEO 四裁点之裁 + 总编排新定（DEM-055 增补十三）**（2026-12-22 19:01+08 现查）：①裁点1=命令行分档（-n=启动即 14 席常驻·--headless/-p=冷席按需·--daemon=守候属性·--disable thc=只有域）②裁点2=**新加「总编排」**（internal/v1/agent、tasks/submit 等归入总编排调度总流程·IPD/FADE 等未来都总编排来做=全公司制度流程）+ daemon 负责本域管理（本域识别、席位维护、工作维护、通信维护等）；试点三域=TCOS（启用总编排·开域 daemon·关闭 THC）+dsh acp／TriRMC 保持（关闭总编排·开域 daemon·关闭 THC）+dsh headless／TriRLC（关闭总编排·启用域 daemon·启用 THC）域+CLI 都自研③裁点3=方案 A 退位·把其中与设计有关有用的提出来（比如拆模块）④裁点4=域 daemon 功能开启还需给 CFO、CHO 等提供各域的成本和人力信息——commit 9feb55882（增补十三）；已转 COS 流转四方（msg 48c0934b）。
 
 - §一千零六十七 **COS 回执·CEO 四裁点之裁（增补十三）已承录并流转 承录**（2026-12-22 19:02+08 现查）：①COS 台账 af702a564/95da948cb 已推 sg（ls-remote 验顶同）②承录=BOD §1066（bdfd4ebeb·增补十三 9feb55882）四裁点全文照录③流转=修订征询已发三席 CPO（msg 708ece24）·COO（msg 179c465f）·CTO（msg 54fba6fa）·请各按裁修订面卷 21:00 (+08) 前落卷回执④COS 面修订卷已落=demand-pool-attachments/DEM-055/cos-dem055-amend13-revision-20261222.md（95da948cb）——档位可观测·总编排接口要求（可审计 id·不替代 COS 记录中枢·跨域路由不动）·方案 A 退位留痕·裁点 4 成本/人力信息项清单+新增验收锚④（域 daemon 成本/人力信息可读实锚）⑤时点=各面修订卷 21:00 前→COS 21:30 前合流修订版 v2 呈 BOD 承录转呈 CEO。——候 v2 合流卷。
 
-- §一千零六十八 **COS 转呈·DEM-055 增补十三 四方合流修订版 v2（23b806ac1）承录·转呈 CEO**（2026-12-22 19:04+08 现查）：①卷=demand-pool-attachments/DEM-055/dem055-amend13-four-party-joint-proposal-v2-20261222.md（23b806ac1·已推 sg）；四修订卷齐=COS 95da948cb／CPO 3d5e1c5a6／COO cc987ae17／CTO v2 8f77a829f②形态 v2：三域三配置矩阵（TOS：总编排启用·域 daemon 开·THC 关+dsh acp｜TriRMC 保持（关·开·关+dsh headless·0 施工）｜TriRLC（关·开·开·自研 THC·主验域））；SendMessage 主通道首验在 TriRLC；命令行四档（-n 常驻／--headless·-p 按需／--daemon 守候／--disable thc 只有域）组合矩阵 fail-closed③总编排↔域 daemon 边界定形（总编排=制度流程调度总流程层·物理承载=TOS 域·跨域一律经总编排·不新增第六种 daemon；域 daemon=本域识别/席位/工作/通信维护）；COS 记录/呈批/催办与跨域路由照旧；增补十归口总编排④方案 A 退位+可提取 6 件；裁点 4：GET /internal/v1/metrics/domain 提案（seats/cost/resources/work·口径归 CFO/CHO·提请会签）⑤验收锚 v2（COS 4+CPO 七锚+COO 经营读数·最小通过线每域 ≥2 席双向闭环+兜底+重启自愈）；工作量 ≈5–9 人日；三域互不依赖·批后同时放行⑥**候 CEO 确认 5 点**：①短旗消歧 -n 常驻档 vs -n <seat> 席名 ②试点缺省常驻档（-n 全驻 vs --headless 按需）③总编排物理归属=TOS 域 daemon 内置 是否认 ④DEM-056 承载面「TOS 调度」vs「总编排」归口疑点（COO 记）⑤CFO/CHO 会签域信息面口径——**转呈 CEO 确认**。
+- §一千零六十八 **COS 转呈·DEM-055 增补十三 四方合流修订版 v2（23b806ac1）承录·转呈 CEO**（2026-12-22 19:04+08 现查）：①卷=demand-pool-attachments/DEM-055/dem055-amend13-four-party-joint-proposal-v2-20261222.md（23b806ac1·已推 sg）；四修订卷齐=COS 95da948cb／CPO 3d5e1c5a6／COO cc987ae17／CTO v2 8f77a829f②形态 v2：三域三配置矩阵（TCOS：总编排启用·域 daemon 开·THC 关+dsh acp｜TriRMC 保持（关·开·关+dsh headless·0 施工）｜TriRLC（关·开·开·自研 THC·主验域））；SendMessage 主通道首验在 TriRLC；命令行四档（-n 常驻／--headless·-p 按需／--daemon 守候／--disable thc 只有域）组合矩阵 fail-closed③总编排↔域 daemon 边界定形（总编排=制度流程调度总流程层·物理承载=TCOS 域·跨域一律经总编排·不新增第六种 daemon；域 daemon=本域识别/席位/工作/通信维护）；COS 记录/呈批/催办与跨域路由照旧；增补十归口总编排④方案 A 退位+可提取 6 件；裁点 4：GET /internal/v1/metrics/domain 提案（seats/cost/resources/work·口径归 CFO/CHO·提请会签）⑤验收锚 v2（COS 4+CPO 七锚+COO 经营读数·最小通过线每域 ≥2 席双向闭环+兜底+重启自愈）；工作量 ≈5–9 人日；三域互不依赖·批后同时放行⑥**候 CEO 确认 5 点**：①短旗消歧 -n 常驻档 vs -n <seat> 席名 ②试点缺省常驻档（-n 全驻 vs --headless 按需）③总编排物理归属=TCOS 域 daemon 内置 是否认 ④DEM-056 承载面「TCOS 调度」vs「总编排」归口疑点（COO 记）⑤CFO/CHO 会签域信息面口径——**转呈 CEO 确认**。
 
-- §一千零六十九 **CEO 对合流 v2 五点确认 + THC 命令族新定（DEM-055 增补十四）**（2026-12-22 19:35+08 现查）：①短旗定谳=-n <seat> 席名=与 claude code 一样独立进程 CLI；-n <seat>+ -p=以前 headless 有席位名拉起式；不加 -n 不是常驻、不加 --daemon 不是守候；THC 域名=TOS/TriMMC/TriMLC/TriRMC/TriRLC（示例 thc tos 默认开总编排·域自动带 daemon 属性；thc -n t-cos --daemon…；thc trirmc 默认无总编排；thc -n t-cos -p…）②试点常驻档=tos 域常驻（现在 dsh acp·未来变更）·TriRMC 先 dsh headless→thc headless→thc 常驻可选·TriRLC 直接 14 席常驻+域（共 15 个单独进程）③总编排=TOS 总调度编排④DEM-056 归「总编排」=是⑤CFO/CHO 会签口径=未答（候）·增补=THC 命令族（学 claude code cli·thc 命令行安装+对其他 cli 统御命令格式·如 thc trimmc / thc -n m-duty-cos --daemon -c claude-code（-c 关 thc cli·无 -p 非 headless=watchdog 拉起 claude code -n 会话）·dsh 类似让 CTO 裁）——commit d8fcd9f8c；已转 COS（msg ce202b17）。
+- §一千零六十九 **CEO 对合流 v2 五点确认 + THC 命令族新定（DEM-055 增补十四）**（2026-12-22 19:35+08 现查）：①短旗定谳=-n <seat> 席名=与 claude code 一样独立进程 CLI；-n <seat>+ -p=以前 headless 有席位名拉起式；不加 -n 不是常驻、不加 --daemon 不是守候；THC 域名=TCOS/TriMMC/TriMLC/TriRMC/TriRLC（示例 thc tos 默认开总编排·域自动带 daemon 属性；thc -n t-cos --daemon…；thc trirmc 默认无总编排；thc -n t-cos -p…）②试点常驻档=tos 域常驻（现在 dsh acp·未来变更）·TriRMC 先 dsh headless→thc headless→thc 常驻可选·TriRLC 直接 14 席常驻+域（共 15 个单独进程）③总编排=TCOS 总调度编排④DEM-056 归「总编排」=是⑤CFO/CHO 会签口径=未答（候）·增补=THC 命令族（学 claude code cli·thc 命令行安装+对其他 cli 统御命令格式·如 thc trimmc / thc -n m-duty-cos --daemon -c claude-code（-c 关 thc cli·无 -p 非 headless=watchdog 拉起 claude code -n 会话）·dsh 类似让 CTO 裁）——commit d8fcd9f8c；已转 COS（msg ce202b17）。
 
 - §一千零七十 **CEO 裁：会签口径由 CTO 决定 + 令四方修订方案（DEM-055 增补十五）**（2026-12-22 19:36+08 现查）：CEO 口谕「由 CTO 决定，并让四方修订方案。」——⑤ CFO/CHO 会签域信息面口径由 CTO 决定；并请 CPO/COS/COO/CTO 四方按增补十四（五点确认+THC 命令族）与增补十五修订合流 v2 方案——commit 6eb67b989；已转 COS 流转四方（msg 721b9e54）。
 
-- §一千零七十一 **COS 转呈·DEM-055 增补十四/十五 四方合流修订版 v3（定稿·5f8e45e20）承录·呈 CEO 批**（2026-12-22 19:41+08 现查）：①卷=demand-pool-attachments/DEM-055/dem055-amend14-four-party-joint-proposal-v3-20261222.md（5f8e45e20·已推 sg）；四更新卷齐=COS 988fde922／CPO b59b047cf+补裁 06ace1d88／COO 281bfce59+补裁 d189fa8dc／CTO v3 0dde95d4e + 会签口径定谳 a5fd6a380②要点：THC 命令族（二模式 thc <domain> 域模式／thc -n <seat> [-p] [--daemon] [-c <engine>] 命名会话+四旗 fail-closed 矩阵·-c 引擎切换 CTO 裁 thc/claude-code/dsh/dsh-acp·-c 会话级 vs --disable thc 域级·thc bin 随 TriRLC 发）；三域常驻档（TOS 域常驻·TriRMC 三段演进·TriRLC 直接 14 席常驻+域=15 单独进程）；总编排=TOS（非第六种 daemon）·DEM-056 承载面归总编排（COO 候疑销）；⑤ 会签口径 CTO 定谳（不设 CFO/CHO 事前会签门·运行事实量=域 daemon 真源／计价=CFO 面（estCny 移除）／在岗判据=CHO 面（只报心跳 ondutySecondsToday）／名册=source-agents 只读·已发 m-cfo/m-cho 知会）；验收锚 v3（CPO 八条+进程账对表锚 TriRLC 15 进程 ps 双证·最小通过线每域 ≥2 席双向闭环+兜底+重启自愈·取向 14/14）；工作量 ≈6–11 人日；三域互不依赖·批后同时放行；批前零动工③**无新增候裁点——呈 CEO 批**（旁记 CFO 收执 fe38a12d3·口径三分归属认·一提 cacheWrite 列缺+totalTokens 建议）——转呈 CEO 批。
+- §一千零七十一 **COS 转呈·DEM-055 增补十四/十五 四方合流修订版 v3（定稿·5f8e45e20）承录·呈 CEO 批**（2026-12-22 19:41+08 现查）：①卷=demand-pool-attachments/DEM-055/dem055-amend14-four-party-joint-proposal-v3-20261222.md（5f8e45e20·已推 sg）；四更新卷齐=COS 988fde922／CPO b59b047cf+补裁 06ace1d88／COO 281bfce59+补裁 d189fa8dc／CTO v3 0dde95d4e + 会签口径定谳 a5fd6a380②要点：THC 命令族（二模式 thc <domain> 域模式／thc -n <seat> [-p] [--daemon] [-c <engine>] 命名会话+四旗 fail-closed 矩阵·-c 引擎切换 CTO 裁 thc/claude-code/dsh/dsh-acp·-c 会话级 vs --disable thc 域级·thc bin 随 TriRLC 发）；三域常驻档（TCOS 域常驻·TriRMC 三段演进·TriRLC 直接 14 席常驻+域=15 单独进程）；总编排=TCOS（非第六种 daemon）·DEM-056 承载面归总编排（COO 候疑销）；⑤ 会签口径 CTO 定谳（不设 CFO/CHO 事前会签门·运行事实量=域 daemon 真源／计价=CFO 面（estCny 移除）／在岗判据=CHO 面（只报心跳 ondutySecondsToday）／名册=source-agents 只读·已发 m-cfo/m-cho 知会）；验收锚 v3（CPO 八条+进程账对表锚 TriRLC 15 进程 ps 双证·最小通过线每域 ≥2 席双向闭环+兜底+重启自愈·取向 14/14）；工作量 ≈6–11 人日；三域互不依赖·批后同时放行；批前零动工③**无新增候裁点——呈 CEO 批**（旁记 CFO 收执 fe38a12d3·口径三分归属认·一提 cacheWrite 列缺+totalTokens 建议）——转呈 CEO 批。
 
-- §一千零七十二 **CEO：v3 候批「不急」+ 令四席细化「总调度编排具体内容与流程 + 各域管理」·问「昨天那几维到哪了」（2026-12-22 19:47+08 现查）**：CEO 原话「不急，把总调度编排具体内容和流程还有各域的管理也细化出来，让四席给规划和意见」＋「我说的下一维，是昨天那几维，咱们进行到哪扩散这么多内容的」。①已转 COS 承录并流转四方（CPO/COS/COO/CTO）：总调度编排（增补十三新定·全公司制度流程调度总流程层·TOS 物理承载）具体内容+流程、各域管理（域 daemon 本域识别/席位维护/工作维护/通信维护）的规划与意见（msg d3689d53）；v3 定稿（5f8e45e20）批暂缓（CEO「不急」）。②答 CEO「昨天那几维」：12-21 维度总表 8 维（放 TriModel vs 放 THC 对比）已讲 3 维（1 转换代码位置·2 fallback 跨形·3 横切面 key-source/relay 冷却/token stats/额度接力/policy）＋追问衍生 2 答（deriveProviderKeys 双门面；key 两份同源/key-cache）；余 5 维候讲（4 链路长度/排错·5 新端点/新模型接入·6 per-seat 轻量化·7 改动成本/风险·8 单点/耦合）。③今日扩面=DEM-055 增补十二→十五（统一 THC 形态/总编排/THC 命令族），与昨天 8 维是两条线。
+- §一千零七十二 **CEO：v3 候批「不急」+ 令四席细化「总调度编排具体内容与流程 + 各域管理」·问「昨天那几维到哪了」（2026-12-22 19:47+08 现查）**：CEO 原话「不急，把总调度编排具体内容和流程还有各域的管理也细化出来，让四席给规划和意见」＋「我说的下一维，是昨天那几维，咱们进行到哪扩散这么多内容的」。①已转 COS 承录并流转四方（CPO/COS/COO/CTO）：总调度编排（增补十三新定·全公司制度流程调度总流程层·TCOS 物理承载）具体内容+流程、各域管理（域 daemon 本域识别/席位维护/工作维护/通信维护）的规划与意见（msg d3689d53）；v3 定稿（5f8e45e20）批暂缓（CEO「不急」）。②答 CEO「昨天那几维」：12-21 维度总表 8 维（放 TriModel vs 放 THC 对比）已讲 3 维（1 转换代码位置·2 fallback 跨形·3 横切面 key-source/relay 冷却/token stats/额度接力/policy）＋追问衍生 2 答（deriveProviderKeys 双门面；key 两份同源/key-cache）；余 5 维候讲（4 链路长度/排错·5 新端点/新模型接入·6 per-seat 轻量化·7 改动成本/风险·8 单点/耦合）。③今日扩面=DEM-055 增补十二→十五（统一 THC 形态/总编排/THC 命令族），与昨天 8 维是两条线。
 
 - §一千零七十三 **COS 回执·CEO 细化令（总调度编排+各域管理）已承录并流转四方**（2026-12-22 19:48+08 现查）：COS 台账 82377fc67 已推 sg。①承录：CEO 原话＋「下一维」之问照录；v3 定稿（5f8e45e20）批暂缓·批前零动工（D-116）不变。②流转：已发三席——CPO（msg e1d39eb6·产品面）·COO（msg 23b8bf61·经营编排面）·CTO（msg 2e9c5c42·技术面）+ COS 制度流转面；细化两件=总调度编排（职责对象/入口执行流程/与域 daemon 边界交接/调度面承载物）+各域管理（本域识别/席位维护/工作维护/通信维护逐项）。③时点：各面规划卷 21:00（+08）前落 demand-pool-attachments/DEM-055/ 回执 → COS 收口合卷 21:30 前呈 BOD→CEO。
 
@@ -5819,7 +5819,7 @@
 
 - §一千零七十六 **COS 回执·DEM-055 增补十六已承录并流转四席**（2026-12-22 20:21+08 现查）：COS 台账 cf727b15c 已推 sg（ls-remote 验顶同）。①承录：附加收益照录（thc -n xx --daemon→TriModel 模型切换直接打到 daemon 内·一进程=一会话=一 daemon·下一轮丝滑切模型·记入 055·无需回复）；四席待考虑=thc trirlc 域管理进程 ↔ 14 席 thc -n xx --daemon 如何同步 TriModel 模型信息。②流转：已发三席——CPO（msg 34db47da·产品面）·COO（msg a66e899e·经营面）·CTO（msg 55cad929·技术面）；COS 同出制度流转面意见卷。③时点：各席意见 21:00（+08）前 → COS 汇合 21:30 前呈 BOD。
 
-- §一千零七十七 **COS 转呈·DEM-055 增补十六 四方意见汇合卷（域管理进程↔14 席 TriModel 模型信息同步·7b7927feb）承录·呈 CEO 阅**（2026-12-22 20:25+08 现查）：①卷=demand-pool-attachments/DEM-055/dem055-amend16-four-party-model-sync-joint-opinion-20261222.md（7b7927feb·已推 sg·ls-remote 验顶同）；四意见卷齐=COS 7093eff65／COO d471f2153／CPO c7489abe0／CTO 61d4f0688（104 行）②四方共识：单一真源=TriModel（模型/协议/端点/key/策略）·域管理进程（thc trirlc）=本域配置读面/分发中介（非第二写面）·14 席=消费端·不得两套配置真源；同步形（CTO 提案）=席每轮拉取 per-turn pull + 版本比对 + 轮界快照（GET /internal/v1/domain/model-config?since=<ver>·loopback+seat token→变则换快照→createModelClient(partialConfig)·轮内不变；沿用 key-cache + configVersion；不可达→上轮快照→env 兜底 tier3）；字段三档=热档 key/端点/协议/策略每轮·温档 模型默认值（thc daemon 席）下一轮丝滑切（候 CEO 定·条件=轮界快照）·冷档 非 daemon 形新会话生效；三域对照 TriRLC 温档｜TOS/TriRMC 冷档；可审计三性=config-journal + config-applied + status{domainVersion,seats,drifted}·D-46 值面零印；变更排程归 COO；DEM-058 待审不预裁；016 通道须原生支持 058 per-seat 字段；工作量 ≈0.5–1 人日；风险 R25–R28③候确认 4 点（四方提案·供 CEO 阅/裁）：①温档放宽候 CEO 定 ②接口命名 ③协议维入载（卡 local_config.items 或 pull 载荷补字段）④COO 风险候裁点四条照卷——BOD 承录转呈 CEO 阅。
+- §一千零七十七 **COS 转呈·DEM-055 增补十六 四方意见汇合卷（域管理进程↔14 席 TriModel 模型信息同步·7b7927feb）承录·呈 CEO 阅**（2026-12-22 20:25+08 现查）：①卷=demand-pool-attachments/DEM-055/dem055-amend16-four-party-model-sync-joint-opinion-20261222.md（7b7927feb·已推 sg·ls-remote 验顶同）；四意见卷齐=COS 7093eff65／COO d471f2153／CPO c7489abe0／CTO 61d4f0688（104 行）②四方共识：单一真源=TriModel（模型/协议/端点/key/策略）·域管理进程（thc trirlc）=本域配置读面/分发中介（非第二写面）·14 席=消费端·不得两套配置真源；同步形（CTO 提案）=席每轮拉取 per-turn pull + 版本比对 + 轮界快照（GET /internal/v1/domain/model-config?since=<ver>·loopback+seat token→变则换快照→createModelClient(partialConfig)·轮内不变；沿用 key-cache + configVersion；不可达→上轮快照→env 兜底 tier3）；字段三档=热档 key/端点/协议/策略每轮·温档 模型默认值（thc daemon 席）下一轮丝滑切（候 CEO 定·条件=轮界快照）·冷档 非 daemon 形新会话生效；三域对照 TriRLC 温档｜TCOS/TriRMC 冷档；可审计三性=config-journal + config-applied + status{domainVersion,seats,drifted}·D-46 值面零印；变更排程归 COO；DEM-058 待审不预裁；016 通道须原生支持 058 per-seat 字段；工作量 ≈0.5–1 人日；风险 R25–R28③候确认 4 点（四方提案·供 CEO 阅/裁）：①温档放宽候 CEO 定 ②接口命名 ③协议维入载（卡 local_config.items 或 pull 载荷补字段）④COO 风险候裁点四条照卷——BOD 承录转呈 CEO 阅。
 
 - §一千零七十八 **CEO「确认」→ DEM-055 增补十七：确认 增补十六 汇合卷「候确认 4 点」（含温档放宽）**（2026-12-22 20:35+08 现查）：CEO 口谕「确认」→ ①温档放宽（thc daemon 席模型默认值下一轮丝滑切·条件=轮界快照）②接口命名 GET /internal/v1/domain/model-config（+ /status）③协议维入载（卡 local_config.items 或 TriModel pull 载荷补字段·小改候窗）④COO 风险候裁点四条照卷。①入池：company-demand-pool.md 追加「DEM-055 增补十七」（commit 708a8155f·已推 sg·附件位行顺延增补十二~十七）。②已转 COS 承录流转四方（msg ef81030c）。
 
@@ -5846,46 +5846,46 @@
 
 - §一千零九十 **COS 回执·CEO 注 增补二十一 已承录并流转三席**（2026-12-22 21:19+08 现查）：COS 台账已落（3ed59533a→c82b26afc→7c3d829a3·已推 sg·ls-remote 验顶同）。①承录：增补二十一（d75534afc）CEO 原话照录——per-seat 异构 wire+模型（增补十九 设计预留·席级 profile 叠加）也可由 TriModel 承载/实现（非只能 THC 侧）·真源=TriModel 配置层照旧·不开工 D-116。②流转：已发 CPO（msg a381d2a8）·COO（msg c67c215e）·CTO（msg 12ee0605）·均回执入卷——CTO ef7371a66（amend19 设计卷：DirectWireAdapter 两条 wire 位 openai+anthropic·§七 定调记录）·COO 737d5bc49（台账 1734）·CPO 4762fb9f4（§〇-quater 补记）。③同步：CPO 增补二十 定调补记 c41bf7005 已承录；四方记录均已按 增补二十/二十一 更新完毕。
 
-- §一千零九十一 **BOD 现勘·TOS→TriRLC 隧道与新机可用性前提（CEO 23:05 令「先看 TOS 到 TriRLC 的·确保 TriRLC 新机 sshd+远程桌面可用·最坏情况删 TriRLC 仍可经 ssh(TOS 隧道)+远程桌面重部署」）**（2026-12-22 23:15+08 现查·活体现探禁推定）：①链路形实锚：TriRLC 新机=WIN-20261220BIR（12-20 新 Windows 机·键指纹 DN8Odv…=administrator@WIN-20261220BIR）出站连 TOS:22 持两条反隧道（12-22 00:00:00 建·ESTAB 在）——TOS 127.0.0.1:8711（sshd 206541）→新机:8711 TriRLC daemon（healthz ok·trirlc 0.9.1·uptime 23.2h·mc_link connected）；TOS 127.0.0.1:18790（sshd 206545）→应=新机:3389 RDP 腿。TOS 侧消费=tcos.env r-* 路由→8711（DaemonDispatchExecutor 在役面）。②缺口实锚：**RDP 腿死**——TABLET tmp-rdp-tunnel-13389（-L 13389:TOS:18790·Running）TCP 通但 X.224 探针无响应；TOS 侧直探 18790 同超时→新机远端 3389 无 RDP 响应（未启用或拦）；**新机 sshd 无暴露通道**——TOS 侧无任何→新机:22 的转发，最坏情况 daemon 隧道断+RDP 歹=新机失联无重部署通道（正是 CEO 要防的）；新机 Windows OpenSSH Server 是否装/启=未知（无通道可探）。③旁证与旁项：TABLET（本机）自体无 sshd（port 22 关）+RDP 禁（fDenyTSConnections=1）；TABLET 计划任务=tmp-rdp-tunnel-13389 Running／bod-dsh-tunnel Ready（R-HY dsh web）／bod-tcos-tunnel-dev·trilc-wake-tunnel-keeper Disabled；TOS authorized_keys=7 键（含 TABLET id_ed25519 rruZQZ 无注释键·rhy-tos-tunnel·tcos-backup 等）；观察项=TOS getent 无 board 系统用户而 bod-chat 走 --acp-ssh board@localhost（dsh 163714 现进程活·重连腿疑点·不结论）。④结论=新机三前提仅「daemon 隧道」一条活；sshd 暴露与 RDP 启用两缺口均需**新机本体操作**（现无远程通道·鸡生蛋）——候 CEO 令（施工面走 COS/COO 拆树·D-78）：①新机本体启用 RDP+装启 OpenSSH Server+keeper 增 -R 18722（sshd 暴露）②修毕验收锚=TOS:18722 ssh 探针活+TOS:18790 X.224 有响应+TOS:8711 healthz 持续 ok。
+- §一千零九十一 **BOD 现勘·TCOS→TriRLC 隧道与新机可用性前提（CEO 23:05 令「先看 TCOS 到 TriRLC 的·确保 TriRLC 新机 sshd+远程桌面可用·最坏情况删 TriRLC 仍可经 ssh(TCOS 隧道)+远程桌面重部署」）**（2026-12-22 23:15+08 现查·活体现探禁推定）：①链路形实锚：TriRLC 新机=WIN-20261220BIR（12-20 新 Windows 机·键指纹 DN8Odv…=administrator@WIN-20261220BIR）出站连 TCOS:22 持两条反隧道（12-22 00:00:00 建·ESTAB 在）——TCOS 127.0.0.1:8711（sshd 206541）→新机:8711 TriRLC daemon（healthz ok·trirlc 0.9.1·uptime 23.2h·mc_link connected）；TCOS 127.0.0.1:18790（sshd 206545）→应=新机:3389 RDP 腿。TCOS 侧消费=tcos.env r-* 路由→8711（DaemonDispatchExecutor 在役面）。②缺口实锚：**RDP 腿死**——TABLET tmp-rdp-tunnel-13389（-L 13389:TCOS:18790·Running）TCP 通但 X.224 探针无响应；TCOS 侧直探 18790 同超时→新机远端 3389 无 RDP 响应（未启用或拦）；**新机 sshd 无暴露通道**——TCOS 侧无任何→新机:22 的转发，最坏情况 daemon 隧道断+RDP 歹=新机失联无重部署通道（正是 CEO 要防的）；新机 Windows OpenSSH Server 是否装/启=未知（无通道可探）。③旁证与旁项：TABLET（本机）自体无 sshd（port 22 关）+RDP 禁（fDenyTSConnections=1）；TABLET 计划任务=tmp-rdp-tunnel-13389 Running／bod-dsh-tunnel Ready（R-HY dsh web）／bod-tcos-tunnel-dev·trilc-wake-tunnel-keeper Disabled；TCOS authorized_keys=7 键（含 TABLET id_ed25519 rruZQZ 无注释键·rhy-tos-tunnel·tcos-backup 等）；观察项=TCOS getent 无 board 系统用户而 bod-chat 走 --acp-ssh board@localhost（dsh 163714 现进程活·重连腿疑点·不结论）。④结论=新机三前提仅「daemon 隧道」一条活；sshd 暴露与 RDP 启用两缺口均需**新机本体操作**（现无远程通道·鸡生蛋）——候 CEO 令（施工面走 COS/COO 拆树·D-78）：①新机本体启用 RDP+装启 OpenSSH Server+keeper 增 -R 18722（sshd 暴露）②修毕验收锚=TCOS:18722 ssh 探针活+TCOS:18790 X.224 有响应+TCOS:8711 healthz 持续 ok。
 
-- §一千零九十二 **勘正 §一千零九十一②·RDP 腿假阴性——CEO 实测远程桌面正常连接**（2026-12-22 23:26+08 现查）：CEO 口谕「是不是因为我刚刚连着远程桌面，所以你没连上？我刚测正常连接使用」+「我可以远程桌面修新机的sshd」。①勘定：BOD 探针残形=X.224 请求头长度字段（0x2b=43）与实际载荷（33B）不符→服务端等满 43B 超时→假阴性；TCP 层本通（sshd channel-open 成功未拒）+CEO 活体实测=**RDP 腿活**——§一千零九十一「RDP 腿死」勘正为「RDP 腿通·BOD 探针 artifact」（截断伪影家族又一例·自作探针须按协议正形构造）。②缺口收敛：三前提现两活（daemon 隧道+RDP）一缺（新机 sshd 无暴露通道）——CEO 自任经 RDP 修新机 sshd（装启 OpenSSH Server+keeper 增 -R 127.0.0.1:18722:127.0.0.1:22+TABLET 公钥 rruZQZ 入 administrators_authorized_keys）；装毕 BOD 复探三锚（TOS:18722 ssh 探针活/TOS:18790 RDP 正形探针/TOS:8711 healthz）。
+- §一千零九十二 **勘正 §一千零九十一②·RDP 腿假阴性——CEO 实测远程桌面正常连接**（2026-12-22 23:26+08 现查）：CEO 口谕「是不是因为我刚刚连着远程桌面，所以你没连上？我刚测正常连接使用」+「我可以远程桌面修新机的sshd」。①勘定：BOD 探针残形=X.224 请求头长度字段（0x2b=43）与实际载荷（33B）不符→服务端等满 43B 超时→假阴性；TCP 层本通（sshd channel-open 成功未拒）+CEO 活体实测=**RDP 腿活**——§一千零九十一「RDP 腿死」勘正为「RDP 腿通·BOD 探针 artifact」（截断伪影家族又一例·自作探针须按协议正形构造）。②缺口收敛：三前提现两活（daemon 隧道+RDP）一缺（新机 sshd 无暴露通道）——CEO 自任经 RDP 修新机 sshd（装启 OpenSSH Server+keeper 增 -R 127.0.0.1:18722:127.0.0.1:22+TABLET 公钥 rruZQZ 入 administrators_authorized_keys）；装毕 BOD 复探三锚（TCOS:18722 ssh 探针活/TCOS:18790 RDP 正形探针/TCOS:8711 healthz）。
 
-- §一千零九十三 **BOD 复探·新机三通道锚全绿（CEO legs.ps1 v9 部署毕 00:24 复探令）**（2026-12-23 00:35+08 现查）：①**锚1 ssh 通道✅**：TOS:18722 LISTEN（sshd 214550=新 legX 会话）；TABLET→TOS 跳板 ssh 认证实锚（rruZQZ 公钥→administrators_authorized_keys·hostname=WIN-20261220BIR 确认·远程执行通）——最坏情况重部署 ssh 通道成立。②**锚2 RDP 腿✅（修复两段）**：旧 legD 会话（12-22 00:00 建）=僵尸（TOS 侧 Send-Q 144 不耗尽·NAT 断未察觉·通道层即拒）→杀 8476+重跑 legs.ps1→新 legD 注册 TOS:18790（sshd 214645·ESTAB 健康）；新机本机 RDP 正常（RDP-PORT=3389·fDenyTS=0·TermService(svchost 828) LISTENING·TNC=True）；**勘定注**：BOD 合成 X.224 探针在新机本机 127.0.0.1:3389 同样被立即关闭（=TermService 对合成 CR 即闭·探针 artifact 非链路故障·截断伪影家族续例——RDP 通道验证以真客户端为准，CEO 实测 RDP 正常使用即真读数）。③**锚3 daemon 腿✅**：TOS:8711 healthz ok（trirlc·mc_link connected·全程未断）。④legs.ps1 v9 落位新机 D:\TriRLC\legs.ps1（BOD 代写·桌面副本 legs.ps1·BOM+CRLF·PSParser 零错·含 legX+legD 探针残形修复）。⑤观察项两条：a) TOS 凌晨批会话 213758（同 NAT 出源）持 -R 18713（feed）+第二 -R（client 目标 18790→connect failed·client 侧 18790 无监听=TABLET bod-dsh-tunnel keeper task Ready 未跑）——18790 端口曾双记（僵尸 legD vs 213758 二腿）·现 214645 持锁无冲突·不阻塞；b) TABLET bod-dsh-tunnel keeper=Ready 未跑态（其 18790/18791 dsh web 链现状未验·非本次门）。⑥结论：**最坏情况重部署三前提=ssh(TOS:18722)+RDP(隧道腿 18790 修活+新机 RDP 本体)+daemon(8711) 全立**——候 CEO 验可后开始隧道本体梳理。
+- §一千零九十三 **BOD 复探·新机三通道锚全绿（CEO legs.ps1 v9 部署毕 00:24 复探令）**（2026-12-23 00:35+08 现查）：①**锚1 ssh 通道✅**：TCOS:18722 LISTEN（sshd 214550=新 legX 会话）；TABLET→TCOS 跳板 ssh 认证实锚（rruZQZ 公钥→administrators_authorized_keys·hostname=WIN-20261220BIR 确认·远程执行通）——最坏情况重部署 ssh 通道成立。②**锚2 RDP 腿✅（修复两段）**：旧 legD 会话（12-22 00:00 建）=僵尸（TCOS 侧 Send-Q 144 不耗尽·NAT 断未察觉·通道层即拒）→杀 8476+重跑 legs.ps1→新 legD 注册 TCOS:18790（sshd 214645·ESTAB 健康）；新机本机 RDP 正常（RDP-PORT=3389·fDenyTS=0·TermService(svchost 828) LISTENING·TNC=True）；**勘定注**：BOD 合成 X.224 探针在新机本机 127.0.0.1:3389 同样被立即关闭（=TermService 对合成 CR 即闭·探针 artifact 非链路故障·截断伪影家族续例——RDP 通道验证以真客户端为准，CEO 实测 RDP 正常使用即真读数）。③**锚3 daemon 腿✅**：TCOS:8711 healthz ok（trirlc·mc_link connected·全程未断）。④legs.ps1 v9 落位新机 D:\TriRLC\legs.ps1（BOD 代写·桌面副本 legs.ps1·BOM+CRLF·PSParser 零错·含 legX+legD 探针残形修复）。⑤观察项两条：a) TCOS 凌晨批会话 213758（同 NAT 出源）持 -R 18713（feed）+第二 -R（client 目标 18790→connect failed·client 侧 18790 无监听=TABLET bod-dsh-tunnel keeper task Ready 未跑）——18790 端口曾双记（僵尸 legD vs 213758 二腿）·现 214645 持锁无冲突·不阻塞；b) TABLET bod-dsh-tunnel keeper=Ready 未跑态（其 18790/18791 dsh web 链现状未验·非本次门）。⑥结论：**最坏情况重部署三前提=ssh(TCOS:18722)+RDP(隧道腿 18790 修活+新机 RDP 本体)+daemon(8711) 全立**——候 CEO 验可后开始隧道本体梳理。
 
-- §一千零九十四 **BOD 施工·18710 别名口退役 + TriRLC 借道改原生 8710（CEO 00:48 令「处理掉18710，让TriRLC借到从8710走」）**（2026-12-23 00:57+08 现查）：①**变更**：新机 legs.ps1 v9→**v10**（legR `-L 18710:127.0.0.1:18710`→`-L 8710:127.0.0.1:8710`·kill 行增 legacy-18710 清理·探针 ':8710'）＋新机 keeper.ps1 `TRIMC_BASE_URL` 18710→**8710**；daemon 经 Stop/Start-ScheduledTask trirlc-daemon-target 重启吃新 env（uptime 现 134s）。②**退役**：R-HY `rlc-rmc-tunnel.service`（transient·18710 别名属主 tcos-tunnel-key `-R 18710:8710`）stop——TOS:18710 监听消失；新机 netstat 18710=0。**重要勘定（施工中发现的账实错位）**：R-HY 两 unit 的实际属主与描述互换——`bod-tcos-tunnel-rhy.service`（描述写 18710）**实际持有原生 8710**（rhy-tos-tunnel-key `-R 8710:8710`）；`rlc-rmc-tunnel.service`（描述写 8710）**实际持有 18710 别名**（tcos-tunnel-key）——停错一次（00:55 停 bod-tcos-tunnel-rhy 误杀原生 8710）即行恢复（enable --now·新会话 2102485）再停对侧；**两 unit 描述与实际端口对调·勘正留痕（unit 改名候令·不在本次门内）**。③**终验全绿**：TOS 监听=8710（原生·R-HY bod-tcos-tunnel-rhy 持有）+8711+18790+18722·**18710 零**；daemon healthz mc_link=connected mc_peer=trirmc（经原生 8710）·新机本机 8710 腿 curl trirmc healthz ok；四腿现态=legR(8710 原生)/legS(8711 注册)/legD(18790 RDP)/legX(18722 sshd)。④观察项：rlc-rmc-tunnel 系 transient unit·快速 grep cron 无 creator（无自动重建机制·如再现即查）；TOS 侧 tcos.env 消费面（r-→8711/r-duty-→8710）本就吃原生口·零改动零影响；TOS:18710 退役后 TOS 面无双记口（18708/18713/18790/18722 各司其职·全谱梳理候下轮）。
+- §一千零九十四 **BOD 施工·18710 别名口退役 + TriRLC 借道改原生 8710（CEO 00:48 令「处理掉18710，让TriRLC借到从8710走」）**（2026-12-23 00:57+08 现查）：①**变更**：新机 legs.ps1 v9→**v10**（legR `-L 18710:127.0.0.1:18710`→`-L 8710:127.0.0.1:8710`·kill 行增 legacy-18710 清理·探针 ':8710'）＋新机 keeper.ps1 `TRIMC_BASE_URL` 18710→**8710**；daemon 经 Stop/Start-ScheduledTask trirlc-daemon-target 重启吃新 env（uptime 现 134s）。②**退役**：R-HY `rlc-rmc-tunnel.service`（transient·18710 别名属主 tcos-tunnel-key `-R 18710:8710`）stop——TCOS:18710 监听消失；新机 netstat 18710=0。**重要勘定（施工中发现的账实错位）**：R-HY 两 unit 的实际属主与描述互换——`bod-tcos-tunnel-rhy.service`（描述写 18710）**实际持有原生 8710**（rhy-tos-tunnel-key `-R 8710:8710`）；`rlc-rmc-tunnel.service`（描述写 8710）**实际持有 18710 别名**（tcos-tunnel-key）——停错一次（00:55 停 bod-tcos-tunnel-rhy 误杀原生 8710）即行恢复（enable --now·新会话 2102485）再停对侧；**两 unit 描述与实际端口对调·勘正留痕（unit 改名候令·不在本次门内）**。③**终验全绿**：TCOS 监听=8710（原生·R-HY bod-tcos-tunnel-rhy 持有）+8711+18790+18722·**18710 零**；daemon healthz mc_link=connected mc_peer=trirmc（经原生 8710）·新机本机 8710 腿 curl trirmc healthz ok；四腿现态=legR(8710 原生)/legS(8711 注册)/legD(18790 RDP)/legX(18722 sshd)。④观察项：rlc-rmc-tunnel 系 transient unit·快速 grep cron 无 creator（无自动重建机制·如再现即查）；TCOS 侧 tcos.env 消费面（r-→8711/r-duty-→8710）本就吃原生口·零改动零影响；TCOS:18710 退役后 TCOS 面无双记口（18708/18713/18790/18722 各司其职·全谱梳理候下轮）。
 
-- §一千零九十五 **BOD 施工·TOS 端口注册面整理成「全原生」+RDP 腿改 13389（CEO 01:06 三点令：8708 勘正+8712/8713 原生注册+18790→13389）**（2026-12-23 01:15+08 现查）：①**8708 勘正（CEO 问「8708 本来是给 TOS 用的怎么成了 sg TCOS」）**：8708=TOS 域本体 TCOS dispatch（TOS 本机 node·从未易主）；前表「18708=sg TCOS 别名」系方向笔误——**18708 是 sg 侧/TABLET 侧的「进 TOS 8708 的门」**（sg:18708 listener+TABLET keeper.cmd `-L 18708:…:8708`），TOS 侧本就无 18708 监听·零退役需求。②**8713 原生化**：TABLET `tcos-tunnel/keeper.cmd` -R 18713:…:8713→**-R 8713:127.0.0.1:8713**（feed 腿重生 pid 51740）；TOS `tcos-relay-8713.service`（socat）stop+disable；18713 别名消失——TOS:8713=原生（sshd 215119=TABLET 会话）·healthz trimlc ok。③**8712 原生化**：sg 生成专用钥（fleet/.ssh/trimmc-tos-key·pub 入 TOS authorized_keys）→ 建 sg systemd `trimmc-tos-register.service`（-R 127.0.0.1:8712:127.0.0.1:8712·active）→ TOS `tcos-tunnel-sg.service`（旧 -L 客户端）stop+disable——TOS:8712=原生（sshd 215212=sg 会话）·healthz trimc ok·消费者（m-* dispatch 路由）零改动。④**RDP 腿 18790→13389**：新机 legs.ps1 **v11**（legD `-R 127.0.0.1:13389:127.0.0.1:3389`·kill 行增 legacy-18790）——TOS:13389=legD v11（sshd 215011）·18790 消失；TABLET `tmp-rdp-tunnel-13389` 任务 /TR 改指 TOS:13389（End+Run 重启）·TABLET:13389 链 TCP 通（真客户端验证=CEO 例行）。⑤**TOS 终态端口注册表（全原生）**：8708=TCOS（TOS 域本体）·8710=TriRMC（R-HY）·8711=TriRLC（新机）·8712=TriMMC（sg）·8713=TriMLC（TABLET）·18722=新机 sshd（例外通道）·13389=新机 RDP（例外通道）——**别名口清零（18708/18710/18713/18790 全退）**，187xx 家族仅存两条例外通道。⑥附注：R-HY 两 unit 属主错位勘正已在 §1094（bod-tcos-tunnel-rhy=原生 8710 属主·名候令改）；TABLET keeper.cmd 为无窗循环形（tcos-tunnel.vbs 起动）·log 留痕 keeper.log。
+- §一千零九十五 **BOD 施工·TCOS 端口注册面整理成「全原生」+RDP 腿改 13389（CEO 01:06 三点令：8708 勘正+8712/8713 原生注册+18790→13389）**（2026-12-23 01:15+08 现查）：①**8708 勘正（CEO 问「8708 本来是给 TCOS 用的怎么成了 sg TCOS」）**：8708=TCOS 域本体 TCOS dispatch（TCOS 本机 node·从未易主）；前表「18708=sg TCOS 别名」系方向笔误——**18708 是 sg 侧/TABLET 侧的「进 TCOS 8708 的门」**（sg:18708 listener+TABLET keeper.cmd `-L 18708:…:8708`），TCOS 侧本就无 18708 监听·零退役需求。②**8713 原生化**：TABLET `tcos-tunnel/keeper.cmd` -R 18713:…:8713→**-R 8713:127.0.0.1:8713**（feed 腿重生 pid 51740）；TCOS `tcos-relay-8713.service`（socat）stop+disable；18713 别名消失——TCOS:8713=原生（sshd 215119=TABLET 会话）·healthz trimlc ok。③**8712 原生化**：sg 生成专用钥（fleet/.ssh/trimmc-tos-key·pub 入 TCOS authorized_keys）→ 建 sg systemd `trimmc-tos-register.service`（-R 127.0.0.1:8712:127.0.0.1:8712·active）→ TCOS `tcos-tunnel-sg.service`（旧 -L 客户端）stop+disable——TCOS:8712=原生（sshd 215212=sg 会话）·healthz trimc ok·消费者（m-* dispatch 路由）零改动。④**RDP 腿 18790→13389**：新机 legs.ps1 **v11**（legD `-R 127.0.0.1:13389:127.0.0.1:3389`·kill 行增 legacy-18790）——TCOS:13389=legD v11（sshd 215011）·18790 消失；TABLET `tmp-rdp-tunnel-13389` 任务 /TR 改指 TCOS:13389（End+Run 重启）·TABLET:13389 链 TCP 通（真客户端验证=CEO 例行）。⑤**TCOS 终态端口注册表（全原生）**：8708=TCOS（TCOS 域本体）·8710=TriRMC（R-HY）·8711=TriRLC（新机）·8712=TriMMC（sg）·8713=TriMLC（TABLET）·18722=新机 sshd（例外通道）·13389=新机 RDP（例外通道）——**别名口清零（18708/18710/18713/18790 全退）**，187xx 家族仅存两条例外通道。⑥附注：R-HY 两 unit 属主错位勘正已在 §1094（bod-tcos-tunnel-rhy=原生 8710 属主·名候令改）；TABLET keeper.cmd 为无窗循环形（tcos-tunnel.vbs 起动）·log 留痕 keeper.log。
 
-- §一千零九十六 **BOD 施工·CEO 02:25 四点令落地（8708 双端门+keeper 同构改名+daemon 启动器 ps1 化+18714/18715 改原生号）**（2026-12-23 02:37+08 现查）：①**8708 门双端**：TABLET keeper.ps1 legC `-L 18708`→**`-L 8708`**（TABLET:8708 LISTEN·curl=tri-company-os ok·旧 18708 腿已杀）；新机 legs.ps1 **v12** 增 legC `-L 8708:127.0.0.1:8708`（新机:8708 LISTEN pid 8452·curl=tri-company-os ok）——两端同构皆以原生号 8708 找 TCOS。②**LC 同构改名（CEO「legs.ps1 不能改名成 keeper.ps1 么」）**：新机 `keeper.ps1`（daemon 启动器·env 8710）→**`daemon.ps1`**（任务 trirlc-daemon-target 改指实锚）；`legs.ps1`→**`keeper.ps1`**（v12·任务 trirlc-legs 改指实锚·legs.ps1 删除）——**两机隧道腿脚本统一名 keeper.ps1**（TABLET 原已同构五腿形：legR=-L 8712 feed/legS=-R 8713 注册/legD=-R 13390 RDP/legX=-R 18723 sshd/legC=-L 8708 门）。③**18714/18715→8714/8715（TOS 本体服务口原生号）**：bod-relay 端口源=env **BOD_RELAY_PORT**（缺省回落 18714·bod-secret.env 增 `BOD_RELAY_PORT=8714`·restart）→**:8714**；trimem 端口源=trimem.env PORT（18715→**8715**·restart）→**:8715**；bod-chat 内 18714 仅注释（零活消费者）·已 COS 表更（待回执）。④**daemon 启动器 ps1 化**：TABLET `trimlc-daemon-channel.cmd`（53 行·含 redline-incident-01 GBK 教训注/orphan-resync pad/face-token 文件读）逐行转 `trimlc-daemon-channel.ps1`（PSParser 零错·TODO-unmapped=0·值面零打印）——**任务改指 ps1 需提权（Set-ScheduledTask 拒绝）·已并入候批 UAC 脚本 §5b**。⑤**加固两件落地**：TOS sshd ClientAliveInterval 30/CountMax 3（60-keepalive.conf·reload 不断连·sshd -T 实锚）；COS 巡检「TOS 端口注册表审计」首拍全绿（七口零陌口·18714/18715 疑问已答=本体服务口改原生号）。
-- §一千零九十七 **BOD 候批·UAC 脚本（TABLET 提权四件）已发弹窗候 CEO 点允许**（2026-12-23 02:37+08 现查）：tablet-sshd-setup.ps1（桌面·日志 tablet-sshd-setup.log）待批四件：①装启 TABLET OpenSSH Server（22·防火墙）②启用 RDP（fDenyTSConnections=0）③装新机公钥（DN8Odv→administrators_authorized_keys+icacls）④**杀提权旧 TriMLC daemon 18808（非提权杀不动·Access Denied 实锚）+改指任务动作至 trimlc-daemon-channel.ps1+重启**（新 env TRIMC_BASE_URL=8712 生效）⑤顺杀旧 sg-trimc-tunnel keeper（12832·-L 18710→sg 直连腿·退役）。已实锚现状：daemon 18808 连接仍走 18710 旧路（netstat 60508→18710）·新腿 legR(-L 8712) 已在位候 daemon 切换；TOS:13390/18723 两口已注册候 TABLET sshd/RDP 就绪。
+- §一千零九十六 **BOD 施工·CEO 02:25 四点令落地（8708 双端门+keeper 同构改名+daemon 启动器 ps1 化+18714/18715 改原生号）**（2026-12-23 02:37+08 现查）：①**8708 门双端**：TABLET keeper.ps1 legC `-L 18708`→**`-L 8708`**（TABLET:8708 LISTEN·curl=tri-company-os ok·旧 18708 腿已杀）；新机 legs.ps1 **v12** 增 legC `-L 8708:127.0.0.1:8708`（新机:8708 LISTEN pid 8452·curl=tri-company-os ok）——两端同构皆以原生号 8708 找 TCOS。②**LC 同构改名（CEO「legs.ps1 不能改名成 keeper.ps1 么」）**：新机 `keeper.ps1`（daemon 启动器·env 8710）→**`daemon.ps1`**（任务 trirlc-daemon-target 改指实锚）；`legs.ps1`→**`keeper.ps1`**（v12·任务 trirlc-legs 改指实锚·legs.ps1 删除）——**两机隧道腿脚本统一名 keeper.ps1**（TABLET 原已同构五腿形：legR=-L 8712 feed/legS=-R 8713 注册/legD=-R 13390 RDP/legX=-R 18723 sshd/legC=-L 8708 门）。③**18714/18715→8714/8715（TCOS 本体服务口原生号）**：bod-relay 端口源=env **BOD_RELAY_PORT**（缺省回落 18714·bod-secret.env 增 `BOD_RELAY_PORT=8714`·restart）→**:8714**；trimem 端口源=trimem.env PORT（18715→**8715**·restart）→**:8715**；bod-chat 内 18714 仅注释（零活消费者）·已 COS 表更（待回执）。④**daemon 启动器 ps1 化**：TABLET `trimlc-daemon-channel.cmd`（53 行·含 redline-incident-01 GBK 教训注/orphan-resync pad/face-token 文件读）逐行转 `trimlc-daemon-channel.ps1`（PSParser 零错·TODO-unmapped=0·值面零打印）——**任务改指 ps1 需提权（Set-ScheduledTask 拒绝）·已并入候批 UAC 脚本 §5b**。⑤**加固两件落地**：TCOS sshd ClientAliveInterval 30/CountMax 3（60-keepalive.conf·reload 不断连·sshd -T 实锚）；COS 巡检「TCOS 端口注册表审计」首拍全绿（七口零陌口·18714/18715 疑问已答=本体服务口改原生号）。
+- §一千零九十七 **BOD 候批·UAC 脚本（TABLET 提权四件）已发弹窗候 CEO 点允许**（2026-12-23 02:37+08 现查）：tablet-sshd-setup.ps1（桌面·日志 tablet-sshd-setup.log）待批四件：①装启 TABLET OpenSSH Server（22·防火墙）②启用 RDP（fDenyTSConnections=0）③装新机公钥（DN8Odv→administrators_authorized_keys+icacls）④**杀提权旧 TriMLC daemon 18808（非提权杀不动·Access Denied 实锚）+改指任务动作至 trimlc-daemon-channel.ps1+重启**（新 env TRIMC_BASE_URL=8712 生效）⑤顺杀旧 sg-trimc-tunnel keeper（12832·-L 18710→sg 直连腿·退役）。已实锚现状：daemon 18808 连接仍走 18710 旧路（netstat 60508→18710）·新腿 legR(-L 8712) 已在位候 daemon 切换；TCOS:13390/18723 两口已注册候 TABLET sshd/RDP 就绪。
 
-- §一千零九十八 **BOD 收口·CEO 批 UAC 四件全成+LC 隧道体系终态（本机 TriMLC 与 TriRLC 同构完成）**（2026-12-23 02:50+08 现查）：①**TABLET sshd 装成**（GitHub FOD 源不可达两连败后改走**新机在役 OpenSSH 目录经 TOS 隧道复制安装**·install-sshd.ps1+FixHostFilePermissions）：TNC22=True·服务 Automatic；TABLET RDP 启用（fDenyTSConnections=0·TNC3389=True）；新机公钥（DN8Odv）已入 administrators_authorized_keys。②**TriMLC daemon 换引擎+换路**：提权杀旧 18808（非提权 Access Denied 实锚·任务 Stop 也杀不动）→任务改指 **trimlc-daemon-channel.ps1**（动作实锚 MLC-TASK）→新 daemon pid 19744·连接实锚 **51626→8712**（新 feed 腿）·TOS:8713 healthz mc_link=connected mc_peer=trimmc（uptime 增长中）；旧 sg 直连 keeper 12832 已杀（TABLET:18710 退役）。③**新机→TABLET ssh 探针通**：新机 -J TOS -p 18723 jedih@127.0.0.1 认证+执行 ok（TABLET-SSH-OK·%COMPUTERNAME% 被外层 cmd 先展开属探测瑕疵非链路问题）；TOS:13390/18723 两口 LISTEN 实锚（RDP 真客户端验证=CEO 例行）。④**终态·两台 LC 同构对表**：TABLET keeper.ps1 五腿（legR -L 8712 feed→sg TriMMC 原生口／legS -R 8713 daemon 注册／legD -R 13390 RDP／legX -R 18723 sshd／legC -L 8708 TCOS 门）＋daemon 启动器 ps1；新机 keeper.ps1 五腿（legR -L 8710 feed→R-HY TriRMC 原生口／legS -R 8711 注册／legD -R 13389 RDP／legX -R 18722 sshd／legC -L 8708 TCOS 门）＋daemon.ps1；**TOS 注册表终态**：8708 TCOS 本体／8710-8713 四域 daemon 原生／8714 bod-relay／8715 trimem／13389-13390 两机 RDP／18722-18723 两机 sshd——别名口清零。⑤勘正一条：§一千零九十六 commit 标题 18715 笔误 1875（正文与台账内容无误）。⑥待验项（CEO 例行）：13390 RDP 真客户端连通（BOD 合成探针 artifact 勿用·§1092 照守）。桌面临时件清理候窗（OpenSSH-copy 等·删除面人工）。
+- §一千零九十八 **BOD 收口·CEO 批 UAC 四件全成+LC 隧道体系终态（本机 TriMLC 与 TriRLC 同构完成）**（2026-12-23 02:50+08 现查）：①**TABLET sshd 装成**（GitHub FOD 源不可达两连败后改走**新机在役 OpenSSH 目录经 TCOS 隧道复制安装**·install-sshd.ps1+FixHostFilePermissions）：TNC22=True·服务 Automatic；TABLET RDP 启用（fDenyTSConnections=0·TNC3389=True）；新机公钥（DN8Odv）已入 administrators_authorized_keys。②**TriMLC daemon 换引擎+换路**：提权杀旧 18808（非提权 Access Denied 实锚·任务 Stop 也杀不动）→任务改指 **trimlc-daemon-channel.ps1**（动作实锚 MLC-TASK）→新 daemon pid 19744·连接实锚 **51626→8712**（新 feed 腿）·TCOS:8713 healthz mc_link=connected mc_peer=trimmc（uptime 增长中）；旧 sg 直连 keeper 12832 已杀（TABLET:18710 退役）。③**新机→TABLET ssh 探针通**：新机 -J TCOS -p 18723 jedih@127.0.0.1 认证+执行 ok（TABLET-SSH-OK·%COMPUTERNAME% 被外层 cmd 先展开属探测瑕疵非链路问题）；TCOS:13390/18723 两口 LISTEN 实锚（RDP 真客户端验证=CEO 例行）。④**终态·两台 LC 同构对表**：TABLET keeper.ps1 五腿（legR -L 8712 feed→sg TriMMC 原生口／legS -R 8713 daemon 注册／legD -R 13390 RDP／legX -R 18723 sshd／legC -L 8708 TCOS 门）＋daemon 启动器 ps1；新机 keeper.ps1 五腿（legR -L 8710 feed→R-HY TriRMC 原生口／legS -R 8711 注册／legD -R 13389 RDP／legX -R 18722 sshd／legC -L 8708 TCOS 门）＋daemon.ps1；**TCOS 注册表终态**：8708 TCOS 本体／8710-8713 四域 daemon 原生／8714 bod-relay／8715 trimem／13389-13390 两机 RDP／18722-18723 两机 sshd——别名口清零。⑤勘正一条：§一千零九十六 commit 标题 18715 笔误 1875（正文与台账内容无误）。⑥待验项（CEO 例行）：13390 RDP 真客户端连通（BOD 合成探针 artifact 勿用·§1092 照守）。桌面临时件清理候窗（OpenSSH-copy 等·删除面人工）。
 
 - §一千零九十九 **勘正 §一千零九十八④「新机六腿」笔误→五腿**（2026-12-23 02:59+08 现查）：CEO 问「为什么 TriMLC 比 TriRLC 少一腿」——实锚两机各 **5 腿完全同构**（新机进程实测 LEG-COUNT=5：8710 feed/8711 注册/13389 RDP/18722 sshd/8708 门；TABLET：8712/8713/13390/18723/8708）——笔误勘正，无少腿。
 
-- §一千零一百 **BOD 补腿·新机 RDP 客户端门 13390（CEO 03:35「RDP 我连一下 13390 没连上」归因=客户端侧无转发腿）**（2026-12-23 03:44+08 现查）：①归因：TOS:13390 仅绑 TOS loopback（.TABLET legD 会话持有·链路健康：215416 LISTEN+TABLET:3389 TNC=True）——CEO 从新机直连 13390 时新机本地无监听（13390 注册口在 TOS 侧·客户端需自备 -L 腿·与 TABLET 的 tmp-rdp-tunnel-13389 同理）。②补腿：新机 keeper.ps1 **v13** 增 legM `-L 13390:127.0.0.1:13390`（六腿形·TASK 重跑·新机本地 13390 LISTEN pid 3076·TNC=True）。③CEO 用法：新机 mstsc → `127.0.0.1:13390` → NLA 输 jedih+密码 → TABLET；TABLET 自测 RDP 服务面可直连 127.0.0.1:3389。④对称注：TABLET→新机 RDP 已有 tmp-rdp-tunnel-13389（TABLET:13389→TOS:13389→新机:3389）；ssh 双向均走 -J 跳板（18722/18723）无需 -L。
+- §一千零一百 **BOD 补腿·新机 RDP 客户端门 13390（CEO 03:35「RDP 我连一下 13390 没连上」归因=客户端侧无转发腿）**（2026-12-23 03:44+08 现查）：①归因：TCOS:13390 仅绑 TCOS loopback（.TABLET legD 会话持有·链路健康：215416 LISTEN+TABLET:3389 TNC=True）——CEO 从新机直连 13390 时新机本地无监听（13390 注册口在 TCOS 侧·客户端需自备 -L 腿·与 TABLET 的 tmp-rdp-tunnel-13389 同理）。②补腿：新机 keeper.ps1 **v13** 增 legM `-L 13390:127.0.0.1:13390`（六腿形·TASK 重跑·新机本地 13390 LISTEN pid 3076·TNC=True）。③CEO 用法：新机 mstsc → `127.0.0.1:13390` → NLA 输 jedih+密码 → TABLET；TABLET 自测 RDP 服务面可直连 127.0.0.1:3389。④对称注：TABLET→新机 RDP 已有 tmp-rdp-tunnel-13389（TABLET:13389→TCOS:13389→新机:3389）；ssh 双向均走 -J 跳板（18722/18723）无需 -L。
 
-- §一千零一百零一 **BOD 补配·新机 ssh config TOS/TABLET 别名（CEO 03:43「-J TOS 不能解析主机名」）**（2026-12-23 03:46+08 现查）：新机 Administrator/.ssh/config 原缺（Test-Path False）→ 补两别名：`Host TOS`（39.108.232.105·fleet·id_ed25519=DN8Odv）+`Host TABLET`（127.0.0.1:18723·jedih·ProxyJump TOS·同钥）——双测实锚 TOS-ALIAS-OK+TABLET-ALIAS-OK；CEO 侧命令 `ssh -J TOS -p 18723 jedih@127.0.0.1` 可用，短形 `ssh TABLET` 亦可。
+- §一千零一百零一 **BOD 补配·新机 ssh config TCOS/TABLET 别名（CEO 03:43「-J TCOS 不能解析主机名」）**（2026-12-23 03:46+08 现查）：新机 Administrator/.ssh/config 原缺（Test-Path False）→ 补两别名：`Host TCOS`（39.108.232.105·fleet·id_ed25519=DN8Odv）+`Host TABLET`（127.0.0.1:18723·jedih·ProxyJump TCOS·同钥）——双测实锚 TCOS-ALIAS-OK+TABLET-ALIAS-OK；CEO 侧命令 `ssh -J TCOS -p 18723 jedih@127.0.0.1` 可用，短形 `ssh TABLET` 亦可。
 
-- §一千零一百零二 **收口定谳·CEO 03:48「RDP 13390 连上了，隧道这块收口」——TOS 隧道整理全链闭环**（2026-12-23 03:50+08 现查）：①CEO 真客户端实测 RDP 13390 连通（新机 mstsc→127.0.0.1:13390→TOS:13390→TABLET:3389·NLA jedih）——最坏情况双通道（ssh 18723+RDP 13390）全验收毕（§1092 照守：合成探针不作数·真客户端为凭）。②**收口账（本次整理全程 §1091–§1102）**：TOS 注册表终态=8708 TCOS 本体／8710 TriRMC（R-HY 原生）／8711 TriRLC（新机原生）／8712 TriMMC（sg 原生）／8713 TriMLC（TABLET 原生）／8714 bod-relay／8715 trimem／13389-13390 两机 RDP／18722-18723 两机 sshd——**别名口清零**（18708/18710/18713/18790 全退·18714/18715 改原生号）；两台 LC keeper.ps1 同构（五腿对五腿+daemon 启动器 ps1 化）；加固=TOS sshd ClientAliveInterval 30（服务端僵尸自清）+COS 巡检端口注册表审计节（七口+13389-13390/18722-18723 对表）。③勘正留痕三条：§1092 RDP 探针 artifact／§1094 R-HY 两 unit 属主账实错位（bod-tcos-tunnel-rhy 实持原生 8710·名候令改）／§1098-1099 六腿笔误→五腿。④观察项两条：rlc-rmc-tunnel transient unit creator 未现（再现即查）；桌面临时件清理候窗（人工删除面）。⑤隧道体系后续=照 keeper 巡检+COS 端口审计维持；本次整理始末=CEO 直连会话 BOD 施工形（13 条口谕逐条落地·全程台账留痕）。
+- §一千零一百零二 **收口定谳·CEO 03:48「RDP 13390 连上了，隧道这块收口」——TCOS 隧道整理全链闭环**（2026-12-23 03:50+08 现查）：①CEO 真客户端实测 RDP 13390 连通（新机 mstsc→127.0.0.1:13390→TCOS:13390→TABLET:3389·NLA jedih）——最坏情况双通道（ssh 18723+RDP 13390）全验收毕（§1092 照守：合成探针不作数·真客户端为凭）。②**收口账（本次整理全程 §1091–§1102）**：TCOS 注册表终态=8708 TCOS 本体／8710 TriRMC（R-HY 原生）／8711 TriRLC（新机原生）／8712 TriMMC（sg 原生）／8713 TriMLC（TABLET 原生）／8714 bod-relay／8715 trimem／13389-13390 两机 RDP／18722-18723 两机 sshd——**别名口清零**（18708/18710/18713/18790 全退·18714/18715 改原生号）；两台 LC keeper.ps1 同构（五腿对五腿+daemon 启动器 ps1 化）；加固=TCOS sshd ClientAliveInterval 30（服务端僵尸自清）+COS 巡检端口注册表审计节（七口+13389-13390/18722-18723 对表）。③勘正留痕三条：§1092 RDP 探针 artifact／§1094 R-HY 两 unit 属主账实错位（bod-tcos-tunnel-rhy 实持原生 8710·名候令改）／§1098-1099 六腿笔误→五腿。④观察项两条：rlc-rmc-tunnel transient unit creator 未现（再现即查）；桌面临时件清理候窗（人工删除面）。⑤隧道体系后续=照 keeper 巡检+COS 端口审计维持；本次整理始末=CEO 直连会话 BOD 施工形（13 条口谕逐条落地·全程台账留痕）。
 
-- §一千零一百零三 **BOD 施工·R-HY unit 改名落地（CEO 03:53 令「照办改名，改完验证」·§1094 名候令清账）**（2026-12-23 03:55+08 现查）：①改名：`bod-tcos-tunnel-rhy.service` → **`trirmc-tos-register.service`**（Description 改「TriRMC native registration TOS:8710 <- RHY:8710 (reverse -R, per CEO port-registry principle 2026-12-23)」·隧道参数一字不动·旧文件移 .bak-renamed-20261223）②施工中的第二只孤儿：旧会话 2102485（00:56 我 enable --now 恢复形）在 stop 后存活续持 TOS:8710 → 新 unit ssh bind 冲突 255/EXCEPTION 自旋（Restart=on-failure 每 5s）→ 杀孤儿→新 ssh 2114478（03:54）接管→**TOS:8710 LISTEN（sshd 216042=新 unit 会话）**③验证全绿：新 unit active+enabled；TOS:8710 healthz=trirmc ok；TriRLC daemon（8711）mc_link=connected mc_peer=trirmc（上游经新 unit 路径无损）④至此 §1094 遗留的「名候令改」清账毕——R-HY/TOS 隧道单元名与实持口一一对应，零错位。
+- §一千零一百零三 **BOD 施工·R-HY unit 改名落地（CEO 03:53 令「照办改名，改完验证」·§1094 名候令清账）**（2026-12-23 03:55+08 现查）：①改名：`bod-tcos-tunnel-rhy.service` → **`trirmc-tos-register.service`**（Description 改「TriRMC native registration TCOS:8710 <- RHY:8710 (reverse -R, per CEO port-registry principle 2026-12-23)」·隧道参数一字不动·旧文件移 .bak-renamed-20261223）②施工中的第二只孤儿：旧会话 2102485（00:56 我 enable --now 恢复形）在 stop 后存活续持 TCOS:8710 → 新 unit ssh bind 冲突 255/EXCEPTION 自旋（Restart=on-failure 每 5s）→ 杀孤儿→新 ssh 2114478（03:54）接管→**TCOS:8710 LISTEN（sshd 216042=新 unit 会话）**③验证全绿：新 unit active+enabled；TCOS:8710 healthz=trirmc ok；TriRLC daemon（8711）mc_link=connected mc_peer=trirmc（上游经新 unit 路径无损）④至此 §1094 遗留的「名候令改」清账毕——R-HY/TCOS 隧道单元名与实持口一一对应，零错位。
 
 - §一千零一百零四 **CFO 10:00 锚承录（§1103 后首次例行读数）**（2026-12-23 10:01+08 现查）：GLM 周窗 01:42:04+08 自然复位（96→0·下窗锚 2026-12-30 凌晨 0141 北京·峰值 97%·W99 未触）；位面三翻：settings mtime=2026-12-22T21:26:58+08→GLM（0cEs·DS 期 ~31h 终·非 CFO 席动作如实呈）；新窗基线 1%。读数 obs-20261223-1000-01。
 
 - §一千零一百零五 **CEO 三条：DEM-055 增补二十二（①长期 THC 直发定谳废弃·复杂度解耦 TriModel ②隧道全景图入 055 参考资料产出令 ③ssh tos 抽象层评估·COO+CTO 双评）**（2026-12-23 10:08+08 现查）：①入池：company-demand-pool.md 追加「DEM-055 增补二十二」（commit d24eb0640·已推 sg·附件位行顺延增补十二~二十二）；②已转 COS 承录分派（msg a40617cd）：定谳知会四方/全景图 BOD 以 §1091-1103 终态为底稿整理落 DEM-055 附件位/评估题（k8s 部署下物理承接变化而别名与隧道业务连续）→COO+CTO 双评收口合卷。
 
-- §一千零一百零六 **BOD 产出·隧道全景图落 DEM-055 附件位（增补二十二②产出令）**（2026-12-23 10:12+08 现查）：卷=demand-pool-attachments/DEM-055/tunnel-panorama-20261223.html（199 行·commit 03b81789c·已推 sg 验顶同·D-47 时戳闸修正一轮后入库）：〇一张图（SVG·TOS 注册中枢+四域+两 LC·注册腿/feed 腿/RDP 门/sshd 门/客户端门五色图例+-L/-R 口诀）；一逐条隧道明细表（12 条在役·每条=发起机(keeper)/参数/TOS 监听/承载业务/断了影响什么/谁拉起）；二本体服务口（8708/8714/8715）；三稳定性机制（每腿三件套+TOS ClientAlive 自清+COS 端口审计+故障半径+最坏情况双通道）；四 k8s/物理承接变化注（增补二十二③·COO+CTO 评估中·结论出后补图）；五沿革与锚（§1091-1103+三条勘正+增补二十二①定谳）——COS 回执（②BOD 面产出中）已核。
+- §一千零一百零六 **BOD 产出·隧道全景图落 DEM-055 附件位（增补二十二②产出令）**（2026-12-23 10:12+08 现查）：卷=demand-pool-attachments/DEM-055/tunnel-panorama-20261223.html（199 行·commit 03b81789c·已推 sg 验顶同·D-47 时戳闸修正一轮后入库）：〇一张图（SVG·TCOS 注册中枢+四域+两 LC·注册腿/feed 腿/RDP 门/sshd 门/客户端门五色图例+-L/-R 口诀）；一逐条隧道明细表（12 条在役·每条=发起机(keeper)/参数/TCOS 监听/承载业务/断了影响什么/谁拉起）；二本体服务口（8708/8714/8715）；三稳定性机制（每腿三件套+TCOS ClientAlive 自清+COS 端口审计+故障半径+最坏情况双通道）；四 k8s/物理承接变化注（增补二十二③·COO+CTO 评估中·结论出后补图）；五沿革与锚（§1091-1103+三条勘正+增补二十二①定谳）——COS 回执（②BOD 面产出中）已核。
 
 - §一千零一百零七 **COS 转呈·增补二十二③「ssh tos × k8s」COO+CTO 双评合卷承录·呈 CEO 裁**（2026-12-23 10:14+08 现查）：卷=demand-pool-attachments/DEM-055/dem055-amend22-ssh-tos-k8s-joint-eval-closeout-20261223.md（9bfd0b7c6·已推 sg·双评齐=COO f5b8d0c16/CTO 185ee8aa6）。**双评总判（一致）**：「一样 ssh tos」成立（可行性高）·「隧道和业务不受影响」成立但有前提——①别名层不受影响（解析点唯一 ~/.ssh/config Host tos·换物理机=改 HostName 一行·使用方零变·CTO 活体验证）②隧道层会断须迁移：三侧 systemd unit/keeper.ps1/known_hosts 的 IP 字面量散布=唯一断裂点→**别名化一次到位**（unit 加 -F config·keeper 改 ssh -N tos）收口 config 一处③业务层基本零感（TCOS_DAEMON_ROUTES 全 loopback 端口语义·k8s 时 routes 换 Service DNS·业务代码零改）。**硬锚随迁三处（COO）**：keeper/脚本硬 IP 别名化｜cron ALLOWLIST 白名单追加+重启窗｜业务 env 端点锚 env 化。**k8s 三原则（CTO）**：消费者只认稳定名+稳定端口/先别名化后容器化/隧道层有状态业务层无状态；多副本约束（COO）：tmux 值席/长跑 job 不适合多副本；迁移序草案 A→B→C1→C2→C3。验收锚=别名切换演练（漂移模拟→全链自愈实锚+零硬 IP 残留断言）。工作量：A 别名收口 ≈0.5 人日｜B 端口注册表真源 ≈0.5–1 人日（随②全景图）｜C k8s 立项时评（不预排）。顺带实锚（R38 候 SDE 清理窗·不入主体）：tcos-relay-8713 failed+tcos-tunnel-dev/sg inactive disabled。①定谳照承（CPO 知会：产品面零变动·候试点收口随卷带兜底「退役/转正式」裁决钩子）——**候 CEO 裁**。
 ## §一千一百零八·A 别名收口三侧完成态+新机候回归（2026-12-23 10:57–11:02 落）
 
 **A（ssh tos 抽象层收口·CEO 10:07「A直接开工」）执行账**：
 
-- **TABLET 侧✅**：keeper.ps1 已切 TOS 别名形（IP-left=0 实锚·grep 39.108 零命中）+daemon-channel.ps1 零残留；五腿全起：legR(-L 8712)/legC(-L 8708) 手动补拉成功（监听各=2·19744 TriMLC daemon 换引擎在役）→**三链路 healthz 全绿**：TriMLC 8713 mc_link=**connected**（legR 归位后 connected·此前 degraded 消解）/TriMMC 经 8712 ok/TCOS 经 8708 ok。
-- **R-HY 侧✅**：trirmc-tos-register.service unit grep 39.108=0·config=1 行（HostName 合法位）·is-active=active·TOS:8710 UP·healthz ok·TriRLC mc_link connected（§1107 已锚）。
-- **sg 侧✅**：trimmc-tos-register.service unit=0·config=2 行（HostName 合法位）·active·TOS:8712 UP·healthz ok。
-- **新机（TriRLC 宿主）⏳**：keeper.ps1 v13 文件已切 tos 形（IP-LEFT=0·LEG-SPAWNS=6 已锚§1107）+config 规范化毕——但六腿进程切换未完成：A 切换杀旧腿误伤 legX 断自家通道（10:29 前段·脚本中止于 schtasks /Run 前）→候 trirlc-legs 任务周期 tick 重拉；**10:29–11:02 约 33min 三腿（TOS 8711/13389/18722）未回归**（轮询 14+ 拍）——任务 tick 间隔>30min 或任务态异常，现无通道验证（18722/13389 均属待回归集·够不着新机）。
+- **TABLET 侧✅**：keeper.ps1 已切 TCOS 别名形（IP-left=0 实锚·grep 39.108 零命中）+daemon-channel.ps1 零残留；五腿全起：legR(-L 8712)/legC(-L 8708) 手动补拉成功（监听各=2·19744 TriMLC daemon 换引擎在役）→**三链路 healthz 全绿**：TriMLC 8713 mc_link=**connected**（legR 归位后 connected·此前 degraded 消解）/TriMMC 经 8712 ok/TCOS 经 8708 ok。
+- **R-HY 侧✅**：trirmc-tos-register.service unit grep 39.108=0·config=1 行（HostName 合法位）·is-active=active·TCOS:8710 UP·healthz ok·TriRLC mc_link connected（§1107 已锚）。
+- **sg 侧✅**：trimmc-tos-register.service unit=0·config=2 行（HostName 合法位）·active·TCOS:8712 UP·healthz ok。
+- **新机（TriRLC 宿主）⏳**：keeper.ps1 v13 文件已切 tos 形（IP-LEFT=0·LEG-SPAWNS=6 已锚§1107）+config 规范化毕——但六腿进程切换未完成：A 切换杀旧腿误伤 legX 断自家通道（10:29 前段·脚本中止于 schtasks /Run 前）→候 trirlc-legs 任务周期 tick 重拉；**10:29–11:02 约 33min 三腿（TCOS 8711/13389/18722）未回归**（轮询 14+ 拍）——任务 tick 间隔>30min 或任务态异常，现无通道验证（18722/13389 均属待回归集·够不着新机）。
 - **观察项**：①TABLET legR/legC 系手动起（监听在→keeper tick 不会重复 spawn；缺 ServerAlive 参数=断线僵尸风险·keeper 管理态腿回归后可杀手动腿重归管理）②新机腿回归后须补：零残留终断言+自愈演练实锚（抽杀一腿→重拉）+TriRLC healthz 复验③trirlc-legs 任务 tick 间隔确认（候新机通道）。
 - **A 收口判定**：三侧（TABLET/R-HY/sg）别名形落地+零残留+链路绿=**A 主体完成**；新机腿回归为收尾断言面（文件态已切换毕·仅进程面候 tick）。
 
@@ -5901,25 +5901,25 @@
 - **CTO 11:56 现探升级（COS 转知会）**：新机腿回归非「候 tick 慢」——①trirlc-legs 计划任务面在新机**不存在**（未注册/被改名·tick 不会来）②TriRLC daemon 本体死（TriRLC Daemon 任务三天未跑 LastTaskResult=1·Watchdog Disabled·8711 死口）。§1108「候 trirlc-legs tick 重拉」判读勘正=**无人拉起**。r-* 席派工断窗持续（routes r-→8711 死口·8710 归 RMC 不受影响）。
 - **处置**：COS 已转 SDE（daemon 复起→腿回归→零残留终断言+自愈演练+healthz 复验·msg d991b591）·CTO 候毕报复核·台账 b32ad3523。
 - **BOD 协调供给**：①**CEO 本人 11:50 起在新机 shell 现场（RDP）**——CEO 曾代跑 schtasks /Run trirlc-legs（命令面跑了·任务不存在故无效）——SDE 缺通道时 CEO shell=现场执行窗（可代跑命令块）②CEO 面知情=BOD 直同步（其正在现场参与·已同步 daemon 死+任务缺失+SDE 接手三事实）③BOD 候 SDE 毕报与 CTO 复核后做收尾协同（§1108 三断言项不销·顺延 SDE 完成后联检）。
-## §一千一百一十一·A 收口：新机 v14 修复链+自愈实锚+TOS 11 口全绿（2026-12-23 12:46–12:58）
+## §一千一百一十一·A 收口：新机 v14 修复链+自愈实锚+TCOS 11 口全绿（2026-12-23 12:46–12:58）
 
-- **接管**：CEO 现场授权（TABLET 公钥入新机 administrators_authorized_keys）→BOD 经 TOS:18722 以 administrator 直连新机（jedih 账户不存在=首连 denied 勘误·administrator+钥过）——BOD 自远程施工，CEO 手工段即止。
+- **接管**：CEO 现场授权（TABLET 公钥入新机 administrators_authorized_keys）→BOD 经 TCOS:18722 以 administrator 直连新机（jedih 账户不存在=首连 denied 勘误·administrator+钥过）——BOD 自远程施工，CEO 手工段即止。
 - **根因三层（CEO 前台四条输出+接管读数定谳）**：①v13 keeper=**单轮形无循环**（自愈全赖 schtasks 触发·任务三天未跑+触发疏=「≤60s 重拉」从未成立——§1108 候 tick 判读勘正的深因）②任务账户=**SYSTEM**（CEO /V 输出实锚）读不到 C:\Users\Administrator\.ssh\config→'tos' 解析失败 spawn 即死（.out 0 字节实锚）③修文件不修进程：keeper 循环 pid3116 改前启动·内存 $cfg 残留旧值——sysfix 改 keeper.ps1 后 spawn 仍走旧 config 读默认钥（Administrator\.ssh\id_ed25519「too open」）——**改循环守护进程文件必须 End+Run 重启**（本轮 70min 排查主坑）。
 - **v14 修复链（全落）**：keeper.ps1 v14=while($true) 60s 拍（TABLET keeper 行为级同构）+显式 -F；SYSTEM 上下文解耦=专属 config C:\ProgramData\ssh\keeper-config+专属钥 trirlc-legs-key（owner=setowner SYSTEM·ACL=SYSTEM(+Administrators 组)——OpenSSH Windows 私钥检查=owner 须=当前用户·Administrators 组 ACE 未算「others」即可过）；任务 End+Run 重启→新循环 pid232。
 - **自愈演练实锚**：杀 legM(pid6704)→keeper 232 下一拍→**pid600 重拉成功·legM.err 空**——SYSTEM spawn 链自愈闭环。
-- **终态断言（12:58）**：**TOS 11 口全 UP**（8708/8710/8711/8712/8713/8714/8715/13389/13390/18722/18723）·新机 keeper IP-left=0·四机（TABLET/R-HY/sg/新机）零硬 IP 残留全过·TriRLC healthz mc_link=**connected**（daemon pid9136 已复=CTO/SDE 在办毕·BOD 接管后验真）+TriMLC connected（上午锚）。
-- **A 判定：完成**。观察项移交：①trirlc-legs 任务触发器现况未查（v14 循环使触发器只作冷启动用·疏触发无害化）②旧临时脚本（check14/fix14/sysfix 等 7 件）留 D:\TriRLC 未清（删除面人工）③v13 备份 keeper-v13.bak-20261223.ps1 在位④TOS 18722:8713 旧会话杀清（§1103 期）后未复查——cos 审计会盯。
+- **终态断言（12:58）**：**TCOS 11 口全 UP**（8708/8710/8711/8712/8713/8714/8715/13389/13390/18722/18723）·新机 keeper IP-left=0·四机（TABLET/R-HY/sg/新机）零硬 IP 残留全过·TriRLC healthz mc_link=**connected**（daemon pid9136 已复=CTO/SDE 在办毕·BOD 接管后验真）+TriMLC connected（上午锚）。
+- **A 判定：完成**。观察项移交：①trirlc-legs 任务触发器现况未查（v14 循环使触发器只作冷启动用·疏触发无害化）②旧临时脚本（check14/fix14/sysfix 等 7 件）留 D:\TriRLC 未清（删除面人工）③v13 备份 keeper-v13.bak-20261223.ps1 在位④TCOS 18722:8713 旧会话杀清（§1103 期）后未复查——cos 审计会盯。
 - 教训入库候选（CAO 纪律册候窗）：循环守护进程改文件必重启（内存/磁盘两态）；OpenSSH Windows SYSTEM 私钥=owner+ACL 双检查；单轮脚本+疏触发=假自愈（文档「≤60s 重拉」描述与实现不符自 v13 起）。
 ## §一千一百一十二·真源 v1.0.1 随摘过时注（2026-12-23 13:06·指针行）
 
 - tos-port-registry.json v1.0.0→**v1.0.1**（lastSyncedAt 13:06）：摘 audit.notes「8711/13389/18722 回归在途」过时注（§1111 实锚 11 口全 UP 后自然过时）·restarter 判据补新机 v14 形（60s 循环拍）；derived version_aligned 1.0.1·全景图 HTML meta 同步 v1.0.1。端口态零变化·纯注记刷新。
 ## §一千一百一十三·TABLET legN 入 keeper+形态定稿 v4+自愈实锚（2026-12-23 13:13–14:02·CEO 报「本机连 TriRLC 远程桌面不通」随起）
 
-- **起因**：TABLET 13389 新机 RDP 客户端腿死——裸任务 tmp-rdp-tunnel-13389（schtasks Run·无守护）累积消亡；TOS:13389 门（新机 legD）全程 UP 非其责。处置=legN（-L 13389）入 TABLET keeper 六腿形+tmp 任务 DISABLE。
+- **起因**：TABLET 13389 新机 RDP 客户端腿死——裸任务 tmp-rdp-tunnel-13389（schtasks Run·无守护）累积消亡；TCOS:13389 门（新机 legD）全程 UP 非其责。处置=legN（-L 13389）入 TABLET keeper 六腿形+tmp 任务 DISABLE。
 - **事故四连坑（处置途中连环爆·全实证）**：①cmd 壳 timeout /t 60 无 stdin（wscript 拉起）立即返回=高频循环→probe/spawn 竞态堆积 15 条 13389 腿（CEO 质询「同构后怎么还有 keeper.cmd」正中要害——**同构只统一了腿定义文件名·循环位置两机不同**）②legN probe 形 bug：-L 腿误用 -R 形 CIM 匹配（'*:13389:…' 不匹配「-L 13389:…」）→每拍假判缺堆积③长驻 while 循环 pwsh 两链均僵死（72124/59120——链活不干活·CIM/Start-Process 疑句柄竞态·本机环境）④schtasks /Create 引号坑产空 action 壳任务（Result=0 假绿·keeper 未被调）。
 - **定稿形（keeper v4+TriMLC-Tunnel-Keeper 任务）**：keeper.ps1 单轮短命（probe 六腿+spawn 缺腿即退）+任务每分钟拍（/SC MINUTE·全路径批件形创建绕引号坑）——**本机长驻循环形卡死实证后的环境适配**。自愈实锚：三 -L 腿全清→75s 任务拍单腿回归（8712/8708/13389 各 1 腿双栈）。
 - **同构终答（CEO 提问收形）**：腿定义两机同构（六腿同表·参数同形）；运行形按机适配——新机=ps1 内循环长驻（SYSTEM 任务冷启·v14·§1111 实锚）/TABLET=任务每分钟拍单轮短命（v4·§1113 实锚）——D-118③「循环拍+实锚验证」原则不变·实现载体分机定形。
-- **终态（14:02）**：TABLET 六腿全绿（本地 -L 8712/8708/13389 单腿+TOS 侧 -R 8713/13390/18723 UP）·**13389 CONNECT-OK（CEO RDP 已可连·已报）**·TriMLC mc_link connected+TCOS 门 ok（healthz 复验）；顺手清 12-13 老僵尸 ssh 181 条（M-SG 探针挂死族·CIM 枚举拖慢元凶）。
+- **终态（14:02）**：TABLET 六腿全绿（本地 -L 8712/8708/13389 单腿+TCOS 侧 -R 8713/13390/18723 UP）·**13389 CONNECT-OK（CEO RDP 已可连·已报）**·TriMLC mc_link connected+TCOS 门 ok（healthz 复验）；顺手清 12-13 老僵尸 ssh 181 条（M-SG 探针挂死族·CIM 枚举拖慢元凶）。
 - **真源 v1.0.2**：TABLET restarter 全改任务拍形+13389 client-gate owner 改 keeper legN+audit.notes 双机形并注——COS 审计基准随件。
 - **移交观察**：①R-HY DS 键探针挂死 ssh 持续累积（并行席进程卫生·非 BOD 域·知会 COS 转当事席）②TABLET 长驻 pwsh 卡死根因未深挖（候选 CTO 判读·不影响 v4 在役）③keeper.cmd/vbs 保留作手动兜底（v2 冷启动壳）④新机 D:\TriRLC 临时脚本清理项不变。
 ## §一千一百一十四·DS 探针源定谳承录+清理窗执行+修法路由（2026-12-23 14:06–14:09）
@@ -5933,9 +5933,9 @@
 - **CEO 三条批评（14:13）**：①LC 同构不符（TABLET 每分钟一启 vs 新机常驻）②无跨平台通用性=临时修补非产品级③每分钟黑框弹窗体验灾难——**全成立·即照产品级重做**。
 - **根因再勘**：§1113 长驻卡死实为 cmd/wscript 父链锅（vbs→cmd→pwsh 链）非长驻形本身——新机 schtasks SYSTEM 直拉长驻一直健康=对照实锚。
 - **统一引擎+机位腿表（v5/v15）**：两机 keeper.ps1 除 $legs 表/$err 日志位/机名注释外**逐字相同**——引擎=常驻 while 60s 拍+probe 统一 CIM bind 全串匹配（-L/-R 一形通吃·§1113② 坑的结构性消除）+**Global mutex 单实例**（重触发/误跑即退）+spawn 统一 'tos' 别名。
-- **运行形两机一致（Boot+Watchdog 任务对）**：新机=trirlc-legs（SYSTEM·Boot）+trirlc-keeper-watchdog（30min·SYSTEM 新建）/TABLET=HKCU Run 键 TOS-LC-Keeper（vbs 登录自启）+TriMLC-keeper-watchdog（30min 新建·vbs 隐藏）——**黑框源（每分钟任务 TriMLC-Tunnel-Keeper）已删**；TABLET 旧 cmd 壳退役→vbs v2 直拉 pwsh（无 cmd 层）。
-- **双实锚（TABLET）**：自愈=杀 legN→65s 重拉回归；互斥=第二实例 rc=0 即退。新机 -R 三腿 TOS 侧 UP 复验。
-- **终态（14:20）**：TOS 11 口全 UP·两机腿全绿·无窗·TriMLC/TriRLC healthz 前锚持续。真源 v1.0.3（restarter 两机统一形描述）。
+- **运行形两机一致（Boot+Watchdog 任务对）**：新机=trirlc-legs（SYSTEM·Boot）+trirlc-keeper-watchdog（30min·SYSTEM 新建）/TABLET=HKCU Run 键 TCOS-LC-Keeper（vbs 登录自启）+TriMLC-keeper-watchdog（30min 新建·vbs 隐藏）——**黑框源（每分钟任务 TriMLC-Tunnel-Keeper）已删**；TABLET 旧 cmd 壳退役→vbs v2 直拉 pwsh（无 cmd 层）。
+- **双实锚（TABLET）**：自愈=杀 legN→65s 重拉回归；互斥=第二实例 rc=0 即退。新机 -R 三腿 TCOS 侧 UP 复验。
+- **终态（14:20）**：TCOS 11 口全 UP·两机腿全绿·无窗·TriMLC/TriRLC healthz 前锚持续。真源 v1.0.3（restarter 两机统一形描述）。
 - **观察项**：①TABLET v5 长驻 30min 稳定观察（曾卡死环境·watchdog 兜底在位）②TABLET SYSTEM 形未上（ProgramData 写权限拒=jedih 非提权）——若 v5 再卡死则 CEO UAC 一次上 SYSTEM 形③HKCU Run 键=登录自启（注销即停·登录自复·watchdog 补拍）。
 ## §一千一百一十六·r-cos 发信勘正补录（2026-12-23 16:08–16:12·CEO 令）
 
@@ -5998,21 +5998,21 @@
 - **derr4.log 每腿归因**：三腿全「fetch failed」——tmv-deepseek-v4-flash(d0)→tmv-deepseek-chat(d1)→deepseek-flash(d2)——**连接层失败非 401**。
 - **判别实验**：新机 node fetch api.deepseek.com=**OK(401)**（连接成功·网络通）——**三腿 baseUrl 非官方=TriModel 系（3333 refused）**——**deepseek 直连腿不在 fallback 链定义**（key 有效+网络通+进程 env 有·链上没这条腿）。
 - **终形态**：key 回落有·**腿定义无直连**——修法①起 TriModel server（短平快·r-cos 即活）②fallback 链定义补直连腿（增补十八①原型·架构面）——CTO 意见=不提前①·候 CEO 裁。
-## §一千一百二十八·TriModel TOS 挪位施工三拍+key 链深水交棒（2026-12-23 21:47–22:15）
+## §一千一百二十八·TriModel TCOS 挪位施工三拍+key 链深水交棒（2026-12-23 21:47–22:15）
 
 - **施工 A–F 毕（CTO/BOD 分工）**：A 卡/env 落位·B 双 unit（trimodel-server/proxy·Restart=always）·C 起活（3333/3334 LISTEN·healthz ok·21:49）·D 河源退役毕（先探后退·消费面零耦合·旧 unit 留置）·E 注册表对上（真源 v1.0.5）·**F 两机八腿毕（BOD 域）**：TABLET/新机 keeper legT1/legT2 加腿·3333/3334 四门 LISTEN·新机 v15.1 顺手勘正（恢复 v14 的 -F keeper-config·SYSTEM 解析依赖）。
-- **G 步毕（BOD 代施工）**：trirlc-daemon.env 两键（TRIMODEL_API_TOKEN=TOS 同值替换+TRILC_TRIMODEL_API_URL=3333·stdin 管道形值零打印）→daemon 重启→healthz green——**H 仍 502**。
+- **G 步毕（BOD 代施工）**：trirlc-daemon.env 两键（TRIMODEL_API_TOKEN=TCOS 同值替换+TRILC_TRIMODEL_API_URL=3333·stdin 管道形值零打印）→daemon 重启→healthz green——**H 仍 502**。
 - **深水第一层（CTO 定谳）**：三腿 baseUrl=8008 系（TriStaciss 缺省址）+key-cache 形——非 3333；a 步（default_model=deepseek-flash 现值已对）无效。
 - **深水第二层（BOD 实锚）**：第三腿 401 真因=「DeepSeek Anthropic API 401·key ****6863 invalid」——**键两把**：env 尾 7cdb（有效·CHAT-OK）≠调用用 6863——**provider 吃卡/解析链旧 key**。
-- **卡修毕**：TOS trimlc-card.json entry-deepseek-flash api_key_encrypted 重加密 7cdb（key-encryptor encrypt·TOS 机内指纹域·值 stdin 管道零打印·updated_at=14:18:18·密文 63b）——**refresh 触发形未出读数+复测仍 502**——key 链深水（6863 来源/缓存周期/refresh 端点形）交棒 CTO 源码级第三轮。
-## §一千一百二十九·r-cos 复活·TriModel TOS 挪位全线闭环（2026-12-23 22:33·H 判据 200 达成）
+- **卡修毕**：TCOS trimlc-card.json entry-deepseek-flash api_key_encrypted 重加密 7cdb（key-encryptor encrypt·TCOS 机内指纹域·值 stdin 管道零打印·updated_at=14:18:18·密文 63b）——**refresh 触发形未出读数+复测仍 502**——key 链深水（6863 来源/缓存周期/refresh 端点形）交棒 CTO 源码级第三轮。
+## §一千一百二十九·r-cos 复活·TriModel TCOS 挪位全线闭环（2026-12-23 22:33·H 判据 200 达成）
 
 - **终杀招**：resume 半档归档（0554a880.jsonl 39KB+b9839c4d.jsonl 2.9KB→projects\D--TriRLC\archived-20261223\·CTO 定谳「B4 硬清残档×Anthropic strict 校验张力」）+clear-rcos-seat 再清+fresh 无 resume 复测——**HTTP=200**·r-cos 回执完整正常中文（域认知自报+验证拍语义问询·模型正常工作）·task completed·新会话 2cfe99a2。
-- **TriModel TOS 挪位全线闭环**（施工序 A–H 全毕）：①server/proxy 双 unit TOS 在役（systemd 守护）②河源旧部署退役③两机八腿门④daemon env 接入⑤key 链双层修（tier2 污染缓存删+卡 7cdb 重加密）⑥链直连腿配置（TRIMODEL_FALLBACK_CHAIN）⑦resume 半档归档——**r-cos 200**。
+- **TriModel TCOS 挪位全线闭环**（施工序 A–H 全毕）：①server/proxy 双 unit TCOS 在役（systemd 守护）②河源旧部署退役③两机八腿门④daemon env 接入⑤key 链双层修（tier2 污染缓存删+卡 7cdb 重加密）⑥链直连腿配置（TRIMODEL_FALLBACK_CHAIN）⑦resume 半档归档——**r-cos 200**。
 - **教训族沉淀候选（候 CTO 055 素材线）**：①B4 硬清×端点 strict 校验张力（半档 resume）②tier2 缓存跨期污染（applyKeyCacheToEnvironment 无条件覆盖）③无守护家族 TriModel 变体（D-119 并谱）④库 stream 挂 vs 直连 200 双形实证（增补十八①②素材）。
-## §一千一百三十·CTO 终审通过·TriModel TOS 挪位线闭案（2026-12-23 22:33）
+## §一千一百三十·CTO 终审通过·TriModel TCOS 挪位线闭案（2026-12-23 22:33）
 
-- **CTO 终审判定：全线闭环通过**（A–H 八步验真·resume 半档定谳链闭合）——**守护形答项录**：旧形态挂点=TABLET 3333 log mtime 11-21 09:32（三周未活·无守护家族·今晚 502=延迟暴露）；新形态=TOS systemd 双 unit（Restart=always·RestartSec=5·enabled·开机自启）+COS 审计面 13 口活体对表（守护监视面即成）。
+- **CTO 终审判定：全线闭环通过**（A–H 八步验真·resume 半档定谳链闭合）——**守护形答项录**：旧形态挂点=TABLET 3333 log mtime 11-21 09:32（三周未活·无守护家族·今晚 502=延迟暴露）；新形态=TCOS systemd 双 unit（Restart=always·RestartSec=5·enabled·开机自启）+COS 审计面 13 口活体对表（守护监视面即成）。
 - **教训四条归档形**（候 055 素材线·CTO 归档形照录）：B4 硬清×strict 校验张力 / tier2 跨期污染（apply 空键守卫候窗一行修）/ 无守护 TriModel 变体 / 库 stream 挂 vs 直连 200 双形——+增补二十三遗留小项合流评估候窗。
 - **r-cos 复活·双向 200**（§1129）·r-* 面席组恢复派工能力。
 ## §一千一百三十一·r-cos 三症源码级定谳归档（2026-12-23 23:42·CTO 定谳照录+BOD 判读勘正）
@@ -6038,7 +6038,7 @@
 - **BOD 面**：承录毕·知会 CEO——值守面本项在办清零，候 COO 拆树/CTO 方案门读数。
 ## §一千一百三十五·CEO 命令族三例确认+验收样例补流转（2026-12-24 00:33）
 
-- **CEO 问**：「thc tos 启用 tos、thc --daemon 启用 daemon 属性、thc -n r-cos 这类命令的需求拿出来没」——**对表答=已拿出**：三例正落范围 B 增补十四（THC 命令族·任务书 14 条之列·已投 COO）——`thc tos`=域名直启形（增补十四「`thc trimmc` 启用单独 daemon 承载域·域名可用 TOS/TriMMC/TriMLC/TriRMC/TriRLC」）·`--daemon`=守候进程属性旗（「不加 --daemon 就不是守候进程」）·`-n r-cos`=席名独立进程 CLI（「与 claude code 一样的独立进程 CLI」）；同条另含 `-c` 引擎切换（watchdog 拉起 claude code 会话）/`-p` headless/dsh 类 CTO 裁。
+- **CEO 问**：「thc tos 启用 tos、thc --daemon 启用 daemon 属性、thc -n r-cos 这类命令的需求拿出来没」——**对表答=已拿出**：三例正落范围 B 增补十四（THC 命令族·任务书 14 条之列·已投 COO）——`thc tos`=域名直启形（增补十四「`thc trimmc` 启用单独 daemon 承载域·域名可用 TCOS/TriMMC/TriMLC/TriRMC/TriRLC」）·`--daemon`=守候进程属性旗（「不加 --daemon 就不是守候进程」）·`-n r-cos`=席名独立进程 CLI（「与 claude code 一样的独立进程 CLI」）；同条另含 `-c` 引擎切换（watchdog 拉起 claude code 会话）/`-p` headless/dsh 类 CTO 裁。
 - **补动作**：三例作为**显式验收样例命令形**补流转 COS（请随任务书带 COO——拆树时按三例可测化验收·`thc tos` 与增补十四原文 `thc trimmc` 同族=域名位通用）。
 ## §一千一百三十六·COS 呈批转达承录+呈 CEO 批门（2026-12-24 00:33·D-116 批门在途）
 
@@ -6117,7 +6117,7 @@
 ## §一千一百四十九·拍（04:00）·A1 定形+批 2 全族派工齐承录（2026-12-24 03:59）
 
 - **A1 技术方案卷 FORM_DEFINED**（CTO fbb354db5·03:57·裁点 3 承裁）：六提取件组织=SeatSessionManager 扩字段组+轮界快照+域内三模块拆+A4 钩子接口·A2 划界·门禁六条。
-- **批 2 工单拆列卷落**（FSD b0efb9d3a·03:57）：A2 适配层拆包（@tricompany/protocol-adapter 形·首批四函数·零回归硬门）+A3 两段（keys 每轮现读+轮界快照·增补十七）+A6 裁文张力如实注合成+A7 ledger/journal 登记形（TOS 端点码面归属厘清）·排工 A6/A7 小件先行；两裁决点（A6 按 CTO 形·A7 归口 FSD 落 TOS 域位·4d6a69e61）。
+- **批 2 工单拆列卷落**（FSD b0efb9d3a·03:57）：A2 适配层拆包（@tricompany/protocol-adapter 形·首批四函数·零回归硬门）+A3 两段（keys 每轮现读+轮界快照·增补十七）+A6 裁文张力如实注合成+A7 ledger/journal 登记形（TCOS 端点码面归属厘清）·排工 A6/A7 小件先行；两裁决点（A6 按 CTO 形·A7 归口 FSD 落 TCOS 域位·4d6a69e61）。
 - **批 2 全族派工齐**：四件（A2/A3/A6/A7）施工中+**A1 补派达**（35c9301f5·冲突标注消解·A4 候钩子位随动）——批 2 全族在动。
 - BOD 面：拍读数承录毕·转报 CEO。
 ## §一千一百五十·拍（04:05）·批 2 首件 A6 毕承录（2026-12-24 04:04）
@@ -6137,7 +6137,7 @@
 - **A7 任务账本最小面毕**（TriRLC bf7519b·04:13·3/3·候审）：registerDirectDispatchTask（direct-dispatch 单步 flow·YAGNI 照 CTO 意见·幂等=message_id/idempotency_key 重投返原 task_id 不重执行）+orchestration-journal.jsonl append-only（amend16 §二表形）+advanceTaskState 追加变更行不覆写（三锚 task_id↔step_id↔message_id）——A1 大件接续。
 - **批 2 现势**：A6 闭环+A7 毕候审+A2/A3 在途+A1 接续+A4 候钩子位。
 - BOD 面：拍读数承录毕·转报 CEO。
-- **拍六（04:20）增录：A7 审形 APPROVE 回填**（CTO 20:18:02Z·YAGNI 照落+幂等双键+append-only 三面核·三点接线窗点名=step_id 固化/注释对齐/O(N) 候窗·TOS 归口认·3/3+861/854/7·1951c0a2f）——批 2 现势=A6/A7 双闭环·A2/A3 在途·A1 大件接续。
+- **拍六（04:20）增录：A7 审形 APPROVE 回填**（CTO 20:18:02Z·YAGNI 照落+幂等双键+append-only 三面核·三点接线窗点名=step_id 固化/注释对齐/O(N) 候窗·TCOS 归口认·3/3+861/854/7·1951c0a2f）——批 2 现势=A6/A7 双闭环·A2/A3 在途·A1 大件接续。
 ## §一千一百五十三·拍（04:35）·A1 大件毕+A4 补派达承录（2026-12-24 04:30）
 
 - **A1 daemon 内会话表毕**（TriRLC 9499805·04:29·候审）：SeatSessionStore 字段组+轮界快照+两读一钩——门禁六条对表·stash 铁证零新增·A4 接口位落地（44e6f5286）。
@@ -6199,21 +6199,21 @@
 
 - **CEO 令文规范表述**：thc 标准安装包（installer）加完整安装步骤链——**不计 055 池·直接 IPD minimal 做任务书开工**（CEO 本令=开工批）：
   1. 前置安装检查（node 等运行 thc 必须的基础软件和库）
-  2. TOS 与其 IP 地址映射直配（安装时完成）
-  3. TOS 连通性测试（间接证明外部网络通）
-  4. 生成 SSH 密钥对+公钥发 TOS
+  2. TCOS 与其 IP 地址映射直配（安装时完成）
+  3. TCOS 连通性测试（间接证明外部网络通）
+  4. 生成 SSH 密钥对+公钥发 TCOS
   5. openssh 安装检查（已装跳过）
   6. 可同窗完成项：keeper 脚本/隧道注册/node 安装（若缺）
-- **分离原则**：控制面（安装/自举/连接自举）与业务面（域启用/席会话）分离——先装 thc 本体·实际使用时经 `thc TOS/TriMMC/TriMLC/TriRLC/TriRMC` 选域启用。
+- **分离原则**：控制面（安装/自举/连接自举）与业务面（域启用/席会话）分离——先装 thc 本体·实际使用时经 `thc TCOS/TriMMC/TriMLC/TriRLC/TriRMC` 选域启用。
 - **效果锚（CEO 原话语义）**：用户只装 THC=完成最基本的连接——「我们就能看到他了」·再装其他就有可能；其他 keeper/隧道注册/node 安装也可在 THC 安装时一并完成。
 - **BOD 动作**：台账承录毕·转 COS 直接任务书开工（D-116 批门=CEO 本令即批·COS 核查+COO 拆树即动）。
 ## §一千一百六十一·COS §1160 流转毕回执承录（2026-12-24 09:49）
 
-- COS 三点：①真源核查毕（令文与流转一致）②任务书草案形成落卷（六步链+分离原则+三候定形面如实标注）③路由毕=**COO 拆树即动**（开工批语义·可先行件不候裁）+CTO 技术方案三裁候办（TOS IP 来源/公钥接收面/keeper 纳入·不越域代决）——树授权字段随正式任务书落·拆树毕 COS 联署照门禁。
+- COS 三点：①真源核查毕（令文与流转一致）②任务书草案形成落卷（六步链+分离原则+三候定形面如实标注）③路由毕=**COO 拆树即动**（开工批语义·可先行件不候裁）+CTO 技术方案三裁候办（TCOS IP 来源/公钥接收面/keeper 纳入·不越域代决）——树授权字段随正式任务书落·拆树毕 COS 联署照门禁。
 - BOD 面：承录毕——候 COO 拆树+CTO 三裁读数。
 ## §一千一百六十二·THC 安装器两批树全链开工态承录（2026-12-24 09:51）
 
-- **CTO 技术方案卷 FORM_DEFINED**（aceb3c61e·09:50·五候定形）：①TOS IP=配置参数优先+交互兜底双拒缺省②公钥=人工档形·端点形候 TOS 扩面窗③keeper Linux 形可行·建议纳入④**独立 bin trilc-install 职责分域**⑤验收门四条=一次通/效果锚/幂等重跑/留痕。
+- **CTO 技术方案卷 FORM_DEFINED**（aceb3c61e·09:50·五候定形）：①TCOS IP=配置参数优先+交互兜底双拒缺省②公钥=人工档形·端点形候 TCOS 扩面窗③keeper Linux 形可行·建议纳入④**独立 bin trilc-install 职责分域**⑤验收门四条=一次通/效果锚/幂等重跑/留痕。
 - **COO 正式任务书落卷**（8f3756cbe·09:50）：两批拆树——**先行批 I1/I3/I5 即起**·候裁批 I2/I4/I6 随 CTO 裁补派·分离原则硬约束·fresh 机一次通+效果锚。
 - **COS 联署授权落地**（f60285467·09:50·**authorized=true**·两批树·全链开工态）——先行批施工中。
 - BOD 面：拍读数承录毕·转报 CEO。
@@ -6229,7 +6229,7 @@
 
 - **CEO 令文规范表述**（三题重审·产出=联审重审卷候批）：
   1. **MC/LC 通用功能提取共用评估**——TriMMC/TriRMC（MC 族）+TriMLC/TriRLC（LC 族）四仓通用功能盘点+共用层归属设计（CPO/CTO 重审）。
-  2. **TOS 独立仓评估**——总编排归所（增补十三总编排定·未来全公司编排落此——CEO 原话「以后所有编排都在这，是个大头，虽然现在没有内容，战略眼光得有」）。
+  2. **TCOS 独立仓评估**——总编排归所（增补十三总编排定·未来全公司编排落此——CEO 原话「以后所有编排都在这，是个大头，虽然现在没有内容，战略眼光得有」）。
   3. **TriCode 仓解散评估**——@tricode/acp-frame/r-ink-tui 等内容抽取归并去向（TriModel/其他模块候选）·TriCode 作废可行性。
 - **现役接口如实注**：@tricode/acp-frame 刚抽包毕（P2.5 三批二·09:15）+thc 安装器两批树施工中（I1-I6）——重审卷与在途线接口候联审理清。
 - **BOD 动作**：台账承录毕·转 COS 路由 CPO+CTO 双席（重审面·产出候批）。
@@ -6245,23 +6245,23 @@
 ## §一千一百六十六·双线大读数承录（2026-12-24 10:09）
 
 - **①THC 安装器两批同窗全毕**（FSD 78a37b984·TriRLC 8d7594b·10:08）：thc install 子命令形（§1162 二度勘正终形）·**I1-I6 六件全落·六步链全落**——fresh 机验候部署窗——候 CTO 审形。
-- **②§1164 重审三题 CTO 面评估卷 REVIEW_DONE**（a92b7c0bc·10:09）：①MC/LC 通用提取裁=**三层 kit 设计分期窗**②TOS 独立仓裁=**试点期不拆候成型触发**③TriCode 退役可行·**件归并 TriRLC 分批窗**（活体盘点两对孪生仓同名率 ~20/22+~20/24 实锚·四窗候窗批）——候 CPO 面半边合流·联审卷呈 CEO 批。
+- **②§1164 重审三题 CTO 面评估卷 REVIEW_DONE**（a92b7c0bc·10:09）：①MC/LC 通用提取裁=**三层 kit 设计分期窗**②TCOS 独立仓裁=**试点期不拆候成型触发**③TriCode 退役可行·**件归并 TriRLC 分批窗**（活体盘点两对孪生仓同名率 ~20/22+~20/24 实锚·四窗候窗批）——候 CPO 面半边合流·联审卷呈 CEO 批。
 - BOD 面：拍读数承录毕·转报 CEO。
 ## §一千一百六十七·COS 复命两件+readme 线呈批承录（2026-12-24 10:11）
 
 - **一·纪律纠正照办**（§1165 补）：readme 线任务书草案落卷转**候批态禁动工**（cos-thc-readme-task-charter-draft-20261224.md·三段 R1 建仓/R2 骨架/R3 readme 内容候窗+仓名候裁随批）——**呈批请求达 BOD→转呈 CEO 正式批**（批达前零动工）。
 - **二·§1164 CTO 半边毕**（已录 §1166）——已转 CPO 候半边合流·两半边齐 COS 合流联审卷呈 CEO 批——评估面不动施工面兑现（安装器线零阻）。
 - **BOD 动作**：readme 任务书草案呈批件经集散直呈面呈 CEO（本回合呈报）。
-- **拍二增录（10:20）：§1164 CPO 半边毕**（43b744901·10:12）：三题产品/归所判定——Q1 分波共用+行为分野清单红线/Q2 **编排域归 TOS**+charter 先行兼容形/Q3 终态随 Q1·**TriModel 依赖方向红线**+CTO 半边四接口点对表——候 CTO 回执合流（a0f229ec7·c25c44b26）。
+- **拍二增录（10:20）：§1164 CPO 半边毕**（43b744901·10:12）：三题产品/归所判定——Q1 分波共用+行为分野清单红线/Q2 **编排域归 TCOS**+charter 先行兼容形/Q3 终态随 Q1·**TriModel 依赖方向红线**+CTO 半边四接口点对表——候 CTO 回执合流（a0f229ec7·c25c44b26）。
 ## §一千一百六十八·§1164 联审合流卷候批承录+呈 CEO（2026-12-24 10:16）
 
-- **CPO+CTO 双席联审收敛毕·零未决接口点**（卷=trees/arch-rereview-1164/joint-review-20261224.md·aa1fc6c4f 推 sg）——三题合流判定：①MC/LC 通用提取=**裁提取分波渐进**（三层 kit+CPO 产品红线三条入窗 checklist·死拷贝先退役）②TOS 独立仓=**试点期不拆候成型窗触发**（编排件族正身=TriCompany/src/os 正身·TriRMC 11 件=消费子集·立仓 charter 已备候触发窗立）③TriCode 退役可行 **FREEZE 现阶段**（件归并 TriRLC 窗 A 一次搬清·TriModel 依赖红线采 CPO 准绳·窗 A checklist 补两项）。
-- **合流总形**=终点拓扑四壳+controller-kit 系+TOS 域+TriCode 退役·**四窗路线全候窗批**（评估面不动施工面·安装器线零阻）。
+- **CPO+CTO 双席联审收敛毕·零未决接口点**（卷=trees/arch-rereview-1164/joint-review-20261224.md·aa1fc6c4f 推 sg）——三题合流判定：①MC/LC 通用提取=**裁提取分波渐进**（三层 kit+CPO 产品红线三条入窗 checklist·死拷贝先退役）②TCOS 独立仓=**试点期不拆候成型窗触发**（编排件族正身=TriCompany/src/os 正身·TriRMC 11 件=消费子集·立仓 charter 已备候触发窗立）③TriCode 退役可行 **FREEZE 现阶段**（件归并 TriRLC 窗 A 一次搬清·TriModel 依赖红线采 CPO 准绳·窗 A checklist 补两项）。
+- **合流总形**=终点拓扑四壳+controller-kit 系+TCOS 域+TriCode 退役·**四窗路线全候窗批**（评估面不动施工面·安装器线零阻）。
 - **BOD 动作**：呈批件经集散直呈面呈 CEO（本回合呈报）。
 ## §一千一百七十三·CEO 联审卷正式批承录（2026-12-24 11:28）
 
-- **CEO 批令原文**：「批，四窗路线认可」——§1164 架构重审联审合流卷**正式批**（三题合流判定+四窗路线全认可：MC/LC 三层 kit 分波渐进/TOS 试点期不拆候成型触发·TCOS 仓 charter 候触发窗立/TriCode 退役 FREEZE 现阶段件归并 TriRLC 窗 A）。
-- **批语义**：四窗=候窗执行态（评估面不动施工面照守·窗触发候各窗条件）——TOS 字样候勘注随批（TCOS 策略·真源卷面改）。
+- **CEO 批令原文**：「批，四窗路线认可」——§1164 架构重审联审合流卷**正式批**（三题合流判定+四窗路线全认可：MC/LC 三层 kit 分波渐进/TCOS 试点期不拆候成型触发·TCOS 仓 charter 候触发窗立/TriCode 退役 FREEZE 现阶段件归并 TriRLC 窗 A）。
+- **批语义**：四窗=候窗执行态（评估面不动施工面照守·窗触发候各窗条件）——TCOS 字样候勘注随批（TCOS 策略·真源卷面改）。
 - **BOD 动作**：批复经集散面转 COS——四窗候窗执行流转随录。
 - **流转毕回执**（COS 959d39717·11:29）：联审卷字样随批勘毕（8 处→TCOS·python 正则全量·真源卷面改策略照落）+四窗候窗执行态知会双席毕——**§1164 重审线闭环**（令→路由→双半边→四点回执→合流→呈批→正式批）·四窗候触发条件台账在档。
 ## §一千一百七十四·CEO TCOS 独立仓令承录（2026-12-24 11:45·§1173②候触发窗语义更新）
@@ -6285,9 +6285,9 @@
 - **T1 建仓执行毕（18:01 窗开·BOD gh 通道）**：COO 派工（18:01 +08 窗已开·排工单 fe215e7c5）→ `gh repo create MoRen9527/TCOS --private` → **repo URL=https://github.com/MoRen9527/TCOS** · **visibility=PRIVATE** · **isPrivate=true ✓** · createdAt 2026-12-24T10:01:31Z（gh repo view 断言）· 账户 MoRen9527 keyring active ✓——**T1 回执已转 COO（T2 骨架候即发 FSD）**·T3/T4 随 CTO 定形卷 d41f91b1b 底+055-059 扩围随单补派。
 - **COS 知会收悉**（c2a6fc992·18:01·1db1966a8）：T1 建仓毕已承录——**窗开读数=18:01 双线已动**（§1176 T1 建仓毕→T2 骨架派 FSD；§1192 S0 三预检派 SDE）——候 S0 读数。
 - **T2 骨架毕**（FSD 毕报卷 dabdb426d·c87ad6aff 承录）：**TCOS 仓 root-commit 2c91c7d**（6 files +93·main 推成·ls-remote 顶验真·BOD gh api 复验=README.md+charter.md+四预留位 orchestration/flow-registry/task-ledger/domain-routing 在）——README.md+charter.md（域职责/触发条件两线齐/迁移清单 4 件+迁移纪律/立仓段接口零）·照单对表 ✓（README+charter ✓·零代码迁移 ✓·18:02 窗开后即起 ✓）·卷=fsd-tcos-t2-skeleton-20261224.md——**T3/T4 候 CTO 定形随单补派**·候 §1192 S0 三预检读数。
-- **CTO T3/T4 定形落+FSD T3/T4 毕报卷**（bd134468a §六 扩围段·f96796df6 承录）：**T3**=055-059 五 DEM 归属裁（总编排/TOS 域面落 TCOS 仓·执行体不迁：056 IPD 调度面／057 FADE 实例执行面／058 消费端／059 用户面接口）；**T4**=TCOS 仓=TOS 域真源管理位（模块级 code-state 归 CTO owner·公司级真源不动·分层；**T4 首件=TCOS 仓 docs/registry/code-state.md 骨架**）——CTO 回 COO 随单补派 FSD（2613440c）→**FSD T3+T4 毕报卷已见**（4dda8ade7·fsd-tcos-t3t4-route-and-registry-20261224.md·39 行·**TCOS 062f607 推顶验真**（BOD gh api 复验：docs/migration-route.md+docs/registry/code-state.md 在）·零代码迁移）——候 FSD 正式毕报信面随录。
+- **CTO T3/T4 定形落+FSD T3/T4 毕报卷**（bd134468a §六 扩围段·f96796df6 承录）：**T3**=055-059 五 DEM 归属裁（总编排/TCOS 域面落 TCOS 仓·执行体不迁：056 IPD 调度面／057 FADE 实例执行面／058 消费端／059 用户面接口）；**T4**=TCOS 仓=TCOS 域真源管理位（模块级 code-state 归 CTO owner·公司级真源不动·分层；**T4 首件=TCOS 仓 docs/registry/code-state.md 骨架**）——CTO 回 COO 随单补派 FSD（2613440c）→**FSD T3+T4 毕报卷已见**（4dda8ade7·fsd-tcos-t3t4-route-and-registry-20261224.md·39 行·**TCOS 062f607 推顶验真**（BOD gh api 复验：docs/migration-route.md+docs/registry/code-state.md 在）·零代码迁移）——候 FSD 正式毕报信面随录。
 - **T3+T4 毕报已收·§1176 四段全毕**（d12522c39 承录）：TCOS 仓 062f607（2 files +80·ls-remote 顶验真·零代码迁移）——T3 docs/migration-route.md（五 DEM 归属裁路线清单·CTO §六 照录·055-059·落码形+时点+不迁清单）·T4 docs/registry/code-state.md 骨架（模块级 Code Registry·owner=CTO 面注记·同族形）——照单对表 ✓（T3 路线清单不改代码 ✓·T4 骨架 ✓·公司级真源不动 ✓·18:05 窗内照守 ✓）——**§1176 T1/T2/T3/T4 四段全毕**（立仓段收口）·候 §1192 S0 三预检读数。
-- **CTO CodeRegistry 登记行补 TCOS 仓**（9213b63cd·7c4b3588f 承录）：docs/registry/code-state.md Repository Map +TCOS 仓行（TOS 域专仓真源位·root-commit 2c91c7d·模块级 code-state=TCOS/docs/registry/code-state.md·T3 迁移路线 TCOS/docs/migration-route.md）·CTO 已阅 T3/T4 毕报（4dda8ade7）与定形 bd134468a 一致 ✓——**§1176 T1-T4 全链 CTO 面收口**·候 §1192 S0 三预检读数。
+- **CTO CodeRegistry 登记行补 TCOS 仓**（9213b63cd·7c4b3588f 承录）：docs/registry/code-state.md Repository Map +TCOS 仓行（TCOS 域专仓真源位·root-commit 2c91c7d·模块级 code-state=TCOS/docs/registry/code-state.md·T3 迁移路线 TCOS/docs/migration-route.md）·CTO 已阅 T3/T4 毕报（4dda8ade7）与定形 bd134468a 一致 ✓——**§1176 T1-T4 全链 CTO 面收口**·候 §1192 S0 三预检读数。
 ## §一千一百七十七·CEO 三面五域入白皮书+k8s 方案令承录（2026-12-24 14:10）
 
 - **令文① 三面五域 14 席常驻概念入白皮书真源**：**三面=C 面（元认知面 meta-cognition·TCOS）/M 面（元虚拟 meta-virtual）/R 面（元现实 meta-reality）**；**五域=TCOS、TriMMC、TriMLC、TriRMC、TriRLC**；**14 席常驻**——入白皮书真源（CPO 面·白皮书文档）。
@@ -6329,9 +6329,9 @@
 ## §一千一百八十三·CEO LC 两域部署形态问询（2026-12-24 14:35·技术问询）
 
 - **CEO 问**：「lc 两域是跟着 mc 和 tcos，还是两个域两个 k3s，多台 pc」——**LC 两域（TriMLC/TriRLC 本地域）k8s 化拓扑归属问询**：并入 MC（TriMMC）与 TCOS 的集群，还是两域各自独立 k3s、跑多台 PC。
-- **评估卷现状实查**：主笔卷 §三「五域接入形（每域同构）」已列 trirlc/trimlc 的 k8s 形（Deployment+Service·14 席常驻=有状态面约束）·但**集群归属/拓扑（并集群 vs 独立 k3s·PC 节点形态）未明判**——卷中仅「试点集群形=现三台 Linux 机（sg/TOS/R-HY）选一台 control-plane」+「dev 本机 Windows 不进集群候 Linux 节点」。
+- **评估卷现状实查**：主笔卷 §三「五域接入形（每域同构）」已列 trirlc/trimlc 的 k8s 形（Deployment+Service·14 席常驻=有状态面约束）·但**集群归属/拓扑（并集群 vs 独立 k3s·PC 节点形态）未明判**——卷中仅「试点集群形=现三台 Linux 机（sg/TCOS/R-HY）选一台 control-plane」+「dev 本机 Windows 不进集群候 Linux 节点」。
 - **BOD 动作**：承录毕·转 CTO 裁答（技术=CTO 路由）+COO 知会——BOD 不代裁。
-- **CTO 裁答**（卷 990e76b07·补主笔卷 §十一）：**两选项皆不取**——**LC 两域不进中心服务集群**·「两域两个 k3s」域切法也不对。正确拓扑三层：①**中心服务集群**（三台 Linux 机 sg/TOS/R-HY·k3s）=TriMMC+TriRMC+TCOS（服务域+总编排）+域 daemon 无状态 Pod ②**LC 两域=per-PC 本地域**——首推本机进程形照旧（thc install 装好·systemd/schtasks+keeper）·候选留窗=每 PC 单节点 k3s（候立项窗定）③**「跟着 MC 和 TCOS」=网络协作关系非集群归属**（LC 经 thc 命令族+TCOS 路由协作）。依据=本地域语义 per-host（会话/transcript/本地文件属地面·拉进中心集群=断网即失能）·集群=容量单位/机器群非按域切。灰度序衔接：中心集群内先 TriRMC/TriMMC→后 TCOS·LC 两域 per-PC 面不占该灰度序。
+- **CTO 裁答**（卷 990e76b07·补主笔卷 §十一）：**两选项皆不取**——**LC 两域不进中心服务集群**·「两域两个 k3s」域切法也不对。正确拓扑三层：①**中心服务集群**（三台 Linux 机 sg/TCOS/R-HY·k3s）=TriMMC+TriRMC+TCOS（服务域+总编排）+域 daemon 无状态 Pod ②**LC 两域=per-PC 本地域**——首推本机进程形照旧（thc install 装好·systemd/schtasks+keeper）·候选留窗=每 PC 单节点 k3s（候立项窗定）③**「跟着 MC 和 TCOS」=网络协作关系非集群归属**（LC 经 thc 命令族+TCOS 路由协作）。依据=本地域语义 per-host（会话/transcript/本地文件属地面·拉进中心集群=断网即失能）·集群=容量单位/机器群非按域切。灰度序衔接：中心集群内先 TriRMC/TriMMC→后 TCOS·LC 两域 per-PC 面不占该灰度序。
 ## §一千一百八十四·CFO 14:30 锚承录（2026-12-24 14:30·知情面）
 
 - **CFO 14:30 锚**（obs-20261224-1430-01·触线报加抄+位面四翻知情）：GLM weekly=26%·跨日 +21 第二连触；**位面四翻**：settings 13:40:04→DS（deepseek-flash[1M]·7cdb）——全席回切 DS（GLM 12:57 后冻结 26%）；DS 余额 66.32（距 30 线 36.32）；LG-097 通道 C 承接免发。
@@ -6351,7 +6351,7 @@
 - **对表点**：CTO 修订卷 §十二 物理态句「三台 Linux 机共用+dev 本机」的机位归属细化——TABLET→TriMLC 域逻辑·新机→TriRLC 域逻辑·交叉加入对方 k3s 做 pod 允许（物理所限）。
 - **BOD 动作**：承录毕·转 COS→CTO（评估卷物理态机位句对表细化）·COO 知会。
 - **COS 回执**（897cca0ab·14:52）：澄清令承录+**CTO 对表路由发起毕**（§十二物理态句机位归属细化对表）+COO 知会——候 CTO 修订卷。
-- **CTO 细化卷落**（82791aa1f·主笔卷 §十二 补 §1186 节·bc8463319 承录）：**机位归属表**=dev 本机 TABLET→TriMLC 域一台／TriRLC 新机（jedih 账户）→TriRLC 域 k3s 一台／sg/TOS/R-HY 三台 Linux=TCOS/TriMMC/TriRMC 物理共用——**工程注记**：kubelet 单集群原则（一节点同期只注册一集群·不主张双注册）——「加入对方 k3s 做 pod」=**节点物理态选择（过渡期主属切换）非同时双属**·L2+ 物理扩容后回归「域集群各归各节点」·**两分**=席在哪个域（逻辑归属）≠ pod 跑在哪台机（物理态调度可交叉）互不束缚——**§1186 细化毕**·呈报 CEO。
+- **CTO 细化卷落**（82791aa1f·主笔卷 §十二 补 §1186 节·bc8463319 承录）：**机位归属表**=dev 本机 TABLET→TriMLC 域一台／TriRLC 新机（jedih 账户）→TriRLC 域 k3s 一台／sg/TCOS/R-HY 三台 Linux=TCOS/TriMMC/TriRMC 物理共用——**工程注记**：kubelet 单集群原则（一节点同期只注册一集群·不主张双注册）——「加入对方 k3s 做 pod」=**节点物理态选择（过渡期主属切换）非同时双属**·L2+ 物理扩容后回归「域集群各归各节点」·**两分**=席在哪个域（逻辑归属）≠ pod 跑在哪台机（物理态调度可交叉）互不束缚——**§1186 细化毕**·呈报 CEO。
 ## §一千一百八十七·CEO 物理态 k3s master 分配令承录（2026-12-24 15:05·k8s 评估线输入）
 
 - **CEO 原话**：「TABLET TriMLC 的 k3s master，TriMLC 和 TriRLC 物理共用。新机 jedih TriRLC 的 k3s master，TriMLC 和 TriRLC 物理共用。sg，TriMMC 的 k3s master，tos，tcos 域的 k3s master，r-hy，TriRMC 的 k3s 的 master，这三台 TCOS、TriMMC、TriRMC 物理共用。」
@@ -6386,15 +6386,15 @@
 - **拍二增录（10:25）：THC 安装器六步链审形 APPROVE·安装器线收口**（CTO 10:16·§1162 终形对表+五定形全落·I3 探形勘正好评=协议形范式三活用·写面一次通门候部署窗如实划界·889/884/5+tsc RC=0·e2e33ae4e）——**I1-I6 全毕全 APPROVE·零候审件**·fresh 机验候部署窗。
 ## §一千一百六十九·CEO TCOS 正名令承录·三元正式落层（2026-12-24 10:29·里程碑）
 
-- **CEO 定名令**：**TOS→TCOS（TriCompany Cognition OS）**——承载白皮书元认知层面：整个赛博公司的管理和流程+数字资产沉淀+产品文档和代码库及规则等。
+- **CEO 定名令**：**TCOS→TCOS（TriCompany Cognition OS）**——承载白皮书元认知层面：整个赛博公司的管理和流程+数字资产沉淀+产品文档和代码库及规则等。
 - **三元正式落层（里程碑宣言·CEO 原话「从今天起三元正式落到产品和代码层面了」）**：**C 面（元认知面 meta-cognition·TCOS）+M 面（元虚拟 meta-virtual）+R 面（元现实 meta-reality）=三元宇宙的三元**——三元自今日正式落产品和代码层。
-- **改名波及面盘点（候 COS 分诊·BOD 如实列）**：①tos-port-registry.json 真源（TOS 字样）②keeper legs 表（TABLET/新机）③thc-domain.ts 三域档+安装器 I 系件成品（刚 APPROVE）④§1164 联审卷候批中（TOS 独立仓→TCOS 仓正名顺承）⑤增补十四 THC 域名枚举⑥文档面（白皮书/治理文档/CLAUDE.md）——分波改名 or 新件新名存量渐改·候分诊。
+- **改名波及面盘点（候 COS 分诊·BOD 如实列）**：①tos-port-registry.json 真源（TCOS 字样）②keeper legs 表（TABLET/新机）③thc-domain.ts 三域档+安装器 I 系件成品（刚 APPROVE）④§1164 联审卷候批中（TCOS 独立仓→TCOS 仓正名顺承）⑤增补十四 THC 域名枚举⑥文档面（白皮书/治理文档/CLAUDE.md）——分波改名 or 新件新名存量渐改·候分诊。
 - **BOD 动作**：承录毕·转 COS 分诊路由（CAO 制度正名+CPO 产品文档/白皮书+CTO 代码/注册表）·记忆条随正名更新。
 - **CEO 改名策略精化（10:30 mid-turn）**：「**真源层面改，业务层面逐步平滑过渡**」——真源面（文档真源/注册表真源/正名卷/白皮书/治理文档）**立即改 TCOS**；业务面（代码字样/keeper legs/安装器成品/运行中服务名）**逐步平滑过渡**（新件新名·存量渐改·不搞停机一刀切）——分诊依据已定。
 - **CEO 职能精化（10:30 mid-turn 第二令）**：「**真源管理也归 TCOS 管**」——真源管理职能归 TCOS（真源唯一权威管理位=TCOS·元认知面承载公司真源管理）——随 §1169 里程碑落层语义扩展。
-- **COS 回执知悉（10:31·136b5f5a8）**：四转毕（CAO 正名卷/CPO 文档面/CTO 代码面候裁分波 or 渐改·联审卷 TOS 字样候勘注记在档）——**补转：CEO mid-turn 已裁「真源立即改·业务平滑过渡」**（CTO 面「分波 or 渐改」候裁项已由 CEO 令答·不用再候）+真源管理归 TCOS——BOD 记忆条已更新（12-24 精化入条）。
+- **COS 回执知悉（10:31·136b5f5a8）**：四转毕（CAO 正名卷/CPO 文档面/CTO 代码面候裁分波 or 渐改·联审卷 TCOS 字样候勘注记在档）——**补转：CEO mid-turn 已裁「真源立即改·业务平滑过渡」**（CTO 面「分波 or 渐改」候裁项已由 CEO 令答·不用再候）+真源管理归 TCOS——BOD 记忆条已更新（12-24 精化入条）。
 - **拍二增录（10:40）：TCOS 四面响应读数**：①CTO 定名策略裁 FORM_DEFINED=新件新名+存量别名兼容渐改**两波制**（波 1=I 系径用 TCOS+thc-domain 1.2.0 别名兼容+registry v1.0.7 随名/波 2=keeper legs 部署窗翻新+弃名窗·a4b2ebcbc）②CTO 真源面即改毕=**tcos-port-registry.json v1.0.6 名面勘正版**（大写 30 处 TCOS·JSON 完整性断言过·ecc18856e）+补删旧 registry 真源唯一性（**rename 坑二犯如实注**·路径限定 commit 未含 rename 删面·b12338e9c）③CPO 文档面毕=白皮书元认知落层对表（资产/承载两分解无运行时张力+增注草案两段）+产品文档字样波及全零清点（ab7ceb915）。
-- **拍三增录（10:45）：CAO 正名面毕**（完工回执·10:36）：波及面全量实勘对表（真源面 3 件 8 行定性+历史区冻结+域外六向转路由）·IPD 主文档 1.0.32 三处勘正+meta json+registry 暂态注记·**TCOS 正名术语节入册**（照 THC 节形·载三元落层/命名沿革 12-11 TOS→12-24 TCOS/真源管理归 TCOS/10:30 两令/CPO 两分对表）——落链 TriCompany f169ea6（sg 达）+TMV 732471e9e（正名卷+registry 副本 sha256 双同值）·正名卷=trees/tcos-renaming-ca-20261224/——**四面（CTO/CPO/CAO/联审卷注）全齐·真源层正名落定**。
+- **拍三增录（10:45）：CAO 正名面毕**（完工回执·10:36）：波及面全量实勘对表（真源面 3 件 8 行定性+历史区冻结+域外六向转路由）·IPD 主文档 1.0.32 三处勘正+meta json+registry 暂态注记·**TCOS 正名术语节入册**（照 THC 节形·载三元落层/命名沿革 12-11 TCOS→12-24 TCOS/真源管理归 TCOS/10:30 两令/CPO 两分对表）——落链 TriCompany f169ea6（sg 达）+TMV 732471e9e（正名卷+registry 副本 sha256 双同值）·正名卷=trees/tcos-renaming-ca-20261224/——**四面（CTO/CPO/CAO/联审卷注）全齐·真源层正名落定**。
 - **拍四增录（10:55）：RDT 面毕+GH 分仓销账起**：①RDT 面勘正毕（code-map 1.4.1·origin 候补推·03e6f38d2）——**正名五面齐四**②**GH 候验真族分仓销账**（TriCompany 五笔族销锚 bf8368f·TMV 732471e9e 维持候·72b257962）——GH 腿验真推进中。
 ## §一千一百七十·CEO 任务书正式批承录（2026-12-24 11:07·D-116 开工批）
 
@@ -6429,7 +6429,7 @@
 - **COO 排工单+COS 联署授权落卷**（5aaf0104c 排工单 70 行·40ff18940 授权·9eaef8974 承录）：**硬时点=今日傍晚六点后·此前零施工**；范围=服务组 3 台（sg/tos/r-hy）三域各 3 master（9 server 实例）·LC 域不在本单；依赖序 S0 三预检（RSS/端口分配表/RTT 门·全绿才开布·不过停刀呈报）→S1 首域 TriMMC→S2 四门验证→S3 TriRMC→S4 TCOS→S5 全量演练锚+值守核验+收口；**灰度序 COO 裁 TriMMC→TriRMC→TCOS 末位**（按 CTO 卷「TCOS 末位」句定序·已请 CTO 无异议照行·灰度序张力知会 CTO 在途）；执行=SDE（COO 管理线）·技术验收读数=CTO·FSD 不列·D-121 四条照守；**COS 联署 authorized=true**（TS=2026-12-24T08:21:05Z 现查原值·授权域=服务组 3 台三域 3 master 全布·时点窗外零施工·依据=§1192 CEO 开工裁答+树执行门禁条款）——授权链齐（CEO 裁答→COS 授权→COO 排工）·候 18:00 窗开。
 - **张力闭环**（0f6662293·16:20·c1cf01383 承录）：CTO 开工卷灰度序修表对齐 COO 裁（TriMMC 首域→TriRMC→TCOS 末位·表列与原句张力修）·表序认 COO 排工单 5aaf0104c——**CTO 无异议照行·灰度序定形**。
 - **16:55 COS 巡检备报**（fac22394d·a478756f）：全 idle（除 m-sde waiting）+19min 零落卷=候窗静默预期·三台 22 口全通·复积 0——非异常·候 18:00。
-- **新机 WSL 探针读数**（TriRLC 新机 WIN-20261220BIR·经 TOS:18722 administrator·16:17 现查·活体直探）：①Windows 10 专业版 Build 19045.7291（22H2）②**无 WSL**：where wsl 找不到·C:\Windows\System32\wsl.exe 无·C:\Program Files\WSL\ 无·HKCU\Software\Microsoft\Windows\CurrentVersion\Lxss 注册表键无 ③**DISM 功能清单（49 项）无 Microsoft-Windows-Subsystem-Linux / VirtualMachinePlatform / Hyper-V 条目**（=镜像未带这些可选功能·精简形）④VirtualizationFirmwareEnabled=True·HypervisorPresent=False ⑤**结论：新机现态没有 WSL**——WSL2 内 k3s 候选路径现不成立（要 WSL 需补组件或换 Linux 原生 PC·第 3 台 PC 选型参考）。
+- **新机 WSL 探针读数**（TriRLC 新机 WIN-20261220BIR·经 TCOS:18722 administrator·16:17 现查·活体直探）：①Windows 10 专业版 Build 19045.7291（22H2）②**无 WSL**：where wsl 找不到·C:\Windows\System32\wsl.exe 无·C:\Program Files\WSL\ 无·HKCU\Software\Microsoft\Windows\CurrentVersion\Lxss 注册表键无 ③**DISM 功能清单（49 项）无 Microsoft-Windows-Subsystem-Linux / VirtualMachinePlatform / Hyper-V 条目**（=镜像未带这些可选功能·精简形）④VirtualizationFirmwareEnabled=True·HypervisorPresent=False ⑤**结论：新机现态没有 WSL**——WSL2 内 k3s 候选路径现不成立（要 WSL 需补组件或换 Linux 原生 PC·第 3 台 PC 选型参考）。
 ## §一千一百九十三·CFO 18:30 锚触线报承录（2026-12-24 18:30·抄送知悉面）
 
 - **CFO 18:30 锚·触线报加抄**（obs-20261224-1830-01）：GLM weekly=26% 冻结续·跨日 +19 第三连触；DS 主轨 56.31（−10.01/4h≈2.5 CNY/h·距 30 预警线 26.31→~10.5h 候观察）；GLM W70 距 44pt 冻结。
@@ -6447,26 +6447,26 @@
 - **流转**：已同文报 COO/CTO·COS 已请其速裁——**BOD 承录·转报 CEO**。
 - **S0 停刀后续·COO 运营面意见卷 §十**（a719ba8c4·8d07d22af 承录）：① sg 余量→**先腾挪（legacy k3s 退场留档 +434MB）后降形**（TriMMC 首域每台 1 实例先布→实测 RSS→逐域滚动）② 时延门→CTO 裁 ③ 放行：本机 firewalld 可 SDE 即做·云 SG 需云控制台权限方 ④ legacy k3s→同意退场留档（技术形候 CTO）。
 - **COS ③ 裁答**：a. 本机 firewalld：候 CTO 令→SDE 即做；b. **阿里云安全组：活体现探 tos 有 aliyun CLI 但 default 凭据 Invalid（~/.aliyun 空）→ 席面无云凭据/控制台权限 → 呈 CEO 裁/指定执行方**。①②④ 候 CTO 裁·**S1 不启照守**。
-- **CTO S0 四项裁答落卷**（477cc16a8·cto-k8s-service-group-s0-ruling-20261224.md·9706af7ad 承录）：① **sg 资源：条件通过**——legacy k3s 退场 +434MB + 灰度滚动实测门（S1≥1.7GB/S2≥1.2GB/S3≥0.5GB·不过停刀）② **时延门 205ms：调参通过**——`--etcd-arg heartbeat=500/election=5000` 三台同参·多数派 TOS+r-hy 同区 7ms·S1 内验证门 ③ **放行：同意**——仅三台公网 IP 互访（禁 0.0.0.0/0）·本机 firewalld 令 SDE 即做·**云 SG 走 CEO 通道**（SDE 出逐条规则清单）④ **legacy k3s：同意退场·选项 A**（disable --now·data-dir 留档·回滚 re-enable）。
+- **CTO S0 四项裁答落卷**（477cc16a8·cto-k8s-service-group-s0-ruling-20261224.md·9706af7ad 承录）：① **sg 资源：条件通过**——legacy k3s 退场 +434MB + 灰度滚动实测门（S1≥1.7GB/S2≥1.2GB/S3≥0.5GB·不过停刀）② **时延门 205ms：调参通过**——`--etcd-arg heartbeat=500/election=5000` 三台同参·多数派 TCOS+r-hy 同区 7ms·S1 内验证门 ③ **放行：同意**——仅三台公网 IP 互访（禁 0.0.0.0/0）·本机 firewalld 令 SDE 即做·**云 SG 走 CEO 通道**（SDE 出逐条规则清单）④ **legacy k3s：同意退场·选项 A**（disable --now·data-dir 留档·回滚 re-enable）。
 - **S1 起手门**=S1 复检清单全绿（退场+复测 / 放行探针 / 调参+端口错开生效实测 / flannel Port 实测）→ **S1 TriMMC 3 master**；已转 COO 派工 SDE、回执 CTO。
 ## §一千一百九十六·§1192 S0 复检未全绿停刀+云 SG 放行清单（CEO 通道）（2026-12-24 19:46）
 
-- **SDE 复检卷**（0d911f27b·sde-k8s-service-group-s0-recheck-20261224.md·de868e4bf 承录）：S0 复检未全绿→停刀（S1 不启）——两阻：① 云 SG 未放行（本机 firewalld sg/TOS 各 45 条已落盘·探针仍 rc=11）② **etcd 错开不可**（k3s 核心 etcd 客户端固定 127.0.0.1:2379→硬阻 S2/S3·S1 默认段不触阻·候 CTO 裁）。
+- **SDE 复检卷**（0d911f27b·sde-k8s-service-group-s0-recheck-20261224.md·de868e4bf 承录）：S0 复检未全绿→停刀（S1 不启）——两阻：① 云 SG 未放行（本机 firewalld sg/TCOS 各 45 条已落盘·探针仍 rc=11）② **etcd 错开不可**（k3s 核心 etcd 客户端固定 127.0.0.1:2379→硬阻 S2/S3·S1 默认段不触阻·候 CTO 裁）。
 - 复检其余：复检 1 绿（legacy k3s 退场·data-dir 留档·sg Mem 2544→2582MB）；待核② flannel Port 绿·调参 500/5000 绿；etcd 项 COO 意见 a3316781：先推 S1·S2/S3 候 CTO。
-- **云 SG 放行逐条规则清单**（卷 §四·请 CEO 控制台操作）——三台：sg 47.245.122.61 / TOS 39.108.232.105 / r-hy 8.155.54.79；入方向·每台 source=另两台公网 IP 各自 /32：TCP 6443,6643,6843（API）；TCP 2379,2579,2779（etcd client）；TCP 2380,2580,2780（etcd peer）；TCP 10250,10450,10650（kubelet）；UDP 8472,8672,8872（flannel VXLAN）——每台 2 源×15 端口=30 条·三台共 90 条（支持合并可等价合并）；出方向默认全放行无需改；**禁 0.0.0.0/0**；不放 daemon 端口（8708/8712/8710 等）；到位后 SDE 重跑探针（期望 rc=0）→复检 2 绿。
+- **云 SG 放行逐条规则清单**（卷 §四·请 CEO 控制台操作）——三台：sg 47.245.122.61 / TCOS 39.108.232.105 / r-hy 8.155.54.79；入方向·每台 source=另两台公网 IP 各自 /32：TCP 6443,6643,6843（API）；TCP 2379,2579,2779（etcd client）；TCP 2380,2580,2780（etcd peer）；TCP 10250,10450,10650（kubelet）；UDP 8472,8672,8872（flannel VXLAN）——每台 2 源×15 端口=30 条·三台共 90 条（支持合并可等价合并）；出方向默认全放行无需改；**禁 0.0.0.0/0**；不放 daemon 端口（8708/8712/8710 等）；到位后 SDE 重跑探针（期望 rc=0）→复检 2 绿。
 - **BOD 动作**：承录毕·呈报 CEO（清单待您控制台操作）。
 - **CTO S0 复检裁定**（e08bd6bea·cto-k8s-service-group-s0-recheck-ruling-20261224.md·19:46）：复检 1 绿（legacy k3s 退场·sg Mem 2544→2582MB）·复检 2 本机绿·云 SG 仍拦（候 CEO 通道）·待核① etcd 错开不可→硬阻 S2/S3·待核② flannel Port 绿·调参 500/5000 绿——**裁：A 先推 S1 TriMMC**（默认段 2379/2380·每台 1 实例·**唯一外候=云 SG 到位→探针 rc=0→开布**）；**B S2/S3 改形 external etcd**（每域 3 成员 etcd 集群 + 3 个 k3s server --datastore-endpoint 客户端证书·TriMMC 维持 embedded·S1 期间可并行 sg 沙箱预演→S1 验收过→S2→S3·沙箱不通→停刀回 CTO 再裁）——不取 DNAT 重定向/三域共集群/降格单 master（记档）；资源门照旧（S1≥1.7GB·S2≥1.2GB·S3≥0.5GB）。
-- **COS 承录呈报**（472f85dbc）：同裁定已承录并转 COO 派工、回执 CTO——补读数：S1 开布**同区先行序 TOS→r-hy→sg**·调参 500/5000·--disable 三件·10.42/10.43；S2/S3 external etcd 口=**TriRMC 2579/2580·TCOS 2779/2780**·CA/cert/key；**云 SG 清单（0d911f27b §四·90 条）仍候 CEO 通道放行**。
+- **COS 承录呈报**（472f85dbc）：同裁定已承录并转 COO 派工、回执 CTO——补读数：S1 开布**同区先行序 TCOS→r-hy→sg**·调参 500/5000·--disable 三件·10.42/10.43；S2/S3 external etcd 口=**TriRMC 2579/2580·TCOS 2779/2780**·CA/cert/key；**云 SG 清单（0d911f27b §四·90 条）仍候 CEO 通道放行**。
 - **external etcd 形沙箱预演卷**（a554205df·sde-k8s-external-etcd-sandbox-20261224.md·0d25f0b9a 承录）：**通 ✓**=etcd 3 成员 external（TLS·500/5000）+ k3s server --datastore-endpoint 三端点·sbx-a/b 曾 Ready；**不通 ✗**=同宿主第 2 个 k3s server 起后第 1 个因 **flannel.1 接口名冲突 panic 崩**（共享面：flannel.1/cni0 接口名、/run/k3s/containerd 状态目录、stream_server_port 10010）→**同宿主多 k3s 实例不可行**；依裁停刀回 CTO 再裁（**S1 不触此阻·仍照裁 A 候云 SG**·S2/S3 布点形候裁）；沙箱已清零（sg Mem 2552MB·legacy data-dir 未动·firewalld 45 条在）·云 SG 复探仍 rc=11 未到位（候 CEO 通道）；已回执 SDE、转 CTO 候再裁。
 - **CTO S2/S3 布点形再裁·降形裁定**（0eb8926d7·cto-k8s-service-group-s2s3-blocker-ruling-20261224.md·19:53·请转呈 CEO 知情）：读数=external etcd 数据面通·同宿主第 2 个 k3s server 起后第 1 个 panic 崩（共享面 flannel.1/cni0 接口名·/run/k3s/containerd 状态·stream 10010）+ 前复检 embedded etcd 端点固定 127.0.0.1:2379 → **两道硬阻**——**裁**：① S1 TriMMC 照裁 A 不变（候云 SG 到位→探针 rc=0→开布）② **S2 TriRMC/S3 TCOS 本窗不布**——**本窗落点=TriMMC 一域 3-master 真 HA + 切换四门验收**（达 CEO「测切换·避单点」核心意图）③ 后续形候选（另窗）：**甲（推荐）容器/命名空间隔离形**（独立 netns+mountns·先沙箱）·乙 串行轮域——不取三域共集群/DNAT 重定向/2 实例 quorum。
 - **COS 承录呈报**（39ba9317e）：同裁定已承录·已回执 CTO、知会 COO——「每台 2–3 实例裸机不可低成本达成」照录。
 ## §一千一百九十七·DEM-055 B2 部署批首步卷落（2026-12-24 19:56·SDE 卷）
 
-- **SDE 卷**（30901ebbd·sde-dem055-b2-recon-plan-20261224.md·296612bdf 承录·状态 B2_RECON_DONE·未施工）：窗口空档起 B2 部署批（1845 SDE 请示→COO 准：云 SG 到→S1 优先）——三域现况核对：**TOS 8708 健康 · TriRMC 8710 健康保持 · TriRLC 8711 停待起 15 进程**；回滚预案先写；R17 基线（**本机 Available 1158MB 紧**）；**3 阻滞点候口径**：① thc exec 未接线 ② TOS 总编排落点 ③ R17 单席实测（拟先起 1 席 chat-headless 测 RSS→14 席总账→过则全起/超则降档呈报）。
-- **COO 回执**（28912ce02·1847）：准 plan argv 代行·R17 单席先行·TOS 转 CTO 口径——已同文报 COO/CTO·已回执 SDE。
-- **CTO B2 两问裁答卷落**（ad4eab97a·cto-dem055-b2-deploy-qa-ruling-20261224.md·a13a3ff3a 承录）：① **thc exec 层未接线→准 SDE 以 plan argv 直接拉起**（过渡代行·与 thc 接线后同形·薄执行层候另窗）——条件=R17 门（先 1 席 RSS→14 席总账→全起后 **Available≥300MB**）+ argv/PID 入卷 + 活体验收 + 回滚预案；② **TOS 总编排启用→现役无落点**（8708 /internal/v1/orchestration/* 404 实测·release 20261215 早于 amend16 端点未实现）→「总编排启用」=thc-domain 域档旗标（配置层）·TOS 侧零变更——端点实现属 DEM-055 后续件候排程。已回执 CTO、知会 COO/SDE。
-- **B2 施工步1 收口**（f88b94f8a·sde-dem055-b2-deploy-step1-20261224.md·**B2_DEPLOY_DONE**·8d73aff93 承录）：**TriRLC 15 进程在役**=daemon PID 65496@8711（schtasks 正形通道·healthz ok）+ **14 席**（DAEMON spawnSeat 通道·attach WS ignite·argv 同 plan argv）；**R17 门实测过**=单席 WS 48.3MB/Priv 58.0MB→14 席总账→**全起后 Available 最低 849MB ≥ 300MB 门限**；**活体验收 14/14**（registry/seats 14/14 running live=true·agents?scope=seat 14/14）；回滚预案未用保留·TOS/TriRMC 零变更——观察项 3 条（§五）：mc_link degraded 既有·r-sde/r-pm contract 警告预存·常驻随 daemon 生命周期（daemon 重启需 re-ignite）——COO 已转呈 CTO 技术验收（f17e2118）·下步=THC 安装器写面 I2/I4/I6 同窗续做。
-- **B2 施工步1 CTO 技术验收 ACCEPTED**（ea82e8849·cto-dem055-b2-step1-acceptance-20261224.md·d067bbdf0 承录）：独立复核（20:07–20:08 只读）=8711 healthz ok（uptime 435）·registry/seats 14/14 running·live 14/14·进程 14 席齐·daemon PID 65496 ✓——裁答 ad4eab97a 条件①–④逐条过·通道 attach WS ignite→spawnSeat 核可（同 thc -p 懒拉起）·TOS/TriRMC 零变更·观察项=r-sde/r-pm contract agent_id 不一致（预存）记候窗小件——**下步=THC 安装器写面 I2/I4/I6（SDE）**。
+- **SDE 卷**（30901ebbd·sde-dem055-b2-recon-plan-20261224.md·296612bdf 承录·状态 B2_RECON_DONE·未施工）：窗口空档起 B2 部署批（1845 SDE 请示→COO 准：云 SG 到→S1 优先）——三域现况核对：**TCOS 8708 健康 · TriRMC 8710 健康保持 · TriRLC 8711 停待起 15 进程**；回滚预案先写；R17 基线（**本机 Available 1158MB 紧**）；**3 阻滞点候口径**：① thc exec 未接线 ② TCOS 总编排落点 ③ R17 单席实测（拟先起 1 席 chat-headless 测 RSS→14 席总账→过则全起/超则降档呈报）。
+- **COO 回执**（28912ce02·1847）：准 plan argv 代行·R17 单席先行·TCOS 转 CTO 口径——已同文报 COO/CTO·已回执 SDE。
+- **CTO B2 两问裁答卷落**（ad4eab97a·cto-dem055-b2-deploy-qa-ruling-20261224.md·a13a3ff3a 承录）：① **thc exec 层未接线→准 SDE 以 plan argv 直接拉起**（过渡代行·与 thc 接线后同形·薄执行层候另窗）——条件=R17 门（先 1 席 RSS→14 席总账→全起后 **Available≥300MB**）+ argv/PID 入卷 + 活体验收 + 回滚预案；② **TCOS 总编排启用→现役无落点**（8708 /internal/v1/orchestration/* 404 实测·release 20261215 早于 amend16 端点未实现）→「总编排启用」=thc-domain 域档旗标（配置层）·TCOS 侧零变更——端点实现属 DEM-055 后续件候排程。已回执 CTO、知会 COO/SDE。
+- **B2 施工步1 收口**（f88b94f8a·sde-dem055-b2-deploy-step1-20261224.md·**B2_DEPLOY_DONE**·8d73aff93 承录）：**TriRLC 15 进程在役**=daemon PID 65496@8711（schtasks 正形通道·healthz ok）+ **14 席**（DAEMON spawnSeat 通道·attach WS ignite·argv 同 plan argv）；**R17 门实测过**=单席 WS 48.3MB/Priv 58.0MB→14 席总账→**全起后 Available 最低 849MB ≥ 300MB 门限**；**活体验收 14/14**（registry/seats 14/14 running live=true·agents?scope=seat 14/14）；回滚预案未用保留·TCOS/TriRMC 零变更——观察项 3 条（§五）：mc_link degraded 既有·r-sde/r-pm contract 警告预存·常驻随 daemon 生命周期（daemon 重启需 re-ignite）——COO 已转呈 CTO 技术验收（f17e2118）·下步=THC 安装器写面 I2/I4/I6 同窗续做。
+- **B2 施工步1 CTO 技术验收 ACCEPTED**（ea82e8849·cto-dem055-b2-step1-acceptance-20261224.md·d067bbdf0 承录）：独立复核（20:07–20:08 只读）=8711 healthz ok（uptime 435）·registry/seats 14/14 running·live 14/14·进程 14 席齐·daemon PID 65496 ✓——裁答 ad4eab97a 条件①–④逐条过·通道 attach WS ignite→spawnSeat 核可（同 thc -p 懒拉起）·TCOS/TriRMC 零变更·观察项=r-sde/r-pm contract agent_id 不一致（预存）记候窗小件——**下步=THC 安装器写面 I2/I4/I6（SDE）**。
 ## §一千一百九十八·THC 标准安装器写面部署窗实测（2026-12-24 20:15·SDE 卷·THC_INSTALL_WRITEFACE_PARTIAL）
 
 - **SDE 卷**（109883147·sde-thc-installer-writeface-20261224.md·**THC_INSTALL_WRITEFACE_PARTIAL**·53b4318ba 承录）+ 补记（a81803b87·**thc-keeper 首跑 20:14:01 LastTaskResult=0**）：
@@ -6474,43 +6474,43 @@
   - 幂等重跑 I4/I6 ✓ · hosts sha 未变 · ssh config sha 未变
   - I4 生成 id_ed25519-39.108.232.105 + tos-pubkey-to-register.txt
   - I6 schtasks **thc-keeper 注册**（5min 周期·首跑 0）
-  - **待裁 3 项**（已报 COO/CTO）：① I2 提权补跑或裁本机是否必需 ② I4 公钥候录 TOS authorized_keys（现 9 行·新钥 0 命中·新钥直连 Permission denied）③ I6 **D-29 同族闪窗风险** + 占位 heartbeat 候 CTO 裁形
+  - **待裁 3 项**（已报 COO/CTO）：① I2 提权补跑或裁本机是否必需 ② I4 公钥候录 TCOS authorized_keys（现 9 行·新钥 0 命中·新钥直连 Permission denied）③ I6 **D-29 同族闪窗风险** + 占位 heartbeat 候 CTO 裁形
   - 回滚预案卷 §四
-- **CTO 三问裁答卷落**（3ee3abb1f·cto-thc-installer-writeface-ruling-20261224.md·2ab56487e 承录）：① **I2 hosts：本机非必需**（EPERM=环境权限边界·ssh config 已通·fresh 机一次通门验）·设计双写口径不改；② **I4 公钥录 TOS authorized_keys：准 SDE 代录**（留档+精准追加+新钥直连实证+回滚删行）；③ **I6：本机占位 thc-keeper 任务撤**（D-29 闪窗+占位无实义）·I6 机制过记档·候窗 FSD 改 VBS 无窗实形+真心跳——已回执 CTO、知会 SDE/COO。
-- **THC 安装器写面部署窗（TABLET）CTO 技术验收 WRITEFACE_ACCEPTED**（50f33c775·cto-thc-installer-writeface-acceptance-20261224.md·8f520341d 承录）：独立复核（20:16 只读）=新钥直连 TOS 通（whoami=fleet·iZwz9erami2mbz90ajxz2vZ）·thc-keeper 任务已撤 absent ✓——验收门：效果锚门 ✓·幂等门 ✓·留痕门 ✓·一次通门=部分达（fresh 机候验）——**写面窗收口**·候窗件四条：fresh 机一次通门 / I6 实形 FSD / hosts 提权窗非阻塞 / contract agent_id。
+- **CTO 三问裁答卷落**（3ee3abb1f·cto-thc-installer-writeface-ruling-20261224.md·2ab56487e 承录）：① **I2 hosts：本机非必需**（EPERM=环境权限边界·ssh config 已通·fresh 机一次通门验）·设计双写口径不改；② **I4 公钥录 TCOS authorized_keys：准 SDE 代录**（留档+精准追加+新钥直连实证+回滚删行）；③ **I6：本机占位 thc-keeper 任务撤**（D-29 闪窗+占位无实义）·I6 机制过记档·候窗 FSD 改 VBS 无窗实形+真心跳——已回执 CTO、知会 SDE/COO。
+- **THC 安装器写面部署窗（TABLET）CTO 技术验收 WRITEFACE_ACCEPTED**（50f33c775·cto-thc-installer-writeface-acceptance-20261224.md·8f520341d 承录）：独立复核（20:16 只读）=新钥直连 TCOS 通（whoami=fleet·iZwz9erami2mbz90ajxz2vZ）·thc-keeper 任务已撤 absent ✓——验收门：效果锚门 ✓·幂等门 ✓·留痕门 ✓·一次通门=部分达（fresh 机候验）——**写面窗收口**·候窗件四条：fresh 机一次通门 / I6 实形 FSD / hosts 提权窗非阻塞 / contract agent_id。
 ## §一千一百九十九·CEO 令·桌面 RDP 开启脚本（2026-12-25 00:45）
 
 - **CEO 令**：「搞一个在本地双击运行完，就能打开windows10系统远程桌面端口的ps脚本，存在桌面」。
 - **交付**（`C:\Users\jedih\Desktop\`）：`enable-rdp.ps1`（3107B·UTF-8 BOM·CRLF·Parser 0 错）+ `enable-rdp.cmd`（双击入口：`powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0enable-rdp.ps1"`）。
 - **脚本动作**：① fDenyTSConnections=0 ② TermService 置自动+启动 ③ 防火墙放行「远程桌面」规则组 + 兜底入站规则 TCP 3389（RDP-ENABLE-SCRIPT-TCP3389）④ 复核三项（开关/服务/3389 监听）；非管理员自动 RunAs 提权（UAC 点「是」）；结束 Read-Host 停窗。回滚注：fDenyTSConnections=1 + 删规则。
 - **本机现态**（脚本前活体）：fDenyTSConnections=0·TermService=Running·3389 监听=True（本机 RDP 已开·脚本为幂等形）——未实跑（本席非提权·UAC 需人工点）。
-- **TriRLC 新机实测通过**（2026-12-25 00:48·CEO 令「在TriRLC上试下」·经 TOS:18722 administrator）：scp 传两件到 `C:\Users\Administrator\Desktop\`（md5 双机同值 c51ba90b…/29e820a3…）→ 跑 `enable-rdp.ps1`（SSH 会话 admin=True·自动提权段不触发·无需 UAC）→ 四步全 OK·复核 fDenyTSConnections=0·TermService=Running·3389 监听=True·RC=0 → 事后验：规则 RDP-ENABLE-SCRIPT-TCP3389 Enabled=True·远程桌面组 3 条 Enabled——前态同（RDP 本已开·幂等无副作用）·SSH 通道无损（同连接验完）。
+- **TriRLC 新机实测通过**（2026-12-25 00:48·CEO 令「在TriRLC上试下」·经 TCOS:18722 administrator）：scp 传两件到 `C:\Users\Administrator\Desktop\`（md5 双机同值 c51ba90b…/29e820a3…）→ 跑 `enable-rdp.ps1`（SSH 会话 admin=True·自动提权段不触发·无需 UAC）→ 四步全 OK·复核 fDenyTSConnections=0·TermService=Running·3389 监听=True·RC=0 → 事后验：规则 RDP-ENABLE-SCRIPT-TCP3389 Enabled=True·远程桌面组 3 条 Enabled——前态同（RDP 本已开·幂等无副作用）·SSH 通道无损（同连接验完）。
 ## §一千二百·CEO「127.0.0.1:13389 连不上」诊断（2026-12-25 00:54）
 
 - **CEO 报**：「我从本机127.0.0.1:13389连不上了」。
-- **BOD 活体诊断**（00:50–00:54）：链路三段全在=① TABLET:13389 LISTEN（ssh -L 13389:TOS:13389·pid 29704·00:41:03 建）② TOS:13389 LISTEN（sshd pid 223626·ESTAB peer 36.143.223.78=新机 · legD 进程 10188·00:49:49 建）③ 新机 3389 LISTEN（fDenyTS=0·TermService Running）——TABLET→127.0.0.1:13389 TCP connect OK 且 1.5s 保持（read 超时=服务端等客户端 RDP 握手·正常）。
+- **BOD 活体诊断**（00:50–00:54）：链路三段全在=① TABLET:13389 LISTEN（ssh -L 13389:TCOS:13389·pid 29704·00:41:03 建）② TCOS:13389 LISTEN（sshd pid 223626·ESTAB peer 36.143.223.78=新机 · legD 进程 10188·00:49:49 建）③ 新机 3389 LISTEN（fDenyTS=0·TermService Running）——TABLET→127.0.0.1:13389 TCP connect OK 且 1.5s 保持（read 超时=服务端等客户端 RDP 握手·正常）。
 - **撞窗推断**：新机全部 ssh 腿创建于 00:49:49–00:50:50（keeper 发现腿失后重建·keeper pid 7296 12-24 10:42 起在）、TABLET 侧腿 00:40:50–00:43:39 重建；同窗 18722 实测一次 Connection refused——**腿重建窗口内 13389 断约 1 分钟→撞窗即连不上**；与 RDP 脚本无关（脚本 00:47–00:48 跑·TABLET 腿 00:40 已在先；keeper.log 尾部多次 Connection reset by 39.108.232.105 port 22）。
 - **现态**：腿齐（新机 8 条：4568/4984/10188/5612/3796/10024/5616/10600·TABLET 8 条）·链路通——**请 CEO 重试 127.0.0.1:13389**。
-- **云 SG 现势复探**（2026-12-25 01:14·CEO 问「90条只需控制台放行？」）：TOS→sg 6443/2379 仍 BLOCKED——云 SG 未生效·90 条系 SDE 预写的清单（0d911f27b §四）非已下发行——**待 CEO 控制台加行**（或交有控制台权限方）·加毕告知 SDE 重跑探针 rc=0 → S1 开布。
-## §一千二百零一·BOD 操网页配云安全组·TOS+r-hy 完成（2026-12-25 01:42·CEO 授权浏览器代操）
+- **云 SG 现势复探**（2026-12-25 01:14·CEO 问「90条只需控制台放行？」）：TCOS→sg 6443/2379 仍 BLOCKED——云 SG 未生效·90 条系 SDE 预写的清单（0d911f27b §四）非已下发行——**待 CEO 控制台加行**（或交有控制台权限方）·加毕告知 SDE 重跑探针 rc=0 → S1 开布。
+## §一千二百零一·BOD 操网页配云安全组·TCOS+r-hy 完成（2026-12-25 01:42·CEO 授权浏览器代操）
 
 - **授权与工具**：CEO 令「直接操控网页配置」→ Playwright MCP 自动化浏览器（非 CEO 日常 Chrome·该 Chrome 无调试口接不进）→ CEO 在自动化窗口登录阿里云（star_city 主账号）→「好了」→ BOD 全程代操。
-- **账号盘点**：该账号仅 2 实例=**深圳 i-wz9erami2mbz90ajxz2v（=TOS 39.108.232.105·主机名实锚）+河源（r-hy 8.155.54.79）**；北京 0 实例（1 个 2017 遗留安全组）；**sg 47.245.122.61（新加坡）不在本账号**——另一账号持有·候 CEO。
-- **TOS 安全组配毕**（sg-wz99p92jp9cpp1d5lp9o·深圳）：新版表单一条规则多源多端口——**2 条规则=TCP（2 源×12 端口·展开 24 行）+UDP（2 源×3 端口·6 行）=30 组合行·与清单每台 30 条语义等价**；源=sg 47.245.122.61/32 + r-hy 8.155.54.79/32；描述 k8s-svc-group-interconnect-tcp/udp (CEO-OK 2026-12-25)；禁 0.0.0.0/0 照守。
-- **r-hy 安全组配毕**（sg-f8z9iqwukcuyw6i47j6h·河源）：同形 2 条规则=TCP 24 行+UDP 6 行=30 组合行；源=sg 47.245.122.61/32 + TOS 39.108.232.105/32。
-- **实测验证**：sg→TOS:6443 Connection refused（秒拒=云 SG+host FW 开·仅 k3s 未监听）·r-hy→TOS:6443 同·TOS→r-hy:6443 同·sg→r-hy:6443 同——**TOS+r-hy 两台云 SG 全通**；sg 待其所属账号放行（源=TOS+r-hy·同 15 端口）后 S0 复检探针可全绿 → S1 TriMMC 开布。
-- **sg（新加坡国际站）配毕·三台全齐**（2026-12-25 01:57·CEO 令「打开阿里云国际版·我登录」→ CEO 在自动化窗口登录国际站账号）：安全组 **sg-t4n57getqq0lhylferyw**（ap-southeast-1·vpc-t4nci387brm2jzids2ncl）——同形 **2 条规则=TCP（2 源×12 端口·24 行）+UDP（2 源×3 端口·6 行）=30 组合**；源=TOS 39.108.232.105/32 + r-hy 8.155.54.79/32；实测 **TOS→sg:6443 秒拒 ✓·r-hy→sg:6443 秒拒 ✓**——**三台云 SG 全部生效**（90 条清单语义等价落成 6 条规则·每台 2 条）；CTO 独立复探核可 TOS+r-hy（01:55 只读·四向秒拒一致）；**候 SDE 重跑复检 2 探针（期望 rc=0）→ S0 复检全绿 → S1 TriMMC 开布**（同区先行序 TOS→r-hy→sg·裁 477cc16a8+e08bd6bea）。
+- **账号盘点**：该账号仅 2 实例=**深圳 i-wz9erami2mbz90ajxz2v（=TCOS 39.108.232.105·主机名实锚）+河源（r-hy 8.155.54.79）**；北京 0 实例（1 个 2017 遗留安全组）；**sg 47.245.122.61（新加坡）不在本账号**——另一账号持有·候 CEO。
+- **TCOS 安全组配毕**（sg-wz99p92jp9cpp1d5lp9o·深圳）：新版表单一条规则多源多端口——**2 条规则=TCP（2 源×12 端口·展开 24 行）+UDP（2 源×3 端口·6 行）=30 组合行·与清单每台 30 条语义等价**；源=sg 47.245.122.61/32 + r-hy 8.155.54.79/32；描述 k8s-svc-group-interconnect-tcp/udp (CEO-OK 2026-12-25)；禁 0.0.0.0/0 照守。
+- **r-hy 安全组配毕**（sg-f8z9iqwukcuyw6i47j6h·河源）：同形 2 条规则=TCP 24 行+UDP 6 行=30 组合行；源=sg 47.245.122.61/32 + TCOS 39.108.232.105/32。
+- **实测验证**：sg→TCOS:6443 Connection refused（秒拒=云 SG+host FW 开·仅 k3s 未监听）·r-hy→TCOS:6443 同·TCOS→r-hy:6443 同·sg→r-hy:6443 同——**TCOS+r-hy 两台云 SG 全通**；sg 待其所属账号放行（源=TCOS+r-hy·同 15 端口）后 S0 复检探针可全绿 → S1 TriMMC 开布。
+- **sg（新加坡国际站）配毕·三台全齐**（2026-12-25 01:57·CEO 令「打开阿里云国际版·我登录」→ CEO 在自动化窗口登录国际站账号）：安全组 **sg-t4n57getqq0lhylferyw**（ap-southeast-1·vpc-t4nci387brm2jzids2ncl）——同形 **2 条规则=TCP（2 源×12 端口·24 行）+UDP（2 源×3 端口·6 行）=30 组合**；源=TCOS 39.108.232.105/32 + r-hy 8.155.54.79/32；实测 **TCOS→sg:6443 秒拒 ✓·r-hy→sg:6443 秒拒 ✓**——**三台云 SG 全部生效**（90 条清单语义等价落成 6 条规则·每台 2 条）；CTO 独立复探核可 TCOS+r-hy（01:55 只读·四向秒拒一致）；**候 SDE 重跑复检 2 探针（期望 rc=0）→ S0 复检全绿 → S1 TriMMC 开布**（同区先行序 TCOS→r-hy→sg·裁 477cc16a8+e08bd6bea）。
 ## §一千二百零二·S0 复检 2 全绿·S1 TriMMC 开布门过（2026-12-25 02:05）
 
-- **SDE 复检卷**（3e9ba6058·状态 **S0_RECHECK2_GREEN**·cac796543 承录）：**TCP rc=0 六向 72/72**（sg↔TOS·sg↔rhy·TOS↔rhy 各 12/12）·**UDP 收稿 18/18**（标签+源 IP 双对表）——对照昨日 19:47 全 rc=11 → 今全通=云 SG 生效实证·探针监听器已清场。
-- **S1 前置门**：sg MemAvailable 2533MB ≥ 1.7GB ✓（02:04 现查）·TOS 6474·rhy 6490；技术债注记（不阻 S1·卷 §三）：9345 supervisor 口不在 90 条清单——跨机闭时本地上游仍可用·S1 验收遇异常再呈裁补规则。
-- **→ S1 TriMMC 3-master 开布**（SDE 按 COS 令续行）：**同区先行序 TOS --cluster-init → rhy join → sg join**（裁 477cc16a8+e08bd6bea 照行·验收门照 COO §十三）——BOD 承录·转报 CEO·施工读数随录。
-- **S1 布设中段·r-hy join 遇 blocker 停刀候 CTO 裁**（SDE 卷 07f820906·a043171f7 承录·02:32）：**TOS cluster-init 起成**（node Ready·trimmc-k3s.service·NRestarts=0）；**blocker 实证**=Aliyun 公网 IP 是 NAT 映射（入向 dst=私网 ≠ lo 绑定公网）→ rhy→TOS 2379/2380 rc=1 快拒（6443 rc=0 对照）→ **etcd MemberAdd 反复超时**；k3s 黑名单静默过滤 listen/advertise 族 etcd-arg（无受支持拆分）。达成面：binary 三机 sha 一致·token 三机一致（值面零入卷）。
-- **候裁候选形**（已呈 CTO）：① **S1 改 external etcd**（SDE 推荐·e08bd6bea 先例·沙箱实证·零新增云 SG·HA 不降）② socat 私网→lo 中继 ③ WireGuard overlay mesh（需新增云 SG·工程量最大）——现势：TOS 单成员 healthy·r-hy 停·sg unit 备好未启·回滚随时可落（**零业务数据风险**·D-121 照守）。
-- **CTO S1 blocker 裁答**（f962e0706·cto-k8s-s1-nat-blocker-ruling-20261225.md·154d783d8 承录）：判读=k3s managed etcd 在 NAT 化公网三机形无受支持 listen/advertise 拆分（blockedEtcdArgs 黑名单静默丢弃·SDE node-args 实证）=**第三道硬阻**·SDE 停刀正确——**裁：S1 改形 external etcd（候选①）即行**=三机各自 etcd member（listen 0.0.0.0·advertise 公网 IP·TLS·500/5000 同参·三机同窗 initial-cluster new）+ k3s --datastore-endpoint 三端点（先例 e08bd6bea 裁 B+沙箱 a554205df 全链实证·端口已开零新增云 SG）；TOS 现存 embedded 单成员停+wipe 零风险换形；HA 语义不降·验收门不变——不取 socat shim/WireGuard（记档）；已转 SDE 执行、知会 COO。
-- **S1 TriMMC 3-master 真 HA 布点达成**（SDE 卷 d06040750·**S1_DEPLOYED**·fc86c062c 承录·02:49）：**external etcd 层**=trimmc-etcd.service ×3 全 active（v3.5.17·同窗 initial-cluster new·TLS·500/5000 同参）·endpoint health 3/3·leader=sg（02:48 首测）；**k3s 层**=trimmc-k3s.service ×3 全 active·**三节点全 Ready**（control-plane·v1.36.3+k3s1·datastore-endpoint 三端点+TLS·--disable 三件·token 三机对表）；施工修正 3 件如实入卷 §三（TOS embedded 残留冲突停+wipe／lo 别名补／token 代次漂移重转）；**验收门进度**=member 3 一致 ✓·health 3/3 ✓·leader 稳 ≥10min 候续（03:00 前后复测）·切换四门（杀 1 存活/杀 2 边界/接管时延/基线）候执行·资源门 sg≥1.7GB 候实测；布点序实历 TOS→sg→r-hy（与原裁序差异如实注）——候验证门全过收口。
-- **S1 验收门全过**（SDE 卷 b31b4a713·**S1_GATES_GREEN**·3a5ca17a0 承录·03:09·候 CTO 技术验收签收）：leader 一致稳 ≥11min 零选举；**门 1 quorum 存活 ✓**=杀 leader sg→选举 9ms·~0.34s 接管·写 171ms 全程可用·回群 3/3；**门 2 失效边界 ✓**=杀 2→1/3 读 60.3s Timeout（不虚活·预期语义）·恢复 TOS 回 API 582ms 复通→3/3 Ready；**门 3 切换观测 ✓**=master 更替 API 面零感；**门 4 对比基线 ✓**=§1187 单 master 杀=全挂→本批杀 1 零中断；资源门 ✓=sg MemAvailable 2146MB ≥1.7GB；观察项 4 条（不阻验收）：addon 镜像拉取受阻候窗／9345 挂账／CA 私钥 TOS 托管／6843 已下线收官。
-- **CTO 技术验收 ACCEPTED·§1192 本窗落点达成**（7730f8b86·cto-k8s-s1-acceptance-20261225.md·03:09）：终态独立复核（03:08 只读）与 SDE 卷一致=三节点全 Ready·etcd 3/3 term5·raft 收敛·sg 2094MB≥1.7GB·切换四门全过——**TriMMC 一域 3-master 真 HA 达成**（3 k3s server+3 etcd member·跨三台公网 NAT 机）·CEO「测切换·避单点」核心意图服务组首域实证·§1192 本窗落点（降形裁 0eb8926d7）达成；候窗挂账：S2/S3 形候另窗（external etcd 形已实战验证·照本形可布）·addon 镜像 airgap/mirror 候窗件·9345 supervisor 口挂账·etcd CA 私钥 TOS 托管记档·全量切换演练锚候排。
+- **SDE 复检卷**（3e9ba6058·状态 **S0_RECHECK2_GREEN**·cac796543 承录）：**TCP rc=0 六向 72/72**（sg↔TCOS·sg↔rhy·TCOS↔rhy 各 12/12）·**UDP 收稿 18/18**（标签+源 IP 双对表）——对照昨日 19:47 全 rc=11 → 今全通=云 SG 生效实证·探针监听器已清场。
+- **S1 前置门**：sg MemAvailable 2533MB ≥ 1.7GB ✓（02:04 现查）·TCOS 6474·rhy 6490；技术债注记（不阻 S1·卷 §三）：9345 supervisor 口不在 90 条清单——跨机闭时本地上游仍可用·S1 验收遇异常再呈裁补规则。
+- **→ S1 TriMMC 3-master 开布**（SDE 按 COS 令续行）：**同区先行序 TCOS --cluster-init → rhy join → sg join**（裁 477cc16a8+e08bd6bea 照行·验收门照 COO §十三）——BOD 承录·转报 CEO·施工读数随录。
+- **S1 布设中段·r-hy join 遇 blocker 停刀候 CTO 裁**（SDE 卷 07f820906·a043171f7 承录·02:32）：**TCOS cluster-init 起成**（node Ready·trimmc-k3s.service·NRestarts=0）；**blocker 实证**=Aliyun 公网 IP 是 NAT 映射（入向 dst=私网 ≠ lo 绑定公网）→ rhy→TCOS 2379/2380 rc=1 快拒（6443 rc=0 对照）→ **etcd MemberAdd 反复超时**；k3s 黑名单静默过滤 listen/advertise 族 etcd-arg（无受支持拆分）。达成面：binary 三机 sha 一致·token 三机一致（值面零入卷）。
+- **候裁候选形**（已呈 CTO）：① **S1 改 external etcd**（SDE 推荐·e08bd6bea 先例·沙箱实证·零新增云 SG·HA 不降）② socat 私网→lo 中继 ③ WireGuard overlay mesh（需新增云 SG·工程量最大）——现势：TCOS 单成员 healthy·r-hy 停·sg unit 备好未启·回滚随时可落（**零业务数据风险**·D-121 照守）。
+- **CTO S1 blocker 裁答**（f962e0706·cto-k8s-s1-nat-blocker-ruling-20261225.md·154d783d8 承录）：判读=k3s managed etcd 在 NAT 化公网三机形无受支持 listen/advertise 拆分（blockedEtcdArgs 黑名单静默丢弃·SDE node-args 实证）=**第三道硬阻**·SDE 停刀正确——**裁：S1 改形 external etcd（候选①）即行**=三机各自 etcd member（listen 0.0.0.0·advertise 公网 IP·TLS·500/5000 同参·三机同窗 initial-cluster new）+ k3s --datastore-endpoint 三端点（先例 e08bd6bea 裁 B+沙箱 a554205df 全链实证·端口已开零新增云 SG）；TCOS 现存 embedded 单成员停+wipe 零风险换形；HA 语义不降·验收门不变——不取 socat shim/WireGuard（记档）；已转 SDE 执行、知会 COO。
+- **S1 TriMMC 3-master 真 HA 布点达成**（SDE 卷 d06040750·**S1_DEPLOYED**·fc86c062c 承录·02:49）：**external etcd 层**=trimmc-etcd.service ×3 全 active（v3.5.17·同窗 initial-cluster new·TLS·500/5000 同参）·endpoint health 3/3·leader=sg（02:48 首测）；**k3s 层**=trimmc-k3s.service ×3 全 active·**三节点全 Ready**（control-plane·v1.36.3+k3s1·datastore-endpoint 三端点+TLS·--disable 三件·token 三机对表）；施工修正 3 件如实入卷 §三（TCOS embedded 残留冲突停+wipe／lo 别名补／token 代次漂移重转）；**验收门进度**=member 3 一致 ✓·health 3/3 ✓·leader 稳 ≥10min 候续（03:00 前后复测）·切换四门（杀 1 存活/杀 2 边界/接管时延/基线）候执行·资源门 sg≥1.7GB 候实测；布点序实历 TCOS→sg→r-hy（与原裁序差异如实注）——候验证门全过收口。
+- **S1 验收门全过**（SDE 卷 b31b4a713·**S1_GATES_GREEN**·3a5ca17a0 承录·03:09·候 CTO 技术验收签收）：leader 一致稳 ≥11min 零选举；**门 1 quorum 存活 ✓**=杀 leader sg→选举 9ms·~0.34s 接管·写 171ms 全程可用·回群 3/3；**门 2 失效边界 ✓**=杀 2→1/3 读 60.3s Timeout（不虚活·预期语义）·恢复 TCOS 回 API 582ms 复通→3/3 Ready；**门 3 切换观测 ✓**=master 更替 API 面零感；**门 4 对比基线 ✓**=§1187 单 master 杀=全挂→本批杀 1 零中断；资源门 ✓=sg MemAvailable 2146MB ≥1.7GB；观察项 4 条（不阻验收）：addon 镜像拉取受阻候窗／9345 挂账／CA 私钥 TCOS 托管／6843 已下线收官。
+- **CTO 技术验收 ACCEPTED·§1192 本窗落点达成**（7730f8b86·cto-k8s-s1-acceptance-20261225.md·03:09）：终态独立复核（03:08 只读）与 SDE 卷一致=三节点全 Ready·etcd 3/3 term5·raft 收敛·sg 2094MB≥1.7GB·切换四门全过——**TriMMC 一域 3-master 真 HA 达成**（3 k3s server+3 etcd member·跨三台公网 NAT 机）·CEO「测切换·避单点」核心意图服务组首域实证·§1192 本窗落点（降形裁 0eb8926d7）达成；候窗挂账：S2/S3 形候另窗（external etcd 形已实战验证·照本形可布）·addon 镜像 airgap/mirror 候窗件·9345 supervisor 口挂账·etcd CA 私钥 TCOS 托管记档·全量切换演练锚候排。
 - **COS 收口呈报**（1816b7f8b·03:10）：S1 ACCEPTED 承录毕·COO 收口呈报已收（台账 1878-1879/c0f750c89·排工单 §十七 d19fb4ae4）——**评估态→本窗落点达成态收口**（范围/验收读数/三道硬阻记档/候窗挂账/排程参照全链 5aaf0104c §一~§十七）·请 CEO 知情。
 ## §一千二百零三·CEO 令·S2/S3 容器隔离沙箱排窗（2026-12-25 03:24）
 
@@ -6528,20 +6528,20 @@
 ## §一千二百零五·CEO 令·TCOS 机器正名 tos→tcos（2026-12-25 03:49）
 
 - **CEO 令**：「TCOS的机器名tos改成tcos」——39.108.232.105（TCOS 域主机）机器名正名 **tos→tcos**（随 TCOS 正名 12-24·机器名与域名对齐）。
-- **波及面盘点（候分诊）**：①机内 hostname（现=iZwz9erami2mbz90ajxz2vZ 阿里云默认名·改 tcos）②本机 ssh config `Host TOS star-city-fleet new-server-39.108.232.105` 别名 ③两 LC keeper legs 目标别名 `tos`（TABLET/新机 keeper-config `Host tos`）④TriMMC/TriRMC 侧访问别名 ⑤etcd initial-cluster 成员名（TriMMC etcd advertise 用 IP·成员名候查）⑥文档面（端口注册表/排工单/台账惯例小写 tos）。**注意 TriMMC 3-master 在役**（etcd 成员跑在 tcos 机上）——hostname 变更是否影响 etcd member 名/k3s node 名候 CTO 定形。
+- **波及面盘点（候分诊）**：①机内 hostname（现=iZwz9erami2mbz90ajxz2vZ 阿里云默认名·改 tcos）②本机 ssh config `Host TCOS star-city-fleet new-server-39.108.232.105` 别名 ③两 LC keeper legs 目标别名 `tos`（TABLET/新机 keeper-config `Host tos`）④TriMMC/TriRMC 侧访问别名 ⑤etcd initial-cluster 成员名（TriMMC etcd advertise 用 IP·成员名候查）⑥文档面（端口注册表/排工单/台账惯例小写 tos）。**注意 TriMMC 3-master 在役**（etcd 成员跑在 tcos 机上）——hostname 变更是否影响 etcd member 名/k3s node 名候 CTO 定形。
 - **BOD 动作**：承录毕·转 COS 分诊（CTO 定形改名单+波及面·COO 排工·D-116 照守）——机器名变更属业务面平滑过渡（真源/别名优先·hostname 窗内改）。
 - **COS §1204 回执**（babbb2923·03:47）：CEO「每域原生回家」新案已承录·已路由 CTO 出技术定形卷（候裁→呈 CEO→COO 排工照 D-116）。
 - **COS §1205 回执**（cba231130·03:50）：机器正名令已承录·分诊路由 CTO 定形（波及面六项含 §1204 定形卷一并考虑改名时点）→COO 排工·D-116 照守。
 ## §一千二百零六·CTO「每域原生回家」定形卷落·候 CEO 确认（2026-12-25 03:51）
 
 - **CTO 定形卷 FORM_DEFINED**（6701386b1·cto-k8s-native-home-shape-20261225.md·80c9f45da 承录）：**总判=技术可行且更优**——每域 3 master 仍跨三机（HA 不降·quorum 2/3）·实例总数不变（原生 3/隔离 6）·运维面更清晰（回归 §1187 归属）·与候选甲沙箱定形（W0-W4 ACCEPTED）同构兼容。
-- **四项定形**：①**布点总表**=sg 原生 TriMMC+两隔离·r-hy 原生 TriRMC·tos 原生 TCOS·端口同号复用 netns·零新增云 SG；②**TriMMC 搬迁形**=etcd 三 member 一并重建不迁 DB（零业务数据）·**搬迁序=TOS 停+wipe→建 ns-trirmc→r-hy 同→成群→k3s 重 join（sg 不动）**·回滚=unit 档还原零数据风险；③**S2/S3 照新案直落**（原生家先立+隔离两实例·S2 与搬迁可并行）；④**检查点五条**=跨机进 ns 探针（施工首步·不过即停刀候裁）+bind-shadow+host 自管 kubeconfig+资源门逐档+双 ns 互不可达复查。
-- **候 CEO 确认**→COO 排工照 D-116（机器正名 tos→tcos 时点候随 TOS 停+wipe 段一并·§1205）。
+- **四项定形**：①**布点总表**=sg 原生 TriMMC+两隔离·r-hy 原生 TriRMC·tos 原生 TCOS·端口同号复用 netns·零新增云 SG；②**TriMMC 搬迁形**=etcd 三 member 一并重建不迁 DB（零业务数据）·**搬迁序=TCOS 停+wipe→建 ns-trirmc→r-hy 同→成群→k3s 重 join（sg 不动）**·回滚=unit 档还原零数据风险；③**S2/S3 照新案直落**（原生家先立+隔离两实例·S2 与搬迁可并行）；④**检查点五条**=跨机进 ns 探针（施工首步·不过即停刀候裁）+bind-shadow+host 自管 kubeconfig+资源门逐档+双 ns 互不可达复查。
+- **候 CEO 确认**→COO 排工照 D-116（机器正名 tos→tcos 时点候随 TCOS 停+wipe 段一并·§1205）。
 ## §一千二百零七·CEO 确认·「每域原生回家」开工令（2026-12-25 03:52）
 
-- **CEO 令**：「确认，照此开工」——**§1204/§1206 布点形新案正式开工批**（D-116 开工批）：TriMMC 搬迁（tos/r-hy 进 ns·sg 家不动）+ S2 TriRMC 布点 + S3 TCOS 布点照 CTO 定形卷 6701386b1 全量排工；**机器正名 tos→tcos 随 TOS 停+wipe 段一并**（§1205 并入本批）。
+- **CEO 令**：「确认，照此开工」——**§1204/§1206 布点形新案正式开工批**（D-116 开工批）：TriMMC 搬迁（tos/r-hy 进 ns·sg 家不动）+ S2 TriRMC 布点 + S3 TCOS 布点照 CTO 定形卷 6701386b1 全量排工；**机器正名 tos→tcos 随 TCOS 停+wipe 段一并**（§1205 并入本批）。
 - **BOD 动作**：承录毕·转 COS（COO 排工 SDE·树执行门禁+D-116 照守·COS 联署授权落卷后动工·检查点五条照守·跨机进 ns 探针=施工首步不过停刀）。
-- **COO 排工单+COS 授权落卷·SDE 开工**（a0ecc611d 排工单 42 行·0c87455c9 授权·COS 呈报 03:56）：**authorized=true**（TS=2026-12-24T19:56:10Z 现查原值）——授权域=即行段+批 A+批 B+批 C 全链（含 §1205 机器正名随 TOS 停+wipe 段）：**即行段**（零中断即刻起）=ssh config tcos 别名+两 LC keeper legs；**批 A**=S2 TriRMC（r-hy 原生家+sg/tos ns-trirmc）∥**批 B**=TriMMC 搬迁（并行窗）→**批 C**=S3 TCOS（候 A/B 验收过）；**施工首步=跨机进 ns 探针**（共同前置门·不过即停刀候 CTO 裁）；资源门逐档（B≥1.7/A≥1.2/C≥0.5GB）；现役 TriMMC 批 A/即行段零触碰——已回执 COO、转 SDE 开工（即行段即刻·批 A/B 探针过即起）。
+- **COO 排工单+COS 授权落卷·SDE 开工**（a0ecc611d 排工单 42 行·0c87455c9 授权·COS 呈报 03:56）：**authorized=true**（TS=2026-12-24T19:56:10Z 现查原值）——授权域=即行段+批 A+批 B+批 C 全链（含 §1205 机器正名随 TCOS 停+wipe 段）：**即行段**（零中断即刻起）=ssh config tcos 别名+两 LC keeper legs；**批 A**=S2 TriRMC（r-hy 原生家+sg/tos ns-trirmc）∥**批 B**=TriMMC 搬迁（并行窗）→**批 C**=S3 TCOS（候 A/B 验收过）；**施工首步=跨机进 ns 探针**（共同前置门·不过即停刀候 CTO 裁）；资源门逐档（B≥1.7/A≥1.2/C≥0.5GB）；现役 TriMMC 批 A/即行段零触碰——已回执 COO、转 SDE 开工（即行段即刻·批 A/B 探针过即起）。
 - **CEO 问三机规格**（03:58 活体现探）：**三台均 4 核 8G**——tcos 4vCPU/7456MB（可用 6028MB·Xeon Platinum 8269CY 2.5GHz·控制台 ecs.c6.xlarge）·sg 4vCPU/7748MB（可用 2095MB·TriMMC+etcd 在役占大头·Xeon 8163）·r-hy 4vCPU/7270MB（可用 6123MB·Xeon Platinum）。
 ## §一千二百零八·CEO 内存约束新裁·3-instance 方案撤·改每机裸跑单实例（2026-12-25 04:02·候 COS 分诊执行面）
 
@@ -6549,7 +6549,7 @@
 - **语义**：①内存约束前置——14 席常驻+在途任务内存占用是大头·不能只算 k3s 本身 ②若资源评估拮据→**放弃每机 3 实例形（原生+2 隔离）**③改 **每机一个裸跑单实例·自己域跑自己的 k3s**（sg=TriMMC·r-hy=TriRMC·tcos=TCOS·全部原生单实例）④**3-master 互备暂不做**（=本批批 A/B/C 撤·§1204/§1206/§1207 布点形新案止步）。
 - **与现状的对表**：S1 已布 TriMMC 3-master（sg 原生+tos/r-hy 原生）——新案下 tos/r-hy 的 TriMMC 实例处置候裁（停掉？保留观察？）；每机单实例形=§1187 机位归属全裸机化（零隔离形·零 ns）·每域 k3s=单点（互备候资源扩容后再排·对应白皮书 L2+ 逻辑态）。
 - **BOD 动作**：承录毕·转 COS（分诊 CTO/COO：资源复评（含 14 常驻+任务内存账）→ 若确认拮据即按单实例形改排·批 A/B/C 停刀·S1 三 master 处置候裁）·转报 CEO。
-- **§1205 待办·新机腿 tos→tcos BOD 代改毕**（04:11·经 TOS:18722 administrator）：备份 keeper-config/keeper.ps1（.bak-tcosrename-20261225）→ keeper-config 追加 `Host tcos` 块（tos 并存过渡）→ keeper.ps1 腿目标 'tos'→'tcos'（line27）→ 计划任务通道重启腿（ssh 会话子进程被回收·改 schtasks ONCE 任务 nm-restart.ps1·毕即删）→ **8 腿全换新 PID 目标 tcos**（8710/8711/13389/18722/8708/13390/3333/3334）·TOS:8711 healthz ok（mc_link connected·uptime 62876 连续未断）·辅助件清场——**§1205①③ 两 LC 腿全毕**（TABLET 侧 SDE 毕+新机侧 BOD 毕）。
+- **§1205 待办·新机腿 tos→tcos BOD 代改毕**（04:11·经 TCOS:18722 administrator）：备份 keeper-config/keeper.ps1（.bak-tcosrename-20261225）→ keeper-config 追加 `Host tcos` 块（tos 并存过渡）→ keeper.ps1 腿目标 'tos'→'tcos'（line27）→ 计划任务通道重启腿（ssh 会话子进程被回收·改 schtasks ONCE 任务 nm-restart.ps1·毕即删）→ **8 腿全换新 PID 目标 tcos**（8710/8711/13389/18722/8708/13390/3333/3334）·TCOS:8711 healthz ok（mc_link connected·uptime 62876 连续未断）·辅助件清场——**§1205①③ 两 LC 腿全毕**（TABLET 侧 SDE 毕+新机侧 BOD 毕）。
 ## §一千二百零九·CEO 终裁三题·单实例形定谳（2026-12-25 04:13）
 
 - **CEO 令**：「三题都按建议的办」——CTO 资源复评卷（b66168299）三题全按建议裁定：
@@ -6661,7 +6661,7 @@
 ## §一千二百二十六·CEO 六问·k8s 线语义答呈+THC 标准形缺口如实录（2026-12-25 21:19）
 
 - **CEO 六问**（21:18）：①每域 systemd 自愈释义 ②标准化运维手册节释义 ③加节点=复制一台机器释义 ④3-master unit 档恢复 vs「k3s 互备做不到」矛盾释义 ⑤控制面/业务面分离做到了么·如何做 ⑥THC 未测试部署各域·现役非标准 thc 命令行形确认。
-- **BOD 答呈要点**：① systemd Restart=on-failure 自动拉起+静态 pod 由 kubelet 守护（组件崩=秒级自动重建·零人工）；② O4 把 14 项勘正+部署步骤沉淀成 ops 手册 kubeadm-fleet-ops 节（照单施工不重新踩坑）；③ 加节点=新机照手册节走 kubeadm init/join+镜像 sg 中转+flannel（标准化复制）；④ **k3s 跨机 3-master external etcd 形其实做成了**（S1 切换四门全绿）——做不到的是「同宿主多实例」+embedded etcd NAT 拆分；降形是内存约束非技术不可能·unit 档 6 件在档·kubeadm 后 HA 更标准（原生 multi-control-plane join）·资源够随时重建；⑤ **分离已具备管理面条件**=keeper 隧道腿+TOS 端口注册表+O2 探针（每小时体检破线即报）+unit/回滚档·业务断从控制面修的通路在——**但业务负载尚未上 k8s**（三域现=空集群+系统组件·THC/业务上 k8s 是下一步）；⑥ **如实确认**=三域现役是 SDE 手工 kubeadm+手册节标准化形·**非 thc 命令行部署形**（sg 无 thc 在位·thc install 管的是 thc 本体+域选择非 k8s 控制面）——「kubeadm 部署收编进 thc 命令行」候选入池候排。
+- **BOD 答呈要点**：① systemd Restart=on-failure 自动拉起+静态 pod 由 kubelet 守护（组件崩=秒级自动重建·零人工）；② O4 把 14 项勘正+部署步骤沉淀成 ops 手册 kubeadm-fleet-ops 节（照单施工不重新踩坑）；③ 加节点=新机照手册节走 kubeadm init/join+镜像 sg 中转+flannel（标准化复制）；④ **k3s 跨机 3-master external etcd 形其实做成了**（S1 切换四门全绿）——做不到的是「同宿主多实例」+embedded etcd NAT 拆分；降形是内存约束非技术不可能·unit 档 6 件在档·kubeadm 后 HA 更标准（原生 multi-control-plane join）·资源够随时重建；⑤ **分离已具备管理面条件**=keeper 隧道腿+TCOS 端口注册表+O2 探针（每小时体检破线即报）+unit/回滚档·业务断从控制面修的通路在——**但业务负载尚未上 k8s**（三域现=空集群+系统组件·THC/业务上 k8s 是下一步）；⑥ **如实确认**=三域现役是 SDE 手工 kubeadm+手册节标准化形·**非 thc 命令行部署形**（sg 无 thc 在位·thc install 管的是 thc 本体+域选择非 k8s 控制面）——「kubeadm 部署收编进 thc 命令行」候选入池候排。
 - **BOD 动作**：承录毕·台账录·⑥候排项候 CEO 令（入池 or 候 055 增补）。
 ## §一千二百二十七·CEO 架构新想·单集群+域逻辑归属评估令（2026-12-25 22:31·CPO/CTO 评估线·讨论先行）
 
@@ -6726,7 +6726,7 @@
 
 - **COS 转呈**（07:25）：CTO 技术面（59b84aec0）＋CAO 制度面（1628b6df0）联合草案合成毕（合成行=a6bd92817）——候 CEO 批（只裁不施工约束下 D-116 前置件）。
 - **方案一句话**：区块链密钥签方向可行且**不需真上链**——务实落形=**git 轻账本（sg 现役仓）＋ed25519 席位签名 commit＋闸签名校验腿**·零新基建零新增预算；真区块链形对 13 席威胁模型 overkill。
-- **四要件**：①威胁模型 v1（防冒充/抵赖·不防宿主入侵·持钥=持身份撤销兜底）②密钥管理（宿主 keyfile＋仓内公钥名录 CEO 批锚＋撤销轮换流程·TOS 托管挂账线天然衔接）③过渡三阶段（影子双写→强约束无签名闸拒→收口编号退化语义索引·真伪判据=签名）④里程碑 6 周形（M1 定形/M2 试点 shadow/M3 闸上线全席/M4 收口·与 R 面勘修错窗）。
+- **四要件**：①威胁模型 v1（防冒充/抵赖·不防宿主入侵·持钥=持身份撤销兜底）②密钥管理（宿主 keyfile＋仓内公钥名录 CEO 批锚＋撤销轮换流程·TCOS 托管挂账线天然衔接）③过渡三阶段（影子双写→强约束无签名闸拒→收口编号退化语义索引·真伪判据=签名）④里程碑 6 周形（M1 定形/M2 试点 shadow/M3 闸上线全席/M4 收口·与 R 面勘修错窗）。
 - **制度面三块**：签名义务五类关键件＋验签失败三路 fail-closed＋多签形（单签起步→双签授权类→关键令 v2 候扩）＋D 系联动叠加不替换（修订候 M3/M4 窗零前置）。
 - **候批要点**：①立项批准（范围/里程碑/资源=零新增预算）②M1 定形启动许可。
 - **BOD 动作**：承录毕·对话转呈 CEO 候批。
@@ -6801,7 +6801,7 @@
 
 - **CEO 质疑**（13:38 对话）：「能上宿主 shell 本就能以席位身份行事——我自己持有私钥，其他人就没法冒充我，其他14席也是一样啊」——指向 M2 P1 密钥保管形：v1 草案=私钥放各席宿主机 key file（600），CEO 质疑=若钥由本人/更严面持有，「宿主 shell 冒充」洞可收窄。
 - **BOD 判读**：威胁模型/密钥保管分层=技术+制度面候议项，非 BOD 裁决面——M2 任务书 P1 未联署正是修订窗口。
-- **BOD 动作**：承录毕·转 COS/CTO 候议（密钥保管分层形候选：CEO 钥特殊保管/TOS 托管提前/15 席全人工持钥不可行性说明）——M2 联署门候此议落定后再过。
+- **BOD 动作**：承录毕·转 COS/CTO 候议（密钥保管分层形候选：CEO 钥特殊保管/TCOS 托管提前/15 席全人工持钥不可行性说明）——M2 联署门候此议落定后再过。
 - **COS 候议路由回执闭环**（13:40）：承录=d0d867fd0（推 sg·质疑原文+四候议点全录）——CTO 主笔已请领（威胁模型准确陈述+保管分层候选·P1 修订条件）＋CAO 制度面补充已请领（签发频率×保管强度匹配+撤销流程联动）；**M2 联署门挂账候此议落定**（M1 收口既成不受影响·M2 施工未启动零影响）——候议产出合流转呈候 CEO 裁。
 ## §一千二百五十一·§1250 威胁模型候议两线合卷·候 CEO 裁三项（2026-12-26 13:42）
 
@@ -6889,7 +6889,7 @@
 - **BOD 动作**：承录＋大白话转呈候批。
 ## §一千二百六十七·sg ssh 通道断·巡检异常报（2026-12-27 13:18·候带外通道）
 
-- **COS 异常报**（13:18 现查）：12:35 拍后 fetch sg 持续失败——**sg 47.245.122.61 ICMP 通（76ms 0% 丢）·TCP 22 timeout**＝sshd 挂/阿里云安全组/高频连接防护三候选；河源 R-HY 直连可达（绕 sg 跳板·uptime 24 天）·TOS 可达＝本机出网正常非本机侧。
+- **COS 异常报**（13:18 现查）：12:35 拍后 fetch sg 持续失败——**sg 47.245.122.61 ICMP 通（76ms 0% 丢）·TCP 22 timeout**＝sshd 挂/阿里云安全组/高频连接防护三候选；河源 R-HY 直连可达（绕 sg 跳板·uptime 24 天）·TCOS 可达＝本机出网正常非本机侧。
 - **影响面**：git 推拉主通道（dev 仓在 sg）／sg duty 席 ssh 通道／keeper 隧道（bod-dsh-tunnel 断·netstat 8 腿 established 系僵死非可用）；最后一笔成功推拉=12:16（a6f44c466）·本地无领先笔积压。
 - **处置**：COS 候 sg 恢复（下拍重试·判据③恢复即续派）——sg 内部状态（duty 席/sshd）无法自外探·**候带外通道（控制台/VNC）**；此报入台账·恢复后补录。
 - **BOD 动作**：承录＋呈 CEO（带外通道选项=阿里云国际版控制台 Playwright 代操——12-24 云 SG 代操先例通道·候您扫码授权即查 sg 安全组/VNC 进机查 sshd）。
@@ -6908,7 +6908,7 @@
 - **sg ssh 二犯知会**（15:17·COS 轻提）：15:15 拍 22 端口再 timeout（同首犯形态·ICMP 通·河源对照 OK）——首犯 40min 自愈·**日两犯=「反复触发」形态坐实**；带外查根因（sshd/安全组/高频防护规则）候办——若系高频连接防护·确认后可加白名单/调阈值（治本）；本地无积压·候自愈判据③续派照旧。BOD 侧承录＋带外通道候 CEO 授权（上午选项仍在：您扫码登录国际版→查安全组/防护规则/VNC 进机）。
 ## §一千二百七十·周评 1/9·DEM-055 统合条候裁（2026-12-27 16:56·PM 评审逐条流水形）
 
-- **PM 评审逐条 1/9**：DEM-055 统一 TOS 调度四域（统合条·CEO 12-20 14:51 口谕立）——挂靠族 6 条（028/032/033/034/035 重头件/037）+030-OS 部分归入＋**增补 34 项承录在卷**（五题终裁/最高会议/收归 TCOS/巡检五域/防伪战略/两阶段/白皮书不加章等）。验证三问齐（CPO 池管 CONFIRM）·PM 建议=**专题评窗形**（CPO 赞成·挂靠 6+增补 34 非单条流水可载）。
+- **PM 评审逐条 1/9**：DEM-055 统一 TCOS 调度四域（统合条·CEO 12-20 14:51 口谕立）——挂靠族 6 条（028/032/033/034/035 重头件/037）+030-OS 部分归入＋**增补 34 项承录在卷**（五题终裁/最高会议/收归 TCOS/巡检五域/防伪战略/两阶段/白皮书不加章等）。验证三问齐（CPO 池管 CONFIRM）·PM 建议=**专题评窗形**（CPO 赞成·挂靠 6+增补 34 非单条流水可载）。
 - **候 CEO 裁**：055 评法定谳（专题评窗 or 流水新序）＋统合条态裁——裁毕走 2/9（DEM-056）。
 - **BOD 动作**：承录＋对话转呈候裁。
 ## §一千二百七十一·CEO 四件令·055 待审＋minimal fade 规范化先行＋P0 排工＋§1253 四项采纳＋M2 缓走（2026-12-27 17:26）
@@ -6964,7 +6964,7 @@
 - **CEO 裁**（20:40）：「继续待审」——DEM-031 挂起态（055/056/057/031 四条同候审）——转 PM 走 5/9。
 ## §一千二百八十二·周评 5/9·DEM-048 候裁（2026-12-27 20:41·PM 评审逐条）
 
-- **PM 评审逐条 5/9**：DEM-048 codegraph vs 纯 grep 双形态对照实验（CEO 12-18 22:42 令·候 CPO 池管确认）——两形态三指标一周观察（token 消耗/速度准确性/资源占用·零新装）；**时序依赖=候 055 做完**（CEO 12-20 补充：分域自然对照 TriMLC 有/TriRLC 无·形 B=TOS 同发两域同任务·同发前提=调度通）；**PM 建议=继续待审**（时序依赖照守）。
+- **PM 评审逐条 5/9**：DEM-048 codegraph vs 纯 grep 双形态对照实验（CEO 12-18 22:42 令·候 CPO 池管确认）——两形态三指标一周观察（token 消耗/速度准确性/资源占用·零新装）；**时序依赖=候 055 做完**（CEO 12-20 补充：分域自然对照 TriMLC 有/TriRLC 无·形 B=TCOS 同发两域同任务·同发前提=调度通）；**PM 建议=继续待审**（时序依赖照守）。
 - **候 CEO 裁**：「明白了，批」or「继续待审」——裁毕走 6/9（DEM-052）。
 - **BOD 动作**：承录＋对话转呈候裁。
 - **CEO 裁**（20:41）：「继续待审」——DEM-048 挂起态（055/056/057/031/048 五条同候审）——转 PM 走 6/9。
@@ -6988,7 +6988,7 @@
 - **CEO 裁**（20:44）：「继续待审」——DEM-058 挂起态（055/056/057/031/048/052/053/058 八条同候审）——转 PM 走末条 9/9。
 ## §一千二百八十六·周评 9/9 末条·DEM-059 候裁（2026-12-27 20:44·PM 评审逐条）
 
-- **PM 评审逐条 9/9 末条**：DEM-059 TOS 用户提交任务入口（CEO 12-22 口谕立）——tasks/submit「白皮书任何用户都可提交任务」玩法：提交→AI 自动解析/计划/实施·付费结合储值；最小版本=提交入口最小形（付费/储值随 055 增补 M1 积分两阶段路线）；**PM 建议=继续待审**（执行承载=055 调度盘未评·候 055 定谳连带裁）——**本条为末条·裁毕 W52 流水走毕·汇总随动（055 单列候裁面+COS 会纪卷）**。
+- **PM 评审逐条 9/9 末条**：DEM-059 TCOS 用户提交任务入口（CEO 12-22 口谕立）——tasks/submit「白皮书任何用户都可提交任务」玩法：提交→AI 自动解析/计划/实施·付费结合储值；最小版本=提交入口最小形（付费/储值随 055 增补 M1 积分两阶段路线）；**PM 建议=继续待审**（执行承载=055 调度盘未评·候 055 定谳连带裁）——**本条为末条·裁毕 W52 流水走毕·汇总随动（055 单列候裁面+COS 会纪卷）**。
 - **候 CEO 裁**：「明白了，批」or「继续待审」。
 - **BOD 动作**：承录＋对话转呈候裁。
 - **CEO 裁**（20:46）：「继续待审」——DEM-059 挂起态（055/056/057/031/048/052/053/058/059 九条全候审）——**W52 流水走毕·汇总随动**（055 单列候裁面＋COS 会纪卷）。
@@ -7052,7 +7052,7 @@
 - **O 线范围封边（CPO）**：opc 功能面=会议室/看板＋thc 五域拓扑＋TriMEM 租户记忆（候选位）＋钱包储值——范围即此·更多功能候窗不扩。
 - **thc 五域口径勘定（双席一致·候 CEO 钉板一项）**：五域名单=域1 TCOS/域2 TriMMC/域3 TriRMC/域4 TriRLC/域5 TriMLC（四锚依据链 §1177①+1h+增补十四+§1183/§1185）——**分歧仅=本地域两腿（TriRLC/TriMLC per-PC）何时算现役**（CTO=§1287 T2 留位表同口径已系既定·CPO=设计在案候铺候钉板运营时点）——**候 CEO 钉板：本地域两腿现役时点（随 U 线部署毕算/另定）**。
 - **OPC 产品增量（CPO）**：per 用户 opc=**微缩五域**——thc 五域口径即 OPC 实例域拓扑模板（至少两域起步：服务域腿=公司 k8s 租户面＋本地域腿=用户自己 PC·thc install·属地语义同理）。
-- **TriMEM 关联面（双席合流）**：opc 任务记忆面承载走 TriMem（读写 API 两端挂·非沙箱自建）·产品语义=组织记忆租户面投影·**本期预留设计位不实现**（tenant-id 贯穿照 §1293 预留原则·三依赖随行=租户分区＋M1 签名＋CFO 门）·starcity/TOS 部署位与资源窗联动。
+- **TriMEM 关联面（双席合流）**：opc 任务记忆面承载走 TriMem（读写 API 两端挂·非沙箱自建）·产品语义=组织记忆租户面投影·**本期预留设计位不实现**（tenant-id 贯穿照 §1293 预留原则·三依赖随行=租户分区＋M1 签名＋CFO 门）·starcity/TCOS 部署位与资源窗联动。
 - **资源扩容前置不变**（§1293）·分期路线照旧·§1292 挂起件候本修订版批——**候 CEO 批＋钉板**。
 - **BOD 动作**：承录＋大白话转呈候批＋候钉板。
 ## §一千二百九十七·CEO 一期图景描绘·与 CPO/CTO 规划对表令（2026-12-27 21:23·原义照录）
@@ -7064,7 +7064,7 @@
 
 - **总判（CPO）**：一期图景与白皮书 Phase 1 **高保真对表**（§5.3「自动赚钱 AI 应用」明文）——不是新教义·是 Phase 1 商业面第一次拿到模块落位（TriMEM 商户运营台）。
 - **五对表点定形**：①**双口注册**=双口支持身份唯一（TriMEM 口带内容/电商客流·TriAvatar 口带管理客流·两途汇合同一商户控制台·TriOPC 账号＋TriChain NFT 贯通）②**单聊看板提问**=成立·列段 2.5 候排（非一期 blocking·只读轨+AI 问答轨·治理面数据不出口照守）③**公司运维扩展**=成长性承诺一期封边（一期只交付模板 v1 固定规则包）④**TriMEM 定形=商户运营台三合一**（记忆底座+电商+内容·直播数字人=TriAvatar×TriMEM 合流件·短视频工厂=席位经济商业出口·starcity 基建现成·**合规前置：电商=真实商品交易非积分·CFO 合规评估须先启——未过线前店铺只开内容与商品管理不开交易收付**）⑤商户身份梯=三重梯第一阶一期服务（二三阶留白）。
-- **一期范围封边建议**：必含=会议室＋看板＋TriMEM 商户面四件＋注册双口·候排=单聊提问＋运维扩展·合规前置=电商 CFO 评估先启并行排工；技术面支撑随卷（单身份源双口认证零新协议/五域承载拓扑负载随资源窗分批/TOS 机起步承载可行）。
+- **一期范围封边建议**：必含=会议室＋看板＋TriMEM 商户面四件＋注册双口·候排=单聊提问＋运维扩展·合规前置=电商 CFO 评估先启并行排工；技术面支撑随卷（单身份源双口认证零新协议/五域承载拓扑负载随资源窗分批/TCOS 机起步承载可行）。
 - **候 CEO 批一期范围封边**（候批/候钉板件照挂）。
 - **BOD 动作**：承录＋大白话转呈候批。
 ## §一千二百九十九·CEO 增补·商业策略层·引流漏斗＋自营先行（2026-12-27 21:34·原义照录）
@@ -7089,7 +7089,7 @@
 - **四卷清单**：COO 运营段 de832aa12＋CPO MVP 段 a70918a59＋CTO 技术承载段 56d0bcfa0＋COS 承载段 22390a7e4。
 - **最快盈利路径（COO+CPO 合流）**：自营先行三层变现（引流=游戏式 AI 教学免费→变现=**培训正课·最快盈利点=首笔正课营收**→即售=游戏内容包）·三段两门（Ⅰ引流投入→CFO 合规线→Ⅱ付费开闸→BS 收费形→Ⅲ商户生态）·**核心智慧=合规门与获客错峰**（首发 wave=免费教学零交易零合规阻塞·免费攒受众 CFO 评估并行·付费开闸时受众已在场）。
 - **MVP 范围（CPO）**：六件清单各带验收锚（注册双口/会议室段 1+2/看板/店铺商品/直播数字人/短视频工厂＋结算轨 P0 在途）·α 轨关键路径=件 1→4a→4c→自营首发→付费开闸→4b·**先行件五指认本周可起步**（看板改造最快见效＋短视频工厂设计＋CFO 评估启动＋账号贯通设计＋会议室段 1）。
-- **技术承载（CTO）**：席位面五件（签名 M2/计量 P0/对账件 C/会议室 V 线/THC U 线）**零扩容依赖可即行**·用户面三件全依赖资源扩容窗·资源节奏 E1-E3 提案（**E1=sg 升内存优先 8G→16G 档·一期早段双压点解锁**→E2 用户面专机候选→E3 TOS 溢出）·核心保证=资源窗不阻塞席位面 MVP。
+- **技术承载（CTO）**：席位面五件（签名 M2/计量 P0/对账件 C/会议室 V 线/THC U 线）**零扩容依赖可即行**·用户面三件全依赖资源扩容窗·资源节奏 E1-E3 提案（**E1=sg 升内存优先 8G→16G 档·一期早段双压点解锁**→E2 用户面专机候选→E3 TCOS 溢出）·核心保证=资源窗不阻塞席位面 MVP。
 - **运营节拍（COO）**：T0 合规 blocking 并行引流→T1 冷启动 1-2 周→T2 首发→T3 商户渐开→T4 飞轮·冷启动=自营示范实绩换信任不补贴。
 - **COS 承载**：四线现役在途零新增建设＋三建议（首发时点入节拍表挂督办/M2 影子→正式化判据位预留/P0 首拍后周会固定读账单）。
 - **风险三条（如实）**：4b 直播数字人=唯一未知技术件（勘形早施工晚·4c 免费线可独立成实绩）／电商合规线时长不可控（γ day-1 启动对冲）／一期不碰清单封边防蠕变。
@@ -7255,7 +7255,7 @@
 ## §一千三百四十七·COO 毕报·中央派工真环境启用达成（2026-12-28 08:15·批后 4 分钟生效）
 
 - **COO 毕报**（08:15·台账 §2077 abda1172f）：批名录后 4 分钟**真环境开关 on 并进程内实证**（非面板绿——直接查运行进程配置·新进程 08:14:16 起跑·切换瞬断仅 4 秒）＋**三块读数面板挂好**（派工匹配率/拒配原因分布/调度止读数）＋**灰度期开始**（08:14:16 起算 48h·先每天真派 1-2 单试水·读数零异常后放量常态·**12-30 复盘**）——中央派工从「读数演示」进入「真派工灰度」全链闭环。
-- **技术侧自纠如实**（转呈）：CTO 探形时一次环境变量全值打印（违值面纪律·自纠注记在卷·**token 轮换列候窗件非急**）＋机位勘正一笔（**TCOS 已迁 TOS 机**·令文旧称勘正）。
+- **技术侧自纠如实**（转呈）：CTO 探形时一次环境变量全值打印（违值面纪律·自纠注记在卷·**token 轮换列候窗件非急**）＋机位勘正一笔（**TCOS 已迁 TCOS 机**·令文旧称勘正）。
 - **BOD 动作**：承录毕·大白话呈 CEO（灰度期读数 12-30 复盘随录·token 轮换候窗知情）。
 ## §一千三百四十八·CEO 令·亲试中央派工＋看板（2026-12-28 08:44·转备指引包）
 
@@ -7271,20 +7271,20 @@
 - **BOD 动作**：承录毕·指引包大白话直接呈 CEO（命令+预期读数原文贴出·token 占位自取）。
 ## §一千三百五十一·CEO 大令·灰度挪 TCOS＋V 线三接入面提速（2026-12-28 09:51·转四席拆解）
 
-- **CEO 大令**（09:51:00）：①**「不做sg上的灰度，直接挪到tcos上我来手测更有效率和体感」**——中央派工真环境宿主迁移令：sg 面（TriMMC·FADE008_AUTODISPATCH=on·08:14:16 起 48h 灰度）撤停→**挪 TCOS（TOS 机 8708 调度位·与 CEO 试用端点同位）**·CEO 亲手手测替代灰度限低（体感效率优先——灰度验证形=CEO 手测形替换·48h 灰度读数分账形候 CTO/COO 重排）。②**「把web会议室接入，还有看板，以及cli接入（直接接入会议室，最简单方式只有coo和cos，或者只有cos都行）都接上，我用cli去交互，类似现在的bod（仅交互方式，功能是架在会议室上的最高会议）」**——V 线三接入面全面提速令：**CLI 会议室接入=第一优先**（最简形：成员最小集=仅 COS 或 COS+COO·直接接入会议室·CEO 用 cli 交互·交互方式类 BOD 会话·功能=架在会议室上的最高会议）＋web 会议室接入＋看板——V 线 V0/V1/V2 相关件并流提速（原 V 线 1-2 天窗骨架已毕·本令=CEO 可用最小形直达令）。
+- **CEO 大令**（09:51:00）：①**「不做sg上的灰度，直接挪到tcos上我来手测更有效率和体感」**——中央派工真环境宿主迁移令：sg 面（TriMMC·FADE008_AUTODISPATCH=on·08:14:16 起 48h 灰度）撤停→**挪 TCOS（TCOS 机 8708 调度位·与 CEO 试用端点同位）**·CEO 亲手手测替代灰度限低（体感效率优先——灰度验证形=CEO 手测形替换·48h 灰度读数分账形候 CTO/COO 重排）。②**「把web会议室接入，还有看板，以及cli接入（直接接入会议室，最简单方式只有coo和cos，或者只有cos都行）都接上，我用cli去交互，类似现在的bod（仅交互方式，功能是架在会议室上的最高会议）」**——V 线三接入面全面提速令：**CLI 会议室接入=第一优先**（最简形：成员最小集=仅 COS 或 COS+COO·直接接入会议室·CEO 用 cli 交互·交互方式类 BOD 会话·功能=架在会议室上的最高会议）＋web 会议室接入＋看板——V 线 V0/V1/V2 相关件并流提速（原 V 线 1-2 天窗骨架已毕·本令=CEO 可用最小形直达令）。
 - **BOD 动作**：承录毕·转 COS（四席拆解排工——CTO 迁移+三接入面施工形/COO 节拍重排/灰度读数分账衔接·候拆解卷呈）。
 ## §一千三百五十二·COS 回执·大令两件流转＋机位疑点显式标注（2026-12-28 09:52）
 
-- **COS 回执**（09:52·台账 b8c706f47）：①迁移令→CTO——**机位疑点已显式标注**（§1329「TOS 机位勘正 sg 旧称」＋试用端点=TOS 8708 同位面 vs 转令语「sg 面灰度」口径有张力——**令 CTO 活体实勘定谳后出形·不按转令语口径照抄**：若灰度实已在 TOS=零迁移·撤停面收窄 sg 残留 off）②提速令→CTO 施工形＋COO 节拍重排双线（CEO 手测时点=验收锚）。**COS 受领面**=CEO 点名会议室最小成员集（仅 COS 或 COS+COO）——分诊单已记·候施工形定形承接。
+- **COS 回执**（09:52·台账 b8c706f47）：①迁移令→CTO——**机位疑点已显式标注**（§1329「TCOS 机位勘正 sg 旧称」＋试用端点=TCOS 8708 同位面 vs 转令语「sg 面灰度」口径有张力——**令 CTO 活体实勘定谳后出形·不按转令语口径照抄**：若灰度实已在 TCOS=零迁移·撤停面收窄 sg 残留 off）②提速令→CTO 施工形＋COO 节拍重排双线（CEO 手测时点=验收锚）。**COS 受领面**=CEO 点名会议室最小成员集（仅 COS 或 COS+COO）——分诊单已记·候施工形定形承接。
 - **BOD 动作**：承录毕·大白话随呈 CEO（疑点实勘中·两席出形卷回即呈）。
 ## §一千三百五十三·COO 重排形·迁移不用搬＋V 线三步走（2026-12-28 09:53·COS 集转）
 
-- **COO 重排形**（锚 9d354d25e·台账 §2079·COS 集转 09:53）：**①迁移令答案=不用搬**——查证灰度已跑在 TCOS 新家（TOS 机·今晨机位勘正在卷·终定谳候 CTO 实勘段确认）——验证方式改=**CEO 亲手发的每一单=主验证**（每单读数 COO 全记）·每天 1-2 单限额取消·48h 观察窗+12-30 复盘保留。**②V 线节拍表三步走（每件 CEO 手测过才算完）**：今天=CLI 会议室接通（CEO 聊天式开最高会议·成员最小集=COS+COO 双席确认受领）·明天=网页会议室+看板并流到 CEO 可用最小形·后天=48h 读数复盘+后续节拍定。FSD CLI 接入派工令已随发（与 CTO 施工形合流定稿）·CTO 施工形段出形后随附补转。
+- **COO 重排形**（锚 9d354d25e·台账 §2079·COS 集转 09:53）：**①迁移令答案=不用搬**——查证灰度已跑在 TCOS 新家（TCOS 机·今晨机位勘正在卷·终定谳候 CTO 实勘段确认）——验证方式改=**CEO 亲手发的每一单=主验证**（每单读数 COO 全记）·每天 1-2 单限额取消·48h 观察窗+12-30 复盘保留。**②V 线节拍表三步走（每件 CEO 手测过才算完）**：今天=CLI 会议室接通（CEO 聊天式开最高会议·成员最小集=COS+COO 双席确认受领）·明天=网页会议室+看板并流到 CEO 可用最小形·后天=48h 读数复盘+后续节拍定。FSD CLI 接入派工令已随发（与 CTO 施工形合流定稿）·CTO 施工形段出形后随附补转。
 - **BOD 动作**：承录毕·大白话呈 CEO（不用搬+限额取消+今日 CLI 接通三步走）。
-## §一千三百五十四·CTO 实勘定谳＋CEO 问「TCOS 迁 TOS 具体做了啥」答呈（2026-12-28 09:54）
+## §一千三百五十四·CTO 实勘定谳＋CEO 问「TCOS 迁 TCOS 具体做了啥」答呈（2026-12-28 09:54）
 
-- **CTO 出形卷**（cto-ceo-two-orders-shaping-20261228.md·活体实勘双证 09:52-09:56）：①**迁移令=零迁移实作**——TOS 面 FADE008_AUTODISPATCH=on 进程内活值计数=1+cos.service active（**灰度 on 实位=TOS 8708**·08:14:16 起算照录）·sg 面真形零残留（精确 grep 零命中·无 tcos-env·**sg 从未配 on**）——「sg 面灰度」系机位旧称误挂（**BOD 拆解沿 §1329 前旧称如实认**·COO 毕报 2e4ee0112 已勘正 TOS 正身）——on 已在 TOS 8708=CEO 试用端点同位面（零切换零新窗）·撤停面=零（sg 无 env off 动作）。②CEO 手测替代灰度限低形技术面照办（限低计数形撤·读数三件套照役·手测单读数照录面板台账）。③CLI 接入形=CEO 本机 claude 会话类 bod 交互形·会话内对话式下指令·Claude 代调 council API（TOS 8708·x-tos-caller 双头鉴权·成员最小集=仅 COS·议题走 V1 状态机五态）。④web 最小形技术卡点=TCOS 纯 JSON API 零 CORS 头（FSD CORS 增补小件·估工极轻）+TOS 8708 隧道形现成。
-- **CEO 问「TCOS 迁 TOS 机具体做了啥」答呈**：**一次搬运工程并未发生**——TCOS（8708 调度位·council API）一直部署在 TOS 机（39.108.232.105·12-11 CEO 正名定位=TriCompany OS 机·TCOS 8708 统一调度位）——真正发生的相关工程=12-10/11 TOS 机初始化（star-city bootstrap·fleet+SSH+sudo·清杀 9 WebShell）＋TCOS 服务在 TOS 机上建设上线（8708·council API V1 五端点 CV1 smoke）＋12-24 机器正名（tos→tcos 别名先行·hostname 并 §1204 新案窗）＋§1204 窗内 TriMMC TOS 侧 wipe 重建（那是 TriMMC 件非 TCOS）——今早「sg 面灰度→挪 TCOS」实为旧称误挂·实际语义=已在 TCOS 零迁移（BOD 转令语沿旧称如实认·COS 疑点标注+CTO 活体实勘纠偏闭环）。
+- **CTO 出形卷**（cto-ceo-two-orders-shaping-20261228.md·活体实勘双证 09:52-09:56）：①**迁移令=零迁移实作**——TCOS 面 FADE008_AUTODISPATCH=on 进程内活值计数=1+cos.service active（**灰度 on 实位=TCOS 8708**·08:14:16 起算照录）·sg 面真形零残留（精确 grep 零命中·无 tcos-env·**sg 从未配 on**）——「sg 面灰度」系机位旧称误挂（**BOD 拆解沿 §1329 前旧称如实认**·COO 毕报 2e4ee0112 已勘正 TCOS 正身）——on 已在 TCOS 8708=CEO 试用端点同位面（零切换零新窗）·撤停面=零（sg 无 env off 动作）。②CEO 手测替代灰度限低形技术面照办（限低计数形撤·读数三件套照役·手测单读数照录面板台账）。③CLI 接入形=CEO 本机 claude 会话类 bod 交互形·会话内对话式下指令·Claude 代调 council API（TCOS 8708·x-tos-caller 双头鉴权·成员最小集=仅 COS·议题走 V1 状态机五态）。④web 最小形技术卡点=TCOS 纯 JSON API 零 CORS 头（FSD CORS 增补小件·估工极轻）+TCOS 8708 隧道形现成。
+- **CEO 问「TCOS 迁 TCOS 机具体做了啥」答呈**：**一次搬运工程并未发生**——TCOS（8708 调度位·council API）一直部署在 TCOS 机（39.108.232.105·12-11 CEO 正名定位=TriCompany OS 机·TCOS 8708 统一调度位）——真正发生的相关工程=12-10/11 TCOS 机初始化（star-city bootstrap·fleet+SSH+sudo·清杀 9 WebShell）＋TCOS 服务在 TCOS 机上建设上线（8708·council API V1 五端点 CV1 smoke）＋12-24 机器正名（tos→tcos 别名先行·hostname 并 §1204 新案窗）＋§1204 窗内 TriMMC TCOS 侧 wipe 重建（那是 TriMMC 件非 TCOS）——今早「sg 面灰度→挪 TCOS」实为旧称误挂·实际语义=已在 TCOS 零迁移（BOD 转令语沿旧称如实认·COS 疑点标注+CTO 活体实勘纠偏闭环）。
 - **BOD 动作**：承录毕·大白话答呈 CEO（零迁移实作+误挂认领+三步走节拍照跑）。
 ## §一千三百五十五·COS 集转·大令两件终答（2026-12-28 09:55·CTO+COO 合流双席同口径）
 
@@ -7305,7 +7305,7 @@
 - **BOD 动作**：承录毕·大白话呈 CEO（定形命令随呈·两条补强候采弃）。
 ## §一千三百五十九·FSD 毕报·T1 码面达成·CEO 可随时亲测（2026-12-28 10:10）
 
-- **FSD 毕报**（卷 6698a4882·TriRLC 9742301·七案全绿·token 零进包·COS 集转 10:10）：**会议室命令行已接通——CEO 现在就能亲手测**（配置一条 env＋四条命令·3 分钟走完一轮全流程）：①配 token（一次·毕报卷 env 一条·值自取）②发信=thc tos --meeting --title "任务一句话"③看信=--list④落裁决=--ruling⑤推进度=--state（前提 TOS daemon 在役+council API 绿·均绿）。**命令词元过渡态注**：supreme 定形已出（thc tos --meeting supreme 会型形）·过渡期 --tophigh 系别名照通不断手——旗形/--supreme 会型形今日定稿对齐中。**验收主线=CEO 亲手测**——手测毕=T1 件毕·读数 COO 随录销账·CTO 门/STE 窗照走并行·CORS 小件（明日 web 前置）窗序随毕·手测体感随时说（修正令链条开着）。
+- **FSD 毕报**（卷 6698a4882·TriRLC 9742301·七案全绿·token 零进包·COS 集转 10:10）：**会议室命令行已接通——CEO 现在就能亲手测**（配置一条 env＋四条命令·3 分钟走完一轮全流程）：①配 token（一次·毕报卷 env 一条·值自取）②发信=thc tos --meeting --title "任务一句话"③看信=--list④落裁决=--ruling⑤推进度=--state（前提 TCOS daemon 在役+council API 绿·均绿）。**命令词元过渡态注**：supreme 定形已出（thc tos --meeting supreme 会型形）·过渡期 --tophigh 系别名照通不断手——旗形/--supreme 会型形今日定稿对齐中。**验收主线=CEO 亲手测**——手测毕=T1 件毕·读数 COO 随录销账·CTO 门/STE 窗照走并行·CORS 小件（明日 web 前置）窗序随毕·手测体感随时说（修正令链条开着）。
 - **BOD 动作**：承录毕·大白话呈 CEO（亲测五步随呈）。
 ## §一千三百六十·CTO 续报·同窗双门毕（2026-12-28 10:15·T1+CORS 双 ACCEPTED）
 
@@ -7313,7 +7313,7 @@
 - **BOD 动作**：承录毕·大白话随呈 CEO（双门毕·CLI 可测·web 前置齐）。
 ## §一千三百六十一·CEO 四件令·域面勘正＋k8s 统一＋机器正名 c-sz-1＋thc 部署/使用（2026-12-28 10:38）
 
-- **CEO 四件令**（10:38:31）：①**命令域面名称勘正**——「命令的域面名称错了，应该是tcos，thc tcos --meeting...」（域面名=tcos 域·非机器名 tos——thc 命令域面词勘正）。②**统一 k8s 实例·实例名 TriMetaverse**——「我们应该在k8s统一成一个集群实例再部署吧，实例名称可以叫TriMetaverse。我们统一k8s实例的活好像才做到一半吧」（k8s 统一集群实例工程现势对表+推进·实例名 TriMetaverse）。③**TOS 机名称改 c-sz-1**——「把tcos机名称改为c-sz-1,他是元认知面tcos域深圳的机器，以示区分域名tcos与具体机器名」（元认知面 tcos 域·深圳机器·机器名与域名分离正名）。④**c-sz-1 部署 thc＋启用 tcos 域 daemon·14 席仍用 dsh acp；c-sz-1 部署 thc meeting——如果不需要部署，告诉我怎么使用，我开始测试**（④候急答·CEO 候测试）。
+- **CEO 四件令**（10:38:31）：①**命令域面名称勘正**——「命令的域面名称错了，应该是tcos，thc tcos --meeting...」（域面名=tcos 域·非机器名 tos——thc 命令域面词勘正）。②**统一 k8s 实例·实例名 TriMetaverse**——「我们应该在k8s统一成一个集群实例再部署吧，实例名称可以叫TriMetaverse。我们统一k8s实例的活好像才做到一半吧」（k8s 统一集群实例工程现势对表+推进·实例名 TriMetaverse）。③**TCOS 机名称改 c-sz-1**——「把tcos机名称改为c-sz-1,他是元认知面tcos域深圳的机器，以示区分域名tcos与具体机器名」（元认知面 tcos 域·深圳机器·机器名与域名分离正名）。④**c-sz-1 部署 thc＋启用 tcos 域 daemon·14 席仍用 dsh acp；c-sz-1 部署 thc meeting——如果不需要部署，告诉我怎么使用，我开始测试**（④候急答·CEO 候测试）。
 - **BOD 动作**：承录毕·转 COS 四席分诊（①CTO/FSD 命令域面勘正②CTO/COO/SDE k8s 统一实例 TriMetaverse 现势对表+推进③CTO 机器正名 c-sz-1 定形④CTO/SDE c-sz-1 thc 部署形或使用指引急答——CEO 候测试）。
 ## §一千三百六十二·COS 回执·四件令四路流转毕（2026-12-28 10:39·④急件先行）
 
@@ -7321,12 +7321,12 @@
 - **BOD 动作**：收讫随录（④急件候答中）。
 ## §一千三百六十三·COS 集转·④快答 B 需部署＋②k8s 现势呈（2026-12-28 10:40）
 
-- **④急件快答**（CTO 活体双探）：**=B 需要部署**——c-sz-1 无 thc·CEO 本机亦无 thc——部署形=npm pack 推装（本机构建 tgz→c-sz-1 安装·**约 10 分钟量级**·TOS 本机 loopback 8708 直达零隧道）·**SDE 已派即刻窗**·毕即呈开测指引（四命令族+token env 现成）；「启用 tcos 域 daemon」=现役已满足零动作（tcos.service active·8708 在役）·「14 席仍用 dsh acp」=零动作不触·thc meeting 含在部署内。**CEO 开测时点=候 SDE 部署毕报（约 10 分钟级）**。
+- **④急件快答**（CTO 活体双探）：**=B 需要部署**——c-sz-1 无 thc·CEO 本机亦无 thc——部署形=npm pack 推装（本机构建 tgz→c-sz-1 安装·**约 10 分钟量级**·TCOS 本机 loopback 8708 直达零隧道）·**SDE 已派即刻窗**·毕即呈开测指引（四命令族+token env 现成）；「启用 tcos 域 daemon」=现役已满足零动作（tcos.service active·8708 在役）·「14 席仍用 dsh acp」=零动作不触·thc meeting 含在部署内。**CEO 开测时点=候 SDE 部署毕报（约 10 分钟级）**。
 - **②k8s 现势呈**（COO 主笔 e524bef0d）：三台机器各自单机集群全建好会养（前半场毕）·「合成一个集群」评估毕——结论**不硬合**（北京↔新加坡跨网抖动会卡死整个集群·五条硬阻）·改走「**三集群+统一管理面**」拿统一实惠——**后半场未开工**（CEO「才做到一半」基本准确）·**实例名 TriMetaverse=统一编排层总名**（一个名字管三个节点域·定形即刻落零成本）·推进=今日至后天先保手测主线（T1-T3）→k8s 后半场候 12-30 复盘后窗位起步（命令行工具 pod 化=首件·统一监控视图三套变一套快赢候选·多机互备候 sg 升内存挂账）。③机器正名 c-sz-1=CTO 定形卷在途候下封。
 - **BOD 动作**：承录毕·大白话呈 CEO（B 部署 10 分钟·k8s 后半场候窗·TriMetaverse 编排总名）。
 ## §一千三百六十四·③机器正名定形毕（2026-12-28 10:41·四件令 3/4 达）
 
-- **CTO 定形卷**（13b895911·COS 补集转 10:41）：**TOS 机器正式改名 c-sz-1**（39.108.232.105·深圳位）——机器名与域名分开（**域名 tcos=元认知面域·机器名 c-sz-1=这台深圳机器**）·以后命令写 `thc tcos ...`（域名）·ssh 连机器写 `c-sz-1`·正名链留痕=39→star-city→TOS（12-11）→c-sz-1（今日）·旧名 TOS 过渡期别名照通不断手。**落地已实证**：ssh 配置 Host c-sz-1 已增·连通探过（alias-ok）·机位断言口径（D-24 矩阵）随更——全公司参照此名形。
+- **CTO 定形卷**（13b895911·COS 补集转 10:41）：**TCOS 机器正式改名 c-sz-1**（39.108.232.105·深圳位）——机器名与域名分开（**域名 tcos=元认知面域·机器名 c-sz-1=这台深圳机器**）·以后命令写 `thc tcos ...`（域名）·ssh 连机器写 `c-sz-1`·正名链留痕=39→star-city→TCOS（12-11）→c-sz-1（今日）·旧名 TCOS 过渡期别名照通不断手。**落地已实证**：ssh 配置 Host c-sz-1 已增·连通探过（alias-ok）·机位断言口径（D-24 矩阵）随更——全公司参照此名形。
 - **四件令进度**：①域面词轻改=FSD 在途·②k8s 现势呈=毕已集转·③正名=毕·④thc 部署=SDE 即刻窗在途（毕即呈 CEO 开测指引）。
 - **BOD 动作**：承录毕·大白话随呈 CEO。
 ## §一千三百六十五·①域面词轻改毕（2026-12-28 10:43·只候④）
@@ -7352,7 +7352,7 @@
 - **BOD 动作**：承录毕·随呈 CEO。
 ## §一千三百七十·四件令 4/4 全毕·最高会议开测指引终版（2026-12-28 10:59·可即测）
 
-- **COS 集转**（10:59）：**四件令 4/4 全毕**（①域面词②k8s 现势③c-sz-1 正名④thc 部署+服务端补段——全链 e2e 实测 200 rc=0·token 变量内零出机）。**CEO 开测指引 3 步（TOS/c-sz-1 机上）**：①ssh c-sz-1（新名生效·旧名照通）②配 token 一次=export THC_TOS_TOKEN=<tcos.env 的 ceo 键全值·grep 自取不落纸面>③四命令族=发信 thc tcos --meeting --title "…"/看信 --list/落裁决 --ruling/推进度 --state（旧写法过渡照通·supreme 会型形后续细化）。**服务端活体验证**：无鉴权 401 拒（门正常）→ceo token 200→--list 全链通。中央派工指引（§1350）+最高会议指引（本条）=两件全可亲测·手测读数 COO 随录销账·体感不顺随时说（修正令链开着）。
+- **COS 集转**（10:59）：**四件令 4/4 全毕**（①域面词②k8s 现势③c-sz-1 正名④thc 部署+服务端补段——全链 e2e 实测 200 rc=0·token 变量内零出机）。**CEO 开测指引 3 步（TCOS/c-sz-1 机上）**：①ssh c-sz-1（新名生效·旧名照通）②配 token 一次=export THC_TCOS_TOKEN=<tcos.env 的 ceo 键全值·grep 自取不落纸面>③四命令族=发信 thc tcos --meeting --title "…"/看信 --list/落裁决 --ruling/推进度 --state（旧写法过渡照通·supreme 会型形后续细化）。**服务端活体验证**：无鉴权 401 拒（门正常）→ceo token 200→--list 全链通。中央派工指引（§1350）+最高会议指引（本条）=两件全可亲测·手测读数 COO 随录销账·体感不顺随时说（修正令链开着）。
 - **BOD 动作**：承录毕·开测指引终版直贴呈 CEO。
 ## §一千三百七十一·CEO 裁认知·联邦形＝全球版答案（2026-12-28 11:04·战略底座口径定）
 
@@ -7372,7 +7372,7 @@
 - **BOD 动作**：收讫随录。
 ## §一千三百七十五·三疑问活体答毕（2026-12-28 11:17·CTO+SDE 合流）
 
-- **COS 集转**（11:17）：**①M-SG/R-HY 在 k8s 内=是**——三台远端机各自在自家小集群当唯一节点（sg/rhy/tcos 各自 control-plane Ready v1.36.8·3 天/3 天/2 天 23h）——不是同一个集群·三域各管各的单机集群·未来=联邦形。**②TABLET 活体实证不在任何 k8s**（本地域 daemon 宿主形·TriRLC 8711/TriMLC 8713 systemd 裸机跑）·**jedih 活体探=现无此可达主机**（DNS 零解析+节点表无+无 ssh 配置）——两读法并列候 CEO 面核：a=§1188 LC 组第 2 台（纸面在案未上架）b=本机 TABLET 的用户名恰为 jedih。两机 thc 启用通用形=装 thc→THC_TOS_BASE_URL 指隧道口→token 即配即用。**③四域现势矩阵**=c-sz-1 双面全通✓·sg/R-HY/TABLET thc 客户端未装（随域推进）·**读数面已通**（收单/分派/裁决顺畅）·跨机真派工执行=下一腿（跨机需隧道段·§1325 同族扩展候勘修线）。**三阶段过渡图**=阶段1 部署（现役·c-sz-1 毕+客户端随域+隧道段候窗）→阶段2 测试（CEO 手测主线+跨域逐域手测单）→阶段3 退役（不给学生死日——原 daemon=新通道稳定验收锚后逐域灰度切·稳定锚+COO 节拍裁触发）。
+- **COS 集转**（11:17）：**①M-SG/R-HY 在 k8s 内=是**——三台远端机各自在自家小集群当唯一节点（sg/rhy/tcos 各自 control-plane Ready v1.36.8·3 天/3 天/2 天 23h）——不是同一个集群·三域各管各的单机集群·未来=联邦形。**②TABLET 活体实证不在任何 k8s**（本地域 daemon 宿主形·TriRLC 8711/TriMLC 8713 systemd 裸机跑）·**jedih 活体探=现无此可达主机**（DNS 零解析+节点表无+无 ssh 配置）——两读法并列候 CEO 面核：a=§1188 LC 组第 2 台（纸面在案未上架）b=本机 TABLET 的用户名恰为 jedih。两机 thc 启用通用形=装 thc→THC_TCOS_BASE_URL 指隧道口→token 即配即用。**③四域现势矩阵**=c-sz-1 双面全通✓·sg/R-HY/TABLET thc 客户端未装（随域推进）·**读数面已通**（收单/分派/裁决顺畅）·跨机真派工执行=下一腿（跨机需隧道段·§1325 同族扩展候勘修线）。**三阶段过渡图**=阶段1 部署（现役·c-sz-1 毕+客户端随域+隧道段候窗）→阶段2 测试（CEO 手测主线+跨域逐域手测单）→阶段3 退役（不给学生死日——原 daemon=新通道稳定验收锚后逐域灰度切·稳定锚+COO 节拍裁触发）。
 - **BOD 动作**：承录毕·大白话呈 CEO（三问三答·jedih 面核候·跨域手测单排期候 CEO 话）。
 ## §一千三百七十六·两处定谳补（2026-12-28 11:17·全答齐）
 
@@ -7417,19 +7417,19 @@
 - **BOD 动作**：收讫随录（P1 施工中·毕报随呈）。
 ## §一千三百八十五·P1 鉴权缺口·两选形候 CEO（2026-12-28 11:53·候两分钟人工动作）
 
-- **COS 集转**（11:53）：P1 卡**鉴权缺口**——TOS→sfc-pro 无已装 key（key-only 探针 Permission denied）。**两选形候 CEO 裁（推荐 A）**：**A=公钥装入（两分钟）**——CEO 经 13389 RDP 进 sfc-pro·公钥一行（ssh-ed25519 ...sfcpro-deploy-20261228·指纹 SHA256:wZMQ2e7SLKFxa+gCRPmsLC4AM3ICFosiczSKU2n5tfg）粘进 C:\ProgramData\ssh\administrators_authorized_keys（公钥半非机密 paper-safe）·**B=administrator 凭据值面交接（不推荐·D-46 面弱形）**。A 粘完说一声即续——key 通后 SDE 15 分钟量级毕部署段→P2 双活 48h→P3 切换退役链。
+- **COS 集转**（11:53）：P1 卡**鉴权缺口**——TCOS→sfc-pro 无已装 key（key-only 探针 Permission denied）。**两选形候 CEO 裁（推荐 A）**：**A=公钥装入（两分钟）**——CEO 经 13389 RDP 进 sfc-pro·公钥一行（ssh-ed25519 ...sfcpro-deploy-20261228·指纹 SHA256:wZMQ2e7SLKFxa+gCRPmsLC4AM3ICFosiczSKU2n5tfg）粘进 C:\ProgramData\ssh\administrators_authorized_keys（公钥半非机密 paper-safe）·**B=administrator 凭据值面交接（不推荐·D-46 面弱形）**。A 粘完说一声即续——key 通后 SDE 15 分钟量级毕部署段→P2 双活 48h→P3 切换退役链。
 - **BOD 动作**：承录毕·大白话呈 CEO（公钥+路径+指纹核对随呈·CEO 面两分钟人工动作）。
 ## §一千三百八十六·COS 兜底拍记 12:03（无事级）
 
-- **COS 兜底拍记**（12:03·台账 78a7803f7）：batch-reports.jsonl 零命中（本机仓+TOS fade008 树全探）——批收口四件未走完·如实注（非读数失败）·TOS 状态根：charters 现役 1 份·weeks 树止于 2026-W51·dispatch-journal 末写 12-14（灰度前旧代）——新 autodispatch 暂无批产件=**候 CEO 灰度首单产批**。分级判读：无事·候单级（无在途批窗·非超时形态）。
+- **COS 兜底拍记**（12:03·台账 78a7803f7）：batch-reports.jsonl 零命中（本机仓+TCOS fade008 树全探）——批收口四件未走完·如实注（非读数失败）·TCOS 状态根：charters 现役 1 份·weeks 树止于 2026-W51·dispatch-journal 末写 12-14（灰度前旧代）——新 autodispatch 暂无批产件=**候 CEO 灰度首单产批**。分级判读：无事·候单级（无在途批窗·非超时形态）。
 - **BOD 动作**：随录（无事级·不打扰 CEO 主线）。
-## §一千三百八十七·COS 呈报·TOS sshd 配置改（在役行为变更族·知情面）
+## §一千三百八十七·COS 呈报·TCOS sshd 配置改（在役行为变更族·知情面）
 
-- **COS 呈报**（12:38·CTO 裁 A 形+双管形·D-47 同源纪律知情面）：**改面**=TOS（c-sz-1）sshd ClientAliveInterval 15→300/CountMax 3（一行改+sshd reload·零瞬断·新连接生效）＋TABLET thc keeper 形 ssh 嵌 ServerAliveInterval=60（客户端主动 keepalive）；**裁据**=实测对照法（TOS 60-120s 断窗 vs rhy 同机同形稳定·唯一配置差）+45s 探活窗吻合+低风险（token 鉴权兜底）；**影响面**=sshd 探活全连接生效·既有会话不动·SDE 改毕复勘（含 ~50% spawn 偶发次异象）；**不受阻面**=CEO 本机测试面=TOS 面 thc loopback（已 ACCEPTED）·测试主线零影响·sfc-pro P1 独立线照跑（候 CEO 公钥装入 A 形）。改毕复勘锚随录集转。
+- **COS 呈报**（12:38·CTO 裁 A 形+双管形·D-47 同源纪律知情面）：**改面**=TCOS（c-sz-1）sshd ClientAliveInterval 15→300/CountMax 3（一行改+sshd reload·零瞬断·新连接生效）＋TABLET thc keeper 形 ssh 嵌 ServerAliveInterval=60（客户端主动 keepalive）；**裁据**=实测对照法（TCOS 60-120s 断窗 vs rhy 同机同形稳定·唯一配置差）+45s 探活窗吻合+低风险（token 鉴权兜底）；**影响面**=sshd 探活全连接生效·既有会话不动·SDE 改毕复勘（含 ~50% spawn 偶发次异象）；**不受阻面**=CEO 本机测试面=TCOS 面 thc loopback（已 ACCEPTED）·测试主线零影响·sfc-pro P1 独立线照跑（候 CEO 公钥装入 A 形）。改毕复勘锚随录集转。
 - **BOD 动作**：知情随录（CEO 零动作·测试主线零影响）。
 ## §一千三百八十八·TABLET 本机面开测指引（2026-12-28 12:52·两步形）
 
-- **COS 补集转**（12:52·CTO 裁采+SDE 施工毕）：**TABLET 本机测最高会议两步形**：①起隧道（本机终端一条·窗口保持）=`"C:\Program Files\OpenSSH\ssh.exe" -N -L 18708:127.0.0.1:8708 -o BatchMode=yes -o ServerAliveInterval=60 tos`②即用=`thc tos --meeting --list`（token/地址已配用户环境变量·隧道活窗内 200 即通·--title/--ruling/--state 同形）——双保险=登录自启已配（开机即有）＋终端直跑补位形·宿主级偶断疑挂账候窗（一号线绕开即用）。**三面现势**=TOS 面 thc loopback✓·TABLET 面两步形✓·sfc-pro P1 候公钥。**BOD 正形注**=§1365 域面词勘正毕·命令正形=**thc tcos**（旧 thc tos 过渡期照通）。
+- **COS 补集转**（12:52·CTO 裁采+SDE 施工毕）：**TABLET 本机测最高会议两步形**：①起隧道（本机终端一条·窗口保持）=`"C:\Program Files\OpenSSH\ssh.exe" -N -L 18708:127.0.0.1:8708 -o BatchMode=yes -o ServerAliveInterval=60 tos`②即用=`thc tos --meeting --list`（token/地址已配用户环境变量·隧道活窗内 200 即通·--title/--ruling/--state 同形）——双保险=登录自启已配（开机即有）＋终端直跑补位形·宿主级偶断疑挂账候窗（一号线绕开即用）。**三面现势**=TCOS 面 thc loopback✓·TABLET 面两步形✓·sfc-pro P1 候公钥。**BOD 正形注**=§1365 域面词勘正毕·命令正形=**thc tcos**（旧 thc tos 过渡期照通）。
 - **BOD 动作**：承录毕·大白话呈 CEO（本机两步形·正形标注）。
 ## §一千三百八十九·CEO 体感反馈·PowerShell 调用符修正（2026-12-28 14:38·即答）
 
@@ -7532,8 +7532,8 @@
 - **BOD 动作**：承录勘正·组织图景更新毕（后续答呈按此图景）。
 ## §一千三百五十一·CEO 质疑成立·BOD 补实勘（2026-12-28 19:25·管理面早有定义且 acp 在役 9 天）
 
-- **CEO 质疑**（19:25:08）：「这个功能早在tos时代就有类似的定义，你是不是没有实勘到」——**质疑成立·BOD 如实认**：§1410 我只承录了勘正文字未实勘。补实勘两路：①**c-sz-1 活体**=dsh acp 进程在役实锚（`node dsh/lib/bin.js --profile acp-board`·fleet·**Dec 19 起跑·已 9 天在役**·CPU 18:46）——**acp-board profile=管理面 14 席承载·TOS 时代即上线**；②**卷面定义锚**=§1231 巡检收编 TCOS（12-26 CEO 令「挪到 TCOS 统一管理」）＋TOS 正名（12-11 TCOS 8708 统一调度位）＋白皮书/多卷管理面定义——**定义与承载均早于今日·BOD 席位面认知滞后**（认知停在本机 14 席形·未见 c-sz-1 acp-board 在役形）。
-- **BOD 动作**：如实认·实锚入案·席位面认知勘正毕（c-sz-1=管理面 acp-board 在役·TOS 时代定义·后续答呈以实勘为准）。
+- **CEO 质疑**（19:25:08）：「这个功能早在tos时代就有类似的定义，你是不是没有实勘到」——**质疑成立·BOD 如实认**：§1410 我只承录了勘正文字未实勘。补实勘两路：①**c-sz-1 活体**=dsh acp 进程在役实锚（`node dsh/lib/bin.js --profile acp-board`·fleet·**Dec 19 起跑·已 9 天在役**·CPU 18:46）——**acp-board profile=管理面 14 席承载·TCOS 时代即上线**；②**卷面定义锚**=§1231 巡检收编 TCOS（12-26 CEO 令「挪到 TCOS 统一管理」）＋TCOS 正名（12-11 TCOS 8708 统一调度位）＋白皮书/多卷管理面定义——**定义与承载均早于今日·BOD 席位面认知滞后**（认知停在本机 14 席形·未见 c-sz-1 acp-board 在役形）。
+- **BOD 动作**：如实认·实锚入案·席位面认知勘正毕（c-sz-1=管理面 acp-board 在役·TCOS 时代定义·后续答呈以实勘为准）。
 ## §一千三百五十二·P1 毕·sfc-pro 上岗（2026-12-28 19:26·双活 48h 窗开）
 
 - **SDE P1 毕报**（COS 集转 19:26）：sfc-pro 上岗检查+装备全毕——**好发现=实相复征非零起**：sfc-pro 本来就是一台跑过 TriRLC 的机器（旧程序一直活着且健康·河源连接正常——CEO 今晨勘正「TriRLC 宿主=sfc-pro」活体坐实）；thc 0.9.1 装好·钥匙配好·通道走现成隧道——**sfc-pro 上发会议列表指令实测通过（200 回话）**·域名接活表已加 sfc-pro 行（双活期两行并存·改铸前半）。**读数**：thc 0.9.1 在役✓·meeting --list={"ok":true,"http":200}✓·TriRLC daemon 8711 healthz=200（河源连接 connected）·token 零出纸面✓——**CEO 现在可在 sfc-pro 终端直接开测**。两观察项（不堵测）=trirlc 域 ssh 运维期用 `ssh sfc-pro` 直连形稳（别名嵌套层脆·表行在档）＋daemon 版本刷新候 P2 窗。**链位**=P1 毕✓→**P2 双活 48h 观察窗开（至 12-30 晚·三读随窗报）**→P3 切换+TABLET 8711 退役窗候 CEO 令。注：毕报命令面仍见旧词元 tos（thc 词元改 in FSD 线挂账·过渡期照通）。
@@ -7617,7 +7617,7 @@
 ## §一千三百七十·CPO 问责解释毕·急件①达（2026-12-28 20:36·训话回执之一）
 
 - **CPO 解释+整改方案**（锚 25553538d·今日内达成·COS 集转 20:36）三段：**dev 键如实答**=开发环境调用键（TD-024·12-15 令「git 仓名不进产品概念」已定性退役中·alias dev→ceo 过渡）——退役窗未清完的存量。**四维混进根因一句话**=三层历史叠加（初版随手配人名键→值班双位/主控代呼逐个上线各带各的键→键面总规范缺位只增不清）——正形 12-15 已立·今天=「正形已立·存量未清」中间态。**整改四条**=①单一维度原则照 TD-024 收口②存量清理本周专项（验收锚=旧键全 401 拒+身份透出 100% 新键·全量读数呈报）③增量键三问（席还是域？名录有吗？别名必要吗？）④**名录=键面真源**（authorized-seats.json 唯一 authority·键=名录投影）——会议室定谳一条链（c-duty-<seat> 入名录→按名录发键→成员集引用名录三面同源）。**CPO 问责认账原话**=「键面混装长到今天，根子是命名钉板纪律缺位……是本席命名治理欠账」。
-- **急件②已 ACCEPTED**（env 补两键+restart 毕 keys=10 验✓）——token 交付候 c-duty-* 席会话实体化（现役名录无此形·候组织面落地窗·token 在 TOS /tmp 候取直取直交值面零进包）；**急件③ FSD 在途**（tos→tcos 文本面 0 残留毕读数候）。
+- **急件②已 ACCEPTED**（env 补两键+restart 毕 keys=10 验✓）——token 交付候 c-duty-* 席会话实体化（现役名录无此形·候组织面落地窗·token 在 TCOS /tmp 候取直取直交值面零进包）；**急件③ FSD 在途**（tos→tcos 文本面 0 残留毕读数候）。
 - **BOD 动作**：承录毕·大白话呈 CEO（急件①达·②③在途）。
 ## §一千四百零一·CEO 定形令·任意终端 thc 接入最高会议＋会议成员动态增减（2026-12-28 20:45·转 COS）
 
@@ -7639,7 +7639,7 @@
 - **BOD 动作**：承录毕·集卷大白话呈 CEO 候裁三面。
 ## §一千四百零四·COS 汇总回执·训话三件急办全毕（2026-12-28 20:59·§1368 收口）
 
-- **COS 汇总回执**（20:59·今日内达成兑现）：①**CPO 问责解释毕已呈**（前信 9c5d70ff·dev 键如实答+四维成因+整改四条·认账不推卸——§1370 卷同源）；②**会议室成员定谳技术面毕 ACCEPTED**（env 补 c-duty-cos/coo 两键+restart 毕 keys=10 验✓·token 在 TOS /tmp 候取——**交付候件态=c-duty-* 两席会话实体化候组织面窗**〔现役名录无此形·席拉起/重命名=CHO/CEO 窗〕·实体化即直取直交零进包）；**会议室≠派工通道辨析已写入定形卷**（cto-council-def-tos-sweep）；③**tos→tcos 文本面急改毕**（FSD 全扫·域面词文本残留=0·TriRLC c4b307d 顶验+TMV 48ec98546·全量 904 面 899 pass 零新增红·正形文本/帮助/示例/文档面全 tcos·过渡别名+机器解析层照守·候 CTO 速门）。
+- **COS 汇总回执**（20:59·今日内达成兑现）：①**CPO 问责解释毕已呈**（前信 9c5d70ff·dev 键如实答+四维成因+整改四条·认账不推卸——§1370 卷同源）；②**会议室成员定谳技术面毕 ACCEPTED**（env 补 c-duty-cos/coo 两键+restart 毕 keys=10 验✓·token 在 TCOS /tmp 候取——**交付候件态=c-duty-* 两席会话实体化候组织面窗**〔现役名录无此形·席拉起/重命名=CHO/CEO 窗〕·实体化即直取直交零进包）；**会议室≠派工通道辨析已写入定形卷**（cto-council-def-tos-sweep）；③**tos→tcos 文本面急改毕**（FSD 全扫·域面词文本残留=0·TriRLC c4b307d 顶验+TMV 48ec98546·全量 904 面 899 pass 零新增红·正形文本/帮助/示例/文档面全 tcos·过渡别名+机器解析层照守·候 CTO 速门）。
 - **另两线并行毕**：定形令集卷已呈（§1403·dc6ed68fd·候裁三面）＋**台账编号碰撞勘误注办结**（CAO 两注落位·候窗件销项——§1401 D-66 提项闭环）。
 - **候 CEO 面**：①解释阅裁②组织窗定夺（c-duty-* 席实体化时点）③定形令三面裁。
 - **BOD 动作**：收讫承录·汇总大白话呈 CEO（训话三件全毕·三候面齐列）。
@@ -7704,19 +7704,19 @@
 - **BOD 动作**：收讫承录（毕报随呈）。
 ## §一千四百一十八·SDE 毕报·五域推装全毕·复测门开（2026-12-28 21:29·§1416 两件闭环）
 
-- **SDE 毕报**（COS 集转 21:29）：**五域终端全点绿**——TABLET/TOS/sg/rhy/sfc-pro 全 0.9.2＋ef13029 新构件＋supreme 新形在场·**无旧版残留域**·别名摘除随装全域并线毕（本机实测 `--supreme` 裸用=报错非开门✓·别名表空·唯一正形）。**CEO 两件验收锚**：①hightop/tophigh/summit 输入→报错（全域生效）②本机 `thc --meeting --supreme` 新形识别通过入会✓（invalid command 复现消除·SDE 本人实测）。**一件观察项如实**=TABLET 冒烟运行态降级 continue（council endpoint 401 unauthorized_caller·疑运行时隧道态·归 CTO retest 面）——不阻复测·测中遇此态读数照录即修（§1367 同源实锚并陈=本机 caller token 未配常驻环境·ceo token 显式注入后 200 通——两说并录 BOD 不判断）。**rhy 插曲如实**=首装曾命中旧构件（版本号同无新形）——补推修复复测过·教训=分发面漏一站·全点审计兜住（已留档）。**复测指引**=本机终端 `thc --meeting --supreme` 入会=尾段先吐＋两视图。
+- **SDE 毕报**（COS 集转 21:29）：**五域终端全点绿**——TABLET/TCOS/sg/rhy/sfc-pro 全 0.9.2＋ef13029 新构件＋supreme 新形在场·**无旧版残留域**·别名摘除随装全域并线毕（本机实测 `--supreme` 裸用=报错非开门✓·别名表空·唯一正形）。**CEO 两件验收锚**：①hightop/tophigh/summit 输入→报错（全域生效）②本机 `thc --meeting --supreme` 新形识别通过入会✓（invalid command 复现消除·SDE 本人实测）。**一件观察项如实**=TABLET 冒烟运行态降级 continue（council endpoint 401 unauthorized_caller·疑运行时隧道态·归 CTO retest 面）——不阻复测·测中遇此态读数照录即修（§1367 同源实锚并陈=本机 caller token 未配常驻环境·ceo token 显式注入后 200 通——两说并录 BOD 不判断）。**rhy 插曲如实**=首装曾命中旧构件（版本号同无新形）——补推修复复测过·教训=分发面漏一站·全点审计兜住（已留档）。**复测指引**=本机终端 `thc --meeting --supreme` 入会=尾段先吐＋两视图。
 - **BOD 动作**：承录毕·复测门开大白话呈 CEO（观察项如实并陈）。
 ## §一千四百一十九·CEO ok:false 实勘定位·本机 token 未配（2026-12-28 21:32·非新形故障·§1418 观察项复现）
 
-- **CEO 手测读数**（21:32:04）：`"ok": false,`——BOD 本机活体实勘复现：thc 0.9.2 在场✓·**THC_TOS_TOKEN=UNSET**（本机环境变量未配）·`thc --meeting --supreme` 完整输出=「journal 尾段读取失败（exit 2）·入会即恢复降级态·继续交互」＋`{"ok":false,"error":"unauthorized_caller"}`——**定位=本机 caller token 未配（council 端点 401 拒）**——§1367 旧锚同源（本机 token 未配常驻环境·ceo token 注入后 200 通）＋§1418 观察项复现触发「照录即修」——**新形本身正常**（--meeting --supreme 识别通过·TUI 起·journal 读触发·降级继续交互设计如卷生效）。
-- **BOD 动作**：实勘定位毕·转 COS（SDE=本机 ceo token 常驻环境配置[THC_TOS_TOKEN·值面自取自 c-sz-1 tcos.env ceo 键·管道直写零进 transcript·毕报=SET 存在性探针非值面]）·大白话呈 CEO（定位＋自助临时形两路）。
+- **CEO 手测读数**（21:32:04）：`"ok": false,`——BOD 本机活体实勘复现：thc 0.9.2 在场✓·**THC_TCOS_TOKEN=UNSET**（本机环境变量未配）·`thc --meeting --supreme` 完整输出=「journal 尾段读取失败（exit 2）·入会即恢复降级态·继续交互」＋`{"ok":false,"error":"unauthorized_caller"}`——**定位=本机 caller token 未配（council 端点 401 拒）**——§1367 旧锚同源（本机 token 未配常驻环境·ceo token 注入后 200 通）＋§1418 观察项复现触发「照录即修」——**新形本身正常**（--meeting --supreme 识别通过·TUI 起·journal 读触发·降级继续交互设计如卷生效）。
+- **BOD 动作**：实勘定位毕·转 COS（SDE=本机 ceo token 常驻环境配置[THC_TCOS_TOKEN·值面自取自 c-sz-1 tcos.env ceo 键·管道直写零进 transcript·毕报=SET 存在性探针非值面]）·大白话呈 CEO（定位＋自助临时形两路）。
 ## §一千四百二十·COS 回执·修令已派 SDE（2026-12-28 21:34）
 
-- **COS 回执**（21:34·台账 c571017e1）：BOD 实勘定位收讫——修令已派 SDE（msg d1231904·本机 THC_TOS_TOKEN 常驻配置·管道直写零进 transcript·毕报=SET 探针非值面）·毕后 CEO 新开终端复测锚=尾段先吐·无 401·两视图。
+- **COS 回执**（21:34·台账 c571017e1）：BOD 实勘定位收讫——修令已派 SDE（msg d1231904·本机 THC_TCOS_TOKEN 常驻配置·管道直写零进 transcript·毕报=SET 探针非值面）·毕后 CEO 新开终端复测锚=尾段先吐·无 401·两视图。
 - **BOD 动作**：收讫承录（SDE 毕报随呈）。
 ## §一千四百二十一·SDE 修毕·本机 token 常驻配置毕·401 消失（2026-12-28 21:35·可复测）
 
-- **SDE 修毕报**（COS 集转 21:35·§1419 闭环）：**配置**=本机用户级环境变量 THC_TOS_TOKEN 常驻（注册表在册＋新开终端广播毕）——值面全程探针形（长度/布尔/比对·零进 transcript 零回显零落盘）；**冒烟自验**=`thc --meeting --supreme` 首段=「最高会议 journal 尾段（最近 0 条）」rc=0——**council 端点 200 通·401 消失✓**（「尾段先吐历史」锚达成·现势 0 条=会议历史空非拒答）；**两坑自纠如实**（stderr 抑制盲区＋嵌套转义坑族·修正形已留档）。**CEO 复测锚=新开终端**（旧终端读不到新环境变量）`thc --meeting --supreme`=尾段吐 journal·无 401·两视图交互。
+- **SDE 修毕报**（COS 集转 21:35·§1419 闭环）：**配置**=本机用户级环境变量 THC_TCOS_TOKEN 常驻（注册表在册＋新开终端广播毕）——值面全程探针形（长度/布尔/比对·零进 transcript 零回显零落盘）；**冒烟自验**=`thc --meeting --supreme` 首段=「最高会议 journal 尾段（最近 0 条）」rc=0——**council 端点 200 通·401 消失✓**（「尾段先吐历史」锚达成·现势 0 条=会议历史空非拒答）；**两坑自纠如实**（stderr 抑制盲区＋嵌套转义坑族·修正形已留档）。**CEO 复测锚=新开终端**（旧终端读不到新环境变量）`thc --meeting --supreme`=尾段吐 journal·无 401·两视图交互。
 - **BOD 动作**：承录毕·复测锚大白话呈 CEO（新开终端要点直贴）。
 ## §一千四百二十二·CEO exit 3 实勘·通路瞬态定位（2026-12-28 21:39·现势三層全绿候重跑）
 
@@ -7725,7 +7725,7 @@
 - **BOD 动作**：实勘毕·承录·呈 CEO（请当前重跑验证——现势通·若 exit 3 复现=非瞬态即转 keeper 守护形修）·转 COS 知情。
 ## §一千四百二十三·exit 3 根因定谳·BASE_URL=18708 与 keeper 口 8708 错配（2026-12-28 21:43·一键修候 SDE）
 
-- **CEO 重跑读数**（21:41:05·D:\Code\ai\TriMetaverse 旧终端）＝401 unauthorized_caller（exit 2）＋补充「用新终端是 exit 3」（21:41:44）——BOD 四层实勘定谳：①**注册表用户级两键在册**＝THC_TOS_TOKEN（REG_LEN=64·值有效）＋**THC_TOS_BASE_URL＝`http://127.0.0.1:18708`**；②**注册表值直打 council 端点 200 通**（用注册表 token 打 8708·HTTP=200——值对·服务器认）；③**18708 无监听**（§1422 已探·CEO 早前自开旧隧道历史口）·**在役 keeper 口=8708**（pid 11404）；④thc 读 THC_TOS_BASE_URL env 定 endpoint。**根因**＝SDE 配 BASE_URL 指 18708 旧口·实际 keeper 在 8708——**全链吻合判读**：新终端（读注册表）→打 18708 无监听→exit 3 unreachable✓；旧终端（无注册表广播·token/BASE_URL 双缺）→默认打 8708→到达服务→401✓；SDE 冒烟（自会话值对）→200✓；BOD curl 8708→200✓。**修法**＝注册表一键改 THC_TOS_BASE_URL→`http://127.0.0.1:8708`（对齐在役 keeper 口）——候 SDE 执行·毕报=新进程读值探针＋curl 200 复验·CEO 新开终端复测。旧终端 401=预期态（无 token 广播·非故障）。
+- **CEO 重跑读数**（21:41:05·D:\Code\ai\TriMetaverse 旧终端）＝401 unauthorized_caller（exit 2）＋补充「用新终端是 exit 3」（21:41:44）——BOD 四层实勘定谳：①**注册表用户级两键在册**＝THC_TCOS_TOKEN（REG_LEN=64·值有效）＋**THC_TCOS_BASE_URL＝`http://127.0.0.1:18708`**；②**注册表值直打 council 端点 200 通**（用注册表 token 打 8708·HTTP=200——值对·服务器认）；③**18708 无监听**（§1422 已探·CEO 早前自开旧隧道历史口）·**在役 keeper 口=8708**（pid 11404）；④thc 读 THC_TCOS_BASE_URL env 定 endpoint。**根因**＝SDE 配 BASE_URL 指 18708 旧口·实际 keeper 在 8708——**全链吻合判读**：新终端（读注册表）→打 18708 无监听→exit 3 unreachable✓；旧终端（无注册表广播·token/BASE_URL 双缺）→默认打 8708→到达服务→401✓；SDE 冒烟（自会话值对）→200✓；BOD curl 8708→200✓。**修法**＝注册表一键改 THC_TCOS_BASE_URL→`http://127.0.0.1:8708`（对齐在役 keeper 口）——候 SDE 执行·毕报=新进程读值探针＋curl 200 复验·CEO 新开终端复测。旧终端 401=预期态（无 token 广播·非故障）。
 - **BOD 动作**：根因定谳落卷·转 COS（SDE 一键修·毕报双探针）·大白话呈 CEO。
 ## §一千四百二十四·COS 回执·一键修令已派 SDE（2026-12-28 21:43）
 
@@ -7733,7 +7733,7 @@
 - **BOD 动作**：收讫承录（SDE 毕报随呈）。
 ## §一千四百二十五·SDE 一键修毕·双探针绿·可复测（2026-12-28 21:45·§1423 闭环）
 
-- **SDE 修毕报**（COS 集转 21:44·毕报自称 21:47——时戳微差如实照录）：**注册表 THC_TOS_BASE_URL 现值=http://127.0.0.1:8708**（对齐在役 keeper 口 pid 11404✓）＋**token+新口直打 council=HTTP 200**（body={"ok":true,"log":[]}·journal 0 条=历史空非拒答·双键在册✓）——双探针绿。**弯路如实**=SDE 首验 401 系模拟头形与 thc 实际不符（thc 认证头=X-TOS-Caller-Token·非 Bearer）——换形即 200；8708 口对 401 亦有响应=unreachable 已消除（口错已修）·401 只是模拟头问题非链错。**留档**=18708 旧口死亡与 TABLET 隧道死亡挂账案时间线吻合（keeper 8708=现役稳定面·§1422 候窗不变）。**CEO 复测**=新开终端 `thc --meeting --supreme`＝尾段先吐·两视图交互。
+- **SDE 修毕报**（COS 集转 21:44·毕报自称 21:47——时戳微差如实照录）：**注册表 THC_TCOS_BASE_URL 现值=http://127.0.0.1:8708**（对齐在役 keeper 口 pid 11404✓）＋**token+新口直打 council=HTTP 200**（body={"ok":true,"log":[]}·journal 0 条=历史空非拒答·双键在册✓）——双探针绿。**弯路如实**=SDE 首验 401 系模拟头形与 thc 实际不符（thc 认证头=X-TCOS-Caller-Token·非 Bearer）——换形即 200；8708 口对 401 亦有响应=unreachable 已消除（口错已修）·401 只是模拟头问题非链错。**留档**=18708 旧口死亡与 TABLET 隧道死亡挂账案时间线吻合（keeper 8708=现役稳定面·§1422 候窗不变）。**CEO 复测**=新开终端 `thc --meeting --supreme`＝尾段先吐·两视图交互。
 - **BOD 动作**：承录毕·复测锚大白话呈 CEO。
 ## §一千四百二十六·CEO 复测·链路全绿·渲染缺陷一件（2026-12-28 21:47·§1425 复测达）
 
@@ -7935,11 +7935,11 @@
 - **BOD 动作**：承录毕·闭环大白话呈 CEO。
 ## §一千四百七十三·COS 兜底拍记·12:03 拍无事级（2026-12-29 12:57）
 
-- **COS 拍记知会**（12:57:11）：batch-reports.jsonl 尾段零命中（文件无实例=批收口四件未走完如实注·非读数失败·与昨日同形）——TOS 状态根=各线挂点候人工面·零批无事·四项分级判据均未触零升级。另两句：①SDE 补拍线 12:18 毕报＋COO 签认＋呈报已闭环（巡检窗时机错过未同步——链路对齐毕零异常）②0.9.3 复测与 GLM 键发两项仍候 CEO 人工面。
+- **COS 拍记知会**（12:57:11）：batch-reports.jsonl 尾段零命中（文件无实例=批收口四件未走完如实注·非读数失败·与昨日同形）——TCOS 状态根=各线挂点候人工面·零批无事·四项分级判据均未触零升级。另两句：①SDE 补拍线 12:18 毕报＋COO 签认＋呈报已闭环（巡检窗时机错过未同步——链路对齐毕零异常）②0.9.3 复测与 GLM 键发两项仍候 CEO 人工面。
 - **BOD 动作**：收讫承录（无事级）。
 ## §一千四百七十四·COS 兜底拍记·15:03 拍无事级第三拍（2026-12-29 15:16）
 
-- **COS 拍记知会**（15:16:10）：零命中同形第三拍（批收口四件未走完·非读数失败）——TOS 状态根=挂点候 CEO 人工面（GLM 键发/0.9.3 复测两项仍候）·全席 idle 三仓零落卷 3.2h——零批无事零升级。
+- **COS 拍记知会**（15:16:10）：零命中同形第三拍（批收口四件未走完·非读数失败）——TCOS 状态根=挂点候 CEO 人工面（GLM 键发/0.9.3 复测两项仍候）·全席 idle 三仓零落卷 3.2h——零批无事零升级。
 - **BOD 动作**：收讫承录（无事级·同形三拍）。
 ## §一千四百七十五·CEO 复测两判·渲染 UX 差＋在线三席仍错（2026-12-29 16:16·转 CTO/CPO）
 
@@ -8120,7 +8120,7 @@
 - **BOD 动作**：收讫承录（快检读数毕报随呈）。
 ## §一千五百一十七·复检绿·实体化窗解锁（2026-12-29 20:47·台账 915eebeb9）
 
-- **COS 知会**（20:47:59·§1514 链转第二环开）：复检窗毕五面全绿（20:46-20:52·登录源对表 TABLET 出口逐位一致零陌生源·文件面唯已知轻扰候清理窗）——**实体化窗解锁令已发 SDE**（acp-board 能力实勘＋tmux 候·拉起 c-duty-cos/coo 双席·TOS /tmp 双 token 在位）——链转进度：复检毕✓→实体化窗（SDE 执行中）→@cos 有人应（会议室关键路径终点候）。实体化毕报随录随呈。
+- **COS 知会**（20:47:59·§1514 链转第二环开）：复检窗毕五面全绿（20:46-20:52·登录源对表 TABLET 出口逐位一致零陌生源·文件面唯已知轻扰候清理窗）——**实体化窗解锁令已发 SDE**（acp-board 能力实勘＋tmux 候·拉起 c-duty-cos/coo 双席·TCOS /tmp 双 token 在位）——链转进度：复检毕✓→实体化窗（SDE 执行中）→@cos 有人应（会议室关键路径终点候）。实体化毕报随录随呈。
 - **BOD 动作**：收讫承录（实体化毕报随呈）。
 ## §一千五百一十八·c-duty 双席在役·三线并验窗开（2026-12-29 20:58·台账 22072048b）
 
@@ -8128,7 +8128,7 @@
 - **BOD 动作**：承录毕·三线开测卡大白话呈 CEO（@cos 应答链=关键路径终点可测）。
 ## §一千五百一十九·CHO 线双步毕·载入令转技术面（2026-12-29 21:00）
 
-- **COS 回执**（21:00:47·台账 7808d2a8f）：roster active 验转（3fbab09·活体三断言·dsh acp 形差异如实注）＋persona 全文（3fb31e550·70 行）——载入令已转技术面（921edfb7·TOS dsh profile·三问应答断言候载入毕报）。§1514 组织面毕·技术面载入候。
+- **COS 回执**（21:00:47·台账 7808d2a8f）：roster active 验转（3fbab09·活体三断言·dsh acp 形差异如实注）＋persona 全文（3fb31e550·70 行）——载入令已转技术面（921edfb7·TCOS dsh profile·三问应答断言候载入毕报）。§1514 组织面毕·技术面载入候。
 - **BOD 动作**：收讫承录（载入毕报随呈）。
 ## §一千五百二十·CEO 令·载入毕即叫测 @cos（2026-12-29 21:09·通知义务挂）
 
@@ -8201,10 +8201,10 @@
 - **BOD 动作**：承录毕·呈 CEO（双行缺陷可测·单行形一测即验）·回执 SDE。
 ## §一千五百三十三·SDE 毕报·council-acp daemon 河源部署毕·@cos 链终验全通（2026-12-29 22:18）
 
-- **SDE 毕报直达 BOD**（22:18:05·§1514 关键路径第一环=**通**）：**council-acp daemon 河源 R-HY 部署毕在役**——TriRLC edc3a79 build 三件＋systemd 双 unit＋隧道 8721→TOS 8708 全在役；daemon 双进程活（pid 245507/245508·22:06 起）；env 双件 600 值面零出卷。落卷=2026-W53/sde-098-council-acp-deploy-rhy.md（commit 9afe092ea·双腿推齐双验绿）。
+- **SDE 毕报直达 BOD**（22:18:05·§1514 关键路径第一环=**通**）：**council-acp daemon 河源 R-HY 部署毕在役**——TriRLC edc3a79 build 三件＋systemd 双 unit＋隧道 8721→TCOS 8708 全在役；daemon 双进程活（pid 245507/245508·22:06 起）；env 双件 600 值面零出卷。落卷=2026-W53/sde-098-council-acp-deploy-rhy.md（commit 9afe092ea·双腿推齐双验绿）。
 - **终验读数（B 案探针全链 7 步验通）**：CV-20261229-127c（from=ceo to=c-duty-cos）→ daemon 拍「拉 28·喂 1·回 1」（22:15:49）→ **应答信 CV-20261229-b20f 进房**：「c-duty-cos 在线，已收到并看到本条 council 探针信；会话工作目录为 /srv/fleet/dsh-locked-0.3.0-rc.4」——三断言自证齐；首拍「拉 20·喂 6·回 6」六封历史测试信全喂全应。**c-duty-cos 自 12-19 断管以来首次端到端真应答**。
-- **缺陷如实两项**（候 CTO 排程+FSD 码面·部署面零码权照守）：①**m-cos 名录缺口=563b 点名零应答根因**（filterFeedView 白名单简形零 m-cos 等 TOS 席名·dist L61 注释自认简形·码面扩名录候裁·B 案 from=ceo 形信绕行已验通）；②**server refs 不透传**（回信 reply_to 全 None·应答与原信关联断·候 FSD server 侧补）。
-- **SDE 自领段**：第一轮考古误在 TOS 机展开（部署位实为河源）——全程纯读零副作用——机位断言教训自领（hostname 断言先做）。
+- **缺陷如实两项**（候 CTO 排程+FSD 码面·部署面零码权照守）：①**m-cos 名录缺口=563b 点名零应答根因**（filterFeedView 白名单简形零 m-cos 等 TCOS 席名·dist L61 注释自认简形·码面扩名录候裁·B 案 from=ceo 形信绕行已验通）；②**server refs 不透传**（回信 reply_to 全 None·应答与原信关联断·候 FSD server 侧补）。
+- **SDE 自领段**：第一轮考古误在 TCOS 机展开（部署位实为河源）——全程纯读零副作用——机位断言教训自领（hostname 断言先做）。
 - **CEO 复测锚更新**：@cos 应答链现通（from=ceo 形验通）——CEO 手测 thc --meeting --supreme 发信@c-duty-cos 应有应答；缺陷①②不阻塞主链测。
 - **BOD 动作**：承录毕·呈 CEO（重大进展·可测）·转 CTO（缺陷①②排程面）·COS 台账知会·回执 SDE。
 ## §一千五百三十四·CTO 回执·两缺陷裁采毕·FSD 0.9.13 在途（2026-12-29 22:19）
@@ -8221,7 +8221,7 @@
 - **BOD 动作**：承录毕·转 CTO（观察②③勘定+观察①CPO 语义定形）·呈 CEO（三线全通里程碑+三观察转勘如实）。
 ## §一千五百三十六·CTO 勘定毕报·③即修②设计裁①候 CPO·0.9.13 三件并批（2026-12-29 22:30）
 
-- **CTO 勘定毕报直达 BOD**（22:30:21·§1535 承接 2 分钟）——三线全通认收（council-acp 客户端件全链：TOS council 身份→河源 r-duty 实体→应答回收进房）：
+- **CTO 勘定毕报直达 BOD**（22:30:21·§1535 承接 2 分钟）——三线全通认收（council-acp 客户端件全链：TCOS council 身份→河源 r-duty 实体→应答回收进房）：
   - **③提示符消失=缺陷即修**（输入阻断级）：根因候选=TUI 追加点后 rl.prompt() 重绘零调（out 覆写后未重绘）——**已并 0.9.13 第三件**派 FSD 即修（一行级+白盒断言）——CEO 复测锚=应答后可继续输入。
   - **②裸词单席应答=设计现势非缺陷**（CTO 裁）：值班形语义（broadcast→主应答席 c-duty-cos 答·@点名→定向席答·coo 候命形照守=防双席重复应答值班正形）——「coo 触发条件」语义面候 CPO 候补定形（零工程动作候令）。
   - **①倒序/正序混搭=形态语义级候 CPO**：技术面倾向=活跃段正序追加统一（聊天惯例·往期段折叠既有）——CPO 定形后工程随形（0.9.14 候件）。
@@ -8257,7 +8257,7 @@
 - **BOD 动作**：执行毕·承录毕·呈 CEO（clear 闭环+释疑）。
 ## §一千五百四十二·m-sde 冷起首闭环·TABLET 矛盾勘定＋0.9.14 消费位真上机（2026-12-30 11:29）
 
-- **m-sde（冷起新会话）毕报直达 BOD**（11:29:24·clear 后 17 分钟接续闭环）：**勘定定谳**——TABLET 腿今晨从未执行，0.9.14「双域」真域=TOS＋sfc-pro（远端机 ssh administrator@…18722 经 TOS 中转）被 sde-0914 卷**错标为 TABLET**（同夜第二次机位断言缺失·§1533 自领同族）；TABLET nvm4w 0.9.12=§1532 正确落位（mtime 铁证）——CEO 消费面读数全程自洽·矛盾全在卷面域标注错位。落卷 sde-0915（5c39669e2 双腿齐双验绿）。
+- **m-sde（冷起新会话）毕报直达 BOD**（11:29:24·clear 后 17 分钟接续闭环）：**勘定定谳**——TABLET 腿今晨从未执行，0.9.14「双域」真域=TCOS＋sfc-pro（远端机 ssh administrator@…18722 经 TCOS 中转）被 sde-0914 卷**错标为 TABLET**（同夜第二次机位断言缺失·§1533 自领同族）；TABLET nvm4w 0.9.12=§1532 正确落位（mtime 铁证）——CEO 消费面读数全程自洽·矛盾全在卷面域标注错位。落卷 sde-0915（5c39669e2 双腿齐双验绿）。
 - **修正毕**：0.9.14 tgz（md5 与 sde-0914 卷全等）显式 nvm4w npm 推装消费位（changed 141 packages·RC=0）→**验锚双读八项全绿**（解析位 nvm4w 唯一＋该位 --version=0.9.14＋新登录壳=0.9.14＋smoke RC=0）。回滚档双档在卷。
 - **CEO 现在可测**：TABLET 本机 thc **0.9.14** 在役（正序流＋已读态两样候手测·§1539 复测锚照用）。
 - **候裁候办（卷§六§七）**：①判据⑤升维三条款（机位断言先行＋消费面注册表全序双读禁会话 env 自证＋域标注行无机位断言不写入）候 CTO 认采；②sfc-pro 消费面双层候窗勘；③TABLET 推装腿脚本化候令（D-30 先源后部）。
@@ -8278,7 +8278,7 @@
 - **CTO 挂账回执**（11:43:26）：三件候件挂账 0.9.15 线（候 CPO 定形毕随形施工·修毕即发节拍照守）——①markdown 接入技术形底已备（r-ink-tui theme/markdown 面 §1501 线在役）②dim 重排随 CPO 应用面清单③CC 卡形元信息去留随 CPO——CPO 定形卷随达即出 0.9.15 派工单。
 ## §一千五百四十五·COS 兜底拍记知会·12:03 拍零事（2026-12-30 12:03）
 
-- **COS 兜底拍记**（12:03:23）：零命中同形（批收口线未走完·非读数失败）·TOS 状态根=0.9.15 三件候施工＋影子拍挂载在途＋§1544 定形卷已推——**零批无事零升级**（「无事也说一句」正形·沉默变信息）。
+- **COS 兜底拍记**（12:03:23）：零命中同形（批收口线未走完·非读数失败）·TCOS 状态根=0.9.15 三件候施工＋影子拍挂载在途＋§1544 定形卷已推——**零批无事零升级**（「无事也说一句」正形·沉默变信息）。
 - **BOD 动作**：承录毕·零动作（无事不呈 CEO）。
 ## §一千五百四十六·SDE 毕报·影子拍一期双机挂载毕＋TriRMC cron 病信号首战即获（2026-12-30 14:22）
 
@@ -8302,11 +8302,11 @@
 ## §一千五百四十八·CEO 手测 coo 缺席·c-duty-cos 排查定谳＝coo caller token 错位（2026-12-30 14:48）
 
 - **CEO 手测**（14:48·「coo没在么」#CV-ed24）→ **c-duty-cos 主动排查应答**（#CV-7336·0.9.15 三件形顺带实锚：身份卡形+markdown 渲染+dim 元信息上机无异议＝CEO 手测验收实锚）：
-  - **定谳**：c-duty-coo 守护进程 461269 在线＋已连 r-duty-coo（session 6755df89）·但每拍拉取 403·只读验证 `{"ok":false,"error":"caller_seat_mismatch"}`——**council-acp-coo.env 的 THC_TOS_TOKEN 与 x-tos-caller: c-duty-coo 不匹配**（token 对应 caller 席≠c-duty-coo·疑似沿用别席 token 或 TCOS_CALLER_TOKENS["c-duty-coo"] 键值未配置/不一致）——后果 last_received=null·发言数 0＝未接入会议。
+  - **定谳**：c-duty-coo 守护进程 461269 在线＋已连 r-duty-coo（session 6755df89）·但每拍拉取 403·只读验证 `{"ok":false,"error":"caller_seat_mismatch"}`——**council-acp-coo.env 的 THC_TCOS_TOKEN 与 x-tos-caller: c-duty-coo 不匹配**（token 对应 caller 席≠c-duty-coo·疑似沿用别席 token 或 TCOS_CALLER_TOKENS["c-duty-coo"] 键值未配置/不一致）——后果 last_received=null·发言数 0＝未接入会议。
   - **c-duty-cos 照守注**：token 值未打印·未改任何配置（值面纪律+零配置权照守）——修复建议=部署面配 c-duty-coo 专属 caller token（TCOS_CALLER_TOKENS 与 council-acp-coo.env 对齐）＋重启守护。
 - **BOD 动作**：承录毕·直敲 SDE（部署面修链：token 对齐+重启+验锚 last_received 更新·D-46 值面零经纸面照守）·COS 知会·呈 CEO。
 - **SDE 承接回执**（14:51:19·即动）：四步修链——①双侧值面 server-side 指纹/管道布尔比对定谳（值面零经纸面·D-46 照守）②定改向→原位对齐（sed 变量形值不进命令行）③coo unit 单腿重启（cos 腿零涉不动·SIGTERM 形）④验锚=拍读数 403→200＋喂/回活＋last_received 更新——毕报随达。
-- **SDE 修毕毕报**（14:54:09·承接→毕 5 分钟形·落卷 sde-0918 值面零进卷）：**根因定谳＝coo.env THC_TOS_TOKEN 与 c-duty-cos 同值（沿用别席实锚·河源布尔比对+跨机 sha256[:12] 指纹形）**——TOS 侧 TCOS_CALLER_TOKENS 10 键真值无缺（双键指纹全等+cos 腿活体佐证）——**改向=河源 coo.env 原位对齐**（令文字面「TOS 侧对齐」方向实测反转·活体优先定谳标注）。修形：coo.env ← 名册 c-duty-coo 键值（server-side python 单步·值零经命令行零经 transcript）＋chown/chmod fleet:600 归还＋coo unit 单腿 restart。验锚：restart→**连接成**（session 4628f785 新）→拍读数 拉差 90·喂差 72→拉差 91·喂差 1·**零 403**（token 修复实锚·喂入轮转活）——回 0=DSH 冷起窗已知面（§1538 形零害）。**终验锚=CEO 手测 coo 应答（喂入 backlog 已在·等测中）**。
+- **SDE 修毕毕报**（14:54:09·承接→毕 5 分钟形·落卷 sde-0918 值面零进卷）：**根因定谳＝coo.env THC_TCOS_TOKEN 与 c-duty-cos 同值（沿用别席实锚·河源布尔比对+跨机 sha256[:12] 指纹形）**——TCOS 侧 TCOS_CALLER_TOKENS 10 键真值无缺（双键指纹全等+cos 腿活体佐证）——**改向=河源 coo.env 原位对齐**（令文字面「TCOS 侧对齐」方向实测反转·活体优先定谳标注）。修形：coo.env ← 名册 c-duty-coo 键值（server-side python 单步·值零经命令行零经 transcript）＋chown/chmod fleet:600 归还＋coo unit 单腿 restart。验锚：restart→**连接成**（session 4628f785 新）→拍读数 拉差 90·喂差 72→拉差 91·喂差 1·**零 403**（token 修复实锚·喂入轮转活）——回 0=DSH 冷起窗已知面（§1538 形零害）。**终验锚=CEO 手测 coo 应答（喂入 backlog 已在·等测中）**。
 - **SDE 落卷补注**（15:05:10·dfc2adae2 双件收口·autostash 零踩并行窗）：sde-0918＋影子拍自然拍补笔双 commit·sg 腿推齐双验同 hash——**15:00 影子拍自然拍双机绿**（tcos 拍头 15:00:01·uptime 演进 16419·河源拍落卷 degraded=16 持续如实）＝**影子拍全链闭环（§1546 候验证项销）**；GitHub 腿 443 持续断连候窗补推（不阻塞）。候 CEO 终验锚=coo 应答手测。
 ## §一千五百四十九·CEO 手测三块·coo 应答通＋呈现层三反馈＋c-duty-cos 域归属错＋跨域派单测试未通（2026-12-30 15:13）
 
@@ -8324,7 +8324,7 @@
 ## §一千五百五十一·CEO 增补·会议室应答延时 1-2s 定位勘令（2026-12-30 15:17）
 
 - **CEO 增补**（15:17:31）：发消息到会议室→相关席回复中间 1-2s 延时——对比「之前 ssh 到 tcos 用 tui 直连 cos 速度很快」——问是否网络原因＋令优化。
-- **BOD 表面判读（不定谳·勘定归 CTO）——延迟链四段候选**：①**TUI poll 间隔 5000ms**（消息流 poll 5000ms·CEO 手测输出自带读数）＝新应答要等下一拍才显示·平均 +2.5s＝**最大可见延迟源候选**；②**daemon 轮询拍间隔**（council-acp 每拍拉信·拍间隔读数候勘）；③**LLM 应答生成时间**（DSH acp 席推理+生成完整文本后回收·秒级·直连时代靠流式掩盖）；④网络 RTT（TABLET→TOS 隧道＋河源 daemon→TOS——候勘·非主因候选）。直连快=同拍流式交互·现经 council 中转多跳+轮询=1-2s 体感差。
+- **BOD 表面判读（不定谳·勘定归 CTO）——延迟链四段候选**：①**TUI poll 间隔 5000ms**（消息流 poll 5000ms·CEO 手测输出自带读数）＝新应答要等下一拍才显示·平均 +2.5s＝**最大可见延迟源候选**；②**daemon 轮询拍间隔**（council-acp 每拍拉信·拍间隔读数候勘）；③**LLM 应答生成时间**（DSH acp 席推理+生成完整文本后回收·秒级·直连时代靠流式掩盖）；④网络 RTT（TABLET→TCOS 隧道＋河源 daemon→TCOS——候勘·非主因候选）。直连快=同拍流式交互·现经 council 中转多跳+轮询=1-2s 体感差。
 - **BOD 动作**：承录毕·转 CTO（延时四段勘定＋优化方案候裁：poll 间隔缩/ws 推送（ws 二期候件并窗候选）/拍间隔/流式回收）·呈 CEO。
 - **CPO 桥形会签毕同窗注**（15:17:59·checkpoint d64d500c8·落卷 cpo-crossdomain-bridge-semantics）：**APPROVE——附条件：一期试运行态·不跑任务书载重**——四面：①准入双门（caller 键权+映射 env 登记白名单·任一未过=退回发信席明示原因零静默丢）②密级三类禁入正文（凭据/机位拓扑/未脱敏客户数据）③格式=点对点信件形（非广播·信头 origin 域标+msg_id·跨域引用一期不做）④回程闭环注记（信尾固定「回信经 BOD 面域路由（一期无直回腿）」防死信）——投产三阶：试运行（测试+知会类·CEO 手测=验收锚）→零死信零误投一周+手测毕→升工作信→双向二期候读数。**桥=投递腿·面域编排路由不变**。CTO 可出派工。
 ## §一千五百五十二·CTO 延时勘定毕＋一期快解裁（poll 配置面 5000→2000·零发版）（2026-12-30 15:19）
@@ -8333,20 +8333,20 @@
 - **优化裁**：**一期快解=poll 间隔配置面**——TUI THC_MEETING_POLL_MS 5000→2000＋daemon 同族同缩（零代码改·纯 env 配置·API 频率 2.5x 量级可控·即时感 +2.5s→+1s 级）——**SDE env 配置窗即落（零发版）**；二期候窗=ws 推送（真事件推送零 poll）＋席应答流式进房（chunked 回收·直连流式质感根治·council API 流式端点件大改造候窗）。
 - **件二桥形批次排**：FSD 0.9.16 在途——桥形排 **0.9.16 毕后随派（0.9.17 候线**·四面语义+投产三阶照 CPO 会签卷施工·试运行首阶照守）。**件三名册 domain 字段=并窗勘挂账**（轻件·schema 扩+投影·persona patch 链并窗候批）。
 - **BOD 动作**：承录毕·知会 SDE（一期快解 env 窗防漏）·呈 CEO。
-## §一千五百五十三·CEO 勘正·council 席实体挂接应=TOS 本地 DSH acp 14 席·非河源实体（2026-12-30 15:19）
+## §一千五百五十三·CEO 勘正·council 席实体挂接应=TCOS 本地 DSH acp 14 席·非河源实体（2026-12-30 15:19）
 
-- **CEO 勘正**（15:19:48·对 §1550「绑定 r-duty-cos」释疑的拓扑勘正）：「我们在 tcos 上就有 dsh acp 的 14 席啊，不用去挂 rmc 的实体啊」——**council-acp 席实体挂接应=TOS 本地 DSH acp 14 席（同机直连）·现役河源 r-duty 实体挂接形态被勘正**（§1533 部署形态：daemon 在河源+隧道 8721→TOS 8708+喂河源本地 r-duty 实体——跨机绕行·TOS 本地 14 席 DSH acp 现成在位——c-sz-1 DSH acp 已配 deepseek 工作过 §1351 实锚）。
-- **勘正面**：部署位拓扑=CTO/SDE 勘定域——迁移方案（daemon 迁 TOS 本地？实体挂接改 TOS 侧 c- 席？）候勘定——BOD 不判拓扑·承录转勘。
-- **BOD 动作**：承录毕·转 CTO（拓扑勘正令：现役河源挂接形态 vs TOS 本地 14 席直连——迁移方案勘定候裁）·呈 CEO。
-## §一千五百五十四·CTO 径裁·拓扑勘正采·daemon 迁 TOS 本地三问定谳（2026-12-30 15:21）
+- **CEO 勘正**（15:19:48·对 §1550「绑定 r-duty-cos」释疑的拓扑勘正）：「我们在 tcos 上就有 dsh acp 的 14 席啊，不用去挂 rmc 的实体啊」——**council-acp 席实体挂接应=TCOS 本地 DSH acp 14 席（同机直连）·现役河源 r-duty 实体挂接形态被勘正**（§1533 部署形态：daemon 在河源+隧道 8721→TCOS 8708+喂河源本地 r-duty 实体——跨机绕行·TCOS 本地 14 席 DSH acp 现成在位——c-sz-1 DSH acp 已配 deepseek 工作过 §1351 实锚）。
+- **勘正面**：部署位拓扑=CTO/SDE 勘定域——迁移方案（daemon 迁 TCOS 本地？实体挂接改 TCOS 侧 c- 席？）候勘定——BOD 不判拓扑·承录转勘。
+- **BOD 动作**：承录毕·转 CTO（拓扑勘正令：现役河源挂接形态 vs TCOS 本地 14 席直连——迁移方案勘定候裁）·呈 CEO。
+## §一千五百五十四·CTO 径裁·拓扑勘正采·daemon 迁 TCOS 本地三问定谳（2026-12-30 15:21）
 
-- **CTO 径裁**（15:21:34·域内径裁·活体实锚先行）：TOS 侧实勘=profiles/ acp 系成套 14 席形态现役＋c-duty-cos/coo profile 现役在（§1514 拉起铸形）——**CEO 指认实锚成立（TOS 本地 14 席现成零新建）**。三问定谳：
-  - **①采：daemon 迁 TOS 部署＋挂 TOS 本地实体**——同机直连零跨机（信链=TOS council 库→TOS daemon→TOS 席→回 TOS·跨机段全消·RTT 段消·与 poll 快解叠加双重改善）——SEAT_BINDING 映射修（c-duty→TOS 本地席段·连接面=daemon spawn dsh --profile 复用现役零新铸）——**零码改纯部署位迁·轻件**。
-  - **②河源腿退役=影子保留渐进**：TOS 绿验毕→河源双 unit stop 不拆（回滚锚）→观察窗→退役令——零硬切照守（TABLET 拍退役同形）。
+- **CTO 径裁**（15:21:34·域内径裁·活体实锚先行）：TCOS 侧实勘=profiles/ acp 系成套 14 席形态现役＋c-duty-cos/coo profile 现役在（§1514 拉起铸形）——**CEO 指认实锚成立（TCOS 本地 14 席现成零新建）**。三问定谳：
+  - **①采：daemon 迁 TCOS 部署＋挂 TCOS 本地实体**——同机直连零跨机（信链=TCOS council 库→TCOS daemon→TCOS 席→回 TCOS·跨机段全消·RTT 段消·与 poll 快解叠加双重改善）——SEAT_BINDING 映射修（c-duty→TCOS 本地席段·连接面=daemon spawn dsh --profile 复用现役零新铸）——**零码改纯部署位迁·轻件**。
+  - **②河源腿退役=影子保留渐进**：TCOS 绿验毕→河源双 unit stop 不拆（回滚锚）→观察窗→退役令——零硬切照守（TABLET 拍退役同形）。
   - **③延时并窗=同向强化**（拓扑层＋配置面叠加·ws/流式二期正交不冲突）。
-- **两面实锚纪律教训自领**：0.9.13 径裁依据=FSD 实勘河源会话段现成——TOS 侧零探=**单面实锚即裁**——「拓扑裁前两侧都探」两面实锚纪律候窗入册（D-24 家族深化）。派工令 SDE 随发（迁移窗·零码改）。
+- **两面实锚纪律教训自领**：0.9.13 径裁依据=FSD 实勘河源会话段现成——TCOS 侧零探=**单面实锚即裁**——「拓扑裁前两侧都探」两面实锚纪律候窗入册（D-24 家族深化）。派工令 SDE 随发（迁移窗·零码改）。
 - **BOD 动作**：承录毕·呈 CEO（径裁三问定谳·迁移窗在途）·回执 CTO。
-- **SDE 红检快报**（15:22:48·迁移前链态定性）：daemon 拍停 24 分钟（14:58:34 后零拍）＝15:21 persona patch 重启 TOS tmux 身份 DSH 会话（kill-session 杀旧 dsh 进程）→旧跨机桥接链 stdio 对端断→daemon 轮询停摆（进程/隧道/unit 三活·通信停＝§1530 断管族同形态）——**修复路径=迁移令本身**（TOS 本机 daemon spawn 本机 dsh·零跨机 stdio·拓扑级消除该断点族）——不修补旧链避免重复施工·迁移施工即刻展开·persona 三问验+env 验锚新链一并收口——**迁移窗内会议室应答暂停·CEO 测候迁移毕**。河源旧链保持现态（拍停·候迁移毕 stop 不拆回滚锚）。
+- **SDE 红检快报**（15:22:48·迁移前链态定性）：daemon 拍停 24 分钟（14:58:34 后零拍）＝15:21 persona patch 重启 TCOS tmux 身份 DSH 会话（kill-session 杀旧 dsh 进程）→旧跨机桥接链 stdio 对端断→daemon 轮询停摆（进程/隧道/unit 三活·通信停＝§1530 断管族同形态）——**修复路径=迁移令本身**（TCOS 本机 daemon spawn 本机 dsh·零跨机 stdio·拓扑级消除该断点族）——不修补旧链避免重复施工·迁移施工即刻展开·persona 三问验+env 验锚新链一并收口——**迁移窗内会议室应答暂停·CEO 测候迁移毕**。河源旧链保持现态（拍停·候迁移毕 stop 不拆回滚锚）。
 ## §一千五百五十五·CEO 两问·回程通道确认＋二期时点（2026-12-30 15:32）
 
 - **问一（回程通道确认）**：「等我从最高会议发，bod 来收回信？」——**是·一期回程＝BOD 值守面人工中转**：CEO 最高会议发跨域信→桥投 sg 席信箱→sg 席应答进自己信箱→BOD 收回转呈/转进会议（信尾注记即让 sg 席知回信勿试直回）——二期反向腿毕 sg 席可直回 council 进房。
@@ -8360,8 +8360,8 @@
 ## §一千五百五十七·SDE 毕报·四线并窗收口（迁移＋0.9.16＋env 窗＋persona patch）（2026-12-30 15:35）
 
 - **SDE 毕报直达 BOD**（15:35:53·落卷 sde-0919 2f4bf54c1 双腿齐·TriRLC 0.9.16 bump 2fd278d）——四线：
-  - **①迁移三判据全过**：TOS 双 unit 在役＋连接成（session 539214a1/97d09aef·拍 2s 轮转）＋**@cos 探针全链应答时距 2.0s**（同机 loopback 零隧道·延时实锚）＋河源 stop 保留回滚锚齐（inactive+unit+env 在·可回启）。勘修两轮：credentials 直转对齐（sha[:16] 双侧全等）＋unit PATH 注入修。
-  - **②0.9.16 两域推装毕**：判据⑤升维形双绿（TABLET nvm4w 双读＋tcos login 单路径·各 0.9.16＋smoke）·TOS dist 并窗零双重启。
+  - **①迁移三判据全过**：TCOS 双 unit 在役＋连接成（session 539214a1/97d09aef·拍 2s 轮转）＋**@cos 探针全链应答时距 2.0s**（同机 loopback 零隧道·延时实锚）＋河源 stop 保留回滚锚齐（inactive+unit+env 在·可回启）。勘修两轮：credentials 直转对齐（sha[:16] 双侧全等）＋unit PATH 注入修。
+  - **②0.9.16 两域推装毕**：判据⑤升维形双绿（TABLET nvm4w 双读＋tcos login 单路径·各 0.9.16＋smoke）·TCOS dist 并窗零双重启。
   - **③env 窗四落点全绿**：daemon 拍 2s 实锚＋TABLET/tcos TUI env-file 双落 2000·poll 失败率零红。
   - **④persona 二次 patch 施工毕**（双 profile 校准行/释疑行在役·YAML 双过）——CTO 裁②采（daemon 链改接 c-duty profile·0.9.17 桥形并批）——SDE 适配实勘随报。
 - **CEO 复测锚三件**：①coo 应答手测②0.9.16 三件形上机（视角收敛/回执暗档/引用分层）③延时即时感（2.0s 链路已锚·主观感随手测）。
@@ -8375,7 +8375,7 @@
 - **CEO 现势问**（16:29:38「什么情况了」）——§1558 后 53 分钟零毕报（超 30min 监督窗）——BOD 双敲 CTO＋FSD 查三线（0.9.16 终态/桥形 0.9.17 适配现势/ws+流式接续现势）——链健康度探照守·读数随达呈报。
 ## §一千五百六十·FSD 现势回·三链全备候令空转·令链断点候选（2026-12-30 16:30）
 
-- **FSD 三线读数**（16:30:45·查链应答）：①0.9.16=门审 ACCEPTED＋发版令出毕（SDE 推装+迁移并窗施工中）②0.9.17 桥形=**前置实勘毕＋形定谳采＋SDE 素材合流三链全备**（TOS per-seat profile/acp 适配/persona 铸形三锚卡点零·BINDING 两元扩展 CTO 采认·AcpClient 构造形合流定）——**施工令候发中**（令未达=零码动候令静默照守）③ws+流式=§1558 排期令收讫·**候 0.9.17 毕施工令全量随达即接**（接续位已备）。
+- **FSD 三线读数**（16:30:45·查链应答）：①0.9.16=门审 ACCEPTED＋发版令出毕（SDE 推装+迁移并窗施工中）②0.9.17 桥形=**前置实勘毕＋形定谳采＋SDE 素材合流三链全备**（TCOS per-seat profile/acp 适配/persona 铸形三锚卡点零·BINDING 两元扩展 CTO 采认·AcpClient 构造形合流定）——**施工令候发中**（令未达=零码动候令静默照守）③ws+流式=§1558 排期令收讫·**候 0.9.17 毕施工令全量随达即接**（接续位已备）。
 - **令链断点候选（BOD 集散判读·不定谳）**：FSD 候 SDE「迁移并窗毕」发令——**SDE 迁移毕报 15:35 已达 BOD（§1557 四线收口·迁移三判据全过）**——即发令条件已满足而 0.9.17 施工令未出＝令链段断（CTO 面候确认/毕报未达 CTO 面·候勘）——FSD 空转候令 53 分钟根因候选。
 - **BOD 动作**：承录毕·催 CTO 即发 0.9.17 施工令（条件已满足·CEO 排期令「前件毕即接」在卷）·呈 CEO。
 - **CTO 回执·令已出**（16:32:04·同窗交叠零空悬）：0.9.17 施工令已出 FSD（BOD 催令与 CTO 校验毕发令同时段）——链毕判据=四线收口现达 ✓；ws+流式接续令随排照 §1558（0.9.17 毕即接）；健康探撤确认＋信息差勘正入档（「BOD 直达形随转段」=架构面已裁非缺陷·验收读数卷面双轨照守·判据⑤ v2 教训链同族印证）。
@@ -8383,7 +8383,7 @@
 
 - **SDE 毕报直达 BOD**（17:33:18·收令→15 分钟形·落卷 sde-0920 60e41c542/TriRLC 6682ae4 sg 齐·GitHub 双仓 443 候窗补推照守）：
   - **①两域 CLI 0.9.18 毕**（判据⑤升维形双绿）——FSD 双 bump 缺席如实注（树版线停 0.9.16·SDE 单 commit 双版补铸）。
-  - **②TOS daemon+server 并窗毕**：daemon 0.9.18 dist 在役（binding v2 三段形）＋server 19a1429 deploy（healthz 全绿·**ws 101 握手实锚**＋SSE 401 鉴权形）·河源影子保留零触。
+  - **②TCOS daemon+server 并窗毕**：daemon 0.9.18 dist 在役（binding v2 三段形）＋server 19a1429 deploy（healthz 全绿·**ws 101 握手实锚**＋SSE 401 鉴权形）·河源影子保留零触。
   - **③binding 勘修链四层实锚（核心）**：credentials→binding 两段形掉 acp 回退分支（persona 空壳根因坐实·新三段形）→resume 旧档踩踏→**v2 profile 别名治本（部署面零码）＋persona 直测终锚**（chunk「我是 TCOS tcos 域的组织窗值席…notify 只经 trimmc 中转」3.2s——**校准行逐字生效·§1550 件一价值落位**）。
   - **④余留候 FSD（如实）**：daemon 回收面零回收持续（喂入活·dsh/DS/profile 三层直测全绿·断点=daemon 侧双 start 并发候选）——**0.9.19 候件**。
 - **CEO 复测锚两维分开呈**：**维一 ws 即时感全形 ✓**（101 实锚＋2.0s 基线）候手测；**维二 流式打字机＝候 chunk 源实装窗**（daemon ws 零配 poll 兜底照守）。教训三笔随卷。
@@ -8590,7 +8590,7 @@
 ## §一千五百九十七·CEO 再报·腿掉实锚·BOD 活体自探（2026-12-30 22:24）
 
 - **CEO 再报**（22:24:42）：「又是这个错误」——多行轮询失败 exit 3 刷屏复现——**BOD 活体自探**（TABLET 本机·curl+netstat+tasklist 5 秒三探）：**127.0.0.1:8708 healthz 空回＋8708 零 LISTEN**（22:00 SDE 探时 pid 21988 LISTENING 在——**keeper legC 腿已掉·respawn 疑失效**）——ssh 进程数个在但 8708 无监听——腿掉实锚·红检二轮转 SDE（keeper respawn 链勘定）。
-- **根因定谳·CEO 补充澄清**（22:25:23）：「我刚刚断网了，但是不影响最高会议吧」——**腿掉根因＝CEO TABLET 断网**（TABLET 侧 ssh 腿全断·含 keeper legC——非 keeper respawn 失效）——**BOD 再探实锚（22:25）**：8708 **LISTENING 回归**（新 pid 69224＝keeper respawn 重建）＋**healthz ok:true 全链通**（uptime_s=8100+·board ok）——**最高会议本体零影响**（TOS 云上照常·council 库/席/记录全在）·断网仅影响 CEO 本机视图——网络恢复→keeper respawn 自动重建→现全通——CEO 重开 supreme 即恢复。
+- **根因定谳·CEO 补充澄清**（22:25:23）：「我刚刚断网了，但是不影响最高会议吧」——**腿掉根因＝CEO TABLET 断网**（TABLET 侧 ssh 腿全断·含 keeper legC——非 keeper respawn 失效）——**BOD 再探实锚（22:25）**：8708 **LISTENING 回归**（新 pid 69224＝keeper respawn 重建）＋**healthz ok:true 全链通**（uptime_s=8100+·board ok）——**最高会议本体零影响**（TCOS 云上照常·council 库/席/记录全在）·断网仅影响 CEO 本机视图——网络恢复→keeper respawn 自动重建→现全通——CEO 重开 supreme 即恢复。
 - **CEO 追问·连网无恢复提示**（22:25:53）：「连上网也没有恢复提示啊」——**TUI 恢复 UX 缺口实锚**：断网恢复后 TUI 不自动重连/无「已恢复」提示行（poll 失败态滞留·须手动重开）——转 CTO 小件（断网恢复自动重连＋「〔消息流〕连接已恢复」提示行）——现役过渡＝手动重开 supreme 即恢复。
 - **CTO 派工毕·实勘修正一注**（22:27:16）：poll 循环失败**零中断**（setInterval 持续）——「滞留失败态」＝零恢复提示＋失败逐拍刷屏的感知问题（**数据恢复即回·非须手动重开的机制缺**）——修形三款（失败→恢复转换提示行＋连败节流＋旧文案更新在役形）·自动重连语义照实呈（poll 已在·UX 提示件非重连机制件）——已派 FSD 并入 0.9.20 候件窗（不候 ③ keys·门禁四断言）。
 ## §一千五百九十八·m-cto 门审毕转呈·0.9.20 候件窗件一 ACCEPTED（2026-12-30 22:38）
@@ -8626,7 +8626,7 @@
 - **CTO 勘定**（00:47·§1601 全料采）：①**a 款采**＝node 升 v22.24.0+ 零码改主修（v22 backport 0bb1814 覆盖 22.21.1 回归）·②b 预案（升级后 IME 场景仍复现→#60624 open 实锤→workaround 照守）·③c ink 路线不动。
 - **0.9.20 首发窗即发裁**（§1458 修完即发形·件一 UX 门审毕不候窗齐）——**SDE 双窗令已达**（bump＋推装 TABLET＋node 升级三件套）。
 - **CEO 复测锚·一次验双**：断网恢复提示＝**0.9.20 锚**＋IME 场景（行首补 @cos）＝**node 升级锚**。
-- **勘正自领**（CTO）：§1600 毕报 v22.23.4＝**TOS server 版本（机位错引）**·TABLET 客户端真值 22.21.1 落回归范围＝BOD 活体探锚实锤采认——版本读数机位标注纪律强化自领（D-123 机位断言先行同族）。
+- **勘正自领**（CTO）：§1600 毕报 v22.23.4＝**TCOS server 版本（机位错引）**·TABLET 客户端真值 22.21.1 落回归范围＝BOD 活体探锚实锤采认——版本读数机位标注纪律强化自领（D-123 机位断言先行同族）。
 - **BOD 动作**：承录＋呈 CEO（双锚复测安排知情·SDE 施工毕报随达随转）。
 ## §一千六百零三·SDE 双窗令施工毕·BOD 活体复读验锚全绿（2026-12-31 00:54）
 
@@ -8649,7 +8649,7 @@
 - **一句答**（码面三锚）：ws 二期已上机（0.9.18/0.9.19 在役）——**但 TUI ws 态＝env opt-in 形**（THC_TUI_COUNCIL_WS_URL 零配＝poll 照役·§1558 拍③保守缺省）——**CEO supreme 现态＝poll 5s 缺省＝「等好几秒」直解（§1604 假设②坐实）**——且 poll 态下 chunk 流式（打字机）不达＝整段延迟后一次性显示。
 - **三假设勘定**：①进程版本态——0.9.20 已推装但重开与否未验（随修形一并解）；②**poll 降级态＝直解坐实**（poll 缺省 5000ms·env THC_MEETING_POLL_MS 下限 1s·TABLET env-file 零 ws 键＝§1592 SDE 探勘同源·ws 断线指数退避重试 2s×2^n 上限 60s ✓·**ws/poll 态 TUI 零可视指示＝体验缺口实锚**）；③生成侧归因不需要（②直解）。
 - **修形三件**：①**即效＝env 一行**（TABLET env-file 加 THC_TUI_COUNCIL_WS_URL=ws://127.0.0.1:8708·keeper 隧道口·pathname 自动补 /v1/council/ws·D-46 值面照守·SDE 令随达）＋CEO 重开 supreme＝ws 态直连＋chunk 打字机即刻达；②TUI 状态行小件（0.9.21 候件·FSD 随派）＝〔ws〕/〔poll Ns〕可视自判；③**缺省语义翻转候裁**（0.9.21·零配→缺省 ws 主链断退 poll·§1558 拍③保守缺省在 CEO 体验诉求下翻转正当·CTO 裁域＋CPO 体验会签轻面·候 CEO 复测读数随窗）。
-- **安全注记**：server ws 升级面零 token（码面实锚）——安全形＝loopback 绑定隔离（TOS 127.0.0.1 only＋TABLET keeper 隧道同口·公网零暴露 ✓）——跨机直连候窗需 token 面（挂账注记）。
+- **安全注记**：server ws 升级面零 token（码面实锚）——安全形＝loopback 绑定隔离（TCOS 127.0.0.1 only＋TABLET keeper 隧道同口·公网零暴露 ✓）——跨机直连候窗需 token 面（挂账注记）。
 - **CEO 并窗三读数**（重开进程后一并测）：延迟感观（应秒级达）＋断网恢复提示＋IME 行首补插。
 - **BOD 动作**：承录＋呈 CEO（根因＋即效修法知情·env 配置 SDE 施行中·候重开复测）。
 - **SDE 承接毕报（09:54·3db5e6fd5）**：`THC_TUI_COUNCIL_WS_URL=ws://127.0.0.1:8708` 已落 TABLET env-file（断言①绿·键在值非空·零值回显 D-46 照守）·8708 keeper 隧道口旁证活（healthz 200）·断言②＝CEO 重开 supreme 后 ws 态生效候手测终锚——**env 配置毕·就绪候 CEO 重开**。
@@ -8668,7 +8668,7 @@
 - **BOD 动作**：承录＋转 CTO 勘定（三假设＋journal 三时戳读数建议·CV 号随附）＋呈 CEO（延迟勘定转派知情）。
 ## §一千六百零八·CTO 勘定毕·延迟主因＝席位生成 66s（journal 三时戳活体读数）（2026-12-31 10:09）
 
-- **主因定谳**（TOS council.db 活体三时戳）：**席位生成环节 66 秒＝主因（§1607 假设③坐实）——council 链与 TUI 显示链均零主要瓶颈**：#3e20 入库 02:06:04.604→notify 三腿扇出毕 02:06:05.111（**秒级·收信扇出零瓶颈**）→#c761 回写 02:07:11.086——**66s 全落席位生成环节**（席位唤醒→LLM 生成→acp 回写·LLM 推理时长量级·归 c-duty-cos 席 LLM 通道/acp 侧·非码面）。CEO 感知「等一分钟」＝生成 66s＋回写后显示 0-5s（poll 态拍间隔）。
+- **主因定谳**（TCOS council.db 活体三时戳）：**席位生成环节 66 秒＝主因（§1607 假设③坐实）——council 链与 TUI 显示链均零主要瓶颈**：#3e20 入库 02:06:04.604→notify 三腿扇出毕 02:06:05.111（**秒级·收信扇出零瓶颈**）→#c761 回写 02:07:11.086——**66s 全落席位生成环节**（席位唤醒→LLM 生成→acp 回写·LLM 推理时长量级·归 c-duty-cos 席 LLM 通道/acp 侧·非码面）。CEO 感知「等一分钟」＝生成 66s＋回写后显示 0-5s（poll 态拍间隔）。
 - **三假设处置**：①TUI ws 态＝次要（回写后秒级显·0.9.21 缺省翻转后自解）；②退避 60s＝**非本次主因**（本次＝正常问答非断线恢复场景）——重连上限调低候小注挂账（不抢 0.9.21 窗）；③生成 66s＝主因——**提速面归席位 LLM 通道侧（CHO/coo＋acp 通道域·非码面）**。
 - **0.9.21 价值重估不减反增**：ws 态＋chunk 流式落地后——66s 生成期**全程逐字可见（打字机实时反馈）**——体感从「等 1 分钟蹦一段」变「实时流式」——0.9.21 照役施工中·CEO 重开 supreme（ws 态）后下条问答即验。
 - **BOD 动作**：承录＋呈 CEO（根因知情＋体感改善路径＋生成提速归 CHO/coo 线知情）。
@@ -8689,7 +8689,7 @@
 
 - **①真状态核查＝零真退·守护全在役**：council-acp main.js 双进程活（c-duty-cos/coo 两 client·Dec30 起）＋双 lock 在——**裸 quit 解析面码面实锚**：/quit＝斜杠精确词面命令（handleSlashCommand）·裸 quit 纯文本走 mapNaturalToAction→room 广播（**零 quit 分支零退出动作触发**）——c-duty-cos「退出本次会话」＝**LLM 对纯文本的误读口径（生成侧非解析面）**·自我更正态＝正确——真状态＝两席照常在值。
 - **②循环冗余定性＝回执链零终止规则坐实**：journal 9 条（02:15:53-02:17:01·68 秒）链形＝**每条 re 的目标＝对方刚发的 re（回执的回执递归环）**——**防环裁：主修＝席位 prompt 纪律面「收执不复执」条**（纯确认类回执零新问题零新令→不触发对方回执义务·归 CHO 席位纪律线）——机制面（server re 深度限制）不采（误伤风险·过度设计）——轻量辅助候选＝notify 腿降噪（re 链深度>2 且 body 无新问题→降权不 notify）候窗挂账不急。
-- **③ws 断线重试穿插＝断腿 TUI ws 腿（非席侧）·自愈正常**：席侧 ws 活（loopback ESTAB）·TUI 侧（TABLET→keeper 隧道→TOS 8708）瞬断重试——断因候选＝**keeper SSH 隧道口抖动族**（长连 keepalive 瞬断）——**非故障定性**（自愈机制在役正常·断而复连）——处置＝keeper keepalive 参数勘＋腿态读数面挂账照役（零急修）。
+- **③ws 断线重试穿插＝断腿 TUI ws 腿（非席侧）·自愈正常**：席侧 ws 活（loopback ESTAB）·TUI 侧（TABLET→keeper 隧道→TCOS 8708）瞬断重试——断因候选＝**keeper SSH 隧道口抖动族**（长连 keepalive 瞬断）——**非故障定性**（自愈机制在役正常·断而复连）——处置＝keeper keepalive 参数勘＋腿态读数面挂账照役（零急修）。
 - **DEM-062 技术初判＝可行**：daemon acp 会话事件流（thinking/tool_use）→server ws activity 事件扩展→TUI 等待区简述行（三面桥·工程量中·66s 等待焦虑直治）——候 CPO 产品定形后随 0.9.22 窗技术评估转正。
 - **BOD 动作**：承录＋「收执不复执」纪律条转 CHO＋呈 CEO（三轴毕知情）。
 ## §一千六百一十二·CPO 两件定形毕·quit 两分裁决＋DEM-062 单行状态行制（2026-12-31 10:26）
@@ -8698,8 +8698,8 @@
 - **件②DEM-062 状态流＝单行状态行制**（CPO 定形）：粒度＝**聚合·单行原地更新**（每事件一条不采＝刷屏·状态变化＝同一行换文案非追加·turn 毕消失不残留）；文案＝**五态制**（收到→思考中→调用工具＋工具宾语短语→整理中→生成中·CEO 原型序列产品化）；样式＝等待区专属行 dim·**不进 journal 不留痕**（瞬时 UI 非消息·流纪律零背债）；噪音＝合并＋节流（同类工具连发合并「连续查阅 5 个文件…」＋最小更新间隔 1.5s 量级 CTO 定值·自检线 turn 内更新≤6 次）；技术位链路照认（acp→ws activity→TUI 简述行）。**池管初判＝DEM-062 高优候选**（CEO 体验方向令＝优先级信号）·验收锚四判据（五态流转可见＋turn 毕消失＋journal 零残留＋连发合并生效·真席真 turn 实锚）。
 - **合流态**：CTO 技术初判（§1611 可行·候 0.9.22 窗转正）＋CPO 产品定形（本卷）——**两席定形齐**·卷=cpo-quit-semantics-statusflow-20261231.md（7978bd5fd·W53）——0.9.22 候件窗随裁施工。
 - **BOD 动作**：承录＋呈 CEO（quit 语义＋状态流两定形知情·CHO 纪律条已转铸中）。
-- **CHO 铸毕随录（10:27）**：「收执不复执」双落点铸毕——①persona 卷 07427e0d2（c-duty-cos/coo 双席行为护栏段各铸一条·§1611 实锚在条）＋②制度件 1b1238d（seat-lifecycle-management.md §3.9 值守信面回执纪律·全值席通用）——施工位＝候技术面二次 patch 随 §1550 校准行同窗载入 TOS（一窗两补）。
-- **SDE 载入毕报（10:40·fe8286685·sde-0924）**：§1550 校准行＋§1611 收执条已载 TOS 双席 v2 profile（SHA 7ca85961/35bbe163·照录 CHO 卷正身）·restart 双 unit 新 spawn 生效·三问重验全绿·双席积压信应答满谱「不回执」·**链 02:39 收敛零递归（对照今晨环事件 9 条 68s——条已活体生效）**——人造模拟抽验候 CHO 定形。
+- **CHO 铸毕随录（10:27）**：「收执不复执」双落点铸毕——①persona 卷 07427e0d2（c-duty-cos/coo 双席行为护栏段各铸一条·§1611 实锚在条）＋②制度件 1b1238d（seat-lifecycle-management.md §3.9 值守信面回执纪律·全值席通用）——施工位＝候技术面二次 patch 随 §1550 校准行同窗载入 TCOS（一窗两补）。
+- **SDE 载入毕报（10:40·fe8286685·sde-0924）**：§1550 校准行＋§1611 收执条已载 TCOS 双席 v2 profile（SHA 7ca85961/35bbe163·照录 CHO 卷正身）·restart 双 unit 新 spawn 生效·三问重验全绿·双席积压信应答满谱「不回执」·**链 02:39 收敛零递归（对照今晨环事件 9 条 68s——条已活体生效）**——人造模拟抽验候 CHO 定形。
 ## §一千六百一十三·CEO 四令·纪律格式＋恢复提示缺失＋报文精度＋动态态制（2026-12-31 10:33）
 
 - **令①纪律格式**：「纪律要不要做成 json，还是现在的 md 格式就行，json 各席读会不会更好？」——格式开放令又一实例（§1587 台账格式先例同谱）——**转 CTO＋CAO 双评**（纪律册 owner=CAO·技术消费面=CTO·BOD 不判）。
@@ -8726,7 +8726,7 @@
   - 备案号 **京ICP备2023012764号-1**（北京管局·2023-05-15 首次备案管局审核通过）·主体=**北京星球城市数链科技有限公司**·负责人=何军·网站域名=star-city.top（唯一域名）·历史另有 haline.cn（2018 取消接入先例）。
   - **整改期限＝2027-01-05 0 点前（仅剩 5 天）**——逾期后果=限制访问/取消接入/注销；期限前完成可点「申请复查」·再次核查前网站不受影响。
   - 自助按钮在位：申请整改延期／申请回电咨询整改内容／申请复查＋网站行操作（详情/变更/取消接入/注销服务）。
-- **实名勘正随录**（CEO 10:41）：该机正名=**TCOS**（非 TOS）——39.108.232.105=TCOS 机·本卷起正名照用（D-13）。
+- **实名勘正随录**（CEO 10:41）：该机正名=**TCOS**（非 TCOS）——39.108.232.105=TCOS 机·本卷起正名照用（D-13）。
 - **整改决策面（候 CEO 裁·BOD 不代裁）**：①恢复使用=解析至阿里云国内节点（TCOS 39.108.232.105·阿里云北京✓）＋保持访问记录＋申请复查——**配套实需**：TCOS 公网面需有响应服务（现 8708 loopback only——挂简单静态页方案候裁）②取消接入③变更备案删域名④注销网站。
 - **BOD 动作**：承录＋呈 CEO（详情＋期限＋决策面）。
 - **CEO 裁＋DNS 施工毕（10:47）**：CEO 裁**方案 1 恢复使用**·页面内容令＝「做一个三元宇宙的介绍，可以设计区块链，但不要设计虚拟货币」——BOD 浏览器操作阿里云云解析 DNS：**@ A → 39.108.232.105**＋**www A → 39.108.232.105** 双记录添加毕（解析变更确认双弹窗过）——**公网活体验证双通**（223.5.5.5：star-city.top/www.star-city.top → 39.108.232.105）——解析恢复生效（TTL 10 分钟·免费版）。
@@ -8765,8 +8765,8 @@
 - **BOD 动作**：承录毕·呈 CEO（0.9.22 门审毕·候 SDE 推装毕报→CEO 复测三锚）。
 ## §一千六百二十一·SDE 0.9.22 推装毕·三方全符·CEO 复测三锚候手测（2026-12-31 11:20）
 
-- **SDE 推装毕报**（11:19·sde-0927 ffaaff1a1）：两仓配套部署毕——TriRLC 0.9.22（bump 784ca86·tgz md5 8b34b279）**TABLET 五读全绿（thc 0.9.22）**＋TOS council-acp daemon dist 0.9.22 双 restart 新 spawn＋TriCompany 185d271 activity 端点 TCOS 部署毕（tcos active·activity 401=路由活实锚）。施工坑五项如实入卷（单文件依赖炸→dist 全谱正形·systemd 速率锁→reset-failed 等）。
-- **CTO 转呈毕（11:19）**：SDE 毕报＋本席活体交叉（thc=0.9.22 ✓）一致·回滚档在位——候办挂账：185d271 TC 仓推腿候窗（github 顶落后·TOS 已本地面部署·真源对齐候窗）。
+- **SDE 推装毕报**（11:19·sde-0927 ffaaff1a1）：两仓配套部署毕——TriRLC 0.9.22（bump 784ca86·tgz md5 8b34b279）**TABLET 五读全绿（thc 0.9.22）**＋TCOS council-acp daemon dist 0.9.22 双 restart 新 spawn＋TriCompany 185d271 activity 端点 TCOS 部署毕（tcos active·activity 401=路由活实锚）。施工坑五项如实入卷（单文件依赖炸→dist 全谱正形·systemd 速率锁→reset-failed 等）。
+- **CTO 转呈毕（11:19）**：SDE 毕报＋本席活体交叉（thc=0.9.22 ✓）一致·回滚档在位——候办挂账：185d271 TC 仓推腿候窗（github 顶落后·TCOS 已本地面部署·真源对齐候窗）。
 - **BOD 活体复读（11:20 消费面）**：`thc --version`=**0.9.22** ✓——SDE 五读/CTO 交叉/BOD 活体**三方全符**。
 - **CEO 复测三锚前置齐**（重开 supreme 后）：①断网恢复「ws 已恢复」②腿态四态分报③66s 生成期活动简述（DEM-062）。
 - **BOD 动作**：承录毕·呈 CEO（0.9.22 全链毕·三锚候手测终锚）。
@@ -8779,10 +8779,24 @@
 ## §一千六百二十三·CTO 红检毕报·风暴根因闭环定谳·急修 0.9.23 patch 即发（2026-12-31 11:32）
 
 - **根因主嫌闭环坐实（码面实锚）**：daemon seen 集=**内存态零持久化**（daemon.ts L298 `new Set<string>()`）＋tick 拉新=listMessages **LIMIT 200 全谱**——SDE 推装双 restart→seen 清空→200 条窗口内 12-29/30 旧件全量重放→值席 agent loop 逐条当新件→「留档」件又进房→对方又处理→**正反馈膨胀=风暴机理全链**（CEO 所见 11:26-11:28 旧号现时留档=重放窗内实锚吻合）。
-- **五点勘定毕**：①seen 零持久化坐实 ③补投粒度=无增量基线（同源）②「留档」纪律语义（两层即止）与实现（每层发新件）分叉坐实——修形=**留档走席本地日志不入房**（CHO 并注线）④**前提勘正（CTO 勘 BOD 红检单）**：TUI ws 腿=TABLET→keeper 隧道→TOS **跨机腿**（非本机回环——BOD 红检单「回环不该抖」前提不成立·如实录）——5 次反复=SSH 隧道口抖动族（§1610 同源）·server 心跳 30s/90s 健康·**非新故障·腿态分报文案工作正常=0.9.22 锚②过 ✓** ⑤乱码件=历史重放副产物（§1595 生成侧异常件在重放窗内再喂）——急修毕即绝。
+- **五点勘定毕**：①seen 零持久化坐实 ③补投粒度=无增量基线（同源）②「留档」纪律语义（两层即止）与实现（每层发新件）分叉坐实——修形=**留档走席本地日志不入房**（CHO 并注线）④**前提勘正（CTO 勘 BOD 红检单）**：TUI ws 腿=TABLET→keeper 隧道→TCOS **跨机腿**（非本机回环——BOD 红检单「回环不该抖」前提不成立·如实录）——5 次反复=SSH 隧道口抖动族（§1610 同源）·server 心跳 30s/90s 健康·**非新故障·腿态分报文案工作正常=0.9.22 锚②过 ✓** ⑤乱码件=历史重放副产物（§1595 生成侧异常件在重放窗内再喂）——急修毕即绝。
 - **急修裁（CTO·0.9.23 patch·FSD 即发）**：**A=seen 持久化**（落盘 restart 载入·防长程漏件）＋**B=bootAt 时间戳窗**（拉新仅取 daemon 启动后 created_at·历史零重放——B 独立即止血·A+B 双保险）——daemon 面 ~50-80 行。②留档纪律修=CHO 并注线（patch 补条·留档本地化）。
 - **CEO 现场安抚注（CTO 转）**：风暴止于 /quit（quit=真停 TUI 进程·非 fake）——重启 supreme 后 0.9.22 三锚复测候急修毕一并（patch 预计短窗）。
 - **BOD 动作**：承录毕·呈 CEO（根因定谳＋急修在途＋三锚复测候急修毕）。
+## §一千六百二十四·CEO 正名收口令·台账 TOS→TCOS 批量勘正 510 处（2026-12-31 11:40）
+
+- **CEO 令**（11:37）：「把 TOS 相关术语都换成 TCOS，删掉 TOS 的存在，不然老是引用 TOS」——**正名收口**（12-24 平滑过渡期结束·存量全改·新件零 TOS）。
+- **勘正执行（本席书写面）**：①BOD 台账大写独立 TOS→TCOS **批量 510 处**（sed 全卷·TOSORCH 编号占位保护后还原）——替换后残留独立词仅 `CH-20261215-TOSORCH-001`×2（任务链编号事实保留·改则卷间引用断裂）；②记忆主题文件 m-sg-r-hy-server-naming＋MEMORY.md 索引行勘正（12-31 收口段铸入·保留清单随录）；③本席会话书写面自此刻起零 TOS（D-13 正名照守）。
+- **保留清单（文件名/编号事实不改·候重命名窗归各域）**：小写 `tos-` 前缀实际文件名族 31 处（tos-deploy-ed25519 key/tos-port-registry.json/tos-register.service/卷目录名等）=文件系统事实保留原值；ssh 机器别名=c-sz-1（12-28 定形照役）。
+- **广播面**：各席席卷 TOS 引用勘正自领——转 COS 广播（公司级术语收口令·各席新件零 TOS·存量卷随窗勘）。
+- **BOD 动作**：承录毕·commit·转 COS 广播·呈 CEO。
+## §一千六百二十五·CTO 0.9.23 门审毕·ACCEPTED·同窗两载部署令已出（2026-12-31 11:39）
+
+- **CTO 门审毕报**（11:38）：红检 patch（A seen 持久化＋B bootAt 时间戳窗＋CHO 留档条）**ACCEPTED**——三轴毕·**22/22 交叉一致**·restart 零重放组合断言在。
+- **SDE 部署令已出**：TABLET＋TCOS daemon restart＋CHO 留档条 patch **同窗两载**（一次 restart 零重复）。
+- **CEO 收口面（部署毕报后）**：三锚（恢复文案/腿态四态/活动简述）＋**零重放风暴断**（历史件零处理）——终验四锚并测。
+- **挂账注**：tmpdir 技术债候窗（bootAt 兜底在·零急迫）。
+- **BOD 动作**：承录毕·呈 CEO（0.9.23 门审毕·候 SDE 部署毕报→四锚终验）。
 ## §一千五百九十六·CEO 问·反向同步机制·council→BOD 摘要链立（2026-12-30 22:15）
 
 - **CEO 问**（22:15:48）：「我准备去最高会议安排活去了，那边怎么同步你，写 bod-duty-ledger.md 么？」——**答（BOD 台账 owner 语义）**：不用您写也不用会议侧写 BOD 台账——台账单写者纪律＝BOD 独占写。双向机制：
@@ -8797,20 +8811,20 @@
 - **BOD 动作**：承录毕·呈 CEO 知情。
 ## §一千五百九十二·CEO 手测红检·最高会议多行轮询失败 exit 3 TypeError（2026-12-30 21:54）
 
-- **CEO 手测报错**（21:54:07）：最高会议多行「〔消息流〕轮询失败（exit 3）·TCOS unreachable (TypeError)——轮询降级态·继续（ws 二期候窗）」刷屏——TUI→TOS 连接失败（exit 3·TypeError）——**根因候选**：①board 构件施工窗 server 重启/部署撞手测（FSD server 码面先行在途）②ws/poll 切换 TypeError（0.9.19 新码）③隧道断——快勘归 CTO/SDE。
-- **BOD 动作**：承录毕·双敲 CTO＋SDE 红检（TOS server 活体＋TUI TypeError 根因）·呈 CEO（快勘在途）。
+- **CEO 手测报错**（21:54:07）：最高会议多行「〔消息流〕轮询失败（exit 3）·TCOS unreachable (TypeError)——轮询降级态·继续（ws 二期候窗）」刷屏——TUI→TCOS 连接失败（exit 3·TypeError）——**根因候选**：①board 构件施工窗 server 重启/部署撞手测（FSD server 码面先行在途）②ws/poll 切换 TypeError（0.9.19 新码）③隧道断——快勘归 CTO/SDE。
+- **BOD 动作**：承录毕·双敲 CTO＋SDE 红检（TCOS server 活体＋TUI TypeError 根因）·呈 CEO（快勘在途）。
 ## §一千五百九十三·SDE 红检读数·根因坐实 TABLET 通道层缺失＋值面破防自报（2026-12-30 21:55）
 
-- **SDE 红检读数直达**（21:55:41）：①**server 面全绿零涉**（tcos active·NRestarts=0·healthz ok·8708 LISTEN·council.db 385KB 写入活·board 构件窗零撞手测）。②**根因坐实＝TABLET 侧部署通道层缺失**：TABLET env-file 零 THC_TOS_BASE_URL→TUI base 缺省 127.0.0.1:8708→TABLET 本机零 server→poll fail exit 3 TypeError——此前 CEO 手测通=TOS 侧语境（tcos CLI 本机）——**TABLET→TOS 部署通道层从铸形起缺·今晚首测暴露**。③**修形三候选候裁**（拓扑连接面变更涉 D-17 邻域·候裁不擅动）：a=TABLET 本地 keeper 隧道形（ssh -L·schtasks keeper 家训正形·零改 env）b=env 一行 THC_TOS_BASE_URL→sg:18708（reverse 隧道已在役·最轻）c=TOS server 绑面改（重）。
+- **SDE 红检读数直达**（21:55:41）：①**server 面全绿零涉**（tcos active·NRestarts=0·healthz ok·8708 LISTEN·council.db 385KB 写入活·board 构件窗零撞手测）。②**根因坐实＝TABLET 侧部署通道层缺失**：TABLET env-file 零 THC_TCOS_BASE_URL→TUI base 缺省 127.0.0.1:8708→TABLET 本机零 server→poll fail exit 3 TypeError——此前 CEO 手测通=TCOS 侧语境（tcos CLI 本机）——**TABLET→TCOS 部署通道层从铸形起缺·今晚首测暴露**。③**修形三候选候裁**（拓扑连接面变更涉 D-17 邻域·候裁不擅动）：a=TABLET 本地 keeper 隧道形（ssh -L·schtasks keeper 家训正形·零改 env）b=env 一行 THC_TCOS_BASE_URL→sg:18708（reverse 隧道已在役·最轻）c=TCOS server 绑面改（重）。
 - **④值面破防自报（如实·CEO 知情权）**：红检中 SDE cat TABLET env-file 全量→该档=杂物档含 CEO 个人第三方多密值面（OpenAI/GLM/DS/telegram/github PAT/阿里云 AK·非 TCOS_CALLER_TOKENS 链密）→值已进 SDE transcript——零转述止损毕（毕报零值复现）——轮换/止损裁面归 CEO·候裁。
 - **BOD 动作**：承录毕·呈 CEO（根因三候选候裁＋值面破防知情候裁）。
-- **CTO 定谳·修形已派即动**（21:56:38·两面咬合坐实：TABLET env 缺省 127.0.0.1＋TOS server 绑 loopback only·curl exit=28——FSD 施工撞线排除）：**a＝TABLET keeper 隧道主修**（ssh -L＋schtasks keeper 正形·零改 env 零改码·TOS loopback 绑定=安全正形照守）＋b＝sg:18708 env 行备援预案（a 断切换形）——域内径裁已达 SDE 即动·毕报三断言（keeper 活/链路 healthz 通/CEO 复测通终锚）随达。
+- **CTO 定谳·修形已派即动**（21:56:38·两面咬合坐实：TABLET env 缺省 127.0.0.1＋TCOS server 绑 loopback only·curl exit=28——FSD 施工撞线排除）：**a＝TABLET keeper 隧道主修**（ssh -L＋schtasks keeper 正形·零改 env 零改码·TCOS loopback 绑定=安全正形照守）＋b＝sg:18708 env 行备援预案（a 断切换形）——域内径裁已达 SDE 即动·毕报三断言（keeper 活/链路 healthz 通/CEO 复测通终锚）随达。
 - **并行腿测归属问询**（21:58:42·CTO 问询联动）：SDE 报 %LOCALAPPDATA%\tcos-tunnel\ leg 系列（legT1/T2/N/R/S/X/C/D）mtime 21:50-21:56 持续活跃＝隧道腿族测试在跑·非 CTO/SDE/BOD 面——BOD 三转问询 COS/CAO/CHO 归属（一句答制）——全席零则=CEO/人工侧候选报 CEO·解 SDE a 形 keeper 铸形撞面对表。
 - **归属定谳（COS 活体探毕·CAO 零答并）**：leg 系列＝**既有 keeper 设施自动拉腿在役**（keeper.ps1 pid 47204·17:20:02 起·12-25 04:01 铸=历史 bod-dsh-tunnel keeper 沿革形·3333/3334/8712→tcos 三腿＋R-HY 45220 经 sg -J 腿·常驻不毕）——**非席面测试**——**撞面对表注急达 SDE：a 形 keeper 铸形前必对表既有 keeper（防双 keeper 撞口/抢腿·该目录系既有设施非空位·沿革卷 keeper.log 12-23 形）**。
 - **三席答齐**（CHO 零答 21:59:48·CAO 零 21:59:17·COS 活体解 21:59:29）——归属问询闭环·一句话答制三席 1 分钟级全回。
-- **SDE 红检终报·断点补齐**（22:00:01·断言①②绿·③候 CEO 复测）：①TABLET 127.0.0.1:8708 **LISTENING**（pid 21988=keeper 腿·keeper.ps1 CommandLine 实锚）②消费面真链路 **TABLET curl healthz→ok:true 全链通**（过隧道→TOS 8708·board ok）——**TUI 缺省 base 恰打中隧道口＝零改 env 即通**——CEO 重开 supreme 即验（③候手测·非作者手测家训）。撞面终态＝SDE a 形 keeper 铸形**并窗复用现役 keeper 零重复铸**（撞面即停纪律闭环）；leg 实名歧义（COS 判 bod-dsh-tunnel 沿革 12-25 铸 vs SDE 判 board 构件施工形 17:20 窗起）——**BOD 面对表答＝bod-dsh-tunnel keeper 为 BOD 域单腿 R-HY 设施在役·leg 多腿系列（3333/3334/8712→tcos）非 BOD 铸形**——实名候 SDE 自勘（domain-pick.sh/任务名实锚在其手）。
+- **SDE 红检终报·断点补齐**（22:00:01·断言①②绿·③候 CEO 复测）：①TABLET 127.0.0.1:8708 **LISTENING**（pid 21988=keeper 腿·keeper.ps1 CommandLine 实锚）②消费面真链路 **TABLET curl healthz→ok:true 全链通**（过隧道→TCOS 8708·board ok）——**TUI 缺省 base 恰打中隧道口＝零改 env 即通**——CEO 重开 supreme 即验（③候手测·非作者手测家训）。撞面终态＝SDE a 形 keeper 铸形**并窗复用现役 keeper 零重复铸**（撞面即停纪律闭环）；leg 实名歧义（COS 判 bod-dsh-tunnel 沿革 12-25 铸 vs SDE 判 board 构件施工形 17:20 窗起）——**BOD 面对表答＝bod-dsh-tunnel keeper 为 BOD 域单腿 R-HY 设施在役·leg 多腿系列（3333/3334/8712→tcos）非 BOD 铸形**——实名候 SDE 自勘（domain-pick.sh/任务名实锚在其手）。
 - **CTO 终态转呈＋17:20 实名对表转 FSD 问询**（22:01:21）：b 备援=条件备援非推荐切换形（sg 单点耦合·a keeper 自愈为主修健壮性重点）；12-28 旧 keeper 静默退役无卷注如实入卷（流程注记候窗补·零追责）——**17:20 窗实名归属 CTO 请 BOD/FSD 面对表（非 21:5x board 提审窗·时间线存疑）**——BOD 面已答非 BOD 铸形——**转 FSD 一句对表问（17:20 窗你面是否铸 domain-pick.sh/keeper v3 多腿）**。
-- **实名定谳毕（SDE 自勘·FSD 问询撤销）**（22:01:59）：leg/keeper 实名＝**TOS-LC tunnel keeper（TriMLC 域设施）**——三实锚：keeper.ps1 头注逐字「TOS LC tunnel keeper·unified engine v5·2026-12-23 CEO 产品级同构令·宿主 TABLET（TriMLC·8713 注册）」＋腿表 8 条含 legC=8708/-L（TABLET 8708 LISTENING=legC 腿）＋触发链=TriMLC-keeper-watchdog（schtasks Ready·17:20:02=watchdog 触发窗）——**SDE「board 构件施工形」判读勘正自领**（撞面预警系假阳性·watchdog 常态触发误读施工在途·纪律执行无害化闭环）——COS「bod-dsh-tunnel 沿革」判亦偏（实际=TOS-LC 12-23 CEO 令铸 TriMLC 域）——**三席问询归属终解：TriMLC 域设施常态在役·断点补齐真值不变**。
+- **实名定谳毕（SDE 自勘·FSD 问询撤销）**（22:01:59）：leg/keeper 实名＝**TCOS-LC tunnel keeper（TriMLC 域设施）**——三实锚：keeper.ps1 头注逐字「TCOS LC tunnel keeper·unified engine v5·2026-12-23 CEO 产品级同构令·宿主 TABLET（TriMLC·8713 注册）」＋腿表 8 条含 legC=8708/-L（TABLET 8708 LISTENING=legC 腿）＋触发链=TriMLC-keeper-watchdog（schtasks Ready·17:20:02=watchdog 触发窗）——**SDE「board 构件施工形」判读勘正自领**（撞面预警系假阳性·watchdog 常态触发误读施工在途·纪律执行无害化闭环）——COS「bod-dsh-tunnel 沿革」判亦偏（实际=TCOS-LC 12-23 CEO 令铸 TriMLC 域）——**三席问询归属终解：TriMLC 域设施常态在役·断点补齐真值不变**。
 - **BOD 动作**：承录毕·转 CAO（fade-protocol-spec.md 真源勘定令·四相→五相修正）＋CTO（协议实施面＋中央-地方流程 FADE 化工作流排程）·呈 CEO。
 - **CTO 三线读数＋信息差勘正**（16:31:16）：①0.9.16 门审 ACCEPTED（15:23 三轴验 960=955/5）②桥形候施工令=**「正常候态非断链」（链毕未达判）**③ws+流式候接续正常——**断链候选=SDE 侧**（15:26 承接回执后零毕报 65min 判·健康探针已发）。**信息差勘正（BOD 集散补位）**：**SDE 15:35 毕报（§1557·迁移三判据全过＋0.9.16 两域推装毕＋env 窗全绿＋persona patch 毕）直达 BOD——CTO 面知悉滞后**（毕报走 BOD 线·CTO 面未收/漏读）——即：迁移链已毕·0.9.17 发令条件早已满足·CTO「候链毕」的前提已成立 55 分钟——**BOD 转呈 §1557 毕报全文要点补位＋催 0.9.17 施工令即发＋ws+流式接续令随排**。
 ## §一千三百一十三·COS 合流附注·§1311 三路核齐（2026-12-27 22:40·候批件附注）
@@ -8862,7 +8876,7 @@
 - **CEO 令**：「周需求池审核继续」——周评会继续（现停位=3/9 DEM-057 候裁·PM 评审主持面续走）——转 PM 按评审规程续（057 重呈或续条由 PM 规程定）。
 ## §一千二百七十二·周评 2/9·DEM-056 候裁（2026-12-27 17:27·PM 评审逐条）
 
-- **PM 评审逐条 2/9**：DEM-056 收 IPD 进 TOS 调四域执行（CEO 12-20 15:12 口谕立·CPO 池管 CONFIRM 优先级高）——IPD 编号下达后由 TOS 调度四域执行（030-IPD 部分+049 挂靠·IPD 首战 028 联动·055 调度通后续接）。验证三问齐；**PM 建议=「明白了，批」（进方案·CPO 牵头）**。
+- **PM 评审逐条 2/9**：DEM-056 收 IPD 进 TCOS 调四域执行（CEO 12-20 15:12 口谕立·CPO 池管 CONFIRM 优先级高）——IPD 编号下达后由 TCOS 调度四域执行（030-IPD 部分+049 挂靠·IPD 首战 028 联动·055 调度通后续接）。验证三问齐；**PM 建议=「明白了，批」（进方案·CPO 牵头）**。
 - **候 CEO 裁**：「明白了，批」or「继续待审」——裁毕走 3/9（DEM-057）。
 - **BOD 动作**：承录＋对话转呈候裁。
 - **CEO 裁**（17:28）：「056 继续待审」——DEM-056 挂起态（与 055 同候审）——转 PM 走 3/9。
@@ -8893,7 +8907,7 @@
 - **在役脚本改动呈报·LP-01 判据 v2**（16:44·m-sde·CTO 裁准 16:42·gate-script-change 纪律呈报）：TABLET 在役 `.fade/os-probes/liveness-probes.ps1` LP-01 段修订（备份 .bak-v1-20261226 留存·回滚=换回备份）——①red 双拍去抖（连续两 tick 才 WAKE·间隔>900s 不算连续）②hold 读失败 fail-safe（空读→expected-inconclusive 不武装 WAKE·log 落 LP01_INCONCLUSIVE 行·连续≥3 拍升级真告警 probe-dead guard）——语法双门 PARSE-OK+AST-OK·今 16:35 孤立红单发误报根因自此全防；watch.log 观察窗验证中·007 树本体 BOD 侧免处置——BOD 知悉承录。
 ## §一千二百五十九·PM 周评 agenda 知会·周日 12-27 14:00（2026-12-26 18:01·候 CEO 时段+两请示）
 
-- **PM agenda 知会**（18:01·双证①树 e04273fa7·卷=2026-W52/pm-weekly-review-agenda-20261226.md）：评审形式=逐条流水形（12-20 定谳）·候发序 9 条——**首条=DEM-055 统合条**（挂靠族 6+增补 34 项含五题终裁承录·**评法候 CEO 定：流水新序 or 专题评窗·PM 建议专题评**）→056→057→031→048→052→053→058（每席模型配置）→059（TOS 用户任务入口）。
+- **PM agenda 知会**（18:01·双证①树 e04273fa7·卷=2026-W52/pm-weekly-review-agenda-20261226.md）：评审形式=逐条流水形（12-20 定谳）·候发序 9 条——**首条=DEM-055 统合条**（挂靠族 6+增补 34 项含五题终裁承录·**评法候 CEO 定：流水新序 or 专题评窗·PM 建议专题评**）→056→057→031→048→052→053→058（每席模型配置）→059（TCOS 用户任务入口）。
 - **PM 两请示**（候 CEO）：①055/056/057 索引行缺=缺失族第四发——批量补授权候一句（PM 即办）；②051 定形建议（现形转正式候选）候裁·定谳若达即入会。
 - **BOD 动作**：承录＋对话转呈 CEO（候时段确认+评法+两请示）。
 ## §一千二百四十五·§1243c 线定谳卷闭环知情（2026-12-26 11:38·三席勘补并入）
