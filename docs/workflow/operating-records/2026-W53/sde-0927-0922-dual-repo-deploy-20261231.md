@@ -76,3 +76,11 @@ TABLET（0.9.22 TUI）+TOS（daemon 0.9.22+server activity 端点）双面部署
 - **风暴断流读数=达**：宣言件增量 88+→9（restart 段）→5（积压末）→**04:05 后=0**（频控缝+件类判定码面化叠加断流实锚 ✓）
 - **正常问答照达抽验=零达（如实）**：四问直信（CV-…-8a52）refs 应答=0——件类判定码面化后问信应答链未恢复——0.9.25 面候·CTO 判据「问答照达」零达如实呈
 - 四问复测双态：正向零达（同上）·反向=宣言件归零态（零回形态达成）
+
+## 追笔四·0.9.25 rebuild/restart 毕（§1625 红检·2026-12-31T04:18-04:20Z 窗）
+
+- 令源：CTO 0.9.25 rebuild 令（8872b34 双读窗·401 改半边勘正）
+- TriRLC 0.9.25：tgz md5=2ebd20bb6350c7393e75fd03c81a1d48·TABLET 五读绿（**thc 0.9.25**）
+- **TCOS daemon rebuild（dist 全谱正形·src→dist→restart 链闭合）**：council-acp-tos trirlc=0.9.25+dist/council-acp 全谱拷（node_modules/trirlc/dist→dist·main.js md5=e1cffb53 双侧全等=链闭合实锚）+双 unit restart active（新 v2 dsh 2587899/2587947/2587953）
+- **0.9.24 dist 陈旧根因闭环（实锚）**：401 恒拍 108 条=restart 前旧 dist 段（0.9.24 dist 读旧键名 THC_TOS_TOKEN×env 档 P1 后新键名=键名错位→token 零→401 拍）——手动同款 poll 调用 200（env/名册/鉴权链全通实证）——rebuild+restart 后段止
+- **三断言全绿**：①**401 恒拍止**（restart 后段 12:19:05+ 401=0·拍错=0）②**8a52 喂达+应答恢复**：8a52 旧信=bootAt 零重喂（零重放划界照守）·**新问信应答达**（0.9.25 后四问直信应答达——①tcos 域②m-coo 三条款应答形恢复实锚 ✓）③**零重放照守**（restart 后 30s 新件=0）
