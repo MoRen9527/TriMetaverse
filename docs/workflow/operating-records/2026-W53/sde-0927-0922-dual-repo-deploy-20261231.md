@@ -117,3 +117,10 @@ TABLET（0.9.22 TUI）+TOS（daemon 0.9.22+server activity 端点）双面部署
 - **观测面踢循环定谳读数=活**（§1642 观测面实锚价值实证）：`ws 超时踢（pong 90s 未达·code=1001·server 发起）`×3 行（20:30-20:31 段）——**pong 未达=server 发起踢·定谳读数实锚**（TUI 自研 pong 零回根因活体实证——观测面在位价值 ✓）
 - **spawn 长连读数=零达如实**：`thc -n` 零 wired（named-session P2.3/P2.4 pending·如实）——spawn 面候 thc -n wire 窗——**探针形替代读**：75s 短探零断（readyState=1 全程·0.9.28 后 ws 面活态+0.9.26 窗 285s 长连锚承）——原生 WebSocket 族同形
 - CEO 复测面=supreme 窗新 TUI 面读数（0.9.28 原生自动 pong 零踢形）随终转
+
+## 追笔九·§1648 hex log rebuild 毕（红检级速·2026-12-31T12:49-12:51Z 窗）
+
+- 令源：CTO rebuild 令（FSD 步① 83a2ba0 client 帧原始 hex log 一行形·红检二分先行·零 bump）
+- **rebuild SHA 链**：83a2ba0 顶（hex log·pong 帧头/掩码位/帧边界碎形字节级定谳面·首帧零刷·stderr 纪律照守）——build（**ws.js md5=0920ae7e 新面实锚**）→tar 部署→SOP 五步照守（stop→**8708 FREE=0** 净形→start→**pid=2715950** 对表）——ws.js md5 双侧等（0920ae7e）
+- **hex 行在位断言=达**（探针触发形实锚）：`ws client 帧 hex（首 6 字节）：8a80d1da194b（chunk len=6）`@20:50:19——**帧头 0x8a=fin+mask+pong opcode·掩码位形字节级读数实锚**——五点位形照役（pong 收到行同拍）——字节级定谳面活（帧边界碎形/掩码位全谱可读）
+- CEO TUI 重连触发后 hex 读数=字节级定谳随窗（观测面在位·二分面齐）
