@@ -8739,6 +8739,15 @@
 - **拦截面转勘（SDE 初判推翻）**：公网 80/443 三连超时（本机 curl 复测实锚）vs 机内 localhost:80=200——**安全组 80 已放行在役→拦截面＝机内层**（ufw/iptables/firewalld 系统防火墙 or nginx bind 面 127.0.0.1 only 候勘）——转 SDE 机内勘定。
 - **CEO mid-turn 催问（11:00）**：「0.9.22 还没施工和部署完么」——现势＝0.9.21 已部署毕（§1609）；0.9.22 两定形齐（§1614/§1615）**候 CTO 窗令未开工**——催令信号转 CTO。
 - **CTO 0.9.22 窗令已达 FSD（11:02 转呈）**：三件施工令出（①恢复提示文案统一「ws 已恢复」②腿态分报四文案 socket error 分支 ③DEM-062 动态文案制 daemon 挂点→ws activity→TUI 等待区·事件即焚零落库）·门禁三件合·bump 0.9.22·承接回执候——**开工**。拦截面：SDE 机内勘定在途·CTO 候毕报复核（候选预判=firewalld zone 拦 or nginx listen 绑定形）。
+## §一千六百一十八·SDE 转勘毕·四步全毕公网 200 全绿（2026-12-31 11:02）
+
+- **SDE 勘误自领**：初判「安全组拦」＝外推归因（防火墙层零勘）——BOD 控制台实读推翻·家训犯如实入卷。
+- **真拦截面实锚＝firewalld**：active·public zone（eth0）services=ssh+dhcpv6-client——80 零在（机理：localhost 走 lo 口不经外来 INPUT·公网入被 firewalld 拦）——nginx bind=0.0.0.0:80 正形零改（ss+nginx -T 双证）。
+- **修形**：firewall-cmd --permanent --add-service=http ＋ --reload（success·zone services=+http）。
+- **④终锚全绿**：http://star-city.top=**200·0.142s·京ICP备2023012764号-1 在页 ✓**·www=200 ✓·机内 localhost=200·nginx/firewalld 双 active——四步全毕。
+- **BOD 独立复验（11:03·消费面双读）**：star-city.top=200（0.109s·4846B）＋备案号 grep 命中✓＋www=200——与 SDE 终锚交叉一致。
+- **BOD 动作**：承录＋走备案系统「申请复查」＋呈 CEO（整改闭环）。
+- **卷**：sde-0925 追笔（4685f4c33）。
 ## §一千五百九十六·CEO 问·反向同步机制·council→BOD 摘要链立（2026-12-30 22:15）
 
 - **CEO 问**（22:15:48）：「我准备去最高会议安排活去了，那边怎么同步你，写 bod-duty-ledger.md 么？」——**答（BOD 台账 owner 语义）**：不用您写也不用会议侧写 BOD 台账——台账单写者纪律＝BOD 独占写。双向机制：
