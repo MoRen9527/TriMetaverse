@@ -108,3 +108,12 @@ TABLET（0.9.22 TUI）+TOS（daemon 0.9.22+server activity 端点）双面部署
 - **log 形读数=正形**（探针触发形）：`ws pong 收到（lastPongAt 更新）`@20:05:02+`ws 对端 close 帧（code=1000·客户端发起）`@20:05:06——五点位照役+journal 同收
 - **TAP 零混染正形实锚**：journal TAP 形行计数=**0**（`ok N`/`# tests` 零在——stderr 修后 TAP 零混 ✓）
 - 观测面终态照裁：SDE 五点位为准+FSD close 单行撤形候窗（单源消双源·零急）
+
+## 追笔八·0.9.28 双位推装毕（§1645 终局·2026-12-31T12:27-12:34Z 窗·CEO 会中速）
+
+- 令源：CTO 推装令（d42baa1 原生 WebSocket 全替换·TUI 自研 pong 路径死根治）
+- TriRLC 0.9.28：tgz md5=bb02a0268f60267cefe07d5fdbb6aa44·TABLET 五读绿（**thc 0.9.28**）·回滚档 0.9.27 tgz（2a8950e9）在位照录
+- TCOS daemon 面（§1642 候实锚）：council-acp-tos trirlc=0.9.28+dist rebuild 拷——**main.js md5=e1cffb53 双侧等=daemon dist 0.9.25-0.9.28 零差实锚**（0.9.26-28 三版=TUI 面·daemon 面零涉——§1642 候实锚如实录）——SOP 五步 restart（stop→FREE→start→pid 对表·FREE 勘=非 daemon 口如实注：daemon client 形零自监听·FREE 勘不适用）——active 双+新 v2 dsh spawn（2710552/2710624/2710625）
+- **观测面踢循环定谳读数=活**（§1642 观测面实锚价值实证）：`ws 超时踢（pong 90s 未达·code=1001·server 发起）`×3 行（20:30-20:31 段）——**pong 未达=server 发起踢·定谳读数实锚**（TUI 自研 pong 零回根因活体实证——观测面在位价值 ✓）
+- **spawn 长连读数=零达如实**：`thc -n` 零 wired（named-session P2.3/P2.4 pending·如实）——spawn 面候 thc -n wire 窗——**探针形替代读**：75s 短探零断（readyState=1 全程·0.9.28 后 ws 面活态+0.9.26 窗 285s 长连锚承）——原生 WebSocket 族同形
+- CEO 复测面=supreme 窗新 TUI 面读数（0.9.28 原生自动 pong 零踢形）随终转
