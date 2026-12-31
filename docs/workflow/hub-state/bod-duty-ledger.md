@@ -8966,6 +8966,14 @@
 - **BOD 活体复验（20:34）**：`thc --version`=**0.9.28** ✓。
 - **BOD 动作**：承录毕·呈 CEO（0.9.28 部署毕——**请重开 supreme 终测**：新窗敲 thc --meeting --supreme·看 3 分钟+零「ws 会话断开」行=今日全链真正收官）。
 - **CTO 终转（20:34）**：TABLET thc=0.9.28＋TCOS daemon rebuild（main.js md5 双侧等·daemon 面 0.9.25-0.9.28 零差实锚）——spawn 长连零达如实注（thc -n 零 wired·P2 pending·75s 短探替代+原生族 285s 锚承）——**CEO 真机终锚面**：「ws 会话断开」循环止实锚判据＋三锚照役——今日红检线（§1622/§1637/§1639/§1642/§1644/§1645）终验=全日收口·发版谱终态 **0.9.20→0.9.28 九连**。
+## §一千六百四十八·CEO 0.9.28 终测仍断·探针假阴性坐实·根因域反转指 server decode（2026-12-31 20:47）
+
+- **CEO 终测**（20:44）：0.9.28 新窗仍「ws 会话断开」循环 3+ 行——原生替换未愈。
+- **假阴性坐实（BOD 探针证据作废）**：回查 server log 探针时段（19:25-19:40）——**零 pong/零 close/零任何 ws 行**——**我的原生探针从未进入 server 会话集**（每轮踢时「在集 1→0」=在集仅 CEO TUI 连接）——「原生 200s 稳」=旁观者假阴性（没人管的连接永生·进集的才被 90s 心跳判）。
+- **根因域反转**：在集会话 pong 解析**从未成功**（零「ws pong 收到」行·跨三代客户端实现——共性=server 侧）——0.9.28 原生自动 pong 必发标准掩码帧仍零到达——**嫌疑最大=server 侧 ws.js decode 在集收帧路径 bug**（分帧缓冲/掩码解/入帧分发——server ws.js 自研与客户端同族风险）。**四轮客户端修复（0.9.26/27/28）修错对象**。
+- **server 真身路径勘正**：进程 cwd=/srv/fleet/TriCompany（/proc 实锚·非 /srv/deploy/tricompany/current 符号链）·ws 模块=/srv/fleet/TriCompany/dist/src/os/ws.js（心跳发送面健康实锚 L131-148 每 30s encodePing 标准帧）。
+- **终局二分建议（转 CTO 2814cda7）**：server decode 加「收到 client 帧原始 hex」日志——CEO 重连一段 hex 定谳 decode bug 形态；或 server ws.js 换成熟实现（同客户端裁据）。
+- **BOD 动作**：承录毕·呈 CEO（根因域反转——候 CTO 终局勘定·会中 poll 兜底照通）。
 ## §一千五百九十六·CEO 问·反向同步机制·council→BOD 摘要链立（2026-12-30 22:15）
 
 - **CEO 问**（22:15:48）：「我准备去最高会议安排活去了，那边怎么同步你，写 bod-duty-ledger.md 么？」——**答（BOD 台账 owner 语义）**：不用您写也不用会议侧写 BOD 台账——台账单写者纪律＝BOD 独占写。双向机制：
