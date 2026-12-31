@@ -46,3 +46,11 @@
 - **P1 键名正名裁=并 0.9.24 窗**（CTO 裁·§1617 线加件）：纯机械改名（码面 grep 替换+HKCU+TCOS 档·与三修 daemon 逻辑面零交叉）——独立 commit 随窗（与三修 feat 分离·零混施工）
 - 执行段：码面读取点改动=FSD 顺带或 SDE·候 FSD 毕报窗定——**本席候窗态**（0.9.24 窗到时：码面勘读取点→独立 commit→HKCU 新名 setx→TCOS 档同步→restart 窗）
 - env 档写回保原形态教训：CTO 记取确认（systemd 解析炸实锚·名册/env 档写回引号包裹形态=硬规矩）
+
+## 追笔二·§1637 TCOS 名册值回写急修毕（2026-12-31T06:15-06:23Z 窗）
+
+- 令源：CTO 红检急修令（§1637·根因定谳=environ 空串/值面丢失·P0 写回形候选）
+- **根因终闭环（本席实锚谱）**：systemd EnvironmentFile 与 JSON 值**原生冲突面**——三形态坑谱全锚：a) 裸值+空格=PARSE_FAILED（空格截断候选）b) 单引号包裹=systemd 字面传→server parse 炸（CTO 红检锚）c) **JSON 值面内转义 `\"`（trirlc 键值 12 个引号字面）×systemd 剥转义=破形 PARSE**（envprobe systemd-run 长形 sha8 对表实锚：传值≠档值·dst 剥形破）——**真源级最小实锚案**：systemd-run 三形态行为一次锚定（裸/空格/单引号 systemd 层全通——炸源=server parse×剥形交叉）
+- **修形（急解）**：trirlc 值面引号字面 12 个→单引号替（名册表值零比对损·如实注值形变）→**零转义纯 JSON 裸值形**（零空格零转义零引号包裹）——envprobe 终锚：systemd 剥形 dst=JSON 通·ceo sha8=ef168cf7 对表·零反斜杠残 ✓
+- **三锚全绿**：①**environ sha8=ef168cf7 对表**（server 进程 /proc/environ 读·JSON 通·键数 10）✓②**poll 200**（ceo 形直调）✓③**健康问信应答链通**（POST 200+coo 应答达 @06:23:08——应答内容面=静默宣言形如实注·件类判定内容面候 CTO 面）
+- **真源教训（候窗）**：systemd EnvironmentFile 载 JSON 值=原生冲突（转义/空格/引号三坑）——**正形=server 码面 base64 载形候选**（0.9.26 面候 CTO 裁）或名册档值面零特殊字符规范（零转义零空格零引号字面=硬规矩候窗）
