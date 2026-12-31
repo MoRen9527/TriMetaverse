@@ -8976,6 +8976,13 @@
 - **BOD 动作**：承录毕·呈 CEO（根因域反转——候 CTO 终局勘定·会中 poll 兜底照通）。
 - **CTO 终局二分裁（20:47）**：反转实锚采认＋**勘定链同错自领**（四轮修形每轮真实改进[原生=架构净改善]但根因在 server 侧一直未碰——**勘定方法论教训：红检先补观测面再修形**——观测面今日 20:13 才在·四轮后才补——观测先行纪律候选候窗沉淀）。**步①=FSD hex log 二分先行**（server decode 加「收到 client 帧原始 hex」log→TCOS rebuild→CEO 重连→字节级定谳）**步②=并行预备**（server ws.js 换成熟 ws 实现强候选——随定谳即裁：bug 简单一行修/系统性深换库）。server 真身路径勘正录。
 - **BOD 动作**：追笔承录·呈 CEO（两步走在途——hex 定谳随达）。
+## §一千六百五十·hex 现场双证据·证据矩阵终态·核心谜题收窄（2026-12-31 20:57）
+
+- **新事实一（hex 现场）**：SDE 探针 pong server 正确解析 ✓——但 **CEO TUI 连接（在集被踢）零 hex 行**——TUI 连接上 server 零 client 帧读取。
+- **新事实二（BOD 裸 socket 探针）**：TABLET 起·过 keeper 隧道·主动发标准 pong——**server 收到解析 ✓**（hex 20:56:54）——**隧道 client→server 通畅实证**——隧道死锁假设推翻。
+- **证据矩阵终态**：机内直连✓✓／裸 socket 过隧道✓✓未进集／**TUI 原生 WS 握手✓帧✗被踢**／BOD 原生探针假阴性（已录）——**核心谜题=同隧道裸 socket 帧到达而原生 WS 帧零到达**。
+- **三读定谳清单（转 CTO 9e728c13）**：①server ws.js 入集/heartbeat 启动条件②「在集」踢轮次连接真身（值席 daemon or TUI·加来源标识一行 log）③TUI onclose 触发源（server close or TCP idle 断·ssh ServerAlive 候选）。
+- **BOD 动作**：承录毕·呈 CEO（矩阵终态·三读定谳在途·poll 兜底照通）。
 ## §一千五百九十六·CEO 问·反向同步机制·council→BOD 摘要链立（2026-12-30 22:15）
 
 - **CEO 问**（22:15:48）：「我准备去最高会议安排活去了，那边怎么同步你，写 bod-duty-ledger.md 么？」——**答（BOD 台账 owner 语义）**：不用您写也不用会议侧写 BOD 台账——台账单写者纪律＝BOD 独占写。双向机制：
