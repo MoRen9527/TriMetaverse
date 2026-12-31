@@ -100,3 +100,11 @@ TABLET（0.9.22 TUI）+TOS（daemon 0.9.22+server activity 端点）双面部署
 - TriRLC 0.9.27：tgz md5=2a8950e9561e6848773280b1dd729525·TABLET 五读绿（**thc 0.9.27**）
 - **观测面补（本席铸形·独立 commit）**：TC 仓 commit **8ec8fc5**（src/os/ws.ts 五点位 log 纯加形零改逻辑——①pong 收到 ②对端 close 帧（发起面定谳）③超时踢（pong 90s 未达·server 发起）④socket close（TCP 断）⑤socket error）——build（ws.js md5=818e15c2）→tar 部署→tcos restart active·healthz ok
 - **观测 log 在位读数=达**（ws 探针触发形）：`ws pong 收到（lastPongAt 更新）`@20:01:57+`ws 对端 close 帧（code=1000·客户端发起）`@20:02:01——下一断循环事件 server 侧视角定谳面齐（pong 到没到/close 谁发起全谱可读）
+
+## 追笔七·§1642 rebuild 补毕（三 commit dist 面·2026-12-31T12:03-12:05Z 窗）
+
+- 令源：CTO rebuild 补令（FSD 829b944 stderr 形修·零 bump 形·三 commit 一次 rebuild 齐）
+- **rebuild SHA 链**：d08ff4f（FSD close log 一行形·红检 a 轨）→8ec8fc5（SDE 五点位）→**829b944 顶**（FSD stderr 形修——console.log=TAP stdout 混染实锚勘清）——本地检出三 commit 齐 build（ws.js md5=818e15c2=**829b944 dist 面零差照实锚** ✓）→tar 部署→tcos restart active·healthz ok
+- **log 形读数=正形**（探针触发形）：`ws pong 收到（lastPongAt 更新）`@20:05:02+`ws 对端 close 帧（code=1000·客户端发起）`@20:05:06——五点位照役+journal 同收
+- **TAP 零混染正形实锚**：journal TAP 形行计数=**0**（`ok N`/`# tests` 零在——stderr 修后 TAP 零混 ✓）
+- 观测面终态照裁：SDE 五点位为准+FSD close 单行撤形候窗（单源消双源·零急）
