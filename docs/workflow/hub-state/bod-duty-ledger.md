@@ -8998,6 +8998,13 @@
 - **python 终端候选**：本机 python 面三个全后台无窗（jedi 72388/conda hook 9238/pythonw 12804 孤儿）——**CEO 所见「python 味终端」=WT 某 tab 内跑 python 命令候选**（tab 屏幕内容进程面不可读·候 CEO 一句描述即钉）。
 - **keeper 终复核**：pwsh 47204+ssh 31960 无窗实证不变——keeper.ps1=pwsh 形非 python。
 - **BOD 动作**：承录毕·呈 CEO（14 席全清单呈·python 终端候 CEO 一句描述即钉·扫描纪律自领入卷）。
+## §一千六百五十三·CEO 关窗实验锁定真身·河源 keeper 隐窗复活（2026-12-31 21:18）
+
+- **CEO 实验法**（21:12）：「你先查好告诉我，我去关」——快照存档（269 条）→CEO 关→差集锁定。
+- **真身锁定**：被关终端=**powershell 44348（rhy-trimc-tunnel\tunnel-keeper.ps1·河源隧道 keeper 腿）**＋conhost 64944——守 **18712→R-HY 8710（TriRMC daemon）隧道**（经 sg 跳板 -J·§1230 R-face remedy 形）——窗内 keeper 心跳/探测输出被认作 python（实为 PowerShell 脚本）。其余差集=BOD 自身工具链轮替噪声（排除）。
+- **影响与复活**：keeper 死→18712 河源隧道腿断（schtasks 定时重拉排明晨 2:48——**立即手动拉起**）——**VBS 隐窗正形**（run-keeper-hidden.vbs·D-29 正形·零窗）拉起 keeper 65660——**18712 healthz=200 ✓ 隧道复活**（keeper 自愈循环 60s 内 respawn ssh）。
+- **附带修复**：此 keeper 此前以可见 conhost 窗形态在役（CEO 所见「python 味终端」即它）——VBS 隐窗化后**永不再显窗**——CEO「设成不可见」令达成。
+- **BOD 动作**：承录毕·呈 CEO（真身=河源 keeper·已隐窗复活 200·TCOS keeper 47204 未受影响）。
 ## §一千五百九十六·CEO 问·反向同步机制·council→BOD 摘要链立（2026-12-30 22:15）
 
 - **CEO 问**（22:15:48）：「我准备去最高会议安排活去了，那边怎么同步你，写 bod-duty-ledger.md 么？」——**答（BOD 台账 owner 语义）**：不用您写也不用会议侧写 BOD 台账——台账单写者纪律＝BOD 独占写。双向机制：
