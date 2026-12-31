@@ -124,3 +124,11 @@ TABLET（0.9.22 TUI）+TOS（daemon 0.9.22+server activity 端点）双面部署
 - **rebuild SHA 链**：83a2ba0 顶（hex log·pong 帧头/掩码位/帧边界碎形字节级定谳面·首帧零刷·stderr 纪律照守）——build（**ws.js md5=0920ae7e 新面实锚**）→tar 部署→SOP 五步照守（stop→**8708 FREE=0** 净形→start→**pid=2715950** 对表）——ws.js md5 双侧等（0920ae7e）
 - **hex 行在位断言=达**（探针触发形实锚）：`ws client 帧 hex（首 6 字节）：8a80d1da194b（chunk len=6）`@20:50:19——**帧头 0x8a=fin+mask+pong opcode·掩码位形字节级读数实锚**——五点位形照役（pong 收到行同拍）——字节级定谳面活（帧边界碎形/掩码位全谱可读）
 - CEO TUI 重连触发后 hex 读数=字节级定谳随窗（观测面在位·二分面齐）
+
+## 追笔十·§1650 三读面双仓同窗毕（红检级速·2026-12-31T13:01-13:03Z 窗）
+
+- 令源：CTO rebuild 令（①TC 8a67ab1 来源标识 log·accept 面四读 ②TriRLC 236244f TUI onclose code+reason 读数 log·0.9.28 版零 bump 照裁形）
+- **①TCOS rebuild**：8a67ab1 顶 build（server.js md5=2589182c 新面）→tar 部署→SOP 五步（**8708 FREE=0** ✓）→active
+- **②TABLET 推装**：236244f 在包（0.9.28 零 bump·tgz md5=**13457ddd** 新包实锚——观测 log 增量 commit 在包）·五读绿（**thc 0.9.28**）
+- **accept 四读 log 在位=实锚**（探针触发形）：`ws accept——path=/v1/council/ws·caller=(零)·ua=(零)·remote=127.0.0.1`（前窗连·零差面如实注候选随勘）+`…caller=(零)·ua=node·remote=127.0.0.1`@21:03:09（探针连——**四面读齐·三分可读形活**（探针=ua node·TUI/值席 daemon=各自面——下一连接事件=来源三分定谳 ✓）
+- **CEO supreme 重开/下轮重连触发=三读定谳读数随窗**（踢轮次连接真身+TUI onclose 触发源+入集态——根因定谳·修形随裁）
