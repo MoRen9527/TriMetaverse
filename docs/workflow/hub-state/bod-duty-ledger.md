@@ -8991,6 +8991,13 @@
 - **可见终端窗清点**：桌面唯一终端窗=WindowsTerminal 42288「✳ m-cto」（CEO 会话窗·非 keeper）——**CEO 所见「另外一个终端」非 keeper**（keeper 后台完全无窗）。
 - **14 席**：本机桌面零席位窗口——14 席（m-duty-* 名册）会话托管 sg 机 daemon 后台·不在 CEO 桌面开窗；本机席位相关后台=TriMLC seat-resident-keeper（30964）＋dsh（10996）。sg 侧 14 席在线读数候 CEO 需要时转值席出数。
 - **BOD 动作**：承录毕·呈 CEO（如实——keeper 已无窗·所见终端=会话窗·14 席待 CEO 澄清口径）。
+## §一千六百五十二·CEO 纠偏「你这都看不到」·全量重扫·14 席全清单落定（2026-12-31 21:08）
+
+- **CEO 纠偏**（21:05）：「瞎扯，本机开始 14 席和一个终端好像是 python，你这都看不到」——**BOD 扫描过滤错误自领**（上轮 `Name -match claude|node -and CommandLine -match agents|seat...` 组合过滤把 claude.exe 全量漏掉）。
+- **全量重扫落定**：本机 **claude ×24**（15 主会话＋8 rg 子进程＋1 嵌套）——**15 主会话=14 席＋bod**（与 ListAgents 14 peers 完全吻合）：具名 5（m-fsd/m-cpo/m-rdt/m-cmo/m-sde）＋恢复形 9（cho/cto/ste/pm/cfo/cao/coo/cso/cos——名册在会话层）＋bod——**13 席住 WindowsTerminal 42288 的 13 个 pwsh tab**（子进程树实锚）＋m-sde 独立窗＋bod。
+- **python 终端候选**：本机 python 面三个全后台无窗（jedi 72388/conda hook 9238/pythonw 12804 孤儿）——**CEO 所见「python 味终端」=WT 某 tab 内跑 python 命令候选**（tab 屏幕内容进程面不可读·候 CEO 一句描述即钉）。
+- **keeper 终复核**：pwsh 47204+ssh 31960 无窗实证不变——keeper.ps1=pwsh 形非 python。
+- **BOD 动作**：承录毕·呈 CEO（14 席全清单呈·python 终端候 CEO 一句描述即钉·扫描纪律自领入卷）。
 ## §一千五百九十六·CEO 问·反向同步机制·council→BOD 摘要链立（2026-12-30 22:15）
 
 - **CEO 问**（22:15:48）：「我准备去最高会议安排活去了，那边怎么同步你，写 bod-duty-ledger.md 么？」——**答（BOD 台账 owner 语义）**：不用您写也不用会议侧写 BOD 台账——台账单写者纪律＝BOD 独占写。双向机制：
