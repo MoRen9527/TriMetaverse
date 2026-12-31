@@ -84,3 +84,12 @@ TABLET（0.9.22 TUI）+TOS（daemon 0.9.22+server activity 端点）双面部署
 - **TCOS daemon rebuild（dist 全谱正形·src→dist→restart 链闭合）**：council-acp-tos trirlc=0.9.25+dist/council-acp 全谱拷（node_modules/trirlc/dist→dist·main.js md5=e1cffb53 双侧全等=链闭合实锚）+双 unit restart active（新 v2 dsh 2587899/2587947/2587953）
 - **0.9.24 dist 陈旧根因闭环（实锚）**：401 恒拍 108 条=restart 前旧 dist 段（0.9.24 dist 读旧键名 THC_TOS_TOKEN×env 档 P1 后新键名=键名错位→token 零→401 拍）——手动同款 poll 调用 200（env/名册/鉴权链全通实证）——rebuild+restart 后段止
 - **三断言全绿**：①**401 恒拍止**（restart 后段 12:19:05+ 401=0·拍错=0）②**8a52 喂达+应答恢复**：8a52 旧信=bootAt 零重喂（零重放划界照守）·**新问信应答达**（0.9.25 后四问直信应答达——①tcos 域②m-coo 三条款应答形恢复实锚 ✓）③**零重放照守**（restart 后 30s 新件=0）
+
+## 追笔五·0.9.26 TABLET 位推装毕（§1639 红检·2026-12-31T11:21-11:28Z 窗）
+
+- 令源：CTO 推装令（d886575 ws 客户端心跳协议面·server 90s 超时踢循环根因销证）
+- TriRLC 0.9.26：tgz md5=316667817a0c3c0afe818c7bd9e949f2·TABLET 五读绿（**thc 0.9.26**）
+- **长连活体读数=达**（node 内置 WebSocket 探针·ws://127.0.0.1:8708/v1/council/ws）：
+  - **285s（4.75min）保持·onclose=零**——19+ 拍循环（15s/拍）全绿·readyState=1 全程——server 心跳 ping→客户端自动 pong→零踢全周期活体实证 ✓（90s+ 超时踢循环止）
+- **三型 text 事件照达**：真调用触发形（council 信 POST 200）→**1s 后 council_activity 型 text 事件达**（0.9.22 DEM-062 activity 三面桥推送面活实锚 ✓）
+- CEO 复测锚=循环止+三锚照役（随毕报终转）
