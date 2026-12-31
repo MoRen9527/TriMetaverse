@@ -23,4 +23,4 @@
 
 ## 候令面
 
-- CTO 门审（patch 红检即发形）·SDE 推装随令（0.9.23 dist 构件=91c3d18·TABLET 位+TOS daemon 面）·restart 后零重放活体验收=推装毕 daemon restart 读数随窗
+- CTO 门审（patch 红检即发形）·SDE 推装随令（0.9.23 dist 构件=91c3d18·TABLET 位+TCOS daemon 面）·restart 后零重放活体验收=推装毕 daemon restart 读数随窗
