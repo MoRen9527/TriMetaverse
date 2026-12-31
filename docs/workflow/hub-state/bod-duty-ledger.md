@@ -8884,6 +8884,12 @@
 - **CTO 红检毕报（14:14）根因坐实**：**TCOS server 校验源 TCOS_CALLER_TOKENS=空串**（server 进程 environ sha8=e3b0c442=空串 sha256·/proc/environ 活体实锚）——名册空=任何 caller token 恒 401。env 档键在但值面空/解析空——**P0 名册写回值面丢失候选**（systemd EnvironmentFile 零 shell 语义·引号形解析坑——P0 前科再现族）。暴露窗=0.9.24 部署 tcos restart 重读 env 档时点。排除面：协议头零错位（L415/L236 码面双侧实锚）·TABLET HKCU 值对 ✓·ws 通分野=ws 升级面零 caller token（loopback 隔离既有设计·安全观察项挂账照役非新病）。
 - **修形（SDE 急修令随达）**：名册值回写正形（systemd EnvironmentFile 正形=**零引号裸值形**[单引号坑族正解]·D-46 值面零出机照守）→tcos restart→poll 200 复验终锚（六头形全验）。同构注：与 0.9.24「改半边」不同构（本案=值面丢失非键名错位）——systemd env 单引号坑族=新教训候窗。
 - **BOD 动作**：承录毕·呈 CEO（根因坐实·SDE 急修在途·修毕 poll 200 复验随报）。
+## §一千六百三十八·SDE 急修毕三锚全绿 vs BOD 复打 401·分野对表在途（2026-12-31 14:25）
+
+- **SDE 急修知会**（14:23·sde-0928 追笔二 6eabb876f）：名册值回写毕**三锚全绿**——①server 进程 environ sha8=ef168cf7 对表（名册值面恢复实锚）②poll 200 ③健康问信应答链通。根因终闭环=**systemd EnvironmentFile 载 JSON 值原生冲突**（值面内转义×systemd 剥转义=破形·三形态坑谱全实锚）——急解=值面引号字面替形＋零转义纯 JSON 裸值正形回写。正形候选已报 CTO 裁（server base64 载形 0.9.26 面或名册值面零特殊字符规范）。
+- **CTO 终转（14:24）**：§1637 红检收口·poll 401 治毕——**CEO 五锚并窗复测全前置齐**（三锚＋风暴断＋问答恢复＋poll 401 治毕=六项一并）。真源裁=b 主（token 生成侧值面硬规矩·零转义零空格零引号）a 挂账（base64 载形候需求）。今日发版谱：0.9.20→0.9.25 六连＋P0/P1 token 线＋两红检全收口。
+- **BOD 独立复验分野（14:23/14:25·如实录）**：`/v1/council/messages?limit=1` **八种头形组合全 401**（401 body 空）——与 SDE/CTO「poll 200 治毕」矛盾——**疑点=BOD 手打头形与 thc 真实 poll 链头形不同**（L415/L236「双头」第二头名未试中）——对表请求已发 CTO（2bd3afc9）：求真头形名或定性「手打 401=头形错位预期内 or 链仍断」。**最终判据=CEO 真实消费面**（重开 supreme 看轮询行）。
+- **BOD 动作**：承录毕·对表在途·呈 CEO（候 CTO 定性 or CEO 重开 supreme 实测收口）。
 ## §一千五百九十六·CEO 问·反向同步机制·council→BOD 摘要链立（2026-12-30 22:15）
 
 - **CEO 问**（22:15:48）：「我准备去最高会议安排活去了，那边怎么同步你，写 bod-duty-ledger.md 么？」——**答（BOD 台账 owner 语义）**：不用您写也不用会议侧写 BOD 台账——台账单写者纪律＝BOD 独占写。双向机制：
