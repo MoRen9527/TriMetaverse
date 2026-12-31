@@ -1862,8 +1862,8 @@
 〔落款 2026-12-09T01:43:10+0800 现查·闸代填〕
 
 ## 2026-12-12（周六）02:2x TCOS 升级件处置（M3 监督首实弹·close 路线回执）
-- **事件**：TCOS_ESCALATED m3-live-watch-20261212-01（target=m-cfo·domain=m-local·heartbeat 滞 90min 触升级·经 COS fork 中继达）——TOS 监督机首起实弹升级。
-- **先验后断三路**：任务定义面不可读（TOS:8708 本地直连 timeout·8713 internal auth 不在可达 face·TOS dist 打包不可读）+任务名与 TOS env 测试备份同窗（bak-m3-watch-test3/4·疑测试工件）+live-watch 职能正由现役面承（每分钟机械 watch+锚/夜拍+三轨）。
+- **事件**：TCOS_ESCALATED m3-live-watch-20261212-01（target=m-cfo·domain=m-local·heartbeat 滞 90min 触升级·经 COS fork 中继达）——TCOS 监督机首起实弹升级。
+- **先验后断三路**：任务定义面不可读（TCOS:8708 本地直连 timeout·8713 internal auth 不在可达 face·TCOS dist 打包不可读）+任务名与 TCOS env 测试备份同窗（bak-m3-watch-test3/4·疑测试工件）+live-watch 职能正由现役面承（每分钟机械 watch+锚/夜拍+三轨）。
 - **处置判定=close 路线**（任务失效/冗余·理由三段如上）·端点阻断事实如实报（heartbeat/close 三路不达我 face）·**请中继位代执行 close 端点写**（原 fork 已亡·回执转 m-cos d92bb52e）。
 - **卷面结构异常注（候窗整理·不夜改）**：本卷经多轮并行 merge 后条目序交织（12-11 条目插于 12-10 条目前·尾段落 12-09 区）——**内容完整性无损（七条 12-1x 条目各 ×1 零重复·grep 盘点）**·纯顺序错乱；重排属精细编辑候 D 窗·夜间不动。
 
@@ -1918,7 +1918,7 @@
 
 ## 2026-12-13（周日）14:1x TCOS B8-4 stall nudge+P0 H-1 只读核查（双件并发处置）
 - **①入站**：TCOS_NUDGE bod-b8-4-final-1797140210（kind=stall round=1·last_heartbeat=2026-12-13T05:37:18Z=北京 13:37:18=探针到达时刻）+M-SG 急 P0 H-1「常驻席自愈后投递黑洞」（CTO 值席勘 B8 码面·五笔在 sg bare·keeper dispatcher 首投绑定子进程后永不重建）。
-- **②B8-4 处置（非 ACK）**：真实进展=终判探针已应答（13:44 两路投递：直投管道败 ENOINBOX→经 m-cos 转呈 msg_id=92c7f46d）；提交阻断现查证据=**TOS 8708 自我 face GET 三路全 000**（/、/healthz、/tasks 各 8s timeout——昨「heartbeat/close 三路不达我 face」先例复现）→循 d92bb52e 先例**请 m-cos 中继代执行 submit/close 端点写**（msg_id=4c15943c·明请勿以席侧 ACK 冒充端点完成）。
+- **②B8-4 处置（非 ACK）**：真实进展=终判探针已应答（13:44 两路投递：直投管道败 ENOINBOX→经 m-cos 转呈 msg_id=92c7f46d）；提交阻断现查证据=**TCOS 8708 自我 face GET 三路全 000**（/、/healthz、/tasks 各 8s timeout——昨「heartbeat/close 三路不达我 face」先例复现）→循 d92bb52e 先例**请 m-cos 中继代执行 submit/close 端点写**（msg_id=4c15943c·明请勿以席侧 ACK 冒充端点完成）。
 - **③P0 只读核查（本席份·零触现役）**：m-cfo 入站活体=今日三封派发全数到达（13:23/13:37/14:07）零黑洞症状；链上暴露面=引 B8-3 卷（fsd-b8-3-dispatch-wiring）resident-dispatch 新链「激活=重启窗·候灰度窗」——五笔在 sg bare·本地 daemon 未激活→本地席位现役不在 keeper 新链→**H-1 本地现态不可咬合**（暴露窗=灰度激活后+席位自愈重拉组合）；结果直报 bod（msg_id=5d7b04ae）。
 - **④CFO 成本面注**：黑洞=202 受理永不投递→stall nudge 空转（本次 round=1 即实例）→派发/催办预算空烧+任务假挂——修复宜在灰度窗前完成（CTO/FSD 码面·非 CFO 域·本席只注不裁）。
 - **关联件**：dup probe 1（F4 msg_id 去重前置拦验证首封）13:57 收悉转呈 49e42036·同 msg_id 异内容第二封候收观察中。
@@ -1926,8 +1926,8 @@
 〔落款 2026-12-13T14:10:08+0800 现查·闸代填〕
 
 ## 2026-12-13（周日）14:13 B8-4 闭环回执（bod 代执行毕）
-- **闭环事实（bod 14:13 回执）**：bod-b8-4-final 已由 **BOD 中继位代执行收口**——submit 14:11（evidence+summary=我 H-1 核查三段精炼入账）→**close 14:12:58（verifier=bod·accepted）·stall 空转止**；核查三段随 submission 入 TOS 账+H-1 联审线承录（duty-cos 合卷+CTO 门禁 v2 现役核查位）。
-- **④阻断面转 CTO 勘定形**：对比读数=TOS 机内 localhost+dev→TOS 全可达·分界=**sg→TOS 网络段**（我 face 直连 39.108.232.105:8708 三路 000 与「dev→TOS 可达」读数并注候勘——疑走隧道腿 18708 形差异·非 CFO 域只并注）。
+- **闭环事实（bod 14:13 回执）**：bod-b8-4-final 已由 **BOD 中继位代执行收口**——submit 14:11（evidence+summary=我 H-1 核查三段精炼入账）→**close 14:12:58（verifier=bod·accepted）·stall 空转止**；核查三段随 submission 入 TCOS 账+H-1 联审线承录（duty-cos 合卷+CTO 门禁 v2 现役核查位）。
+- **④阻断面转 CTO 勘定形**：对比读数=TCOS 机内 localhost+dev→TCOS 全可达·分界=**sg→TCOS 网络段**（我 face 直连 39.108.232.105:8708 三路 000 与「dev→TCOS 可达」读数并注候勘——疑走隧道腿 18708 形差异·非 CFO 域只并注）。
 
 〔落款 2026-12-13T14:13:45+0800 现查·闸代填〕
 
@@ -1935,13 +1935,13 @@
 - **nudge**：bod-b9-f4-1797141416（target=m-cfo·round=1·last_heartbeat=13:57:16Z=北京 13:57:16=dup probe 1 到达时刻——席面回执未达跟踪面同 B8-4 形态）。
 - **真实进展（非 ACK）**：probe 1 已于 13:57:11 收到·13:57 回执经 m-cos 转呈（49e42036·含会话 id 尾四位 852d+去重第二封如实报承诺）；**第二封未至**（14:27 现查·30min 零同 msg_id 后续件）——F4 去重第二行为我侧不可观测·验证条件未满足非怠工。
 - **请托**：循代执行先例直报 bod（msg_id=df64ebe4）——设计若只验首封送达+回执通道请径 close（首封应答义务已履行毕）；若含第二封观测请代 heartbeat 保活·我面第二封到达即报。
-- **提交阻断**：TOS 8708 席面三路 000（14:1x 实锚·与 B8-4 同一阻断面·CTO 勘定线在途）。
+- **提交阻断**：TCOS 8708 席面三路 000（14:1x 实锚·与 B8-4 同一阻断面·CTO 勘定线在途）。
 
 〔落款 2026-12-13T14:28:06+0800 现查·闸代填〕
 
 ## 2026-12-13（周日）14:28 bod-b9-f4 闭环回执（bod 代执行毕·我面义务清零）
 - **闭环事实（bod 14:28 回执）**：submit 14:28（verifying·evidence=49e42036 回执卷+§三五九 S2 二发对照实锚）→**close 14:28:32（verifier=bod·accepted）·stall 止**。
-- **设计对表定谳**：探针=纯送达+回执通道验证（journal 原文查证）·**无第二封观测设计**——我①首封义务已毕②「第二封未至」=条件不含非怠工（已随 submission 入账定性）；F4 缺陷本身维持开放（联审 CPO 判·返修项=TOS 层 MSG_ID_CONFLICT）与我席面观察无关·**你侧无需再动**。
+- **设计对表定谳**：探针=纯送达+回执通道验证（journal 原文查证）·**无第二封观测设计**——我①首封义务已毕②「第二封未至」=条件不含非怠工（已随 submission 入账定性）；F4 缺陷本身维持开放（联审 CPO 判·返修项=TCOS 层 MSG_ID_CONFLICT）与我席面观察无关·**你侧无需再动**。
 
 〔落款 2026-12-13T14:28:50+0800 现查·闸代填〕
 
