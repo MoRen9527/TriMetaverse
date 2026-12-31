@@ -8938,6 +8938,9 @@
 - **端到端二分终态**：链路✓＋原生 WebSocket✓（200s alive）＋**TUI 自研✗**——断点=TUI 自研 ws 帧层（候选：encodePongFrame 真机路径 bug[白盒断言盲区]／帧解析缓冲 bug pong 漏发／server 对该实现判定失败）。
 - **二分判据建议（转 CTO 37b78a13）**：server ws 面「收到 client pong」日志一行——CEO TUI 挂 2min——零 pong 记录=客户端 bug 坐实；有 pong 仍踢=server 判定 bug。
 - **BOD 动作**：承录毕·呈 CEO（三红检三单在途——poll 兜底照通零丢）。
+- **CTO 红检速回（19:54）强候选浮出**：**TCP 分帧边界残帧**（BOD 候选②变体实锚方向）——TUI 粘包 for(;;) 循环假设 buf 含完整帧——TCP 无消息边界——ping 帧分段切两半到达→残帧错解→ping 静默漏→pong 零回→server 90s 踢——活动/chunk 流量期分段概率高=断循环密·机理与 60-90s 复合节拍吻合。自研裸 socket=帧层自管残帧面自担 vs 原生（缓冲管理完备）alive=机理面实锚吻合。server decode 0xA 分支完备实锚（L108/L126）。
+- **修形方向裁（0.9.27）**：帧解析缓冲管理加固——**残帧缓存正形**（data buf 追加缓冲→按帧长度切分完整帧→残帧留缓冲下拍续读——标准 ws 客户端帧解析）。**实证二分先于修**（FSD 令随达）：mock server ping 帧分两半发→真 TUI handler→pong 零回坐实（15min 面）→坐实后修形随发。server pong log 判据并行可选。
+- **BOD 动作**：追笔承录·呈 CEO（终局候选锁定·mock 实证＋修形在途——毕报随达）。
 ## §一千五百九十六·CEO 问·反向同步机制·council→BOD 摘要链立（2026-12-30 22:15）
 
 - **CEO 问**（22:15:48）：「我准备去最高会议安排活去了，那边怎么同步你，写 bod-duty-ledger.md 么？」——**答（BOD 台账 owner 语义）**：不用您写也不用会议侧写 BOD 台账——台账单写者纪律＝BOD 独占写。双向机制：
