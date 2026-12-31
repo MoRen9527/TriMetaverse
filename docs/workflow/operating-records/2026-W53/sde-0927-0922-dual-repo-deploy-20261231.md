@@ -93,3 +93,10 @@ TABLET（0.9.22 TUI）+TOS（daemon 0.9.22+server activity 端点）双面部署
   - **285s（4.75min）保持·onclose=零**——19+ 拍循环（15s/拍）全绿·readyState=1 全程——server 心跳 ping→客户端自动 pong→零踢全周期活体实证 ✓（90s+ 超时踢循环止）
 - **三型 text 事件照达**：真调用触发形（council 信 POST 200）→**1s 后 council_activity 型 text 事件达**（0.9.22 DEM-062 activity 三面桥推送面活实锚 ✓）
 - CEO 复测锚=循环止+三锚照役（随毕报终转）
+
+## 追笔六·0.9.27 TABLET 位+观测面补同窗毕（§1642/§1644 红检·2026-12-31T11:59-12:02Z 窗）
+
+- 令源：CTO 推装令（d80f54c 帧解析缓冲管理·TCP 分帧边界强候选实证+加固正形）+观测面补同窗（§1642 观测缺实锚补）
+- TriRLC 0.9.27：tgz md5=2a8950e9561e6848773280b1dd729525·TABLET 五读绿（**thc 0.9.27**）
+- **观测面补（本席铸形·独立 commit）**：TC 仓 commit **8ec8fc5**（src/os/ws.ts 五点位 log 纯加形零改逻辑——①pong 收到 ②对端 close 帧（发起面定谳）③超时踢（pong 90s 未达·server 发起）④socket close（TCP 断）⑤socket error）——build（ws.js md5=818e15c2）→tar 部署→tcos restart active·healthz ok
+- **观测 log 在位读数=达**（ws 探针触发形）：`ws pong 收到（lastPongAt 更新）`@20:01:57+`ws 对端 close 帧（code=1000·客户端发起）`@20:02:01——下一断循环事件 server 侧视角定谳面齐（pong 到没到/close 谁发起全谱可读）
