@@ -17,7 +17,7 @@
 | **B·tcos 侧新拉起 c-duty-*** | m-* 本地域照役不动·c-duty-* 为 tcos 侧组织窗值席实体——双轨过渡·组织窗试运行期 m-* 兜底互备 | **采** |
 
 **方案 B 编制面四依据**：
-1. **m-duty-* 先例同构**：sg 侧值班席=m-duty-cao/m-duty-cho 独立拉起·本地域 m-* 不动（roster「服务域 sg 值班位实例」段·§1225 双班组形态席别定位定谳形）——c-duty-* =TOS 侧值席·域前缀 c=TOS 机·duty=值班位形——**同构复用零新制**。
+1. **m-duty-* 先例同构**：sg 侧值班席=m-duty-cao/m-duty-cho 独立拉起·本地域 m-* 不动（roster「服务域 sg 值班位实例」段·§1225 双班组形态席别定位定谳形）——c-duty-* =TCOS 侧值席·域前缀 c=TCOS 机·duty=值班位形——**同构复用零新制**。
 2. **headcount 语义**：c-duty-* =值席位实例（非新岗）——roster 走 instances[] 增行形（mutualCoverWith 互指 m-cos/m-coo 原席）·headcount 零变更（编制 14 员工席不变）——照 m-duty-* 定谳先例：值席位行为 scorable·执行班职能不入正身正文。
 3. **断链风险规避**：c-duty-* 新拉起=全新会话零历史包袱（m-* 现役 resume 链/标题族/通知链零触碰）。
 4. **互备兜底**：组织窗试运行期 c-duty-* 与 m-cos/m-coo 双轨——c-duty-* 稳定（7×24 在役读数达）后候裁收窄（m-* 转纯本地域或维持互备——候试运行读数裁·本卷不预裁）。
