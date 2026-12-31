@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>星球城市数链 · 三元宇宙 TriMetaverse</title>
+<style>
+  :root {
+    --bg: #0b1020; --surface: #121a30; --ink: #e8ecf6; --ink-dim: #9aa6c0;
+    --line: rgba(154,166,192,.18); --accent: #5c8aff; --accent-2: #38c0b8;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    background: var(--bg); color: var(--ink);
+    font: 16px/1.75 "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+    padding-inline: max(20px, env(safe-area-inset-left, 0px)) max(20px, env(safe-area-inset-right, 0px));
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding-block: 0 48px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; padding-block: 28px 0; }
+  .brand { font-size: 18px; font-weight: 700; letter-spacing: .04em; }
+  .brand span { color: var(--ink-dim); font-weight: 400; font-size: 14px; margin-left: 10px; }
+  .hero { padding-block: 88px 72px; }
+  .hero h1 { font-size: clamp(34px, 6vw, 52px); line-height: 1.25; font-weight: 800; letter-spacing: .01em; text-wrap: balance; }
+  .hero h1 em { font-style: normal; color: var(--accent); }
+  .hero p { margin-top: 22px; max-width: 620px; color: var(--ink-dim); font-size: 17px; }
+  section { border-top: 1px solid var(--line); padding-block: 44px; }
+  section > h2 { font-size: 13px; font-weight: 600; letter-spacing: .18em; color: var(--accent-2); margin-bottom: 22px; }
+  .planes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .plane { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 22px 20px; }
+  .plane b { display: block; font-size: 17px; margin-bottom: 8px; }
+  .plane small { display: block; color: var(--accent); font-size: 12px; letter-spacing: .1em; margin-bottom: 12px; }
+  .plane p { color: var(--ink-dim); font-size: 14px; line-height: 1.7; }
+  .chain { max-width: 640px; color: var(--ink-dim); }
+  .chain strong { color: var(--ink); font-weight: 600; }
+  .chain ul { margin: 16px 0 0; padding: 0; list-style: none; }
+  .chain li { padding-inline-start: 18px; position: relative; margin-block: 8px; }
+  .chain li::before { content: ""; position: absolute; left: 0; top: .72em; width: 7px; height: 7px; border-radius: 2px; background: var(--accent-2); }
+  footer { border-top: 1px solid var(--line); padding-block: 26px; font-size: 13px; color: var(--ink-dim); display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; }
+  footer a { color: var(--ink-dim); text-decoration: none; border-bottom: 1px dotted var(--line); }
+  @media (max-width: 640px) { .planes { grid-template-columns: 1fr; } .hero { padding-block: 56px 44px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">星球城市数链<span>TriMetaverse</span></div>
+  </header>
+
+  <div class="hero">
+    <h1>三元宇宙<br><em>AI 原生的协作开发平台</em></h1>
+    <p>三元宇宙（TriMetaverse）以多智能体协同为核心，把软件研发的组织、流程与工具链放到同一套可验证的数字底座上运行——让 AI 团队像一家真正的公司一样分工、协作、交付。</p>
+  </div>
+
+  <section>
+    <h2>三面架构</h2>
+    <div class="planes">
+      <div class="plane">
+        <small>C 面 · Central</small>
+        <b>中央认知</b>
+        <p>元认知中枢：汇聚经验、沉淀制度，为整个体系提供决策与知识底座。</p>
+      </div>
+      <div class="plane">
+        <small>M 面 · Metaverse</small>
+        <b>服务域运行</b>
+        <p>7×24 常驻服务与试点验证：快速迭代、真实负载，验证通过的方案向上回流。</p>
+      </div>
+      <div class="plane">
+        <small>R 面 · Reality</small>
+        <b>本地域交付</b>
+        <p>贴近用户的正式运行域：承接验证成熟的最佳方案，稳定交付日常业务。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>区块链底座</h2>
+    <div class="chain">
+      <p>平台以<strong>区块链技术</strong>作为协作的可信底座——不涉及任何虚拟货币或代币业务。</p>
+      <ul>
+        <li><strong>过程存证</strong>：关键协作与交付记录上链留痕，可审计、可追溯。</li>
+        <li><strong>数据确权</strong>：产出物与贡献的归属清晰，为团队协作提供可信凭证。</li>
+        <li><strong>可信协作</strong>：跨组织、跨智能体的协作建立在可验证的技术约束之上。</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 北京星球城市数链科技有限公司</span>
+    <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2023012764号-1</a>
+  </footer>
+</div>
+</body>
+</html>
