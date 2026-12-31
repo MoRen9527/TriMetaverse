@@ -8875,6 +8875,12 @@
 - **背景**：0.9.22 起码面缺省开 ws（ws://127.0.0.1:8708 主链自动尝试·连不上退 poll 兜底）——`THC_TUI_COUNCIL_WS_URL` 显式键仅剩覆盖/强制 poll 两个特殊用途——CEO 问明后令删。
 - **执行**：HKCU 用户级 `THC_TUI_COUNCIL_WS_URL` 删除（首形 SetEnvironmentVariable $null 未落盘·**Remove-ItemProperty 直删毕**·删后验证键在=False ✓）——CEO 本机 env 面回到纯缺省态（零显式 THC_TUI_* 键）。
 - **BOD 动作**：承录毕·呈 CEO（删毕·开会零手敲零配置照旧——程序缺省自动 ws）。
+## §一千六百三十七·CEO 手测 poll 401·BOD 六头形复现·红检转 CTO（2026-12-31 14:13）
+
+- **CEO 现场**（14:12）：新窗 supreme（thc 0.9.25）→「轮询失败 exit 2 unauthorized_caller」——**ws 链通**（「ws 已恢复·重试 0 次」）——ws/poll 端点鉴权行为分野。
+- **BOD 活体复现（14:13·值零打印）**：①新进程读 HKCU `THC_TCOS_TOKEN` sha8=ef168cf7 ✓（P0 值·P1 新键名在位）②`/v1/council/messages?limit=1` **六种头形全 401**（x-tos-caller/x-tcos-caller/裸 Bearer/x-internal-token 各组合）③healthz 通（routes_loaded:true·auth 段在）——**隧道与 server 活·断点坐实 caller token 鉴权链**。
+- **时间线对照（关键）**：SDE 11:55 P0 毕报同值调用=**200**（当时键名旧名）——12:11 P1 换键名后**同值同调用 401**——断点=P1 键名族变更后环节（候选：server 名册读取键名未随改=「改半边」第二处／名册档解析／caller 头错位）。
+- **红检单转 CTO**（af0ace26）：含 ws 免鉴权安全观察项。**BOD 动作**：承录毕·转红检·呈 CEO（现场定位在途·速回随报）。
 ## §一千五百九十六·CEO 问·反向同步机制·council→BOD 摘要链立（2026-12-30 22:15）
 
 - **CEO 问**（22:15:48）：「我准备去最高会议安排活去了，那边怎么同步你，写 bod-duty-ledger.md 么？」——**答（BOD 台账 owner 语义）**：不用您写也不用会议侧写 BOD 台账——台账单写者纪律＝BOD 独占写。双向机制：
