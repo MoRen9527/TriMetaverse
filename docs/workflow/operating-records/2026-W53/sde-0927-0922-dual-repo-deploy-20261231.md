@@ -132,3 +132,14 @@ TABLET（0.9.22 TUI）+TOS（daemon 0.9.22+server activity 端点）双面部署
 - **②TABLET 推装**：236244f 在包（0.9.28 零 bump·tgz md5=**13457ddd** 新包实锚——观测 log 增量 commit 在包）·五读绿（**thc 0.9.28**）
 - **accept 四读 log 在位=实锚**（探针触发形）：`ws accept——path=/v1/council/ws·caller=(零)·ua=(零)·remote=127.0.0.1`（前窗连·零差面如实注候选随勘）+`…caller=(零)·ua=node·remote=127.0.0.1`@21:03:09（探针连——**四面读齐·三分可读形活**（探针=ua node·TUI/值席 daemon=各自面——下一连接事件=来源三分定谳 ✓）
 - **CEO supreme 重开/下轮重连触发=三读定谳读数随窗**（踢轮次连接真身+TUI onclose 触发源+入集态——根因定谳·修形随裁）
+
+## 追笔十一·0.9.29 TCOS daemon 面毕（§1654 双病线·2026-12-31T13:29-13:35Z 窗）
+
+- 令源：CTO 推装令（3e4de4d daemon ws 腿原生全替换·自研 ws 退役线第二处——pong 缺位实证同病同药）
+- TriRLC 0.9.29：tgz md5=893985e0ac399d45541cdc83fa47bb7d
+- TCOS daemon rebuild（dist 全谱正形·src→dist 链照守）：council-acp-tos trirlc=0.9.29+**acp-client.js md5=9b3230c2 双侧等**（daemon ws 腿面 0.9.29 新形实锚·main.js 零涉）——SOP 五步 restart（FREE 勘形照守如实注：daemon client 形零自监听=不适用）——active 双+新 v2 dsh spawn（2726218/2726287/2726288）
+- **生效实锚判据全绿**：
+  1. **ua=(零)→ua=node 换形** ✓（accept log 实锚：21:30:16 旧腿段 ua=(零)→21:30:28 新腿段 **ua=node×2** 双席新腿原生形）
+  2. **踢循环止** ✓（新腿段 pong 达后**踢行=0**（21:31:30 后窗）——过渡段 21:30:44 一行=旧腿末尾重连窗如实录）
+  3. **值席 ws 推送腿首活** ✓（pong 面持续达×6·双席同拍形——原生自动 pong 回活·零踢态实证）
+- CEO 实测读数随达即析面照录（观测面三读+hex 面在位·定谳全谱可读）
