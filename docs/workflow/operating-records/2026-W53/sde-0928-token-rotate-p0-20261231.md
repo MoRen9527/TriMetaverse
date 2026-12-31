@@ -40,3 +40,9 @@
 
 - 键名正名 THC_TOS_TOKEN→THC_TCOS_TOKEN·THC_TOS_BASE_URL→THC_TCOS_BASE_URL——涉码面读取点（thc CLI/daemon env 读）+TABLET HKCU+TCOS 侧档——候 0.9.24 窗并载或 0.9.25 随批（与 CTO 对表）
 - 本席存量卷 TOS→TCOS 勘正随窗自领（正名收口令 §1624 延伸）
+
+## 追笔·P1 裁定挂账（CTO 对表回·2026-12-31T03:55Z）
+
+- **P1 键名正名裁=并 0.9.24 窗**（CTO 裁·§1617 线加件）：纯机械改名（码面 grep 替换+HKCU+TCOS 档·与三修 daemon 逻辑面零交叉）——独立 commit 随窗（与三修 feat 分离·零混施工）
+- 执行段：码面读取点改动=FSD 顺带或 SDE·候 FSD 毕报窗定——**本席候窗态**（0.9.24 窗到时：码面勘读取点→独立 commit→HKCU 新名 setx→TCOS 档同步→restart 窗）
+- env 档写回保原形态教训：CTO 记取确认（systemd 解析炸实锚·名册/env 档写回引号包裹形态=硬规矩）
