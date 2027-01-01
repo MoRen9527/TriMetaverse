@@ -9176,3 +9176,10 @@
 - **候 CEO 决（需管理员权限 BOD 不可做＋候选项）**：①pagefile.sys 35G 迁 D 盘（系统属性-虚拟内存·需管理员+重启生效）②hiberfil.sys 6.3G 关休眠释放（powercfg /h off·管理员）③Docker vhdx 18.9G 迁 D④nvm 18.6G 迁 D（NVM_HOME 重指）⑤Downloads 6.8G 挪 E。
 - **A 案启动（CEO 裁「先走A案试下看看效果」）**：SendMessage m-fsd 派工两线——线① TUI ws 建连面排查（证据链移交：server accept 行今早零 TUI 到达＋BOD 探针同链全绿＋断点=legC accept 后/server accept 前·验收锚=TUI 真实建连在 accept 行出现 ua=node＋caller 可辨识）；线② A 案落地（server.js 加 wss 自签先跑通·TUI env 指 wss·安全组 8708 由 BOD 在 server 改造毕+CTO 确认后开）——msg_id 62afdec2。
 - **B 案（WireGuard）对比 ssh keeper 好处补全**（答 CEO）：①消除 TCP-over-TCP 嵌套拥塞（ssh=TCP 载体·转发也是 TCP·劣化路径两层重传互相放大=「时好时坏」机理）②断链秒级感知无半死窗（WG=UDP 握手状态机·ssh TCP 半开不知死正是本轮抓到的坑）③毫秒级重连（ssh=TCP+认证+keeper 拍 30-90s）④8 腿→1 张虚拟网卡全端口可达（keeper 脚本退役）⑤内核级 ChaCha20 吞吐——代价=Windows 管理员装网卡驱动＋TCOS 开 UDP 51820＋密钥配对一次性成本。
+## §一千六百六十·FSD 双线毕报收讫·0.9.30 修形候 CTO 门审·BOD 转呈毕（2027-01-01 11:00·根因终坐实）
+
+- **线①根因终坐实**（FSD 码面＋BOD 实锚链零矛盾）：0.9.22 缺省翻转面检漏——缺省 URL「ws://127.0.0.1:8708」**零 /v1/council/ws 路径**→server upgrade startsWith 判零中→destroy→零 accept 行→code=1006 零握手循环——四轮红检真身（0.9.26 pong/0.9.27 加固/0.9.28 原生替换均未碰此面）。
+- **线①修形毕**（FSD·a64faf9·dev·base 3e4de4d·3 文件+9/-5）：缺省面补路径+caller query（ws://127.0.0.1:8708/v1/council/ws?caller=tui）+CA-L1 随改+bump 0.9.30——selftest TUI 38/38＋全量 989 面 984/5 恒态+tsc RC 0——**候 CTO 门审**。
+- **线②方案毕**（FSD·候 CTO 裁）：①8609 独立 wss 端口（8708 照役零动·env TCOS_WSS_PORT＋TLS 自签 env 面·TUI 零改）②自签校验 NODE_TLS_REJECT_UNAUTHORIZED=0（env 零代码面）——BOD 已转呈 CTO 门审＋两裁点（msg_id 3dd28a0c）。
+- **流转面**：门审过→SDE 推装→CEO 重开窗实锚（验收锚=TUI 真实建连 server accept 行出现 ua=node＋caller=tui）→安全组放行 8709 由 BOD 侧（TLS+鉴权前置照守）→A 案断线止终验。
+- **技术债入卷**：缺省 URL 零路径=面检漏家族新成员（「部署五步对表/开新窗才载新版」之外的第三族——**配置缺省面质检漏**·「红检先补观测面再修形」后第四条纪律候选=「缺省值变更必带端到端实连冒烟」）。
