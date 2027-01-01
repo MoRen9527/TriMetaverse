@@ -9336,3 +9336,8 @@
 - **工③方向全认**（registry+两级 ACL fail-closed+审计五要素）——候 FSD 落码照链门审。
 - **版本形裁**：commit hash 锚形 APPROVE（TriCompany 无 version 惯例）·**工③独立 bump 0.9.32**（语义域分立·回滚粒度独立）。
 - **门审价值再证**：工②目的落空（绑 loopback 公网不可达）+log 谎报双面被第二方法复跑逮出——FREEZE 机制照役。
+## §一千六百八十八·工②复审 ACCEPTED·SDE 推装链开走（2027-01-02 00:23）
+
+- **CTO 工②复审 ACCEPTED**：7e5f243 三轴全过（退修三件码面正形+gate 白盒 9/9 复跑绿+flaky 族判读=并发竞争零确定性关联不阻门）——readiness 放行。
+- **SDE 推装链开走**（msg_id e0f82115·两件一窗并走）：工① TABLET thc 0.9.31（五步对表+进程内生效验证）＋工② TCOS 链（自签证书 SAN IP=39.108.232.105→env TCOS_WSS_PORT=8709/TCOS_WSS_HOST=0.0.0.0/CERT-KEY 路径·8708 host 照役零动禁同切→推装重启+三确认读数随毕报）——毕报 BOD→三确认核读→**BOD 开安全组 8709**→CEO 新窗 wss 直连终验。
+- **工③ 0.9.32**：FSD 落码中候提审。
