@@ -37,8 +37,14 @@
 - 工②CTO 复审退修单一件（host 架构级：wss listen 继承主服 loopback→公网不可达+log 写死 0.0.0.0 谎报）→三件修形落码（TCOS_WSS_HOST 缺省 0.0.0.0/主服照役零动禁同切/state wss_host 如实同源）+W8/W9 两案→**复审 ACCEPTED**（tip=7e5f243·gate 9/9）→SDE 推装交接
 - flaky 族判读（CTO 三轮复跑 fail 漂移坐实）=并发竞争族·挂账候 STE 治理窗（TD-F4 面）
 
-## 技术债标记单
+## 工③门审 ACCEPTED+三工全放行补记（2027-01-02 00:27+08 date 现查）
 
+- 工③ CTO 三轴复审 **ACCEPTED**（335 行全读绿·1006/5 独立复核精确吻合）——0.9.32 readiness 放行
+- 裁点收口：TD-F5 stop 词面确认转 BOD/CEO（已转呈·不阻推装）；TD-F6 窗标题映射随测随调；ACL env 配置归 SDE 链部署段（env file 正形·值面零经会话面·TCOS_CALLER_TOKENS 先例同构）
+- 推装目标升级：TABLET 位 thc **0.9.32 一次到位**（含 0.9.31 线）——SDE 已接单
+- 三工终态=代码面全 ACCEPTED·真机验收三窗候 SDE 推装毕（CEO supreme 渲染终验/wss 直连实测/thc seat 真机全链）
+
+## 技术债标记单
 | # | 面 | 债 | 级 | 偿还计划 |
 |---|---|---|---|---|
 | TD-F1 | 工① | 定稿行缺 #id·时间 meta（chunk 协议零 msg_id） | 轻 | 候 chunk 协议面增补窗（CTO 卷同源） |
