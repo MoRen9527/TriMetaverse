@@ -45,6 +45,11 @@
 - 裁点收口：TD-F5 stop 令文词面（保守收尾形结构合理·词面确认面转 BOD/CEO·不阻推装——buildKeys 词面可随调零动码面）；TD-F6 THC_SEAT_WINDOWS 真机调形=部署随件；ACL env（THC_SEAT_ACL_TOKENS）配置归部署段 SDE 链 env file 正形（值面零经会话面·TCOS_CALLER_TOKENS 先例同构）。
 - 推装目标=0.9.32（含 0.9.31 线·TABLET 位 thc 一次到位）·真机验收锚=thc seat clear 全链（含鉴权拒绝面）+审计卷真机落卷。
 
+## 工④+工⑤方案裁（随记 2027-01-01T17:20:47Z 现查粘）
+
+- **工④（wss TLS 直连·A 案最后一块）主案 APPROVE·B 案裁否**：根因采信（内建全局 WebSocket 构造零 dispatcher 透传=NODE_EXTRA_CA_CERTS 不生效·BOD 探针链实证）·npm undici 显式 Agent connect ca 正形绕法·校验照开（rejectUnauthorized:true+链+hostname——§1659 裁否形同轴）·undici=内建同源实现 on* 面同族（0.9.28 换腿语义照守·§1654 病线不触）·B 案自管 TLS socket=回自研老病线否·LE 域名证书终极形候域名窗照录·ws:// 隧道面内建照役零动·零配错信可读化+ca 读败 fail-closed 认。版本 0.9.33·白盒三分支形（ws 零动/wss+ca 透传/ca 读败显式拒）·真机 101 锚=SDE/BOD 复测面。优先序照守工④先落（CEO 三窗候用）。
+- **工⑤（渲染卡片形·r-ink-tui 能力对表移植）方向 APPROVE·版本 0.9.34 独立**：readline 直出环境组件形不适（§1544 先例）·符号态三形（●dim 流式中/●solid green 定稿/∴ activity）CC 对齐·卡片=符号+两空格缩进（非 Box 零宽度引入）·renderMarkdownAnsi v2 块级分型（代码块/表格照守·普通段补齐同构）·renderMessages 同源升级回归零损锚。验收锚预注：视觉面=CEO supreme 实窗手测（UI 交付渲染验证门·工①锚族同形）+r-ink-tui 行为对表白盒。
+
 ## 使用依据
 
 - TriRLC dev 45abe8b+TriCompany dev f02a5b8/7e5f243 码面与测试活体读数（本席独立复跑：npm test 全量/gate 白盒/os 族/M1 错误详情归因/flaky 三轮判读）
