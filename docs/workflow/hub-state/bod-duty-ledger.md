@@ -9329,3 +9329,10 @@
 - **工②代码收口毕**：TriCompany f02a5b8（8708 照役零动·gate=open）——query-token 鉴权+TLS 证书缝+NODE_EXTRA_CA_CERTS 全在链·gate 白盒 7/7 绿——**真机三确认归 SDE 链**（TCOS 自签证书物料+env 配置+推装重启·FSD 部署随件已出）——三确认毕报 BOD→BOD 开安全组→CEO wss 直连终验。
 - **BOD 转呈**（msg_id c68c94ca）：CTO 复审（工①要件齐）＋SDE 链随窗（ACCEPTED 后工①推装+工②部署一窗并走）＋版本形裁点（TriCompany 无 version 字段·daemon 锚=hash·候裁）。
 - **工③**：FSD 已开工（registry 形+两级 ACL 设计段候 CTO 同窗门审·不抢两工线）；技术债知情采认（工①定稿行缺 #id meta=轻债挂账候协议面增补窗）。
+## §一千六百八十七·CTO 三工门审汇总——工① ACCEPTED 放行推装·工② 退修（目的落空坐实+log 谎报同退）·工③全认（2027-01-02 00:20）
+
+- **工① =ACCEPTED·readiness 放行**：45abe8b 全量 991/5 独立复核精确吻合（TT-W1 销·5 fail 既有 base 坐实）——**SDE 推装随令**：TABLET thc 升 0.9.31（五步对表照守+进程内生效验证随毕报）——CEO supreme 窗渲染终验收候实窗。
+- **工② =FREEZE 退修单一件**：码面主链+白盒 7/7 绿，但 **wss listen 继承主服 host（缺省 127.0.0.1）→绑 loopback→公网不可达=A 案目的落空坐实**；**log 写死 0.0.0.0 谎报绑面同退**（诚实性面）。修形=TCOS_WSS_HOST env 独立绑址（缺省 0.0.0.0·鉴权 fail-closed 兜底）＋**8708 host 照役零动禁同切**（零鉴权面公网暴露=安全红线）＋log 如实——退修毕重提审·ACCEPTED 后 SDE 链照 §1686 形一窗并走（证书 SAN IP+env+推装重启·安全组 8709=BOD 面·CEO wss 直连终验）。
+- **工③方向全认**（registry+两级 ACL fail-closed+审计五要素）——候 FSD 落码照链门审。
+- **版本形裁**：commit hash 锚形 APPROVE（TriCompany 无 version 惯例）·**工③独立 bump 0.9.32**（语义域分立·回滚粒度独立）。
+- **门审价值再证**：工②目的落空（绑 loopback 公网不可达）+log 谎报双面被第二方法复跑逮出——FREEZE 机制照役。
