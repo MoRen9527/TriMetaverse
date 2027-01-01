@@ -9224,3 +9224,7 @@
 - **TCOS trial 8720 收敛=FSD 线候窗**：main.js L6 listen 无 host 形——dist 构建产物禁手改（build 覆盖回退）——源侧 env host 参数化转 FSD 候窗（当前零外部可达零连接风险极低）。
 - **K8s 组件绑定收敛=不做（如实报）**：apiserver/etcd 绑定改动牵组件互连+advertise 地址+证书 SAN 联动=集群级风险>纵深收益（墙已挡伪暴露已安全）——防御纵深在此面止步于墙。
 - **passphrase+ssh-agent 流程启动**（CEO 协助步待执行）：步1 管理员窗 `Set-Service ssh-agent -StartupType Automatic; Start-Service ssh-agent`（现 Status=Stopped/Manual）→步2 `ssh-add C:\Users\jedih\.ssh\id_ed25519`（未加密秒过）→步3 `ssh-keygen -p -f C:\Users\jedih\.ssh\id_ed25519`（旧密码空回车·新密码自定）→步4 BOD 全链回归（keeper 8 腿 respawn+git push+跨机 ssh+Git bash ssh agent 兼容验证）——passphrase 值面纪律=CEO 自输零进对话零落卷。
+## §一千六百六十八·D-125 铸册回执收讫·多实例防乱写纪律闭环（2027-01-01 12:00）
+
+- **CAO 回执**：D-125（D-124 顺延零跳号）·生效 2027-01-01T11:58:42+08·三条并条（①常驻席同域实例唯一性·跨域分身不算·CEO 原话锚照录②迁移即清旧·容忍窗≤1 拍③消费面唯一）——实锚段=§1667 双形并存实录照录·落链 TriCompany `7058e85` 双腿同值达——批准链=CEO 口谕 11:54→BOD 转呈→CAO 域内径裁收册（铸册窗 D-118 先例形）。
+- **BOD 承录闭环毕**——CEO 口谕→转呈→铸册→回执全链 4 分钟闭环。
