@@ -9355,3 +9355,10 @@
 
 - **CEO 裁**（00:32）：stop 停工令词面=**保持现形**「即刻收尾当前任务：落工作快照、停后续动作、报现状候令」——buildKeys 零改·TD-F5 闭环。
 - 词面语义注：保守收尾形=默认停工时任务自动落快照（区别于污染窗应急停工的「保持现场原样」——后者=CEO 亲临形·口头令不走 seat stop 通道）——两形并存合理：CLI 形=常规停工（自保快照）·CEO 直令=应急接管（原样冻结）。
+## §一千六百九十二·安全组 8709 开＋firewalld 补放行——A 案链路四层全通（2027-01-02 00:49·BOD 面 CEO 裁形②执行毕）
+
+- **SDE 三确认核读（BOD 独立复测第二方法全过）**：①8709 绑 0.0.0.0:8709 pid 3131577＋进程内四键 env（键名面）②TLS 握手 Verify+**SAN=IP:39.108.232.105** ③拒面探针（零 token→无 101 destroy 正形）＋附④8708 healthz 200 照役零漂。
+- **安全组 8709 开（playwright 控制台·CEO 裁形②全网开+TLS+token）**：sg-wz99p92jp9cpp1d5lp9o 入方向（cn-shenzhen 地域——TCOS 实际地域=深圳·非杭州）＋规则=允许/优先级1/自定义TCP/0.0.0.0/0/8709/8709/描述「council wss 8709 TLS+token auth (CEO form2 20270102 BOD)」——00:44:12 入库实锚（快照 cell 级）。
+- **坑：规则入库但公网仍 blocked**——根因=**OS 层 firewalld**（active·8709 未放行·22/80 走 services 形）——补 `firewall-cmd --add-port=8709/tcp --permanent+reload`——**四层链修毕**。
+- **全链四层验证**：①安全组（公网 REACHABLE ✓）②firewalld ③TLS 握手（公网 verbose Connected+SSL 协商成功）④鉴权拒面（零 token destroy 正形）——8708 对照 blocked ✓（隧道专用预期）。
+- **CEO 终验物料就绪**：wss-cert.pem 本机副本=D:\Code\ai\.thc-seat\（SAN IP 验✓）＋seat-tokens.json 同目录（SDE 程序化生成）——三窗实测（渲染/wss 直连/thc seat）候 CEO。
