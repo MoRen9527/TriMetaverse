@@ -9260,3 +9260,8 @@
 - **河源 keeper 直连毕**：跳板历史原因实锚（keeper 注释=dev IP 曾被 R-HY brute-force guard 临时封禁）——CEO 12-03 直连正形（RHY-DIRECT-OK）后 keeper 未跟上——改造：备份 .bak-jump-20270101→注释+ssh 参数去 `-J M-SG-47.245.122.61`→AST PARSE-OK→**坑：改文件不换进程**（旧 keeper 进程内存旧脚本·杀腿 respawn 仍 -J 形·pid 22768 实锚）→**重启 keeper 进程换装**（VBS 重拉）→新腿 pid 10692（18:03:38）**-J=False 实锚**＋18712 healthz 200 `{"ok":true,"service":"trirmc"}` ✓——**sg 抖动连坐河源腿的路径隔离缺口收口**。附读数：R-HY TriRMC cron degraded:true consecutiveFailures:16（转 R 面监督面候窗·非本任务）。
 - **markdown 渲染根因勘定**（BOD 码面 0.9.30 dist·三段 grep）：r-ink-tui 包未装依赖（TUI 渲染=§1544 件①零依赖自写三形·代码块+加粗+表格·对标 r-ink 行为）——普通消息链 renderMessages→renderMarkdownAnsi **有渲染**（L267/272）——**流式 chunk 管道零渲染**：renderChunkLive（L577）+**renderChunkFinal 定稿落史行=buffer 原样**——daemon 长回复走 chunk 链且 done 后正式信 seen 去重不再显示（零双行设计）→用户终态只看到 raw 行=CEO 所见——**断点=chunk 管道与 markdown 渲染面脱节**（§1544 只接 renderMessages）。
 - **FSD 派工**（msg_id 33e43d27）：renderChunkFinal 过 renderMarkdownAnsi（活行保 raw 防闪烁）+CA-L1+bump 0.9.31+CTO 门审链——验收锚=daemon 长回复渲染生效+普通链零回归。
+## §一千六百七十五·FSD 催办触达即动·渲染修形＋线② wss 并走（2027-01-01 23:38·CEO 23:36 催令链）
+
+- CEO 23:36 问「小全完工没」→BOD 实证核查（TriRLC 仓零 0.9.31 提交·5.5h 零动工实锚）→催办令（23:36 msg_id 3383e8bf）→**m-fsd 即回：③在办即动**——18:05 派工面=前窗候令静默期零达如实注（跨会话消息静默丢失面·催办触达即恢复）。
+- **两工并走**：markdown 修形（renderChunkFinal buffer 过 renderMarkdownAnsi·活行 raw 照守·CA 随改·bump 0.9.31·CTO 门审链）＋线② server 改造（8709 wss＋EXTRA_CA_CERTS 文档面·两裁转达知悉照守）——毕报速回。
+- **纪律候选注**：跨会话派工信静默丢失面（18:05→23:36 零达零报）——「派工后无回执窗催办纪律」候 CAO 并案线（静默≠在办·首拍催办=盲区探测）。
