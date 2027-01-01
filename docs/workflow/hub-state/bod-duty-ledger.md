@@ -9369,3 +9369,6 @@
 - **窗③ thc seat**：`thc seat clear m-ste` 拒=token 缺（CEO 壳未设 THC_SEAT_TOKEN——**操作面补全已给**：$env:THC_SEAT_TOKEN=seat-tokens.json ceo 值——非码面）。
 - **token 族勘误**：seat-tokens.json=工③ ACL tokens≠wss 的 TCOS_CALLER_TOKENS 表（键=trimmc/dev/trirlc/ceo/m-duty-cos/r-duty-cos/r-cos/m-cos/c-duty-cos/c-duty-coo·无 tui 键任一值即通）——CEO 窗②用错族（seat ceo token）+内置 WS TLS 拒双因叠加。
 - **现役稳态**：8708 隧道照役零回归✓（CEO supreme 可正常用）——wss 直连候工④。
+## §一千六百九十四·FSD 工④⑤收讫开工（2027-01-02 01:20）
+
+- FSD 收讫即动：工④ wss 建连面勘察（undici 显式 dispatcher 形+依赖面候裁）→方案呈 CTO；工⑤卡片形方案（r-ink-tui 能力接入形）并窗呈——毕报随到。
