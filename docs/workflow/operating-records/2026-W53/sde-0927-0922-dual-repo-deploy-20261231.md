@@ -143,3 +143,10 @@ TABLET（0.9.22 TUI）+TOS（daemon 0.9.22+server activity 端点）双面部署
   2. **踢循环止** ✓（新腿段 pong 达后**踢行=0**（21:31:30 后窗）——过渡段 21:30:44 一行=旧腿末尾重连窗如实录）
   3. **值席 ws 推送腿首活** ✓（pong 面持续达×6·双席同拍形——原生自动 pong 回活·零踢态实证）
 - CEO 实测读数随达即析面照录（观测面三读+hex 面在位·定谳全谱可读）
+
+## 追笔十二·0.9.30 TABLET 位毕（§1650 线① readiness 放行·2027-01-01T03:02-03:04Z 窗）
+
+- 令源：CTO 推装令（a64faf9 缺省 URL 路径+caller 双面补——0.9.22 缺省翻转面零路径铸面坐实根治）
+- TriRLC 0.9.30：tgz md5=962000c7c01dc7ea30fe5c7965fdcf05·TABLET 五读绿（**thc 0.9.30**）
+- **CEO 重开窗实锚=真 TUI 进程轴终锚**（随窗）：server accept 行出现·**ua=node+path caller=tui 可辨识**（§1650 accept 四读 caller 面=tui 形——四轮根因真身收口判据）+三锚照役
+- CEO 终锚读数随毕报终转
