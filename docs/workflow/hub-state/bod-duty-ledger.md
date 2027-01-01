@@ -9307,3 +9307,8 @@
 - **BOD 可行性判读（三层形）**：①现在层=thc seat-clear/send-keys 子命令（AppActivate+SendKeys §1681 正形已在役实证·两保险随程序化：激活验证前置+探针验证后置）②权限层=高危动作 ACL（CEO 全权/COS 代裁·本机签名 token·**动作白名单制**——只开预定义高危形（clear/stop）不开任意键注入——任意注入=冒充任意席位操作·权限过大须更高门槛）③链上层=NFT/SBT 席位身份+钱包验签+多签合约（M-of-N 签名制·与路线图三候选谱〔eth2 私有/L2 op-stack/cosmos appchain〕及白皮书 1i 链域路线吻合·BS/CTO 域裁形）。
 - **风险面如实**：SendKeys 固有焦点竞态（窗口标题寻址+400ms 窗）=低频单发适用·高频自动化仍走 SendMessage 正形——CLI 化后探针验证+审计日志（高危操作全留痕）随行。
 - **BOD 动作**：承录+候 CEO 排程一句（今夜开工 or 候窗入 FSD 队列·排定后按派工链走）。
+## §一千六百八十三·工③入队——thc seat 高危操控 CLI＋跨系统分支占位（2027-01-02 00:10·CEO 派工令）
+
+- **CEO 令**：派小全开工第一层＋**跨系统分支占位**（Windows 已实现·mac/linux 留分支占位）。
+- **派工形**（msg_id e1fcfe4a·排队列工①工②毕后接）：①子命令=thc seat-clear/seat-stop（**动作白名单制·不开任意键注入**——新动作入集候 CTO 裁）②平台分支器=per-platform backend 策略接口——windows 实实现（§1681 两保险随行）＋mac/linux **stub 显式 NOT-IMPLEMENTED**（兜底三律·候选=AppleScript/xdotool 注释注形）③鉴权=CEO 全权＋COS 代裁两级 ACL（本机签名 token·对齐 D-39 语义）＋**审计日志全留痕** ④验收锚=真机全链+鉴权拒绝面+审计可查+mac/linux 显式报错+CTO 门审链。
+- **第二三层（NFT/钱包/多签链上身份）**=§1682 承录候窗走 BS/CTO 裁形排期（不在本工）。
