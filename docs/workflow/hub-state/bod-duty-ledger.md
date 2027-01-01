@@ -9189,3 +9189,8 @@
 - **CTO 裁点② 否（红面）**：NODE_TLS_REJECT_UNAUTHORIZED=0 撤——进程级全局禁证书校验=中间人暴露面全开（校验零面≠自签豁免）。**替形=NODE_EXTRA_CA_CERTS=<自签 CA 路径>**（env 零代码面同量级·校验照开·自签 CA 入信任链）——LE 正式窗后 EXTRA_CA_CERTS 退役同形。
 - **线① readiness 放行**：0.9.30 ACCEPTED·SDE 推装令随出（CTO 面）。
 - **BOD 动作**：裁形转达 FSD（msg_id 800d0566·线②施工按 EXTRA_CA_CERTS 替形·证书物料归施工链·安全组 8709 三确认前置=8709 在役+TLS 生效+token 鉴权在链）——候 SDE 推装回报＋FSD 线②施工毕→CEO 新窗 0.9.30 实锚＋A 案 wss 直连验证。
+## §一千六百六十二·0.9.30 推装毕·BOD 独立复测 0.9.30 在座·候 CEO 重开窗终锚（2027-01-01 11:05）
+
+- **CTO 终转**：SDE 推装毕＋CTO 活体交叉（thc=0.9.30）——TABLET 位 0.9.30 在座（缺省 URL 路径＋caller 双面补·四轮根因真身修形）。
+- **BOD 独立复测**：`thc --version` = **0.9.30** ✓（第二方法交叉·CTO 活体之外独立锚）。
+- **候 CEO 终锚**（真 TUI 进程轴）：**关掉现有 supreme 窗（0.9.28）重开新窗**——验收锚①server accept 行出现（ua=node＋path caller=tui 可辨识·BOD 侧盯 TCOS journal）②「ws 会话断开」循环止③三锚照役（恢复文案/腿态分报/活动简述）——accept 行达=四轮红检线（§1622→§1654→§1659）终验面齐。
