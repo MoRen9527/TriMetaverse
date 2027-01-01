@@ -37,6 +37,14 @@
 - os 族 flaky 族判读：本席三轮复跑 fail 集漂移（全量轮 #153/#202·单文件轮换 #20 游标读写）——并发竞争 flaky 族坐实·零确定性码面关联·改动域零交·不阻门。**flaky 治理挂账候窗**（并发竞争根因勘·STE 面候排·非阻塞）。
 - readiness=ACCEPTED：SDE 推装链放行（证书物料 SAN IP=39.108.232.105+env 含 TCOS_WSS_HOST+推装重启进程内生效验证）→安全组 8709 开=BOD 面→CEO 新窗 wss 直连终验（锚=wss accept caller=tui 可读+渲染生效+8708 照役零回归三合一）。
 
+## 工③门审：ACCEPTED（随记 2027-01-01T16:27:57Z 现查粘）
+
+- 对象：TriRLC dev f7f0a2b（base=45abe8b·5 文件 +588/−2·base 祖先 OK）——thc-seat.ts 新模块 335 行+args 接线+cli-thc 分派+白盒 196 行+0.9.32 bump（独立 bump 照裁）。
+- 码面 335 行全读绿：registry 形（SEAT_ACTION_REGISTRY clear/stop 两件+registerSeatAction 重复注册拒+扩展缝）·ACL 链 fail-closed 全正形（parseAclTokens 未设/空表/解析败=null 全拒·tokenIdentity 反查唯一匹配零/多命中=null·role 交叉核对 mismatch 拒·minRole CEO 恒通）·审计五要素 token 值面零入卷（门审预注②实锚）·windows driver 两保险（AppActivate False→exit 4 零盲发+SendKeys 再探 verified 三态 null 如实）·EncodedCommand UTF-16LE 零转义面·mac/linux stub 显式错 exitCode 3+未知平台 fail-closed 同族·usage 门审预注①入卷（--token 仅应急）·deps 注入缝齐·exitCode 语义 0/1/3/4 清晰。
+- 轴③：seat 白盒 15/15+npm test 全量 1006/5 本席独立复核精确吻合（=0.9.31 基线 991+新 15·5 fail 照卷锚）。
+- 裁点收口：TD-F5 stop 令文词面（保守收尾形结构合理·词面确认面转 BOD/CEO·不阻推装——buildKeys 词面可随调零动码面）；TD-F6 THC_SEAT_WINDOWS 真机调形=部署随件；ACL env（THC_SEAT_ACL_TOKENS）配置归部署段 SDE 链 env file 正形（值面零经会话面·TCOS_CALLER_TOKENS 先例同构）。
+- 推装目标=0.9.32（含 0.9.31 线·TABLET 位 thc 一次到位）·真机验收锚=thc seat clear 全链（含鉴权拒绝面）+审计卷真机落卷。
+
 ## 使用依据
 
 - TriRLC dev 45abe8b+TriCompany dev f02a5b8/7e5f243 码面与测试活体读数（本席独立复跑：npm test 全量/gate 白盒/os 族/M1 错误详情归因/flaky 三轮判读）
