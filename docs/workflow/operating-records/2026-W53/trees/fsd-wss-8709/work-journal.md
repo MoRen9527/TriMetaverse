@@ -52,6 +52,13 @@
 - **SDE 三勘误采录**：①TCOS_CALLER_TOKENS 表无 tui 键（现键族 10 席）——「表值任一」实证可通 101 ②证书 SAN 仅含生产 IP——直连零障碍（回环探测才需 checkServerIdentity 覆写）③fleet 通道 systemctl restart 被 polkit 拒→**root（star-city-root）通道重启成功=后续 wss 运维窗正形**
 - **真机终验三窗转呈 BOD**（msg d13c6238·00:41:50+08 date 现查落款）：①CEO supreme 渲染终验 ②CEO 新窗 wss 直连（env 全形随信）③thc seat 真机全链（新壳 User env+token 档·非作者门）
 
+## 工④⑤落码毕提审补记（2027-01-02 01:34:01 +0800·date 现查原样粘贴）
+
+- **工④**（0.9.33·TriRLC 7d274e8）：undici 6.29.2 锁定+createMeetingWebSocket 工厂（wss+THC_TUI_WSS_CA=undici 显式 dispatcher 校验照开——根因=内建全局 WebSocket 零 dispatcher 透传·BOD 探针链实锚）·ws:// 零动·CA 败 WssCaLoadError fail-closed 停腿——白盒 WS1-5 5/5+全量 1011/5——CTO 主案 APPROVE 照守·提审在链
+- **工⑤**（0.9.34·TriRLC e140e73·独立 bump 照裁）：● 三态符号（活行 dim/定稿 green/∴ activity·ToolCallLine+ThinkingLine 对表）+renderMarkdownAnsi v2 块符号（code cyan/table yellow·两空格缩进卡非 Box）——readline 直出对表移植（§1544 照守）——白盒 MD8-11+现役 4 件形状断言随 v2 同步（语义照守勿绕）+全量 1015/5——提审在链
+- 新债 TD-F7：「每段前符号」落形=结构块段读（正文段零符号）——CEO 实窗观感随调（v2 符号映射面一行调）
+- CEO 三窗实测回流转达采录：渲染 raw 消失=工①修形生效✓；wss 1006=BOD 根因实锚（工④修）；thc seat token 缺=操作面（已补全）
+
 ## 技术债标记单
 | # | 面 | 债 | 级 | 偿还计划 |
 |---|---|---|---|---|
