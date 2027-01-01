@@ -9215,3 +9215,12 @@
 - **三机活体盘点（Test-NetConnection 公网可达·对照组 80/443 REACHABLE 实证方法有效）**：TCOS 6843/2779/2780/8081/8720/10256/10650 全 blocked；sg 6443/2379/2380/3306/33060/10250/8081/8460/111 全 blocked；河源 6643/2579/2580/8081/10450/10256/8460/44321-23/4330 全 blocked——**三机 K8s 族+数据库+监控族 20 口全部伪暴露（安全组早已收好·真公网口仅 22/80/443 业务面）——「现在做」令=盘点毕零动作**。
 - **防御纵深候选（候窗非紧急）**：服务监听形收敛（*:6443/*:2379 等绑全网监听→改绑内网/127.0.0.1·墙外多一层）——sg 的 rpcbind 111 无用途可关——候窗清单。
 - **私钥保险箱答（威胁模型直说）**：以 CEO 身份运行的恶意软件威胁下，EFS/BitLocker/凭据管理器全防不住（都信任当前登录会话）——**唯一真防=私钥加 passphrase＋Windows 自带 ssh-agent 服务**（秘密不落盘·输一次密码常驻·自动化链走 agent 零感）——改动面=keeper 8 腿/BOD/席位 ssh 全链回归验证（agent 未起时 BatchMode ssh 会卡）——候 CEO 确认后 BOD 出全套操作+回归验证方案再上。
+## §一千六百六十七·防御纵深收敛施工毕（sg rpcbind+mysql+8460）＋TCOS 旧值席多实例清杀＋多实例纪律转 CAO（2027-01-01 11:58·CEO 三令）
+
+- **CEO 三令**：①监听形收敛+rpcbind 关闭——同意开干②私钥 passphrase+ssh-agent——开干平滑过渡③TCOS cos/coo v2 现象解释＋多实例防乱套口谕。
+- **v2 谜底**：council-acp daemon（systemd·12-31 21:30 起）feed 正式形=**c-duty-cos/coo-v2 profile**（设计内）——tmux 旧形（c-duty-cos/coo profile·12-30 15:31 建）=迁移残留（零 TCP 连接零消费实锚）——**清杀毕**（留档 /tmp/c-duty-*-old-tmux-archive-20270101.txt·残留 dsh=0·防复发检查空=cron/systemd 无重拉面）——server 双 pong 行真身=council-acp daemon 两条 8708 连接（实锚）。
+- **多实例纪律**：CEO 口谕三条候选转 CAO（msg_id 8bff3e6b）：①同域同席唯一实例②迁移即清旧（容忍窗≤1 拍）③消息消费面唯一——铸册候 CAO 径裁回执。
+- **sg 收敛施工毕**：①rpcbind disable --now（111 监听归零·rpcinfo 无 NFS 依赖实锚）②mysqld bind-address+mysqlx-bind-address=127.0.0.1（/etc/my.cnf 追加·重启毕·3306/33060 双口绑内网·零活跃连接实证零影响）③**bigmodel-h1-proxy 8460 绑 127.0.0.1**（proxy.mjs server.listen 加 host 形·备份 .bak-v1-20270101·重启毕 active·在役脚本改动呈报 CTO 知情随卷）——sg 终态全网监听=22/80/443+K8s 族+8460 内网化毕。
+- **TCOS trial 8720 收敛=FSD 线候窗**：main.js L6 listen 无 host 形——dist 构建产物禁手改（build 覆盖回退）——源侧 env host 参数化转 FSD 候窗（当前零外部可达零连接风险极低）。
+- **K8s 组件绑定收敛=不做（如实报）**：apiserver/etcd 绑定改动牵组件互连+advertise 地址+证书 SAN 联动=集群级风险>纵深收益（墙已挡伪暴露已安全）——防御纵深在此面止步于墙。
+- **passphrase+ssh-agent 流程启动**（CEO 协助步待执行）：步1 管理员窗 `Set-Service ssh-agent -StartupType Automatic; Start-Service ssh-agent`（现 Status=Stopped/Manual）→步2 `ssh-add C:\Users\jedih\.ssh\id_ed25519`（未加密秒过）→步3 `ssh-keygen -p -f C:\Users\jedih\.ssh\id_ed25519`（旧密码空回车·新密码自定）→步4 BOD 全链回归（keeper 8 腿 respawn+git push+跨机 ssh+Git bash ssh agent 兼容验证）——passphrase 值面纪律=CEO 自输零进对话零落卷。
