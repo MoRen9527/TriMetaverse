@@ -1,0 +1,38 @@
+# FSD 三工工作日志（工①/工②/工③·2027-01-01/02 值守窗）
+
+> sourceOfTruth: TriMetaverse/docs/workflow/operating-records/2026-W53/trees/fsd-wss-8709/work-journal.md
+> syncMode: 工作留痕（毕报已发 BOD/CTO·本件=仓内留痕）
+> lastSyncedAt: 2027-01-01T16:15:25Z（2027-01-02 00:15:25 +0800·date 现查原样粘贴）
+
+## 工① markdown 渲染修形（0.9.31）·代码收口毕候复审
+
+- **勘察闭环**（先于码·关键事实链）：
+  1. 半成品快照 blob 级复验=TriRLC 工作区同 hash（0fd08f6..f5c130f）零漂移
+  2. renderMarkdownAnsi 真身活体（TCOS council.db 真实信 CV-20270101-16fc 喂函数）=加粗 ANSI bold+表格列对齐+raw ** 零残余全绿——渲染函数零洞
+  3. 时序实锚（TriRLC council-acp/daemon.ts feedAndCollect）：正式信 POST:215→done 收口:227——**done 后于正式信广播**→盲接定稿行=双行坐实
+  4. 配对实锚（council.db from_seat 分布零 daemon）：chunk 唯一生产者=council-acp feed 腿·席位回复 chunk+正式信并存；daemon 直答零信面
+- **实现**：renderChunkFinal 过渲染（半成品形保留）+tui done 分支接线（0.9.19 零调用设计意图补全·先取 buffer 后删）+**双向去重对** finalByRef/seenFinalByRef（refs.reply_to+from_seat 结构化对应·两 map 各防一向：done 先落/正式信先显 poll 窄窗）+partitionFinalRows ws/poll 两入口统一滤+capRefMap 软上限 FIFO；活行 renderChunkLive 零动（raw 照守）
+- **白盒**：thc-meeting.test.ts +7 案（MD1-7）34/34 绿
+- **门审**：CTO 轴①②+白盒质量认·退修单一件 TT-W1（词面断言未随实现同步·本工引入）已追加 commit 45abe8b 销·npm test 全量 991/5=目标读数精确吻合·复审候 ACCEPTED
+- **教训录**：全量读数须 npm test 正形跑（子集跑法漏步实锚·142/143 vs 990/6）——自测门禁自此照 package.json test script 正形
+
+## 工② A 案 wss 8709 ·代码收口毕候裁
+
+- **勘定**：daemon 真身=TCOS 机（本机 8708=SSH 隧道实锚·PID 2719285 `node dist/src/os/server.js`·cwd /srv/fleet/TriCompany）；TUI 原生 WebSocket（undici）零自定义头能力→token 走 query；现役 ws 握手零 token 校验（8708 隧道内 localhost 假设——照役零动）
+- **实现**：opts.wss 注入缝（path/pem 二选一·T-16 同构）+upgrade handler 工厂化 acceptWs（8708 gate=open 照役/wss gate=query-token 对 callerTokens 表值集·callerAuthOn=false fail-closed）+token 值面零出 log（D-46）+证书装配败抛错拒启+listen/close/state wss 扩展+main-guard env 组装（TCOS_WSS_CERT/KEY 双配=起·TCOS_WSS_PORT 缺省 8709）
+- **白盒**：wss-gate.test.mjs 7 案（W1-7）全绿；os 全量 206/211（M1=既有 stash 实锚·FADE008-08=并发 flaky 单文件 7/7·改动域零交）
+- **物料**：TCOS 证书已落（/srv/fleet/TriCompany/tls/·SAN IP 39.108.232.105·365 天）——SDE 随件=deploy-handoff.md（同树）
+- 版本形裁定案：TriCompany 无 version 惯例·daemon 版本锚=commit hash·候 CTO 裁
+
+## 工③ thc seat 高危操控 CLI（registry 形）·方案已呈候门审
+
+- 设计段已呈 CTO（统一入口 thc seat <action> <seat>+registry 初始 clear/stop+registerSeatAction 扩展缝+windows 实实现/mac-linux 显式 stub+两级 ACL fail-closed 未设拒+审计 jsonl 全留痕+HMAC 候窗债）——候裁后落码
+
+## 技术债标记单
+
+| # | 面 | 债 | 级 | 偿还计划 |
+|---|---|---|---|---|
+| TD-F1 | 工① | 定稿行缺 #id·时间 meta（chunk 协议零 msg_id） | 轻 | 候 chunk 协议面增补窗（CTO 卷同源） |
+| TD-F2 | 工① | 非作者手测门未过（CEO supreme 实窗） | 交付门 | 候推装+CEO 实窗（0.9.21/0.9.30 同族） |
+| TD-F3 | 工③ | ACL=静态 token 对表起步·HMAC 签名链候窗 | 中 | 候鉴权升级窗（CTO 域内排） |
+| TD-F4 | 工② | FADE008-08 全量并发 flaky（非本工引入） | 观察 | 候 STE 面 flaky 治理窗 |
