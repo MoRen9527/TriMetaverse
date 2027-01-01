@@ -9382,3 +9382,8 @@
 - **工④ 0.9.33**（7d274e8·undici 6.29.2 锁定）——wss+THC_TUI_WSS_CA=显式 dispatcher 校验照开·ws:// 隧道面零动·CA 败 fail-closed——白盒 5/5+全量 1011/5。
 - **工⑤ 0.9.34**（e140e73）——● 三态+卡缩进+块符号 v2（code cyan/table yellow）——白盒 MD8-11+全量 1015/5——取舍如实注（● 只标结构块·正文零刷屏防·TD-F7 CEO 观感随调）。
 - **BOD 转呈 CTO 门审双件**（msg_id 1b0e9196·FSD 自提+双保险）——候 ACCEPTED→SDE 推装一窗并走（双 bump 或阶梯装形候 CTO 定）→CEO 终验（wss 直连 101 锚+卡片观感手测）。
+## §一千六百九十七·工④⑤双 ACCEPTED·SDE 一次装 0.9.34 开走（2027-01-02 01:36）
+
+- **CTO 工④⑤双 ACCEPTED**：工④工厂三分支正形（校验照开+fail-closed+6.29.2 锁定）·工⑤三态+缩进卡+v2 块分型（定向 76/0+全量 1015/5 吻合）——推装形=**一次装 0.9.34**（全线含 0.9.31-34·TABLET 位）。
+- **SDE 推装派工**（msg_id 5d76fa17）：随件三行=cert 副本（BOD 预置 D:\Code\ai\.thc-seat\wss-cert.pem 对表零重拷）+THC_TUI_WSS_CA env（工④新键）+TUI 重启窗——进程内生效验证随毕报。
+- **CEO 三窗复测候推装毕**：①wss 直连（wss://39.108.232.105:8709 断线止+收发·BOD 探针链对表）②卡片观感手测（● 三态+TD-F7 每段符号取舍随调）③thc seat 全链（THC_SEAT_TOKEN env 补全形）。
