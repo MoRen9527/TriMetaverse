@@ -9362,3 +9362,10 @@
 - **坑：规则入库但公网仍 blocked**——根因=**OS 层 firewalld**（active·8709 未放行·22/80 走 services 形）——补 `firewall-cmd --add-port=8709/tcp --permanent+reload`——**四层链修毕**。
 - **全链四层验证**：①安全组（公网 REACHABLE ✓）②firewalld ③TLS 握手（公网 verbose Connected+SSL 协商成功）④鉴权拒面（零 token destroy 正形）——8708 对照 blocked ✓（隧道专用预期）。
 - **CEO 终验物料就绪**：wss-cert.pem 本机副本=D:\Code\ai\.thc-seat\（SAN IP 验✓）＋seat-tokens.json 同目录（SDE 程序化生成）——三窗实测（渲染/wss 直连/thc seat）候 CEO。
+## §一千六百九十三·CEO 三窗实测回——工①半胜·工② 1006 根因定谳（内置 WebSocket TLS 自签拒）·工③操作面·工④⑤派工（2027-01-02 01:20）
+
+- **窗①渲染**：raw markdown 消失（工①修形生效✓）——**CEO 升级需求**：卡片形+前缀动态符号（● 形·阶段/工具类型）+缩进排版（学 Claude Code/r-ink-tui·r-ink 已有能力接入）=**工⑤派 FSD**（msg_id 0a1c1cc9·方案先出候 CTO 裁）。
+- **窗② wss 直连 1006 循环——根因定谳（BOD 探针链六步实锚）**：①TCP✓②TLS 握手✓（TLSv1.3·裸 tls.connect）③ALPN http/1.1✓④**TCOS 本机回环+正确 TCOS_CALLER_TOKENS token 也 1006**⑤**NODE_EXTRA_CA_CERTS shell 前置注入仍 1006**⑥server 日志零 accept 零 reject（我们的探针·wss reject 11 条全=公网扫描器 36.143.223.78 被拦——**鉴权防线实战工作✓**）→**断点=node 内置 WebSocket（undici）对 wss 自签 TLS 验证必拒·EXTRA_CA 不生效**——server 侧升级路由/鉴权全绿（acceptWs 工厂化码面复核正确）。**工④派 FSD**：undici 显式 dispatcher 形（ca env/文件读·校验照开）候 CTO 裁依赖面——LE 域名正式证书=终极形。
+- **窗③ thc seat**：`thc seat clear m-ste` 拒=token 缺（CEO 壳未设 THC_SEAT_TOKEN——**操作面补全已给**：$env:THC_SEAT_TOKEN=seat-tokens.json ceo 值——非码面）。
+- **token 族勘误**：seat-tokens.json=工③ ACL tokens≠wss 的 TCOS_CALLER_TOKENS 表（键=trimmc/dev/trirlc/ceo/m-duty-cos/r-duty-cos/r-cos/m-cos/c-duty-cos/c-duty-coo·无 tui 键任一值即通）——CEO 窗②用错族（seat ceo token）+内置 WS TLS 拒双因叠加。
+- **现役稳态**：8708 隧道照役零回归✓（CEO supreme 可正常用）——wss 直连候工④。
