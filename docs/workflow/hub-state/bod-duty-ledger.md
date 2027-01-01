@@ -9183,3 +9183,9 @@
 - **线②方案毕**（FSD·候 CTO 裁）：①8609 独立 wss 端口（8708 照役零动·env TCOS_WSS_PORT＋TLS 自签 env 面·TUI 零改）②自签校验 NODE_TLS_REJECT_UNAUTHORIZED=0（env 零代码面）——BOD 已转呈 CTO 门审＋两裁点（msg_id 3dd28a0c）。
 - **流转面**：门审过→SDE 推装→CEO 重开窗实锚（验收锚=TUI 真实建连 server accept 行出现 ua=node＋caller=tui）→安全组放行 8709 由 BOD 侧（TLS+鉴权前置照守）→A 案断线止终验。
 - **技术债入卷**：缺省 URL 零路径=面检漏家族新成员（「部署五步对表/开新窗才载新版」之外的第三族——**配置缺省面质检漏**·「红检先补观测面再修形」后第四条纪律候选=「缺省值变更必带端到端实连冒烟」）。
+## §一千六百六十一·CTO 两裁落锤·0.9.30 放行推装·线②施工按裁形转达 FSD（2027-01-01 11:02）
+
+- **CTO 裁点① 准**：8709 独立 wss 端口方案照录（8708 照役零动·env TCOS_WSS_PORT 缺省 8709 零配照役·TUI 零改 env 指形=最小改动正当）——安全组放行=BOD 面照令·TLS+鉴权前置照守确认。
+- **CTO 裁点② 否（红面）**：NODE_TLS_REJECT_UNAUTHORIZED=0 撤——进程级全局禁证书校验=中间人暴露面全开（校验零面≠自签豁免）。**替形=NODE_EXTRA_CA_CERTS=<自签 CA 路径>**（env 零代码面同量级·校验照开·自签 CA 入信任链）——LE 正式窗后 EXTRA_CA_CERTS 退役同形。
+- **线① readiness 放行**：0.9.30 ACCEPTED·SDE 推装令随出（CTO 面）。
+- **BOD 动作**：裁形转达 FSD（msg_id 800d0566·线②施工按 EXTRA_CA_CERTS 替形·证书物料归施工链·安全组 8709 三确认前置=8709 在役+TLS 生效+token 鉴权在链）——候 SDE 推装回报＋FSD 线②施工毕→CEO 新窗 0.9.30 实锚＋A 案 wss 直连验证。
