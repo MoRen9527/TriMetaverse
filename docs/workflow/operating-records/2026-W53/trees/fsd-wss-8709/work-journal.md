@@ -67,6 +67,12 @@
 - 双终验锚候推装：wss 真机 101（1006 应转·BOD 探针链复测）+CEO 卡片观感实窗（TD-F7）
 - 五工（①渲染/②wss daemon/③thc seat/④wss 工厂/⑤卡形）FSD 交付面全收口
 
+## SDE 0.9.34 装毕回执采录（2027-01-02 01:42+08 回执·sde-0930·debb60a6f）
+
+- **wss 直连 101 双锚绿**：真公网直连 OPENED（undici dispatcher 分支）→断线止 code=1000 wasClean——**A 案全线通**（工② daemon+工④ TUI 面）；零 CA 面=一次性可读注+自签必拒 ✓
+- 三工艺反馈采录：①工厂 env 形=TUI 层读 env 传参（工厂纯面·直调须显式 opts.caPath——零 CA 静默分支候选债 TD-F8）②overlay 推装形自此须**依赖漂移对表步**（undici 落位·sde-0929/0930 判据入档）③cert 副本 BOD 预置位 sha256 对表逐字节等+「0.9.33+ 推装序 undici 先行」工艺注（overlay 后顶层 import 砖化数分钟窗如实段）
+- 候 CEO 三窗复测：wss 直连 101 观感+工⑤卡片观感 TD-F7+seat 全链调用侧
+
 ## 技术债标记单
 | # | 面 | 债 | 级 | 偿还计划 |
 |---|---|---|---|---|
@@ -74,3 +80,4 @@
 | TD-F2 | 工① | 非作者手测门未过（CEO supreme 实窗） | 交付门 | 候推装+CEO 实窗（0.9.21/0.9.30 同族） |
 | TD-F3 | 工③ | ACL=静态 token 对表起步·HMAC 签名链候窗 | 中 | 候鉴权升级窗（CTO 域内排） |
 | TD-F4 | 工② | FADE008-08 全量并发 flaky（非本工引入） | 观察 | 候 STE 面 flaky 治理窗 |
+| TD-F8 | 工④ | 工厂直调绕 TUI 零 caPath=静默落零 CA 分支（一次性注面） | 低 | 候消费面扩窗（真件 TUI 面为主·SDE 反馈①） |
