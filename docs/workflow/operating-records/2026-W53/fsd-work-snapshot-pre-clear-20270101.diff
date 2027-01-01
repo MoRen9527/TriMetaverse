@@ -1,0 +1,29 @@
+diff --git a/src/cli/thc-meeting-tui.ts b/src/cli/thc-meeting-tui.ts
+index 0fd08f6..f5c130f 100644
+--- a/src/cli/thc-meeting-tui.ts
++++ b/src/cli/thc-meeting-tui.ts
+@@ -18,7 +18,7 @@
+ // UI 交付渲染验证门=非作者手测）。
+ import { createInterface } from 'node:readline';
+ import net from 'node:net';
+-import { runMeetingAction, mapNaturalToAction, renderMessages, renderNewRows, isSmokeTitle, isTestKind, renderChunkLive, C_DIM, C_GRAY, C_CLEAREOL, C_RESET, DEFAULT_ALIAS_MAP, DEFAULT_KNOWN_SEATS, type MeetingCliDeps, type MeetingCliResult, type MessageRow } from './thc-meeting.js';
++import { runMeetingAction, mapNaturalToAction, renderMessages, renderNewRows, isSmokeTitle, isTestKind, renderChunkLive, renderChunkFinal, C_DIM, C_GRAY, C_CLEAREOL, C_RESET, DEFAULT_ALIAS_MAP, DEFAULT_KNOWN_SEATS, type MeetingCliDeps, type MeetingCliResult, type MessageRow } from './thc-meeting.js';
+ 
+ /** 输入面 prompt（§1501 ③·CC 同构单行 `❯ `——替现役 meeting> 形）。 */
+ export const MEETING_PROMPT = '❯ ';
+diff --git a/src/cli/thc-meeting.ts b/src/cli/thc-meeting.ts
+index 6af099c..b461319 100644
+--- a/src/cli/thc-meeting.ts
++++ b/src/cli/thc-meeting.ts
+@@ -656,7 +656,9 @@ export function renderChunkLive(state: ChunkStreamState): string {
+   return `${C_DIM}· daemon> ${state.buffer}${C_RESET}`;
+ }
+ 
+-/** 定稿形（chunk 终=stopReason 达→身份> 形 append-only 落史——活行零污染照守）。 */
++/** 定稿形（chunk 终=stopReason 达→身份> 形 append-only 落史——活行零污染照守。
++ *  §1660 0.9.31：buffer 过 renderMarkdownAnsi（定稿行渲染——daemon 长回复表格/加粗/代码块
++ *  生效面照 BOD 派工锚·普通消息链 renderMessages 面同源零损）。 */
+ export function renderChunkFinal(state: ChunkStreamState): string {
+-  return `${seatColor(state.from)}${state.from}${C_RESET}> ${state.buffer}`;
++  return `${seatColor(state.from)}${state.from}${C_RESET}> ${renderMarkdownAnsi(state.buffer)}`;
+ }

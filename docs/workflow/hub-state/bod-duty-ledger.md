@@ -9283,3 +9283,10 @@
 
 - **CAO 回执**：D-126（D-125 顺延零跳号）·生效 2027-01-01T23:43:31+08·三层机制并条（①乱码指纹探测=COS 巡检判据·知会已转达②检出即报 CEO 强制重建·污染窗内容零采·clear CEO 人工裁决·全席普适③压缩次数上限+主动轮换·细则候 CHO 席位生命周期线）——实锚段=家族谱（38 案+输出面污染族）+根因治理毕（512K→1M）照录——落链 TriCompany `091b6cb` 双腿同值达。
 - **BOD 承录闭环毕**——CEO 判语→BOD 转呈→CAO 铸册→回执全链 4 分钟（D-125 同窗节奏）。
+## §一千六百七十九·FSD 停工令＋工作快照留档毕——候 CEO clear（2027-01-01 23:50·CEO 23:47 三步令）
+
+- **CEO 三步令**：先停小全→记住他的工作→再 clear。
+- **停工令已发**（msg_id a8caef70·即停+不提交半成品+保持现场+FSD 自述只作参考面——污染窗内容打折采信§1676）。
+- **BOD 独立取证（硬证据面）**：TriRLC dev 工作区两文件未提交改动——`src/cli/thc-meeting.ts`（6±）＋`src/cli/thc-meeting-tui.ts`（2±）——**修形本体已写完**：renderChunkFinal buffer 过 renderMarkdownAnsi（核心一行+注释齐·照 BOD 派工锚形）＋tui import 加 renderChunkFinal（调用点接线存疑=半成品）——零 commit 零 bump 未 build——完成度约八成。HEAD=a64faf9（0.9.30）未动。
+- **工作快照留档**：`operating-records/2026-W53/fsd-work-snapshot-pre-clear-20270101.diff`（2004B·完整 diff）——clear 后重派可对照续工或弃用重做（重派时 FSD 决·半成品未经 build 验证零信任照守）。
+- **候 CEO clear**——clear 毕 BOD 重派两工（快照 diff 随件重投）。
