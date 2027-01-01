@@ -50,6 +50,13 @@
 - **工④（wss TLS 直连·A 案最后一块）主案 APPROVE·B 案裁否**：根因采信（内建全局 WebSocket 构造零 dispatcher 透传=NODE_EXTRA_CA_CERTS 不生效·BOD 探针链实证）·npm undici 显式 Agent connect ca 正形绕法·校验照开（rejectUnauthorized:true+链+hostname——§1659 裁否形同轴）·undici=内建同源实现 on* 面同族（0.9.28 换腿语义照守·§1654 病线不触）·B 案自管 TLS socket=回自研老病线否·LE 域名证书终极形候域名窗照录·ws:// 隧道面内建照役零动·零配错信可读化+ca 读败 fail-closed 认。版本 0.9.33·白盒三分支形（ws 零动/wss+ca 透传/ca 读败显式拒）·真机 101 锚=SDE/BOD 复测面。优先序照守工④先落（CEO 三窗候用）。
 - **工⑤（渲染卡片形·r-ink-tui 能力对表移植）方向 APPROVE·版本 0.9.34 独立**：readline 直出环境组件形不适（§1544 先例）·符号态三形（●dim 流式中/●solid green 定稿/∴ activity）CC 对齐·卡片=符号+两空格缩进（非 Box 零宽度引入）·renderMarkdownAnsi v2 块级分型（代码块/表格照守·普通段补齐同构）·renderMessages 同源升级回归零损锚。验收锚预注：视觉面=CEO supreme 实窗手测（UI 交付渲染验证门·工①锚族同形）+r-ink-tui 行为对表白盒。
 
+## 工④+工⑤门审：双 ACCEPTED（随记 2027-01-01T17:35:09Z 现查粘）
+
+- **工④（7d274e8·0.9.33 wss 建连工厂）ACCEPTED**：工厂三分支正形（ws:// 内建零动/wss+THC_TUI_WSS_CA undici Agent connect ca rejectUnauthorized:true 校验照开/零 CA 一次性错信内建默认链照真）·WssCaLoadError fail-closed 停腿零重连（tui catch CA_LOAD_FAILED）·undici 6.29.2 package+lock 双锁定·WS 白盒 5/5 绿。
+- **工⑤（e140e73·0.9.34 渲染卡片形）ACCEPTED**：● 三态齐（活行 dim●/定稿 solid green 32m●/结构块 ● code dim cyan+● table dim yellow——色码两档亮度族合规）·卡=符号+两空格续行缩进（renderOne 两分支同构）·围栏零出+代码原样保形照守·正文段零符号（刷屏防·TD-F7 候 CEO 实窗取舍认）·定向 76/0 全绿（MD8-11+现役形状断言随 v2 同步）。
+- **读数勘定（并行窗撞读族）**：工④全量一/二轮 1009/7（TT-W2+MD1 fail）=工⑤落码窗工作区在途态撞读——三轮零命中+四轮 1015/5 收口后纯 5 既有坐实=工④码面零回归（单文件 38/0 独立锚）。教训注：npm test 全量读数须避开并行落码窗·撞读判据=fail 集跨拍漂移+单文件对照绿。
+- **推装形裁：SDE 一次装 0.9.34**（含 0.9.31→0.9.34 全线·TABLET 位一次到位·阶梯装无必要）·部署随件三行（cert 副本+THC_TUI_WSS_CA env+TUI 重启窗）·双终验锚=真机 101（wss 直连断线止+收发实测·BOD 探针链复测对表）+工⑤视觉面 CEO 实窗手测（TD-F7 观感随调）。
+
 ## 使用依据
 
 - TriRLC dev 45abe8b+TriCompany dev f02a5b8/7e5f243 码面与测试活体读数（本席独立复跑：npm test 全量/gate 白盒/os 族/M1 错误详情归因/flaky 三轮判读）
