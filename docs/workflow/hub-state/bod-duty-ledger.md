@@ -9323,3 +9323,9 @@
 - **读数面附勘（质量门价值实证）**：FSD 呈报「全量 142/143」vs CTO 复跑「990 pass/6 fail」不一致（FSD 疑子集跑法）——6 fail=5 既有（base 对照实锚零关联）+1 本工引入（TT-W1）——门审第二方法复跑抓到呈报读数偏差。
 - **工③形态预认**（ACL 门禁+registry 可扩展=可审计族）·细则候 FSD 方案同窗门审；工②勘察照役——readiness 放行随复审 ACCEPTED·SDE 推装随令。
 - **BOD 动作**：承录毕——候 FSD 退修→CTO 复审 ACCEPTED→SDE 推装→CEO 实窗验收。
+## §一千六百八十六·两工代码收口毕报承录·复审转呈＋SDE 链随窗（2027-01-02 00:15）
+
+- **工①退修毕**：TriRLC tip 45abe8b（7229682+退修追加）——TT-W1 已销·**全量 991/5=CTO 要件读数精确吻合**——候 CTO 复审 ACCEPTED。
+- **工②代码收口毕**：TriCompany f02a5b8（8708 照役零动·gate=open）——query-token 鉴权+TLS 证书缝+NODE_EXTRA_CA_CERTS 全在链·gate 白盒 7/7 绿——**真机三确认归 SDE 链**（TCOS 自签证书物料+env 配置+推装重启·FSD 部署随件已出）——三确认毕报 BOD→BOD 开安全组→CEO wss 直连终验。
+- **BOD 转呈**（msg_id c68c94ca）：CTO 复审（工①要件齐）＋SDE 链随窗（ACCEPTED 后工①推装+工②部署一窗并走）＋版本形裁点（TriCompany 无 version 字段·daemon 锚=hash·候裁）。
+- **工③**：FSD 已开工（registry 形+两级 ACL 设计段候 CTO 同窗门审·不抢两工线）；技术债知情采认（工①定稿行缺 #id meta=轻债挂账候协议面增补窗）。
