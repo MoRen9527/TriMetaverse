@@ -1649,3 +1649,4 @@ metadata:
 | 2027-01-01 | 2027-01-01T03:36:08Z | COS | 巡检拍：15min 落卷 TMV 2（§1663 0.9.30 终锚全中收口·§1664/§1665 公网端口盘点 9 口全谱+CEO 裁安全组形②·K8s 敏感口候窗呈报）——链活跃静默拍·bod busy 不扰 | 本行 | 无 |
 | 2027-01-01 | 2027-01-01T03:56:03Z | COS | 巡检拍：15min 落卷 TMV 1（§1666 K8s 族 20 口活体盘点全伪暴露零动作·私钥 passphrase+ssh-agent 方案答）——链活跃静默拍·bod busy 不扰 | 本行 | 无 |
 | 2027-01-01 | 2027-01-01T04:04:57Z | COS | 兜底拍 1203（COS 读数线·新主语形）：TCOS 状态根全绿（ok·routes_loaded·auth 双真·supervisor 30s sweep 活·board ok·uptime 15h）·batch-reports.jsonl 四向探未现（TMV/TC/RMC/.fade+TCOS srv-fleet 零命中如实标注·拍记以状态根主体出）——三线无异常无事 | 本行 | 无 |
+| 2027-01-01 | 2027-01-01T04:05:41Z | COS | 兜底拍缺项勘正采录（COO §2135 2904d5c74）：batch-reports.jsonl 零命中=卷未生成如实态非探空错位——batch 线=fade008 autodispatch 批面·灰度开闸后 CEO 首单未发候人工面·零批多拍同形根源（12-29 起延续）——配方照旧探·零批如实注维持·候批线激活卷自现转有事级 | 本行 | 无 |
