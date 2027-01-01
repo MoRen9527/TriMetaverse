@@ -44,6 +44,14 @@
 - 推装目标升级：TABLET 位 thc **0.9.32 一次到位**（含 0.9.31 线）——SDE 已接单
 - 三工终态=代码面全 ACCEPTED·真机验收三窗候 SDE 推装毕（CEO supreme 渲染终验/wss 直连实测/thc seat 真机全链）
 
+## SDE 推装收口回执采录（2027-01-02 00:41+08 回执·三件一窗全绿·sde-0929·e3519565b）
+
+- **工①**：TABLET thc 0.9.32 在装（升级令覆盖·0.9.31 单作废）——探针 --version+renderChunkFinal 接线（tui=2/meeting=1）+seat --list 动作集全绿
+- **工②**：TCOS wss 8709 全链毕·三确认已呈 BOD（绑址 0.0.0.0:8709 进程内实锚/TLS Verify=0+SAN 生产 IP/token 101-destroy 双面/8708 零回归）
+- **工③**：TABLET ACL 已配（registry User env 双 token 程序化生成+审计卷单点正形）·token 档=D:\Code\ai\.thc-seat\seat-tokens.json（值面零经会话面）·真机探针全绿（错 token 拒/零 ACL 拒/真凭据过闸至激活闸中止零盲发 exit4/审计 3 行 token 零入卷双向/stub 双错）
+- **SDE 三勘误采录**：①TCOS_CALLER_TOKENS 表无 tui 键（现键族 10 席）——「表值任一」实证可通 101 ②证书 SAN 仅含生产 IP——直连零障碍（回环探测才需 checkServerIdentity 覆写）③fleet 通道 systemctl restart 被 polkit 拒→**root（star-city-root）通道重启成功=后续 wss 运维窗正形**
+- **真机终验三窗转呈 BOD**（msg d13c6238·00:41:50+08 date 现查落款）：①CEO supreme 渲染终验 ②CEO 新窗 wss 直连（env 全形随信）③thc seat 真机全链（新壳 User env+token 档·非作者门）
+
 ## 技术债标记单
 | # | 面 | 债 | 级 | 偿还计划 |
 |---|---|---|---|---|
