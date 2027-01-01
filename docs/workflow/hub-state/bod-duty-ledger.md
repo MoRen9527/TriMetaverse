@@ -9377,3 +9377,8 @@
 - **工④ APPROVE**：undici dispatcher 主案（内建 WebSocket 零 dispatcher 透传根因采信）·**校验照开（REJECT_UNAUTHORIZED 不回退）**·B 案自管 TLS 否（回自研老病线）·**版本 0.9.33·优先序工④先落**（A 案最后一块）。
 - **工⑤ 方向 APPROVE**：渲染卡片形·r-ink-tui 对表移植·**版本 0.9.34 独立**·随窗后落·**视觉面验收锚=CEO 实窗手测**。
 - 落码毕照链提审（FSD 在办）。
+## §一千六百九十六·工④⑤落码毕转呈门审（2027-01-02 01:35）
+
+- **工④ 0.9.33**（7d274e8·undici 6.29.2 锁定）——wss+THC_TUI_WSS_CA=显式 dispatcher 校验照开·ws:// 隧道面零动·CA 败 fail-closed——白盒 5/5+全量 1011/5。
+- **工⑤ 0.9.34**（e140e73）——● 三态+卡缩进+块符号 v2（code cyan/table yellow）——白盒 MD8-11+全量 1015/5——取舍如实注（● 只标结构块·正文零刷屏防·TD-F7 CEO 观感随调）。
+- **BOD 转呈 CTO 门审双件**（msg_id 1b0e9196·FSD 自提+双保险）——候 ACCEPTED→SDE 推装一窗并走（双 bump 或阶梯装形候 CTO 定）→CEO 终验（wss 直连 101 锚+卡片观感手测）。
