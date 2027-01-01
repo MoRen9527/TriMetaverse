@@ -30,9 +30,16 @@
 - TriCompany daemon 版本锚=commit hash——**APPROVE**（无 version 字段惯例·0.9.31 语义归 TriRLC TUI 工①·两仓两域清晰）。
 - 工③=**独立 bump 0.9.32**（新功能面+ACL 新域·与 0.9.31 渲染修形不同语义域·回滚粒度独立——不并 0.9.31 窗）。
 
+## 工②退修复审：ACCEPTED（2027-01-02 00:22:48+08 现查粘）
+
+- tip=7e5f243（f02a5b8+退修追加·单件对 server.ts 19+/5-+wss-gate.test.mjs +23）——退修三件码面正形：TCOS_WSS_HOST 缺省 0.0.0.0（opts.wss.host 注入缝同构）·8708 主服 host 照役零动（两 server 各自 listen host）·绑址 log 随 address() 如实（state 增 wss_host 同源——谎报词面销）。
+- gate 白盒 9/9 本席复跑绿（W8「不继承主服 loopback」断言=退修②语义白盒化）。
+- os 族 flaky 族判读：本席三轮复跑 fail 集漂移（全量轮 #153/#202·单文件轮换 #20 游标读写）——并发竞争 flaky 族坐实·零确定性码面关联·改动域零交·不阻门。**flaky 治理挂账候窗**（并发竞争根因勘·STE 面候排·非阻塞）。
+- readiness=ACCEPTED：SDE 推装链放行（证书物料 SAN IP=39.108.232.105+env 含 TCOS_WSS_HOST+推装重启进程内生效验证）→安全组 8709 开=BOD 面→CEO 新窗 wss 直连终验（锚=wss accept caller=tui 可读+渲染生效+8708 照役零回归三合一）。
+
 ## 使用依据
 
-- TriRLC dev 45abe8b+TriCompany dev f02a5b8 码面与测试活体读数（本席独立复跑：npm test 全量/gate 白盒/os 族/M1 错误详情归因）
+- TriRLC dev 45abe8b+TriCompany dev f02a5b8/7e5f243 码面与测试活体读数（本席独立复跑：npm test 全量/gate 白盒/os 族/M1 错误详情归因/flaky 三轮判读）
 - 前卷 cto-gate-review-trilc-0931-20270102.md（工①退修单+base 对照锚）
 - §1659 线②两裁（8709 准+NODE_EXTRA_CA_CERTS 替形）·BOD 工② SDE 链随窗形
 - 纪律：门不放行权·既有 fail 禁转抄须独立验·D-46/D-94·兜底三律
