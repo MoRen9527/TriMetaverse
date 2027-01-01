@@ -9391,3 +9391,8 @@
 
 - FSD 现势：工①②③真机终验候+工④⑤推装候——**五工全部交付面收口·候令待续**——A 案全线（工② daemon wss+工④ TUI undici 面）推装毕即全链候验。
 - **全局单点=SDE 0.9.34 推装窗**→CEO 三窗复测（wss 直连 101+卡片观感+thc seat）→A 案收口。
+## §一千六百九十九·SDE 0.9.34 推装毕·BOD 独立复测 wss 公网直连 OPEN 101——A 案全线贯通（2027-01-02 01:42）
+
+- **SDE 0.9.34 一次装毕**（01:35→01:40·sde-0930·debb60a6f）：三项进程内生效验证全绿（--version 0.9.34/renderChunkFinal 接线在装/wss 工厂三岔探针——**FACE-A 真机公网直连 OPENED 101+断线止 1000 wasClean=true**·FACE-B 零 CA 拒✓）——cert sha256 对表逐字节等+THC_TUI_WSS_CA 落 User env（新壳生效）+TUI 零进程在跑候 CEO 新开窗。
+- **BOD 独立复测**：caller-tokens 管道直落本机档（值面零出对话）→NODE_EXTRA_CA_CERTS=wss-cert.pem+CEO 族 token→**公网 wss://39.108.232.105:8709 直连 OPEN 101✓+close 1000 wasClean=true**——**SDE+BOD 双锚贯通·A 案（工② daemon wss+工④ TUI undici 面+安全组+firewalld）全链闭合**。
+- **候 CEO 三窗终验**：①wss 直连（1006→101 观感）②卡片观感（● 三态+TD-F7）③thc seat 全链（THC_SEAT_TOKEN 补全形）——终验命令形随知会（caller-tokens 档=CEO 族 token·cert=User env 已落）。
