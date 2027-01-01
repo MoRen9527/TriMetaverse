@@ -9254,3 +9254,9 @@
 
 - COS 恢复实锚：sg 22 OPEN ✓＋push 成功——挂推六笔全补齐上顶（5f6aded97→c4df85f05·含 §1671/§1672 对案卷·ls-remote 验顶一致）——恢复态落账卷 5ac5a8131 已推顶——**抖窗实锚=16:55-17:3x（约 35-40min 间歇抖）收敛·异常观测线转恢复态**——无遗留挂推，台账同步面恢复常态。
 - **BOD 动作**：承录闭环毕·异常线收口（§1671-§1673 三卷全链）——无升级需要。
+## §一千六百七十四·河源 keeper 直连改造毕（-J sg 拆除·连坐根除）＋markdown 渲染根因勘定转 FSD（2027-01-01 18:05·CEO 双令）
+
+- **CEO 双令**：①河源腿改直连——开工②supreme markdown 渲染缺失——「不是用了自研 r-ink-tui 么」。
+- **河源 keeper 直连毕**：跳板历史原因实锚（keeper 注释=dev IP 曾被 R-HY brute-force guard 临时封禁）——CEO 12-03 直连正形（RHY-DIRECT-OK）后 keeper 未跟上——改造：备份 .bak-jump-20270101→注释+ssh 参数去 `-J M-SG-47.245.122.61`→AST PARSE-OK→**坑：改文件不换进程**（旧 keeper 进程内存旧脚本·杀腿 respawn 仍 -J 形·pid 22768 实锚）→**重启 keeper 进程换装**（VBS 重拉）→新腿 pid 10692（18:03:38）**-J=False 实锚**＋18712 healthz 200 `{"ok":true,"service":"trirmc"}` ✓——**sg 抖动连坐河源腿的路径隔离缺口收口**。附读数：R-HY TriRMC cron degraded:true consecutiveFailures:16（转 R 面监督面候窗·非本任务）。
+- **markdown 渲染根因勘定**（BOD 码面 0.9.30 dist·三段 grep）：r-ink-tui 包未装依赖（TUI 渲染=§1544 件①零依赖自写三形·代码块+加粗+表格·对标 r-ink 行为）——普通消息链 renderMessages→renderMarkdownAnsi **有渲染**（L267/272）——**流式 chunk 管道零渲染**：renderChunkLive（L577）+**renderChunkFinal 定稿落史行=buffer 原样**——daemon 长回复走 chunk 链且 done 后正式信 seen 去重不再显示（零双行设计）→用户终态只看到 raw 行=CEO 所见——**断点=chunk 管道与 markdown 渲染面脱节**（§1544 只接 renderMessages）。
+- **FSD 派工**（msg_id 33e43d27）：renderChunkFinal 过 renderMarkdownAnsi（活行保 raw 防闪烁）+CA-L1+bump 0.9.31+CTO 门审链——验收锚=daemon 长回复渲染生效+普通链零回归。
