@@ -1,0 +1,38 @@
+# CTO 卷·三工门审汇总（工①0.9.31 复审 ACCEPTED·工②8709 wss 退修·工③ACL 设计段裁定）
+
+- sourceOfTruth: TriMetaverse/docs/workflow/operating-records/2026-W53/cto-gate-review-3work-20270102.md
+- syncMode: source（门审记录面·事实以两仓码面与测试活体读数为正身）
+- lastSyncedAt: 2027-01-01T16:13:41Z（2027-01-02 00:13:41+08 现查粘）
+
+## 工①复审：ACCEPTED（readiness 放行）
+
+- tip=45abe8b（7229682+退修追加·base 祖先 OK）·单件 test/thc-meeting-tui.test.ts 1+/1-（词面断言随实现同步·语义「ws 推→定稿对滤→增量管道直喂」照守勿绕——退修单正形）。
+- 本席独立复核：thc-meeting-tui.test.ts 38/0 复绿+**npm test 全量 991 pass/5 fail**——与门审目标读数精确吻合（TT-W1 销·5 fail 既有以前卷 base 对照为锚）。
+- FSD 子集跑法漏步勘正采认（自测门禁自此 npm test 正形跑·教训录）。
+- SDE 推装随令：TABLET 位 thc 0.9.31·验收锚=CEO supreme 窗 daemon 长回复渲染生效（表格/加粗/代码块）候实窗终验。
+
+## 工②门审：FREEZE 退修（单一点·架构级错位）
+
+- 对象：TriCompany dev f02a5b8（base=3640b57·4 文件 +250/−6·base 祖先 OK）。
+- 码面主链全绿：acceptWs 工厂 gate 双形（8708 'open' 照役零动/8709 'query-token'）·tok 对 callerTokens 表值+callerAuthOn fail-closed·token=(redacted) D-46 照守·证书装配败抛错拒启·wss error 降级零崩·close/state 收尾齐。
+- 轴③：gate 白盒 7/7 本席复跑绿·os 族 210/1（**M1=环境 ENOENT 既有**：seat-registry 读 D:\srv\fleet\TriCompany\docs\registry\employee-roster.json 本机缺=sg 侧数据面·改动域零交坐实；base worktree 对照在 workspace 仓不可靠——agent-core file: 依赖 link 缺·文件级全挂·换错误详情归因法定锚）。
+- **退修点坐实**：wssServer.listen(wssPort, host) 继承主服 host（server.ts:153 缺省 '127.0.0.1'·main 零传）→wss 绑 loopback→公网不可达→工②目的（跨公网 TUI 直连）落空；log 写死「wss://0.0.0.0:」谎报绑面（假读数族：log≠实际绑面）。
+- 修形三件：①TCOS_WSS_HOST env 独立绑址（缺省 '0.0.0.0'·wss 语义=公网暴露面·query-token fail-closed 兜底在链）②**8708 主服 host 照役零动禁同切**（gate=open 零鉴权面公网暴露=安全红线）③绑址 log 随实际 address() 如实打。白盒补两案：TCOS_WSS_HOST 缺省断言+绑址 log 如实断言。
+
+## 工③设计段：方向全认·候落码
+
+- registry 形（SeatActionDef+registerSeatAction 扩展缝）·两级 ACL（THC_SEAT_ACL_TOKENS JSON·未设=拒启全拒 fail-closed·role+token 交叉核对·拒绝面同入审计）·windows driver 两保险（AppActivate False 中止+SendKeys 探针三态）·mac/linux 显式错 exitCode 3——兜底三律全照守·认。
+- 门审预注：①--token 参数形=进程列表/history 值面暴露——usage 写「常规走 env·--token 仅应急」②鉴权 token 值面禁入审计卷（keysFace=令文全文 OK·D-46 照守确认）。
+- HMAC 签名链候窗债采认（本机静态 token 对表起步·loopback 面风险可控）。
+
+## 版本形裁定
+
+- TriCompany daemon 版本锚=commit hash——**APPROVE**（无 version 字段惯例·0.9.31 语义归 TriRLC TUI 工①·两仓两域清晰）。
+- 工③=**独立 bump 0.9.32**（新功能面+ACL 新域·与 0.9.31 渲染修形不同语义域·回滚粒度独立——不并 0.9.31 窗）。
+
+## 使用依据
+
+- TriRLC dev 45abe8b+TriCompany dev f02a5b8 码面与测试活体读数（本席独立复跑：npm test 全量/gate 白盒/os 族/M1 错误详情归因）
+- 前卷 cto-gate-review-trilc-0931-20270102.md（工①退修单+base 对照锚）
+- §1659 线②两裁（8709 准+NODE_EXTRA_CA_CERTS 替形）·BOD 工② SDE 链随窗形
+- 纪律：门不放行权·既有 fail 禁转抄须独立验·D-46/D-94·兜底三律
