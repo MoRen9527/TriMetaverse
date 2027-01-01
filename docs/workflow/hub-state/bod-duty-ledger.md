@@ -9312,3 +9312,8 @@
 - **CEO 令**：派小全开工第一层＋**跨系统分支占位**（Windows 已实现·mac/linux 留分支占位）。
 - **派工形**（msg_id e1fcfe4a·排队列工①工②毕后接）：①子命令=thc seat-clear/seat-stop（**动作白名单制·不开任意键注入**——新动作入集候 CTO 裁）②平台分支器=per-platform backend 策略接口——windows 实实现（§1681 两保险随行）＋mac/linux **stub 显式 NOT-IMPLEMENTED**（兜底三律·候选=AppleScript/xdotool 注释注形）③鉴权=CEO 全权＋COS 代裁两级 ACL（本机签名 token·对齐 D-39 语义）＋**审计日志全留痕** ④验收锚=真机全链+鉴权拒绝面+审计可查+mac/linux 显式报错+CTO 门审链。
 - **第二三层（NFT/钱包/多签链上身份）**=§1682 承录候窗走 BS/CTO 裁形排期（不在本工）。
+## §一千六百八十四·工① 0.9.31 完工实锚·超派工形（设计缺口补全）·CEO 可扩展补令·转 CTO 门审（2027-01-02 00:12）
+
+- **工①完工实锚**（BOD 独立取证）：TriRLC `7229682`（00:04:29）0.9.31 markdown 渲染修形——**超派工形**：①renderChunkFinal 过渲染器（半成品 blob 级一致）②**tui done 分支接线**（0.9.19 设计意图补全——renderChunkFinal 定义后零调用实锚=§1674 侦察「接线存疑」坐实）③**双向去重对**（done/正式信双落行防·结构化对应零启发式）④partition 统一滤形+FIFO cap ⑤活行 raw 照守·普通链零损⑥白盒 7 件 34/34 绿——FSD 自提审+**BOD 转呈 CTO 门审双保险**（msg_id 8d324766）。
+- **CEO mid-turn 补令**（00:08）：「也不止是clear，未来可扩展命令」——**补令 FSD 工③动作 registry 可扩展形**（msg_id 829393c8）：统一入口 thc seat <action> <seat>·新命令=注册 action（处理器+权限标签+审计模板）零骨架改·registry 初始 clear/stop 两件·权限标签随动作走高危级差异。
+- **工② wss**：FSD 报收口中（gate 白盒测试收尾）·两工毕报随到。
