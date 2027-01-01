@@ -9295,3 +9295,9 @@
 - **FSD 自述回执**（停工遵令·现场原样保持）：src 级半成品未 commit——renderChunkFinal 已接 renderMarkdownAnsi＋**tsc 绿**（增量信息·BOD 未独立验）＋tui import 面零功能＋测试面零动＋**线②零码改动**（方案面毕报·TriCompany 零未提交面）——零 bump 零 commit 零推。
 - **对表**：FSD 自述↔BOD git 面取证（§1679）**零矛盾吻合**——tsc 绿为新增自述面（重派新窗可复验）。快照闭环——**clear 前留档全齐**（diff 2004B 入库 9856a9054＋快照双面）。
 - **候 CEO clear**——毕 BOD 重派两工（快照 diff 随件·新窗载 1M 压缩窗）。
+## §一千六百八十一·FSD 窗 /clear 执行毕（send-keys 形）＋新窗干净实锚＋两工重派（2027-01-01 23:54·CEO 令链闭环）
+
+- **CEO 令**：「直接给fsd通过send key 输入/clear」——本机无 tmux（Git Bash tmux 不存在）→**WScript.Shell AppActivate+SendKeys 形**（窗定位=WT 42288 标题「✳ m-fsd」·激活 True 才发零盲发·焦点竞态防）——SENT 确认。
+- **Enter 吞噬防验证**（tmux 教训移植）：探针信判窗态——**FSD 回执 NEW-CONTEXT-OK·本窗零历史**（三词零对话记忆·唯一词面接触=新窗 git 快照挂载声明合理）——**/clear 生效·新窗干净实锚**·新窗自动载 AUTO_COMPACT_WINDOW=1M 新配置（§1677）。
+- **两工重派**（msg_id e2df59ac·收讫先回 RECEIVED 防静默·D-126 精神）：工① 渲染修形 0.9.31（快照 diff 随件·零信任复验可续可弃）＋工② A 案 wss 改造（8709+EXTRA_CA_CERTS 两裁形照守·证书物料归本工）——验收锚随件——毕报 BOD 对表。
+- **send-keys 纪律注**：AppActivate+SendKeys 形=WT 窗操控正形候选（激活验证前置+探针验证后置·本实锚两件全过）——候 CAO 机制线随录。
