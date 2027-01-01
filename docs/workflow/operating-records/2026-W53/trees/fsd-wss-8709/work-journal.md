@@ -24,9 +24,18 @@
 - **物料**：TCOS 证书已落（/srv/fleet/TriCompany/tls/·SAN IP 39.108.232.105·365 天）——SDE 随件=deploy-handoff.md（同树）
 - 版本形裁定案：TriCompany 无 version 惯例·daemon 版本锚=commit hash·候 CTO 裁
 
-## 工③ thc seat 高危操控 CLI（registry 形）·方案已呈候门审
+## 工③ thc seat 高危操控 CLI（registry 形）·落码毕提审（0.9.32）
 
-- 设计段已呈 CTO（统一入口 thc seat <action> <seat>+registry 初始 clear/stop+registerSeatAction 扩展缝+windows 实实现/mac-linux 显式 stub+两级 ACL fail-closed 未设拒+审计 jsonl 全留痕+HMAC 候窗债）——候裁后落码
+- 设计段呈 CTO→方向全认+门审预注两点（--token 应急指引入 usage·token 值面禁入审计卷 D-46）→落码 TriRLC **f7f0a2b**（0.9.32 独立 bump 照裁）
+- registry 形（初始 clear/stop+registerSeatAction 扩展缝·CLI 骨架零改）+windows driver 实实现（powershell EncodedCommand 零转义面·§1681 两保险）+mac/linux 显式 stub（exit 3）+ACL 两级 fail-closed+审计 JSONL 五要素（token 零入卷 A6 实锚）
+- 白盒 15/15+npm test 全量 1006/5（=基线 991+新 15）——门审在链
+- 新债：TD-F5 stop 令文词面候 CEO/BOD 确认·TD-F6 真机窗标题映射值面候部署实测调形
+
+## 时刻线补记（00:15 现查后轮）
+
+- 工①CTO 复审 **ACCEPTED**（45abe8b·991/5 精确吻合）→SDE 推装交接（TABLET 位 thc 0.9.31）
+- 工②CTO 复审退修单一件（host 架构级：wss listen 继承主服 loopback→公网不可达+log 写死 0.0.0.0 谎报）→三件修形落码（TCOS_WSS_HOST 缺省 0.0.0.0/主服照役零动禁同切/state wss_host 如实同源）+W8/W9 两案→**复审 ACCEPTED**（tip=7e5f243·gate 9/9）→SDE 推装交接
+- flaky 族判读（CTO 三轮复跑 fail 漂移坐实）=并发竞争族·挂账候 STE 治理窗（TD-F4 面）
 
 ## 技术债标记单
 
