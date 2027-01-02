@@ -26,6 +26,12 @@
 - CEO 令序=磨锐（现五条反馈+架构盘点）→discovery（本任务书）→手册收集→架构定型→再开发。
 - 磨锐段素材=**五条反馈原文（BOD §1700 面候供）**+架构现状盘点（CTO 面）——磨锐主笔=CPO（DISCOVERY 段规格·PM 协验证路径细化）；本任务书=discovery 先行派工（检索周期长·与磨锐并行不互阻——检索产物正好是磨锐后 discovery 段输入）。
 
+## §三·一 · A 面落卷注（2027-01-02·执行回填）
+
+- **卷 A 已落树**（`948eeee64`·14 案·D1 全过）——磨锐 DISCOVERY 段输入三卷全齐（卷 A/B/C=`b0778c198`+`948eeee64`）。
+- 增量三件供磨锐/架构定型：①三条成熟先例路径（gomuks bouncer 形/weechat-headless relay/scli daemon 前置——「方案可抄无需自证」=D-127① 履行结论）②slack-term 协议耦合死亡样本（反面教材）③full 版 TUI 渲染成本预期留足（gomuks web 成熟 TUI 滞后先例·排期面锚）。
+- **「WeeTiny」勘正**：全网零命中疑连写——已按 WeeChat+tiny 两案分收（本卷 §一 A 面"irc 系/WeeTiny"表述随勘正读作 WeeChat+tiny）。
+
 ## §四 · 验收锚（D1-D3）
 
 - **D1 方案清单卷**：≥5 方案·每条六栏齐（名称/仓库/渲染法/总线形/License/活跃度）·License 无空。
