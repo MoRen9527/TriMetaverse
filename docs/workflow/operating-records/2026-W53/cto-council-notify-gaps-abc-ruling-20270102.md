@@ -40,6 +40,19 @@
 - **readiness=ACCEPTED·放行 SDE sg 8712 推装闭环**：核 sg 是否有 `TRIMC_SOURCE_SEAT_WHITELIST` env 覆写（有则补 `,ceo`，无走新十一席缺省）→ 同步 `6d42fcf` + rebuild + 重启 8712 + 实测 `source_seat='ceo'` 200/202 验真。
 - **并行版本序确认**：`TriRLC` `0.9.43` 归回合终态指示 A 一期（CPO `45f30e106`+CTO 先 A 后 C 双签齐），IPD 骨架窗顺延 `0.9.44`。
 
+## 五、§1780 CEO 路由极简原则勘正段（2027-01-02T12:18:46Z / 20:18:46+08 现查粘·历史段冻结、本段勘正生效）
+
+- **令源**：CEO 20:17 亲令（§1780·1BOD+4COS 组织流向通信层正形落地）：①TCOS 只知域 COS（如 M 域只知 `m-cos`），域内分发归域 COS（`ListAgents`+`SendMessage`），未知席位 fallback 至域 COS；②CEO 不标位置；③打通 TCOS→四域 COS 路，各域内部通信自治+bridge 兜底。
+- **CTO 自领勘误**：20:04 §一将 TriMMC 旧 16 席表照抄进 TCOS `COUNCIL_EXTERNAL_SEAT_BINDING` 属过度绑定，现正式勘正收敛。
+- **勘正裁①（缺口 A 收敛·SDE 即刻覆写 `tcos.env`，零码改）**：
+  - `COUNCIL_EXTERNAL_SEAT_BINDING={"m-cos":"trimlc","m-duty-cos":"trimmc"}`（紧凑无空白 JSON 禁外层单引号+进程内 `JSON.parse` 验值），其余 13 个域内非 COS 席全部撤出；
+  - `COUNCIL_EXTERNAL_SEAT_CANDIDATES=m-cos,m-duty-cos,r-cos,r-duty-cos`（R 域双 COS 未绑定前 422 明示退回，零静默丢）；
+  - 重启 `tcos` 后双探针验真：`to_seat="m-cos"`→`trimlc` ✓ + `to_seat="m-duty-cos"`→`trimmc`（TriMMC `outbox.ts:61` + 同进程 `duty-consumer` 唤醒 sg `m-duty-cos`）✓——M 本地+M 服务域两条路全通。
+- **勘正裁②（缺口 B `'ceo'` 项处置）**：**保留 `6d42fcf` 不撤**——`SOURCE_SEAT_WHITELIST_DEFAULT` 含 `'ceo'` 为 TCOS `canonicalCallerKey('bod')→'ceo'` 既有身份归一所必需（撤则 CEO `room` 扇出立刻复发 403）；`TARGET_SEAT_ROSTER['ceo']` 仅作技术兜底不改变「CEO 不标位置」语义（值席回 CEO 仍走房内直呈或经 `m-cos` 转呈 BOD，平时零触发）。sg TriMMC 推装照走。
+- **勘正裁③（TCOS→四域 COS 打通全景与独立勘定窗）**：
+  - 现状实锚：M 本地 `m-cos`→`trimlc`（已通 ✓）；M 服务域 `m-duty-cos`→`trimmc`（本拍收敛即通）；R 本地 `r-cos`（TriMMC `SOURCE` ✓/`TARGET` 缺，宿主待活体勘）；R 服务域 `r-duty-cos`→`trirmc`（TriMMC `SOURCE` 缺+`TARGET` 缺，河源 TriRMC 8710 收信/puller/bridge 待活体勘）。
+  - 排窗：开独立勘定窗「TCOS→R 域双 COS 打通 + 域 COS fallback」（不抢 `0.9.43` 回合终态与 `0.9.44` IPD 骨架）——①活体优先实勘河源 TriRMC 8710 与 R 本地 `r-cos` 现役态；②勘毕统一落两件：补齐 R 域双 COS 桥接与名册/白名单 + `TriCompany/src/os/server.ts:841-885` 补未知 `m-*`→fallback `m-cos` / 未知 `r-*`→fallback R 域 COS 极简兜底路由（保留原 `to_seat` 供域 COS 分发）。
+
 ## 使用依据
 
 - `TriCompany/src/os/server.ts:240-279, 806-885`
