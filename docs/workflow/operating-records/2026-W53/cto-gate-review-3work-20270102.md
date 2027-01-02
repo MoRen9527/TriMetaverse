@@ -95,6 +95,22 @@
 - **轴③独立复核**：定向两族（thc-meeting.test.ts + council-acp.test.ts）72/0 + npm test 全量 1022/5 精确吻合（5 fail 全为卷锚既有五项：#83/#86/#135/#199/#244，与本工零关联）。BG1 补服务端 body_required 真校验 mock（防 stub 协议不匹配族再犯）。
 - **readiness=ACCEPTED·放行 SDE 推装**：TABLET 位 thc 0.9.39 升级，供 CEO 复验自然语言发信。IPD 骨架窗照裁顺延 0.9.40（§1731 勘正收讫：三路由 minimal/agile/ipd-full 为平行可选分支，路由内部逐阶段完善）。
 
+## 0.9.40 呈现窗门审 ACCEPTED + activity 全链跨仓方案裁（2027-01-02T11:25:12Z / 19:25:12+08 现查粘）
+
+### 一、TriRLC 0.9.40 呈现窗：ACCEPTED（readiness 放行）
+- **对象**：`TriRLC` dev `bf97877`（base=`57371e7`·祖先断言 OK·5 文件 `+263/−37`），顺占 `0.9.40`（IPD 骨架窗顺延 `0.9.41`）。
+- **生产码面全读绿**：
+  - **DEM-039 自回显 b 形+预览兜底（CPO `ae8ef01d0` 四判据全落）**：导出 `truncateDisplayWidth(text, 40)` 复用现役 EAW `displayWidth`（绝不按 `.length` 截断中文）+ `formatSelfMessageReceipt(row)` 单行回执；**`POST /v1/council/messages` wire payload 100% 零动**（守 0.9.39 `body` 必填契约与库全文落库）；`dispatchAction`/首绘/poll/ws 四入口全同构单行回执（同步修补 ws 入口漏传 caller 盲区）；他席消息卡（`from !== caller` 或无 `caller`）100% 零变。
+  - **activity `❯` 前缀 bug 修形**：导出 `formatPromptClearPrefix(promptVisible)`；`startMeetingTui` 追踪 `promptVisible`，异步写屏统一经 `emitLine` 先清行首 `❯ ` 再输出并以 `rl.prompt(true)` 重绘（保留用户未提交输入缓冲）；`council_chunk` `done` 空应答分支亦补 `showPrompt()` 零悬空；`alreadyStyled` 守 TT-C3 零双层 ANSI 字面。
+- **轴③独立复核**：`npx tsc -p tsconfig.json --noEmit` 绿；定向两族（`thc-meeting.test.ts` + `thc-meeting-tui.test.ts`）**87/0 绿**；`npm test` 全量 **1027 pass / 5 fail 精确吻合**（=1022 基线 + SR-1~5 新 5；5 fail 全为卷锚既有五项 #83/#86/#135/#199/#244，零回归）。
+- **readiness=ACCEPTED**：放行 SDE 推装 TABLET 位 `thc` 0.9.40 供 CEO 实窗验收。
+
+### 二、activity 思考/工具内容全链跨仓方案（`ce34e27b9`）：三点 APPROVE（另窗跨机协同）
+- **实勘采信**：上游 TCOS `dsh 0.3.0-rc.4` 已完整下发 `agent_thought_chunk.content.text` 与 `tool_call.rawInput`；主丢弃点在 `TriRLC/src/council-acp/acp-client.ts:118-130`（硬编码丢弃文本与 `rawInput`，且 `prevPhase` 同相位节流吞掉第 2 个起所有连续工具调用）；中游 `TriCompany/src/os/server.ts:960` 与 TABLET `thc-meeting-tui.ts:372` 两处硬截 80 字过窄。
+- **裁①（数据提取+格式化+D-46 脱敏硬门）APPROVE**：`acp-client.ts` 补 `summarizeThoughtText`(120 字) + `summarizeToolCall`（对标 `ToolCallLine` 抽 `command`/`file_path`/`pattern`/`query`/`url` 拼 `Bash(cmd)` 形）。**D-46 一票否决硬门**：出口必过敏感参数脱敏（`token=`/`authorization:`/`x-tos-caller-token`/`x-internal-token`/`Bearer `/`sk-`/`ghp_`/`password=`/`secret=`/`api_key=`/URL userinfo 及 `-H`/`--token`/`--password` 后值整段替 `[REDACTED]`，宁过掩不放过，白盒正负向必覆）。
+- **裁②（节流精化形）APPROVE**：`tool_call` 改按 `toolCallId` 去重（连续多工具逐条可见零吞并）；`agent_thought_chunk` 累积 `thoughtBuf`，首句或满 60 字 emit 一次，遇 `tool_call` 重置 `thoughtBuf` 允许下段思考再 emit（总限每轮对话思考最多 4 次防极端刷屏）；`tool_call_update` 仅 `failed` 补发。
+- **裁③（跨机另窗+TD-F14 硬前置）APPROVE**：三端仅放宽 `summary` 截断 80→180 字（零增删 wire 字段，100% 向前向后兼容），独立跨机窗不混 0.9.40/0.9.41。**TD-F14 硬前置**：推装前必核 TCOS `/srv/fleet/council-acp-tos` git lineage 并实抓一帧 `dsh 0.3.0-rc.4` 真 wire 验证 `rawInput`——改动必回流 `TriRLC` 源仓构建推装，禁只改运行副本致同源分叉覆写。
+
 ## 使用依据
 
 - TriRLC dev 45abe8b+TriCompany dev f02a5b8/7e5f243 码面与测试活体读数（本席独立复跑：npm test 全量/gate 白盒/os 族/M1 错误详情归因/flaky 三轮判读）
