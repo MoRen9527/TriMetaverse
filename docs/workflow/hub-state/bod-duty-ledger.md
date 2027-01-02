@@ -9547,3 +9547,9 @@
 - **IPD 教义正身（CEO 亲释·铸形素材）**：discovery=避免闭门造车/重复造轮+**先定好框架**｜intelligence=框架下尽可能多复用｜designing=框架+复用+真实需求紧密结合→产品化设计｜coding=按可落地设计落地｜verify-integration=coding 内测后集成测试（CEO 充当测试员参与=现形）｜redteam=系统安全｜QA=质量保障（做的对不对）｜deployment=自动化部署｜assurance=可靠性/稳定性/并发性生产级保障｜delivery=交付性（安装包/部署流程/产品说明）——**这才是流程和 IPD 节点的意义**。
 - **大政方针令**：①**12:00 起 IPD 做进 thc 命令行**——可选路由分支 **minimal/agile/ipd-full**——接通序 minimal→agile→ipd-full；②**实战带入方法论**：不足的流程 agent 先顶上→实际开发需求带入实测→流程不顺畅席 agent 补→几次跑顺再时序化程序化 skill 化→流程发布；③**渐进复盘**：minimal→agile→ipd-full 一阶段一阶段实战复盘（席 agent 快速流程化→总结→分析→时序化程序化 skill化——反复多次分阶段不急于一时）；④**大政方针**：IPD+thc+tcos+四域互通边实战边改进——**可打 fade**；⑤**DEM 消化**：大需求（DEM-XX）先消化一部分——正式批需求时备好料。
 - **BOD 转链**：①12:00 时点开工令→CTO/FSD（thc IPD 路由分支 minimal 先行）②教义正身→PM/CAO（IPD 流程文档铸形+磨锐卷校准）③fade 融合/DEM 消化→架构与需求池面随窗。
+## §一千七百三十一·CTO thc IPD 路由裁形——minimal 骨架先行·registry 形·三件动作族（2027-01-02 11:56）
+
+- **裁形**（12:00 时点令收）：TriRLC src/cli/thc-ipd.ts 新模块（照 thc-seat registry 形——IPD 动作注册表·注册即入集骨架零改）+minimal 初版动作族三件（**thc ipd**=usage 自描述/**thc ipd pool**=需求池活件可视/**thc ipd charter <id>**=磨锐卷状态查看）——**minimal 先零持久化**（读现役卷族·skill 化窗再定持久化）。
+- **实战带入照令**：DEM-039 线=活体实测场（磨锐→discovery→架构定型五步令即 minimal 流程实例——pool 首跑即现 DEM-039 行·现役数据零造）。
+- **排程**：FSD 在途链收口序（0.9.38 推装+窗①复验+白名单毕报）后接续窗（不同模块面可并行小件·FSD 自调度）——0.9.39=minimal 骨架窗（独立 bump 照工③先例）——方法论照守（minimal 接通→实战跑→复盘→agile→ipd-full）。
+- **验收锚**：usage 自描述+pool 读池卷列活件（DEM-039 行可视实锚）+charter 动作通——白盒照 registry 族形。
