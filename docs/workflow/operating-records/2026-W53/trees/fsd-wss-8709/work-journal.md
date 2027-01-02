@@ -224,6 +224,14 @@
   - 裁③ `server.ts:960` + `thc-meeting-tui.ts:372` 仅放宽 80→180 字；**TD-F14 硬前置**已发 SDE 核明 TCOS `/srv/fleet/council-acp-tos` git lineage + 实抓一帧 `dsh 0.3.0-rc.4` 真 wire 验证 `rawInput`
 - IPD 骨架窗（`0.9.41` 候选·§1731 三路由平行分支）候 BOD/CTO 正式派工任务书开工（不抢令）
 
+## 0.9.40 装毕 + activity 跨仓窗双仓落码提审轮（2027-01-02 19:31+08）
+
+- **0.9.40 呈现窗装毕回执采录**（`sde-0939`·`d3168ad85`）：TABLET 位 `thc 0.9.40` 全词面探针绿+依赖零漂移+CEO 实窗验收就绪
+- **TD-F14 双前置 100% 闭合（本席+SDE 双通道互证）**：①TCOS `/srv/fleet/council-acp-tos` 勘明非 git 仓（overlay 目录，systemd 双 unit `council-acp-{cos,coo}.service`），逐文件 sha256 比对 `daemon.js`/`main.js` 与本机逐字节一致，`acp-client.js` 唯一差=0.9.39 的 6 行同文去重（零现场私改）②多帧 zstd 解压 36 个 `dsh 0.3.0-rc.4` 会话实抓 958 条真实 `tool/call`（bash 876/read 34/grep 15/list_agents 13/job_* 13/glob 7）与 `reasoning` 块键形——TD-F14 销项
+- **activity 跨仓窗双仓落码提交（CTO 三点裁全落）**：
+  - `TriRLC dev e54068a`（暂占 `0.9.41`·IPD 顺延 `0.9.42` 候裁）：`redactSensitiveText`（D-46 全族先脱敏后截断硬门·TD-F15 落码）+ `summarizeThoughtText`(120 字) + `summarizeToolCall` + 裁②精细节流（`toolCallId` 去重/思考首句或 60 字 emit/`tool_call` 重置/上限 4 次/`tool_call_update` 仅 `failed` 补发）+ TUI 180 字对齐与 `activityLabel` 卫生——定向 **119/0** + build 绿 + `npm test` **1031/5 精确**
+  - `TriCompany dev efc7215`（base `814b4ed`）：`/v1/council/activity` 截断放宽 80→180 + `WS-7b`——build 绿 + `ws.test` **9/9** + `os` 全量 **213/1**（唯 M1 既有）
+
 ## 技术债标记单
 | # | 面 | 债 | 级 | 偿还计划 |
 |---|---|---|---|---|
@@ -237,5 +245,5 @@
 | TD-F11 | sg 白名单窗 | 两仓 lineage 分叉（本机 e812485 基·sg 18213ea 线）——整窗收敛=446b1b3 rebase 到 sg 线 | 中 | 候排池（与工⑥并池·封窗后·双向 fetch+双推 ls-remote 双验·patch apply 窗形过渡期唯一同步通道） |
 | TD-F12 | sg 白名单窗 | tsc 类型漂移双错（sg 环境面 file: deps 活链 sibling 版本差·发射等价成立） | 低 | 随 TD-F11 整窗收敛自然收（基座对齐类型面齐） |
 | TD-F13 | sg 白名单窗 | npm EACCES 属主墙（部分 node_modules 非 fleet·lock 零变功能零损） | 低 | 候窗属主清点+install 复跑（与 TD-F10 封窗清并） |
-| TD-F14 | activity 跨仓勘 | TCOS `/srv/fleet/council-acp-tos`（pid 2726272/2726273）独立部署目录非 `/srv/fleet/TriRLC` | 中 | 跨仓推装窗先核 lineage 防分叉覆写 |
-| TD-F15 | activity 跨仓勘 | `tool_call.rawInput` 可能含 token/密码等敏感参数 | 硬门 D-46 | `summarizeToolCall` 输出前必做敏感值掩码防进广播流与终端屏 |
+| TD-F14 | activity 跨仓勘 | TCOS `/srv/fleet/council-acp-tos`（pid 2726272/2726273）独立部署目录非 `/srv/fleet/TriRLC` | 中 | **已销**（overlay 零现场私改·双通道互证+36 会话真 wire 实测闭合·全回流 TriRLC 源仓构建） |
+| TD-F15 | activity 跨仓勘 | `tool_call.rawInput` 可能含 token/密码等敏感参数 | 硬门 D-46 | **已落码候审**（`redactSensitiveText` 全族先脱敏后截断·AC-1 正/负向+跨边界白盒覆全·TriRLC `e54068a`） |

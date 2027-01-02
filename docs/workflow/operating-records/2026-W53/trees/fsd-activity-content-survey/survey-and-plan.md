@@ -62,3 +62,16 @@ CEO 要求：「思考打印出思考过程，工具打印出工具命令，去�
 
 - **TD-F14（部署面）**：TCOS `/srv/fleet/council-acp-tos`（pid 2726272/2726273）为独立部署目录（非 `/srv/fleet/TriRLC`），需在 SDE 推装窗核对源目录与 git lineage（防同源分叉覆写）。
 - **TD-F15（脱敏红线 D-46）**：`tool_call.rawInput` 可能包含 token/密码环境变量（如 curl `-H "x-tos-caller-token: ..."`），`summarizeToolCall` 输出前须做基础敏感值掩码（`token=`/`authorization:`/`Bearer ` 后值段替 `[REDACTED]`），防进广播流与终端屏！
+
+## 六、TD-F14 双前置实测闭合 + CTO 三点裁落码提交（2027-01-02 19:31+08）
+
+1. **TD-F14① lineage 排雷（已销·本席与 SDE 双通道独立互证）**：
+   - `/srv/fleet/council-acp-tos` 非 git 仓（overlay 部署目录，package.json 标称 `trirlc 0.9.19`）；逐文件 sha256 比对：`daemon.js`（`0d9fd279`）与 `main.js`（`540f0c09`）与本机 `TriRLC` **逐字节相同**；唯一差异 `acp-client.js`（`6246ab12` vs 本机 `1f9d0a12`）仅差 17 行 diff = 本机 0.9.39 刚加的 6 行 `bodyTrim===subjTrim` 同文去重。**零 TCOS 现场私改、零分叉覆写风险**。
+   - 启动形：systemd 双 unit `council-acp-cos.service` + `council-acp-coo.service`，WorkingDirectory=`/srv/fleet/council-acp-tos`，ExecStart=`/opt/node22/bin/node dist/council-acp/main.js`。
+2. **TD-F14② `dsh 0.3.0-rc.4` 真 wire 36 会话实测闭合**：
+   - 多帧 zstd 解压全部 36 个持久化会话，实抓 958 条真实 `tool/call`：`{"bash":876,"read":34,"grep":15,"list_agents":13,"job_kill":9,"glob":7,"job_list":2,"job_output":2}`；
+   - 键形实证：`bash`→`['description','command']`（`arguments` 为 JSON string，dsh-acp 经 `parseToolArguments` 转对象入 `rawInput`），`read`→`['file_path']`，`grep`/`glob`→`['pattern']`，`assistant/message` 含 `{type:"reasoning",text:"..."}` → `agent_thought_chunk.content.text`。
+3. **双仓落码提交（全回流源仓构建，严禁只改运行目录）**：
+   - `TriRLC dev e54068a`（暂占 `0.9.41`，IPD 骨架窗顺延 `0.9.42` 候 CTO 裁）：`redactSensitiveText`（D-46 全族先脱敏后截断硬门）+ `summarizeThoughtText`(120 字) + `summarizeToolCall` + 裁②精细节流（`toolCallId` 去重 / `tool_call` 重置 `thoughtBuf` / 每轮思考上限 4 次 / `tool_call_update` 仅 `failed` 补发）+ TUI `.slice(0, 180)` & `activityLabel` 卫生；定向 119/0 + `npm test` 1031/5 精确。
+   - `TriCompany dev efc7215`（base `814b4ed`）：`/v1/council/activity` 截断放宽 80→180（零增删 wire 字段）+ `WS-7b`；`ws.test` 9/9 + `os/*.test.mjs` 213/1（唯 M1 既有）。
+4. **TD-F14 状态**：**已销**（TD-F15 已落码实现+白盒 AC-1 覆全，待门审放行后一并销项）。
