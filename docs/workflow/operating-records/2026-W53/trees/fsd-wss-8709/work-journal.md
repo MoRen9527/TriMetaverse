@@ -259,6 +259,14 @@
   - 实读 `r-ink-tui`（`AgentPanel.tsx:38-39` `⟳/✓/✗/○` + `ToolCallLine.tsx` + `app.tsx` `hasStreaming` + `StatusLine.tsx`），辨明单 agent 会话 vs 多席并发聊天室语义差（D-127）
   - 呈三候选：A（推荐一期·单仓 TriRLC 零改协议：per-seat 状态机 + 流内 `✓/⚠/○/✗` 收束行 + 30s/120s 静默看门狗，零光标争抢）/ B（极简并入回复卡 meta 行·缺进行中与空应答态）/ C（跨仓三端显式 `stopReason` 终态事件·二期升级）
 
+## 0.9.42 ACCEPTED + 回合终态双签到位 + TriMMC 补 ceo 预裁轮（2027-01-02 20:05:44 +0800·date 现查原样粘贴）
+
+- **TriRLC `0.9.42`（`9efa919`·自回显双行急修）→ CTO 门审 ACCEPTED 放行**：三轴全过（`claimSendReceipt` 零动 wire/数据面，定向 89/0，全量 1033/5 精确）——已交接 SDE 推装 TABLET 位 `thc 0.9.42`；版本号 `0.9.42` 归本急修独占，IPD 骨架窗顺延 `0.9.43`
+- **件② 回合终态指示（`44c998645`）→ CTO + CPO 双签全到位（候 BOD 正式排窗令落码）**：
+  - CPO 产品裁形卷 `45f30e106`：采 A 一期（含 A2 收敛）+ C 二期数据源升级，B 不采；`activityCount>=1` 显收束行 + 正交例外「无回复必显 ○」（含 0 activity 静默止链）；看门狗 30s `⚠` / 120s `✗`（判据=静默时长非总时长；同静默段最多两记；新活动即消；`✗` 带末活动锚）；与自回显回执对表统一流内单行状态语言；§三 四判据
+  - CTO 技术面预裁=先 A 后 C + 四条硬约束：①独立纯函数模块 `thc-turn-state.ts` ②看门狗 `.unref()` + `rl.on('close')` 与收束时必 `clearTimeout` ③全部输出经 `emitLine(..., true)` ④色码严守 TT-N3 两档亮度白名单
+- **新增独立仓小件预裁（TriMMC 缺口 B·候 BOD 排窗落码）**：TCOS `canonicalCallerKey` 将 `bod→ceo` 而 `TriMMC/src/notify/outbox.ts` 缺 `ceo` 致 CEO room 扇出 403——裁形两处对称补 `'ceo'`：①`SOURCE_SEAT_WHITELIST_DEFAULT` 补 `'ceo'`（留 `'bod'` 兼容，同步 W1/W4 测试十一席）②`TARGET_SEAT_ROSTER` 补 `'ceo': { daemon: 'trimlc' }` + 白盒单测（候 BOD 排窗令落码）
+
 ## 技术债标记单
 | # | 面 | 债 | 级 | 偿还计划 |
 |---|---|---|---|---|
