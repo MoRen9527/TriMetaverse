@@ -1723,3 +1723,4 @@ metadata:
 | 2027-01-02 | 信面机械值 2027-01-02T03:56Z（shell 层故障现查不可·标注信面源） | COS | 通路实测收执（c-duty-cos→m-cos dispatch 桥·CV-20270102-0356 实测 0356Z）：m-cos 收讫回执毕（D-128 三形单行收执）——三令③通路检查线 c-duty-cos→m-cos 腿实测通·另记：本机 shell 工具层故障（Bash/PowerShell 双报 ENOTDIR mkdir '$env:LOCALAPPDATA'·宿主层·date 现查不可用）候观察自愈或宿主面处置 | 本行 | 无 |
 | 2027-01-02 | 2027-01-02T03:56:05Z | COS | 巡检拍 1155：15min 窗 TMV 3 笔（§1731 CTO IPD 裁形 minimal 骨架 registry 三件 0.9.39 窗候·PM 磨锐协笔 IPD 教义校准注·FSD sg 脏差判定回执硬门解禁）——链活跃 pm/sde busy 不扰·静默拍 | 本行 | 无 |
 | 2027-01-02 | 2027-01-02T04:03:37Z | COS | 兜底拍 1203（COS 读数线·新主语形）：TCOS 状态根全绿（ok·routes_loaded·auth 双真·supervisor sweep 活·board ok·uptime 11.4h——01-01 16:37Z 曾重启现态健康如实注）·batch-reports 零批如实注维持（§2135 勘正在案·CEO 首单候人工面）——三线无异常无事 | 本行 | 无 |
+| 2027-01-02 | 2027-01-02T04:16:34Z | COS | 巡检拍 1215：15min 窗 TMV 2 笔（BOD §1733 承录兜底拍·COO §2138 采录——兜底拍双发闭环齐）——链活跃静默拍·第六抖窗 FAIL 挂推两笔候窗 | 本行 | 无 |
