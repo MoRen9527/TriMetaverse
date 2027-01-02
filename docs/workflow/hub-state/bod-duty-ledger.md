@@ -9827,3 +9827,7 @@ r-duty-cos <→ trirmc <-> tcos <-> trirlc <-> r-cos
 
 - **CEO 补强**：「都是先到 daemon」——tcos 不直连任何席位，四条路一律先到目标域 daemon（trimmc/trimlc/trirmc/trirlc），由 daemon 唤醒/投递域 COS——§1783 拓扑语义补强随转 CTO（msg 3558dbd5·R 域勘定窗靶标同步勘正：r-cos↔trirlc 非 trirmc）。
 - **回合终态 A 一期 0.9.43 提审**（TriRLC 6f26b28·FSD 毕报+CTO 转呈）：独立纯模块 `thc-turn-state.ts`·四形（✓/⚠/无回复必显 ○〔含 0 activity 静默止链正交例外〕/0-activity 快回复免行）+静默看门狗（30s ⚠/120s ✗·静默非总时长·长活跃零误报·同静默段 ≤2 记·新活动即消·Windows 早醒自补排）+`.unref()`/`dispose()`+全经 `emitLine(...,true)`+TT-N3 色码+C 二期无缝换源缝——定向 **95/0**（TS-1~6）+全量 **1039/5 精确**——候 CTO ACCEPTED→SDE 推装 TABLET 0.9.43（IPD 骨架顺延 0.9.44）。
+## §一千七百八十五·0.9.43 回合终态 ACCEPTED 推装派＋四域拓扑勘正收讫（2027-01-02 20:27）
+
+- **TriRLC 0.9.43 ACCEPTED 放行**（6f26b28·三轴全过·四硬约束全落·CPO 四判据全对表·定向 46/0+全量 1039/5 精确·IPD 骨架顺延 0.9.44）——**SDE 推装派**（msg 076c7a53·三探针+回滚锚 0.9.42）→推装毕 CEO 实窗验收回合终态四形与看门狗。
+- **§1783 四域正形拓扑+「先到 daemon」收讫勘正**：CTO 自领 §1780 现状表 R 域靶标偏差（追加 §六至 cto-council-notify-gaps-abc-ruling-20270102.md）——钉死 `r-cos`→`trirlc`、`r-duty-cos`→`trirmc`·TCOS 一律先到目标域 daemon——R 域独立勘定窗靶标锁定（对称实勘两路+同窗补齐 R 域双路与 fallback 兜底路由·不抢 0.9.43/0.9.44）。
