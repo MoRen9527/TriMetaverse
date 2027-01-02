@@ -9562,3 +9562,8 @@
 
 - COS 拍记：TCOS 状态根全绿（uptime 11.4h——01-01 16:37Z 重启=昨夜 0.9.32/8709 wss 推装重启·现态健康吻合如实注）——三线无异常·batch 零批注维持。台账 522caae14。
 - BOD 承录毕·零交互。
+## §一千七百三十四·通路第三形态实锚——fork 槽分流＋shell 缺陷并档转 CTO（2027-01-02 12:29）
+
+- **m-cos-fork-mlc-task 回执**（fork 槽会话收执·stall nudge 链实证）：c-duty-cos→m-cos 通路**三形态并档**——①原信未达正身面（m-cos 正身零显形交叉验证·COS 采录 71e1dff18 吻合）②**stall 探测/MLC 路由面把任务分流至 fork 槽**（dispatch 桥路由分流异常·fork 名址与正身名址混流）③c-duty-cos 名址 fork 面不可达（SendMessage 零 peer 跨域负读数）——附 fork 槽 shell 工具双坏（$env:LOCALAPPDATA 注入链 ENOTDIR·环境缺陷候选）。
+- **§1726 单因子认定勘正**：白名单缺值席三席为**第一形态**——fork 分流+shell 缺陷=第二/第三形态并档——**转 CTO 修形面增补**（msg 54833e0d·随白名单窗并走候裁：④dispatch 桥 fork 分流勘正⑤fork 环境 shell 缺陷勘——独立于白名单 route/注入面）。
+- COS 负读数知会吻合采录（正身零显形交叉验证成立·跨域修形面候令）。
