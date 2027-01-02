@@ -248,6 +248,17 @@
 - **D-46 部署件自检**：部署件 `summarizeToolCall` 四敏感值 → `[REDACTED]`，`ZERO-LEAK-PASS` ✓
 - TD-F14 + TD-F15 全线入役闭合——**CEO 实窗终验面就绪**（BOD 知会中）·下窗 `0.9.42` IPD 骨架候正式派工令
 
+## §1771 两件轮（0.9.41 验收过 + 自回显双行急修 0.9.42 + 回合终态设计候选）（2027-01-02 20:01:56 +0800·date 现查原样粘贴）
+
+- **0.9.41 主体验收全过采录**：CEO 实窗确认 activity 真实内容全出✓、无 `❯` 前缀✓、D-46 脱敏✓
+- **件① 自回显同文暗色双行 bug 急修（`TriRLC dev 9efa919`·暂占 `0.9.42` 候 CTO 裁·IPD 顺延 `0.9.43`）**：
+  - 根因铁证：TCOS `council.db` 实查 `#CV-20270102-29cb` 仅 1 条（数据面零双落）；`TriCompany/src/os/server.ts:811` 在返回 HTTP POST 响应前先同步 `broadcastCouncil` + `roomFanoutTargets`，低延迟 wss 推送先达 TUI 渲染第 1 行暗色回执并 `seen.add(id)`，数毫秒后 `.then()` 未检 `seen.has(mid)` 无条件再 `emitLine` 渲染第 2 行同文暗色回执（poll 先到同理）
+  - 修形（单仓 TriRLC·零改 wire payload·零改 server）：导出 `claimSendReceipt(seen, msgId)` 原子认领，`.then()` 以 `if (claimSendReceipt(seen, mid))` 守卫 `emitLine`，堵死 ws 先到与 poll 先到双竞态；无 mid 动作（失败/ruling/state）恒放行
+  - 白盒：新增 SE-1（五路径竞态复现）+ SE-2（源级先认领后输出守卫）——定向 **89/0** + build 绿 + `npm test` **1033/5 精确**（1031+2·5 fail 照卷锚）
+- **件② 回合终态指示设计候选卷落卷呈 CTO/CPO 联裁**（`trees/fsd-turn-end-indicator/design-proposal.md`）：
+  - 实读 `r-ink-tui`（`AgentPanel.tsx:38-39` `⟳/✓/✗/○` + `ToolCallLine.tsx` + `app.tsx` `hasStreaming` + `StatusLine.tsx`），辨明单 agent 会话 vs 多席并发聊天室语义差（D-127）
+  - 呈三候选：A（推荐一期·单仓 TriRLC 零改协议：per-seat 状态机 + 流内 `✓/⚠/○/✗` 收束行 + 30s/120s 静默看门狗，零光标争抢）/ B（极简并入回复卡 meta 行·缺进行中与空应答态）/ C（跨仓三端显式 `stopReason` 终态事件·二期升级）
+
 ## 技术债标记单
 | # | 面 | 债 | 级 | 偿还计划 |
 |---|---|---|---|---|
