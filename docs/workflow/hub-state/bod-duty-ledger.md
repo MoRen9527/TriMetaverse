@@ -9754,3 +9754,6 @@
 - **反馈② 「整个过程完没完成完全看不出来」**（两层）：
   - **UX 层**：activity 流几十行后无回合终态指示（进行中/完成/失败收束态缺）——用户看不出过程是否收束——设计候选转 FSD/CPO。
   - **业务层（更要害）**：c-duty-cos 与 c-duty-coo 两值席**不知道怎么给 m-cos 发消息**——贴文实证两席翻遍 /srv/fleet 找 messaging 工具、查 council API、猜 trimmc notify（数十条 Bash 探索未发出一条）——**值席上岗指引缺「跨席发信正形」**（端点/token/路由一句话没写清）＋room 广播无定向时双席并行乱翻=双倍刷屏——转 COS 值守管理面补值席发信指引。
+## §一千七百七十二·FSD 收讫两件——自回显双行初勘竞态根因（2027-01-02 19:58）
+
+- FSD 收讫即勘：①**自回显双行初勘根因**=`runMeetingAction` 即时回执 vs `ws council_message` 先到竞态——server 返 HTTP 200 前已同步 `broadcastCouncil`→ws 先渲染+seen.add→`.then()` 无条件再 `emitLine` 第二遍（待源码+实录实证后落修形）②回合终态指示设计对照 CC/r-ink-tui 出候选呈 CTO/CPO 裁——版本号序（急修占 0.9.42 或让位 IPD 骨架）候 CTO 裁。
