@@ -9673,3 +9673,11 @@
 - **纪律重启链**（禁裸杀照守）：血统自查→双 watchdog 先拆→/shutdown 200 优雅停→PORT-FREE→/run 冷启→NEWPID=37492（18:56:31）→双 watchdog 复役——三断言全绿（uptime 338s 爬升/pid CIM 跨拍不变/watchdog Last Result 0 见健未动/进程内毒形锚存活即证）。
 - **如实异常四条**：disable 提权 Access denied（零干扰·/run 权面）/shutdown 401→token 形勘定/env-gate 输出 schtasks 空管/channel.log mc_link degraded=sg 抖动连带非本窗引入。
 - **fork 面终验**：毒 env 源头已拔——claude spawn ENOTDIR 消失实证=下一自然 fork 拍（复测面/下一 cron spawn 拍）——候 CEO 复验。
+## §一千七百五十六·0.9.39 CEO 复测——发信✓双文消✓·activity 三件（❯前缀/内容缺/回显用意）·m-cos 通路确认（2027-01-02 19:06）
+
+- **发信回归销✓**：CEO 原句「cos在么？你给m-cos发给消息，并让他回复你」发出成功（#CV-20270102-362c·已发送→room·chat）——双文消✓（ceo> 卡内单行）——0.9.39 P0 急修验收过。
+- **activity 三件（CEO 实窗反馈）**：
+  ①**activity 行前多余 `❯` 提示符**（「❯ ● c-duty-cos bash」「❯ ∴ c-duty-cos 思考中…」——0.9.38 out+rl.prompt 形的 rl.prompt 把输入提示符打在 activity 行首——bug：❯ 只该在输入行）
+  ②**思考/工具内容仍未打出**（还是「思考中…」「bash」占位词——0.9.38 thinking 摘要展开探针在装但实窗无内容——**嫌疑=数据面缺内容**：council_activity 事件可能只有相位词无思考摘要/工具命令字段——需勘 daemon→server→TUI 全链，不只渲染器）
+  ③**回显重复产品用意**（CEO 问「❯ 输入行＋ceo> [新] 回显行两处显示同句的意义」——候产品裁形：保留完整史 vs 已发送一行）
+- **m-cos 通路未通确认（CEO 判断对）**：你的消息进房→c-duty-cos 在处理→发 m-cos 走 TriMLC 桥（internal/v1/agents）跌穿 fork3——**没走 seat-wake**——④窗双闸（FSD 已开工）修形标的。另 c-duty-coo 实测 m-cos 最后房间出现=12-30（交互席不 poll 房间·靠唤醒——桥修好唤醒即达）。
