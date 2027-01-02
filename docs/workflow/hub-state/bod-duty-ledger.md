@@ -9453,3 +9453,9 @@
 - **CEO 窗①复测**：①「table 没了」✓（词面修形生效）——但**● 孤零零单独占一行**悬表格前（无类型名语境●语义存疑——观感证据）；⑤「第一行仍旧没换行进入卡片」——现役同行形实锚——**CEO 明确改形令**=「c-duty-cos>\n（缩进卡片里）正文」。
 - **CEO 优先令**：「先把窗1改了，后面再管窗2、3」——⑤+● 孤行=窗①优先修形面（②候窗②证据后管）。
 - **转 CTO**（msg f35f19ac）：⑤实勘拍板（TD-F8 密度权衡实勘后 CEO 拍板=权衡已决·裁形候）→FSD 落码→推装→复验窗①收口。①词面修=0.9.35 双向实证已收（§1707）。
+## §一千七百一十二·discovery 三面全毕——A 面 14 案 D1 全过·三条先例路径·定型窗件齐（2027-01-02 10:30）
+
+- **CMO 小敏 A 面毕**（948eeee64·127 行）：14 案实读盘点（irc 系 4/slack-terminal 2/Matrix 2/云端 5/XMPP 1·GitHub API+源文件级零记忆断言）——D1 全过六栏零空——「WeeTiny」零命中按两案分收勘正——负路径如实。
+- **A 面三条先例（架构定型增量）**：①gomuks bouncer 形（backend/多前端分离·backend 可作 remote server·与 WebSocket transport 同构）＋weechat-headless relay 形＋scli daemon 前置形=**三条成熟路径可抄**（D-127①结论=方案可抄无需自证）②slack-term 协议耦合死亡完整样本（反面教材）③discordo 自带 goldmark v2+chroma 管线（与卷 B 可对表）。
+- **转达四发**：CTO（**定型窗件齐**——三卷+磨锐 v1.1 全齐·msg 9dc9f671）＋PM（磨锐 DISCOVERY 段输入三卷全齐·msg 51b5a93e）＋CMO 回执（B/C 已毕·零补流转裁·分收照准·msg 9032191a）＋CAO（time-gate RE_CMD_DATE 反引号误拦附带发现·候知悉·msg 0a070e7d）。
+- **IPD full 主线现势**：磨锐段门齐（§1710）＋discovery 三面全毕＋**CTO 架构定型窗件齐候专窗**——CEO 三窗复测窗①⑤候 CTO 裁形（§1711）并行。
