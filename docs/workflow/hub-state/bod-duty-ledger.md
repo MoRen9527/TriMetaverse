@@ -9484,3 +9484,9 @@
 
 - **SDE 0.9.36 一次装毕**（2min 第六熟路窗·sde-0932·e4cd7dca7）——四探针：①--version=0.9.36 ②● 零孤行（旧形读数 0）③● 同行语境 dim 双色接首行（黄表+青码）④卡形分行三处在形+正文块全缩进 5 处——依赖零漂移·回滚锚四代（0.9.30/0.9.32/0.9.34/0.9.35）全在位候裁决后清理。
 - **候 CEO 复验窗①**（0.9.36 在装·四项采集不变）——齐后经 BOD 达 CTO 终裁②⑤两案→止血线封窗。
+## §一千七百一十九·窗③审计卷核查——三 true 全过·clear/stop 动作辨析（2027-01-02 10:46）
+
+- **审计卷铁证**（D:\Code\ai\TriRLC\data\seat-acl-audit.jsonl·THC_SEAT_AUDIT_PATH User env 已配）：末行 `{"ts":"2027-01-02T02:41:34Z","role":"ceo","action":"clear","seat":"m-ste","activated":true,"sent":true,"verified":true,"result":"成"}`——**三 true 全过**（激活✓发送✓提交验证✓）+role=ceo 过闸——**窗③锚①②全中**（上次 17:09 同席 denied=token 缺——本次对照修复实锚）。
+- **CEO 观察「ste 已清空上下文」=发进去的 /clear 生效实锚**（verified=true 提交验证环过）。
+- **clear/stop 动作辨析（CEO 没看到停工令词面的原因）**：`thc seat clear` 发=**/clear 命令**（清上下文——CEO 所见吻合）；**停工令词面=stop 动作**（thc seat stop m-ste→发「〔停工令〕即刻收尾当前任务…」§1691 词面）——CEO 验停工令词面形需跑 stop——clear 验证已全过·stop 词面形候补验（CEO 选）。
+- 审计卷历史对照：SDE 探针三行（denied×2+零盲发中止形）+CEO 上次 token 缺拒——**fail-closed 全谱留痕**。
