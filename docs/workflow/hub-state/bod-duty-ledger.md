@@ -9533,3 +9533,8 @@
 
 - **CTO 裁=③并做**（env 化+三席入列一次到位——修点不修位反面判据+缺省语义不全判据）：env 名=TRIMC_SOURCE_SEAT_WHITELIST·**值形=逗号分隔席名串**（禁 JSON——systemd EnvironmentFile 零 shell 语义）·缺省=**十席全表硬缺省**（env 显式覆盖全表非合并·单调可探）·403 拒 log 带来源标注（env-configured/缺省表）·**typo 勘正随件**（SOURCE_SEAT_WHITIST→WHITELIST）·在役呈报录（本回执即裁准）。
 - **SDE 链派**（msg a0d15b7a）：TriMMC rebuild+daemon 重启（sg 面·勘修窗实操序同构）+进程内四探针（通面 c-duty-cos 发件/拒面/来源标注/typo）随毕报——毕报 BOD 知会 CEO 通路收口。
+## §一千七百二十八·白名单链序勘正——SDE HOLD 正确采录·FSD 落码派工（2027-01-02 11:41）
+
+- **SDE HOLD 形回询**（生产零触碰照守）：①修形码面不存在（sg 工作区只有 12-29 名册旧账）②CTO 裁形原文全载体搜不到（**信面件未落卷**）③现役形+daemon 形态勘明（裸 node pid 3847040·systemd trimmc inactive）——要料二选一（裁形原文/FSD 交接单）。
+- **链序勘正**：原派工 BOD 跳 FSD 落码环节=链错自领——修正=**CTO 裁形原文全文转 FSD 落码**（msg 826e7861）→交接单→SDE 推装（权限面禁凭转述 SDE 判据照采）。
+- **CTO 双发**：落卷建议（裁形原文候落卷——SDE 搜不到根因=信面件）＋旧账同窗问（12-29 §1489 名册扩·同文件 outbox 面·并窗候一句）＋daemon 形态勘正知会（msg 79ca6cd0）。
