@@ -9831,3 +9831,6 @@ r-duty-cos <→ trirmc <-> tcos <-> trirlc <-> r-cos
 
 - **TriRLC 0.9.43 ACCEPTED 放行**（6f26b28·三轴全过·四硬约束全落·CPO 四判据全对表·定向 46/0+全量 1039/5 精确·IPD 骨架顺延 0.9.44）——**SDE 推装派**（msg 076c7a53·三探针+回滚锚 0.9.42）→推装毕 CEO 实窗验收回合终态四形与看门狗。
 - **§1783 四域正形拓扑+「先到 daemon」收讫勘正**：CTO 自领 §1780 现状表 R 域靶标偏差（追加 §六至 cto-council-notify-gaps-abc-ruling-20270102.md）——钉死 `r-cos`→`trirlc`、`r-duty-cos`→`trirmc`·TCOS 一律先到目标域 daemon——R 域独立勘定窗靶标锁定（对称实勘两路+同窗补齐 R 域双路与 fallback 兜底路由·不抢 0.9.43/0.9.44）。
+## §一千七百八十六·FSD 0.9.43 交接单确认（2027-01-02 20:27）
+
+- FSD 正式推装交接单已发 SDE（msg 87cb479e·落卷 53234404d·含新模块 `dist/cli/thc-turn-state.js` overlay 与四项探针）——与 §1785 同面采录·候 SDE 装毕回执→CEO 实窗终验＋下窗（IPD 骨架 0.9.44／§1783 四域勘定）派工令。
