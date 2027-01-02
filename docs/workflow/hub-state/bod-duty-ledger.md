@@ -9786,3 +9786,11 @@
 ## §一千七百七十七·FSD 双件收讫自调度（2027-01-02 20:07）
 
 - FSD 收讫自调度序：先缺口 B 小件（TriMMC 两处补 `'ceo'`+白盒→提审 CTO→SDE 核 env 推装 sg 8712），随即回合终态 A 一期（独立纯模块 `thc-turn-state.ts`·暂占 `0.9.43`·IPD 骨架顺延 `0.9.44` 候 CTO 裁·CPO 三钉点+CTO 四硬约束全照守）——0.9.42 已交接 SDE。
+## §一千七百七十八·SDE 四件全毕——0.9.42 装毕·缺口 A 通路 200 达阵·缺口 C 完装·缺口 B 核对毕（2027-01-02 20:11）
+
+- **SDE 四件全毕**（sde-0941·7aec6957d·20:05→20:10）：
+  ①**thc 0.9.42 在装**（claimSendReceipt×1+守卫×2·依赖零漂移·0.9.41 锚落·wire 零变）
+  ②**缺口 A 全绿**：tcos.env 双行注入→tcos 重启 NEWPID=3425632→进程内 JSON.parse 实验值=**16 键/all-trimlc=true/键集与 CANDIDATES 等集**+wss 防回退二次复证+**值席发信单端点通路实测 200**（CV-20270102-9509）——标注呈报：bod/coo 两席为 roster 名册外增补（council binding 与 notify roster 两表分立·候 CTO/FSD 知悉）
+  ③**缺口 C 完装**：m-cos caller token（64 位）→User env `THC_TOS_TOKEN`（通道落档→registry·临时档清账·D-46 零进会话台账·新壳生效）
+  ④**缺口 B 前置核对**：sg TriMMC `TRIMC_SOURCE_SEAT_WHITELIST=0`（零覆写·十席缺省形在役）→FSD ceo 补录小件落码交接后随 rebuild+重启执行
+- 值席速查卡落位候 CHO 过审后另窗——候 CEO 复测（自回显单行+通路一步直达）。
