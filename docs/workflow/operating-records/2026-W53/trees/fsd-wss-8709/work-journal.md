@@ -232,6 +232,14 @@
   - `TriRLC dev e54068a`（暂占 `0.9.41`·IPD 顺延 `0.9.42` 候裁）：`redactSensitiveText`（D-46 全族先脱敏后截断硬门·TD-F15 落码）+ `summarizeThoughtText`(120 字) + `summarizeToolCall` + 裁②精细节流（`toolCallId` 去重/思考首句或 60 字 emit/`tool_call` 重置/上限 4 次/`tool_call_update` 仅 `failed` 补发）+ TUI 180 字对齐与 `activityLabel` 卫生——定向 **119/0** + build 绿 + `npm test` **1031/5 精确**
   - `TriCompany dev efc7215`（base `814b4ed`）：`/v1/council/activity` 截断放宽 80→180 + `WS-7b`——build 绿 + `ws.test` **9/9** + `os` 全量 **213/1**（唯 M1 既有）
 
+## activity 跨仓窗双仓 ACCEPTED + 正式推装交接轮（2027-01-02 19:39:14 +0800·date 现查原样粘贴）
+
+- CTO 双仓三轴全过 **ACCEPTED·readiness 放行**：
+  - `TriRLC dev e54068a`（`0.9.41`）：`redactSensitiveText` 红队审计通过（附记轻注：未登记自定义头 `-H "X-Custom-Token:..."` 候下窗随扩不阻门）；定向 119/0 + 全量 1031/5 精确
+  - `TriCompany dev efc7215`：`server.ts:980` 仅 80→180 零增删 wire 字段；`ws.test` 9/9 + `os` 全量复核零回归
+- 版本号 CTO 照裁占 **`0.9.41`**，**IPD 骨架窗顺延 `0.9.42`**（§1731 三路由平行分支形）
+- 正式三端协同推装交接单已发 SDE（TCOS `council-acp-tos` overlay + 双 unit root 重启 / TCOS `TriCompany` 防覆 wss 双判据+重启 / TABLET `thc 0.9.41` 升级）——候装毕 CEO 实窗终验与 IPD `0.9.42` 正式派工令
+
 ## 技术债标记单
 | # | 面 | 债 | 级 | 偿还计划 |
 |---|---|---|---|---|
@@ -246,4 +254,4 @@
 | TD-F12 | sg 白名单窗 | tsc 类型漂移双错（sg 环境面 file: deps 活链 sibling 版本差·发射等价成立） | 低 | 随 TD-F11 整窗收敛自然收（基座对齐类型面齐） |
 | TD-F13 | sg 白名单窗 | npm EACCES 属主墙（部分 node_modules 非 fleet·lock 零变功能零损） | 低 | 候窗属主清点+install 复跑（与 TD-F10 封窗清并） |
 | TD-F14 | activity 跨仓勘 | TCOS `/srv/fleet/council-acp-tos`（pid 2726272/2726273）独立部署目录非 `/srv/fleet/TriRLC` | 中 | **已销**（overlay 零现场私改·双通道互证+36 会话真 wire 实测闭合·全回流 TriRLC 源仓构建） |
-| TD-F15 | activity 跨仓勘 | `tool_call.rawInput` 可能含 token/密码等敏感参数 | 硬门 D-46 | **已落码候审**（`redactSensitiveText` 全族先脱敏后截断·AC-1 正/负向+跨边界白盒覆全·TriRLC `e54068a`） |
+| TD-F15 | activity 跨仓勘 | `tool_call.rawInput` 可能含 token/密码等敏感参数 | 硬门 D-46 | **已销**（`redactSensitiveText` 红队审计通过·TriRLC `e54068a` CTO ACCEPTED；附轻注：未登记自定义头 `-H "X-Custom-Token:..."` 候下窗随扩） |
