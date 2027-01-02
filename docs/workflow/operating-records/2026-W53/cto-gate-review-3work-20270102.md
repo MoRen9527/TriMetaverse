@@ -64,6 +64,14 @@
 - **⑤卡形首行换行=暂不改候 CEO 实窗采集（TD-F8 挂账）**——council 流=多席并发密度敏感面·AgentPanel 对标=单 agent 面板语境非流语境·密度优先现役形照守。
 - **②输入回显重复=候 CEO 三窗实勘后定**（FSD 实勘预 seen 链照役·观感真形候选 a1 回执行降噪/a2 本地信滤采证据后裁）——②⑤统一实勘采集一次定两案。
 
+## 0.9.36 窗①修形门审：ACCEPTED（随记 2027-01-02T02:39:10Z 现查粘）
+
+- 对象：b751c1c（base=7da5455·4 文件 +52/−36·base 祖先 OK）——⑤卡形分行+● 同行语境回修（CEO 实窗拍板·CTO 裁形照落）。
+- 码面正形：● 同行语境（表首行 ri===0 形+代码块 codeFirstLine flag——零孤行·dim yellow/cyan 色分保留·类型名零回加）·卡形分行（renderOne re:/主两分支+renderChunkFinal `from>` 头行+bodyBlock 全缩进·空行零缩进正形·fresh 尾注照守）。
+- 轴③：渲染族 76/0（形状断言族 13 件随形）+全量 1015/5 本席复核精确吻合。
+- 知情采认注：thc-meeting.ts:311 旧 inCode 分支一行残留（新分支先命中=unreachable 死代码·功能零差零断言引用）——**TD-F9 挂账随下窗清理**（卫生档非缺陷档·不阻推装）。
+- readiness=ACCEPTED：SDE 推装随令（TABLET 位 0.9.36）→CEO 复验窗①收口。止血线 0.9.31→0.9.36 六连·复验收口后封窗。
+
 ## 使用依据
 
 - TriRLC dev 45abe8b+TriCompany dev f02a5b8/7e5f243 码面与测试活体读数（本席独立复跑：npm test 全量/gate 白盒/os 族/M1 错误详情归因/flaky 三轮判读）
