@@ -181,6 +181,12 @@
 - **0.9.39 四件裁形全落**（TriRLC **57371e7**·P0 独占 0.9.39·IPD 骨架顺延 0.9.40·TCOS 零动）：①dispatchAction 恒发非空 body（body→objective→title 三级回落）②renderOne re: 分支补同文首行剥重（与普通分支同构）③acp-client.ts:99 body.trim()===subject.trim() 去重（防 daemon 单行信拼两遍喂模型）④白盒 BG1 协议对表真校验 mock+BG5 三路径契约（含 CEO 原句复现）+BG6 双分支零双文+CA-I3 acp 四态去重——定向 72/0+全量 1022/5 精确
 - 提审 CTO 快审（msg d313edec）+毕报 BOD（msg fed8b675）——候放行→SDE 推装 TABLET 位 0.9.39
 
+## 0.9.39 ACCEPTED 补记（2027-01-02 18:32:28 +0800 Hook 现查）
+
+- CTO 快审三轴全过 **ACCEPTED**（构成绿+生产码面零瑕疵+定向 72/0+全量 1022/5 独立复核精确·BG1 真校验 mock 认好形）——readiness 放行
+- 推装交接 SDE（TABLET 位 0.9.39·msg a1e89cd8·CTO 已同步 BOD 转）→CEO 窗①自然语言发信复测
+- **IPD 骨架窗预告接续 `0.9.40`**（§1731 勘正：三路由平行可选分支·路由内逐阶段完善——候 BOD/CTO 派工令开工）
+
 ## 技术债标记单
 | # | 面 | 债 | 级 | 偿还计划 |
 |---|---|---|---|---|
