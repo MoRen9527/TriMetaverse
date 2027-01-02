@@ -9490,3 +9490,8 @@
 - **CEO 观察「ste 已清空上下文」=发进去的 /clear 生效实锚**（verified=true 提交验证环过）。
 - **clear/stop 动作辨析（CEO 没看到停工令词面的原因）**：`thc seat clear` 发=**/clear 命令**（清上下文——CEO 所见吻合）；**停工令词面=stop 动作**（thc seat stop m-ste→发「〔停工令〕即刻收尾当前任务…」§1691 词面）——CEO 验停工令词面形需跑 stop——clear 验证已全过·stop 词面形候补验（CEO 选）。
 - 审计卷历史对照：SDE 探针三行（denied×2+零盲发中止形）+CEO 上次 token 缺拒——**fail-closed 全谱留痕**。
+## §一千七百二十·工⑥候选入池——seat-halt 组合动作（2027-01-02 10:48）
+
+- **CEO 裁**：「入候选清单，转小全排期」——**seat-halt**（stop＋clear 链式一次到位）——registry 可扩展架构首个新增动作实锚件（D-127 拿来主义+可扩展设计首战落地形）。
+- 派工形（msg 3796574f）：形=thc seat halt <seat>（stop 词面→/clear 链式）·权限沿用两级 ACL·审计三段留痕·优先级低候窗（不抢渲染/架构/闸勘修窗序）·版本形候+CTO（0.9.3x 沿 bump or 0.9.4x 架构窗新件）。
+- **registry 可扩展验证注**：CEO 00:08 补令「未来可扩展命令」→registry 形落码（工③）→首个扩展件候选入池（工⑥）——设计意图闭环实锚。
