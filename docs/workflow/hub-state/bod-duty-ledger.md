@@ -9813,3 +9813,13 @@
   ①**缺口 A 收敛勘正**（SDE 即刻覆写零码改·msg 62b0bb6b）：BINDING 收敛 2 条 `{"m-cos":"trimlc","m-duty-cos":"trimmc"}`·其余 13 域内席撤出；CANDIDATES=m-cos,m-duty-cos,r-cos,r-duty-cos（R 域未绑定前 422 明示退回零静默丢）；重启 tcos 双探针验真（m-cos→trimlc＋m-duty-cos→trimmc 经 outbox+duty-consumer 唤醒 sg m-duty-cos）——M 本地+M 服务两域路实锚全通。
   ②**缺口 B `'ceo'` 项=留作技术兜底不撤**：canonicalCallerKey('bod')→'ceo' 为既定归一真名·CEO 发 room 扇出必带 source_seat='ceo'·缺它即 100% 403（council_log 7572/7573/7580/7581 铁证）；roster 留 ceo→trimlc 仅技术兜底不改「CEO 不标位置」语义——**保留 6d42fcf·sg 推装照走不撤**。
   ③**TCOS→四域 COS 打通全景与排窗**：M 本地 m-cos→trimlc 已通✓／M 服务 m-duty-cos→trimmc 配置即通（本拍打通）／R 本地 r-cos（SOURCE✓/TARGET 缺·宿主与 daemon 归属待活体实勘）／R 服务 r-duty-cos→trirmc（SOURCE 缺+TARGET 缺·河源 TriRMC 8710 收信/puller/bridge 形态待活体实勘）——**开独立勘定窗「TCOS→R 域双 COS 打通+域 COS fallback」**（不抢 0.9.43 回合终态与 0.9.44 IPD 骨架）：活体实勘→一次落补 R 域双 COS 桥接名册白名单＋server.ts:841-885 补「未知 m-*→fallback m-cos／未知 r-*→fallback R 域 COS（保留原 to_seat 供域 COS 分发）」极简兜底路由。勘正段追加落卷 cto-council-notify-gaps-abc-ruling-20270102.md。
+## §一千七百八十三·四域通信正形拓扑——CEO 钉死正身（2027-01-02 20:24）
+
+```
+m-duty-cos <→ trimmc <-> tcos <-> trimlc <-> m-cos
+r-duty-cos <→ trirmc <-> tcos <-> trirlc <-> r-cos
+```
+
+- **正形语义**：四控制器各对接域 COS——M 服务域 `m-duty-cos↔trimmc`、M 本地域 `m-cos↔trimlc`、R 服务域 `r-duty-cos↔trirmc`、R 本地域 `r-cos↔trirlc`——四条腿全汇 tcos。
+- **勘正 §1782 现状表**：R 本地域 `r-cos` 归 **trirlc**（非 trirmc·此前「宿主与 daemon 归属待实勘」的靶标偏差勘正——与双控制器端口定性记忆吻合：8713=TriMLC=M 本地／8711=TriRLC=R 本地）。
+- **转 CTO**：R 域独立勘定窗靶标按此正形实勘——①trirlc 现役宿主与 daemon 活体+r-cos 席位归属（tcos↔trirlc↔r-cos 路）②trirmc 8710 活体+r-duty-cos 席位归属（tcos↔trirmc↔r-duty-cos 路）——四路各自桥接+名册/白名单对称补齐。
