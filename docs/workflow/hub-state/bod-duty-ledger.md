@@ -9823,3 +9823,7 @@ r-duty-cos <→ trirmc <-> tcos <-> trirlc <-> r-cos
 - **正形语义**：四控制器各对接域 COS——M 服务域 `m-duty-cos↔trimmc`、M 本地域 `m-cos↔trimlc`、R 服务域 `r-duty-cos↔trirmc`、R 本地域 `r-cos↔trirlc`——四条腿全汇 tcos。
 - **勘正 §1782 现状表**：R 本地域 `r-cos` 归 **trirlc**（非 trirmc·此前「宿主与 daemon 归属待实勘」的靶标偏差勘正——与双控制器端口定性记忆吻合：8713=TriMLC=M 本地／8711=TriRLC=R 本地）。
 - **转 CTO**：R 域独立勘定窗靶标按此正形实勘——①trirlc 现役宿主与 daemon 活体+r-cos 席位归属（tcos↔trirlc↔r-cos 路）②trirmc 8710 活体+r-duty-cos 席位归属（tcos↔trirmc↔r-duty-cos 路）——四路各自桥接+名册/白名单对称补齐。
+## §一千七百八十四·「都是先到 daemon」语义钉死＋0.9.43 回合终态提审（2027-01-02 20:25）
+
+- **CEO 补强**：「都是先到 daemon」——tcos 不直连任何席位，四条路一律先到目标域 daemon（trimmc/trimlc/trirmc/trirlc），由 daemon 唤醒/投递域 COS——§1783 拓扑语义补强随转 CTO（msg 3558dbd5·R 域勘定窗靶标同步勘正：r-cos↔trirlc 非 trirmc）。
+- **回合终态 A 一期 0.9.43 提审**（TriRLC 6f26b28·FSD 毕报+CTO 转呈）：独立纯模块 `thc-turn-state.ts`·四形（✓/⚠/无回复必显 ○〔含 0 activity 静默止链正交例外〕/0-activity 快回复免行）+静默看门狗（30s ⚠/120s ✗·静默非总时长·长活跃零误报·同静默段 ≤2 记·新活动即消·Windows 早醒自补排）+`.unref()`/`dispose()`+全经 `emitLine(...,true)`+TT-N3 色码+C 二期无缝换源缝——定向 **95/0**（TS-1~6）+全量 **1039/5 精确**——候 CTO ACCEPTED→SDE 推装 TABLET 0.9.43（IPD 骨架顺延 0.9.44）。
