@@ -111,6 +111,17 @@
 - **裁②（节流精化形）APPROVE**：`tool_call` 改按 `toolCallId` 去重（连续多工具逐条可见零吞并）；`agent_thought_chunk` 累积 `thoughtBuf`，首句或满 60 字 emit 一次，遇 `tool_call` 重置 `thoughtBuf` 允许下段思考再 emit（总限每轮对话思考最多 4 次防极端刷屏）；`tool_call_update` 仅 `failed` 补发。
 - **裁③（跨机另窗+TD-F14 硬前置）APPROVE**：三端仅放宽 `summary` 截断 80→180 字（零增删 wire 字段，100% 向前向后兼容），独立跨机窗不混 0.9.40/0.9.41。**TD-F14 硬前置**：推装前必核 TCOS `/srv/fleet/council-acp-tos` git lineage 并实抓一帧 `dsh 0.3.0-rc.4` 真 wire 验证 `rawInput`——改动必回流 `TriRLC` 源仓构建推装，禁只改运行副本致同源分叉覆写。
 
+## activity 跨仓窗双仓门审：ACCEPTED（2027-01-02T11:38:45Z / 19:38:45+08 现查粘）
+
+- **TD-F14 硬前置双闭合销项（卷 `5a5b4d4b8`）**：①TCOS `/srv/fleet/council-acp-tos` overlay 目录逐文件 sha256 与本机 `TriRLC` 比对零现场私改（唯一 17 行 diff 恰为 0.9.39 刚加的 6 行同文去重）；②`dsh 0.3.0-rc.4` 36 会话 zstd 解压实抓 958 条真实 `tool/call` wire 键形（`bash` 876 键 `['description','command']`、`read` 34 `['file_path']`、`grep` 15/`glob` 7 `['pattern']`）。
+- **仓① `TriRLC` dev `e54068a`（`0.9.41`·base `bf97877`·5 文件 `+384/−26`）ACCEPTED**：
+  - 生产码面全读 + D-46 脱敏红队自检过：`redactSensitiveText` 覆全族（URL userinfo / 带引号与无引号敏感 KV / 系统 auth 头 / CLI flags / `Bearer`/`Basic` / `sk-`/`ghp_`/`glpat-`/`xox-`），**先脱敏再截断**防跨边界半截漏掩且二次调用幂等（轻注：未登记自定义头 `-H "X-Custom-Token:..."` 随下窗可扩，不阻本门）；`summarizeThoughtText`(120 字) + `summarizeToolCall`（`Bash(cmd)`/`Read(path)`/`Grep(pattern)` 等双形态）；节流精化形（`toolCallId` 去重零吞并 + 思考首句/60 字 emit/遇工具 flush 短思考重置缓冲/每轮 4 次封顶 + `tool_call_update` 仅 `failed` 补发）；TUI 180 字对齐+滤旧占位 `'思考中'`。
+  - 轴③独立复核：`tsc --noEmit` 绿 + 定向三族 **119/0** + `npm test` 全量 **1031 pass / 5 fail 精确吻合**（=1027 基线 + AC-1~4 新 4；5 fail 全卷锚既有，零回归）。
+- **仓② `TriCompany` dev `efc7215`（commit hash 锚·base `814b4ed`·2 文件 `+75/−1`）ACCEPTED**：
+  - `src/os/server.ts:980` 纯 `.slice(0, 80)` → `.slice(0, 180)`，零增删 wire 字段，100% 向前向后兼容。
+  - 轴③独立复核：`tsc --noEmit` 绿 + `ws.test.mjs` **9/9**（含 `WS-7b`）+ `os` 族 `210/4`（M1 卷锚既有；3 并发 flaky 单跑 `ws.test` 9/0 + `workflow-plane.test` 17/0 全绿坐实，零回归）。
+- **readiness=ACCEPTED·放行 SDE 三端协同推装**：TCOS `/srv/fleet/council-acp-tos`（从 `TriRLC` 源仓构建同步+重启 `council-acp-{cos,coo}.service`）+ TCOS `TriCompany`（`efc7215` rebuild+重启 `tcos`）+ TABLET 位 `thc 0.9.41`。IPD 骨架窗顺延 `0.9.42`。
+
 ## 使用依据
 
 - TriRLC dev 45abe8b+TriCompany dev f02a5b8/7e5f243 码面与测试活体读数（本席独立复跑：npm test 全量/gate 白盒/os 族/M1 错误详情归因/flaky 三轮判读）
