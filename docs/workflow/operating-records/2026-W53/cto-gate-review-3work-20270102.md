@@ -136,6 +136,17 @@
 - **技术面路线**：采 **先 A 后 C**——一期候选 A（单仓 `TriRLC` 零改协议：per-seat 状态机 + 流内 `✓/⚠/○/✗` 收束行 + 30s/120s 静默看门狗），二期按需升候选 C（跨仓接 `council-acp` 精确 `stopReason`/`elapsedMs`/`failCount` 无缝换数据源）。
 - **一期 A 四条架构硬约束**：①状态机独立纯函数模块（如 `thc-turn-state.ts`）；②看门狗定时器必 `.unref()`（防阻 `/quit`）且在 `rl.on('close')` 与席位收束时必 `clearTimeout` 防泄漏；③全部输出走 `emitLine(..., true)` 零光标争抢；④色码严守 TT-N3 两档亮度白名单。产品符号/文案/阈值待 CPO 会签定稿后落码；CPO 未签前 FSD 优先推 IPD 骨架窗 `0.9.43`。
 
+## 0.9.43 回合终态指示 A 一期门审：ACCEPTED（2027-01-02T12:25:59Z / 20:26:00+08 现查粘）
+
+- **对象**：`TriRLC` dev `6f26b28`（base=`9efa919`·祖先断言 OK·4 文件 `+738/−4`），占 `0.9.43`（IPD 骨架窗顺延 `0.9.44`）。
+- **生产码面全读绿**：
+  - 独立纯模块 `src/cli/thc-turn-state.ts`（358 行·零 stdout 副作用）+ `src/cli/thc-meeting-tui.ts`（26 行薄接线）。
+  - **CTO 四硬约束全落**：①独立纯函数模块；②全部看门狗定时器强制 `.unref()` + `onMessage`/`onChunkDone`/`onExplicitTurnEnd`/`dispose()` 全清 + `rl.on('close')` 必调 `dispose()` + Windows `setTimeout` 1ms 早醒按剩余时长自补排与迟到越过 `abortMs` 直升 `✗` 封顶防连吐；③全部同步收束行与异步 `onWatchdog` 经 `emitLine(..., true)` 保 `❯ ` 缓冲，空分支补 `showPrompt()`；④色码仅 `32m/33m/31m/2m/0m` 严守 TT-N3 两档白名单 + TUI 零新增 ANSI 字面守 TT-C3。
+  - **双向到达序幂等核验**：`council_message` 先到 `onMessage` 收束后，`chunk done(hasBody=true)` 返回 `null` 不双行；反向 `chunk done(hasBody=true)` 先到收束后，`council_message` `onMessage` 返回 `null` 同样不双行。
+  - **CPO `45f30e106` §三四判据全对表**：四形（`✓`/`⚠`/无回复必显 `○`〔含 0-activity 静默止链正交例外〕/0-activity 快回复免行）+ 30s/120s 静默看门狗（带 `末活动 Xs 前` 锚，长活跃工具链零误报）+ 两空格单行视觉统一 + C 二期 `onExplicitTurnEnd` 无缝换源缝。
+- **轴③独立复核**：`tsc --noEmit` 绿 + 定向 `thc-turn-state.test.ts`+`thc-meeting-tui.test.ts` **46/0 绿** + `npm test` 全量 **1039 pass / 5 fail 精确吻合**（=1033 基线+TS 6；5 fail 全卷锚既有，零回归）。
+- **readiness=ACCEPTED**：放行 SDE 推装 TABLET 位 `thc 0.9.43` 供 CEO 实窗验收。
+
 ## 使用依据
 
 - TriRLC dev 45abe8b+TriCompany dev f02a5b8/7e5f243 码面与测试活体读数（本席独立复跑：npm test 全量/gate 白盒/os 族/M1 错误详情归因/flaky 三轮判读）

@@ -53,6 +53,17 @@
   - 现状实锚：M 本地 `m-cos`→`trimlc`（已通 ✓）；M 服务域 `m-duty-cos`→`trimmc`（本拍收敛即通）；R 本地 `r-cos`（TriMMC `SOURCE` ✓/`TARGET` 缺，宿主待活体勘）；R 服务域 `r-duty-cos`→`trirmc`（TriMMC `SOURCE` 缺+`TARGET` 缺，河源 TriRMC 8710 收信/puller/bridge 待活体勘）。
   - 排窗：开独立勘定窗「TCOS→R 域双 COS 打通 + 域 COS fallback」（不抢 `0.9.43` 回合终态与 `0.9.44` IPD 骨架）——①活体优先实勘河源 TriRMC 8710 与 R 本地 `r-cos` 现役态；②勘毕统一落两件：补齐 R 域双 COS 桥接与名册/白名单 + `TriCompany/src/os/server.ts:841-885` 补未知 `m-*`→fallback `m-cos` / 未知 `r-*`→fallback R 域 COS 极简兜底路由（保留原 `to_seat` 供域 COS 分发）。
 
+## 六、§1783 四域正形拓扑与「先到 daemon」原则勘正段（2027-01-02T12:25:59Z / 20:26:00+08 现查粘·历史段冻结、本段勘正生效）
+
+- **令源**：CEO §1783 亲定四域正形拓扑 +「都是先到 daemon」原则（TCOS 不直连任何席位，一律先到目标域 daemon，由 daemon 唤醒/投递本域 COS）：
+  - `m-duty-cos <→ trimmc <-> tcos <-> trimlc <-> m-cos`
+  - `r-duty-cos <→ trirmc <-> tcos <-> trirlc <-> r-cos`
+- **CTO 自领靶标勘正**：§五现状表对 R 域靶标标注偏差现正式勘正——钉死 **`r-cos`→`trirlc`**（非 `trirmc`）、**`r-duty-cos`→`trirmc`**。
+- **R 域独立勘定窗正形靶标**：
+  1. `tcos ↔ trirlc ↔ r-cos`：活体实勘 `trirlc` 现役宿主/daemon 与 `r-cos` 归属及投递唤醒接口；
+  2. `tcos ↔ trirmc (8710) ↔ r-duty-cos`：活体实勘河源 TriRMC 8710 收信/puller/bridge 形态；
+  3. 同窗补齐 `TriCompany/src/os/server.ts:841-885` 未知席位 fallback 域 COS 兜底路由（未知 `m-*`→`m-cos`、未知 `r-*`→R 域 COS，保留原 `to_seat` 供域 COS 分发），不抢 `0.9.43` 推装与 `0.9.44` IPD 骨架队列。
+
 ## 使用依据
 
 - `TriCompany/src/os/server.ts:240-279, 806-885`
