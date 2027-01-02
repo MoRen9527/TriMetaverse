@@ -9721,3 +9721,7 @@
 ## §一千七百六十五·FSD activity 跨仓收讫开工前置勘定（2027-01-02 19:27）
 
 - FSD 收讫三点裁定（D-46 脱敏一票否决硬门+TD-F14 硬前置）——只读勘明 TCOS `/srv/fleet/council-acp-tos` git lineage＋启动形＋`dsh 0.3.0-rc.4` wire 实证，勘毕出跨仓落码——不抢 0.9.40 推装。两喜并报（0.9.40 放行+双闸收针）同 §1763/§1764 采录。
+## §一千七百六十六·0.9.40 推装毕三探针全绿——候 CEO 实窗验收（2027-01-02 19:28）
+
+- **SDE 0.9.40 装毕**（1min 收针·sde-0939·d3168ad85）——三探针：①--version=0.9.40 ②自回显单行回执族在装（formatSelfMessageReceipt×3+✓ 已发送×2+selfViewOpts×6+EAW truncateDisplayWidth 40 列×2·五入口同构）③activity 清行首 ❯（emitLine×13+formatPromptClearPrefix×2）——依赖零漂移·wire POST body 零动·回滚锚 0.9.39。
+- **候 CEO 实窗验收**：自回显单行回执（含 40 列预览兜底·正文零重显）＋activity 行无 `❯` 前缀——IPD 骨架 0.9.41 候令。
