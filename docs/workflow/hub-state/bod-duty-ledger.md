@@ -9681,3 +9681,7 @@
   ②**思考/工具内容仍未打出**（还是「思考中…」「bash」占位词——0.9.38 thinking 摘要展开探针在装但实窗无内容——**嫌疑=数据面缺内容**：council_activity 事件可能只有相位词无思考摘要/工具命令字段——需勘 daemon→server→TUI 全链，不只渲染器）
   ③**回显重复产品用意**（CEO 问「❯ 输入行＋ceo> [新] 回显行两处显示同句的意义」——候产品裁形：保留完整史 vs 已发送一行）
 - **m-cos 通路未通确认（CEO 判断对）**：你的消息进房→c-duty-cos 在处理→发 m-cos 走 TriMLC 桥（internal/v1/agents）跌穿 fork3——**没走 seat-wake**——④窗双闸（FSD 已开工）修形标的。另 c-duty-coo 实测 m-cos 最后房间出现=12-30（交互席不 poll 房间·靠唤醒——桥修好唤醒即达）。
+## §一千七百五十七·FSD 双闸落码毕（提审收尾中）＋activity 初判线索（2027-01-02 19:10）
+
+- **TriMLC 防御闸双件落码毕·定向 12/12 绿**——全量 7 fail stash 独立归因+commit+提审 CTO 收尾中（~2min）。
+- **activity 两件初判线索**（收口双闸即切实勘）：`acp-client.ts:122` **thinking 硬编码 `'思考中'`**＋tool_call 仅取 title 40 字截断——CEO 实窗「思考中…」「bash」占位词的根因候选直击（待全链实勘定谳出方案呈裁）。
