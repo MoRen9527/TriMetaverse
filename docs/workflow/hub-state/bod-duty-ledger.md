@@ -9459,3 +9459,7 @@
 - **A 面三条先例（架构定型增量）**：①gomuks bouncer 形（backend/多前端分离·backend 可作 remote server·与 WebSocket transport 同构）＋weechat-headless relay 形＋scli daemon 前置形=**三条成熟路径可抄**（D-127①结论=方案可抄无需自证）②slack-term 协议耦合死亡完整样本（反面教材）③discordo 自带 goldmark v2+chroma 管线（与卷 B 可对表）。
 - **转达四发**：CTO（**定型窗件齐**——三卷+磨锐 v1.1 全齐·msg 9dc9f671）＋PM（磨锐 DISCOVERY 段输入三卷全齐·msg 51b5a93e）＋CMO 回执（B/C 已毕·零补流转裁·分收照准·msg 9032191a）＋CAO（time-gate RE_CMD_DATE 反引号误拦附带发现·候知悉·msg 0a070e7d）。
 - **IPD full 主线现势**：磨锐段门齐（§1710）＋discovery 三面全毕＋**CTO 架构定型窗件齐候专窗**——CEO 三窗复测窗①⑤候 CTO 裁形（§1711）并行。
+## §一千七百一十三·闸误拦面 CAO 两轨裁·CTO 转呈毕·CMO 节点闭环（2027-01-02 10:31）
+
+- **CAO 闸裁量两轨并行**：①席位侧惯例即刻照守（闸零改·成本零·CAO 自报两犯实锚=FUZZY-TS 拦+key_id 模板串拦——**误拦四锚实证齐**：CMO 两连拒+CAO 两犯）②闸词面配对勘正=挂账候选——**转 CTO 随窗**（msg d95015a3·gate-script-change 纪律照守·与渲染工⑤窗并行候选）。
+- **CMO A 面节点闭环**（零待办·checkpoint 948eeee64）——卷 C 中栏回填若需 A 面数据对接随时接（六栏表+复现命令族可直接引用）——「B/C 候派」建议作废更正（b0778c198 正形）。
