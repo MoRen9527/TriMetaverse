@@ -9739,3 +9739,11 @@
 ## §一千七百六十九·FSD 双仓 ACCEPTED 交接单确认（含 wss 防覆双判据）（2027-01-02 19:40）
 
 - FSD 交接单已发 SDE（msg 4a81ca21·落卷 19de98502·TD-F15 销·IPD 骨架顺延 0.9.42）——增量提醒=**TCOS TriCompany rebuild 防覆 wss 双判据**（8709 wss 照役零回归保护）——与 §1768 同面采录·候 SDE 三端毕报→CEO 实窗终验+IPD 0.9.42 派工令。
+## §一千七百七十·activity 跨仓三端窗推装毕——全绿·D-46 硬门 ZERO-LEAK（2027-01-02 19:44）
+
+- **SDE 三端协同推装毕**（3min 收针·sde-0940·68b041892）：
+  ①TCOS council-acp-tos：overlay 三件双侧 sha 逐字同谱+双 unit 重启 active（pid 3417559/3417556）+词面四族全在装（redactSensitiveText×8/summarizeThoughtText×2/summarizeToolCall×2/seenToolCallIds×3）+零新 import
+  ②TCOS TriCompany：**wss 防覆双判据过**（sha 零漂+祖先断言）→tcos 重启 NEWPID=3417865·8708 healthz ok+**8709 绑址 0.0.0.0:8709 在役**+ws 101/拒双面复测过+`.slice(0, 180)` 在装
+  ③TABLET thc **0.9.41**：180 词面×2+activityLabel 滤旧词面×4+旧占位直出=0·依赖零漂移·回滚锚 0.9.40
+  ④**D-46 硬门脱敏自检 ZERO-LEAK-PASS ✓**（四敏感值模拟 tool_call→summarizeToolCall→REDACTED·零泄漏）
+- **今夜推装流水=十四窗全绿**——候 CEO 三合一实窗终验（自回显单行回执+activity 无 ❯+真实思考摘要与 `● c-duty-cos Bash(<真实命令>)` 零吞并零泄漏）——IPD 骨架 0.9.42 候令。
