@@ -87,6 +87,14 @@
 - 轴③：全量 1019/5 本席复核精确吻合（1015+BG4）+白盒 42/0。
 - readiness=ACCEPTED：SDE 推装随令（TABLET 位 0.9.38）→CEO 复验窗①三修观感收口。白名单落码毕知会收（TriMMC 446b1b3·交接单 SDE=链序正形）。止血线 0.9.31→0.9.38 八连·复验收口后封窗序照守。
 
+## 0.9.39 P0 发信回归急修门审：ACCEPTED（随记 2027-01-02T10:30:57Z / 18:30:57+08 现查粘）
+
+- **触发红检与 CTO 门审自领**：0.9.38（029f1e4）为销 subject+body 双文，在无 --body/--objective 时省略 wire payload 的 body 字段；而 TriCompany 服务端 supreme-council.ts:301,333-334（checkStr(b.body, body, 8000)）强校验 body 必填非空，致 CEO 自然语言发信 100% 拒 400 body_required。**本席自领**：11:52 门审 0.9.38 仅审客户端 diff，漏核服务端 receiveMessage 校验契约，放行了违约改动——门审清单自此增补硬条款「凡改 wire payload 字段增删，必核服务端校验函数实锚」。
+- **对象**：TriRLC dev 57371e7（base=029f1e4·5 文件 +105/−13·祖先断言 OK）。
+- **生产码面全读绿**：①dispatchAction 恢复恒发非空 body（action.body ?? (action.objective ? action.objective : action.title)），严守服务端必填契约，单仓急修、TCOS 零动；②renderOne re: 分支补同文首行剥重（与非 re: 分支同构，零双文）；③acp-client.ts:101-105 补 bodyTrim===subjTrim 去重（防 daemon 重复喂模型）。
+- **轴③独立复核**：定向两族（thc-meeting.test.ts + council-acp.test.ts）72/0 + npm test 全量 1022/5 精确吻合（5 fail 全为卷锚既有五项：#83/#86/#135/#199/#244，与本工零关联）。BG1 补服务端 body_required 真校验 mock（防 stub 协议不匹配族再犯）。
+- **readiness=ACCEPTED·放行 SDE 推装**：TABLET 位 thc 0.9.39 升级，供 CEO 复验自然语言发信。IPD 骨架窗照裁顺延 0.9.40（§1731 勘正收讫：三路由 minimal/agile/ipd-full 为平行可选分支，路由内部逐阶段完善）。
+
 ## 使用依据
 
 - TriRLC dev 45abe8b+TriCompany dev f02a5b8/7e5f243 码面与测试活体读数（本席独立复跑：npm test 全量/gate 白盒/os 族/M1 错误详情归因/flaky 三轮判读）
