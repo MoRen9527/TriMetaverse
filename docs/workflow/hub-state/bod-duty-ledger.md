@@ -9660,3 +9660,10 @@
 - **二、④ MLC dispatch 桥三度截胡根因（+D-125 红线预警）**：app.ts:2761-2808 查 seats-mresidents.json 仅 4 席全 mode:"fork"（无 m-cos 零 resident）→residentRoute 恒 null→100% 跌穿至 sendClaudeMessage() 硬编码 `--fork-session`；15 席全为 kind:"interactive" 非 keeper stream-json 子进程。
   - **红线预警**：**严禁把 m-cos 盲写入 seats-mresidents.json 设 resident**——keeper 会再拉起第二个 m-cos 与活体交互席撞成 **D-125 双写冲突**！
   - **④修形裁**：①app.ts 对 interactive 且无 keeper resident 席位默认 fail-closed 禁静默 --fork-session（除非显式 allowFork:true），返回明确错误/引导本机交互唤醒通道（或待 B8-3 迁移清旧后切 resident）②TCOS_ESCALATED 直达通道（保留设计）与 /tasks/:id/close 404 续勘并入④方案定稿（msg 4848ee37·不抢 0.9.40 队列）。
+## §一千七百五十四·FSD 防御闸开工＋并入件②预勘双实锚（2027-01-02 18:56）
+
+- **FSD 双闸收讫开工**（独立于 TriRLC 0.9.40 不抢队列）：闸 A（session-bridge TEMP/TMP 消毒 fail-closed）＋闸 B（app.ts interactive 席无 resident 默认 409 fail-closed 禁静默 fork·仅显式 allowFork:true·红线严守不动 seats-mresidents.json）。
+- **并入件②预勘双实锚**：
+  ① **`/tasks/:id/close` 404 根因=路径缺 `/v1/` 前缀**（server.ts:401 唯一正形路由 `/v1/tasks/:id/close`+board 鉴权·无 `/v1` 必 404）——**非端点不存在**（COS 四向探全无前缀路径）。
+  ② **TCOS_ESCALATED 真实源头勘正**：task-supervisor.ts:160→trilc-executor→TriMLC `/internal/v1/agents/:id/message`——**escalated 轮本就也走桥跌穿 fork 非直达正身**（§1742「escalated 直达正身」读数系 fork 自报走样）——**真正直达正身通道=SendMessage/seat-wake-watcher（保留不拆）**。
+- 落码+白盒+TriMLC 全量回归后提审 CTO。
