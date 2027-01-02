@@ -9783,3 +9783,6 @@
   - **缺口 A**：SDE 向 TCOS tcos.env 注入紧凑 JSON（禁外层单引号·进程内 JSON.parse 验值）——BINDING 绑定 **16 席**（13 M 面本机席+ceo/bod/coo）全指 `"trimlc"`（不含 c-duty-* 值席·与 TriMMC TARGET_SEAT_ROSTER trimlc 集 1:1 对齐）+CANDIDATES 同键集逗号串——配毕值席发信单端点零新增密钥面
   - **缺口 B**：FSD 落码小件=TriMMC outbox.ts SOURCE_SEAT_WHITELIST_DEFAULT 补 `'ceo'`（十→十一席留 bod 兼容）+**TARGET_SEAT_ROSTER 同步补 `'ceo':{daemon:'trimlc'}`**（提前堵死值席回信 to_seat='ceo' 时 400 unknown_target_seat 暗坑）+SDE 核对 sg env 覆写若设同步补 ceo 后 rebuild 重启 8712（msg a6f95c77）
   - **缺口 C**：准——SDE 从 TCOS_CALLER_TOKENS m-cos 条目独立分发至本机 m-cos 专用 env（D-46 零会话面值暴露·msg 941483d1）
+## §一千七百七十七·FSD 双件收讫自调度（2027-01-02 20:07）
+
+- FSD 收讫自调度序：先缺口 B 小件（TriMMC 两处补 `'ceo'`+白盒→提审 CTO→SDE 核 env 推装 sg 8712），随即回合终态 A 一期（独立纯模块 `thc-turn-state.ts`·暂占 `0.9.43`·IPD 骨架顺延 `0.9.44` 候 CTO 裁·CPO 三钉点+CTO 四硬约束全照守）——0.9.42 已交接 SDE。
