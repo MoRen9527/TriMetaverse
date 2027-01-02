@@ -9630,3 +9630,9 @@
 
 - **FSD 根因直击**（收讫即勘）：0.9.38 发信侧 objective 空→wire 零 body 字段→server body_required 拒——**BG1 mock fetch 200 掩盖 server 校验面=stub 协议不匹配家族实锚**（qa-bd-stub-protocol-mismatch 记忆族复发——stub 未模拟 server 校验条件）。
 - 修形方向=发信侧 body 回落 title（wire 恒非空）+渲染侧剥首行照守（单文渲染不回退）——先勘 server body_required 精确校验条件→修形→白盒补真校验断言→提审——版本号序（IPD 占位 0.9.39）候 CTO 裁。
+## §一千七百四十八·CTO 红检四裁——根因独立查实+门审自领+0.9.39 独占先发（2027-01-02 18:27）
+
+- **①语义勘正收讫**：`thc ipd` 落码按 `--route <minimal|agile|ipd-full>` 平行分支形·路由内逐阶段打磨——§1731 串行表述勘正。
+- **②根因独立查实+门审自领**：铁证=TriCompany supreme-council.ts:301,333-334 `checkStr(b.body,'body',8000)` 强校验 body 必填非空——0.9.38 自然语言发信省略 body 100% 触发 400——**CTO 门审自领**：11:52 门审仅审客户端 diff 漏核 server receiveMessage 契约——门审清单补「**wire 字段增删必核 server 校验函数**」（自领一笔·正向质量实锚）。
+- **③急修裁形**（已发 FSD·单仓 TriRLC·TCOS 零动）：dispatchAction 恒传非空 body＋renderOne re: 分支补同文剥重（与非 re: 同构）＋acp-client.ts:99 body===subject 去重（防 daemon 喂两遍）＋白盒端到端契约案。
+- **④版本号序**：**0.9.39=P0 急修独占先发**（阻断级回归独立版本+独立回滚粒度·门审即推装）——**IPD minimal 骨架窗顺延 0.9.40**（不与 P0 急修混窗）。
