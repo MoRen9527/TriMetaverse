@@ -9718,3 +9718,6 @@
 
 - **TriRLC 0.9.40 ACCEPTED 放行**（bf97877·三轴全过·wire payload 100% 零动·EAW truncateDisplayWidth 40 列·四入口同构单行回执·定向 87/0+全量 1027/5 精确·IPD 骨架顺延 0.9.41）——**SDE 推装派**（msg f76d9b77·三探针+回滚锚 0.9.39）→推装毕 CEO 实窗验收。
 - **activity 跨仓方案三点 APPROVE**（ce34e27b9·另窗跨机协同·转 FSD msg a02065fd）：①数据提取+格式化（summarizeThoughtText 120 字+summarizeToolCall Bash(cmd) 形·**D-46 强制硬门**：敏感参数全族脱敏替 `[REDACTED]`·白盒必测）②节流精化（tool_call 按 toolCallId 去重零吞并·thought 首句或 60 字 emit·遇 tool_call 重置缓冲·每轮限 4 次·tool_call_update 仅 failed 补发）③跨机跨仓另窗（三端 summary 80→180 零增删 wire 字段 100% 兼容·**TD-F14 硬前置**：勘 council-acp-tos lineage+实抓一帧 dsh 真 wire 验 rawInput——改动必回流源仓禁只改运行目录）——不抢 0.9.40 推装。
+## §一千七百六十五·FSD activity 跨仓收讫开工前置勘定（2027-01-02 19:27）
+
+- FSD 收讫三点裁定（D-46 脱敏一票否决硬门+TD-F14 硬前置）——只读勘明 TCOS `/srv/fleet/council-acp-tos` git lineage＋启动形＋`dsh 0.3.0-rc.4` wire 实证，勘毕出跨仓落码——不抢 0.9.40 推装。两喜并报（0.9.40 放行+双闸收针）同 §1763/§1764 采录。
