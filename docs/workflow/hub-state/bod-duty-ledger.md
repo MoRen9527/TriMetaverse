@@ -9704,3 +9704,8 @@
 - **CTO 双闸 ACCEPTED**（TriMLC cc9fa7e·三轴全过·tsc 绿+定向 12/12+全量 837/8 含 #162 flaky 单跑 32/0+7 fail 既有归因零回归·D-125 红线零触 seats-mresidents.json）——并入件②实勘采认（/tasks/:id/close 404=缺 /v1/ 前缀·server.ts:422 行号勘正；直达通道完整保留）——门审卷 cto-mlc-dispatch-fork-env-ruling-20270102.md。
 - **SDE 推装派**（msg 65960d4d）：TriMLC rebuild+纪律重启 8713（ps1 毒 env §1755 已修毕零重做）+双探针（TEMP 无字面+POST /internal/v1/agents/m-cos/message→409 interactive_seat_fork_denied）+三断言——毕报 BOD 知会 CEO 双闸闭环。
 - **task 546d1a51 收执承录**（fork4 知会·1798888658873）：**m-cos 已收状态正常**（CEO 18:46 复测消息经 fork3 截胡+nudge be519ca4 round=1 11:17Z 补达正身——链路终闭环）——/v1 三端点正形全在实锚（heartbeat+submit+close）——BOD 代 close 四试 403（board_member_unauthorized·鉴权面在 board-store.js——候值席链凭 token 代 close·outcome=acknowledged）。
+## §一千七百六十二·FSD 三线收口——0.9.40 提审+双闸交接+activity 内容根因破案（2027-01-02 19:24）
+
+- **一、TriRLC 0.9.40 呈现窗落码提审**（bf97877·IPD 骨架顺延 0.9.41）：①自回显 b 形+预览兜底（EAW displayWidth 40 全角列·五入口同构·单行回执·wire POST 全文零变·他席零变）②**activity ❯ 前缀 bug 根治**（异步写屏 out() 未清当前行残留 ❯——formatPromptClearPrefix+emitLine 全出口清行首+rl.prompt(true) 重绘含保留未提交缓冲）——定向 87/0（SR-1~5 覆四判据+四预注）+全量 1027/5 精确——候 CTO 门审→SDE 推装。
+- **二、TriMLC 双闸 ACCEPTED 已交接 SDE**（并入件②闭合 761a575c2）。
+- **三、activity 内容缺位全链勘定闭合（破案·ce34e27b9·survey-and-plan.md 已呈 CTO 候裁）**：**一句话根因=不是 dsh 没发——TCOS 现役 dsh 0.3.0-rc.4 已完整下发思考正文（agent_thought_chunk.content.text）与完整工具参数（tool_call.rawInput）——是 TCOS `/srv/fleet/council-acp-tos`（acp-client.ts:118-130）主动把两者都扔了**（硬编码「思考中」·只取工具名 title 如 "bash"·同相位节流吞连续第 2 个起全部工具调用）+server/TUI 两处 80 字截断过窄——跨仓方案（TCOS council-acp-tos+TriCompany/server.ts+TABLET TriRLC TUI 三端·含 D-46 rawInput 敏感参数脱敏硬门 TD-F15）候 CTO 裁后另窗跨机落码。
