@@ -174,6 +174,13 @@
 - **三件复核结论**：①EACCES=属主面非功能面（lock 零变）——follow-up 候窗挂账（与 TD-F10 封窗清并·低）②tsc 双错=**sg 环境面类型漂移实锚**（本机 tsc 实测仅 session-bridge 一错·cron/routes 错本机零现+行号差=两机源码不同态实锚——发射等价成立：源码未变+类型面编译时错+运行时零新增错实证）——挂账随 lineage 整窗收敛 ③cron 判别窗=文件态持久实锚（重启零清零·判别窗干净）——通道恢复后 job 执行拍两向候勘
 - 复核毕报 BOD（msg bc0c96eb）——挂账两项随 lineage 整窗债并池
 
+## 0.9.39 P0 红检急修轮（2027-01-02 18:30:36 +0800·date 现查原样粘贴·body_required 回归）
+
+- **根因双实锚**：①supreme-council.ts:301,333-334 `checkStr(b.body,'body',8000)` 强校验 body 必填非空——0.9.38 dispatchAction 省略 body 违约致自然语言发信被拒 body_required（CEO 18:25 实测红检）②BG1 mock fetch 200 掩盖 server 校验=**stub 协议不匹配家族再犯**（CTO 门审自领漏核 server 契约一笔）
+- **勘定盲区副产物**：grep `body_required` 全仓零命中=错误串动态拼 `${field}_required`——grep 静态字面漏动态拼串族（教训录）
+- **0.9.39 四件裁形全落**（TriRLC **57371e7**·P0 独占 0.9.39·IPD 骨架顺延 0.9.40·TCOS 零动）：①dispatchAction 恒发非空 body（body→objective→title 三级回落）②renderOne re: 分支补同文首行剥重（与普通分支同构）③acp-client.ts:99 body.trim()===subject.trim() 去重（防 daemon 单行信拼两遍喂模型）④白盒 BG1 协议对表真校验 mock+BG5 三路径契约（含 CEO 原句复现）+BG6 双分支零双文+CA-I3 acp 四态去重——定向 72/0+全量 1022/5 精确
+- 提审 CTO 快审（msg d313edec）+毕报 BOD（msg fed8b675）——候放行→SDE 推装 TABLET 位 0.9.39
+
 ## 技术债标记单
 | # | 面 | 债 | 级 | 偿还计划 |
 |---|---|---|---|---|
