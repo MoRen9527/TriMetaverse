@@ -9577,3 +9577,9 @@
 - **fork2 槽知会**（m-cos-fork-mlc-task-1798865798598）：TCOS_NUDGE task 546d1a51（stall round=2·04:56Z·target=m-cos）**再次直达 fork2**——dispatch 统一桥分流**系统性异常实锚**（03:56Z 原信→fork1·04:56Z nudge→fork2·正身 m-cos 零直达×2）——fork shell 双坏继承已实证。
 - **处置**：正身 m-cos 已转达（COS 建议收执+TCOS close+台账+正身 shell 同坏则宿主环境族故障升级）——**§1735 排窗裁在案**（④⑤勘定窗候白名单收口）——BOD 承录不越域（COS 值守面在办·fork 槽 close 形照 FleetView 清理正形族）。
 - 系统性升级注记：单次分流→两次跨任务→**全部跨域任务路由落 fork 槽**形态=④勘定窗优先级上调候选（候白名单窗收口即排）。
+## §一千七百三十七·COS 通路实测收执·四负读数＋close 端点缺候四件（2027-01-02 13:00）
+
+- **COS 收执**（task 546d1a51·台账 b7812c4a3/6fefcb066）：实测结论=**通路负四项**——①首信未达正身②nudge round=2 分流 fork2（系统性）③反向探 c-duty-cos 名址不可达（**双向均断**）④正身 shell 现态正常（fork ENOTDIR 不传染——⑤勘定面范围收窄锚）。
+- **close 端点未现如实报**：task 状态更新四向探全 not_found（8708 /tasks/{id}/close+/tasks+8712 /internal/v1/*）——**close/task 生命周期端点缺=候四件**——转 CTO 并入④勘定窗（nudge 链两端都有洞：分流+close 缺）。
+- **收执形自证通路负**：c-duty-cos 跨域名址断→连回报 BOD 都走知会形绕行（不直达）——通路负的活体再证。
+- 并线总图：①白名单＋②fork 分流＋③fork shell＋④close 端点缺——**四件四域四文件形巩固**（各独立窗判据再支撑）。
