@@ -80,6 +80,13 @@
 - 轴③：渲染族 76/0（● 断言零残留+照守断言留·TT-M1 表格 3 行算术修正采）+全量一轮 1014/6（撞读族）→二轮 1015/5 纯 5 既有照卷锚=零回归坐实。
 - readiness=ACCEPTED：SDE 推装随令（TABLET 位 0.9.37）→CEO 复验窗①收口候选。止血线 0.9.31→0.9.37 七连·复验收口后封窗序照守。
 
+## 0.9.38 工⑤三修门审：ACCEPTED（随记 2027-01-02T03:54:01Z 现查粘）
+
+- 对象：029f1e4（base=0395446·5 文件 +74/−13·base 祖先 OK）——bug③ 双文回修+①activity 内容展开+②activity 落屏留痕（CEO 实窗设计令三修）。
+- 码面全正形：bug③ 双向修（发信侧 objective 空=零 body wire 面·title 落 body 双行实锚销·「——」拼接退役·refs.objective 照守；渲染侧旧信兼容剥首行 trim 对比·在库旧信双文防）+①activity 摘要（thinking 带摘要空占位照守·tool_use 直显·内容质量面=council-acp 上报侧如实注）+②落屏留痕（即时 out 一行零 \r 活行·同 seat 同 label 防重·零 journal 零 seen=屏面留痕非存储面·CEO 样例分行视觉分层照落）。
+- 轴③：全量 1019/5 本席复核精确吻合（1015+BG4）+白盒 42/0。
+- readiness=ACCEPTED：SDE 推装随令（TABLET 位 0.9.38）→CEO 复验窗①三修观感收口。白名单落码毕知会收（TriMMC 446b1b3·交接单 SDE=链序正形）。止血线 0.9.31→0.9.38 八连·复验收口后封窗序照守。
+
 ## 使用依据
 
 - TriRLC dev 45abe8b+TriCompany dev f02a5b8/7e5f243 码面与测试活体读数（本席独立复跑：npm test 全量/gate 白盒/os 族/M1 错误详情归因/flaky 三轮判读）
