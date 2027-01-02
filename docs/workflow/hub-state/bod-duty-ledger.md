@@ -9667,3 +9667,9 @@
   ① **`/tasks/:id/close` 404 根因=路径缺 `/v1/` 前缀**（server.ts:401 唯一正形路由 `/v1/tasks/:id/close`+board 鉴权·无 `/v1` 必 404）——**非端点不存在**（COS 四向探全无前缀路径）。
   ② **TCOS_ESCALATED 真实源头勘正**：task-supervisor.ts:160→trilc-executor→TriMLC `/internal/v1/agents/:id/message`——**escalated 轮本就也走桥跌穿 fork 非直达正身**（§1742「escalated 直达正身」读数系 fork 自报走样）——**真正直达正身通道=SendMessage/seat-wake-watcher（保留不拆）**。
 - 落码+白盒+TriMLC 全量回归后提审 CTO。
+## §一千七百五十五·8713 毒 env 急修毕——三断言全绿·纪律重启零裸杀（2027-01-02 19:03）
+
+- **SDE 急修毕**（sde-0937·a11cfa6fe）：①字节级手术（Latin-1 往返·非 ASCII 零触碰·D-09 乱码防线）——L15/46/47 单引号→双引号+fail-closed 门插桩（含 `$env:` 字面即 FATAL+exit 2 拒启）——PS 5.1 Parser 0 错+毒形残面 0·备份 bak-20270102-prequotefix。
+- **纪律重启链**（禁裸杀照守）：血统自查→双 watchdog 先拆→/shutdown 200 优雅停→PORT-FREE→/run 冷启→NEWPID=37492（18:56:31）→双 watchdog 复役——三断言全绿（uptime 338s 爬升/pid CIM 跨拍不变/watchdog Last Result 0 见健未动/进程内毒形锚存活即证）。
+- **如实异常四条**：disable 提权 Access denied（零干扰·/run 权面）/shutdown 401→token 形勘定/env-gate 输出 schtasks 空管/channel.log mc_link degraded=sg 抖动连带非本窗引入。
+- **fork 面终验**：毒 env 源头已拔——claude spawn ENOTDIR 消失实证=下一自然 fork 拍（复测面/下一 cron spawn 拍）——候 CEO 复验。
