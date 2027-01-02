@@ -9626,3 +9626,7 @@
 
 - **语义勘正（CEO 澄清·§1731 表述勘正）**：三路由（minimal/agile/ipd-full）=**不同路由**（平行可选分支）；「一阶段一阶段」=**具体到每条路由内部各阶段**（如 ipd-full discovery→delivery 十阶段——一个阶段一个阶段完善·做好再优化下一阶段·不急于求成）——非路由间串行渐进。转 CTO 勘正（msg 70283c41）。
 - **0.9.38 红检**：CEO 实测自然语言 chat 发信拒 `body_required`（「cos在么？你给m-cos发给消息，并让他回复你」→拒 body_required）——基本发信回归——嫌疑=0.9.38 双文销发信侧改动（发信侧新形 body 构造面）——**急转 FSD 急查**（msg f828417d·diff 发信侧 body 构造面勘+纯文本自然语言发信白盒断言补+急修）——版本号序（急修 vs IPD minimal 骨架窗 0.9.39 候选号）候 CTO 裁。
+## §一千七百四十七·0.9.38 body_required 根因直击——stub 协议不匹配家族再实锚（2027-01-02 18:27）
+
+- **FSD 根因直击**（收讫即勘）：0.9.38 发信侧 objective 空→wire 零 body 字段→server body_required 拒——**BG1 mock fetch 200 掩盖 server 校验面=stub 协议不匹配家族实锚**（qa-bd-stub-protocol-mismatch 记忆族复发——stub 未模拟 server 校验条件）。
+- 修形方向=发信侧 body 回落 title（wire 恒非空）+渲染侧剥首行照守（单文渲染不回退）——先勘 server body_required 精确校验条件→修形→白盒补真校验断言→提审——版本号序（IPD 占位 0.9.39）候 CTO 裁。
