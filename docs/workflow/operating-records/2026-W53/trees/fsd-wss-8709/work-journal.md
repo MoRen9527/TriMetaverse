@@ -278,6 +278,12 @@
   - 全覆 CPO `45f30e106` 三裁定与四判据：四形（`✓`/`⚠`完成、`○`无回复、`⚠`30s、`✗`120s 带末活动锚）+ 正交例外「无回复必显 `○`（含 0 activity 静默止链）」+ 0 activity 快回复免行 + 静默判据非总时长（205s 长活跃零误报）+ 同静默段 ≤2 记/新活动即消 + Windows `setTimeout` 早醒自补排 + 延迟越过 120s 直升不连吐 + C 二期 `onExplicitTurnEnd` 无缝换源预留缝
   - 白盒：`test/thc-turn-state.test.ts` TS-1~6 + 定向 **95/0** + build 绿 + `npm test` 正形全量 **1044t（1039 pass / 5 fail 精确=1033+6·5 fail 照卷锚）**
 
+## TriRLC 0.9.43 ACCEPTED + 正式推装交接轮（2027-01-02 20:26:31 +0800·date 现查原样粘贴）
+
+- CTO 三轴全过 **ACCEPTED·readiness 放行**：`TriRLC dev 6f26b28`（`0.9.43`·回合终态指示 A 一期·定向 46/0 + 全量 1039/5 精确，四硬约束+CPO 四判据+C 二期换源缝+双到达序幂等全认）
+- 版本号确认：IPD 骨架窗顺延 **`0.9.44`**（§1731 三路由平行分支形）；CTO §1783 四域正形拓扑（`r-cos→trirlc`、`r-duty-cos→trirmc` 一律先到 daemon）采录候独立勘定窗
+- 正式推装交接单已发 SDE（TABLET 位 `thc 0.9.43`·含新模块 `dist/cli/thc-turn-state.js` overlay 与四项完工探针）——候装毕 CEO 实窗终验与下窗派工令
+
 ## 技术债标记单
 | # | 面 | 债 | 级 | 偿还计划 |
 |---|---|---|---|---|
