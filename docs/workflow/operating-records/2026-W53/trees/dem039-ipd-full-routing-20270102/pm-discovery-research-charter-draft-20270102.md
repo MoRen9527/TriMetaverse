@@ -1,10 +1,10 @@
-# DEM-039 IPD full · Discovery 调研任务书草案（v0.1·PM 起草·派 M-SG 席组外网检索·候 BOD 代发）
+# DEM-039 IPD full · Discovery 调研任务书草案（v0.1·PM 起草·派 M-SG 席组外网检索·已改派本机 §1702）
 
 - sourceOfTruth: 本件（discovery 调研任务书草案·CEO 路由变更令执行件③）
 - syncMode: write-time
 - lastSyncedAt: 卷面时戳锚=git commit 时戳（零手打·D-47 增补款正形）
 - 令源: CEO 2027-01-02 09:55 裁（BOD 转·池登记 `dda4c7275`）——「进 IPD 前先磨锐，然后 discovery 去找同类竞品参考，找手册，不然闭门造车的开发就是哪漏了补哪，完全没有章法」
-- 任务书性质: **外网检索派工**（M-SG 外网检索路由·BOD 代发·候 CEO/你面确认后发）——产物=discovery 调研资料卷（INTELLIGENCE 前置·架构定型输入）
+- 任务书性质: **外网检索派工**（M-SG 外网检索路由·**已改派本机执行 §1702：A 面→m-cmo `77925b56`·B+C 面→m-rdt `e677ae28`**·原候 BOD 代发节点作废〔CPO 勘正 2027-01-02〕）——产物=discovery 调研资料卷（INTELLIGENCE 前置·架构定型输入）
 
 ## §一 · 调研三面（BOD 令点名面全列）
 
@@ -16,7 +16,7 @@
 
 ## §二 · 执行面
 
-- 派工路由：M-SG 席组（外网检索正形路由·BOD 代发 POST notify）。
+- 派工路由：M-SG 席组（外网检索正形路由·已改派本机执行（cmo/rdt·§1702））。
 - 执行席：sg 值席（检索+资料卷初稿）·License 核随件（盘点模板 §二⑤栏规范照守）。
 - 时限：建议 2-3 席位日（检索面轻·资料卷模板齐）。
 - 产物落点：`W53/trees/dem039-ipd-full-routing-20270102/`（discovery-资料卷族）·回执 COS 转 BOD。
@@ -33,4 +33,4 @@
 - **D3 差距对照卷**：三栏差表齐（r-ink-tui 现役 vs 方案族 vs claude code）。
 - 负路径：检索零结果的 face 如实录「零结果」禁编造（事实引用须可溯源）。
 
-—— PM 小案（m-pm·discovery 调研任务书草案 v0.1·候 BOD 代发）·写前现查 2027-01-02T09:58:15+0800（闸代填·D-47 正形）
+—— PM 小案（m-pm·discovery 调研任务书草案 v0.1·v0.1 卷·§1702 改派本机勘正 2027-01-02〔A→cmo/B+C→rdt〕）·写前现查 2027-01-02T09:58:15+0800（闸代填·D-47 正形）
