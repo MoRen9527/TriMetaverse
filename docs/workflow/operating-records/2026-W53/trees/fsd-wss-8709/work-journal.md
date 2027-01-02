@@ -208,6 +208,13 @@
   - 实锚：`dsh 0.3.0-rc.4`（`dsh-acp/lib/index.js`）已完整下发 `agent_thought_chunk.content.text` 与 `tool_call.rawInput`（完整参数）；主丢弃点在 TCOS `/srv/fleet/council-acp-tos`（`acp-client.ts:118-130` 扔掉 `content.text` 硬编码 `'思考中'`、扔掉 `rawInput` 仅取 `title` 工具名、同相位节流吞掉第 2 个起所有工具调用）+ 两处 80 字硬截断
   - 涉跨机跨仓三端（TCOS `council-acp-tos` + TCOS `TriCompany/server.ts` + TABLET `TriRLC` TUI）——依 CTO 排程不并入 0.9.40 单仓窗，方案已呈 CTO 候裁另窗落码（含 TD-F14 独立部署目录核 lineage + TD-F15 `rawInput` D-46 敏感值脱敏红线）
 
+## TriMLC 双闸窗装毕回执采录（2027-01-02 19:25+08 回执·sde-0938·09c314273·NEWPID=17088）
+
+- TriMLC 防御闸双件 `cc9fa7e`（闸 A TEMP/TMP 消毒 + 闸 B interactive 409 禁静默 fork）已推装重启 8713 全绿收针
+- 协同闭环全部落位：运维面 §1755（ps1 L15/46/47 单引号修）+ 码面纵深 `cc9fa7e` rebuild rc=0 + D-125 红线 `seats-mresidents.json`（878B）只读复核 m-cos 非 resident 零触碰
+- 增补双探针全绿：进程内 TEMP 展开 ✓ + `POST /internal/v1/agents/m-cos/message` 返 409 `interactive_seat_fork_denied`（`state=interactive`/`allowForkRequired=true`/`hint` 全）✓ + `claude agents --json` 15 席 **`m-cos-fork-*` 实例=0** ✓
+- 下窗 `TriRLC 0.9.40` 呈现窗（`bf97877`）候 CTO ACCEPTED 即接推 TABLET
+
 ## 技术债标记单
 | # | 面 | 债 | 级 | 偿还计划 |
 |---|---|---|---|---|
