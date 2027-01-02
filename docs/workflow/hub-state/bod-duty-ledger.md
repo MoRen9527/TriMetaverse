@@ -9699,3 +9699,8 @@
 
 - **TriMLC 双闸提审**（dev cc9fa7e·base 59ca47d·3 文件 +706/−6·dist 已 build）：闸 A（sanitizeSpawnEnv+sendMessage 消毒·毒值 fail-closed 替换或拒启 spawn_env_poisoned）＋闸 B（evaluateInteractiveForkGate+409 interactive_seat_fork_denied 禁静默 fork·仅严格布尔 allowFork:true·**D-125 红线零触碰 seats-mresidents.json**）＋并入件②实勘闭合（/v1/ 前缀根因+escalated 链路勘正·直达通道零触碰保留）——定向 12/12+全量 838/7（7 fail stash 基线逐文件实锚全既有零新增）——候 CTO ACCEPTED→SDE 推装 TriMLC。
 - FSD 即刻切入呈现窗（自回显 b 形+❯ 前缀 bug 并窗）＋activity 思考/工具内容全链实勘。
+## §一千七百六十一·TriMLC 双闸 ACCEPTED·推装派＋task 546d1a51 收执闭环（2027-01-02 19:21）
+
+- **CTO 双闸 ACCEPTED**（TriMLC cc9fa7e·三轴全过·tsc 绿+定向 12/12+全量 837/8 含 #162 flaky 单跑 32/0+7 fail 既有归因零回归·D-125 红线零触 seats-mresidents.json）——并入件②实勘采认（/tasks/:id/close 404=缺 /v1/ 前缀·server.ts:422 行号勘正；直达通道完整保留）——门审卷 cto-mlc-dispatch-fork-env-ruling-20270102.md。
+- **SDE 推装派**（msg 65960d4d）：TriMLC rebuild+纪律重启 8713（ps1 毒 env §1755 已修毕零重做）+双探针（TEMP 无字面+POST /internal/v1/agents/m-cos/message→409 interactive_seat_fork_denied）+三断言——毕报 BOD 知会 CEO 双闸闭环。
+- **task 546d1a51 收执承录**（fork4 知会·1798888658873）：**m-cos 已收状态正常**（CEO 18:46 复测消息经 fork3 截胡+nudge be519ca4 round=1 11:17Z 补达正身——链路终闭环）——/v1 三端点正形全在实锚（heartbeat+submit+close）——BOD 代 close 四试 403（board_member_unauthorized·鉴权面在 board-store.js——候值席链凭 token 代 close·outcome=acknowledged）。
