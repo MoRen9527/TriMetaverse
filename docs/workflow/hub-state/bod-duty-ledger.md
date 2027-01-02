@@ -9522,3 +9522,10 @@
 - **activity 排版三件（CEO 设计需求·工⑤三修）**：①activity 行带内容展开（CC 同风格——思考行印思考过程/bash 行印调用命令——查 CC/r-ink-tui 该功能）②activity 行与值席回复**分行**（● activity 行独立·回复行缩进卡——CEO 给了期望排版样例）③**回显双行 bug**——「c-duty-cos跟m-cos打个招呼」×2 同文两行（非输入 vs 消息流——消息流内同条消息双行=渲染/双落 bug 勘）。
 - **CEO 三令**：①**回复质量**——各席对 CEO 要求回复「避重就轻，啰嗦」（管理面）②**真身/分身重定性**——「c-duty-cos 才是真身，m-cos 是域分身」（组织关系重定性·与既有互备口径变——组织面 CHO/CAO+各域 COS）③**通路检查**——c-duty-cos→m-cos 通路（值席自报 notify 403 forbidden_source_seat 源席白名单缺）＋**各域 cos 通路同查**。
 - **BOD 转链**：①②⑤三件→FSD；回复质量→COS/CAO；真身重定性→COS/CHO/CAO；通路检查→BOD 值守面径做。
+## §一千七百二十六·通路检查盘点毕——403 根因=sg TriMMC 白名单硬编码缺值席族（2027-01-02 11:36）
+
+- **403 根因铁证**（BOD 径做）：sg TriMMC outbox.js L68 `SOURCE_SEAT_WHITELIST=['m-duty-cos','bod','m-cos','m-coo','power-gate','m-duty-coo','trirlc-conn']` **硬编码无 env 覆**——c-duty-cos 发件 403（TCOS caller tokens 表有键✓——拦在 TriMMC 白名单层非 token 层）。
+- **各域 cos 通路盘点**：c-duty-cos→m-cos=**断**（白名单缺）／m-cos/m-duty-cos/m-duty-coo=在名单通／**c-duty-cos/c-duty-coo/r-cos 三席全缺**（值席族真身重定性后发件权面全需入）。
+- **修形三候转 CTO**（msg 150b4b78）：①扩三席一行改②env 化（TRIMC_SOURCE_SEAT_WHITELIST·兜底三律）③①+②并——真身重定性下游必然·在役组件呈报照守。
+- **FSD 工⑤三修收讫**（0.9.38 落码开工·20 处清令 CEO 优先权照守含 journal 三活串·③先实勘 body 拼形候选——msg 达）。
+- **COS 三令承接回执**：①回复质量径裁（直答三形+零职责复读·铸册候选转 CAO）②真身重定性值守承接（互备运转照常不断线·上报链语义候 CHO/CAO）③通路待收本盘点（随报）。
