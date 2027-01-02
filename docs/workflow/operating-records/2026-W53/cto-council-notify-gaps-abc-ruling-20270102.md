@@ -32,6 +32,14 @@
 
 - **裁定（交 SDE 执行·D-46 照守）**：按 W1-5① token 反查唯一身份真源与交叉核对防冒充原则，由 SDE 从 TCOS `TCOS_CALLER_TOKENS` 的 `m-cos` 条目独立分发至本机 `m-cos` 专用 env 文件（值面零经会话消息、零落卷），解除暂借 `ceo` CLI token 状态。
 
+## 四、缺口 B 门审：ACCEPTED（2027-01-02T12:15:40Z / 20:15:40+08 现查粘）
+
+- **对象**：`TriMMC` dev `6d42fcf`（base=`446b1b3`·祖先断言 OK·2 文件 `+51/−13`；版本锚=commit hash）。
+- **生产码面全读绿**：`src/notify/outbox.ts` 两处对称补 `'ceo'`——`SOURCE_SEAT_WHITELIST_DEFAULT` 十→十一席（留 `'bod'` 兼容）+ `TARGET_SEAT_ROSTER` 补 `'ceo': { daemon: 'trimlc' }`（堵死值席回信 `to_seat='ceo'` 400 暗坑）。
+- **轴③测试独立复核**：`test/notify-outbox.test.ts` **25/25 绿**（含 W7 单投/broadcast/错域 `daemon_seat_mismatch` 与落盘值面核验）+ 关联 `test/duty-consumer.test.ts` **6/6 绿**（通知域 31/31 全绿）+ `npm test` 全量 **720t（676 pass / 8 fail / 35 cancelled）** 精确吻合，零新增失败。
+- **readiness=ACCEPTED·放行 SDE sg 8712 推装闭环**：核 sg 是否有 `TRIMC_SOURCE_SEAT_WHITELIST` env 覆写（有则补 `,ceo`，无走新十一席缺省）→ 同步 `6d42fcf` + rebuild + 重启 8712 + 实测 `source_seat='ceo'` 200/202 验真。
+- **并行版本序确认**：`TriRLC` `0.9.43` 归回合终态指示 A 一期（CPO `45f30e106`+CTO 先 A 后 C 双签齐），IPD 骨架窗顺延 `0.9.44`。
+
 ## 使用依据
 
 - `TriCompany/src/os/server.ts:240-279, 806-885`
