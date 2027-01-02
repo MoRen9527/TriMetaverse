@@ -215,6 +215,15 @@
 - 增补双探针全绿：进程内 TEMP 展开 ✓ + `POST /internal/v1/agents/m-cos/message` 返 409 `interactive_seat_fork_denied`（`state=interactive`/`allowForkRequired=true`/`hint` 全）✓ + `claude agents --json` 15 席 **`m-cos-fork-*` 实例=0** ✓
 - 下窗 `TriRLC 0.9.40` 呈现窗（`bf97877`）候 CTO ACCEPTED 即接推 TABLET
 
+## 0.9.40 ACCEPTED + activity 跨仓方案 APPROVE 补记（2027-01-02 19:25:44 +0800·date 现查原样粘贴）
+
+- **TriRLC `0.9.40` 呈现窗（`bf97877`）→ CTO 门审 ACCEPTED 放行**：三轴全过（wire payload 100% 零动 / EAW 40 全角列截断 / 四入口同构+ws caller 补全 / 他席卡零变 / `formatPromptClearPrefix`+`emitLine`+`rl.prompt(true)` / 定向 87/0 + 全量 1027/5 精确）——已交接 SDE 推装 TABLET 位 `0.9.40`
+- **activity 跨仓方案（`ce34e27b9`）→ CTO 三点裁定 APPROVE（另开跨机协同窗）**：
+  - 裁① 数据提取+格式化（`summarizeThoughtText` 120 字 + `summarizeToolCall` `Bash(cmd)`/`Read(path)`）+ **D-46 一票否决硬门**（两函数出口全族脱敏，正/负向白盒必覆）
+  - 裁② 节流精化（`tool_call` 按 `toolCallId` 去重；`agent_thought_chunk` 首句或满 60 字 emit，每次 `tool_call` 重置 `thoughtBuf`，每轮思考上限 4 次；`tool_call_update` 仅 `failed` 补发）
+  - 裁③ `server.ts:960` + `thc-meeting-tui.ts:372` 仅放宽 80→180 字；**TD-F14 硬前置**已发 SDE 核明 TCOS `/srv/fleet/council-acp-tos` git lineage + 实抓一帧 `dsh 0.3.0-rc.4` 真 wire 验证 `rawInput`
+- IPD 骨架窗（`0.9.41` 候选·§1731 三路由平行分支）候 BOD/CTO 正式派工任务书开工（不抢令）
+
 ## 技术债标记单
 | # | 面 | 债 | 级 | 偿还计划 |
 |---|---|---|---|---|
