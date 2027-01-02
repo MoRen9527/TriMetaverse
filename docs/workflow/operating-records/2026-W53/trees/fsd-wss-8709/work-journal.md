@@ -162,6 +162,12 @@
 - **lineage 裁形（码面主裁）**：本窗 patch apply 照役·整窗收敛=**446b1b3 rebase 到 sg 线**（sg 线名册/收端拓扑业务事实先进·白名单段与 roster 零重叠实证=rebase 预期零冲突）——整窗候排池（与工⑥并池·封窗后）——过渡期纪律=**patch apply 窗形唯一同步通道**（零文件拷贝零直 push·blob 双读入档）
 - 新债候选注：两仓 git 收敛=整窗独立债（候排·TD-F11 候号随正式挂账令）
 
+## cron degraded 判读轮（2027-01-02 12:29:06 +0800·date 现查原样粘贴·TCOS 备援通道活体取数）
+
+- SDE 播报采录：整窗脚本铸毕本地在案（230 行断线免疫 nohup 形·七连上传败=连接层长断相 12:20 起）+**备援监控面新发现**（trimmc-tos-register 反向隧道=TCOS:8712→sg:8712·越 ssh 抖动持续可见）+哨 v2 12:43 起周期续试
+- **cron degraded 判读**（TriMC cron/service.ts 码面勘+TCOS:8712 活体取数）：degraded=true=聚合判据（max over jobs consecutiveErrors≥THRESHOLD）——≥1 job 连败 3 拍实锚·根因候选=通道抖动连带或既有（**判别窗=通道恢复后读数**：归零=通道因果/仍涨=job 本面病）——零紧急零行动面（daemon 主面 ok·白名单窗零涉 cron）——观测在案候勘
+- **活体优先诊断法实战**：TCOS:8712 反向隧道=越 ssh 抖动独立取数形（我侧不经 sg 通道直接判读）——判读回 SDE（msg d672789e）
+
 ## 技术债标记单
 | # | 面 | 债 | 级 | 偿还计划 |
 |---|---|---|---|---|
