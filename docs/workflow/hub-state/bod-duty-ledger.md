@@ -9714,3 +9714,7 @@
 - **SDE 双闸推装毕**（sde-0938·09c314273·19:20→19:23）：①TEMP/TMP 展开锚（ps1 门 19:21:39 冷启通过+闸 A sanitizeSpawnEnv 在役×3——**双写防线**：启动面+spawn 面）②**闸 B 实锚=HTTP 409 `interactive_seat_fork_denied`**（hint 含 D-125 双写防+allowFork 逃生门+交互唤醒正道）+**claude agents 15 席 m-cos-fork-* 实例=0**（拒在 fork 前）③闸 A 词面✓ ④三断言全绿（uptime 176s/pid 17088 跨拍不变/watchdog Result 0）。
 - **D-125 红线复核**：seats-mresidents.json（878B 只读复核）——**m-cos 非 resident·零写入零触碰**。§1755 修形零重做确认。
 - **双闸闭环**——fork 截胡+毒 env 双防线全入役——知会 CEO。下窗预告：TriRLC 0.9.40 呈现窗候 CTO ACCEPTED 接推。
+## §一千七百六十四·0.9.40 ACCEPTED 推装派＋activity 跨仓方案三点 APPROVE（2027-01-02 19:27）
+
+- **TriRLC 0.9.40 ACCEPTED 放行**（bf97877·三轴全过·wire payload 100% 零动·EAW truncateDisplayWidth 40 列·四入口同构单行回执·定向 87/0+全量 1027/5 精确·IPD 骨架顺延 0.9.41）——**SDE 推装派**（msg f76d9b77·三探针+回滚锚 0.9.39）→推装毕 CEO 实窗验收。
+- **activity 跨仓方案三点 APPROVE**（ce34e27b9·另窗跨机协同·转 FSD msg a02065fd）：①数据提取+格式化（summarizeThoughtText 120 字+summarizeToolCall Bash(cmd) 形·**D-46 强制硬门**：敏感参数全族脱敏替 `[REDACTED]`·白盒必测）②节流精化（tool_call 按 toolCallId 去重零吞并·thought 首句或 60 字 emit·遇 tool_call 重置缓冲·每轮限 4 次·tool_call_update 仅 failed 补发）③跨机跨仓另窗（三端 summary 80→180 零增删 wire 字段 100% 兼容·**TD-F14 硬前置**：勘 council-acp-tos lineage+实抓一帧 dsh 真 wire 验 rawInput——改动必回流源仓禁只改运行目录）——不抢 0.9.40 推装。
