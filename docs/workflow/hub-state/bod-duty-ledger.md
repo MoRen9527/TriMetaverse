@@ -9636,3 +9636,6 @@
 - **②根因独立查实+门审自领**：铁证=TriCompany supreme-council.ts:301,333-334 `checkStr(b.body,'body',8000)` 强校验 body 必填非空——0.9.38 自然语言发信省略 body 100% 触发 400——**CTO 门审自领**：11:52 门审仅审客户端 diff 漏核 server receiveMessage 契约——门审清单补「**wire 字段增删必核 server 校验函数**」（自领一笔·正向质量实锚）。
 - **③急修裁形**（已发 FSD·单仓 TriRLC·TCOS 零动）：dispatchAction 恒传非空 body＋renderOne re: 分支补同文剥重（与非 re: 同构）＋acp-client.ts:99 body===subject 去重（防 daemon 喂两遍）＋白盒端到端契约案。
 - **④版本号序**：**0.9.39=P0 急修独占先发**（阻断级回归独立版本+独立回滚粒度·门审即推装）——**IPD minimal 骨架窗顺延 0.9.40**（不与 P0 急修混窗）。
+## §一千七百四十九·0.9.39 红检急修毕报承录·CTO 快审候（2027-01-02 18:31）
+
+- FSD 0.9.39 落码毕（TriRLC 57371e7·四件裁形全落·BG1 真校验 mock 对表+BG5 三路径含 CEO 原句复现+BG6 双分支零双文+CA-I3 acp 四态去重）——定向 72/0＋全量 **1022/5 精确**——已直提 CTO 快审放行→SDE 推装→CEO 自然语言发信复测——0.9.38 回滚锚在位·IPD 骨架顺延 0.9.40 照裁。
