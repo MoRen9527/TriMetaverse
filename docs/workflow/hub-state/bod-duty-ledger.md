@@ -9725,3 +9725,10 @@
 
 - **SDE 0.9.40 装毕**（1min 收针·sde-0939·d3168ad85）——三探针：①--version=0.9.40 ②自回显单行回执族在装（formatSelfMessageReceipt×3+✓ 已发送×2+selfViewOpts×6+EAW truncateDisplayWidth 40 列×2·五入口同构）③activity 清行首 ❯（emitLine×13+formatPromptClearPrefix×2）——依赖零漂移·wire POST body 零动·回滚锚 0.9.39。
 - **候 CEO 实窗验收**：自回显单行回执（含 40 列预览兜底·正文零重显）＋activity 行无 `❯` 前缀——IPD 骨架 0.9.41 候令。
+## §一千七百六十七·activity 跨仓窗双仓落码提审——TD-F14 闭合·D-46 硬门落码（2027-01-02 19:37）
+
+- **TD-F14 硬前置双闭合**（5a5b4d4b8·FSD+SDE 双通道互证）：TCOS `/srv/fleet/council-acp-tos` overlay 目录非 git 仓·零现场私改（全回流源仓零分叉）＋`dsh 0.3.0-rc.4` 真 wire 实证（36 会话 958 条真实 tool/call+reasoning 块键形）。
+- **双仓落码提审 CTO**：
+  - **TriRLC dev e54068a**（暂占 0.9.41·IPD 骨架顺延 0.9.42 候裁）：①`redactSensitiveText`（**D-46 一票否决硬门 TD-F15**：全族脱敏+**先脱敏后截断**防跨边界半截泄漏）+`summarizeThoughtText`(120 字)+`summarizeToolCall`（`Bash(cmd)`/`Read(file_path)`/`Grep(pattern)` 对标 CC）②精细节流（toolCallId 去重零吞并/思考首句或 60 字 emit/tool_call 重置缓冲/每轮思考限 4 次/tool_call_update 仅 failed 补发）③TUI 180 字对齐+activityLabel 过滤旧占位词——定向 **119/0**+全量 **1031/5 精确**。
+  - **TriCompany dev efc7215**：`/v1/council/activity` 截断放宽 80→180（零增删 wire 兼容）+WS-7b——build 绿+ws.test 9/9+os 全量 213/1（唯 M1 既有）。
+- 候 CTO 门审 ACCEPTED→SDE 三端跨机推装（TCOS council-acp-tos+TCOS TriCompany+TABLET thc 0.9.41）→CEO 实窗见真实思考摘要与 `● c-duty-cos Bash(<真实命令>)`。
