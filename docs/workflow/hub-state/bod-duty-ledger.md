@@ -9775,3 +9775,11 @@
 
 - **CPO 裁形**（45f30e106·候 CTO 技术面联裁排程）：**裁 A 一期**（流内收束行 ✓/⚠/○/✗+静默看门狗·单仓零改协议速解）＋**C 二期**数据源升级；**B 不采**（空应答/卡死无卡可挂=痛点本体覆盖不了）。
 - 三条产品钉点：①**无回复必显 ○**（沉默变信息·§1611/§1622 教训产品化）②看门狗判据=静默非总时长（长工具链零误报）③流内单行态与自回显裁形视觉语言统一——CEO 痛点「完没完成看不出来」一期落码后三态全显性化。
+## §一千七百七十六·CTO 三件汇总裁——0.9.42 放行＋回合终态双签齐＋三缺口裁定双派（2027-01-02 20:06）
+
+- **一、0.9.42 自回显双行急修 ACCEPTED 放行**（9efa919·定向 89/0+全量 1033/5·claimSendReceipt 原子认领堵死双竞态·零动 wire/数据面）——**SDE 推装派**（msg 941483d1·0.9.42 独占·IPD 骨架顺延 0.9.43）。
+- **二、回合终态技术预裁=先 A 后 C**（四架构硬约束：独立纯函数模块/看门狗 `.unref()`+`clearTimeout`/全输出经 `emitLine(...,true)` 不抢光标/色码 TT-N3 白名单）——与 CPO 三裁（§1775·45f30e106 裁 A 一期+C 二期·B 不采·三钉点）**双签齐立窗落码**——**FSD 派工**（msg a6f95c77·CEO 痛点优先·IPD 骨架候）。
+- **三、COS 三缺口裁定（全源码复核成立·裁卷 cto-council-notify-gaps-abc-ruling-20270102.md）**：
+  - **缺口 A**：SDE 向 TCOS tcos.env 注入紧凑 JSON（禁外层单引号·进程内 JSON.parse 验值）——BINDING 绑定 **16 席**（13 M 面本机席+ceo/bod/coo）全指 `"trimlc"`（不含 c-duty-* 值席·与 TriMMC TARGET_SEAT_ROSTER trimlc 集 1:1 对齐）+CANDIDATES 同键集逗号串——配毕值席发信单端点零新增密钥面
+  - **缺口 B**：FSD 落码小件=TriMMC outbox.ts SOURCE_SEAT_WHITELIST_DEFAULT 补 `'ceo'`（十→十一席留 bod 兼容）+**TARGET_SEAT_ROSTER 同步补 `'ceo':{daemon:'trimlc'}`**（提前堵死值席回信 to_seat='ceo' 时 400 unknown_target_seat 暗坑）+SDE 核对 sg env 覆写若设同步补 ceo 后 rebuild 重启 8712（msg a6f95c77）
+  - **缺口 C**：准——SDE 从 TCOS_CALLER_TOKENS m-cos 条目独立分发至本机 m-cos 专用 env（D-46 零会话面值暴露·msg 941483d1）
