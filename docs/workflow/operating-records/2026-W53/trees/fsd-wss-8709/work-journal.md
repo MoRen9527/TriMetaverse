@@ -168,6 +168,12 @@
 - **cron degraded 判读**（TriMC cron/service.ts 码面勘+TCOS:8712 活体取数）：degraded=true=聚合判据（max over jobs consecutiveErrors≥THRESHOLD）——≥1 job 连败 3 拍实锚·根因候选=通道抖动连带或既有（**判别窗=通道恢复后读数**：归零=通道因果/仍涨=job 本面病）——零紧急零行动面（daemon 主面 ok·白名单窗零涉 cron）——观测在案候勘
 - **活体优先诊断法实战**：TCOS:8712 反向隧道=越 ssh 抖动独立取数形（我侧不经 sg 通道直接判读）——判读回 SDE（msg d672789e）
 
+## 白名单窗三件复核轮（2027-01-02 13:03:18 +0800·date 现查原样粘贴·BOD 复核请领）
+
+- SDE 白名单窗全绿收针采录（sde-0935·sg 分立双 commit 05a2eeb+927ef02·patch blob 链 70e6a0c→716bc9c→**f1b597d7**·NEWPID=1642039·env 十键 KEYS+VALUES 双 IDENTICAL 值面零出）
+- **三件复核结论**：①EACCES=属主面非功能面（lock 零变）——follow-up 候窗挂账（与 TD-F10 封窗清并·低）②tsc 双错=**sg 环境面类型漂移实锚**（本机 tsc 实测仅 session-bridge 一错·cron/routes 错本机零现+行号差=两机源码不同态实锚——发射等价成立：源码未变+类型面编译时错+运行时零新增错实证）——挂账随 lineage 整窗收敛 ③cron 判别窗=文件态持久实锚（重启零清零·判别窗干净）——通道恢复后 job 执行拍两向候勘
+- 复核毕报 BOD（msg bc0c96eb）——挂账两项随 lineage 整窗债并池
+
 ## 技术债标记单
 | # | 面 | 债 | 级 | 偿还计划 |
 |---|---|---|---|---|
@@ -178,3 +184,6 @@
 | TD-F8 | 工④ | 工厂直调绕 TUI 零 caPath=静默落零 CA 分支（一次性注面） | 低 | 候消费面扩窗（真件 TUI 面为主·SDE 反馈①） |
 | TD-F9 | 工⑤ | 卡形首行分行排版（`from>\n  正文`）候 CEO 实窗采集后裁 | 观察 | **已销**（0.9.36 CEO 拍板照落·b751c1c） |
 | TD-F10 | 工④线 | thc-meeting.ts:311 残留旧 inCode 分支一行=unreachable 死代码 | 卫生 | 随下窗清理（单行删·CTO 知情采认注 0.9.36 门审卷） |
+| TD-F11 | sg 白名单窗 | 两仓 lineage 分叉（本机 e812485 基·sg 18213ea 线）——整窗收敛=446b1b3 rebase 到 sg 线 | 中 | 候排池（与工⑥并池·封窗后·双向 fetch+双推 ls-remote 双验·patch apply 窗形过渡期唯一同步通道） |
+| TD-F12 | sg 白名单窗 | tsc 类型漂移双错（sg 环境面 file: deps 活链 sibling 版本差·发射等价成立） | 低 | 随 TD-F11 整窗收敛自然收（基座对齐类型面齐） |
+| TD-F13 | sg 白名单窗 | npm EACCES 属主墙（部分 node_modules 非 fleet·lock 零变功能零损） | 低 | 候窗属主清点+install 复跑（与 TD-F10 封窗清并） |
