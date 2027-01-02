@@ -267,6 +267,17 @@
   - CTO 技术面预裁=先 A 后 C + 四条硬约束：①独立纯函数模块 `thc-turn-state.ts` ②看门狗 `.unref()` + `rl.on('close')` 与收束时必 `clearTimeout` ③全部输出经 `emitLine(..., true)` ④色码严守 TT-N3 两档亮度白名单
 - **新增独立仓小件预裁（TriMMC 缺口 B·候 BOD 排窗落码）**：TCOS `canonicalCallerKey` 将 `bod→ceo` 而 `TriMMC/src/notify/outbox.ts` 缺 `ceo` 致 CEO room 扇出 403——裁形两处对称补 `'ceo'`：①`SOURCE_SEAT_WHITELIST_DEFAULT` 补 `'ceo'`（留 `'bod'` 兼容，同步 W1/W4 测试十一席）②`TARGET_SEAT_ROSTER` 补 `'ceo': { daemon: 'trimlc' }` + 白盒单测（候 BOD 排窗令落码）
 
+## 双件派工落码轮（缺口 B TriMMC ACCEPTED + 回合终态 A 一期 TriRLC 0.9.43 6f26b28 提审）（2027-01-02 20:21+08）
+
+- **件① TriMMC 缺口 B（`TriMMC dev 6d42fcf`·base `446b1b3`）→ CTO 门审 ACCEPTED + 已放行 SDE 开窗**：
+  - `outbox.ts` 两处对称补 `'ceo'`（`SOURCE_SEAT_WHITELIST_DEFAULT` 十→十一席 + `TARGET_SEAT_ROSTER` 补 `'ceo':{daemon:'trimlc'}`，留 `'bod'` 兼容）
+  - 白盒：`notify-outbox.test.ts` **25/25 绿**（同步 W1/W4 十一席、名册 17 席 + 新增 W7 单投/广播双通 + 顺修 W5/W6/W7 `pathOverride` 传参，cwd 零污染）+ 全量 676/8/35 零新增失败
+  - SDE 三核就绪（零 env 覆写→十一席缺省自动生效，blob `f1b597d7` 吻合走 patch apply），CTO §1780 确认缺口 B 保留不撤，已放行 SDE 开窗；`0.9.42` 同期 SDE 已装毕全绿（sde-0941）
+- **件② 回合终态指示 A 一期（`TriRLC dev 6f26b28`·`0.9.43`·CTO 确认占 `0.9.43`·IPD 骨架顺延 `0.9.44`）**：
+  - 新建独立纯模块 `src/cli/thc-turn-state.ts`（CTO 硬约束①）+ 极简接线 `thc-meeting-tui.ts`（全经 `emitLine(..., true)` 保 `❯` 缓冲、看门狗 `.unref()` + 收束/close `dispose()` 清定时器、TT-N3 白名单色码零复合码、TUI 零新增 ANSI 字面）
+  - 全覆 CPO `45f30e106` 三裁定与四判据：四形（`✓`/`⚠`完成、`○`无回复、`⚠`30s、`✗`120s 带末活动锚）+ 正交例外「无回复必显 `○`（含 0 activity 静默止链）」+ 0 activity 快回复免行 + 静默判据非总时长（205s 长活跃零误报）+ 同静默段 ≤2 记/新活动即消 + Windows `setTimeout` 早醒自补排 + 延迟越过 120s 直升不连吐 + C 二期 `onExplicitTurnEnd` 无缝换源预留缝
+  - 白盒：`test/thc-turn-state.test.ts` TS-1~6 + 定向 **95/0** + build 绿 + `npm test` 正形全量 **1044t（1039 pass / 5 fail 精确=1033+6·5 fail 照卷锚）**
+
 ## 技术债标记单
 | # | 面 | 债 | 级 | 偿还计划 |
 |---|---|---|---|---|
