@@ -9587,3 +9587,10 @@
 
 - **CTO 裁**：close/task 端点缺=**并入④勘定窗**（同域扩容——nudge 链两端洞（分流进不来+close 收不了）=同一任务生命周期管理面·同勘一次出全景）；**⑤维持独立窗**（正身 shell 正常锚=ENOTDIR 不传染——⑤范围收窄至 fork 槽局部环境勘）。
 - **四件四域形定档**：白名单（①鉴权·在途收口序）＋④route 分流+close 端点族（勘定窗并件）＋⑤fork 槽局部环境（独立勘）——窗序照前裁：白名单收口→④勘定窗（含 close 族）→⑤勘定窗（两窗可并行不同 FSD/SDE 线）。
+## §一千七百四十·白名单窗全绿收口——403→通翻转达阵·名册旧账闭环（2027-01-02 13:03）
+
+- **SDE 白名单窗全绿**（12:49→13:01·sde-0935·4ab75a35b·sg 侧双 commit 05a2eeb+927ef02）：①通面=c-duty-cos→m-cos **200 accepted**（ntf-mydy956dsomfzn·403→通翻转达阵）②拒面 ghost 403 十席全表回显 ③log 来源标注精确（default·十席）④typo 零残（1 注释 face 如实录）。
+- **§1489 名册旧账闭环**：三席入 TARGET_SEAT_ROSTER（05a2eeb）+名册探针三发全 200（ceo→trimlc/c-duty-cos→trimmc/c-duty-coo→trimmc）——**收端寻址三席全通**。
+- 重启链 pid 换代（3847040→1642039）+env 十键 KEYS+VALUES 双 IDENTICAL（值面零出）+blob 对表（FSD patch apply 形零直拷零直 push）。
+- **如实异常段三件转 FSD 复核**（msg 89190f82）：npm EACCES＋tsc rc=2 双类型漂移（发射等价判据复核）＋cron degraded=3 判别窗——非阻塞随录。
+- **CEO 令③通路收口**：c-duty-cos→m-cos 发件腿通＋名册收端通——真身重定性下游落地·①白名单窗收口——④⑤勘定窗顶上候排。
