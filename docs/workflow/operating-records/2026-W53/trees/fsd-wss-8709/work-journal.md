@@ -193,6 +193,21 @@
 - 依赖零漂移 DEPS-IDENTICAL（overlay 一步装）·0.9.38 回滚锚在位
 - 止血线九连（0.9.31→0.9.39）全装毕——CEO 窗①自然语言发信复测条件就绪（BOD 知会面随 SDE）·**IPD 骨架窗 0.9.40 候令**
 
+## TriMLC 双闸 ACCEPTED + TriRLC 0.9.40 呈现窗 + activity 全链勘定轮（2027-01-02 19:21+08）
+
+- **TriMLC 防御闸双件（`TriMLC dev cc9fa7e`·base `59ca47d`·3 文件 +706/−6）→ CTO 门审 ACCEPTED 放行**：
+  - 闸 A（`session-bridge.ts`）：`isPoisonedTempPath` / `sanitizeSpawnEnv` + `sendMessage()` fail-closed 消毒 TEMP/TMP（含清除 `/^te?mp$/i` 防 Windows 大小写覆盖，零 execFile 拒启 `spawn_env_poisoned`）
+  - 闸 B（`app.ts`）：`evaluateInteractiveForkGate` + `POST /internal/v1/agents/:id/message` 默认 HTTP 409 `interactive_seat_fork_denied` 禁静默 `--fork-session`（仅严格布尔 `allowFork:true` 放行）；D-125 红线零触碰 `seats-mresidents.json`
+  - 并入件② 闭合：`/tasks/:id/close` 404 根因=TCOS 唯一正形路由为 `POST /v1/tasks/:id/close`（CTO 勘正行号 L422·board 鉴权），无 `/v1` 必 404；`TCOS_ESCALATED` 真正直达正身通道（`SendMessage`/`seat-wake-watcher`）零触碰完整保留
+  - 自测：定向 12/12 + build 绿 + 全量 845t（838/7，7 fail 经 stash 基线 `59ca47d` 逐文件独立实锚全既有）；勘定卷修正记录已提交 `761a575c2`；交接 SDE 与修 `trimlc-daemon-channel.ps1` 单引号+重启 8713 协同闭环
+- **TriRLC `0.9.40` 呈现窗并走（`TriRLC dev bf97877`·base `57371e7`·5 文件 +263/−37·顺占 `0.9.40`·IPD 顺延 `0.9.41`）**：
+  - DEM-039 自回显 b 形+预览兜底（CPO `ae8ef01d0` 四判据+CTO 四预注）：导出 `truncateDisplayWidth`（复用 EAW `displayWidth` 40 全角列精准截断）+ `formatSelfMessageReceipt`（`✓ 已发送→<to>·#<id>·<HH:MM>·<首行预览>`）；`dispatchAction` 与 `renderOne`（`from===caller`）全入口同构单行回执；ws 入口补传 `selfViewOpts()`；wire payload 100% 零动（守 0.9.39 `body` 必填契约与数据面全文）；他席卡零变
+  - activity `❯` 前缀 bug 修形（CEO §1756 实锚：`❯ ● c-duty-cos bash`）：导出 `formatPromptClearPrefix(promptVisible)`，`startMeetingTui` 追踪 `promptVisible`、所有异步写屏经 `emitLine` 先清行首 `❯ ` 再输出并 `rl.prompt(true)` 重绘；`alreadyStyled` 用 `C_DIM`/`C_GRAY` 守 TT-C3 零 ANSI 字面铁律
+  - 白盒：同步 7 条既有断言+新增 SR-1~5 覆全 CPO 四判据+CTO 四预注——定向 **87/0** + build 绿 + `npm test` 正形全量 **1027/5 精确**（1022+5·5 fail 照卷锚）
+- **activity 思考/工具内容全链勘定（独立勘定卷 `trees/fsd-activity-content-survey/survey-and-plan.md`）**：
+  - 实锚：`dsh 0.3.0-rc.4`（`dsh-acp/lib/index.js`）已完整下发 `agent_thought_chunk.content.text` 与 `tool_call.rawInput`（完整参数）；主丢弃点在 TCOS `/srv/fleet/council-acp-tos`（`acp-client.ts:118-130` 扔掉 `content.text` 硬编码 `'思考中'`、扔掉 `rawInput` 仅取 `title` 工具名、同相位节流吞掉第 2 个起所有工具调用）+ 两处 80 字硬截断
+  - 涉跨机跨仓三端（TCOS `council-acp-tos` + TCOS `TriCompany/server.ts` + TABLET `TriRLC` TUI）——依 CTO 排程不并入 0.9.40 单仓窗，方案已呈 CTO 候裁另窗落码（含 TD-F14 独立部署目录核 lineage + TD-F15 `rawInput` D-46 敏感值脱敏红线）
+
 ## 技术债标记单
 | # | 面 | 债 | 级 | 偿还计划 |
 |---|---|---|---|---|
@@ -206,3 +221,5 @@
 | TD-F11 | sg 白名单窗 | 两仓 lineage 分叉（本机 e812485 基·sg 18213ea 线）——整窗收敛=446b1b3 rebase 到 sg 线 | 中 | 候排池（与工⑥并池·封窗后·双向 fetch+双推 ls-remote 双验·patch apply 窗形过渡期唯一同步通道） |
 | TD-F12 | sg 白名单窗 | tsc 类型漂移双错（sg 环境面 file: deps 活链 sibling 版本差·发射等价成立） | 低 | 随 TD-F11 整窗收敛自然收（基座对齐类型面齐） |
 | TD-F13 | sg 白名单窗 | npm EACCES 属主墙（部分 node_modules 非 fleet·lock 零变功能零损） | 低 | 候窗属主清点+install 复跑（与 TD-F10 封窗清并） |
+| TD-F14 | activity 跨仓勘 | TCOS `/srv/fleet/council-acp-tos`（pid 2726272/2726273）独立部署目录非 `/srv/fleet/TriRLC` | 中 | 跨仓推装窗先核 lineage 防分叉覆写 |
+| TD-F15 | activity 跨仓勘 | `tool_call.rawInput` 可能含 token/密码等敏感参数 | 硬门 D-46 | `summarizeToolCall` 输出前必做敏感值掩码防进广播流与终端屏 |
