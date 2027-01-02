@@ -9529,3 +9529,7 @@
 - **修形三候转 CTO**（msg 150b4b78）：①扩三席一行改②env 化（TRIMC_SOURCE_SEAT_WHITELIST·兜底三律）③①+②并——真身重定性下游必然·在役组件呈报照守。
 - **FSD 工⑤三修收讫**（0.9.38 落码开工·20 处清令 CEO 优先权照守含 journal 三活串·③先实勘 body 拼形候选——msg 达）。
 - **COS 三令承接回执**：①回复质量径裁（直答三形+零职责复读·铸册候选转 CAO）②真身重定性值守承接（互备运转照常不断线·上报链语义候 CHO/CAO）③通路待收本盘点（随报）。
+## §一千七百二十七·CTO 白名单裁③并做·SDE 链派（2027-01-02 11:37）
+
+- **CTO 裁=③并做**（env 化+三席入列一次到位——修点不修位反面判据+缺省语义不全判据）：env 名=TRIMC_SOURCE_SEAT_WHITELIST·**值形=逗号分隔席名串**（禁 JSON——systemd EnvironmentFile 零 shell 语义）·缺省=**十席全表硬缺省**（env 显式覆盖全表非合并·单调可探）·403 拒 log 带来源标注（env-configured/缺省表）·**typo 勘正随件**（SOURCE_SEAT_WHITIST→WHITELIST）·在役呈报录（本回执即裁准）。
+- **SDE 链派**（msg a0d15b7a）：TriMMC rebuild+daemon 重启（sg 面·勘修窗实操序同构）+进程内四探针（通面 c-duty-cos 发件/拒面/来源标注/typo）随毕报——毕报 BOD 知会 CEO 通路收口。
