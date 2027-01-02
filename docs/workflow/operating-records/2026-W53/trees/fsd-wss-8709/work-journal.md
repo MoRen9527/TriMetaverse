@@ -284,6 +284,12 @@
 - 版本号确认：IPD 骨架窗顺延 **`0.9.44`**（§1731 三路由平行分支形）；CTO §1783 四域正形拓扑（`r-cos→trirlc`、`r-duty-cos→trirmc` 一律先到 daemon）采录候独立勘定窗
 - 正式推装交接单已发 SDE（TABLET 位 `thc 0.9.43`·含新模块 `dist/cli/thc-turn-state.js` overlay 与四项完工探针）——候装毕 CEO 实窗终验与下窗派工令
 
+## 缺口 B 窗 + 0.9.43 双装毕全绿回执采录（2027-01-02 20:32+08 回执·sde-0942/0943）
+
+- **缺口 B 窗（`TriMMC 6d42fcf`）sg 8712 全毕**（`sde-0942`·sg commit `10d1141`·blob `f1b597d7→67370623`·NEWPID=`3190019`）：DEFAULT 补 `ceo` 十→十一席（`+1/−1` 精确）+ roster `ceo` 核对零重复 + **双探针 200**（`ceo` source 翻转 + `ceo` target roster 面）；SDE 工艺注记采录：**跨世系 patch 恒用 `git` 本尊拆 hunk 程序化形**（免手铸 context 空格/尾行烂 patch）；test 文件跳过随 TD-F11 整窗收敛
+- **TABLET `thc 0.9.43` 回合终态指示 A 一期全绿装毕**（`sde-0943`）：`--version=0.9.43` + `dist/cli/thc-turn-state.js` sha256 对表 + 四形/看门狗词面族 + tui 接线全在装 + `0.9.42` 回滚锚落位
+- 缺口 A（16→2）收敛窗补录、§1783 四域拓扑勘定候排窗、**`0.9.44` IPD 骨架窗候正式派工令**——CEO 实窗终验条件就绪
+
 ## 技术债标记单
 | # | 面 | 债 | 级 | 偿还计划 |
 |---|---|---|---|---|
