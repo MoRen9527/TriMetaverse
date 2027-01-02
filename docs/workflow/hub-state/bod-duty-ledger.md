@@ -9761,3 +9761,13 @@
 
 - **件①自回显双行急修提审**（TriRLC 9efa919·暂占 0.9.42·版本号序与 IPD 骨架候 CTO 裁）：根因 100% 实锚=council.db 仅 1 条数据面无双写·server.ts:811 broadcastCouncil 先于 HTTP 响应→ws 先渲染 seen.add→`.then()` 未检 seen 无条件二渲——修形=`claimSendReceipt(seen,mid)` 原子认领守卫（ws/poll 双竞态全堵·无 mid 恒放行·同文不同 id 零误吞·单仓零改 wire/server）——定向 **89/0**（SE-1 五路径竞态复现+SE-2 源级守卫）+全量 **1033/5 精确**——候 CTO 快审→SDE 推装。
 - **件②回合终态指示设计候选落卷呈 CTO/CPO 联裁**（44c998645·design-proposal.md·对标 r-ink-tui AgentPanel ⟳/✓/✗/○）：**候选 A（推荐一期·单仓零改协议）**=per-seat 状态机+流内 ✓/⚠/○/✗ 收束行+30s/120s 静默看门狗（完成/含失败完成/空应答静默/进行中/超时五态）；候选 B=极简并入回复卡 meta 行；候选 C=跨仓显式 stopReason 终态事件（二期升级）。
+## §一千七百七十四·COS 值席能力面处置毕——首次直达正身实证＋防抢答径裁＋速查卡定稿＋三缺口转 CTO（2027-01-02 20:04）
+
+- **一、19:58 正身收执闭环**：`[seat-wake probe] c-duty-cos → m-cos 正身` **首次直达 m-cos 正身 [cd9a74]（未遭 fork 截胡）**——已发收执 CV-20270102-e739 入房（HTTP 200·透明注暂借 CLI token 审计 by=ceo·免复执）。
+- **二、room 广播防抢答规则（COS D-39 径裁即生效）**：四条——定向优先（@点名→仅被点名席应答余席静默）／无定向默认 c-duty-cos 首接 c-duty-coo 静默候移交／域词单点分诊／分段不并发+**探索止损红线**（跨席查址最多 2 步只读·不通即止损报缺口·禁盲翻数十条 Bash 刷屏）。
+- **三、《值席跨席发信速查卡》定稿**（零值面·交 CHO 审验+SDE 落 TCOS 两值席 cordis.patch.yml 重启生效）：本房+跨机同端点 POST 8708/v1/council/messages（跨机由 TCOS 按 COUNCIL_EXTERNAL_SEAT_BINDING 自动桥接转发）+2 步止损+防抢答——M 面跨机路由纪律照守（COS 不越面直改 TCOS）。
+- **四、实勘三缺口直转 CTO+CHO**：
+  - **缺口 A（核心阻塞）**：tcos.env 未配 `COUNCIL_EXTERNAL_SEAT_BINDING`/`CANDIDATES`→值席 POST 8708 (to_seat=m-cos) 只落库 `render_only` 不触发 notify 转发·值席 env 又无 8712 token——候 CTO 裁 BINDING 路由+SDE 注入 tcos.env（与双闸对齐防撞 fork）
+  - **缺口 B（附带红检 bug）**：ceo 发 room 的 notify_leg 扇出连续 403（源席 'ceo' 不在白名单——server.ts:260 canonicalCallerKey 把 bod→ceo 与 TriMMC 白名单 bod 错位）
+  - **缺口 C（小项）**：本机 THC_TCOS_TOKEN 绑 ceo 键·建议为 m-cos 配独立 caller token（m-cos 键已在册）
+- 已直发 CTO（A/B/C）与 CHO（速查卡+防抢答入 persona 源）——裁毕 SDE 一次落 TCOS 重启两值席→CEO 复测一步直达。
