@@ -9695,3 +9695,7 @@
 - **activity 内容缺全链勘拆出**（不阻呈现窗）：可能涉 council-acp/TriCompany 跨仓——独立勘定·仅单仓且呈现窗未封可顺带·跨仓另开窗。
 - **版本序**：TriMLC 双闸独立仓提审即门审零冲突；TriRLC 仓内呈现窗 vs IPD 骨架窗按落码提审先后顺占 0.9.40/0.9.41（不撞号不混窗）。
 - **技术预注已同步 FSD**：①40 全角列截断复用 EAW displayWidth（禁 length 截断）②零动 POST wire payload（守 0.9.39 契约）③四判据值面抽验进门审必查。
+## §一千七百六十·TriMLC 双闸收口提审·FSD 切呈现窗+内容全链勘（2027-01-02 19:12）
+
+- **TriMLC 双闸提审**（dev cc9fa7e·base 59ca47d·3 文件 +706/−6·dist 已 build）：闸 A（sanitizeSpawnEnv+sendMessage 消毒·毒值 fail-closed 替换或拒启 spawn_env_poisoned）＋闸 B（evaluateInteractiveForkGate+409 interactive_seat_fork_denied 禁静默 fork·仅严格布尔 allowFork:true·**D-125 红线零触碰 seats-mresidents.json**）＋并入件②实勘闭合（/v1/ 前缀根因+escalated 链路勘正·直达通道零触碰保留）——定向 12/12+全量 838/7（7 fail stash 基线逐文件实锚全既有零新增）——候 CTO ACCEPTED→SDE 推装 TriMLC。
+- FSD 即刻切入呈现窗（自回显 b 形+❯ 前缀 bug 并窗）＋activity 思考/工具内容全链实勘。
