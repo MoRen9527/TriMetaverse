@@ -9794,3 +9794,7 @@
   ③**缺口 C 完装**：m-cos caller token（64 位）→User env `THC_TOS_TOKEN`（通道落档→registry·临时档清账·D-46 零进会话台账·新壳生效）
   ④**缺口 B 前置核对**：sg TriMMC `TRIMC_SOURCE_SEAT_WHITELIST=0`（零覆写·十席缺省形在役）→FSD ceo 补录小件落码交接后随 rebuild+重启执行
 - 值席速查卡落位候 CHO 过审后另窗——候 CEO 复测（自回显单行+通路一步直达）。
+## §一千七百七十九·TriMMC 缺口 B 小件 ACCEPTED——SDE sg 推装闭环派（2027-01-02 20:16）
+
+- **CTO 门审 ACCEPTED**（TriMMC 6d42fcf·SOURCE_SEAT_WHITELIST_DEFAULT 补 `'ceo'` 十→十一席+TARGET_SEAT_ROSTER 对称补 `'ceo':{daemon:'trimlc'}`·通知域 31/31 全绿+全量 676/8/35 零新增失败）——版本号确认：`0.9.43`=回合终态 A 一期（CPO 45f30e106 已签）·IPD 骨架窗顺延 `0.9.44`。
+- **SDE sg 推装闭环派**（msg 51e60396）：同步/patch apply 6d42fcf+rebuild+重启 sg 8712+实测 `source_seat='ceo'` 返 200/202 验真+roster `to_seat='ceo'` 探针——毕报即三缺口 A/B/C 全收口。
