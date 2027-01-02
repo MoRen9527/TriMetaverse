@@ -9757,3 +9757,7 @@
 ## §一千七百七十二·FSD 收讫两件——自回显双行初勘竞态根因（2027-01-02 19:58）
 
 - FSD 收讫即勘：①**自回显双行初勘根因**=`runMeetingAction` 即时回执 vs `ws council_message` 先到竞态——server 返 HTTP 200 前已同步 `broadcastCouncil`→ws 先渲染+seen.add→`.then()` 无条件再 `emitLine` 第二遍（待源码+实录实证后落修形）②回合终态指示设计对照 CC/r-ink-tui 出候选呈 CTO/CPO 裁——版本号序（急修占 0.9.42 或让位 IPD 骨架）候 CTO 裁。
+## §一千七百七十三·自回显双行急修提审＋回合终态设计候选呈联裁（2027-01-02 20:03）
+
+- **件①自回显双行急修提审**（TriRLC 9efa919·暂占 0.9.42·版本号序与 IPD 骨架候 CTO 裁）：根因 100% 实锚=council.db 仅 1 条数据面无双写·server.ts:811 broadcastCouncil 先于 HTTP 响应→ws 先渲染 seen.add→`.then()` 未检 seen 无条件二渲——修形=`claimSendReceipt(seen,mid)` 原子认领守卫（ws/poll 双竞态全堵·无 mid 恒放行·同文不同 id 零误吞·单仓零改 wire/server）——定向 **89/0**（SE-1 五路径竞态复现+SE-2 源级守卫）+全量 **1033/5 精确**——候 CTO 快审→SDE 推装。
+- **件②回合终态指示设计候选落卷呈 CTO/CPO 联裁**（44c998645·design-proposal.md·对标 r-ink-tui AgentPanel ⟳/✓/✗/○）：**候选 A（推荐一期·单仓零改协议）**=per-seat 状态机+流内 ✓/⚠/○/✗ 收束行+30s/120s 静默看门狗（完成/含失败完成/空应答静默/进行中/超时五态）；候选 B=极简并入回复卡 meta 行；候选 C=跨仓显式 stopReason 终态事件（二期升级）。
