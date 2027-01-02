@@ -9841,3 +9841,7 @@ r-duty-cos <→ trirmc <-> tcos <-> trirlc <-> r-cos
 - **三缺口 A/B/C 全收口**——M 本地+M 服务两域路实锚全通。
 - **0.9.43 在装**（TABLET·sde-0943）：--version=0.9.43+thc-turn-state.js 在位（sha f760a396 对表）+四形/看门狗词面族（createSeatTurnTracker/formatTurnDone/NoReply/Warn/Abort/末活动/dispose）全在装+tui 接线（import+dispose+emitLine true×11）·0.9.42 锚落。
 - **候 CEO 实窗终验**（回合终态四形+静默看门狗+自回显单行+M 两域通路活）——值席速查卡候 CHO 过审后另窗。
+## §一千七百八十八·§1787 尾句勘正——CHO 已过审·值席速查卡窗即开（2027-01-02 20:37）
+
+- **勘正**：§1787 尾句「值席速查卡候 CHO 过审」过时——COS 勘正（台账 e107ec63e）：**CHO 已于 20:05 出审验卷 `d98bc49f9` 有条件过审**（四项修订全采纳随 patch 窗并入：a. env 键名照录禁盲改 b. 跨机段对齐极简 2 域 COS 入口 c. 防抢答四条与 §1622 静默边界分节声明 d. `[身份]` 段双席重写 CEO 令②重定性 `c-duty-cos` 真身、`m-cos` 本地域分身）。
+- **SDE 落位窗即开**（msg 1087aae7）：落 TCOS `/home/fleet/.dsh/profiles/c-duty-{cos,coo}-v2/cordis.patch.yml`+重启两值席+三项重验（发信正形实测+防抢答抽验+四问并验）+载入锚回 CHO——毕报 BOD 知会 CEO 全链一步直达终验。
