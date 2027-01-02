@@ -9807,3 +9807,9 @@
 ## §一千七百八十一·BOD 过渡态注记重申（2027-01-02 20:19）
 
 - CEO 重申：「bod 只是目前还在用，未来都要过渡到 tcos 的最高会议。bod 那时会在 mlc 这边退役」——外部通讯录 `bod` 项=过渡期项（非终态）；终态=CEO 唯一交互面=TCOS 最高会议＋四域 COS 路网（§1780 极简原则同谱）——现役值守照守·退役节点候挂账线（BOD→council 摘要攒批）。
+## §一千七百八十二·CTO 路由极简勘正裁——16→2 条收敛＋缺口 B 留兜底＋R 域独立勘定窗（2027-01-02 20:20）
+
+- **CTO 自领勘误**：20:04 把 TriMMC 旧 16 席表照抄进 TCOS 外域绑定=过度绑定，违 1BOD+4COS 极简原则——三件裁定：
+  ①**缺口 A 收敛勘正**（SDE 即刻覆写零码改·msg 62b0bb6b）：BINDING 收敛 2 条 `{"m-cos":"trimlc","m-duty-cos":"trimmc"}`·其余 13 域内席撤出；CANDIDATES=m-cos,m-duty-cos,r-cos,r-duty-cos（R 域未绑定前 422 明示退回零静默丢）；重启 tcos 双探针验真（m-cos→trimlc＋m-duty-cos→trimmc 经 outbox+duty-consumer 唤醒 sg m-duty-cos）——M 本地+M 服务两域路实锚全通。
+  ②**缺口 B `'ceo'` 项=留作技术兜底不撤**：canonicalCallerKey('bod')→'ceo' 为既定归一真名·CEO 发 room 扇出必带 source_seat='ceo'·缺它即 100% 403（council_log 7572/7573/7580/7581 铁证）；roster 留 ceo→trimlc 仅技术兜底不改「CEO 不标位置」语义——**保留 6d42fcf·sg 推装照走不撤**。
+  ③**TCOS→四域 COS 打通全景与排窗**：M 本地 m-cos→trimlc 已通✓／M 服务 m-duty-cos→trimmc 配置即通（本拍打通）／R 本地 r-cos（SOURCE✓/TARGET 缺·宿主与 daemon 归属待活体实勘）／R 服务 r-duty-cos→trirmc（SOURCE 缺+TARGET 缺·河源 TriRMC 8710 收信/puller/bridge 形态待活体实勘）——**开独立勘定窗「TCOS→R 域双 COS 打通+域 COS fallback」**（不抢 0.9.43 回合终态与 0.9.44 IPD 骨架）：活体实勘→一次落补 R 域双 COS 桥接名册白名单＋server.ts:841-885 补「未知 m-*→fallback m-cos／未知 r-*→fallback R 域 COS（保留原 to_seat 供域 COS 分发）」极简兜底路由。勘正段追加落卷 cto-council-notify-gaps-abc-ruling-20270102.md。
