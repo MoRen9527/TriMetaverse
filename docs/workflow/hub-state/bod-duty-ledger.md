@@ -9834,3 +9834,10 @@ r-duty-cos <→ trirmc <-> tcos <-> trirlc <-> r-cos
 ## §一千七百八十六·FSD 0.9.43 交接单确认（2027-01-02 20:27）
 
 - FSD 正式推装交接单已发 SDE（msg 87cb479e·落卷 53234404d·含新模块 `dist/cli/thc-turn-state.js` overlay 与四项探针）——与 §1785 同面采录·候 SDE 装毕回执→CEO 实窗终验＋下窗（IPD 骨架 0.9.44／§1783 四域勘定）派工令。
+## §一千七百八十七·三缺口 A/B/C 全收口＋收敛窗实锚＋0.9.43 在装——M 两域全链活（2027-01-02 20:33）
+
+- **缺口 B 闭环**（sg TriMMC·sde-0942·d915007a0·sg 10d1141）：patch v3 git 本尊拆 hunk 程序化形一次过（v1/v2 熔断零变更安全重入）·blob f1b597d7→67370623·DEFAULT 补 ceo 十→十一席·roster ceo 已在核对零重复·重启 NEWPID=3190019（TRIMC_ 十键✓）·**双探针达阵**：ceo source→**200**（ntf-myeeft924gxsn9·403→通翻转）+ceo target→**200**（ntf-myeefv0prz4xwu）。
+- **收敛窗补录（§1782）**：缺口 A 绑定面 **16→2 条收敛**（`{m-cos:trimlc,m-duty-cos:trimmc}`·进程内 parse 实锚）+CANDIDATES 4 键（R 域双 COS 422 明示退回零静默）·**双探针 200+唤醒链全程实锚**（sg ledger ntf-myee3oaa6cpaz3·m-cos→m-duty-cos 12:20:22Z accepted——**TCOS→binding→notify 腿→sg outbox 全链活**）·wss 8709 三重启零回归。
+- **三缺口 A/B/C 全收口**——M 本地+M 服务两域路实锚全通。
+- **0.9.43 在装**（TABLET·sde-0943）：--version=0.9.43+thc-turn-state.js 在位（sha f760a396 对表）+四形/看门狗词面族（createSeatTurnTracker/formatTurnDone/NoReply/Warn/Abort/末活动/dispose）全在装+tui 接线（import+dispose+emitLine true×11）·0.9.42 锚落。
+- **候 CEO 实窗终验**（回合终态四形+静默看门狗+自回显单行+M 两域通路活）——值席速查卡候 CHO 过审后另窗。
