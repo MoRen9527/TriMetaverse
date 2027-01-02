@@ -43,3 +43,12 @@
 
 - 三 ERR 命令面配对勘定（tool_use_id 反查）=「命令零 mkdir 而错误全 mkdir」→spawn 环境层定谳跃进的关键步（面配对反证法）
 - transcript 尾窗 timestamp 双读（窗界勘定）+version 字段翻转发现=勘定过程第四向副产物（**勘定面扫比令文宽=新实锚来源**）
+
+## 修正记录（2027-01-02T18:51+08·CTO 破案终局根因实锚更新，原 13:33 历史叙事冻结保留）
+
+- 真源裁决卷=`docs/workflow/operating-records/2026-W53/cto-mlc-dispatch-fork-env-ruling-20270102.md`
+- **勘正①（⑤ ENOTDIR 源点定深·撤回「弃槽复 fork」操作面修旧裁）**：fork3（7a23d2dc8）三度复现证实真凶=`C:\Users\jedih\AppData\Local\trimlc-daemon-channel.ps1` L15/L46/L47 **PowerShell 单引号**致 TriMLC 8713 整棵进程树 `TEMP`/`TMP` 恒为字面量 `$env:LOCALAPPDATA\Temp`，经 `session-bridge.ts` `env: process.env` 100% 遗传给每个 fork 子进程；`claude 2.1.358` 工具 spawn 前 `mkdir` 临时目录遇 `$env:` 冒号必炸 ENOTDIR。故运维面 SDE 修脚本+重启 8713 为治本，码面 **防御闸 A**（`TriMLC/src/orchestration/session-bridge.ts` `sanitizeSpawnEnv` + `sendMessage()` fail-closed 替换或拒启）为纵深防线，已落码提交 `TriMLC cc9fa7e`。
+- **勘正②（④ 三度截胡根因+防御闸 B）**：`TriMLC/src/server/app.ts:2761-2808` 读 `seats-mresidents.json`（仅 4 席全 fork、无 m-cos、零 resident），而本机 15 席全 `kind:"interactive"` → 100% 跌穿 `--fork-session`。严守 D-125 红线零触碰 `seats-mresidents.json`，码面 **防御闸 B**（`evaluateInteractiveForkGate` + HTTP 409 `interactive_seat_fork_denied`，仅显式布尔 `allowFork:true` 放行）已同落 `TriMLC cc9fa7e`。
+- **并入件② 勘定闭合**：
+  1. **`/tasks/:id/close` 404 根因**：`TriCompany/src/os/server.ts:401` 唯一正形路由为 `POST /v1/tasks/:id/close`（带 `/v1/` 前缀 + board 成员头鉴权 `boardAction(req)`），无 `/tasks/:id/close` 路由；调用方（见 m-cos 04:58Z 实录 `POST /tasks/546d1a51/close`）漏 `/v1/` 前缀必落 L1116 404 `not_found`（`task-supervisor.ts:165` 提示语未带 `/v1/tasks/:id/` 全路径，后续文案可顺手明确）。
+  2. **`TCOS_ESCALATED round=2` 直达正身通道核对**：`[TCOS_ESCALATED ...]` 源头在 `TriCompany/src/os/task-supervisor.ts:160-175` → `trilc-executor.ts:131` `POST /internal/v1/agents/{target}/message`（仅传 `{ message, timeoutMs }`，无 `allowFork`）——原链路到 TriMLC 后本就会跌穿 `--fork-session` 偷生 fork 槽而非直达 interactive 正身；**真正直达正身通道**（本机 Claude Code peer `SendMessage` 与 `POST /notify` + `seat-wake-watcher`，见台账 §2936 实证）**零触碰、完整保留不拆**；闸 B 拦截默认静默 fork 正防止 escalated 通知继续衍生毒 fork 槽。
