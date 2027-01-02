@@ -9798,3 +9798,9 @@
 
 - **CTO 门审 ACCEPTED**（TriMMC 6d42fcf·SOURCE_SEAT_WHITELIST_DEFAULT 补 `'ceo'` 十→十一席+TARGET_SEAT_ROSTER 对称补 `'ceo':{daemon:'trimlc'}`·通知域 31/31 全绿+全量 676/8/35 零新增失败）——版本号确认：`0.9.43`=回合终态 A 一期（CPO 45f30e106 已签）·IPD 骨架窗顺延 `0.9.44`。
 - **SDE sg 推装闭环派**（msg 51e60396）：同步/patch apply 6d42fcf+rebuild+重启 sg 8712+实测 `source_seat='ceo'` 返 200/202 验真+roster `to_seat='ceo'` 探针——毕报即三缺口 A/B/C 全收口。
+## §一千七百八十·CEO 路由极简原则——TCOS 只认四域 COS 入口·域内自治·CEO 不标位置（2027-01-02 20:18）
+
+- **CEO 原则令**：①「TCOS 不需要知道 trimlc 全部 14 席（含 m-coo），只需要知道 m-cos 就行——甭管找谁都发 m-cos，到了域内 m-cos 通过 ListAgents+SendMessage 就知道发给谁」②「CEO 既在 bod 这也在最高会议，不需要去标记位置」③「把 tcos 到四域 cos 的路打通就行，各域都有自己的内部通信机制，也有 bridge 兜底通信」。
+- **组织流向通信层正形**：域间=经域 COS 单点入口（1BOD+4COS 正身落地）；域内席位不入 TCOS 外部通讯录；CEO 全域存在不标位；目标路网=TCOS→四域 COS（M 域 m-cos→trimlc／sg 域 m-duty-cos→trimmc／R 域 r-cos→trirmc／TCOS 本房直）。
+- **对今夜两件的勘正面**：①缺口 A 绑定 16 席=过度绑定（只需四域 COS 入口·域内席位撤出·找不到席位 fallback 域 COS）②缺口 B roster ceo 项=CEO 不标位置（值席回 CEO 走房内直呈或经 m-cos 转呈——技术兜底留撤候 CTO 裁）③**四域 COS 路打通全景**：m-cos 路✓·m-duty-cos（trimmc）路·r-cos（trirmc）路通不通——勘定+打通。
+- **转 CTO**：勘正绑定面＋四域 COS 路打通排程（msg 随发）。
