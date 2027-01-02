@@ -9709,3 +9709,8 @@
 - **一、TriRLC 0.9.40 呈现窗落码提审**（bf97877·IPD 骨架顺延 0.9.41）：①自回显 b 形+预览兜底（EAW displayWidth 40 全角列·五入口同构·单行回执·wire POST 全文零变·他席零变）②**activity ❯ 前缀 bug 根治**（异步写屏 out() 未清当前行残留 ❯——formatPromptClearPrefix+emitLine 全出口清行首+rl.prompt(true) 重绘含保留未提交缓冲）——定向 87/0（SR-1~5 覆四判据+四预注）+全量 1027/5 精确——候 CTO 门审→SDE 推装。
 - **二、TriMLC 双闸 ACCEPTED 已交接 SDE**（并入件②闭合 761a575c2）。
 - **三、activity 内容缺位全链勘定闭合（破案·ce34e27b9·survey-and-plan.md 已呈 CTO 候裁）**：**一句话根因=不是 dsh 没发——TCOS 现役 dsh 0.3.0-rc.4 已完整下发思考正文（agent_thought_chunk.content.text）与完整工具参数（tool_call.rawInput）——是 TCOS `/srv/fleet/council-acp-tos`（acp-client.ts:118-130）主动把两者都扔了**（硬编码「思考中」·只取工具名 title 如 "bash"·同相位节流吞连续第 2 个起全部工具调用）+server/TUI 两处 80 字截断过窄——跨仓方案（TCOS council-acp-tos+TriCompany/server.ts+TABLET TriRLC TUI 三端·含 D-46 rawInput 敏感参数脱敏硬门 TD-F15）候 CTO 裁后另窗跨机落码。
+## §一千七百六十三·TriMLC 双闸推装毕——四探针全绿·双闸闭环（2027-01-02 19:26）
+
+- **SDE 双闸推装毕**（sde-0938·09c314273·19:20→19:23）：①TEMP/TMP 展开锚（ps1 门 19:21:39 冷启通过+闸 A sanitizeSpawnEnv 在役×3——**双写防线**：启动面+spawn 面）②**闸 B 实锚=HTTP 409 `interactive_seat_fork_denied`**（hint 含 D-125 双写防+allowFork 逃生门+交互唤醒正道）+**claude agents 15 席 m-cos-fork-* 实例=0**（拒在 fork 前）③闸 A 词面✓ ④三断言全绿（uptime 176s/pid 17088 跨拍不变/watchdog Result 0）。
+- **D-125 红线复核**：seats-mresidents.json（878B 只读复核）——**m-cos 非 resident·零写入零触碰**。§1755 修形零重做确认。
+- **双闸闭环**——fork 截胡+毒 env 双防线全入役——知会 CEO。下窗预告：TriRLC 0.9.40 呈现窗候 CTO ACCEPTED 接推。
