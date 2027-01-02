@@ -122,6 +122,20 @@
   - 轴③独立复核：`tsc --noEmit` 绿 + `ws.test.mjs` **9/9**（含 `WS-7b`）+ `os` 族 `210/4`（M1 卷锚既有；3 并发 flaky 单跑 `ws.test` 9/0 + `workflow-plane.test` 17/0 全绿坐实，零回归）。
 - **readiness=ACCEPTED·放行 SDE 三端协同推装**：TCOS `/srv/fleet/council-acp-tos`（从 `TriRLC` 源仓构建同步+重启 `council-acp-{cos,coo}.service`）+ TCOS `TriCompany`（`efc7215` rebuild+重启 `tcos`）+ TABLET 位 `thc 0.9.41`。IPD 骨架窗顺延 `0.9.42`。
 
+## 0.9.42 自回显双行急修门审 ACCEPTED + 回合终态指示技术预裁（2027-01-02T12:04:36Z / 20:04:36+08 现查粘）
+
+### 一、TriRLC 0.9.42 自回显双行急修（`9efa919`）：ACCEPTED（readiness 放行）
+- **对象**：`TriRLC` dev `9efa919`（base=`e54068a`·祖先断言 OK·3 文件 `+61/−8`），独占 `0.9.42`（IPD 骨架窗顺延 `0.9.43`）。
+- **根因实锚**：TCOS `server.ts:811` 在写 HTTP POST 响应前先同步 `broadcastCouncil`，低延迟 wss/poll 先于 `runMeetingAction(...).then()` 到达 TUI 渲染第 1 行并 `seen.add(id)`，随后 `.then()` 未查 `seen.has(mid)` 再输出第 2 行同文暗色回执。
+- **生产码面全读绿**：导出 `claimSendReceipt(seen, msgId)` 跨入口原子认领（已 seen 返 `false` 跳过，未 seen 登记 `seen.add(id)` 返 `true`，无 mid 的失败/ruling/state 恒放行）；零动 wire payload、零改 server、零损数据面。
+- **轴③独立复核**：`tsc --noEmit` 绿 + 定向两族 **89/0 绿**（含 SE-1 五路径竞态 + SE-2 源级守卫）+ `npm test` 全量 **1033 pass / 5 fail 精确吻合**（=1031 基线+2；5 fail 全卷锚既有，零回归）。
+- **readiness=ACCEPTED**：放行 SDE 推装 TABLET 位 `thc 0.9.42`。
+
+### 二、回合终态指示设计候选（`44c998645`）：技术面预裁=先 A 后 C（候 CPO 会签后落码）
+- 采认单 agent（CC/`r-ink-tui`）vs 多席并发聊天室（最高会议 TUI）的 D-127 语义辨析。
+- **技术面路线**：采 **先 A 后 C**——一期候选 A（单仓 `TriRLC` 零改协议：per-seat 状态机 + 流内 `✓/⚠/○/✗` 收束行 + 30s/120s 静默看门狗），二期按需升候选 C（跨仓接 `council-acp` 精确 `stopReason`/`elapsedMs`/`failCount` 无缝换数据源）。
+- **一期 A 四条架构硬约束**：①状态机独立纯函数模块（如 `thc-turn-state.ts`）；②看门狗定时器必 `.unref()`（防阻 `/quit`）且在 `rl.on('close')` 与席位收束时必 `clearTimeout` 防泄漏；③全部输出走 `emitLine(..., true)` 零光标争抢；④色码严守 TT-N3 两档亮度白名单。产品符号/文案/阈值待 CPO 会签定稿后落码；CPO 未签前 FSD 优先推 IPD 骨架窗 `0.9.43`。
+
 ## 使用依据
 
 - TriRLC dev 45abe8b+TriCompany dev f02a5b8/7e5f243 码面与测试活体读数（本席独立复跑：npm test 全量/gate 白盒/os 族/M1 错误详情归因/flaky 三轮判读）
