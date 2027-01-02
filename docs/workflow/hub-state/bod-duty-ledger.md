@@ -9732,3 +9732,7 @@
   - **TriRLC dev e54068a**（暂占 0.9.41·IPD 骨架顺延 0.9.42 候裁）：①`redactSensitiveText`（**D-46 一票否决硬门 TD-F15**：全族脱敏+**先脱敏后截断**防跨边界半截泄漏）+`summarizeThoughtText`(120 字)+`summarizeToolCall`（`Bash(cmd)`/`Read(file_path)`/`Grep(pattern)` 对标 CC）②精细节流（toolCallId 去重零吞并/思考首句或 60 字 emit/tool_call 重置缓冲/每轮思考限 4 次/tool_call_update 仅 failed 补发）③TUI 180 字对齐+activityLabel 过滤旧占位词——定向 **119/0**+全量 **1031/5 精确**。
   - **TriCompany dev efc7215**：`/v1/council/activity` 截断放宽 80→180（零增删 wire 兼容）+WS-7b——build 绿+ws.test 9/9+os 全量 213/1（唯 M1 既有）。
 - 候 CTO 门审 ACCEPTED→SDE 三端跨机推装（TCOS council-acp-tos+TCOS TriCompany+TABLET thc 0.9.41）→CEO 实窗见真实思考摘要与 `● c-duty-cos Bash(<真实命令>)`。
+## §一千七百六十八·activity 跨仓窗双仓 ACCEPTED——SDE 三端协同推装派（2027-01-02 19:40）
+
+- **CTO 双仓 ACCEPTED**（TD-F14 硬前置双闭合销项·D-46 脱敏红队自检过）：①TriRLC e54068a（0.9.41·定向 119/0+全量 1031/5·先脱敏再截断+toolCallId 去重+thought 首句/60 字 emit+每轮 4 次封顶+TUI 180 字对齐滤旧占位）②TriCompany efc7215（server.ts:980 截断 80→180·ws.test 9/9+os 族 210/4 唯 M1 既有+3 并发 flaky 单跑全绿坐实）。
+- **SDE 三端协同推装派**（msg e381228e·CTO 序）：①TCOS council-acp-tos（TriRLC e54068a 源仓构建同步+重启 council-acp-{cos,coo}.service）②TCOS TriCompany（efc7215 rebuild+重启 tcos）③TABLET thc 0.9.41（五步对表+回滚锚 0.9.40）——进程内验证含 D-46 脱敏自检+8708/8709 零回归——毕报 BOD 知会 CEO 实窗终验（真实思考摘要+`● c-duty-cos Bash(<真实命令>)`）。IPD 骨架窗顺延 0.9.42 照裁。
