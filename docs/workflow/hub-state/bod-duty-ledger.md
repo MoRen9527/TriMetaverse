@@ -9542,3 +9542,8 @@
 
 - **CTO 四件裁回**：①链序勘正采录（FSD 落码→交接单→SDE 正形）②**落卷即办**（裁形原文落卷补正·github 腿 commit——「信面件不可引」教训收：裁形类今后一律落卷直达）③**旧账同窗并走裁**（commit 分立两件+探针分立对冲混窗风险——**前置硬门=12-29 脏差先勘清**：已裁未落卷码则收口进 commit·非则 stash 清出——脏差不明禁入 rebuild）④daemon 形态照录（pid 级对表+port 级验证·unit 零假设）。
 - **FSD 落码随件补三条**（msg 932d79ad）：旧账同窗并走+脏差勘清硬门+验收锚补充（白名单/名册双探针分立+typo+来源标注）。
+## §一千七百三十·CEO IPD 教义正身＋大政方针令——IPD 进 thc CLI·三路由分支·实战带入·fade 融合（2027-01-02 11:55·12:00 时点令）
+
+- **IPD 教义正身（CEO 亲释·铸形素材）**：discovery=避免闭门造车/重复造轮+**先定好框架**｜intelligence=框架下尽可能多复用｜designing=框架+复用+真实需求紧密结合→产品化设计｜coding=按可落地设计落地｜verify-integration=coding 内测后集成测试（CEO 充当测试员参与=现形）｜redteam=系统安全｜QA=质量保障（做的对不对）｜deployment=自动化部署｜assurance=可靠性/稳定性/并发性生产级保障｜delivery=交付性（安装包/部署流程/产品说明）——**这才是流程和 IPD 节点的意义**。
+- **大政方针令**：①**12:00 起 IPD 做进 thc 命令行**——可选路由分支 **minimal/agile/ipd-full**——接通序 minimal→agile→ipd-full；②**实战带入方法论**：不足的流程 agent 先顶上→实际开发需求带入实测→流程不顺畅席 agent 补→几次跑顺再时序化程序化 skill 化→流程发布；③**渐进复盘**：minimal→agile→ipd-full 一阶段一阶段实战复盘（席 agent 快速流程化→总结→分析→时序化程序化 skill化——反复多次分阶段不急于一时）；④**大政方针**：IPD+thc+tcos+四域互通边实战边改进——**可打 fade**；⑤**DEM 消化**：大需求（DEM-XX）先消化一部分——正式批需求时备好料。
+- **BOD 转链**：①12:00 时点开工令→CTO/FSD（thc IPD 路由分支 minimal 先行）②教义正身→PM/CAO（IPD 流程文档铸形+磨锐卷校准）③fade 融合/DEM 消化→架构与需求池面随窗。
