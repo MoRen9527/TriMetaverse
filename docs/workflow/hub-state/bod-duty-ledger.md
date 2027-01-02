@@ -9804,3 +9804,6 @@
 - **组织流向通信层正形**：域间=经域 COS 单点入口（1BOD+4COS 正身落地）；域内席位不入 TCOS 外部通讯录；CEO 全域存在不标位；目标路网=TCOS→四域 COS（M 域 m-cos→trimlc／sg 域 m-duty-cos→trimmc／R 域 r-cos→trirmc／TCOS 本房直）。
 - **对今夜两件的勘正面**：①缺口 A 绑定 16 席=过度绑定（只需四域 COS 入口·域内席位撤出·找不到席位 fallback 域 COS）②缺口 B roster ceo 项=CEO 不标位置（值席回 CEO 走房内直呈或经 m-cos 转呈——技术兜底留撤候 CTO 裁）③**四域 COS 路打通全景**：m-cos 路✓·m-duty-cos（trimmc）路·r-cos（trirmc）路通不通——勘定+打通。
 - **转 CTO**：勘正绑定面＋四域 COS 路打通排程（msg 随发）。
+## §一千七百八十一·BOD 过渡态注记重申（2027-01-02 20:19）
+
+- CEO 重申：「bod 只是目前还在用，未来都要过渡到 tcos 的最高会议。bod 那时会在 mlc 这边退役」——外部通讯录 `bod` 项=过渡期项（非终态）；终态=CEO 唯一交互面=TCOS 最高会议＋四域 COS 路网（§1780 极简原则同谱）——现役值守照守·退役节点候挂账线（BOD→council 摘要攒批）。
