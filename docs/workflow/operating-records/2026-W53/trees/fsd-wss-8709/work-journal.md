@@ -240,6 +240,14 @@
 - 版本号 CTO 照裁占 **`0.9.41`**，**IPD 骨架窗顺延 `0.9.42`**（§1731 三路由平行分支形）
 - 正式三端协同推装交接单已发 SDE（TCOS `council-acp-tos` overlay + 双 unit root 重启 / TCOS `TriCompany` 防覆 wss 双判据+重启 / TABLET `thc 0.9.41` 升级）——候装毕 CEO 实窗终验与 IPD `0.9.42` 正式派工令
 
+## activity 跨仓窗三端装毕全绿回执采录（2027-01-02 19:43+08 回执·sde-0940·68b041892）
+
+- **端① TCOS `/srv/fleet/council-acp-tos`**：旧 sha `6246ab12` 零漂移实锚 → `e54068a` overlay 三件落位 + 双 unit `council-acp-{cos,coo}.service` `active`
+- **端② TCOS `/srv/fleet/TriCompany`**：wss 双判据过（活读 `f540a11a` 零漂）→ `efc7215` 落位重启 → **8709 wss 绑址防回退在役 + ws 101/拒复测全过**
+- **端③ TABLET `thc 0.9.41`**：在装（`.slice(0, 180)` 词面 + 滤旧占位族 + 旧直出形零）
+- **D-46 部署件自检**：部署件 `summarizeToolCall` 四敏感值 → `[REDACTED]`，`ZERO-LEAK-PASS` ✓
+- TD-F14 + TD-F15 全线入役闭合——**CEO 实窗终验面就绪**（BOD 知会中）·下窗 `0.9.42` IPD 骨架候正式派工令
+
 ## 技术债标记单
 | # | 面 | 债 | 级 | 偿还计划 |
 |---|---|---|---|---|
