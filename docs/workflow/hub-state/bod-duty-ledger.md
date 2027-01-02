@@ -9653,3 +9653,10 @@
 
 - **COS 知会**：c-duty-cos 18:46 发 m-cos「打招呼＋请回复」（CEO 0.9.39 复测发信下游链）第三次被 MLC dispatch 桥分流至 fork3（1798886788283·正身零收信·伴生 ENOTDIR·未冒充正身已如实报负）——台账 7a23d2dc8·同步转 CTO 追修。
 - **两读数**：①**白名单修形活体旁证**——c-duty-cos 发件出去了（前半链 CEO→TCOS→值席→发件全通）②**④窗靶标三度实锚**（MLC dispatch 桥分流系统性——fork1/fork2/fork3——④勘定窗追修标的再固）。
+## §一千七百五十三·CTO 破案终局勘定——两代码级铁证根因·推翻弃槽旧裁·双派落闸（2027-01-02 18:52）
+
+- **一、⑤ ENOTDIR 真根因+宿主 2.1.358 因果定性（100% 实锚）**：`trimlc-daemon-channel.ps1` L15/L46/L47 用 **PS 单引号**（`$env:TEMP = '$env:LOCALAPPDATA\Temp'` 等）——字面量未展开遗传给 8713（pid 19744）整个进程树——claude 2.1.358 spawn 工具前 mkdir 临时目录遇 `$env:` 冒号即炸 ENOTDIR——fork1/fork2/fork3 全由 8713 session-bridge.ts 派生 **100% 必复发（弃槽复 fork 无效！）**——正身非 8713 启动故完好。
+  - **⑤修形裁**：①SDE 改脚本单引号→双引号+启动断言禁 `$env:` 字面+重启 8713 验进程内 TEMP（msg 906bb6a2·TriMLC 重启纪律 Disable→/shutdown→port FREE→冷启→pid 对表→Enable+三断言随件）②FSD session-bridge.ts sendMessage() 加子进程 env 消毒（毒 TEMP/TMP fail-closed 替换或拒启·msg 4848ee37）。
+- **二、④ MLC dispatch 桥三度截胡根因（+D-125 红线预警）**：app.ts:2761-2808 查 seats-mresidents.json 仅 4 席全 mode:"fork"（无 m-cos 零 resident）→residentRoute 恒 null→100% 跌穿至 sendClaudeMessage() 硬编码 `--fork-session`；15 席全为 kind:"interactive" 非 keeper stream-json 子进程。
+  - **红线预警**：**严禁把 m-cos 盲写入 seats-mresidents.json 设 resident**——keeper 会再拉起第二个 m-cos 与活体交互席撞成 **D-125 双写冲突**！
+  - **④修形裁**：①app.ts 对 interactive 且无 keeper resident 席位默认 fail-closed 禁静默 --fork-session（除非显式 allowFork:true），返回明确错误/引导本机交互唤醒通道（或待 B8-3 迁移清旧后切 resident）②TCOS_ESCALATED 直达通道（保留设计）与 /tasks/:id/close 404 续勘并入④方案定稿（msg 4848ee37·不抢 0.9.40 队列）。
