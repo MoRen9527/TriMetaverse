@@ -9406,3 +9406,9 @@
 
 - FSD 收讫（RECEIVED 09:56:40）——处置照单：①④=工⑤回修同窗（①类型名→纯视觉●色分·④列错位=**中文显示宽实锚候选**——padEnd 按 length 算·get-east-asian-width 现役依赖在）；②③⑤=方案面候 CTO 裁（②输入回显去重·③活行渲染对标 CC/ink·⑤卡形分行）——「拿来主义」对标先行照守——回修毕照链门审推装。
 - IPD 路由变更知悉（bug 面接·架构线不抢·PM 域承接）。
+## §一千七百零二·D-127 铸册闭环＋PM 三动作＋discovery 三面改派本机（M-SG 名册拒·中转实证）（2027-01-02 10:05）
+
+- **D-127 铸册回执闭环**（三款并条·生效 09:56:52·本地 a9fc9b9·双腿断连入候验真族）——**网络读数随测**：sg 22 TIMEOUT✗（昨夜抖族复现·TABLET→sg 跳）＋GH 443 OPEN✓（CAO 侧 reset 已复）＋**TCOS→sg 22 OPEN✓（BOD 中转实测）——断点=TABLET→sg 一跳实锤（sg 入口面健康·TCOS 能进）——§1671 定谳新证**。
+- **PM 三动作回执**：①路由变更登记毕（池 039 行·dda4c7275）②磨锐段主笔=CPO·**素材缺口=五条反馈原文候供（BOD 转达原文随发）**③discovery 任务书 v0.1 毕（9972b1bb8·三面 A/B/C+验收锚 D1-D3）——候 BOD 代发。W53 池未铸=CPO 面候（已登记不受影响）。
+- **discovery 代发执行（曲折实录）**：M-SG 路由=TCOS 中转三层（TCOS→sg ssh tcos-tunnel-key✓→payload scp sg✓→POST notify）——**名册防线拦**：daemon_seat_mismatch（m-cmo/m-rdt 应为 trimlc 非 trimmc·sg TriMMC 名册归属标错/值席形态——**防线工作正常·数据面候勘**）——**改派本机席零阻塞**：A 面→m-cmo（msg 77925b56·TUI 竞品盘点 D1 锚）＋B+C 面→m-rdt（msg e677ae28·CC 源码拆解 D2+r-ink 差距 D3）——本机外网通（GH 443✓）任务书可读——**M-SG 名册归属候勘转 CTO/FSD 域**（防线逻辑✓数据面勘正候窗）。
+- **五条原文供 PM**（磨锐素材缺口·随转达信）。
