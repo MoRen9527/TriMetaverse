@@ -9396,3 +9396,9 @@
 - **SDE 0.9.34 一次装毕**（01:35→01:40·sde-0930·debb60a6f）：三项进程内生效验证全绿（--version 0.9.34/renderChunkFinal 接线在装/wss 工厂三岔探针——**FACE-A 真机公网直连 OPENED 101+断线止 1000 wasClean=true**·FACE-B 零 CA 拒✓）——cert sha256 对表逐字节等+THC_TUI_WSS_CA 落 User env（新壳生效）+TUI 零进程在跑候 CEO 新开窗。
 - **BOD 独立复测**：caller-tokens 管道直落本机档（值面零出对话）→NODE_EXTRA_CA_CERTS=wss-cert.pem+CEO 族 token→**公网 wss://39.108.232.105:8709 直连 OPEN 101✓+close 1000 wasClean=true**——**SDE+BOD 双锚贯通·A 案（工② daemon wss+工④ TUI undici 面+安全组+firewalld）全链闭合**。
 - **候 CEO 三窗终验**：①wss 直连（1006→101 观感）②卡片观感（● 三态+TD-F7）③thc seat 全链（THC_SEAT_TOKEN 补全形）——终验命令形随知会（caller-tokens 档=CEO 族 token·cert=User env 已落）。
+## §一千七百·CEO 三窗终验反馈＋战略裁定——渲染五条＋IPD 路由变更（minimal→full）＋CAO 纪律令（2027-01-02 09:56）
+
+- **渲染五条（实窗反馈·bug/设计面）**：①「● table」字面量漏出（块类型名进渲染面=bug·应为纯视觉符号）②CEO 消息重复两行（❯ 输入行+消息流回显重复）③「● daemon>」活行形+markdown 仍未渲染（chunk 链渲染面残留——工①/工⑤ 交接面疑点）④表格渲染出「● table」+列错位⑤席名> 与正文应分行卡片形（第一行换行美观）。
+- **战略裁定一·IPD 路由变更**：CEO 定谳「按现有进度和琐碎程度，一个月也未必开发完——会议室功能不适合走 IPD 的 minimal 路由，必须回到 ipd-full」——**进 IPD 前先磨锐→discovery 找同类竞品参考→找手册→架构定型**（闭门造车=哪漏补哪无章法）——会议室 TUI 开发线整体回 IPD full 流程。
+- **战略裁定二·CAO 纪律令**：「禁止对已有的功能重复造轮子，奉行拿来主义」——r-ink-tui 参考了 claude code 2.1.88·dsh acp 市面有现成会议室/聊天室——去互联网搜索竞品+手册拿现成架构。
+- **BOD 转链**：①CAO 纪律令铸册（转达中）②IPD 路由变更→PM/COO 域③渲染五条 bug 清单→FSD ④discovery 调研→席组（M-SG 外网检索路由）。
