@@ -32,6 +32,16 @@
    - **终态路径**：待 B8-3 `seat-resident-keeper` 按窗口平滑接管常驻席并清旧交互实例（满足 D-125「迁移即清旧」）后，`mode: "resident"` 方可启用，8713 → 18719 `/deliver` 直达正身且零 fork。
    - **续勘并入**：`TCOS_ESCALATED round=2` 直达正身通道核对（确保保留不被拆）及 `/tasks/:id/close` 404 端点族勘定随 ④ 完整方案定稿。
 
+## 三、TriMLC 防御双闸门审：ACCEPTED（2027-01-02T11:19:41Z / 19:19:41+08 现查粘）
+
+- **对象**：`TriMLC` dev `cc9fa7e`（base=`59ca47d`·祖先断言 OK·3 文件 `+706/−6`；TriMLC 惯例版本锚=commit hash）。
+- **生产码面全读绿**：
+  - 闸 A（`src/orchestration/session-bridge.ts`）：导出纯函数 `isPoisonedTempPath` / `sanitizeSpawnEnv`——拦未展开 `$env:`/`%VAR%`/`${}`/`$()`/`$VAR`/控制字符/相对路径/不存在目录，清 Windows 大小写变体 `/^te?mp$/i` 防 `CreateProcess` 覆盖且不误杀合法 POSIX `TMPDIR`；`sendMessage()` 强制消毒或 fail-closed 返回 `spawn_env_poisoned` 零 `execFileP`；`listAgents()` 尽力消毒不阻断只读列举；D-46 日志零敏感值。
+  - 闸 B（`src/server/app.ts`）：导出纯函数 `evaluateInteractiveForkGate` + `POST /internal/v1/agents/:id/message` 接线，`session.state === 'interactive'` 且无 keeper resident 时默认 HTTP `409 interactive_seat_fork_denied` 禁静默 `--fork-session`，仅严格布尔 `allowFork: true` 放行；本席独立扫 `TriMetaverse/scripts` 零既有调用方受影响（blast radius=0）；零触碰 `seats-mresidents.json` 严守 D-125 双写红线。
+- **并入件②实勘复核采认**：`/tasks/:id/close` 404 确因唯一正形路由带 `/v1/` 前缀（`TriCompany/src/os/server.ts:422`，精确行号勘正自呈报 L401，结论完全成立）；本机直达正身通道（`SendMessage` / `POST /notify` + `seat-wake-watcher`）零触碰完整保留。
+- **轴③测试独立复核**：`npx tsc -p tsconfig.json --noEmit` 绿；定向 `test/dispatch-fork-env-defense-gates.test.ts` **12/12 绿**；全量 `npm test` 首轮 `837 pass / 8 fail`（多出 `#162 power-gate.test.ts` 单文件实跑 **32/0 绿**=并发 flaky）；余 7 fail 逐条独立归因验真既有（`auth-gate-rejection` e1 / `notify-inbox-endpoint` n3 源自 base `59ca47d` / `qa-json-runtime-stub` QA-B+D 既有 / `roster-gating-http` 既有 / `replay-flow` 既有——均与本工零交集；注：Windows worktree 缺 `node_modules` 假读数已主动弃用）。
+- **readiness=ACCEPTED·放行 SDE 同窗双修闭环**：`TriMLC` rebuild + 重启 8713（pid 级对表）同窗修 `trimlc-daemon-channel.ps1` L15/L46/L47 单引号为双引号，重启后双探针终验（进程内 `TEMP`/`TMP` 展开 + `POST /internal/v1/agents/m-cos/message` 返回 409）。
+
 ## 使用依据
 
 - `C:\Users\jedih\AppData\Local\trimlc-daemon-channel.ps1`（L15/L46/L47 单引号实锚·零含密行读取）
